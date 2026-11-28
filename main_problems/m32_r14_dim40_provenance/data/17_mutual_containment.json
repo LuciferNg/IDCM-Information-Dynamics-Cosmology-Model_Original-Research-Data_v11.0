@@ -1,0 +1,135 @@
+{
+ "table": {
+  "45": {
+   "distinct": 20,
+   "merges": 30,
+   "mutual": 0,
+   "mutual_but_different_delta": 0,
+   "fp_examples": []
+  },
+  "60": {
+   "distinct": 18,
+   "merges": 90,
+   "mutual": 0,
+   "mutual_but_different_delta": 0,
+   "fp_examples": []
+  },
+  "88": {
+   "distinct": 28,
+   "merges": 25,
+   "mutual": 0,
+   "mutual_but_different_delta": 0,
+   "fp_examples": []
+  },
+  "90": {
+   "distinct": 22,
+   "merges": 78,
+   "mutual": 0,
+   "mutual_but_different_delta": 0,
+   "fp_examples": []
+  },
+  "100": {
+   "distinct": 31,
+   "merges": 19,
+   "mutual": 0,
+   "mutual_but_different_delta": 0,
+   "fp_examples": []
+  },
+  "105": {
+   "distinct": 44,
+   "merges": 0,
+   "mutual": 0,
+   "mutual_but_different_delta": 0,
+   "fp_examples": []
+  },
+  "110": {
+   "distinct": 38,
+   "merges": 9,
+   "mutual": 0,
+   "mutual_but_different_delta": 0,
+   "fp_examples": []
+  },
+  "112": {
+   "distinct": 37,
+   "merges": 8,
+   "mutual": 0,
+   "mutual_but_different_delta": 0,
+   "fp_examples": []
+  },
+  "120": {
+   "distinct": 31,
+   "merges": 42,
+   "mutual": 0,
+   "mutual_but_different_delta": 0,
+   "fp_examples": []
+  },
+  "132": {
+   "distinct": 39,
+   "merges": 5,
+   "mutual": 0,
+   "mutual_but_different_delta": 0,
+   "fp_examples": []
+  },
+  "140": {
+   "distinct": 42,
+   "merges": 3,
+   "mutual": 0,
+   "mutual_but_different_delta": 0,
+   "fp_examples": []
+  },
+  "150": {
+   "distinct": 38,
+   "merges": 12,
+   "mutual": 0,
+   "mutual_but_different_delta": 0,
+   "fp_examples": []
+  },
+  "165": {
+   "distinct": 44,
+   "merges": 0,
+   "mutual": 0,
+   "mutual_but_different_delta": 0,
+   "fp_examples": []
+  },
+  "176": {
+   "distinct": 44,
+   "merges": 0,
+   "mutual": 0,
+   "mutual_but_different_delta": 0,
+   "fp_examples": []
+  },
+  "180": {
+   "distinct": 42,
+   "merges": 2,
+   "mutual": 0,
+   "mutual_but_different_delta": 0,
+   "fp_examples": []
+  },
+  "200": {
+   "distinct": 44,
+   "merges": 0,
+   "mutual": 0,
+   "mutual_but_different_delta": 0,
+   "fp_examples": []
+  },
+  "210": {
+   "distinct": 44,
+   "merges": 0,
+   "mutual": 0,
+   "mutual_but_different_delta": 0,
+   "fp_examples": []
+  },
+  "240": {
+   "distinct": 43,
+   "merges": 1,
+   "mutual": 0,
+   "mutual_but_different_delta": 0,
+   "fp_examples": []
+  }
+ },
+ "totals": {
+  "merges": 324,
+  "mutual": 0,
+  "false_pos": 0
+ }
+}

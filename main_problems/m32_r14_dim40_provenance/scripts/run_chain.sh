@@ -37,6 +37,8 @@ run 13 scripts/13_coincidence_anatomy.py
 run 14 scripts/14_relation_density.py
 run 15 scripts/15_merge_relation_decomposition.py
 run 16 scripts/16_merge_type_law.py
+run 17 scripts/17_mutual_containment.py
+run 18 scripts/18_partner_containment.py
 echo "# chain_fail=$fail" >> "$out"
 cat "$out"
 exit "$fail"
