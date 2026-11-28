@@ -362,9 +362,9 @@ rows = re.findall(r"^\| (\d+) \| 2026-\d\d-\d\d \|", rec, re.M)
 print(f"  時序 row 數 = {len(rows)}：{rows}")
 cited = set(re.findall(r"`docs/(\d+)_[\w_]+\.md`", norm_minus(rec)))
 print(f"  被引用 docs = {sorted(cited)}")
-missing_docs = sorted(set(f"{i:02d}" for i in range(1, 14)) - cited)
-chk("F1 每個 docs/01–13 至少被時序表或結果節引用一次", not missing_docs, f"未引用 = {missing_docs}")
-chk("F2 時序 row 數 = 13（R1–R8′／四輪審計／handoff 帳／計數族／步長族／算子類／K1–K3）", len(rows) == 13, f"rows = {rows}")
+missing_docs = sorted(set(f"{i:02d}" for i in range(1, 15)) - cited)
+chk("F1 每個 docs/01–14 至少被時序表或結果節引用一次", not missing_docs, f"未引用 = {missing_docs}")
+chk("F2 時序 row 數 = 14（+M24 適用性核證）", len(rows) == 14, f"rows = {rows}")
 chk("F3 時序表保留『推翻／撤回／撤銷』字樣（append-only 更正可見）",
     (rec.count("推翻") + rec.count("撤回") + rec.count("撤銷")) >= 3,
     f"推翻={rec.count('推翻')} 撤回={rec.count('撤回')} 撤銷={rec.count('撤銷')}")

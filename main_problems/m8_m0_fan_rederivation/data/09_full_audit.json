@@ -243,7 +243,7 @@
     "detail": "未申報 = []"
   },
   "_D": {
-    "traced": 175,
+    "traced": 176,
     "untraced": [
       {
         "doc": "04_r2prime_two_chart_results.md",
@@ -505,7 +505,7 @@
   "E4 docs 編號連續 01–09": {
     "pass": true,
     "warn": false,
-    "detail": "13 個檔案"
+    "detail": "14 個檔案"
   },
   "_E": {
     "docs": [
@@ -521,7 +521,8 @@
       "10_nogo_prereg_count_family.md",
       "11_step_ratio_prereg.md",
       "12_operator_class_verdict.md",
-      "13_scoped_nogo_theorem.md"
+      "13_scoped_nogo_theorem.md",
+      "14_m24_applicability.md"
     ],
     "scripts": [
       "01_fan_geometry.py",
@@ -544,15 +545,15 @@
     "dangling": [],
     "missing_readme": []
   },
-  "F1 每個 docs/01–13 至少被時序表或結果節引用一次": {
+  "F1 每個 docs/01–14 至少被時序表或結果節引用一次": {
     "pass": true,
     "warn": false,
     "detail": "未引用 = []"
   },
-  "F2 時序 row 數 = 13（R1–R8′／四輪審計／handoff 帳／計數族／步長族／算子類／K1–K3）": {
+  "F2 時序 row 數 = 14（+M24 適用性核證）": {
     "pass": true,
     "warn": false,
-    "detail": "rows = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13']"
+    "detail": "rows = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13', '14']"
   },
   "F3 時序表保留『推翻／撤回／撤銷』字樣（append-only 更正可見）": {
     "pass": true,
@@ -573,7 +574,8 @@
       "10",
       "11",
       "12",
-      "13"
+      "13",
+      "14"
     ],
     "cited_docs": [
       "01",
@@ -588,7 +590,8 @@
       "10",
       "11",
       "12",
-      "13"
+      "13",
+      "14"
     ]
   },
   "G1 兩檔 block state 一致且 = partial": {

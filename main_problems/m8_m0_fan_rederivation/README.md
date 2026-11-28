@@ -74,6 +74,7 @@
 | `scripts/15_operator_class.py` | 判定執行（decimation 譜／非交換性／B1 構造示範） | 🟢 12/12 |
 | `docs/13_scoped_nogo_theorem.md` | **★ scoped 定理 M8-T1**：K1–K6 耗盡 ＋ 三門封 ＋ 反證條件（**不外推**：逆版本推送禁） | 🟡 partial（scoped） |
 | `scripts/16_moment_ladder.py` | K1–K3 矩族掃描（1386 候選；乘子封堵；dps=80） | 🟢 10/10 |
+| `docs/14_m24_applicability.md` | **★ M24 適用性核證**（唯讀）：L0 判準套用（最近候選全 A／M；`det(1+K)` F 型值偽）；負面先驗；`μ` 同名異物警告 | ✅ 三分判定 |
 | `scripts/10_independent_verifier.py` | **L2 獨立重推導**（34 檢查；唔 import L1） | 🟢 34/34 |
 | `scripts/11_doc_crosscheck.py` | **L3 文檔交叉核**（42 檢查；唯讀，數值容差） | 🟢 42/42 |
 | `scripts/run_chain.sh` | 推導鏈 driver（預設 dry-run，`--run` 執行） | 🟢 |
