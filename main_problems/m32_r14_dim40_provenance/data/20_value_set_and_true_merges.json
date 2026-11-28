@@ -1,0 +1,234 @@
+{
+ "table": {
+  "45": {
+   "dim": 12,
+   "S": 22,
+   "dup": 22,
+   "delta": 20,
+   "merges_true": 2,
+   "merges_old_44minus": 24,
+   "duplicate_classes": [
+    [
+     1,
+     44
+    ],
+    [
+     2,
+     43
+    ],
+    [
+     3,
+     42
+    ],
+    [
+     4,
+     41
+    ],
+    [
+     5,
+     40
+    ],
+    [
+     6,
+     39
+    ]
+   ]
+  },
+  "60": {
+   "dim": 8,
+   "S": 30,
+   "dup": 14,
+   "delta": 18,
+   "merges_true": 12,
+   "merges_old_44minus": 26,
+   "duplicate_classes": [
+    [
+     16,
+     44
+    ],
+    [
+     17,
+     43
+    ],
+    [
+     18,
+     42
+    ],
+    [
+     19,
+     41
+    ],
+    [
+     20,
+     40
+    ],
+    [
+     21,
+     39
+    ]
+   ]
+  },
+  "88": {
+   "dim": 20,
+   "S": 44,
+   "dup": 0,
+   "delta": 28,
+   "merges_true": 16,
+   "merges_old_44minus": 16,
+   "duplicate_classes": []
+  },
+  "90": {
+   "dim": 12,
+   "S": 44,
+   "dup": 0,
+   "delta": 22,
+   "merges_true": 22,
+   "merges_old_44minus": 22,
+   "duplicate_classes": []
+  },
+  "100": {
+   "dim": 20,
+   "S": 44,
+   "dup": 0,
+   "delta": 31,
+   "merges_true": 13,
+   "merges_old_44minus": 13,
+   "duplicate_classes": []
+  },
+  "105": {
+   "dim": 24,
+   "S": 44,
+   "dup": 0,
+   "delta": 44,
+   "merges_true": 0,
+   "merges_old_44minus": 0,
+   "duplicate_classes": []
+  },
+  "110": {
+   "dim": 20,
+   "S": 44,
+   "dup": 0,
+   "delta": 38,
+   "merges_true": 6,
+   "merges_old_44minus": 6,
+   "duplicate_classes": []
+  },
+  "112": {
+   "dim": 24,
+   "S": 44,
+   "dup": 0,
+   "delta": 37,
+   "merges_true": 7,
+   "merges_old_44minus": 7,
+   "duplicate_classes": []
+  },
+  "120": {
+   "dim": 16,
+   "S": 44,
+   "dup": 0,
+   "delta": 31,
+   "merges_true": 13,
+   "merges_old_44minus": 13,
+   "duplicate_classes": []
+  },
+  "132": {
+   "dim": 20,
+   "S": 44,
+   "dup": 0,
+   "delta": 39,
+   "merges_true": 5,
+   "merges_old_44minus": 5,
+   "duplicate_classes": []
+  },
+  "140": {
+   "dim": 24,
+   "S": 44,
+   "dup": 0,
+   "delta": 42,
+   "merges_true": 2,
+   "merges_old_44minus": 2,
+   "duplicate_classes": []
+  },
+  "150": {
+   "dim": 20,
+   "S": 44,
+   "dup": 0,
+   "delta": 38,
+   "merges_true": 6,
+   "merges_old_44minus": 6,
+   "duplicate_classes": []
+  },
+  "165": {
+   "dim": 40,
+   "S": 44,
+   "dup": 0,
+   "delta": 44,
+   "merges_true": 0,
+   "merges_old_44minus": 0,
+   "duplicate_classes": []
+  },
+  "176": {
+   "dim": 40,
+   "S": 44,
+   "dup": 0,
+   "delta": 44,
+   "merges_true": 0,
+   "merges_old_44minus": 0,
+   "duplicate_classes": []
+  },
+  "180": {
+   "dim": 24,
+   "S": 44,
+   "dup": 0,
+   "delta": 42,
+   "merges_true": 2,
+   "merges_old_44minus": 2,
+   "duplicate_classes": []
+  },
+  "200": {
+   "dim": 40,
+   "S": 44,
+   "dup": 0,
+   "delta": 44,
+   "merges_true": 0,
+   "merges_old_44minus": 0,
+   "duplicate_classes": []
+  },
+  "210": {
+   "dim": 24,
+   "S": 44,
+   "dup": 0,
+   "delta": 44,
+   "merges_true": 0,
+   "merges_old_44minus": 0,
+   "duplicate_classes": []
+  },
+  "240": {
+   "dim": 32,
+   "S": 44,
+   "dup": 0,
+   "delta": 43,
+   "merges_true": 1,
+   "merges_old_44minus": 1,
+   "duplicate_classes": []
+  }
+ },
+ "gates": [
+  {
+   "name": "G1 m < 88 之鏈 |S| < 44；m ≥ 88 之鏈 |S| = 44",
+   "pass": true,
+   "detail": "{45: 22, 60: 30, 88: 44, 90: 44, 100: 44, 105: 44, 110: 44, 112: 44, 120: 44, 132: 44, 140: 44, 150: 44, 165: 44, 176: 44, 180: 44, 200: 44, 210: 44, 240: 44}"
+  },
+  {
+   "name": "G2 恆等式 merges = |S| − δ（全 18 鏈）",
+   "pass": true,
+   "detail": "{45: 2, 60: 12, 88: 16, 90: 22, 180: 2}"
+  },
+  {
+   "name": "G3 差額 = 44 − |S|（m45：24−2=22 = 44−22）",
+   "pass": true,
+   "detail": "舊式合併數 = 真合併 + 重複值數"
+  }
+ ],
+ "gate_fail": 0
+}
