@@ -1,7 +1,7 @@
 {
  "script": "01_capacity_and_lattice.py",
  "dps_mp": 50,
- "N_lattice": 63382,
+ "N_lattice": 126831,
  "T1": {
   "span_chain": "784.96466444239119028",
   "span_tree": "7881196.0000001268843",
@@ -52,26 +52,26 @@
   ],
   "by_eps": {
    "1e-06": {
-    "p_mc": 0.0038989,
-    "p_analytic": 0.009957393267378652,
-    "n_hits_mc": 38989,
+    "p_mc": 0.0077588,
+    "p_analytic": 0.01992531232045221,
+    "n_hits_mc": 77588,
     "discriminating": false
    },
    "1e-04": {
-    "p_mc": 0.3328841,
-    "p_analytic": 0.9957393267378655,
-    "n_hits_mc": 3328841,
+    "p_mc": 0.5633212,
+    "p_analytic": 1.9925312320452213,
+    "n_hits_mc": 5633212,
     "discriminating": false
    },
    "1e-03": {
-    "p_mc": 0.9795914,
-    "p_analytic": 9.957393267378652,
-    "n_hits_mc": 9795914,
+    "p_mc": 1.0,
+    "p_analytic": 19.92531232045221,
+    "n_hits_mc": 10000000,
     "discriminating": false
    },
    "1e-02": {
     "p_mc": 1.0,
-    "p_analytic": 99.57393267378654,
+    "p_analytic": 199.2531232045221,
     "n_hits_mc": 10000000,
     "discriminating": false
    }
@@ -87,6 +87,7 @@
     26,
     31
    ],
+   "sign": 1,
    "eps_passed": [
     "1e-04",
     "1e-03",
@@ -97,13 +98,15 @@
   {
    "ratio": "tau/e",
    "R": "3477.22828002",
-   "best_abs_dlog": 0.0004289624072875142,
-   "delta_l": 16,
+   "best_abs_dlog": 6.153376331319294e-05,
+   "delta_l": 19,
    "gamma_pair": [
-    24,
-    35
+    11,
+    19
    ],
+   "sign": -1,
    "eps_passed": [
+    "1e-04",
     "1e-03",
     "1e-02"
    ],
@@ -112,12 +115,13 @@
   {
    "ratio": "b/u",
    "R": "1935.18518519",
-   "best_abs_dlog": 0.00018458164090962015,
-   "delta_l": 13,
+   "best_abs_dlog": 0.00010266753568632936,
+   "delta_l": 17,
    "gamma_pair": [
-    12,
-    26
+    23,
+    41
    ],
+   "sign": -1,
    "eps_passed": [
     "1e-03",
     "1e-02"
@@ -127,13 +131,15 @@
   {
    "ratio": "c/u",
    "R": "587.962962963",
-   "best_abs_dlog": 0.00029235777899128124,
-   "delta_l": 10,
+   "best_abs_dlog": 4.968008431216475e-05,
+   "delta_l": 15,
    "gamma_pair": [
-    7,
-    16
+    20,
+    42
    ],
+   "sign": -1,
    "eps_passed": [
+    "1e-04",
     "1e-03",
     "1e-02"
    ],
@@ -148,6 +154,7 @@
     4,
     41
    ],
+   "sign": 1,
    "eps_passed": [
     "1e-04",
     "1e-03",
@@ -164,6 +171,7 @@
     3,
     32
    ],
+   "sign": 1,
    "eps_passed": [
     "1e-04",
     "1e-03",
@@ -174,12 +182,13 @@
   {
    "ratio": "tau/mu",
    "R": "16.8170293324",
-   "best_abs_dlog": 0.0003921345420510036,
-   "delta_l": 2,
+   "best_abs_dlog": 0.00036900125652428173,
+   "delta_l": 6,
    "gamma_pair": [
-    9,
-    26
+    31,
+    33
    ],
+   "sign": -1,
    "eps_passed": [
     "1e-03",
     "1e-02"
@@ -189,13 +198,15 @@
   {
    "ratio": "t/c",
    "R": "135.976377953",
-   "best_abs_dlog": 0.00026252530185821854,
-   "delta_l": 8,
+   "best_abs_dlog": 9.664011034438147e-05,
+   "delta_l": 12,
    "gamma_pair": [
-    8,
-    14
+    17,
+    30
    ],
+   "sign": -1,
    "eps_passed": [
+    "1e-04",
     "1e-03",
     "1e-02"
    ],

@@ -1,0 +1,11 @@
+{
+ "script": "09_difference_reading.py",
+ "sha256": "533968c39490aea94bae3bd531672e662de8cd760fc0b590595a9e5b40a94999",
+ "N_states": 1496,
+ "min_relative_adjacent_diff": "0.001265061163",
+ "span_full": "6186460373.54",
+ "N_pairs": 1118260,
+ "N_four_index": "5002021710400",
+ "multiplicative_constraint": false,
+ "verdict": "capacity OK; selection/labelling strictly worse; physics -> M4/M33"
+}

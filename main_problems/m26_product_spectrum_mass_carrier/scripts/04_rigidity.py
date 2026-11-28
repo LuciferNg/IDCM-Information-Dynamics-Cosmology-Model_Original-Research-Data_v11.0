@@ -106,7 +106,7 @@ for nring, KMAX in variants:
         for dl in D_SET:
             for a in range(1, ND + 1):
                 for b in range(1, ND + 1):
-                    if g_f[a] <= g_f[b]:
+                    if g_f[a] < g_f[b]:      # 保留 a==b（L=0：同模跨層 φ^Δℓ）
                         continue
                     dev = abs(g_f[a] / g_f[b] * float(PHI) ** dl / Rf - 1)
                     if best is None or dev < best:

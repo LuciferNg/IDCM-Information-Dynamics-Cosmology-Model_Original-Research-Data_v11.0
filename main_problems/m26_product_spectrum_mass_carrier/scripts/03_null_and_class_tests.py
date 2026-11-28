@@ -129,6 +129,7 @@ g_np = np.array([float(4 * mp.sin(mp.pi * n / NRING) ** 2) for n in range(1, ND 
 logg = np.log(g_np)
 pairs = [(a, b) for a in range(ND) for b in range(a + 1, ND)]
 log_ratio_pairs = np.array([logg[b] - logg[a] for a, b in pairs])
+L_ALL = np.concatenate([[0.0], log_ratio_pairs])   # L=0 = 同模跨層（φ^Δℓ）
 class_rows = []
 print(f"  {'ratio':>9} {'R':>13} {'best dev (D)':>14} {'Δℓ':>5} {'(a,b)':>7}  判")
 for h, l in RATIOS:
@@ -136,15 +137,18 @@ for h, l in RATIOS:
     lr = float(mp.log(R))
     best = None
     for dl in D:
-        d = np.abs(np.exp(log_ratio_pairs + dl * LOGPHI - lr) - 1.0)
-        j = int(np.argmin(d))
-        if best is None or d[j] < best[0]:
-            best = (float(d[j]), dl, pairs[j][0] + 1, pairs[j][1] + 1)
-    dev, dl, a1, b1 = best
+        for sgn in (1.0, -1.0):
+            d = np.abs(np.exp(sgn * L_ALL + dl * LOGPHI - lr) - 1.0)
+            j = int(np.argmin(d))
+            if best is None or d[j] < best[0]:
+                pr = [0, 0] if j == 0 else [pairs[j - 1][0] + 1, pairs[j - 1][1] + 1]
+                best = (float(d[j]), dl, pr, sgn)
+    dev, dl, (a1, b1), sgn = best
     verdict = "類內命中(≤1%)" if dev <= 1e-2 else "類內不可能(>1%)"
     class_rows.append({"ratio": f"{h}/{l}", "dev": dev, "dl": dl, "pair": [a1, b1],
-                       "pass_1pct": dev <= 1e-2})
-    print(f"  {h:>4}/{l:<4} {mp.nstr(R,10):>13} {dev:>14.3e} {dl:>5} ({a1},{b1})  {verdict}")
+                       "sign": int(sgn), "pass_1pct": dev <= 1e-2})
+    ps = "same" if a1 == 0 else f"({a1},{b1})"
+    print(f"  {h:>4}/{l:<4} {mp.nstr(R,10):>13} {dev:>14.3e} {dl:>5} {ps:>9} s{sgn:+.0f}  {verdict}")
 n_cls_pass = sum(1 for r in class_rows if r["pass_1pct"])
 print(f"  ⟹ Δℓ ∈ D 類：{n_cls_pass}/8 比可達 1%；其餘結構上不可能（與指派無關）")
 
@@ -158,21 +162,22 @@ for name, rs in tri.items():
     for h, l in rs:
         lr = obs_log[f"{h}/{l}"]
         bb = None
-        for a in range(ND):
-            for b in range(a + 1, ND):
-                dlf = (lr - (logg[b] - logg[a])) / LOGPHI
+        for j0, L0 in enumerate(L_ALL):
+            for sgn in (1.0, -1.0):
+                dlf = (lr - sgn * float(L0)) / LOGPHI
                 dl_r = round(dlf)
                 if abs(dl_r) > 33:
                     continue
-                dev = abs(np.exp(logg[b] - logg[a] + dl_r * LOGPHI - lr) - 1)
+                dev = abs(np.exp(sgn * float(L0) + dl_r * LOGPHI - lr) - 1)
                 if bb is None or dev < bb[0]:
-                    bb = (dev, dl_r, a + 1, b + 1)
+                    pr = [0, 0] if j0 == 0 else [pairs[j0 - 1][0] + 1, pairs[j0 - 1][1] + 1]
+                    bb = (dev, dl_r, pr, sgn)
         best[f"{h}/{l}"] = bb
     # 可加性：t/u 之 Δℓ 應等於 (t/c) + (c/u)；τ/e = (τ/μ) + (μ/e)
     keys = [f"{h}/{l}" for h, l in rs]
     lhs, r1, r2 = best[keys[0]][1], best[keys[1]][1], best[keys[2]][1]
     ok = (lhs == r1 + r2)
-    cons_rows[name] = {"best": {k: {"dev": v[0], "dl": int(v[1]), "pair": [v[2], v[3]]}
+    cons_rows[name] = {"best": {k: {"dev": v[0], "dl": int(v[1]), "pair": v[2], "sign": int(v[3])}
                                 for k, v in best.items()},
                        "additivity": {"lhs_dl": int(lhs), "rhs_sum": int(r1 + r2), "ok": bool(ok)}}
     print(f"  {name}: Δℓ 最佳 = {[(k, int(best[k][1])) for k in keys]}")

@@ -3,6 +3,7 @@
 > 腳本：`scripts/02_selection_laws.py`（sha256 `bccd65fd…a0ea0`，執行前凍結）、`scripts/03_null_and_class_tests.py`（sha256 `066c823a…716979`）
 > log：`data/run_02_selection_laws.log`、`data/run_03_null_class.log`｜JSON：`data/02_selection_laws.json`、`data/03_null_class.json`
 > 狀態：🔴 T2 全死（8/8 律；max dev 0.33–1.00）
+> ⚠ **生效值以 `docs/06` 為準**：class-D 逐比 best dev 與三角 Δℓ 已用完備池（`L=0`＋±）重算（`8/8 ≤1%`；`ΣE_D = 18.86`；三角 23 vs 27／19 vs 9 ⟹ 同樣不可加）。律表（§二）與 MC null（§五）不受影響。
 
 ---
 

@@ -9,8 +9,9 @@
 - 賬本：`01_problem_record.md`（§十 = 本輪索引 ＋ 兩項更正）
 - 結論：`final_result.md`
 - 判準（執行前凍結）：`docs/01_r1_gate_and_frozen_criteria.md`
-- 分節：`docs/02`（R1 裁定＋承載力）｜`docs/03`（格點＋密度殺＋ε★）｜`docs/04`（律＋null）｜`docs/05`（剛性＋封閉表）
-- 腳本：`scripts/00`–`06`｜數據：`data/*.json` ＋ `data/run_*.log`
+- 分節：`docs/02`（R1 裁定＋承載力）｜`docs/03`（格點＋密度殺＋ε★）｜`docs/04`（律＋null）｜`docs/05`（剛性＋封閉表）｜**`docs/06`（R5：完備可達集＋逐比硬排除＋P6 等變 no-go＋差值讀法）**
+- 腳本：`scripts/00`–`09`｜數據：`data/*.json` ＋ `data/run_*.log`
 - 前置：M14 `docs/49` §四十／§四十一（裸 γ 三判死）、P10（樹譜 34 模）、M6（dof=1）
 
-狀態：closed ｜ verdict = falsified ｜ scripts 7 ｜ docs 5 ｜ data 15
+狀態：closed ｜ verdict = falsified ｜ scripts 10 ｜ docs 6 ｜ data 22
+生效值：池 = 126,831（完備）｜`ε★(5σ) = 3.816e−11`｜μ/e 1315σ、τ/μ 7.3σ 排除

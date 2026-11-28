@@ -1,0 +1,50 @@
+{
+ "script": "08_selection_nogo.py",
+ "sha256": "742fcf188f8db142ff6e5eb5a5b5623cceaf0bb9b6a200ea8df1e7e256f054b1",
+ "min_lambda_log_gap": "0.001264261648",
+ "Aut_trivial": true,
+ "A5_order": 60,
+ "A5_all_even": true,
+ "commutator_order": 60,
+ "Hom_A5_ZN": {
+  "4": [
+   [
+    0,
+    0
+   ]
+  ],
+  "34": [
+   [
+    0,
+    0
+   ]
+  ],
+  "44": [
+   [
+    0,
+    0
+   ]
+  ],
+  "88": [
+   [
+    0,
+    0
+   ]
+  ],
+  "90": [
+   [
+    0,
+    0
+   ]
+  ],
+  "176": [
+   [
+    0,
+    0
+   ]
+  ]
+ },
+ "schur_ip_3_1": "0.0",
+ "orthogonality_ok": true,
+ "verdict": "equivariant selection law: impossible"
+}

@@ -82,15 +82,16 @@ for hi, lo in RATIOS:
     required_dl[f"{hi}/{lo}"] = {"R": mp.nstr(R, 12), "min_abs_dl": need}
     print(f"  {hi:>3}/{lo:<3} R = {mp.nstr(R, 10):>14}  ⟹ |Δℓ| ≥ {need}")
 
-# ---------- 格點構造 ----------
+# ---------- 格點構造（完備可達集） ----------
 g_np = np.array([float(gamma_mp(n)) for n in range(1, ND + 1)], dtype=np.float64)
 logg = np.log(g_np)
 pairs = [(a, b) for a in range(ND) for b in range(a + 1, ND)]   # γ_b/γ_a ≥ 1
-print(f"\n[G] 格點：946 站對 × 67 Δℓ（−33..33）")
+print(f"\n[G] 完備可達集：L ∈ {{0}} ∪ {{log γ_b/γ_a}}（947 值）× ±1 × Δℓ ∈ [−33,33]")
 log_ratio_pairs = np.array([logg[b] - logg[a] for a, b in pairs], dtype=np.float64)
+L_all = np.concatenate([[0.0], log_ratio_pairs])
 dls = np.arange(-33, 34, dtype=np.float64)
-lattice = (log_ratio_pairs[:, None] + dls[None, :] * float(LOGPHI)).ravel()
-lattice.sort()
+lattice = np.unique(np.concatenate([(L_all[:, None] + dls[None, :] * float(LOGPHI)).ravel(),
+                                    (-L_all[:, None] + dls[None, :] * float(LOGPHI)).ravel()]))
 N_PTS = lattice.size
 print(f"    格點數 = {N_PTS}｜log 範圍 = [{lattice[0]:.6f}, {lattice[-1]:.6f}]")
 
@@ -107,9 +108,12 @@ n_ok = 0
 maxdiff = 0.0
 for t in test_targets:
     d_fast = np.abs(lattice - t).min()
-    # 獨立算法：對每個站對解析取最近 Δℓ（四捨五入後 clip），再取 min
-    dl_hat = np.clip(np.round((t - log_ratio_pairs) / LP), -33, 33)
-    d_brute = np.abs(t - (log_ratio_pairs + dl_hat * LP)).min()
+    # 獨立算法：對每個 base L（含 0）與 ±1 解析取最近 Δℓ（四捨五入後 clip），再取 min
+    best_b = np.inf
+    for sgn in (1.0, -1.0):
+        dl_hat = np.clip(np.round((t - sgn * L_all) / LP), -33, 33)
+        best_b = min(best_b, float(np.abs(t - (sgn * L_all + dl_hat * LP)).min()))
+    d_brute = best_b
     maxdiff = max(maxdiff, abs(d_fast - d_brute))
     if abs(d_fast - d_brute) <= 1e-12:
         n_ok += 1
@@ -147,24 +151,30 @@ for hi, lo in RATIOS:
     lr = float(mp.log(R))
     j = int(np.argmin(np.abs(lattice - lr)))
     best_f = abs(lattice[j] - lr)
-    # 精確復原 Δℓ 與站對（mpmath）
+    # 精確復原 (base L, sign, Δℓ, 站對)（mpmath）
     best = None
-    for i, (a, b) in enumerate(pairs):
-        dl = (lr - float(log_ratio_pairs[i])) / float(LOGPHI)
-        dl_r = round(dl)
-        if abs(dl_r) > 33:
-            continue
-        dev = abs(lr - (float(log_ratio_pairs[i]) + dl_r * float(LOGPHI)))
-        if best is None or dev < best[0]:
-            best = (dev, dl_r, a + 1, b + 1)
-    dev, dl_r, a1, b1 = best
+    for i, L0 in enumerate(L_all):
+        for sgn in (+1.0, -1.0):
+            dl = (lr - sgn * float(L0)) / float(LOGPHI)
+            dl_r = round(dl)
+            if abs(dl_r) > 33:
+                continue
+            dev = abs(lr - (sgn * float(L0) + dl_r * float(LOGPHI)))
+            if best is None or dev < best[0]:
+                best = (dev, dl_r, sgn, i)
+    dev, dl_r, sgn, i0 = best
+    if i0 == 0:
+        a1, b1 = 0, 0          # 同模跨層（L=0）
+    else:
+        a1, b1 = pairs[i0 - 1][0] + 1, pairs[i0 - 1][1] + 1
     passed = [f"{e:.0e}" for e in EPS_LIST if dev <= e]
     rows.append({"ratio": f"{hi}/{lo}", "R": mp.nstr(R, 12), "best_abs_dlog": dev,
-                 "delta_l": int(dl_r), "gamma_pair": [a1, b1],
+                 "delta_l": int(dl_r), "gamma_pair": [a1, b1], "sign": int(sgn),
                  "eps_passed": passed,
                  "chain_only_impossible": bool(R > span_chain)})
+    pair_s = "same-mode" if a1 == 0 else f"({a1},{b1})"
     print(f"  {hi:>4}/{lo:<4} {mp.nstr(R,10):>14} {dev:>13.3e} {dl_r:>5} "
-          f"({a1},{b1})  {','.join(passed) if passed else '—'}")
+          f"{pair_s:>10} s{sgn:+.0f}  {','.join(passed) if passed else '—'}")
 
 n_eps6 = sum(1 for r in rows if "1e-06" in r["eps_passed"])
 n_eps2 = sum(1 for r in rows if "1e-02" in r["eps_passed"])

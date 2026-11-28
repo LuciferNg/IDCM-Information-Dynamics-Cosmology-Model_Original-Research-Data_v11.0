@@ -3,6 +3,7 @@
 > 腳本：`scripts/01_capacity_and_lattice.py`（§[G]/[NULL]/[GATE②]）、`scripts/05_identifiability.py`
 > log：`data/run_01_capacity_lattice.log`、`data/run_05_identifiability.log`｜JSON：`data/01_capacity_lattice.json`、`data/05_identifiability.json`
 > 狀態：🔴 格點身份路線封閉（密度殺，非精度問題）
+> ⚠ **生效值以 `docs/06` 為準**：池 = 126,831（完備可達集，含 `L=0` 與負取向）；`ε★(5σ) = 3.816e−11`；`ε★(3σ) = 1.272e−7`。本檔 §一–§四 之 63,382／7.635e−11／z_max 已被取代；**判詞方向不變**（`0/8 @1e−6`、1% 零鑑別力）。
 
 ---
 

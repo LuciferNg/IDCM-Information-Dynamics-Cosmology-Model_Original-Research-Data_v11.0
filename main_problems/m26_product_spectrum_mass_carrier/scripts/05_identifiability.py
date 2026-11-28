@@ -45,8 +45,10 @@ g_np = np.array([float(4 * mp.sin(mp.pi * n / NRING) ** 2) for n in range(1, ND 
 logg = np.log(g_np)
 pairs = [(a, b) for a in range(ND) for b in range(a + 1, ND)]
 lr_pairs = np.array([logg[b] - logg[a] for a, b in pairs])
+L_ALL = np.concatenate([[0.0], lr_pairs])          # L=0 = 同模跨層（φ^Δℓ）
 dls = np.arange(-33, 34, dtype=np.float64)
-lat = np.sort((lr_pairs[:, None] + dls[None, :] * LOGPHI).ravel())
+lat = np.unique(np.concatenate([(L_ALL[:, None] + dls[None, :] * LOGPHI).ravel(),
+                                (-L_ALL[:, None] + dls[None, :] * LOGPHI).ravel()]))
 N_PTS = lat.size
 LO, HI = float(np.log(0.51099895000e-3)), float(np.log(172.69))      # GeV 域
 print(f"\n格點 {N_PTS} 點｜域 = [{LO:.4f}, {HI:.4f}]（ln GeV，m_e → m_t）")

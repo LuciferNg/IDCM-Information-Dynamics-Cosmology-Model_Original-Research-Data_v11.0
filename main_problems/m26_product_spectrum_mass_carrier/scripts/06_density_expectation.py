@@ -46,19 +46,25 @@ g_np = np.array([float(4 * mp.sin(mp.pi * n / NRING) ** 2) for n in range(1, ND 
 logg = np.log(g_np)
 pairs = [(a, b) for a in range(ND) for b in range(a + 1, ND)]
 lr_pairs = np.array([logg[b] - logg[a] for a, b in pairs])
+L_ALL = np.concatenate([[0.0], lr_pairs])          # L=0 = 同模跨層（φ^Δℓ）
 
 LO = float(np.log(0.51099895000e-3))
 HI = float(np.log(172.69))
 L_DOM = HI - LO
 print(f"\n目標域 = [{LO:.4f}, {HI:.4f}]｜L_dom = {L_DOM:.4f}（ln 單位）")
 
-# ---------- class D ----------
-NC_D = len(pairs) * len(D_SET)
-lat_D = np.sort((lr_pairs[:, None] + np.array(D_SET, dtype=np.float64)[None, :] * LOGPHI).ravel())
-# gate② 池
-lat_2 = np.sort((lr_pairs[:, None] + np.arange(-33, 34, dtype=np.float64)[None, :] * LOGPHI).ravel())
+# ---------- class D（L=0 ＋ ±L） ----------
+NC_D = (len(pairs) + 1) * len(D_SET) * 2
+lat_D = np.unique(np.concatenate([
+    (L_ALL[:, None] + np.array(D_SET, dtype=np.float64)[None, :] * LOGPHI).ravel(),
+    (-L_ALL[:, None] + np.array(D_SET, dtype=np.float64)[None, :] * LOGPHI).ravel()]))
+# gate② 池（完備可達集）
+lat_2 = np.unique(np.concatenate([
+    (L_ALL[:, None] + np.arange(-33, 34, dtype=np.float64)[None, :] * LOGPHI).ravel(),
+    (-L_ALL[:, None] + np.arange(-33, 34, dtype=np.float64)[None, :] * LOGPHI).ravel()]))
 NC_2 = lat_2.size
-print(f"class-D：N = {NC_D}｜gate②：N = {NC_2}")
+NC_D = lat_D.size          # 期望用【相異】池大小
+print(f"class-D：distinct = {lat_D.size}｜gate②（完備）：{NC_2}")
 
 print("\n[class-D] 逐比最佳 dev 對其密度期望")
 print(f"  {'ratio':>9} {'dev':>12} {'E_D':>9} {'E_gate2':>10}  判")
