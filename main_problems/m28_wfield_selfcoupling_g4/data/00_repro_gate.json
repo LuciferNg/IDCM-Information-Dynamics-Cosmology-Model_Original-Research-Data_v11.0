@@ -1,0 +1,42 @@
+{
+ "conventions": {
+  "chain": "/88 ring, k=1..44, gamma=4sin^2(k pi/88), Sigma gamma=90",
+  "mu2": "2 = Sigma gamma_even - Sigma gamma_odd",
+  "W2": "123/2 = Omega_L * Sigma gamma (energy-budget layer C)",
+  "lambda_C": "2/123",
+  "g4": "24 lambda_C = 16/41",
+  "M0_MeV": "27.900915",
+  "field_scale_a_MeV": "3.5577947354319",
+  "m_h_C_MeV": "10.062963133975",
+  "m_h_A_MeV": "13.9504575",
+  "layer_ratio_A_over_C": "1.3863170633012"
+ },
+ "spectrum": {
+  "sum88": "90.0",
+  "sum90": "88.0",
+  "gamma22_88": "2.0",
+  "gamma22_90": "1.9302010065949980567",
+  "sum_even": "46.0",
+  "sum_odd": "44.0"
+ },
+ "lambda_layers": {
+  "lambda_C": "2/123 = 0.0162601626",
+  "lambda_B": "1.463525491562421136153",
+  "lambda_A": "1/32 = 0.03125",
+  "lambdaB_over_lambdaC": "90.0068177310888999"
+ },
+ "dual_chain_nogo": {
+  "solutions_1_44": 0,
+  "4_divides_90": false
+ },
+ "identity_fingerprint": {
+  "g4_W2": "24 (exact)",
+  "g3sq_over_m2": "3 g4 = 48/41 (exact)",
+  "g4_over_m2": "3/M0^2 (exact)",
+  "g4_equals_3m2_over_phi2": "16/41 = 3*(16/123)"
+ },
+ "pass": 34,
+ "fail": 0,
+ "verdict": "重現閘 34/34",
+ "checks": 34
+}

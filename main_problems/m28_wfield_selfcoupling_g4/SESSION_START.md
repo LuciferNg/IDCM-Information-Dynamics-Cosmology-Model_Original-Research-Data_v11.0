@@ -3,9 +3,9 @@
 <!-- registry
 pid:     M28
 title:   W-field 自耦合 g₄ = 16/41 之 2→2 散射預言（環側）
-state:   registered
-verdict: -
-flags:   opened-only; no-derivation
+state:   partial
+verdict: partial
+flags:   B1-done; untestable; B2-partial
 owner:   M28
 created: 2026-11-27
 prereq:  M14 §四十八／§四十九, O37, O39, O204
@@ -106,4 +106,24 @@ R3  觀測通道普查；無 ⟹ 標「不可測預言」
 ✗ 三層 λ（2/123｜1.4635254915624211362｜0.03125）必標層
 ✗ 唔准以 κ_crit = sin(π/88)/⟨W⟩ 冒充 Yukawa 束縛臨界（範疇錯）
 ✗ B2 唔准改 B1 之判準（B1 已凍結）
+```
+
+---
+
+## §六 執行結果快照（2026-11-28；append-only，原文 §一–§五 不動）
+
+```
+R1 ✅ m_δW 出處審計：13.9505 MeV = M₀/2 源於 O37 §4c.3 之 κ_lat = B⁻² = 1/16（超臨界 13.73×、未裁定）
+   裁定：與 g₄ = 16/41 自洽之值 = 4M₀/√123 = 10.0629631339748326 MeV（λ = m²/(8⟨φ⟩²) 反解）
+   運動學約定寫死於 docs/01 §一（s+t+u = 4m²；x = s/m²；實標量；σ = ⟨|M|²⟩/(32πs)）
+R2 ✅ 解析先於數值：M = −g₄[1+3Σ1/(x−1)]；M_thr = 64/41 精確；a·m_h = −2/(41π) 精確
+   σ_low = 8πa² = 32/(1681π m_h²) = 5.98385e−5 MeV⁻² = 2.32999e−26 cm²
+R3 🔴 七通道逐項判死（docs/03）⟹ 依 §二 T2 判準：預言但不可測
+B2 ✅ 模態 44+44 = 88；位移對稱（∂V/∂θ = 0）；y_f 6/9 個 > 1 ⟹ 線性 Yukawa 不可用
+   §5.5 扇區：整數 Σγ = 90／半整數 Σγ = 88（同鏈 EXACT；半整數 gapless）⟹ 假說 🔴 → 🟡
+```
+
+```
+scripts 00–05：34 + 21 + 24 + 19 + 18 + 21 = 137 checks，全 EXIT 0，兩跑 byte-identical
+verdict = partial（T1 ✅｜T2 🔴｜T3 ✅）｜register：incoming 0
 ```

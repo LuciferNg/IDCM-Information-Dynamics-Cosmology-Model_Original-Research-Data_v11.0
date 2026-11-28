@@ -1,0 +1,53 @@
+{
+ "headline_recomputed": {
+  "lambda": "0.0162601626016260163",
+  "g4": "0.39024390243902439",
+  "mh_MeV": "10.06296313397483",
+  "M_thr": "1.56097560975609756",
+  "a_times_m": "-0.0155273115211605206",
+  "sigma_low_times_m2": "0.00605943864240410559",
+  "g3sq_over_m2": "1.17073170731707317",
+  "sum_half_integer": "88.0"
+ },
+ "independent_routes": {
+  "note": "t-integration vs cos(theta) quadrature",
+  "x_values": [
+   "6",
+   "10",
+   "40"
+  ],
+  "max_rel_dev_below": "1e-40"
+ },
+ "hardcoded_true_count": 0,
+ "data_tally": {
+  "00_repro_gate.json": {
+   "pass": 34,
+   "fail": 0,
+   "checks": 34
+  },
+  "01_mdelta_provenance.json": {
+   "pass": 21,
+   "fail": 0,
+   "checks": 21
+  },
+  "02_amplitude_sigma.json": {
+   "pass": 24,
+   "fail": 0,
+   "checks": 24
+  },
+  "03_channels.json": {
+   "pass": 19,
+   "fail": 0,
+   "checks": 19
+  },
+  "04_b2_branch.json": {
+   "pass": 18,
+   "fail": 0,
+   "checks": 18
+  }
+ },
+ "total_checks_all_scripts": 116,
+ "pass": 21,
+ "fail": 0,
+ "checks": 21
+}

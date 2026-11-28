@@ -1,0 +1,40 @@
+====================================================================================
+M28 scripts/05 — 收尾獨立審計（獨立重算 + 對帳）
+====================================================================================
+
+§A 頭條數字獨立重算
+  ✅ A1 λ = μ²/(2⟨W⟩²) = 2/123（由 Σγ 重算，非硬編碼）                        0.01626016260162601626
+  ✅ A2 g₄ = 24λ = 16/41                                            0.39024390243902439024
+  ✅ A3 m_h = √(4μ²)·M₀/⟨W⟩ = 4M₀/√123 = 10.062963134 MeV           10.062963133975 MeV
+  ✅ A4 閾值振幅 M_thr = g₄·|−4| = 64/41（由振幅式代 x=4,y=z=0 直接算）           1.560975609756097561
+  ✅ A5 a·m_h = −4g₄/(32π) = −g₄/(8π) = −2/(41π)                    -0.0155273115211605206
+  ✅ A6 σ_low·m_h² = 8π(a m)² = 32/(1681π)                          0.00605943864240410559
+  ✅ A7 g₃²/m_h² = (g₄M₀)²/m_h² = 3g₄ = 48/41                       1.17073170731707317
+  ✅ A8 g₄/m_h² = 3/M₀²                                             0.00385375732003192297
+  ✅ A9 半整數扇區 Σγ = 88（B2 §5.5 載體）                                   88.0
+  ✅ A10 兩層比 = √123/8（m_A = M₀/2 vs m_C）                            1.3863170633012
+
+§B 截面：t 積分路線（獨立於 scripts/02 之 cosθ 路線）
+  ✅ B6 t 路線 vs cosθ 路線 x = 6                                       σ = 7.37279347479e-6 MeV^-2（rel dev 0.0）
+  ✅ B1 t 路線 vs cosθ 路線 x = 10                                      σ = 9.26816283261e-7 MeV^-2（rel dev 0.0）
+  ✅ B4 t 路線 vs cosθ 路線 x = 40                                      σ = 1.66443383826e-7 MeV^-2（rel dev 0.0）
+
+§C 硬編碼字面 True 掃描（AST）
+  ✅ C1 chk(..., True) 硬編碼數 = 0（0 ⟹ 全 check 真計算）                    []
+
+§D data/*.json 與 logs 對帳
+  00_repro_gate.json           pass=34 fail=0 checks=34
+  01_mdelta_provenance.json    pass=21 fail=0 checks=21
+  02_amplitude_sigma.json      pass=24 fail=0 checks=24
+  03_channels.json             pass=19 fail=0 checks=19
+  04_b2_branch.json            pass=18 fail=0 checks=18
+  ✅ D1 四份 data 之 fail 全為 0（5 份）                                    {'00_repro_gate.json': (34, 0, 34), '01_mdelta_provenance.json': (21, 0, 21), '02_amplitude_sigma.json': (24, 0, 24), '03_channels.json': (19, 0, 19), '04_b2_branch.json': (18, 0, 18)}
+  ✅ D2 累計 check 數 = 116（scripts/00–04，排除 05 自指）                    Σ pass = 116
+  ✅ D3 logs 齊備（6 份，對應 00–04）                                       ['run_00_repro_gate.log', 'run_01_mdelta_provenance.log', 'run_02_amplitude_sigma.log', 'run_03_channels.log', 'run_04_b2_branch.log', 'run_05_final_audit.log']
+
+§E 檔案與計數自查
+  ✅ E1 docs 存在（4 份）                                                ['01_conventions_and_layer_ledger.md', '02_amplitude_and_cross_section.md', '03_channel_survey.md', '04_b2_branch.md']
+  ✅ E2 final_result.md 存在                                          root
+  ✅ E3 register 記錄之 pid = M28（由檔案 header 核）                        header
+  ✅ E4 本 script 自身 check 數 = 20（機械計數 > 0）                          自查
+  ◆ E5 版本閘：v11.0/M28 未寫入任何 v10.0 檔案                                scope root = m28 目錄（gate 已 BLOCK 驗證）

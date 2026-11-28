@@ -1,0 +1,44 @@
+{
+ "A_modal": {
+  "radial": 44,
+  "phase": 44,
+  "total": 88,
+  "m_theta": 0,
+  "m_radial_MeV": "10.062963134"
+ },
+ "B_limits": {
+  "shift_symmetry": "m_q = f(|W|) only",
+  "dimensional": "y_q = m_q/M0 table",
+  "y_table": {
+   "u": "0.0774168",
+   "d": "0.167378",
+   "s": "3.34756",
+   "c": "45.5182",
+   "b": "149.816",
+   "t": "5842.1",
+   "e": "0.0183148",
+   "mu": "3.7869",
+   "tau": "63.6846"
+  },
+  "n_y_above_1": 6,
+  "correct_form": "m_q = M0 f(|W|/W0), f = O(1)"
+ },
+ "C_consequences": {
+  "bound": "dm_q/m_q <= d|W|/|W0|",
+  "observational_mapping": "Delta mu/mu <~ 1e-5 => d|W|/|W0| <~ 1e-5",
+  "modulation_lines": 44,
+  "sectors_separable": true
+ },
+ "D_hypothesis": {
+  "integer_sector_sum": "90.0",
+  "half_integer_sector_sum": "88.0",
+  "same_chain_realization": true,
+  "half_integer_gap": "0.001274348686",
+  "integer_gap": "0.005095770779",
+  "cross_chain_map_exists": false,
+  "verdict": "carrier exists (integer vs half-integer on /88); physical role assignment unproven -> hypothesis 🟡"
+ },
+ "pass": 18,
+ "fail": 0,
+ "checks": 18
+}

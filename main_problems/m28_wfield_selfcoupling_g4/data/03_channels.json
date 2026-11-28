@@ -1,0 +1,94 @@
+{
+ "criteria": {
+  "C-a": "h must be an asymptotic state",
+  "C-b": "g4 must enter the DM channel",
+  "C-c": "a published bound must exist for comparison"
+ },
+ "asymptotics": {
+  "decay_channels": [
+   1,
+   2
+  ],
+  "Gamma_MeV": "0.000842595",
+  "tau_s": "7.81173e-19",
+  "sigma_v_cm3_s": "6.9851198e-16",
+  "Omega_h2_thermal": "5.15381e-12",
+  "Gamma_th_over_H": "1.044163e+17"
+ },
+ "vertex_inventory": {
+  "monomials_(h_power,phi_power)": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    2
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "g4_in_phi_scattering": false
+ },
+ "dm_selfscattering_O125": [
+  {
+   "n": 1,
+   "m_MeV": 1.9916975451860348,
+   "M_MeVinv": -0.0016649142351895252,
+   "sigma_over_m": 0.00019057119817404751
+  },
+  {
+   "n": 2,
+   "m_MeV": 3.9808569732224193,
+   "M_MeVinv": -0.014996490994634003,
+   "sigma_over_m": 0.0019363919787462193
+  },
+  {
+   "n": 3,
+   "m_MeV": 5.964943401405757,
+   "M_MeVinv": 0.031058904669658806,
+   "sigma_over_m": 0.0024688629678920274
+  },
+  {
+   "n": 4,
+   "m_MeV": 7.941428411803351,
+   "M_MeVinv": 0.014969122858354608,
+   "sigma_over_m": 0.0002430191656195638
+  }
+ ],
+ "channels": {
+  "SIDM_if_h_were_DM": "1.29885 cm2/g (dead: A2/A5)",
+  "CMB_mu_distortion": "dead (Omega_h ~ 1e-11)",
+  "BBN": "dead (tau 8e-19 s)",
+  "fifth_force": "structurally zero for g4 (no SM legs)",
+  "collider": "dead (2m_h = 20.1 MeV + y^4 suppression)",
+  "vacuum_stability_GW": "dead (lambda > 0, 2nd order)",
+  "dark_radiation": "framework-level (m_1 ~ 2 MeV), not g4"
+ },
+ "verdict": {
+  "T1": "PASS (zero-parameter sigma computed)",
+  "T2": "FAIL -> untestable prediction",
+  "T3": "PASS (ring side only)"
+ },
+ "pass": 19,
+ "fail": 0,
+ "checks": 19
+}

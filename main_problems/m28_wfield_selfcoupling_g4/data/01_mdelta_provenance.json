@@ -1,0 +1,30 @@
+{
+ "R1_verdict": {
+  "13.9505_MeV_provenance": "O37 §4c.3 / scripts/08: m = 2 M0 sqrt(kappa_lat), kappa_lat = B^-2 = 1/16 (lattice units a=1)",
+  "status": "alternate convention only; lambda_A = 1/32 has no independent derivation and kappa_lat is 13.73x supercritical",
+  "adopted": "lambda_C = 2/123 (structural: mu2 = Sum gamma_even - Sum gamma_odd = 2; <W>^2 = Omega_L*Sum gamma = 123/2)",
+  "adopted_mh_MeV": "10.06296313397483",
+  "alternate_mh_MeV": "13.9504575",
+  "layer_ratio": "1.386317063301177",
+  "physical_VEV": "M0 = 27.900915 MeV (a = M0/sqrt(61.5) = 3.5577947354 MeV)"
+ },
+ "invariants": {
+  "g4": "16/41",
+  "g3_over_phi": "(16/41) M0",
+  "g3sq_over_m2": "3 g4 = 48/41",
+  "g4_over_m2": "3/M0^2",
+  "lambda_from_m": "lambda = m^2/(8 <phi>^2)"
+ },
+ "downstream": {
+  "O125_tree_table": "uses m_h = 13.9505 -> numbers shift with adopted m_h; O125 own session must re-verify (v11 no-push-to-v10)",
+  "O125_channel_count": {
+   "mh_A": 3,
+   "mh_C": 2,
+   "note": "3 = N_gen candidate loses its carrier under adopted m_h"
+  }
+ },
+ "pass": 21,
+ "fail": 0,
+ "checks": 21,
+ "verdict": "R1 21/21"
+}
