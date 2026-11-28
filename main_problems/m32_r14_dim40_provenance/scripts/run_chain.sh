@@ -32,6 +32,9 @@ run 07A scripts/07A_structural_predictors.py
 run 08 scripts/08_blind_test.py
 run 09 scripts/09_rank_analysis.py
 run 10 scripts/10_czero_extension.py
+run 12 scripts/12_eq_collision_count.py
+run 13 scripts/13_coincidence_anatomy.py
+run 14 scripts/14_relation_density.py
 echo "# chain_fail=$fail" >> "$out"
 cat "$out"
 exit "$fail"

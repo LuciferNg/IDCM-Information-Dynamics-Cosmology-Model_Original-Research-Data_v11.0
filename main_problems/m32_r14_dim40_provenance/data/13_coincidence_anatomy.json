@@ -1,0 +1,113 @@
+{
+ "chains": {
+  "105": {
+   "distinct": 44,
+   "multi_groups": []
+  },
+  "165": {
+   "distinct": 44,
+   "multi_groups": []
+  },
+  "176": {
+   "distinct": 44,
+   "multi_groups": []
+  },
+  "180": {
+   "distinct": 42,
+   "multi_groups": [
+    {
+     "n": [
+      29,
+      36
+     ],
+     "exponents": {
+      "29": [
+       0,
+       2,
+       9,
+       10,
+       23
+      ],
+      "36": [
+       2,
+       5,
+       9,
+       10,
+       30
+      ]
+     },
+     "delta_n": [
+      7
+     ],
+     "same_eq_set": false
+    },
+    {
+     "n": [
+      39,
+      42
+     ],
+     "exponents": {
+      "39": [
+       7,
+       8,
+       12,
+       17,
+       26
+      ],
+      "42": [
+       7,
+       11,
+       12,
+       20,
+       26
+      ]
+     },
+     "delta_n": [
+      3
+     ],
+     "same_eq_set": false
+    }
+   ]
+  },
+  "200": {
+   "distinct": 44,
+   "multi_groups": []
+  },
+  "210": {
+   "distinct": 44,
+   "multi_groups": []
+  },
+  "240": {
+   "distinct": 43,
+   "multi_groups": [
+    {
+     "n": [
+      20,
+      44
+     ],
+     "exponents": {
+      "20": [
+       0,
+       3,
+       7,
+       11,
+       12
+      ],
+      "44": [
+       0,
+       7,
+       12,
+       27,
+       27
+      ]
+     },
+     "delta_n": [
+      24
+     ],
+     "same_eq_set": false
+    }
+   ]
+  }
+ },
+ "note": "δ 重合 = 支撐 ≤12 之 ±1 γ 關係在兩個 n 之 argmin 上同時對齊；C_pairs=0 只排除【2 重】關係，不能排除 ≥3 重，故 m180（C=0）仍有 2 組重合、m240 有 1 組。"
+}
