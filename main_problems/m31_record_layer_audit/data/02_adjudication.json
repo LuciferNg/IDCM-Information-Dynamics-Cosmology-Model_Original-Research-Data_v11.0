@@ -1,0 +1,1029 @@
+{
+ "coverage": {
+  "missing": 0,
+  "extra": 0,
+  "md_untagged_adjudicated": 20
+ },
+ "tally": {
+  "s1": {
+   "N/A-artifact": 7,
+   "not-violation": 4,
+   "violation": 8,
+   "N/A-script": 3
+  },
+  "s3": {
+   "false-positive": 1,
+   "not-violation": 6,
+   "violation": 1,
+   "N/A-artifact": 2
+  },
+  "s4": {
+   "N/A-artifact": 14,
+   "violation": 8,
+   "not-violation": 4,
+   "sector-not-chain": 3
+  }
+ },
+ "rows": {
+  "s1": [
+   {
+    "key": "main_problems/m14_uds_assignment/data/mrB_cs_ident_full.json:23:PATH",
+    "class": "artifact",
+    "file": "main_problems/m14_uds_assignment/data/mrB_cs_ident_full.json",
+    "line": 23,
+    "quant": "PATH",
+    "tokens": [
+     "0.32926"
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層（JSON key／log）；非文檔；key 名多自帶層名",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m14_uds_assignment/data/mrB_mass35.json:2:PATH",
+    "class": "artifact",
+    "file": "main_problems/m14_uds_assignment/data/mrB_mass35.json",
+    "line": 2,
+    "quant": "PATH",
+    "tokens": [
+     "0.329260"
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層（JSON key／log）；非文檔；key 名多自帶層名",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m14_uds_assignment/data/mrB_vinter35.json:6:PATH",
+    "class": "artifact",
+    "file": "main_problems/m14_uds_assignment/data/mrB_vinter35.json",
+    "line": 6,
+    "quant": "PATH",
+    "tokens": [
+     "19242720"
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層（JSON key／log）；非文檔；key 名多自帶層名",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m14_uds_assignment/data/mrB_vinter35.json:7:PATH",
+    "class": "artifact",
+    "file": "main_problems/m14_uds_assignment/data/mrB_vinter35.json",
+    "line": 7,
+    "quant": "PATH",
+    "tokens": [
+     "0.329260"
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層（JSON key／log）；非文檔；key 名多自帶層名",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m14_uds_assignment/data/mrB_vinter35.log:20:AGG",
+    "class": "artifact",
+    "file": "main_problems/m14_uds_assignment/data/mrB_vinter35.log",
+    "line": 20,
+    "quant": "AGG",
+    "tokens": [
+     "[-10, +30]"
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層（JSON key／log）；非文檔；key 名多自帶層名",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m14_uds_assignment/data/mrB_vsign35.json:24:PATH",
+    "class": "artifact",
+    "file": "main_problems/m14_uds_assignment/data/mrB_vsign35.json",
+    "line": 24,
+    "quant": "PATH",
+    "tokens": [
+     "19242720"
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層（JSON key／log）；非文檔；key 名多自帶層名",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m14_uds_assignment/data/mrB_vsign35.json:25:PATH",
+    "class": "artifact",
+    "file": "main_problems/m14_uds_assignment/data/mrB_vsign35.json",
+    "line": 25,
+    "quant": "PATH",
+    "tokens": [
+     "0.329260"
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層（JSON key／log）；非文檔；key 名多自帶層名",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m14_uds_assignment/docs/22_audit_report.md:881:AGG",
+    "class": "md",
+    "file": "main_problems/m14_uds_assignment/docs/22_audit_report.md",
+    "line": 881,
+    "quant": "AGG",
+    "tokens": [
+     "17 值",
+     "[−10,+30]"
+    ],
+    "verdict": "not-violation",
+    "reason": "本行即 §二十六 更正宣告（原文自帶『更正』與『逐路徑 5 值』）；非未標引用",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m14_uds_assignment/docs/49_final_push.md:505:PATH",
+    "class": "md",
+    "file": "main_problems/m14_uds_assignment/docs/49_final_push.md",
+    "line": 505,
+    "quant": "PATH",
+    "tokens": [
+     "32.9260"
+    ],
+    "verdict": "violation",
+    "reason": "『算子負元素比例 33.5765% ≈ 頂點負權比例 32.9260%』：左元素層、右路徑層，跨層『≈』無標",
+    "diff": "D2 §50.1"
+   },
+   {
+    "key": "main_problems/m14_uds_assignment/docs/49_final_push.md:565:PATH",
+    "class": "md",
+    "file": "main_problems/m14_uds_assignment/docs/49_final_push.md",
+    "line": 565,
+    "quant": "PATH",
+    "tokens": [
+     "32.9260"
+    ],
+    "verdict": "violation",
+    "reason": "『32.9260% 負權率』無層標（屬路徑層）",
+    "diff": "D2 §50.1"
+   },
+   {
+    "key": "main_problems/m14_uds_assignment/docs/49_final_push.md:713:PATH",
+    "class": "md",
+    "file": "main_problems/m14_uds_assignment/docs/49_final_push.md",
+    "line": 713,
+    "quant": "PATH",
+    "tokens": [
+     "32.9260"
+    ],
+    "verdict": "violation",
+    "reason": "『§十一 之 32.9260% 負權』無層標（屬路徑層）",
+    "diff": "D2 §50.1"
+   },
+   {
+    "key": "main_problems/m14_uds_assignment/docs/49_final_push.md:753:PATH",
+    "class": "md",
+    "file": "main_problems/m14_uds_assignment/docs/49_final_push.md",
+    "line": 753,
+    "quant": "PATH",
+    "tokens": [
+     "0.329260"
+    ],
+    "verdict": "violation",
+    "reason": "『算子層（58,442,310 非零元）』單位／層級誤標：58,442,310 = 路徑數；0.329260 屬路徑層",
+    "diff": "D2 §50.1"
+   },
+   {
+    "key": "main_problems/m14_uds_assignment/docs/49_final_push.md:762:PATH",
+    "class": "md",
+    "file": "main_problems/m14_uds_assignment/docs/49_final_push.md",
+    "line": 762,
+    "quant": "PATH",
+    "tokens": [
+     "0.329260"
+    ],
+    "verdict": "violation",
+    "reason": "『其計數份額 0.329260』無層標（屬路徑層）",
+    "diff": "D2 §50.1"
+   },
+   {
+    "key": "main_problems/m14_uds_assignment/docs/49_final_push.md:488:AGG",
+    "class": "md",
+    "file": "main_problems/m14_uds_assignment/docs/49_final_push.md",
+    "line": 488,
+    "quant": "AGG",
+    "tokens": [
+     "[−10, +30]"
+    ],
+    "verdict": "violation",
+    "reason": "§11.2『w 相異值 17 個、[−10,+30]』無層標；該 17 值屬聚合層（§二十六／§三十七）",
+    "diff": "D2 §50.1"
+   },
+   {
+    "key": "main_problems/m14_uds_assignment/docs/49_final_push.md:514:AGG",
+    "class": "md",
+    "file": "main_problems/m14_uds_assignment/docs/49_final_push.md",
+    "line": 514,
+    "quant": "AGG",
+    "tokens": [
+     "17 值",
+     "[−10, 30]"
+    ],
+    "verdict": "violation",
+    "reason": "『頂點權 w ∈ ℤ ∩ [−10,30]（17 值）』措辭把聚合量當頂點權值域（§二十六 已更正）",
+    "diff": "D2 §50.1"
+   },
+   {
+    "key": "main_problems/m14_uds_assignment/docs/49_final_push.md:1179:AGG",
+    "class": "md",
+    "file": "main_problems/m14_uds_assignment/docs/49_final_push.md",
+    "line": 1179,
+    "quant": "AGG",
+    "tokens": [
+     "[−10,+30]"
+    ],
+    "verdict": "not-violation",
+    "reason": "已標：『屬 3↔5 聚合頂點（含 emb 與歸一化）』＋『兩個不同對象，不得混用』——措辭變體，掃描詞表未含",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m14_uds_assignment/docs/49_final_push.md:1283:AGG",
+    "class": "md",
+    "file": "main_problems/m14_uds_assignment/docs/49_final_push.md",
+    "line": 1283,
+    "quant": "AGG",
+    "tokens": [
+     "17 值",
+     "[−10,+30]"
+    ],
+    "verdict": "not-violation",
+    "reason": "本行係 §二十六 標題（更正宣告本身）；掃描器只看標題行故判未標",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m14_uds_assignment/docs/57_residual_and_physics_application.md:23:PATH",
+    "class": "md",
+    "file": "main_problems/m14_uds_assignment/docs/57_residual_and_physics_application.md",
+    "line": 23,
+    "quant": "PATH",
+    "tokens": [
+     "0.329260"
+    ],
+    "verdict": "violation",
+    "reason": "R12 列把 0.335765（元素層）與 0.329260（路徑層）併稱『元素層』⟹ 層級誤標",
+    "diff": "D3"
+   },
+   {
+    "key": "main_problems/m14_uds_assignment/docs/57_residual_and_physics_application.md:362:AGG",
+    "class": "md",
+    "file": "main_problems/m14_uds_assignment/docs/57_residual_and_physics_application.md",
+    "line": 362,
+    "quant": "AGG",
+    "tokens": [
+     "17 值"
+    ],
+    "verdict": "not-violation",
+    "reason": "已標：『17 值聚合 vs per-path 必然 ∈[−3,+9]』",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m14_uds_assignment/scripts/oneoff/probes_m14/probe_cs_vs_ident.py:4:PATH",
+    "class": "script",
+    "file": "main_problems/m14_uds_assignment/scripts/oneoff/probes_m14/probe_cs_vs_ident.py",
+    "line": 4,
+    "quant": "PATH",
+    "tokens": [
+     "32.9260"
+    ],
+    "verdict": "N/A-script",
+    "reason": "腳本層；未標處皆 probe 源頭 docstring（其量由 §五十 文檔附註覆蓋）",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m14_uds_assignment/scripts/oneoff/probes_m14/probe_cs_vs_ident.py:4:AGG",
+    "class": "script",
+    "file": "main_problems/m14_uds_assignment/scripts/oneoff/probes_m14/probe_cs_vs_ident.py",
+    "line": 4,
+    "quant": "AGG",
+    "tokens": [
+     "17 值",
+     "[−10,+30]"
+    ],
+    "verdict": "N/A-script",
+    "reason": "腳本層；未標處皆 probe 源頭 docstring（其量由 §五十 文檔附註覆蓋）",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m14_uds_assignment/scripts/oneoff/probes_m14/probe_w17_check.py:3:AGG",
+    "class": "script",
+    "file": "main_problems/m14_uds_assignment/scripts/oneoff/probes_m14/probe_w17_check.py",
+    "line": 3,
+    "quant": "AGG",
+    "tokens": [
+     "17 值",
+     "[−10,+30]"
+    ],
+    "verdict": "N/A-script",
+    "reason": "腳本層；未標處皆 probe 源頭 docstring（其量由 §五十 文檔附註覆蓋）",
+    "diff": "-"
+   }
+  ],
+  "s3": [
+   {
+    "key": "main_problems/m12_cy3_flavour_operator/README.md:19-76",
+    "class": "md",
+    "file": "main_problems/m12_cy3_flavour_operator/README.md",
+    "block": [
+     19,
+     76
+    ],
+    "fams": [
+     "C"
+    ],
+    "tokens": [
+     "123/2",
+     "16/41",
+     "61.5"
+    ],
+    "verdict": "false-positive",
+    "reason": "block = 檔案索引大表；16/41 與 Ω_Λ 分處不同列，非同一算式",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m14_uds_assignment/docs/49_final_push.md:2279-2286",
+    "class": "md",
+    "file": "main_problems/m14_uds_assignment/docs/49_final_push.md",
+    "block": [
+     2279,
+     2286
+    ],
+    "fams": [
+     "C"
+    ],
+    "tokens": [
+     "0.3902439024390243902439024",
+     "123/2",
+     "16/41",
+     "2/123",
+     "24λ",
+     "61.5",
+     "g₄"
+    ],
+    "verdict": "not-violation",
+    "reason": "⟨W⟩² = Ω_Λ·90 係 λ_C 之結構輸入（能量預算層）；16/41 之雙對象附註見 D2 §50.2",
+    "diff": "D2 §50.2"
+   },
+   {
+    "key": "main_problems/m14_uds_assignment/docs/49_final_push.md:2290-2297",
+    "class": "md",
+    "file": "main_problems/m14_uds_assignment/docs/49_final_push.md",
+    "block": [
+     2290,
+     2297
+    ],
+    "fams": [
+     "B",
+     "C",
+     "P"
+    ],
+    "tokens": [
+     "0.016260",
+     "0.03125",
+     "0.68328157299974763569",
+     "1.4635254915624211362",
+     "1/32",
+     "16/41",
+     "2/123",
+     "24λ_B"
+    ],
+    "verdict": "violation",
+    "reason": "§48.2 括號『1/λ_B = 0.68328157299974763569 = Ω_Λ』為跨層恆等誤標（精確差 −5.176e−5／−7.5747e−5 相對）",
+    "diff": "D2 §50.2"
+   },
+   {
+    "key": "main_problems/m14_uds_assignment/scripts/oneoff/probes_m14/probe_op_z_normalization.py:1-10",
+    "class": "script",
+    "file": "main_problems/m14_uds_assignment/scripts/oneoff/probes_m14/probe_op_z_normalization.py",
+    "block": [
+     1,
+     10
+    ],
+    "fams": [
+     "C"
+    ],
+    "tokens": [
+     "16/41",
+     "2/123",
+     "24λ",
+     "61.5",
+     "g₄"
+    ],
+    "verdict": "not-violation",
+    "reason": "已標層／鏈名（λ_C/λ_B/標度層）；非搬字",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md:56-63",
+    "class": "md",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md",
+    "block": [
+     56,
+     63
+    ],
+    "fams": [
+     "C"
+    ],
+    "tokens": [
+     "0.390243902439",
+     "123/2",
+     "16/41",
+     "2/123",
+     "24λ",
+     "61.5",
+     "g₄"
+    ],
+    "verdict": "not-violation",
+    "reason": "§三 前置表：⟨W⟩² = Ω_Λ·90 為輸入；16/41 雙對象附註見 D6",
+    "diff": "D6"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/data/run_00_repro_gate.log:13-20",
+    "class": "artifact",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/run_00_repro_gate.log",
+    "block": [
+     13,
+     20
+    ],
+    "fams": [
+     "C"
+    ],
+    "tokens": [
+     "0.3902439024390244",
+     "123/2",
+     "16/41",
+     "2/123",
+     "24λ",
+     "61.5",
+     "g₄",
+     "λ_C"
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層；§C 三層 λ 帳已標層名",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/data/run_00_repro_gate.log:22-27",
+    "class": "artifact",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/run_00_repro_gate.log",
+    "block": [
+     22,
+     27
+    ],
+    "fams": [
+     "B",
+     "C",
+     "P"
+    ],
+    "tokens": [
+     "0.03125",
+     "1.463525491562421136153",
+     "1.4635254915624211362",
+     "1/32",
+     "16/41",
+     "2/123",
+     "24λ_B",
+     "61.5"
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層；§C 三層 λ 帳已標層名",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/scripts/00_repro_gate.py:8-18",
+    "class": "script",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/scripts/00_repro_gate.py",
+    "block": [
+     8,
+     18
+    ],
+    "fams": [
+     "C"
+    ],
+    "tokens": [
+     "123/2",
+     "16/41",
+     "2/123",
+     "24λ",
+     "61.5",
+     "g₄",
+     "λ_C"
+    ],
+    "verdict": "not-violation",
+    "reason": "已標層／鏈名（λ_C/λ_B/標度層）；非搬字",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/scripts/00_repro_gate.py:85-100",
+    "class": "script",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/scripts/00_repro_gate.py",
+    "block": [
+     85,
+     100
+    ],
+    "fams": [
+     "C"
+    ],
+    "tokens": [
+     "123/2",
+     "16/41",
+     "2/123",
+     "24λ",
+     "61.5",
+     "g₄",
+     "λ_C"
+    ],
+    "verdict": "not-violation",
+    "reason": "已標層／鏈名（λ_C/λ_B/標度層）；非搬字",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/scripts/00_repro_gate.py:102-118",
+    "class": "script",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/scripts/00_repro_gate.py",
+    "block": [
+     102,
+     118
+    ],
+    "fams": [
+     "B",
+     "C",
+     "P"
+    ],
+    "tokens": [
+     "1.4635254915624211361534401257742285882902318848543",
+     "1.4635254915624211362",
+     "1/32",
+     "16/41",
+     "2/123",
+     "24λ_B",
+     "61.5",
+     "κ/2"
+    ],
+    "verdict": "not-violation",
+    "reason": "已標層／鏈名（λ_C/λ_B/標度層）；非搬字",
+    "diff": "-"
+   }
+  ],
+  "s4": [
+   {
+    "key": "main_problems/m14_uds_assignment/data/archive/run_45_v1_wronglaw.log:5",
+    "class": "artifact",
+    "file": "main_problems/m14_uds_assignment/data/archive/run_45_v1_wronglaw.log",
+    "line": 5,
+    "value_tokens": [
+     [
+      "90",
+      "Σγ = 88.0"
+     ]
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層；屬機器輸出，非文檔宣告",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m14_uds_assignment/data/run_44_bubble_sign.log:5",
+    "class": "artifact",
+    "file": "main_problems/m14_uds_assignment/data/run_44_bubble_sign.log",
+    "line": 5,
+    "value_tokens": [
+     [
+      "90",
+      "Σγ = 88.0"
+     ]
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層；屬機器輸出，非文檔宣告",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m14_uds_assignment/data/run_45_third_order.log:5",
+    "class": "artifact",
+    "file": "main_problems/m14_uds_assignment/data/run_45_third_order.log",
+    "line": 5,
+    "value_tokens": [
+     [
+      "90",
+      "Σγ = 88.0"
+     ]
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層；屬機器輸出，非文檔宣告",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m14_uds_assignment/data/run_46_fourth_order.log:5",
+    "class": "artifact",
+    "file": "main_problems/m14_uds_assignment/data/run_46_fourth_order.log",
+    "line": 5,
+    "value_tokens": [
+     [
+      "90",
+      "Σγ = 88.0"
+     ]
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層；屬機器輸出，非文檔宣告",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m14_uds_assignment/data/run_l2_independent_verify.log:31",
+    "class": "artifact",
+    "file": "main_problems/m14_uds_assignment/data/run_l2_independent_verify.log",
+    "line": 31,
+    "value_tokens": [
+     [
+      "90",
+      "0.0048718994803515047737"
+     ]
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層；屬機器輸出，非文檔宣告",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m14_uds_assignment/data/run_l2_independent_verify.log:32",
+    "class": "artifact",
+    "file": "main_problems/m14_uds_assignment/data/run_l2_independent_verify.log",
+    "line": 32,
+    "value_tokens": [
+     [
+      "90",
+      "0.0048718994803515047737"
+     ]
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層；屬機器輸出，非文檔宣告",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m14_uds_assignment/data/run_l2_independent_verify.log:167",
+    "class": "artifact",
+    "file": "main_problems/m14_uds_assignment/data/run_l2_independent_verify.log",
+    "line": 167,
+    "value_tokens": [
+     [
+      "90",
+      "0.0048718994803515040803"
+     ]
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層；屬機器輸出，非文檔宣告",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m14_uds_assignment/data/run_l2_independent_verify.log:171",
+    "class": "artifact",
+    "file": "main_problems/m14_uds_assignment/data/run_l2_independent_verify.log",
+    "line": 171,
+    "value_tokens": [
+     [
+      "90",
+      "0.0048718994803515040803"
+     ]
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層；屬機器輸出，非文檔宣告",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m14_uds_assignment/data/run_l2_independent_verify.log:179",
+    "class": "artifact",
+    "file": "main_problems/m14_uds_assignment/data/run_l2_independent_verify.log",
+    "line": 179,
+    "value_tokens": [
+     [
+      "90",
+      "0.0048718994803515040803"
+     ]
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層；屬機器輸出，非文檔宣告",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m14_uds_assignment/data/run_l2_independent_verify.log:186",
+    "class": "artifact",
+    "file": "main_problems/m14_uds_assignment/data/run_l2_independent_verify.log",
+    "line": 186,
+    "value_tokens": [
+     [
+      "90",
+      "0.0048718994803515040803"
+     ]
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層；屬機器輸出，非文檔宣告",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m14_uds_assignment/data/run_l2_independent_verify.log:194",
+    "class": "artifact",
+    "file": "main_problems/m14_uds_assignment/data/run_l2_independent_verify.log",
+    "line": 194,
+    "value_tokens": [
+     [
+      "90",
+      "0.0048718994803515040803"
+     ]
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層；屬機器輸出，非文檔宣告",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m14_uds_assignment/data/run_l2_independent_verify.log:448",
+    "class": "artifact",
+    "file": "main_problems/m14_uds_assignment/data/run_l2_independent_verify.log",
+    "line": 448,
+    "value_tokens": [
+     [
+      "90",
+      "820.035002083"
+     ],
+     [
+      "90",
+      "820.035002083295"
+     ]
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層；屬機器輸出，非文檔宣告",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m14_uds_assignment/docs/49_final_push.md:1213",
+    "class": "md",
+    "file": "main_problems/m14_uds_assignment/docs/49_final_push.md",
+    "line": 1213,
+    "value_tokens": [
+     [
+      "90",
+      "Σγ = 88"
+     ]
+    ],
+    "verdict": "violation",
+    "reason": "『兩者數值相等（Σγ = 88）』之 Σγ=88 屬 /90 鏈，未標鏈名",
+    "diff": "D1／D2 §50.3"
+   },
+   {
+    "key": "main_problems/m14_uds_assignment/docs/49_final_push.md:1889",
+    "class": "md",
+    "file": "main_problems/m14_uds_assignment/docs/49_final_push.md",
+    "line": 1889,
+    "value_tokens": [
+     [
+      "90",
+      "820.035002083"
+     ],
+     [
+      "90",
+      "0.00487189948035"
+     ]
+    ],
+    "verdict": "violation",
+    "reason": "§40.2 γ₁ = 0.00487189948035、span 820.035002083 屬 /90，節內未標約定",
+    "diff": "D2 §50.3"
+   },
+   {
+    "key": "main_problems/m14_uds_assignment/docs/49_final_push.md:1891",
+    "class": "md",
+    "file": "main_problems/m14_uds_assignment/docs/49_final_push.md",
+    "line": 1891,
+    "value_tokens": [
+     [
+      "90",
+      "820.035"
+     ]
+    ],
+    "verdict": "violation",
+    "reason": "同上（m ∝ γ 之最大質量比 820.035）",
+    "diff": "D2 §50.3"
+   },
+   {
+    "key": "main_problems/m14_uds_assignment/docs/49_final_push.md:2179",
+    "class": "md",
+    "file": "main_problems/m14_uds_assignment/docs/49_final_push.md",
+    "line": 2179,
+    "value_tokens": [
+     [
+      "90",
+      "Σγ = 88"
+     ]
+    ],
+    "verdict": "violation",
+    "reason": "§46.2『與 Σγ = 88 差 0.510335』之 Σγ=88 屬 /90 鏈，未標",
+    "diff": "D2 §50.1（§46.2 列）"
+   },
+   {
+    "key": "main_problems/m14_uds_assignment/docs/57_residual_and_physics_application.md:212",
+    "class": "md",
+    "file": "main_problems/m14_uds_assignment/docs/57_residual_and_physics_application.md",
+    "line": 212,
+    "value_tokens": [
+     [
+      "90",
+      "820.035"
+     ]
+    ],
+    "verdict": "violation",
+    "reason": "§8.2『天花板 820.035』屬 /90，未標鏈名",
+    "diff": "D3"
+   },
+   {
+    "key": "main_problems/m14_uds_assignment/docs/57_residual_and_physics_application.md:379",
+    "class": "md",
+    "file": "main_problems/m14_uds_assignment/docs/57_residual_and_physics_application.md",
+    "line": 379,
+    "value_tokens": [
+     [
+      "90",
+      "820.035002083"
+     ]
+    ],
+    "verdict": "violation",
+    "reason": "§13.2『820.035002083』屬 /90，未標鏈名",
+    "diff": "D3"
+   },
+   {
+    "key": "main_problems/m14_uds_assignment/final_result.md:412",
+    "class": "md",
+    "file": "main_problems/m14_uds_assignment/final_result.md",
+    "line": 412,
+    "value_tokens": [
+     [
+      "90",
+      "820.035002083"
+     ]
+    ],
+    "verdict": "violation",
+    "reason": "§6.2『質量天花板 820.035002083』屬 /90，未標鏈名",
+    "diff": "D4"
+   },
+   {
+    "key": "main_problems/m14_uds_assignment/scripts/l2_independent_verify.py:1900",
+    "class": "script",
+    "file": "main_problems/m14_uds_assignment/scripts/l2_independent_verify.py",
+    "line": 1900,
+    "value_tokens": [
+     [
+      "90",
+      "0.004871899480351504"
+     ]
+    ],
+    "verdict": "not-violation",
+    "reason": "腳本內變數名已自帶鏈標（gam90_1／mtx_E1 等）或屬半整數扇區",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m14_uds_assignment/scripts/l2_independent_verify.py:1945",
+    "class": "script",
+    "file": "main_problems/m14_uds_assignment/scripts/l2_independent_verify.py",
+    "line": 1945,
+    "value_tokens": [
+     [
+      "90",
+      "820.035002083"
+     ],
+     [
+      "90",
+      "820.035002083"
+     ]
+    ],
+    "verdict": "not-violation",
+    "reason": "腳本內變數名已自帶鏈標（gam90_1／mtx_E1 等）或屬半整數扇區",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m14_uds_assignment/scripts/oneoff/matrix.py:28",
+    "class": "script",
+    "file": "main_problems/m14_uds_assignment/scripts/oneoff/matrix.py",
+    "line": 28,
+    "value_tokens": [
+     [
+      "90",
+      "0.004871899480351504"
+     ]
+    ],
+    "verdict": "not-violation",
+    "reason": "腳本內變數名已自帶鏈標（gam90_1／mtx_E1 等）或屬半整數扇區",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m26_product_spectrum_mass_carrier/01_problem_record.md:26",
+    "class": "md",
+    "file": "main_problems/m26_product_spectrum_mass_carrier/01_problem_record.md",
+    "line": 26,
+    "value_tokens": [
+     [
+      "90",
+      "820.035002083"
+     ]
+    ],
+    "verdict": "violation",
+    "reason": "§〇①『γ₄₄/γ₁ = 820.035002083』屬 /90，未標鏈名（本 M docs/02 §三 已裁定 /88）",
+    "diff": "D5"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md:135",
+    "class": "md",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md",
+    "line": 135,
+    "value_tokens": [
+     [
+      "90",
+      "Σγ = 88"
+     ]
+    ],
+    "verdict": "sector-not-chain",
+    "reason": "『半整數扇區 Σγ = 88』= /88 鏈半整數扇區（n＋½），非 /90；未標扇區名",
+    "diff": "D6"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md:162",
+    "class": "md",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md",
+    "line": 162,
+    "value_tokens": [
+     [
+      "90",
+      "Σγ = 88"
+     ],
+     [
+      "88",
+      "Σγ = 90"
+     ]
+    ],
+    "verdict": "sector-not-chain",
+    "reason": "整數 Σγ=90 ‖ 半整數 Σγ=88 已分列；未標鏈名（同鏈 /88）",
+    "diff": "D6"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/SESSION_START.md:123",
+    "class": "md",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/SESSION_START.md",
+    "line": 123,
+    "value_tokens": [
+     [
+      "90",
+      "Σγ = 88"
+     ],
+     [
+      "88",
+      "Σγ = 90"
+     ]
+    ],
+    "verdict": "sector-not-chain",
+    "reason": "同上；未標鏈名",
+    "diff": "D7"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/data/run_05_final_audit.log:14",
+    "class": "artifact",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/run_05_final_audit.log",
+    "line": 14,
+    "value_tokens": [
+     [
+      "90",
+      "Σγ = 88"
+     ]
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層；屬機器輸出，非文檔宣告",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/scripts/05_final_audit.py:88",
+    "class": "script",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/scripts/05_final_audit.py",
+    "line": 88,
+    "value_tokens": [
+     [
+      "90",
+      "Σγ = 88"
+     ]
+    ],
+    "verdict": "not-violation",
+    "reason": "腳本內變數名已自帶鏈標（gam90_1／mtx_E1 等）或屬半整數扇區",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m29_e8_blocked_enumeration/data/00_reproduction_gate.log:2",
+    "class": "artifact",
+    "file": "main_problems/m29_e8_blocked_enumeration/data/00_reproduction_gate.log",
+    "line": 2,
+    "value_tokens": [
+     [
+      "90",
+      "0.004871899480351504"
+     ],
+     [
+      "90",
+      "Σγ=88.0"
+     ]
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層；屬機器輸出，非文檔宣告",
+    "diff": "-"
+   }
+  ]
+ }
+}

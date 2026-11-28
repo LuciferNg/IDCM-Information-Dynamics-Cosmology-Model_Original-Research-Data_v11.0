@@ -1,0 +1,35 @@
+==============================================================================
+M31 逐命中裁定（md 類逐行）
+==============================================================================
+
+[S1] 裁定總數 22｜{'N/A-artifact': 7, 'not-violation': 4, 'violation': 8, 'N/A-script': 3}
+  md 類需附註（violation／sector-not-chain）= 8
+    violation          main_problems/m14_uds_assignment/docs/49_final_push.md:505:PATH → D2 §50.1
+    violation          main_problems/m14_uds_assignment/docs/49_final_push.md:565:PATH → D2 §50.1
+    violation          main_problems/m14_uds_assignment/docs/49_final_push.md:713:PATH → D2 §50.1
+    violation          main_problems/m14_uds_assignment/docs/49_final_push.md:753:PATH → D2 §50.1
+    violation          main_problems/m14_uds_assignment/docs/49_final_push.md:762:PATH → D2 §50.1
+    violation          main_problems/m14_uds_assignment/docs/49_final_push.md:488:AGG → D2 §50.1
+    violation          main_problems/m14_uds_assignment/docs/49_final_push.md:514:AGG → D2 §50.1
+    violation          main_problems/m14_uds_assignment/docs/57_residual_and_physics_application.md:23:PATH → D3
+
+[S3] 裁定總數 10｜{'false-positive': 1, 'not-violation': 6, 'violation': 1, 'N/A-artifact': 2}
+  md 類需附註（violation／sector-not-chain）= 1
+    violation          main_problems/m14_uds_assignment/docs/49_final_push.md:2290-2297 → D2 §50.2
+
+[S4] 裁定總數 29｜{'N/A-artifact': 14, 'violation': 8, 'not-violation': 4, 'sector-not-chain': 3}
+  md 類需附註（violation／sector-not-chain）= 11
+    violation          main_problems/m14_uds_assignment/docs/49_final_push.md:1213    → D1／D2 §50.3
+    violation          main_problems/m14_uds_assignment/docs/49_final_push.md:1889    → D2 §50.3
+    violation          main_problems/m14_uds_assignment/docs/49_final_push.md:1891    → D2 §50.3
+    violation          main_problems/m14_uds_assignment/docs/49_final_push.md:2179    → D2 §50.1（§46.2 列）
+    violation          main_problems/m14_uds_assignment/docs/57_residual_and_physics_application.md:212 → D3
+    violation          main_problems/m14_uds_assignment/docs/57_residual_and_physics_application.md:379 → D3
+    violation          main_problems/m14_uds_assignment/final_result.md:412           → D4
+    violation          main_problems/m26_product_spectrum_mass_carrier/01_problem_record.md:26 → D5
+    sector-not-chain   main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md:135 → D6
+    sector-not-chain   main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md:162 → D6
+    sector-not-chain   main_problems/m28_wfield_selfcoupling_g4/SESSION_START.md:123  → D7
+
+覆蓋檢定：md 未標/FLAG 命中 = 20 項，全部有裁定；MISSING 0／EXTRA 0
+written: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m31_record_layer_audit/data/02_adjudication.json

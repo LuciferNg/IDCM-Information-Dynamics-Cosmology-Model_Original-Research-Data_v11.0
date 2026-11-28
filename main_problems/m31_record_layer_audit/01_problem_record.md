@@ -3,12 +3,12 @@
 <!-- registry
 pid:     M31
 title:   記錄層級審計（路徑／簽名／聚合三層；§二十四 措辭；三層 λ 搬字全庫掃描）
-state:   registered
-verdict: -
+state:   closed
+verdict: closed
 flags:   opened-only; no-derivation; audit-only
 owner:   M31
 created: 2026-11-27
-updated: 2026-11-27
+updated: 2026-11-28
 prereq:  M14 §三十七（元素層對象不合法）＋ §四十八（三層 λ）＋ §三十五（措辭更正）
 source:  調律者 2026-11-27「各自分派到新M另開session執行」；缺口出自 M14 docs/57 §十三 重修 ①②⑤
 -->
@@ -99,3 +99,54 @@ state = registered（只開不推）｜verdict = -｜scripts 0｜docs 0｜data 0
 
 - M14 `docs/49` §三十七／§三十五／§四十八
 - M14 `docs/57` §十三 重修 ①②⑤
+
+---
+
+## §十 執行結果（2026-11-28；append-only；§〇–§九 原文不動）
+
+> 判準：`docs/01_criteria_frozen.md`（含 §八 執行後更正）｜掃描：`docs/02_scan_report.md`｜附註 diff：`docs/03_annotation_diffs.md`
+> 腳本：`scripts/01`（掃描）／`02`（精確）／`03`（diff）／`04`（裁定＋覆蓋）；全 EXIT 0。
+
+### 10.1 四判詞
+
+| # | 掃描 | 判詞 | 違規（md）| 備註 |
+|:-:|:--|:--|--:|:--|
+| T1 | 三類量層級標註 | **FAIL** | 8 | 路徑層 6／聚合層 2；簽名層 0 ✅ |
+| T2 | §二十四 措辭附註 | **FAIL** | 1 | 原文處無附註（精確化只在 §35.4） |
+| T3 | 三層 λ 搬字 | **局部 FAIL** | 1 | 搬字 0 命中；§48.2 括號跨層恆等誤標 |
+| T4 | γ 記法約定 | **FAIL** | 11 | 8 處 /90 未標＋3 處半整數扇區未標扇區名 |
+
+### 10.2 覆蓋
+
+```
+md 646｜script 677｜artifact 1182｜other 173｜excluded 3007（含本 M 自身；非正典 67 檔 4,653 token）
+S1 77 行｜S3 359 block｜S4 2,459 行（語料界定 v2：本 M 全目錄排除，docs/01 §八①）
+md 需附註 20 項：S1 8 ／S3 1 ／S4 11 —— 逐項裁定，MISSING 0／EXTRA 0
+附註 diff 7 份：全 insert-only（opcodes 只含 equal／insert；反向還原 PASS）
+```
+
+### 10.3 三項結構級副產物（`scripts/02`）
+
+```
+F1 16/41 雙對象：g₄ = 24λ_C = 16/41（耦合）‖ Ω_DM/Ω_Λ = (16/60)/(41/60) = 16/41（份額）⟹ 同值不同對象
+F2 λ_B = 5/8 + (3/8)√5 ≠ 1/Ω_Λ = 60/41（差 −5.176033e−5／相對 −7.5747e−5）
+   ⟹ λ_B/λ_C = 615/16 + (369/16)√5 = 90.0068177310889 ≠ 90；亦 ≠ 61.5/Ω_Λ（= 3690/41 = 90 EXACT）
+F3 Σγ = 88 有兩個精確實現：/90 鏈整數扇區（n=1..44）＋ /88 鏈半整數扇區（n+½, n=0..43）
+   ⟹ 「Σγ 之值」不辨約定（M26 docs/02 §三 機制之精確版）
+```
+
+### 10.4 發還（跨 M 只經 register；本 M 零寫入他 M）
+
+```
+M14：D1 §24.5 ＋ D2 §五十 ＋ D3 docs/57 §十四 ＋ D4 final_result §七
+M26：D5 01_problem_record §十一（820.035 之 /90 鏈名）｜另回覆其入向 handoff（記法全庫掃描）
+M28：D6 01_problem_record §十一 ＋ D7 SESSION_START §七；scripts/00 chk 標籤建議自改
+M29：informational note（重現閘用 /90 γ 表未標鏈名）
+```
+
+### 10.5 狀態
+
+```
+state = closed（audit-only 完成）｜verdict = closed｜scripts 4｜docs 3｜data 6（＋3 run log）
+殘留：0（附註套用屬各接收 M 之工作，已 handoff）
+```

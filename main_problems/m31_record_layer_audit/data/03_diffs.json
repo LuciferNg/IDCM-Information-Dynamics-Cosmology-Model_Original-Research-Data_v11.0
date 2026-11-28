@@ -1,0 +1,113 @@
+{
+ "targets": [
+  {
+   "id": "D1",
+   "file": "main_problems/m14_uds_assignment/docs/49_final_push.md",
+   "mode": "before",
+   "purpose": "S2 §二十四 措辭附註（⊕ 讀法＋Σγ 鏈名）",
+   "anchor_count": 1,
+   "lines_before": 2401,
+   "lines_after": 2413,
+   "insert_lines": 12,
+   "sha256_before": "f3fb185d330b6f4b56a1d5960e4b018be46e94d2ad9ea57ec70d9027acb1b939",
+   "sha256_after": "aeae5eb18e6354846681433947a7f9c0328ce729b1ea34c6d31be304cd69e758",
+   "op_bad": [],
+   "insert_only": true,
+   "anchor": "## §二十五 ★ 四腿 W 之完整分類：全部只 16 個遮罩（65,536 中）＋ |w| ≤ 3 之結構理由（2026-11-26）"
+  },
+  {
+   "id": "D2",
+   "file": "main_problems/m14_uds_assignment/docs/49_final_push.md",
+   "mode": "append",
+   "purpose": "S1 層級標註 ＋ S3 三層 λ ＋ S4 記法約定（§五十）",
+   "anchor_count": 1,
+   "lines_before": 2401,
+   "lines_after": 2441,
+   "insert_lines": 40,
+   "sha256_before": "f3fb185d330b6f4b56a1d5960e4b018be46e94d2ad9ea57ec70d9027acb1b939",
+   "sha256_after": "ef484ffebc8a16ed23d7076b1f8ad0982e54d02ed57c05bd9f857e13dfc4b544",
+   "op_bad": [],
+   "insert_only": true,
+   "anchor": null
+  },
+  {
+   "id": "D3",
+   "file": "main_problems/m14_uds_assignment/docs/57_residual_and_physics_application.md",
+   "mode": "append",
+   "purpose": "S1 R12 列層級誤標 ＋ S4 820.035 鏈名",
+   "anchor_count": 1,
+   "lines_before": 420,
+   "lines_after": 430,
+   "insert_lines": 10,
+   "sha256_before": "f8effce35fbfb7d382c1b14da42d6244ac205111a62a06ea4dc8619a1351e767",
+   "sha256_after": "2872a3e189fae8066c32792c3d3f72f50320f340b096c35a57fe081aa37be089",
+   "op_bad": [],
+   "insert_only": true,
+   "anchor": null
+  },
+  {
+   "id": "D4",
+   "file": "main_problems/m14_uds_assignment/final_result.md",
+   "mode": "append",
+   "purpose": "S4 820.035 鏈名（判詞表）",
+   "anchor_count": 1,
+   "lines_before": 454,
+   "lines_after": 462,
+   "insert_lines": 8,
+   "sha256_before": "a7e8f8b479530da5dcc7a84056a45f13ac56e24a7367bfc7d7bf3081e1518779",
+   "sha256_after": "a4799a16a052631d74802662c1768c6f6fabd4bf4e30eba9d1635afd462e468c",
+   "op_bad": [],
+   "insert_only": true,
+   "anchor": null
+  },
+  {
+   "id": "D5",
+   "file": "main_problems/m26_product_spectrum_mass_carrier/01_problem_record.md",
+   "mode": "append",
+   "purpose": "S4 820.035 鏈名（M26 歸屬審計引用）",
+   "anchor_count": 1,
+   "lines_before": 188,
+   "lines_after": 195,
+   "insert_lines": 7,
+   "sha256_before": "60bfda80ca8f581523cb2ea20e36bb099cb9c346f61087cddf29947a820a960a",
+   "sha256_after": "864a419d4457571e9ddaeefdb6986180e0034443f0a4401133324522b89bbb5b",
+   "op_bad": [],
+   "insert_only": true,
+   "anchor": null
+  },
+  {
+   "id": "D6",
+   "file": "main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md",
+   "mode": "append",
+   "purpose": "S4 半整數扇區 ＋ S3 16/41 雙對象 ＋ λ_B/Ω_Λ 標籤",
+   "anchor_count": 1,
+   "lines_before": 187,
+   "lines_after": 198,
+   "insert_lines": 11,
+   "sha256_before": "0fc39c34545f1ec966cf6bbbf78c8710fde06027a116f72a28f1d343453df9d5",
+   "sha256_after": "37901e17f976ae8cb6edfa961313f225cce6f3c575ad657f07b6c4a60592963e",
+   "op_bad": [],
+   "insert_only": true,
+   "anchor": null
+  },
+  {
+   "id": "D7",
+   "file": "main_problems/m28_wfield_selfcoupling_g4/SESSION_START.md",
+   "mode": "append",
+   "purpose": "S4 半整數扇區 ＋ S3 λ 恆等標籤",
+   "anchor_count": 1,
+   "lines_before": 129,
+   "lines_after": 137,
+   "insert_lines": 8,
+   "sha256_before": "a804bfa6001c3fdff31c3a0b60abf01b146d757c0dea2cacd419b20fa97f2a94",
+   "sha256_after": "8868c436d07381641c305f90a26a01e0a6c6c1ab63a0928703986f6412aaecb9",
+   "op_bad": [],
+   "insert_only": true,
+   "anchor": null
+  }
+ ],
+ "summary": {
+  "n": 7,
+  "all_insert_only": true
+ }
+}
