@@ -256,6 +256,10 @@ ALLOW = {
     "4.21e-4": "§二十二·3 γ₂/γ₄₄ 之 |N−9|（data/14 _nearest6 dist）",
     "1.87e5": "§二十三·4 B1 示範之 ‖[C,K]‖_F（r=1e5 案例，data/15 _demo）",
     "6.557": "§二十三·3 ‖[P,K]‖_F（data/15 _comm.fro = 6.557439）",
+    "6.5e4": "§二十四·1 |Δ|/tol 比值（data/16 K4.2 = 65360.1）",
+    "4.0e-28": "§二十四·1/§二十四·2 閉式與整數性殘差（data/16 K1.1a/b）",
+    "1.9e-37": "§二十四·1 Σ_{7軌}≡S_k 殘差（data/16 K3.2）",
+    "4.4e12": "§二十四·2 dps=40 誤判之殘差（已由 dps=80 推翻，歷史 artifact）",
 }
 unexplained = [(f, n) for f, n in untraced if norm_minus(n) not in ALLOW]
 print(f"  可追溯 = {traced}，未對應 = {len(untraced)}，其中未申報 = {len(unexplained)}")
@@ -358,9 +362,9 @@ rows = re.findall(r"^\| (\d+) \| 2026-\d\d-\d\d \|", rec, re.M)
 print(f"  時序 row 數 = {len(rows)}：{rows}")
 cited = set(re.findall(r"`docs/(\d+)_[\w_]+\.md`", norm_minus(rec)))
 print(f"  被引用 docs = {sorted(cited)}")
-missing_docs = sorted(set(f"{i:02d}" for i in range(1, 13)) - cited)
-chk("F1 每個 docs/01–12 至少被時序表或結果節引用一次", not missing_docs, f"未引用 = {missing_docs}")
-chk("F2 時序 row 數 = 12（R1–R8′／四輪審計／handoff 帳／純計數族／步長族／算子類判定）", len(rows) == 12, f"rows = {rows}")
+missing_docs = sorted(set(f"{i:02d}" for i in range(1, 14)) - cited)
+chk("F1 每個 docs/01–13 至少被時序表或結果節引用一次", not missing_docs, f"未引用 = {missing_docs}")
+chk("F2 時序 row 數 = 13（R1–R8′／四輪審計／handoff 帳／計數族／步長族／算子類／K1–K3）", len(rows) == 13, f"rows = {rows}")
 chk("F3 時序表保留『推翻／撤回／撤銷』字樣（append-only 更正可見）",
     (rec.count("推翻") + rec.count("撤回") + rec.count("撤銷")) >= 3,
     f"推翻={rec.count('推翻')} 撤回={rec.count('撤回')} 撤銷={rec.count('撤銷')}")
