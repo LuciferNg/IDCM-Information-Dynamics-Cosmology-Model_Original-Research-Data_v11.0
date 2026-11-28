@@ -3,17 +3,17 @@
 <!-- registry
 pid:     M33
 title:   質量通道重立：C_f（pole/MS̄/m(m) 混三通道）已判非結構量 ⟹ 結構通道存在性
-state:   registered
-verdict: -
-flags:   opened-only; no-derivation
+state:   closed
+verdict: falsified
+flags:   derived; five-script-chain
 owner:   M33
 created: 2026-11-27
-updated: 2026-11-27
+updated: 2026-11-28
 prereq:  M5（C_f 判非結構）＋ M7（味盲）＋ M14（質量三判死）＋ O120（C_f 混三通道）
 source:  調律者 2026-11-27「各自分派到新M另開session執行」；缺口出自 M14 docs/57 §十三 重修 ④
 -->
 
-> **狀態**: ⚪ 已註冊、未開推（只開不推）
+> **狀態**: 🔴 已閉（2026-11-28）｜verdict = falsified（詳 `final_result.md`）
 
 ---
 
@@ -87,3 +87,47 @@ state = registered（只開不推）｜verdict = -｜scripts 0｜docs 0｜data 0
 - M5 `final_result.md`（`C_f` 判非結構）
 - M7 `final_result.md`（味盲）
 - M14 `docs/49` §四十／§四十一；`docs/57` §十三 重修 ④
+
+
+---
+
+## §十 ✅ 判詞（2026-11-28；append-only，上文不改）
+
+| # | 問題 | 判 |
+|:-:|:--|:-:|
+| Q1 | `C_f` 之外有無【單一 scheme】之結構通道？ | 🔴 **無** |
+| Q2 | 若有，dof = 0？ | —（Q1 為無） |
+| Q3 | 若無 ⟹ 質量路線正式關閉 | 🔴 **關閉** |
+
+**判詞：死（禁「需裁決」）**
+
+三障礙 ＋ scheme 層（全部獨立、逐項有腳本）：
+
+```
+障① 係數障：含逐味係數者 ≡ C_f（恆等式殘差 0.0 MeV，9/9）⟹ dof=9、9!=362,880、0 bits
+障② 指派障：946=C(44,2) ⟹ 43 軌（44−Δ，Σ=946 精確）vs 44 站；Aut(diag γ)={e}；
+            ₄₄P₉=2.5726e14；需 log₂(9!)=18.469 bits、結構供 0 bits；
+            已註冊載體維數 {44,34,36,1496,946,43,22,12} 無一 ∈ {3,6,9}
+障③ 承載障：K1 γ比 784.964664442｜K2 γ差 783.964664442（引理 D：= 比值容量−1，精確）
+            ｜K3 五模和 71.324824／58.309387｜K4 φ^Δℓ 成員 0/8（null p=0）
+            ｜K5 乘積 0/9 @1e−6（M26 ε★=7.635e−11）｜K6 κ rank 2、char x³⁴(x²−5)
+            ｜K7 C_f dof=9 ⟹ 全 🔴
+scheme 層 ：9 味 3 scheme；單一 scheme 扇區缺口 4.42979×（輕子）／2.94544×（夸克）
+            > 實測換算可救 1.19475× ⟹ 換 scheme 不可救
+```
+
+**約定更正**：容量用正典 `/88` 之 `784.964664442`；M14 §40 之 `820.035002083` 係 `/90` 記法（差 4.28%）。
+
+**檢查數（機械重算）**：`scripts/01` 15/15｜`02` 7/7｜`03` 7/7｜`04` 6/6｜`05` 5/5 ⟹ **40 檢查 0 FAIL**
+（`bash scripts/run_chain.sh`，約 40 秒，EXIT=0；`scripts/05` E1 由各 log 逐個重算 `[PASS]`/`[FAIL]`）
+
+## §十一 推導時序索引
+
+| 序 | 日 | 產物 | 內容 |
+|:-:|:--|:--|:--|
+| 1 | 11-28 | `scripts/01` ＋ `docs/01` | 重現閘 15/15；約定裁決（/88 正典）；引理 D（差值天花板）；O120 §2 之 `c,b` scheme 審計發現 |
+| 2 | 11-28 | `scripts/02` ＋ `docs/02` | dof 帳（係數障）；軌分解 43/946；`Aut={e}`；資訊帳 18.469 bits；載體維數清單 |
+| 3 | 11-28 | `scripts/03` ＋ `docs/03` | 載體封閉 K1–K7（容量／成員／null／秩／dof）；κ 收縮之獨立重建 |
+| 4 | 11-28 | `scripts/04` ＋ `docs/04` | scheme 稽核（扇區 C_f 散度、缺口 vs 換算）；跨 scheme 證據禁用 |
+| 5 | 11-28 | `scripts/05` ＋ `final_result.md` | 判詞裝配（二元：死）＋ 覆蓋完備（三點名候選逐條映射） |
+| 6 | 11-28 | register | `close --verdict falsified`；O120 之 `c,b` scheme 標籤 → `note` 發還（不改對方檔案） |

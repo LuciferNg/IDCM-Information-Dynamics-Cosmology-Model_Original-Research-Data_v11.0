@@ -1,0 +1,18 @@
+[PASS] A1 gamma_1 vs M26: 0.0050957707794929172754 |diff|=2.754e-19
+[PASS] A2 sum_gamma=90: Sigma=90.0
+[PASS] A3 duality=4: max|err|=7.245e-71 (n=1..43)
+[PASS] A4 strictly increasing: 43/43 strict steps
+[PASS] A5 legal mode set: [1, 2, 3, 4, 5, 7, 9, 11, 13]
+[PASS] A6 C_req 7/9 vs O120 docs/06（容差 1e−2 = 輸入層差，非標準放寬）: max rel dev = 0.007118 (u)｜逐味: e:3.5e-6 u:0.00712 d:0.00182 s:0.000635 mu:2.97e-6 tau:2.29e-5 t:0.000701
+[PASS] A6b c,b 差異方向 = MSbar(2GeV) running 方向（c↓ b↑）: O120 表 implied m_c=1107.48 MeV (<m_c(m_c)=1270.0) , m_b=4994.07 MeV (>m_b(m_b)=4180.0)
+[PASS] A7 span≈2147x: 2148.738288
+[PASS] A8 t/u ref: 79949.0740741
+[PASS] A8b tau/e ref: 3477.22828002
+[PASS] A9 ratio ceiling: gamma44/gamma1 = 784.964664442
+[PASS] A9b diff ceiling = cap-1 (exact): (g44-g1)/g1 = 783.964664442
+[PASS] A10 min gap = gamma_1 (duality): min over 946 pairs = 0.0050957707794929172754 at (43, 44); gamma_44-gamma_43 = 0.0050957707794929172754
+[PASS] A11 identity residual: max|res| = 0.0 MeV (9/9)
+[PASS] A12 9! = 362880: 362880
+
+== 15/15 PASS ==
+ceiling(ratio,/88) = 784.964664442 | ceiling(diff,/88) = 783.964664442

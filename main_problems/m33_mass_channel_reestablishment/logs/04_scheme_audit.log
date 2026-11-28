@@ -1,0 +1,8 @@
+[PASS] D1 9 味分佈於 3 scheme ⟹ 無單一 scheme 覆蓋全部: schemes=['MSbar2GeV', 'm(m)', 'pole']｜u:MSbar2GeV, d:MSbar2GeV, s:MSbar2GeV, c:m(m), b:m(m), t:pole, e:pole, mu:pole, tau:pole
+[PASS] D2 扇區內 C_f 散度（dof=0 Φ 必須逐位重現）: 輕子 44.4181×｜夸克(MS̄) 83.43991×
+[PASS] D3 缺口倍數（跨度 / γ 容量）: 輕子 4.42979×（3477.2283/784.96466）｜夸克 2.94544×（2312.0675/784.96466）
+[PASS] D4 換算可救倍數 < 缺口 ⟹ 換算不可救: c: m(m)/MS̄=1.14675｜b: MS̄/m(m)=1.19475 ⟹ max 可救 ≈ 1.19475× < 缺口 2.94544×
+[PASS] D5 跨 scheme 比率重現（禁區：只記錄，不作判據）: C_ud(MS̄)=3.71847 C_ud(RGI)=5.17353 C_e=3.59411｜RGI 比=1.43945（z=24.46，O120 記 20.5）｜MS̄ 比=1.0346 ⟹ 同量兩基底差 1.391× ⟹ 該證據屬跨 scheme，M33 禁區
+[PASS] D6 單一 scheme 結構通道：無: 存活載體 0 個｜K1–K7 全 🔴（scripts/03 7/7）｜dof 帳全 🔴（scripts/02 7/7）
+
+== 6/6 PASS ==

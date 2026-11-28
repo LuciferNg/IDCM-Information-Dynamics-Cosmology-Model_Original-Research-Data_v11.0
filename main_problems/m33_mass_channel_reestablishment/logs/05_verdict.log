@@ -1,0 +1,8 @@
+[PASS] E1 機械重算 checks（FAIL=0）: 01_reproduction_gate:15/15｜02_dof_ledger:7/7｜03_carrier_closure:7/7｜04_scheme_audit:6/6｜總 35/35
+[PASS] E2 三障礙同時成立: 障①係數=True｜障②指派=True｜障③承載=True（K1–K7 全 🔴）
+[PASS] E3 缺口 > 換算可救: 最小缺口 2.945441× > 最大換算 1.194753×
+[PASS] E4 覆蓋完備（三點名候選逐條映射；載體清單 7/7）: d_tensor → 障②｜CY₃ 投影 → 障③ K6｜K_tree 譜比 → 障③ K4/K5｜清單 K1–K7
+[PASS] E5 二元判詞（禁需裁決）: verdict = 死（無單一 scheme 之結構通道）
+
+== 5/5 PASS ==
+VERDICT: 死（無單一 scheme 之結構通道）

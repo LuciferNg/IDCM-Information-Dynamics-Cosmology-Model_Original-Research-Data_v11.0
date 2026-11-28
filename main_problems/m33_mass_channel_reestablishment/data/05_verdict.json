@@ -1,0 +1,60 @@
+{
+ "checks": [
+  {
+   "tag": "E1 機械重算 checks（FAIL=0）",
+   "pass": true,
+   "detail": "01_reproduction_gate:15/15｜02_dof_ledger:7/7｜03_carrier_closure:7/7｜04_scheme_audit:6/6｜總 35/35"
+  },
+  {
+   "tag": "E2 三障礙同時成立",
+   "pass": true,
+   "detail": "障①係數=True｜障②指派=True｜障③承載=True（K1–K7 全 🔴）"
+  },
+  {
+   "tag": "E3 缺口 > 換算可救",
+   "pass": true,
+   "detail": "最小缺口 2.945441× > 最大換算 1.194753×"
+  },
+  {
+   "tag": "E4 覆蓋完備（三點名候選逐條映射；載體清單 7/7）",
+   "pass": true,
+   "detail": "d_tensor → 障②｜CY₃ 投影 → 障③ K6｜K_tree 譜比 → 障③ K4/K5｜清單 K1–K7"
+  },
+  {
+   "tag": "E5 二元判詞（禁需裁決）",
+   "pass": true,
+   "detail": "verdict = 死（無單一 scheme 之結構通道）"
+  }
+ ],
+ "per_script": {
+  "01_reproduction_gate": {
+   "PASS": 15,
+   "FAIL": 0
+  },
+  "02_dof_ledger": {
+   "PASS": 7,
+   "FAIL": 0
+  },
+  "03_carrier_closure": {
+   "PASS": 7,
+   "FAIL": 0
+  },
+  "04_scheme_audit": {
+   "PASS": 6,
+   "FAIL": 0
+  }
+ },
+ "obstructions": {
+  "coefficient": true,
+  "assignment": true,
+  "carrier": true
+ },
+ "deficit_min": 2.94544149991,
+ "max_conversion": 1.19475258301,
+ "coverage": {
+  "d_tensor": "障②（M14 §43：946 對 ⟹ 43 軌 vs 44 站；本輪 B2/B3 精確重建）",
+  "CY₃ 投影": "障③ K6（M12 R3-P1：κ 收縮 rank 2、char x³⁴(x²−5)；本輪由 o53 data 精確重建）",
+  "K_tree 譜比": "障③ K4/K5（M26：φ^Δℓ 成員 0/8、乘積譜 0/9 @1e−6；容量雖過但無律）"
+ },
+ "verdict": "死（無單一 scheme 之結構通道）"
+}

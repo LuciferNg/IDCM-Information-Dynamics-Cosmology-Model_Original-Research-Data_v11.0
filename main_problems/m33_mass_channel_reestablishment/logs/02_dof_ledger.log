@@ -1,0 +1,9 @@
+[PASS] B1 identity ⟹ dof = N_f: max|res|=0.0｜N_f=9 ⟹ 解空間 9! = 362880
+[PASS] B2 946 = C(44,2) ⟹ 43 軌｜軌大小 = 44−Δ: orbits=43｜Σsizes=946｜Δ 值域=1..43
+[PASS] B3 Aut(diag γ)={e} ⟹ 指派數 = ₄₄P_k: ₄₄P₃=79464｜₄₄P₆=5082517440｜₄₄P₉=257256702743040
+[PASS] B4 需 ≥ log₂(9!) bits｜標籤盲供 0: log₂(9!)=18.469133 bits；M7 味盲定理 ⟹ 𝒜 生成元 label-blind ⟹ 供 0 bits
+[PASS] B5 無 dim ∈ {3,6,9} 之註冊載體 ⟹ 算子通道亦需指派: dims=K_chain modes:44, K_tree μ_ℓ levels:34, CY₃ κ（36×36 收縮）:36, 乘積譜 γ·μ:1496, γ 比／差 pair 集:946, 味對軌道:43, 22 個 δ 值:22, ℚ-span{1,γ}:12
+[PASS] B6 9 質量兩兩可分辨（min 相對分離 > 1e−2）: min relative gap = 0.1312（e..t）
+[PASS] B7 逐類 dof 表（5 類全 🔴）: 逐味係數（C_f 及其任何變體）:dof=9／單一 Φ(γ) ＋ 排序 zip 指派:dof=1／單一 Φ ＋ 結構指派:dof=≥1／算子本徵譜通道（dim = N_f）:dof=0／多載體組合（γ·μ 等）:dof=≥1
+
+== 7/7 PASS ==
