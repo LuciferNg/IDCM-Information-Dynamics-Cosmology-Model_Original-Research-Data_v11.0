@@ -1,12 +1,12 @@
 # M24 — 結構語言層（L0 元語言／L1 Hodge 函子／L2 分次標籤／L3 測度傳輸）
 
-## 狀態: 🟡 partial（四輪推完 ＋ 第五／六輪殘留攻堅，2026-11-29）
+## 狀態: 🟡 partial（四輪推完 ＋ 第五–七輪殘留攻堅，2026-11-29）
 
 ```
 L0 元語言（count-identity 判準）      ✅ 建成（校準 10/10、盲測 3/3、壓力測試 7/7）
 L1 上同調／Hodge 函子                  🔴 否證（5 候選全失敗；無單一函子）
 L2 分次標籤代數                        🔴 否證（三數跨兩系統；交集 = {16}）
-L3 測度傳輸層                          🟡 收窄（O210 不覆蓋；零參數傳輸三路全封）
+L3 測度傳輸層                          🟡 **範疇相依**（乘法範疇：選取問題｜仿射範疇：容量問題且連 L₅）
 殺手測試 (N₂,h11,h21) = (16,36,98) 同源  🔴 FAIL（K1／K4／K6 FAIL）
 ```
 
@@ -67,7 +67,7 @@ F ⟺ S1∧S2∧S3∧S4｜¬S1 ⟹ A｜¬S2 ⟹ T｜S2∧(¬S3∨¬S4) ⟹ M
 
 ```
 腳本 15（00–14）｜docs 17｜data 15（ledger 14）｜logs 15
-ledger（排除 audit meta json/14）= 138 PASS / 0 FAIL，全部 exit 0，重跑 byte-identical
+ledger（排除 audit meta json/14）= 148 PASS / 0 FAIL，全部 exit 0，重跑 byte-identical
 audit-verify（scripts/14）= 9/9 PASS（見 docs/17）
 dof：連續 +0｜新增結構約定 +0
 ```
@@ -118,15 +118,22 @@ R4 🟡 三支分類收窄（非定理）：
 
 不發還／未攻：
 R2 `2B` 之動力學必然性（O56）—— ★用戶裁示「不 handoff」（2026-11-29）：保留殘留、不發還、不推導
-R5 L3「任何零參數傳輸必過 forgetful」之形式證明 —— 需 CT formality，非數值可核
+R5 已攻（docs/21）：原判據被自身否證 → 範疇相依
+   乘法範疇 G = (ℤ/88)^×：dim Hom = 153、maxrank = 44（滿秩見證）⟹ 無強迫丟失 ⟹ 障礙 = 選取
+   仿射範疇 G' = ℤ/88 ⋊ (ℤ/88)^×：容許模式 {11,22,33,44}、軌道 [[11,33],[22],[44]]
+                                 ⟹ dim Hom_{G'} = 3、秩 ≤ 3 ⟹ 強迫丟失 ≥ 41 維 ⟹ **必過 forgetful 成立**
+   ★新連接：3 = dim Hom_{G'} 係 T3「≤ 3 bits」之首個機制來源（同值；身份未證 ⟹ N6）
+   限制：只限線性等變；非 CT formality；秩 44 見證係隨機搜索
+N6（新開）：dim Hom_{G'} = 3 與 T3 bits 之身份（同值不同證）
 ```
 
 ## 檔案
 
 ```
-01_problem_record.md（§〇–§十七；§十一–§十四 = 四輪結果，§十五 = audit，§十六 = 第五輪，§十七 = 第六輪）
+01_problem_record.md（§〇–§十八；§十一–§十四 = 四輪，§十五 = audit，§十六 = R1/R6，§十七 = R2/R4，§十八 = R5）
 SESSION_START.md（§九–§十三；每輪 session 記錄）
 README.md｜final_result.md（本檔）
 docs/00,06,10,15 預註冊｜docs/01–05,07–09,11–14,16,18–20 結果｜docs/17 audit-verify
-scripts/00–14（重現閘、L0–L3 四輪、audit）＋ 15–17（殘留攻堅）｜data/*.json（18）｜logs/*.txt（18）
+scripts/00–14（重現閘、L0–L3 四輪、audit）＋ 15–18（殘留攻堅）｜data/*.json（19）｜logs/*.txt（19）
+docs/18（R1/R6）｜docs/19（R3/N5/N3/N1/N2/N4）｜docs/20（R4 三支）｜docs/21（R5 範疇相依）
 ```
