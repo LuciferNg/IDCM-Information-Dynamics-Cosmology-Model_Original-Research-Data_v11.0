@@ -1,0 +1,77 @@
+{
+ "routes": {
+  "two_live": [
+   {
+    "id": "(i)",
+    "text": "樣本外預言路線：候選須同時預言一個未用過之獨立量（H₀／質量比／η_B）",
+    "src": "m14/docs/55 §七 L101",
+    "type": "meta-criterion",
+    "note": "非獨立路線：無候選則無所指；單靠吻合 f_t σ 上限 ~2.4σ ⟹ 不可升格"
+   },
+   {
+    "id": "(ii)",
+    "text": "K_tree 分形遞歸（MERA）：d_eff 由遞歸深度定義，γ_n(88)=γ̃_{2n}(176)",
+    "src": "m14/docs/55 §七 L103",
+    "type": "tree-sector",
+    "note": "樹扇區；M30 不推，register 交 M26（MERA 未做）"
+   }
+  ],
+  "effective_six": [
+   {
+    "id": "A",
+    "text": "錨重寫：N_O38 之算子身份",
+    "src": "M30 START §6.4 L91",
+    "owner": "M30",
+    "order": 1,
+    "cost": "低"
+   },
+   {
+    "id": "D",
+    "text": "歷史邊界條件（時間錨）：τ 之結構身份",
+    "src": "M30 START §6.4 L96",
+    "owner": "M30",
+    "order": 2,
+    "cost": "中"
+   },
+   {
+    "id": "C",
+    "text": "真空能指數：V_Λ ↔ M₀ 接駁",
+    "src": "M30 START §6.4 L95",
+    "owner": "M30",
+    "order": 3,
+    "cost": "中"
+   },
+   {
+    "id": "B",
+    "text": "乘積譜索引（M₀ 作 λ_{n,m} 之一點）",
+    "src": "M30 START §6.4 L94",
+    "owner": "M26",
+    "order": 4,
+    "cost": "交"
+   },
+   {
+    "id": "E",
+    "text": "穹頂重定義（大數＝計數／層數）",
+    "src": "M30 START §6.4 L99",
+    "owner": "M24",
+    "order": 5,
+    "cost": "交"
+   },
+   {
+    "id": "F",
+    "text": "誠實退路：承認 M₀ 含一個外部輸入，明示非推導",
+    "src": "M30 START §6.4 L100",
+    "owner": "M30",
+    "order": 6,
+    "cost": "收"
+   }
+  ]
+ },
+ "source_paths": {
+  "v11": "/home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture",
+  "v10": "/home/wsl/Projects/IDCM-Original/IDCM-v10.0--It-From-Beat"
+ },
+ "pass": 21,
+ "fail": 0,
+ "failed": []
+}

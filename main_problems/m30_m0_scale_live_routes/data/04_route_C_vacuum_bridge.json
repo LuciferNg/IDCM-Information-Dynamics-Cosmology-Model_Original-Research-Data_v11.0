@@ -1,0 +1,40 @@
+{
+ "V_Lambda": "283.0821",
+ "rho14_meV": "2.24609485618",
+ "Lambda_eff_GeV2": "4.29140070705674e-84",
+ "Lambda_FRW_GeV2": "4.23833806412849e-84",
+ "blindness_rel": "0.0",
+ "bridge_ratio": "8.05025518403931674e-11",
+ "power_family": {
+  "n_cand": 3078,
+  "hits": 0,
+  "nearest": {
+   "fam": "POW",
+   "key": {
+    "fam": "POW",
+    "base": "18",
+    "k": "-8"
+   },
+   "dev": "0.127224",
+   "value": "9.07444262711670884e-11"
+  },
+  "null_analytic": "0.000636726"
+ },
+ "product_family": {
+  "n_cand": 5,
+  "hits": 0,
+  "nearest": {
+   "fam": "F4",
+   "key": {
+    "fam": "F4",
+    "id": "Π(1−γ_n/2)=44/2^43"
+   },
+   "dev": "0.937863",
+   "value": "5.00222085975110531e-12"
+  }
+ },
+ "verdict_C": "死（sector 盲；接駁需可調係數 ⟹ 🔴）",
+ "pass": 8,
+ "fail": 0,
+ "failed": []
+}

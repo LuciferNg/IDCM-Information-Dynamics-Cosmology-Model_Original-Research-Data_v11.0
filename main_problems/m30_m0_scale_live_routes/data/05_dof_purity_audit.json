@@ -1,0 +1,80 @@
+{
+ "routes": [
+  {
+   "id": "A",
+   "item": "N_O38 之算子身份",
+   "new_const": 0,
+   "external": [
+    "M₀",
+    "ω_ring"
+   ],
+   "dof": 0,
+   "result": "死（無身份）",
+   "binary": true,
+   "owner_cmd": "本 M"
+  },
+  {
+   "id": "D",
+   "item": "τ 之結構身份／時間錨",
+   "new_const": 1,
+   "external": [
+    "ω_ring",
+    "N_cyc=131"
+   ],
+   "dof": 1,
+   "result": "死（sector 盲＋計數非結構）",
+   "binary": true,
+   "owner_cmd": "本 M"
+  },
+  {
+   "id": "C",
+   "item": "V_Λ ↔ M₀ 接駁",
+   "new_const": 1,
+   "external": [
+    "M_Pl",
+    "V_Λ"
+   ],
+   "dof": 1,
+   "result": "死（sector 盲；接駁需可調係數 ⟹ 🔴）",
+   "binary": true,
+   "owner_cmd": "本 M"
+  },
+  {
+   "id": "B",
+   "item": "乘積譜索引",
+   "new_const": 0,
+   "external": [],
+   "dof": 0,
+   "result": "交 M26（已 closed falsified）",
+   "binary": true,
+   "owner_cmd": "M26"
+  },
+  {
+   "id": "E",
+   "item": "穹頂重定義（語言層）",
+   "new_const": 0,
+   "external": [],
+   "dof": 0,
+   "result": "交 M24（語言層，不判）",
+   "binary": false,
+   "owner_cmd": "M24"
+  },
+  {
+   "id": "F",
+   "item": "誠實退路：M₀ 含一外部輸入",
+   "new_const": 0,
+   "external": [
+    "M₀"
+   ],
+   "dof": 1,
+   "result": "生效（殘餘）",
+   "binary": true,
+   "owner_cmd": "本 M"
+  }
+ ],
+ "disjoint": [],
+ "N_O38_equivariant": "N(λM₀)=λN(M₀)",
+ "pass": 9,
+ "fail": 0,
+ "failed": []
+}

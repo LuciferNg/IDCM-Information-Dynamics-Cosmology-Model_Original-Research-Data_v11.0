@@ -1,0 +1,46 @@
+{
+ "pid": "M30",
+ "verdict": "falsified",
+ "statement": "「M₀ 標度可由結構推導」之兩活路線（生效六路 A–F）中，A／D／C 三路判死：A 無算子身份（種類耗盡、0/788 命中、最近梯級差 7.26%）；D 時間扇區 ∝1/ω_ring（對 M₀ 盲）且唯一計數 131 非結構；C 真空扇區以 M_Pl 為唯一標度（對 M₀ 盲），接駁需可調係數 ⟹ 🔴。B 交 M26（已 falsified）、E 交 M24（語言層）。⟹ 走 F：M₀ 含一個外部輸入。",
+ "dof_dimensionful": 2,
+ "dof_note": "扇區各 1（引力/真空：M_Pl≡ω_ring；質量：M₀）；跨扇區比 N_O38 無結構通道。",
+ "residuals": [
+  {
+   "code": "ZK1",
+   "item": "K_tree 分形遞歸（MERA；M14 docs/55 §七(ii) 之真身）",
+   "route": "M26",
+   "status": "未做；M30 不推（§6.5 ④）"
+  },
+  {
+   "code": "ZK2",
+   "item": "M6 B2 之 scope：『dof=1 ⟹ 全部標度比可預言』未覆蓋跨扇區比",
+   "route": "M6（register note）",
+   "status": "本輪新增界定；不改他人檔"
+  },
+  {
+   "code": "ZK3",
+   "item": "F：M₀ 之外部輸入身份（宇宙學／邊界條件；非譜）",
+   "route": "M30 殘餘",
+   "status": "判死後正式殘餘；不得以凑數替代"
+  }
+ ],
+ "evidence": {
+  "A": {
+   "kinds_exhaustive": true,
+   "hits_zero": true,
+   "nearest_dev_min": "0.072623"
+  },
+  "D": {
+   "blind": true,
+   "counts_zero": true
+  },
+  "C": {
+   "blind": true,
+   "pow_zero": true
+  }
+ },
+ "totals": {
+  "pass": 89,
+  "fail": 0
+ }
+}

@@ -1,0 +1,179 @@
+{
+ "target": "1.801882334007170995442323e+40",
+ "tol": "5.0e-5",
+ "families": {
+  "F1": {
+   "n_cand": 87,
+   "hits": 0,
+   "hit_rows": [],
+   "nearest": {
+    "fam": "F1",
+    "key": {
+     "fam": "F1",
+     "k": "66"
+    },
+    "dev": "0.072623",
+    "value": "1.93274042466513097e+40"
+   },
+   "rung_gap_dex": "0.0304471",
+   "span": [
+    "90.0",
+    "7.56102e+52"
+   ],
+   "null_analytic": "7.41956e-5",
+   "null_mc": 0.0,
+   "null_mc_wide": 5e-06
+  },
+  "F2": {
+   "n_cand": 87,
+   "hits": 0,
+   "hit_rows": [],
+   "nearest": {
+    "fam": "F2",
+    "key": {
+     "fam": "F2",
+     "k": "65"
+    },
+    "dev": "0.53571",
+    "value": "8.36595107286054144e+39"
+   },
+   "rung_gap_dex": "0.333211",
+   "span": [
+    "176.0",
+    "1.27275e+53"
+   ],
+   "null_analytic": "7.42906e-5",
+   "null_mc": 0.0,
+   "null_mc_wide": 5e-06
+  },
+  "F3": {
+   "n_cand": 609,
+   "hits": 0,
+   "hit_rows": [],
+   "nearest": {
+    "fam": "F3",
+    "key": {
+     "fam": "F3",
+     "orbit": "1",
+     "k": "66"
+    },
+    "dev": "0.0784731",
+    "value": "1.66048303805206102e+40"
+   },
+   "rung_gap_dex": "0.035492",
+   "span": [
+    "4.0",
+    "6.36375e+52"
+   ],
+   "null_analytic": "0.000506661",
+   "null_mc": 0.0,
+   "null_mc_wide": 5e-06
+  },
+  "F4": {
+   "n_cand": 5,
+   "hits": 0,
+   "hit_rows": [],
+   "nearest": {
+    "fam": "F4",
+    "key": {
+     "fam": "F4",
+     "id": "Π_{1..87}γ"
+    },
+    "dev": "1.0",
+    "value": "7744.0"
+   },
+   "rung_gap_dex": "36.3668",
+   "span": [
+    "7.54113e-13",
+    "7744.0"
+   ],
+   "null_analytic": "1.35619e-5",
+   "null_mc": 0.0,
+   "null_mc_wide": 5e-06
+  }
+ },
+ "totals": {
+  "n_cand": 788,
+  "hits": 0,
+  "E_mc_total": "0.0"
+ },
+ "provenance": {
+  "F1": [
+   "γ_n (n=1..44)",
+   "整數 4, 44",
+   "C(2k,k)"
+  ],
+  "F2": [
+   "γ_n (n=0..87)",
+   "整數 4"
+  ],
+  "F3": [
+   "γ_n (Galois 軌)",
+   "Gaussian period η(m)",
+   "整數 binom"
+  ],
+  "F4": [
+   "γ_n",
+   "π 由 cos 恆等式",
+   "整數 44,176,7744,2"
+  ]
+ },
+ "kinds": [
+  {
+   "kind": "K1 鏈矩 Σ_{1..44}γ^k",
+   "reach": true,
+   "n": 87,
+   "hits": 0,
+   "nearest_dev": "0.072623"
+  },
+  {
+   "kind": "K2 全環跡 Tr(L^k)",
+   "reach": true,
+   "n": 87,
+   "hits": 0,
+   "nearest_dev": "0.53571"
+  },
+  {
+   "kind": "K3 Galois 軌矩",
+   "reach": true,
+   "n": 609,
+   "hits": 0,
+   "nearest_dev": "0.0784731"
+  },
+  {
+   "kind": "K4 精確乘積／行列式",
+   "reach": false,
+   "n": 5,
+   "hits": 0,
+   "nearest_dev": "1.0",
+   "why": "量程 ≤7744／逆 ≤2.0e11 ⟹ 差 ≥28 dex"
+  },
+  {
+   "kind": "K5 P(x) 帶外階梯／Lucas",
+   "reach": false,
+   "why": "M25：rung 空檔 ≥1.73 dex"
+  },
+  {
+   "kind": "K6 單底冪律／復合族",
+   "reach": false,
+   "why": "§6.3：落陷阱區 ⟹ 零信息量"
+  }
+ ],
+ "equivalent_mu": {
+  "target": "2.285292865862282161207647e-21",
+  "hits": 0,
+  "nearest": {
+   "fam": "F4",
+   "key": {
+    "fam": "F4",
+    "id": "Πcos=√44/2^43"
+   },
+   "dev": "3.29985e+8",
+   "value": "7.54113168649246256e-13"
+  }
+ },
+ "verdict_A": "死（無身份）",
+ "pass": 14,
+ "fail": 0,
+ "failed": []
+}

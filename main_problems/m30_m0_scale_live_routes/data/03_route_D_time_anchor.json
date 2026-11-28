@@ -1,0 +1,40 @@
+{
+ "tau_Gyr": "13.4700677965486",
+ "T_ring_Gyr": "84.6349320659869",
+ "t_true_Gyr": "11100.6461684408",
+ "N_cyc": 131,
+ "identities": {
+  "tau_times_omega": "1.0",
+  "t_true_times_omega": "824.097275240526",
+  "exact_form": "131·2π+1"
+ },
+ "blindness_max_dM0": "0.0",
+ "counts_vs_families": {
+  "t_true·ω = 131·2π+1": {
+   "value": "824.097275240526",
+   "hits": 0,
+   "nearest_dev": "0.0292408"
+  },
+  "t_true/T_ring = 131+1/(2π)": {
+   "value": "131.159154943092",
+   "hits": 0,
+   "nearest_dev": "0.0240864"
+  },
+  "τ/T_ring = 1/(2π)": {
+   "value": "0.159154943091895",
+   "hits": 0,
+   "nearest_dev": "1.0"
+  },
+  "N_cyc = 131": {
+   "value": "131.0",
+   "hits": 0,
+   "nearest_dev": "0.0229008"
+  }
+ },
+ "structural_int_set_n": 39,
+ "131_in_S": false,
+ "verdict_D": "死（sector 盲＋計數非結構）",
+ "pass": 12,
+ "fail": 0,
+ "failed": []
+}
