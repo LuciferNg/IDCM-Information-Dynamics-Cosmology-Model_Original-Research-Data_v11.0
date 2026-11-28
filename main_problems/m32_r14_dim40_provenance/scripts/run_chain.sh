@@ -35,6 +35,8 @@ run 10 scripts/10_czero_extension.py
 run 12 scripts/12_eq_collision_count.py
 run 13 scripts/13_coincidence_anatomy.py
 run 14 scripts/14_relation_density.py
+run 15 scripts/15_merge_relation_decomposition.py
+run 16 scripts/16_merge_type_law.py
 echo "# chain_fail=$fail" >> "$out"
 cat "$out"
 exit "$fail"

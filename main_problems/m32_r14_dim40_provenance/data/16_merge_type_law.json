@@ -1,0 +1,185 @@
+{
+ "table": {
+  "45": {
+   "distinct": 20,
+   "merges": 24,
+   "types": {
+    "R1（同值換位）": 20,
+    "高支撐(8)": 4
+   },
+   "zero_residual": 24,
+   "r2_pairs": null
+  },
+  "60": {
+   "distinct": 18,
+   "merges": 26,
+   "types": {
+    "高支撐(6)": 1,
+    "高支撐(8)": 1,
+    "R2（對換：兩對皆和 4）": 10,
+    "高支撐(4)": 10,
+    "R1（同值換位）": 4
+   },
+   "zero_residual": 26,
+   "r2_pairs": null
+  },
+  "88": {
+   "distinct": 28,
+   "merges": 16,
+   "types": {
+    "R2（對換：兩對皆和 4）": 16
+   },
+   "zero_residual": 16,
+   "r2_pairs": null
+  },
+  "90": {
+   "distinct": 22,
+   "merges": 22,
+   "types": {
+    "高支撐(6)": 13,
+    "R2（對換：兩對皆和 4）": 7,
+    "高支撐(8)": 1,
+    "高支撐(4)": 1
+   },
+   "zero_residual": 22,
+   "r2_pairs": null
+  },
+  "100": {
+   "distinct": 31,
+   "merges": 13,
+   "types": {
+    "R2（對換：兩對皆和 4）": 12,
+    "高支撐(6)": 1
+   },
+   "zero_residual": 13,
+   "r2_pairs": null
+  },
+  "105": {
+   "distinct": 44,
+   "merges": 0,
+   "types": {},
+   "zero_residual": 0,
+   "r2_pairs": null
+  },
+  "110": {
+   "distinct": 38,
+   "merges": 6,
+   "types": {
+    "R2（對換：兩對皆和 4）": 6
+   },
+   "zero_residual": 6,
+   "r2_pairs": null
+  },
+  "112": {
+   "distinct": 37,
+   "merges": 7,
+   "types": {
+    "R2（對換：兩對皆和 4）": 7
+   },
+   "zero_residual": 7,
+   "r2_pairs": null
+  },
+  "120": {
+   "distinct": 31,
+   "merges": 13,
+   "types": {
+    "高支撐(6)": 9,
+    "高支撐(4)": 1,
+    "高支撐(8)": 1,
+    "R2（對換：兩對皆和 4）": 2
+   },
+   "zero_residual": 13,
+   "r2_pairs": null
+  },
+  "132": {
+   "distinct": 39,
+   "merges": 5,
+   "types": {
+    "R2（對換：兩對皆和 4）": 4,
+    "高支撐(4)": 1
+   },
+   "zero_residual": 5,
+   "r2_pairs": null
+  },
+  "140": {
+   "distinct": 42,
+   "merges": 2,
+   "types": {
+    "高支撐(6)": 2
+   },
+   "zero_residual": 2,
+   "r2_pairs": null
+  },
+  "150": {
+   "distinct": 38,
+   "merges": 6,
+   "types": {
+    "高支撐(6)": 3,
+    "高支撐(10)": 1,
+    "高支撐(8)": 1,
+    "R2（對換：兩對皆和 4）": 1
+   },
+   "zero_residual": 6,
+   "r2_pairs": null
+  },
+  "165": {
+   "distinct": 44,
+   "merges": 0,
+   "types": {},
+   "zero_residual": 0,
+   "r2_pairs": null
+  },
+  "176": {
+   "distinct": 44,
+   "merges": 0,
+   "types": {},
+   "zero_residual": 0,
+   "r2_pairs": null
+  },
+  "180": {
+   "distinct": 42,
+   "merges": 2,
+   "types": {
+    "高支撐(6)": 2
+   },
+   "zero_residual": 2,
+   "r2_pairs": null
+  },
+  "200": {
+   "distinct": 44,
+   "merges": 0,
+   "types": {},
+   "zero_residual": 0,
+   "r2_pairs": null
+  },
+  "210": {
+   "distinct": 44,
+   "merges": 0,
+   "types": {},
+   "zero_residual": 0,
+   "r2_pairs": null
+  },
+  "240": {
+   "distinct": 43,
+   "merges": 1,
+   "types": {
+    "高支撐(6)": 1
+   },
+   "zero_residual": 1,
+   "r2_pairs": null
+  }
+ },
+ "gates": [
+  {
+   "name": "G1 18 鏈全部合併之關係向量精確為零",
+   "pass": true,
+   "detail": "143/143"
+  },
+  {
+   "name": "G3 m=88 之合併全屬 R2 型（γ_k+γ_{44−k}=4 單一恆等）",
+   "pass": true,
+   "detail": "類型 {'R2（對換：兩對皆和 4）': 16}；16 = 合併數"
+  }
+ ],
+ "gate_fail": 0
+}
