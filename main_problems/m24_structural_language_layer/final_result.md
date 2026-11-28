@@ -1,6 +1,6 @@
 # M24 — 結構語言層（L0 元語言／L1 Hodge 函子／L2 分次標籤／L3 測度傳輸）
 
-## 狀態: 🟡 partial（四輪推完 ＋ 第五輪殘留攻堅，2026-11-29）
+## 狀態: 🟡 partial（四輪推完 ＋ 第五／六輪殘留攻堅，2026-11-29）
 
 ```
 L0 元語言（count-identity 判準）      ✅ 建成（校準 10/10、盲測 3/3、壓力測試 7/7）
@@ -67,7 +67,7 @@ F ⟺ S1∧S2∧S3∧S4｜¬S1 ⟹ A｜¬S2 ⟹ T｜S2∧(¬S3∨¬S4) ⟹ M
 
 ```
 腳本 15（00–14）｜docs 17｜data 15（ledger 14）｜logs 15
-ledger（排除 audit meta json/14）= 130 PASS / 0 FAIL，全部 exit 0，重跑 byte-identical
+ledger（排除 audit meta json/14）= 138 PASS / 0 FAIL，全部 exit 0，重跑 byte-identical
 audit-verify（scripts/14）= 9/9 PASS（見 docs/17）
 dof：連續 +0｜新增結構約定 +0
 ```
@@ -108,18 +108,25 @@ N3 🟡 43：只有 inv_m 上限之角色（N_d−1 = 43 無結構身份）；�
 N1 🔴 S1 不可完全機械化（有限族下 S1 ≡ S3）｜N2 🔴 五讀法不可統一（category error）
 N4 🟡 已由「索引唯一」判準處理（176-L 候選 4 重退化 ⟹ 自動失效）
 
-未攻：
-R2 `2B` 之動力學必然性（O56）—— 屬上游，只可 register 發還
-R4 L1 之全域 no-go —— 現階段任何嘗試都退化為池算術（L0 S3 失效）
+第六輪（docs/20）：
+R4 🟡 三支分類收窄（非定理）：
+   ① 44 實維模空間之複結構 → dim Λ^(1,1)=484、Λ^(2,1)=5082，合計 5566 ≠ 134 ⟹ 🔴 死
+   ② 整物件代數構作 → a+b=134 唯一解 (44,90) ⟹ 🟡 須 B=4 而 2B=8 未迫（docs/13）
+   ③ Galois 不變子空間 → dim Inv_G Λ^k = 7/72/803 ⟹ 可達任一維，但須任意選取 ⟹ 🔴 = S3 問題
+   附帶：h³⁰=1、b₃=198、χ=−124（與 O211 一致）⟹ (36,98) 係「無典範來源」，非「不可能」
+   ★原構想（維度計數證 no-go）被自身否證：Λ³ 之 803 軌道跨可任意併 ⟹ 無判別力
+
+不發還／未攻：
+R2 `2B` 之動力學必然性（O56）—— ★用戶裁示「不 handoff」（2026-11-29）：保留殘留、不發還、不推導
 R5 L3「任何零參數傳輸必過 forgetful」之形式證明 —— 需 CT formality，非數值可核
 ```
 
 ## 檔案
 
 ```
-01_problem_record.md（§〇–§十六；§十一–§十四 = 四輪結果，§十五 = audit，§十六 = 第五輪殘留）
+01_problem_record.md（§〇–§十七；§十一–§十四 = 四輪結果，§十五 = audit，§十六 = 第五輪，§十七 = 第六輪）
 SESSION_START.md（§九–§十三；每輪 session 記錄）
 README.md｜final_result.md（本檔）
-docs/00,06,10,15 預註冊｜docs/01–05,07–09,11–14,16,18,19 結果｜docs/17 audit-verify
-scripts/00–14（重現閘、L0–L3 四輪、audit）＋ 15–16（殘留攻堅）｜data/*.json（17）｜logs/*.txt（17）
+docs/00,06,10,15 預註冊｜docs/01–05,07–09,11–14,16,18–20 結果｜docs/17 audit-verify
+scripts/00–14（重現閘、L0–L3 四輪、audit）＋ 15–17（殘留攻堅）｜data/*.json（18）｜logs/*.txt（18）
 ```
