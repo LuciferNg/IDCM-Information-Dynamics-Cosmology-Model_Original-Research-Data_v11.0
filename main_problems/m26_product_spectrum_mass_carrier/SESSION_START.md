@@ -3,16 +3,16 @@
 <!-- registry
 pid:     M26
 title:   乘積譜質量載體：λ_{n,m} = γ_n·μ_m 能否承載質量比
-state:   registered
-verdict: -
-flags:   opened-only; no-derivation
+state:   closed
+verdict: falsified
+flags:   t1-pass; t2-falsified; t3-falsified; lattice-density-killed; rigid-negative
 owner:   M26
 created: 2026-11-27
 prereq:  M14 §四十／§四十一, M6, M8
 source:  調律者 2026-11-27「各自分派到新M另開session執行」
 -->
 
-> **狀態**: ⚪ 已註冊、未開推（只開不推，零推導）
+> **狀態**: 🔴 已否證（2026-11-28 第一輪 R1–R4 完成；見 `docs/01`–`05`、`final_result.md`、`01_problem_record.md` §十）
 
 ## 一、打開即讀
 

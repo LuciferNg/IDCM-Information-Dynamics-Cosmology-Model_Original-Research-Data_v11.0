@@ -3,12 +3,12 @@
 <!-- registry
 pid:     M26
 title:   乘積譜質量載體：λ_{n,m} = γ_n·μ_m 能否承載粒子質量比（選模律為真缺口）
-state:   registered
-verdict: -
-flags:   opened-only; no-derivation
+state:   closed
+verdict: falsified
+flags:   t1-pass; t2-falsified; t3-falsified; lattice-density-killed; rigid-negative
 owner:   M26
 created: 2026-11-27
-updated: 2026-11-27
+updated: 2026-11-28
 prereq:  M14（§四十／§四十一 判死裸 γ 鏈承載質量比）+ M6（dof=1）+ M8（M₀ 標度）+ M12（CY₃ 投影）
 source:  調律者 2026-11-27「各自分派到新M另開session執行」；缺口出自 M14 docs/57 §十三 路線 Ⅰ
 -->
@@ -133,3 +133,56 @@ state = registered（只開不推）｜verdict = -｜scripts 0｜docs 0｜data 0
 - `main_problems/m14_uds_assignment/docs/49_final_push.md` §四十／§四十一（判死原文）
 - `main_problems/m14_uds_assignment/docs/57_residual_and_physics_application.md` §十三 路線 Ⅰ
 - `main_problems/m6_scale_dof_theorem/final_result.md`（dof=1）
+
+---
+
+## §十 第一輪（R1–R4）執行索引與更正（append-only；2026-11-28）
+
+> §八「state = registered｜scripts 0｜docs 0｜data 0」係開檔時狀態，原文不動；當前狀態見本節與 registry 塊。
+
+### 10.1 推導時序索引
+
+| # | 動作 | 產物 | 結果 |
+|:-:|:--|:--|:--|
+| 00 | R1 閘（G1–G7）| `scripts/00`／`docs/02` | 14/14 PASS，EXIT 0 |
+| 01 | T1 承載力 ＋ gate② 格點 ＋ null | `scripts/01`／`docs/03` | T1 ✅；0/8 @1e−6 |
+| 02 | 選模律 S1–S8（執行前 sha 凍結）| `scripts/02`／`docs/04` | 8/8 死（max dev ≥ 33%）|
+| 03 | MC null 10⁷ ＋ 類級 ＋ 絕對標度 | `scripts/03`／`docs/04` | null 有效；類級互相矛盾 |
+| 04 | 結構剛性 4 變體 | `scripts/04`／`docs/05` | 負結果剛性通過 |
+| 05 | 可辨識性天花板 ε★ | `scripts/05`／`docs/03` | ε★(5σ) = 7.635e−11 |
+| 06 | 密度期望 E（逐比）| `scripts/06`／`docs/04` | ΣE_D = 28.8 > 觀測 7 |
+| 07 | 判詞＋封閉表 | `docs/05`／`final_result.md` | 🔴 falsified |
+
+### 10.2 ★ 更正①（計數）：樹模數 = 34，非 292
+
+```
+§〇③ 原文「μ_m = φ^(N_d·L − m)，指數 291.5−m，m = 0..291 ⟹ 44×292 ≈ 12,848」
+corpus 權威（P10 scripts/02_ktree_33levels.py）：m = 0..33（M+1 = 34 模）
+⟹ 「291.5」係指數頂端值，唔係範圍長度；真態數 = 44×34 = 1,496
+```
+（原文不動；生效值 = 1,496。）
+
+### 10.3 ★ 更正②（記法）：`/90` 與 `/88` 並存
+
+```
+§三 原文引「γ_n = 4sin²(πn/90)（M14 正典），Σγ = 88」
+實測：/90 給 γ₁ = 0.00487189948035、span 820.035、Σγ = 88（內部自洽）
+      /88 給 γ₁ = 0.005095770779492917（= M18 公布值、88-cycle Laplacian）、span 784.965、Σγ = 90
+差 4.277% ⟹ 兩約定各自自洽（Σγ 皆「靚整數」），只靠 γ₁ 數值可分辨
+裁定：本 M 新計算一律 /88；M14 判死結論對約定穩健（785／820 皆 ≪ 8e4）
+```
+
+### 10.4 ★ 新增缺口（§四 P 表附註）
+
+| # | 項 | 狀態 |
+|:-:|:--|:-:|
+| P5 | 絕對標度識別：`Λ` 值域 `[5.38e51,3.33e61]` vs `m/M₀ ∈ [0.018,6189]` ⟹ 無交集（47.94 dex）⟹ 只可作比值 | 🔴（屬 M30／M8）|
+| P6 | 選模律之結構來源（`SM 標籤 → (n,ℓ)` canonical map）| 🔴 未建立之結構層（本 M 內禁以觀測反解）|
+
+### 10.5 判詞摘要
+
+```
+T1 ✅ 承載力 6.186e9（裕度 7.73e4×）｜T2 🔴 8/8 律死｜T3 🔴 無預言＋1% 門檻 null=1.0
+T4 ✅ 負結果跨 88/90/176 × 34/21 四變體全死 ⟹ 剛性過
+verdict = falsified（路線 Ⅰ）
+```
