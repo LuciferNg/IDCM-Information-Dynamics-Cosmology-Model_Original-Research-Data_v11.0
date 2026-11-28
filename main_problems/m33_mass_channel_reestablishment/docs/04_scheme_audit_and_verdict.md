@@ -67,3 +67,13 @@ VERDICT = 死（C_f 之外，無【單一 scheme】之結構通道）
 ## 七、產物
 
 `data/04_scheme_audit.json`、`data/05_verdict.json`
+
+## 八、三層核（L1/L2/L3）
+
+```
+L1 scripts/01–05  ：40 檢查 0 FAIL（判準寫死於 docstring）
+L2 l2_independent_verify：9/9 —— 唔 import 任何 01–05；Σγ 由複指數和路徑、43 軌由 union-find、
+                          κ 秩由自寫 Fraction 消去 ＋ K³=5K 整數恆等（非 sympy）
+L3 l3_doc_crosscheck：42/42 —— docs/README/final_result 之 40 個 needle 逐字對獨立重算值
+合計 91 檢查 0 FAIL
+```

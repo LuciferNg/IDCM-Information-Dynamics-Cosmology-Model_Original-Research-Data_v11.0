@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
-# M33 全鏈重跑：01–05 依序執行，log 落 logs/，最後機械計數 [PASS]/[FAIL]
+# M33 全鏈重跑：01–05 ＋ L2 獨立重算 ＋ L3 文檔核，log 落 logs/，最後機械計數 [PASS]/[FAIL]
 set -u
 cd "$(dirname "$0")/.."
 mkdir -p logs
-EXPECT="15 7 7 6 5"
+EXPECT="15 7 7 6 5 9 42"
 tp=0; tf=0; i=0
-for s in 01_reproduction_gate 02_dof_ledger 03_carrier_closure 04_scheme_audit 05_verdict; do
+for s in 01_reproduction_gate 02_dof_ledger 03_carrier_closure 04_scheme_audit 05_verdict l2_independent_verify l3_doc_crosscheck; do
   i=$((i+1))
   PYTHONDONTWRITEBYTECODE=1 /usr/bin/python3 "scripts/${s}.py" > "logs/${s}.log" 2>&1
   rc=$?

@@ -118,8 +118,8 @@ scheme 層 ：9 味 3 scheme；單一 scheme 扇區缺口 4.42979×（輕子）�
 
 **約定更正**：容量用正典 `/88` 之 `784.964664442`；M14 §40 之 `820.035002083` 係 `/90` 記法（差 4.28%）。
 
-**檢查數（機械重算）**：`scripts/01` 15/15｜`02` 7/7｜`03` 7/7｜`04` 6/6｜`05` 5/5 ⟹ **40 檢查 0 FAIL**
-（`bash scripts/run_chain.sh`，約 40 秒，EXIT=0；`scripts/05` E1 由各 log 逐個重算 `[PASS]`/`[FAIL]`）
+**檢查數（機械重算）**：L1 `scripts/01` 15/15｜`02` 7/7｜`03` 7/7｜`04` 6/6｜`05` 5/5（40）＋ L2 `l2_independent_verify` 9/9 ＋ L3 `l3_doc_crosscheck` 42/42 ⟹ **91 檢查 0 FAIL**
+（`bash scripts/run_chain.sh`，約 50 秒，EXIT=0；`scripts/05` E1 由各 log 逐個重算 `[PASS]`/`[FAIL]`）
 
 ## §十一 推導時序索引
 

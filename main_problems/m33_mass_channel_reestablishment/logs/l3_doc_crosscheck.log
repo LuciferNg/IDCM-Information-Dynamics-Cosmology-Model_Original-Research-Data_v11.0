@@ -1,0 +1,45 @@
+# anchors: {'cap_r': '784.964664442', 'cap_d': '783.964664442', 'te': '3477.22828002', 'tu': '79949.0740741', 'gam1': '0.0050957707794929172753885', 'spread_L': '44.4181', 'spread_Q': '83.439981', 'def_L': '4.42979', 'def_Q': '2.94544', 'conv_c': '1.14675', 'conv_b': '1.19475'}
+[PASS] L3 01_convention_and_reproduction.md :: 784.964664442: present｜anchor cap_r=784.964664442
+[PASS] L3 01_convention_and_reproduction.md :: 783.964664442: present｜anchor cap_d=783.964664442
+[PASS] L3 01_convention_and_reproduction.md :: 3477.22828002: present｜anchor te=3477.22828002
+[PASS] L3 01_convention_and_reproduction.md :: 79949.0740741: present｜anchor tu=79949.0740741
+[PASS] L3 01_convention_and_reproduction.md :: 0.0050957707794929172754: present｜anchor gam1=0.0050957707794929172753885
+[PASS] L3 01_convention_and_reproduction.md :: 2148.74: present
+[PASS] L3 01_convention_and_reproduction.md :: 0.007118: present
+[PASS] L3 01_convention_and_reproduction.md :: 1107.48: present
+[PASS] L3 01_convention_and_reproduction.md :: 4994.07: present
+[PASS] L3 02_dof_and_assignment.md :: 362,880: present
+[PASS] L3 02_dof_and_assignment.md :: 43 軌: present
+[PASS] L3 02_dof_and_assignment.md :: 18.469: present
+[PASS] L3 02_dof_and_assignment.md :: 79,464: present
+[PASS] L3 02_dof_and_assignment.md :: 5,082,517,440: present
+[PASS] L3 02_dof_and_assignment.md :: 257,256,702,743,040: present
+[PASS] L3 02_dof_and_assignment.md :: 0.1312: present
+[PASS] L3 03_carrier_closure.md :: 71.324824: present
+[PASS] L3 03_carrier_closure.md :: 58.309387: present
+[PASS] L3 03_carrier_closure.md :: 7,881,196: present
+[PASS] L3 03_carrier_closure.md :: 0.397689: present
+[PASS] L3 03_carrier_closure.md :: 2.863e−5: present
+[PASS] L3 03_carrier_closure.md :: x³⁴(x²−5): present
+[PASS] L3 04_scheme_audit_and_verdict.md :: 44.4181: present｜anchor spread_L=44.4181
+[PASS] L3 04_scheme_audit_and_verdict.md :: 83.4399: present｜anchor spread_Q=83.439981
+[PASS] L3 04_scheme_audit_and_verdict.md :: 4.42979: present｜anchor def_L=4.42979
+[PASS] L3 04_scheme_audit_and_verdict.md :: 2.94544: present｜anchor def_Q=2.94544
+[PASS] L3 04_scheme_audit_and_verdict.md :: 1.19475: present｜anchor conv_b=1.19475
+[PASS] L3 04_scheme_audit_and_verdict.md :: 1.43945: present
+[PASS] L3 04_scheme_audit_and_verdict.md :: 1.0346: present
+[PASS] L3 final_result.md :: 91 檢查、0 FAIL: present
+[PASS] L3 final_result.md :: L2 scripts/l2_independent_verify: present
+[PASS] L3 04_scheme_audit_and_verdict.md :: 91 檢查 0 FAIL: present
+[PASS] L3 final_result.md :: 784.964664442: present｜anchor cap_r=784.964664442
+[PASS] L3 final_result.md :: 783.964664442: present｜anchor cap_d=783.964664442
+[PASS] L3 final_result.md :: 18.469: present
+[PASS] L3 final_result.md :: 1.19475: present｜anchor conv_b=1.19475
+[PASS] L3 README.md :: 91 檢查 0 FAIL: present
+[PASS] L3 README.md :: 783.964664442: present｜anchor cap_d=783.964664442
+[PASS] L3 data/03 K1 cap ↔ docs: 784.96466444239
+[PASS] L3 data/03 K2 cap ↔ 引理 D: 783.96466444239
+[PASS] L3 data/02 軌數 = 43: 43
+[PASS] L3 data/04 缺口最小值 ↔ 重算: 2.94544149
+
+== L3 42/42 PASS ==

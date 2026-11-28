@@ -12,7 +12,7 @@ prereq:  M5, M7, M14, O120
 source:  調律者 2026-11-27「各自分派到新M另開session執行」
 -->
 
-> **狀態**: 🔴 已閉（2026-11-28）｜verdict = falsified｜40 檢查 0 FAIL
+> **狀態**: 🔴 已閉（2026-11-28）｜verdict = falsified｜91 檢查 0 FAIL
 > **判詞**: 死 —— `C_f` 之外無【單一 scheme】之結構通道 ⟹ 質量路線正式關閉（詳 `final_result.md`）
 
 ## 一、前提（已判死，唔可修補）

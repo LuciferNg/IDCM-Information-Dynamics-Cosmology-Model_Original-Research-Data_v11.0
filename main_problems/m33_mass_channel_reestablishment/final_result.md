@@ -30,8 +30,11 @@ O120（`C_f` 混三通道 ⟹ 非結構量）→ M5（`C_f` 判非結構）／M7
 ## 檢查數（機械重算，非目測）
 
 ```
-scripts/01 15/15｜02 7/7｜03 7/7｜04 6/6｜05 5/5 ⟹ 合計 40 檢查、0 FAIL
-（scripts/05 E1 由各 log 之 [PASS]/[FAIL] 逐個重算）
+L1 scripts/01 15/15｜02 7/7｜03 7/7｜04 6/6｜05 5/5        ⟹ 40 檢查、0 FAIL
+L2 scripts/l2_independent_verify                           ⟹ 9/9（獨立算法路徑：複指數和、union-find、Fraction 消去、K³=5K）
+L3 scripts/l3_doc_crosscheck                               ⟹ 42/42（docs ↔ 獨立重算值，逐字一致）
+合計 91 檢查、0 FAIL（bash scripts/run_chain.sh，EXIT=0，約 50 秒）
+scripts/05 E1 由各 log 之 [PASS]/[FAIL] 逐個重算
 ```
 
 ## 密度基準
