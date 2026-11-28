@@ -147,6 +147,6 @@ M29：informational note（重現閘用 /90 γ 表未標鏈名）
 ### 10.5 狀態
 
 ```
-state = closed（audit-only 完成）｜verdict = closed｜scripts 4｜docs 3｜data 6（＋3 run log）
+state = closed（audit-only 完成）｜verdict = closed｜scripts 4｜docs 3｜data 9（5 產物＋4 log）
 殘留：0（附註套用屬各接收 M 之工作，已 handoff）
 ```
