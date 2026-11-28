@@ -1,0 +1,49 @@
+{
+ "new": {
+  "165": {
+   "distinct": 44,
+   "dim": 40,
+   "C_pairs": 0,
+   "n_candidates_median": 1,
+   "n_candidates_max": 1,
+   "seconds": 2.9
+  },
+  "200": {
+   "distinct": 44,
+   "dim": 40,
+   "C_pairs": 0,
+   "n_candidates_median": 1,
+   "n_candidates_max": 2,
+   "seconds": 3.0
+  },
+  "210": {
+   "distinct": 44,
+   "dim": 24,
+   "C_pairs": 0,
+   "n_candidates_median": 1,
+   "n_candidates_max": 2,
+   "seconds": 2.9
+  },
+  "240": {
+   "distinct": 43,
+   "dim": 32,
+   "C_pairs": 0,
+   "n_candidates_median": 1,
+   "n_candidates_max": 3,
+   "seconds": 2.8
+  }
+ },
+ "gates": [
+  {
+   "name": "R1 四鏈 δ ≥ 42",
+   "pass": true,
+   "detail": "{165: 44, 200: 44, 210: 44, 240: 43}"
+  },
+  {
+   "name": "R2 dim40 之 m165／m200 δ = 44",
+   "pass": true,
+   "detail": "165=44 200=44"
+  }
+ ],
+ "gate_fail": 0
+}

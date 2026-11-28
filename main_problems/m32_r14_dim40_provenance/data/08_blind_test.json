@@ -1,0 +1,187 @@
+{
+ "new": {
+  "105": {
+   "distinct": 44,
+   "dim": 24,
+   "C_pairs": 0,
+   "max_group": 1,
+   "seconds": 3.0
+  },
+  "100": {
+   "distinct": 31,
+   "dim": 20,
+   "C_pairs": 19,
+   "max_group": 4,
+   "seconds": 2.8
+  },
+  "110": {
+   "distinct": 38,
+   "dim": 20,
+   "C_pairs": 17,
+   "max_group": 4,
+   "seconds": 2.8
+  },
+  "112": {
+   "distinct": 37,
+   "dim": 24,
+   "C_pairs": 16,
+   "max_group": 3,
+   "seconds": 2.8
+  },
+  "120": {
+   "distinct": 31,
+   "dim": 16,
+   "C_pairs": 14,
+   "max_group": 9,
+   "seconds": 2.8
+  },
+  "132": {
+   "distinct": 39,
+   "dim": 20,
+   "C_pairs": 11,
+   "max_group": 2,
+   "seconds": 2.7
+  },
+  "140": {
+   "distinct": 42,
+   "dim": 24,
+   "C_pairs": 9,
+   "max_group": 3,
+   "seconds": 2.8
+  },
+  "150": {
+   "distinct": 38,
+   "dim": 20,
+   "C_pairs": 7,
+   "max_group": 5,
+   "seconds": 2.8
+  }
+ },
+ "known": {
+  "60": 18,
+  "45": 20,
+  "90": 22,
+  "88": 28,
+  "180": 42,
+  "176": 44
+ },
+ "gates": [
+  {
+   "name": "G1 預言已凍結（docs/07 與本檔硬編逐條一致）",
+   "pass": true,
+   "detail": "8 對衝突 + Q1–Q3；本檔不作任何方向改動"
+  },
+  {
+   "name": "G2 六鏈基礎仍在（scripts/06 已複現 M14 18/20/22/28/42/44）",
+   "pass": true,
+   "detail": "{60: 18, 45: 20, 90: 22, 88: 28, 180: 42, 176: 44}"
+  }
+ ],
+ "pairs": [
+  {
+   "tag": "P1",
+   "a": 120,
+   "b": 88,
+   "delta": [
+    31,
+    28
+   ],
+   "A": false,
+   "B": true,
+   "verdict": "A✗ B✅"
+  },
+  {
+   "tag": "P2",
+   "a": 120,
+   "b": 100,
+   "delta": [
+    31,
+    31
+   ],
+   "A": true,
+   "B": true,
+   "verdict": "兩者皆✅（等號）"
+  },
+  {
+   "tag": "P3",
+   "a": 120,
+   "b": 110,
+   "delta": [
+    31,
+    38
+   ],
+   "A": true,
+   "B": false,
+   "verdict": "A✅ B✗"
+  },
+  {
+   "tag": "P4",
+   "a": 120,
+   "b": 112,
+   "delta": [
+    31,
+    37
+   ],
+   "A": true,
+   "B": false,
+   "verdict": "A✅ B✗"
+  },
+  {
+   "tag": "P5",
+   "a": 132,
+   "b": 112,
+   "delta": [
+    39,
+    37
+   ],
+   "A": false,
+   "B": true,
+   "verdict": "A✗ B✅"
+  },
+  {
+   "tag": "P6",
+   "a": 150,
+   "b": 140,
+   "delta": [
+    38,
+    42
+   ],
+   "A": true,
+   "B": false,
+   "verdict": "A✅ B✗"
+  },
+  {
+   "tag": "P7",
+   "a": 150,
+   "b": 112,
+   "delta": [
+    38,
+    37
+   ],
+   "A": false,
+   "B": true,
+   "verdict": "A✗ B✅"
+  },
+  {
+   "tag": "P8",
+   "a": 120,
+   "b": 105,
+   "delta": [
+    31,
+    44
+   ],
+   "A": true,
+   "B": false,
+   "verdict": "A✅ B✗"
+  }
+ ],
+ "count_A": 5,
+ "count_B": 4,
+ "verdict": "模型 A（維數）存活",
+ "Q": {
+  "Q1": false,
+  "Q2": true,
+  "Q3": false
+ },
+ "gate_fail": 0
+}

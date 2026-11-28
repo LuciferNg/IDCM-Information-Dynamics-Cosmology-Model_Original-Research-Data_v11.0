@@ -1,9 +1,14 @@
-# M32 全鏈重跑 2026-11-28T20:25:11+08:00
+# M32 全鏈重跑 2026-11-29T00:10:04+08:00
 # interpreter: Python 3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]
-00_reproduction_gate  EXIT=0  PASS=10  FAIL=0
-01_exact_dim_span  EXIT=0  PASS=8  FAIL=0
-02_structural_identity  EXIT=0  PASS=3  FAIL=0
-03_object_identification  EXIT=0  PASS=5  FAIL=0
-04_monotone_recheck  EXIT=0  PASS=5  FAIL=0
-05_provenance_scan  EXIT=0  PASS=3  FAIL=0
+00  EXIT=0  PASS=10  FAIL=0
+01  EXIT=0  PASS=8  FAIL=0
+02  EXIT=0  PASS=3  FAIL=0
+03  EXIT=0  PASS=5  FAIL=0
+04  EXIT=0  PASS=5  FAIL=0
+05  EXIT=0  PASS=3  FAIL=0
+06  EXIT=0  PASS=3  FAIL=0
+07A  EXIT=0  PASS=3  FAIL=0
+08  EXIT=0  PASS=2  FAIL=0
+09  EXIT=0  PASS=0  FAIL=0
+10  EXIT=0  PASS=2  FAIL=0
 # chain_fail=0

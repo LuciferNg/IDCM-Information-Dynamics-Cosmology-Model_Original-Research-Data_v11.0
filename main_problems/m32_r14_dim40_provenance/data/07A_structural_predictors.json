@@ -1,0 +1,279 @@
+{
+ "table": {
+  "45": {
+   "dim": 12,
+   "C_pairs": 22,
+   "C_self": 22,
+   "n_r1": 22,
+   "n_r2": 0,
+   "n_self2": 0,
+   "m14_C": 22
+  },
+  "60": {
+   "dim": 8,
+   "C_pairs": 28,
+   "C_self": 29,
+   "n_r1": 14,
+   "n_r2": 14,
+   "n_self2": 1,
+   "m14_C": 28
+  },
+  "88": {
+   "dim": 20,
+   "C_pairs": 21,
+   "C_self": 22,
+   "n_r1": 0,
+   "n_r2": 21,
+   "n_self2": 1,
+   "m14_C": 22
+  },
+  "90": {
+   "dim": 12,
+   "C_pairs": 22,
+   "C_self": 22,
+   "n_r1": 0,
+   "n_r2": 22,
+   "n_self2": 0,
+   "m14_C": 22
+  },
+  "176": {
+   "dim": 40,
+   "C_pairs": 0,
+   "C_self": 1,
+   "n_r1": 0,
+   "n_r2": 0,
+   "n_self2": 1,
+   "m14_C": 1
+  },
+  "180": {
+   "dim": 24,
+   "C_pairs": 0,
+   "C_self": 0,
+   "n_r1": 0,
+   "n_r2": 0,
+   "n_self2": 0,
+   "m14_C": 0
+  },
+  "40": {
+   "dim": 8,
+   "C_pairs": 50,
+   "C_self": 52,
+   "m14_C": null,
+   "candidate": true
+  },
+  "44": {
+   "dim": 10,
+   "C_pairs": 42,
+   "C_self": 44,
+   "m14_C": null,
+   "candidate": true
+  },
+  "84": {
+   "dim": 12,
+   "C_pairs": 22,
+   "C_self": 23,
+   "m14_C": null,
+   "candidate": true
+  },
+  "100": {
+   "dim": 20,
+   "C_pairs": 19,
+   "C_self": 20,
+   "m14_C": null,
+   "candidate": true
+  },
+  "105": {
+   "dim": 24,
+   "C_pairs": 0,
+   "C_self": 0,
+   "m14_C": null,
+   "candidate": true
+  },
+  "110": {
+   "dim": 20,
+   "C_pairs": 17,
+   "C_self": 17,
+   "m14_C": null,
+   "candidate": true
+  },
+  "112": {
+   "dim": 24,
+   "C_pairs": 16,
+   "C_self": 17,
+   "m14_C": null,
+   "candidate": true
+  },
+  "120": {
+   "dim": 16,
+   "C_pairs": 14,
+   "C_self": 15,
+   "m14_C": null,
+   "candidate": true
+  },
+  "132": {
+   "dim": 20,
+   "C_pairs": 11,
+   "C_self": 12,
+   "m14_C": null,
+   "candidate": true
+  },
+  "140": {
+   "dim": 24,
+   "C_pairs": 9,
+   "C_self": 10,
+   "m14_C": null,
+   "candidate": true
+  },
+  "150": {
+   "dim": 20,
+   "C_pairs": 7,
+   "C_self": 7,
+   "m14_C": null,
+   "candidate": true
+  },
+  "165": {
+   "dim": 40,
+   "C_pairs": 0,
+   "C_self": 0,
+   "m14_C": null,
+   "candidate": true
+  },
+  "200": {
+   "dim": 40,
+   "C_pairs": 0,
+   "C_self": 0,
+   "m14_C": null,
+   "candidate": true
+  },
+  "210": {
+   "dim": 24,
+   "C_pairs": 0,
+   "C_self": 0,
+   "m14_C": null,
+   "candidate": true
+  },
+  "240": {
+   "dim": 32,
+   "C_pairs": 0,
+   "C_self": 0,
+   "m14_C": null,
+   "candidate": true
+  }
+ },
+ "gates": [
+  {
+   "name": "G1a C_pairs 六鏈吻合 M14 §22.1（45:22,60:28,88:21,90:22,176:0,180:0）",
+   "pass": true,
+   "detail": "{45: 22, 60: 28, 88: 21, 90: 22, 176: 0, 180: 0}"
+  },
+  {
+   "name": "G1b C_self 與 M14 §22.1 之混合計法差異（88 記 22＝21對+1自；60 記 28＝只計對）",
+   "pass": true,
+   "detail": "M14 §22.1 自身計法不一致（88 含自對、60 不含）——本 M 兩法並列，不強改"
+  },
+  {
+   "name": "G2 dim(m) = φ(m)/2 六鏈",
+   "pass": true,
+   "detail": "{45: 12, 60: 8, 88: 20, 90: 12, 176: 40, 180: 24}"
+  }
+ ],
+ "conflicts": [
+  {
+   "a": 60,
+   "b": 44,
+   "dim": [
+    8,
+    10
+   ],
+   "C": [
+    28,
+    42
+   ]
+  },
+  {
+   "a": 120,
+   "b": 88,
+   "dim": [
+    16,
+    20
+   ],
+   "C": [
+    14,
+    21
+   ]
+  },
+  {
+   "a": 120,
+   "b": 100,
+   "dim": [
+    16,
+    20
+   ],
+   "C": [
+    14,
+    19
+   ]
+  },
+  {
+   "a": 120,
+   "b": 110,
+   "dim": [
+    16,
+    20
+   ],
+   "C": [
+    14,
+    17
+   ]
+  },
+  {
+   "a": 120,
+   "b": 112,
+   "dim": [
+    16,
+    24
+   ],
+   "C": [
+    14,
+    16
+   ]
+  },
+  {
+   "a": 132,
+   "b": 112,
+   "dim": [
+    20,
+    24
+   ],
+   "C": [
+    11,
+    16
+   ]
+  },
+  {
+   "a": 150,
+   "b": 112,
+   "dim": [
+    20,
+    24
+   ],
+   "C": [
+    7,
+    16
+   ]
+  },
+  {
+   "a": 150,
+   "b": 140,
+   "dim": [
+    20,
+    24
+   ],
+   "C": [
+    7,
+    9
+   ]
+  }
+ ],
+ "gate_fail": 0
+}

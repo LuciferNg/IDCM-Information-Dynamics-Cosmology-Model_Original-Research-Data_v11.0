@@ -1,5 +1,5 @@
 #!/bin/bash
-# M32 全鏈重跑（六支腳本依序；記錄 exit code；輸出一律覆寫 logs/NN.log）
+# M32 全鏈重跑（十一支腳本依序；記錄 exit code；輸出一律覆寫 logs/NN.log）
 set -u
 cd "$(dirname "$0")/.." || exit 1
 export PYTHONDONTWRITEBYTECODE=1
@@ -10,20 +10,28 @@ out=logs/_chain_rerun.txt
   echo "# interpreter: $($PY -VV 2>&1 | head -1)"
 } > "$out"
 fail=0
-for script in scripts/00_reproduction_gate.py \
-              scripts/01_exact_dim_span.py \
-              scripts/02_structural_identity.py \
-              scripts/03_object_identification.py \
-              scripts/04_monotone_recheck.py \
-              scripts/05_provenance_scan.py; do
-  tag=$(basename "$script" .py)
-  $PY "$script" > "logs/${tag%%_*}.log" 2>&1
-  rc=$?
-  gates=$(grep -c '^  \[PASS\] G' "logs/${tag%%_*}.log")
-  fails=$(grep -c '^  \[FAIL\]' "logs/${tag%%_*}.log")
-  echo "$tag  EXIT=$rc  PASS=$gates  FAIL=$fails" >> "$out"
+run() {                      # run <log名> <script> [args...]
+  local logname="$1"; shift
+  local script="$1"; shift
+  $PY "$script" "$@" > "logs/${logname}.log" 2>&1
+  local rc=$?
+  local gates fails
+  gates=$(grep -c '^  \[PASS\]' "logs/${logname}.log")
+  fails=$(grep -c '^  \[FAIL\]' "logs/${logname}.log")
+  echo "$logname  EXIT=$rc  PASS=$gates  FAIL=$fails" >> "$out"
   [ "$rc" -ne 0 ] && fail=1
-done
+}
+run 00 scripts/00_reproduction_gate.py
+run 01 scripts/01_exact_dim_span.py
+run 02 scripts/02_structural_identity.py
+run 03 scripts/03_object_identification.py
+run 04 scripts/04_monotone_recheck.py
+run 05 scripts/05_provenance_scan.py
+run 06 scripts/06_offset_machine_reproduction.py 45 60 88 90 176 180
+run 07A scripts/07A_structural_predictors.py
+run 08 scripts/08_blind_test.py
+run 09 scripts/09_rank_analysis.py
+run 10 scripts/10_czero_extension.py
 echo "# chain_fail=$fail" >> "$out"
 cat "$out"
 exit "$fail"
