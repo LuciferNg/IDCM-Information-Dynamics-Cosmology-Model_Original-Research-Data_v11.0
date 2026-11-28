@@ -1,0 +1,114 @@
+{
+  "checks": [
+    {
+      "tag": "R3-a  D3(m) = 98（dim ≤ 60）之解集非空且含 all-ones",
+      "pass": true,
+      "detail": "|S| = 5"
+    },
+    {
+      "tag": "R3-b  **非**唯一：解集多於 all-ones（見上列）",
+      "pass": true,
+      "detail": "|S| = 5｜S = [(1, 0, 0, 2, 2), (1, 1, 1, 1, 1), (2, 0, 0, 1, 3), (2, 0, 5, 1, 0), (2, 5, 0, 1, 0)]"
+    },
+    {
+      "tag": "R3-c  31 個誘導模中無一達 D3 = 98（all-ones 向量只出現於 H = G 之 regular 型？見下）",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "tag": "N5-a  IDCM 三鏈長（44／88／176）皆 5 ∤ N ⟹ 算術障礙對全族成立（非 88 特例）",
+      "pass": true,
+      "detail": "[(44, True), (88, True), (176, True)]"
+    },
+    {
+      "tag": "N5-b  判準可判反例：5 | N 之鏈（如 220／440／880）障礙**不**成立 ⟹ 判準非空洞",
+      "pass": true,
+      "detail": "[220, 440, 880]"
+    },
+    {
+      "tag": "N5-c  與 docs/08 C1 一致（N = 88 之特例）",
+      "pass": true,
+      "detail": "88 = 2³·11"
+    }
+  ],
+  "n_pass": 6,
+  "n_fail": 0,
+  "n_total": 6,
+  "R3": {
+    "solutions": [
+      [
+        1,
+        0,
+        0,
+        2,
+        2
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        2,
+        0,
+        0,
+        1,
+        3
+      ],
+      [
+        2,
+        0,
+        5,
+        1,
+        0
+      ],
+      [
+        2,
+        5,
+        0,
+        1,
+        0
+      ]
+    ],
+    "n_solutions": 5,
+    "unique_allones": false,
+    "modules_at_98": [],
+    "allones_modules": []
+  },
+  "N5": {
+    "chains": [
+      {
+        "N": 44,
+        "factor": {
+          "2": 2,
+          "11": 1
+        },
+        "blocked": true
+      },
+      {
+        "N": 88,
+        "factor": {
+          "2": 3,
+          "11": 1
+        },
+        "blocked": true
+      },
+      {
+        "N": 176,
+        "factor": {
+          "2": 4,
+          "11": 1
+        },
+        "blocked": true
+      }
+    ],
+    "counterexamples": [
+      220,
+      440,
+      880
+    ]
+  },
+  "verdict": "R3 見 docs/19；N5 見 docs/19"
+}

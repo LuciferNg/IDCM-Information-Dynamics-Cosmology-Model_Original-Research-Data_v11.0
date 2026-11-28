@@ -28,7 +28,7 @@
     {
       "tag": "A6  四件套水位 = Σ data checks 且 final_result 存在",
       "pass": true,
-      "detail": "119/119｜命中 = {'01_problem_record.md': True, 'SESSION_START.md': True, 'README.md': True, 'final_result.md': True}"
+      "detail": "130/130｜命中 = {'01_problem_record.md': True, 'SESSION_START.md': True, 'README.md': True, 'final_result.md': True}"
     },
     {
       "tag": "A7  非當前水位之 PASS 數皆位於「第X輪」節內",
@@ -38,7 +38,7 @@
     {
       "tag": "A8  關鍵常數／結構句全鏈出現",
       "pass": true,
-      "detail": "{'N_d=44': 7, 'N₂=16': 4, 'Σγ=90': 9, 'h11=36': 21, 'h21=98': 11, 'B=4': 5, '2B=8': 4, '交集{16}': 7}"
+      "detail": "{'N_d=44': 7, 'N₂=16': 4, 'Σγ=90': 9, 'h11=36': 21, 'h21=98': 11, 'B=4': 5, '2B=8': 4, '交集{16}': 9}"
     },
     {
       "tag": "A9  5+ 組文檔宣稱與 data 機核值一致",
@@ -50,14 +50,14 @@
   "n_fail": 0,
   "n_total": 9,
   "counts": {
-    "scripts": 15,
-    "docs": 18,
-    "data": 15,
-    "logs": 15
+    "scripts": 17,
+    "docs": 20,
+    "data": 17,
+    "logs": 17
   },
   "sum_checks": {
-    "pass": 119,
-    "total": 119,
+    "pass": 130,
+    "total": 130,
     "fail": 0
   },
   "missing_ref": [],
@@ -75,7 +75,7 @@
     "h21=98": 11,
     "B=4": 5,
     "2B=8": 4,
-    "交集{16}": 7
+    "交集{16}": 9
   },
   "spot": [
     [
