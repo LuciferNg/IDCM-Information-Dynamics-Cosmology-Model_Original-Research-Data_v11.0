@@ -1,0 +1,62 @@
+{
+ "gates": [
+  {
+   "name": "G1 corpus dim 欄 ⟹ 重現「單調律否證」",
+   "pass": true,
+   "detail": "違例 ['dim 40: δ 28 < 較小 dim 段之 max δ 42']"
+  },
+  {
+   "name": "G2 更正 dim ⟹ 四鏈不否證",
+   "pass": true,
+   "detail": "違例 無；各 dim 段 δ 嚴格遞增=True"
+  },
+  {
+   "name": "G3 更正 dim ⟹ 六鏈不否證",
+   "pass": true,
+   "detail": "違例 無；各 dim 段 δ 嚴格遞增=True"
+  },
+  {
+   "name": "G4 同 dim 不同 δ（dim 12：m45 20／m90 22）",
+   "pass": true,
+   "detail": "{12: [(45, 20), (90, 22)]}"
+  },
+  {
+   "name": "G5 corpus dim 欄兩處錯（45 真 12；88 真 20）",
+   "pass": true,
+   "detail": "45:12 88:20"
+  }
+ ],
+ "table": {
+  "45": {
+   "corpus_dim": 6,
+   "corrected_dim": 12,
+   "distinct_delta": 20
+  },
+  "60": {
+   "corpus_dim": null,
+   "corrected_dim": 8,
+   "distinct_delta": 18
+  },
+  "88": {
+   "corpus_dim": 40,
+   "corrected_dim": 20,
+   "distinct_delta": 28
+  },
+  "90": {
+   "corpus_dim": 12,
+   "corrected_dim": 12,
+   "distinct_delta": 22
+  },
+  "176": {
+   "corpus_dim": null,
+   "corrected_dim": 40,
+   "distinct_delta": 44
+  },
+  "180": {
+   "corpus_dim": 24,
+   "corrected_dim": 24,
+   "distinct_delta": 42
+  }
+ },
+ "gate_fail": 0
+}

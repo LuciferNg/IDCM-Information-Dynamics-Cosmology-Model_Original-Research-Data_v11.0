@@ -1,0 +1,99 @@
+{
+ "gates": [
+  {
+   "name": "G1 Φ₁₀ 係數 = [1,−1,1,−1,1]",
+   "got": "[1, -1, 1, -1, 1]",
+   "want": "[1, -1, 1, -1, 1]",
+   "pass": true
+  },
+  {
+   "name": "G2a deg Φ₁₇₆ = φ(176) = 80",
+   "got": "80",
+   "want": "80",
+   "pass": true
+  },
+  {
+   "name": "G2b deg Φ₈₈ = φ(88) = 40",
+   "got": "40",
+   "want": "40",
+   "pass": true
+  },
+  {
+   "name": "G3 ζ₁₇₆² = ζ₈₈（座標 e₂）",
+   "got": "[Fraction(0, 1), Fraction(0, 1), Fraction(1, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)]",
+   "want": "[Fraction(0, 1), Fraction(0, 1), Fraction(1, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)]",
+   "pass": true
+  },
+  {
+   "name": "G4 φ(45)",
+   "got": "24",
+   "want": "24",
+   "pass": true
+  },
+  {
+   "name": "G4 φ(60)",
+   "got": "16",
+   "want": "16",
+   "pass": true
+  },
+  {
+   "name": "G4 φ(88)",
+   "got": "40",
+   "want": "40",
+   "pass": true
+  },
+  {
+   "name": "G4 φ(90)",
+   "got": "24",
+   "want": "24",
+   "pass": true
+  },
+  {
+   "name": "G4 φ(176)",
+   "got": "80",
+   "want": "80",
+   "pass": true
+  },
+  {
+   "name": "G4 φ(180)",
+   "got": "48",
+   "want": "48",
+   "pass": true
+  }
+ ],
+ "phi": {
+  "45": 24,
+  "60": 16,
+  "88": 40,
+  "90": 24,
+  "176": 80,
+  "180": 48
+ },
+ "real_subfield_deg": {
+  "45": [
+   24,
+   12
+  ],
+  "60": [
+   16,
+   8
+  ],
+  "88": [
+   40,
+   20
+  ],
+  "90": [
+   24,
+   12
+  ],
+  "176": [
+   80,
+   40
+  ],
+  "180": [
+   48,
+   24
+  ]
+ },
+ "gate_fail": 0
+}

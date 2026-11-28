@@ -1,0 +1,95 @@
+{
+ "chains": {
+  "45": {
+   "phi": 24,
+   "bound_phi_half": 12,
+   "dim_exact": 12,
+   "n_generators": 45,
+   "achieved_bound": true,
+   "seconds": 0.01
+  },
+  "60": {
+   "phi": 16,
+   "bound_phi_half": 8,
+   "dim_exact": 8,
+   "n_generators": 60,
+   "achieved_bound": true,
+   "seconds": 0.0
+  },
+  "88": {
+   "phi": 40,
+   "bound_phi_half": 20,
+   "dim_exact": 20,
+   "n_generators": 88,
+   "achieved_bound": true,
+   "seconds": 0.02
+  },
+  "90": {
+   "phi": 24,
+   "bound_phi_half": 12,
+   "dim_exact": 12,
+   "n_generators": 90,
+   "achieved_bound": true,
+   "seconds": 0.01
+  },
+  "176": {
+   "phi": 80,
+   "bound_phi_half": 40,
+   "dim_exact": 40,
+   "n_generators": 176,
+   "achieved_bound": true,
+   "seconds": 0.07
+  },
+  "180": {
+   "phi": 48,
+   "bound_phi_half": 24,
+   "dim_exact": 24,
+   "n_generators": 180,
+   "achieved_bound": true,
+   "seconds": 0.05
+  }
+ },
+ "gates": [
+  {
+   "name": "G1 dim(m=45) ≤ φ(m)/2",
+   "pass": true,
+   "detail": "dim=12 ≤ 12"
+  },
+  {
+   "name": "G1 dim(m=60) ≤ φ(m)/2",
+   "pass": true,
+   "detail": "dim=8 ≤ 8"
+  },
+  {
+   "name": "G1 dim(m=88) ≤ φ(m)/2",
+   "pass": true,
+   "detail": "dim=20 ≤ 20"
+  },
+  {
+   "name": "G1 dim(m=90) ≤ φ(m)/2",
+   "pass": true,
+   "detail": "dim=12 ≤ 12"
+  },
+  {
+   "name": "G1 dim(m=176) ≤ φ(m)/2",
+   "pass": true,
+   "detail": "dim=40 ≤ 40"
+  },
+  {
+   "name": "G1 dim(m=180) ≤ φ(m)/2",
+   "pass": true,
+   "detail": "dim=24 ≤ 24"
+  },
+  {
+   "name": "G2 dim(m=88) = 20",
+   "pass": true,
+   "detail": "got=20"
+  },
+  {
+   "name": "G3 dim(m=176) = 40",
+   "pass": true,
+   "detail": "got=40"
+  }
+ ],
+ "gate_fail": 0
+}

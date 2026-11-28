@@ -3,8 +3,8 @@
 <!-- registry
 pid:     M32
 title:   R14 溯源：m=88 dim 40 vs φ(88)/2=20
-state:   registered
-verdict: -
+state:   closed
+verdict: closed
 flags:   opened-only; no-derivation
 owner:   M32
 created: 2026-11-27

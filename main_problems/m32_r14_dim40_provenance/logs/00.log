@@ -1,0 +1,28 @@
+==============================================================================
+M32/00 重現閘 — 分圓域精確算術庫 ＋ φ 表
+==============================================================================
+  [PASS] G1 Φ₁₀ 係數 = [1,−1,1,−1,1]  got=[1, -1, 1, -1, 1] want=[1, -1, 1, -1, 1]
+  [PASS] G2a deg Φ₁₇₆ = φ(176) = 80  got=80 want=80
+  [PASS] G2b deg Φ₈₈ = φ(88) = 40  got=40 want=40
+  [PASS] G3 ζ₁₇₆² = ζ₈₈（座標 e₂）  got=[Fraction(0, 1), Fraction(0, 1), Fraction(1, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)] want=[Fraction(0, 1), Fraction(0, 1), Fraction(1, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)]
+  [PASS] G4 φ(45)  got=24 want=24
+  [PASS] G4 φ(60)  got=16 want=16
+  [PASS] G4 φ(88)  got=40 want=40
+  [PASS] G4 φ(90)  got=24 want=24
+  [PASS] G4 φ(176)  got=80 want=80
+  [PASS] G4 φ(180)  got=48 want=48
+------------------------------------------------------------------------------
+φ 表（精確整數）
+  m   ｜ φ(m) ｜ φ(m)/2
+  45  ｜ 24   ｜ 12
+  60  ｜ 16   ｜ 8
+  88  ｜ 40   ｜ 20
+  90  ｜ 24   ｜ 12
+  176 ｜ 80   ｜ 40
+  180 ｜ 48   ｜ 24
+------------------------------------------------------------------------------
+  φ(88)  = 40   ⟹ φ(88)/2  = 20   ← 8·11，ℚ(ζ₈₈)⁺ 次數
+  φ(176) = 80  ⟹ φ(176)/2 = 40   ← 16·11，ℚ(ζ₁₇₆)⁺ 次數
+  商 [ℚ(ζ₁₇₆)⁺:ℚ(ζ₈₈)⁺] = 40／20 = 2.0
+------------------------------------------------------------------------------
+  data/00_reproduction_gate.json ｜ FAIL = 0
