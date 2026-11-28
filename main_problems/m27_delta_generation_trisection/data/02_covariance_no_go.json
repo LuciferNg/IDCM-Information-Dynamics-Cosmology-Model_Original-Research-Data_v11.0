@@ -1,0 +1,219 @@
+{
+ "delta_classes": {
+  "1": [
+   1,
+   43
+  ],
+  "2": [
+   2,
+   42
+  ],
+  "3": [
+   3,
+   41
+  ],
+  "4": [
+   4,
+   40
+  ],
+  "5": [
+   5,
+   39
+  ],
+  "6": [
+   6,
+   38
+  ],
+  "7": [
+   7,
+   37
+  ],
+  "8": [
+   8,
+   36
+  ],
+  "9": [
+   9,
+   35
+  ],
+  "10": [
+   10,
+   34
+  ],
+  "11": [
+   11,
+   33
+  ],
+  "12": [
+   12,
+   32
+  ],
+  "13": [
+   13,
+   31
+  ],
+  "14": [
+   14,
+   30
+  ],
+  "15": [
+   15,
+   29
+  ],
+  "16": [
+   16,
+   28
+  ],
+  "17": [
+   17,
+   27
+  ],
+  "18": [
+   18,
+   26
+  ],
+  "19": [
+   19,
+   25
+  ],
+  "20": [
+   20,
+   24
+  ],
+  "21": [
+   21,
+   23
+  ],
+  "22": [
+   22
+  ]
+ },
+ "orbit_sizes": {
+  "1": 44,
+  "2": 44,
+  "3": 44,
+  "4": 44,
+  "5": 44,
+  "6": 44,
+  "7": 44,
+  "8": 44,
+  "9": 44,
+  "10": 44,
+  "11": 44,
+  "12": 44,
+  "13": 44,
+  "14": 44,
+  "15": 44,
+  "16": 44,
+  "17": 44,
+  "18": 44,
+  "19": 44,
+  "20": 44,
+  "21": 44,
+  "22": 22
+ },
+ "double_cover": "43 = 2·21 + 1",
+ "sigma_split_43": {
+  "split": 14,
+  "same": 7
+ },
+ "sigma_split_42": {
+  "pairs": 20,
+  "split": 14
+ },
+ "split_table": {
+  "1": {
+   "partner": 43,
+   "same_mod3": true
+  },
+  "2": {
+   "partner": 42,
+   "same_mod3": false
+  },
+  "3": {
+   "partner": 41,
+   "same_mod3": false
+  },
+  "4": {
+   "partner": 40,
+   "same_mod3": true
+  },
+  "5": {
+   "partner": 39,
+   "same_mod3": false
+  },
+  "6": {
+   "partner": 38,
+   "same_mod3": false
+  },
+  "7": {
+   "partner": 37,
+   "same_mod3": true
+  },
+  "8": {
+   "partner": 36,
+   "same_mod3": false
+  },
+  "9": {
+   "partner": 35,
+   "same_mod3": false
+  },
+  "10": {
+   "partner": 34,
+   "same_mod3": true
+  },
+  "11": {
+   "partner": 33,
+   "same_mod3": false
+  },
+  "12": {
+   "partner": 32,
+   "same_mod3": false
+  },
+  "13": {
+   "partner": 31,
+   "same_mod3": true
+  },
+  "14": {
+   "partner": 30,
+   "same_mod3": false
+  },
+  "15": {
+   "partner": 29,
+   "same_mod3": false
+  },
+  "16": {
+   "partner": 28,
+   "same_mod3": true
+  },
+  "17": {
+   "partner": 27,
+   "same_mod3": false
+  },
+  "18": {
+   "partner": 26,
+   "same_mod3": false
+  },
+  "19": {
+   "partner": 25,
+   "same_mod3": true
+  },
+  "20": {
+   "partner": 24,
+   "same_mod3": false
+  },
+  "21": {
+   "partner": 23,
+   "same_mod3": false
+  }
+ },
+ "covariant_trisection_count_labelled": 133024320,
+ "delta_mod3_sizes": {
+  "0": 7,
+  "1": 8,
+  "2": 7
+ },
+ "T1": "🔴 非平凡三分不存在（L1 level ∈ {1,2,3,22,43}；mod-3 由協變性排除）",
+ "pass": 12,
+ "fail": 0
+}

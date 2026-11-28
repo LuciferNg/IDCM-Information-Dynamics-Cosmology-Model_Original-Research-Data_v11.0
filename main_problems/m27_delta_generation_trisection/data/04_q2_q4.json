@@ -1,0 +1,49 @@
+{
+ "Q2": {
+  "singleton": {
+   "delta": 43,
+   "pair": [
+    1,
+    44
+   ]
+  },
+  "gamma_1": "0.00509577077949291727538848632575",
+  "gamma_44": "4.0",
+  "gamma_sum": "4.00509577077949291727538848633",
+  "identity": "直徑對（gap ↔ band-edge / min–max）；γ-sum = 4 + γ_1（off-shell by one gap）",
+  "H2a_vacuum": false,
+  "H2b_baseline": false,
+  "H2c_onshell": false,
+  "H2d_diameter": true
+ },
+ "Q4": {
+  "mod3_43": {
+   "0": 14,
+   "1": 15,
+   "2": 14
+  },
+  "mod3_42": {
+   "0": 14,
+   "1": 14,
+   "2": 14
+  },
+  "structural_effect": "奇 Δ 22→21；奇偶 22/21→21/21（Z₂ 平衡）；δ 覆蓋斷 1 對",
+  "parity_in_mod3": {
+   "0": [
+    7,
+    7
+   ],
+   "1": [
+    7,
+    7
+   ],
+   "2": [
+    7,
+    7
+   ]
+  },
+  "verdict": "3∤43 障礙未解除；42=3×14 係計數補齊"
+ },
+ "pass": 16,
+ "fail": 0
+}
