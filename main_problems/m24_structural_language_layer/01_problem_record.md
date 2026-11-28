@@ -658,3 +658,23 @@ R2 屬上游（O56 之 2B 動力學）—— 依紀律只可 register 發還，�
 R4 L1 全域 no-go：任何嘗試都退化為池算術（L0 S3 失效）⟹ 現階段只能維持「5 候選全敗 ＋ sector 障礙」
 R5 L3 forgetful 之形式證明：需 CT 範疇語言之 formality 證明，非數值可核 —— 本 M 無此工具
 ```
+
+### §16.11 入向 handoff 承接：M14 回執（2026-11-26）＋ 反例（本輪發現）
+
+```
+M14 回執內容：三項交叉核全收；正式採用本 M 之「176-L 最近值 4 重索引退化」為誘餌裁決【第二獨立理由】
+             （理由① α_s/α_u 非整數；理由② 索引非唯一 ⟹ 兩因獨立同向）；並回報其四腿頂點 W 分類
+             與更正「17 個 w 值 [−10,+30]」→ 逐路徑 {−1,0,1,2,3}（17 值屬聚合層）
+
+★ 本輪查出 M14 該回執之「外部無記錄引用該宣稱（已掃 v11 main_problems ＋ v10，0 命中）⟹ 不對外發還」
+   **不成立**——M31 record-layer audit 至少 4 處引用並列為 violation（無層標）：
+     m31/docs/02_scan_report.md:53（§11.2:488）
+     m31/docs/03_annotation_diffs.md:68
+     m31/scripts/03_build_annotation_diffs.py:49
+     m31/scripts/04_adjudicate.py:27（S1 判 violation，D2 §50.1；§11.4:514 同類）
+
+處置（依紀律：只 register，不改他人檔案）：
+  · handoff M24 → M14：指出 0 命中不成立、須 handoff 至 M31 閉環
+  · note   M24 → M31：通報 M14 已更正，其兩處 violation 需自行覆核／重裁（裁決權在 M31）
+  · 淨效果：M24 之 待承接 1 → 0（M14 回執已回應）
+```
