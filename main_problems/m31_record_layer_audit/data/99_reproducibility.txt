@@ -1,0 +1,23 @@
+M31 兩跑重現證據（2026-11-28）
+命令：scripts/01 → 02 → 04 → 03 各跑兩次（PASS1/PASS2）
+
+[A] pass1 vs pass2 md5（data 產物）
+1c1
+< fdcdf5cb86fb7babb1285df494b817bb  data/01_scan_layer_tags.json
+---
+> d14f15b388c69d47feb65ccbf21e38f7  data/01_scan_layer_tags.json
+
+[B] md 判詞逐行（兩跑）
+  PATH md       hits= 24 files= 5 untagged=  6
+  md       blocks=187 FLAG-shared=4 mixed-tagged=7 single-fam=176
+  md       hits=936 canon-value=337 named-hit=511 tagged=77 untagged=11
+
+[C] 04 裁定（violation／sector／false-positive）兩跑 diff：IDENTICAL（空 diff）
+[D] 語料漂移說明：artifact 1184→1186、excluded log +2（其他 session 同期寫入）；md/script/other 檔數與 md 判詞不變
+
+[E] 收尾後產物 md5（現行）
+d14f15b388c69d47feb65ccbf21e38f7  data/01_scan_layer_tags.json
+0093965dc8a8c4caf88e1f8ecac60c97  data/02_exact_identities.json
+246369e8f03e1d93f2d146faa1f13042  data/02_adjudication.json
+e6101310c5e23a8b1e479ce84c0d56a5  data/03_diffs.json
+a7848499a8ff3b28ad1fecf681156b39  docs/03_annotation_diffs.md
