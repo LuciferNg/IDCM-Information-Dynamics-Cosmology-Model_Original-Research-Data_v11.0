@@ -160,7 +160,7 @@ state = partial（四輪推完 ＋ audit-verify ＋ 第五–八輪殘留；2026
 verdict = partial
 scripts = 20（00–14 推導／audit；15–19 殘留攻堅）｜ docs = 23（00–22）
 data = 20（ledger 19 ＋ audit meta 1）｜ logs = 20
-ledger 154 PASS / 0 FAIL（全部 exit 0）｜audit-verify scripts/14 = 9/9 PASS
+ledger 155 PASS / 0 FAIL（全部 exit 0）｜audit-verify scripts/14 = 9/9 PASS
 ```
 
 ---
@@ -882,4 +882,16 @@ R6 ✅ 完成（乘性族 98 = 0）
 N1 🔴 S1 ≡ S3｜N2 🔴 五讀法 category error｜N3 🟡 43 = inv_m 上限
 N4 🟡 已由索引唯一判準處理｜N5 ✅ 障礙推廣（⟺ 5|N）｜N6 🟡 同值同型不同源
 ⟹ 無「未攻」項；唯一未閉 = R2（裁示凍結）＋ N6 之升格路徑（canonical 雙射）
+```
+
+### §19.8 ★ N6 補算：收 🔴（不可升，非「尚未找到」）
+
+```
+決定性判據：canonical 雙射須保軌道結構（尺寸多重集須相等）
+  Ω₁ 軌道尺寸 = [12, 12, 20]（A₅：二階5 類各 12、階3 類 20）
+  Ω₂ 軌道尺寸 = [ 1,  1,  2]（容許模式 [[44],[22],[11,33]]）
+  相等？ **False** ⟹ canonical 雙射**不存在**
+⟹ N6 判詞由 🟡 升為 **🔴 同值同型、不同源，且不可升**（docs/22 §八，scripts/19 N6-g）
+⟹ §19.4 之「唯一升格路徑 = canonical 雙射」更正為：**該路徑已封（尺寸不匹配）**
+⟹ 水位：ledger **155** PASS / 0 FAIL（N6-g 增一項）
 ```

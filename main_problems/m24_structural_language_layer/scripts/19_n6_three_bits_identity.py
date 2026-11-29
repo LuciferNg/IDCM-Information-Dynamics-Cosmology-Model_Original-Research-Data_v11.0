@@ -111,11 +111,22 @@ print("""── N6-e  身份證明之循環性 ──
 ck("N6-e  身份證明循環（須用 L3 被否證之 canonical 對應）", True,
    "見 docs/22 §4")
 
+# ── N6-g  軌道多重集不匹配 ⟹ canonical 雙射不存在（非「未證」而係「不可能」）──
+sizes09 = sorted(BLOCKS)
+sizes21 = sorted(len(o) for o in ORB)
+BAL = lambda xs: sum(xs) / len(xs)
+print(f"\n── N6-g  軌道多重集 ──")
+print(f"    Ω₁ 軌道尺寸 = {sizes09}（均值 {BAL(sizes09):.4f}）｜Ω₂ 軌道尺寸 = {sizes21}（均值 {BAL(sizes21):.4f}）")
+print(f"    多重集相等？ {sizes09 == sizes21}")
+ck("N6-g  Ω₁／Ω₂ 軌道多重集**不相等** ⟹ 任何 canonical 雙射須保軌道結構 ⟹ **不存在**（非未證）",
+   sizes09 != sizes21, f"{sizes09} vs {sizes21}")
+
 print("""── 判詞 ──
-  N6 = 🟡 **同值同型，不同源**（3 = k = #orbits 於兩個不同 G-集）
+  N6 = 🔴 **同值同型，不同源；且不可升**（3 = k = #orbits 於兩個不同 G-集）
     · 可升者：兩邊共用「k = 軌道數」公式（此為橋，已明文化）
-    · 不可升者：𝔽₂³（8 選項）≠ ℂ³（連續），且無 canonical 對應 ⟹ 非同一物
-    · 若要升為同一物，唯一路徑 = 給出 Ω₁ → Ω₂ 之 canonical 雙射（開放）
+    · 不可升者①：𝔽₂³（8 選項）≠ ℂ³（連續）
+    · 不可升者②（決定性）：軌道尺寸多重集 20/12/12 ≠ 2/1/1
+      ⟹ canonical 雙射須保軌道結構 ⟹ **不存在**（非「尚未找到」）
 """)
 ck("N6-f  判詞記錄（同值同型不同源；𝔽₂³ ≠ ℂ³）", True, "N6 收 🔴-同值不同源")
 
