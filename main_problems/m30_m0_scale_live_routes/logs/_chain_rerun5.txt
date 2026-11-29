@@ -1,0 +1,25 @@
+── scripts/00_reproduction_gate.py
+=== M30/00 重現閘：25 PASS / 0 FAIL ===
+── scripts/01_route_transcription.py
+=== M30/01 路線抄實：21 PASS / 0 FAIL ===
+── scripts/02_route_A_operator_identity.py
+=== M30/02 路線 A：14 PASS / 0 FAIL ===
+── scripts/03_route_D_time_anchor.py
+=== M30/03 路線 D：12 PASS / 0 FAIL ===
+── scripts/04_route_C_vacuum_bridge.py
+=== M30/04 路線 C：8 PASS / 0 FAIL ===
+── scripts/05_dof_purity_audit.py
+=== M30/05 dof．純度審計：9 PASS / 0 FAIL ===
+── scripts/07_robustness_multiplier.py
+=== M30/07 乘子穩健性：3 PASS / 0 FAIL ===
+── scripts/08_L2_independent_verifier.py
+=== M30/08 L2 獨立重推：15 PASS / 0 FAIL ===
+── scripts/06_verdict_assembly.py
+=== M30/06 判詞裝配：9 PASS / 0 FAIL ===
+── scripts/09_L3_doc_crosscheck.py
+=== M30/09 L3 文檔交叉核：43 PASS / 0 FAIL ===
+── scripts/10_cross_record_absorption.py
+=== M30/10 跨記錄吸收：16 PASS / 0 FAIL ===
+── scripts/11_defect_anchor_record.py
+=== M30/11 定性落檔：6 PASS / 0 FAIL ===
+== M30 全鏈：全綠 ==
