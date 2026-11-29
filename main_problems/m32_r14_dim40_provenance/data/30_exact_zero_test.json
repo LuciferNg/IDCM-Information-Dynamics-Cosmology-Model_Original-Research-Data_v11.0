@@ -1,0 +1,49 @@
+{
+ "table": {
+  "88": {
+   "S": 44,
+   "distinct": 28,
+   "exact_zeros": 0
+  },
+  "90": {
+   "S": 45,
+   "distinct": 23,
+   "exact_zeros": 0
+  },
+  "120": {
+   "S": 60,
+   "distinct": 33,
+   "exact_zeros": 0
+  },
+  "176": {
+   "S": 88,
+   "distinct": 57,
+   "exact_zeros": 0
+  },
+  "180": {
+   "S": 90,
+   "distinct": 56,
+   "exact_zeros": 0
+  },
+  "240": {
+   "S": 120,
+   "distinct": 75,
+   "exact_zeros": 0
+  }
+ },
+ "gates": [
+  {
+   "name": "M1 δ 復現（88⟹28、90⟹23、120⟹33、176⟹57、180⟹56、240⟹75）",
+   "kind": "machine",
+   "pass": true,
+   "detail": "{88: 28, 90: 23, 120: 33, 176: 57, 180: 56, 240: 75}"
+  },
+  {
+   "name": "Z1 精確零點 = 0（全鏈 ⟹ 無 5 項精確表示）",
+   "kind": "machine",
+   "pass": true,
+   "detail": "{88: 0, 90: 0, 120: 0, 176: 0, 180: 0, 240: 0}"
+  }
+ ],
+ "gate_fail": 0
+}

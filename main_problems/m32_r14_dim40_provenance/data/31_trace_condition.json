@@ -1,0 +1,69 @@
+{
+ "table": {
+  "88": {
+   "S": 44,
+   "phi": 40,
+   "c0_ok": true,
+   "sum_c_1_m": 0,
+   "trace_reachable_n": 0,
+   "examples": []
+  },
+  "90": {
+   "S": 45,
+   "phi": 24,
+   "c0_ok": true,
+   "sum_c_1_m": 0,
+   "trace_reachable_n": 0,
+   "examples": []
+  },
+  "120": {
+   "S": 60,
+   "phi": 32,
+   "c0_ok": true,
+   "sum_c_1_m": 0,
+   "trace_reachable_n": 0,
+   "examples": []
+  },
+  "176": {
+   "S": 88,
+   "phi": 80,
+   "c0_ok": true,
+   "sum_c_1_m": 0,
+   "trace_reachable_n": 0,
+   "examples": []
+  },
+  "180": {
+   "S": 90,
+   "phi": 48,
+   "c0_ok": true,
+   "sum_c_1_m": 0,
+   "trace_reachable_n": 0,
+   "examples": []
+  },
+  "210": {
+   "S": 105,
+   "phi": 48,
+   "c0_ok": true,
+   "sum_c_1_m": 0,
+   "trace_reachable_n": 0,
+   "examples": []
+  },
+  "240": {
+   "S": 120,
+   "phi": 64,
+   "c0_ok": true,
+   "sum_c_1_m": 0,
+   "trace_reachable_n": 0,
+   "examples": []
+  }
+ },
+ "gates": [
+  {
+   "name": "M1 Ramanujan 和性質（c_m(0)=φ(m)；Σ_{k=1..m} c_m(k)=0）",
+   "kind": "machine",
+   "pass": true,
+   "detail": "{'88': 0, '90': 0, '120': 0, '176': 0, '180': 0, '210': 0, '240': 0}"
+  }
+ ],
+ "gate_fail": 0
+}

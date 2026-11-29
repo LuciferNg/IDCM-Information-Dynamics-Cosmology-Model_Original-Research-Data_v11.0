@@ -50,6 +50,8 @@ run 26 scripts/26_argmin_structure_recon.py
 run 27 scripts/27_support_bound.py
 run 28 scripts/28_five_squares.py
 run 29 scripts/29_cosine_identity.py
+run 30 scripts/30_exact_zero_test.py
+run 31 scripts/31_trace_condition.py
 echo "# chain_fail=$fail" >> "$out"
 cat "$out"
 exit "$fail"
