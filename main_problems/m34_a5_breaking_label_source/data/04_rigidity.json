@@ -1,0 +1,391 @@
+{
+ "combos": [
+  {
+   "N": 88,
+   "K": 34,
+   "M": 44,
+   "sum_gamma": 90.0,
+   "n_states": 1496,
+   "n_ordered_pairs": 2236520,
+   "n_pool": 126831,
+   "rows": [
+    {
+     "ratio": "t/u",
+     "best_dev": 6.618563822158308e-05,
+     "z": 0.003346596770579588,
+     "excluded": false
+    },
+    {
+     "ratio": "tau/e",
+     "best_dev": 6.153376331319294e-05,
+     "z": 1.2149021116012437,
+     "excluded": false
+    },
+    {
+     "ratio": "b/u",
+     "best_dev": 0.00010266753568632936,
+     "z": 0.005205275732045873,
+     "excluded": false
+    },
+    {
+     "ratio": "c/u",
+     "best_dev": 4.968008431216475e-05,
+     "z": 0.0025061892647756027,
+     "excluded": false
+    },
+    {
+     "ratio": "mu/e",
+     "best_dev": 2.862759105148882e-05,
+     "z": 1315.1064194363619,
+     "excluded": true
+    },
+    {
+     "ratio": "b/s",
+     "best_dev": 3.1343050070908873e-06,
+     "z": 0.0005926666314823069,
+     "excluded": false
+    },
+    {
+     "ratio": "tau/mu",
+     "best_dev": 0.00036900125652428173,
+     "z": 7.2854371355298815,
+     "excluded": true
+    },
+    {
+     "ratio": "t/c",
+     "best_dev": 9.664011034438147e-05,
+     "z": 0.03447949114214308,
+     "excluded": false
+    }
+   ],
+   "n_excluded": 2,
+   "pair_orbits": 43
+  },
+  {
+   "N": 88,
+   "K": 21,
+   "M": 44,
+   "sum_gamma": 90.0,
+   "n_states": 924,
+   "n_ordered_pairs": 852852,
+   "n_pool": 77613,
+   "rows": [
+    {
+     "ratio": "t/u",
+     "best_dev": 0.0008185069116777299,
+     "z": 0.04138681231942111,
+     "excluded": false
+    },
+    {
+     "ratio": "tau/e",
+     "best_dev": 6.153376331319294e-05,
+     "z": 1.2149021116012437,
+     "excluded": false
+    },
+    {
+     "ratio": "b/u",
+     "best_dev": 0.00010266753568632936,
+     "z": 0.005205275732045873,
+     "excluded": false
+    },
+    {
+     "ratio": "c/u",
+     "best_dev": 4.968008431216475e-05,
+     "z": 0.0025061892647756027,
+     "excluded": false
+    },
+    {
+     "ratio": "mu/e",
+     "best_dev": 2.862759105148882e-05,
+     "z": 1315.1064194363619,
+     "excluded": true
+    },
+    {
+     "ratio": "b/s",
+     "best_dev": 3.1343050070908873e-06,
+     "z": 0.0005926666314823069,
+     "excluded": false
+    },
+    {
+     "ratio": "tau/mu",
+     "best_dev": 0.00036900125652428173,
+     "z": 7.2854371355298815,
+     "excluded": true
+    },
+    {
+     "ratio": "t/c",
+     "best_dev": 9.664011034438147e-05,
+     "z": 0.03447949114214308,
+     "excluded": false
+    }
+   ],
+   "n_excluded": 2,
+   "pair_orbits": 43
+  },
+  {
+   "N": 90,
+   "K": 34,
+   "M": 45,
+   "sum_gamma": 92.0,
+   "n_states": 1530,
+   "n_ordered_pairs": 2339370,
+   "n_pool": 115203,
+   "rows": [
+    {
+     "ratio": "t/u",
+     "best_dev": 0.0003491706683345086,
+     "z": 0.017655392656594875,
+     "excluded": false
+    },
+    {
+     "ratio": "tau/e",
+     "best_dev": 7.584162708162978e-05,
+     "z": 1.497391804557338,
+     "excluded": false
+    },
+    {
+     "ratio": "b/u",
+     "best_dev": 7.382592039029134e-06,
+     "z": 0.0003742996938950618,
+     "excluded": false
+    },
+    {
+     "ratio": "c/u",
+     "best_dev": 3.3585036532279844e-05,
+     "z": 0.0016942495001701528,
+     "excluded": false
+    },
+    {
+     "ratio": "mu/e",
+     "best_dev": 4.538794868214069e-05,
+     "z": 2085.050836781012,
+     "excluded": true
+    },
+    {
+     "ratio": "b/s",
+     "best_dev": 2.580233590476766e-05,
+     "z": 0.004878971086239979,
+     "excluded": false
+    },
+    {
+     "ratio": "tau/mu",
+     "best_dev": 0.00015457643595384596,
+     "z": 3.051905344126925,
+     "excluded": true
+    },
+    {
+     "ratio": "t/c",
+     "best_dev": 6.513131927121663e-07,
+     "z": 0.00023237708834203218,
+     "excluded": false
+    }
+   ],
+   "n_excluded": 2,
+   "pair_orbits": 44
+  },
+  {
+   "N": 90,
+   "K": 21,
+   "M": 45,
+   "sum_gamma": 92.0,
+   "n_states": 945,
+   "n_ordered_pairs": 892080,
+   "n_pool": 70803,
+   "rows": [
+    {
+     "ratio": "t/u",
+     "best_dev": 0.0003491706683345086,
+     "z": 0.017655392656594875,
+     "excluded": false
+    },
+    {
+     "ratio": "tau/e",
+     "best_dev": 7.584162708162978e-05,
+     "z": 1.497391804557338,
+     "excluded": false
+    },
+    {
+     "ratio": "b/u",
+     "best_dev": 7.382592039029134e-06,
+     "z": 0.0003742996938950618,
+     "excluded": false
+    },
+    {
+     "ratio": "c/u",
+     "best_dev": 3.3585036532279844e-05,
+     "z": 0.0016942495001701528,
+     "excluded": false
+    },
+    {
+     "ratio": "mu/e",
+     "best_dev": 4.538794868214069e-05,
+     "z": 2085.050836781012,
+     "excluded": true
+    },
+    {
+     "ratio": "b/s",
+     "best_dev": 2.580233590476766e-05,
+     "z": 0.004878971086239979,
+     "excluded": false
+    },
+    {
+     "ratio": "tau/mu",
+     "best_dev": 0.00015457643595384596,
+     "z": 3.051905344126925,
+     "excluded": true
+    },
+    {
+     "ratio": "t/c",
+     "best_dev": 6.513131927121663e-07,
+     "z": 0.00023237708834203218,
+     "excluded": false
+    }
+   ],
+   "n_excluded": 2,
+   "pair_orbits": 44
+  },
+  {
+   "N": 176,
+   "K": 34,
+   "M": 88,
+   "sum_gamma": 178.0,
+   "n_states": 2992,
+   "n_ordered_pairs": 8949072,
+   "n_pool": 513019,
+   "rows": [
+    {
+     "ratio": "t/u",
+     "best_dev": 3.2794915441058947e-06,
+     "z": 0.00016582352464297718,
+     "excluded": false
+    },
+    {
+     "ratio": "tau/e",
+     "best_dev": 2.374135427274382e-05,
+     "z": 0.46874138497629647,
+     "excluded": false
+    },
+    {
+     "ratio": "b/u",
+     "best_dev": 1.9394700272457044e-05,
+     "z": 0.0009833172870435099,
+     "excluded": false
+    },
+    {
+     "ratio": "c/u",
+     "best_dev": 4.181751918075349e-05,
+     "z": 0.0021095499152502467,
+     "excluded": false
+    },
+    {
+     "ratio": "mu/e",
+     "best_dev": 8.177791337438123e-06,
+     "z": 375.6748468752712,
+     "excluded": true
+    },
+    {
+     "ratio": "b/s",
+     "best_dev": 3.1343050070908873e-06,
+     "z": 0.0005926666314823069,
+     "excluded": false
+    },
+    {
+     "ratio": "tau/mu",
+     "best_dev": 1.3245425623864548e-05,
+     "z": 0.2615132442229281,
+     "excluded": false
+    },
+    {
+     "ratio": "t/c",
+     "best_dev": 5.401099290835987e-05,
+     "z": 0.019270172032356512,
+     "excluded": false
+    }
+   ],
+   "n_excluded": 1,
+   "pair_orbits": 87
+  },
+  {
+   "N": 176,
+   "K": 21,
+   "M": 88,
+   "sum_gamma": 178.0,
+   "n_states": 1848,
+   "n_ordered_pairs": 3413256,
+   "n_pool": 313937,
+   "rows": [
+    {
+     "ratio": "t/u",
+     "best_dev": 3.2794915441058947e-06,
+     "z": 0.00016582352464297718,
+     "excluded": false
+    },
+    {
+     "ratio": "tau/e",
+     "best_dev": 2.374135427274382e-05,
+     "z": 0.46874138497629647,
+     "excluded": false
+    },
+    {
+     "ratio": "b/u",
+     "best_dev": 1.9394700272457044e-05,
+     "z": 0.0009833172870435099,
+     "excluded": false
+    },
+    {
+     "ratio": "c/u",
+     "best_dev": 4.181751918075349e-05,
+     "z": 0.0021095499152502467,
+     "excluded": false
+    },
+    {
+     "ratio": "mu/e",
+     "best_dev": 8.177791337438123e-06,
+     "z": 375.6748468752712,
+     "excluded": true
+    },
+    {
+     "ratio": "b/s",
+     "best_dev": 3.1343050070908873e-06,
+     "z": 0.0005926666314823069,
+     "excluded": false
+    },
+    {
+     "ratio": "tau/mu",
+     "best_dev": 1.3245425623864548e-05,
+     "z": 0.2615132442229281,
+     "excluded": false
+    },
+    {
+     "ratio": "t/c",
+     "best_dev": 5.401099290835987e-05,
+     "z": 0.019270172032356512,
+     "excluded": false
+    }
+   ],
+   "n_excluded": 1,
+   "pair_orbits": 87
+  }
+ ],
+ "N_d": {
+  "88": 44,
+  "90": 45,
+  "176": 88
+ },
+ "death_reasons_N_robust": {
+  "hard_exclusion_8ratio": false,
+  "excluded_set_invariant": false,
+  "mu_e_robust_all_combos": true,
+  "tau_mu_robust_all_combos": false,
+  "group_bounds": [
+   2.321928,
+   2.584963
+  ]
+ },
+ "count_bridge_N_specific": true,
+ "post_hoc_t4_2p": {
+  "mu_e_robust": true,
+  "tau_mu_robust": false,
+  "note": "原 T4.2 判據（六組合全 2/8）FAIL；診斷見 docs/05"
+ }
+}

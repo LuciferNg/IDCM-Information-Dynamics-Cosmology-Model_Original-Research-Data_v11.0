@@ -1,0 +1,77 @@
+{
+ "verdict": "negative",
+ "T": {
+  "T1": "🔴",
+  "T2": "🔴",
+  "T3": "🔴",
+  "T4": "🟡"
+ },
+ "Q4": "✅",
+ "lemmas": {
+  "L1_aut_C88": 176,
+  "L1_element_orders": [
+   1,
+   2,
+   4,
+   8,
+   11,
+   22,
+   44,
+   88
+  ],
+  "L2_schur": "χ3 non-trivial irrep; mode module trivial",
+  "L3_no_index3": true,
+  "L4_min_conj": 5,
+  "L4_bits_perm": 2.321928,
+  "L4_bits_rep": 2.584963,
+  "L5_n_sets_44": 482625,
+  "L5_n_decomps_44": 249
+ },
+ "residuals": [
+  {
+   "id": "RX",
+   "class": "external",
+   "item": "「A₅ flavour 層 ↔ 鏈模式層」之元素層橋（非計數）",
+   "why": "本 M 已證 dof=0 不可能（下界 log₂5）⟹ 任何實現必含外部輸入；本 M 內無合法路徑（禁增候選、禁以觀測反解）",
+   "route": "register handoff → M26／M24"
+  },
+  {
+   "id": "RY",
+   "class": "external",
+   "item": "M26 `docs/06 §二` 之 τ/μ「結構不可承載」係 (88,34) 特定",
+   "why": "176 環下 best dev = 1.325e−5（0.3σ）⟹ 該硬排除非結構剛性；μ/e 則 6/6 穩健（z_min = 375.7）",
+   "route": "register note（append-only；不改 M26 檔）"
+  },
+  {
+   "id": "RZ",
+   "class": "external",
+   "item": "非 A₅ 之味源（Z₃ 分級／ℓ 階梯釘層／觀測錨定）",
+   "why": "不屬事前凍結之 C1–C6；本 M 禁增候選（`01 §五 R1`）",
+   "route": "若日後註冊，另開記錄；本 M 只登記不推"
+  },
+  {
+   "id": "RA",
+   "class": "closed",
+   "item": "C1–C6 六候選",
+   "why": "全部 DEAD（死因碼見 data/02）",
+   "route": "—"
+  }
+ ],
+ "ledger_bits": {
+  "C1": 4.906891,
+  "C2": 16.278014,
+  "C4": 16.278014,
+  "C5": 175,
+  "C6": 18.880543
+ },
+ "gate": {
+  "n_excluded": 2,
+  "mc_P8": 0.0,
+  "mc_max": 3
+ },
+ "rigidity": {
+  "count_bridge_N_specific": true,
+  "mu_e_robust": true,
+  "tau_mu_robust": false
+ }
+}

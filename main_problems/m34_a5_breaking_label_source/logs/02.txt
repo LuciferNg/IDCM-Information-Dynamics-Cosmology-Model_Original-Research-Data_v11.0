@@ -1,0 +1,22 @@
+================================================================================================
+M34 scripts/02 — R2 破缺算子賬本（六候選寫死 dof，判生判死）
+================================================================================================
+  C(44,3) = 13,244｜C(44,3)·3! = 79,464｜44!/60 = 44,304,526,246,474,146,134,060,430,183,576,931,505,327,308,800,000,000
+  floor（置換層）= log₂5 = 2.3219 bit｜floor（表徵層）= log₂6 = 2.5850 bit
+PASS R2.0a C(44,3)·3! 對 M14 79,464 79464
+PASS R2.0b 44 點 A₅-集實現數 > 249 482,625
+PASS R2.1:C1 layer=CY₃ 幾何層 ＋ A₅ 頂點標籤 dof=orbit-choice codes=['LAYER', 'BITS', 'NUM']
+PASS R2.1:C2 layer=群表示層（線性表示度數） dof=point-assignment codes=['BITS', 'CIRC']
+PASS R2.1:C3 layer=鏈層算子（非遞移／非二部／±1） dof=external-input codes=['CIRC', 'NUM', 'BITS']
+PASS R2.1:C4 layer=站／味對標籤層（Z_88×Z₂） dof=point-assignment codes=['CARD', 'BITS', 'NUM']
+PASS R2.1:C5 layer=語言層（測度傳輸） dof=bijection codes=['NOSRC', 'BITS']
+PASS R2.1:C6 layer=群側計數不變量 dof=set-identification codes=['COUNT', 'BITS']
+PASS R2.2 無候選 dof=0 alive=∅
+PASS R2.3 C3 循環可機械見到 A5 帶味公理之 verbatim 含味站集 {2,3,4}
+  死因碼總集 = ['BITS', 'CARD', 'CIRC', 'COUNT', 'LAYER', 'NOSRC', 'NUM']
+PASS R2.4 六候選全死 6/6 DEAD
+PASS R2.4b 每候選至少一死因碼 
+  候選 dof（bit）：C1=4.907｜C2=16.278｜C4=16.278｜C5=175.000｜C6=18.881
+PASS R2.5 最小候選 dof ≥ floor min = 4.9069 bit @ C1；floor(置換層) = 2.3219
+
+RESULT 02 R2  13/13 PASS  0 FAIL

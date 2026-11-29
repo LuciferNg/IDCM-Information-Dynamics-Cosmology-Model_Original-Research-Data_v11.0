@@ -1,0 +1,126 @@
+{
+ "ledger": {
+  "C1": {
+   "title": "M12 CY₃ 投影 flavour index",
+   "layer": "CY₃ 幾何層 ＋ A₅ 頂點標籤",
+   "operator": "O_C1 = 「A₅ 頂點 × Z₂ 着色」（RH 上飽和 2-色族，M12 F2/F3）",
+   "dof": {
+    "form": "orbit-choice",
+    "n": 30,
+    "bits": 4.906891,
+    "why": "30 個飽和 2-色族構成單一 A₅-orbit（F3）⟹ 揀一個族 = log₂30 bit"
+   },
+   "codes": [
+    "LAYER",
+    "BITS",
+    "NUM"
+   ],
+   "detail": "CY₃ 層唯一置換不變 weight-3 不變量秩 2、譜 {0³⁴,±√5} ⟹ 該層冇 flavor index；A₅ 頂點標籤路位元預算 0/900 ⟹ 只有 gauge；阻挫應力算子路已作廢",
+   "verdict": "DEAD"
+  },
+  "C2": {
+   "title": "M15「3」之身份（A₅ d_fund／CY₃／B−1）",
+   "layer": "群表示層（線性表示度數）",
+   "operator": "O_C2 = 「d_fund → 44 站之單射」（3 個味 → 3 個站）",
+   "dof": {
+    "form": "point-assignment",
+    "n": 79464,
+    "bits": 16.278014,
+    "why": "d_fund 係表示度數（非點集）；落地成元素指派 = C(44,3)·3! 個單射"
+   },
+   "codes": [
+    "BITS",
+    "CIRC"
+   ],
+   "detail": "3 有 A₅ 身份（d_fund），41 無身份（5 條讀法並存）；CY₃ 路 |χ|/2 = 62（20.67×）；N_gen = B−1 已由 M15 docs/10 推翻（後驗＋恆真）",
+   "verdict": "DEAD"
+  },
+  "C3": {
+   "title": "M20 第三因子（Φ = +L_(2,4)）",
+   "layer": "鏈層算子（非遞移／非二部／±1）",
+   "operator": "O_C3 = 「Φ = +L_(2,4) ＋ 味站錨 S = {2,3,4}」",
+   "dof": {
+    "form": "external-input",
+    "n": null,
+    "bits": null,
+    "why": "A5 帶味公理已把味站集 {2,3,4} 指定為輸入 ⟹ 待求之 canonical map 被當成前提"
+   },
+   "codes": [
+    "CIRC",
+    "NUM",
+    "BITS"
+   ],
+   "detail": "F1 載體唯一，但 ρ_d = 85/41（z = +47.6）⟹ 否證；單鍵最小類 3,606、單位強度支撐≤2 20,700、具名分數 18 —— 全 0 命中",
+   "verdict": "DEAD"
+  },
+  "C4": {
+   "title": "M14 §四十三 味對 Δ 軌道（43 vs 44）",
+   "layer": "站／味對標籤層（Z_88×Z₂）",
+   "operator": "O_C4 = 「味對軌道不變量 Δ = b−a → 44 站」",
+   "dof": {
+    "form": "point-assignment",
+    "n": 79464,
+    "bits": 16.278014,
+    "why": "43 軌 ≠ 44 站（基數不符）；強行指派 = C(44,3)·3! 單射"
+   },
+   "codes": [
+    "CARD",
+    "BITS",
+    "NUM"
+   ],
+   "detail": "946 = C(44,2) 按 Z_88×{0,1} 分成 43 軌；Δ 為完備不變量；預言散佈跨 1.4548 數量級 ⟹ S3 判 ill-posed",
+   "verdict": "DEAD"
+  },
+  "C5": {
+   "title": "M24 L3 非等變 pushforward（語言工具）",
+   "layer": "語言層（測度傳輸）",
+   "operator": "O_C5 = 「非等變雙射 44 非對合 ↔ 44 模式」",
+   "dof": {
+    "form": "bijection",
+    "n": 44304526246474146134060430183576931505327308800000000,
+    "bits": 175,
+    "why": "44!/60 ⟹ 175 bits（M24 §2 已量化）；且 C5 依定義係語言工具非源"
+   },
+   "codes": [
+    "NOSRC",
+    "BITS"
+   ],
+   "detail": "等變雙射 0/6；序統計塊數 5 vs 7（型別上不存在）；非線性必含自由參數",
+   "verdict": "DEAD"
+  },
+  "C6": {
+   "title": "M21 N_d = 44 之群不變量",
+   "layer": "群側計數不變量",
+   "operator": "O_C6 = 「44 點 A₅-集之元素識別（N_d = Σd(d−1)）」",
+   "dof": {
+    "form": "set-identification",
+    "n": 482625,
+    "bits": 18.880543,
+    "why": "計數恆等式只固定大小；44 點 A₅-集有 249 種軌道分解／482,625 種相異實現"
+   },
+   "codes": [
+    "COUNT",
+    "BITS"
+   ],
+   "detail": "N_d = 44 = Σd(d−1) = |G|−#{g²=e} dof=0（數值側 ✅），但典範映射未閉（M21 BR1 只到存在性）",
+   "verdict": "DEAD"
+  }
+ },
+ "exact": {
+  "C44_3": 13244,
+  "inj3": 79464,
+  "fact44_over_60": 44304526246474146134060430183576931505327308800000000,
+  "n_sets_44": 482625,
+  "n_sets_88": 2301854652
+ },
+ "floor_bits_perm": 2.321928,
+ "floor_bits_rep": 2.584963,
+ "candidate_bits": {
+  "C1": 4.906891,
+  "C2": 16.278014,
+  "C4": 16.278014,
+  "C5": 175,
+  "C6": 18.880543
+ },
+ "alive": []
+}

@@ -3,16 +3,16 @@
 <!-- registry
 pid:     M34
 title:   非等變標籤層：「SM 標籤 → (n,ℓ)」canonical map 之 A₅ 破缺源
-state:   registered
-verdict: -
-flags:   opened-only; no-derivation
+state:   closed
+verdict: negative
+flags:   closed; no-go-theorem; c1-c6-all-dead
 owner:   M34
 created: 2026-11-29
 prereq:  M26 §五 no-go, M24 L3, M15, M12
 source:  調律者 2026-11-29「開新M待另一session推」
 -->
 
-> **狀態**: ⚪ 已註冊、未開推（只開不推，零推導、零 scripts、零 docs 內容）
+> **狀態**: 🔴 已閉合（2026-11-29；`verdict = negative`）—— 開推前狀態：⚪ 已註冊、只開不推
 
 ## 一、打開即讀
 
@@ -60,3 +60,55 @@ R4  全候選失敗 ⟹ no-go（非等變源必含外部輸入）交 register
 ## 六、四件套
 
 `01_problem_record.md`（賬本）｜`SESSION_START.md`（本檔）｜`README.md`（導引）｜`final_result.md`（開推後才建）
+
+---
+
+## 七、第一輪實錄（2026-11-29）—— 已閉合
+
+### 7.1 閘（先過先寫）
+
+```text
+session scope：roots = m34_a5_breaking_label_source；read_roots = v11 ∪ v10（version v11.0）
+取證：write_file → m26 目錄 = ❌ BLOCKED（out_of_write_scope，有真實輸出）；
+      write_file → m34 目錄 = ✅；寫入範圍 = m34（+ ~/.hermes）
+```
+
+### 7.2 R1–R4 執行（六腳本）
+
+| # | 腳本 | RESULT | 產物 |
+|:-:|:--|:--|:--|
+| 00 | `00_r1_candidate_inventory` | **57/57** | `data/00_inventory.json`（六候選 sha 凍結；14 檔／31 verbatim） |
+| 01 | `01_a5_chain_disjoint` | **20/20** | `data/01_a5_chain.json`（A₅ 群論；L1–L5） |
+| 02 | `02_breaking_cost_ledger` | **13/13** | `data/02_ledger.json`（六候選 dof） |
+| 03 | `03_density_gate` | **14/14** | `data/03_density_gate.json`（CGB ＋ MC 10⁷） |
+| 04 | `04_rigidity` | **9/11（2 FAIL＝發現）** | `data/04_rigidity.json`（N×K 六組合） |
+| 05 | `05_verdict_summary` | **7/7** | `data/05_verdict.json` |
+
+### 7.3 判詞
+
+```text
+T1 🔴 0/6 候選 dof=0；地板 log₂5 = 2.3219 bit（定理級）
+T2 🔴 閘不可達（無律）；CGB 集空
+T3 🔴 vacuous ＋ 「8 比全中」集 = ∅
+T4 🟡 群論界 N-穩健；計數橋 N 特定；τ/μ 排除 N 特定
+Q4 ✅ 定理級：非等變源必含外部輸入
+verdict = negative｜state = closed
+```
+
+### 7.4 兩個真發現（非預期）
+
+1. **τ/μ「結構不可承載」係 (88,34) 特定**：176 環可達集 best dev `1.325e−5` = **0.3σ**。
+   μ/e 則 6/6 全排除（最弱 375.7σ）⟹ 只有 μ/e 係真結構障礙。已發還 M26。
+2. **讀法 B 唔係逃生門**：若把世代當平凡 3 點 A₅-集（A₅ 無 index-3 子群 ⟹ 唯一 3 個不動點），
+   映射自動等變、完全無約束 ⟹ `C(44,3)·3! = 79,464` 揀法。二歧兩邊皆死。
+
+### 7.5 殘留（類 ① 內部可解 = ∅）
+
+RX 元素層橋 → M26／M24｜RY τ/μ N 專屬更正 → M26｜RZ 非 A₅ 味源（另註冊）｜RA C1–C6 已閉
+
+### 7.6 重開觸發器（若日後）
+
+1. 出現「非 A₅」之味源且**已註冊**（Z₃ 分級／ℓ 階梯釘層／觀測錨定）⟹ 屬另一記錄，
+   本 M 禁增候選；本 M 之 no-go 只約束 A₅ 型破缺。
+2. 若上游改「A₅ 對 88 站之作用」定義（非自同構置換）⟹ L1 之平凡模讀法須重述（docs/02 §六.1）。
+3. 若 `N_ring = 176` 被定為正典 ⟹ M26 §二 之 2/8 硬排除降為 1/8，該 M 之 T3 須重述。

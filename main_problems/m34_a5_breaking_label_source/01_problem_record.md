@@ -3,9 +3,9 @@
 <!-- registry
 pid:     M34
 title:   非等變標籤層：「SM 標籤 → (n,ℓ)」canonical map 之 A₅ 破缺源（M26 P6 殘餘）
-state:   registered
-verdict: -
-flags:   opened-only; no-derivation
+state:   closed
+verdict: negative
+flags:   closed; no-go-theorem; c1-c6-all-dead
 owner:   M34
 created: 2026-11-29
 updated: 2026-11-29
@@ -13,7 +13,8 @@ prereq:  M26（docs/06 §五 等變 no-go）＋ M24（L3 非等變 pushforward �
 source:  調律者 2026-11-29「開新M待另一session推」
 -->
 
-> **狀態**: ⚪ 已註冊、未開推（只開不推，零推導）
+> **狀態**: 🔴 已閉合（2026-11-29；`verdict = negative`）—— 開推前狀態：⚪ 已註冊、只開不推
+> **第一輪結果**: 六候選 C1–C6 全 DEAD；no-go 定理級（docs/05 §四）
 > **定位**: 攻嘅係「**破缺源**」，唔係重算乘積譜承載力，亦唔係重推等變律（已 no-go）。
 > **禁**: 本 session 零推導、零 scripts、零 docs 內容、零 data。
 
@@ -135,6 +136,7 @@ M26 `docs/06 §五`（`scripts/08`，sha `e185b1ba…c115e`）三件機械結果
 
 ```text
 state = registered（只開不推）｜verdict = -｜scripts 0｜docs 0｜data 0
+（↑ 註冊時狀態；現行狀態見 §十）
 ```
 
 ---
@@ -146,3 +148,79 @@ state = registered（只開不推）｜verdict = -｜scripts 0｜docs 0｜data 0
 - `main_problems/m15_cross_carrier_flavour/`（「3」之身份）
 - `main_problems/m12_cy3_flavour_operator/`（CY₃ 投影）
 - `main_problems/m14_uds_assignment/docs/49_final_push.md` §四十三（43 軌 vs 44 站）
+
+---
+
+## §十 第一輪（2026-11-29）—— R1–R4 全執行；判詞 `negative`
+
+### §10.0 推導時序索引（append-only）
+
+| # | 時間 | 動作 | 產物 |
+|:-:|:--|:--|:--|
+| 1 | 2026-11-29 13:5x | 閘：session scope 登記（roots=m34；read_roots=v11∪v10）＋ 真實 BLOCK 取證 | `~/.hermes/plugins/session-write-gate/scopes.yaml` |
+| 2 | 2026-11-29 14:0x | R1 候選源清點（六候選凍結；31 verbatim／14 源檔＋sha） | `scripts/00`（57/57）→ `data/00_inventory.json`；`docs/01` |
+| 3 | 2026-11-29 14:1x | A₅ 精確群論 ＋ 鏈載體不相交（L1–L5） | `scripts/01`（20/20）→ `data/01_a5_chain.json`；`docs/02` |
+| 4 | 2026-11-29 14:2x | R2 破缺算子賬本（六候選 dof 寫死，全 > 0） | `scripts/02`（13/13）→ `data/02_ledger.json`；`docs/03` |
+| 5 | 2026-11-29 14:3x | R3 密度閘 ＋ CGB ＋ MC 10⁷ | `scripts/03`（14/14）→ `data/03_density_gate.json`；`docs/04` |
+| 6 | 2026-11-29 14:4x | T4 剛性（N×K 六組合）＋ 判詞匯總 | `scripts/04`（9/11，2 FAIL＝發現）／`scripts/05`（7/7）；`docs/05`；`final_result.md` |
+
+### §10.1 R1 結果（候選清點）
+
+六候選凍結清單 sha256 = `0b86cbdbcfc30d79b752ad55e4570ba506e0075bf517a01f4f38c4266f5aa7f4`；
+14 個源檔、31 條 verbatim 命中、每源檔 sha256 記錄。**無候選增刪**。
+
+### §10.2 R2 結果（破缺算子 ＋ dof）
+
+| 候選 | 破缺算子 | dof | bits | 判 |
+|:-:|:--|:--|--:|:-:|
+| C1 | A₅ 頂點 × Z₂ 着色（30 族） | 30 | 4.907 | 🔴 |
+| C2 | `d_fund` → 44 站單射 | 79,464 | 16.278 | 🔴 |
+| C3 | `Φ = +L_(2,4)` ＋ 錨 `{2,3,4}` | 外部輸入 | — | 🔴（`CIRC` + `NUM`） |
+| C4 | 味對 `Δ` → 44 站 | 79,464 | 16.278 | 🔴（`CARD`） |
+| C5 | 非等變雙射 44↔44 | `44!/60` | 175 | 🔴（`NOSRC`） |
+| C6 | 44 點 A₅-集元素識別 | 482,625 | 18.881 | 🔴（`COUNT`） |
+
+### §10.3 R3 結果（密度閘／CGB）
+
+- 重現：可達集 `126,831`、落池 max 距離 `3.020e−14`、`N(1%)` 中位 81、coverage(1%) 8/8
+- 硬排除：μ/e `2.863e−5` = 1315.1σ；τ/μ `3.690e−4` = 7.3σ ⟹ **8 比全集空**
+- CGB：授予任意指派後仍空 ⟹ 破缺源唔救得返乘積譜
+- MC 10⁷：有效單射 9,761,673；max 通過數 **3/8**；`P(8/8) = 0`
+- 樣本外 `c/u`、`b/s`：**vacuous**（6/8 級成員 = 0）
+
+### §10.4 T4 結果（剛性）
+
+- `Σγ = N + 2`（90/92/178）；味對軌道 `M−1`（43/44/87）
+- `44 = N_d` 只在 N = 88 ⟹ **計數橋 N 特定**
+- **μ/e 排除 N-穩健**（6/6，最弱 375.7σ）；**τ/μ 排除 N 特定**（176 環 0.3σ）★ 發現
+- 原判據 `T4.2`／`T4.2b` FAIL（保留原樣，另立 `T4.2p` 後驗診斷）
+
+### §10.5 判詞
+
+```text
+T1 🔴（0/6；地板 log₂5 = 2.3219 bit）｜T2 🔴（閘不可達）｜T3 🔴（vacuous ＋ 全集空）
+T4 🟡（群論界 N-穩健；計數橋 N 特定；τ/μ 排除 N 特定）
+Q4 ✅ 定理級：非等變源必含外部輸入（L1 ∧ L3 ∧ L4）
+verdict = negative｜state = closed
+```
+
+### §10.6 定理骨架（可引）
+
+```text
+L1 Aut(C_88) = D_88（176；無階 3/5）＋ A₅ 單群（60 ∤ 176）⟹ Hom(A₅,Aut) = 1
+L2 模式側平凡模；χ₃ 非平凡 ⟹ Schur ⟹ 等變映射 = 0
+L3 A₅ 無 index-3 子群 ⟹ 3 點 A₅-集唯一 ⟹ 「3 世代」非軌道、只可為度數
+L4 非平凡子群皆非正規：共軛數 {5,6,10,15} ⟹ 破缺 ≥ log₂5（表徵層 log₂6）
+L5 計數恆等式只定大小：44 點 A₅-集 482,625 實現
+```
+
+### §10.7 對上游之發還（只經 register，不改對方檔）
+
+1. **→ M26**：`docs/06 §二` τ/μ 硬排除 = **(88,34) 特定**（176 環 0.3σ）；μ/e 不受影響
+2. **→ M26**：`docs/06 §五`「破 A₅ 之非等變結構」→「元素層橋，成本 ≥ log₂5 bit」（語義精確化）
+3. **→ M24**：L3 之零參數傳輸封閉獲第二路（群論）旁證；D1 **不**升格為定理
+
+### §10.8 殘留（類 ① 內部可解 = ∅）
+
+RX 元素層橋（→ M26／M24）｜RY τ/μ N 專屬更正（→ M26）｜RZ 非 A₅ 味源（另註冊）｜
+RA C1–C6 全 DEAD（已閉）
