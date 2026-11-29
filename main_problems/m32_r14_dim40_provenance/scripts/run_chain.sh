@@ -65,6 +65,9 @@ run 41 scripts/41_mx7_asymptotics.py
 run 42 scripts/42_regime_split.py
 run 43 scripts/43_scaling2d.py
 run 44 scripts/44_scaling_blind.py
+run 45 scripts/45_kappa_bridge.py
+run 46 scripts/46_odd_m_blind.py
+run 47 scripts/47_poisson_local.py
 echo "# chain_fail=$fail" >> "$out"
 cat "$out"
 exit "$fail"
