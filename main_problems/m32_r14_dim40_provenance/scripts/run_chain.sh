@@ -70,6 +70,8 @@ run 46 scripts/46_odd_m_blind.py
 run 47 scripts/47_poisson_local.py
 run 48 scripts/48_density_exponent.py
 run 49 scripts/49_density_wide.py
+run 50 scripts/50_family_density.py
+run 51 scripts/51_rigidity_scatter.py
 echo "# chain_fail=$fail" >> "$out"
 cat "$out"
 exit "$fail"
