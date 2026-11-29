@@ -73,6 +73,7 @@ run 49 scripts/49_density_wide.py
 run 50 scripts/50_family_density.py
 run 51 scripts/51_rigidity_scatter.py
 run 52 scripts/52_shape_universality.py
+run 53 scripts/53_residual_shape.py
 echo "# chain_fail=$fail" >> "$out"
 cat "$out"
 exit "$fail"
