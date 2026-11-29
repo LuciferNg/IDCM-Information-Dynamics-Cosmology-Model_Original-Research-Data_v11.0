@@ -1,0 +1,178 @@
+{
+ "table": {
+  "60": {
+   "S": 30,
+   "distinct": 18,
+   "merges": 12,
+   "involution_merges": 0,
+   "rate": 0.0,
+   "examples": [],
+   "seconds": 0.2
+  },
+  "88": {
+   "S": 44,
+   "distinct": 28,
+   "merges": 16,
+   "involution_merges": 0,
+   "rate": 0.0,
+   "examples": [],
+   "seconds": 0.6
+  },
+  "90": {
+   "S": 45,
+   "distinct": 23,
+   "merges": 22,
+   "involution_merges": 2,
+   "rate": 0.044444444444444446,
+   "examples": [
+    [
+     12,
+     33
+    ],
+    [
+     15,
+     30
+    ]
+   ],
+   "seconds": 0.7
+  },
+  "96": {
+   "S": 48,
+   "distinct": 32,
+   "merges": 16,
+   "involution_merges": 0,
+   "rate": 0.0,
+   "examples": [],
+   "seconds": 0.8
+  },
+  "108": {
+   "S": 54,
+   "distinct": 36,
+   "merges": 18,
+   "involution_merges": 0,
+   "rate": 0.0,
+   "examples": [],
+   "seconds": 0.9
+  },
+  "120": {
+   "S": 60,
+   "distinct": 33,
+   "merges": 27,
+   "involution_merges": 2,
+   "rate": 0.03333333333333333,
+   "examples": [
+    [
+     18,
+     42
+    ],
+    [
+     26,
+     34
+    ]
+   ],
+   "seconds": 1.5
+  },
+  "128": {
+   "S": 64,
+   "distinct": 41,
+   "merges": 23,
+   "involution_merges": 0,
+   "rate": 0.0,
+   "examples": [],
+   "seconds": 1.7
+  },
+  "132": {
+   "S": 66,
+   "distinct": 42,
+   "merges": 24,
+   "involution_merges": 0,
+   "rate": 0.0,
+   "examples": [],
+   "seconds": 2.0
+  },
+  "156": {
+   "S": 78,
+   "distinct": 49,
+   "merges": 29,
+   "involution_merges": 0,
+   "rate": 0.0,
+   "examples": [],
+   "seconds": 2.8
+  },
+  "176": {
+   "S": 88,
+   "distinct": 57,
+   "merges": 31,
+   "involution_merges": 0,
+   "rate": 0.0,
+   "examples": [],
+   "seconds": 4.1
+  },
+  "180": {
+   "S": 90,
+   "distinct": 56,
+   "merges": 34,
+   "involution_merges": 0,
+   "rate": 0.0,
+   "examples": [],
+   "seconds": 3.9
+  },
+  "192": {
+   "S": 96,
+   "distinct": 62,
+   "merges": 34,
+   "involution_merges": 0,
+   "rate": 0.0,
+   "examples": [],
+   "seconds": 5.2
+  },
+  "210": {
+   "S": 105,
+   "distinct": 65,
+   "merges": 40,
+   "involution_merges": 0,
+   "rate": 0.0,
+   "examples": [],
+   "seconds": 7.3
+  },
+  "224": {
+   "S": 112,
+   "distinct": 75,
+   "merges": 37,
+   "involution_merges": 0,
+   "rate": 0.0,
+   "examples": [],
+   "seconds": 7.9
+  },
+  "240": {
+   "S": 120,
+   "distinct": 75,
+   "merges": 45,
+   "involution_merges": 0,
+   "rate": 0.0,
+   "examples": [],
+   "seconds": 10.8
+  }
+ },
+ "gates": [
+  {
+   "name": "M1 復現 δ（88⟹28、90⟹23、120⟹33、240⟹75）",
+   "kind": "machine",
+   "pass": true,
+   "detail": "{88: (28, 28), 90: (23, 23), 120: (33, 33), 240: (75, 75)}"
+  },
+  {
+   "name": "H1 merges == #involution-merge（全鏈）",
+   "kind": "prediction",
+   "pass": false,
+   "detail": "{60: (12, 0), 88: (16, 0), 90: (22, 2), 96: (16, 0), 108: (18, 0), 120: (27, 2), 128: (23, 0), 132: (24, 0), 156: (29, 0), 176: (31, 0), 180: (34, 0), 192: (34, 0), 210: (40, 0), 224: (37, 0), 240: (45, 0)}"
+  },
+  {
+   "name": "H2 involution 對率 ∈ [0.30, 0.45]（全鏈）",
+   "kind": "prediction",
+   "pass": false,
+   "detail": "{60: 0.0, 88: 0.0, 90: 0.044, 96: 0.0, 108: 0.0, 120: 0.033, 128: 0.0, 132: 0.0, 156: 0.0, 176: 0.0, 180: 0.0, 192: 0.0, 210: 0.0, 224: 0.0, 240: 0.0}"
+  }
+ ],
+ "gate_fail": 0
+}

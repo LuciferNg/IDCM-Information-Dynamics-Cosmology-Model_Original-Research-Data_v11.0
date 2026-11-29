@@ -43,6 +43,8 @@ run 19 scripts/19_convention_dependence.py
 run 20 scripts/20_value_set_and_true_merges.py
 run 21 scripts/21_full_valueset_delta.py
 run 22 scripts/22_parity_law_blind.py
+run 23 scripts/23_channel_attribution.py
+run 24 scripts/24_involution_merges.py
 echo "# chain_fail=$fail" >> "$out"
 cat "$out"
 exit "$fail"

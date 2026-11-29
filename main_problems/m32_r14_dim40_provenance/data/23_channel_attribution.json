@@ -1,0 +1,211 @@
+{
+ "table": {
+  "60": {
+   "S": 30,
+   "distinct": 18,
+   "merges": 12,
+   "pairs": 22,
+   "c2": 20,
+   "high": 2,
+   "c2_rate_over_S": 0.6666666666666666,
+   "high_rate_over_S": 0.06666666666666667,
+   "c2_share": 0.9090909090909091,
+   "seconds": 0.3
+  },
+  "88": {
+   "S": 44,
+   "distinct": 28,
+   "merges": 16,
+   "pairs": 25,
+   "c2": 25,
+   "high": 0,
+   "c2_rate_over_S": 0.5681818181818182,
+   "high_rate_over_S": 0.0,
+   "c2_share": 1.0,
+   "seconds": 0.6
+  },
+  "90": {
+   "S": 45,
+   "distinct": 23,
+   "merges": 22,
+   "pairs": 78,
+   "c2": 22,
+   "high": 56,
+   "c2_rate_over_S": 0.4888888888888889,
+   "high_rate_over_S": 1.2444444444444445,
+   "c2_share": 0.28205128205128205,
+   "seconds": 0.6
+  },
+  "96": {
+   "S": 48,
+   "distinct": 32,
+   "merges": 16,
+   "pairs": 30,
+   "c2": 27,
+   "high": 3,
+   "c2_rate_over_S": 0.5625,
+   "high_rate_over_S": 0.0625,
+   "c2_share": 0.9,
+   "seconds": 0.8
+  },
+  "108": {
+   "S": 54,
+   "distinct": 36,
+   "merges": 18,
+   "pairs": 29,
+   "c2": 27,
+   "high": 2,
+   "c2_rate_over_S": 0.5,
+   "high_rate_over_S": 0.037037037037037035,
+   "c2_share": 0.9310344827586207,
+   "seconds": 1.2
+  },
+  "120": {
+   "S": 60,
+   "distinct": 33,
+   "merges": 27,
+   "pairs": 99,
+   "c2": 35,
+   "high": 64,
+   "c2_rate_over_S": 0.5833333333333334,
+   "high_rate_over_S": 1.0666666666666667,
+   "c2_share": 0.35353535353535354,
+   "seconds": 1.5
+  },
+  "128": {
+   "S": 64,
+   "distinct": 41,
+   "merges": 23,
+   "pairs": 45,
+   "c2": 45,
+   "high": 0,
+   "c2_rate_over_S": 0.703125,
+   "high_rate_over_S": 0.0,
+   "c2_share": 1.0,
+   "seconds": 1.7
+  },
+  "132": {
+   "S": 66,
+   "distinct": 42,
+   "merges": 24,
+   "pairs": 44,
+   "c2": 43,
+   "high": 1,
+   "c2_rate_over_S": 0.6515151515151515,
+   "high_rate_over_S": 0.015151515151515152,
+   "c2_share": 0.9772727272727273,
+   "seconds": 2.0
+  },
+  "156": {
+   "S": 78,
+   "distinct": 49,
+   "merges": 29,
+   "pairs": 58,
+   "c2": 46,
+   "high": 12,
+   "c2_rate_over_S": 0.5897435897435898,
+   "high_rate_over_S": 0.15384615384615385,
+   "c2_share": 0.7931034482758621,
+   "seconds": 3.2
+  },
+  "176": {
+   "S": 88,
+   "distinct": 57,
+   "merges": 31,
+   "pairs": 59,
+   "c2": 59,
+   "high": 0,
+   "c2_rate_over_S": 0.6704545454545454,
+   "high_rate_over_S": 0.0,
+   "c2_share": 1.0,
+   "seconds": 5.3
+  },
+  "180": {
+   "S": 90,
+   "distinct": 56,
+   "merges": 34,
+   "pairs": 76,
+   "c2": 59,
+   "high": 17,
+   "c2_rate_over_S": 0.6555555555555556,
+   "high_rate_over_S": 0.18888888888888888,
+   "c2_share": 0.7763157894736842,
+   "seconds": 4.7
+  },
+  "192": {
+   "S": 96,
+   "distinct": 62,
+   "merges": 34,
+   "pairs": 67,
+   "c2": 56,
+   "high": 11,
+   "c2_rate_over_S": 0.5833333333333334,
+   "high_rate_over_S": 0.11458333333333333,
+   "c2_share": 0.835820895522388,
+   "seconds": 5.5
+  },
+  "210": {
+   "S": 105,
+   "distinct": 65,
+   "merges": 40,
+   "pairs": 111,
+   "c2": 73,
+   "high": 38,
+   "c2_rate_over_S": 0.6952380952380952,
+   "high_rate_over_S": 0.3619047619047619,
+   "c2_share": 0.6576576576576577,
+   "seconds": 6.6
+  },
+  "224": {
+   "S": 112,
+   "distinct": 75,
+   "merges": 37,
+   "pairs": 76,
+   "c2": 76,
+   "high": 0,
+   "c2_rate_over_S": 0.6785714285714286,
+   "high_rate_over_S": 0.0,
+   "c2_share": 1.0,
+   "seconds": 8.7
+  },
+  "240": {
+   "S": 120,
+   "distinct": 75,
+   "merges": 45,
+   "pairs": 91,
+   "c2": 88,
+   "high": 3,
+   "c2_rate_over_S": 0.7333333333333333,
+   "high_rate_over_S": 0.025,
+   "c2_share": 0.967032967032967,
+   "seconds": 11.7
+  }
+ },
+ "gates": [
+  {
+   "name": "M1 復現 δ（88⟹28、180⟹56、240⟹75、90⟹23）",
+   "kind": "machine",
+   "pass": true,
+   "detail": "{88: (28, 28), 180: (56, 56), 240: (75, 75), 90: (23, 23)}"
+  },
+  {
+   "name": "M2 合併對總數 ≥ |S| − δ",
+   "kind": "machine",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "P1 C2 通道覆蓋 ≥ 70% 之合併對（各偶鏈）",
+   "kind": "prediction",
+   "pass": false,
+   "detail": "{60: 0.91, 88: 1.0, 90: 0.28, 96: 0.9, 108: 0.93, 120: 0.35, 128: 1.0, 132: 0.98, 156: 0.79, 176: 1.0, 180: 0.78, 192: 0.84, 210: 0.66, 224: 1.0, 240: 0.97}"
+  },
+  {
+   "name": "P2 C2 對率（C2/|S|）∈ [0.25, 0.40]",
+   "kind": "prediction",
+   "pass": false,
+   "detail": "{60: 0.667, 88: 0.568, 90: 0.489, 96: 0.562, 108: 0.5, 120: 0.583, 128: 0.703, 132: 0.652, 156: 0.59, 176: 0.67, 180: 0.656, 192: 0.583, 210: 0.695, 224: 0.679, 240: 0.733}"
+  }
+ ],
+ "gate_fail": 0
+}

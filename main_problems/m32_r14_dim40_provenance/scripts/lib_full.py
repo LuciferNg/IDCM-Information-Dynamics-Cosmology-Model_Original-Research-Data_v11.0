@@ -62,8 +62,8 @@ def nearest_and_candidates(target, s2, i2, s3, i3):
     return sorted(set(out))
 
 
-def delta_distinct(m):
-    """回傳 (|S|, distinct δ, 真合併 = |S| − δ, 用時)"""
+def delta_argmins(m):
+    """回傳 (|S|, deltas_exact, argmins_0based, 用時)；argmins[k−1] 為第 k 個 n 之最近 5 重集"""
     import time
     t0 = time.time()
     n, vals, s2, i2, s3, i3 = build(m)
@@ -71,6 +71,7 @@ def delta_distinct(m):
     d = C.phi(m)
     gvec = {k: C.gamma_vec(m, k, vecs) for k in range(1, n + 1)}
     deltas = []
+    argmins = []
     for k in range(1, n + 1):
         tgt = float(vals[k - 1])
         cands = nearest_and_candidates(tgt, s2, i2, s3, i3)
@@ -90,5 +91,12 @@ def delta_distinct(m):
         for j in range(d):
             acc[j] -= gvec[k][j]
         deltas.append(tuple(acc))
+        argmins.append(tuple(best))
+    return n, deltas, argmins, round(time.time() - t0, 1)
+
+
+def delta_distinct(m):
+    """回傳 (|S|, distinct δ, 真合併 = |S| − δ, 用時)"""
+    n, deltas, _argmins, sec = delta_argmins(m)
     distinct = len(set(deltas))
-    return n, distinct, n - distinct, round(time.time() - t0, 1)
+    return n, distinct, n - distinct, sec
