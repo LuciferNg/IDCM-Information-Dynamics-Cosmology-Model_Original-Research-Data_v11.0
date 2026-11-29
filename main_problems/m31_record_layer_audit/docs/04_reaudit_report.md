@@ -152,3 +152,10 @@ w=+3：88 = 對角 44（(k;k,k,k)，k=1..44）＋ 反射 44（每項 (k; 45−k,
 
 `register.py --note` 之內容含反引號時，經 bash 雙引號傳遞會被**命令替換**展開，致部分文字流失（實錄：2026-11-30 07:39 對 M30／M12／M28／M33 之首發 note）。已在 07:40 逐條重發「更正前條（完整版）」並保留原文；register 為 append-only，故以附註更正而非改寫。
 ⟹ 今後 `--note` 一律用**單引號**且避免反引號（用『』）。
+
+### 9.2 收尾補記（append-only）
+
+- 07:4x `handoff` M31 → M26（回執確認）：清 M31 inbox 之「待承接」計數。`status --pid M31` 收尾 = **incoming 2／待承接 0**（兩條皆 `[已回應]`）。
+- `register.py mirror` → `REGISTER.md` 564 rows。
+- 最終 `check`：**HARD DRIFT 18**（`REF-MISSING 18` 全屬他 pid；`BLOCK-DRIFT 0`、`PID-NO-FOLDER 0`、`BLOCK-UNREGISTERED 0`）⟹ 18 < 11-28 基線 20，零新增漂移。
+- git：`7c53fef`（本輪 16 檔，scoped add；`git show --stat` 已核只列 m31）。
