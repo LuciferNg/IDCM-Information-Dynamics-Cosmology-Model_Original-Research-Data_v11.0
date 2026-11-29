@@ -1,0 +1,119 @@
+{
+ "table": {
+  "60": {
+   "S": 30,
+   "distinct_full": 18,
+   "merges_full": 12,
+   "delta_44": 18,
+   "merges_44": 26,
+   "seconds": 0.2
+  },
+  "88": {
+   "S": 44,
+   "distinct_full": 28,
+   "merges_full": 16,
+   "delta_44": 28,
+   "merges_44": 16,
+   "seconds": 0.6
+  },
+  "90": {
+   "S": 45,
+   "distinct_full": 23,
+   "merges_full": 22,
+   "delta_44": 22,
+   "merges_44": 22,
+   "seconds": 0.6
+  },
+  "105": {
+   "S": 52,
+   "distinct_full": 50,
+   "merges_full": 2,
+   "delta_44": 44,
+   "merges_44": 0,
+   "seconds": 0.8
+  },
+  "120": {
+   "S": 60,
+   "distinct_full": 33,
+   "merges_full": 27,
+   "delta_44": 31,
+   "merges_44": 13,
+   "seconds": 1.7
+  },
+  "132": {
+   "S": 66,
+   "distinct_full": 42,
+   "merges_full": 24,
+   "delta_44": 39,
+   "merges_44": 5,
+   "seconds": 2.2
+  },
+  "165": {
+   "S": 82,
+   "distinct_full": 79,
+   "merges_full": 3,
+   "delta_44": 44,
+   "merges_44": 0,
+   "seconds": 4.0
+  },
+  "176": {
+   "S": 88,
+   "distinct_full": 57,
+   "merges_full": 31,
+   "delta_44": 44,
+   "merges_44": 0,
+   "seconds": 4.7
+  },
+  "180": {
+   "S": 90,
+   "distinct_full": 56,
+   "merges_full": 34,
+   "delta_44": 42,
+   "merges_44": 2,
+   "seconds": 5.2
+  },
+  "210": {
+   "S": 105,
+   "distinct_full": 65,
+   "merges_full": 40,
+   "delta_44": 44,
+   "merges_44": 0,
+   "seconds": 6.6
+  },
+  "240": {
+   "S": 120,
+   "distinct_full": 75,
+   "merges_full": 45,
+   "delta_44": 43,
+   "merges_44": 1,
+   "seconds": 8.8
+  }
+ },
+ "gates": [
+  {
+   "name": "M1 自檢：m88（|S|44）δ = 28 且 m90（|S|45）δ = 23",
+   "kind": "machine",
+   "pass": true,
+   "detail": "28／23"
+  },
+  {
+   "name": "M2 自檢：m60（|S|30）δ = 18；m45 由 docs/17 已知 20（此處未列）",
+   "kind": "machine",
+   "pass": true,
+   "detail": "18"
+  },
+  {
+   "name": "P1 δ_full ≥ δ_44（全鏈）",
+   "kind": "prediction",
+   "pass": true,
+   "detail": "{60: (18, 18), 88: (28, 28), 90: (23, 22), 105: (50, 44), 120: (33, 31), 132: (42, 39), 165: (79, 44), 176: (57, 44), 180: (56, 42), 210: (65, 44), 240: (75, 43)}"
+  },
+  {
+   "name": "P2 merges_full ≥ merges_44 − 1（全鏈）",
+   "kind": "prediction",
+   "pass": false,
+   "detail": "{60: (12, 26), 88: (16, 16), 90: (22, 22), 105: (2, 0), 120: (27, 13), 132: (24, 5), 165: (3, 0), 176: (31, 0), 180: (34, 2), 210: (40, 0), 240: (45, 1)}"
+  }
+ ],
+ "gate_fail": 0
+}

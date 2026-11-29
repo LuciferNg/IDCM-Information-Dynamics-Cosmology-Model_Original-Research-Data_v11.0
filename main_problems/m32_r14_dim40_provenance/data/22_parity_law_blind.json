@@ -1,0 +1,131 @@
+{
+ "table": {
+  "88": {
+   "m": 88,
+   "parity": "even",
+   "S": 44,
+   "distinct": 28,
+   "merges": 16,
+   "merge_rate": 0.36363636363636365,
+   "ratio": 0.6363636363636364,
+   "seconds": 0.5
+  },
+  "240": {
+   "m": 240,
+   "parity": "even",
+   "S": 120,
+   "distinct": 75,
+   "merges": 45,
+   "merge_rate": 0.375,
+   "ratio": 0.625,
+   "seconds": 9.4
+  },
+  "96": {
+   "m": 96,
+   "parity": "even",
+   "S": 48,
+   "distinct": 32,
+   "merges": 16,
+   "merge_rate": 0.3333333333333333,
+   "ratio": 0.6666666666666666,
+   "seconds": 0.6
+  },
+  "108": {
+   "m": 108,
+   "parity": "even",
+   "S": 54,
+   "distinct": 36,
+   "merges": 18,
+   "merge_rate": 0.3333333333333333,
+   "ratio": 0.6666666666666666,
+   "seconds": 0.8
+  },
+  "128": {
+   "m": 128,
+   "parity": "even",
+   "S": 64,
+   "distinct": 41,
+   "merges": 23,
+   "merge_rate": 0.359375,
+   "ratio": 0.640625,
+   "seconds": 1.6
+  },
+  "156": {
+   "m": 156,
+   "parity": "even",
+   "S": 78,
+   "distinct": 49,
+   "merges": 29,
+   "merge_rate": 0.3717948717948718,
+   "ratio": 0.6282051282051282,
+   "seconds": 2.7
+  },
+  "192": {
+   "m": 192,
+   "parity": "even",
+   "S": 96,
+   "distinct": 62,
+   "merges": 34,
+   "merge_rate": 0.3541666666666667,
+   "ratio": 0.6458333333333334,
+   "seconds": 7.6
+  },
+  "224": {
+   "m": 224,
+   "parity": "even",
+   "S": 112,
+   "distinct": 75,
+   "merges": 37,
+   "merge_rate": 0.33035714285714285,
+   "ratio": 0.6696428571428571,
+   "seconds": 10.6
+  },
+  "135": {
+   "m": 135,
+   "parity": "odd",
+   "S": 67,
+   "distinct": 64,
+   "merges": 3,
+   "merge_rate": 0.04477611940298507,
+   "ratio": 0.9552238805970149,
+   "seconds": 2.6
+  },
+  "175": {
+   "m": 175,
+   "parity": "odd",
+   "S": 87,
+   "distinct": 87,
+   "merges": 0,
+   "merge_rate": 0.0,
+   "ratio": 1.0,
+   "seconds": 3.9
+  }
+ },
+ "gates": [
+  {
+   "name": "M1 自檢：m88 ⟹ δ 28；m240 ⟹ δ 75",
+   "kind": "machine",
+   "pass": true,
+   "detail": "28／75"
+  },
+  {
+   "name": "H1 偶 m（|S|≥60）0.58 ≤ δ/|S| ≤ 0.66",
+   "kind": "prediction",
+   "pass": false,
+   "detail": "{96: 0.667, 108: 0.667, 128: 0.641, 156: 0.628, 192: 0.646, 224: 0.67}"
+  },
+  {
+   "name": "H2 奇 m（|S|≥50）0.92 ≤ δ/|S| ≤ 0.99",
+   "kind": "prediction",
+   "pass": false,
+   "detail": "{135: 0.955, 175: 1.0}"
+  },
+  {
+   "name": "H3 偶 m（|S|≥100）合併率 ∈ [0.35, 0.40]",
+   "kind": "prediction",
+   "pass": false,
+   "detail": "{224: 0.33}"
+  }
+ ],
+ "gate_fail": 0
+}
