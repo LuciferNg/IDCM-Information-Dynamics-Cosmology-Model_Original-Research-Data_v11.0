@@ -1,0 +1,83 @@
+====================================================================================
+M28 scripts/06 — 審計哈尼斯（六項核對 + 帳本 + 版本閘）
+====================================================================================
+
+§① 腳本集對稱（磁碟 ↔ 宣告）
+  ✅ ①a 磁碟 L1 集 == 宣告 L1 集                                          disk=6｜decl=6
+  ✅ ①b L2／L3 各一支且在碟                                                True / True
+  ✅ ①c 無未宣告腳本（差集空）                                                 []
+  ✅ ①d SKIP 清單顯式（自身/l2/l3）                                         ['06_audit_verify.py', 'l2_independent_verify.py', 'l3_doc_crosscheck.py']
+
+§② 逆向綁定（headline 數字 → producer script 在碟且含簽名）
+  ✅ ② g₄ = 16/41 ← 00_repro_gate.py                                簽名 '16/41'
+  ✅ ② λ_C = 2/123 ← 00_repro_gate.py                               簽名 '2/123'
+  ✅ ② m_h = 4M₀/√123 ← 01_mdelta_provenance.py                     簽名 'sqrt(123)'
+  ✅ ② M_thr = 64/41 ← 02_amplitude_sigma.py                        簽名 'Mred_thr'
+  ✅ ② a·m_h = −2/(41π) ← 02_amplitude_sigma.py                     簽名 '41 * mp.pi'
+  ✅ ② σ_low = 8πa² ← 02_amplitude_sigma.py                         簽名 '8 * mp.pi * a_C ** 2'
+  ✅ ② 七通道判死 ← 03_channels.py                                       簽名 '判死'
+  ✅ ② Σγ 半整數 = 88 ← 04_b2_branch.py                                簽名 'S_half'
+  ✅ ② 176 = 4N_d ← 04_b2_branch.py                                 簽名 'S_half_full'
+  ✅ ② 獨立重算（第一原理） ← 05_final_audit.py                               簽名 'A10'
+
+§③ 路徑衛生（scripts 內禁 /tmp、/var/tmp、快取、/mnt 讀寫）
+  ✅ ③ 路徑衛生違規 = 0（掃 6 支，排除 SKIP）                                    []
+
+§④ 產物綁定（data/*.json ↔ producer；宣告輸檔存在）
+  ✅ ④ 00_repro_gate.json ← 00_repro_gate.py                        存在=True｜腳本宣告=True
+  ✅ ④ 01_mdelta_provenance.json ← 01_mdelta_provenance.py          存在=True｜腳本宣告=True
+  ✅ ④ 02_amplitude_sigma.json ← 02_amplitude_sigma.py              存在=True｜腳本宣告=True
+  ✅ ④ 03_channels.json ← 03_channels.py                            存在=True｜腳本宣告=True
+  ✅ ④ 04_b2_branch.json ← 04_b2_branch.py                          存在=True｜腳本宣告=True
+  ✅ ④ 05_final_audit.json ← 05_final_audit.py                      存在=True｜腳本宣告=True
+  ✅ ④ l2_independent_verify.json ← l2_independent_verify.py        存在=True｜腳本宣告=True
+  ✅ ④ l3_doc_crosscheck.json ← l3_doc_crosscheck.py                存在=True｜腳本宣告=True
+  ✅ ④ 無孤兒 data/*.json                                              []
+
+§⑤ inline 幽靈推導（session 內曾算出 headline 者必須落碟）
+  ✅ ⑤ λ_B/λ_C = 90.0068…（execute_code 探針） ← 00_repro_gate.py       簽名 '90.0068177310888998734'
+  ✅ ⑤ m_h/16-41 自洽探針 ← 01_mdelta_provenance.py                     簽名 'lam_from_mC'
+  ✅ ⑤ 半整數 Σγ = 88（探針 88.0） ← 04_b2_branch.py                       簽名 'S_half'
+  ✅ ⑤ 全半整數 176 = 4N_d（探針） ← 04_b2_branch.py                        簽名 'S_half_full'
+  ✅ ⑤ t 積分 vs cosθ 雙路線（探針） ← 05_final_audit.py                     簽名 'sigma_via_t'
+  ✅ ⑤ y_f 表（m_f/M₀） ← 04_b2_branch.py                              簽名 'fermions'
+
+§⑥ driver（run_chain.sh 所跑集 == 宣告集）
+  ✅ ⑥a driver 存在且可解析                                               run 行 = 9
+  ✅ ⑥b driver 集 == 宣告 L1+L2+L3+audit                               ['00_repro_gate.py', '01_mdelta_provenance.py', '02_amplitude_sigma.py', '03_channels.py', '04_b2_branch.py', '05_final_audit.py', '06_audit_verify.py', 'l2_independent_verify.py', 'l3_doc_crosscheck.py']
+  ✅ ⑥c driver 鎖單線程（OMP/OPENBLAS/MKL = 1）                           已鎖
+  ✅ ⑥d driver 預設 dry-run（--go 才執行）                                 已實作
+
+§⑦ 四件套狀態同步（partial）
+  ✅ ⑦a 四件套齊備                                                       []
+  ✅ ⑦b 四件套皆載 partial                                               {'01_problem_record.md': True, 'SESSION_START.md': True, 'README.md': True, 'final_result.md': True}
+  ✅ ⑦c final_result 有 verdict 行                                    有
+  ✅ ⑦d README 有結果節（非空殼）                                            有
+
+§⑧ register 帳本（狀態／verdict／incoming）
+  ✅ ⑧a register 狀態 = partial                                       v11.0/M28          partial   partial    -        -        2026-11-27 W-field 自耦合 g₄ = 24λ = 16/41（環側零參數）之 2→2 散射預言
+  ✅ ⑧b incoming 待承接 = 0                                            待承接 = 0
+
+§⑨ 版本閘（read-gate 無 BLOCK；本 M 未寫 v10.0）
+  ✅ ⑨a read-gate 無 BLOCK（exit 0）                                   exit=0
+  ✅ ⑨b v10.0 近 3 日無本 M 寫入痕（只讀）                                     命中 = 0
+
+§⑩ 引用 → 存在（README／docs 內 docs/*.md 與 scripts/*.py 引用）
+  ✅ ⑩ 引用斷鏈 = 0（14 條）                                               []
+
+§⑪ chk(..., True) 硬編碼掃描（L1 全支）
+  ✅ ⑪ chk(..., True) = 0                                           []
+
+§⑫ 逐 product PASS/FAIL 對帳（L1+L2+L3）
+  00_repro_gate.json               pass=34 fail=0
+  01_mdelta_provenance.json        pass=21 fail=0
+  02_amplitude_sigma.json          pass=24 fail=0
+  03_channels.json                 pass=19 fail=0
+  04_b2_branch.json                pass=19 fail=0
+  05_final_audit.json              pass=21 fail=0
+  l2_independent_verify.json       pass=17 fail=0
+  l3_doc_crosscheck.json           pass=81 fail=0
+  ✅ ⑫ 全部 product fail = 0                                          {}
+
+====================================================================================
+RESULT: 45/45 PASS

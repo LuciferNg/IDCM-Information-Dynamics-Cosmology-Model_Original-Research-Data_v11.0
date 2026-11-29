@@ -24,3 +24,11 @@ scripts/00–05（137 checks，全 EXIT 0，兩跑 byte-identical）
 docs/01 約定與三層 λ 帳｜docs/02 振幅與截面｜docs/03 通道普查｜docs/04 B2 分支
 final_result.md（判詞 + 散射指紋 + 開放項）
 ```
+
+## 審計（2026-11-30）
+
+```
+L1 138/138｜L2 17/17｜L3 81/81｜audit 45/45（兩跑 byte-identical）
+基建設於 scripts/l2_independent_verify.py、l3_doc_crosscheck.py、06_audit_verify.py、run_chain.sh
+報告：docs/05_audit_verify.md
+```

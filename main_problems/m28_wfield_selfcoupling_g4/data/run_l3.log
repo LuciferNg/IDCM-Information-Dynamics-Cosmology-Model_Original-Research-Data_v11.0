@@ -1,0 +1,120 @@
+
+==============================================================================
+§0 讀 L2（期望值唯一來源）
+==============================================================================
+[PASS] E1 L2 有 _derived 且非空  |  keys = 41
+[PASS] E1b L2 有 _fractions（精確式）  |  keys = 9
+
+==============================================================================
+§1 逐 claim 交叉核（唯讀）
+==============================================================================
+[PASS] C.01_conventions_a.λ_C = 2/123（字串）  |  L2 '2/123'
+[PASS] C.01_conventions_a.g₄ = 16/41（字串）  |  L2 '16/41'
+[PASS] C.01_conventions_a.m_h[C] = 10.0629631  |  L2 10.063 ↔ 文檔 10.063（rel 3.4e-09）
+[PASS] C.01_conventions_a.m_h[A] = 13.9504575  |  L2 13.9505 ↔ 文檔 13.9505（rel 0.0e+00）
+[PASS] C.01_conventions_a.1.3863170633  |  L2 1.38632 ↔ 文檔 1.38632（rel 8.5e-13）
+[PASS] C.01_conventions_a.48/41 = 1.1707317073  |  L2 1.17073 ↔ 文檔 1.17073（rel 2.7e-15）
+[PASS] C.01_conventions_a.3.853757320031923e−3  |  L2 0.00385376 ↔ 文檔 0.00385376（rel 0.0e+00）
+[PASS] C.01_conventions_a.M_thr = 1.5609756098  |  L2 1.56098 ↔ 文檔 1.56098（rel 2.8e-11）
+[PASS] C.01_conventions_a.a·m_h = −0.01552731152116052  |  L2 -0.0155273 ↔ 文檔 0.0155273（rel 1.1e-16）
+[PASS] C.01_conventions_a.κ_crit = 0.0045513202  |  L2 0.00455132 ↔ 文檔 0.00455132（rel 4.8e-09）
+[PASS] C.01_conventions_a.超臨界 13.73×  |  L2 13.7323 ↔ 文檔 13.73（rel 1.7e-04）
+[PASS] C.02_amplitude_and.g₄ = 0.39024390243902…  |  L2 0.390244 ↔ 文檔 0.390244（rel 0.0e+00）
+[PASS] C.02_amplitude_and.M_thr = 1.5609756098  |  L2 1.56098 ↔ 文檔 1.56098（rel 2.8e-11）
+[PASS] C.02_amplitude_and.g₃ = 10.8881619512  |  L2 10.8882 ↔ 文檔 10.8882（rel 1.8e-12）
+[PASS] C.02_amplitude_and.1.1707317073  |  L2 1.17073 ↔ 文檔 1.17073（rel 1.5e-11）
+[PASS] C.02_amplitude_and.−0.01552731152116052  |  L2 -0.0155273 ↔ 文檔 0.0155273（rel 1.1e-16）
+[PASS] C.02_amplitude_and.a = −1.543015840805062e−3  |  L2 -0.00154302 ↔ 文檔 0.00154302（rel 1.4e-16）
+[PASS] C.02_amplitude_and.0.304479 fm  |  L2 -0.304479 ↔ 文檔 0.304479（rel 1.1e-06）
+[PASS] C.02_amplitude_and.σ_low = 5.9838490435088e−5  |  L2 5.98385e-05 ↔ 文檔 5.98385e-05（rel 6.0e-15）
+[PASS] C.02_amplitude_and.2.3299852e−26 cm²  |  L2 2.32999e-26 ↔ 文檔 2.32999e-26（rel 1.9e-08）
+[PASS] C.02_amplitude_and.1.2988479 cm²/g  |  L2 1.29885 ↔ 文檔 1.29885（rel 2.6e-08）
+[PASS] C.02_amplitude_and.10.0629631340 MeV  |  L2 10.063 ↔ 文檔 10.063（rel 2.5e-12）
+[PASS] C.02_amplitude_and.0.72133 = 8/√123  |  L2 0.721336 ↔ 文檔 0.72133（rel 7.9e-06）
+[PASS] C.03_channel_surve.衰變通道 2 條  |  L2 2 ↔ 文檔 2（rel 0.0e+00）
+[PASS] C.03_channel_surve.Ωh² = 5.154e−12  |  L2 5.15381e-12 ↔ 文檔 5.154e-12（rel 3.6e-05）
+[PASS] C.03_channel_surve.6.985e−16  |  L2 6.98512e-16 ↔ 文檔 6.985e-16（rel 1.7e-05）
+[PASS] C.03_channel_surve.4.3e−11  |  L2 4.29484e-11 ↔ 文檔 4.3e-11（rel 1.2e-03）
+[PASS] C.03_channel_surve.1.2988 cm²/g  |  L2 1.29885 ↔ 文檔 1.2988（rel 3.7e-05）
+[PASS] C.04_b2_branch.md.整數扇區 Σγ = 90  |  L2 90 ↔ 文檔 90（rel 0.0e+00）
+[PASS] C.04_b2_branch.md.半整數扇區 Σγ = 88  |  L2 88 ↔ 文檔 88（rel 0.0e+00）
+[PASS] C.04_b2_branch.md.176 = 4N_d  |  L2 176 ↔ 文檔 176（rel 0.0e+00）
+[PASS] C.04_b2_branch.md.1.274348686e−3  |  L2 0.00127435 ↔ 文檔 0.00127435（rel 1.3e-11）
+[PASS] C.04_b2_branch.md.y_t = 5842  |  L2 5842.1 ↔ 文檔 5842.1（rel 4.0e-07）
+[PASS] C.04_b2_branch.md.10.0629631 MeV  |  L2 10.063 ↔ 文檔 10.063（rel 3.4e-09）
+[PASS] C.final_result.md.0.39024390243902439024  |  L2 0.390244 ↔ 文檔 0.390244（rel 0.0e+00）
+[PASS] C.final_result.md.1.5609756098  |  L2 1.56098 ↔ 文檔 1.56098（rel 2.8e-11）
+[PASS] C.final_result.md.1.1707317073  |  L2 1.17073 ↔ 文檔 1.17073（rel 1.5e-11）
+[PASS] C.final_result.md.−0.01552731152  |  L2 -0.0155273 ↔ 文檔 0.0155273（rel 7.5e-11）
+[PASS] C.final_result.md.5.98385e−5  |  L2 5.98385e-05 ↔ 文檔 5.98385e-05（rel 1.6e-07）
+[PASS] C.final_result.md.2.32999e−26  |  L2 2.32999e-26 ↔ 文檔 2.32999e-26（rel 2.1e-06）
+[PASS] C.final_result.md.0.304479  |  L2 -0.304479 ↔ 文檔 0.304479（rel 1.1e-06）
+[PASS] C.final_result.md.10.0629631  |  L2 10.063 ↔ 文檔 10.063（rel 3.4e-09）
+[PASS] C.final_result.md.1.3863170633  |  L2 1.38632 ↔ 文檔 1.38632（rel 8.5e-13）
+[PASS] C.final_result.md.13.73×  |  L2 13.7323 ↔ 文檔 13.73（rel 1.7e-04）
+[PASS] C.final_result.md.Σγ = 88（B2 扇區）  |  L2 88 ↔ 文檔 88（rel 0.0e+00）
+[PASS] C.README.md.M_thr = 64/41（字串）  |  L2 '64/41'
+[PASS] C.README.md.a·m_h = −2/(41π)（字串）  |  L2 '-2/(41π)'
+[PASS] C.README.md.10.0629631 MeV  |  L2 10.063 ↔ 文檔 10.063（rel 3.4e-09）
+[PASS] C.README.md.1.3863170633  |  L2 1.38632 ↔ 文檔 1.38632（rel 8.5e-13）
+[PASS] C.README.md.13.73×  |  L2 13.7323 ↔ 文檔 13.73（rel 1.7e-04）
+[PASS] C.SESSION_START.md.M_thr = 64/41（字串）  |  L2 '64/41'
+[PASS] C.SESSION_START.md.a·m_h = −2/(41π)（字串）  |  L2 '-2/(41π)'
+[PASS] C.SESSION_START.md.10.0629631339748326 MeV  |  L2 10.063 ↔ 文檔 10.063（rel 0.0e+00）
+[PASS] C.SESSION_START.md.5.98385e−5  |  L2 5.98385e-05 ↔ 文檔 5.98385e-05（rel 1.6e-07）
+[PASS] C.SESSION_START.md.2.32999e−26  |  L2 2.32999e-26 ↔ 文檔 2.32999e-26（rel 2.1e-06）
+[PASS] C.SESSION_START.md.13.73×  |  L2 13.7323 ↔ 文檔 13.73（rel 1.7e-04）
+[PASS] C.05_audit_verify..g₄ = 24λ_C（16/41）（字串）  |  L2 '16/41'
+[PASS] C.05_audit_verify..M_thr = 64/41（字串）  |  L2 '64/41'
+[PASS] C.05_audit_verify..10.0629631  |  L2 10.063 ↔ 文檔 10.063（rel 3.4e-09）
+[PASS] C.05_audit_verify..88（雙重精確實現）  |  L2 88 ↔ 文檔 88（rel 0.0e+00）
+[PASS] C.05_audit_verify..176  |  L2 176 ↔ 文檔 176（rel 0.0e+00）
+[PASS] C.05_audit_verify..0.005095770779492917  |  L2 0.00509577 ↔ 文檔 0.00509577（rel 1.7e-16）
+[PASS] C.05_audit_verify..0.004871899480351505  |  L2 0.0048719 ↔ 文檔 0.0048719（rel 0.0e+00）
+[PASS] C.05_audit_verify..90.0068…  |  L2 90.0068 ↔ 文檔 90.0068（rel 0.0e+00）
+[PASS] C.05_audit_verify..−7.5747e−5  |  L2 -7.57468e-05 ↔ 文檔 7.5747e-05（rel 2.2e-06）
+[PASS] C.05_audit_verify..1.9219×  |  L2 1.92188 ↔ 文檔 1.9219（rel 1.3e-05）
+[PASS] C.05_audit_verify..−27.9%  |  L2 27.8664 ↔ 文檔 27.9（rel 1.2e-03）
+
+==============================================================================
+§1b 負控制（數值 claim 期望值 ×1.01 必須 FAIL；str claim 期望值末字元改動必須 FAIL）
+==============================================================================
+[PASS] N1 負控制：無零鑑別力 claim（67/67）  |  []
+
+==============================================================================
+§2 逐檔命中率
+==============================================================================
+[PASS] F.docs/01_conventions_and_layer_ledger.md 全命中（11/11）
+[PASS] F.docs/02_amplitude_and_cross_section.md 全命中（12/12）
+[PASS] F.docs/03_channel_survey.md 全命中（5/5）
+[PASS] F.docs/04_b2_branch.md 全命中（6/6）
+[PASS] F.final_result.md 全命中（11/11）
+[PASS] F.README.md 全命中（5/5）
+[PASS] F.SESSION_START.md 全命中（6/6）
+[PASS] F.docs/05_audit_verify.md 全命中（11/11）
+
+==============================================================================
+§3 文檔覆蓋（磁碟 docs/*.md ↔ DOCS_COVERED）
+==============================================================================
+[PASS] E2 無未覆蓋文檔（額外清單須空）  |  額外 = []
+[PASS] E3 無懸空宣告（宣告而未落碟須空）  |  缺 = []
+[PASS] E4 docs/05 有 claims（納入覆蓋分母）  |  11 條
+
+==============================================================================
+§4 匯總
+==============================================================================
+81/81 PASS（L3）
+                                                                        
+[PASS] E2 無未覆蓋文檔（額外清單須空）  |  額外 = []
+[PASS] E3 無懸空宣告（宣告而未落碟須空）  |  缺 = []
+[PASS] E4 docs/05 有 claims（納入覆蓋分母）  |  11 條
+
+==============================================================================
+§4 匯總
+==============================================================================
+檢查項 = 81，FAIL = 0
+81/81 PASS（L3）
+
+寫出: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m28_wfield_selfcoupling_g4/data/l3_doc_crosscheck.json
+寫出: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m28_wfield_selfcoupling_g4/data/run_l3.log
+81/81 PASS（L3）

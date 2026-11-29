@@ -127,3 +127,30 @@ B2 ✅ 模態 44+44 = 88；位移對稱（∂V/∂θ = 0）；y_f 6/9 個 > 1 �
 scripts 00–05：34 + 21 + 24 + 19 + 18 + 21 = 137 checks，全 EXIT 0，兩跑 byte-identical
 verdict = partial（T1 ✅｜T2 🔴｜T3 ✅）｜register：incoming 0
 ```
+
+---
+
+## §七 M31 入站 handoff 附註（append-only，2026-11-28 D7）
+
+```
+① §六「半整數扇區 Σγ = 88」= 88 鏈半整數扇區（n+½, n = 0..43），非 Dirichlet 90 鏈；
+   兩者同值皆精確 ⟹ 值不辨約定，辨約定看 γ₁（0.00509577 vs 0.00487190）
+② 16/41 雙對象：g₄ = 24λ_C（本 M）‖ Ω_DM/Ω_Λ（份額，他處）；本 M 只用前者
+③ λ_B/λ_C = 123(φ⁴−1)/8 = 90.0068… ≠ 90，亦 ≠ 61.5/Ω_Λ^{rational}(41/60) = 90；
+   只與 61.5/Ω_Λ^{alg}(4/(φ⁴−1)) 同值
+   核算：L2 C6／C7；scripts/00 §C 標籤已更正（原括號為文字誤標）
+④ 本附註不改任何原文／數字／結論；只加扇區名與符號歧義警示
+```
+
+
+---
+
+## §八 audit-verify 快照（2026-11-30）
+
+```
+L1 138/138｜L2 17/17｜L3 81/81｜audit 45/45；兩跑 byte-identical
+新建：scripts/l2_independent_verify.py、l3_doc_crosscheck.py、06_audit_verify.py、run_chain.sh
+新報告：docs/05_audit_verify.md
+改正：D-a scripts/00 標籤｜D-b 176 升格 producer｜D-c L2 I5 閉式 2N−2→2N
+狀態不變：partial（T1 ✅／T2 🔴／T3 ✅）
+```

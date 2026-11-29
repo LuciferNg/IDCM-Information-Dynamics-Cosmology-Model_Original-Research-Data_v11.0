@@ -112,3 +112,16 @@ scripts/05_final_audit.py           21/21   data/05_final_audit.json
 docs/01_conventions_and_layer_ledger.md   docs/02_amplitude_and_cross_section.md
 docs/03_channel_survey.md                 docs/04_b2_branch.md
 ```
+
+---
+
+## 八、audit-verify 一輪（2026-11-30）
+
+```
+四數：L1 138/138｜L2 17/17｜L3 81/81｜audit 45/45（兩跑 byte-identical）
+基建：scripts/l2_independent_verify.py、l3_doc_crosscheck.py、06_audit_verify.py、run_chain.sh
+報告：docs/05_audit_verify.md（水位／六項核對／漂移表／傳播表／殘留 P4–P10）
+改正 3 項漂移：D-a scripts/00 標籤（Ω_Λ 兩值）、D-b 176=4N_d 升格 producer、D-c L2 I5 閉式（2N−2→2N）
+Handoff：M31→M28 D6/D7 已套用並回執；M28→M14 §48.5 附註請求（未推送 v10.0：版本閘）
+判詞不變：verdict = partial（T1 ✅／T2 🔴／T3 ✅）
+```

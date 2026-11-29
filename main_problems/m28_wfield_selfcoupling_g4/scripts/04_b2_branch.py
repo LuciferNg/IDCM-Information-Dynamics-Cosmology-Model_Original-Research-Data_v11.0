@@ -117,7 +117,10 @@ chk("D1 整數扇區 k = 1..44：Σγ = 90 EXACT（世界／振幅側）",
     abs(S_int - 90) < mp.mpf('1e-45'), "%s" % mp.nstr(S_int, 12))
 chk("D2 半整數扇區 n+½（n = 0..43）：Σγ = 88 EXACT（觀測／相位側）",
     abs(S_half - 88) < mp.mpf('1e-45'), "%s" % mp.nstr(S_half, 12))
-chk("D3 ★ 90/88 可在【同一 /88 鏈】實現（整數 vs 半整數），非兩條不同鏈",
+S_half_full = sum(4 * mp.sin(mp.pi * (n + mp.mpf('0.5')) / 88) ** 2 for n in range(88))
+chk("D2b 全半整數集 n = 0..87 之和 = 176 = 4N_d（dps 50）",
+    abs(S_half_full - 176) < mp.mpf('1e-40'), "%s" % mp.nstr(S_half_full, 12))
+chk("D3 ★ 90/88 可在【同一（88 鏈）】實現（整數 vs 半整數），非兩條不同鏈",
     abs(S_int - 90) < mp.mpf('1e-45') and abs(S_half - 88) < mp.mpf('1e-45'),
     "整數 %s｜半整數 %s" % (mp.nstr(S_int, 8), mp.nstr(S_half, 8)))
 g_half_min = 4 * mp.sin(mp.pi * mp.mpf('0.5') / 88) ** 2

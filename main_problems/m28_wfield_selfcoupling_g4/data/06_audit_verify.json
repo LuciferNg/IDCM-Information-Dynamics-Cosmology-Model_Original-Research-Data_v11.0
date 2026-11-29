@@ -1,0 +1,57 @@
+{
+ "skip_list": [
+  "06_audit_verify.py",
+  "l2_independent_verify.py",
+  "l3_doc_crosscheck.py"
+ ],
+ "declared": {
+  "L1": [
+   "00_repro_gate.py",
+   "01_mdelta_provenance.py",
+   "02_amplitude_sigma.py",
+   "03_channels.py",
+   "04_b2_branch.py",
+   "05_final_audit.py"
+  ],
+  "L2": "l2_independent_verify.py",
+  "L3": "l3_doc_crosscheck.py"
+ },
+ "tally": {
+  "00_repro_gate.json": [
+   34,
+   0
+  ],
+  "01_mdelta_provenance.json": [
+   21,
+   0
+  ],
+  "02_amplitude_sigma.json": [
+   24,
+   0
+  ],
+  "03_channels.json": [
+   19,
+   0
+  ],
+  "04_b2_branch.json": [
+   19,
+   0
+  ],
+  "05_final_audit.json": [
+   21,
+   0
+  ],
+  "l2_independent_verify.json": [
+   17,
+   0
+  ],
+  "l3_doc_crosscheck.json": [
+   81,
+   0
+  ]
+ },
+ "pass": 45,
+ "fail": 0,
+ "checks": 45,
+ "verdict": "audit 45/45"
+}

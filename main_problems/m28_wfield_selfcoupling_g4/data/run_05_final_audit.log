@@ -27,14 +27,17 @@ M28 scripts/05 — 收尾獨立審計（獨立重算 + 對帳）
   01_mdelta_provenance.json    pass=21 fail=0 checks=21
   02_amplitude_sigma.json      pass=24 fail=0 checks=24
   03_channels.json             pass=19 fail=0 checks=19
-  04_b2_branch.json            pass=18 fail=0 checks=18
-  ✅ D1 四份 data 之 fail 全為 0（5 份）                                    {'00_repro_gate.json': (34, 0, 34), '01_mdelta_provenance.json': (21, 0, 21), '02_amplitude_sigma.json': (24, 0, 24), '03_channels.json': (19, 0, 19), '04_b2_branch.json': (18, 0, 18)}
-  ✅ D2 累計 check 數 = 116（scripts/00–04，排除 05 自指）                    Σ pass = 116
-  ✅ D3 logs 齊備（6 份，對應 00–04）                                       ['run_00_repro_gate.log', 'run_01_mdelta_provenance.log', 'run_02_amplitude_sigma.log', 'run_03_channels.log', 'run_04_b2_branch.log', 'run_05_final_audit.log']
+  04_b2_branch.json            pass=19 fail=0 checks=19
+  ✅ D1 四份 data 之 fail 全為 0（5 份）                                    {'00_repro_gate.json': (34, 0, 34), '01_mdelta_provenance.json': (21, 0, 21), '02_amplitude_sigma.json': (24, 0, 24), '03_channels.json': (19, 0, 19), '04_b2_branch.json': (19, 0, 19)}
+  ✅ D2 累計 check 數 = 117（scripts/00–04，排除 05 自指）                    Σ pass = 117
+  ✅ D3 logs 齊備（7 份，對應 00–04）                                       ['run_00_repro_gate.log', 'run_01_mdelta_provenance.log', 'run_02_amplitude_sigma.log', 'run_03_channels.log', 'run_04_b2_branch.log', 'run_05_final_audit.log', 'run_06_audit.log']
 
 §E 檔案與計數自查
-  ✅ E1 docs 存在（4 份）                                                ['01_conventions_and_layer_ledger.md', '02_amplitude_and_cross_section.md', '03_channel_survey.md', '04_b2_branch.md']
+  ✅ E1 docs 存在（5 份）                                                ['01_conventions_and_layer_ledger.md', '02_amplitude_and_cross_section.md', '03_channel_survey.md', '04_b2_branch.md', '05_audit_verify.md']
   ✅ E2 final_result.md 存在                                          root
   ✅ E3 register 記錄之 pid = M28（由檔案 header 核）                        header
   ✅ E4 本 script 自身 check 數 = 20（機械計數 > 0）                          自查
   ◆ E5 版本閘：v11.0/M28 未寫入任何 v10.0 檔案                                scope root = m28 目錄（gate 已 BLOCK 驗證）
+
+====================================================================================
+RESULT: 21/21 PASS

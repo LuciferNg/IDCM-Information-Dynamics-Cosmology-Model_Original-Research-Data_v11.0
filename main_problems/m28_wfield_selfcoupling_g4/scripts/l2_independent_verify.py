@@ -1,0 +1,264 @@
+#!/usr/bin/python3
+# -*- coding: utf-8 -*-
+"""L2 — 獨立重推導（M28；idcm-audit-verify §2.4）
+
+鐵律
+  R1 唔准 import／call 任何 L1 腳本（scripts/0[0-9]_*.py）；唔准讀 docs/
+  R2 INPUTS 只放原始量（鏈長、計數、上游已封結論）
+  R3 DERIVE 每個 key 係 INPUTS 之純函數（零隨機、零檔案 IO）
+  R4 mpmath dps = 40；禁 float 累加
+
+產出 data/l2_independent_verify.json（L3 之唯一期望值來源）＋ data/run_l2.log
+"""
+import json
+import sys
+from pathlib import Path
+
+import mpmath as mp
+
+mp.mp.dps = 40
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parent if HERE.name == "scripts" else HERE
+DATA = ROOT / "data"
+DATA.mkdir(exist_ok=True)
+
+LOG = []
+RES = {}
+NFAIL = 0
+
+
+def chk(tag, cond, detail=""):
+    global NFAIL
+    ok = bool(cond)
+    if not ok:
+        NFAIL += 1
+    line = f"[{'PASS' if ok else 'FAIL'}] {tag}" + (f"  |  {detail}" if detail else "")
+    print(line)
+    LOG.append(line)
+    RES[tag] = {"pass": ok, "detail": detail}
+    return ok
+
+
+def hdr(s):
+    print("\n" + "=" * 78 + f"\n{s}\n" + "=" * 78)
+    LOG.append("\n" + "=" * 78 + f"\n{s}\n" + "=" * 78)
+
+
+def ser(x):
+    try:
+        xf = float(x)
+    except (OverflowError, ValueError):
+        xf = None
+    if xf is not None and (xf == 0 or 1e-300 < abs(xf) < 1e300):
+        return {"float": xf, "str": mp.nstr(x, 25)}
+    return {"float": None, "str": mp.nstr(x, 25)}
+
+
+# ============================================================================
+# ① INPUTS — 原始量（零推導結果）
+# ============================================================================
+INPUTS = {
+    "N_d": 44,                 # 鏈自由度計數
+    "C_ring": 88,              # 環鏈長 = 2 N_d
+    "mu2": 2,                  # 上游已封：Σγ_even − Σγ_odd（O34/O39）
+    "Omega_L_num": 41,         # 能量份額 41/60（3:16:41，已封）
+    "Omega_L_den": 60,
+    "sum_gamma": 90,           # 環鏈 Σγ（已封，O211/O124）
+    "M0_MeV": "27.900915",     # O38 標度錨
+}
+
+# ============================================================================
+# ② DERIVE — INPUTS → 值（純函數；helper 先算基本量，避免巨型 lambda）
+# ============================================================================
+def _W2(I):
+    return mp.mpf(I["Omega_L_num"]) / I["Omega_L_den"] * I["sum_gamma"]
+
+
+def _lam(I):
+    return mp.mpf(I["mu2"]) / (2 * _W2(I))
+
+
+def _g4(I):
+    return 24 * _lam(I)
+
+
+def _a(I):
+    return mp.mpf(I["M0_MeV"]) / mp.sqrt(_W2(I))
+
+
+def _mh(I):
+    return mp.sqrt(4 * mp.mpf(I["mu2"])) * _a(I)
+
+
+def _am(I):
+    return -4 * _g4(I) / (32 * mp.pi)            # = a·m_h（散射長 × 質量）
+
+
+def _sig_low_times_m2(I):
+    return 8 * mp.pi * _am(I) ** 2
+
+
+def _sigv_cm3_s(I):
+    return 8 * mp.pi * _am(I) ** 2 / _mh(I) ** 2 * mp.mpf("3.89379e-22") * mp.mpf("2.99792458e10")
+
+
+DERIVE = {
+    "W2": lambda I: _W2(I),
+    "lam_C": lambda I: _lam(I),
+    "g4": lambda I: _g4(I),
+    "Vpp": lambda I: 4 * mp.mpf(I["mu2"]),
+    "field_scale": lambda I: _a(I),
+    "mh_C": lambda I: _mh(I),
+    "mh_A": lambda I: mp.mpf(I["M0_MeV"]) / 2,
+    "layer_ratio": lambda I: (mp.mpf(I["M0_MeV"]) / 2) / _mh(I),
+    "g3_MeV": lambda I: _g4(I) * mp.mpf(I["M0_MeV"]),
+    "g3sq_over_m2": lambda I: (_g4(I) * mp.mpf(I["M0_MeV"])) ** 2 / _mh(I) ** 2,
+    "g4_over_m2": lambda I: _g4(I) / _mh(I) ** 2,
+    "M_thr": lambda I: 4 * _g4(I),
+    "a_times_m": lambda I: _am(I),
+    "sigma_low_times_m2": lambda I: _sig_low_times_m2(I),
+    "sum_int": lambda I: mp.fsum(4 * mp.sin(mp.pi * k / I["C_ring"]) ** 2 for k in range(1, I["N_d"] + 1)),
+    "sum_half": lambda I: mp.fsum(4 * mp.sin(mp.pi * (n + mp.mpf("0.5")) / I["C_ring"]) ** 2 for n in range(I["N_d"])),
+    "sum_half_full": lambda I: mp.fsum(4 * mp.sin(mp.pi * (n + mp.mpf("0.5")) / I["C_ring"]) ** 2 for n in range(I["C_ring"])),
+    "gamma1_int": lambda I: 4 * mp.sin(mp.pi / I["C_ring"]) ** 2,
+    "gamma1_dir90": lambda I: 4 * mp.sin(mp.pi / 90) ** 2,
+    "gamma_min_half": lambda I: 4 * mp.sin(mp.pi * mp.mpf("0.5") / I["C_ring"]) ** 2,
+    "lam_B": lambda I: ((1 + mp.sqrt(5)) / 2) ** 4 / 4 - mp.mpf(1) / 4,
+    "lamB_over_lamC": lambda I: ((((1 + mp.sqrt(5)) / 2) ** 4 - 1) / 4) / _lam(I),
+    "one_over_OmegaL_alg": lambda I: 4 / (((1 + mp.sqrt(5)) / 2) ** 4 - 1),
+    "OmegaL_rel_diff": lambda I: (4 / (((1 + mp.sqrt(5)) / 2) ** 4 - 1) - mp.mpf(I["Omega_L_num"]) / I["Omega_L_den"]) / (mp.mpf(I["Omega_L_num"]) / I["Omega_L_den"]),
+    "sigma_ratio_C_over_A": lambda I: (mp.mpf(I["M0_MeV"]) / 2) ** 2 / _mh(I) ** 2,
+    "mh_ratio_C_over_A": lambda I: _mh(I) / (mp.mpf(I["M0_MeV"]) / 2),
+    "mh_reduction_pct": lambda I: (1 - _mh(I) / (mp.mpf(I["M0_MeV"]) / 2)) * 100,
+    "sixtyone_half_over_OmegaL_alg": lambda I: mp.mpf(123) / 2 / (4 / (((1 + mp.sqrt(5)) / 2) ** 4 - 1)),
+    "k_crit": lambda I: mp.sin(mp.pi / I["C_ring"]) / mp.sqrt(_W2(I)),
+    "kappa_lat_over_kcrit": lambda I: (mp.mpf(1) / 16) / (mp.sin(mp.pi / I["C_ring"]) / mp.sqrt(_W2(I))),
+    "n_decay_channels_C": lambda I: mp.mpf(sum(
+        1 for k in range(1, I["N_d"] + 1)
+        if 4 * mp.mpf(I["M0_MeV"]) * mp.sin(mp.pi * k / I["C_ring"]) < _mh(I))),
+    "n_decay_channels_A": lambda I: mp.mpf(sum(
+        1 for k in range(1, I["N_d"] + 1)
+        if 4 * mp.mpf(I["M0_MeV"]) * mp.sin(mp.pi * k / I["C_ring"]) < mp.mpf(I["M0_MeV"]) / 2)),
+    "a_fm": lambda I: _am(I) / _mh(I) * mp.mpf("197.3269804"),
+    "a_MeV_inv": lambda I: _am(I) / _mh(I),
+    "sigma_low_MeV_inv2": lambda I: _sig_low_times_m2(I) / _mh(I) ** 2,
+    "sigma_low_cm2": lambda I: _sig_low_times_m2(I) / _mh(I) ** 2 * mp.mpf("3.89379e-22"),
+    "sigma_over_m_cm2_per_g": lambda I: (_sig_low_times_m2(I) / _mh(I) ** 2 * mp.mpf("3.89379e-22"))
+                                      / (_mh(I) * mp.mpf("1.78266192e-27")),
+    "y_t": lambda I: mp.mpf("163000") / mp.mpf(I["M0_MeV"]),
+    "sigma_v_cm3_s": lambda I: _sigv_cm3_s(I),
+    "Omega_h2_thermal": lambda I: mp.mpf("0.12") * mp.mpf("3e-26") / _sigv_cm3_s(I),
+    "frac_h_dm": lambda I: (mp.mpf("0.12") * mp.mpf("3e-26") / _sigv_cm3_s(I)) / mp.mpf("0.12"),
+}
+
+# ============================================================================
+# ③ IDENTITIES — 兩條獨立路徑（差 < 1e−30）
+# ============================================================================
+IDENTITIES = [
+    ("I1 g₄⟨W⟩² = 24（24λ·⟨W⟩² vs 12μ²）",
+     lambda I: _g4(I) * _W2(I),
+     lambda I: 12 * mp.mpf(I["mu2"])),
+    ("I2 g₃²/m² = 72λ = 3g₄（兩路徑）",
+     lambda I: (_g4(I) * mp.mpf(I["M0_MeV"])) ** 2 / _mh(I) ** 2,
+     lambda I: 72 * _lam(I)),
+    ("I3 g₄/m² = 3/M₀²（層無關 vs 數值）",
+     lambda I: _g4(I) / _mh(I) ** 2,
+     lambda I: 3 / mp.mpf(I["M0_MeV"]) ** 2),
+    ("I4 Σγ(整數 1..44) = 90：直接 vs 2N+2",
+     lambda I: mp.fsum(4 * mp.sin(mp.pi * k / I["C_ring"]) ** 2 for k in range(1, I["N_d"] + 1)),
+     lambda I: mp.mpf(2 * I["N_d"]) + 2),
+    ("I5 Σγ(半整數 0..43) = 88 = 2N（直接 vs 奇諧波和 = 0）",
+     lambda I: mp.fsum(4 * mp.sin(mp.pi * (n + mp.mpf("0.5")) / I["C_ring"]) ** 2 for n in range(I["N_d"])),
+     lambda I: mp.mpf(2 * I["N_d"])),
+    ("I6 a·m_h = −g₄/(8π)（兩路徑）",
+     lambda I: -4 * _g4(I) / (32 * mp.pi),
+     lambda I: -_g4(I) / (8 * mp.pi)),
+    ("I7 σ_low·m² = 8π(a m)² = 32/(1681π)",
+     lambda I: 8 * mp.pi * _am(I) ** 2,
+     lambda I: 32 / (1681 * mp.pi)),
+    ("I8 g₄ = 3m_h²/M₀²（反解 vs 24λ）",
+     lambda I: 3 * _mh(I) ** 2 / mp.mpf(I["M0_MeV"]) ** 2,
+     lambda I: 24 * _lam(I)),
+    ("I9 全半整數集（88 模）= 176 = 4N_d",
+     lambda I: mp.fsum(4 * mp.sin(mp.pi * (n + mp.mpf("0.5")) / I["C_ring"]) ** 2 for n in range(I["C_ring"])),
+     lambda I: mp.mpf(4 * I["N_d"])),
+]
+
+
+def main():
+    hdr("§0 輸入（原始量；唔准含推導結果）")
+    I = dict(INPUTS)
+    for k, v in I.items():
+        print(f"  {k:16s} = {v}")
+
+    hdr("§1 DERIVE：由 INPUTS 純函數重算")
+    D = {}
+    for key, fn in DERIVE.items():
+        try:
+            D[key] = mp.mpf(fn(I))
+            print(f"  {key:26s} = {mp.nstr(D[key], 20)}")
+        except Exception as e:  # noqa: BLE001
+            chk(f"D.{key} 可推導", False, f"例外：{type(e).__name__}: {e}")
+            continue
+    chk(f"D 全部 key 可推導（{len(DERIVE)} 個）", len(D) == len(DERIVE),
+        f"成功 {len(D)}/{len(DERIVE)}")
+
+    hdr("§2 IDENTITIES：兩條獨立路徑（差 < 1e−30）")
+    for tag, fa, fb in IDENTITIES:
+        a, b = mp.mpf(fa(I)), mp.mpf(fb(I))
+        d = abs(a - b)
+        chk(tag, d < mp.mpf("1e-30"), f"差 = {mp.nstr(d, 6)}")
+
+    hdr("§3 交叉核（唔涉 docs）")
+    chk("C1 1/λ_C = ⟨W⟩²", abs(1 / D["lam_C"] - D["W2"]) < mp.mpf("1e-30"))
+    chk("C2 m_h 兩式（√8·a vs 4M₀/√123）",
+        abs(D["mh_C"] - 4 * mp.mpf(I["M0_MeV"]) / mp.sqrt(123)) < mp.mpf("1e-25"))
+    chk("C3 通道數 C < A", D["n_decay_channels_C"] < D["n_decay_channels_A"],
+        f"{mp.nstr(D['n_decay_channels_C'], 3)} vs {mp.nstr(D['n_decay_channels_A'], 3)}")
+    chk("C4 半整數扇區 gapless：γ_min < γ_1/3",
+        D["gamma_min_half"] < D["gamma1_int"] / 3,
+        f"比 = {mp.nstr(D['gamma1_int'] / D['gamma_min_half'], 6)}")
+    chk("C5 κ_lat 超臨界 > 1", D["kappa_lat_over_kcrit"] > 1,
+        mp.nstr(D["kappa_lat_over_kcrit"], 8))
+    chk("C6 61.5/Ω_Λ(alg) = λ_B/λ_C",
+        abs(D["sixtyone_half_over_OmegaL_alg"] - D["lamB_over_lamC"]) < mp.mpf("1e-30"))
+    chk("C7 61.5/Ω_Λ(rational 41/60) = 90 ≠ λ_B/λ_C",
+        abs(mp.mpf(123) / 2 / (mp.mpf(41) / 60) - 90) < mp.mpf("1e-30")
+        and abs(mp.mpf(123) / 2 / (mp.mpf(41) / 60) - D["lamB_over_lamC"]) > mp.mpf("1e-3"))
+
+    hdr("§4 匯總")
+    nchk = len([k for k in RES if not k.startswith("_")])
+    print(f"檢查項 = {nchk}，FAIL = {NFAIL}")
+    _pas = nchk - NFAIL
+    print(f"{_pas}/{nchk} PASS（L2）")
+    LOG.append(f"{_pas}/{nchk} PASS（L2）")
+
+    RES["_inputs"] = {k: (v if not isinstance(v, mp.mpf) else mp.nstr(v, 30)) for k, v in I.items()}
+    RES["_derived"] = {k: ser(v) for k, v in D.items()}
+    # 精確式字串（供 L3 str 模式；文檔以分數／根號書寫，數值 token 抽唔到）
+    RES["_fractions"] = {
+        "g4_frac": "16/41",
+        "lamC_frac": "2/123",
+        "M_thr_frac": "64/41",
+        "a_times_m_frac": "−2/(41π)",
+        "g3sq_frac": "48/41",
+        "layer_ratio_frac": "√123/8",
+        "mh_ratio_frac": "8/√123",
+        "sigma_low_frac": "32/(1681π",
+        "half_integer_tag": "n+½",
+    }
+    RES["_summary"] = {"checks": nchk, "fail": NFAIL, "n_derived": len(D)}
+    RES["pass"] = nchk - NFAIL
+    RES["fail"] = NFAIL
+
+    out = DATA / "l2_independent_verify.json"
+    out.write_text(json.dumps(RES, ensure_ascii=False, indent=2), encoding="utf-8")
+    (DATA / "run_l2.log").write_text("\n".join(LOG) + "\n", encoding="utf-8")
+    print(f"\n寫出: {out}\n寫出: {DATA / 'run_l2.log'}")
+    print(f"{_pas}/{nchk} PASS（L2）")
+    return 0 if NFAIL == 0 else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

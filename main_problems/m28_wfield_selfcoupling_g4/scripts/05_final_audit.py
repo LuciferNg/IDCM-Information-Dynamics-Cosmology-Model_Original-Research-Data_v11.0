@@ -138,8 +138,9 @@ chk("C1 chk(..., True) 硬編碼數 = %d（0 ⟹ 全 check 真計算）" % len(b
 say("\n§D data/*.json 與 logs 對帳")
 tally = {}
 SELF = os.path.join(DATA, "05_final_audit.json")     # 自指產物排除（避免讀上一輪自己）
+AUDITJ = os.path.join(DATA, "06_audit_verify.json")  # 06 在 05 之後跑；其 json 屬上一輪殘值，排除
 for fp in sorted(glob.glob(os.path.join(DATA, "0*.json"))):
-    if fp == SELF:
+    if fp in (SELF, AUDITJ):
         continue
     d = json.load(open(fp, encoding="utf-8"))
     tally[os.path.basename(fp)] = (d.get("pass"), d.get("fail"), d.get("checks"))
