@@ -1,0 +1,116 @@
+{
+ "table": {
+  "60": {
+   "S": 30,
+   "three_sums": 4960,
+   "float_groups_multi": 631,
+   "q3_classes": 631,
+   "pairs6": 5912,
+   "q3_over_S": 21.033333333333335,
+   "high_pairs": 2
+  },
+  "88": {
+   "S": 44,
+   "three_sums": 15180,
+   "float_groups_multi": 44,
+   "q3_classes": 44,
+   "pairs6": 10164,
+   "q3_over_S": 1.0,
+   "high_pairs": 0
+  },
+  "90": {
+   "S": 45,
+   "three_sums": 16215,
+   "float_groups_multi": 1499,
+   "q3_classes": 1499,
+   "pairs6": 13004,
+   "q3_over_S": 33.31111111111111,
+   "high_pairs": 56
+  },
+  "108": {
+   "S": 54,
+   "three_sums": 27720,
+   "float_groups_multi": 1404,
+   "q3_classes": 1404,
+   "pairs6": 24555,
+   "q3_over_S": 26.0,
+   "high_pairs": 2
+  },
+  "120": {
+   "S": 60,
+   "three_sums": 37820,
+   "float_groups_multi": 2431,
+   "q3_classes": 2431,
+   "pairs6": 35962,
+   "q3_over_S": 40.516666666666666,
+   "high_pairs": 64
+  },
+  "132": {
+   "S": 66,
+   "three_sums": 50116,
+   "float_groups_multi": 2132,
+   "q3_classes": 2132,
+   "pairs6": 43465,
+   "q3_over_S": 32.303030303030305,
+   "high_pairs": 1
+  },
+  "176": {
+   "S": 88,
+   "three_sums": 117480,
+   "float_groups_multi": 88,
+   "q3_classes": 88,
+   "pairs6": 83248,
+   "q3_over_S": 1.0,
+   "high_pairs": 0
+  },
+  "180": {
+   "S": 90,
+   "three_sums": 125580,
+   "float_groups_multi": 5131,
+   "q3_classes": 5131,
+   "pairs6": 110062,
+   "q3_over_S": 57.01111111111111,
+   "high_pairs": 17
+  },
+  "210": {
+   "S": 105,
+   "three_sums": 198485,
+   "float_groups_multi": 7475,
+   "q3_classes": 7475,
+   "pairs6": 150371,
+   "q3_over_S": 71.19047619047619,
+   "high_pairs": 38
+  },
+  "240": {
+   "S": 120,
+   "three_sums": 295240,
+   "float_groups_multi": 8731,
+   "q3_classes": 8731,
+   "pairs6": 248462,
+   "q3_over_S": 72.75833333333334,
+   "high_pairs": 3
+  }
+ },
+ "gates": [
+  {
+   "name": "M1 3 和分組覆核無矛盾（每鏈 classes ≤ float 多元素組數 × 成員數）",
+   "kind": "machine",
+   "pass": true,
+   "detail": "{88: (44, 44), 90: (1499, 1499), 120: (2431, 2431)}"
+  },
+  {
+   "name": "Q1 相關：ρ(Q3/|S|, 高支撐率) ≥ 0.60",
+   "kind": "prediction",
+   "pass": false,
+   "detail": "ρ=+0.5610"
+  },
+  {
+   "name": "Q2 分離：m90／m120／m210 之 Q3/|S| > 1.5 × 中位數",
+   "kind": "prediction",
+   "pass": false,
+   "detail": "中位數 33.311｜{90: 33.311, 120: 40.517, 210: 71.19}"
+  }
+ ],
+ "spearman": 0.5609756097560976,
+ "gate_fail": 0
+}

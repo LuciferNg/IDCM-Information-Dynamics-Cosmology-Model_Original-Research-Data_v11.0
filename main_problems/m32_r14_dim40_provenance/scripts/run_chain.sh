@@ -45,6 +45,7 @@ run 21 scripts/21_full_valueset_delta.py
 run 22 scripts/22_parity_law_blind.py
 run 23 scripts/23_channel_attribution.py
 run 24 scripts/24_involution_merges.py
+run 25 scripts/25_six_term_density.py
 echo "# chain_fail=$fail" >> "$out"
 cat "$out"
 exit "$fail"
