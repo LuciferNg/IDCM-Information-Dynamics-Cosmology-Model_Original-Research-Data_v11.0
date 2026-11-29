@@ -1,0 +1,76 @@
+{
+ "G1_dichotomy": {
+  "sols": [
+   [
+    1,
+    1,
+    1
+   ],
+   [
+    3
+   ]
+  ],
+  "degree_set": [
+   1,
+   3,
+   3,
+   4,
+   5
+  ]
+ },
+ "G2_action_selection": {
+  "n_sets_44": 482625,
+  "n_sets_1496": "2097470981747593913735409047377068320658183994",
+  "bits_44": 18.880543,
+  "bits_1496": 150.555415,
+  "idx_count": {
+   "60": 1,
+   "30": 15,
+   "20": 10,
+   "15": 5,
+   "12": 6,
+   "10": 10,
+   "6": 6,
+   "5": 5,
+   "1": 1
+  }
+ },
+ "G3_group_rigidity": {
+  "A₅": {
+   "group": "A₅",
+   "order": 60,
+   "n_classes": 5,
+   "simple": true,
+   "n_subgroups_2gen": 59,
+   "min_conj": 5,
+   "bits": 2.321928,
+   "enum": "full-2gen"
+  },
+  "A₆": {
+   "group": "A₆",
+   "order": 360,
+   "n_classes": 7,
+   "simple": true,
+   "min_conj": null,
+   "bits": 1.0,
+   "enum": "skipped(成本)；簡單群理論地板 = 1 bit"
+  },
+  "PSL(2,7)": {
+   "group": "PSL(2,7)",
+   "order": 168,
+   "n_classes": 6,
+   "simple": true,
+   "n_subgroups_2gen": 179,
+   "min_conj": 7,
+   "bits": 2.807355,
+   "enum": "full-2gen"
+  },
+  "S₅ 對照": {
+   "order": 120,
+   "simple": false,
+   "normal_A5": true,
+   "canonical_bits": 1,
+   "assignment_bits": 16.278014
+  }
+ }
+}
