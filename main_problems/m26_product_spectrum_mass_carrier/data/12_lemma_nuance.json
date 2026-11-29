@@ -1,0 +1,41 @@
+{
+ "script": "12_lemma_and_nuance_audit.py",
+ "sha256": "e9181858fc1cb24defdc31591798be8a427073fcde1ceb12db1e2944d4b19c39",
+ "A5": {
+  "order": 60,
+  "classes": 5,
+  "kstar": 4,
+  "min_conj_subgroup": 5,
+  "floor_bits": "2.3219281",
+  "n_subgroups": 57,
+  "conj_counts": [
+   5,
+   6,
+   10,
+   15
+  ]
+ },
+ "A6": {
+  "order": 360,
+  "classes": 7,
+  "kstar": 5,
+  "bound": 6
+ },
+ "PSL27": {
+  "order": 168,
+  "classes": 6,
+  "kstar": 5,
+  "bound": 6
+ },
+ "S5": {
+  "order": 120,
+  "conj_A5": 1
+ },
+ "M30_nuance": {
+  "R": "3.99872565131398338",
+  "log_R_T": "34.2919374219103",
+  "frac_R": "0.2919374219",
+  "log_4_T": "34.28405546530522",
+  "frac_4": "0.2840554653"
+ }
+}
