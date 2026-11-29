@@ -1,0 +1,53 @@
+{
+ "table": {
+  "88": {
+   "S": 44,
+   "identity_worst": 1.7763568394002505e-15,
+   "abs_delta_min": 4.794551715647799e-07,
+   "abs_delta_median": 3.9797362380689094e-05,
+   "abs_delta_max": 0.02038308311797188,
+   "zero_count": 0
+  },
+  "90": {
+   "S": 45,
+   "identity_worst": 1.7763568394002505e-15,
+   "abs_delta_min": 6.561884892786196e-06,
+   "abs_delta_median": 2.9808144521581426e-05,
+   "abs_delta_max": 0.01948759792140642,
+   "zero_count": 0
+  },
+  "120": {
+   "S": 60,
+   "identity_worst": 1.7763568394002505e-15,
+   "abs_delta_min": 7.197162472660779e-07,
+   "abs_delta_median": 7.2839019997772425e-06,
+   "abs_delta_max": 0.010963721963409334,
+   "zero_count": 0
+  },
+  "180": {
+   "S": 90,
+   "identity_worst": 1.5543122344752192e-15,
+   "abs_delta_min": 2.6870094149700208e-08,
+   "abs_delta_median": 1.3069361177731054e-06,
+   "abs_delta_max": 0.004873383847233903,
+   "zero_count": 0
+  },
+  "240": {
+   "S": 120,
+   "identity_worst": 1.7763568394002505e-15,
+   "abs_delta_min": 2.6896914695484497e-08,
+   "abs_delta_median": 4.507498549966016e-07,
+   "abs_delta_max": 0.002741400195541921,
+   "zero_count": 0
+  }
+ },
+ "gates": [
+  {
+   "name": "M1 恆等逐 n 成立（最大偏差 ≤ 1e−9，全鏈）",
+   "kind": "machine",
+   "pass": true,
+   "detail": "1.776e-15"
+  }
+ ],
+ "gate_fail": 0
+}
