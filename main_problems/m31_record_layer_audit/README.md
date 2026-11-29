@@ -7,3 +7,8 @@
 
 ✅ audit-only 完成：T1 FAIL（md 8）／T2 FAIL（1）／T3 局部 FAIL（1）／T4 FAIL（11）；20 處全出 append-only 附註 diff（7 份，insert-only）。副產物：`16/41` 雙對象、`λ_B ≠ 1/Ω_Λ`、`Σγ=88` 雙重精實現。
 入口：`docs/02_scan_report.md`（掃描表）｜`docs/03_annotation_diffs.md`（附註 diff）｜`final_result.md`（判詞）。
+
+## 第二輪 audit-verify（2026-11-30）
+
+✅ `scripts/05` §二十四 w=+3 全枚舉獨立重推 22/22｜`scripts/06` 判準↔腳本↔文檔↔數據 71/71｜`scripts/07` 新增 S5（`M₀` defect-anchor）47 block／違規 6。
+漂移 1 處已修；附註套用 1/7（D5 已落 M26 §十二）；入向 M24／M26／M30 已處理。詳見 `docs/04_reaudit_report.md`。

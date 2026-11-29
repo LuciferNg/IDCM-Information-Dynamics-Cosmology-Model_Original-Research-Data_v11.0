@@ -106,12 +106,12 @@ T3 = 局部 FAIL
 ### 4.2 block 統計
 
 ```
-md 187 block：單族 176（FAM_C）｜≥2 族 11（已標層 7／FLAG 4）
+md 187 block：單族 179（176 single-fam ＋ 3 FLAG-shared）｜≥2 族 8（7 已標層 ＋ 1 FLAG）
 script 125 block：FLAG-shared 4（全為 m28 §B/§C 已標層帳／m14 probe docstring）
 artifact 47 block：FLAG-shared 2（m28 §C 三層帳 log，已標層名）
 無 λ 上下文命中 193 行（純幾何／巧合命中，不計）；`16/41` 非 λ 物件 6 行（Ω 份額／格點，另列）
 ```
-≥2 族之 11 block 之 FLAG 4 逐一裁定：**違規 1**（`docs/49:2290–2297`）、false-positive 1（m12 README 大表）、not-violation 2。
+FLAG 4 逐一裁定：**違規 1**（`docs/49:2290–2297`，三族 §48.2）、false-positive 1（m12 README 大表）、not-violation 2（`docs/49:2279–2286` §48.1、M28 `01:56–63` §三 前置表——兩者 16/41 皆自耦合值，Ω_Λ 只作 λ_C 之輸入）。
 
 ### 4.3 ★ 三項精確結構事實（`scripts/02` A4–A11、B1）
 

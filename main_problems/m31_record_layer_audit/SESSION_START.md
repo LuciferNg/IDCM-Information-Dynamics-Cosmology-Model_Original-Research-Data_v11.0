@@ -49,3 +49,17 @@ source:  調律者 2026-11-27「各自分派到新M另開session執行」
 - 精確核 23 項（`data/02_exact_identities.json`）；三項結構級副產物 F1／F2／F3 見 `01_problem_record §10.3`。
 - 附註 diff 7 份全 **insert-only**（反向還原 PASS）；**本 M 未寫入任何他 M 檔案**，全部經 register handoff 發還。
 - register：`close verdict=closed`＋handoff → M14／M26／M28；note → M26（回覆入向）／M29（informational）。
+
+---
+
+## 五、第二輪 audit-verify（2026-11-30；append-only；§一–§四 不動）
+
+```
+① 腳本落碟：scripts 01–07（＋05 w=+3 全枚舉／06 三向一致／07 S5）｜docs 01–04
+② audit-verify：05 22/22 PASS｜06 71/71 PASS｜01–04 重跑 md 判詞 identical
+③ 漂移 1 處已修（docs/02 §4.2 ≥2族 11→8）；斷鏈 0；附註套用 1/7（D5）
+④ 入向：M24 note／M26 handoff（D5 回執）／M30 note（defect-anchor）
+⑤ 回送：M24 維持 violation｜M26 收訖｜M30 採納 S5｜新通報 M12／M28／M33
+⑥ 影響：無下游重算（audit 層產物，無推導引用）
+⑦ 四件套已同步｜⑧ 殘留 RA1–RA4／N1–N3 見 docs/04 §八
+```

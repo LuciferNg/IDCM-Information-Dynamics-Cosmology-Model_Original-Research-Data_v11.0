@@ -1,0 +1,81 @@
+[PASS] A 判準 token `32\.9260` ∈ scripts/01  32\.9260
+[PASS] A 判準 token `0\.329260` ∈ scripts/01  0\.329260
+[PASS] A 判準 token `19[,\s]?242[,\s]?720` ∈ scripts/01  19[,\s]?242[,\s]?720
+[PASS] A 判準 token `0\.0278356689423883` ∈ scripts/01  0\.0278356689423883
+[PASS] A 判準 token `1162\s*/\s*41745` ∈ scripts/01  1162\s*/\s*41745
+[PASS] A 標註詞 `路徑層` ∈ scripts/01  路徑層
+[PASS] A 標註詞 `路徑加權` ∈ scripts/01  路徑加權
+[PASS] A 標註詞 `簽名層` ∈ scripts/01  簽名層
+[PASS] A 標註詞 `逐簽名` ∈ scripts/01  逐簽名
+[PASS] A 標註詞 `聚合層` ∈ scripts/01  聚合層
+[PASS] A 標註詞 `非規範` ∈ scripts/01  非規範
+[PASS] A 標註詞 `元素層` ∈ scripts/01  元素層
+[PASS] A λ 標籤 `λ_C` ∈ scripts/01  λ_C
+[PASS] A λ 標籤 `λ_B` ∈ scripts/01  λ_B
+[PASS] A λ 標籤 `24\s*λ_B` ∈ scripts/01  24\s*λ_B
+[PASS] A λ 標籤 `90.0068` ∈ scripts/01  90.0068
+[PASS] A γ 記法 token `Σγ\s*=\s*88` ∈ scripts/01  Σγ\s*=\s*88
+[PASS] A γ 記法 token `Σγ\s*=\s*90` ∈ scripts/01  Σγ\s*=\s*90
+[PASS] A γ 記法 token `820\.035` ∈ scripts/01  820\.035
+[PASS] A γ 記法 token `784\.964` ∈ scripts/01  784\.964
+[PASS] A 判準 §八 執行後更正存在
+[PASS] A 判準 §4.4 SHARED-VALUE 規則存在
+[PASS] B1 文檔載 `7.5747e−5`（A6 相對偏差 −7.5747e−5）
+[PASS] B1 文檔載 `615/16`（A7 λ_B/λ_C）
+[PASS] B1 文檔載 `369√5 − 825`（A8 殘差）
+[PASS] B1 文檔載 `3690/41`（A9 61.5/Ω_Λ = 90）
+[PASS] B1 文檔載 `9296/28233`（C1 路徑層）
+[PASS] B1 文檔載 `1162/41745`（C2 簽名層）
+[PASS] B1 文檔載 `183101/545325`（C4 元素層）
+[PASS] B1 文檔載 `1948077/1817750`（C5 路徑／元素）
+[PASS] B1 文檔載 `5/8 + (3/8)√5`（A4 λ_B 閉形）
+[PASS] B1 文檔載 `6√5/5 − 2`（A5 1/λ_B 閉形）
+[PASS] B1 文檔載 `16/41`（A10 g₄）
+[PASS] B2 S1 md 命中 = 62（實測 62）
+[PASS] B2 文檔載 S1 md 命中 之數 62  62
+[PASS] B2 S1 md 未標 = 12（實測 12）
+[PASS] B2 文檔載 S1 md 未標 之數 12  12
+[PASS] B2 S3 md block = 187（實測 187）
+[PASS] B2 文檔載 S3 md block 之數 187  187
+[PASS] B2 S3 md ≥2族 = 8（實測 8）
+[PASS] B2 文檔載 S3 md ≥2族 之數 8  8
+[PASS] B2 S4 md 命中 = 936（實測 936）
+[PASS] B2 文檔載 S4 md 命中 之數 936  936
+[PASS] B2 S4 md 未標 = 11（實測 11）
+[PASS] B2 文檔載 S4 md 未標 之數 11  11
+[PASS] B3 md 需附註 = 20  20
+[PASS] B3 覆蓋声明 missing=0
+[PASS] B3 覆蓋声明 extra=0
+[PASS] B3 S1 裁定總數 = 22  22
+[PASS] B3 S3 裁定總數 = 10  10
+[PASS] B3 S4 裁定總數 = 29  29
+[PASS] B4 7 份 diff
+[PASS] B4 全 insert-only
+[PASS] B4 插入行數 +12/40/10/8/7/11/8  {'D1': 12, 'D2': 40, 'D3': 10, 'D4': 8, 'D5': 7, 'D6': 11, 'D7': 8}
+[PASS] B4 每份記 sha256 before/after
+[PASS] B5 scripts/05 22/22 PASS  {'pass': 22, 'total': 22}
+[PASS] B5 w=+3 = 88
+[PASS] B5 4-多重集相異 = 66
+[PASS] B6 S5 blocks = 47  47
+[PASS] B6 S5 strict = 29  29
+[PASS] B6 S5 weak = 18  18
+[PASS] B6 S5 tagged = 14  14
+[PASS] B6 docs/04 載 S5 三數（47／29／18）  47 block／29／18
+[PASS] B6 docs/01 §九 S5 規則存在
+    D1: ⛔ 未套用  main_problems/m14_uds_assignment/docs/49_final_push.md
+    D2: ⛔ 未套用  main_problems/m14_uds_assignment/docs/49_final_push.md
+    D3: ⛔ 未套用  main_problems/m14_uds_assignment/docs/57_residual_and_physics_application.md
+    D4: ⛔ 未套用  main_problems/m14_uds_assignment/final_result.md
+    D5: ✅ 已套用  main_problems/m26_product_spectrum_mass_carrier/01_problem_record.md
+    D6: ⛔ 未套用  main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md
+    D7: ⛔ 未套用  main_problems/m28_wfield_selfcoupling_g4/SESSION_START.md
+[PASS] C 附註套用狀態已量（D1–D7，現況 1/7）
+[PASS] C2 D1 anchor（§二十五 標題）仍在 docs/49
+[PASS] C3 §11.2:488 原文處仍無層標（維持 violation）  路徑數 = 58,442,310｜w 之相異值 17 個，範圍 [−10, +30]，w ∈ ℤ（max|w−round(w)| = 3.553e−15）
+[PASS] C3 §11.4:514 原文處仍無層標（維持 violation）  ① 頂點權 w ∈ ℤ ∩ [−10, 30]（17 值）② 符號由模 90 簽名規則決定（非隨機、非干涉）
+[PASS] D 腳本落碟 ≥5（01–05＋06）  ['01_scan_layer_tags.py', '02_exact_identities.py', '03_build_annotation_diffs.py', '04_adjudicate.py', '05_verify_w3_88.py', '06_doc_data_audit.py', '07_s5_defect_anchor.py']
+[PASS] D 文檔落碟（01–04）  ['01_criteria_frozen.md', '02_scan_report.md', '03_annotation_diffs.md', '04_reaudit_report.md']
+[PASS] D data 產物齊（01,02,02exact,03,05,06,07,99,logs）  ['01_scan_layer_tags.json', '02_adjudication.json', '02_exact_identities.json', '03_diffs.json', '05_w3_independent.json', '06_doc_data_audit.json', '07_s5_defect_anchor.json', '99_reproducibility.txt', 'run_01_scan.log', 'run_02_exact.log', 'run_03_diffs.log', 'run_04_adjudicate.log', 'run_05_verif
+
+CHECKS 71/71 PASS
+written: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m31_record_layer_audit/data/06_doc_data_audit.json

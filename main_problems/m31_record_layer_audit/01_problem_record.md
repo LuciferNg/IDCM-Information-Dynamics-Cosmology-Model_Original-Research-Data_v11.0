@@ -150,3 +150,45 @@ M29：informational note（重現閘用 /90 γ 表未標鏈名）
 state = closed（audit-only 完成）｜verdict = closed｜scripts 4｜docs 3｜data 9（5 產物＋4 log）
 殘留：0（附註套用屬各接收 M 之工作，已 handoff）
 ```
+
+---
+
+## §十一 第二輪 audit-verify（2026-11-30；八點指令；append-only；§〇–§十 原文不動）
+
+> 詳版：`docs/04_reaudit_report.md`｜判準：`docs/01`（新增 **§九 S5**）｜證據：`scripts/05`（22/22）、`06`（71/71）、`07`（S5）
+
+### 11.1 八點逐點
+
+| # | 點 | 結果 |
+|:-:|:--|:--|
+| 1 | 腳本落碟／文檔記錄 | scripts **01–07**（新增 05／06／07）｜docs **01–04**｜data 13；「只存在 heredoc」之 headline 數字 = **0**（`06` B1 逐字核 11 個精確值） |
+| 2 | audit-verify 未審計項 | `05` §二十四 w=+3 全枚舉 **22/22**（不引 M14 文字）；`06` 三向一致 **71/71**；`01–04` 重跑 md 判詞 identical |
+| 3 | 漂移／斷鏈 | **發現並修正 1 處**：`docs/02 §4.2`「≥2 族 11」→ 實測 **8**（單族 179＝176＋3 FLAG）；其餘 0 漂移；斷鏈：D1 anchor 仍在、附註 **6/7 未套用** |
+| 4 | 入向 handoff | M24 note（11-29 02:17 覆核要求）｜M26 handoff（11-29 12:06 D5 回執）｜M30 note（11-30 02:29 defect-anchor 規則） |
+| 5 | 處理／回送 | M24 → **維持 violation**（`06` C3：§11.2:488／§11.4:514 原文處仍無層標）；M26 → **收訖**；M30 → **採納為 S5**；新通報 M12／M28／M33 |
+| 6 | 影響分析 | **無下游推導需重算**：M31 產物全屬 audit 層；F1（16/41 雙對象）、F2（`λ_B ≠ 1/Ω_Λ`，M28 chk 斷言值本就正確）、F3（`Σγ=88` 雙重實現，M26 已對賬）皆無推導依賴 |
+| 7 | 四件套 | 本節 ＋ `SESSION_START §五` ＋ `README` ＋ `final_result §八` |
+| 8 | 殘留／新開放 | RA1–RA4、N1–N3（`docs/04 §八`） |
+
+### 11.2 新增掃描 S5 — `M₀` defect-anchor（`docs/01 §九`）
+
+```
+47 block／34 檔｜strict（同句）29｜weak（鄰行）18｜已標 14
+strict 裁定：違規 6（m2:79、m11 C3×2、m12:14、m28:17、m33:14）｜假陽性 4｜meta 7｜已標 12
+查重：m2／m11 已由 M30 於 11-30 03:59 通報 ⟹ 本 M 不重複；新通報 = M12／M28／M33
+```
+
+### 11.3 狀態
+
+```
+state = closed（第二輪完）｜verdict = closed｜scripts 7｜docs 4｜data 13（含 7 run log）
+本輪零寫入他 M 檔案；跨 M 全部經 register（handoff／note）
+```
+
+### 11.4 Register 事件（第二輪）
+
+```
+reopen（07:37）→ note ×6：M24（維持 violation）／M26（D5 收訖）／M12／M28／M33（S5 通報）／M30（規則採納＋delta）→ close（verdict=closed）
+交付後 audit-verify：scripts/06 71/71 PASS；register check HARD DRIFT 18（11-28 基線 20；BLOCK-DRIFT 0）
+過程缺陷（自報）：--note 含反引號經 bash 展開致文字流失；已重發「更正前條（完整版）」；今後 --note 用單引號且避反引號
+```

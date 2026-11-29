@@ -180,3 +180,22 @@ register note ＋ handoff（M14）＋ 回覆 M26 入向
 | ④ | 第三方 GAP 發行樹（`m16/data/gap/**`，~2,700 檔）入語料，且 symlink 讀取報錯 | v0 ERR 8 條 mathjax | `data/gap/` 列 `excluded`（非 IDCM 記錄） |
 
 **v0 → v1 關鍵計數變化**：S1 md 不變（79 命中／18 未標）；S4 md untagged 175 → 11；S3 md FLAG-shared 8 → 5（子串與大表 false positive 清除）。判死結論不變（違規處相同或更少）。
+
+---
+
+## §九 S5 — `M₀` defect-anchor 標註（2026-11-30 收編；來源 M30 `docs/07` note）
+
+> 觸發：M30 → M31 note（2026-11-30 02:29）；慣例原文由調律者 2026-11-28 定。
+
+```
+M₀ = defect anchor（理論缺陷／未閉合），**非 axiom** ⟹
+S5.1 含 M₀ 之量**不得**稱「零參數／零自由參數」；若確為結構式，須標「1 defect anchor」
+S5.2 引力／真空側 = 0-anchor（不涉 M₀）
+S5.3 掃描單位：block ＝ 連續非空行 ∪ 最近標題；命中分
+     strict（零參數宣稱與 M₀ 在**同一行**）／weak（在 ±1 行窗內）
+S5.4 已標詞表：defect anchor｜defect-anchor｜缺陷錨｜缺陷標註｜扣 1｜−1 anchor｜1 defect｜非 axiom｜非公設
+S5.5 判死：strict 未標 ∧ 宣稱修飾「含 M₀ 之式」⟹ **違規**；
+     下列屬 **not-violation**：(a) 路線關閉／否證句仍帶「零參數」字樣；
+     (b) 明言「非零參數」；(c) 引述他人規則被違反之敘述；(d) 零參數宣稱指向不含 M₀ 之量（純群算術等）
+S5.6 weak（鄰行）命中不即判違規 ⟹ 入殘留台帳（N1），需該量之 M₀ 清單方可判
+```

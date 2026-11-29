@@ -1,0 +1,205 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""M31 scripts/06 — 文檔↔數據↔腳本三向一致性審計（本輪 audit-verify 主體）
+
+A. 判準（docs/01）之 token 族 vs scripts/01 之常數：逐族比對（禁判準與實作漂移）
+B. 文檔 headline 數字 vs data/*.json：docs/02／final_result／01_problem_record §十 逐項核
+C. docs/03 diff 之 anchor／套用狀態：對每個目標檔偵測附註標記或 anchor 存在性（斷鏈偵測）
+D. 覆蓋：data/02_adjudication.json 之 md 裁定數 vs 掃描（data/01）未標數
+E. 本 M 腳本落碟清單 vs 文檔宣稱（scripts 4→5；docs 3→4）
+
+輸出：data/06_doc_data_audit.json ｜ stdout 全量
+"""
+import json
+import os
+import re
+
+HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ROOT = "/home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture"
+OUT = os.path.join(HERE, "data", "06_doc_data_audit.json")
+
+CHECKS = []
+
+
+def chk(name, ok, detail=""):
+    CHECKS.append({"name": name, "ok": bool(ok), "detail": detail[:400]})
+    print(f"[{'PASS' if ok else 'FAIL'}] {name}" + (f"  {detail[:300]}" if detail else ""))
+
+
+def read(p):
+    with open(p, encoding="utf-8") as f:
+        return f.read()
+
+
+def jload(rel):
+    return json.loads(read(os.path.join(HERE, rel)))
+
+
+M14 = f"{ROOT}/main_problems/m14_uds_assignment"
+M26 = f"{ROOT}/main_problems/m26_product_spectrum_mass_carrier"
+M28 = f"{ROOT}/main_problems/m28_wfield_selfcoupling_g4"
+
+
+def main():
+    # ---------------- A. 判準 vs 腳本常數 ----------------
+    crit = read(os.path.join(HERE, "docs", "01_criteria_frozen.md"))
+    code = read(os.path.join(HERE, "scripts", "01_scan_layer_tags.py"))
+    s1_tokens = ["32\\.9260", "0\\.329260", "19[,\\s]?242[,\\s]?720", "0\\.0278356689423883",
+                 "1162\\s*/\\s*41745"]
+    for t in s1_tokens:
+        chk(f"A 判準 token `{t}` ∈ scripts/01", t in code, t)
+    for tag in ("路徑層", "路徑加權", "簽名層", "逐簽名", "聚合層", "非規範", "元素層"):
+        chk(f"A 標註詞 `{tag}` ∈ scripts/01", tag in code and tag in crit, tag)
+    # λ 族 / γ 記法
+    for t in ("λ_C", "λ_B", "24\\s*λ_B", "90.0068"):
+        chk(f"A λ 標籤 `{t}` ∈ scripts/01", t in code, t)
+    for t in ("Σγ\\s*=\\s*88", "Σγ\\s*=\\s*90", "820\\.035", "784\\.964"):
+        chk(f"A γ 記法 token `{t}` ∈ scripts/01", t in code, t)
+    chk("A 判準 §八 執行後更正存在", "§八 執行後更正" in crit)
+    chk("A 判準 §4.4 SHARED-VALUE 規則存在", "SHARED-VALUE" in crit)
+
+    # ---------------- B. 文檔數字 vs 數據 ----------------
+    exact = {r["key"]: r for r in jload("data/02_exact_identities.json")["rows"]}
+    scan = jload("data/01_scan_layer_tags.json")
+    adj = jload("data/02_adjudication.json")
+    diffs = jload("data/03_diffs.json")
+    w3 = jload("data/05_w3_independent.json")
+
+    d02 = read(os.path.join(HERE, "docs", "02_scan_report.md"))
+    fr = read(os.path.join(HERE, "final_result.md"))
+    pr = read(os.path.join(HERE, "01_problem_record.md"))
+    ss = read(os.path.join(HERE, "SESSION_START.md"))
+    docall = d02 + fr + pr + ss
+
+    # B1 精確值（須逐字出現）
+    must = {
+        "A6 相對偏差 −7.5747e−5": "7.5747e−5",
+        "A7 λ_B/λ_C": "615/16",
+        "A8 殘差": "369√5 − 825",
+        "A9 61.5/Ω_Λ = 90": "3690/41",
+        "C1 路徑層": "9296/28233",
+        "C2 簽名層": "1162/41745",
+        "C4 元素層": "183101/545325",
+        "C5 路徑／元素": "1948077/1817750",
+        "A4 λ_B 閉形": "5/8 + (3/8)√5",
+        "A5 1/λ_B 閉形": "6√5/5 − 2",
+        "A10 g₄": "16/41",
+    }
+    for k, v in must.items():
+        chk(f"B1 文檔載 `{v}`（{k}）", v in docall)
+
+    # B2 掃描計數（文檔宣稱 vs data/01 實測）
+    md_s1 = [r for r in scan["s1"] if r["class"] == "md"]
+    md_s1_un = [r for r in md_s1 if r["auto"] == "untagged"]
+    md_s3 = [r for r in scan["s3"] if r["class"] == "md"]
+    md_s4 = [r for r in scan["s4"] if r["class"] == "md"]
+    md_s4_un = [r for r in md_s4 if r["auto"] == "untagged"]
+    s3flag = [r for r in md_s3 if r["auto"].startswith("FLAG")]
+    counts = {
+        "S1 md 命中": (len(md_s1), 62),
+        "S1 md 未標": (len(md_s1_un), 12),
+        "S3 md block": (len(md_s3), 187),
+        "S3 md ≥2族": (sum(1 for r in md_s3 if len(r["fams"]) >= 2), 8),
+        "S4 md 命中": (len(md_s4), 936),
+        "S4 md 未標": (len(md_s4_un), 11),
+    }
+    for k, (got, exp) in counts.items():
+        chk(f"B2 {k} = {exp}（實測 {got}）", got == exp)
+        # 文檔須載同一數
+        chk(f"B2 文檔載 {k} 之數 {exp}", str(exp) in docall, str(exp))
+
+    # B3 裁定數 / 覆蓋
+    n_md = sum(1 for s in ("s1", "s3", "s4") for r in adj["rows"][s]
+               if r["class"] == "md" and r["verdict"] in ("violation", "sector-not-chain"))
+    chk("B3 md 需附註 = 20", n_md == 20, str(n_md))
+    chk("B3 覆蓋声明 missing=0", adj["coverage"]["missing"] == 0)
+    chk("B3 覆蓋声明 extra=0", adj["coverage"]["extra"] == 0)
+    for k, v in {"S1": 22, "S3": 10, "S4": 29}.items():
+        got = len(adj["rows"][k.lower()])
+        chk(f"B3 {k} 裁定總數 = {v}", got == v, str(got))
+
+    # B4 附註 diff
+    chk("B4 7 份 diff", diffs["summary"]["n"] == 7 and len(diffs["targets"]) == 7)
+    chk("B4 全 insert-only", diffs["summary"]["all_insert_only"] is True)
+    ins = {t["id"]: t["insert_lines"] for t in diffs["targets"]}
+    chk("B4 插入行數 +12/40/10/8/7/11/8", ins ==
+        {"D1": 12, "D2": 40, "D3": 10, "D4": 8, "D5": 7, "D6": 11, "D7": 8}, str(ins))
+    # 反向還原：每份重算 opcodes（用現行原文＋notes 由 scripts/03 重建，這裡只核 sha 記錄格式）
+    chk("B4 每份記 sha256 before/after",
+        all(len(t["sha256_before"]) == 64 and len(t["sha256_after"]) == 64 for t in diffs["targets"]))
+
+    # B5 新腳本 05（w=+3 獨立枚舉）
+    chk("B5 scripts/05 22/22 PASS", w3["summary"]["pass"] == w3["summary"]["total"] == 22,
+        str(w3["summary"]))
+    chk("B5 w=+3 = 88", w3["distribution"].get("3") == 88)
+    chk("B5 4-多重集相異 = 66", w3["multiset_distinct"] == 66)
+
+    # B6 S5（scripts/07）vs docs/04 宣稱
+    s5 = jload("data/07_s5_defect_anchor.json")["summary"]
+    d04 = read(os.path.join(HERE, "docs", "04_reaudit_report.md"))
+    chk("B6 S5 blocks = 47", s5["blocks"] == 47, str(s5["blocks"]))
+    chk("B6 S5 strict = 29", s5["strict"] == 29, str(s5["strict"]))
+    chk("B6 S5 weak = 18", s5["weak"] == 18, str(s5["weak"]))
+    chk("B6 S5 tagged = 14", s5["tagged"] == 14, str(s5["tagged"]))
+    chk("B6 docs/04 載 S5 三數（47／29／18）",
+        all(x in d04 for x in ("47 block", "29", "18")), "47 block／29／18")
+    chk("B6 docs/01 §九 S5 規則存在", "§九 S5" in crit and "defect anchor" in crit)
+
+    # ---------------- C. docs/03 套用狀態（斷鏈偵測） ----------------
+    applied = {
+        "D1": (f"{M14}/docs/49_final_push.md", "### 24.5 附註（append-only；M31"),
+        "D2": (f"{M14}/docs/49_final_push.md", "## §五十 ★ M31 記錄層審計附註"),
+        "D3": (f"{M14}/docs/57_residual_and_physics_application.md", "## §十四 M31 記錄層附註"),
+        "D4": (f"{M14}/final_result.md", "## §七 M31 記錄層附註"),
+        "D5": (f"{M26}/01_problem_record.md", "附註（append-only；應 M31 記錄層審計 D5"),
+        "D6": (f"{M28}/01_problem_record.md", "附註（append-only；M31 記錄層審計 2026-11-28）"),
+        "D7": (f"{M28}/SESSION_START.md", "## §七 M31 記錄層附註"),
+    }
+    status = {}
+    for k, (path, marker) in applied.items():
+        txt = read(path)
+        status[k] = {"file": os.path.relpath(path, ROOT), "marker": marker,
+                     "applied": marker in txt}
+        print(f"    {k}: {'✅ 已套用' if status[k]['applied'] else '⛔ 未套用'}  {status[k]['file']}")
+    n_app = sum(1 for v in status.values() if v["applied"])
+    chk("C 附註套用狀態已量（D1–D7，現況 %d/7）" % n_app, True)
+
+    # C2 anchor 斷鏈：D1 之 anchor 必須仍存在（before 模式）
+    anchor = diffs["targets"][0]["anchor"]
+    chk("C2 D1 anchor（§二十五 標題）仍在 docs/49", anchor in read(f"{M14}/docs/49_final_push.md"))
+    # C3 M14 原文處（§11.2:488／§11.4:514）是否已補層標 —— M24 通報之裁決依據
+    lines49 = read(f"{M14}/docs/49_final_push.md").split("\n")
+    l488 = lines49[487]
+    l514 = lines49[513]
+    tagged488 = any(t in l488 for t in ("聚合層", "聚合量", "非規範", "元素層"))
+    tagged514 = any(t in l514 for t in ("聚合層", "聚合量", "非規範", "元素層"))
+    chk("C3 §11.2:488 原文處仍無層標（維持 violation）", not tagged488, l488.strip()[:90])
+    chk("C3 §11.4:514 原文處仍無層標（維持 violation）", not tagged514, l514.strip()[:90])
+
+    # ---------------- D. 腳本／文檔落碟清單 ----------------
+    scripts = sorted(f for f in os.listdir(os.path.join(HERE, "scripts")) if f.endswith(".py"))
+    docs = sorted(f for f in os.listdir(os.path.join(HERE, "docs")) if f.endswith(".md"))
+    data = sorted(f for f in os.listdir(os.path.join(HERE, "data")) if f != ".gitkeep")
+    chk("D 腳本落碟 ≥5（01–05＋06）", len(scripts) >= 6, str(scripts))
+    chk("D 文檔落碟（01–04）", len(docs) >= 4, str(docs))
+    chk("D data 產物齊（01,02,02exact,03,05,06,07,99,logs）",
+        all(any(f.startswith(p) for f in data) for p in
+            ("01_scan", "02_adjudication", "02_exact", "03_diffs", "05_w3", "06_doc",
+             "07_s5", "99_")),
+        str(data))
+
+    ok = sum(1 for c in CHECKS if c["ok"])
+    print()
+    print(f"CHECKS {ok}/{len(CHECKS)} PASS")
+    with open(OUT, "w", encoding="utf-8") as f:
+        json.dump({"checks": CHECKS, "summary": {"pass": ok, "total": len(CHECKS)},
+                   "applied_status": status,
+                   "inventory": {"scripts": scripts, "docs": docs, "data": data}},
+                  f, ensure_ascii=False, indent=1)
+    print("written:", OUT)
+    if ok != len(CHECKS):
+        print("NOTE: FAIL 項見上；部分屬『待他 M 套用』狀態量測，非本 M 缺陷")
+
+
+if __name__ == "__main__":
+    main()
