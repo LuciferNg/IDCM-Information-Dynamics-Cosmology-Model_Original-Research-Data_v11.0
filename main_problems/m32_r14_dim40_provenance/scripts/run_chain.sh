@@ -46,6 +46,8 @@ run 22 scripts/22_parity_law_blind.py
 run 23 scripts/23_channel_attribution.py
 run 24 scripts/24_involution_merges.py
 run 25 scripts/25_six_term_density.py
+run 26 scripts/26_argmin_structure_recon.py
+run 27 scripts/27_support_bound.py
 echo "# chain_fail=$fail" >> "$out"
 cat "$out"
 exit "$fail"
