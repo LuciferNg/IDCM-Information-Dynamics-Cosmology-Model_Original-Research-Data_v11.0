@@ -1,6 +1,6 @@
 # M24 — 結構語言層（L0 元語言／L1 Hodge 函子／L2 分次標籤／L3 測度傳輸）
 
-## 狀態: 🟡 partial（四輪推完 ＋ 第五–七輪殘留攻堅，2026-11-29）
+## 狀態: 🟡 partial（四輪推完 ＋ 第五–八輪殘留攻堅；殘留全收官，2026-11-29）
 
 ```
 L0 元語言（count-identity 判準）      ✅ 建成（校準 10/10、盲測 3/3、壓力測試 7/7）
@@ -67,7 +67,7 @@ F ⟺ S1∧S2∧S3∧S4｜¬S1 ⟹ A｜¬S2 ⟹ T｜S2∧(¬S3∨¬S4) ⟹ M
 
 ```
 腳本 15（00–14）｜docs 17｜data 15（ledger 14）｜logs 15
-ledger（排除 audit meta json/14）= 148 PASS / 0 FAIL，全部 exit 0，重跑 byte-identical
+ledger（排除 audit meta json/14）= 154 PASS / 0 FAIL，全部 exit 0，重跑 byte-identical
 audit-verify（scripts/14）= 9/9 PASS（見 docs/17）
 dof：連續 +0｜新增結構約定 +0
 ```
@@ -124,16 +124,21 @@ R5 已攻（docs/21）：原判據被自身否證 → 範疇相依
                                  ⟹ dim Hom_{G'} = 3、秩 ≤ 3 ⟹ 強迫丟失 ≥ 41 維 ⟹ **必過 forgetful 成立**
    ★新連接：3 = dim Hom_{G'} 係 T3「≤ 3 bits」之首個機制來源（同值；身份未證 ⟹ N6）
    限制：只限線性等變；非 CT formality；秩 44 見證係隨機搜索
-N6（新開）：dim Hom_{G'} = 3 與 T3 bits 之身份（同值不同證）
+N6 已攻（docs/22）：🟡 **同值同型、不同源**
+   兩「3」皆 = k = #orbits（dim Inv_G ℂ[Ω] = 軌道數 = bits，同一 G-集下）
+   但 docs/09 之 Ω₁（A₅ 44 非對合，𝔽₂³ = 8 選項）≠ docs/21 之 Ω₂（{11,22,33,44}，ℂ³ 連續）
+   且無 canonical 對應（該對應正是 L3 找不到之物）⟹ 身份證明循環
+   ★禁令：docs/09 之 3 bits 與 docs/21 之 3 維不得互引為同一量
+⟹ 殘留全收官：R1 ✅｜R2 凍結（裁示）｜R3–R6 🟡/✅｜N1–N6 皆有判詞；無「未攻」項
 ```
 
 ## 檔案
 
 ```
-01_problem_record.md（§〇–§十八；§十一–§十四 = 四輪，§十五 = audit，§十六 = R1/R6，§十七 = R2/R4，§十八 = R5）
+01_problem_record.md（§〇–§十九；§十一–§十四 = 四輪，§十五 = audit，§十六 = R1/R6，§十七 = R2/R4，§十八 = R5，§十九 = N6）
 SESSION_START.md（§九–§十三；每輪 session 記錄）
 README.md｜final_result.md（本檔）
 docs/00,06,10,15 預註冊｜docs/01–05,07–09,11–14,16,18–20 結果｜docs/17 audit-verify
-scripts/00–14（重現閘、L0–L3 四輪、audit）＋ 15–18（殘留攻堅）｜data/*.json（19）｜logs/*.txt（19）
-docs/18（R1/R6）｜docs/19（R3/N5/N3/N1/N2/N4）｜docs/20（R4 三支）｜docs/21（R5 範疇相依）
+scripts/00–14（重現閘、L0–L3 四輪、audit）＋ 15–19（殘留攻堅）｜data/*.json（20）｜logs/*.txt（20）
+docs/18（R1/R6）｜docs/19（R3/N5/N3/N1/N2）｜docs/20（R4 三支）｜docs/21（R5 範疇相依）｜docs/22（N6）
 ```

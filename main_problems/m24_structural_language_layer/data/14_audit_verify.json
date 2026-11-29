@@ -28,7 +28,7 @@
     {
       "tag": "A6  四件套水位 = Σ data checks 且 final_result 存在",
       "pass": true,
-      "detail": "148/148｜命中 = {'01_problem_record.md': True, 'SESSION_START.md': True, 'README.md': True, 'final_result.md': True}"
+      "detail": "154/154｜命中 = {'01_problem_record.md': True, 'SESSION_START.md': True, 'README.md': True, 'final_result.md': True}"
     },
     {
       "tag": "A7  非當前水位之 PASS 數皆位於「第X輪」節內",
@@ -50,14 +50,14 @@
   "n_fail": 0,
   "n_total": 9,
   "counts": {
-    "scripts": 19,
-    "docs": 22,
-    "data": 19,
-    "logs": 19
+    "scripts": 20,
+    "docs": 23,
+    "data": 20,
+    "logs": 20
   },
   "sum_checks": {
-    "pass": 148,
-    "total": 148,
+    "pass": 154,
+    "total": 154,
     "fail": 0
   },
   "missing_ref": [],

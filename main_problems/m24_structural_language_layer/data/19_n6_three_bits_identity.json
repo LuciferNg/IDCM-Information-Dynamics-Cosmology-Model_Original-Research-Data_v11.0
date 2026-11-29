@@ -1,0 +1,77 @@
+{
+  "checks": [
+    {
+      "tag": "N6-a  docs/09 之 3 bits = #類塊（8 個離散子集）",
+      "pass": true,
+      "detail": "2^3 = 8｜和集 = [0, 12, 20, 24, 32, 44]"
+    },
+    {
+      "tag": "N6-b  docs/21 之 3 = dim Hom_{G'} = 軌道數",
+      "pass": true,
+      "detail": "[[11, 33], [22], [44]]"
+    },
+    {
+      "tag": "N6-c  兩者不同域：8（有限）vs ℂ³（連續）⟹ **非同一物**",
+      "pass": true,
+      "detail": "|𝔽₂³| = 8｜|ℂ³| = 2^ℵ₀"
+    },
+    {
+      "tag": "N6-d  通式成立於兩邊（k = #orbits），但 Ω／群不同",
+      "pass": true,
+      "detail": "Ω₁ → k = 3｜Ω₂ → k = 3"
+    },
+    {
+      "tag": "N6-e  身份證明循環（須用 L3 被否證之 canonical 對應）",
+      "pass": true,
+      "detail": "見 docs/22 §4"
+    },
+    {
+      "tag": "N6-f  判詞記錄（同值同型不同源；𝔽₂³ ≠ ℂ³）",
+      "pass": true,
+      "detail": "N6 收 🔴-同值不同源"
+    }
+  ],
+  "n_pass": 6,
+  "n_fail": 0,
+  "n_total": 6,
+  "N6": {
+    "docs09_blocks": [
+      20,
+      12,
+      12
+    ],
+    "n_subsets": 8,
+    "bits09": 3,
+    "subset_sums": [
+      0,
+      12,
+      20,
+      24,
+      32,
+      44
+    ],
+    "allowed_modes": [
+      11,
+      22,
+      33,
+      44
+    ],
+    "orbits": [
+      [
+        11,
+        33
+      ],
+      [
+        22
+      ],
+      [
+        44
+      ]
+    ],
+    "k21": 3,
+    "field_09": "F2^3 (8 discrete)",
+    "field_21": "C^3 (continuum)",
+    "verdict": "同值同型不同源（k = #orbits）；非同一物"
+  },
+  "verdict": "N6 = 3 = k = #orbits 於兩個不同 G-集"
+}
