@@ -34,3 +34,95 @@
 `MX1`→M3｜`MX2`→M14｜`MX4`→文檔（「40」三義）
 `MX5`＝🟡 引理已證、經驗律 7/7 保留經驗級（「C=0 ⟹ δ 全相異」不可證，反例已立）
 `MX6`＝🔴 判「不存在單一結構計量」；`E` 為最貼近機制量（ρ=0.9358）但非函數
+
+---
+
+## 全輪索引（第一至二十七輪 ＋ 審計輪；2026-11-30 同步）
+
+> 每輪：凍結檔（判準先行）→ 結果檔（判詞）→ 腳本 → data／logs。逐輪摘要見 `final_result.md`；判詞編號 L1–L90 見 `01_problem_record.md`。
+
+### 溯源與 δ 機械（第一至十三輪）
+
+```
+docs/00 判準凍結｜01 溯源鏈｜02 精確維數｜03 身份鑑定｜04 dim 欄＋單調律｜05 判詞殘留
+docs/07 盲測凍結（8 衝突對＋Q1–Q3）｜08 盲測結果｜09 十四鏈掃描｜10 C=0 凍結｜11 C=0 結果
+docs/12 E(m)＝相異 EQ 值數（18 鏈全表）｜13 機制與判決（twins m180/m210）
+scripts/00–10、12–13（`lib_cyclo.py` 精確分圓域算術）
+```
+
+### 合併機制與量子化（第十四至二十輪）
+
+```
+docs/14 合併分解｜15 組合判準 C1/C2｜16 約定凍結｜17 值集更正｜18 全值集凍結｜19 奇偶律凍結
+docs/20 奇偶兩態律（偶 δ/|S| 0.511–0.670／奇 0.909–1.000）
+docs/21 MX11 凍結｜22 involution 凍結｜23 通道＋involution 結果
+docs/24 MX12 凍結｜25 六項密度結果（Q3）｜26 支撐上界 E_n ⊆ [1,n]
+docs/27 五平方凍結｜28 餘弦恆等｜29 δ 正性定理 L36｜30 MX14 凍結｜31 一般定理 L40（∀m≥3）
+scripts/14–33（`lib_offsets.py`、`lib_full.py`）
+```
+
+### MX8／MX12／MX13／MX7（第十四至二十四輪）
+
+```
+docs/32 MX15 凍結（偏移樣式）｜33 C2 團量子化（m88 28＝28）
+docs/34 MX8 凍結｜35 MX8 判（R2 區塊 0/123；無索引級律）
+docs/36 Galois 凍結｜37 Galois 非協變（0/44、0/45、0/60）
+docs/38 MX13 凍結｜39 泛型 null 凍結｜40 MX13 標度律（κ=4.604；κ_null=6.011）
+docs/41 MX7 凍結｜42 制度分裂凍結｜43 二維標度（p=2.247、q=2.555、C=2.7415e3）
+docs/44 MX7 標度律（L59–L62）
+docs/45 盲測凍結｜46 盲測驗證（60/60 落容許帶、幾何中位 1.195）
+docs/47 κ 橋凍結｜48 κ 橋（κ=p+q=4.802 vs 4.604）
+docs/49 奇 m 凍結｜50 奇 m 普遍性（50/50、幾何中位 0.901）
+docs/51 Poisson 凍結｜52 局部非 Poisson（r2/r1 1.1–1.5）
+docs/53 密度指數凍結｜54 寬域密度凍結｜55 密度指數結果（a≈1）
+docs/56 族密度凍結｜57 族密度結果（G∝m²n³；δ=R/G；α+β+1=6.05≈κ_null）
+docs/58 剛性散佈凍結｜59 R 為寬分佈隨機因子（sd 1.1–1.5 dex；逐點公式判死）
+docs/60 形狀凍結｜61 形狀結果（上尾普遍／下尾鏈依／奇偶無別；§五 四格勘誤）
+docs/62 殘差形狀凍結｜63 殘差結果（乘性噪聲律 L88）
+scripts/34–53
+```
+
+### 審計輪（2026-11-30）
+
+```
+docs/64 審計報告（C1–C9 ＋ 傳播表 ＋ 殘留六分類）
+scripts/54_audit_verify.py（含 SELF／DERIVED／ERRATA／DECLARED 四類核對）
+```
+
+## 殘留（2026-11-30 定稿）
+
+```
+★ A 分佈級模型：p、q、C 與 ξ 形狀之共同來源（單一模型須同時給出）
+   驗收閘：L57 稀疏｜L69 聚集｜L71 1 維族｜L88 乘性噪聲｜L81 無逐點公式
+🟡 B MX8／MX12：高支撐 = 純代數（ℚ(ζ_m)⁺）× argmin 對齊（已判無索引級律，機制側寫未證）
+⚫ C 判死：逐點公式／R 平滑／Galois 協變／involution／關係密度／平方分解／精確譜恆等
+📤 D 已發還：MX1→M3｜MX2→M14｜MX5→M14（2026-11-30 核入站 0 條；三條出站仍有效）
+```
+
+## docs 全清單（審計 C5 逐檔引用；2026-11-30）
+
+```
+docs/00_judgement_freeze.md　docs/01_provenance_trace.md　docs/02_exact_dim.md
+docs/03_object_identification.md　docs/04_dim_column_and_monotone.md　docs/05_verdict_and_residuals.md
+（docs/06 缺號：凍結輪編號跳號，已申報）
+docs/07_blind_test_freeze.md　docs/08_blind_test_result.md　docs/09_fourteen_chain_scan.md
+docs/10_czero_freeze.md　docs/11_czero_result.md　docs/12_eq_collision_count.md
+docs/13_mechanism_and_verdict.md　docs/14_merge_decomposition.md　docs/15_combinatorial_criterion.md
+docs/16_convention_freeze.md　docs/17_value_set_correction.md　docs/18_full_valueset_freeze.md
+docs/19_parity_law_freeze.md　docs/20_parity_two_state_law.md　docs/21_mx11_freeze.md
+docs/22_involution_freeze.md　docs/23_channel_and_involution_result.md　docs/24_mx12_freeze.md
+docs/25_six_term_result.md　docs/26_support_bound.md　docs/27_five_squares_freeze.md
+docs/28_cosine_identity.md　docs/29_delta_positivity_theorem.md　docs/30_mx14_freeze.md
+docs/31_general_theorem_all_m.md　docs/32_mx15_freeze.md　docs/33_c2_clique_quantization.md
+docs/34_mx8_freeze.md　docs/35_mx8_verdict.md　docs/36_galois_covariance_freeze.md
+docs/37_galois_noncovariance.md　docs/38_mx13_freeze.md　docs/39_random_null_freeze.md
+docs/40_mx13_scaling_law.md　docs/41_mx7_freeze.md　docs/42_regime_freeze.md
+docs/43_scaling2d_freeze.md　docs/44_mx7_scaling_law.md　docs/45_scaling_blind_freeze.md
+docs/46_blind_verification.md　docs/47_kappa_bridge_freeze.md　docs/48_kappa_bridge.md
+docs/49_odd_m_freeze.md　docs/50_odd_m_universality.md　docs/51_poisson_freeze.md
+docs/52_local_nonpoisson.md　docs/53_density_exponent_freeze.md　docs/54_density_wide_freeze.md
+docs/55_density_exponent_result.md　docs/56_family_density_freeze.md　docs/57_family_density_result.md
+docs/58_rigidity_scatter_freeze.md　docs/59_rigidity_random.md　docs/60_shape_freeze.md
+docs/61_shape_result.md　docs/62_residual_shape_freeze.md　docs/63_residual_shape_result.md
+docs/64_audit_report.md　docs/65_open_problems_inventory.md
+```

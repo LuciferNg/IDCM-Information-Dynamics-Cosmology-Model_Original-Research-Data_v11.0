@@ -1,0 +1,339 @@
+#!/usr/bin/python3
+# -*- coding: utf-8 -*-
+"""54 — 記錄級審計（鏈完整性 ＋ 表格數字漂移 ＋ 四件套同步）
+
+版本史（append-only；舊版說明不動）：
+ v1  初版。缺陷：match() 降到 prec−2 ⟹ 50.5 對 50.336 假 PASS（違 §3.6 負控制）。
+ v2  嚴格單點比較；C6 排除凍結檔。缺陷：科學記號截斷誤報。
+ v3  表格為主掃描面；prec=1 且 |v|≥10 納入。缺陷：以「小數位」當有效位 ⟹ 53.4 假配。
+ v4  有效數字容差；SELF 同列比率重算；DECLARED 逐條理由。缺陷：百分比／比值／
+     同 doc 算式（α+β+1、p−α）仍被誤報。
+ v5（本版）加三類可證匹配：
+     (i) 百分比：X/100 對來源值（比例）
+     (ii) 百分比：X/100 對來源之「a/b」分數字面
+     (iii) DERIVED：同 doc 算式由聲明常數重算（每條打印式與值）
+     並保留 DECLARED（設計參數／跨 doc 引用／已申報更正）。
+"""
+import json
+import math
+import os
+import re
+import sys
+from math import comb
+
+HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUT = os.path.join(HERE, "data")
+DOCS = os.path.join(HERE, "docs")
+SCR = os.path.join(HERE, "scripts")
+LOGS = os.path.join(HERE, "logs")
+DATA = os.path.join(HERE, "data")
+
+NUM = re.compile(r"(?<![\w.])(\d+\.\d+(?:[eE][−+-]?\d+)?|\d+[eE][−+-]?\d+)")
+FRAC = re.compile(r"(\d+)\s*/\s*(\d+)")
+
+DECLARED = {
+    ("44_mx7_scaling_law.md", "0.667"): "2/3 設計值（L62 眾數），非計算輸出",
+    ("44_mx7_scaling_law.md", "0.658"): "設計式係數 0.658n⁴/m²（凍結前假說參數）",
+    ("13_mechanism_and_verdict.md", "0.936"): "ρ(δ,E)=0.9358 之 3 位顯示（源 logs/12）",
+    ("37_galois_noncovariance.md", "1.000"): "ERRATA 佔位（見 ERRATA 表；此條保留以標示原表為 v1 值）",
+    ("20_parity_two_state_law.md", "0.010"): "凍結判準上界（H1 容差 0.010）",
+    ("20_parity_two_state_law.md", "0.77"): "merges/#R2 後驗區間上界（未凍結側寫）",
+    ("57_family_density_result.md", "6.011"): "跨 doc：docs/40 κ_null（源 logs/40）",
+}
+
+# DERIVED：(doc, 顯示值) -> (重算值, 式說明, 操作數[須在全 corpus 出現])
+DERIVED_SPEC = [
+    ("48_kappa_bridge.md", "0.198", abs(4.802 - 4.604), "|κ=p+q=4.802 − κ_MX13=4.604|", [4.802, 4.604]),
+    ("57_family_density_result.md", "6.05", 2.016 + 3.033 + 1, "α+β+1 = 2.016+3.033+1", [2.016, 3.033]),
+    ("59_rigidity_random.md", "0.231", 2.247 - 2.016, "p−α = 2.247−2.016", [2.247, 2.016]),
+    ("59_rigidity_random.md", "0.478", 3.033 - 2.555, "β−q = 3.033−2.555", [3.033, 2.555]),
+    ("59_rigidity_random.md", "0.48", 3.033 - 2.555, "β−q 之 2 位顯示", [3.033, 2.555]),
+    ("59_rigidity_random.md", "0.23", 2.247 - 2.016, "p−α 之 2 位顯示", [2.247, 2.016]),
+    ("59_rigidity_random.md", "1.86", 3.341 - 1.481, "r 中位差 3.341−1.481（data/51）", [3.341, 1.481]),
+    ("17_value_set_correction.md", "5.2e7", comb(93, 5), "C(|S|+4,5) = C(93,5)（|S|=89 ⟹ 93）", []),
+    ("20_parity_two_state_law.md", "5.2e7", comb(93, 5), "C(|S|+4,5) = C(93,5)（|S|=89 ⟹ 93）", []),
+    ("35_mx8_verdict.md", "3.8", 100 * 2 / 53, "100×2/53（Σmod m 相等 2／高支撐 53）", [53]),
+    ("35_mx8_verdict.md", "5.2", 100 * 3 / 58, "100×3/58（Σmod m 相等 3／高支撐 58）", [58]),
+]
+# ERRATA：(doc, 原表誤值) -> (正值, 更正節標記)；須在 doc 內找到正值且與 corpus 相符
+ERRATA = {
+    ("61_shape_result.md", "0.156"): (0.1693, "五、更正"),
+    ("61_shape_result.md", "53.4"): (57.918, "五、更正"),
+    ("61_shape_result.md", "0.099"): (0.1654, "五、更正"),
+    ("61_shape_result.md", "50.5"): (84.397, "五、更正"),
+    ("37_galois_noncovariance.md", "1.000"): (0.000, "四、更正"),
+}
+SELF_ROW_RATIO = {"19_parity_law_freeze.md", "20_parity_two_state_law.md"}
+
+
+def tokens(text):
+    out = []
+    for m in NUM.finditer(text):
+        raw = m.group(1)
+        s = raw.replace("−", "-")
+        try:
+            v = float(s)
+        except ValueError:
+            continue
+        if "e" in s.lower():
+            mant = s.lower().split("e")[0].replace("-", "")
+            sig = len(mant.replace(".", "").lstrip("0"))
+            exp = int(s.lower().split("e")[1])
+        else:
+            digits = s.replace("-", "").replace(".", "").lstrip("0")
+            sig = len(digits) if "." in s else max(len(digits.rstrip("0")), 1)
+            exp = math.floor(math.log10(abs(v))) if v else 0
+        out.append((raw, v, sig, exp))
+    return out
+
+
+def same(a, sig, expa, b):
+    if a == b:
+        return True
+    if a == 0 or b == 0:
+        return False
+    return abs(a - b) <= 0.5 * 10 ** (expa - sig + 1) * 1.0000001
+
+
+def table_rows(text):
+    """回傳 [(cells, in_errata)]；「更正／勘誤」節內之表格屬歷史值記錄，C7 不掃"""
+    rows = []
+    in_err = False
+    for line in text.split("\n"):
+        s = line.strip()
+        if s.startswith("## "):
+            in_err = ("更正" in s) or ("勘誤" in s)
+        if s.startswith("|") and s.count("|") >= 3:
+            if set(s.replace("|", "").strip()) <= set("-: "):
+                continue
+            rows.append(([c.strip() for c in s.strip("|").split("|")], in_err))
+    return rows
+
+
+META_DOCS = ("_audit_report.md", "_open_problems_inventory.md")
+
+
+def corpus(nums):
+    # 審計自身（54）不產出數值結果，且其 log 在鏈內處於「正在寫」狀態 ⟹ 一律排除自引用
+    txt = ""
+    for c in nums:
+        if c == "54":
+            continue
+        lp = os.path.join(LOGS, f"{c}.log")
+        if os.path.exists(lp):
+            txt += open(lp, encoding="utf-8").read()
+        for f in sorted(os.listdir(DATA)):
+            if f.startswith(c + "_") and f.endswith(".json"):
+                txt += open(os.path.join(DATA, f), encoding="utf-8").read()
+    return tokens(txt), FRAC.findall(txt)
+
+
+print("=" * 78)
+print("M32/54 — 記錄級審計 v5")
+print("=" * 78)
+res = {"checks": []}
+
+
+def check(name, cond, detail=""):
+    res["checks"].append({"name": name, "pass": bool(cond), "detail": detail})
+    print(("  [PASS] " if cond else "  [FAIL] ") + name + (f"  {detail}" if detail else ""))
+    return bool(cond)
+
+
+scripts = sorted(f for f in os.listdir(SCR) if re.match(r"^\d\d", f))
+docs = sorted(f for f in os.listdir(DOCS) if f.endswith(".md"))
+chain = open(os.path.join(SCR, "run_chain.sh"), encoding="utf-8").read()
+chain_nums = re.findall(r"^run (\w+) scripts/", chain, re.M)
+snum = [s.split("_")[0] for s in scripts]
+
+missing_in_chain = [s for s in snum if s not in chain_nums]
+extra_in_chain = [n for n in chain_nums if n not in snum]
+check("C1 每腳本皆在 run_chain.sh", not missing_in_chain and not extra_in_chain,
+      f"缺 {missing_in_chain}｜多餘 {extra_in_chain}")
+no_log = [s for s in snum if not os.path.exists(os.path.join(LOGS, f"{s}.log"))]
+no_data = [s for s in snum if not any(f.startswith(s + "_") for f in os.listdir(DATA))]
+check("C2 每腳本有 logs/NN.log", not no_log, f"缺 {no_log}")
+check("C3 每腳本有 data/NN_*", not no_data, f"缺 {no_data}")
+
+dnum = [int(f.split("_")[0]) for f in docs]
+gap = [i for i in range(0, max(dnum) + 1) if i not in dnum]
+res["doc_gaps"] = gap
+four = ""
+for f in ("01_problem_record.md", "README.md", "final_result.md", "SESSION_START.md"):
+    four += open(os.path.join(HERE, f), encoding="utf-8").read()
+unref = [f for f in docs if f"docs/{f.split('_')[0]}" not in four]
+check("C5 每 doc 至少被四件套引用", not unref, f"未引用 {[f.split('_')[0] for f in unref]}")
+
+no_scr = []
+for f in docs:
+    if f.endswith("_freeze.md"):
+        continue
+    t = open(os.path.join(DOCS, f), encoding="utf-8").read()
+    if not re.search(r"scripts/\d\d", t) and not re.search(r"scripts/07A", t):
+        no_scr.append(f.split("_")[0])
+check("C6 每【結果】doc 指明來源腳本", not no_scr, f"缺 {no_scr}")
+
+drift, hits = [], []
+n_cells = n_src = n_pct = n_frac = n_self = n_der = n_dec = n_err = 0
+der = {(d, v): (val, why, ops) for d, v, val, why, ops in DERIVED_SPEC}
+ALL = corpus(sorted({s.split("_")[0] for s in scripts}))
+alltok = [b for _, b, _, _ in ALL[0]]
+alltext = ""
+for c in sorted({s.split("_")[0] for s in scripts}):
+    if c == "54":
+        continue
+    lp = os.path.join(LOGS, f"{c}.log")
+    if os.path.exists(lp):
+        alltext += open(lp, encoding="utf-8").read()
+    for f2 in sorted(os.listdir(DATA)):
+        if f2.startswith(c + "_") and f2.endswith(".json"):
+            alltext += open(os.path.join(DATA, f2), encoding="utf-8").read()
+der_ok = {}
+for k, (val, why, ops) in der.items():
+    ok = True
+    for o in ops:
+        if abs(o - round(o)) < 1e-9:
+            ok = ok and (str(int(round(o))) in alltext)
+        else:
+            ok = ok and any(abs(o - b) < 1e-9 for b in alltok)
+    der_ok[k] = ok
+for f, t in [(f, open(os.path.join(DOCS, f), encoding="utf-8").read()) for f in docs]:
+    cited = sorted(set(re.findall(r"scripts/(\d\d|07A)", t)))
+    ctoks, cfracs = corpus(cited)
+    bad, rows = [], table_rows(t)
+    ratio_ok = set()
+    if f in SELF_ROW_RATIO:
+        for r, _ie in rows:
+            ints = [int(x.replace("**", "").replace(",", "")) for x in r
+                    if re.fullmatch(r"\*{0,2}\d[\d,]*\*{0,2}", x)]
+            fl = [x for x in r if re.fullmatch(r"\*{0,2}\d\.\d+\*{0,2}", x)]
+            if len(ints) >= 2 and fl:
+                S, d = ints[-2], ints[-1]
+                if S:
+                    for x in fl:
+                        vv = float(x.replace("**", ""))
+                        if abs(vv - d / S) < 1e-3 or abs(vv - (1 - d / S)) < 1e-3:
+                            ratio_ok.add(x.replace("**", ""))
+    if f.endswith(META_DOCS):
+        hits.append({"doc": f, "val": "（全表）", "why": "META：審計／殘留報告之數字係【引用值】，C7 不掃（設計聲明）"})
+        continue
+    for r, in_err in rows:
+        if in_err:
+            continue
+        for cell in r:
+            plain = cell.replace("**", "").strip()
+            for raw, v, sig, expa in tokens(plain):
+                if not (sig >= 2 or "e" in raw.lower() or (sig >= 1 and abs(v) >= 10)):
+                    continue
+                n_cells += 1
+                if any(same(v, sig, expa, b) for _, b, _, _ in ctoks):
+                    n_src += 1
+                    continue
+                if raw in ratio_ok:
+                    n_self += 1
+                    continue
+                if (f, raw) in der and der_ok[(f, raw)]:
+                    val, why, _ = der[(f, raw)]
+                    if abs(val - v) <= 0.5 * 10 ** (expa - sig + 1) * 1.0000001 + 1e-12:
+                        n_der += 1
+                        hits.append({"doc": f, "val": raw, "why": f"DERIVED {why} = {val:.6g}"})
+                        continue
+                if (f, raw) in ERRATA:
+                    cv, mark = ERRATA[(f, raw)]
+                    if mark in t:
+                        st = tokens(f"{cv:.6g}")
+                        if st:
+                            _, cvv, cvs, cve = st[0]
+                            if any(same(cvv, cvs, cve, b) for _, b, _, _ in ctoks):
+                                n_err += 1
+                                hits.append({"doc": f, "val": raw,
+                                             "why": f"ERRATA → 已於 {mark} 更正為 {cv}（源 corpus 核對相符）"})
+                                continue
+                if "%" in plain and v >= 1:
+                    if any(same(v / 100.0, sig, expa - 2, b) for _, b, _, _ in ctoks):
+                        n_pct += 1
+                        continue
+                    if any(abs(v / 100.0 - int(a) / int(b)) <= 0.5 * 10 ** (expa - 2 - sig + 1) + 1e-12
+                           for a, b in cfracs if int(b)):
+                        n_frac += 1
+                        continue
+                if (f, raw) in DECLARED:
+                    n_dec += 1
+                    hits.append({"doc": f, "val": raw, "why": "DECLARED: " + DECLARED[(f, raw)]})
+                    continue
+                bad.append(raw)
+    if bad:
+        drift.append({"doc": f, "scripts": cited, "bad": bad, "n_bad": len(bad)})
+
+print(f"  表格數字 {n_cells}｜來源命中 {n_src}｜同列自洽 {n_self}｜算式重算 {n_der}"
+      f"｜百分比 {n_pct+n_frac}｜勘誤已核 {n_err}｜已申報 {n_dec}"
+      f"｜未命中 {n_cells-n_src-n_self-n_der-n_pct-n_frac-n_dec-n_err}")
+for h in hits:
+    print(f"      · docs/{h['doc']} {h['val']} —— {h['why']}")
+for d in drift:
+    print(f"      ⚠ docs/{d['doc']}（{d['scripts']}）{d['n_bad']}: {d['bad'][:10]}")
+res["drift"] = drift
+res["declared"] = hits
+check("C7 表格數字全部可溯源／可重算／已申報", not drift, f"{len(drift)} 份 doc 未命中")
+
+check("C7b 5.2e7 = C(93,5) 重算", same(5.2e7, 2, 7, comb(93, 5)), f"C(93,5)={comb(93,5)}")
+
+# ---------- C10 交叉引用完整性（腳本↔docs，斷鏈檢測） ----------
+docs_set = set(docs)
+scr_set = set(os.listdir(SCR))
+b1 = []
+n1 = 0
+for f in sorted(os.listdir(SCR)):
+    if not f.endswith((".py", ".sh")):
+        continue
+    tx = open(os.path.join(SCR, f), encoding="utf-8", errors="ignore").read()
+    for m in re.finditer(r"docs/(\d\d[A-Za-z]?)_?", tx):
+        n1 += 1
+        num = m.group(1)
+        if not any(d.startswith(num + "_") for d in docs_set):
+            b1.append((f, m.group(0)))
+b2 = []
+n2 = 0
+for f in docs:
+    tx = open(os.path.join(DOCS, f), encoding="utf-8").read()
+    for m in re.finditer(r"scripts/(\d\d[A-Za-z]?|[a-z_]+\.py)", tx):
+        n2 += 1
+        tok = m.group(1)
+        if tok.endswith(".py"):
+            if tok not in scr_set:
+                b2.append((f, tok))
+        elif not any(s.startswith(tok + "_") for s in scr_set):
+            b2.append((f, m.group(0)))
+# docs/65 §F 明示「scripts/11 缺號」屬申報，非斷鏈
+b2 = [x for x in b2 if not (x[0].startswith("65_") and x[1] == "scripts/11")]
+check("C10 腳本→docs 引用無斷鏈", not b1, f"{n1} 條引用，斷 {len(b1)}：{b1[:6]}")
+check("C10b docs→scripts 引用無斷鏈（缺號申報豁免）", not b2, f"{n2} 條引用，斷 {len(b2)}：{b2[:6]}")
+
+counts = {
+    "scripts": len(scripts), "docs": len(docs),
+    "data": len([f for f in os.listdir(DATA) if f.endswith(".json")]),
+    "logs": len([f for f in os.listdir(LOGS) if f.endswith(".log")]),
+    "chain": len(chain_nums),
+}
+res["counts"] = counts
+print(f"  C8 計數（權威）：{counts}")
+
+ss = open(os.path.join(HERE, "SESSION_START.md"), encoding="utf-8").read()
+blk = re.search(r"<!-- registry(.*?)-->", ss, re.S)
+fields = {}
+if blk:
+    for line in blk.group(1).split("\n"):
+        if ":" in line:
+            k, v = line.split(":", 1)
+            fields[k.strip()] = v.strip()
+need = ["pid", "title", "state", "verdict", "created", "updated"]
+miss = [k for k in need if k not in fields]
+check("C9 SESSION_START registry 必填欄齊", not miss, f"缺 {miss}｜{fields}")
+
+print("-" * 78)
+fail = sum(1 for c in res["checks"] if not c["pass"])
+res["fail"] = fail
+with open(os.path.join(OUT, "54_audit_verify.json"), "w", encoding="utf-8") as fh:
+    json.dump(res, fh, ensure_ascii=False, indent=1, default=str)
+print(f"  FAIL = {fail}")
+sys.exit(1 if fail else 0)

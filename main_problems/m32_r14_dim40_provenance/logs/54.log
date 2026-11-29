@@ -1,0 +1,53 @@
+==============================================================================
+M32/54 — 記錄級審計 v5
+==============================================================================
+  [PASS] C1 每腳本皆在 run_chain.sh  缺 []｜多餘 []
+  [PASS] C2 每腳本有 logs/NN.log  缺 []
+  [PASS] C3 每腳本有 data/NN_*  缺 []
+  [PASS] C5 每 doc 至少被四件套引用  未引用 []
+  [PASS] C6 每【結果】doc 指明來源腳本  缺 []
+  表格數字 470｜來源命中 415｜同列自洽 20｜算式重算 12｜百分比 1｜勘誤已核 8｜已申報 14｜未命中 0
+      · docs/13_mechanism_and_verdict.md 0.936 —— DECLARED: ρ(δ,E)=0.9358 之 3 位顯示（源 logs/12）
+      · docs/17_value_set_correction.md 5.2e7 —— DERIVED C(|S|+4,5) = C(93,5)（|S|=89 ⟹ 93） = 5.19713e+07
+      · docs/20_parity_two_state_law.md 0.010 —— DECLARED: 凍結判準上界（H1 容差 0.010）
+      · docs/20_parity_two_state_law.md 0.010 —— DECLARED: 凍結判準上界（H1 容差 0.010）
+      · docs/20_parity_two_state_law.md 5.2e7 —— DERIVED C(|S|+4,5) = C(93,5)（|S|=89 ⟹ 93） = 5.19713e+07
+      · docs/20_parity_two_state_law.md 0.77 —— DECLARED: merges/#R2 後驗區間上界（未凍結側寫）
+      · docs/35_mx8_verdict.md 3.8 —— DERIVED 100×2/53（Σmod m 相等 2／高支撐 53） = 3.77358
+      · docs/35_mx8_verdict.md 5.2 —— DERIVED 100×3/58（Σmod m 相等 3／高支撐 58） = 5.17241
+      · docs/35_mx8_verdict.md 5.2 —— DERIVED 100×3/58（Σmod m 相等 3／高支撐 58） = 5.17241
+      · docs/37_galois_noncovariance.md 1.000 —— DECLARED: ERRATA 佔位（見 ERRATA 表；此條保留以標示原表為 v1 值）
+      · docs/37_galois_noncovariance.md 1.000 —— DECLARED: ERRATA 佔位（見 ERRATA 表；此條保留以標示原表為 v1 值）
+      · docs/37_galois_noncovariance.md 1.000 —— DECLARED: ERRATA 佔位（見 ERRATA 表；此條保留以標示原表為 v1 值）
+      · docs/44_mx7_scaling_law.md 0.658 —— DECLARED: 設計式係數 0.658n⁴/m²（凍結前假說參數）
+      · docs/44_mx7_scaling_law.md 0.667 —— DECLARED: 2/3 設計值（L62 眾數），非計算輸出
+      · docs/44_mx7_scaling_law.md 0.667 —— DECLARED: 2/3 設計值（L62 眾數），非計算輸出
+      · docs/44_mx7_scaling_law.md 0.667 —— DECLARED: 2/3 設計值（L62 眾數），非計算輸出
+      · docs/44_mx7_scaling_law.md 0.658 —— DECLARED: 設計式係數 0.658n⁴/m²（凍結前假說參數）
+      · docs/44_mx7_scaling_law.md 0.667 —— DECLARED: 2/3 設計值（L62 眾數），非計算輸出
+      · docs/48_kappa_bridge.md 0.198 —— DERIVED |κ=p+q=4.802 − κ_MX13=4.604| = 0.198
+      · docs/57_family_density_result.md 6.05 —— DERIVED α+β+1 = 2.016+3.033+1 = 6.049
+      · docs/57_family_density_result.md 6.011 —— DECLARED: 跨 doc：docs/40 κ_null（源 logs/40）
+      · docs/59_rigidity_random.md 0.231 —— DERIVED p−α = 2.247−2.016 = 0.231
+      · docs/59_rigidity_random.md 0.478 —— DERIVED β−q = 3.033−2.555 = 0.478
+      · docs/59_rigidity_random.md 0.23 —— DERIVED p−α 之 2 位顯示 = 0.231
+      · docs/59_rigidity_random.md 0.48 —— DERIVED β−q 之 2 位顯示 = 0.478
+      · docs/59_rigidity_random.md 1.86 —— DERIVED r 中位差 3.341−1.481（data/51） = 1.86
+      · docs/61_shape_result.md 0.156 —— ERRATA → 已於 五、更正 更正為 0.1693（源 corpus 核對相符）
+      · docs/61_shape_result.md 53.4 —— ERRATA → 已於 五、更正 更正為 57.918（源 corpus 核對相符）
+      · docs/61_shape_result.md 0.156 —— ERRATA → 已於 五、更正 更正為 0.1693（源 corpus 核對相符）
+      · docs/61_shape_result.md 53.4 —— ERRATA → 已於 五、更正 更正為 57.918（源 corpus 核對相符）
+      · docs/61_shape_result.md 0.099 —— ERRATA → 已於 五、更正 更正為 0.1654（源 corpus 核對相符）
+      · docs/61_shape_result.md 50.5 —— ERRATA → 已於 五、更正 更正為 84.397（源 corpus 核對相符）
+      · docs/61_shape_result.md 0.099 —— ERRATA → 已於 五、更正 更正為 0.1654（源 corpus 核對相符）
+      · docs/61_shape_result.md 50.5 —— ERRATA → 已於 五、更正 更正為 84.397（源 corpus 核對相符）
+      · docs/64_audit_report.md （全表） —— META：審計／殘留報告之數字係【引用值】，C7 不掃（設計聲明）
+      · docs/65_open_problems_inventory.md （全表） —— META：審計／殘留報告之數字係【引用值】，C7 不掃（設計聲明）
+  [PASS] C7 表格數字全部可溯源／可重算／已申報  0 份 doc 未命中
+  [PASS] C7b 5.2e7 = C(93,5) 重算  C(93,5)=51971283
+  [PASS] C10 腳本→docs 引用無斷鏈  57 條引用，斷 0：[]
+  [PASS] C10b docs→scripts 引用無斷鏈（缺號申報豁免）  93 條引用，斷 0：[]
+  C8 計數（權威）：{'scripts': 54, 'docs': 65, 'data': 54, 'logs': 55, 'chain': 54}
+  [PASS] C9 SESSION_START registry 必填欄齊  缺 []｜{'pid': 'M32', 'title': 'R14 溯源：m=88 dim 40 vs φ(88)/2=20', 'state': 'closed', 'verdict': 'closed', 'flags': 'closed-with-followups; append-only-rounds', 'owner': 'M32', 'created': '2026-11-27', 'updated': '2026-11-30', 'prereq': 'M14 §四十七／§二十', 'source': '調律者 2026-11-27「各自分派到新M另開session執行」'}
+------------------------------------------------------------------------------
+  FAIL = 0
