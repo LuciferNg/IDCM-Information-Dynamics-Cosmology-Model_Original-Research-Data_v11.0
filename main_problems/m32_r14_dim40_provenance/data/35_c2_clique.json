@@ -1,0 +1,122 @@
+{
+ "table": {
+  "88": {
+   "S": 44,
+   "distinct_delta": 28,
+   "classes": 28,
+   "pairs_in_classes": 25,
+   "c2_pairs_in_classes": 25,
+   "c2_graph_components": 28,
+   "non_c2_examples": []
+  },
+  "90": {
+   "S": 45,
+   "distinct_delta": 23,
+   "classes": 23,
+   "pairs_in_classes": 78,
+   "c2_pairs_in_classes": 22,
+   "c2_graph_components": 35,
+   "non_c2_examples": [
+    [
+     10,
+     16
+    ],
+    [
+     10,
+     25
+    ],
+    [
+     10,
+     26
+    ]
+   ]
+  },
+  "120": {
+   "S": 60,
+   "distinct_delta": 33,
+   "classes": 33,
+   "pairs_in_classes": 99,
+   "c2_pairs_in_classes": 35,
+   "c2_graph_components": 42,
+   "non_c2_examples": [
+    [
+     11,
+     25
+    ],
+    [
+     18,
+     26
+    ],
+    [
+     18,
+     29
+    ]
+   ]
+  },
+  "180": {
+   "S": 90,
+   "distinct_delta": 56,
+   "classes": 56,
+   "pairs_in_classes": 76,
+   "c2_pairs_in_classes": 59,
+   "c2_graph_components": 63,
+   "non_c2_examples": [
+    [
+     29,
+     36
+    ],
+    [
+     29,
+     45
+    ],
+    [
+     29,
+     49
+    ]
+   ]
+  },
+  "240": {
+   "S": 120,
+   "distinct_delta": 75,
+   "classes": 75,
+   "pairs_in_classes": 91,
+   "c2_pairs_in_classes": 88,
+   "c2_graph_components": 77,
+   "non_c2_examples": [
+    [
+     20,
+     44
+    ],
+    [
+     54,
+     58
+    ],
+    [
+     58,
+     98
+    ]
+   ]
+  }
+ },
+ "gates": [
+  {
+   "name": "M1 δ 復現（88⟹28、90⟹23、120⟹33、180⟹56、240⟹75）",
+   "kind": "machine",
+   "pass": true,
+   "detail": "{88: 28, 90: 23, 120: 33, 180: 56, 240: 75}"
+  },
+  {
+   "name": "C1 每 δ-類內全部配對皆為 C2（100%）",
+   "kind": "prediction",
+   "pass": false,
+   "detail": "{88: (25, 25), 90: (22, 78), 120: (35, 99), 180: (59, 76), 240: (88, 91)}"
+  },
+  {
+   "name": "C2 distinct δ = C2 圖連通分量數",
+   "kind": "prediction",
+   "pass": false,
+   "detail": "{88: (28, 28), 90: (23, 35), 120: (33, 42), 180: (56, 63), 240: (75, 77)}"
+  }
+ ],
+ "gate_fail": 0
+}

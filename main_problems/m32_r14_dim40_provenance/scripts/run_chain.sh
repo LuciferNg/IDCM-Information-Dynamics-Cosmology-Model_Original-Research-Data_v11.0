@@ -54,6 +54,10 @@ run 30 scripts/30_exact_zero_test.py
 run 31 scripts/31_trace_condition.py
 run 32 scripts/32_criterion_A.py
 run 33 scripts/33_lemma_check.py
+run 34 scripts/34_offset_patterns.py
+run 35 scripts/35_c2_clique.py
+run 36 scripts/36_r2_blocks.py
+run 37 scripts/37_index_invariants.py
 echo "# chain_fail=$fail" >> "$out"
 cat "$out"
 exit "$fail"

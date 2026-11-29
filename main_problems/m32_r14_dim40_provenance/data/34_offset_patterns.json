@@ -1,0 +1,171 @@
+{
+ "table": {
+  "88": {
+   "S": 44,
+   "distinct_delta": 28,
+   "n_patterns": 44,
+   "viol_group": 0,
+   "examples": [],
+   "largest_patterns": [
+    {
+     "size": 1,
+     "n": [
+      44
+     ]
+    },
+    {
+     "size": 1,
+     "n": [
+      43
+     ]
+    },
+    {
+     "size": 1,
+     "n": [
+      42
+     ]
+    }
+   ],
+   "gap": 16
+  },
+  "90": {
+   "S": 45,
+   "distinct_delta": 23,
+   "n_patterns": 45,
+   "viol_group": 0,
+   "examples": [],
+   "largest_patterns": [
+    {
+     "size": 1,
+     "n": [
+      45
+     ]
+    },
+    {
+     "size": 1,
+     "n": [
+      44
+     ]
+    },
+    {
+     "size": 1,
+     "n": [
+      43
+     ]
+    }
+   ],
+   "gap": 22
+  },
+  "120": {
+   "S": 60,
+   "distinct_delta": 33,
+   "n_patterns": 60,
+   "viol_group": 0,
+   "examples": [],
+   "largest_patterns": [
+    {
+     "size": 1,
+     "n": [
+      60
+     ]
+    },
+    {
+     "size": 1,
+     "n": [
+      59
+     ]
+    },
+    {
+     "size": 1,
+     "n": [
+      58
+     ]
+    }
+   ],
+   "gap": 27
+  },
+  "180": {
+   "S": 90,
+   "distinct_delta": 56,
+   "n_patterns": 90,
+   "viol_group": 0,
+   "examples": [],
+   "largest_patterns": [
+    {
+     "size": 1,
+     "n": [
+      90
+     ]
+    },
+    {
+     "size": 1,
+     "n": [
+      89
+     ]
+    },
+    {
+     "size": 1,
+     "n": [
+      88
+     ]
+    }
+   ],
+   "gap": 34
+  },
+  "240": {
+   "S": 120,
+   "distinct_delta": 75,
+   "n_patterns": 120,
+   "viol_group": 0,
+   "examples": [],
+   "largest_patterns": [
+    {
+     "size": 1,
+     "n": [
+      120
+     ]
+    },
+    {
+     "size": 1,
+     "n": [
+      119
+     ]
+    },
+    {
+     "size": 1,
+     "n": [
+      118
+     ]
+    }
+   ],
+   "gap": 45
+  }
+ },
+ "gates": [
+  {
+   "name": "M1 δ 復現（88⟹28、90⟹23、120⟹33、180⟹56、240⟹75）",
+   "kind": "machine",
+   "pass": true,
+   "detail": "{88: 28, 90: 23, 120: 33, 180: 56, 240: 75}"
+  },
+  {
+   "name": "P1 distinct O ≥ distinct δ",
+   "kind": "prediction",
+   "pass": true,
+   "detail": "{88: (44, 28), 90: (45, 23), 120: (60, 33), 180: (90, 56), 240: (120, 75)}"
+  },
+  {
+   "name": "P2 同一 O ⟹ 同 δ（零反例）",
+   "kind": "prediction",
+   "pass": true,
+   "detail": "{88: 0, 90: 0, 120: 0, 180: 0, 240: 0}"
+  },
+  {
+   "name": "P3 |#O − #δ| ≤ 3",
+   "kind": "prediction",
+   "pass": false,
+   "detail": "{88: 16, 90: 22, 120: 27, 180: 34, 240: 45}"
+  }
+ ],
+ "gate_fail": 0
+}
