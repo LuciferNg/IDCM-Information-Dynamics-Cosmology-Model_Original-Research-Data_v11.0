@@ -1,0 +1,158 @@
+{
+ "table": {
+  "60": {
+   "S": 30,
+   "distinct": 18,
+   "delta_min": "3.28807752249e-5",
+   "argmin_n": 30,
+   "sec": 0.2
+  },
+  "72": {
+   "S": 36,
+   "distinct": 19,
+   "delta_min": "8.24321815766e-7",
+   "argmin_n": 36,
+   "sec": 0.3
+  },
+  "88": {
+   "S": 44,
+   "distinct": 28,
+   "delta_min": "4.79455171521e-7",
+   "argmin_n": 44,
+   "sec": 0.7
+  },
+  "100": {
+   "S": 50,
+   "distinct": 32,
+   "delta_min": "6.16456701159e-7",
+   "argmin_n": 39,
+   "sec": 0.8
+  },
+  "120": {
+   "S": 60,
+   "distinct": 33,
+   "delta_min": "7.19716247322e-7",
+   "argmin_n": 43,
+   "sec": 1.1
+  },
+  "132": {
+   "S": 66,
+   "distinct": 42,
+   "delta_min": "9.86123489795e-7",
+   "argmin_n": 52,
+   "sec": 1.6
+  },
+  "144": {
+   "S": 72,
+   "distinct": 46,
+   "delta_min": "7.20049477304e-7",
+   "argmin_n": 41,
+   "sec": 2.1
+  },
+  "160": {
+   "S": 80,
+   "distinct": 56,
+   "delta_min": "4.21541717661e-8",
+   "argmin_n": 80,
+   "sec": 2.6
+  },
+  "176": {
+   "S": 88,
+   "distinct": 57,
+   "delta_min": "1.89370891495e-8",
+   "argmin_n": 73,
+   "sec": 3.6
+  },
+  "180": {
+   "S": 90,
+   "distinct": 56,
+   "delta_min": "2.68700942646e-8",
+   "argmin_n": 73,
+   "sec": 4.4
+  },
+  "200": {
+   "S": 100,
+   "distinct": 66,
+   "delta_min": "4.81911913172e-8",
+   "argmin_n": 66,
+   "sec": 5.5
+  },
+  "210": {
+   "S": 105,
+   "distinct": 65,
+   "delta_min": "2.45381396406e-8",
+   "argmin_n": 48,
+   "sec": 5.9
+  },
+  "220": {
+   "S": 110,
+   "distinct": 69,
+   "delta_min": "1.98301897179e-8",
+   "argmin_n": 76,
+   "sec": 7.9
+  },
+  "240": {
+   "S": 120,
+   "distinct": 75,
+   "delta_min": "2.68969148175e-8",
+   "argmin_n": 43,
+   "sec": 9.5
+  },
+  "264": {
+   "S": 132,
+   "distinct": 80,
+   "delta_min": "1.09782765309e-8",
+   "argmin_n": 79,
+   "sec": 12.4
+  },
+  "280": {
+   "S": 140,
+   "distinct": 96,
+   "delta_min": "9.22842487775e-9",
+   "argmin_n": 103,
+   "sec": 13.6
+  },
+  "300": {
+   "S": 150,
+   "distinct": 95,
+   "delta_min": "2.99311338383e-9",
+   "argmin_n": 89,
+   "sec": 18.1
+  }
+ },
+ "gates": [
+  {
+   "name": "M1 δ 計數復現（88⟹28、120⟹33、180⟹56、240⟹75）",
+   "kind": "machine",
+   "pass": true,
+   "detail": "{88: 28, 120: 33, 180: 56, 240: 75}"
+  },
+  {
+   "name": "M2 δ_min > 0 全鏈",
+   "kind": "machine",
+   "pass": true,
+   "detail": "17 鏈"
+  },
+  {
+   "name": "P1 斜率 κ ∈ [1.5, 3.0]",
+   "kind": "prediction",
+   "pass": false,
+   "detail": "κ = 4.604"
+  },
+  {
+   "name": "P2 δ_min·m² ∈ [1e−6, 1e−3] 全鏈",
+   "kind": "prediction",
+   "pass": false,
+   "detail": "[2.69e-04, 1.18e-01]"
+  },
+  {
+   "name": "P3 非單調（有漲落）",
+   "kind": "prediction",
+   "pass": true,
+   "detail": "6/16"
+  }
+ ],
+ "kappa": 4.604101748204114,
+ "intercept_lnC": 7.194658024786818,
+ "gate_fail": 0
+}

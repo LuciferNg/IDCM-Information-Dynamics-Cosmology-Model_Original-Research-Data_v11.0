@@ -59,6 +59,8 @@ run 35 scripts/35_c2_clique.py
 run 36 scripts/36_r2_blocks.py
 run 37 scripts/37_index_invariants.py
 run 38 scripts/38_galois_covariance.py
+run 39 scripts/39_delta_min_scaling.py
+run 40 scripts/40_random_null.py
 echo "# chain_fail=$fail" >> "$out"
 cat "$out"
 exit "$fail"
