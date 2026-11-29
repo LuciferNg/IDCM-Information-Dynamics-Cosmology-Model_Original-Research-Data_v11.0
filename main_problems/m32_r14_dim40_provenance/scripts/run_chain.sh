@@ -68,6 +68,8 @@ run 44 scripts/44_scaling_blind.py
 run 45 scripts/45_kappa_bridge.py
 run 46 scripts/46_odd_m_blind.py
 run 47 scripts/47_poisson_local.py
+run 48 scripts/48_density_exponent.py
+run 49 scripts/49_density_wide.py
 echo "# chain_fail=$fail" >> "$out"
 cat "$out"
 exit "$fail"
