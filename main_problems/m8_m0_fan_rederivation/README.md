@@ -1,6 +1,11 @@
 # M8 — M₀ 重新推導（脫 O38 框架）：標度 = 角度反向交疊後之非線性交接點
 
-## 狀態: 🟡 開放（R1 ✅ / R2′ ✅ 26/26 / R3′ ✅ 20/20 / R4′ λ 🟡 / 雙因子 ✅ 14/14 / R5′ ✅ 22/22 / R6′ ✅ 14/14 / R7′ ✅ 19/19 / R8′ ✅ 19/19 / **審計 ✅ 37/37**）
+## 狀態: 🟡 部分閉合（scoped 定理 `M8-T1` 已立；三門全封）｜**L1 188／L2 34／L3 42**（全部 0 FAIL；audit 見 `data/09_full_audit.json`）
+
+> **`M₀` 標籤（外部慣例，M30 `docs/07`，調律者 2026-11-28）**：`M₀ = defect anchor`（理論缺陷，**非 axiom**）；
+> 含 `M₀` 之量扣 **−1 defect anchor**（如 `μ = M₀/M_Pl`）；**若 `M₀` 由結構生成則升為 0-anchor**；含 `M₀` 之量**不得稱「零參數」**。
+> 本記錄三門／候選之「dof = 0」講**表達式自由度**，唔係講 `μ` 本身之地位。
+
 
 **調律者 2026-10-26 校正（本 M 現行框架）**：M₀ 標度本身未必有意義 ——
 微觀端 = 讀數讀取產生之投影；宏觀端 = 本徵數值之映射；**未必存在跨越 10^38 之標度**；
@@ -8,6 +13,16 @@
 
 原起手式誤讀（把「唔存在嘅標度」當「未生成嘅大數」去搜）已於 `docs/03` 逐句校正，
 初版原文保留於 `SESSION_START.md` 附錄 A（不刪）。
+
+## 進展 15（2026-11-30 八步收尾）
+
+- ① 腳本歸檔：`/home/wsl/idcm_ckpt/` 零 M8 探針；清冊 `docs/15_scripts_manifest.md`（19 支 ＋ driver）；移除 `__pycache__`。
+- ② audit-verify：全鏈 18 支重跑 ＋ audit 殿後；新增 **§M 五項**（四件套水位／清冊覆蓋／defect anchor 申報／標籤禁用／log 無 NUL）。
+- ③ 數字追溯：`docs/17_numeric_trace_report.md`（TRACE／TRUNC／HIST／CROSS／DOCONLY／EXTERNAL）⟹ **未分類 = 0**。
+- ④⑤ handoff：入向 5 條 ＋ `note` 2 條全處理 ⟹ **待承接 = 0**；回執 M6／M15／M24／M25，M30 以 `note` 申報。
+- ⑥ 下游：M24 更新至九輪水位（`scripts 00–20`／`docs 00–23`／ledger 164/0）；M30 `ZK1` 令門 (C) 殘留收窄；判詞全部不變（零重算）。
+- ★ **修一實錯**：driver `> data/run_NN.log` 與腳本自寫同一 log ⟹ **雙寫者產生 NUL**（18 個 log 全中，`grep` 判 binary）。
+  已改 driver 之 stdout／stderr 寫入 `data/` 下以點號開頭之**獨立 console 檔**（唔再撞腳本自寫之 `run_NN`），並加 §M5 回歸防線。
 
 ## 核心結果
 
@@ -75,6 +90,12 @@
 | `docs/13_scoped_nogo_theorem.md` | **★ scoped 定理 M8-T1**：K1–K6 耗盡 ＋ 三門封 ＋ 反證條件（**不外推**：逆版本推送禁） | 🟡 partial（scoped） |
 | `scripts/16_moment_ladder.py` | K1–K3 矩族掃描（1386 候選；乘子封堵；dps=80） | 🟢 10/10 |
 | `docs/14_m24_applicability.md` | **★ M24 適用性核證**（唯讀）：L0 判準套用（最近候選全 A／M；`det(1+K)` F 型值偽）；負面先驗；`μ` 同名異物警告 | ✅ 三分判定 |
+| `docs/15_scripts_manifest.md` | **★ 腳本清冊（①步）**：19 py ＋ driver；逐支列產物／對應文檔；缺口誠實聲明 | ✅ |
+| `docs/16_residual_open.md` | **★ 殘留／新開放（⑧步）**：R1–R7、N1–N4；跨域只可 register | 🟡 open 清單 |
+| `docs/17_numeric_trace_report.md` | **★ 數字追溯分類（③步）**：TRACE／TRUNC／HIST／CROSS／DOCONLY；未分類 = 0 | ✅ |
+| `docs/18_ekchain_convention.md` | **★ `E_kchain` 慣例裁定**（回 M25）：A（bare 幾何平均）正典；B／C convention variant | ✅ 裁定 |
+| `scripts/17_trace_reconcile.py` | 數字追溯分類器（④ 類 ＋ 未分類判死） | 🟢 1/1 |
+| `scripts/18_ekchain_convention.py` | `E_kchain` 三候選裁定（A／B／C） | 🟢 7/7 |
 | `scripts/10_independent_verifier.py` | **L2 獨立重推導**（34 檢查；唔 import L1） | 🟢 34/34 |
 | `scripts/11_doc_crosscheck.py` | **L3 文檔交叉核**（42 檢查；唯讀，數值容差） | 🟢 42/42 |
 | `scripts/run_chain.sh` | 推導鏈 driver（預設 dry-run，`--run` 執行） | 🟢 |

@@ -138,3 +138,20 @@ J        交接點 ：θ*=π/4 ⟺ n*=22 ⟺ γ*=2 ⟺ s*=1 ⟺ t*=0（唯一）
 - 本 M 屬 v11.0，**唔回 v10.0**；引用 O38 數字只可作輸入，唔可作框架繼承。
 - 一切結論要能回答：「fan 結構**強迫**咗咩？定係只係**容許**咗咩？」
 - 檔案：`01_problem_record.md`（問題）→ `docs/NN_*.md`（推導）→ `final_result.md`（結論）
+---
+
+## 本 session 完成（2026-11-30，八步收尾）
+
+```
+L1 188／L2 34／L3 42（全 0 FAIL）｜scripts 18 py ＋ driver｜docs 18｜data 18 json ＋ 18 log
+```
+
+- ① 腳本歸檔：`/home/wsl/idcm_ckpt/` **零** M8 探針；`scripts/` 外零 `.py`；清冊 `docs/15`；移除 `__pycache__`。
+- ② audit-verify：全鏈重跑（driver 動態掃描 18 支 ＋ audit 殿後），新增 **§M 四項**（水位／清冊覆蓋／defect anchor／標籤禁用）。
+- ③ 數字追溯：`scripts/17` 分類（TRACE／TRUNC／HIST／CROSS／DOCONLY）⟹ **未分類 = 0**；報告 `docs/17`。
+- ④⑤ handoff：入向 5 條（M15×2／M6／M24×2）＋ `note` M25／M30；本輪回執 M6／M15／M24／M25，M30 以 `note` 申報。
+- ⑥ 下游影響：M24 水位更新（九輪：`scripts 00–20`／`docs 00–23`／ledger 164/0）；M30 `ZK1` 令門 (C) 殘留收窄（外部已判）；M8 判詞全部不變 ⟹ 零重算。
+- ⑦ 四件套：本檔追加本節；`README`／`final_result`／`01_problem_record §二十七` 同步（水位、`M₀ = defect anchor` 申報）。
+- ⑧ 殘留／新開放：`docs/16`（R1–R7、N1–N4）；跨域只可 register。
+
+**`M₀` 標籤**：`defect anchor`（非 axiom）；含 `M₀` 之量扣 −1 defect anchor；可由結構生成時升 0-anchor；不得稱「零參數」。

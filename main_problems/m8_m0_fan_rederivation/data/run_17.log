@@ -1,0 +1,34 @@
+==============================================================================
+§1 分類統計
+==============================================================================
+  TRACE         342
+  RECORD-KEEP    25
+  TRUNC          19
+  DOCONLY        18
+  CROSS           7
+  EXTERNAL        7
+  HIST            4
+
+  未分類 = 0
+[PASS] V1 未分類數字 = 0  |  未分類 = 0
+
+§2 TRUNC（可升精度）＝ 19：
+    01_problem_record.md                         1.6435  ← .console_04.log：1.643452676
+    01_problem_record.md                       0.000412  ← 18_ekchain_convention.json：0.000411561
+    README.md                                    1.6435  ← .console_04.log：1.643452676
+    05_r3prime_r4prime_audit.md                  1.6435  ← .console_04.log：1.643452676
+    17_numeric_trace_report.md                   1.6435  ← .console_04.log：1.643452676
+    17_numeric_trace_report.md                 0.000412  ← 18_ekchain_convention.json：0.000411561
+    17_numeric_trace_report.md                   1.6435  ← .console_04.log：1.643452676
+    17_numeric_trace_report.md                   1.6435  ← .console_04.log：1.643452676
+    17_numeric_trace_report.md              4.060247045  ← 18_ekchain_convention.json：4.0602470447590907715
+    17_numeric_trace_report.md                 0.000412  ← 18_ekchain_convention.json：0.000411561
+    17_numeric_trace_report.md           6.4170065086e9  ← 18_ekchain_convention.json：6417006508.5661191844
+    17_numeric_trace_report.md                   1.6435  ← .console_04.log：1.643452676
+    17_numeric_trace_report.md              4.060247045  ← 18_ekchain_convention.json：4.0602470447590907715
+    17_numeric_trace_report.md                 0.000412  ← 18_ekchain_convention.json：0.000411561
+    17_numeric_trace_report.md           6.4170065086e9  ← 18_ekchain_convention.json：6417006508.5661191844
+    17_numeric_trace_report.md                   1.6435  ← .console_04.log：1.643452676
+    18_ekchain_convention.md                4.060247045  ← 18_ekchain_convention.json：4.0602470447590907715
+    18_ekchain_convention.md                   0.000412  ← 18_ekchain_convention.json：0.000411561
+    18_ekchain_convention.md             6.4170065086e9  ← 18_ekchain_convention.json：6417006508.5661191844

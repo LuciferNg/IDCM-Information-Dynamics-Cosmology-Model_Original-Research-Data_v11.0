@@ -260,6 +260,7 @@ ALLOW = {
     "4.0e-28": "§二十四·1/§二十四·2 閉式與整數性殘差（data/16 K1.1a/b）",
     "1.9e-37": "§二十四·1 Σ_{7軌}≡S_k 殘差（data/16 K3.2）",
     "4.4e12": "§二十四·2 dps=40 誤判之殘差（已由 dps=80 推翻，歷史 artifact）",
+    "6.8717e9": "§二十七·4／docs/18：M25 T3a 之 convention variant 值（CY₃=134；data/18 B_cy134 = 6871728281.25）",
 }
 unexplained = [(f, n) for f, n in untraced if norm_minus(n) not in ALLOW]
 print(f"  可追溯 = {traced}，未對應 = {len(untraced)}，其中未申報 = {len(unexplained)}")
@@ -362,9 +363,9 @@ rows = re.findall(r"^\| (\d+) \| 2026-\d\d-\d\d \|", rec, re.M)
 print(f"  時序 row 數 = {len(rows)}：{rows}")
 cited = set(re.findall(r"`docs/(\d+)_[\w_]+\.md`", norm_minus(rec)))
 print(f"  被引用 docs = {sorted(cited)}")
-missing_docs = sorted(set(f"{i:02d}" for i in range(1, 15)) - cited)
-chk("F1 每個 docs/01–14 至少被時序表或結果節引用一次", not missing_docs, f"未引用 = {missing_docs}")
-chk("F2 時序 row 數 = 14（+M24 適用性核證）", len(rows) == 14, f"rows = {rows}")
+missing_docs = sorted(set(f"{i:02d}" for i in range(1, 19)) - cited)
+chk("F1 每個 docs/01–18 至少被時序表或結果節引用一次", not missing_docs, f"未引用 = {missing_docs}")
+chk("F2 時序 row 數 = 15（+八步收尾）", len(rows) == 15, f"rows = {rows}")
 chk("F3 時序表保留『推翻／撤回／撤銷』字樣（append-only 更正可見）",
     (rec.count("推翻") + rec.count("撤回") + rec.count("撤銷")) >= 3,
     f"推翻={rec.count('推翻')} 撤回={rec.count('撤回')} 撤銷={rec.count('撤銷')}")
@@ -536,6 +537,58 @@ if drv.exists():
     chk(f"K6b driver dry-run 可執行且列出全部 {n_expect} 支腳本", dry.returncode == 0 and n_lines == n_expect,
         f"exit={dry.returncode}，[dry] 行數={n_lines}／磁碟 .py = {n_expect}")
 
+
+
+# ============================================================================
+# §M 八步收尾核（四件套水位／清冊覆蓋／defect anchor 申報／標籤禁用）
+# ============================================================================
+hdr("§M 八步收尾核")
+
+def _pass_of(num):
+    f = DATA / f"run_{num}.log"
+    if not f.exists():
+        return None
+    return sum(1 for ln in f.read_text(encoding="utf-8").splitlines() if ln.startswith("[PASS]"))
+
+l1 = sum(_pass_of(n) or 0 for n in ["01", "02", "03", "04", "05", "06", "07", "08",
+                                    "12", "13", "14", "15", "16", "17", "18"])
+l2 = _pass_of("10") or 0
+l3 = _pass_of("11") or 0
+FOUR_NAMES = ("01_problem_record.md", "final_result.md", "README.md", "SESSION_START.md")
+four = {n: (ROOT / n).read_text(encoding="utf-8") for n in FOUR_NAMES}
+
+pat = re.compile(r"L1\s*\**(\d+)\**／L2\s*\**(\d+)\**／L3\s*\**(\d+)\**")
+water = {k: pat.search(norm_minus(v)) for k, v in four.items()}
+missing_water = [k for k, m in water.items() if not m]
+bad_water = []
+for k, m in water.items():
+    if m and (int(m.group(1)), int(m.group(2)), int(m.group(3))) != (l1, l2, l3):
+        bad_water.append((k, m.groups()))
+chk("M1 四件套水位一致且等於實測（L1／L2／L3）", not missing_water and not bad_water,
+    f"實測 L1={l1} L2={l2} L3={l3}；缺={missing_water}；不符={bad_water}")
+
+man = (ROOT / "docs" / "15_scripts_manifest.md")
+man_txt = man.read_text(encoding="utf-8") if man.exists() else ""
+lack = sorted(n for n in allpy if n not in man_txt)
+chk("M2 清冊 docs/15 覆蓋磁碟全部腳本", man.exists() and not lack,
+    f"缺列 = {lack}")
+
+anchor_need = ("defect anchor", "M₀")
+no_anchor = [k for k, v in four.items() if not all(t in v for t in anchor_need)]
+chk("M3 defect-anchor 申報（四件套皆含『defect anchor』＋『M₀』）", not no_anchor,
+    f"未申報 = {no_anchor}")
+
+# 標籤硬規：含 M₀ 之句禁寫「零參數」（逐行）
+viol = []
+for k, v in four.items():
+    for ln in norm_minus(v).splitlines():
+        if "M₀" in ln and "零參數" in ln and not any(k in ln for k in ("禁：", "不得稱", "不得寫", "禁**", "§M3", "§M4", "defect anchor 硬規")):
+            viol.append((k, ln.strip()[:60]))
+chk("M4 含 M₀ 之句不得寫『零參數』（defect anchor 硬規）", not viol, f"違規 = {viol}")
+
+# M5：log 無 NUL（driver 雙寫者回歸防線；2026-11-30 實中：`>` 重定向撞腳本自寫 log ⟹ NUL 填充）
+nul_logs = [p.name for p in sorted(DATA.glob("run_*.log")) if b"\x00" in p.read_bytes()]
+chk("M5 data/run_*.log 無 NUL 位元組（雙寫者防線）", not nul_logs, f"含 NUL = {nul_logs}")
 
 # ============================================================================
 # §I 匯總

@@ -36,12 +36,14 @@ fail=0
 for s in "${CHAIN[@]}"; do
   base=$(basename "$s" .py)
   num="${base:0:2}"
-  log="data/run_${num}.log"
+  log="data/run_${num}.log"          # 正典（腳本自寫）
+  con="data/.console_${num}.log"     # 僅 driver 之 stdout／stderr（防雙寫者互撞產生 NUL）
   if [ "$MODE" = "--run" ]; then
-    "$PY" "$s" > "$log" 2>&1
+    "$PY" "$s" > "$con" 2>&1
     rc=$?
-    p=$(grep -c '^\[PASS\]' "$log" || true)
-    f=$(grep -c '^\[FAIL\]' "$log" || true)
+    cnt="data/run_${num}.log"; [ -f "$cnt" ] || cnt="$con"
+    p=$(grep -c '^\[PASS\]' "$cnt" || true)
+    f=$(grep -c '^\[FAIL\]' "$cnt" || true)
     printf '%-38s exit=%d  PASS=%s  FAIL=%s\n' "$base" "$rc" "$p" "$f"
     [ "$rc" -ne 0 ] && fail=1
     [ "${f:-0}" -ne 0 ] && fail=1

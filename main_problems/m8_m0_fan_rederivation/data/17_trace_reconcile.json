@@ -1,0 +1,133 @@
+{
+  "_counts": {
+    "TRACE": 342,
+    "RECORD-KEEP": 25,
+    "CROSS": 7,
+    "TRUNC": 19,
+    "EXTERNAL": 7,
+    "HIST": 4,
+    "DOCONLY": 18
+  },
+  "_trunc": [
+    {
+      "file": "01_problem_record.md",
+      "token": "1.6435",
+      "class": "TRUNC",
+      "why": ".console_04.log：1.643452676"
+    },
+    {
+      "file": "01_problem_record.md",
+      "token": "0.000412",
+      "class": "TRUNC",
+      "why": "18_ekchain_convention.json：0.000411561"
+    },
+    {
+      "file": "README.md",
+      "token": "1.6435",
+      "class": "TRUNC",
+      "why": ".console_04.log：1.643452676"
+    },
+    {
+      "file": "05_r3prime_r4prime_audit.md",
+      "token": "1.6435",
+      "class": "TRUNC",
+      "why": ".console_04.log：1.643452676"
+    },
+    {
+      "file": "17_numeric_trace_report.md",
+      "token": "1.6435",
+      "class": "TRUNC",
+      "why": ".console_04.log：1.643452676"
+    },
+    {
+      "file": "17_numeric_trace_report.md",
+      "token": "0.000412",
+      "class": "TRUNC",
+      "why": "18_ekchain_convention.json：0.000411561"
+    },
+    {
+      "file": "17_numeric_trace_report.md",
+      "token": "1.6435",
+      "class": "TRUNC",
+      "why": ".console_04.log：1.643452676"
+    },
+    {
+      "file": "17_numeric_trace_report.md",
+      "token": "1.6435",
+      "class": "TRUNC",
+      "why": ".console_04.log：1.643452676"
+    },
+    {
+      "file": "17_numeric_trace_report.md",
+      "token": "4.060247045",
+      "class": "TRUNC",
+      "why": "18_ekchain_convention.json：4.0602470447590907715"
+    },
+    {
+      "file": "17_numeric_trace_report.md",
+      "token": "0.000412",
+      "class": "TRUNC",
+      "why": "18_ekchain_convention.json：0.000411561"
+    },
+    {
+      "file": "17_numeric_trace_report.md",
+      "token": "6.4170065086e9",
+      "class": "TRUNC",
+      "why": "18_ekchain_convention.json：6417006508.5661191844"
+    },
+    {
+      "file": "17_numeric_trace_report.md",
+      "token": "1.6435",
+      "class": "TRUNC",
+      "why": ".console_04.log：1.643452676"
+    },
+    {
+      "file": "17_numeric_trace_report.md",
+      "token": "4.060247045",
+      "class": "TRUNC",
+      "why": "18_ekchain_convention.json：4.0602470447590907715"
+    },
+    {
+      "file": "17_numeric_trace_report.md",
+      "token": "0.000412",
+      "class": "TRUNC",
+      "why": "18_ekchain_convention.json：0.000411561"
+    },
+    {
+      "file": "17_numeric_trace_report.md",
+      "token": "6.4170065086e9",
+      "class": "TRUNC",
+      "why": "18_ekchain_convention.json：6417006508.5661191844"
+    },
+    {
+      "file": "17_numeric_trace_report.md",
+      "token": "1.6435",
+      "class": "TRUNC",
+      "why": ".console_04.log：1.643452676"
+    },
+    {
+      "file": "18_ekchain_convention.md",
+      "token": "4.060247045",
+      "class": "TRUNC",
+      "why": "18_ekchain_convention.json：4.0602470447590907715"
+    },
+    {
+      "file": "18_ekchain_convention.md",
+      "token": "0.000412",
+      "class": "TRUNC",
+      "why": "18_ekchain_convention.json：0.000411561"
+    },
+    {
+      "file": "18_ekchain_convention.md",
+      "token": "6.4170065086e9",
+      "class": "TRUNC",
+      "why": "18_ekchain_convention.json：6417006508.5661191844"
+    }
+  ],
+  "_unclassified": [],
+  "_total": 422,
+  "_summary": {
+    "unclassified": 0,
+    "fail": 0
+  }
+}

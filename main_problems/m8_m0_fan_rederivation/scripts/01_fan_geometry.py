@@ -229,4 +229,12 @@ os.makedirs("data", exist_ok=True)
 with open("data/01_fan_geometry.json", "w", encoding="utf-8") as f:
     json.dump(OUT, f, ensure_ascii=False, indent=1)
 print("→ data/01_fan_geometry.json")
+# ★ 2026-11-30：補寫正典 log（本檔原僅寫 json ⟹ driver 以 `>` 補位生成 log，雙寫者致 NUL）
+_log = ["# 01_fan_geometry — log（自 2026-11-30 起由本檔自寫；先前由 driver 重定向生成）"]
+_log += [f"[{'PASS' if v.get('pass', True) else 'FAIL'}] {k}：{json.dumps(v, ensure_ascii=False)[:160]}"
+         for k, v in OUT.get("checks", {}).items()]
+_log.append(f"R1：{NPASS}/{NPASS + NFAIL} PASS")
+import pathlib as _pl
+(_pl.Path("data") / "run_01.log").write_text("\n".join(_log) + "\n", encoding="utf-8")
+print("寫出: data/run_01.log")
 sys.exit(0 if NFAIL == 0 else 1)
