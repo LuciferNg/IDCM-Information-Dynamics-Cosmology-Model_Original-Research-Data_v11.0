@@ -17,6 +17,7 @@ SCRIPTS=(
   06_verdict_assembly.py
   09_L3_doc_crosscheck.py
   10_cross_record_absorption.py
+  11_defect_anchor_record.py
 )
 
 if [ "${1:-}" != "--run" ]; then

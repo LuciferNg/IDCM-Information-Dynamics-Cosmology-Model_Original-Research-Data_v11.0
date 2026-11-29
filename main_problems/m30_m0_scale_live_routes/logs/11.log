@@ -1,0 +1,14 @@
+PASS  11.1 M25 載 M₀ = Σ_n m_n/90 = m_22/2（質量數據校準）  
+PASS  11.2 M6 docs/05 總帳載 scale 軸 free（M₀/M_Pl = 4.3758064e20）  
+PASS  11.3 事實層不變：dof(scale) = 1（計數，非地位）  sector-local 1+1；跨扇區 1 缺陷
+  缺陷表述： M₀ 只能由質量數據校準（M₀ = Σm_n/90 = m_22/2），不能由結構生成 ⟹ 質量譜在【絕對值】上係循環：用質量定 M₀，再用 M₀ 出質量。
+  標籤規格： −1 defect anchor（M₀ 校準）｜若 M₀ 由結構生成則升為 0-anchor
+    −1 defect anchor  N_O38 = M₀/(ħω_ring) = 1.8018823340071709e40
+    −1 defect anchor  M_Pl/M₀ = 4.37580677268e20
+            0-anchor  ρ_Λ^{1/4} = 2.246 meV
+            0-anchor  τ = 13.4701 Gyr / T_ring = 84.6349 Gyr
+PASS  11.4 禁區清單 7 條，每條附結構依據  
+PASS  11.5 四主路判死字串與 data/06、data/10 一致  
+PASS  11.6 重開閘只兩條（防『開放問題』無限復活）  
+
+=== M30/11 定性落檔：6 PASS / 0 FAIL ===

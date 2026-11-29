@@ -108,3 +108,21 @@ state = registered（只開不推）｜verdict = -｜scripts 0｜docs 0｜data 0
 
 - M8 `final_result.md`｜M25 `final_result.md`｜O38
 - M14 `docs/57` §十三 路線 Ⅴ
+
+---
+
+## §十 附註：`M₀` 之定性（2026-11-28；append-only，§〇–§九 原文不動）
+
+```
+調律者裁示：反對標籤成「公理」；只同意退變成【理論缺陷性妥協錨點】。
+
+M₀ = defect anchor（defect；open；no-reattack）—— 【非】axiom
+  理由：①公理入 charter ⟹ 漂白零參數宣稱；②dof 係計數、地位係宣告（正交）；
+        ③升格為前提 ⟹ 再無觀測可迫其回開放
+  缺陷表述：M₀ 只能由質量數據校準（M₀ = Σm_n/90 = m_22/2，M25）⟹ 絕對質量循環
+  宣稱層：含 M₀ 之量扣「1 defect anchor」；禁「零參數」；無量綱側維持 0-anchor
+  制度層：缺陷永 open（不得 close-as-axiom）；七路禁區 no-reattack；重開只兩閘
+詳：docs/07_defect_anchor_status.md ｜ scripts/11（6/6）｜ data/11_defect_anchor.json
+
+本附註不改變：state=closed、verdict=falsified、A/D/C/ZK1 判死、§二待證 T1–T3 結果。
+```
