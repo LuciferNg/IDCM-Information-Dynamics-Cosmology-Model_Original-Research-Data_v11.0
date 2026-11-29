@@ -1,0 +1,165 @@
+{
+ "readings": {
+  "R1_P10§3": {
+   "delta_ell_sector": 11,
+   "rows": [
+    {
+     "ratio": "t/u",
+     "kind": "intra",
+     "pool_n": 946,
+     "best_dev": 4.623506433562552,
+     "z": 233.7820124588396,
+     "excluded": true
+    },
+    {
+     "ratio": "tau/e",
+     "kind": "intra",
+     "pool_n": 946,
+     "best_dev": 1.4883520808377622,
+     "z": 29385.527366700502,
+     "excluded": true
+    },
+    {
+     "ratio": "b/u",
+     "kind": "cross",
+     "pool_n": 1892,
+     "best_dev": 0.0013660137169742015,
+     "z": 0.06925731686335179,
+     "excluded": false
+    },
+    {
+     "ratio": "c/u",
+     "kind": "intra",
+     "pool_n": 946,
+     "best_dev": 0.012637917417723799,
+     "z": 0.6375394365758852,
+     "excluded": false
+    },
+    {
+     "ratio": "mu/e",
+     "kind": "intra",
+     "pool_n": 946,
+     "best_dev": 0.01159049067997131,
+     "z": 532448.8766879627,
+     "excluded": true
+    },
+    {
+     "ratio": "b/s",
+     "kind": "intra",
+     "pool_n": 946,
+     "best_dev": 0.006808042260059821,
+     "z": 1.287334660835656,
+     "excluded": false
+    },
+    {
+     "ratio": "tau/mu",
+     "kind": "intra",
+     "pool_n": 946,
+     "best_dev": 0.010340270199821866,
+     "z": 204.15482921326577,
+     "excluded": true
+    },
+    {
+     "ratio": "t/c",
+     "kind": "intra",
+     "pool_n": 946,
+     "best_dev": 0.003796930045604441,
+     "z": 1.3546778393384415,
+     "excluded": false
+    }
+   ],
+   "n_excluded": 4
+  },
+  "R2_P10§6+register": {
+   "delta_ell_sector": 7,
+   "rows": [
+    {
+     "ratio": "t/u",
+     "kind": "intra",
+     "pool_n": 946,
+     "best_dev": 4.623506433562552,
+     "z": 233.7820124588396,
+     "excluded": true
+    },
+    {
+     "ratio": "tau/e",
+     "kind": "intra",
+     "pool_n": 946,
+     "best_dev": 1.4883520808377622,
+     "z": 29385.527366700502,
+     "excluded": true
+    },
+    {
+     "ratio": "b/u",
+     "kind": "cross",
+     "pool_n": 1892,
+     "best_dev": 0.01138993112282538,
+     "z": 0.5774730217003873,
+     "excluded": false
+    },
+    {
+     "ratio": "c/u",
+     "kind": "intra",
+     "pool_n": 946,
+     "best_dev": 0.012637917417723799,
+     "z": 0.6375394365758852,
+     "excluded": false
+    },
+    {
+     "ratio": "mu/e",
+     "kind": "intra",
+     "pool_n": 946,
+     "best_dev": 0.01159049067997131,
+     "z": 532448.8766879627,
+     "excluded": true
+    },
+    {
+     "ratio": "b/s",
+     "kind": "intra",
+     "pool_n": 946,
+     "best_dev": 0.006808042260059821,
+     "z": 1.287334660835656,
+     "excluded": false
+    },
+    {
+     "ratio": "tau/mu",
+     "kind": "intra",
+     "pool_n": 946,
+     "best_dev": 0.010340270199821866,
+     "z": 204.15482921326577,
+     "excluded": true
+    },
+    {
+     "ratio": "t/c",
+     "kind": "intra",
+     "pool_n": 946,
+     "best_dev": 0.003796930045604441,
+     "z": 1.3546778393384415,
+     "excluded": false
+    }
+   ],
+   "n_excluded": 4
+  }
+ },
+ "verbatim": {
+  "p10_doc": "/home/wsl/Projects/IDCM-Original/IDCM-v10.0--It-From-Beat/main_problems/p10_ktree_structure/docs/00_33level_structure.md",
+  "register": "/home/wsl/Projects/IDCM-Original/problem_register/register.jsonl"
+ },
+ "freedom": {
+  "per_sector": 79464,
+  "total_pinned": "501777597049344",
+  "bits_pinned": 48.834041,
+  "perm_1496_9": "36636464391946786417136486400",
+  "bits_unpinned": 94.887267
+ },
+ "sector_kind": {
+  "t/u": "intra",
+  "tau/e": "intra",
+  "b/u": "cross",
+  "c/u": "intra",
+  "mu/e": "intra",
+  "b/s": "intra",
+  "tau/mu": "intra",
+  "t/c": "intra"
+ }
+}

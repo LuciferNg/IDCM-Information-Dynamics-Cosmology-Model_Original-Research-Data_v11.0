@@ -1,0 +1,47 @@
+====================================================================================================
+M34 scripts/07 — ℓ-分量：上游釘層二讀審計 ＋ 釘層版 CGB
+====================================================================================================
+PASS P1.a ℓ=33 讀法 @50
+PASS P1.b ℓ=14 讀法 @122
+PASS P1.c register 側 ℓ=0/7/14 @2663
+PASS P1.d 二讀並存（機械事實） P10 §3 = 0/11/33；P10 §6+洞見+register = 0/7/14
+PASS P1.e §3 之 pinned 句 Up@UV、Lepton@IR 之 k 值一致
+  8 比之 sector 分類：{'t/u': 'intra', 'tau/e': 'intra', 'b/u': 'cross', 'c/u': 'intra', 'mu/e': 'intra', 'b/s': 'intra', 'tau/mu': 'intra', 't/c': 'intra'}
+PASS P2 跨 sector 比 = 1（b/u） cross = 1：[['b/u']]
+
+  [R1_P10§3] Δℓ_sector = 11
+         t/u intra pool= 946 best=4.624e+00 z=    233.8 🔴
+       tau/e intra pool= 946 best=1.488e+00 z=  29385.5 🔴
+         b/u cross pool=1892 best=1.366e-03 z=      0.1 🟡
+         c/u intra pool= 946 best=1.264e-02 z=      0.6 🟡
+        mu/e intra pool= 946 best=1.159e-02 z= 532448.9 🔴
+         b/s intra pool= 946 best=6.808e-03 z=      1.3 🟡
+      tau/mu intra pool= 946 best=1.034e-02 z=    204.2 🔴
+         t/c intra pool= 946 best=3.797e-03 z=      1.4 🟡
+    3σ 排除 = 4/8
+PASS P4[R1_P10§3] 排除 ≥ 2 4/8
+
+  [R2_P10§6+register] Δℓ_sector = 7
+         t/u intra pool= 946 best=4.624e+00 z=    233.8 🔴
+       tau/e intra pool= 946 best=1.488e+00 z=  29385.5 🔴
+         b/u cross pool=1892 best=1.139e-02 z=      0.6 🟡
+         c/u intra pool= 946 best=1.264e-02 z=      0.6 🟡
+        mu/e intra pool= 946 best=1.159e-02 z= 532448.9 🔴
+         b/s intra pool= 946 best=6.808e-03 z=      1.3 🟡
+      tau/mu intra pool= 946 best=1.034e-02 z=    204.2 🔴
+         t/c intra pool= 946 best=3.797e-03 z=      1.4 🟡
+    3σ 排除 = 4/8
+PASS P4[R2_P10§6+register] 排除 ≥ 2 4/8
+PASS P6 排除集合與讀法無關 R1=['mu/e', 't/u', 'tau/e', 'tau/mu']｜R2=['mu/e', 't/u', 'tau/e', 'tau/mu']
+
+  釘層後：每 sector 79,464｜3 sector = 501,777,597,049,344 ⟹ 48.8340 bit
+  未釘層：P(1496,9) = 3.664e+28 ⟹ 94.8873 bit
+PASS P5 釘層嚴格減自由度但仍 > 0 48.834 < 94.887；剩 48.834 bit
+
+[天花板 後驗] Δℓ = 0 之比值上限
+    γ_44/γ_1 = 784.964664｜log = 6.665639｜log₁₀ = 2.89485 dex
+    t/u：log R = 11.289145 ⟹ 超界 4.623506 dex
+    tau/e：log R = 8.153991 ⟹ 超界 1.488352 dex
+PASS P7[後驗] 天花板判死 = t/u、τ/e 皆超界 > 1 dex 4.6235／1.4884 dex ⟹ Δℓ=0 原理上不可達
+
+RESULT 07 ℓ分量  11/11 PASS  0 FAIL

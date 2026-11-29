@@ -12,5 +12,5 @@
 - 前置：M26（等變 no-go、可達集 126,831）｜M24（D1／L3）｜M21（`N_d = 44`）｜M15（`d_fund = 3`）
   ｜M14（43 軌 vs 44 站）｜M20（第三因子）｜M12（CY₃ 味盲）
 
-狀態：closed ｜ verdict = negative ｜ scripts 7（**140 檢查：138 PASS ＋ 2 FAIL＝發現**）｜ docs 6 ｜ data 6 ｜
-發還：M26（τ/μ N 專屬性、措辭精確化）／M24（L3 第二路旁證）
+狀態：closed ｜ verdict = negative ｜ scripts 8（**151 檢查：149 PASS ＋ 2 FAIL＝發現**）｜ docs 7 ｜ data 7 ｜
+發還：M26（τ/μ N 專屬性、措辭精確化、ℓ-分量天花板判死）／M24（L3 第二路旁證）／P10（v10：釘層二讀矛盾，只 note）
