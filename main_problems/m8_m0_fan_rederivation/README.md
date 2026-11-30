@@ -106,6 +106,7 @@
 | `scripts/22_n3_m20_scope.py` | 譜單簡／dim Comm(K)=44／秩 r 參數計數 | 🟢 9/9 |
 | `docs/23_dome_gate_prereg.md` | **★ 穹頂假說閘預檢**（D1 9 重乘積／D2 `(abc)³`／D3 `s⁹`）：三形式全死 ⟹ 唔開正式一輪 | 🔴 判詞 N |
 | `scripts/23_dome_gate.py` | bitset 卷積 9 重 sumset／三元組全枚舉／滑窗 λ_D1 | 🟢 8/8 |
+| `docs/24_deliverable_summary.md` | **★ 收口可交付摘要**：三門最終狀態／`M8-T1`／五條閘／殘留／對外三句／防誤引 | ✅ 交付 |
 | `scripts/10_independent_verifier.py` | **L2 獨立重推導**（34 檢查；唔 import L1） | 🟢 34/34 |
 | `scripts/11_doc_crosscheck.py` | **L3 文檔交叉核**（42 檢查；唯讀，數值容差） | 🟢 42/42 |
 | `scripts/run_chain.sh` | 推導鏈 driver（預設 dry-run，`--run` 執行） | 🟢 |

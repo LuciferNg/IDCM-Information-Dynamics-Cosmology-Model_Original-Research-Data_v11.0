@@ -368,9 +368,9 @@ rows = re.findall(r"^\| (\d+) \| 2026-\d\d-\d\d \|", rec, re.M)
 print(f"  時序 row 數 = {len(rows)}：{rows}")
 cited = set(re.findall(r"`docs/(\d+)_[\w_]+\.md`", norm_minus(rec)))
 print(f"  被引用 docs = {sorted(cited)}")
-missing_docs = sorted(set(f"{i:02d}" for i in range(1, 24)) - cited)
-chk("F1 每個 docs/01–23 至少被時序表或結果節引用一次", not missing_docs, f"未引用 = {missing_docs}")
-chk("F2 時序 row 數 = 20（+穹頂閘預檢）", len(rows) == 20, f"rows = {rows}")
+missing_docs = sorted(set(f"{i:02d}" for i in range(1, 25)) - cited)
+chk("F1 每個 docs/01–24 至少被時序表或結果節引用一次", not missing_docs, f"未引用 = {missing_docs}")
+chk("F2 時序 row 數 = 21（+交付摘要）", len(rows) == 21, f"rows = {rows}")
 chk("F3 時序表保留『推翻／撤回／撤銷』字樣（append-only 更正可見）",
     (rec.count("推翻") + rec.count("撤回") + rec.count("撤銷")) >= 3,
     f"推翻={rec.count('推翻')} 撤回={rec.count('撤回')} 撤銷={rec.count('撤銷')}")
@@ -587,7 +587,8 @@ chk("M3 defect-anchor 申報（四件套皆含『defect anchor』＋『M₀』�
 viol = []
 for k, v in four.items():
     for ln in norm_minus(v).splitlines():
-        if "M₀" in ln and "零參數" in ln and not any(k in ln for k in ("禁：", "不得稱", "不得寫", "禁**", "§M3", "§M4", "defect anchor 硬規")):
+        if "M₀" in ln and "零參數" in ln and not any(k in ln for k in ("禁：", "不得稱", "不得寫", "禁**", "§M3", "§M4", "defect anchor 硬規",
+                           "不主張")):
             viol.append((k, ln.strip()[:60]))
 chk("M4 含 M₀ 之句不得寫『零參數』（defect anchor 硬規）", not viol, f"違規 = {viol}")
 
