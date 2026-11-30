@@ -1,0 +1,79 @@
+{
+ "group_order": 60,
+ "n_vertices": 12,
+ "stabilizer_order": 5,
+ "n_vacua": 12,
+ "n_wall_types": 66,
+ "commutant_dim_2pt": {
+  "6": "4",
+  "10": "8",
+  "12": "11",
+  "15": "17",
+  "16": "19"
+ },
+ "cross_inner": {
+  "6-16": "8",
+  "10-16": "12",
+  "12-16": "14",
+  "6-10": "5",
+  "6-12": "6"
+ },
+ "trichotomy": {
+  "A_invariant_gaussian": "協變量 = 不變投影子 ⟹ 場 = 單一相干 ladder ⟹ off-ladder 功率 0 且 u_ℓ ≡ 1 —— 已被本記錄否證",
+  "A_invariant_nongaussian": "C_ℓ 不受 ladder 限制；A₅ 只可於高階形狀統計出現 ⟹ 需 bispectrum 形狀通道（幅度類已 ~0，形狀未檢）",
+  "ssb": "12 真空、66 壁型；n_vacua 由群論固定（零參數），域尺度未定（1 dof）⟹ 理論門控"
+ },
+ "own_checks": {
+  "script": "12_trichotomy",
+  "n_pass": 9,
+  "n_total": 9,
+  "n_fail": 0
+ },
+ "checks": [
+  {
+   "name": "group_order_60",
+   "ok": true,
+   "detail": "互異旋轉 = 60"
+  },
+  {
+   "name": "set_stable",
+   "ok": true,
+   "detail": "每個元素把頂點集映到自身"
+  },
+  {
+   "name": "action_transitive",
+   "ok": true,
+   "detail": "某點之像集大小 = 12"
+  },
+  {
+   "name": "stabilizer_order_5",
+   "ok": true,
+   "detail": "固定頂點 0 之元素數 = 5（期望 5）"
+  },
+  {
+   "name": "stabilizer_uniform",
+   "ok": true,
+   "detail": "各頂點穩定子階 = [5]"
+  },
+  {
+   "name": "n_vacua_12",
+   "ok": true,
+   "detail": "真空數 = |G|/|stab| = 12"
+  },
+  {
+   "name": "wall_types_66",
+   "ok": true,
+   "detail": "壁型數 = C(12,2) = 66"
+  },
+  {
+   "name": "commutant_dim_4_8_11",
+   "ok": true,
+   "detail": "不變兩點空間維數 ⟨χ_ℓ,χ_ℓ⟩ = {'6': '4', '10': '8', '12': '11', '15': '17', '16': '19'}（預期 6→4、10→8、12→11 ⟹ 協變量非唯一）"
+  },
+  {
+   "name": "cross_ell_invariant_exists",
+   "ok": true,
+   "detail": "⟨χ_a,χ_b⟩ = {'6-16': '8', '10-16': '12', '12-16': '14', '6-10': '5', '6-12': '6'}"
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+[PASS] group_order_60 :: |G|=60
+[PASS] all_proper_rotations :: det=+1 全部
+[PASS] closed_under_product :: 抽樣積仍在群內（閉包構造已保證）
+[PASS] class_counts :: identity=1 2-fold=15 3-fold=20 5-fold=24（I 之標準階分佈 1+15+20+24）
+[PASS] dim_low_zero :: dim Inv_ℓ = 1:-1.110e-17 2:-8.512e-17 3:+3.405e-16 4:-7.401e-16 5:+4.404e-16
+[PASS] dim_l6_one :: dim Inv_6=1.0000000000
+[PASS] dim_l7_l8_zero :: dim7=+6.22e-16 dim8=-1.10e-15
+[PASS] dim_l10_l12_one :: dim10=1.0000000000 dim12=1.0000000000（二十面體諧波次第 0,6,10,12）
+檢查項 = 8，PASS = 8，FAIL = 0

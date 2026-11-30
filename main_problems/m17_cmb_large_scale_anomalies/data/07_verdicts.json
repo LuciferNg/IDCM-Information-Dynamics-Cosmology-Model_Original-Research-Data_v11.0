@@ -1,0 +1,311 @@
+{
+  "date": "2026-11-30",
+  "channels": {
+    "f": {
+      "channel": "f",
+      "model_value": 0.0,
+      "obs_pseudo": 0.29826880431799074,
+      "obs_corrected": 0.325063583092148,
+      "null_corrected_mean": 0.4297629723692255,
+      "null_corrected_sd": 0.087622639668719,
+      "z_model_vs_null": -4.904702414741901,
+      "z_obs_vs_null": -1.1948896960068969,
+      "p_model_f0": 0.0,
+      "verdict": "模型 f≡0 被否證",
+      "kill_sigma": 4.904702414741901
+    },
+    "kappa3": {
+      "channel": "kappa3",
+      "per_ell": {
+        "6": {
+          "obs": -0.028089584950191013,
+          "pred_external": 0.169754,
+          "sd_null_masked": 0.0418043152533119,
+          "sd_m22_fullsky": 0.04033,
+          "z_masked": -4.732611543840969,
+          "z_m22": -4.905618273002505,
+          "killed_bonf": true
+        },
+        "10": {
+          "obs": -0.010201615639964972,
+          "pred_external": 0.093968,
+          "sd_null_masked": 0.02208931770505393,
+          "sd_m22_fullsky": 0.02149,
+          "z_masked": -4.715836723926129,
+          "z_m22": -4.847352984642391,
+          "killed_bonf": true
+        },
+        "12": {
+          "obs": 0.001738434999400893,
+          "pred_external": 0.099039,
+          "sd_null_masked": 0.017308929564248097,
+          "sd_m22_fullsky": 0.01703,
+          "z_masked": -5.621408570612891,
+          "z_m22": -5.713480035267123,
+          "killed_bonf": true
+        },
+        "16": {
+          "obs": 0.0018306950405603405,
+          "pred_external": -0.030804,
+          "sd_null_masked": 0.011739023500104372,
+          "sd_m22_fullsky": 0.01157,
+          "z_masked": 2.7800178643709326,
+          "z_m22": 2.8206305134451464,
+          "killed_bonf": true
+        },
+        "18": {
+          "obs": 0.006638883445322558,
+          "pred_external": 0.069251,
+          "sd_null_masked": 0.010008188360977069,
+          "sd_m22_fullsky": 0.00992,
+          "z_masked": -6.256088944009924,
+          "z_m22": -6.311705297850549,
+          "killed_bonf": true
+        },
+        "20": {
+          "obs": 0.007174077251175569,
+          "pred_external": 0.047672,
+          "sd_null_masked": 0.008582194654998548,
+          "sd_m22_fullsky": 0.00855,
+          "z_masked": -4.7188305994943995,
+          "z_m22": -4.7365991519092905,
+          "killed_bonf": true
+        },
+        "22": {
+          "obs": 0.002729079603242687,
+          "pred_external": 0.007839,
+          "sd_null_masked": 0.007522982059941692,
+          "sd_m22_fullsky": 0.00749,
+          "z_masked": -0.679241337549716,
+          "z_m22": -0.6822323627179323,
+          "killed_bonf": false
+        },
+        "24": {
+          "obs": 0.011635217620136237,
+          "pred_external": 0.051914,
+          "sd_null_masked": 0.006621703347640447,
+          "sd_m22_fullsky": 0.00662,
+          "z_masked": -6.082843079072178,
+          "z_m22": -6.0844082144809315,
+          "killed_bonf": true
+        },
+        "26": {
+          "obs": 0.0028020847764771693,
+          "pred_external": 0.007698,
+          "sd_null_masked": 0.005951140031738496,
+          "sd_m22_fullsky": 0.00592,
+          "z_masked": -0.822685266589601,
+          "z_m22": -0.8270127066761539,
+          "killed_bonf": false
+        }
+      },
+      "chi2": 183.5106325448128,
+      "chi2_crit": 16.919,
+      "n_killed": 7,
+      "verdict": "模型 κ₃ 點預言被否證"
+    },
+    "zero_band": {
+      "channel": "zero_band",
+      "per_ell": {
+        "7": {
+          "cl_corrected": 75.15137166287364,
+          "sd_null": 45.00570544011639,
+          "z": 1.6698187691529116,
+          "killed_bonf": false
+        },
+        "8": {
+          "cl_corrected": 60.706857603576694,
+          "sd_null": 33.94756457643879,
+          "z": 1.7882536895064958,
+          "killed_bonf": false
+        },
+        "9": {
+          "cl_corrected": 68.89234661246151,
+          "sd_null": 24.100610835618536,
+          "z": 2.8585311419013837,
+          "killed_bonf": true
+        },
+        "11": {
+          "cl_corrected": 57.55334626136603,
+          "sd_null": 15.853722510134306,
+          "z": 3.630273345870393,
+          "killed_bonf": true
+        },
+        "13": {
+          "cl_corrected": 19.44446452213684,
+          "sd_null": 10.265888831403416,
+          "z": 1.8940848514408326,
+          "killed_bonf": false
+        },
+        "14": {
+          "cl_corrected": 26.737380087503418,
+          "sd_null": 8.92038947488038,
+          "z": 2.997333262498828,
+          "killed_bonf": true
+        },
+        "17": {
+          "cl_corrected": 28.605622385726335,
+          "sd_null": 5.555150065838058,
+          "z": 5.1493878737208965,
+          "killed_bonf": true
+        },
+        "19": {
+          "cl_corrected": 13.384880654516746,
+          "sd_null": 4.064463465804604,
+          "z": 3.2931482266053695,
+          "killed_bonf": true
+        },
+        "23": {
+          "cl_corrected": 7.2063141878452655,
+          "sd_null": 2.8757877681590003,
+          "z": 2.5058574445702395,
+          "killed_bonf": false
+        },
+        "29": {
+          "cl_corrected": 8.773858491777654,
+          "sd_null": 1.7544153193728862,
+          "z": 5.001015663106418,
+          "killed_bonf": true
+        }
+      },
+      "n_killed": 6,
+      "verdict": "模型零位帶被否證"
+    }
+  },
+  "anomalies": [
+    {
+      "code": "A1",
+      "desc": "半球功率不對稱（dipolar modulation）",
+      "prediction": "無預言（v11 無對應常數）",
+      "verdict": "🔴 零預言"
+    },
+    {
+      "code": "A2",
+      "desc": "小尺度功率分佈對齊",
+      "prediction": "無預言（v11 無對應常數）",
+      "verdict": "🔴 零預言"
+    },
+    {
+      "code": "A3",
+      "desc": "非高斯冷斑",
+      "prediction": "無預言（v11 無對應常數）",
+      "verdict": "🔴 零預言"
+    },
+    {
+      "code": "A4",
+      "desc": "大尺度低功率（S½）",
+      "prediction": "f 通道：模型 ℓ≤5 恰零 ⟹ f≡0",
+      "verdict": "模型 f≡0 被否證（4.90σ）"
+    },
+    {
+      "code": "A5",
+      "desc": "四極-八極對齊",
+      "prediction": "無預言（v11 無對應常數）",
+      "verdict": "🔴 零預言"
+    },
+    {
+      "code": "A6",
+      "desc": "宇稱不對稱（R²⁷）",
+      "prediction": "R²⁷：M22 判無點預言、C_ℓ 對鏡像全盲",
+      "verdict": "🔴 不可判（不作判據）"
+    },
+    {
+      "code": "A7",
+      "desc": "低四極",
+      "prediction": "無預言（v11 無對應常數）",
+      "verdict": "🔴 零預言"
+    },
+    {
+      "code": "A8",
+      "desc": "缺乏大角度相關（C(π)）",
+      "prediction": "f 通道（同 A4；C(π) 需 B2 不作判據）",
+      "verdict": "模型 f≡0 被否證（4.90σ）"
+    },
+    {
+      "code": "A9",
+      "desc": "低方差（σ²_16）",
+      "prediction": "σ²_16 絕對值須外部歸一；比值帶屬 convention 函數",
+      "verdict": "🔴 不可判（不作判據）"
+    },
+    {
+      "code": "A10",
+      "desc": "point-parity / mirror-parity",
+      "prediction": "無判準（與 A6 同源）",
+      "verdict": "🔴 不可判"
+    },
+    {
+      "code": "A11",
+      "desc": "dipole",
+      "prediction": "無預言（v11 無對應常數）",
+      "verdict": "🔴 零預言"
+    }
+  ],
+  "external_inputs": {
+    "kappa3_pred": {
+      "6": 0.169754,
+      "10": 0.093968,
+      "12": 0.099039,
+      "16": -0.030804,
+      "18": 0.069251,
+      "20": 0.047672,
+      "22": 0.007839,
+      "24": 0.051914,
+      "26": 0.007698
+    },
+    "kappa3_sd_m22": {
+      "6": 0.04033,
+      "10": 0.02149,
+      "12": 0.01703,
+      "16": 0.01157,
+      "18": 0.00992,
+      "20": 0.00855,
+      "22": 0.00749,
+      "24": 0.00662,
+      "26": 0.00592
+    },
+    "source": "M22 docs/12 §二、docs/08（本 M 未重導）"
+  },
+  "criteria": {
+    "z_bonf_k3": 2.77,
+    "z_bonf_zb": 2.81,
+    "chi2_crit": 16.919
+  },
+  "own_checks": {
+    "script": "07_verdicts",
+    "n_pass": 6,
+    "n_total": 6,
+    "n_fail": 0
+  },
+  "checks": [
+    {
+      "tag": "inputs_present",
+      "ok": true,
+      "detail": "03/04/05/06 全部可讀"
+    },
+    {
+      "tag": "structural_zero",
+      "ok": true,
+      "detail": "dim Inv_2=-8.51e-17（CQ2 群論必然：ℓ≤5 功率 0）"
+    },
+    {
+      "tag": "f_model_killed",
+      "ok": true,
+      "detail": "z(模型 f=0) = -4.905σ；觀測 f_corr=0.325064 距 null 中心 -1.195σ"
+    },
+    {
+      "tag": "kappa3_joint_chi2",
+      "ok": true,
+      "detail": "χ²(diag, 9 dof) = 183.511 > 16.919；逐 ℓ Bonferroni 判死 = 7/9"
+    },
+    {
+      "tag": "zero_band_reported",
+      "ok": true,
+      "detail": "ℓ=7..29 共 10 個：判死 6"
+    },
+    {
+      "tag": "anomaly_table",
+      "ok": true,
+      "detail": "11 項；有可判預言 = 2 項（A4/A8，同一 f 通道）"
+    }
+  ]
+}

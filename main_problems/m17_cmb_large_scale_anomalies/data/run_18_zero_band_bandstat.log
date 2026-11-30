@@ -1,0 +1,6 @@
+[PASS] zero_band_matches_09 :: 𝒵(ℓ≤30) = [2, 3, 4, 5, 7, 8, 9, 11, 13, 14, 17, 19, 23, 29]（與 scripts/09 之 𝒟 補集一致）
+[PASS] null_shape :: cl_null_corr shape = (800, 31)
+[PASS] roundtrip_lcdm_is_unity :: ΛCDM → M → corrected → ZF = 1.001943（應 ≈ 1）
+[PASS] null_mean_reasonable :: null mean = 0.994022 ± 0.215406
+[PASS] band_has_kill_power :: 模型預言 ZF = 0.002618 ⟹ z = -4.602σ（< −3 ⟹ 合併統計量有判死力）
+檢查項 = 5，PASS = 5，FAIL = 0

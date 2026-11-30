@@ -1,0 +1,10 @@
+[PASS] group_order_60 :: 互異旋轉 = 60
+[PASS] set_stable :: 每個元素把頂點集映到自身
+[PASS] action_transitive :: 某點之像集大小 = 12
+[PASS] stabilizer_order_5 :: 固定頂點 0 之元素數 = 5（期望 5）
+[PASS] stabilizer_uniform :: 各頂點穩定子階 = [5]
+[PASS] n_vacua_12 :: 真空數 = |G|/|stab| = 12
+[PASS] wall_types_66 :: 壁型數 = C(12,2) = 66
+[PASS] commutant_dim_4_8_11 :: 不變兩點空間維數 ⟨χ_ℓ,χ_ℓ⟩ = {'6': '4', '10': '8', '12': '11', '15': '17', '16': '19'}（預期 6→4、10→8、12→11 ⟹ 協變量非唯一）
+[PASS] cross_ell_invariant_exists :: ⟨χ_a,χ_b⟩ = {'6-16': '8', '10-16': '12', '12-16': '14', '6-10': '5', '6-12': '6'}
+檢查項 = 9，PASS = 9，FAIL = 0

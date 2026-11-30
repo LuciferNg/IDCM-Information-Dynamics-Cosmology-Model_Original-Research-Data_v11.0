@@ -1,0 +1,16 @@
+[PASS] A1_script_coverage :: 24 支正典；未提及 = []
+[PASS] A2_doc_ref_scripts_exist :: 本地引用 15 支；缺檔 = []
+[PASS] A3_data_mentioned :: 24 個 json；未提及 = []
+[PASS] A4_log_json_agree :: 檢查 24 個 json；問題 = []
+[PASS] A5_doc_shortrefs :: 本地斷鏈 = []
+[PASS] A6_four_docs_watermark :: ledger(scripts)=24 data=24 docs=11；缺水位 = []
+[PASS] A7_docs_reachable :: 11 份；未被索引 = []
+[PASS] A8_key_constants :: 核 6 個（數值級比對）；未出現 = []
+[PASS] A9_claims_match_data :: 核 3 條；不符 = []
+[PASS] A10_no_sibling_numeric_assert :: 兄弟 pid 數字字面引用 = []
+[PASS] H1_no_tmp_paths :: 含 /tmp = []
+[PASS] H2_no_literal_true :: 含 chk(..., True) = []（自身已排除）
+[PASS] H3_no_replacement_char :: 含 U+FFFD = []
+[PASS] H4_fence_parity :: 圍欄奇數 = []
+[PASS] A11_number_trace :: 孤兒 0：[]
+檢查項 = 15，PASS = 15，FAIL = 0

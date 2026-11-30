@@ -1,0 +1,9 @@
+[PASS] basis_loaded_all_ells :: ℓ 集 [6, 10, 12, 16, 18, 20, 22, 24, 26, 28, 30, 36]；dim = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2]
+[PASS] multiplicity_two_present :: dim Inv_30 = 2、dim Inv_36 = 2
+[PASS] triples_built :: 三線性 293 個；不變張量族總數 484（ℓ 集 12 個，含 dim 2）
+[PASS] subspace_rank :: 不變三線性子空間維數 = 29（張量族 484）
+[PASS] obs_in_unit_interval :: rho_W_obs = 0.828327555
+[PASS] random_floor_matches_geometry :: 隨機向量之投影比 = 0.309987；幾何預期 sqrt(29/293) = 0.314605
+[PASS] null_floor_far_above_geometry :: 遮罩 GRF 之 null 均值 = 0.841281246（≫ 幾何下限 0.314605）⟹ 統計量被遮罩耦合主導
+[PASS] model_barely_above_null :: null q95 = 0.987080533 < 1（模型 1 僅微高於 q95 ⟹ 判死力極弱，見 §2）
+檢查項 = 8，PASS = 8，FAIL = 0

@@ -1,0 +1,7 @@
+[PASS] F_lad_obs_in_range :: F_lad=0.344734
+[PASS] F_lad_null_mean_matches_model_free :: MC 均值 0.324952
+[PASS] R_obs_in_range :: R=0.142857
+[PASS] R_null_mean_matches_model_free :: MC 均值 0.180714
+[PASS] model_values_above_null_q95 :: 模型值 1 高於 null 95% 分位 ⟹ 判死力存在
+[PASS] ladder_nonempty :: ladder 2..29 共 14 個
+檢查項 = 6，PASS = 6，FAIL = 0

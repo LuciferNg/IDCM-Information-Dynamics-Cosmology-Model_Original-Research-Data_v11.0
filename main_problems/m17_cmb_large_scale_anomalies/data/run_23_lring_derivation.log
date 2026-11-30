@@ -1,0 +1,5 @@
+[PASS] algebra_Lring_eq_2pic_over_omega :: 由 k_1 = 2π/L_ring 與 ω_ring = c k_1 解得 L_ring = 2*pi*c/omega_ring
+[PASS] algebra_Lring_eq_2piR :: 代入 c = R_world·ω_ring ⟹ L_ring = 2π·R_world（EXACT）
+[PASS] ell_d_exact_44 :: ℓ_d = 88π/(2π) = 44（Fraction 精算）
+[PASS] diagnostic_magnitude_about_7pct :: T_ring = 84.637000 Gyr；2π/H₀ = 91.142472 Gyr；比 = 0.928623（偏 -7.138%）⟹ 若 H₀ ≡ ω_ring 則有 ~7% 未閉合，屬上游 ω_ring 定義問題
+檢查項 = 4，PASS = 4，FAIL = 0

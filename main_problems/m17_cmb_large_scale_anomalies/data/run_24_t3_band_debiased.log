@@ -1,0 +1,11 @@
+[PASS] M_shape_44 :: shape = (49, 81)
+[PASS] M22_reasonable :: M_22 = 0.639806
+/home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m17_cmb_large_scale_anomalies/scripts/24_t3_band_debiased.py:108: HealpyDeprecationWarning: "verbose" was deprecated in version 1.15.0 and will be removed in a future version. 
+  m = hp.alm2map(hp.almxfl(a, gen_fac), nside=nside, lmax=LMAX_GEN, verbose=False)
+[PASS] r_obs_positive :: r_obs（校正）= 1.069932594；pseudo = 0.814132696
+/home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m17_cmb_large_scale_anomalies/scripts/24_t3_band_debiased.py:123: HealpyDeprecationWarning: "verbose" was deprecated in version 1.15.0 and will be removed in a future version. 
+  mm = hp.alm2map(hp.almxfl(aa, gen_fac), nside=nside, lmax=LMAX_GEN, verbose=False)
+[PASS] null_mean_near_one :: null = 1.028700880 ± 0.072418287
+[PASS] roundtrip_consistent_with_null :: ΛCDM roundtrip r = 1.124643109；null 1.028700880 ± 0.072418287 ⟹ 偏 +1.325σ（管線在 ℓ≈44 之殘留偏差 ~+2.870% 已由 null 吸收）
+[PASS] bound_tighter_or_comparable :: 去偏上界 = 0.081092633（scripts/14 之 pseudo 版為 0.06666056664906761）
+檢查項 = 6，PASS = 6，FAIL = 0

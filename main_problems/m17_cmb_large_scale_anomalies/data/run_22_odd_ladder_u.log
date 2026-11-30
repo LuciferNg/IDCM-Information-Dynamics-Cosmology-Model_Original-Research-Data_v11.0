@@ -1,0 +1,12 @@
+[PASS] all_dims_one :: ℓ 集 [6, 10, 12, 15, 21, 25, 27] 之 dim = {'6': 1, '10': 1, '12': 1, '15': 1, '21': 1, '25': 1, '27': 1}（皆 1 ⟹ 不變向量唯一至相位）
+[PASS] even_matches_orbit_sum_channel :: ℓ=6/10/12 之 u 與 16 之差 = {'6': 1.0408340855860843e-16, '10': 1.1102230246251565e-16, '12': 4.85722573273506e-17}
+[PASS] null_mean_ok_l6 :: MC 0.082583 vs 解析 0.076923
+[PASS] null_mean_ok_l10 :: MC 0.047222 vs 解析 0.047619
+[PASS] null_mean_ok_l12 :: MC 0.046634 vs 解析 0.040000
+[PASS] null_mean_ok_l15 :: MC 0.033558 vs 解析 0.032258
+[PASS] null_mean_ok_l21 :: MC 0.022885 vs 解析 0.023256
+[PASS] null_mean_ok_l25 :: MC 0.025074 vs 解析 0.019608
+[PASS] null_mean_ok_l27 :: MC 0.018321 vs 解析 0.018182
+[PASS] U_odd_below_model_extreme :: U_odd = 0.015549468 vs 模型極值 4
+[PASS] U_odd_null_scale_reasonable :: null 均值 = 0.099838124（應 ~Σ 1/(2ℓ+1) = 0.093304；首版曾誤成 ~4.67）
+檢查項 = 11，PASS = 11，FAIL = 0

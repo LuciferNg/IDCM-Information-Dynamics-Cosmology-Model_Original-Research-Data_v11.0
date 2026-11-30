@@ -1,0 +1,9 @@
+[PASS] M_matches_06_at_80_160 :: 相對差 = 0.000e+00（與 06 之 M 逐元素比）
+/home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m17_cmb_large_scale_anomalies/scripts/19_master_truncation.py:96: HealpyDeprecationWarning: "verbose" was deprecated in version 1.15.0 and will be removed in a future version. 
+  m = hp.alm2map(hp.almxfl(a, gen_fac), nside=nside, lmax=LMAX_GEN, verbose=False)
+  ℓ'≤80 ℓ''≤160：回收中位比 0.965422（0.967364 ± 0.095339）｜f_corr 0.325063583
+  ℓ'≤150 ℓ''≤300：回收中位比 0.965356（0.967219 ± 0.095311）｜f_corr 0.325084402
+  ℓ'≤200 ℓ''≤400：回收中位比 0.965346（0.967197 ± 0.095306）｜f_corr 0.325087506
+[PASS] recovery_stable_across_ranges :: 回收中位比 [(80, '0.96542175'), (150, '0.96535582'), (200, '0.96534586')]；三設定之相對幅度 = 7.860e-05（<1% ⟹ 殘留與 ℓ' 截斷無關）
+[PASS] f_corrected_stable_across_ranges :: f_corrected 相對漂移 ≤ 7.360e-05（06 值 0.325063583092148）⟹ 判詞不受截斷影響
+檢查項 = 3，PASS = 3，FAIL = 0

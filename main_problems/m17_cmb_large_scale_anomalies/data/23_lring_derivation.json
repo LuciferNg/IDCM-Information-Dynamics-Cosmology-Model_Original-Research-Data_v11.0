@@ -1,0 +1,51 @@
+{
+ "derivation": {
+  "k_n": "2πn/L_ring（m28 登記式）",
+  "omega_ring": "ω_ring = c·k_1 = 2πc/L_ring",
+  "anchor_identity": "c = R_world·ω_ring（v11 錨）",
+  "result": "L_ring = 2π·R_world（EXACT，零數值輸入）",
+  "consequence": "ℓ_d = 88π/(L_ring/R_world) = 44 = N_d"
+ },
+ "consistency_diagnostic": {
+  "T_ring_Gyr": 84.63699992,
+  "inv_H0_Gyr": 14.505774937654936,
+  "two_pi_over_H0_Gyr": 91.14247195752738,
+  "ratio": 0.9286230458994029,
+  "deviation_pct": -7.137695410059708,
+  "sources": {
+   "tick": "m6_scale_dof_theorem scripts/05_p_dof_ledger.py（T_ring/88）",
+   "H0": "v11 登記 H₀ = 67.4071 km/s/Mpc",
+   "note": "跨記錄輸入，僅作核對；本 M 不以此改動任何判詞"
+  },
+  "status": "上游未閉合（ω_ring 與 H₀ 之是否等同 / T_ring 之定義）；屬 register 發還項"
+ },
+ "verdict": "NA-8 由「假設」升為「推導」：在環模登記式與錨恆等之下，L_ring = 2πR_world 為代數必然；數值側之 7% 級未閉合屬上游定義問題，不影響本推導本身",
+ "own_checks": {
+  "script": "23_lring_derivation",
+  "n_pass": 4,
+  "n_total": 4,
+  "n_fail": 0
+ },
+ "checks": [
+  {
+   "tag": "algebra_Lring_eq_2pic_over_omega",
+   "ok": true,
+   "detail": "由 k_1 = 2π/L_ring 與 ω_ring = c k_1 解得 L_ring = 2*pi*c/omega_ring"
+  },
+  {
+   "tag": "algebra_Lring_eq_2piR",
+   "ok": true,
+   "detail": "代入 c = R_world·ω_ring ⟹ L_ring = 2π·R_world（EXACT）"
+  },
+  {
+   "tag": "ell_d_exact_44",
+   "ok": true,
+   "detail": "ℓ_d = 88π/(2π) = 44（Fraction 精算）"
+  },
+  {
+   "tag": "diagnostic_magnitude_about_7pct",
+   "ok": true,
+   "detail": "T_ring = 84.637000 Gyr；2π/H₀ = 91.142472 Gyr；比 = 0.928623（偏 -7.138%）⟹ 若 H₀ ≡ ω_ring 則有 ~7% 未閉合，屬上游 ω_ring 定義問題"
+  }
+ ]
+}

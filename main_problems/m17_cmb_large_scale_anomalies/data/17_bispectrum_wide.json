@@ -1,0 +1,75 @@
+{
+ "n_mc": 200,
+ "ells": [
+  6,
+  10,
+  12,
+  16,
+  18,
+  20,
+  22,
+  24,
+  26,
+  28
+ ],
+ "n_triples": 186,
+ "rho_obs": 0.19420889777881972,
+ "model_value": 1.0,
+ "null_mean": 0.13737238221505513,
+ "null_sd": 0.08322052077316888,
+ "null_q95": 0.27811552469699696,
+ "z_obs_vs_null": 0.6829627480784674,
+ "p_obs_upper": 0.285,
+ "partial_invariant_energy_upper": 0.07734824507748593,
+ "q95_previous_5ell": 0.4163921221436886,
+ "previous_upper": 0.17338239938332448,
+ "method_note": "ℓ 集 10 個（偶 ladder 6..28）⟹ 三線性數目 186；框架仍由群定義（v̂ = 12 頂點 orbit-sum）⟹ 無 look-elsewhere；上界 = q95²（部分不變分量之能量分數，95%）",
+ "own_checks": {
+  "script": "17_bispectrum_wide",
+  "n_pass": 8,
+  "n_total": 8,
+  "n_fail": 0
+ },
+ "checks": [
+  {
+   "name": "w3j_racah_vs_sympy",
+   "ok": true,
+   "detail": "抽樣 78 項，最大相對差 7.436e-10"
+  },
+  {
+   "name": "shape_amplitude_real",
+   "ok": true,
+   "detail": "𝒯 虛部／模之最大比 = 1.287e-26（偶 ℓ＋m 和為 0 ⟹ 實）"
+  },
+  {
+   "name": "triple_count_wide",
+   "ok": true,
+   "detail": "186 個三線性（ℓ 集 10 個）"
+  },
+  {
+   "name": "basis_shape_nonzero",
+   "ok": true,
+   "detail": "|𝒯| 範圍 [2.902e-02, 9.635e+01]"
+  },
+  {
+   "name": "obs_in_unit_interval",
+   "ok": true,
+   "detail": "rho_obs = 0.194208898"
+  },
+  {
+   "name": "null_mean_near_zero",
+   "ok": true,
+   "detail": "null = 0.137372382 ± 0.083220521"
+  },
+  {
+   "name": "model_value_1_above_null",
+   "ok": true,
+   "detail": "null q95 = 0.278115525 < 1（模型仍有判死力）"
+  },
+  {
+   "name": "wide_wider_constraint",
+   "ok": true,
+   "detail": "q95 新 0.278115525 vs 舊(5 ℓ) 0.416392122"
+  }
+ ]
+}

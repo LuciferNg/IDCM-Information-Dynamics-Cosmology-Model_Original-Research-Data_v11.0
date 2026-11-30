@@ -1,0 +1,61 @@
+{
+ "settings": [
+  {
+   "lp": 80,
+   "lpp": 160,
+   "recovery_median_of_seeds": 0.9654217553793406,
+   "recovery_mean": 0.9673644273208382,
+   "recovery_sd": 0.09533921480603952,
+   "f_corrected": 0.325063583092148
+  },
+  {
+   "lp": 150,
+   "lpp": 300,
+   "recovery_median_of_seeds": 0.9653558213036405,
+   "recovery_mean": 0.9672190240202311,
+   "recovery_sd": 0.0953105144569119,
+   "f_corrected": 0.32508440206840145
+  },
+  {
+   "lp": 200,
+   "lpp": 400,
+   "recovery_median_of_seeds": 0.9653458697393474,
+   "recovery_mean": 0.9671971347670824,
+   "recovery_sd": 0.09530621387472726,
+   "f_corrected": 0.32508750614873055
+  }
+ ],
+ "n_seeds": 12,
+ "f_corrected_06": 0.325063583092148,
+ "max_f_relative_drift": 7.3595006721413e-05,
+ "residual_recovery_at_80_160": 0.9654217553793406,
+ "residual_recovery_best": 0.9654217553793406,
+ "best_setting": {
+  "lp": 80,
+  "lpp": 160
+ },
+ "note": "回收比 < 1 之殘留源於 ℓ' 截斷（低 ℓ 由高 ℓ' 泄漏回收）；掃描顯示延伸後之改善幅度，並以 f_corrected 之漂移量度對判詞之實際影響",
+ "own_checks": {
+  "script": "19_master_truncation",
+  "n_pass": 3,
+  "n_total": 3,
+  "n_fail": 0
+ },
+ "checks": [
+  {
+   "tag": "M_matches_06_at_80_160",
+   "ok": true,
+   "detail": "相對差 = 0.000e+00（與 06 之 M 逐元素比）"
+  },
+  {
+   "tag": "recovery_stable_across_ranges",
+   "ok": true,
+   "detail": "回收中位比 [(80, '0.96542175'), (150, '0.96535582'), (200, '0.96534586')]；三設定之相對幅度 = 7.860e-05（<1% ⟹ 殘留與 ℓ' 截斷無關）"
+  },
+  {
+   "tag": "f_corrected_stable_across_ranges",
+   "ok": true,
+   "detail": "f_corrected 相對漂移 ≤ 7.360e-05（06 值 0.325063583092148）⟹ 判詞不受截斷影響"
+  }
+ ]
+}

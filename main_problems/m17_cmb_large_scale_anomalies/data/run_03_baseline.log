@@ -1,0 +1,13 @@
+[PASS] inputs :: npix=786432 nside=256 lmax=150 f_sky=0.784941
+[PASS] alm_packed_size :: size=11476 expect=11476
+[PASS] index_convention :: max(Y_20)=0.630774 解析=0.630783
+[PASS] cl_finite :: min=8.152e-01 max=1.708e+02
+[PASS] f_definition :: f=0.298269 num=5.006726e+03 den=1.678595e+04
+[PASS] cb_norm_l6_convention :: C_6=-1.230469384（M22 docs/13 §3.1 之 -1.230469384）
+[PASS] kappa3_finite :: l6=-0.028090 l10=-0.010202 l12=+0.001738 l16=+0.001831 l18=+0.006639
+[PASS] kappa3_scale_invariance :: κ₃(6) 原=-0.0280895850 ×3.7=-0.0280895850
+[PASS] zero_band_sum_le_1 :: sum=0.224289
+[PASS] coldspot_ordering_guard :: 冷斑方向回查 (l,b)=(209.0730,-57.0185)（nside256 像素 13.7′，容差 0.3°）
+[PASS] coldspot_value_at_known_position :: 4.17° 平滑 @(209°,−57°) = -133.949 μK（已立事實 −134.19，偏差 0.179%）
+[PASS] coldspot_exists :: T_min=-161.0220 μK @ (l,b)=(324.32°,-9.59°)
+檢查項 = 12，PASS = 12，FAIL = 0

@@ -1,0 +1,9 @@
+[PASS] cl_shape :: raw_shape=(301, 4) len=301
+[PASS] convention_D_to_C :: D_200=5605.7274 μK² ⟹ C_200=8.761648e-01 μK²
+[PASS] cl_positive :: min=2.837220e-01
+[PASS] roundtrip_D :: max|D−raw|=9.095e-13
+[PASS] dl_peak_range :: ℓ_peak=220 D_peak=5732.8 μK²
+[PASS] dl_peak_amplitude :: D_peak=5732.79
+[PASS] dl_quadrupole_sane :: D_2(model)=1021.76
+[PASS] dl_octupole_sane :: D_3(model)=967.48
+檢查項 = 8，PASS = 8，FAIL = 0

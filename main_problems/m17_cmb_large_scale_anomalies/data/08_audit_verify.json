@@ -1,0 +1,155 @@
+{
+  "date": "2026-11-30",
+  "inventory": {
+    "scripts": [
+      "01_ingest_maps.py",
+      "02_theory_cl.py",
+      "03_baseline_cq1.py",
+      "04_null_grf.py",
+      "05_a5_invariant_projection.py",
+      "06_master_correction.py",
+      "07_verdicts.py",
+      "08_audit_verify.py",
+      "09_a5_rep_theory.py",
+      "10_u_invariant_channel.py",
+      "11_ladder_coherence.py",
+      "12_trichotomy_ssb.py",
+      "13_bispectrum_a5_shape.py",
+      "14_domain_scale.py",
+      "15_defect_type.py",
+      "16_u_profile.py",
+      "17_bispectrum_wide.py",
+      "18_zero_band_bandstat.py",
+      "19_master_truncation.py",
+      "20_invariant_basis.py",
+      "21_shape_subspace.py",
+      "22_odd_ladder_u.py",
+      "23_lring_derivation.py",
+      "24_t3_band_debiased.py"
+    ],
+    "data_json": [
+      "01_ingest.json",
+      "02_theory_cl.json",
+      "03_baseline.json",
+      "04_null.json",
+      "05_a5_invariant.json",
+      "06_master.json",
+      "07_verdicts.json",
+      "08_audit_verify.json",
+      "09_a5_rep.json",
+      "10_u_invariant.json",
+      "11_ladder_coherence.json",
+      "12_trichotomy.json",
+      "13_bispectrum_shape.json",
+      "14_domain_scale.json",
+      "15_defect_type.json",
+      "16_u_profile.json",
+      "17_bispectrum_wide.json",
+      "18_zero_band_bandstat.json",
+      "19_master_truncation.json",
+      "20_invariant_basis.json",
+      "21_shape_subspace.json",
+      "22_odd_ladder_u.json",
+      "23_lring_derivation.json",
+      "24_t3_band_debiased.json"
+    ],
+    "docs": [
+      "01_handoff_intake_and_gates.md",
+      "02_cq1_pipeline_and_baseline.md",
+      "03_null_master_and_verdicts.md",
+      "04_anomaly_ledger.md",
+      "05_audit_report.md",
+      "06_residuals_and_new_open.md",
+      "07_post_falsification_fill.md",
+      "08_residual_push.md",
+      "09_invariant_basis_and_na7.md",
+      "10_na8_na9.md",
+      "11_t3_debias.md"
+    ]
+  },
+  "ledger_script_checks": 189,
+  "result_line": "結果：15/15 PASS ｜ 0 FAIL",
+  "own_checks": {
+    "script": "08_audit_verify",
+    "n_pass": 15,
+    "n_total": 15,
+    "n_fail": 0
+  },
+  "checks": [
+    {
+      "tag": "A1_script_coverage",
+      "ok": true,
+      "detail": "24 支正典；未提及 = []"
+    },
+    {
+      "tag": "A2_doc_ref_scripts_exist",
+      "ok": true,
+      "detail": "本地引用 15 支；缺檔 = []"
+    },
+    {
+      "tag": "A3_data_mentioned",
+      "ok": true,
+      "detail": "24 個 json；未提及 = []"
+    },
+    {
+      "tag": "A4_log_json_agree",
+      "ok": true,
+      "detail": "檢查 24 個 json；問題 = []"
+    },
+    {
+      "tag": "A5_doc_shortrefs",
+      "ok": true,
+      "detail": "本地斷鏈 = []"
+    },
+    {
+      "tag": "A6_four_docs_watermark",
+      "ok": true,
+      "detail": "ledger(scripts)=24 data=24 docs=11；缺水位 = []"
+    },
+    {
+      "tag": "A7_docs_reachable",
+      "ok": true,
+      "detail": "11 份；未被索引 = []"
+    },
+    {
+      "tag": "A8_key_constants",
+      "ok": true,
+      "detail": "核 6 個（數值級比對）；未出現 = []"
+    },
+    {
+      "tag": "A9_claims_match_data",
+      "ok": true,
+      "detail": "核 3 條；不符 = []"
+    },
+    {
+      "tag": "A10_no_sibling_numeric_assert",
+      "ok": true,
+      "detail": "兄弟 pid 數字字面引用 = []"
+    },
+    {
+      "tag": "H1_no_tmp_paths",
+      "ok": true,
+      "detail": "含 /tmp = []"
+    },
+    {
+      "tag": "H2_no_literal_true",
+      "ok": true,
+      "detail": "含 chk(..., True) = []（自身已排除）"
+    },
+    {
+      "tag": "H3_no_replacement_char",
+      "ok": true,
+      "detail": "含 U+FFFD = []"
+    },
+    {
+      "tag": "H4_fence_parity",
+      "ok": true,
+      "detail": "圍欄奇數 = []"
+    },
+    {
+      "tag": "A11_number_trace",
+      "ok": true,
+      "detail": "孤兒 0：[]"
+    }
+  ]
+}

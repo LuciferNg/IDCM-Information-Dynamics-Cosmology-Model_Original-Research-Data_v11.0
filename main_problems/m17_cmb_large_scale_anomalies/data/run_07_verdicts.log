@@ -1,0 +1,7 @@
+[PASS] inputs_present :: 03/04/05/06 全部可讀
+[PASS] structural_zero :: dim Inv_2=-8.51e-17（CQ2 群論必然：ℓ≤5 功率 0）
+[PASS] f_model_killed :: z(模型 f=0) = -4.905σ；觀測 f_corr=0.325064 距 null 中心 -1.195σ
+[PASS] kappa3_joint_chi2 :: χ²(diag, 9 dof) = 183.511 > 16.919；逐 ℓ Bonferroni 判死 = 7/9
+[PASS] zero_band_reported :: ℓ=7..29 共 10 個：判死 6
+[PASS] anomaly_table :: 11 項；有可判預言 = 2 項（A4/A8，同一 f 通道）
+檢查項 = 6，PASS = 6，FAIL = 0

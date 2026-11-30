@@ -1,0 +1,188 @@
+{
+ "n_mc": 200,
+ "ells": [
+  6,
+  10,
+  12,
+  16,
+  18,
+  20,
+  22,
+  24,
+  26,
+  28
+ ],
+ "u": {
+  "6": {
+   "u_obs": 0.03272880175310567,
+   "null_mean": 0.06661035099092057,
+   "null_sd": 0.08166677581179403,
+   "z_obs_vs_null": -0.4148755586469699,
+   "p_obs_lower": 0.5,
+   "model_extreme": 1.0,
+   "analytic_mean_1_over_2l1": 0.07692307692307693
+  },
+  "10": {
+   "u_obs": 0.13535239623629175,
+   "null_mean": 0.049344089869484534,
+   "null_sd": 0.06135901642504653,
+   "z_obs_vs_null": 1.4017223772136436,
+   "p_obs_lower": 0.915,
+   "model_extreme": 1.0,
+   "analytic_mean_1_over_2l1": 0.047619047619047616
+  },
+  "12": {
+   "u_obs": 0.001672757886165659,
+   "null_mean": 0.045005004425316845,
+   "null_sd": 0.06571976293335959,
+   "z_obs_vs_null": -0.659348795629261,
+   "p_obs_lower": 0.18,
+   "model_extreme": 1.0,
+   "analytic_mean_1_over_2l1": 0.04
+  },
+  "16": {
+   "u_obs": 0.005623060576853054,
+   "null_mean": 0.03223772441606504,
+   "null_sd": 0.041848124096549685,
+   "z_obs_vs_null": -0.6359822432615642,
+   "p_obs_lower": 0.295,
+   "model_extreme": 1.0,
+   "analytic_mean_1_over_2l1": 0.030303030303030304
+  },
+  "18": {
+   "u_obs": 0.022305726183935812,
+   "null_mean": 0.027590431316454566,
+   "null_sd": 0.03483348333756363,
+   "z_obs_vs_null": -0.15171336961353643,
+   "p_obs_lower": 0.575,
+   "model_extreme": 1.0,
+   "analytic_mean_1_over_2l1": 0.02702702702702703
+  },
+  "20": {
+   "u_obs": 0.05015714268744525,
+   "null_mean": 0.028374571161089643,
+   "null_sd": 0.04150839388411484,
+   "z_obs_vs_null": 0.5247750993972268,
+   "p_obs_lower": 0.855,
+   "model_extreme": 1.0,
+   "analytic_mean_1_over_2l1": 0.024390243902439025
+  },
+  "22": {
+   "u_obs": 0.05097104227589943,
+   "null_mean": 0.023024935386593257,
+   "null_sd": 0.02989105297697878,
+   "z_obs_vs_null": 0.934932165515529,
+   "p_obs_lower": 0.86,
+   "model_extreme": 1.0,
+   "analytic_mean_1_over_2l1": 0.022222222222222223
+  },
+  "24": {
+   "u_obs": 0.010511077773236751,
+   "null_mean": 0.021884360642133477,
+   "null_sd": 0.030173786145289865,
+   "z_obs_vs_null": -0.37692594539290514,
+   "p_obs_lower": 0.5,
+   "model_extreme": 1.0,
+   "analytic_mean_1_over_2l1": 0.02040816326530612
+  },
+  "26": {
+   "u_obs": 0.0047957592226689355,
+   "null_mean": 0.021073730474089388,
+   "null_sd": 0.02957976362414498,
+   "z_obs_vs_null": -0.5503076852897257,
+   "p_obs_lower": 0.34,
+   "model_extreme": 1.0,
+   "analytic_mean_1_over_2l1": 0.018867924528301886
+  },
+  "28": {
+   "u_obs": 0.03241820232160711,
+   "null_mean": 0.015777627902419336,
+   "null_sd": 0.02173795844055349,
+   "z_obs_vs_null": 0.7655076931301774,
+   "p_obs_lower": 0.84,
+   "model_extreme": 1.0,
+   "analytic_mean_1_over_2l1": 0.017543859649122806
+  }
+ },
+ "U": {
+  "U_obs": 0.34653596691720945,
+  "model_extreme": 10.0,
+  "null_mean": 0.3309228265845667,
+  "null_sd": 0.150811143766371,
+  "z_obs_vs_null": 0.10352776288753475,
+  "p_obs_lower": 0.605
+ },
+ "own_checks": {
+  "script": "16_u_profile",
+  "n_pass": 13,
+  "n_total": 13,
+  "n_fail": 0
+ },
+ "checks": [
+  {
+   "name": "orbit_sum_nonzero_all_even_ladder",
+   "ok": true,
+   "detail": "|orbit-sum| = [np.float64(8.0961), np.float64(5.6303), np.float64(9.9087), np.float64(8.7193), np.float64(10.8032), np.float64(2.3697), np.float64(11.2509), np.float64(11.052), np.float64(4.6321), np.float64(13.3171)]"
+  },
+  {
+   "name": "null_mean_ok_l6",
+   "ok": true,
+   "detail": "MC 0.066610 vs 解析 0.076923"
+  },
+  {
+   "name": "null_mean_ok_l10",
+   "ok": true,
+   "detail": "MC 0.049344 vs 解析 0.047619"
+  },
+  {
+   "name": "null_mean_ok_l12",
+   "ok": true,
+   "detail": "MC 0.045005 vs 解析 0.040000"
+  },
+  {
+   "name": "null_mean_ok_l16",
+   "ok": true,
+   "detail": "MC 0.032238 vs 解析 0.030303"
+  },
+  {
+   "name": "null_mean_ok_l18",
+   "ok": true,
+   "detail": "MC 0.027590 vs 解析 0.027027"
+  },
+  {
+   "name": "null_mean_ok_l20",
+   "ok": true,
+   "detail": "MC 0.028375 vs 解析 0.024390"
+  },
+  {
+   "name": "null_mean_ok_l22",
+   "ok": true,
+   "detail": "MC 0.023025 vs 解析 0.022222"
+  },
+  {
+   "name": "null_mean_ok_l24",
+   "ok": true,
+   "detail": "MC 0.021884 vs 解析 0.020408"
+  },
+  {
+   "name": "null_mean_ok_l26",
+   "ok": true,
+   "detail": "MC 0.021074 vs 解析 0.018868"
+  },
+  {
+   "name": "null_mean_ok_l28",
+   "ok": true,
+   "detail": "MC 0.015778 vs 解析 0.017544"
+  },
+  {
+   "name": "U_obs_below_model_extreme",
+   "ok": true,
+   "detail": "U_obs = 0.346536 vs 模型極值 10"
+  },
+  {
+   "name": "U_null_consistent_with_sum_of_means",
+   "ok": true,
+   "detail": "MC 0.330923 vs 解析和 0.325305"
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+  "group": "A5 ≅ icosahedral rotations I",
+  "order": 60,
+  "class_counts": {
+    "identity": 1,
+    "two_fold": 15,
+    "three_fold": 20,
+    "five_fold": 24
+  },
+  "dim_invariant": {
+    "0": 1.0,
+    "1": -1.1102230246251566e-17,
+    "2": -8.511709855459534e-17,
+    "3": 3.4046839421838136e-16,
+    "4": -7.401486830834377e-16,
+    "5": 4.4038846643464544e-16,
+    "6": 0.9999999999999997,
+    "7": 6.217248937900876e-16,
+    "8": -1.0954200509634878e-15,
+    "9": 1.4839981095822926e-15,
+    "10": 0.9999999999999974,
+    "11": 2.7977620220553944e-15,
+    "12": 0.9999999999999969
+  },
+  "conclusion": "dim Inv_ℓ = 0 for ℓ=1..5（數值 <1e-8）⟹ 任何 A₅-不變溫度場 C_ℓ=0 for ℓ≤5",
+  "own_checks": {
+    "script": "05_a5_invariant",
+    "n_pass": 8,
+    "n_total": 8,
+    "n_fail": 0
+  },
+  "checks": [
+    {
+      "tag": "group_order_60",
+      "ok": true,
+      "detail": "|G|=60"
+    },
+    {
+      "tag": "all_proper_rotations",
+      "ok": true,
+      "detail": "det=+1 全部"
+    },
+    {
+      "tag": "closed_under_product",
+      "ok": true,
+      "detail": "抽樣積仍在群內（閉包構造已保證）"
+    },
+    {
+      "tag": "class_counts",
+      "ok": true,
+      "detail": "identity=1 2-fold=15 3-fold=20 5-fold=24（I 之標準階分佈 1+15+20+24）"
+    },
+    {
+      "tag": "dim_low_zero",
+      "ok": true,
+      "detail": "dim Inv_ℓ = 1:-1.110e-17 2:-8.512e-17 3:+3.405e-16 4:-7.401e-16 5:+4.404e-16"
+    },
+    {
+      "tag": "dim_l6_one",
+      "ok": true,
+      "detail": "dim Inv_6=1.0000000000"
+    },
+    {
+      "tag": "dim_l7_l8_zero",
+      "ok": true,
+      "detail": "dim7=+6.22e-16 dim8=-1.10e-15"
+    },
+    {
+      "tag": "dim_l10_l12_one",
+      "ok": true,
+      "detail": "dim10=1.0000000000 dim12=1.0000000000（二十面體諧波次第 0,6,10,12）"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+/home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m17_cmb_large_scale_anomalies/scripts/04_null_grf.py:54: HealpyDeprecationWarning: "verbose" was deprecated in version 1.15.0 and will be removed in a future version. 
+  m = hp.alm2map(hp.almxfl(alm_t, _G["gen"]), nside=nside, lmax=LMAX_GEN, verbose=False)
+[shard 7] 1000 實現完成，shape=(1000, 28)

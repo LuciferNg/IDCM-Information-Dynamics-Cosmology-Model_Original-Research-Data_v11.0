@@ -1,0 +1,109 @@
+{
+ "n_mc": 600,
+ "shards": [
+  "10_u_null_0.npz",
+  "10_u_null_1.npz",
+  "10_u_null_2.npz",
+  "10_u_null_3.npz"
+ ],
+ "orbit_sum_selfcheck": {
+  "2": 4.746933783963145e-16,
+  "3": 8.168024282897568e-16,
+  "4": 7.098729252119145e-16,
+  "5": 1.865310976092185e-15,
+  "6": 8.09607137832703,
+  "7": 3.395381664423308e-15,
+  "8": 3.407397938653082e-15,
+  "9": 3.070843735845269e-15,
+  "10": 5.6303293765993985,
+  "11": 5.98888665595087e-15,
+  "12": 9.908685471525363,
+  "13": 8.596476050552391e-15
+ },
+ "u": {
+  "6": {
+   "u_obs": 0.03272880175310567,
+   "model_value": 1.0,
+   "null_mean": 0.07163813142327431,
+   "null_sd": 0.08960480929742652,
+   "null_q95": 0.26519128276749987,
+   "z_obs_vs_null": -0.4342326039779444,
+   "p_obs_lower": 0.475,
+   "analytic_mean_1_over_2l1": 0.07692307692307693
+  },
+  "10": {
+   "u_obs": 0.13535239623629175,
+   "model_value": 1.0,
+   "null_mean": 0.051392406920329994,
+   "null_sd": 0.06392751999029023,
+   "null_q95": 0.179606179642683,
+   "z_obs_vs_null": 1.3133622159707463,
+   "p_obs_lower": 0.89,
+   "analytic_mean_1_over_2l1": 0.047619047619047616
+  },
+  "12": {
+   "u_obs": 0.001672757886165659,
+   "model_value": 1.0,
+   "null_mean": 0.039726192767210226,
+   "null_sd": 0.0545942909696318,
+   "null_q95": 0.15866494966466402,
+   "z_obs_vs_null": -0.6970222381349706,
+   "p_obs_lower": 0.16333333333333333,
+   "analytic_mean_1_over_2l1": 0.04
+  }
+ },
+ "own_checks": {
+  "script": "10_u_invariant",
+  "n_pass": 9,
+  "n_total": 9,
+  "n_fail": 0
+ },
+ "checks": [
+  {
+   "name": "u_obs_in_range_l6",
+   "ok": true,
+   "detail": "u=0.032729"
+  },
+  {
+   "name": "null_mean_matches_analytic_l6",
+   "ok": true,
+   "detail": "MC 0.071638 vs 解析 0.076923"
+  },
+  {
+   "name": "u_obs_in_range_l10",
+   "ok": true,
+   "detail": "u=0.135352"
+  },
+  {
+   "name": "null_mean_matches_analytic_l10",
+   "ok": true,
+   "detail": "MC 0.051392 vs 解析 0.047619"
+  },
+  {
+   "name": "u_obs_in_range_l12",
+   "ok": true,
+   "detail": "u=0.001673"
+  },
+  {
+   "name": "null_mean_matches_analytic_l12",
+   "ok": true,
+   "detail": "MC 0.039726 vs 解析 0.040000"
+  },
+  {
+   "name": "model_value_outside_null",
+   "ok": true,
+   "detail": "u 模型值 1 高於各 ℓ 之 null 95% 分位"
+  },
+  {
+   "name": "orbit_sum_zero_off_ladder",
+   "ok": true,
+   "detail": "ℓ ∉ {6,10,12} 之 orbit-sum 模長 ≈ 0"
+  },
+  {
+   "name": "orbit_sum_nonzero_on_ladder",
+   "ok": true,
+   "detail": "[np.float64(8.096071), np.float64(5.630329), np.float64(9.908685)]"
+  }
+ ],
+ "method_note": "同一遮罩、同一管線；beam×pixwin 係各 ℓ 純量 ⟹ 在 u 內精確抵銷，故兩側皆不施加"
+}

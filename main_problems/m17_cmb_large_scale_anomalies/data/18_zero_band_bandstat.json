@@ -1,0 +1,65 @@
+{
+ "zero_band": [
+  2,
+  3,
+  4,
+  5,
+  7,
+  8,
+  9,
+  11,
+  13,
+  14,
+  17,
+  19,
+  23,
+  29
+ ],
+ "n_zero_band": 14,
+ "g_obs": 0.7234030081323295,
+ "g_model": 0.002618428194406138,
+ "g_null_mean": 0.9940222330638562,
+ "g_null_sd": 0.21540644141719759,
+ "g_null_q05": 0.6995340726820151,
+ "g_null_q95": 1.3869380259793715,
+ "z_obs_vs_null": -1.2563190921825471,
+ "z_model_vs_null": -4.602479843902655,
+ "p_model_lower": 0.0,
+ "p_obs_lower": 0.06625,
+ "g_th_roundtrip": 1.0019432151464331,
+ "verdict": "模型被否證（觀測 ZF 高於模型預言）",
+ "statistic_note": "ZF = Σ_{ℓ∈𝒵}(2ℓ+1)C_ℓ / Σ_{ℓ∈𝒵}(2ℓ+1)C_ℓ^ΛCDM；𝒵 = 𝒟 之補集（ℓ≤30）；單一統計量 ⟹ 免多重比較；統計量與判向於計算前固定（docs/08 §1）",
+ "own_checks": {
+  "script": "18_zero_band_bandstat",
+  "n_pass": 5,
+  "n_total": 5,
+  "n_fail": 0
+ },
+ "checks": [
+  {
+   "tag": "zero_band_matches_09",
+   "ok": true,
+   "detail": "𝒵(ℓ≤30) = [2, 3, 4, 5, 7, 8, 9, 11, 13, 14, 17, 19, 23, 29]（與 scripts/09 之 𝒟 補集一致）"
+  },
+  {
+   "tag": "null_shape",
+   "ok": true,
+   "detail": "cl_null_corr shape = (800, 31)"
+  },
+  {
+   "tag": "roundtrip_lcdm_is_unity",
+   "ok": true,
+   "detail": "ΛCDM → M → corrected → ZF = 1.001943（應 ≈ 1）"
+  },
+  {
+   "tag": "null_mean_reasonable",
+   "ok": true,
+   "detail": "null mean = 0.994022 ± 0.215406"
+  },
+  {
+   "tag": "band_has_kill_power",
+   "ok": true,
+   "detail": "模型預言 ZF = 0.002618 ⟹ z = -4.602σ（< −3 ⟹ 合併統計量有判死力）"
+  }
+ ]
+}

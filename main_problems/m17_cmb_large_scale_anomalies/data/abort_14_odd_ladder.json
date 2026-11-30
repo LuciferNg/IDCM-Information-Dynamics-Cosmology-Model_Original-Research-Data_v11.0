@@ -1,0 +1,18 @@
+{
+ "kind": "abort_record",
+ "script_attempt": "scripts/oneoff/probe_odd_ladder_groupavg.py",
+ "date": "2026-11-30",
+ "purpose": "奇 ladder ℓ (15,21,25,27) 之不變向量以群平均構造，補 orbit-sum 對奇 ℓ 恒零之缺口",
+ "selfcheck_even_ladder_overlap_with_orbit_sum": {
+  "6": 0.513762,
+  "10": 0.28105,
+  "12": 0.24844
+ },
+ "selfcheck_expected": 1.0,
+ "selfcheck_verdict": "FAIL —— 群平均向量未與 orbit-sum 平行（該三 ℓ 之不變子空間皆 1 維，理應 ≡ 1）",
+ "diagnosis": "healpy Rotator(rot=...) 之歐拉角序與自寫 ZYZ 分解不一致，或像素化泄漏主導；未能證明落在不變子空間",
+ "cost": "3 實現耗時 7m28s（含 7 個 ℓ 之向量構造）⟹ N=200 約需 8 小時",
+ "disposition": "腳本移至 scripts/oneoff（非正典）；data/14_odd_ladder_u.json 已撤；本檔僅作取證，不入 ledger／水位",
+ "impact": "不改判詞：F_lad 之 14 個 ladder ℓ 已含奇數；u_ℓ 僅為上界工具，缺 4 個奇 ℓ 只令覆蓋收窄",
+ "rule": "以未通過自核之構造出數者一律作廢；本輪 0 個此類數字進入結論"
+}

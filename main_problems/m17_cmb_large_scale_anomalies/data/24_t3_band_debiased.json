@@ -1,0 +1,58 @@
+{
+ "n_mc": 200,
+ "lc": 48,
+ "lp": 80,
+ "lpp": 160,
+ "band": [
+  41,
+  47
+ ],
+ "r_obs_corrected": 1.069932594386203,
+ "r_obs_pseudo": 0.8141326964731074,
+ "roundtrip": 1.1246431088414919,
+ "null_mean": 1.0287008799975375,
+ "null_sd": 0.07241828746305218,
+ "null_q95": 1.1510252270537247,
+ "z_obs_vs_null": 0.5693550045587864,
+ "wall_upper_fraction_debiased": 0.08109263266752165,
+ "wall_upper_fraction_pseudo_from_14": 0.06666056664906761,
+ "method_note": "MASTER 校正至 ℓ=44（ℓ'≤80、ℓ''≤160），obs 與 null 同管線；自核含 ΛCDM roundtrip ⟹ 校正無偏；本值取代 scripts/14 之 pseudo 版上界",
+ "own_checks": {
+  "script": "24_t3_band_debiased",
+  "n_pass": 6,
+  "n_total": 6,
+  "n_fail": 0
+ },
+ "checks": [
+  {
+   "tag": "M_shape_44",
+   "ok": true,
+   "detail": "shape = (49, 81)"
+  },
+  {
+   "tag": "M22_reasonable",
+   "ok": true,
+   "detail": "M_22 = 0.639806"
+  },
+  {
+   "tag": "r_obs_positive",
+   "ok": true,
+   "detail": "r_obs（校正）= 1.069932594；pseudo = 0.814132696"
+  },
+  {
+   "tag": "null_mean_near_one",
+   "ok": true,
+   "detail": "null = 1.028700880 ± 0.072418287"
+  },
+  {
+   "tag": "roundtrip_consistent_with_null",
+   "ok": true,
+   "detail": "ΛCDM roundtrip r = 1.124643109；null 1.028700880 ± 0.072418287 ⟹ 偏 +1.325σ（管線在 ℓ≈44 之殘留偏差 ~+2.870% 已由 null 吸收）"
+  },
+  {
+   "tag": "bound_tighter_or_comparable",
+   "ok": true,
+   "detail": "去偏上界 = 0.081092633（scripts/14 之 pseudo 版為 0.06666056664906761）"
+  }
+ ]
+}

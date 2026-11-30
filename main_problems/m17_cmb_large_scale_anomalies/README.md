@@ -38,11 +38,61 @@ M17 問：**v11 現有結構常數之中，邊幾個能對這 11 項異常給出
 
 ## 狀態
 
-⚪ **已重新登記、未開推**（2026-11-09 重寫三件套，待承接 session）
+🔴 **否證 — state closed｜verdict falsified**（2026-11-30 收尾）
 
-> **register 對照**：`v11.0/M17` state = `open`（2026-11-09 `reopened`）。
-> register 之 `o_problem` 行不可改，冇「回復 registered」之操作 ⟹ 以 `reopened` 表達記錄存活；
-> **實際進度 = 未開推**（CQ1–CQ5 全部未做，`scripts/`、`docs/` 皆空）。查證用 `register.py log --pid M17`。
+```
+scripts 24 支｜data json 24 個｜docs 11 份
+判詞：v11「A₅ 不變場」CMB 預言層三通道全否證
+      f（模型 ℓ≤5 恰零）4.904702414741901σ｜κ₃ χ²=183.511（7/9 判死）｜零位帶 6/10（ℓ=17 達 5.15σ）
+其後填補（docs/07）：不變 Gaussian ⟹ F_lad ≡ 1 亦被否證（觀測 0.3447340095014572，null 0.3249520561051091）；
+      三分法：T1 死｜T2 形狀通道已實作（ρ_obs 0.355634090956861 vs 模型 1；上界 17.3%）｜T3 SSB 結構已核（12 真空、66 壁型）
+```
 
-**收口條件**：CQ1 完成 ＋ CQ2–CQ4 輸入門審計。若三者皆指不出 v11 常數 ⟹ 以 negative 閉合
-（判詞：「v11 對 Planck 11 項大尺度異常零預言」）。
+> 歷史：`registered`（11-05）→ `retracted/tombstone/reopened`（11-09 前提更正）→ `closed/falsified`（11-30）
+
+## docs 索引
+
+| 檔 | 內容 |
+|:--|:--|
+| `docs/01_handoff_intake_and_gates.md` | 7 條入向逐條處置；CQ1–CQ5 輸入門判定；三通道規格凍結 |
+| `docs/02_cq1_pipeline_and_baseline.md` | 兩處前置資料更正；管線；healpy 三慣例陷阱；CQ1 基線；遮罩耦合實測 |
+| `docs/03_null_master_and_verdicts.md` | GRF null（N=10000）；MASTER 校正；三通道判詞 |
+| `docs/04_anomaly_ledger.md` | Planck 11 項異常 × v11 狀態 |
+| `docs/05_audit_report.md` | 審計器 A1–A10 ＋ H1–H4 判據與結果 |
+| `docs/06_residuals_and_new_open.md` | 殘留 6 項、新開放 4 項、下一刀 |
+| `docs/07_post_falsification_fill.md` | closed 後填補：不變性層級更正、F_lad／R／u 通道、三分法、SSB 真空流形 |
+| `docs/08_residual_push.md` | 殘留攻堅：RA-2 零位帶合併統計量（模型 z = −4.60σ）、RA-1 MASTER 截斷診斷（真殘留 0.9654） |
+| `docs/09_invariant_basis_and_na7.md` | NA-7：A₅ 不變多項式基底（ℓ≤48）；高 ℓ 延伸判定 no-go（null floor 0.841） |
+| `docs/10_na8_na9.md` | NA-8：L_ring = 2πR_world 由假設升為推導｜NA-9：奇 ladder 通道建成（結果為負） |
+| `docs/11_t3_debias.md` | T3 去偏：遮罩耦合校正 ⟹ 域壁上界 6.67% → 8.11%（6.67% 過緊） |
+
+## scripts 索引
+
+| 支 | 內容 | 產物 |
+|:--|:--|:--|
+| `01_ingest_maps.py` | 地圖接入／header 驗／RING 統一／beam | `data/01_ingest.json`、`data/01_maps_256.npz` |
+| `02_theory_cl.py` | CAMB best-fit C_ℓ（D_ℓ→C_ℓ 慣例更正） | `data/02_theory_cl.json/.npz` |
+| `03_baseline_cq1.py` | CQ1 基線（C_ℓ、f、κ₃、零位帶、冷斑…） | `data/03_baseline.json`、`data/03_cl.npz` |
+| `04_null_grf.py` | GRF null（分片 N=10000）＋10⁷ 解析族 | `data/04_null.json/.npz`、`data/04_shard_*.npz` |
+| `05_a5_invariant_projection.py` | A₅ 不變子空間維數（群表獨立核） | `data/05_a5_invariant.json` |
+| `06_master_correction.py` | MASTER 無偏校正＋模型 f≡0 檢定（N=800） | `data/06_master.json/.npz` |
+| `07_verdicts.py` | 三通道判詞裝配＋11 異常表 | `data/07_verdicts.json` |
+| `08_audit_verify.py` | 自寫審計器（A1–A11、H1–H4） | `data/08_audit_verify.json` |
+| `09_a5_rep_theory.py` | A₅ 表示論：ladder、dim Inv、不變兩點維數 | `data/09_a5_rep.json` |
+| `10_u_invariant_channel.py` | u_ℓ 通道（orbit-sum 不變向量；MC N=600） | `data/10_u_invariant.json` |
+| `11_ladder_coherence.py` | F_lad 與相位相干 R（MC N=200） | `data/11_ladder_coherence.json` |
+| `12_trichotomy_ssb.py` | 三分法核：群閉包 60、真空 12、壁型 66、commutant 維數 | `data/12_trichotomy.json` |
+| `13_bispectrum_a5_shape.py` | T2 形狀投影 ρ（A₅ 軸三線性；MC N=200） | `data/13_bispectrum_shape.json` |
+| `14_domain_scale.py` | T3 解鎖：ℓ_d = 88/2 = 44 = N_d；ℓ=44 帶功率上界（MC N=200） | `data/14_domain_scale.json` |
+| `15_defect_type.py` | 缺陷型判定：A₅ 離散（最小角 72°）⟹ 域壁 vs texture 二分支 | `data/15_defect_type.json` |
+| `16_u_profile.py` | u_ℓ 剖面（10 個偶 ladder ℓ）＋合成量 U（MC N=200） | `data/16_u_profile.json` |
+| `17_bispectrum_wide.py` | T2 形狀通道寬 ℓ 集（186 三線性；Racah 3j）⟹ 上界 7.73% | `data/17_bispectrum_wide.json` |
+| `18_zero_band_bandstat.py` | RA-2：零位帶合併統計量 ZF（免多重比較） | `data/18_zero_band_bandstat.json` |
+| `19_master_truncation.py` | RA-1：MASTER (ℓ′,ℓ″) 截斷掃描（回收比／f 漂移） | `data/19_master_truncation.json` |
+| `20_invariant_basis.py` | NA-7：A₅ 不變多項式基底（ℓ≤48 與字符法全對） | `data/20_invariant_basis.json` |
+| `21_shape_subspace.py` | NA-7 判定：子空間形狀統計量 ρ_W（高 ℓ 延伸 no-go） | `data/21_shape_subspace.json` |
+| `22_odd_ladder_u.py` | NA-9：奇 ladder ℓ 之不變通道（多項式基底；U_odd z −1.25） | `data/22_odd_ladder_u.json` |
+| `23_lring_derivation.py` | NA-8：L_ring = 2πR_world 代數推導（＋T_ring 診斷） | `data/23_lring_derivation.json` |
+| `24_t3_band_debiased.py` | T3 去偏：MASTER 校正至 ℓ=44 ⟹ 域壁上界 8.11% | `data/24_t3_band_debiased.json` |
+
+**收口條件**：CQ1 完成 ＋ CQ2–CQ4 輸入門審計 —— 已全部落定；本 M 以 **falsified** 閉合（見 `final_result.md`）。

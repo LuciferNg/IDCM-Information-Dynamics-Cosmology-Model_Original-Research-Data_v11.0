@@ -1,0 +1,79 @@
+{
+ "n_mc": 200,
+ "ells": [
+  6,
+  10,
+  12,
+  16,
+  18,
+  20,
+  22,
+  24,
+  26,
+  28,
+  30,
+  36
+ ],
+ "n_triples": 293,
+ "n_shape_tensors": 484,
+ "subspace_rank": 29,
+ "random_floor": 0.30998650843591924,
+ "geometric_expectation": 0.3146046872108187,
+ "rho_W_obs": 0.8283275546269587,
+ "model_value": 1.0,
+ "null_mean": 0.8412812455335543,
+ "null_sd": 0.13018709672841716,
+ "null_q95": 0.9870805326925711,
+ "z_obs_vs_null": -0.09950057442035322,
+ "p_obs_upper": 0.63,
+ "partial_invariant_upper": 0.97432797802065,
+ "method_note": "基底無關：以 scripts/20 之多項式基底張成不變張量族，於三線性指標空間取正交投影；dim=1 時退化為 13 之 ρ ⟹ 嚴格推廣，無框架選擇、無 look-elsewhere；ℓ 集含 30、36（dim 2）⟹ 覆蓋 NA-7 所指之高多重度區",
+ "own_checks": {
+  "script": "21_shape_subspace",
+  "n_pass": 8,
+  "n_total": 8,
+  "n_fail": 0
+ },
+ "checks": [
+  {
+   "tag": "basis_loaded_all_ells",
+   "ok": true,
+   "detail": "ℓ 集 [6, 10, 12, 16, 18, 20, 22, 24, 26, 28, 30, 36]；dim = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2]"
+  },
+  {
+   "tag": "multiplicity_two_present",
+   "ok": true,
+   "detail": "dim Inv_30 = 2、dim Inv_36 = 2"
+  },
+  {
+   "tag": "triples_built",
+   "ok": true,
+   "detail": "三線性 293 個；不變張量族總數 484（ℓ 集 12 個，含 dim 2）"
+  },
+  {
+   "tag": "subspace_rank",
+   "ok": true,
+   "detail": "不變三線性子空間維數 = 29（張量族 484）"
+  },
+  {
+   "tag": "obs_in_unit_interval",
+   "ok": true,
+   "detail": "rho_W_obs = 0.828327555"
+  },
+  {
+   "tag": "random_floor_matches_geometry",
+   "ok": true,
+   "detail": "隨機向量之投影比 = 0.309987；幾何預期 sqrt(29/293) = 0.314605"
+  },
+  {
+   "tag": "null_floor_far_above_geometry",
+   "ok": true,
+   "detail": "遮罩 GRF 之 null 均值 = 0.841281246（≫ 幾何下限 0.314605）⟹ 統計量被遮罩耦合主導"
+  },
+  {
+   "tag": "model_barely_above_null",
+   "ok": true,
+   "detail": "null q95 = 0.987080533 < 1（模型 1 僅微高於 q95 ⟹ 判死力極弱，見 §2）"
+  }
+ ]
+}

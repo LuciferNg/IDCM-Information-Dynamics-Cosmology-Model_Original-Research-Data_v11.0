@@ -1,0 +1,52 @@
+{
+ "group_order": 60,
+ "min_nonidentity_angle_deg": 71.99999999999999,
+ "angle_values_deg": [
+  72.0,
+  120.0,
+  144.0,
+  179.999999,
+  180.0
+ ],
+ "vertex_orbit": 12,
+ "generic_orbit": 60,
+ "verdict": {
+  "if_potential_symmetry_is_A5": "真空流形 = 12 點（離散）⟹ π₀ = 12 ⟹ **域壁**（壁型 = C(12,2) = 66）；位置 ℓ_d = 44",
+  "if_potential_symmetry_is_SO3": "真空流形連續 ⟹ π₀ = 0 ⟹ **texture／monopole**，無域壁、無離散真空可數",
+  "criterion": "判別點 = 勢能是否只具 A₅（離散）對稱；本記錄無勢能，故僅能判定幾何側（離散 12 點）並列可證偽條件"
+ },
+ "observational_bound_from_scripts14": "域壁於 ℓ=44 帶之貢獻 ≤ 6.67%（95%）",
+ "own_checks": {
+  "script": "15_defect_type",
+  "n_pass": 5,
+  "n_total": 5,
+  "n_fail": 0
+ },
+ "checks": [
+  {
+   "name": "group_order_60",
+   "ok": true,
+   "detail": "60"
+  },
+  {
+   "name": "discrete_no_small_angles",
+   "ok": true,
+   "detail": "最小非恆等旋轉角 = 72.000000°（連續子群必含任意小角 ⟹ 判離散）"
+  },
+  {
+   "name": "angle_spectrum_finite",
+   "ok": true,
+   "detail": "非零角之相異值 = [72.0, 120.0, 144.0, 179.999999, 180.0]"
+  },
+  {
+   "name": "vertex_orbit_12",
+   "ok": true,
+   "detail": "頂點軌道 = 12"
+  },
+  {
+   "name": "generic_orbit_60",
+   "ok": true,
+   "detail": "一般 3-向量軌道 = 60"
+  }
+ ]
+}

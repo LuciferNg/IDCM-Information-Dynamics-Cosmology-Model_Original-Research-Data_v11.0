@@ -1,0 +1,67 @@
+{
+  "params": {
+    "H0": 67.36,
+    "ombh2": 0.02237,
+    "omch2": 0.12,
+    "tau": 0.0544,
+    "As": 2.1e-09,
+    "ns": 0.9649,
+    "mnu": 0.06,
+    "omk": 0.0
+  },
+  "lmax": 300,
+  "cmb_unit": "muK^2",
+  "dl_peak_ell": 220,
+  "dl_peak": 5732.791306864008,
+  "cl2": 1069.9862593169064,
+  "cl3": 506.5691289245918,
+  "cl10": 46.772550185657664,
+  "own_checks": {
+    "script": "02_theory_cl",
+    "n_pass": 8,
+    "n_total": 8,
+    "n_fail": 0
+  },
+  "checks": [
+    {
+      "tag": "cl_shape",
+      "ok": true,
+      "detail": "raw_shape=(301, 4) len=301"
+    },
+    {
+      "tag": "convention_D_to_C",
+      "ok": true,
+      "detail": "D_200=5605.7274 μK² ⟹ C_200=8.761648e-01 μK²"
+    },
+    {
+      "tag": "cl_positive",
+      "ok": true,
+      "detail": "min=2.837220e-01"
+    },
+    {
+      "tag": "roundtrip_D",
+      "ok": true,
+      "detail": "max|D−raw|=9.095e-13"
+    },
+    {
+      "tag": "dl_peak_range",
+      "ok": true,
+      "detail": "ℓ_peak=220 D_peak=5732.8 μK²"
+    },
+    {
+      "tag": "dl_peak_amplitude",
+      "ok": true,
+      "detail": "D_peak=5732.79"
+    },
+    {
+      "tag": "dl_quadrupole_sane",
+      "ok": true,
+      "detail": "D_2(model)=1021.76"
+    },
+    {
+      "tag": "dl_octupole_sane",
+      "ok": true,
+      "detail": "D_3(model)=967.48"
+    }
+  ]
+}

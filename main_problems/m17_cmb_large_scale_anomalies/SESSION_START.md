@@ -85,4 +85,134 @@ CQ5  已判死（冇 preferred axis）
 
 ---
 
-*建立: 2026-11-05｜重寫: 2026-11-09｜承接: 待*
+*建立: 2026-11-05｜重寫: 2026-11-09｜承接: 2026-11-30（已收尾）*
+
+---
+
+## 本 session 完成（2026-11-30，append-only）
+
+```
+① 腳本：scripts 8 支正典（01–08）＋lib_m17（共用統計庫）＋scripts/oneoff/ 診斷探針；全部落 scripts/
+② 審計：scripts/08_audit_verify.py（A1–A10 ＋ H1–H4）⟹ 見 docs/05、data/08_audit_verify.json
+③ 數字無漂移：所有引數皆有 data/*.json 落盤；docs/02 §3 記錄三個 healpy 慣例陷阱及機器判據
+④ 入向：7 條（M12×1、M16×1、M22×5）逐條處置 ⟹ docs/01 §1
+⑤ 回執：以 register handoff 回 M22／M12／M16
+⑥ 交付後影響：三通道判詞涉及 v11 CMB 預言層（屬 M22 交付面）⟹ 只回執、不代改其檔
+⑦ 四件套：01_problem_record（§10）／本檔／README／final_result.md 全部同步
+⑧ 殘留／新開放：docs/06（6 項殘留、4 項新開放；最值博 = NA-1 v11 有無替代 CMB 載體）
+```
+
+### 判詞（一句）
+
+**v11「A₅ 不變場」之 CMB 預言層三通道全被 Planck PR3（SMICA）否證**：
+`f`（模型 ℓ≤5 恰零）4.904702414741901σ；`κ₃` χ²=183.511（7/9 判死）；零位帶 6/10 判死（ℓ=17 達 5.15σ）。
+
+### 承接者注意（新踩之坑，已入 docs/02 §3）
+
+```
+1 healpy 實場 alm 係 1D packed、索引 **m-major**（非 l(l+1)/2+m、非 l²+l+m）⟹ 用 hp.Alm.getlm 建表
+2 hp.smoothing / alm2map 一律回 RING（餵 NESTED 之圖會靜默出錯）
+3 camb get_lensed_scalar_cls 回 D_ℓ 而非 C_ℓ
+4 multiprocessing.Pool ＋ fork ＋ healpy pixel-weight 快取 ⟹ 死鎖（改獨立進程分片）
+```
+
+---
+
+## closed 後追加（2026-11-30，append-only）
+
+```
+scripts 12 支（09–12：A₅ 表示論／u_ℓ 通道／F_lad＋相干／三分法）｜data json 12 個｜docs 7 份
+docs/07：不變性層級更正（不變協變量維數 4/8/11 ⟹ 不變 ≠ 等向、u 模型值非 1）
+         T1 不變×Gaussian 否證（F_lad 觀測 0.3447340095014572 vs 模型 1）
+         T2 非 Gaussian 形狀通道＝唯一零參數未檢｜T3 SSB 結構已核（12 真空、66 壁型、域尺度 1 dof）
+判詞不變：falsified（三通道）
+```
+
+### closed 後追加（第二輪：T2 通道）
+
+```
+scripts 13 支｜data json 13 個｜docs 7 份｜13_bispectrum_a5_shape.py（偶 ladder 32 個三線性）
+ρ_obs 0.355634090956861 vs 模型 1；null 0.22681210355194822 ± 0.12953809964397056；z 0.994471802187727
+⟹ 純不變死、分量上界 17.3%（95%）
+```
+
+### closed 後追加（第三輪：T3 解鎖）
+
+```
+scripts 14 支｜data json 14 個｜docs 7 份｜14_domain_scale.py
+ℓ_d = 88/2 = 44 = N_d（環＝大圓 ⟹ λ_sync = 2πR_world/88；D_A ≈ R_world）
+ℓ=44 帶：r_obs 0.8115590018793367 vs null 0.7991018567625345 ± 0.04867898697085663 ⟹ z 0.25590395141665717
+上界：域壁 ≤ 6.67% ΛCDM 帶功率（95%）
+奇 ladder 群平均構造：自核 FAIL（0.513762／0.28105／0.24844≠1）⟹ 已移至 oneoff、取證 data/abort_14_odd_ladder.json
+```
+
+### closed 後追加（第四輪：T3 缺陷型判定）
+
+```
+scripts 15 支｜data json 15 個｜docs 7 份｜15_defect_type.py（5/5 PASS）
+A₅ 離散（最小角 72°）｜頂點軌道 12｜一般向量軌道 60
+⟹ 域壁 vs texture 之判別 = 勢能對稱群（A₅ 或 SO(3)）；振幅仍需壁張力
+```
+
+### closed 後追加（第五輪：u 剖面與 ladder 延伸）
+
+```
+scripts 16 支｜data json 16 個｜docs 7 份｜16_u_profile.py（13/13 PASS）
+ladder ≤ 60：ℓ≥30 全屬 ladder（dim 44 = 1、40/46 = 2）⟹ 零位帶約束只到 ℓ=29
+U_obs 0.34653596691720945 vs null 0.3309228265845667 ± 0.150811143766371（z 0.1035）
+⟹ A₅ 不變分量總量 = 模型之 3.5%，與 GRF 無法區分
+```
+
+### closed 後追加（第六輪：T2 收緊）
+
+```
+scripts 17 支｜data json 17 個｜docs 7 份｜17_bispectrum_wide.py（8/8 PASS，N=200）
+ℓ 集 10 個 ⟹ 186 三線性｜3j = Racah 向量式（vs sympy 7.436e-10）
+q95 0.27811552469699696 ⟹ 上界 7.73%（原 17.3%）｜rho_obs 0.19420889777881972
+```
+
+### closed 後追加（第七輪：八步第三次複核收官）
+
+```
+四件套水位：scripts 17 支｜data json 17 個｜docs 7 份
+審計 15/15 PASS｜trace_sweep 孤兒 0（識別碼遮罩已修入 skill 腳本）｜ledger 148
+register：M17 closed／falsified｜入向 9 全已回應｜待承接 0
+殘留：RA-1／RA-2（本 M 可續）、RA-3（上游）、RA-4（方法學）、RA-6（治理）、RA-7 已修
+新開放：NA-5／NA-6（勢能側）、NA-7（ℓ≥30 多重度選擇規則）、NA-8（L_ring=2πR_world 未獨立驗證）、NA-9（奇 ℓ 群平均）
+零參數可續推項 = 0（除 NA-7／NA-8 需先立新結構）
+```
+
+### closed 後追加（第八輪：殘留攻堅）
+
+```
+scripts 19 支｜data json 19 個｜docs 8 份｜docs/08_residual_push.md
+RA-2 閉：ZF 合併統計量（免多重比較），模型 z = −4.602479843902655σ；obs 0.7234030081323295（p_lower 0.06625）
+RA-1 閉：MASTER 截斷掃描 ⟹ 殘留非截斷（0.965422→0.965346）；f_corrected 漂移 ≤ 7.360e-05
+        ⚠ 06 之「~9% 殘留」= 單 seed 散射；真殘留 ≈ 3.5%
+```
+
+### closed 後追加（第九輪：NA-7 攻堅）
+
+```
+scripts 21 支｜data json 21 個｜docs 9 份｜docs/09_invariant_basis_and_na7.md
+20_invariant_basis：多項式基底與字符法對齊 ℓ≤48（資產可複用）
+21_shape_subspace：ρ_W null floor 0.8412812455335543（幾何下限 0.3146046872108187）⟹ 高 ℓ 延伸 no-go
+T2 形狀上界 7.73% 定為最終值
+```
+
+### closed 後追加（第十輪：NA-8／NA-9）
+
+```
+scripts 23 支｜data json 23 個｜docs 10 份｜docs/10_na8_na9.md
+NA-8：L_ring = 2πR_world 由代數推出（k_n、ω_ring=c·k_1、c=R·ω_ring）⟹ ℓ_d = 44 不再靠假設
+      殘留：T_ring 84.637 vs 2π/H₀ 91.142472（偏 −7.138%，上游 ω_ring/T_ring 定義）
+NA-9：🟢 閉 —— 奇 ladder 通道建成，U_odd 0.015549468179893118（z −1.2529613424070876）⟹ 無 A₅ 不變模
+```
+
+### closed 後追加（第十一輪：T3 去偏）
+
+```
+scripts 24 支｜data json 24 個｜docs 11 份｜docs/11_t3_debias.md
+T3 域壁上界：6.67%（pseudo）→ 8.11%（去偏，95%）；obs z 0.5693550045587864 ⟹ 仍無 excess
+管線殘留偏差 ℓ≈44 為 +2.870%（由 null 吸收）
+```

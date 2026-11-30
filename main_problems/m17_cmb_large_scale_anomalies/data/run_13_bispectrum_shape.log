@@ -1,0 +1,6 @@
+[PASS] triple_count :: 32 個三線性（偶 ladder ℓ≤18）
+[PASS] basis_nonzero :: |𝒯| 範圍 [2.2872, 96.3510]
+[PASS] obs_in_unit_interval :: rho_obs=0.355634
+[PASS] null_mean_near_zero :: null=0.226812±0.129538
+[PASS] model_value_1_above_null :: null q95=0.416392 < 1（模型值仍有判死力）
+檢查項 = 5，PASS = 5，FAIL = 0

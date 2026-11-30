@@ -1,0 +1,52 @@
+{
+ "ell_d": 44,
+ "band": 3,
+ "n_mc": 200,
+ "structural_derivation": {
+  "step1": "L_ring = 2πR_world（環為世界球之大圓）",
+  "step2": "λ_sync = L_ring/88（88 格鏈基模）",
+  "step3": "ℓ ≈ π D_A/λ，D_A ≈ R_world",
+  "result": "ℓ_d = 88/2 = 44 = N_d",
+  "note": "步 1 為結構假設（環＝大圓）；若環非大圓，L_ring/R_world 非 2π ⟹ ℓ_d 非整數結構數，T3 仍屬理論門控"
+ },
+ "r_obs": 0.8115590018793367,
+ "null_mean": 0.7991018567625345,
+ "null_sd": 0.04867898697085663,
+ "null_q95": 0.8782195685284043,
+ "z_obs_vs_null": 0.25590395141665717,
+ "wall_amplitude_upper_fraction_of_lcdm_at_ell_d": 0.06666056664906761,
+ "own_checks": {
+  "script": "14_domain_scale",
+  "n_pass": 5,
+  "n_total": 5,
+  "n_fail": 0
+ },
+ "checks": [
+  {
+   "name": "ell_d_equals_Nd",
+   "ok": true,
+   "detail": "ℓ_d = 88/2 = 44 = N_d"
+  },
+  {
+   "name": "ell_d_integer_and_structural",
+   "ok": true,
+   "detail": "ℓ_d 為整數 44（結構假設：環＝大圓 ⟹ L_ring/R_world = 2π）"
+  },
+  {
+   "name": "ratio_positive",
+   "ok": true,
+   "detail": "r_obs = 0.811559"
+  },
+  {
+   "name": "null_mean_near_one",
+   "ok": true,
+   "detail": "null = 0.799102 ± 0.048679（理想 1）"
+  },
+  {
+   "name": "ell_d_in_ladder_range",
+   "ok": true,
+   "detail": "ℓ_d = 44 在 lmax 150 內"
+  }
+ ],
+ "source_run": "run_14_domain_scale.log"
+}

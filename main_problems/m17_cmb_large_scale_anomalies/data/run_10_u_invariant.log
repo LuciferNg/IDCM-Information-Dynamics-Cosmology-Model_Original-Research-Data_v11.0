@@ -1,0 +1,10 @@
+[PASS] u_obs_in_range_l6 :: u=0.032729
+[PASS] null_mean_matches_analytic_l6 :: MC 0.071638 vs 解析 0.076923
+[PASS] u_obs_in_range_l10 :: u=0.135352
+[PASS] null_mean_matches_analytic_l10 :: MC 0.051392 vs 解析 0.047619
+[PASS] u_obs_in_range_l12 :: u=0.001673
+[PASS] null_mean_matches_analytic_l12 :: MC 0.039726 vs 解析 0.040000
+[PASS] model_value_outside_null :: u 模型值 1 高於各 ℓ 之 null 95% 分位
+[PASS] orbit_sum_zero_off_ladder :: ℓ ∉ {6,10,12} 之 orbit-sum 模長 ≈ 0
+[PASS] orbit_sum_nonzero_on_ladder :: [np.float64(8.096071), np.float64(5.630329), np.float64(9.908685)]
+檢查項 = 9，PASS = 9，FAIL = 0

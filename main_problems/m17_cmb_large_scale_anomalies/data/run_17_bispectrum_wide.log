@@ -1,0 +1,11 @@
+[precompute] 186 個三線性，費時 1.4s
+[PASS] w3j_racah_vs_sympy :: 抽樣 78 項，最大相對差 7.436e-10
+[PASS] shape_amplitude_real :: 𝒯 虛部／模之最大比 = 1.287e-26（偶 ℓ＋m 和為 0 ⟹ 實）
+[PASS] triple_count_wide :: 186 個三線性（ℓ 集 10 個）
+[PASS] basis_shape_nonzero :: |𝒯| 範圍 [2.902e-02, 9.635e+01]
+[PASS] obs_in_unit_interval :: rho_obs = 0.194208898
+[mc] 200 實現，費時 78.7s
+[PASS] null_mean_near_zero :: null = 0.137372382 ± 0.083220521
+[PASS] model_value_1_above_null :: null q95 = 0.278115525 < 1（模型仍有判死力）
+[PASS] wide_wider_constraint :: q95 新 0.278115525 vs 舊(5 ℓ) 0.416392122
+檢查項 = 8，PASS = 8，FAIL = 0

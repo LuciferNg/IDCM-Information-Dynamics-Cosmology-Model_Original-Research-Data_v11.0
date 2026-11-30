@@ -1,0 +1,14 @@
+[PASS] orbit_sum_nonzero_all_even_ladder :: |orbit-sum| = [np.float64(8.0961), np.float64(5.6303), np.float64(9.9087), np.float64(8.7193), np.float64(10.8032), np.float64(2.3697), np.float64(11.2509), np.float64(11.052), np.float64(4.6321), np.float64(13.3171)]
+[PASS] null_mean_ok_l6 :: MC 0.066610 vs 解析 0.076923
+[PASS] null_mean_ok_l10 :: MC 0.049344 vs 解析 0.047619
+[PASS] null_mean_ok_l12 :: MC 0.045005 vs 解析 0.040000
+[PASS] null_mean_ok_l16 :: MC 0.032238 vs 解析 0.030303
+[PASS] null_mean_ok_l18 :: MC 0.027590 vs 解析 0.027027
+[PASS] null_mean_ok_l20 :: MC 0.028375 vs 解析 0.024390
+[PASS] null_mean_ok_l22 :: MC 0.023025 vs 解析 0.022222
+[PASS] null_mean_ok_l24 :: MC 0.021884 vs 解析 0.020408
+[PASS] null_mean_ok_l26 :: MC 0.021074 vs 解析 0.018868
+[PASS] null_mean_ok_l28 :: MC 0.015778 vs 解析 0.017544
+[PASS] U_obs_below_model_extreme :: U_obs = 0.346536 vs 模型極值 10
+[PASS] U_null_consistent_with_sum_of_means :: MC 0.330923 vs 解析和 0.325305
+檢查項 = 13，PASS = 13，FAIL = 0

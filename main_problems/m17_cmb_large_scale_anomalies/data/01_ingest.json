@@ -1,0 +1,115 @@
+{
+  "smica_path": "/home/wsl/Projects/IDCM-Original/IDCM-v10.0--It-From-Beat/open_problems_fresh/o26_node57_region/data/smica_iqu_2048.fits",
+  "smica_bytes": 2013312960,
+  "mask_path": "/home/wsl/Projects/IDCM-Original/IDCM-v10.0--It-From-Beat/open_problems_fresh/o27_node47_foreground/data/COM_Mask_CMB-common-Mask-Int_2048_R3.00.fits",
+  "mask_bytes": 201335040,
+  "nside_in": 2048,
+  "ordering_in": "NESTED",
+  "coordsys": "GALACTIC",
+  "npix_in": 50331648,
+  "nside_out": 256,
+  "lmax": 150,
+  "f_sky_2048": 0.7794118722279867,
+  "f_sky_256": 0.7849413553873698,
+  "beam_b150": 0.9956867694854736,
+  "T_std_uk_256": 101.04155125221293,
+  "T_mean_uk_256": -2.8726880370773716e-07,
+  "own_checks": {
+    "script": "01_ingest",
+    "n_pass": 18,
+    "n_total": 18,
+    "n_fail": 0
+  },
+  "checks": [
+    {
+      "tag": "SMICA_exists",
+      "ok": true,
+      "detail": "/home/wsl/Projects/IDCM-Original/IDCM-v10.0--It-From-Beat/open_problems_fresh/o26_node57_region/data/smica_iqu_2048.fits"
+    },
+    {
+      "tag": "MASK_exists",
+      "ok": true,
+      "detail": "/home/wsl/Projects/IDCM-Original/IDCM-v10.0--It-From-Beat/open_problems_fresh/o27_node47_foreground/data/COM_Mask_CMB-common-Mask-Int_2048_R3.00.fits"
+    },
+    {
+      "tag": "smica_nside",
+      "ok": true,
+      "detail": "NSIDE=2048"
+    },
+    {
+      "tag": "smica_ordering",
+      "ok": true,
+      "detail": "ORDERING=NESTED"
+    },
+    {
+      "tag": "smica_coordsys",
+      "ok": true,
+      "detail": "COORDSYS=GALACTIC"
+    },
+    {
+      "tag": "smica_npix",
+      "ok": true,
+      "detail": "NAXIS2=50331648 expect=50331648"
+    },
+    {
+      "tag": "smica_has_IQU",
+      "ok": true,
+      "detail": "cols=['I_STOKES', 'Q_STOKES', 'U_STOKES', 'TMASK', 'PMASK', 'I_STOKES_INP', 'Q_STOKES_INP', 'U_STOKES_INP', 'TMASKINP', 'PMASKINP']"
+    },
+    {
+      "tag": "mask_nside",
+      "ok": true,
+      "detail": "NSIDE=2048"
+    },
+    {
+      "tag": "mask_npix",
+      "ok": true,
+      "detail": "npix=50331648"
+    },
+    {
+      "tag": "mask_binary",
+      "ok": true,
+      "detail": "unique=[0. 1.]"
+    },
+    {
+      "tag": "temperature_scale",
+      "ok": true,
+      "detail": "std(T[μK])=108.3652（Planck CMB RMS ~1e2 μK 量級）"
+    },
+    {
+      "tag": "fsky_match",
+      "ok": true,
+      "detail": "f_sky(2048)=0.779412 f_sky(256)=0.784941（降解析度平滑令 f_sky 升 0.709%）"
+    },
+    {
+      "tag": "npix_256",
+      "ok": true,
+      "detail": "npix=786432"
+    },
+    {
+      "tag": "ordering_roundtrip",
+      "ok": true,
+      "detail": "ud_grade→RING 與 ud_grade→NESTED 逐像素一致"
+    },
+    {
+      "tag": "beam_len",
+      "ok": true,
+      "detail": "len=4097"
+    },
+    {
+      "tag": "beam_defined_from_l2",
+      "ok": true,
+      "detail": "b_0=0.000 b_1=0.000 b_2=1.00027561"
+    },
+    {
+      "tag": "beam_b2_unity",
+      "ok": true,
+      "detail": "b_2=1.00027561"
+    },
+    {
+      "tag": "beam_decay_beyond_peak",
+      "ok": true,
+      "detail": "峰 ℓ=15 (b=1.00041831)，b_150=9.95686769e-01；ℓ≥16 嚴格遞減"
+    }
+  ]
+}

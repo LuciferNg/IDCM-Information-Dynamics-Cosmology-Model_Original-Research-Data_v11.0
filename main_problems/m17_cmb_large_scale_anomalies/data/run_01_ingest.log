@@ -1,0 +1,19 @@
+[PASS] SMICA_exists :: /home/wsl/Projects/IDCM-Original/IDCM-v10.0--It-From-Beat/open_problems_fresh/o26_node57_region/data/smica_iqu_2048.fits
+[PASS] MASK_exists :: /home/wsl/Projects/IDCM-Original/IDCM-v10.0--It-From-Beat/open_problems_fresh/o27_node47_foreground/data/COM_Mask_CMB-common-Mask-Int_2048_R3.00.fits
+[PASS] smica_nside :: NSIDE=2048
+[PASS] smica_ordering :: ORDERING=NESTED
+[PASS] smica_coordsys :: COORDSYS=GALACTIC
+[PASS] smica_npix :: NAXIS2=50331648 expect=50331648
+[PASS] smica_has_IQU :: cols=['I_STOKES', 'Q_STOKES', 'U_STOKES', 'TMASK', 'PMASK', 'I_STOKES_INP', 'Q_STOKES_INP', 'U_STOKES_INP', 'TMASKINP', 'PMASKINP']
+[PASS] mask_nside :: NSIDE=2048
+[PASS] mask_npix :: npix=50331648
+[PASS] mask_binary :: unique=[0. 1.]
+[PASS] temperature_scale :: std(T[μK])=108.3652（Planck CMB RMS ~1e2 μK 量級）
+[PASS] fsky_match :: f_sky(2048)=0.779412 f_sky(256)=0.784941（降解析度平滑令 f_sky 升 0.709%）
+[PASS] npix_256 :: npix=786432
+[PASS] ordering_roundtrip :: ud_grade→RING 與 ud_grade→NESTED 逐像素一致
+[PASS] beam_len :: len=4097
+[PASS] beam_defined_from_l2 :: b_0=0.000 b_1=0.000 b_2=1.00027561
+[PASS] beam_b2_unity :: b_2=1.00027561
+[PASS] beam_decay_beyond_peak :: 峰 ℓ=15 (b=1.00041831)，b_150=9.95686769e-01；ℓ≥16 嚴格遞減
+檢查項 = 18，PASS = 18，FAIL = 0

@@ -1,0 +1,8 @@
+[PASS] M_shape :: shape=(31, 81)
+[PASS] M_diag_reasonable :: M_22=0.639806 f_sky=0.784941
+[PASS] validation_recovery :: 校正後/輸入 C_ℓ 中位比 = 0.9091（ℓ=6..20；ℓ≤5 因 C_ℓ 甚小，比值不穩）
+[PASS] f_corrected_gt_cut :: f(cut)=0.298269 → f(corr)=0.325064（遮罩抑制已回補）
+[PASS] null_cls_shape :: shape=(800, 81)
+[PASS] null_finite :: mean=0.429763 sd=0.087623
+[PASS] model_kill_sigma :: 模型 f≡0 在無偏 null 之下 z=-4.905σ（f=0 之 p = 0.00e+00）
+檢查項 = 7，PASS = 7，FAIL = 0

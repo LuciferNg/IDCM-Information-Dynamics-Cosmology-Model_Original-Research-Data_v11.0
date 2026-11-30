@@ -1,0 +1,12 @@
+[PASS] M_shape :: shape=(31, 81)
+[PASS] M_diag_reasonable :: M_22=0.639806 f_sky=0.784941
+/home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m17_cmb_large_scale_anomalies/scripts/06_master_correction.py:123: HealpyDeprecationWarning: "verbose" was deprecated in version 1.15.0 and will be removed in a future version. 
+  m = hp.alm2map(hp.almxfl(alm_t, gen_fac), nside=nside, lmax=LMAX_GEN, verbose=False)
+[PASS] validation_recovery :: 校正後/輸入 C_ℓ 中位比 = 0.9091（ℓ=6..20；ℓ≤5 因 C_ℓ 甚小，比值不穩）
+[PASS] f_corrected_gt_cut :: f(cut)=0.298269 → f(corr)=0.325064（遮罩抑制已回補）
+/home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m17_cmb_large_scale_anomalies/scripts/06_master_correction.py:100: HealpyDeprecationWarning: "verbose" was deprecated in version 1.15.0 and will be removed in a future version. 
+  mm = hp.alm2map(hp.almxfl(a, _GM["gen"]), nside=_GM["nside"], lmax=LMAX_GEN,
+[PASS] null_cls_shape :: shape=(800, 81)
+[PASS] null_finite :: mean=0.429763 sd=0.087623
+[PASS] model_kill_sigma :: 模型 f≡0 在無偏 null 之下 z=-4.905σ（f=0 之 p = 0.00e+00）
+檢查項 = 7，PASS = 7，FAIL = 0

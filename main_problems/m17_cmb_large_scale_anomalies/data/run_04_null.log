@@ -1,0 +1,10 @@
+[PASS] kappa3_fast_eq_scalar :: max|Δκ₃|=2.429e-17（9 個 ℓ）
+[PASS] shalf_fast_eq_scalar :: fast=0.038721592156 scalar=0.038721592156
+[PASS] f_obs_match_03 :: f=0.298268804 vs 03=0.298268804
+[PASS] shard_count :: 找到 10 個 shard（期望 10）
+[PASS] null_shape :: shape=(10000, 28) N_MC=10000
+[PASS] null_finite :: 所有欄有限
+[PASS] analytic_f_nonneg :: mean=0.437089
+[PASS] mc_vs_analytic_f :: MC mean=0.399015 解析 mean=0.437089
+[PASS] f_threshold_m22 :: 本記錄 f_crit(Bonf α=.05/22, 下尾)=0.231824（M22 SW 權重報 0.21659）
+檢查項 = 9，PASS = 9，FAIL = 0
