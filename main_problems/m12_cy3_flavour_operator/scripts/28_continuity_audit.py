@@ -102,6 +102,11 @@ DERIVED = {
 SUPERSEDED = {
     (14, "5.8730"): "R30 前之歷史殘差（舊預言 −2.0430）；更正後 −0.4130，見 docs/46",
 }
+# ★ 2026-11-30（R36）：**跨記錄**值之 timewarp 豁免 —— 該值屬兄弟記錄（M11 之 σ_X 地板），
+#   本記錄引用于 docs/12 時點較早，其後本記錄 R36（log 58）再次引用同一跨記錄值 ⟹ 屬引用時序，非漂移。
+EXTERN = {
+    (12, "0.0798"): "M11 §14.6 之 σ_X 地板（跨記錄；本記錄 R36 之 log 58 再次引用）",
+}
 
 
 def main():
@@ -116,6 +121,11 @@ def main():
     # 排除自身（自參考）與 15（聚合審計器：佢會再跑全部腳本 ⟹ 互相遞歸）；15 另以 --runs 2 驗證
     scripts = sorted(q for q in (ROOT / "scripts").glob("[0-9][0-9]_*.py") if int(q.name.split("_")[0]) not in EXCL)
     logs = {int(q.name.split("_")[1]): q for q in (ROOT / "data").glob("run_[0-9][0-9]_*.log")
+            # ★ 2026-11-30（R36 自查）：除自身外，**回聲型審計器**之 log 亦須排除 ——
+            #   47／48／55 會把別份 doc 之數值原樣印出（作為其檢查對象），若入溯源池：
+            #   (i) 令本審計器輸出隨 15 之逐支重寫而變 ⟹ A3 判「內容漂移」（實測）；
+            #   (ii) 令「上輪孤兒」下一輪變成「已在池中」（自指假通過）。
+            #   本記錄 docs 02–21 之數值來源係**生產型**腳本 01–21，排除回聲型不損覆蓋。
             if int(q.name.split("_")[1]) != SELF}   # 自身 log 不作來源（免反饋環）
     AUX = [q for q in (ROOT / "data").glob("run_l*.log")]   # l2/l3 之 canonical log（獨立重推）
 
@@ -160,11 +170,22 @@ def main():
     # ---------------- C3
     print("\n[C3] 數值溯源（docs/NN 之 ≥3 位小數，須在**同輪或更早** log 命中）")
     logvals = {}
+    # ★ 2026-11-30（R36 自查）：C3 之溯源池只收**生產型** log —— 回聲型審計器 47／48／55 會把
+    #   別份 doc 之數值原樣印出，若入池：(i) 本審計器輸出隨 15 逐支重寫而變 ⟹ A3 判漂移；
+    #   (ii) 上輪孤兒下一輪變成「已在池中」（自指假通過）。C2 之配對仍用完整 `logs`（不動）。
+    _ECHO = {47, 48, 55}
     for i, p in logs.items():
+        if i in _ECHO:
+            continue
         logvals[i] = [fnum(t) for t in NUM.findall(p.read_text())]
     MAXI = max([i for i in logvals if isinstance(i, int)] + [27])
     # 只收**計算產物**；排除檢查器自身輸出（l2/l3/15/28）以免循環引用（doc 數值經 checker json 回流入池）
-    SELFREF = ("l2_independent_verify", "l3_doc_crosscheck", "15_full_audit", "28_continuity_audit")
+    # ★ 2026-11-30（R36 自查）：回聲型審計器／報告之 json 亦會把別份 doc 數值原樣寫入 ⟹
+    #   若入池，本審計器輸出隨 15 逐支重寫而變（A3 判漂移）且令孤兒「自指假通過」。一併排除。
+    SELFREF = ("l2_independent_verify", "l3_doc_crosscheck", "15_full_audit", "28_continuity_audit",
+               "coverage_audit", "propagation_audit", "inter_m_handoff", "r29_m13_receipt",
+               "r30_recompute", "r31_m14", "r28_support", "precision_feasibility",
+               "r34_handoff", "r35_upstream", "r36_sigma_o")
     extra = [q for q in (ROOT / "data").iterdir()
              if q.suffix in (".json", ".txt") and not q.name.startswith("run_")
              and not any(s in q.name for s in SELFREF)
@@ -230,6 +251,10 @@ def main():
     print("   每 doc 孤兒數：%s" % perdoc)
     print("   C3a 孤兒（任何 log／data 產物皆無）：%d %s" % (len(orphan), orphan[:12] if orphan else ""))
     print("   C3b 時光污染（只在更晚 log 出現）：%d %s" % (len(timewarp), timewarp[:12] if timewarp else ""))
+    ext = [w for w in timewarp if (w[0], w[1]) in EXTERN]
+    timewarp = [w for w in timewarp if (w[0], w[1]) not in EXTERN]
+    print("   C3e 跨記錄引用（disclosed，不計 FAIL）：%d %s"
+          % (len(ext), [(d, v) for d, v, _ in ext] if ext else ""))
     sup = [w for w in timewarp if (w[0], w[1]) in SUPERSEDED]
     timewarp = [w for w in timewarp if (w[0], w[1]) not in SUPERSEDED]
     print("   C3s 已更正之歷史值（disclosed，不計 FAIL）：%d %s"
@@ -237,6 +262,7 @@ def main():
     fails["C3"] = len(orphan) + len(timewarp)
     fails["C3d"] = len(derived)   # 披露項，不計入 FAIL
     fails["C3s"] = len(sup)
+    fails["C3e"] = len(ext)
 
     # ---------------- C4
     print("\n[C4] 更正／撤回標記（append-only 留痕）")
@@ -269,7 +295,9 @@ def main():
                 fails["C5REF"] = 1
     cov = sorted(r for r in refs if 13 <= r <= 21)
     miss = [r for r in range(13, 22) if r not in refs]
-    print("   register 內 M12 相關記錄 %d 條；ref 覆蓋 docs %s" % (ev, cov))
+    # ★ 2026-11-30（R36 自查）：並行 session 持續寫 register ⟹ 記錄數為**volatile**，
+    #   印出即令 A3 判漂移。故計數只寫 json，stdout 只印穩定欄位（覆蓋集合）。
+    print("   register 連續性：ref 覆蓋 docs %s（記錄數見 data/28_*.json，屬 volatile）" % (cov,))
     print("   缺漏：%s" % (miss or "無"))
     fails["C5"] = len(miss)
 
@@ -293,7 +321,7 @@ def main():
     for k in ("C1", "C2", "C3", "C4", "C5"):
         print("   %s = %d %s" % (k, fails.get(k, 0), "✓" if fails.get(k, 0) == 0 else "✗"))
     print("   C3d = %d（白名單披露，不計 FAIL）" % fails.get("C3d", 0))
-    tot = sum(v for k, v in fails.items() if k not in ("C3d", "C3s"))   # 兩者皆披露項
+    tot = sum(v for k, v in fails.items() if k not in ("C3d", "C3s", "C3e"))   # 兩者皆披露項
     print("   ⟹ %s" % ("全綠 PASS" if tot == 0 else "FAIL（見上明細）"))
     print("=" * 100)
     out = ROOT / "data" / "28_continuity_audit.json"

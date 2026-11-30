@@ -3,27 +3,27 @@
  "info": 4,
  "res": {
   "A1": {
-   "docs": 50,
-   "scripts": 54,
-   "logs": 54
+   "docs": 60,
+   "scripts": 63,
+   "logs": 63
   },
-  "A2": 50,
+  "A2": 60,
   "A3": {
-   "json": 27,
+   "json": 36,
    "orphan": 0
   },
   "A4": 0,
   "A5": {
-   "actual": 34,
+   "actual": 43,
    "claim": {
-    "01_problem_record.md": 34,
-    "README.md": 34,
-    "final_result.md": 34
+    "01_problem_record.md": 43,
+    "README.md": 43,
+    "final_result.md": 43
    }
   },
   "A6": {
-   "covered": 49,
-   "total": 50,
+   "covered": 59,
+   "total": 60,
    "missing": [
     39
    ]
@@ -80,7 +80,16 @@
     48,
     49,
     50,
-    52
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60
    ],
    "missing": []
   },

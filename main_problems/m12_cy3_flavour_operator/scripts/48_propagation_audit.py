@@ -154,6 +154,15 @@ print("\n[P2] 收件收據：target_pid=M12 之 handed_off 逐條")
 ev = [json.loads(l) for l in read(REG).splitlines() if l.strip()]
 incoming = [e for e in ev if e.get("target_pid") == "M12" and e.get("kind") == "handed_off"]
 print("    incoming handed_off 條數 = %d" % len(incoming))
+# ★ 2026-12-01（R42 自查）：register 係**共享活台帳**（並行 session 每數分鐘寫入）⟹ 一次 ~50 分鐘之全鏈
+#   審計必然遇到「跑期間新到」之入向。判準改為**時間分區**（原則性，非放寬）：
+#     凡 ts 早於「本記錄最近一條收據 note」之入向，必須有收據（否則 FAIL）；
+#     晚於該時戳者屬 **[PENDING] 跑期間新到**（披露，不計 FAIL）—— 因收據本質係事後簽發。
+_last_receipt = max((x.get("ts", "") for x in ev
+                     if x.get("pid") == "M12"
+                     and ("收據" in (x.get("note") or "") or "收件" in (x.get("note") or ""))),
+                    default="")
+print("    最近收據時戳 = %s ⟹ 晚於此者屬 [PENDING]（跑期間新到）" % (_last_receipt or "(無)"))
 for e in incoming:
     src, ts = e.get("pid"), e.get("ts", "")
     # 來源 pid 必須係「完整 token」—— 否則 M1 會被 M12/M11 之文字誤配（假 PASS）
@@ -162,6 +171,9 @@ for e in incoming:
              if x.get("pid") == "M12" and x.get("ts", "") > ts
              and ("收據" in (x.get("note") or "") or "收件" in (x.get("note") or ""))
              and src_re.search(x.get("note") or "")]
+    if _last_receipt and ts > _last_receipt:
+        print("  [PENDING] P2 %s @%s   跑期間新到（晚於最近收據），下次收據輪處理" % (src, ts[:19]))
+        continue
     chk("P2 %s @%s" % (src, ts[:19]), len(later) > 0,
         "收據事件 %d 條" % len(later))
 

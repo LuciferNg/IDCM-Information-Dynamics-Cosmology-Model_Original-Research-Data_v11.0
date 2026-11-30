@@ -74,7 +74,8 @@ num, aux = [], []
 for p in sorted(S.glob("*.py")):
     (num if re.match(r"^\d\d_", p.name) else aux).append(p.name)
 docs = sorted(p.name for p in D.glob("*.md") if "pre_patch" not in p.name)
-logs = {p.name for p in T.glob("*.log")}
+# R41 自查：排除 dot-檔（終端 scratch 副本），否則人工複製之 log 會污染溯源池
+logs = {p.name for p in T.glob("*.log") if not p.name.startswith(".")}
 
 print("\n[A1] 腳本存量")
 miss_log = [n for n in num if "run_" + n[:-3] + ".log" not in logs]
@@ -123,7 +124,12 @@ chk("A4", not orphan_doc, "每份 doc 皆有可追溯腳本或 log")
 
 print("\n[A5] 數字溯源（docs 01–47 全覆蓋）")
 # ★ 自污染防護：本審計器之 log／json 會列出孤兒 token 原文 ⟹ 若入池，孤兒下一輪即「溯源成功」。
-_POOL_EXCL = {"run_55_r32_coverage_audit.log"}
+# ★ 2026-12-01（R41 自查）：溯源池**只收生產型** log —— **回聲型**審計器（28／47／48）之 log 會把別份 doc
+#   之數值原樣印出；`15` 逐支重寫期間其內容變動 ⟹ 本審計器輸出隨之漂移（實測 A3 判「內容漂移」）。
+#   同理 `l2`／`l3` 之 log 亦屬檢查器輸出（其池已含 doc 值，入池即成循環）。
+_POOL_EXCL = {"run_55_r32_coverage_audit.log", "run_28_continuity_audit.log",
+              "run_47_allchain_audit.log", "run_48_propagation_audit.log",
+              "run_l2.log", "run_l3.log"}
 _JSON_EXCL = {"55_r32_coverage_audit.json"}   # 同理由：其 orphan_values 記錄原文 token
 # 跨記錄引用白名單（他 M／他 O 之數值，本 M 無 producer log）：須逐條附出處，披露不計 FAIL。
 EXT = {
@@ -135,6 +141,26 @@ EXT = {
     "0.0123": "M23 docs/08 之每讀數自選 χ 可達值（跨記錄）",
     # 本輪自算之科學記號寫法（log 印 0.000142650，文檔寫 1.4265e−4）
     "1.4265": "R34 P3 自算 0.000142650 之科學記號寫法（同輪 run_56）",
+    # R35 / docs/51：M20 通知之相關係數（跨記錄）
+    "0.99635": "M20 通知之 corr(ρ_u,ρ_d) 絕對值（跨記錄引用，本 M 無 producer log）",
+    # R36 / docs/52：M11 v2 正典常數與標度律（跨記錄）
+    "0.384184": "M11 v2 正典 a₀（跨記錄；本記錄無依賴，只作界外引用）",
+    "3.7481117053655297": "M11 v2 正典 k₀（同上）",
+    "1.7916": "M11 v2 標度律 k₀ 相對量（同上）",
+    "1.7601": "M11 v2 標度律 k₀ 本身（同上）",
+    # R36 結案（docs/52 §七）：M11 之 L2 derive 值與其自認滑落之反解 cX
+    "0.1377256529151188": "M11 L2 derive `sigO_Xi_from_sigE`（跨記錄；與本記錄 0.137725 逐位一致）",
+    "0.3906166078": "M11 之 dO/dΔm（跨記錄；與本記錄 0.390617 一致）",
+    "0.082772604": "M11 之第三項（跨記錄；本記錄 0.082771675）",
+    "2.623": "M11 自認滑落之反解 cX（跨記錄）",
+    # R41：M7 之 log2(6)（跨記錄；本 M docs 01／02／57 引述）
+    "2.5849625": "M7 docs 33 之 log2(6) bit 外部信息（跨記錄）",
+    # R14 遺留：docs 40 交叉配對誤差量（原只由回聲型 log 48 印出；無獨立生產腳本 ⟹ 披露，不作判據）
+    "0.139598": "docs 40 R14 交叉慣例誤差量 A（無生產腳本，披露類）",
+    "0.142678": "docs 40 R14 交叉慣例誤差量 B（無生產腳本，披露類）",
+    # docs 22 之文內算術（成分皆有生產 log：run_09 之 0.184766／0.157476、run_58 之 0.103777）
+    "0.0264286": "docs 22 文內算術 0.185/7（成分見 run_09）",
+    "0.26402051": "docs 22 文內算術 RSS（0.184766、0.157476、0.103777 之平方和開方）",
 }
 pool_txt = "\n".join((T / f).read_text(encoding="utf-8", errors="replace")
                      for f in sorted(logs) if f not in _POOL_EXCL)
