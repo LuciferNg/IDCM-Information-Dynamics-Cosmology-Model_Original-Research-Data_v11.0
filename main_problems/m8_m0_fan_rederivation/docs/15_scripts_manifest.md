@@ -37,6 +37,7 @@
 | 18 | `18_ekchain_convention.py` | `18_ekchain_convention.json` | `docs/18`（本輪新增） |
 | 19 | `19_pi_family.py` | `19_pi_family.json` | `docs/19`（π 族） |
 | 20 | `20_n1_crosscheck.py` | `20_n1_crosscheck.json` | `docs/20`（N1 交叉核） |
+| 21 | `21_n2_zone_alignment.py` | `21_n2_zone_alignment.json` | `docs/21`（N2 對齊） |
 
 ## §3 審計層
 
