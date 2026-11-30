@@ -96,3 +96,10 @@ scripts 24 支｜data json 24 個｜docs 11 份
 | `24_t3_band_debiased.py` | T3 去偏：MASTER 校正至 ℓ=44 ⟹ 域壁上界 8.11% | `data/24_t3_band_debiased.json` |
 
 **收口條件**：CQ1 完成 ＋ CQ2–CQ4 輸入門審計 —— 已全部落定；本 M 以 **falsified** 閉合（見 `final_result.md`）。
+
+---
+
+## 階段性 closeout（2026-11-30）
+
+> 本階段推盡：CMB 側零參數可續推項 = 0。commit `f9a222e`（146 檔，零越界）。
+> 判詞不變（closed／falsified）；三通道終值與**重開條件**見 `SESSION_START.md` 末節與 `final_result.md` §7.2。

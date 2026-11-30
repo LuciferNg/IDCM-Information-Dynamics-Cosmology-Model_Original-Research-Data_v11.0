@@ -353,3 +353,13 @@ scripts 24 支｜data json 24 個｜docs 11 份（新增 docs/11_t3_debias.md）
    z 0.5693550045587864；roundtrip 1.1246431088414919（相對 null +1.325σ）
    ⟹ 域壁上界 0.08109263266752165（8.11%）；docs/07 §11 之 6.67% 過緊，已取代
 ```
+
+### §10.20 階段性 closeout（append-only，2026-11-30）
+
+```
+本階段推盡：CMB 側零參數可續推項 = 0
+commit f9a222e（146 檔：24 scripts＋lib、24 data json＋npz、11 docs、四件套；零越界）
+四件套同步：SESSION_START／README 加「階段性 closeout」節；final_result §7.2
+register：closed／falsified 不變；入向 9 全已回應；待承接 0
+重開條件六項見 SESSION_START 末節（NA-5／NA-6／RA-3／NA-10／NA-11／NA-7）
+```
