@@ -1,6 +1,6 @@
 # M8 — M₀ 重新推導（脫 O38 框架）：標度 = 角度反向交疊後之非線性交接點
 
-## 狀態: 🟡 部分閉合（scoped 定理 `M8-T1` 已立；三門全封）｜**L1 219／L2 34／L3 42**（全部 0 FAIL；audit 見 `data/09_full_audit.json`）
+## 狀態: 🟡 部分閉合（scoped 定理 `M8-T1` 已立；三門全封）｜**L1 227／L2 34／L3 42**（全部 0 FAIL；audit 見 `data/09_full_audit.json`）
 
 > **`M₀` 標籤（外部慣例，M30 `docs/07`，調律者 2026-11-28）**：`M₀ = defect anchor`（理論缺陷，**非 axiom**）；
 > 含 `M₀` 之量扣 **−1 defect anchor**（如 `μ = M₀/M_Pl`）；**若 `M₀` 由結構生成則升為 0-anchor**；含 `M₀` 之量**不得稱「零參數」**。
@@ -104,6 +104,8 @@
 | `scripts/21_n2_zone_alignment.py` | 乘子集／陷阱地板／計數底族／γ₁(176) 機核 | 🟢 8/8 |
 | `docs/22_n3_m20_scope.md` | **★ N3（唯讀 M20）**：門(B) 由單物件升級為**零參數類 no-go**；四條件重開閘 | ✅ 已結 |
 | `scripts/22_n3_m20_scope.py` | 譜單簡／dim Comm(K)=44／秩 r 參數計數 | 🟢 9/9 |
+| `docs/23_dome_gate_prereg.md` | **★ 穹頂假說閘預檢**（D1 9 重乘積／D2 `(abc)³`／D3 `s⁹`）：三形式全死 ⟹ 唔開正式一輪 | 🔴 判詞 N |
+| `scripts/23_dome_gate.py` | bitset 卷積 9 重 sumset／三元組全枚舉／滑窗 λ_D1 | 🟢 8/8 |
 | `scripts/10_independent_verifier.py` | **L2 獨立重推導**（34 檢查；唔 import L1） | 🟢 34/34 |
 | `scripts/11_doc_crosscheck.py` | **L3 文檔交叉核**（42 檢查；唯讀，數值容差） | 🟢 42/42 |
 | `scripts/run_chain.sh` | 推導鏈 driver（預設 dry-run，`--run` 執行） | 🟢 |

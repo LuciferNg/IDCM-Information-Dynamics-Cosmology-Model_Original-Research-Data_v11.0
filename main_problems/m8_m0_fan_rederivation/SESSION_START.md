@@ -143,7 +143,7 @@ J        交接點 ：θ*=π/4 ⟺ n*=22 ⟺ γ*=2 ⟺ s*=1 ⟺ t*=0（唯一）
 ## 本 session 完成（2026-11-30，八步收尾）
 
 ```
-L1 219／L2 34／L3 42（全 0 FAIL）｜scripts 18 py ＋ driver｜docs 18｜data 18 json ＋ 18 log
+L1 227／L2 34／L3 42（全 0 FAIL）｜scripts 18 py ＋ driver｜docs 18｜data 18 json ＋ 18 log
 ```
 
 - ① 腳本歸檔：`/home/wsl/idcm_ckpt/` **零** M8 探針；`scripts/` 外零 `.py`；清冊 `docs/15`；移除 `__pycache__`。

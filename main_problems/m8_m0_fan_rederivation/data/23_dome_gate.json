@@ -1,0 +1,121 @@
+{
+  "G0.1 |S| = 27（依 docs/23 §1 凍結）": {
+    "pass": true,
+    "detail": "27"
+  },
+  "D1.1 空隙已量度（D1 之可判性指標）": {
+    "pass": true,
+    "detail": "[15,25] 帶 max gap = 3.79e-01 dex｜中位 1.00e-05｜判據窗 4.34e-04"
+  },
+  "D1.2 目標窗內可達數 = 0（若 >0 ⟹ D1 命中零信息）": {
+    "pass": true,
+    "detail": "窗內可達 = 0｜最近 5.28e-04 dex"
+  },
+  "D1.3 λ_D1 已量度（若 ≫1 ⟹ 命中零信息）": {
+    "pass": true,
+    "detail": "λ_D1 = 23.529"
+  },
+  "D2.1 命中數已定（依先驗判詞規則）": {
+    "pass": true,
+    "detail": "命中 = 0"
+  },
+  "D2.2 空模型跑滿 10⁵": {
+    "pass": true,
+    "detail": "λ = 0.120330"
+  },
+  "D3.1 S 內無元素使 s⁹ 達 0.1%（平凡死）": {
+    "pass": true,
+    "detail": "nearest 176, dev = 62.9698%"
+  },
+  "G.1 總判依先驗規則生成": {
+    "pass": true,
+    "detail": "d1_dead=True, hits=0"
+  },
+  "_target": {
+    "R": "4.3758063999949734237e+20",
+    "lgR": "20.64105809914031",
+    "window_dex": 0.00043407747931864066
+  },
+  "_D1": {
+    "n_bins": 15999999,
+    "resolution_dex": 1e-05,
+    "reachable": 3464149,
+    "coverage_pct": 21.65093125,
+    "max_gap_band_dex": 0.3787699999999887,
+    "median_gap_band_dex": 1.0000000003174137e-05,
+    "dense": false,
+    "in_window_reachable": 0,
+    "nearest_dex": 0.0005280991403010126,
+    "lambda_D1_sliding": 23.52877101778897,
+    "window_bins": 87
+  },
+  "_D2": {
+    "T3": "7591938.821098415",
+    "triples": 27720,
+    "hits": 0,
+    "near5": [
+      {
+        "triple": [
+          44,
+          421,
+          421
+        ],
+        "value": "7798604.0",
+        "dev_pct": "2.722166021"
+      },
+      {
+        "triple": [
+          41,
+          421,
+          421
+        ],
+        "value": "7266881.0",
+        "dev_pct": "4.281618026"
+      },
+      {
+        "triple": [
+          45,
+          421,
+          421
+        ],
+        "value": "7975845.0",
+        "dev_pct": "5.056760703"
+      },
+      {
+        "triple": [
+          47,
+          421,
+          421
+        ],
+        "value": "8330327.0",
+        "dev_pct": "9.725950068"
+      },
+      {
+        "triple": [
+          90,
+          176,
+          421
+        ],
+        "value": "6668640.0",
+        "dev_pct": "12.16156825"
+      }
+    ],
+    "lambda": 0.12033,
+    "null_M": 100000
+  },
+  "_D3": {
+    "T9": "196.5399765526914",
+    "nearest": 176,
+    "dev_pct": "62.96981249"
+  },
+  "_verdict": {
+    "D1": "dead-zero-decomposition",
+    "D2": "🔴 D2 死（0 命中）",
+    "D3": "dead",
+    "overall": "no-formal-round"
+  },
+  "_summary": {
+    "checks": 8,
+    "fail": 0
+  }
+}

@@ -39,6 +39,7 @@
 | 20 | `20_n1_crosscheck.py` | `20_n1_crosscheck.json` | `docs/20`（N1 交叉核） |
 | 21 | `21_n2_zone_alignment.py` | `21_n2_zone_alignment.json` | `docs/21`（N2 對齊） |
 | 22 | `22_n3_m20_scope.py` | `22_n3_m20_scope.json` | `docs/22`（N3 M20 判準） |
+| 23 | `23_dome_gate.py` | `23_dome_gate.json` | `docs/23`（穹頂閘預檢） |
 
 ## §3 審計層
 
