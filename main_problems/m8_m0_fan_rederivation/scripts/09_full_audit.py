@@ -366,9 +366,9 @@ rows = re.findall(r"^\| (\d+) \| 2026-\d\d-\d\d \|", rec, re.M)
 print(f"  時序 row 數 = {len(rows)}：{rows}")
 cited = set(re.findall(r"`docs/(\d+)_[\w_]+\.md`", norm_minus(rec)))
 print(f"  被引用 docs = {sorted(cited)}")
-missing_docs = sorted(set(f"{i:02d}" for i in range(1, 22)) - cited)
-chk("F1 每個 docs/01–21 至少被時序表或結果節引用一次", not missing_docs, f"未引用 = {missing_docs}")
-chk("F2 時序 row 數 = 18（+N2 對齊）", len(rows) == 18, f"rows = {rows}")
+missing_docs = sorted(set(f"{i:02d}" for i in range(1, 23)) - cited)
+chk("F1 每個 docs/01–22 至少被時序表或結果節引用一次", not missing_docs, f"未引用 = {missing_docs}")
+chk("F2 時序 row 數 = 19（+N3 M20 判準）", len(rows) == 19, f"rows = {rows}")
 chk("F3 時序表保留『推翻／撤回／撤銷』字樣（append-only 更正可見）",
     (rec.count("推翻") + rec.count("撤回") + rec.count("撤銷")) >= 3,
     f"推翻={rec.count('推翻')} 撤回={rec.count('撤回')} 撤銷={rec.count('撤銷')}")
@@ -554,7 +554,7 @@ def _pass_of(num):
     return sum(1 for ln in f.read_text(encoding="utf-8").splitlines() if ln.startswith("[PASS]"))
 
 l1 = sum(_pass_of(n) or 0 for n in ["01", "02", "03", "04", "05", "06", "07", "08",
-                                    "12", "13", "14", "15", "16", "17", "18", "19", "20", "21"])
+                                    "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22"])
 l2 = _pass_of("10") or 0
 l3 = _pass_of("11") or 0
 FOUR_NAMES = ("01_problem_record.md", "final_result.md", "README.md", "SESSION_START.md")

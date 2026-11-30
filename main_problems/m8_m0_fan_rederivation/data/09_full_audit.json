@@ -535,7 +535,7 @@
   "E4 docs 編號連續 01–09": {
     "pass": true,
     "warn": false,
-    "detail": "21 個檔案"
+    "detail": "22 個檔案"
   },
   "_E": {
     "docs": [
@@ -559,7 +559,8 @@
       "18_ekchain_convention.md",
       "19_pi_family_prereg.md",
       "20_n1_m24_n6.md",
-      "21_n2_m30_zone_alignment.md"
+      "21_n2_m30_zone_alignment.md",
+      "22_n3_m20_scope.md"
     ],
     "scripts": [
       "01_fan_geometry.py",
@@ -582,20 +583,21 @@
       "18_ekchain_convention.py",
       "19_pi_family.py",
       "20_n1_crosscheck.py",
-      "21_n2_zone_alignment.py"
+      "21_n2_zone_alignment.py",
+      "22_n3_m20_scope.py"
     ],
     "dangling": [],
     "missing_readme": []
   },
-  "F1 每個 docs/01–21 至少被時序表或結果節引用一次": {
+  "F1 每個 docs/01–22 至少被時序表或結果節引用一次": {
     "pass": true,
     "warn": false,
     "detail": "未引用 = []"
   },
-  "F2 時序 row 數 = 18（+N2 對齊）": {
+  "F2 時序 row 數 = 19（+N3 M20 判準）": {
     "pass": true,
     "warn": false,
-    "detail": "rows = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13', '14', '15', '16', '17', '18']"
+    "detail": "rows = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13', '14', '15', '16', '17', '18', '19']"
   },
   "F3 時序表保留『推翻／撤回／撤銷』字樣（append-only 更正可見）": {
     "pass": true,
@@ -621,7 +623,8 @@
       "15",
       "16",
       "17",
-      "18"
+      "18",
+      "19"
     ],
     "cited_docs": [
       "01",
@@ -644,7 +647,8 @@
       "18",
       "19",
       "20",
-      "21"
+      "21",
+      "22"
     ]
   },
   "G1 兩檔 block state 一致且 = partial": {
@@ -823,15 +827,15 @@
     "warn": false,
     "detail": "skill §3.1 ⑥"
   },
-  "K6b driver dry-run 可執行且列出全部 21 支腳本": {
+  "K6b driver dry-run 可執行且列出全部 22 支腳本": {
     "pass": true,
     "warn": false,
-    "detail": "exit=0，[dry] 行數=21／磁碟 .py = 21"
+    "detail": "exit=0，[dry] 行數=22／磁碟 .py = 22"
   },
   "M1 四件套水位一致且等於實測（L1／L2／L3）": {
     "pass": true,
     "warn": false,
-    "detail": "實測 L1=210 L2=34 L3=42；缺=[]；不符=[]"
+    "detail": "實測 L1=219 L2=34 L3=42；缺=[]；不符=[]"
   },
   "M2 清冊 docs/15 覆蓋磁碟全部腳本": {
     "pass": true,
