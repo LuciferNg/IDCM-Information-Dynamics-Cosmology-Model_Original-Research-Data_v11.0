@@ -520,7 +520,7 @@
   "E4 docs 編號連續 01–09": {
     "pass": true,
     "warn": false,
-    "detail": "19 個檔案"
+    "detail": "20 個檔案"
   },
   "_E": {
     "docs": [
@@ -542,7 +542,8 @@
       "16_residual_open.md",
       "17_numeric_trace_report.md",
       "18_ekchain_convention.md",
-      "19_pi_family_prereg.md"
+      "19_pi_family_prereg.md",
+      "20_n1_m24_n6.md"
     ],
     "scripts": [
       "01_fan_geometry.py",
@@ -563,20 +564,21 @@
       "16_moment_ladder.py",
       "17_trace_reconcile.py",
       "18_ekchain_convention.py",
-      "19_pi_family.py"
+      "19_pi_family.py",
+      "20_n1_crosscheck.py"
     ],
     "dangling": [],
     "missing_readme": []
   },
-  "F1 每個 docs/01–19 至少被時序表或結果節引用一次": {
+  "F1 每個 docs/01–20 至少被時序表或結果節引用一次": {
     "pass": true,
     "warn": false,
     "detail": "未引用 = []"
   },
-  "F2 時序 row 數 = 16（+π 族）": {
+  "F2 時序 row 數 = 17（+N1 交叉核）": {
     "pass": true,
     "warn": false,
-    "detail": "rows = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13', '14', '15', '16']"
+    "detail": "rows = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13', '14', '15', '16', '17']"
   },
   "F3 時序表保留『推翻／撤回／撤銷』字樣（append-only 更正可見）": {
     "pass": true,
@@ -600,7 +602,8 @@
       "13",
       "14",
       "15",
-      "16"
+      "16",
+      "17"
     ],
     "cited_docs": [
       "01",
@@ -621,7 +624,8 @@
       "16",
       "17",
       "18",
-      "19"
+      "19",
+      "20"
     ]
   },
   "G1 兩檔 block state 一致且 = partial": {
@@ -800,15 +804,15 @@
     "warn": false,
     "detail": "skill §3.1 ⑥"
   },
-  "K6b driver dry-run 可執行且列出全部 19 支腳本": {
+  "K6b driver dry-run 可執行且列出全部 20 支腳本": {
     "pass": true,
     "warn": false,
-    "detail": "exit=0，[dry] 行數=19／磁碟 .py = 19"
+    "detail": "exit=0，[dry] 行數=20／磁碟 .py = 20"
   },
   "M1 四件套水位一致且等於實測（L1／L2／L3）": {
     "pass": true,
     "warn": false,
-    "detail": "實測 L1=195 L2=34 L3=42；缺=[]；不符=[]"
+    "detail": "實測 L1=202 L2=34 L3=42；缺=[]；不符=[]"
   },
   "M2 清冊 docs/15 覆蓋磁碟全部腳本": {
     "pass": true,

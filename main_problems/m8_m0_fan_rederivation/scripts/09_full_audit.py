@@ -365,9 +365,9 @@ rows = re.findall(r"^\| (\d+) \| 2026-\d\d-\d\d \|", rec, re.M)
 print(f"  時序 row 數 = {len(rows)}：{rows}")
 cited = set(re.findall(r"`docs/(\d+)_[\w_]+\.md`", norm_minus(rec)))
 print(f"  被引用 docs = {sorted(cited)}")
-missing_docs = sorted(set(f"{i:02d}" for i in range(1, 20)) - cited)
-chk("F1 每個 docs/01–19 至少被時序表或結果節引用一次", not missing_docs, f"未引用 = {missing_docs}")
-chk("F2 時序 row 數 = 16（+π 族）", len(rows) == 16, f"rows = {rows}")
+missing_docs = sorted(set(f"{i:02d}" for i in range(1, 21)) - cited)
+chk("F1 每個 docs/01–20 至少被時序表或結果節引用一次", not missing_docs, f"未引用 = {missing_docs}")
+chk("F2 時序 row 數 = 17（+N1 交叉核）", len(rows) == 17, f"rows = {rows}")
 chk("F3 時序表保留『推翻／撤回／撤銷』字樣（append-only 更正可見）",
     (rec.count("推翻") + rec.count("撤回") + rec.count("撤銷")) >= 3,
     f"推翻={rec.count('推翻')} 撤回={rec.count('撤回')} 撤銷={rec.count('撤銷')}")
@@ -461,7 +461,7 @@ chk("K1 腳本集對稱（磁碟 ↔ 記錄）：兩側差集空",
 
 # ② 逆向綁定：每個 headline 數字 → 至少一個 data/*.json（含 09–11）或腳本輸入為 producer
 jnums_all = []
-for jf in sorted(DATA.glob("[01][0-9]_*.json")):
+for jf in sorted(DATA.glob("[0-2][0-9]_*.json")):
     dd = json.loads(jf.read_text(encoding="utf-8"))
 
     def _w(o):
@@ -510,7 +510,7 @@ tmp_hits = [(p.name, ln, line.strip()[:60]) for p in sorted((ROOT / "scripts").g
 chk("K3 路徑衛生：scripts/*.py 內 `/tmp/` **寫入**模式 = 0", not tmp_hits, f"命中 = {tmp_hits}")
 
 # ④ 產物綁定：每個 data/NN_*.json 有 producer；每個 producer 有輸出
-jsons = sorted(p.name for p in DATA.glob("[01][0-9]_*.json"))
+jsons = sorted(p.name for p in DATA.glob("[0-2][0-9]_*.json"))
 orphan, no_out = [], []
 for j in jsons:
     num = j[:2]
@@ -553,7 +553,7 @@ def _pass_of(num):
     return sum(1 for ln in f.read_text(encoding="utf-8").splitlines() if ln.startswith("[PASS]"))
 
 l1 = sum(_pass_of(n) or 0 for n in ["01", "02", "03", "04", "05", "06", "07", "08",
-                                    "12", "13", "14", "15", "16", "17", "18", "19"])
+                                    "12", "13", "14", "15", "16", "17", "18", "19", "20"])
 l2 = _pass_of("10") or 0
 l3 = _pass_of("11") or 0
 FOUR_NAMES = ("01_problem_record.md", "final_result.md", "README.md", "SESSION_START.md")

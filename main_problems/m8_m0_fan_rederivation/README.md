@@ -1,6 +1,6 @@
 # M8 — M₀ 重新推導（脫 O38 框架）：標度 = 角度反向交疊後之非線性交接點
 
-## 狀態: 🟡 部分閉合（scoped 定理 `M8-T1` 已立；三門全封）｜**L1 195／L2 34／L3 42**（全部 0 FAIL；audit 見 `data/09_full_audit.json`）
+## 狀態: 🟡 部分閉合（scoped 定理 `M8-T1` 已立；三門全封）｜**L1 202／L2 34／L3 42**（全部 0 FAIL；audit 見 `data/09_full_audit.json`）
 
 > **`M₀` 標籤（外部慣例，M30 `docs/07`，調律者 2026-11-28）**：`M₀ = defect anchor`（理論缺陷，**非 axiom**）；
 > 含 `M₀` 之量扣 **−1 defect anchor**（如 `μ = M₀/M_Pl`）；**若 `M₀` 由結構生成則升為 0-anchor**；含 `M₀` 之量**不得稱「零參數」**。
@@ -98,6 +98,8 @@
 | `scripts/18_ekchain_convention.py` | `E_kchain` 三候選裁定（A／B／C） | 🟢 7/7 |
 | `docs/19_pi_family_prereg.md` | **★ π 族盲測（P-A／P-B／P-C）**：角規格化 ε ≡ 0；555 候選 0 命中、λ = 0.00187 | 🔴 判詞 N |
 | `scripts/19_pi_family.py` | π-族執行（555 候選＋敏感度＋target-shift null） | 🟢 7/7 |
+| `docs/20_n1_m24_n6.md` | **★ N1 交叉核（唯讀 M24）**：`N6` 不影響門 (B)；軌道多重集 [12,12,20]≠[1,1,2]；新增類型閘 §vi | ✅ 已結 |
+| `scripts/20_n1_crosscheck.py` | 獨立核 Ω₁／Ω₂ 軌道結構（自建 A₅，不引用其結論） | 🟢 7/7 |
 | `scripts/10_independent_verifier.py` | **L2 獨立重推導**（34 檢查；唔 import L1） | 🟢 34/34 |
 | `scripts/11_doc_crosscheck.py` | **L3 文檔交叉核**（42 檢查；唯讀，數值容差） | 🟢 42/42 |
 | `scripts/run_chain.sh` | 推導鏈 driver（預設 dry-run，`--run` 執行） | 🟢 |
