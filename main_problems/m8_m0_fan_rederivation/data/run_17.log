@@ -1,9 +1,9 @@
 ==============================================================================
 §1 分類統計
 ==============================================================================
-  TRACE         342
+  TRACE         337
+  TRUNC          45
   RECORD-KEEP    25
-  TRUNC          19
   DOCONLY        18
   CROSS           7
   EXTERNAL        7
@@ -12,23 +12,24 @@
   未分類 = 0
 [PASS] V1 未分類數字 = 0  |  未分類 = 0
 
-§2 TRUNC（可升精度）＝ 19：
-    01_problem_record.md                         1.6435  ← .console_04.log：1.643452676
-    01_problem_record.md                       0.000412  ← 18_ekchain_convention.json：0.000411561
-    README.md                                    1.6435  ← .console_04.log：1.643452676
-    05_r3prime_r4prime_audit.md                  1.6435  ← .console_04.log：1.643452676
-    17_numeric_trace_report.md                   1.6435  ← .console_04.log：1.643452676
-    17_numeric_trace_report.md                 0.000412  ← 18_ekchain_convention.json：0.000411561
-    17_numeric_trace_report.md                   1.6435  ← .console_04.log：1.643452676
-    17_numeric_trace_report.md                   1.6435  ← .console_04.log：1.643452676
-    17_numeric_trace_report.md              4.060247045  ← 18_ekchain_convention.json：4.0602470447590907715
-    17_numeric_trace_report.md                 0.000412  ← 18_ekchain_convention.json：0.000411561
-    17_numeric_trace_report.md           6.4170065086e9  ← 18_ekchain_convention.json：6417006508.5661191844
-    17_numeric_trace_report.md                   1.6435  ← .console_04.log：1.643452676
-    17_numeric_trace_report.md              4.060247045  ← 18_ekchain_convention.json：4.0602470447590907715
-    17_numeric_trace_report.md                 0.000412  ← 18_ekchain_convention.json：0.000411561
-    17_numeric_trace_report.md           6.4170065086e9  ← 18_ekchain_convention.json：6417006508.5661191844
-    17_numeric_trace_report.md                   1.6435  ← .console_04.log：1.643452676
-    18_ekchain_convention.md                4.060247045  ← 18_ekchain_convention.json：4.0602470447590907715
-    18_ekchain_convention.md                   0.000412  ← 18_ekchain_convention.json：0.000411561
-    18_ekchain_convention.md             6.4170065086e9  ← 18_ekchain_convention.json：6417006508.5661191844
+§2 TRUNC（可升精度）＝ 45：
+    01_problem_record.md                         2.2853  ← 03_m0_absolute_usage_audit.json：2.2852930604973748
+    01_problem_record.md                      9.0004206  ← 14_step_ratio.json：9.0004205585016810032
+    01_problem_record.md                         0.0654  ← 16_moment_ladder.json：0.0653601
+    01_problem_record.md                  6.417006419e9  ← 05_hierarchy_reduction.json：6417006419.321625
+    01_problem_record.md                        78.4965  ← 08_forcing_candidates.json：78.496466
+    01_problem_record.md                        78.4965  ← 08_forcing_candidates.json：78.496466
+    01_problem_record.md                         2.2853  ← 03_m0_absolute_usage_audit.json：2.2852930604973748
+    01_problem_record.md                         1.3788  ← 14_step_ratio.json：1.378779
+    01_problem_record.md                         1.3788  ← 14_step_ratio.json：1.378779
+    01_problem_record.md                         4.9594  ← 14_step_ratio.json：4.95938
+    01_problem_record.md                      9.0004206  ← 14_step_ratio.json：9.0004205585016810032
+    01_problem_record.md                         0.0654  ← 16_moment_ladder.json：0.0653601
+    01_problem_record.md                         1.3788  ← 14_step_ratio.json：1.378779
+    01_problem_record.md                    27.90091445  ← 18_ekchain_convention.json：27.90091444633845
+    final_result.md                           7.5411317  ← 08_forcing_candidates.json：7.541131686492462
+    final_result.md                              1.3788  ← 14_step_ratio.json：1.378779
+    README.md                                    2.2853  ← 03_m0_absolute_usage_audit.json：2.2852930604973748
+    README.md                             6.417006419e9  ← 05_hierarchy_reduction.json：6417006419.321625
+    README.md                                 7.5411317  ← 08_forcing_candidates.json：7.541131686492462
+    README.md                             6.417006419e9  ← 05_hierarchy_reduction.json：6417006419.321625

@@ -35,6 +35,7 @@
 | 16 | `16_moment_ladder.py` | `16_moment_ladder.json` | `docs/13` |
 | 17 | `17_trace_reconcile.py` | `17_trace_reconcile.json` | `docs/17`（本輪新增） |
 | 18 | `18_ekchain_convention.py` | `18_ekchain_convention.json` | `docs/18`（本輪新增） |
+| 19 | `19_pi_family.py` | `19_pi_family.json` | `docs/19`（π 族） |
 
 ## §3 審計層
 

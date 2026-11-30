@@ -261,6 +261,8 @@ ALLOW = {
     "1.9e-37": "§二十四·1 Σ_{7軌}≡S_k 殘差（data/16 K3.2）",
     "4.4e12": "§二十四·2 dps=40 誤判之殘差（已由 dps=80 推翻，歷史 artifact）",
     "6.8717e9": "§二十七·4／docs/18：M25 T3a 之 convention variant 值（CY₃=134；data/18 B_cy134 = 6871728281.25）",
+    "1.13685e-14": "§二十八·1 由實測斜率反推之 ε*（data/19 _eps_star）",
+    "5.99876e-11": "§二十八·1 ε=1e−12 之 |Πγ−176|/176（data/19 _sensitivity）",
 }
 unexplained = [(f, n) for f, n in untraced if norm_minus(n) not in ALLOW]
 print(f"  可追溯 = {traced}，未對應 = {len(untraced)}，其中未申報 = {len(unexplained)}")
@@ -363,9 +365,9 @@ rows = re.findall(r"^\| (\d+) \| 2026-\d\d-\d\d \|", rec, re.M)
 print(f"  時序 row 數 = {len(rows)}：{rows}")
 cited = set(re.findall(r"`docs/(\d+)_[\w_]+\.md`", norm_minus(rec)))
 print(f"  被引用 docs = {sorted(cited)}")
-missing_docs = sorted(set(f"{i:02d}" for i in range(1, 19)) - cited)
-chk("F1 每個 docs/01–18 至少被時序表或結果節引用一次", not missing_docs, f"未引用 = {missing_docs}")
-chk("F2 時序 row 數 = 15（+八步收尾）", len(rows) == 15, f"rows = {rows}")
+missing_docs = sorted(set(f"{i:02d}" for i in range(1, 20)) - cited)
+chk("F1 每個 docs/01–19 至少被時序表或結果節引用一次", not missing_docs, f"未引用 = {missing_docs}")
+chk("F2 時序 row 數 = 16（+π 族）", len(rows) == 16, f"rows = {rows}")
 chk("F3 時序表保留『推翻／撤回／撤銷』字樣（append-only 更正可見）",
     (rec.count("推翻") + rec.count("撤回") + rec.count("撤銷")) >= 3,
     f"推翻={rec.count('推翻')} 撤回={rec.count('撤回')} 撤銷={rec.count('撤銷')}")
@@ -551,7 +553,7 @@ def _pass_of(num):
     return sum(1 for ln in f.read_text(encoding="utf-8").splitlines() if ln.startswith("[PASS]"))
 
 l1 = sum(_pass_of(n) or 0 for n in ["01", "02", "03", "04", "05", "06", "07", "08",
-                                    "12", "13", "14", "15", "16", "17", "18"])
+                                    "12", "13", "14", "15", "16", "17", "18", "19"])
 l2 = _pass_of("10") or 0
 l3 = _pass_of("11") or 0
 FOUR_NAMES = ("01_problem_record.md", "final_result.md", "README.md", "SESSION_START.md")

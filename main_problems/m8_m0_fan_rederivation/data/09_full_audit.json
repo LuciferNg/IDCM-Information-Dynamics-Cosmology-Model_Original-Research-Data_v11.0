@@ -454,6 +454,16 @@
         "doc": "01_problem_record.md",
         "num": "6.8717e9",
         "reason": "§二十七·4／docs/18：M25 T3a 之 convention variant 值（CY₃=134；data/18 B_cy134 = 6871728281.25）"
+      },
+      {
+        "doc": "01_problem_record.md",
+        "num": "1.13685e-14",
+        "reason": "§二十八·1 由實測斜率反推之 ε*（data/19 _eps_star）"
+      },
+      {
+        "doc": "01_problem_record.md",
+        "num": "5.99876e-11",
+        "reason": "§二十八·1 ε=1e−12 之 |Πγ−176|/176（data/19 _sensitivity）"
       }
     ]
   },
@@ -510,7 +520,7 @@
   "E4 docs 編號連續 01–09": {
     "pass": true,
     "warn": false,
-    "detail": "18 個檔案"
+    "detail": "19 個檔案"
   },
   "_E": {
     "docs": [
@@ -531,7 +541,8 @@
       "15_scripts_manifest.md",
       "16_residual_open.md",
       "17_numeric_trace_report.md",
-      "18_ekchain_convention.md"
+      "18_ekchain_convention.md",
+      "19_pi_family_prereg.md"
     ],
     "scripts": [
       "01_fan_geometry.py",
@@ -551,20 +562,21 @@
       "15_operator_class.py",
       "16_moment_ladder.py",
       "17_trace_reconcile.py",
-      "18_ekchain_convention.py"
+      "18_ekchain_convention.py",
+      "19_pi_family.py"
     ],
     "dangling": [],
     "missing_readme": []
   },
-  "F1 每個 docs/01–18 至少被時序表或結果節引用一次": {
+  "F1 每個 docs/01–19 至少被時序表或結果節引用一次": {
     "pass": true,
     "warn": false,
     "detail": "未引用 = []"
   },
-  "F2 時序 row 數 = 15（+八步收尾）": {
+  "F2 時序 row 數 = 16（+π 族）": {
     "pass": true,
     "warn": false,
-    "detail": "rows = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13', '14', '15']"
+    "detail": "rows = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13', '14', '15', '16']"
   },
   "F3 時序表保留『推翻／撤回／撤銷』字樣（append-only 更正可見）": {
     "pass": true,
@@ -587,7 +599,8 @@
       "12",
       "13",
       "14",
-      "15"
+      "15",
+      "16"
     ],
     "cited_docs": [
       "01",
@@ -607,7 +620,8 @@
       "15",
       "16",
       "17",
-      "18"
+      "18",
+      "19"
     ]
   },
   "G1 兩檔 block state 一致且 = partial": {
@@ -786,15 +800,15 @@
     "warn": false,
     "detail": "skill §3.1 ⑥"
   },
-  "K6b driver dry-run 可執行且列出全部 18 支腳本": {
+  "K6b driver dry-run 可執行且列出全部 19 支腳本": {
     "pass": true,
     "warn": false,
-    "detail": "exit=0，[dry] 行數=18／磁碟 .py = 18"
+    "detail": "exit=0，[dry] 行數=19／磁碟 .py = 19"
   },
   "M1 四件套水位一致且等於實測（L1／L2／L3）": {
     "pass": true,
     "warn": false,
-    "detail": "實測 L1=188 L2=34 L3=42；缺=[]；不符=[]"
+    "detail": "實測 L1=195 L2=34 L3=42；缺=[]；不符=[]"
   },
   "M2 清冊 docs/15 覆蓋磁碟全部腳本": {
     "pass": true,
