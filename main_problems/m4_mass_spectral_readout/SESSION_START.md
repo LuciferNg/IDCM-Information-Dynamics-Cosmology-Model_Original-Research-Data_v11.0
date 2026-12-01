@@ -5,7 +5,7 @@ pid:     M4
 title:   質量 = 譜讀數差值：全費米子譜差閉合（差值閉合力學 v2, R7 定案承接；只開不推）
 state:   partial
 verdict: -
-flags:   running; r1-gate-pass; r2-bridge-exact; r3-lattice-rejudge; r4-negative; audit-full-20261123; handoff-34-replied
+flags:   running; r1-gate-pass; r2-bridge-exact; r3-lattice-rejudge; r4-negative; audit-full-20261201; handoff-36-inbox; w1-closed; u4-non-unique
 owner:   M4
 created: 2026-10-21
 updated: 2026-12-01
@@ -13,7 +13,7 @@ prereq:  O257 + O66 + O89 + O57 + P6 + O73 + O212
 source:  調律者 2026-10-21: 開v11 新M, 將/tmp全部py移入scripts；新session重建推導鏈及報告文檔
 -->
 
-> **狀態**: 📄 已註冊 — 未開始（只開不推）
+> **狀態**: 🟡 **partial（2026-12-01）** —— 推導鏈已建（`scripts 55`／`docs 51`／`data 46`）；唯一活預言 `Q1`；`W1` 結案；`U4` 裁「非唯一」並交 M8；本 O 內可推項 **0**
 
 ---
 
@@ -114,3 +114,12 @@ source:  調律者 2026-10-21: 開v11 新M, 將/tmp全部py移入scripts；新se
 
 ---
 > ⚠️ **2026-10-28 審計輪（append；第 1 輪快照不動）**：推導鏈三層審計 —— L1 40/40、L2 33/33、L3 25/25、audit 12/12；發現 `docs/37` 之「16σ」應為 **−9.76σ**（已更正）、`σ_R` 屬 MC 值（解析 0.039714）、`docs/26–38` 缺 §一 三節（歷史結構債）。詳 `docs/41_chain_audit.md`、`01_problem_record.md` §二十八。
+
+
+## 階段性 closeout（2026-12-01）
+
+**終值**：`Q1` `m_u = 2.149815 MeV`（`R = 12.0055 ± 0.0398`，0.141σ）｜`span = 12` 候選｜γ 動差 `Σ_{1..43}γ²=256=B^B`、`Σ_{1..44}γ²=272`、`Σ_{1..87}sin⁴=33`。
+**閘**：`L1 50/50`｜`L2 34/34`｜`L3 27/27`｜`41 12/12`｜`49 5/5`｜四件套 `partial`。
+**重開條件（任一成立即恢復推導）**：T1 FLAG 獨立 `m_u` <0.5%；T2 M8 結構錨定 `M₀`；T3 M5 交付 `⟨1/r_ij⟩` 零參數期望；T4 M11 完成 `em` 算子層；T5 M19 結構登記 9 模式集；T6 外部 `Δm` 精度 <0.05 MeV。
+**禁令**：禁重推已判死路線（見 `final_result` 禁區塊）；禁以觀測反推上游量；禁跨版本推送。
+**權威摘要**：`docs/55_stage_closeout.md`。

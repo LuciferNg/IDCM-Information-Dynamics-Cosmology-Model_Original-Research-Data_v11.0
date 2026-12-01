@@ -1,0 +1,124 @@
+{
+ "checks": [
+  {
+   "label": "B1 Δ(Σq²) ≠ 0（n−p）",
+   "ok": true,
+   "got": "1/3",
+   "expect": "≠0"
+  },
+  {
+   "label": "B2 Δ(pair) ≠ 0（n−p）⟹『恆等於 0』不成立",
+   "ok": true,
+   "got": "1/3",
+   "expect": "≠0"
+  },
+  {
+   "label": "B3 與 docs/26 表一致：ΔΣq² = +1/3、Δpair = +1/3",
+   "ok": true,
+   "got": "1/3,1/3",
+   "expect": "1/3,1/3"
+  },
+  {
+   "label": "C1 五通道（絕對值）與 docs/26 逐項一致",
+   "ok": true,
+   "got": "5/5",
+   "expect": "5/5"
+  },
+  {
+   "label": "C2 符號方向約定已量化（≠0 即須明寫約定）",
+   "ok": true,
+   "got": "5/5 反向",
+   "expect": "已記錄"
+  },
+  {
+   "label": "D1 S=P=1 之 a 對上 docs/26 §三 a_max(n−p) = 0.7579",
+   "ok": true,
+   "got": "0.757856",
+   "expect": "0.7579（docs/26）"
+  },
+  {
+   "label": "D2 於 a₀ 所需 S+P ≈ 0.996（<1 ⟹ 可行域內，非矛盾）",
+   "ok": true,
+   "got": "0.996026",
+   "expect": "0.9 < S+P < 1.0"
+  },
+  {
+   "label": "D3 M10 之 2·A_max(v1) ≡ 本 O Q^max·(αħc/a₀)（rel < 1e−3）",
+   "ok": true,
+   "got": "2.543600 vs 2.543509",
+   "expect": "同物"
+  },
+  {
+   "label": "D4 需求 1.2667 < 兩項容量 ⟹ 量級**可行**（未被排除，非預言）",
+   "ok": true,
+   "got": "1.2667 < 2.4987",
+   "expect": "可行"
+  }
+ ],
+ "data": {
+  "moments": {
+   "p": {
+    "sum_q2": "1",
+    "sum_pair": "0"
+   },
+   "n": {
+    "sum_q2": "2/3",
+    "sum_pair": "-1/3"
+   },
+   "K⁺": {
+    "sum_q2": "5/9",
+    "sum_pair": "-2/9"
+   },
+   "K⁰": {
+    "sum_q2": "2/9",
+    "sum_pair": "1/9"
+   },
+   "Σ⁺": {
+    "sum_q2": "1",
+    "sum_pair": "0"
+   },
+   "Σ⁰": {
+    "sum_q2": "2/3",
+    "sum_pair": "-1/3"
+   },
+   "Σ⁻": {
+    "sum_q2": "1/3",
+    "sum_pair": "1/3"
+   },
+   "Ξ⁰": {
+    "sum_q2": "2/3",
+    "sum_pair": "-1/3"
+   },
+   "Ξ⁻": {
+    "sum_q2": "1/3",
+    "sum_pair": "1/3"
+   }
+  },
+  "np": {
+   "d_sq2": "1/3",
+   "d_pair": "1/3",
+   "qmax": "2/3"
+  },
+  "alt_statement": {
+   "alpha_hbar_c": 1.439964477,
+   "a_at_S1_P1": 0.7578560969448173,
+   "a0_M5": 0.377422,
+   "S_plus_P_at_a0": 0.9960255027874553
+  },
+  "m10_capacity": {
+   "two_term_v1": 2.5436,
+   "two_term_v2": 2.498748,
+   "our_qmax_times_ahc_over_a0": 2.543509170106671,
+   "target": 1.2667,
+   "verdict": "量級可行（非預言）；與本 O Q^max 窗同物"
+  },
+  "verdict": {
+   "withdrawal": "accepted",
+   "m10_reason": "refuted (Δpair = +1/3)",
+   "W1_ruling": "量級不可交付（維持）",
+   "note": "不得改為『算子類別不匹配』"
+  },
+  "n_pass": 9,
+  "n_total": 9
+ }
+}

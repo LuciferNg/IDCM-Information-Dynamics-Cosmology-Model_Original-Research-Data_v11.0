@@ -139,8 +139,8 @@ print(f"  腳本 {len(scripts)}（NN {len(snn)}）｜docs {len(docsn)}｜無對�
 chk("R4a 每支 NN 腳本有 doc（或已申報共用）", not no_doc, no_doc or "0", "0")
 no_script_docs = sorted(dnn - set(snn) - {SHARED[k] for k in SHARED if k in snn})
 print(f"  無腳本之 docs 編號（敘述型）：{no_script_docs}")
-NARRATIVE = {"32", "37", "50"}
-chk("R4b 無腳本之 docs 屬敘述型（白名單 32/37/50，已於 41 申報）", set(no_script_docs) <= NARRATIVE, no_script_docs, "⊆ {32,37,50}")
+NARRATIVE = {"32", "37", "50", "55"}
+chk("R4b 無腳本之 docs 屬敘述型（白名單 32/37/50/55，已於 41 申報）", set(no_script_docs) <= NARRATIVE, no_script_docs, "⊆ {32,37,50,55}")
 js = sorted(os.path.basename(p) for p in glob.glob("data/*.json"))
 orphan = [j for j in js if not present(0, nums_in([f"scripts/{j}"]))]  # placeholder, real check below
 prod = {}

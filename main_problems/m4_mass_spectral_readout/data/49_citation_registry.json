@@ -19,10 +19,10 @@
    "expect": "0"
   },
   {
-   "label": "R4b 無腳本之 docs 屬敘述型（白名單 32/37/50，已於 41 申報）",
+   "label": "R4b 無腳本之 docs 屬敘述型（白名單 32/37/50/55，已於 41 申報）",
    "ok": true,
-   "got": "['32', '37', '50']",
-   "expect": "⊆ {32,37,50}"
+   "got": "['32', '37', '50', '55']",
+   "expect": "⊆ {32,37,50,55}"
   },
   {
    "label": "R4c 每個 data/*.json 有 producer",
@@ -254,10 +254,11 @@
   "R4_narrative_only_docs": [
    "32",
    "37",
-   "50"
+   "50",
+   "55"
   ],
   "R4_orphan_json": [],
-  "R5_unresolved_tokens_total": 223,
+  "R5_unresolved_tokens_total": 228,
   "R5_by_doc": [
    {
     "doc": "11_lattice_flag_span.md",
@@ -324,10 +325,6 @@
     "unresolved": 6
    },
    {
-    "doc": "05_hadron_dm.md",
-    "unresolved": 5
-   },
-   {
     "doc": "15_exponent8.md",
     "unresolved": 5
    },
@@ -372,6 +369,14 @@
     "unresolved": 4
    },
    {
+    "doc": "54_spectral_moment_identities.md",
+    "unresolved": 4
+   },
+   {
+    "doc": "05_hadron_dm.md",
+    "unresolved": 3
+   },
+   {
     "doc": "06_hop_probe.md",
     "unresolved": 3
    },
@@ -381,6 +386,10 @@
    },
    {
     "doc": "30_prediction_envelope.md",
+    "unresolved": 3
+   },
+   {
+    "doc": "49_citation_registry.md",
     "unresolved": 3
    },
    {
@@ -428,15 +437,15 @@
     "unresolved": 1
    },
    {
-    "doc": "49_citation_registry.md",
-    "unresolved": 1
-   },
-   {
     "doc": "51_handoff_adjudication_round6.md",
     "unresolved": 1
    },
    {
     "doc": "52_handoff_adjudication_round7.md",
+    "unresolved": 1
+   },
+   {
+    "doc": "55_stage_closeout.md",
     "unresolved": 1
    },
    {
@@ -453,6 +462,10 @@
    },
    {
     "doc": "31_flavour_insertion_negative.md",
+    "unresolved": 0
+   },
+   {
+    "doc": "53_round8_m10_pair_withdrawal.md",
     "unresolved": 0
    }
   ],
