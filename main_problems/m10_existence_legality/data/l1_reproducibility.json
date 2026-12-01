@@ -1,5 +1,5 @@
 {
-  "n_scripts": 24,
+  "n_scripts": 25,
   "n_fail": 0,
   "rows": [
     {
@@ -56,10 +56,10 @@
       "script": "06_doc_crosscheck.py",
       "rc1": 0,
       "rc2": 0,
-      "md5_1": "cc706e6ce4b3bfb2",
-      "md5_2": "cc706e6ce4b3bfb2",
+      "md5_1": "c0c0420e7b5d4e77",
+      "md5_2": "c0c0420e7b5d4e77",
       "identical": true,
-      "stdout_lines": 50,
+      "stdout_lines": 52,
       "stderr_tail": ""
     },
     {
@@ -240,6 +240,16 @@
       "md5_2": "e730d922b6614c8c",
       "identical": true,
       "stdout_lines": 41,
+      "stderr_tail": ""
+    },
+    {
+      "script": "25_w1_two_term_capacity.py",
+      "rc1": 0,
+      "rc2": 0,
+      "md5_1": "1b217689bd47921e",
+      "md5_2": "1b217689bd47921e",
+      "identical": true,
+      "stdout_lines": 51,
       "stderr_tail": ""
     }
   ]

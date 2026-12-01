@@ -105,3 +105,12 @@ R25 把 W1 之最後未評通道（M4 `em` sign theorem 之 `Δpair` 項量級�
 /usr/bin/python3 scripts/23_pair_class_nogo.py       # 5/5
 /usr/bin/python3 scripts/24_axis_independence.py    # 5/6（S3.1 誠實負）
 ```
+
+---
+
+## R29 作廢標記（2026-12-01）：§一「對和類恆 0」**已被否證**
+
+M4 `docs/53` §三 以 `Fraction` 證明：夸克層 `Δ(Σq²) = +1/3`、`Δpair = +1/3`（皆非 0）。
+本 M 之錯處 = 以**核子層** `C(Z,2)`（Z=1 ⟹ 0）代替**夸克層** `C(3,2)=3`。
+⟹ **§一 之判詞（含 §1.2 表、「M4 `Δpair` 判死」、「W1 判詞改類別不匹配」）全部作廢**。
+現行判詞見 `docs/28` §二（兩項容量 2.4987 ≫ 需求 ⟹ **dof 阻塞**）。

@@ -51,7 +51,7 @@ for f in ("01_criteria_freeze", "02_sign_pattern", "03_precision_wall",
           "14_barrier_gate", "15_mechanism_classification",
           "16_definition_d6", "17_em_sign", "18_w1_convention",
           "19_p9_t2c", "20_w1_suppression", "21_ternary",
-          "22_w1_operators", "23_pair_class", "24_axes", "25_m1_curve"):
+          "22_w1_operators", "23_pair_class", "24_axes", "25_m1_curve", "25_w1_capacity"):
     with open(os.path.join(DATA, f + ".json"), encoding="utf-8") as fh:
         J[f] = json.load(fh)
 
@@ -65,7 +65,7 @@ for f in ("01_criteria_freeze", "02_three_layer_classification",
           "14_m10_consolidation", "15_mechanism_axis",
           "16_definition_d6", "17_surviving_results", "18_incoming_triage",
           "19_em_sign_downstream", "20_status_audit", "21_r21_own_residuals",
-          "22_handoff_ledger", "23_audit_r24", "24_r25_priority", "25_r26_incoming_m1", "26_r27_incoming_audit", "27_r28_w1_class_axes"):
+          "22_handoff_ledger", "23_audit_r24", "24_r25_priority", "25_r26_incoming_m1", "26_r27_incoming_audit", "27_r28_w1_class_axes", "28_r29_m4_refutation", "29_stage_closeout"):
     with open(os.path.join(DOCS, f + ".md"), encoding="utf-8") as fh:
         DOC[f] = norm(fh.read())
 
@@ -543,6 +543,30 @@ cl("27_r28_w1_class_axes", f"{j24['tier2_implies_c3']:.3f}", "P(C3|TierII)")
 cl("27_r28_w1_class_axes", f"{j24['tier2_given_c3']:.4f}", "P(TierII|C3)")
 cl("27_r28_w1_class_axes", f"{j24['n']}", "樣本 182")
 
+
+# ---------------- docs/28 ← 25_w1_capacity
+j25w = J["25_w1_capacity"]
+cl("28_r29_m4_refutation", f"{j25w['A_max_v2']:.6f}", "A_max v2")
+cl("28_r29_m4_refutation", f"{j25w['A_max_v1']:.6f}", "A_max v1")
+cl("28_r29_m4_refutation", f"{j25w['cap2_v2']:.6f}", "兩項容量 v2")
+cl("28_r29_m4_refutation", f"{j25w['SP_needed_v1']:.6f}", "S+P 需求 v1")
+cl("28_r29_m4_refutation", f"{j25w['SP_needed_v2']:.6f}", "S+P 需求 v2")
+cl("28_r29_m4_refutation", f"{j25w['a_needed_SP1']:.6f}", "a(S=P=1)")
+cl("28_r29_m4_refutation", f"{j25w['checks_passed']}/{j25w['checks_total']}", "check 數")
+
+
+# ---------------- docs/29（closeout 權威表）
+cl("29_stage_closeout", f"{j25w['cap2_v2']:.6f}", "兩項容量 v2")
+cl("29_stage_closeout", f"{j25w['kappa_model_v2']:.4f}", "κ_model v2")
+cl("29_stage_closeout", f"{j25w['kappa_model_v1']:.4f}", "κ_model v1")
+cl("29_stage_closeout", f"{j25w['SP_needed_v1']:.6f}", "S+P v1")
+cl("29_stage_closeout", f"{j25w['a_needed_SP1']:.6f}", "a needed")
+cl("29_stage_closeout", f"{j13['tier_dist']['II']}", "Tier II 36")
+cl("29_stage_closeout", f"{j10c['test_B']['tier3']}", "Tier III 146")
+cl("29_stage_closeout", e_(j10c["test_B"]["max_rel"], 3), "失效半徑")
+cl("29_stage_closeout", f"{j14['n_P']}", "P 90")
+cl("29_stage_closeout", f"{j10c['test_B']['SP_size']}", "S\\P 182")
+
 print(f"\n[C1] 逐條核 {len(CLAIMS)} 條 claim：")
 bad = [(doc, s, why) for doc, s, why in CLAIMS if s not in DOC[doc]]
 for doc, s, why in bad:
@@ -577,7 +601,7 @@ for doc, s, why in CLAIMS:
     per[doc] = per.get(doc, 0) + 1
 for doc in sorted(per):
     print(f"    {doc:<34} {per[doc]:>3} 條")
-ck("C4 每份 doc 至少 5 條", all(v >= 5 for v in per.values()) and len(per) == 27,
+ck("C4 每份 doc 至少 5 條", all(v >= 5 for v in per.values()) and len(per) == 29,
    f"{len(per)} 份 doc，最少 {min(per.values())} 條")
 
 print("\n" + "=" * 78)

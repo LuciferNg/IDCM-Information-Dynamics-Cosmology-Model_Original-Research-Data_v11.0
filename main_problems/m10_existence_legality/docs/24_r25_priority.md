@@ -96,3 +96,11 @@ Tier III 1812／2328、`A_max` 163 等。與 `𝒞_v2`（11 通道）之 146／1
 /usr/bin/python3 scripts/21_ternary_fission_test.py      # 3/3
 /usr/bin/python3 scripts/22_w1_operator_enumeration.py   # 6/6
 ```
+
+---
+
+### R29 附註（2026-12-01）：0.184σ 係**單項**上限
+
+本檔 §2.2 之 `A_max = 1.2494`（缺口 0.184σ）係**單項**上限（`S=1、P=0` 或反之）。
+`em` 之通道結構實為兩項 `em = (αħc/a)(S+P)/3` ⟹ 容量 `2·A_max = 2.4987` MeV ≫ 需求 1.2667 ⟹ **量級可行**。
+W1 之阻塞落於 `S`、`P` 之**自由度**（未由框架固定）⟹ 判詞改「**dof 阻塞**」。詳 `docs/28` §二。
