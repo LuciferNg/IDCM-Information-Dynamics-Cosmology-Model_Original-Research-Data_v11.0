@@ -1,0 +1,8 @@
+[PASS] C1_found_near_exact_hits | float 命中 100 個（|Σ−45| < 1e-9）
+[PASS] C2_exact_hit_at_400dps | |Σσγ − 45| = 0.0（dps 400）
+[PASS] C3_exact_hit_sizes | 精確命中 |σ| ∈ [21, 22]（M7 報 22；本方亦見 21）
+[PASS] C4_floor_closed_form | M₀ × 1889 ÷ Σγ = 585.6091945739644（M7 值 × M₀ 比 = 585.6091945739644）
+[PASS] C5_ratio | 下限 ÷ 4M₀ = 5.24722222222
+[PASS] C6_exclusion_intact | λ≠0 ⟹ dev ≥ 585.609194574 MeV > 0（排除不變）
+
+ALL_PASS = True (6/6)

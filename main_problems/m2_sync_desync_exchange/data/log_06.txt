@@ -1,0 +1,11 @@
+PASS B1_tick_equals_Tring_over_88
+PASS B2_rate_bound_positive
+PASS B3_mass_rate_scales_with_quantum
+PASS B4_value_requires_p
+PASS B5_no_posthoc_p_adopted
+---
+T_tick = 3.0351598e+16 s = 0.96178409 Gyr
+R_max = 3.2947195e-17 s⁻¹ (per mode) = 1.0397344 Gyr⁻¹
+dm/dt (max quantum n=44) = 3.6770275e-15 MeV/s = 6.5548968e-45 kg/s
+dm/dt (total) = 8.2733118e-14 MeV/s = 2.6108586 GeV/Gyr
+ALL_PASS = True (5/5)

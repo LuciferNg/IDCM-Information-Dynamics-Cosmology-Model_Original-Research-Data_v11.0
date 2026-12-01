@@ -1,0 +1,11 @@
+[PASS] A_sin4_identity | Σsin⁴ = 33.0
+[PASS] A2_gamma2_full_ring | Σ_{0..87}γ² = 528.0
+[PASS] B_half_second_moment | Σ_{1..43}γ² = 256.0 = B^B = 256
+[PASS] C_Q_is_272 | Q = 272.0 = 256 + γ₄₄²
+[PASS] D_W_full_rational | W_full = 1957 ÷ 45 = 43.488888888889
+[PASS] E_lambda_min_rational | λ_min = −4050 ÷ 1957 = -2.069494123658661
+[PASS] F_factors | 1957 = 19×103；4050 = 2×45²
+[PASS] G_matches_script10 | dev=2.366e-8
+[PASS] H_delta_min_squared | δ_min² = 0.00011280830947193
+
+ALL_PASS = True (9/9)

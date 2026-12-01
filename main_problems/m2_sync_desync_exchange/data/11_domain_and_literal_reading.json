@@ -1,0 +1,39 @@
+{
+  "script": "11_domain_and_literal_reading.py",
+  "A_domain": {
+    "ceiling_MeV": "2511.082306",
+    "ceiling_GeV": "2.51108",
+    "per_mode_max_MeV": "111.603658",
+    "b_in_M0": "149.8158778",
+    "t_in_M0": "6185.1019",
+    "b_over_ceiling": "1.66462",
+    "t_over_ceiling": "68.7234"
+  },
+  "B_reading": {
+    "literal": "E_sync(σ) := m(1−σ)/M₀（補遮罩質量）⟹ m(σ)+m(1−σ) = M₀Σγ 必須恆等",
+    "mod3_deviation_MeV": "668.3187602",
+    "random200_violations": 200,
+    "worst_random_MeV": "716.0858044",
+    "conclusion": "λ≠0 非可分族在字面讀法下 200/200 違反 ⟹ 被交換律排除（完備性可恢復）"
+  },
+  "C_M1_generalization": {
+    "form": "m/M₀ + Σ_q E_sync^(q) = 90·n_q",
+    "n_q_b": 2,
+    "n_q_t": 69,
+    "verdict": "恆真（E_sync^(q) 事後反解）⟹ 零信息；n_q=ceil(m/90M₀) 係取整擬合"
+  },
+  "checks": {
+    "A1_ceiling_2511_MeV": true,
+    "A2_b_and_t_out_of_domain": true,
+    "A3_per_mode_max_111_6": true,
+    "B1_mod3_deviation_668": true,
+    "B2_200of200_violate": true,
+    "B3_posthoc_reading_is_identity": true,
+    "B4_additive_satisfies_literal": true,
+    "C1_nq_ceil_reproduces": true,
+    "C2_generalized_is_tautology": true
+  },
+  "ALL_PASS": true,
+  "n_pass": 9,
+  "n_total": 9
+}

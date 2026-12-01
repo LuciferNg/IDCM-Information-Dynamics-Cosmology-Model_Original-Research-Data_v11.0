@@ -1,0 +1,10 @@
+PASS C1_single_mode_spectrum_lambda_blind
+PASS C2_composite_shift_nonzero_MeV
+PASS C3_binding_window_nonempty
+PASS C4_X_involution_and_identity
+PASS C5_completeness_not_established
+---
+C1 單模態對 λ 最大偏差 = 0.0 （= 0 ⟹ 單粒子譜盲）
+C2 複合偏移: 43+44 兩模 = 4.9538436 MeV | 全 44 模 = 1213.3798 MeV
+C3 窗口 λ ∈ [ -2.0694941 , 0.0 ] ⟹ 束縛(λ<0) 容許
+ALL_PASS = True (5/5)

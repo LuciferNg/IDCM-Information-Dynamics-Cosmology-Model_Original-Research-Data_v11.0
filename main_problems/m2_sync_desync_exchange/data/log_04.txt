@@ -1,0 +1,13 @@
+PASS A1_p1_quantum_proportional_to_gamma
+PASS A2_p_not1_ratio_spread_gt_1
+PASS A3_topology_additive_only_p1
+PASS B1_scale_blind_M0_cancels
+PASS C1_beat_equals_sqrt_gamma
+PASS C2_beat_sum_identity_exact
+PASS D1_no_time_parameter_in_law
+---
+A: p=0.5: 684.014582764 spread 28.0172208551
+   p=1  : 795.176063569 spread 1.0 ← 唯一
+   p=2  : 1391.94488884 spread 784.964664442
+C: Σ√γ = 57.0165898559 | cot(π/176) = 56.0165898559 | dev = 1.0
+ALL_PASS = True (7/7)

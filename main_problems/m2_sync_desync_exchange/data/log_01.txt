@@ -1,0 +1,21 @@
+PASS C1_Sigma_gamma_90_exact
+PASS C1_Sigma_gamma_numeric
+PASS C2_E_proj_28.5
+PASS C3_E_sync_61.5
+PASS C4_K_tree_33
+PASS C5_pool_sum_Sigma
+PASS C6_ratio_41_19
+PASS C7_frac_41_60
+PASS C8_frac_19_60
+PASS C9_f_proj_0.771960
+PASS C10_n_star_27
+PASS C11_kernel_dim_17
+PASS C12_sharp_cut_60.8845
+PASS C13_sharp_cut_29.1155
+PASS C14_bottleneck_bridge
+PASS C15_condensate_anchor
+---
+Σγ = 90 | E_sync = 123/2 | E_proj = 57/2 | K_tree = 33
+f_proj = 0.771960195962725 | 尖譜: n≥28 = 60.88453691 | n≤27 = 29.11546309 | bottleneck = 0.6154630941
+41/19 = 41/19 | 41/60 = 41/60 | 19/60 = 19/60
+ALL_PASS = True (16/16)

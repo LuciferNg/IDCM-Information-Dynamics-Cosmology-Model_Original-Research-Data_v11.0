@@ -1,0 +1,10 @@
+[PASS] C1_cross_mixing_violates_identity | 20/20 違反；min=0.553833
+[PASS] C2_single_mode_closed_form | σ=e_n ⟹ B+B∘X = 2Σ_m c_nm = 1.20458984375
+[PASS] C3_only_zero_mixing_allowed | 隨機 c 全部非零 ⟹ 全部違反 ⟹ 唯一容許 c ≡ 0
+[PASS] C4_p_identically_zero_in_ledger | 無 off-diagonal ⟹ σ 超選擇 ⟹ 態不混合 ⟹ p ≡ 0（帳本內）
+[PASS] C5_off_equilibrium_is_half_integer | ½ − 19/60 = 0.1833333333 = (K_tree ÷ 2) ÷ Σγ = 0.1833333333
+[PASS] C6_mixing_floor | 混合項下限 585.6092295 MeV > 4M₀
+[PASS] C7_X_involution_not_dynamics | X∘X = id；X 保帳本不變 ⟹ 屬識別（gauge），非過程
+[PASS] C8_verdict_recorded | OB1b 判死：p ≡ 0（帳本內）；跨域動力學不覆蓋，但該層須先解釋帳本內零殘留混合項
+
+ALL_PASS = True (8/8)

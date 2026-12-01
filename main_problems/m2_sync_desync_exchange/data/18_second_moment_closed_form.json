@@ -1,0 +1,17 @@
+{
+  "script": "18_second_moment_closed_form",
+  "checks": {
+    "n_pass": 9,
+    "n_total": 9,
+    "n_fail": 0
+  },
+  "sum43_gamma2": "256.0",
+  "B_pow_B": 256,
+  "Q": "272.0",
+  "W_full_exact": "1957/45",
+  "W_full_decimal": "43.48888888888889",
+  "lambda_min_exact": "-4050/1957",
+  "lambda_min_decimal": "-2.069494123658661",
+  "factorization": "1957 = 19×103 ; 4050 = 2×45²",
+  "identity": "Σ_{n=0}^{N-1} sin⁴(πn/N) = 3N/8 ⟹ Σ_{0..87}γ² = 528 = 2·256 + 16"
+}

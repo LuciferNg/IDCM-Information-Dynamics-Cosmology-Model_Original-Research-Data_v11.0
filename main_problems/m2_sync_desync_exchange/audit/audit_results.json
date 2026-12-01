@@ -1,0 +1,78 @@
+{
+  "checks": {
+    "C1_script_set_symmetric": true,
+    "C1_detail": {
+      "disk": 21,
+      "mentioned": 21,
+      "only_disk": [],
+      "only_doc": []
+    },
+    "C2_data_has_producer": true,
+    "C2_detail": {
+      "orphan_data": []
+    },
+    "C3_script_outputs_exist": true,
+    "C3_detail": {},
+    "C4_every_script_declares_output": true,
+    "C5_path_hygiene": true,
+    "C5_detail": [],
+    "C6_driver_covers_all_l1": true,
+    "C6_detail": {
+      "missing_in_driver": [],
+      "extra": []
+    },
+    "C7_four_docs_state_consistent": true,
+    "C7_detail": {
+      "01_problem_record.md": "🟡 **partial — 四問結案、外部依賴殘留**（P1✅ P2✅ P3✅ P4✅；絕對標度 ⚪ 外部錨；L1 21/21·L2 80 keys·L3 78/78·audit 18/18；見 `docs/01_exchange_law.md`）",
+      "SESSION_START.md": "🟡 **partial — 四問結案（外部依賴殘留）**（L1 21/21·L2 80 keys·L3 78/78·audit 18/18；見 `docs/04`）｜原文 2026-10-15：未開始",
+      "README.md": "🟡 **partial — 階段性 closeout（2026-12-01）**｜域內未推項 0；觸發器只四類（`docs/05` §五）",
+      "final_result.md": "🟡 **partial — 階段性 closeout（2026-12-01）**（不裁決；域內未推項 0，觸發器只四類 → `docs/05` §五）"
+    },
+    "C8_final_result_exists": true,
+    "C9_watermark_section": true,
+    "C10_readme_refs_exist": true,
+    "C10_detail": [],
+    "C11_L2_keys_ge_30": true,
+    "C12_L3_all_pass": true,
+    "C12_detail": {
+      "L2_keys": 80,
+      "L3": "78/78"
+    },
+    "C13_handoff_receipts_complete": true,
+    "C13_detail": {
+      "inb_sources": [
+        "M1",
+        "M11",
+        "M15",
+        "M3",
+        "M4",
+        "M5",
+        "M7"
+      ],
+      "unreceipted": []
+    },
+    "C14_L3_doc_coverage_full": true,
+    "C14_detail": {
+      "docs/01_exchange_law.md": "73/73",
+      "docs/02_m7_handoff_adjudication.md": "5/5",
+      "docs/03_inbound_adjudication_20261122.md": "7/7",
+      "README.md": "1/1",
+      "01_problem_record.md": "1/1"
+    },
+    "C15_docs_no_tmp_paths": true,
+    "C16_doc_script_numbers_exist": true,
+    "C16_detail": [],
+    "C17_anchor_label_declared": true,
+    "C17_detail": {
+      "01_problem_record.md": true,
+      "SESSION_START.md": true,
+      "README.md": true,
+      "final_result.md": true
+    },
+    "C18_every_script_has_log": true,
+    "C18_detail": []
+  },
+  "n": 18,
+  "pass": 18,
+  "detail": "C1–C18"
+}

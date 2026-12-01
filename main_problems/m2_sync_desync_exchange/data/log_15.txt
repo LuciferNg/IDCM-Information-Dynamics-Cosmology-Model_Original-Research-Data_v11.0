@@ -1,0 +1,12 @@
+[PASS] C1_A_sum_identity | max_abs_dev=1.274e-57
+[PASS] C2_vertex_form | A_sum(S_s)=1889+(S_s−45)²
+[PASS] C3_mim_scanned | subsets=1.759e+13 best_float_delta=0.000000e+00
+[PASS] C3b_delta_min_exact | δ_min=0.0106211256217
+[PASS] C4_dev_min | A_min=1889.0001128083 dev_min_MeV=585.609229546
+[PASS] C5_sampled_not_below_bound | sampled=585.642895987 bound=585.609229546
+[PASS] C6_argmin_reported | |σ|=20 S_σ=45.0106211256 (target 45)
+[PASS] C7_exact_consistency | A_sum=1889.0001128083
+[PASS] C8_floor_exceeds_single_mode_quantum | ratio=5.2472225 (4M0=111.603658 MeV)
+[PASS] C9_half_pool_unreachable | δ_min=0.01062112562 ⟹ 無子集和 = 45
+
+ALL_PASS = True (10/10)

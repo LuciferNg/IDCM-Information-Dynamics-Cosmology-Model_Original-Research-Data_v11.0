@@ -1,0 +1,11 @@
+PASS F1_equilibrium_is_half
+PASS F2_offset_is_half_K_tree
+PASS F3_f_E_is_19_over_60
+PASS F4_p_bound_positive_and_tight
+PASS F5_serial_p_excluded
+---
+均衡: E_proj = 45 f_E = 1/2 | 實值: 57/2 f_E = 19/60
+偏離 = 33/2 = K_tree/2 = 33/2
+N (ticks in 13.8 Gyr) = 14.3483 | p_bound = 0.00195456
+若 p = 1/88 ⟹ drift = 0.05102 vs tol 0.01
+ALL_PASS = True (5/5)

@@ -1,0 +1,10 @@
+[PASS] C1_Q_from_sin4 | Σsin⁴=33.0 Q_sin4=272.0
+[PASS] C2_Q_is_BpB_plus_B2 | B^B + B² = 272
+[PASS] C3_Q_alt_closed_form | B²(3N_d+4)÷8 = 272.0（與 C2 同值 ⟹ 該點算術巧合）
+[PASS] C4_A_full_two_forms | A_full = 3914 = (S² − B^B − B²)÷2
+[PASS] C5_W_full | W_full = A_full÷S = 1957÷45 = 43.488888888889
+[PASS] C6_lambda_min | λ_min = −S²÷A_full = −4050÷1957 = -2.069494123658661
+[PASS] C7_factorization_arithmetic | 3914 = 2×19×103 ⟹ 103 為質因子（非 primitive）
+[PASS] C8_primitives_B_Nd | S=B(N_d+1)÷2=90；Q=B^B+B²=272；A_full、W_full、λ_min 全導出 ⟹ primitive = {B, N_d}
+
+ALL_PASS = True (8/8)

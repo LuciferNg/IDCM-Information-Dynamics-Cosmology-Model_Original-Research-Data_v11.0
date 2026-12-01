@@ -1,0 +1,17 @@
+PASS OA1a_lambda_family_violated_at_sigma_zero
+PASS OA1b_complement_law_insufficient
+PASS OA1c_affine_complement_forces_const
+PASS OA1c_affine_plus_P3_unique
+PASS OA2a_reflection_pairs_spectrum
+PASS OA2b_sum88_is_176
+PASS OA2c_sum44_from_sum88_and_fixed
+PASS OA2d_capacity_2x_modes
+PASS OA2e_mode_write_2Emin_and_44_exhaust
+PASS OA3a_f_amp_gt_f_E
+PASS OA3b_mask_is_lowmode_set
+---
+OA1a λ 族 σ=0 違反量 = 1213.3798 MeV（結構性，λ=1）
+OA1b 補律單獨不足：單粒子偏差 = 9.1094047
+OA2 Σ_{0..87}γ = 176.0 | (Σ88+γ44)/2 = 90.0
+OA3 f_amp = 0.4299774537 > f_E = 0.3166666667
+ALL_PASS = True (11/11)

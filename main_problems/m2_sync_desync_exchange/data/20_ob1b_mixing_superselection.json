@@ -1,0 +1,14 @@
+{
+  "script": "20_ob1b_mixing_superselection",
+  "checks": {
+    "n_pass": 8,
+    "n_total": 8,
+    "n_fail": 0
+  },
+  "verdict": "OB1b 判死：帳本內無混合項 ⟹ σ 超選擇 ⟹ p ≡ 0；19/60 係結構比例非平衡值",
+  "violation_min_random": "0.55383301",
+  "single_mode_violation_formula": "σ=e_n ⟹ B+B∘X = Σ_m c_nm",
+  "off_equilibrium": "0.1833333333",
+  "mixing_floor_MeV": "585.609229546",
+  "scope": "帳本內（44 模質量泛函）；跨域動力學不覆蓋"
+}

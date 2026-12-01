@@ -1,0 +1,37 @@
+{
+  "script": "12_operator_form_and_orbit_doubling.py",
+  "OA1": {
+    "lambda_family_violation_at_sigma0_MeV": "1213.379771",
+    "complement_insufficient_single_dev": "9.1094047",
+    "theorem": "(A 仿射/每模量子與 σ 無關) + (B m(0)=0) + (C 補律) ⟹ m=M₀Σσγ；補律單獨不足（反稱三次族滿足 C 但違反單粒子譜）"
+  },
+  "OA2": {
+    "reflection": "n ↦ 88−n；γ_n=γ_{88−n}（n=1..43）",
+    "orbits": "43 對 + 固定點 {0, 44} ⟹ 45 軌道（=N_d+1）",
+    "sum88": "176.0",
+    "sum44": "90.0",
+    "identity": "Σ_{1..44}γ = (Σ_{0..87}γ + γ₄₄)/2",
+    "capacity": "C=88=2N_d（位元=站）；模態=振幅對（±）⟹ 一寫=2 bits=2E_min"
+  },
+  "OA3": {
+    "f_amp": "0.429977453739",
+    "f_E": "0.316666666667",
+    "statement": "f_amp > f_E 嚴格成立（遮罩=低模集 ＋ √γ/γ=1/√γ 遞減）；無觀測對應 ⟹ 屬讀法屬性，非宏觀量"
+  },
+  "checks": {
+    "OA1a_lambda_family_violated_at_sigma_zero": true,
+    "OA1b_complement_law_insufficient": true,
+    "OA1c_affine_complement_forces_const": true,
+    "OA1c_affine_plus_P3_unique": true,
+    "OA2a_reflection_pairs_spectrum": true,
+    "OA2b_sum88_is_176": true,
+    "OA2c_sum44_from_sum88_and_fixed": true,
+    "OA2d_capacity_2x_modes": true,
+    "OA2e_mode_write_2Emin_and_44_exhaust": true,
+    "OA3a_f_amp_gt_f_E": true,
+    "OA3b_mask_is_lowmode_set": true
+  },
+  "ALL_PASS": true,
+  "n_pass": 11,
+  "n_total": 11
+}

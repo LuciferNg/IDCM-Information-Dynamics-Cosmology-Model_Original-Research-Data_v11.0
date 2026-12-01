@@ -1,0 +1,15 @@
+{
+  "script": "21_sigma45_reachable",
+  "checks": {
+    "n_pass": 6,
+    "n_total": 6,
+    "n_fail": 0
+  },
+  "verdict": "M7 正確：S_σ = 45 可達（|σ| = 22）；scripts/15 之 δ_min 係索引 bug 假陽",
+  "hit_size": 21,
+  "hit_sum_S_sigma": "45.0",
+  "delta_min_true": "0",
+  "dev_floor_MeV": "585.6091945739644",
+  "floor_over_quantum": "5.24722222222",
+  "bug": "scripts/15 用 argsort 位置索引當位元遮罩 ⟹ 重建遮罩錯誤"
+}

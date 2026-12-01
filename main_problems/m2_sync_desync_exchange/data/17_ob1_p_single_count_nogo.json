@@ -1,0 +1,36 @@
+{
+  "script": "17_ob1_p_single_count_nogo",
+  "checks": {
+    "n_pass": 6,
+    "n_total": 6,
+    "n_fail": 0
+  },
+  "p_bound": "0.001954563648",
+  "critical_count": "511.6231446",
+  "single_count_excluded_up_to": 511,
+  "passes_at": "1/512 = 0.001953125",
+  "natural_counts": {
+    "B": 4,
+    "N_gen": 3,
+    "N_d": 44,
+    "N_d+1": 45,
+    "Sigma_gamma": 90,
+    "K_tree": 33,
+    "2E_sync": 123,
+    "2*88": 176,
+    "Sigma_gamma2": 272,
+    "sixty": 60,
+    "forty_one": 41,
+    "nineteen": 19,
+    "orbits": 45,
+    "gamma_max": 4,
+    "A5": 60
+  },
+  "composite_drift_pct": {
+    "88*88": "0.0678115",
+    "44*45": "0.263794",
+    "60*88": "0.0993709",
+    "90*90": "0.0648364"
+  },
+  "verdict": "p 非單計數比：任何 p=1/c（c ≤ 511，含全部自然計數）違反 1% 漂移界；p 必須 ≤ 1/512 或複合多因子"
+}

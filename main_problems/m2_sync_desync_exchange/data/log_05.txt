@@ -1,0 +1,12 @@
+PASS C1_sum_sqrt_gamma_exact_cot_plus_1
+PASS C2_beat_equals_chord
+PASS C3_X_involution_amplitude
+PASS C4_T_commutes_with_X
+PASS C5_amplitude_pool_conserved
+PASS C6_amplitude_law_holds
+---
+Σγ = 90.0 | Σ√γ = 57.0165898559 | cot+1 = 57.0165898559
+能量池: E_proj/E_sync = 28.5 / 61.5 | f_E = 0.3166666667
+振幅池: A_proj/A_sync = 24.51584813 / 32.50074173 | f_amp = 0.4299774537
+預註冊: m₁ = 1.99169751 MeV | m₄₄ = 55.80182902 MeV | f_amp = 0.4299774537
+ALL_PASS = True (6/6)

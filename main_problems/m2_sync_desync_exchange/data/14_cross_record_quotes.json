@@ -1,0 +1,60 @@
+{
+  "script": "14_cross_record_registry",
+  "quotes": [
+    {
+      "tag": "N_O38_quoted",
+      "value": "1.80188233461e40",
+      "source_file": "IDCM-v10.0--It-From-Beat/open_problems_fresh/o38_kappa_prediction/final_result.md",
+      "source_line": 43,
+      "rederived": false
+    },
+    {
+      "tag": "generator_4p095e38",
+      "value": "4.095e38",
+      "source_file": "IDCM-v10.0--It-From-Beat/open_problems_fresh/o38_kappa_prediction/final_result.md",
+      "source_line": 190,
+      "rederived": false
+    },
+    {
+      "tag": "g1_M6",
+      "value": "13.676136",
+      "source_file": "IDCM-v11.0--Reality-Architecture/main_problems/m6_scale_dof_theorem/docs/13_h2_verdict.md",
+      "source_line": 25,
+      "rederived": false
+    },
+    {
+      "tag": "g2_M6",
+      "value": "6.355114",
+      "source_file": "IDCM-v11.0--Reality-Architecture/main_problems/m6_scale_dof_theorem/docs/13_h2_verdict.md",
+      "source_line": 25,
+      "rederived": false
+    },
+    {
+      "tag": "M7_max_dev_random",
+      "value": "1.5e-39",
+      "source_file": "IDCM-v11.0--Reality-Architecture/main_problems/m7_hadron_model_basis/docs/25_m2_m10_replies.md",
+      "source_line": 29,
+      "rederived": false
+    },
+    {
+      "tag": "retired_N_O38_typo",
+      "value": "1.80188233491e40",
+      "source_file": "IDCM-v11.0--Reality-Architecture/main_problems/m2_sync_desync_exchange/docs/01_exchange_law.md",
+      "source_line": 282,
+      "rederived": false
+    },
+    {
+      "tag": "P_O206",
+      "value": "0.4175",
+      "source_file": "IDCM-v10.0--It-From-Beat/open_problems_fresh/o206_per_mode_frequency/docs/12_alpha_structure.md",
+      "source_line": 79,
+      "rederived": false
+    }
+  ],
+  "missing": [],
+  "checks": {
+    "n_pass": 3,
+    "n_total": 3,
+    "n_fail": 0
+  }
+}

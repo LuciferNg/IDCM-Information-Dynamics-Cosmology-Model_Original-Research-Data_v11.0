@@ -1,0 +1,19 @@
+{
+  "script": "16_m7_receipt_20261201",
+  "checks": {
+    "n_pass": 7,
+    "n_total": 7,
+    "n_fail": 0
+  },
+  "verdict": "M7 兩點皆正確：A_M7 = raw/(2Σγ) 已含除數 ⟹ dev 逐位相同（無 90 因子）；2e-5 差 = M₀ 位數",
+  "M0_ratio_M7_over_mine": "1.0000000175191",
+  "observed_ratio_max_dev": "1.0000000175131",
+  "prefix_max_k": 0,
+  "prefix_max_MeV": "1213.379771076",
+  "prefix_min_k": 32,
+  "prefix_min_MeV": "585.68845871552",
+  "sampled_min_MeV": "585.642895987",
+  "global_min_MeV": "585.609229546",
+  "global_min_argmin_size": 20,
+  "delta_min": "0.0106211256217"
+}

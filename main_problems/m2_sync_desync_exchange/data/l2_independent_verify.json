@@ -1,0 +1,327 @@
+{
+  "dps": 50,
+  "n_keys": 80,
+  "keys": {
+    "Sigma_gamma": {
+      "value": "90",
+      "exact": true
+    },
+    "Sigma_gamma_sq": {
+      "value": "272",
+      "exact": true
+    },
+    "W_full": {
+      "value": "43.48888888888888888888889",
+      "exact": false
+    },
+    "E_sync": {
+      "value": "123/2",
+      "exact": true
+    },
+    "E_proj": {
+      "value": "57/2",
+      "exact": true
+    },
+    "K_tree": {
+      "value": "33",
+      "exact": true
+    },
+    "f_E": {
+      "value": "19/60",
+      "exact": true
+    },
+    "f_sync": {
+      "value": "41/60",
+      "exact": true
+    },
+    "ratio_sync_proj": {
+      "value": "41/19",
+      "exact": true
+    },
+    "Sigma_sqrt_gamma": {
+      "value": "57.0165898558709402353523",
+      "exact": false
+    },
+    "cot_pi_176": {
+      "value": "56.0165898558709402353523",
+      "exact": false
+    },
+    "beat_identity_gap": {
+      "value": "1.0",
+      "exact": false
+    },
+    "gamma_44": {
+      "value": "4",
+      "exact": true
+    },
+    "E_min": {
+      "value": "123/176",
+      "exact": true
+    },
+    "B_write_2Emin": {
+      "value": "123/88",
+      "exact": true
+    },
+    "writes_44_times_B": {
+      "value": "123/2",
+      "exact": true
+    },
+    "mean_ratio_60_over_41": {
+      "value": "1.463414634146341463414634",
+      "exact": false
+    },
+    "f_amp": {
+      "value": "0.4299774537389513745674451",
+      "exact": false
+    },
+    "m1_amplitude_MeV": {
+      "value": "1.991697510293209204657515",
+      "exact": false
+    },
+    "m44_amplitude_MeV": {
+      "value": "111.6036580448",
+      "exact": false
+    },
+    "per_mode_max_MeV": {
+      "value": "111.6036580448",
+      "exact": false
+    },
+    "ceiling_MeV": {
+      "value": "2511.082306008",
+      "exact": false
+    },
+    "ceiling_GeV": {
+      "value": "2.511082306008",
+      "exact": false
+    },
+    "b_over_ceiling": {
+      "value": "1.664620864877777777777778",
+      "exact": false
+    },
+    "t_over_ceiling": {
+      "value": "68.72335444444444444444444",
+      "exact": false
+    },
+    "c_implied": {
+      "value": "299782116.3519607696887237",
+      "exact": false
+    },
+    "c_dev_rel": {
+      "value": "0.00003449602471063602032394139",
+      "exact": false
+    },
+    "a0_c2_over_2piR": {
+      "value": "1.122461506603940983065469e-10",
+      "exact": false
+    },
+    "N_O38": {
+      "value": "1.801926328867247889928021e+40",
+      "exact": false
+    },
+    "p_bound": {
+      "value": "0.001954563648280786440712953",
+      "exact": false
+    },
+    "drift_if_p_1_over_88": {
+      "value": "0.05101541822372464491661729",
+      "exact": false
+    },
+    "literal_mod3_dev_MeV": {
+      "value": "668.3187602064393027807582",
+      "exact": false
+    },
+    "two_A_MeV": {
+      "value": "2.3128922475208e-14",
+      "exact": false
+    },
+    "sum88_gamma": {
+      "value": "176",
+      "exact": true
+    },
+    "orbit_count": {
+      "value": "45",
+      "exact": true
+    },
+    "lambda_violation_sigma0_MeV": {
+      "value": "1213.379771075964444444444",
+      "exact": false
+    },
+    "antisym_single_dev_M0units": {
+      "value": "9.10940466979110372731136",
+      "exact": false
+    },
+    "lam_eq_first_dev": {
+      "value": "2.040358774675052537270066",
+      "exact": false
+    },
+    "f_amp_minus_f_E": {
+      "value": "0.1133107870722847079007785",
+      "exact": false
+    },
+    "a_full": {
+      "value": "3914.0",
+      "exact": false
+    },
+    "w_full_check": {
+      "value": "43.48888888888888888888889",
+      "exact": false
+    },
+    "min_dev_all_masks_MeV": {
+      "value": "585.6092809815269750516391",
+      "exact": false
+    },
+    "max_dev_all_masks_MeV": {
+      "value": "1213.379771075964444444444",
+      "exact": false
+    },
+    "masks_tested": {
+      "value": "245",
+      "exact": false
+    },
+    "zero_dev_masks": {
+      "value": "0",
+      "exact": false
+    },
+    "e_min": {
+      "value": "0.6988636363636363636363636",
+      "exact": false
+    },
+    "n_o38_dev_pct": {
+      "value": "0.002441572149460694912930109",
+      "exact": false
+    },
+    "lambda_min": {
+      "value": "-2.069494123658661216147164",
+      "exact": false
+    },
+    "half_int_rate": {
+      "value": "0.0000009",
+      "exact": false
+    },
+    "c3_counterexample": {
+      "value": "0.0001",
+      "exact": false
+    },
+    "tol_zero": {
+      "value": "1.0e-40",
+      "exact": false
+    },
+    "delta_min": {
+      "value": "0.0",
+      "exact": false
+    },
+    "a_min": {
+      "value": "1889.0",
+      "exact": false
+    },
+    "dev_min_per_unit_lambda_MeV": {
+      "value": "585.6091945739644444444444",
+      "exact": false
+    },
+    "floor_over_quantum_ratio": {
+      "value": "5.247222222222222222222222",
+      "exact": false
+    },
+    "a_sum_vertex_const": {
+      "value": "1889.0",
+      "exact": false
+    },
+    "p_bound_check2": {
+      "value": "0.001954563648280786440712953",
+      "exact": false
+    },
+    "critical_count": {
+      "value": "511.6231445722371064220228",
+      "exact": false
+    },
+    "p_inv512": {
+      "value": "0.001953125",
+      "exact": false
+    },
+    "drift_p_88sq_pct": {
+      "value": "0.06781146969882355672644408",
+      "exact": false
+    },
+    "drift_p_44x45_pct": {
+      "value": "0.263793667328437467907116",
+      "exact": false
+    },
+    "drift_p_1over272_pct": {
+      "value": "1.835675260008722671366874",
+      "exact": false
+    },
+    "sin4_sum_ring": {
+      "value": "33.0",
+      "exact": false
+    },
+    "gamma2_ring": {
+      "value": "528.0",
+      "exact": false
+    },
+    "sum43_gamma2": {
+      "value": "256.0",
+      "exact": false
+    },
+    "B_pow_B": {
+      "value": "256.0",
+      "exact": false
+    },
+    "w_full_frac": {
+      "value": "43.48888888888888888888889",
+      "exact": false
+    },
+    "lambda_min_frac": {
+      "value": "-2.069494123658661216147164",
+      "exact": false
+    },
+    "a_full_19": {
+      "value": "3914.0",
+      "exact": false
+    },
+    "a_full_struct": {
+      "value": "3914.0",
+      "exact": false
+    },
+    "q_alt_form": {
+      "value": "272.0",
+      "exact": false
+    },
+    "factor_103": {
+      "value": "103.0",
+      "exact": false
+    },
+    "s_from_B": {
+      "value": "90.0",
+      "exact": false
+    },
+    "mixing_violation_min": {
+      "value": "0.5538330078125",
+      "exact": false
+    },
+    "delta_min_retired": {
+      "value": "0.0106211256217",
+      "exact": false
+    },
+    "dev_min_retired_MeV": {
+      "value": "585.609229546",
+      "exact": false
+    },
+    "off_eq_dev_frac": {
+      "value": "0.1833333333333333333333333",
+      "exact": false
+    },
+    "off_eq_dev_check": {
+      "value": "0.1833333333333333333333333",
+      "exact": false
+    },
+    "delta_over_half_retired": {
+      "value": "0.0002360250138155555555555556",
+      "exact": false
+    },
+    "dev_floor_M7_M0": {
+      "value": "585.6092048333333",
+      "exact": false
+    }
+  },
+  "input_note": "原始輸入: B,N_d,M0,T_ring,c,hbar,R_world,A_uK,kB,t_age; 零 L1 import、零 docs 讀取"
+}

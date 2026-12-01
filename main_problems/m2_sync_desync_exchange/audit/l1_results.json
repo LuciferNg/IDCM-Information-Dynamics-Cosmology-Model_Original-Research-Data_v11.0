@@ -1,0 +1,321 @@
+{
+  "n": 21,
+  "pass": 21,
+  "results": {
+    "01_ledger_exact.py": {
+      "rc1": 0,
+      "rc2": 0,
+      "inputs": "none",
+      "outputs": [
+        "01_ledger.json"
+      ],
+      "data_sha": {
+        "01_ledger.json": "12c152d977c79f197fca51cf2e1f98af5ca6f791bceb430cbec8c5a1f1d129af"
+      },
+      "stdout_identical": true,
+      "data_stable": true,
+      "pass_decl": "ALL_PASS = True (16/16)",
+      "pass": true
+    },
+    "02_exchange_operator.py": {
+      "rc1": 0,
+      "rc2": 0,
+      "inputs": "none",
+      "outputs": [
+        "02_operator.json"
+      ],
+      "data_sha": {
+        "02_operator.json": "f766619bbf26002ba5922d0e701fb850777a5a3e5a2dd10a23a58bccb9e6dc87"
+      },
+      "stdout_identical": true,
+      "data_stable": true,
+      "pass_decl": "ALL_PASS = True (11/11)",
+      "pass": true
+    },
+    "03_null_rigidity.py": {
+      "rc1": 0,
+      "rc2": 0,
+      "inputs": "none",
+      "outputs": [
+        "03_null_rigidity.json"
+      ],
+      "data_sha": {
+        "03_null_rigidity.json": "27924afce8344f9f648fa8efcc20ee250d0f85f2540c3afb6390e29c859e1827"
+      },
+      "stdout_identical": true,
+      "data_stable": true,
+      "pass_decl": "ALL_PASS = True (7/7)",
+      "pass": true
+    },
+    "04_uniqueness_scaleblind.py": {
+      "rc1": 0,
+      "rc2": 0,
+      "inputs": "none",
+      "outputs": [
+        "04_uniqueness_scaleblind.json"
+      ],
+      "data_sha": {
+        "04_uniqueness_scaleblind.json": "7e12157027ac28ef85dc3d7d2c14d7a067ce4d6283986b89e3ae8142fb93f711"
+      },
+      "stdout_identical": true,
+      "data_stable": true,
+      "pass_decl": "ALL_PASS = True (7/7)",
+      "pass": true
+    },
+    "05_beat_duality.py": {
+      "rc1": 0,
+      "rc2": 0,
+      "inputs": "none",
+      "outputs": [
+        "05_beat_duality.json"
+      ],
+      "data_sha": {
+        "05_beat_duality.json": "f27eb77b60d7b923a17797a5c19791956346d36653d55f29158102e9d883637d"
+      },
+      "stdout_identical": true,
+      "data_stable": true,
+      "pass_decl": "ALL_PASS = True (6/6)",
+      "pass": true
+    },
+    "06_rate_bound.py": {
+      "rc1": 0,
+      "rc2": 0,
+      "inputs": "none",
+      "outputs": [
+        "06_rate_bound.json"
+      ],
+      "data_sha": {
+        "06_rate_bound.json": "e3bfbffc3e829466aa3ca1c7c334ed205d8fb8be97360eb5a10b62f473b3ddce"
+      },
+      "stdout_identical": true,
+      "data_stable": true,
+      "pass_decl": "ALL_PASS = True (5/5)",
+      "pass": true
+    },
+    "07_phase_slip_link.py": {
+      "rc1": 0,
+      "rc2": 0,
+      "inputs": "none",
+      "outputs": [
+        "07_phase_slip_link.json"
+      ],
+      "data_sha": {
+        "07_phase_slip_link.json": "06a8df9184a97d5921dfe73973b3102413f67043ac0aa4ea8b94eccd93b2909c"
+      },
+      "stdout_identical": true,
+      "data_stable": true,
+      "pass_decl": "ALL_PASS = True (7/7)",
+      "pass": true
+    },
+    "08_p4_c2_position.py": {
+      "rc1": 0,
+      "rc2": 0,
+      "inputs": "none",
+      "outputs": [
+        "08_p4_c2_position.json"
+      ],
+      "data_sha": {
+        "08_p4_c2_position.json": "1c39eabf05a2cbb43962476c5c67065898adf6b5dd0f3b596c831bc8eb5ec50d"
+      },
+      "stdout_identical": true,
+      "data_stable": true,
+      "pass_decl": "ALL_PASS = True (5/5)",
+      "pass": true
+    },
+    "09_p3_frozen_split.py": {
+      "rc1": 0,
+      "rc2": 0,
+      "inputs": "none",
+      "outputs": [
+        "09_p3_frozen_split.json"
+      ],
+      "data_sha": {
+        "09_p3_frozen_split.json": "fd4a74913d6d4d20292d842e40abb6b6b6eb20f0076291f6e7a160d970bb7e4f"
+      },
+      "stdout_identical": true,
+      "data_stable": true,
+      "pass_decl": "ALL_PASS = True (5/5)",
+      "pass": true
+    },
+    "10_p_family_completeness.py": {
+      "rc1": 0,
+      "rc2": 0,
+      "inputs": "none",
+      "outputs": [
+        "10_p_family_completeness.json"
+      ],
+      "data_sha": {
+        "10_p_family_completeness.json": "a974febdb3012a9e2d1cc73390ea6254a1220c989549fce5952be8cc9b2912b8"
+      },
+      "stdout_identical": true,
+      "data_stable": true,
+      "pass_decl": "ALL_PASS = True (5/5)",
+      "pass": true
+    },
+    "11_domain_and_literal_reading.py": {
+      "rc1": 0,
+      "rc2": 0,
+      "inputs": "none",
+      "outputs": [
+        "11_domain_and_literal_reading.json"
+      ],
+      "data_sha": {
+        "11_domain_and_literal_reading.json": "027df909c04635d5b1ee83e853c99a04c757d8cb661646aec088ce614996e3f0"
+      },
+      "stdout_identical": true,
+      "data_stable": true,
+      "pass_decl": "ALL_PASS = True (9/9)",
+      "pass": true
+    },
+    "12_operator_form_and_orbit_doubling.py": {
+      "rc1": 0,
+      "rc2": 0,
+      "inputs": "none",
+      "outputs": [
+        "12_operator_form_and_orbit_doubling.json"
+      ],
+      "data_sha": {
+        "12_operator_form_and_orbit_doubling.json": "7aa46034c68a0afdd7ed218a3bfdb62926e2d2bac5b9f04e61f94cfca562cfdf"
+      },
+      "stdout_identical": true,
+      "data_stable": true,
+      "pass_decl": "ALL_PASS = True (11/11)",
+      "pass": true
+    },
+    "13_all_mask_exclusion_theorem.py": {
+      "rc1": 0,
+      "rc2": 0,
+      "inputs": "none",
+      "outputs": [
+        "13_all_mask_exclusion_theorem.json"
+      ],
+      "data_sha": {
+        "13_all_mask_exclusion_theorem.json": "f12da85f02b1248e77af34ea36568a43e2c01ddf0c53015979f11538573ec134"
+      },
+      "stdout_identical": true,
+      "data_stable": true,
+      "pass_decl": "ALL_PASS = True (7/7)",
+      "pass": true
+    },
+    "14_cross_record_registry.py": {
+      "rc1": 0,
+      "rc2": 0,
+      "inputs": "none",
+      "outputs": [
+        "14_cross_record_quotes.json"
+      ],
+      "data_sha": {
+        "14_cross_record_quotes.json": "06c737d1318861bc7da9e2b05c28611d6c61d8004590555f26796a364ff9607d"
+      },
+      "stdout_identical": true,
+      "data_stable": true,
+      "pass_decl": "ALL_PASS = True (7/7)",
+      "pass": true
+    },
+    "15_weakest_violation_mim.py": {
+      "rc1": 0,
+      "rc2": 0,
+      "inputs": "none",
+      "outputs": [
+        "15_weakest_violation_mim.json"
+      ],
+      "data_sha": {
+        "15_weakest_violation_mim.json": "469f2164d253461ccebb33885718784332c18a7bf2f9456da4a1faa86e80ad50"
+      },
+      "stdout_identical": true,
+      "data_stable": true,
+      "pass_decl": "ALL_PASS = True (10/10)",
+      "pass": true
+    },
+    "16_m7_receipt_20261201.py": {
+      "rc1": 0,
+      "rc2": 0,
+      "inputs": "none",
+      "outputs": [
+        "16_m7_receipt_20261201.json"
+      ],
+      "data_sha": {
+        "16_m7_receipt_20261201.json": "01879da205904b8c4536ee14f14586db00d41dd3e8a9ddc2ca2c2e55afd0187b"
+      },
+      "stdout_identical": true,
+      "data_stable": true,
+      "pass_decl": "ALL_PASS = True (7/7)",
+      "pass": true
+    },
+    "17_ob1_p_single_count_nogo.py": {
+      "rc1": 0,
+      "rc2": 0,
+      "inputs": "none",
+      "outputs": [
+        "17_ob1_p_single_count_nogo.json"
+      ],
+      "data_sha": {
+        "17_ob1_p_single_count_nogo.json": "849c5384c46cebeb306f342580ff368c7046af37ff87a0363b768c0fab388eb9"
+      },
+      "stdout_identical": true,
+      "data_stable": true,
+      "pass_decl": "ALL_PASS = True (6/6)",
+      "pass": true
+    },
+    "18_second_moment_closed_form.py": {
+      "rc1": 0,
+      "rc2": 0,
+      "inputs": "none",
+      "outputs": [
+        "18_second_moment_closed_form.json"
+      ],
+      "data_sha": {
+        "18_second_moment_closed_form.json": "fbbbda6bc63085e318e3b500c2f906f9323672676b66830c9cb259c3f5b9cf7e"
+      },
+      "stdout_identical": true,
+      "data_stable": true,
+      "pass_decl": "ALL_PASS = True (9/9)",
+      "pass": true
+    },
+    "19_oa1prime_103_verdict.py": {
+      "rc1": 0,
+      "rc2": 0,
+      "inputs": "none",
+      "outputs": [
+        "19_oa1prime_103_verdict.json"
+      ],
+      "data_sha": {
+        "19_oa1prime_103_verdict.json": "5e1babf3d6806cd4901fadf3e26ddfad3f32ea32fa5e022484ef696218701366"
+      },
+      "stdout_identical": true,
+      "data_stable": true,
+      "pass_decl": "ALL_PASS = True (8/8)",
+      "pass": true
+    },
+    "20_ob1b_mixing_superselection.py": {
+      "rc1": 0,
+      "rc2": 0,
+      "inputs": "none",
+      "outputs": [
+        "20_ob1b_mixing_superselection.json"
+      ],
+      "data_sha": {
+        "20_ob1b_mixing_superselection.json": "643c1e6cf0e6df4e9a2816667121be1d691718e2659f82381c25c60ebfdbd793"
+      },
+      "stdout_identical": true,
+      "data_stable": true,
+      "pass_decl": "ALL_PASS = True (8/8)",
+      "pass": true
+    },
+    "21_sigma45_reachable.py": {
+      "rc1": 0,
+      "rc2": 0,
+      "inputs": "none",
+      "outputs": [
+        "21_sigma45_reachable.json"
+      ],
+      "data_sha": {
+        "21_sigma45_reachable.json": "4446a2788e3a17d93cf0164c2f2c84e93bbe4548003659a02f2d9c005bff712b"
+      },
+      "stdout_identical": true,
+      "data_stable": true,
+      "pass_decl": "ALL_PASS = True (6/6)",
+      "pass": true
+    }
+  }
+}

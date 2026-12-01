@@ -1,0 +1,9 @@
+[PASS] C1_closed_form_matches_bruteforce | max_rel_dev=4.746e-51
+[PASS] C2_A_nonneg_and_zero_iff_one_mode | zero_masks=2 max_occ_in_zero=1
+[PASS] C3_mode_count_identity | N_d=44
+[PASS] C4_all_masks_have_nonzero_dev | min_dev_MeV=585.6429
+[PASS] C5_rep_mask_max_equals_M0_Afull | max=1213.379771 M0*A_full/S=1213.379771
+[PASS] C6_max_dev_matches_section13 | rel=2.384e-8
+[PASS] C7_no_zero_dev_mask | zero_dev_masks=0/245
+
+ALL_PASS = True (7/7)

@@ -1,0 +1,33 @@
+{
+  "script": "15_weakest_violation_mim",
+  "checks": {
+    "n_pass": 10,
+    "n_total": 10,
+    "n_fail": 0
+  },
+  "identity": "A_s + A_1-s = [S_s^2 + (S-S_s)^2 - Q]/2 = 1889 + (S_s-45)^2",
+  "Sigma_gamma": "90.0",
+  "Sigma_gamma2": "272.0",
+  "delta_min": "0.01062112562173139",
+  "A_min": "1889.000112808309",
+  "dev_min_per_unit_lambda_MeV": "585.60922954569",
+  "argmin_mask_size": 20,
+  "argmin_S_sigma": "45.010621125622",
+  "argmin_support_first10": [
+    0,
+    4,
+    7,
+    13,
+    17,
+    18,
+    19,
+    21,
+    22,
+    23
+  ],
+  "sampled_min_MeV": "585.642895987",
+  "subsets_enumerated": 17592186044416,
+  "single_mode_quantum_MeV": "111.603658045",
+  "floor_over_quantum_ratio": "5.247222536",
+  "half_pool_reachable": false
+}

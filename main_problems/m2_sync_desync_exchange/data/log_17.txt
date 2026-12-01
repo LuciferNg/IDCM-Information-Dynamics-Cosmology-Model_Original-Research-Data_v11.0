@@ -1,0 +1,8 @@
+[PASS] C1_p_bound_recomputed | p_bound=0.0019545636
+[PASS] C2_single_count_threshold | 1/p_bound = 511.62314 ⟹ c ≤ 511 排除；1/512 = 0.001953125
+[PASS] C3_all_natural_counts_excluded | 15/15 全 ≤ 511 ⟹ 全排除
+[PASS] C4_drift_monotone_in_p | drift 嚴格遞增 ⟹ 界 = p 上界
+[PASS] C5_composite_candidates_pass | {'88*88': '0.06781%', '44*45': '0.2638%', '60*88': '0.09937%', '90*90': '0.06484%'}
+[PASS] C6_verdict_recorded | p=1/272 漂移=1.836% > 1%
+
+ALL_PASS = True (6/6)

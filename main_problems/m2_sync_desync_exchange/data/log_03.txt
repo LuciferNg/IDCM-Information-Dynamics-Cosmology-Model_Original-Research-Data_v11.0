@@ -1,0 +1,14 @@
+PASS A1_no_sharp_cutoff_hits_28.5
+PASS A2_28.5_between_S26_S27
+PASS A3_f_proj_in_(0,1)
+PASS B1_MC_identity_dev_zero
+PASS B2_half_integer_hits_rare
+PASS C1_quanta_discrete
+PASS D1_Planck_within_1sigma
+---
+A: S26=26.416535 S27=29.115463 target=28.5 | closest k=27 dev=6.155e-01
+B: MC 10000000 masks: identity max dev=0.00e+00 | half-integer hits=9 | E∈[4.93,84.34]
+   相位擾動: mean=28.5051 std=0.1642 z(28.5)=-0.03 P(|E-28.5|<0.5)=0.9980
+C: dE/df=2.6989 | f_proj 精度需 ~3.7e-13 | 量子範圍 [0.005096, 4.000000]
+D: 41/60 z=-0.187 | 19/60 z=0.187
+ALL_PASS = True (7/7)

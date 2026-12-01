@@ -1,0 +1,15 @@
+PASS A1_ceiling_2511_MeV
+PASS A2_b_and_t_out_of_domain
+PASS A3_per_mode_max_111_6
+PASS B1_mod3_deviation_668
+PASS B2_200of200_violate
+PASS B3_posthoc_reading_is_identity
+PASS B4_additive_satisfies_literal
+PASS C1_nq_ceil_reproduces
+PASS C2_generalized_is_tautology
+---
+A 域: m ≤ 2511.0823 MeV = 2.5111 GeV | 單模態 ≤ 111.6037 MeV
+  b = 1.6646 × 域上限；t = 68.723 ×
+B 字面讀法: mod-3 偏差 = 668.31876 MeV | 隨機 200 遮罩違反 = 200 /200
+C M1 廣義: n_q(b) = 2.0  n_q(t) = 69.0  ⟹ 恆真零信息
+ALL_PASS = True (9/9)

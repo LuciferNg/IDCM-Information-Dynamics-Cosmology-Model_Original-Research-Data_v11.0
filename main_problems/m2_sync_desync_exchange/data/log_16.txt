@@ -1,0 +1,9 @@
+[PASS] C1_M7_A_is_half_of_W | A_M7 = raw/(2Σγ) = W/2
+[PASS] C2_dev_identical_no_90_factor | worst_rel=0.0 ⟹ 比值 = 1，冇 90 因子（A_M7 已含 1/(2Σγ)）
+[PASS] C3_2e5_is_M0_rounding | M0_ratio=1.00000001752 obs_ratio=1.00000001751
+[PASS] C4a_prefix_max_matches | k=0 mine=1213.37977108 M7(adj)=1213.37979233
+[PASS] C4b_prefix_min_matches | k=32 mine=585.688458716 M7(adj)=585.688468976
+[PASS] C5_sampled_min_lower_than_prefix | sampled=585.642895987 < prefix_min=585.688458716
+[PASS] C6_global_min_below_both | global=585.609229546
+
+ALL_PASS = True (7/7)
