@@ -107,6 +107,14 @@
     "pass": true,
     "detail": "L2 1.03571 ↔ 文檔 1.03571（rel 1.9e-12）"
   },
+  "C.18_residual_push.m.偶 n 譜自相似 max 差 0.0": {
+    "pass": true,
+    "detail": "L2 0 ↔ 文檔 0（rel 0.0e+00）"
+  },
+  "C.18_residual_push.m.獨立離散錨 1 類": {
+    "pass": true,
+    "detail": "L2 1 ↔ 文檔 1（rel 0.0e+00）"
+  },
   "F.docs/14_scale_axis_theorem.md 全命中（2/2）": {
     "pass": true,
     "detail": ""
@@ -163,8 +171,12 @@
     "pass": true,
     "detail": ""
   },
+  "F.docs/18_residual_push.md 全命中（2/2）": {
+    "pass": true,
+    "detail": ""
+  },
   "_summary": {
-    "checks": 41,
+    "checks": 44,
     "fail": 0,
     "by_doc": {
       "docs/14_scale_axis_theorem.md": [
@@ -222,9 +234,13 @@
       "docs/17_na10_time_sector.md": [
         4,
         4
+      ],
+      "docs/18_residual_push.md": [
+        2,
+        2
       ]
     }
   },
-  "pass": 41,
+  "pass": 44,
   "fail": 0
 }

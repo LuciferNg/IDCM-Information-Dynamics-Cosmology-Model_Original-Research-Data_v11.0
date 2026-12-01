@@ -42,6 +42,8 @@
 | `scripts/13_h2_layer_scope.py` | H2 判定腳本（核加性 ＋ M₀ 標度身份 ＋ 帳本 ＋ 約定穩健性） | 🟢 9/9 |
 | `docs/14_scale_axis_theorem.md` | **(B) 尺度軸定理**：B1 代數剛性（精確分圓環）＋ B2 適足性 ＋ B3 帳本判準；T2″ | 🟢 4/4 |
 | `scripts/14_scale_axis_theorem.py` | (B) 腳本：`ℚ[x]/(Φ₈₈)` 精確環 12/12 ＋ 超越反例負控制 3/3 ＋ H₀ 0.087σ | 🟢 4/4 |
+| `docs/18_residual_push.md` | **殘留攻堅**：離散錨 3→1 類（自我更正）｜譜自相似恆等＋「譜唔選 N」旁證｜tick 槽數不變 | 🟢 3/3 |
+| `scripts/18_residual_push.py` | 攻堅核：錨歸約／譜自相似／tick 敏感度 | 🟢 3/3 |
 | `docs/17_na10_time_sector.md` | **M17 NA-10 裁定**：`L_ring=2πR_world` 屬定義級重述；−7.138% 缺口全歸 tick（非錨） | 🟢 4/4 |
 | `scripts/17_na10_time_sector.py` | 裁定核：錨週期／弧長光行時／tick 掃描（含隨機期望） | 🟢 4/4 |
 | `docs/16_full_chain_audit.md` | **全鏈審計**：齊備度／覆蓋矩陣／漂移掃描／四件套／殘留 9＋新開 3 | 🟢 37/37 |

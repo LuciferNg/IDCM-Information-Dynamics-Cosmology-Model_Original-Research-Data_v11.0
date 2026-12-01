@@ -1,0 +1,48 @@
+{
+ "checks": {
+  "H1_anchor_reduction": true,
+  "H2_spectrum_self_similar": true,
+  "H3_tick_slot_invariance": true
+ },
+ "summary": {
+  "pass": 3,
+  "total": 3
+ },
+ "anchor_rows": [
+  {
+   "name": "N_d = 44",
+   "value": 44.0,
+   "derivation": "88/2 = N/2"
+  },
+  {
+   "name": "N = 88",
+   "value": 88.0,
+   "derivation": "2·N_d"
+  },
+  {
+   "name": "B = 4",
+   "value": 4.0,
+   "derivation": "γ₄₄ = γ_n + γ_(44−n)（譜值，非獨立錨）"
+  },
+  {
+   "name": "N_gen = 3",
+   "value": 3.0,
+   "derivation": "B − 1"
+  },
+  {
+   "name": "45",
+   "value": 45.0,
+   "derivation": "N_d + 1"
+  },
+  {
+   "name": "90",
+   "value": 90.0,
+   "derivation": "N + 2 = 2(N_d + 1) = Σγ"
+  }
+ ],
+ "n_independent_anchor_classes": 1,
+ "spectrum_self_similar_max_dev_even": 0.0,
+ "spectrum_min_dev_odd": 0.005095770779492918,
+ "tick": 0.96178409,
+ "rate_scale_ratio_if_arc": 1.0768632162355367
+}

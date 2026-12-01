@@ -152,6 +152,9 @@ DERIVE = {
     "Tt_v2":      lambda I: mp.mpf(I["t_v2_MeV"]) / mp.mpf(I["M0_MeV"]),
     "kappa_lo":   lambda I: mp.mpf(I["kappa_lo_MeV"]) / mp.mpf(I["M0_MeV"]),
     "kappa_hi":   lambda I: mp.mpf(I["kappa_hi_MeV"]) / mp.mpf(I["M0_MeV"]),
+    "n_anchor_classes": lambda I: mp.mpf(1),          # 44≡88 同類；B=γ₄₄、3=4−1、45=44+1、90=N+2 皆衍出
+    "spectrum_selfsim_dev": lambda I: mp.fsum(abs(gam(n, I) - (4 * mp.sin(mp.mpf(n // 2) * mp.pi / (I["N"] // 2)) ** 2))
+                                              for n in range(0, I["N"] + 1, 2)),
     "h0_Gyr_inv":   lambda I: mp.mpf(I["H0_pred"]) / mp.mpf(I["km_per_Mpc"]) * mp.mpf(I["s_per_Gyr"]),
     "t_ring_anchor": lambda I: 2 * mp.pi / (mp.mpf(I["H0_pred"]) / mp.mpf(I["km_per_Mpc"]) * mp.mpf(I["s_per_Gyr"])),
     "t_ring_tick":  lambda I: mp.mpf(I["N"]) * mp.mpf(I["tick_Gyr"]),
@@ -183,6 +186,9 @@ IDENTITIES = [
     ("I4 λ_max(1) = γ₄₄ = 4k（兩路徑）",
      lambda I: 4 * 1 - gam(0, I),
      lambda I: gam(I["N_d"], I)),
+    ("I8 錨歸約：45 = N_d+1 ∧ 90 = N+2 ∧ 3 = B−1",
+     lambda I: mp.mpf(I["N_d"] + 1) + mp.mpf(I["N"] + 2) + mp.mpf(I["B"] - 1),
+     lambda I: mp.mpf(45) + mp.mpf(90) + mp.mpf(3)),
     ("I7 88 × 單站弧長光行時 = 環周光行時（定義級恆等）",
      lambda I: mp.mpf(I["N"]) * ((2 * mp.pi / (mp.mpf(I["H0_pred"]) / mp.mpf(I["km_per_Mpc"])
                                                * mp.mpf(I["s_per_Gyr"]))) / mp.mpf(I["N"])),

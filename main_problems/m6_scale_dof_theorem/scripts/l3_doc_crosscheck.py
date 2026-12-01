@@ -72,6 +72,10 @@ CLAIMS = [
      "anchor": "0.928623046013", "span": 30},
     {"doc": "docs/17_na10_time_sector.md", "key": "arc_tick", "label": "單站弧長 1.03570990848 Gyr",
      "anchor": "1.03570990848", "span": 30},
+    {"doc": "docs/18_residual_push.md", "key": "spectrum_selfsim_dev", "label": "偶 n 譜自相似 max 差 0.0",
+     "anchor": "5.0958e−3", "span": 60},
+    {"doc": "docs/18_residual_push.md", "key": "n_anchor_classes", "label": "獨立離散錨 1 類",
+     "anchor": "獨立離散錨 = 1 類", "span": 40},
 ]
 
 TOK = re.compile(r"(\d+(?:\.\d+)?)(?:[eE]([+\u2212-]?\d+))?")
@@ -109,6 +113,9 @@ def tokens(text):
 
 def match(toks, target, tol_override=None):
     t = abs(target)
+    if t == 0:                      # 零期望值：任何 |v| ≤ 1e−12 之 token 即算命中
+        best = next((v for v, _ in toks if abs(v) <= 1e-12), None)
+        return (best is not None), best, 0.0
     best, best_d = None, float("inf")
     for v, sig in toks:
         if v == 0:

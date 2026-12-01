@@ -18,6 +18,7 @@ M6 scripts/16 — 文檔宣稱覆蓋率台賬（唯讀）
   ✅ docs/15_m_series_handoff_adjudication.md     04= 0  L3= 4  合計= 4
   ✅ docs/16_full_chain_audit.md                  04= 0  L3= 1  合計= 1
   ✅ docs/17_na10_time_sector.md                  04= 0  L3= 4  合計= 4
+  ✅ docs/18_residual_push.md                     04= 0  L3= 2  合計= 2
   ✅ 01_problem_record.md                         04= 0  L3= 1  合計= 1
   ✅ README.md                                    04= 0  L3= 1  合計= 1
   ✅ final_result.md                              04= 1  L3= 2  合計= 3
@@ -25,5 +26,5 @@ M6 scripts/16 — 文檔宣稱覆蓋率台賬（唯讀）
 
 零覆蓋文檔 = 1：['SESSION_START.md']
 
-21/21 PASS（覆蓋台賬：零覆蓋且未豁免 = 0）
+22/22 PASS（覆蓋台賬：零覆蓋且未豁免 = 0）
 → data/16_claim_coverage.json
