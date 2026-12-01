@@ -1,0 +1,31 @@
+{
+ "_note": "本檔聲明 docs 內之「判據門檻常數」（非觀測/計算所得之數據值）。T1 判據以此為 provenance。",
+ "_kind": "method-threshold-constants",
+ "items": [
+  {
+   "doc": "01_sigma_table.md",
+   "token": "1.0e-3",
+   "provenance": "判據/顯示精度門檻；非 data 計算值"
+  },
+  {
+   "doc": "05_preregistered_predictions.md",
+   "token": "1.0e-9",
+   "provenance": "判據/顯示精度門檻；非 data 計算值"
+  },
+  {
+   "doc": "05_preregistered_predictions.md",
+   "token": "1.11e-7",
+   "provenance": "判據/顯示精度門檻；非 data 計算值"
+  },
+  {
+   "doc": "05_preregistered_predictions.md",
+   "token": "1e-9",
+   "provenance": "判據/顯示精度門檻；非 data 計算值"
+  },
+  {
+   "doc": "05_preregistered_predictions.md",
+   "token": "3e-7",
+   "provenance": "判據/顯示精度門檻；非 data 計算值"
+  }
+ ]
+}

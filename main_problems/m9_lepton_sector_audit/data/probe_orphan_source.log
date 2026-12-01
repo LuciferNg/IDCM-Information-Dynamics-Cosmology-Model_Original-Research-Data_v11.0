@@ -1,0 +1,88 @@
+孤兒 83 個
+
+=== 可映射（改文檔精度）40 ===
+  01_problem_record.md         0.000952865      -> 0.0009530043321 | 0.00095300433 | 0.000953004
+  01_problem_record.md         0.51099895000    -> 0.51099895069 | 0.51099895 | 0.511
+  01_problem_record.md         1e-3             -> 0.001
+  01_problem_record.md         206.7682830      -> 206.768282708 | 206.768282988 | 206.769253418
+  01_problem_record.md         3477.22828002    -> 3477.85440062 | 3477.230000 | 3477.854401
+  01_sigma_table.md            0.000952865      -> 0.0009530043321 | 0.00095300433 | 0.000953004
+  01_sigma_table.md            1.0e-3           -> 0.001
+  01_sigma_table.md            206.7682830      -> 206.768282708 | 206.768282988 | 206.769253418
+  01_sigma_table.md            206.7693         -> 206.768282708 | 206.768282988 | 206.769253418
+  01_sigma_table.md            5.86517233       -> 5.86517232653 | 5.86517595115 | 5.86553030303
+  02_phi_lock_gate.md          0.00368          -> 0.0036782
+  02_phi_lock_gate.md          1.2e-5           -> 0.000012
+  02_phi_lock_gate.md          4.8e-5           -> 0.000048
+  02_phi_lock_gate.md          6.99826          -> 6.9982572
+  02_phi_lock_gate.md          76.1352          -> 76.135165
+  02_phi_lock_gate.md          8e-6             -> 0.000008
+  03_language_consistency.md   1.0396           -> 1.039568 | 1.03957 | 1.040
+  03_language_consistency.md   16.9450758       -> 16.9447026323 | 16.9450757576
+  03_language_consistency.md   4.56e-4          -> 0.00045579685999045153
+  03_language_consistency.md   5.86517233       -> 5.86517232653 | 5.86517595115 | 5.86553030303
+  03_language_consistency.md   784.9647         -> 784.9646644 | 784.96466 | 784.965
+  04_spectral_uniqueness.md    1.0396           -> 1.039568 | 1.03957 | 1.040
+  04_spectral_uniqueness.md    17.5347          -> 17.534677
+  04_spectral_uniqueness.md    1836.152673426   -> 1836.15267343 | 1836.1526734 | 1836.152673
+  04_spectral_uniqueness.md    1838.68366200    -> 1838.683662
+  04_spectral_uniqueness.md    784.9647         -> 784.9646644 | 784.96466 | 784.965
+  05_preregistered_predictions.md 1836.152673426   -> 1836.15267343 | 1836.1526734 | 1836.152673
+  05_preregistered_predictions.md 1838.68366200    -> 1838.683662
+  05_preregistered_predictions.md 1e-3             -> 0.001
+  05_preregistered_predictions.md 784.9647         -> 784.9646644 | 784.96466 | 784.965
+  06_numerator_derivation.md   0.017228         -> 0.017227736 | 0.0172277
+  06_numerator_derivation.md   0.017957         -> 0.01795684 | 0.0179568
+  06_numerator_derivation.md   0.07258          -> 0.072576
+  README.md                    1.0396           -> 1.039568 | 1.03957 | 1.040
+  SESSION_START.md             0.000952865      -> 0.0009530043321 | 0.00095300433 | 0.000953004
+  SESSION_START.md             206.7682830      -> 206.768282708 | 206.768282988 | 206.769253418
+  final_result.md              0.017228         -> 0.017227736 | 0.0172277
+  final_result.md              0.017957         -> 0.01795684 | 0.0179568
+  final_result.md              1.0396           -> 1.039568 | 1.03957 | 1.040
+  final_result.md              784.9647         -> 784.9646644 | 784.96466 | 784.965
+
+=== 無對應（需腳本落 JSON 或指路）43 ===
+  01_problem_record.md         0.0050957708     無同值
+  01_problem_record.md         0.24464202       無同值
+  01_problem_record.md         1.11e-7          無同值
+  01_problem_record.md         4.5e4            無同值
+  01_sigma_table.md            0.0000112        無同值
+  01_sigma_table.md            0.00047          無同值
+  01_sigma_table.md            1.1e-7           無同值
+  01_sigma_table.md            1.4e-7           無同值
+  01_sigma_table.md            1.7e-11          無同值
+  01_sigma_table.md            1.9705           無同值
+  01_sigma_table.md            3.13e-10         無同值
+  01_sigma_table.md            4.0e-10          無同值
+  01_sigma_table.md            54e-27           無同值
+  01_sigma_table.md            8.47e-9          無同值
+  02_phi_lock_gate.md          0.0035           無同值
+  02_phi_lock_gate.md          0.0105           無同值
+  03_language_consistency.md   1.2e4            無同值
+  03_language_consistency.md   2.23e-8          無同值
+  03_language_consistency.md   2.74e-3          無同值
+  03_language_consistency.md   2.83e-3          無同值
+  03_language_consistency.md   5.2e5            無同值
+  04_spectral_uniqueness.md    0.5872           無同值
+  04_spectral_uniqueness.md    1.0e-9           無同值
+  04_spectral_uniqueness.md    1.2e4            無同值
+  04_spectral_uniqueness.md    1.4e9            無同值
+  04_spectral_uniqueness.md    3.3e10           無同值
+  04_spectral_uniqueness.md    4.8e-12          無同值
+  04_spectral_uniqueness.md    5.2e5            無同值
+  04_spectral_uniqueness.md    5.4e-11          無同值
+  04_spectral_uniqueness.md    6.1e4            無同值
+  05_preregistered_predictions.md 1.0e-9           無同值
+  05_preregistered_predictions.md 1.11e-7          無同值
+  05_preregistered_predictions.md 1.9e-4           無同值
+  05_preregistered_predictions.md 1e-9             無同值
+  05_preregistered_predictions.md 3e-7             無同值
+  README.md                    0.0005           無同值
+  README.md                    6.1e4            無同值
+  final_result.md              0.0005           無同值
+  final_result.md              0.0228           無同值
+  final_result.md              1.11e-7          無同值
+  final_result.md              2.1907           無同值
+  final_result.md              6.1e4            無同值
+  final_result.md              9.530e-6         無同值

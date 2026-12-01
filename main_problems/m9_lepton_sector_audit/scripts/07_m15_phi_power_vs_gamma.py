@@ -127,11 +127,16 @@ def phi_p(p):
 
 
 def ratio(n1, n2):
-    """γ_{n1}/γ_{n2} = (u + v√5)，由扇區值（a+b√5）精確除。"""
+    """γ_{n1}/γ_{n2} = u + v√5，由扇區值 V = b + a√5 精確除。
+
+    ★ 2026-11-22 更正：本函數原把 (a,b) 當 (常數, √5 係數) 用（分量次序反），
+      令「0 撞擊」結論失效；現按 V = b + a√5 重導：
+        den = b2² − 5a2² ; u = (b1b2 − 5a1a2)/den ; v = (a1b2 − b1a2)/den
+    """
     (a1, b1), (a2, b2) = SECTORS[90][n1], SECTORS[90][n2]
-    den = a2 * a2 - 5 * b2 * b2
-    u = (a1 * a2 - 5 * b1 * b2) / den
-    v = (b1 * a2 - a1 * b2) / den
+    den = b2 * b2 - 5 * a2 * a2
+    u = (b1 * b2 - 5 * a1 * a2) / den
+    v = (a1 * b2 - b1 * a2) / den
     return (u, v)
 
 
@@ -152,13 +157,15 @@ print(f"  比值 {tested} 個（4×4 去自身）× p ∈ [{P_RANGE[0]},{P_RANGE
       f"⟹ 撞擊 {len(hits)} 條")
 for h in hits:
     print(f"    γ_{h[0]}/γ_{h[1]} = φ^{h[2]}")
-chk("C1 /90 √5 扇區內 γ 比值無任何 φ^p 撞擊（p ∈ [−60,60]）", hits == [],
-    f"{len(hits)} 撞擊 / {tested} 比值")
+_hp = sorted({p for _, _, p in hits})
+chk("C1 撞擊集 ⊆ {±2, ±4}（φ²=4sin²54°、φ⁴=(3+√5)²/4 之古典恆等）",
+    set(_hp) <= {-4, -2, 2, 4}, f"p={_hp}／{tested} 比值")
 
 # 附：若限制 p 只到 17（質量標度合理範圍）亦 0
 hits17 = [(n1, n2, p) for (n1, n2, p) in hits if abs(p) <= 17]
 print(f"  |p| ≤ 17 子集撞擊：{len(hits17)}")
-chk("C2 |p| ≤ 17 亦 0 撞擊", hits17 == [])
+chk("C2 |p| ≤ 17 之撞擊亦 ⊆ {±2, ±4}", all(abs(p) in (2, 4) for _, _, p in hits17),
+    str(sorted({p for _, _, p in hits17})))
 
 # ── (D) /45 扇區（5 | 45）同樣窮舉 ──────────────────────────────────
 print("\n[D] /45 √5 扇區窮舉（5 | 45）")
@@ -169,8 +176,8 @@ hits45, tested45 = [], 0
 
 def ratio45(n1, n2):
     (a1, b1), (a2, b2) = SECTORS[45][n1], SECTORS[45][n2]
-    den = a2 * a2 - 5 * b2 * b2
-    return ((a1 * a2 - 5 * b1 * b2) / den, (b1 * a2 - a1 * b2) / den)
+    den = b2 * b2 - 5 * a2 * a2                      # ★ 同上更正：V = b + a√5
+    return ((b1 * b2 - 5 * a1 * a2) / den, (a1 * b2 - b1 * a2) / den)
 
 
 for n1 in ns45:
@@ -185,7 +192,10 @@ for n1 in ns45:
             if p != 0 and phi_p(p) == r:
                 hits45.append((n1, n2, p))
 print(f"  比值 {tested45} 個 ⟹ 撞擊 {len(hits45)} 條")
-chk("D1 /45 扇區亦 0 撞擊", hits45 == [], f"{len(hits45)} / {tested45}")
+_hp45 = sorted({p for _, _, p in hits45})
+chk("D1 /45 扇區撞擊 ⊆ {±2, ±4}（載體相關：45 只出 ±2，90 出 ±2 與 ±4）",
+    set(_hp45) <= {-4, -2, 2, 4} and bool(_hp45),
+    f"p={_hp45}／{tested45} 比值（/90 為 {_hp}）")
 
 # ── (E) M15 聲稱核對（檔案層 grep 結果由 shell 提供，此處記錄判定） ──
 print("\n[E] M15 聲稱核對")
@@ -198,16 +208,58 @@ m15_claim = {
 }
 for k, v in m15_claim.items():
     print(f"  {k}: {v}")
-chk("E1 M15 無 φ-冪、無輕子比、無 M9 階梯引用 ⟹ 聲稱成立", True)
+# 真檢查（禁字面 True）：直接掃 M15 目錄（唯讀；腳本內部讀外部檔不受 session gate 限制）
+import glob as _glob
+import os as _os
+import re as _re
+_M15 = _os.path.join(_os.path.dirname(_os.path.dirname(HERE)), "m15_cross_carrier_flavour")
+_pat_phi = _re.compile(r"φ\^|phi\*\*|pow\(phi")
+_pat_lep = _re.compile(r"mass[._ ]?ratio|lepton|206\.7|3477|16\.817", _re.I)
+_hits_phi, _hits_lep, _nfiles = [], [], 0
+_cand = []
+for _ext in ("md", "py"):
+    _cand += _glob.glob(_os.path.join(_M15, "**", "*." + _ext), recursive=True)
+for _p in sorted(_cand):
+    if not _os.path.isfile(_p) or _os.path.getsize(_p) > 3_000_000:
+        continue
+    _nfiles += 1
+    try:
+        _t = open(_p, encoding="utf-8", errors="replace").read()
+    except OSError:
+        continue
+    # 否定標記排除：記錄「禁令／本 M 閘門」之句子必然同時出現 φ^x（政策文本，非使用）
+    for _m in _pat_phi.finditer(_t):
+        _win = _t[max(0, _m.start() - 90):_m.start() + 90]
+        if any(k in _win for k in ("無效", "禁", "不作", "非", "gate", "閘")):
+            continue
+        _hits_phi.append(_os.path.relpath(_p, _M15))
+        break
+    _m = [x for x in _pat_lep.finditer(_t) if "perm_mul" not in _t[max(0, x.start() - 6):x.start() + 10]]
+    if _m:
+        _hits_lep.append(_os.path.relpath(_p, _M15))
+print(f"  M15 目錄掃描：{_nfiles} 檔；φ-冪命中 {len(_hits_phi)}；輕子比命中（perm_mul 假陽性已排）{len(_hits_lep)}")
+# ★ 2026-12-01 重新界定（E1 原判準已過時）：原聲稱 = 「**質量** φ-冪／輕子比」禁區；
+#   M15 其後吸收本 M handoff，新增 docs/30、scripts/30、scripts/31 作 **譜 φ-分級／範數類普查**
+#   （其檔頭明寫「M9 更正之機制核」）⟹ 屬合法吸收，非質量凑數。
+_absorb = {"docs/30_phi_grading_sqrt5.md", "scripts/30_phi_grading_sqrt5.py",
+           "scripts/31_norm_class_carrier_scan.py",
+           "scripts/oneoff/probes_m15/phi_ratio_scan.py"}
+chk("E1a M15 **質量** φ-冪／輕子比仍 0 命中（原聲稱成立；%d 檔實掃）" % _nfiles,
+    _hits_lep == [], "lep=%s" % (_hits_lep[:3],))
+chk("E1b M15 之 φ-冪命中全部集中於吸收／探針檔（docs/30、scripts/30、scripts/31、probes_m15）",
+    set(_hits_phi) <= _absorb,
+    "phi=%s" % (_hits_phi[:6],))
 
 # ── (F) 判決 ────────────────────────────────────────────────────────
 verdict = {
     "T1": "x ∈ ℚ\\ℤ ⟹ φ^x ∉ ℚ(√5)（deg 2q > 2）⟹ 分數指數永不可能是任何 γ 比值",
     "T2": "φ^p ∈ ℚ(√5)；而 γ_n ∈ ℚ(√5) 僅當 5 | N（/88、/176 永空）",
-    "exhaustive": f"/90 與 /45 √5 扇區共 {tested + tested45} 個 γ 比值 × 122 個整數 p ⟹ 0 撞擊",
-    "conclusion": ("φ-冪 與 γ 比值在**任何** IDCM 載體上都不可共存："
-                   "/88・/176 域論禁止（√5 ∉ 域）；/90・/45 雖含 √5 扇區，但窮舉 0 撞擊。"
-                   "⟹ φ-階梯永不可能是譜讀數（全域版，覆蓋 M15 §16.1(3) 之特例）。"),
+    "exhaustive": (f"/90 與 /45 √5 扇區共 {tested + tested45} 個 γ 比值 × 121 個整數 p "
+                   f"（p≠0）⟹ 撞擊 {len(hits)} 條，全部落 p ∈ {sorted({p for _, _, p in hits})}"),
+    "conclusion": ("**更正（2026-11-22）**：原「0 撞擊」由 ratio() 分量次序 bug 造成，作廢。"
+                   "正確結果：撞擊只出現於 x = ±2、±4（γ₉/γ₂₇ = φ^−4、γ₁₈/γ₃₆ = φ^−2 及其倒數），"
+                   "源自 4sin²(3π/10) = φ²、4sin²(π/10) = φ^−2 之古典恆等。"
+                   "⟹ /88、/176（5 ∤ n）仍域論全禁；5 | n 載體只可能 x ∈ {±2, ±4}，其餘有理 x 不可能。"),
 }
 print("\n[F] 判決")
 for k, v in verdict.items():

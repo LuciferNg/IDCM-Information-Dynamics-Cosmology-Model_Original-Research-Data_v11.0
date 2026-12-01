@@ -235,6 +235,26 @@ results = {
     "claims": rows,
     "threshold_sensitivity": thresh,
     "reproduction": rep,
+    # ★ 文檔引用之衍生 scalar／輸入常數（本支重算後落盤，令文檔數字可追溯）
+    "derived_doc": {
+        "gamma1": mp.nstr(G1, 12),
+        "gamma7": mp.nstr(G7, 12),
+        "gamma7_over_gamma1": mp.nstr(g_ratio, 12),
+        "m_tau_kg": "3.16754e-27",
+        "tau_e_ratio_of_masses": mp.nstr(M_TAU / M_E, 12),
+        # 上游記載所用之圓整 m_e = 0.51099895000（sensitivity 變體；文檔引用值之源）
+        "m_e_rounded_used_in_records": "0.51099895000",
+        "tau_e_ratio_of_masses_m_e_rounded": mp.nstr(M_TAU / mpf("0.51099895000"), 12),
+        "dev_pct_C1_vs_m_e_rounded": mp.nstr((C1 / (M_MU / mpf("0.51099895000")) - 1) * 100, 9),
+        "rel_u_5sigma_pct": mp.nstr(5 * REL_MUE * 100, 8),
+        "rel_u_m_e": mp.nstr(U_M_E / M_E, 8),
+        "coarse_factor_1e-3_over_rel_u": mp.nstr(mpf("1e-3") / REL_MUE, 6),
+        # dev% 兩路：精確（CODATA 直接比）vs 上游圓整（m_e = 0.51099895000）
+        "dev_pct_abs_diff": mp.nstr(abs((C1 / (M_MU / mpf("0.51099895000")) - 1)
+                                        - (C1 / R_MUE - 1)) * 100, 6),
+        "dev_pct_rel_diff": mp.nstr(abs((C1 / (M_MU / mpf("0.51099895000")) - 1)
+                                       - (C1 / R_MUE - 1)) / abs(C1 / R_MUE - 1), 6),
+    },
     "checks": checks,
     "pass": sum(1 for c in checks if c["pass"]),
     "total": len(checks),

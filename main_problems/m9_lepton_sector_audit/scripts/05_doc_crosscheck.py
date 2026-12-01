@@ -124,7 +124,7 @@ sig = {r["ratio"]: float(r["sigma_from_integer"]) for r in d6["b_table"]}
 chk("06-a μ/e 整數級 428.37σ（json）", abs(sig["mu/e"] - 428.37) < 0.1, f"{sig['mu/e']:.2f}")
 chk("06-b τ/μ 整數級 2.63σ（json）", abs(sig["tau/mu"] - 2.6336) < 1e-3, f"{sig['tau/mu']:.4f}")
 chk("06-c τ/e 整數級 2.71σ（json）", abs(sig["tau/e"] - 2.7145) < 1e-3, f"{sig['tau/e']:.4f}")
-chk("06-d docs/06 記 2.63σ / 2.71σ", "2.63σ" in m6 and "2.71σ" in m6)
+chk("06-d docs/06 記 2.63358σ / 2.71454σ", "2.63358σ" in m6 and "2.71454σ" in m6)
 chk("06-e 表達式覆蓋率 = 100 %（json）",
     abs(d6["expression_space"]["coverage"] - 1.0) < 1e-12 and
     d6["expression_space"]["n_2step"] == 528)
@@ -132,7 +132,7 @@ chk("06-f docs/06 記 100.0 %", "100.0 %" in m6)
 chk("06-g 單階梯 13 592σ（json）",
     abs(float(d6["single_cascade"]["sigma"]) - 13592.0) < 5,
     d6["single_cascade"]["sigma"])
-chk("06-h docs/06 記 13 592", "13 592" in m6)
+chk("06-h docs/06 記 13591.8", "13591.8" in m6)
 chk("06-i docs/06 記域分離定理＋域判別式 5",
     "ℚ(√5) ∩ ℚ(ζ₈₈) = ℚ" in m6 and "disc(ℚ(√5)) = 5" in m6)
 

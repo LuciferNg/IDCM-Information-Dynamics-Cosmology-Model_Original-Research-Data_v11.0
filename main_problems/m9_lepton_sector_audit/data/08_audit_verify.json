@@ -1,0 +1,128 @@
+{
+ "checks": [
+  {
+   "name": "A1a scripts/[0-9][0-9]_*.py 全數存在且非空（11 支）",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "A1b 每支正典腳本至少被一份文檔／四件套引用",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "A2a 文檔引用之 scripts/NN_*.py 全部存在（11 條）",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "A3a 每個 data 檔（12 json ＋ 11 log）被文檔／四件套提及",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "A4a 每支 log↔json 計數一致、無 NUL（11 支核）",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "A5a 文檔引用之 docs/NN_*.md 全部存在（13 條）",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "A6a 四件套皆載 29/29・52/52・18/18・12/12 四水位",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "A6b 四件套皆載 ledger 總數 146",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "A7a README 收錄全部 docs（13 份）",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "A8a 關鍵常數 15 條：文檔有 ∧ data 有",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "A9a 判詞與數據一致（8 項）",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "A10a 兄弟 scripts 對本記錄之字面依賴全部仍被滿足（needle 仍在本記錄文檔）",
+   "pass": true,
+   "detail": "命中 1、斷 0：[]"
+  },
+  {
+   "name": "A10b N3 閘：docs/10 載『5 ∤ 88 ⟹ 整數指數亦不可能』（M24 引用之強化版存在）",
+   "pass": true,
+   "detail": "docs/10 命中 5 ∤ 88：True"
+  },
+  {
+   "name": "A11a docs 10–13 headline 數字與 data 逐項一致（4 項）",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "H1 scripts 無 /tmp 字串（排除本支）",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "H2 scripts 無字面 chk(...,True) 永久 PASS 洞",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "H3 文檔無 U+FFFD",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "H4 每份 md 圍欄數為偶數（17 份）",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "G4 全鏈零 git 依賴（scripts 無 git 子命令）",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "G1 宣告集全部檔在磁碟（55 檔）",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "G2 data/*.log 無 NUL 位元組（11 支）",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "G3 每份 docs 至少被其他文檔提及一次",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "T1 數值追溯：硬孤兒 0（嚴格子串 ∨ ≤0.5 ulp 忠實捨入）",
+   "pass": true,
+   "detail": "0 條"
+  }
+ ],
+ "pass": 23,
+ "total": 23,
+ "fail": 0,
+ "result_line": "結果：23/23 PASS ｜ 0 FAIL",
+ "ledger": 146,
+ "orphans": [],
+ "a10_hits": [
+  "m24_structural_language_layer/scripts/12_l0_stress_test.py:域分離定理"
+ ]
+}

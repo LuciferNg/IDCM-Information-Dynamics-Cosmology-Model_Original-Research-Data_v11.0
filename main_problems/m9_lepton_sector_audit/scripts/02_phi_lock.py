@@ -111,7 +111,10 @@ for d in (88, 132, 528):
     cell_x = 1.0 / d
     cell_rel = float(PHI ** (mpf(1) / d) - 1)      # 相鄰格之相對值差
     half_rel = float(PHI ** (mpf(1) / (2 * d)) - 1)
-    row = {"D": d, "n_points": 30 * d, "cell_rel": cell_rel, "half_cell_rel": half_rel}
+    # 文檔引用百分比形式（半格 %）⟹ 落盤，避免文檔手算成孤兒
+    row = {"D": d, "n_points": 30 * d, "cell_rel": cell_rel, "half_cell_rel": half_rel,
+           "cell_pct": "%.9f" % (cell_rel * 100), "half_cell_pct": "%.9f" % (half_rel * 100),
+           "quarter_cell_pct": "%.9f" % (cell_rel * 100 * 0.25)}
     for tau in (2.2e-8, 1e-5, 1e-4, 1e-3):
         row[f"p_(|dev|<={tau:g})"] = min(1.0, 2 * tau / cell_rel)
     dens_rows.append(row)
@@ -133,7 +136,8 @@ for d in (88, 132, 528):
         res = np.abs(x_mc * d - np.round(x_mc * d)) / d     # 距最近格（x 單位）
         hit = float(np.mean(res <= delta_x))
         analytic = min(1.0, 2 * tau / float(PHI ** (mpf(1) / d) - 1))
-        mc_rows.append({"D": d, "tau": tau, "p_mc": hit, "p_analytic": analytic})
+        mc_rows.append({"D": d, "tau": tau, "p_mc": hit, "p_analytic": analytic,
+                        "p_mc_pct": "%.4f" % (hit * 100)})
         print(f"  D={d:4d} τ={tau:<9g}  P_MC = {hit:.6f}   P_analytic = {analytic:.6f}")
 chk("D1 528 格於 τ=1e-5 之命中率 >1% (無鑑別力)",
     [r for r in mc_rows if r["D"] == 528 and r["tau"] == 1e-5][0]["p_mc"] > 0.01,

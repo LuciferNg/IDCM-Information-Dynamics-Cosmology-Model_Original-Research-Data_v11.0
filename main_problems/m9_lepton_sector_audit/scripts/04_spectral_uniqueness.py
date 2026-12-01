@@ -176,7 +176,7 @@ for name, fam in [("L0", L0_sorted), ("L1", L1), ("L2", L2)]:
         row[f"dev_pct_{k}"] = f"{dev * 100:.6f}"
         row[f"sigma_{k}"] = f"{abs(dev) * vf / float(u):.4g}"
     # MC：同一 10^7 log-uniform 目標
-    for tau in (1e-5, 1e-4):
+    for tau in (1e-5, 1e-4, 1e-3):
         idx = np.clip(np.searchsorted(lnf, np.log(t_mc)), 1, len(lnf) - 1)
         d = np.minimum(np.abs(lnf[idx] - np.log(t_mc)),
                        np.abs(lnf[idx - 1] - np.log(t_mc)))
@@ -210,7 +210,8 @@ hold = []
 for k in ("p/e", "n/e"):
     v, u, kind = TARGETS[k]
     vf = float(v)
-    out = {"target": k, "obs": mp.nstr(v, 12), "sigma_obs": mp.nstr(u, 3)}
+    out = {"target": k, "obs": mp.nstr(v, 12), "sigma_obs": mp.nstr(u, 3),
+           "rel_u": mp.nstr(u / v, 6)}
     for name, fam in [("L0", L0_sorted), ("L0_sel", np.sort(L0s))]:
         lnf = np.log(fam)
         i = int(np.argmin(np.abs(lnf - np.log(vf))))
@@ -242,6 +243,11 @@ with open(out, "w", encoding="utf-8") as f:
                "tau_needed_5sigma_L0": tau5_L0,
                "L0_sel": sel_rows, "assignment_reading": assign_rows,
                "dof_ladder": ladder, "bit_budget": bits, "holdout": hold,
+               "look_elsewhere": {
+                   "p_5sigma_one_sided": "2.87e-07",
+                   "p_five_tests_L0": "%.4g" % (ladder[0]["p_mc_0.001"] ** 5),
+                   "p_single_tau_1e-3_L0": "%.4g" % ladder[0]["p_mc_0.001"],
+               },
                "verdict": verdict, "checks": checks,
                "pass": sum(1 for c in checks if c["pass"]), "total": len(checks)},
               f, ensure_ascii=False, indent=2)

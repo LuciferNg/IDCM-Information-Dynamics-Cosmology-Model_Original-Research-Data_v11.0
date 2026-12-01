@@ -135,6 +135,21 @@
       "48.008835"
     ]
   },
+  "derived_doc": {
+    "gamma1": "0.00509577077949",
+    "gamma7": "0.244642020865",
+    "gamma7_over_gamma1": "48.0088354543",
+    "m_tau_kg": "3.16754e-27",
+    "tau_e_ratio_of_masses": "3477.22754853",
+    "m_e_rounded_used_in_records": "0.51099895000",
+    "tau_e_ratio_of_masses_m_e_rounded": "3477.22755323",
+    "dev_pct_C1_vs_m_e_rounded": "0.000952865206",
+    "rel_u_5sigma_pct": "1.1123563e-5",
+    "rel_u_m_e": "3.1311219e-10",
+    "coarse_factor_1e-3_over_rel_u": "44949.6",
+    "dev_pct_abs_diff": "1.39126e-7",
+    "dev_pct_rel_diff": "0.000145987"
+  },
   "checks": [
     {
       "check": "P1-a 兩路徑 μ/e 一致 (<1σ)",
