@@ -1,0 +1,42 @@
+{
+  "script": "24_axis_independence.py",
+  "role": "R28-B 機制軸 vs 裕度軸 資訊關係",
+  "n": 182,
+  "contingency": {
+    "C1 選擇定則禁戒": {
+      "III": 5
+    },
+    "C2 二階弱": {
+      "III": 51
+    },
+    "C3 位壘": {
+      "III": 90,
+      "II": 36
+    }
+  },
+  "col_totals": {
+    "II": 36,
+    "III": 146
+  },
+  "mutual_info_bits": 0.11996564411187616,
+  "H_mech": 1.0240550617592865,
+  "H_tier": 0.7175106531195437,
+  "mi_over_Htier": 0.16719702152197707,
+  "null_median": 0.0077180545874919425,
+  "null_p95": 0.02258835321741254,
+  "p_value": 0.0,
+  "rules": [
+    "主判一律引機制軸（C3 位壘／C2 二階弱／C1 選擇定則禁戒）；Tier 僅作數值鄰近度輔助。",
+    "禁「Tier III ⟹ 屏障」：Tier III 混合三機制（C3 90／C2 51／C1 5）⟹ 不可反推機制。",
+    "可「Tier II ⟹ C3」（後驗 36/36）：Tier II 即屏障帶本身，但此蘊含只在 C3 內單向成立。",
+    "任何以 Tier 取代機制之表述，須先報本節之交叉表。"
+  ],
+  "tier2_implies_c3": 1.0,
+  "tier2_given_c3": 0.2857142857142857,
+  "verdict": "兩軸部分重疊但不可互代（I/H(Tier)=0.167, p=0.0000）；非對稱：Tier II ⟹ C3（1.000），C3 ⇏ Tier II（0.286）⟹ 主判引機制軸",
+  "checks_passed": 5,
+  "checks_total": 6,
+  "failures": [
+    "S3.1【事前預期】至少兩類機制內 Tier 可變 ⟹ Tier 不是機制的粗化"
+  ]
+}

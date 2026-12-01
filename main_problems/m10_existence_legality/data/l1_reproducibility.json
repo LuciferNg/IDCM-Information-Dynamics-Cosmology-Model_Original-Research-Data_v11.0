@@ -1,5 +1,5 @@
 {
-  "n_scripts": 22,
+  "n_scripts": 24,
   "n_fail": 0,
   "rows": [
     {
@@ -56,10 +56,10 @@
       "script": "06_doc_crosscheck.py",
       "rc1": 0,
       "rc2": 0,
-      "md5_1": "4916d2ea23cd85b3",
-      "md5_2": "4916d2ea23cd85b3",
+      "md5_1": "cc706e6ce4b3bfb2",
+      "md5_2": "cc706e6ce4b3bfb2",
       "identical": true,
-      "stdout_lines": 49,
+      "stdout_lines": 50,
       "stderr_tail": ""
     },
     {
@@ -220,6 +220,26 @@
       "md5_2": "cdecc2f148bb7f49",
       "identical": true,
       "stdout_lines": 32,
+      "stderr_tail": ""
+    },
+    {
+      "script": "23_pair_class_nogo.py",
+      "rc1": 0,
+      "rc2": 0,
+      "md5_1": "06053387e231dfde",
+      "md5_2": "06053387e231dfde",
+      "identical": true,
+      "stdout_lines": 32,
+      "stderr_tail": ""
+    },
+    {
+      "script": "24_axis_independence.py",
+      "rc1": 0,
+      "rc2": 0,
+      "md5_1": "e730d922b6614c8c",
+      "md5_2": "e730d922b6614c8c",
+      "identical": true,
+      "stdout_lines": 41,
       "stderr_tail": ""
     }
   ]
