@@ -1,0 +1,87 @@
+{
+ "module": "M7",
+ "script": "25_m2_structure_verify.py",
+ "checks": [
+  {
+   "item": "約化恆等式（300 遮罩、dps50）",
+   "pass_": true,
+   "got": "8.553e-50",
+   "want": "< 1e-35",
+   "note": ""
+  },
+  {
+   "item": "c₀ 乘 90 = 1889（M2 口徑之整數）",
+   "pass_": true,
+   "got": "1889.0",
+   "want": "1889",
+   "note": "兩者同式，口徑差 Σγ = 90"
+  },
+  {
+   "item": "下界 = M₀ × 1889 除 90",
+   "pass_": true,
+   "got": "585.60920483333333333",
+   "want": "585.6092048333333…",
+   "note": ""
+  },
+  {
+   "item": "下界 > 0 ⟹ λ ≠ 0 對所有遮罩（結構強制）",
+   "pass_": true,
+   "got": "585.609204833",
+   "want": "> 0",
+   "note": ""
+  },
+  {
+   "item": "δ_min = 0（S = 45 可達；本檔 dps50 判零）",
+   "pass_": true,
+   "got": "0.0",
+   "want": "0",
+   "note": "另於 dps=400 獨立核驗 delta = 0.0（見 docs 編號 31 之更正節）"
+  },
+  {
+   "item": "實測 δ 遠細於 M2 之 0.0106211256217",
+   "pass_": true,
+   "got": "0.0",
+   "want": "< 0.010621",
+   "note": "⟹ M2 之 δ_min 非最小（其掃描漏解）"
+  },
+  {
+   "item": "dev 等於精確下界（差 < 1e−9 MeV）",
+   "pass_": true,
+   "got": "0.0",
+   "want": "< 1e-9",
+   "note": ""
+  },
+  {
+   "item": "M2 之 45 不可達主張被反例否證",
+   "pass_": true,
+   "got": "可達",
+   "want": "可達",
+   "note": "反例遮罩見 log"
+  },
+  {
+   "item": "prefix min／max 落 JSON（供溯源）",
+   "pass_": true,
+   "got": "585.688469",
+   "want": "記錄",
+   "note": "k = 32／0"
+  }
+ ],
+ "npass": 9,
+ "ntotal": 9,
+ "metrics": {
+  "prefix_min_MeV": 585.6884689762774,
+  "prefix_argmin_k": 32,
+  "prefix_max_MeV": 1213.3797923333334,
+  "c0": 20.988888888888887,
+  "c0_times_90": 1889.0,
+  "lower_bound_MeV": 585.6092048333334,
+  "delta_min_numeric": 0.0,
+  "abs_sigma": 22,
+  "dev_at_delta_min_MeV": 585.6092048333334,
+  "m2_delta": 0.0106211256217,
+  "m2_dev": 585.609229546,
+  "reduction": "A_sigma + A_(1-sigma) = c0 + (S-45)^2 / 90",
+  "status_45_reachability": "open (algebraic)"
+ },
+ "source": "independent recomputation of M2 2026-12-01 05:18 claim"
+}

@@ -725,7 +725,7 @@ v11 只有 `m1…m10`（無 O/P 系列）⟹ 無同版本收件人 ⟹ 內容在
 
 21 個推導腳本（`01`、`02`、`02b`、`03–21`）**全部**有 `data/run_*.log` 與 JSON（`10_watermark` 用 `watermark.json`）；20 個文檔全部列於 `README`。無孤兒、無宣告缺檔。
 
-### 32.2 `07` 審計鏈擴充（23 → 43 檢查）
+### 32.2 `07` 審計鏈擴充（23 → 40 檢查）
 
 新增 B 層獨立重算（全部用**另一算法路線**）：
 
@@ -755,7 +755,7 @@ v11 只有 `m1…m10`（無 O/P 系列）⟹ 無同版本收件人 ⟹ 內容在
 
 ### 32.6 結果
 
-`07` **43/43 PASS**、`04` 文檔↔輸出全 PASS、`08` **4/4**（含 C4 反向推送閘）、`08` incoming 全回應。
+`07` **40/40 PASS**、`04` 文檔↔輸出全 PASS、`08` **4/4**（含 C4 反向推送閘）、`08` incoming 全回應。
 
 ## 三十三、可推之繼續推：標籤→譜量橋 **零參數 no-go**（2026-11-23）
 
@@ -785,7 +785,53 @@ S₃ 全 6 置換下 `Δ` 取 **6 個相異值、含 ±**（`±15.0687`、`±58.
 
 `docs/32` #1 由「開放」⟹ **NO-GO（已證）**；本 M 對味物理之貢獻「判死 ＋ 定位」完備；唯一剩餘為 #2（連續夸克質量參數，依 `M₀`／O38）。
 
-### §檔案閉合水位（自動生成 2026-11-23 12:06；close-out 基準 `2026-10-26T12:59:45+08:00`）
+## 三十四、水位更正（append-only，2026-11-25）
+
+§32.2／§32.6 記 `07` 40/40；同輪後補 **B18**（`scripts/22`）＋ D2 擴至 `scripts 22` ⟹ 實為 **43/43**（findings 0）。原文保留，以本節為生效值。`04` 之 §17 對應值亦由 40 更正為 43（`docs/17` §二十三）。
+
+## ▶ 水位與檔案（append-only，2026-11-25；四件套同一 block）
+
+- **腳本 23 支**：`01_reproduction_gate`、`02_r5_mode_content_nogo`、`02b_r5_mode_content_nogo`、`03_grep_evidence`、`04_doc_consistency`、`05_additivity_scope`、`06_gap_closure`、`07_audit_full_chain`、`08_handoff_matrix`、`09_m4_receipt`、`10_watermark`、`11_o120_import_verify`、`12_o209_assignment`、`13_ud_verdict`、`14_external_recompute`、`15_m4_intake_recheck`、`16_m2_adjudication_verify`、`17_sigma_budget`、`18_m5_operator_slot`、`19_flavour_blind_theorem`、`20_m15_gate_check`、`21_m2_reading_verify`、`22_label_bridge_nogo`、`23_number_provenance`（計 24 名，含 `02b`）。
+- **文檔 25 份**：`docs/10`–`docs/34`（連續編號）。
+- **閘門**：`07` **43/43 PASS**（findings 0；C3 已改快照制，git 停用）｜`04` **234/234**｜`08` **4/4**（incoming 17/17 已回應、反向推送 0 未撤回）｜`23` **3/3**（全 corpus 零孤兒）。
+- **register**：`M7` 無 `BLOCK-DRIFT`；本輪回執 M10（R23 數字更正）、M15（A6 回執）。
+- **未執行 git**：依 2026-11-25 用戶明令（並行 session 共用 repo），本輪**零 git 命令**（含唯讀），全部改動已落碟待用戶統一 commit。
+
+---
+
+## 三十五、八步收尾（2026-11-25；禁 git）—— 摘要
+
+1. **腳本落地**：24 名（`01`–`23`，含 `02b`）全部有 log ＋ JSON（`10` 用 `watermark.json`）；文檔 `docs/10`–`34` 全部列 README。
+2. **audit-verify**：`07` 擴至 **43 檢查**、`04` **234 對文檔↔輸出**、`08` 4 檢查；新增 `23` 數字溯源閘（3 檢查）。
+3. **數字無漂移**：`23` 掃全 corpus —— 首輪 135 孤兒 → 半-ulp 後 24 → 四類登記檔後 **0**（`docs/34`）。
+4. **斷鏈**：`07` D1 只放行 `docs/30` 登記表（7 名／22 處：歷史離碟 ＋ M6／M10 跨記錄）。
+5. **handoff**：incoming **17/17 已回應**；本輪新 2 封 —— M10 R23 數字更正（引述處 `docs/23` 已 append 更正、下游零重算）、M15 A6 回執（接受、零動作）。
+6. **交付後影響**：兩封皆為數字轉錄／措辭層 ⟹ 本 M 內部零重算；越界項（`M₀`、屏障能、世代）只 register。
+7. **四件套**：四份各 append「▶ 水位與檔案」同一 block。
+8. **殘留**：`docs/32` §五（R1–R4、N1–N3）；本 M 域內僅餘 #2（連續夸克質量，依 `M₀`）。
+
+## 三十六、續推殘留（2026-12-01）
+
+**腳本** `scripts/24_residual2_and_completeness.py`（**7/7 PASS**）｜**判決** `docs/35`
+
+### 36.1 殘留 #2 域內判死
+
+`M(σ) = M₀Σσ_nγ_n` 式中無 `m_q` ⟹ `∂M/∂m_q ≡ 0`（sympy 恆零）；態空間 `2^44 = 17 592 186 044 416` 有限、能量範圍 `2511.08235 MeV` ⟹ FH 之 `⟨O⟩` **非 `𝒜` 內在構念**，只能作兩譜比（外部程序）。餘下 = `M₀` 標度（O38／O170）。
+
+### 36.2 `𝒜` 完整性（答 M14 `N5`）
+
+在「已註冊庫存 ＋ M6 `dof = 1` ＋ body order ≤ 2」下：一體權重唯一 `aγ_n`（`γ_0 = 0` 排常數）、兩體核唯一 `g(d)`、三體以上由 `docs/05` C4 ＋ M2 唯一性排除 ⟹ `𝒜 = {Σσ_nγ_n} ⊕ {Σg(d_ij)}` **完備**；唯一逃逸 = 註冊新生成元，且**若不帶味指標**則 `docs/28`／`33` 結論不變。
+
+## ▶ 水位與檔案（append-only，2026-12-01；四件套同一 block）
+
+- **腳本 25 支**：`01`–`24`（含 `02b`）；**文檔 26 份**：`docs/10`–`docs/35`（連續），全部列 `README`。
+- **閘門**：`07` **43/43 PASS**（findings 0；C3 快照制、零 git）｜`04` **240/240**｜`08` **4/4**（incoming 19/19 已回應、反向推送 0 未撤回）｜`23` **3/3**（全 corpus 零孤兒）。
+- **域內判詞**：全部清零 —— `⟨O⟩ = w₁−w₄` 死（`docs/12`）｜`Δ0 ≡ 0` 味盲（`docs/28`）｜標籤橋 no-go（`docs/33`）｜FH 參數不存在（`docs/35`）｜`𝒜` 完備（`docs/35`）。
+- **域外**：`M₀` 標度（O38／O170）、屏障能（M5）、世代計數（M15）—— 只 register 發還。
+- **本輪 handoff**：回執 M2／M11；範圍更新 M12（`docs/15 §十一` 措辭、橋由「缺」升「no-go」、FH 顯式化）。
+- **零 git**：依 2026-12-01 用戶明令（並行 session 共用 repo），本輪無任何 git 命令；全部改動已落碟待統一 commit。
+
+### §檔案閉合水位（自動生成 2026-12-01 11:08；close-out 基準 `2026-10-26T12:59:45+08:00`）
 
 > live field：由 `scripts/10_watermark.py` 重生（非 append-only 範圍）。判「未變」不只用 mtime——本表另經 `scripts/07` B 層內容級核對。
 
@@ -798,13 +844,13 @@ S₃ 全 6 置換下 `Δ` 取 **6 個相異值、含 ±**（`±15.0687`、`±58.
 | 5 | `docs/14_rerun_verification.md` | 2026-10-26 14:25 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
 | 6 | `docs/15_additivity_scope_verdict.md` | 2026-11-23 10:56 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
 | 7 | `docs/16_gap_closure.md` | 2026-10-26 15:07 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 8 | `docs/17_audit_full_chain.md` | 2026-11-23 12:06 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 8 | `docs/17_audit_full_chain.md` | 2026-11-30 15:18 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
 | 9 | `docs/18_m4_intake_receipt.md` | 2026-10-27 01:12 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
 | 10 | `docs/19_o120_import.md` | 2026-10-27 10:30 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
 | 11 | `docs/20_o209_assignment.md` | 2026-10-27 11:52 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
 | 12 | `docs/21_incoming_triage.md` | 2026-10-27 21:16 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
 | 13 | `docs/22_external_recompute.md` | 2026-10-28 10:27 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 14 | `docs/23_m4_intake_recheck.md` | 2026-10-28 09:22 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 14 | `docs/23_m4_intake_recheck.md` | 2026-11-30 15:21 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
 | 15 | `docs/24_session_handoff.md` | 2026-10-28 09:35 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
 | 16 | `docs/25_m2_m10_replies.md` | 2026-10-28 10:20 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
 | 17 | `docs/26_reverse_push_ban.md` | 2026-10-28 11:05 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
@@ -812,84 +858,97 @@ S₃ 全 6 置換下 `Δ` 取 **6 個相異值、含 ±**（`±15.0687`、`±58.
 | 19 | `docs/28_flavour_blind_theorem.md` | 2026-11-23 12:04 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
 | 20 | `docs/29_m15_gate_scope.md` | 2026-11-22 00:08 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
 | 21 | `docs/30_broken_ref_register.md` | 2026-11-23 10:46 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 22 | `docs/31_m2_identity_propagation.md` | 2026-11-23 10:54 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 23 | `docs/32_unresolved_inventory.md` | 2026-11-23 12:04 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 22 | `docs/31_m2_identity_propagation.md` | 2026-12-01 11:08 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 23 | `docs/32_unresolved_inventory.md` | 2026-12-01 02:21 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
 | 24 | `docs/33_label_bridge_nogo.md` | 2026-11-23 12:04 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 25 | `scripts/01_reproduction_gate.py` | 2026-10-26 11:32 | 2026-10-26 12:59 | 全文 | ✅ 水位內（無變更） |
-| 26 | `scripts/02_r5_mode_content_nogo.py` | 2026-10-26 11:45 | 2026-10-26 12:59 | 全文 | ✅ 水位內（無變更） |
-| 27 | `scripts/02b_r5_mode_content_nogo.py` | 2026-10-26 12:49 | 2026-10-26 12:59 | 全文 | ✅ 水位內（無變更） |
-| 28 | `scripts/03_grep_evidence.py` | 2026-10-26 14:43 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 29 | `scripts/04_doc_consistency.py` | 2026-11-23 12:05 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 30 | `scripts/05_additivity_scope.py` | 2026-10-26 14:41 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 31 | `scripts/06_gap_closure.py` | 2026-10-26 15:05 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 32 | `scripts/07_audit_full_chain.py` | 2026-11-23 12:05 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 33 | `scripts/08_handoff_matrix.py` | 2026-10-28 16:17 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 34 | `scripts/09_m4_receipt.py` | 2026-10-27 01:08 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 35 | `scripts/10_watermark.py` | 2026-10-27 00:59 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 36 | `scripts/11_o120_import_verify.py` | 2026-10-27 10:26 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 37 | `scripts/12_o209_assignment.py` | 2026-10-27 11:10 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 38 | `scripts/13_ud_verdict.py` | 2026-10-27 11:52 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 39 | `scripts/14_external_recompute.py` | 2026-10-27 22:48 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 40 | `scripts/15_m4_intake_recheck.py` | 2026-10-28 09:20 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 41 | `scripts/16_m2_adjudication_verify.py` | 2026-10-28 10:17 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 42 | `scripts/17_sigma_budget.py` | 2026-10-28 10:26 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 43 | `scripts/18_m5_operator_slot.py` | 2026-10-28 16:17 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 44 | `scripts/19_flavour_blind_theorem.py` | 2026-11-23 12:01 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 45 | `scripts/20_m15_gate_check.py` | 2026-11-22 00:08 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 46 | `scripts/21_m2_reading_verify.py` | 2026-11-23 10:52 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 47 | `scripts/22_label_bridge_nogo.py` | 2026-11-23 12:03 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 48 | `scripts/run_chain.sh` | 2026-11-23 12:04 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 49 | `data/01_reproduction_gate.json` | 2026-10-28 16:18 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 50 | `data/02_r5_mode_content_nogo.json` | 2026-10-28 16:18 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 51 | `data/02_r5_mode_content_nogo.v1.json` | 2026-10-26 11:49 | 2026-10-26 12:59 | 全文 | ✅ 水位內（無變更） |
-| 52 | `data/02b_r5_mode_content_nogo.json` | 2026-10-28 16:18 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 53 | `data/03_grep_evidence.json` | 2026-10-28 16:19 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 54 | `data/04_doc_consistency.json` | 2026-11-23 11:11 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 55 | `data/05_additivity_scope.json` | 2026-10-28 16:19 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 56 | `data/06_gap_closure.json` | 2026-10-28 16:19 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 57 | `data/07_audit_full_chain.json` | 2026-11-23 12:05 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 58 | `data/08_handoff_matrix.json` | 2026-11-23 11:10 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 59 | `data/09_m4_receipt.json` | 2026-10-28 16:19 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 60 | `data/11_o120_import.json` | 2026-10-28 16:19 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 61 | `data/12_o209_assignment.json` | 2026-10-28 16:19 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 62 | `data/13_ud_verdict.json` | 2026-10-28 16:19 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 63 | `data/14_external_recompute.json` | 2026-10-28 16:19 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 64 | `data/15_m4_intake_recheck.json` | 2026-10-28 16:19 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 65 | `data/16_m2_adjudication.json` | 2026-10-28 16:19 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 66 | `data/17_sigma_budget.json` | 2026-10-28 16:19 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 67 | `data/18_m5_operator_slot.json` | 2026-10-28 16:19 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 68 | `data/19_flavour_blind_theorem.json` | 2026-11-23 12:02 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 69 | `data/20_m15_gate_check.json` | 2026-11-22 00:08 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 70 | `data/21_m2_reading_verify.json` | 2026-11-23 10:53 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 71 | `data/22_label_bridge_nogo.json` | 2026-11-23 12:03 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 72 | `data/30_broken_ref_register.json` | 2026-11-23 10:44 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 73 | `data/handoff_withdrawals.json` | 2026-10-28 11:04 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 74 | `data/run_01_reproduction_gate.log` | 2026-10-28 16:18 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 75 | `data/run_02_r5_mode_content_nogo.log` | 2026-10-28 16:18 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 76 | `data/run_02_r5_mode_content_nogo.v1.log` | 2026-10-26 14:15 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 77 | `data/run_02b_r5_mode_content_nogo.log` | 2026-10-28 16:18 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 78 | `data/run_03_grep_evidence.log` | 2026-10-28 16:19 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 79 | `data/run_04_doc_consistency.log` | 2026-11-23 11:11 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 80 | `data/run_05_additivity_scope.log` | 2026-10-28 16:19 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 81 | `data/run_06_gap_closure.log` | 2026-10-28 16:19 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 82 | `data/run_07_audit_full_chain.log` | 2026-11-23 12:05 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 83 | `data/run_08_handoff_matrix.log` | 2026-11-23 11:10 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 84 | `data/run_09_m4_receipt.log` | 2026-10-28 16:19 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 85 | `data/run_10_watermark.log` | 2026-11-23 12:06 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 86 | `data/run_11_o120_import_verify.log` | 2026-10-28 16:19 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 87 | `data/run_12_o209_assignment.log` | 2026-10-28 16:19 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 88 | `data/run_13_ud_verdict.log` | 2026-10-28 16:19 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 89 | `data/run_14_external_recompute.log` | 2026-10-28 16:19 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 90 | `data/run_15_m4_intake_recheck.log` | 2026-10-28 16:19 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 91 | `data/run_16_m2_adjudication_verify.log` | 2026-10-28 16:19 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 92 | `data/run_17_sigma_budget.log` | 2026-10-28 16:19 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 93 | `data/run_18_m5_operator_slot.log` | 2026-10-28 16:19 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 94 | `data/run_19_flavour_blind_theorem.log` | 2026-11-23 12:02 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 95 | `data/run_20_m15_gate_check.log` | 2026-11-22 00:08 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 96 | `data/run_21_m2_reading_verify.log` | 2026-11-23 10:53 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 97 | `data/run_22_label_bridge_nogo.log` | 2026-11-23 12:03 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 98 | `data/watermark.json` | 2026-11-23 12:06 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 99 | `01_problem_record.md` | 2026-11-23 12:06 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 100 | `SESSION_START.md` | 2026-11-23 12:06 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 101 | `README.md` | 2026-11-23 12:06 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
-| 102 | `final_result.md` | 2026-11-23 12:06 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 25 | `docs/34_number_provenance.md` | 2026-11-30 15:25 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 26 | `docs/35_residual2_and_completeness.md` | 2026-12-01 02:12 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 27 | `docs/36_stage_closeout.md` | 2026-12-01 11:06 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 28 | `scripts/01_reproduction_gate.py` | 2026-10-26 11:32 | 2026-10-26 12:59 | 全文 | ✅ 水位內（無變更） |
+| 29 | `scripts/02_r5_mode_content_nogo.py` | 2026-10-26 11:45 | 2026-10-26 12:59 | 全文 | ✅ 水位內（無變更） |
+| 30 | `scripts/02b_r5_mode_content_nogo.py` | 2026-10-26 12:49 | 2026-10-26 12:59 | 全文 | ✅ 水位內（無變更） |
+| 31 | `scripts/03_grep_evidence.py` | 2026-10-26 14:43 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 32 | `scripts/04_doc_consistency.py` | 2026-12-01 11:07 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 33 | `scripts/05_additivity_scope.py` | 2026-10-26 14:41 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 34 | `scripts/06_gap_closure.py` | 2026-10-26 15:05 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 35 | `scripts/07_audit_full_chain.py` | 2026-12-01 02:13 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 36 | `scripts/08_handoff_matrix.py` | 2026-10-28 16:17 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 37 | `scripts/09_m4_receipt.py` | 2026-10-27 01:08 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 38 | `scripts/10_watermark.py` | 2026-10-27 00:59 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 39 | `scripts/11_o120_import_verify.py` | 2026-10-27 10:26 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 40 | `scripts/12_o209_assignment.py` | 2026-10-27 11:10 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 41 | `scripts/13_ud_verdict.py` | 2026-10-27 11:52 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 42 | `scripts/14_external_recompute.py` | 2026-10-27 22:48 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 43 | `scripts/15_m4_intake_recheck.py` | 2026-10-28 09:20 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 44 | `scripts/16_m2_adjudication_verify.py` | 2026-10-28 10:17 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 45 | `scripts/17_sigma_budget.py` | 2026-10-28 10:26 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 46 | `scripts/18_m5_operator_slot.py` | 2026-10-28 16:17 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 47 | `scripts/19_flavour_blind_theorem.py` | 2026-11-23 12:01 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 48 | `scripts/20_m15_gate_check.py` | 2026-11-22 00:08 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 49 | `scripts/21_m2_reading_verify.py` | 2026-11-23 10:52 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 50 | `scripts/22_label_bridge_nogo.py` | 2026-11-23 12:03 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 51 | `scripts/23_number_provenance.py` | 2026-11-30 15:26 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 52 | `scripts/24_residual2_and_completeness.py` | 2026-12-01 02:09 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 53 | `scripts/25_m2_structure_verify.py` | 2026-12-01 11:07 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 54 | `scripts/25b_probe_subset_sum.py` | 2026-12-01 11:02 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 55 | `scripts/run_chain.sh` | 2026-12-01 02:22 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 56 | `data/01_reproduction_gate.json` | 2026-12-01 10:55 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 57 | `data/02_r5_mode_content_nogo.json` | 2026-12-01 10:55 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 58 | `data/02_r5_mode_content_nogo.v1.json` | 2026-10-26 11:49 | 2026-10-26 12:59 | 全文 | ✅ 水位內（無變更） |
+| 59 | `data/02b_r5_mode_content_nogo.json` | 2026-12-01 10:55 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 60 | `data/03_grep_evidence.json` | 2026-10-28 16:19 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 61 | `data/04_doc_consistency.json` | 2026-12-01 11:07 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 62 | `data/05_additivity_scope.json` | 2026-10-28 16:19 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 63 | `data/06_gap_closure.json` | 2026-12-01 10:55 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 64 | `data/07_audit_full_chain.json` | 2026-12-01 11:07 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 65 | `data/08_handoff_matrix.json` | 2026-12-01 11:07 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 66 | `data/09_m4_receipt.json` | 2026-12-01 10:55 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 67 | `data/11_o120_import.json` | 2026-12-01 10:56 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 68 | `data/12_o209_assignment.json` | 2026-12-01 10:56 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 69 | `data/13_ud_verdict.json` | 2026-12-01 10:56 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 70 | `data/14_external_recompute.json` | 2026-12-01 10:56 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 71 | `data/15_m4_intake_recheck.json` | 2026-12-01 10:56 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 72 | `data/16_m2_adjudication.json` | 2026-12-01 10:56 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 73 | `data/17_sigma_budget.json` | 2026-12-01 10:56 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 74 | `data/18_m5_operator_slot.json` | 2026-12-01 10:56 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 75 | `data/19_flavour_blind_theorem.json` | 2026-12-01 10:57 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 76 | `data/20_m15_gate_check.json` | 2026-12-01 10:57 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 77 | `data/21_m2_reading_verify.json` | 2026-12-01 10:57 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 78 | `data/22_label_bridge_nogo.json` | 2026-12-01 10:57 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 79 | `data/30_broken_ref_register.json` | 2026-11-23 10:44 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 80 | `data/34_number_provenance.json` | 2026-12-01 11:07 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 81 | `data/35_residual2_and_completeness.json` | 2026-12-01 10:57 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 82 | `data/36_m2_structure_verify.json` | 2026-12-01 11:08 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 83 | `data/handoff_withdrawals.json` | 2026-10-28 11:04 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 84 | `data/run_01_reproduction_gate.log` | 2026-12-01 10:55 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 85 | `data/run_02_r5_mode_content_nogo.log` | 2026-12-01 10:55 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 86 | `data/run_02_r5_mode_content_nogo.v1.log` | 2026-10-26 14:15 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 87 | `data/run_02b_r5_mode_content_nogo.log` | 2026-12-01 10:55 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 88 | `data/run_03_grep_evidence.log` | 2026-10-28 16:19 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 89 | `data/run_04_doc_consistency.log` | 2026-12-01 11:07 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 90 | `data/run_05_additivity_scope.log` | 2026-10-28 16:19 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 91 | `data/run_06_gap_closure.log` | 2026-12-01 10:55 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 92 | `data/run_07_audit_full_chain.log` | 2026-12-01 11:07 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 93 | `data/run_08_handoff_matrix.log` | 2026-12-01 11:07 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 94 | `data/run_09_m4_receipt.log` | 2026-12-01 10:55 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 95 | `data/run_10_watermark.log` | 2026-12-01 11:08 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 96 | `data/run_11_o120_import_verify.log` | 2026-12-01 10:56 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 97 | `data/run_12_o209_assignment.log` | 2026-12-01 10:56 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 98 | `data/run_13_ud_verdict.log` | 2026-12-01 10:56 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 99 | `data/run_14_external_recompute.log` | 2026-12-01 10:56 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 100 | `data/run_15_m4_intake_recheck.log` | 2026-12-01 10:56 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 101 | `data/run_16_m2_adjudication_verify.log` | 2026-12-01 10:56 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 102 | `data/run_17_sigma_budget.log` | 2026-12-01 10:56 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 103 | `data/run_18_m5_operator_slot.log` | 2026-12-01 10:56 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 104 | `data/run_19_flavour_blind_theorem.log` | 2026-12-01 10:57 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 105 | `data/run_20_m15_gate_check.log` | 2026-12-01 10:57 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 106 | `data/run_21_m2_reading_verify.log` | 2026-12-01 10:57 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 107 | `data/run_22_label_bridge_nogo.log` | 2026-12-01 10:57 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 108 | `data/run_23_number_provenance.log` | 2026-12-01 11:07 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 109 | `data/run_24_residual2_and_completeness.log` | 2026-12-01 10:57 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 110 | `data/run_25_m2_structure_verify.log` | 2026-12-01 11:08 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 111 | `data/watermark.json` | 2026-12-01 11:08 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 112 | `01_problem_record.md` | 2026-12-01 11:07 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 113 | `SESSION_START.md` | 2026-12-01 10:58 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 114 | `README.md` | 2026-12-01 11:06 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |
+| 115 | `final_result.md` | 2026-12-01 10:58 | 2026-10-26 12:59 | 全文 | ⏳ close 後新增／改動 ⟹ 已驗（docs/17 §B/C） |

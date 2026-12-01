@@ -95,6 +95,15 @@ for t in sorted(toks):
                for sib in siblings):
             cross_m.append(t)
             continue   # 跨 M docs/NN 簡寫（如 M4 之 `docs/28`）
+    if t.startswith("scripts/") and ".py" not in os.path.basename(t):
+        base = os.path.basename(t)
+        if any(f.startswith(base) for f in os.listdir(os.path.join(M7, "scripts"))):
+            continue   # 本 M scripts/NN 簡寫（如 `scripts/24`）
+        if any(os.path.isdir(os.path.join(V11, sib, "scripts")) and
+               any(f.startswith(base) for f in os.listdir(os.path.join(V11, sib, "scripts")))
+               for sib in siblings):
+            cross_m.append(t)
+            continue   # 跨 M scripts/NN 簡寫
     if any(os.path.exists(os.path.join(V11, sib, t)) for sib in siblings):
         cross_m.append(t)
     else:
@@ -398,11 +407,11 @@ ok("D1 全部引用皆存在或已登記於 docs/30", not ref_bad2,
    f"未登記 {len(ref_bad2)}／登記 {len(ref_bad)-len(ref_bad2)}", "未登記 0")
 
 # ══════════ D2 每個推導腳本之 npass 有文檔落點 ══════════
-print("\nD2 scripts 11–22 之 JSON npass 是否在文檔出現")
+print("\nD2 scripts 11–24 之 JSON npass 是否在文檔出現")
 corpus = "\n".join(open(os.path.join(M7, "docs", x), encoding="utf-8").read()
                    for x in sorted(os.listdir(os.path.join(M7, "docs"))))
 missing_doc = []
-for nn in range(11, 23):
+for nn in range(11, 25):
     cand = [x for x in sorted(os.listdir(os.path.join(M7, "data"))) if x.startswith(f"{nn:02d}_") and x.endswith(".json")]
     if not cand:
         continue
@@ -413,7 +422,7 @@ for nn in range(11, 23):
     if f"{npv}/{ntv}" not in corpus and f"| {npv} |" not in corpus:
         missing_doc.append((nn, f"{npv}/{ntv}"))
 print(f"    缺文檔落點 = {missing_doc or 0}")
-ok("D2 scripts 11–22 全部 npass 有文檔落點", not missing_doc, missing_doc or 0, 0)
+ok("D2 scripts 11–24 全部 npass 有文檔落點", not missing_doc, missing_doc or 0, 0)
 
 # ══════════ C1 四件套 ＋ register state ══════════
 print("\nC1 四件套狀態行 ＋ register state")
@@ -473,50 +482,40 @@ ok("C2 水位覆蓋全部 close 後變更檔", not uncovered, len(uncovered), 0,
 OUT["C2"] = dict(close_ts="2026-10-26T12:59:45+08:00", changed_after_close=changed,
                  watermark_listed=sorted(wm_paths), uncovered=uncovered)
 
-# ══════════ C3 append-only（刪除行是否逐字重現） ══════════
-print("\nC3 append-only：歷史檔刪除行是否【逐字重現】（換行正規化可接受；內容消失不可）")
-gitdir = REPO if os.path.isdir(os.path.join(REPO, ".git")) else V11
-commits = subprocess.run(["git", "-C", gitdir, "log", "--format=%H", "-10", "--",
-                          "main_problems/m7_hadron_model_basis"], capture_output=True, text=True).stdout.split()
-HISTPREFIX = ("01_problem_record", "SESSION_START")
-rows, violations = [], []
-for c in commits:
-    out = subprocess.run(["git", "-C", gitdir, "show", "--format=", "--unified=0", c, "--",
-                          "main_problems/m7_hadron_model_basis"], capture_output=True, text=True).stdout
-    cur, dels, adds = None, [], []
-    def is_live(d):   # 水位屬 live field（skill §1）：重生可刪舊行
-        return bool(re.match(r"^\| \d+ \| `", d) or d.startswith("### §檔案閉合水位")
-                    or d.startswith("> live field") or d.startswith("> 判「未變」")
-                    or d.startswith("| # | 檔案 |") or d.startswith("|:-:|:-----"))
+# ══════════ C3 append-only（快照包含；git 全停用 2026-11-25） ══════════
+print("\nC3 append-only：與上次快照比對（歷史行須仍逐字存在；水位 live-field 豁免）")
+SNAP = os.path.join(M7, "data", "snapshots")
+os.makedirs(SNAP, exist_ok=True)
+tracked = [os.path.join(M7, f) for f in ("01_problem_record.md", "SESSION_START.md", "README.md", "final_result.md")]
+tracked += [os.path.join(M7, "docs", x) for x in sorted(os.listdir(os.path.join(M7, "docs"))) if x.endswith(".md")]
 
-    def flush():
-        if cur and dels:
-            live = [d for d in dels if is_live(d)]
-            lost = [d for d in dels if d.strip() and d not in adds and not is_live(d)]
-            rows.append(dict(commit=c[:7], file=os.path.basename(cur), n_del=len(dels),
-                             n_live=len(live), n_lost=len(lost)))
-            if lost:
-                violations.append(dict(commit=c[:7], file=os.path.basename(cur), lost=lost[:2]))
-    for ln in out.splitlines():
-        if ln.startswith("diff --git"):
-            flush()
-            cur = ln.split(" b/")[-1]
-            base = os.path.basename(cur)
-            if not (any(base.startswith(x) for x in HISTPREFIX) or "/docs/" in cur):
-                cur = None
-            dels, adds = [], []
-        elif cur is not None:
-            if ln.startswith("-") and not ln.startswith("---"):
-                dels.append(ln[1:])
-            elif ln.startswith("+") and not ln.startswith("+++"):
-                adds.append(ln[1:])
-    flush()
-for r in rows:
-    print(f"    {r['commit']} {r['file']:<34} 刪 {r['n_del']:>3} 行；其中水位 live-field {r['n_live']:>2}；未重現 {r['n_lost']}")
-print(f"    違規（內容消失）：{violations or '無'}")
-ok("C3 歷史檔零內容消失（append-only）", not violations, len(violations), 0,
-   "刪除行若逐字出現於新增 ⟹ 屬尾行換行正規化（cat >> 撞無 EOL），非改寫")
-OUT["C3"] = dict(rows=rows, violations=violations)
+
+def is_live(d):   # 水位屬 live field：重生可刪舊行
+    return bool(re.match(r"^\| \d+ \| `", d) or d.startswith("### §檔案閉合水位")
+                or d.startswith("> live field") or d.startswith("> 判「未變」")
+                or d.startswith("| # | 檔案 |") or d.startswith("|:-:|:-----"))
+
+
+rows, violations = [], []
+for p_ in tracked:
+    base = os.path.basename(p_)
+    snap = os.path.join(SNAP, base)
+    if not os.path.exists(snap):
+        rows.append(dict(file=base, n_prev=0, n_lost=0, note="首輪無基線"))
+        continue
+    prev = [l for l in open(snap, encoding="utf-8").read().splitlines() if l.strip()]
+    cur = open(p_, encoding="utf-8").read()
+    lost = [l for l in prev if l not in cur and not is_live(l)]
+    rows.append(dict(file=base, n_prev=len(prev), n_lost=len(lost)))
+    if lost:
+        violations.append(dict(file=base, lost=lost[:2]))
+import shutil
+for p_ in tracked:
+    shutil.copyfile(p_, os.path.join(SNAP, os.path.basename(p_)))
+print(f"    追蹤 {len(tracked)} 檔；有基線者 {sum(1 for r in rows if r['n_prev'])}；違規（內容消失）{len(violations)}")
+ok("C3 歷史檔零內容消失（append-only；快照制，git 停用）", not violations, len(violations), 0,
+   "首輪建立基線、次輪起生效；水位 live-field 豁免")
+OUT["C3"] = dict(rows=rows[:40], violations=violations, baseline_dir="data/snapshots/", git="disabled-by-order")
 
 # ══════════ 總判 ══════════
 print("\n" + "=" * 116)

@@ -269,7 +269,7 @@
    "note": ""
   },
   {
-   "item": "D2 scripts 11–22 全部 npass 有文檔落點",
+   "item": "D2 scripts 11–24 全部 npass 有文檔落點",
    "pass_": true,
    "got": "0",
    "want": "0",
@@ -297,11 +297,11 @@
    "note": "水位屬 live field，由 scripts/10 重生；本檢查只核覆蓋性"
   },
   {
-   "item": "C3 歷史檔零內容消失（append-only）",
+   "item": "C3 歷史檔零內容消失（append-only；快照制，git 停用）",
    "pass_": true,
    "got": "0",
    "want": "0",
-   "note": "刪除行若逐字出現於新增 ⟹ 屬尾行換行正規化（cat >> 撞無 EOL），非改寫"
+   "note": "首輪建立基線、次輪起生效；水位 live-field 豁免"
   }
  ],
  "findings": [],
@@ -335,6 +335,9 @@
    "docs/31_m2_identity_propagation.md",
    "docs/32_unresolved_inventory.md",
    "docs/33_label_bridge_nogo.md",
+   "docs/34_number_provenance.md",
+   "docs/35_residual2_and_completeness.md",
+   "docs/36_stage_closeout.md",
    "scripts/03_grep_evidence.py",
    "scripts/04_doc_consistency.py",
    "scripts/05_additivity_scope.py",
@@ -355,6 +358,10 @@
    "scripts/20_m15_gate_check.py",
    "scripts/21_m2_reading_verify.py",
    "scripts/22_label_bridge_nogo.py",
+   "scripts/23_number_provenance.py",
+   "scripts/24_residual2_and_completeness.py",
+   "scripts/25_m2_structure_verify.py",
+   "scripts/25b_probe_subset_sum.py",
    "scripts/run_chain.sh",
    "data/01_reproduction_gate.json",
    "data/02_r5_mode_content_nogo.json",
@@ -379,6 +386,9 @@
    "data/21_m2_reading_verify.json",
    "data/22_label_bridge_nogo.json",
    "data/30_broken_ref_register.json",
+   "data/34_number_provenance.json",
+   "data/35_residual2_and_completeness.json",
+   "data/36_m2_structure_verify.json",
    "data/handoff_withdrawals.json",
    "data/run_01_reproduction_gate.log",
    "data/run_02_r5_mode_content_nogo.log",
@@ -404,6 +414,9 @@
    "data/run_20_m15_gate_check.log",
    "data/run_21_m2_reading_verify.log",
    "data/run_22_label_bridge_nogo.log",
+   "data/run_23_number_provenance.log",
+   "data/run_24_residual2_and_completeness.log",
+   "data/run_25_m2_structure_verify.log",
    "data/watermark.json",
    "01_problem_record.md",
    "SESSION_START.md",
@@ -438,6 +451,9 @@
    "data/21_m2_reading_verify.json",
    "data/22_label_bridge_nogo.json",
    "data/30_broken_ref_register.json",
+   "data/34_number_provenance.json",
+   "data/35_residual2_and_completeness.json",
+   "data/36_m2_structure_verify.json",
    "data/handoff_withdrawals.json",
    "data/run_01_reproduction_gate.log",
    "data/run_02_r5_mode_content_nogo.log",
@@ -463,6 +479,9 @@
    "data/run_20_m15_gate_check.log",
    "data/run_21_m2_reading_verify.log",
    "data/run_22_label_bridge_nogo.log",
+   "data/run_23_number_provenance.log",
+   "data/run_24_residual2_and_completeness.log",
+   "data/run_25_m2_structure_verify.log",
    "data/watermark.json",
    "docs/10_reproduction_gate.md",
    "docs/11_definition_freeze.md",
@@ -488,6 +507,9 @@
    "docs/31_m2_identity_propagation.md",
    "docs/32_unresolved_inventory.md",
    "docs/33_label_bridge_nogo.md",
+   "docs/34_number_provenance.md",
+   "docs/35_residual2_and_completeness.md",
+   "docs/36_stage_closeout.md",
    "final_result.md",
    "scripts/01_reproduction_gate.py",
    "scripts/02_r5_mode_content_nogo.py",
@@ -512,6 +534,10 @@
    "scripts/20_m15_gate_check.py",
    "scripts/21_m2_reading_verify.py",
    "scripts/22_label_bridge_nogo.py",
+   "scripts/23_number_provenance.py",
+   "scripts/24_residual2_and_completeness.py",
+   "scripts/25_m2_structure_verify.py",
+   "scripts/25b_probe_subset_sum.py",
    "scripts/run_chain.sh"
   ],
   "uncovered": []
@@ -519,91 +545,164 @@
  "C3": {
   "rows": [
    {
-    "commit": "2c480b2",
     "file": "01_problem_record.md",
-    "n_del": 74,
-    "n_live": 74,
+    "n_prev": 664,
     "n_lost": 0
    },
    {
-    "commit": "2c480b2",
     "file": "SESSION_START.md",
-    "n_del": 1,
-    "n_live": 0,
+    "n_prev": 96,
     "n_lost": 0
    },
    {
-    "commit": "264c590",
-    "file": "01_problem_record.md",
-    "n_del": 69,
-    "n_live": 69,
+    "file": "README.md",
+    "n_prev": 117,
     "n_lost": 0
    },
    {
-    "commit": "96175d2",
-    "file": "01_problem_record.md",
-    "n_del": 66,
-    "n_live": 66,
+    "file": "final_result.md",
+    "n_prev": 108,
     "n_lost": 0
    },
    {
-    "commit": "8468525",
-    "file": "01_problem_record.md",
-    "n_del": 63,
-    "n_live": 63,
+    "file": "10_reproduction_gate.md",
+    "n_prev": 66,
     "n_lost": 0
    },
    {
-    "commit": "20e5dfb",
-    "file": "01_problem_record.md",
-    "n_del": 62,
-    "n_live": 62,
+    "file": "11_definition_freeze.md",
+    "n_prev": 92,
     "n_lost": 0
    },
    {
-    "commit": "1059e75",
-    "file": "01_problem_record.md",
-    "n_del": 58,
-    "n_live": 58,
+    "file": "12_r5_verdict.md",
+    "n_prev": 98,
     "n_lost": 0
    },
    {
-    "commit": "1059e75",
+    "file": "13_file_deletion_audit.md",
+    "n_prev": 44,
+    "n_lost": 0
+   },
+   {
+    "file": "14_rerun_verification.md",
+    "n_prev": 66,
+    "n_lost": 0
+   },
+   {
+    "file": "15_additivity_scope_verdict.md",
+    "n_prev": 128,
+    "n_lost": 0
+   },
+   {
+    "file": "16_gap_closure.md",
+    "n_prev": 94,
+    "n_lost": 0
+   },
+   {
+    "file": "17_audit_full_chain.md",
+    "n_prev": 114,
+    "n_lost": 0
+   },
+   {
+    "file": "18_m4_intake_receipt.md",
+    "n_prev": 61,
+    "n_lost": 0
+   },
+   {
+    "file": "19_o120_import.md",
+    "n_prev": 82,
+    "n_lost": 0
+   },
+   {
+    "file": "20_o209_assignment.md",
+    "n_prev": 91,
+    "n_lost": 0
+   },
+   {
+    "file": "21_incoming_triage.md",
+    "n_prev": 44,
+    "n_lost": 0
+   },
+   {
     "file": "22_external_recompute.md",
-    "n_del": 1,
-    "n_live": 0,
+    "n_prev": 85,
     "n_lost": 0
    },
    {
-    "commit": "2a57c5a",
-    "file": "01_problem_record.md",
-    "n_del": 56,
-    "n_live": 56,
+    "file": "23_m4_intake_recheck.md",
+    "n_prev": 67,
     "n_lost": 0
    },
    {
-    "commit": "0aad4b4",
-    "file": "01_problem_record.md",
-    "n_del": 53,
-    "n_live": 53,
+    "file": "24_session_handoff.md",
+    "n_prev": 48,
     "n_lost": 0
    },
    {
-    "commit": "1ed8eb8",
-    "file": "01_problem_record.md",
-    "n_del": 50,
-    "n_live": 50,
+    "file": "25_m2_m10_replies.md",
+    "n_prev": 66,
     "n_lost": 0
    },
    {
-    "commit": "63cbdab",
-    "file": "01_problem_record.md",
-    "n_del": 51,
-    "n_live": 51,
+    "file": "26_reverse_push_ban.md",
+    "n_prev": 44,
+    "n_lost": 0
+   },
+   {
+    "file": "27_m5_operator_slot.md",
+    "n_prev": 58,
+    "n_lost": 0
+   },
+   {
+    "file": "28_flavour_blind_theorem.md",
+    "n_prev": 58,
+    "n_lost": 0
+   },
+   {
+    "file": "29_m15_gate_scope.md",
+    "n_prev": 57,
+    "n_lost": 0
+   },
+   {
+    "file": "30_broken_ref_register.md",
+    "n_prev": 20,
+    "n_lost": 0
+   },
+   {
+    "file": "31_m2_identity_propagation.md",
+    "n_prev": 75,
+    "n_lost": 0
+   },
+   {
+    "file": "32_unresolved_inventory.md",
+    "n_prev": 66,
+    "n_lost": 0
+   },
+   {
+    "file": "33_label_bridge_nogo.md",
+    "n_prev": 50,
+    "n_lost": 0
+   },
+   {
+    "file": "34_number_provenance.md",
+    "n_prev": 34,
+    "n_lost": 0
+   },
+   {
+    "file": "35_residual2_and_completeness.md",
+    "n_prev": 43,
+    "n_lost": 0
+   },
+   {
+    "file": "36_stage_closeout.md",
+    "n_prev": 87,
     "n_lost": 0
    }
   ],
-  "violations": []
+  "violations": [],
+  "baseline_dir": "data/snapshots/",
+  "git": "disabled-by-order"
  },
  "metrics": {
   "b_hat": 0.6753303504664904,

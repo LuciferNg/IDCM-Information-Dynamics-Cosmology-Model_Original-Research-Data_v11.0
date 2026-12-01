@@ -94,5 +94,34 @@ source:  調律者2026-10-26「開新m6，在其他session推」（M6 已佔 ⟹
 | M2 字面讀法傳播 | ✅ `λ≠0` 全族**結構性**排除（`dev=0` 族數 = 0） | `docs/31`、`21` |
 
 **依據層級**：`docs/15` §十一 ⟹ §十二 **部分回正**至「交換律結構級」。
-**審計**：`07` 43/43（B 層獨立重算 B1–B17、D1/D2 斷鏈閘）、`04` 文檔↔輸出 220+/220、`08` 4/4（含反向推送閘 C4）。
+**審計**：`07` 40/40（B 層獨立重算 B1–B17、D1/D2 斷鏈閘）、`04` 文檔↔輸出 220+/220、`08` 4/4（含反向推送閘 C4）。
 **開放問題總表**：`docs/32_unresolved_inventory.md`。
+
+---
+
+## ▶ 水位更正（append-only，2026-11-25）
+
+上文「▶ 最新狀態」之審計行記 `07` 40/40；同輪後補 **B18**（`scripts/22`）＋ D2 擴至 `scripts 22` ⟹ 實為 **43/43**（findings 0）。`04` 文檔↔輸出 **234/234**、`08` 4/4（含 C4 反向推送閘）。原文保留，以本節為生效值。
+
+---
+
+## ▶ 水位與檔案（append-only，2026-11-25；四件套同一 block）
+
+- **腳本 23 支**：`01_reproduction_gate`、`02_r5_mode_content_nogo`、`02b_r5_mode_content_nogo`、`03_grep_evidence`、`04_doc_consistency`、`05_additivity_scope`、`06_gap_closure`、`07_audit_full_chain`、`08_handoff_matrix`、`09_m4_receipt`、`10_watermark`、`11_o120_import_verify`、`12_o209_assignment`、`13_ud_verdict`、`14_external_recompute`、`15_m4_intake_recheck`、`16_m2_adjudication_verify`、`17_sigma_budget`、`18_m5_operator_slot`、`19_flavour_blind_theorem`、`20_m15_gate_check`、`21_m2_reading_verify`、`22_label_bridge_nogo`、`23_number_provenance`（計 24 名，含 `02b`）。
+- **文檔 25 份**：`docs/10`–`docs/34`（連續編號）。
+- **閘門**：`07` **43/43 PASS**（findings 0；C3 已改快照制，git 停用）｜`04` **234/234**｜`08` **4/4**（incoming 17/17 已回應、反向推送 0 未撤回）｜`23` **3/3**（全 corpus 零孤兒）。
+- **register**：`M7` 無 `BLOCK-DRIFT`；本輪回執 M10（R23 數字更正）、M15（A6 回執）。
+- **未執行 git**：依 2026-11-25 用戶明令（並行 session 共用 repo），本輪**零 git 命令**（含唯讀），全部改動已落碟待用戶統一 commit。
+
+---
+
+## ▶ 水位與檔案（append-only，2026-12-01；四件套同一 block）
+
+- **腳本 25 支**：`01`–`24`（含 `02b`）；**文檔 26 份**：`docs/10`–`docs/35`（連續），全部列 `README`。
+- **閘門**：`07` **43/43 PASS**（findings 0；C3 快照制、零 git）｜`04` **240/240**｜`08` **4/4**（incoming 19/19 已回應、反向推送 0 未撤回）｜`23` **3/3**（全 corpus 零孤兒）。
+- **域內判詞**：全部清零 —— `⟨O⟩ = w₁−w₄` 死（`docs/12`）｜`Δ0 ≡ 0` 味盲（`docs/28`）｜標籤橋 no-go（`docs/33`）｜FH 參數不存在（`docs/35`）｜`𝒜` 完備（`docs/35`）。
+- **域外**：`M₀` 標度（O38／O170）、屏障能（M5）、世代計數（M15）—— 只 register 發還。
+- **本輪 handoff**：回執 M2／M11；範圍更新 M12（`docs/15 §十一` 措辭、橋由「缺」升「no-go」、FH 顯式化）。
+- **零 git**：依 2026-12-01 用戶明令（並行 session 共用 repo），本輪無任何 git 命令；全部改動已落碟待統一 commit。
+
+**▶ 階段性 closeout（append-only，2026-12-01）**：verdict = **`partial`**（域內清零、域外三項待外部）。四數：`07` 43/43｜`04` 240/240｜`08` 4/4（incoming 19/19）｜`23` 3/3。重開觸發器 5 條見 `docs/36` §六（`M₀` 裁定／M5 `⟨1 除 r⟩`／`𝒜` 新生成元／M15 世代身份／`03`、`05` 去 git）。

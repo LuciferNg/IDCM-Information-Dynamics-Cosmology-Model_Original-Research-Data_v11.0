@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# ⚠️ 禁忌（2026-12-01）：`03_grep_evidence` 與 `05_additivity_scope` 內含 `git ls-tree`（語料身份）。
+#   在「禁止執行任何 git 命令」期間，**不得整條 run_chain 跑**；只可跑其餘腳本（見 docs/34 §五、docs/32 §七 R1）。
 # M7 推導鏈 driver（idcm-audit-verify §3.1 ⑥）
 # 用法：scripts/run_chain.sh          # dry-run（預設，只印命令）
 #       scripts/run_chain.sh --run    # 真跑，逐 script 覆寫 data/run_<name>.log
@@ -28,6 +30,8 @@ CHAIN=(
   20_m15_gate_check    # M15 回核（15/15）
   21_m2_reading_verify # M2 字面讀法（6/6）
   22_label_bridge_nogo  # 標籤橋 no-go（7/7）
+  23_number_provenance  # 數字溯源閘（3/3）
+  24_residual2_and_completeness # 殘留 #2 ＋ 𝒜 完整性（7/7）
   07_audit_full_chain
   04_doc_consistency   # 必須最後：核對全部 producer 之 data/*.json
 )

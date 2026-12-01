@@ -126,3 +126,28 @@ T2 否證不變（定義層 K7 ＋ 價夸克 `χ²=18.22`、`p=3.96e−4`）。
 **結論一句**：M7 之基底對「味分裂」**結構上恆零**（已由外部數據否證其足性），故 `X = m_d − m_u`、`A_eff` 等味分裂量一律**外部輸入**；本 M 對味物理之貢獻限於**判死與定位**，非供值。
 
 **開放問題**：`docs/32_unresolved_inventory.md`。
+
+---
+
+## ▶ 水位與檔案（append-only，2026-11-25；四件套同一 block）
+
+- **腳本 23 支**：`01_reproduction_gate`、`02_r5_mode_content_nogo`、`02b_r5_mode_content_nogo`、`03_grep_evidence`、`04_doc_consistency`、`05_additivity_scope`、`06_gap_closure`、`07_audit_full_chain`、`08_handoff_matrix`、`09_m4_receipt`、`10_watermark`、`11_o120_import_verify`、`12_o209_assignment`、`13_ud_verdict`、`14_external_recompute`、`15_m4_intake_recheck`、`16_m2_adjudication_verify`、`17_sigma_budget`、`18_m5_operator_slot`、`19_flavour_blind_theorem`、`20_m15_gate_check`、`21_m2_reading_verify`、`22_label_bridge_nogo`、`23_number_provenance`（計 24 名，含 `02b`）。
+- **文檔 25 份**：`docs/10`–`docs/34`（連續編號）。
+- **閘門**：`07` **43/43 PASS**（findings 0；C3 已改快照制，git 停用）｜`04` **234/234**｜`08` **4/4**（incoming 17/17 已回應、反向推送 0 未撤回）｜`23` **3/3**（全 corpus 零孤兒）。
+- **register**：`M7` 無 `BLOCK-DRIFT`；本輪回執 M10（R23 數字更正）、M15（A6 回執）。
+- **未執行 git**：依 2026-11-25 用戶明令（並行 session 共用 repo），本輪**零 git 命令**（含唯讀），全部改動已落碟待用戶統一 commit。
+
+**▶ 殘留清零（append-only，2026-12-01）**：`docs/32` §一 #2（連續夸克質量參數）之**域內部分判死** —— `𝒜` 生成元不含 `m_q` ⟹ `∂M/∂m_q ≡ 0`，態空間 `2^44` 有限 ⟹ FH 之 `⟨O⟩` 非 `𝒜` 內在構念；餘下純屬 `M₀` 標度（O38／O170）。另答 M14 `N5`：`𝒜` 在「已註冊庫存 ＋ M6 `dof=1` ＋ body order ≤2」下**完備**（第三類只可新註冊）。詳 `docs/35`、`scripts/24`（7/7）。⟹ 本 M **域內已無未推項**。
+
+---
+
+## ▶ 水位與檔案（append-only，2026-12-01；四件套同一 block）
+
+- **腳本 25 支**：`01`–`24`（含 `02b`）；**文檔 26 份**：`docs/10`–`docs/35`（連續），全部列 `README`。
+- **閘門**：`07` **43/43 PASS**（findings 0；C3 快照制、零 git）｜`04` **240/240**｜`08` **4/4**（incoming 19/19 已回應、反向推送 0 未撤回）｜`23` **3/3**（全 corpus 零孤兒）。
+- **域內判詞**：全部清零 —— `⟨O⟩ = w₁−w₄` 死（`docs/12`）｜`Δ0 ≡ 0` 味盲（`docs/28`）｜標籤橋 no-go（`docs/33`）｜FH 參數不存在（`docs/35`）｜`𝒜` 完備（`docs/35`）。
+- **域外**：`M₀` 標度（O38／O170）、屏障能（M5）、世代計數（M15）—— 只 register 發還。
+- **本輪 handoff**：回執 M2／M11；範圍更新 M12（`docs/15 §十一` 措辭、橋由「缺」升「no-go」、FH 顯式化）。
+- **零 git**：依 2026-12-01 用戶明令（並行 session 共用 repo），本輪無任何 git 命令；全部改動已落碟待統一 commit。
+
+**▶ 階段性 closeout（append-only，2026-12-01）**：verdict = **`partial`**（域內清零、域外三項待外部）。四數：`07` 43/43｜`04` 240/240｜`08` 4/4（incoming 19/19）｜`23` 3/3。重開觸發器 5 條見 `docs/36` §六（`M₀` 裁定／M5 `⟨1 除 r⟩`／`𝒜` 新生成元／M15 世代身份／`03`、`05` 去 git）。

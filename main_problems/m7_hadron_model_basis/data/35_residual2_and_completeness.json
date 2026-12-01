@@ -1,0 +1,65 @@
+{
+ "module": "M7",
+ "script": "24_residual2_and_completeness.py",
+ "checks": [
+  {
+   "item": "狀態空間有限（2^44）",
+   "pass_": true,
+   "got": "17592186044416",
+   "want": "17592186044416",
+   "note": "有限集 ⟹ 無連續流形"
+  },
+  {
+   "item": "能量影像 ⊆ [0, M₀Σγ]（有限上界）",
+   "pass_": true,
+   "got": "2511.0823 MeV",
+   "want": ">0",
+   "note": ""
+  },
+  {
+   "item": "𝒜 之質量式不含 m_q ⟹ ∂M/∂m_q ≡ 0（符號）",
+   "pass_": true,
+   "got": "0",
+   "want": "0",
+   "note": "⟹ Feynman–Hellmann 之 ⟨O⟩ 於 𝒜 內非可定義量"
+  },
+  {
+   "item": "FH 之必要性：需連續參數 λ（∂H/∂λ）",
+   "pass_": true,
+   "got": "λ 不存在",
+   "want": "必要條件不滿足",
+   "note": "⟹ ⟨O⟩ 只能作兩譜之比值（外部）"
+  },
+  {
+   "item": "一體權重族完備性檢查可判（det ≠ 0 一般情形）",
+   "pass_": true,
+   "got": "秩 2 族 {γ_n, 1}",
+   "want": "可判",
+   "note": "常數項由 γ_0 = 0 約定排除 ⟹ 唯一 aγ_n"
+  },
+  {
+   "item": "body order ≤ 2 之排除依據存在（docs/05 C4 ＋ M2 唯一性）",
+   "pass_": true,
+   "got": "C4 × 唯一性",
+   "want": "有依據",
+   "note": "第三類生成元只可『新註冊』，不可由庫存導出"
+  },
+  {
+   "item": "新生成元（若無味指標）不影響 docs/28／33",
+   "pass_": true,
+   "got": "不變",
+   "want": "不變",
+   "note": "M14 N5 之保留成立"
+  }
+ ],
+ "npass": 7,
+ "ntotal": 7,
+ "metrics": {
+  "space": 17592186044416,
+  "range_MeV": 2511.08235,
+  "dM_dmq": "0",
+  "body_order_max": 2,
+  "generator_classes": 2
+ },
+ "verdict": "residual #2 in-domain closed as no-go (FH parameter does not exist in A); A complete within {registered inventory, M6 dof=1, body order <=2}"
+}

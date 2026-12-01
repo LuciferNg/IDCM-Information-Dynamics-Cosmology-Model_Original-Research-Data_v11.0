@@ -1,0 +1,62 @@
+{
+ "module": "M7",
+ "script": "23_number_provenance.py",
+ "checks": [
+  {
+   "item": "池非空（≥500 字串）",
+   "pass_": true,
+   "got": "770",
+   "want": ">=500",
+   "note": ""
+  },
+  {
+   "item": "全 corpus 數值可溯源（嚴格子串 ∨ 半-ulp ∨ 登記檔）",
+   "pass_": true,
+   "got": "0",
+   "want": "0",
+   "note": ""
+  },
+  {
+   "item": "登記檔每條皆有來源說明",
+   "pass_": true,
+   "got": "0",
+   "want": "0",
+   "note": ""
+  }
+ ],
+ "npass": 3,
+ "ntotal": 3,
+ "metrics": {
+  "pool_str": 770,
+  "pool_f": 1967,
+  "orphans": 0,
+  "hex_artifacts": 7
+ },
+ "registries": {
+  "literature": [
+   "134.9768",
+   "139.57039",
+   "1306.2287",
+   "1807.05556",
+   "2411.04268"
+  ],
+  "retired": [],
+  "cross_record": [
+   "2.1498",
+   "2.559508099",
+   "2.4987",
+   "3.16e7",
+   "4e11",
+   "229.9426",
+   "360.2429"
+  ],
+  "derived": [
+   "0.0634",
+   "0.43692",
+   "-18.350342",
+   "1.0196",
+   "9e3368"
+  ]
+ },
+ "orphan_detail": {}
+}

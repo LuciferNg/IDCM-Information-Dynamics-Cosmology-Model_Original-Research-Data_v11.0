@@ -1,6 +1,6 @@
 {
- "npass": 234,
- "ntotal": 234,
+ "npass": 249,
+ "ntotal": 249,
  "nfail": 0,
  "corrected": 4,
  "verdict": "PASS",
@@ -1422,6 +1422,96 @@
    "doc": "33_label_bridge_nogo.md",
    "status": "✅",
    "detail": "doc=74.0273 art=74.027324041 |Δ|=2.40e-05 ≤ 5.0e-05"
+  },
+  {
+   "name": "§35 npass",
+   "doc": "35_residual2_and_completeness.md",
+   "status": "✅",
+   "detail": "doc=7 art=7（整數須全等）"
+  },
+  {
+   "name": "§35 ntotal",
+   "doc": "35_residual2_and_completeness.md",
+   "status": "✅",
+   "detail": "doc=7 art=7（整數須全等）"
+  },
+  {
+   "name": "§35 space",
+   "doc": "35_residual2_and_completeness.md",
+   "status": "✅",
+   "detail": "doc=17592186044416 art=1.75922e+13（整數須全等）"
+  },
+  {
+   "name": "§35 range",
+   "doc": "35_residual2_and_completeness.md",
+   "status": "✅",
+   "detail": "doc=2511.08235 art=2511.08235 |Δ|=0.00e+00 ≤ 5.0e-06"
+  },
+  {
+   "name": "§35 classes",
+   "doc": "35_residual2_and_completeness.md",
+   "status": "✅",
+   "detail": "doc=2 art=2（整數須全等）"
+  },
+  {
+   "name": "§35 body",
+   "doc": "35_residual2_and_completeness.md",
+   "status": "✅",
+   "detail": "doc=2 art=2（整數須全等）"
+  },
+  {
+   "name": "§31 lb",
+   "doc": "31_m2_identity_propagation.md",
+   "status": "✅",
+   "detail": "doc=585.609204833 art=585.609204833 |Δ|=3.33e-10 ≤ 5.0e-10"
+  },
+  {
+   "name": "§31 c090",
+   "doc": "31_m2_identity_propagation.md",
+   "status": "✅",
+   "detail": "doc=1889 art=1889（整數須全等）"
+  },
+  {
+   "name": "§31 delta",
+   "doc": "31_m2_identity_propagation.md",
+   "status": "✅",
+   "detail": "doc=0 art=0（整數須全等）"
+  },
+  {
+   "name": "§36 audit npass",
+   "doc": "36_stage_closeout.md",
+   "status": "✅",
+   "detail": "doc=43 art=43（整數須全等）"
+  },
+  {
+   "name": "§36 audit ntotal",
+   "doc": "36_stage_closeout.md",
+   "status": "✅",
+   "detail": "doc=43 art=43（整數須全等）"
+  },
+  {
+   "name": "§36 handoff npass",
+   "doc": "36_stage_closeout.md",
+   "status": "✅",
+   "detail": "doc=4 art=4（整數須全等）"
+  },
+  {
+   "name": "§36 handoff ntotal",
+   "doc": "36_stage_closeout.md",
+   "status": "✅",
+   "detail": "doc=4 art=4（整數須全等）"
+  },
+  {
+   "name": "§36 prov npass",
+   "doc": "36_stage_closeout.md",
+   "status": "✅",
+   "detail": "doc=3 art=3（整數須全等）"
+  },
+  {
+   "name": "§36 prov ntotal",
+   "doc": "36_stage_closeout.md",
+   "status": "✅",
+   "detail": "doc=3 art=3（整數須全等）"
   },
   {
    "name": "v1 vs v2 K1 max_dev",

@@ -48,6 +48,9 @@ J19 = load("19_flavour_blind_theorem.json")
 J20 = load("20_m15_gate_check.json")
 J21 = load("21_m2_reading_verify.json")
 J22 = load("22_label_bridge_nogo.json")
+J24 = load("35_residual2_and_completeness.json")
+J25 = load("36_m2_structure_verify.json")
+J23 = load("34_number_provenance.json")
 JWD = json.load(open(os.path.join(M7, "data", "handoff_withdrawals.json"), encoding="utf-8"))
 CH = J01["checks"]
 NUM = re.compile(r"[−-]?\+?\d+(?:\.\d+)?(?:[eE][−-]?\d+)?")
@@ -310,8 +313,8 @@ claim("§16 σ_Σ", "16_gap_closure.md", abs(J06["G1"]["per_channel_z"][1]), "| 
 claim("§16 σ_Ξ", "16_gap_closure.md", abs(J06["G1"]["per_channel_z"][2]), "| `σ_Ξ` |", cell=2, kth=0)
 
 # ══════════ docs/17（全鏈審計） ══════════
-claim("§17 npass", "17_audit_full_chain.md", J07["npass"], "| 審計 v2 npass |", cell=2, kth=0, integer=True)
-claim("§17 ntotal", "17_audit_full_chain.md", J07["ntotal"], "| 審計 v2 ntotal |", cell=2, kth=0, integer=True)
+claim("§17 npass", "17_audit_full_chain.md", J07["npass"], "| 審計 v3 npass |", cell=2, kth=0, integer=True)
+claim("§17 ntotal", "17_audit_full_chain.md", J07["ntotal"], "| 審計 v3 ntotal |", cell=2, kth=0, integer=True)
 claim("§17 b̂", "17_audit_full_chain.md", J07["metrics"]["b_hat"], "| 審計 b̂ |", cell=2, kth=0)
 claim("§17 σ_b", "17_audit_full_chain.md", J07["metrics"]["sig_b"], "| 審計 σ_b |", cell=2, kth=0)
 claim("§17 χ²", "17_audit_full_chain.md", J07["metrics"]["chi2"], "| 審計 χ² |", cell=2, kth=0)
@@ -472,6 +475,29 @@ claim("§33 orbit", "33_label_bridge_nogo.md", M22["orbit_size"], "| S₃ 軌道
 claim("§33 bits", "33_label_bridge_nogo.md", M22["bits_required"], "| 信息成本（bit） |", cell=2, kth=0)
 claim("§33 dmin", "33_label_bridge_nogo.md", M22["delta_min"], "| Δ 最小 |", cell=2, kth=0)
 claim("§33 dmax", "33_label_bridge_nogo.md", M22["delta_max"], "| Δ 最大 |", cell=2, kth=0)
+
+# ══════════ docs/35（殘留 #2 ＋ 𝒜 完整性） ══════════
+M24 = J24["metrics"]
+claim("§35 npass", "35_residual2_and_completeness.md", J24["npass"], "| npass |", cell=2, kth=0, integer=True)
+claim("§35 ntotal", "35_residual2_and_completeness.md", J24["ntotal"], "| ntotal |", cell=2, kth=0, integer=True)
+claim("§35 space", "35_residual2_and_completeness.md", M24["space"], "| 態空間（唯一） |", cell=2, kth=0, integer=True)
+claim("§35 range", "35_residual2_and_completeness.md", M24["range_MeV"], "| 能量範圍（MeV） |", cell=2, kth=0)
+claim("§35 classes", "35_residual2_and_completeness.md", M24["generator_classes"], "| 生成元類（唯一） |", cell=2, kth=0, integer=True)
+claim("§35 body", "35_residual2_and_completeness.md", M24["body_order_max"], "| body order 上限 |", cell=2, kth=0, integer=True)
+
+# ══════════ docs/31 更正節（違反量下界） ══════════
+M25 = J25["metrics"]
+claim("§31 lb", "31_m2_identity_propagation.md", M25["lower_bound_MeV"], "| 違反量下界（MeV） |", cell=2, kth=0)
+claim("§31 c090", "31_m2_identity_propagation.md", int(round(M25["c0_times_90"])), "| c₀ 乘 90 |", cell=2, kth=0, integer=True)
+claim("§31 delta", "31_m2_identity_propagation.md", int(round(M25["delta_min_numeric"])), "| 最近 45 之 δ_min |", cell=2, kth=0, integer=True)
+
+# ══════════ docs/36（階段性 closeout 四數） ══════════
+claim("§36 audit npass", "36_stage_closeout.md", J07["npass"], "| audit npass |", cell=2, kth=0, integer=True)
+claim("§36 audit ntotal", "36_stage_closeout.md", J07["ntotal"], "| audit ntotal |", cell=2, kth=0, integer=True)
+claim("§36 handoff npass", "36_stage_closeout.md", J08["npass"], "| handoff npass |", cell=2, kth=0, integer=True)
+claim("§36 handoff ntotal", "36_stage_closeout.md", J08["ntotal"], "| handoff ntotal |", cell=2, kth=0, integer=True)
+claim("§36 prov npass", "36_stage_closeout.md", J23["npass"], "| prov npass |", cell=2, kth=0, integer=True)
+claim("§36 prov ntotal", "36_stage_closeout.md", J23["ntotal"], "| prov ntotal |", cell=2, kth=0, integer=True)
 
 RES.append(dict(name="v1 vs v2 K1 max_dev", doc="—",
                 status="✅" if abs(Jv1["K1"]["max_dev"] - J02["K1"]["max_dev"]) < 1e-18 else "🔴 MISMATCH",

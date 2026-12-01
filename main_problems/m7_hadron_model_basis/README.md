@@ -21,6 +21,9 @@
 | `docs/12_r5_verdict.md` | R5 判死閘（K1–K8）＋ 4 項結構結果 ＋ 審計項 | 🔴 |
 | `docs/13_file_deletion_audit.md` | 13:33 刪除事件審計：21 檔零缺失、6 檔離碟（全屬並行 session、全未 commit、6/6 副本在 scratch） | ✅ |
 | `docs/14_rerun_verification.md` | 全 4 腳本重跑（JSON byte-identical）＋ 文檔數字 **88/88 PASS**；發現 3 個記錄層錯（已 append-only 更正） | ✅ |
+| `docs/36_stage_closeout.md` | **階段性 closeout**（`partial`）：四數、域內清零、域外三項、重開觸發器 | ✅ |
+| `docs/35_residual2_and_completeness.md` | 殘留 #2 域內判死（`∂M/∂m_q ≡ 0`）＋ `𝒜` 完整性（答 M14 `N5`） | ✅ |
+| `docs/34_number_provenance.md` | 數字溯源閘（3/3）：嚴格子串／半-ulp／四類登記檔；零孤兒 | ✅ |
 | `docs/33_label_bridge_nogo.md` | 標籤→譜量橋 **零參數 no-go**（7/7）：路線窮舉 (a) 2.585 bit／(b) 新常數；`docs/32` #1 收口 | 🔴 |
 | `docs/31_m2_identity_propagation.md` | M2 字面讀法傳播（6/6）：`λ≠0` 全族結構性排除；兩處 append 更新 | ✅ |
 | `docs/32_unresolved_inventory.md` | 未推完開放問題總表（8 項：2 活口 ＋ 6 外部） | 🟡 |
@@ -45,6 +48,10 @@
 | `scripts/02b_r5_mode_content_nogo.py` | 整數定理、χ²、非可加性、跨 M 核（v1 封存 `deprecated/`） | ✅ |
 | `scripts/03_grep_evidence.py` | 概念詞證據 ＋ 凍結 hash | ✅ |
 | `scripts/04_doc_consistency.py` | 文檔↔輸出檢查器（**111** 條 claim；ulp 由文檔精度推，零可調容差） | ✅ |
+| `scripts/25_m2_structure_verify.py` | 違反量精確下界 ＋ M2 2^44 主張重算（8/8） | ✅ |
+| `scripts/25b_probe_subset_sum.py` | 探針：最近 45 之子集和（dps60，輔助） | ✅ |
+| `scripts/24_residual2_and_completeness.py` | 殘留 #2 ＋ `𝒜` 完整性（7/7） | ✅ |
+| `scripts/23_number_provenance.py` | 數字溯源閘（3/3）：docs↔data 全 corpus；hex 誤配剔除 | ✅ |
 | `scripts/22_label_bridge_nogo.py` | 標籤→譜量橋 no-go（7/7）：S₃ 軌道 6、log₂6 bit、係數反解 | 🔴 |
 | `scripts/21_m2_reading_verify.py` | M2 互換律字面讀法（6/6）：閉式路線 ＋ 結構性排除定理 | ✅ |
 | `scripts/20_m15_gate_check.py` | M15 回核（15/15）：γ_max/Σγ_odd/41/60/Ω 比 ＋ 946 身份 ＋ A6 範圍 | ✅ |
@@ -113,3 +120,28 @@ handoff ×3：→ **M2**（加性泛函適用範圍）· → **M5**（weight 約
 
 **開放問題清單**：`docs/32_unresolved_inventory.md`（8 項，含 3 項外部依賴）。
 **閘門**：`07` 43/43、`04` 227/227、`08` 4/4。
+
+---
+
+## ▶ 水位與檔案（append-only，2026-11-25；四件套同一 block）
+
+- **腳本 23 支**：`01_reproduction_gate`、`02_r5_mode_content_nogo`、`02b_r5_mode_content_nogo`、`03_grep_evidence`、`04_doc_consistency`、`05_additivity_scope`、`06_gap_closure`、`07_audit_full_chain`、`08_handoff_matrix`、`09_m4_receipt`、`10_watermark`、`11_o120_import_verify`、`12_o209_assignment`、`13_ud_verdict`、`14_external_recompute`、`15_m4_intake_recheck`、`16_m2_adjudication_verify`、`17_sigma_budget`、`18_m5_operator_slot`、`19_flavour_blind_theorem`、`20_m15_gate_check`、`21_m2_reading_verify`、`22_label_bridge_nogo`、`23_number_provenance`（計 24 名，含 `02b`）。
+- **文檔 25 份**：`docs/10`–`docs/34`（連續編號）。
+- **閘門**：`07` **43/43 PASS**（findings 0；C3 已改快照制，git 停用）｜`04` **234/234**｜`08` **4/4**（incoming 17/17 已回應、反向推送 0 未撤回）｜`23` **3/3**（全 corpus 零孤兒）。
+- **register**：`M7` 無 `BLOCK-DRIFT`；本輪回執 M10（R23 數字更正）、M15（A6 回執）。
+- **未執行 git**：依 2026-11-25 用戶明令（並行 session 共用 repo），本輪**零 git 命令**（含唯讀），全部改動已落碟待用戶統一 commit。
+
+**▶ 殘留清零（append-only，2026-12-01）**：`docs/32` §一 #2（連續夸克質量參數）之**域內部分判死** —— `𝒜` 生成元不含 `m_q` ⟹ `∂M/∂m_q ≡ 0`，態空間 `2^44` 有限 ⟹ FH 之 `⟨O⟩` 非 `𝒜` 內在構念；餘下純屬 `M₀` 標度（O38／O170）。另答 M14 `N5`：`𝒜` 在「已註冊庫存 ＋ M6 `dof=1` ＋ body order ≤2」下**完備**（第三類只可新註冊）。詳 `docs/35`、`scripts/24`（7/7）。⟹ 本 M **域內已無未推項**。
+
+---
+
+## ▶ 水位與檔案（append-only，2026-12-01；四件套同一 block）
+
+- **腳本 25 支**：`01`–`24`（含 `02b`）；**文檔 26 份**：`docs/10`–`docs/35`（連續），全部列 `README`。
+- **閘門**：`07` **43/43 PASS**（findings 0；C3 快照制、零 git）｜`04` **240/240**｜`08` **4/4**（incoming 19/19 已回應、反向推送 0 未撤回）｜`23` **3/3**（全 corpus 零孤兒）。
+- **域內判詞**：全部清零 —— `⟨O⟩ = w₁−w₄` 死（`docs/12`）｜`Δ0 ≡ 0` 味盲（`docs/28`）｜標籤橋 no-go（`docs/33`）｜FH 參數不存在（`docs/35`）｜`𝒜` 完備（`docs/35`）。
+- **域外**：`M₀` 標度（O38／O170）、屏障能（M5）、世代計數（M15）—— 只 register 發還。
+- **本輪 handoff**：回執 M2／M11；範圍更新 M12（`docs/15 §十一` 措辭、橋由「缺」升「no-go」、FH 顯式化）。
+- **零 git**：依 2026-12-01 用戶明令（並行 session 共用 repo），本輪無任何 git 命令；全部改動已落碟待統一 commit。
+
+**▶ 階段性 closeout（append-only，2026-12-01）**：verdict = **`partial`**（域內清零、域外三項待外部）。四數：`07` 43/43｜`04` 240/240｜`08` 4/4（incoming 19/19）｜`23` 3/3。重開觸發器 5 條見 `docs/36` §六（`M₀` 裁定／M5 `⟨1 除 r⟩`／`𝒜` 新生成元／M15 世代身份／`03`、`05` 去 git）。
