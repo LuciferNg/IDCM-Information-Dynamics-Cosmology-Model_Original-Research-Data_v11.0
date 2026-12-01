@@ -1,7 +1,7 @@
 {
   "E1 L2 有 _derived 且非空": {
     "pass": true,
-    "detail": "keys = ['H0_z', 'TA_v1', 'TA_v2', 'Tt_v1', 'Tt_v2', 'capacity_MeV']..."
+    "detail": "keys = ['H0_z', 'TA_v1', 'TA_v2', 'Tt_v1', 'Tt_v2', 'arc_tick']..."
   },
   "C.14_scale_axis_theo.Σγ = 90（環內精確）": {
     "pass": true,
@@ -91,6 +91,22 @@
     "pass": true,
     "detail": "L2 20 ↔ 文檔 20（rel 0.0e+00）"
   },
+  "C.17_na10_time_secto.環周光行時 91.1424719464 Gyr": {
+    "pass": true,
+    "detail": "L2 91.1425 ↔ 文檔 91.1425（rel 1.7e-13）"
+  },
+  "C.17_na10_time_secto.88·tick = 84.63699992 Gyr": {
+    "pass": true,
+    "detail": "L2 84.637 ↔ 文檔 84.637（rel 0.0e+00）"
+  },
+  "C.17_na10_time_secto.比值 0.928623046013（−7.1377%）": {
+    "pass": true,
+    "detail": "L2 0.928623 ↔ 文檔 0.928623（rel 4.1e-13）"
+  },
+  "C.17_na10_time_secto.單站弧長 1.03570990848 Gyr": {
+    "pass": true,
+    "detail": "L2 1.03571 ↔ 文檔 1.03571（rel 1.9e-12）"
+  },
   "F.docs/14_scale_axis_theorem.md 全命中（2/2）": {
     "pass": true,
     "detail": ""
@@ -143,8 +159,12 @@
     "pass": true,
     "detail": ""
   },
+  "F.docs/17_na10_time_sector.md 全命中（4/4）": {
+    "pass": true,
+    "detail": ""
+  },
   "_summary": {
-    "checks": 36,
+    "checks": 41,
     "fail": 0,
     "by_doc": {
       "docs/14_scale_axis_theorem.md": [
@@ -198,9 +218,13 @@
       "docs/16_full_chain_audit.md": [
         1,
         1
+      ],
+      "docs/17_na10_time_sector.md": [
+        4,
+        4
       ]
     }
   },
-  "pass": 36,
+  "pass": 41,
   "fail": 0
 }

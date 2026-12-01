@@ -1,0 +1,28 @@
+{
+ "checks": {
+  "G1_anchor_period": true,
+  "G2_arc_identity": true,
+  "G3_tick_not_arc": true,
+  "G5_tick_no_identity": true
+ },
+ "summary": {
+  "pass": 4,
+  "total": 4
+ },
+ "H0_Gyr_inv": 0.06893806118045166,
+ "T_ring_anchor_Gyr": 91.14247194641543,
+ "T_ring_tick_Gyr": 84.63699992,
+ "ratio": 0.9286230460126192,
+ "dev_pct": -7.137695398738073,
+ "arc_tick_Gyr": 1.0357099084819936,
+ "tick_src": "O235 T1（v10，導入值）",
+ "tick_scan": {
+  "hits": 0,
+  "random_expect": 0
+ },
+ "verdict": {
+  "(a) T_ring 定義非 2π/ω_ring": "✅ 成立（T_ring = 88·tick 之定義來自 O235 T1，非環周光行時）",
+  "(b) ω_ring ≠ H₀": "🔴 不成立（H₀ ≡ ω_ring 屬 docs/14 錨恆等 c = R_world·ω_ring；改動即改錨 ⟹ B1/B2 不容）",
+  "(c) tick ≠ L_ring/(88c)": "✅ 成立（實測 0.96178409 vs 1.035709 Gyr，差 7.138%）"
+ }
+}

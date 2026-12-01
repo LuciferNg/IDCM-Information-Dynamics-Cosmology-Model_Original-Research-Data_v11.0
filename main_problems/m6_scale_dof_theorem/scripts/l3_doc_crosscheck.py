@@ -64,6 +64,14 @@ CLAIMS = [
      "anchor": "Σγ=90", "span": 20},
     {"doc": "docs/16_full_chain_audit.md", "key": "rank_Q", "label": "rank_ℚ = 20（本輪精確算出）",
      "anchor": "rank_ℚ{γ_n} = 20 本輪首次", "span": 40},
+    {"doc": "docs/17_na10_time_sector.md", "key": "t_ring_anchor", "label": "環周光行時 91.1424719464 Gyr",
+     "anchor": "91.1424719464", "span": 30},
+    {"doc": "docs/17_na10_time_sector.md", "key": "t_ring_tick", "label": "88·tick = 84.63699992 Gyr",
+     "anchor": "84.63699992", "span": 30},
+    {"doc": "docs/17_na10_time_sector.md", "key": "tick_ratio", "label": "比值 0.928623046013（−7.1377%）",
+     "anchor": "0.928623046013", "span": 30},
+    {"doc": "docs/17_na10_time_sector.md", "key": "arc_tick", "label": "單站弧長 1.03570990848 Gyr",
+     "anchor": "1.03570990848", "span": 30},
 ]
 
 TOK = re.compile(r"(\d+(?:\.\d+)?)(?:[eE]([+\u2212-]?\d+))?")

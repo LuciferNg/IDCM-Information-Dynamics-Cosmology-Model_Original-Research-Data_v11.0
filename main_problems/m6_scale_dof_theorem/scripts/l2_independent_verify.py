@@ -60,7 +60,9 @@ INPUTS = {
     "a0_v1_fm": "0.377422", "a0_v2_fm": "0.384184",
     "t_v1_MeV": "0.7884", "t_v2_MeV": "1.7711",
     "kappa_lo_MeV": "68.5696", "kappa_hi_MeV": "70.5744",
-    "H0_pred": "67.4071", "H0_planck": "67.36", "H0_sigma": "0.54",
+    "H0_pred": "67.4071",
+    "tick_Gyr": "0.96178409",
+    "km_per_Mpc": "3.0856775814913673e19", "s_per_Gyr": "3.15576e16", "H0_planck": "67.36", "H0_sigma": "0.54",
 }
 
 
@@ -150,6 +152,14 @@ DERIVE = {
     "Tt_v2":      lambda I: mp.mpf(I["t_v2_MeV"]) / mp.mpf(I["M0_MeV"]),
     "kappa_lo":   lambda I: mp.mpf(I["kappa_lo_MeV"]) / mp.mpf(I["M0_MeV"]),
     "kappa_hi":   lambda I: mp.mpf(I["kappa_hi_MeV"]) / mp.mpf(I["M0_MeV"]),
+    "h0_Gyr_inv":   lambda I: mp.mpf(I["H0_pred"]) / mp.mpf(I["km_per_Mpc"]) * mp.mpf(I["s_per_Gyr"]),
+    "t_ring_anchor": lambda I: 2 * mp.pi / (mp.mpf(I["H0_pred"]) / mp.mpf(I["km_per_Mpc"]) * mp.mpf(I["s_per_Gyr"])),
+    "t_ring_tick":  lambda I: mp.mpf(I["N"]) * mp.mpf(I["tick_Gyr"]),
+    "tick_ratio":   lambda I: (mp.mpf(I["N"]) * mp.mpf(I["tick_Gyr"]))
+                              / (2 * mp.pi / (mp.mpf(I["H0_pred"]) / mp.mpf(I["km_per_Mpc"])
+                                              * mp.mpf(I["s_per_Gyr"]))),
+    "arc_tick":     lambda I: (2 * mp.pi / (mp.mpf(I["H0_pred"]) / mp.mpf(I["km_per_Mpc"])
+                                            * mp.mpf(I["s_per_Gyr"]))) / mp.mpf(I["N"]),
     "delta_alpha_inv": lambda I: mp.mpf((I["B"] - 1) ** 2),
     "rank_Q":     lambda I: mp.mpf(_rank_Q([_gamma_vec(n, I["N"]) for n in range(I["N_d"] + 1)], 40)),
     "n_orbits":   lambda I: mp.mpf(len({_gcd(n, I["N"]) for n in range(1, I["N_d"] + 1)})),
@@ -173,6 +183,10 @@ IDENTITIES = [
     ("I4 λ_max(1) = γ₄₄ = 4k（兩路徑）",
      lambda I: 4 * 1 - gam(0, I),
      lambda I: gam(I["N_d"], I)),
+    ("I7 88 × 單站弧長光行時 = 環周光行時（定義級恆等）",
+     lambda I: mp.mpf(I["N"]) * ((2 * mp.pi / (mp.mpf(I["H0_pred"]) / mp.mpf(I["km_per_Mpc"])
+                                               * mp.mpf(I["s_per_Gyr"]))) / mp.mpf(I["N"])),
+     lambda I: 2 * mp.pi / (mp.mpf(I["H0_pred"]) / mp.mpf(I["km_per_Mpc"]) * mp.mpf(I["s_per_Gyr"]))),
     ("I6 rank_ℚ{γ_n} = 20（環向量精確 rank）",
      lambda I: mp.mpf(_rank_Q([_gamma_vec(n, I["N"]) for n in range(I["N_d"] + 1)], 40)),
      lambda I: mp.mpf(20)),
