@@ -58,6 +58,15 @@
   [key] chi2_tri = 3.247232011
   [key] mean_tri = 0.02231342629
   [key] sig_tri = 0.0001636146295
+  [key] deg_g1_88 = 20.00000000
+  [key] deg_g1_176 = 40.00000000
+  [key] e1_g1 = 40.00000000
+  [key] k_axis = 1.015582729
+  [key] sig_k_axis = 0.006602523691
+  [key] z_axis = 2.360117119
+  [key] sig_k_sh = 0.01763926087
+  [key] z_axis_sh = 0.8834116863
+  [key] m16_sig_k_reported = 0.006800000000
   [key] dict_admissible = 1
   [PASS] ident sig_gamma == 2M+2  |diff| = 0.0
   [PASS] ident sig_odd == M  |diff| = 0.0
@@ -70,4 +79,4 @@
   [PASS] ident E_sync/41 == E_proj/19  |diff| = 0.0
   [PASS] ident total == N_d + B^ell  |diff| = 0
 
-keys 61 ; identities 10 ; all_pass True
+keys 70 ; identities 10 ; all_pass True

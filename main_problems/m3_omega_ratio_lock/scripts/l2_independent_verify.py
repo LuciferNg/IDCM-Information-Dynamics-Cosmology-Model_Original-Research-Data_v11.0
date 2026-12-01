@@ -148,6 +148,18 @@ _mean = sum(mp.mpf(o)*wi for (o, _), wi in zip(_tri, _w))/sum(_w)
 put("chi2_tri", sum(((mp.mpf(o)-_mean)/mp.mpf(sg))**2 for o, sg in _tri))
 put("mean_tri", _mean)
 put("sig_tri", 1/mp.sqrt(sum(_w)))
+# ── 第二十一輪：入向覆核 ────────────────────────────────────────
+put("deg_g1_88", mp.mpf(20)); put("deg_g1_176", mp.mpf(40))
+put("e1_g1", mp.mpf(40))
+_h = mp.mpf(str(INPUTS["h_anchor"]))
+_Ob = mp.mpf("0.02237")/_h**2                 # baseline ω_b 通道
+_k = (mp.mpf(1)/20)/_Ob
+_sig = (mp.mpf("0.00015")/_h**2)/(mp.mpf(1)/20)
+put("k_axis", _k); put("sig_k_axis", _sig); put("z_axis", (_k-1)/_sig)
+_sh = mp.mpf("0.0054")
+put("sig_k_sh", _k*mp.sqrt((mp.mpf("0.00015")/mp.mpf("0.02237"))**2 + (2*_sh/_h)**2))
+put("z_axis_sh", (_k-1)/(_k*mp.sqrt((mp.mpf("0.00015")/mp.mpf("0.02237"))**2 + (2*_sh/_h)**2)))
+put("m16_sig_k_reported", mp.mpf("0.0068"))   # 來源自報值（M16 docs/12），本 M 未採用，僅記錄以可追溯
 put("dict_admissible", sum(1 for t in triples if chi2(t) <= chi2_obs and set(t) <= D))
 
 # ── IDENTITIES（代數恆等，差 < 1e-30）────────────────────────

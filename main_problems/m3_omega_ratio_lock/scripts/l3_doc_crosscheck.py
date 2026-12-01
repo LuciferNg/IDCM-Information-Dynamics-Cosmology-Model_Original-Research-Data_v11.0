@@ -81,6 +81,11 @@ CLAIMS = [
     ("20_round20_omega_b_reframe.md","χ² 三通道 = 3.25",      "chi2_tri",  "3.25", 5e-3, "num"),
     ("20_round20_omega_b_reframe.md","跨度 3.79σ",            "z_chan_span","3.79", 5e-3, "num"),
     ("20_round20_omega_b_reframe.md","z 下限 −1.07σ",         "z_chan_min", "−1.07", 5e-3, "num"),
+    ("21_round21_handoff_processing.md","deg@88",  "deg_g1_88", "**20** = φ(88)/2", 5e-3, "num"),
+    ("21_round21_handoff_processing.md","deg@176", "deg_g1_176","**40** = φ(176)/2", 5e-3, "num"),
+    ("21_round21_handoff_processing.md","e1",      "e1_g1",     "**40** = 2·deg", 5e-3, "num"),
+    ("21_round21_handoff_processing.md","z axis",  "z_axis",    "z = +2.36σ", 5e-3, "num"),
+    ("21_round21_handoff_processing.md","z axis sh","z_axis_sh", "z ≈ +0.88σ", 5e-3, "num"),
 ]
 
 report = {"claims": [], "per_doc": {}, "pass": True}

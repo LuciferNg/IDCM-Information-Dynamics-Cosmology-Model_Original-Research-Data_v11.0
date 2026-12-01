@@ -287,6 +287,51 @@
    "nearest": -1.07,
    "dev": 0.002017811064888305,
    "pass": true
+  },
+  {
+   "doc": "21_round21_handoff_processing.md",
+   "label": "deg@88",
+   "key": "deg_g1_88",
+   "expected": "20.0",
+   "nearest": 20.0,
+   "dev": 0.0,
+   "pass": true
+  },
+  {
+   "doc": "21_round21_handoff_processing.md",
+   "label": "deg@176",
+   "key": "deg_g1_176",
+   "expected": "40.0",
+   "nearest": 40.0,
+   "dev": 0.0,
+   "pass": true
+  },
+  {
+   "doc": "21_round21_handoff_processing.md",
+   "label": "e1",
+   "key": "e1_g1",
+   "expected": "40.0",
+   "nearest": 40.0,
+   "dev": 0.0,
+   "pass": true
+  },
+  {
+   "doc": "21_round21_handoff_processing.md",
+   "label": "z axis",
+   "key": "z_axis",
+   "expected": "2.360117119110005563761734465802413947247",
+   "nearest": 2.36,
+   "dev": 4.962427883661403e-05,
+   "pass": true
+  },
+  {
+   "doc": "21_round21_handoff_processing.md",
+   "label": "z axis sh",
+   "key": "z_axis_sh",
+   "expected": "0.8834116862809968547580668570324252798842",
+   "nearest": 0.88,
+   "dev": 0.00386194379583028,
+   "pass": true
   }
  ],
  "per_doc": {
@@ -373,10 +418,14 @@
   "20_round20_omega_b_reframe.md": [
    3,
    3
+  ],
+  "21_round21_handoff_processing.md": [
+   5,
+   5
   ]
  },
  "pass": true,
- "docs_on_disk": 20,
- "docs_with_claim": 21,
+ "docs_on_disk": 21,
+ "docs_with_claim": 22,
  "docs_missing_claim": []
 }

@@ -57,6 +57,8 @@
 | `scripts/19_round19_m16_handoff.py` | 9/9 PASS | — |
 | `docs/20_round20_omega_b_reframe.md` | 第二十輪 上游 O163 影響：八通道重算、R2 措辭改為 dataset-dependent；上游 χ²=9.63 不可重現 | 更正 |
 | `scripts/20_round20_upstream_reframe.py` | 7/7 PASS | — |
+| `docs/21_round21_handoff_processing.md` | 第二十一輪 入向 4 條：M32 缺陷已修、M16 裁決回應、M15／M2 ACK | — |
+| `scripts/21_round21_handoff_verify.py` | 13/13 PASS | — |
 | `docs/18_round18_audit_verify.md` | 第十八輪 **Audit-Verify**（首建 L2/L3/audit/driver）：L1 17/17、L2 45 keys、L3 27/27、audit 14/14 | 審計 |
 | `scripts/18_audit_verify.py` | audit 14/14（含 2 負控制）| — |
 | `scripts/l2_independent_verify.py` | 45 keys ＋ 10 identities | — |
