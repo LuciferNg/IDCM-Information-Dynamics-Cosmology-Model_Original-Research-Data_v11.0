@@ -72,6 +72,18 @@
   [key] r8_deg_sumsq = 60.00000000
   [key] r7_chi2_alt = 3.367000000
   [key] r7_sigma_shrink = 1.722092534
+  [key] r7_sigma_ee = 0.0005696441600
+  [key] r2_naive_z = 4.500000000
+  [key] z_comb3 = 2.396634933
+  [key] omega_b_comb3 = 0.02252141703
+  [key] sigma_comb3 = 8.226894307e-5
+  [key] chi2_comb3 = 2.021852082
+  [key] z_rho05 = 2.598822184
+  [key] z_rho1 = 2.050218331
+  [key] z_fake_indep = 4.144303884
+  [key] sigma_needed_62 = 5.622349227e-5
+  [key] omega_ring_kms = 72.59002700
+  [key] h_proj_from_omega_ring = 0.6740711119
   [key] dict_admissible = 1
   [PASS] ident sig_gamma == 2M+2  |diff| = 0.0
   [PASS] ident sig_odd == M  |diff| = 0.0
@@ -84,4 +96,4 @@
   [PASS] ident E_sync/41 == E_proj/19  |diff| = 0.0
   [PASS] ident total == N_d + B^ell  |diff| = 0
 
-keys 75 ; identities 10 ; all_pass True
+keys 87 ; identities 10 ; all_pass True

@@ -164,7 +164,29 @@ put("m16_sig_k_reported", mp.mpf("0.0068"))
 put("r3_identity_Bmax", mp.mpf(200))
 put("r8_lin_count", mp.mpf(1)); put("r8_deg_sumsq", mp.mpf(60))
 put("r7_chi2_alt", mp.mpf("3.367"))
-put("r7_sigma_shrink", (mp.mpf("9.63")/mp.mpf("3.247232011"))**mp.mpf("0.5"))   # 來源自報值（M16 docs/12），本 M 未採用，僅記錄以可追溯
+put("r7_sigma_shrink", (mp.mpf("9.63")/mp.mpf("3.247232011"))**mp.mpf("0.5"))
+put("r7_sigma_ee", mp.mpf("0.00056964416"))    # χ²=9.63 反解之 EE σ（docs/23）
+put("r2_naive_z", mp.mpf("4.50"))              # 樸素八通道合併 z（示範偽精度，不作判詞）
+# ── 第二十四輪：正式聯合 likelihood ────────────────────────────
+def _comb24(rows, rho):
+    v=[mp.mpf(r[0]) for r in rows]; sg=[mp.mpf(r[1]) for r in rows]
+    w=[1/x**2 for x in sg]; W=sum(w); aa=[x/W for x in w]
+    m=sum(ai*vi for ai,vi in zip(aa,v))
+    var=sum(aa[i]**2*sg[i]**2 for i in range(len(sg))) \
+        + 2*sum(mp.mpf(rho)*aa[i]*aa[j]*sg[i]*sg[j] for i in range(len(sg)) for j in range(i+1,len(sg)))
+    return m, mp.sqrt(var)
+_P5=[("0.02212","0.00022"),("0.02249","0.00025"),("0.02400","0.00120"),("0.02236","0.00015"),("0.02237","0.00015")]
+_I3=[("0.02237","0.00015"),("0.02260","0.00010"),("0.02218","0.00055")]
+put("z_comb3", (mp.mpf(vis)/tot*mp.mpf(str(INPUTS["h_anchor"]))**2-_comb24(_I3,"0")[0])/_comb24(_I3,"0")[1])
+put("omega_b_comb3", _comb24(_I3,"0")[0]); put("sigma_comb3", _comb24(_I3,"0")[1])
+put("chi2_comb3", sum(((mp.mpf(o)-_comb24(_I3,"0")[0])/mp.mpf(x))**2 for o,x in _I3))
+put("z_rho05", (mp.mpf(vis)/tot*mp.mpf(str(INPUTS["h_anchor"]))**2-_comb24(_P5,"0.5")[0])/_comb24(_P5,"0.5")[1])
+put("z_rho1",  (mp.mpf(vis)/tot*mp.mpf(str(INPUTS["h_anchor"]))**2-_comb24(_P5,"1.0")[0])/_comb24(_P5,"1.0")[1])
+put("z_fake_indep", (mp.mpf(vis)/tot*mp.mpf(str(INPUTS["h_anchor"]))**2-_comb24(_P5,"0")[0])/_comb24(_P5,"0")[1])
+put("sigma_needed_62", (mp.mpf(vis)/tot*mp.mpf(str(INPUTS["h_anchor"]))**2-mp.mpf("0.02237"))/mp.mpf("6.2"))   # 來源自報值（M16 docs/12），本 M 未採用，僅記錄以可追溯
+# ── M6 精度通知（2026-12-01）：c = R·ω_ring ⟹ ω_ring，非 H₀ ──
+put("omega_ring_kms", mp.mpf("72.590027"))
+put("h_proj_from_omega_ring", (mp.mpf("72.590027")/100)*(1-mp.pi/44))
 put("dict_admissible", sum(1 for t in triples if chi2(t) <= chi2_obs and set(t) <= D))
 
 # ── IDENTITIES（代數恆等，差 < 1e-30）────────────────────────

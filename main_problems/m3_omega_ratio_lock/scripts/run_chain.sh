@@ -37,6 +37,8 @@ run 19_round19.out 19_round19_m16_handoff.py
 run 20_round20.out 20_round20_upstream_reframe.py
 run 21_round21.out 21_round21_handoff_verify.py
 run 22_round22.out 22_round22_residual_push.py
+run 23_round23.out 23_round23_residual_final.py
+run 24_round24.out 24_round24_joint_likelihood.py
 
 if [ "$DO" = "--run" ]; then
   echo "== L2"; $PY scripts/l2_independent_verify.py > data/run_l2_independent_verify.log 2>&1 || exit 1

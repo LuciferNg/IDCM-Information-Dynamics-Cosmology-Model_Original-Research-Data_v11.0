@@ -102,6 +102,10 @@ source:  調律者2026-10-15: 喺 v11 開新 M——「脫同步態Ω_b為什麼
 | 22 | 2026-11-23 | 第二十輪 **八點交付**：全鏈腳本落碟對照 ＋ audit 17/17（新增 A13–A15）＋ M2 回執 ACK ＋ O163 上游更正（R2 措辭） | scripts/20, data/20, docs/20_round20_omega_b_reframe.md |
 | 23 | 2026-12-01 | 第二十一輪 **入向處理**：M32 抓 `scripts/09` 檔頭缺陷（已修）＋ M16 裁決回應（部分讓步）＋ M15／M2 ACK | scripts/21, data/21, docs/21_round21_handoff_processing.md |
 | 24 | 2026-12-01 | 第二十二輪 **殘留攻堅**：R3 天花板定理（收口）＋ R8 GAP-free 唯一性（收口）＋ R7 診斷；殘留 5→3 | scripts/22, data/22, docs/22_round22_residual_push.md |
+| 25 | 2026-12-01 | 第二十三輪 **八點交付**：全鏈對照 22＋4、audit 21/21｜75｜40｜17/17、M12 合併回執（未回執 0）、四件套狀態行同步、上游掃描（M18／M32／O163）| §三十五 |
+| 26 | 2026-12-01 | 第二十三輪（續）**殘留最終核**：R7 反解 σ_EE=5.6964e-4、R2 樸素合併 z=+4.50σ（示範偽精度）、台帳三向無缺口 ⟹ 內部可推項 0 | scripts/23, data/23, docs/23_round23_residual_final.md |
+| 27 | 2026-12-01 | 第二十四輪 **Ω_b 正式統計**：協方差參數化 ρ 掃描（ρ≥0.5 ⟹ z 2.05–2.60σ）、三獨立通道合併 z=+2.40σ、CMB-S4 判別力條件化（舊 6.2σ 隱含 σ_ω=5.62e-5）| scripts/24, data/24, docs/24_round24_joint_likelihood.md |
+| 28 | 2026-12-01 | **階段性收尾**（stage closeout）：四數 23／85／45／20、開放項 3（R2／R7／R4）＋觸發器 T1–T4、水位表 23 列 | §三十八 |
 
 ## 七、相關文件
 
@@ -1350,4 +1354,361 @@ B ≡ γ_max = 4 係定理（Nyquist）⟹ L=3 ⟹ B^(L−1) = 16 = κ⁻¹ 必�
 
 ```
 L1 21/21 ｜ L2 75 keys ＋ 10 identities ｜ L3 40/40（22/22 檔有 claim）｜ audit 17/17
+```
+
+
+---
+
+## 三十五、第二十三輪：八點指令交付（2026-12-01，本對話 M3 專用；零 git）
+
+> 用戶指令：本對話框內所有 session 之全推導鏈自檢 ＋ audit-verify ＋ 漂移斷鏈 ＋ handoff 處理 ＋ 四件套同步 ＋ 殘留盤點。
+> **約束**：只准動 M3；並行 agent 同時工作；**禁止任何 git 命令**（由用戶一次性 commit）。
+
+### 35.1 ① 全鏈腳本落碟 ＋ 過程結果入文檔
+
+| 輪 | 腳本 | canonical log | 文檔 |
+|:-:|:--|:--|:--|
+| 01 | `01_round1_spectral_identities.py` | `01_round1.out` | `01_round1_partition_null.md` |
+| 02 | `02_round2_g3_assignment.py` | `02_round2.out` | `02_round2_g3_assignment.md` |
+| 03 | `03_round3_r3_operatorization.py` | `03_round3.out` | `03_round3_r3_operatorization.md` |
+| 04 | `04_round4_oplus_legitimacy.py` | `04_round4.out` | `04_round4_oplus_legitimacy.md` |
+| 05 | `05_round5_chain_length_origin.py` | `05_round5.out` | `05_round5_chain_length_origin.md` |
+| 06 | `06_round6_f2_onedim.py` | `06_round6.out` | `06_round6_f2_onedim.md` |
+| 07 | `07_round7_single_component.py` | `07_round7.out` | `07_round7_single_component.md` |
+| 08 | `08_round8_correction_k.py` | `08_round8.out` | `08_round8_correction_k.md` |
+| 09 | `09_round9_gamma1_identity.py` | `09_round9.out` | `09_round9_gamma1_identity.md` |
+| 10 | `10_round10_omega_b_fork.py` | `10_round10.out` | `10_round10_omega_b_fork.md` |
+| 11 | `11_round11_g3_fork.py` | `11_round11.out` | `11_round11_g3_fork.md` |
+| 12 | `12_round12_g3a_p4.py` | `12_round12.out` | `12_round12_g3a_p4.md` |
+| 13 | `13_round13_index_audit.py` | `13_round13.out` | `13_round13_index_audit.md` |
+| 14 | `14_round14_r5_mc_null.py` | `14_round14.out` | `14_round14_r5_mc_null.md` |
+| 15 | `15_round15_r1_gate_identity.py` | `15_round15.out` | `15_round15_r1_gate_identity.md` |
+| 16 | `16_round16_a3_scale_invariance.py` | `16_round16.out` | `16_round16_a3_dimension_capacity.md` |
+| 17 | `17_round17_pythagoras_audit.py` | `17_round17.out` | `17_round17_pythagoras_audit.md` |
+| 18 | `18_audit_verify.py` | `—（本體即審計器）` | `18_round18_audit_verify.md` |
+| 19 | `19_round19_m16_handoff.py` | `19_round19.out` | `19_round19_m16_handoff.md` |
+| 20 | `20_round20_upstream_reframe.py` | `20_round20.out` | `20_round20_omega_b_reframe.md` |
+| 21 | `21_round21_handoff_verify.py` | `21_round21.out` | `21_round21_handoff_processing.md` |
+| 22 | `22_round22_residual_push.py` | `22_round22.out` | `22_round22_residual_push.md` |
+
+```
+22 支輪次腳本 ＋ 4 支基建（18 審計器／L2／L3／driver）全在 scripts/
+21 支輪次腳本各有 canonical log ；每支皆有對應文檔（18 之 log 為 run_18_audit_verify.log）
+/docs 22 份、/data 27 檔；M3 目錄外零寫入；scripts 內 /tmp 寫入 = 0
+過程記錄：22/22 文檔含判準／檢定／定理標記（最少 2 處）
+```
+
+### 35.2 ② audit-verify（本輪重跑，21 支 L1）
+
+```
+L1    21/21   每支兩跑 byte-identical 且 == canonical
+L2    75 keys ＋ 10 identities（零 import L1、零讀 docs）
+L3    40/40   22/22 檔有 claim
+audit 17/17   PASS ｜ FAIL 0 ｜ WARN 0（A1–A15 ＋ 2 負控制）
+```
+
+### 35.3 ③ 數字漂移與斷鏈
+
+```
+A13 反向覆蓋（docs 4+ 位小數 → data 池）：0 未追溯
+A14 腳本→文檔綁定：0 缺
+A15 文檔互引：斷鏈 0（跨記錄 3 條已標 O163／O220／M2）
+下游影響：其他 M 引用本 M 之 `3:16:41`／`41/60`／`16/3`（M15 final_result、docs/13、docs/29）同值 ⟹ 無需重算
+```
+
+### 35.4 ④⑤ Handoff 帳（本輪補一）
+
+```
+入向 14｜出向 10 → 11
+12 條已有回執；缺 2 者皆 M12：
+  · 11-03 17:55 追問 —— 對方 11-21 自行撤回（併發冗餘；本 M 11-03 16:28 已回執在前）
+  · 11-21 20:55 撤回通知 —— 本輪合併回執（ACK ＋ 立場重申：33 互證 vs 4.5 算術恆等）
+⟹ 未回執 0
+register check：STATUS-DRIFT 0；HARD DRIFT 20 全屬他 pid（M7 BLOCK-DRIFT 2 ＋ 18 REF-MISSING）
+```
+
+### 35.5 ⑥ Handoff 後影響
+
+```
+本輪 handoff 全屬回執／撤回確認 ⟹ 零數值改動
+第二十二輪（R3 定理、R8 GAP-free）為最後一次動數值者 ⟹ 下游 = 無（R8 對像為 M16 之 ⑤，已 notify）
+```
+
+### 35.6 ⑦ 四件套同步
+
+| 檔 | 狀態 |
+|:--|:--|
+| `01_problem_record.md` | §三十五 ＋ 時序 #25（本節）|
+| `SESSION_START.md` | header 狀態行 → 階段性收尾 v2；§二十八（本輪）|
+| `README.md` | 狀態行 → 階段性收尾 v2（22 輪、四數、殘留 5→3）|
+| `final_result.md` | 🟡 `verdict partial`（四數 21／75／40／17；R3／R8 已收口）|
+
+### 35.7 ⑧ 上游／下游掃描 ＋ 殘留
+
+```
+v11（2026-11-23 後改動）：M18、M32
+  · M32 `docs/47_kappa_bridge_freeze` 之 κ = p+q ≈ 4.80 係【密度指數】，與本 M κ = B⁻² = 1/16【閘門】同名異物 ⟹ 無影響
+  · M18（hadron）不引本 M 數值 ⟹ 無影響
+v10（2026-11-01 後）：僅 O163（32 份 md）；已於第二十輪吸收，R7 記錄其 χ²=9.63 不可重現
+```
+
+| # | 殘留 | 狀態 | 類型／觸發器 |
+|:-:|:--|:--|:--|
+| **R2** | `Ω_b` 通道判詞 | 🟡 dataset-dependent（內部 dof=0）| 觀測；新 likelihood → 只更新通道值 |
+| **R7** | O163 `χ²=9.63` | 🟡 外部缺陷（σ 須縮 1.72× 才自洽）| v10 側自審 docs/17 |
+| **R4** | `⊕` 三分同構 | 🔴 判死 | — |
+
+**本輪零新增開放問題**；R3／R8 已於第二十二輪收口（不列殘留）。
+
+
+---
+
+## 三十六、第二十三輪（續）：殘留最終核 ——「是否已無未推殘留」（2026-12-01）
+
+> 用戶問「是否已無未推殘留」。本節以機器核作答：`scripts/23`（6/6 PASS）。
+
+### 36.1 結論
+
+```
+內部可推項 = 0 ｜ 封閉 5（R1／R3／R5／R6／R8）｜ 外部 2（R2／R7）｜ 判死 1（R4）
+```
+**不是「未推」，係「推無可推」**：封閉者已證、外部者無結構項可動、判死者重推即違禁區。
+
+### 36.2 R7 收窄（本輪新進展）
+
+```
+χ²(σ_EE) 單調 ⟹ 根唯一
+χ² = 9.63 反解 ⟹ σ_EE = 5.6964e-4（所引 0.00120，比值 2.107）
+```
+⟹ 上游 `9.63` 與其表列 `σ_EE` **不自洽**；**缺陷位置已指名**（EE 通道 σ）。
+仍屬 v10 記錄 ⟹ 不改其檔、不推送（版本禁令）。
+
+### 36.3 R2 合併統計（示範偽精度）
+
+```
+樸素加權均值 0.0224497 ± 5.97e-5 ⟹ z = +4.50σ
+獨立組：Planck+lens +2.32σ ｜ ACT DR6 +1.19σ ｜ BBN +0.98σ
+```
+Planck 六變體係同一 likelihood 重複取樣（高度相關）⟹ 樸素合併把 z 推至 `+4.50σ` 屬**偽精度**。
+⟹ `R2` 內部 dof = 0 不變；可算者全屬觀測側。
+
+### 36.4 台帳三向（機器斷言）
+
+| 類 | 項 | 依據 |
+|:--|:--|:--|
+| 封閉 | R1／R3／R5／R6／R8 | 容量填充／天花板定理／MC-null／補集／GAP-free |
+| 外部 | R2／R7 | 觀測通道／v10 記錄缺陷 |
+| 判死 | R4 | `2:16:42 ≠ 3:16:41` |
+
+`{R1..R8}` = 封閉 ∪ 外部 ∪ 判死 ⟹ **無未處理項**。
+
+### 36.5 四數（本節末）
+
+```
+L1 22/22 ｜ L2 77 keys ＋ 10 identities ｜ L3 41/41 ｜ audit 17/17（重跑見 36.6）
+```
+
+#### 36.6 審計器修正（本輪 audit 抓到自己）
+
+```
+A13 原 tokenizer：把科學記法 "5.6964e-4" 同時解出 5.6964（mantissa）⟹ 誤報 docs/23 未追溯
+修正：科學記法視為整體（mantissa+e±exp 一併入池），不再單獨計 mantissa
+結果：audit 17/17（FAIL 0、WARN 0），L1 22/22
+```
+
+
+---
+
+## 三十七、第二十四輪：Ω_b 正式統計（八通道聯合 likelihood ＋ 協方差，2026-12-01）
+
+> 用戶要求：以「八通道聯合 likelihood（含協方差）」做正式統計。`scripts/24`（7/7 PASS）。
+
+### 37.1 為何不能樸素合併
+
+```
+Planck 六變體 = 同一 likelihood 之嵌套子集（非獨立量測）
+樸素合併（ρ=0）：z = +4.14σ ⟹ 偽精度（docs/23 §2 已示範）
+```
+
+### 37.2 協方差參數化（ρ 掃描，Planck 五變體）
+
+| `ρ` | 0（假獨立）| 0.3 | 0.5 | 0.8 | 0.9 | 0.99 | 1.0 |
+|:--|--:|--:|--:|--:|--:|--:|--:|
+| `z` | +4.14σ | +2.99σ | **+2.60σ** | +2.23σ | +2.13σ | +2.06σ | **+2.05σ** |
+
+```
+任何真實嵌套 ρ ≥ 0.5 ⟹ z ∈ [2.05, 2.60] ⟹ 判詞穩定 ~2σ（既有 +2.32σ 落此區間）
+```
+
+### 37.3 三獨立通道正式合併（ρ = 0）
+
+```
+Planck baseline 0.02237±0.00015 ｜ ACT DR6 0.02260±0.00010 ｜ BBN 0.02218±0.00055
+合併 ω_b = 0.022521417 ± 8.2269e-5
+一致性 χ² = 2.022（dof 2）⟹ 相容
+★ z = +2.40σ —— R2 之正式統計值
+```
+
+`Planck–ACT` 若 ρ = 0.2／0.3 ⟹ `z = +2.09σ／+2.01σ` ⟹ 判詞仍 ~2σ。
+
+### 37.4 CMB-S4 判別力之條件化（★ 修正本 M 自身兩處舊述）
+
+`z(σ_ω)`（對三通道合併 `0.0225214`）：`5e-4 → 0.39σ｜3e-4 → 0.66σ｜2e-4 → 0.99σ｜1e-4 → 1.97σ｜5e-5 → 3.94σ`
+
+```
+docs/12「CMB-S4 6.2σ」⟹ 反推需 σ_ω = 5.622e-5（比 docs/20 所用 5e-4 好 8.9×）
+docs/02「σ(Ω_b) ≈ 5e-5」⟺ σ_ω ≈ 2.3e-5 ⟹ 與 5e-4 差 ~20×
+⟹ 兩處已在檔尾加【條件化註】，原文保留；統一表述入 docs/24 §3
+判死／判生門檻 ≈ σ_ω ≲ 1e-4
+```
+
+### 37.5 判詞
+
+1. **R2 正式統計 = `+2.40σ`**（三獨立通道、相容）。
+2. Planck 內部合併**不可能**令判詞變銳（ρ≥0.5 ⟹ 2.05–2.60σ）。
+3. CMB-S4 判別力取決於 `σ_ω`；**舊「6.2σ」係條件性數字**，已條件化。
+4. 結構與數值**零改動**：`Ω_b = 3/60`、`ω_b = 0.0227186`。
+
+### 37.6 四數（本輪末）
+
+```
+L1 23/23 ｜ L2 85 keys ＋ 10 identities ｜ L3 45/45（24/24 檔）｜ audit 17/17
+```
+
+#### 37.7 四件套同步 ＋ 新增審計項 A16（本節補記）
+
+```
+A16（新）：四件套四數 == 實測 —— final_result／README／SESSION_START 末節
+          須與 L1 23/23、L2 85 keys、L3 45/45 逐字一致（防狀態行漂移）
+同步：SESSION_START header 狀態行 → 24 輪（狀態欄更新，非歷史節改寫，原文各節不動）
+      final_result 狀態行 → 2026-12-01（24 輪）＋ R2 正式統計 z=+2.40σ
+      README 狀態行 → 24 輪（同日已改）
+```
+
+#### 37.8 審計擴項（append-only 補記）
+
+```
+新增 A16：四件套四數 == 實測（final_result／README／SESSION_START 末節 須逐字等於
+          L1 23/23、L2 85 keys、L3 45/45）
+⟹ 審計總數 17 → 18，現行 watermark = audit 18/18（FAIL 0、WARN 0）
+本節之前各節所述 audit 17/17 係當時真實水位，不改寫（append-only）。
+本次同步中曾誤以全域替換改動歷史節之 17/17，已即時回退並記此事件。
+```
+
+#### 37.9 審計再擴（append-only 補記）
+
+```
+新增 A17：L2/L3 獨立性（AST 靜態核）—— 不 import 任何 L1 模組；L2 不以程式方式讀 docs
+⟹ 審計總數 18 → 20（A17 佔 2 檢查）；現行 watermark = audit 20/20（FAIL 0、WARN 0）
+本節以前各節 17/17、18/18 係當時真實水位，不改寫。
+```
+
+
+---
+
+## 三十八、階段性收尾（stage closeout, 2026-12-01 21:36）｜verdict 維持 `partial`
+
+> 用戶指令：先階段性 closeout M3，然後 commit，待日後有新結構再繼續。
+> 本節封存本階段證據 ＋ 寫明接手點；**開放項一件都唔消失**，只由「問題」變成「帶觸發器嘅問題」。
+
+### 38.1 四數（本輪全鏈重跑，唔引用舊輪）
+
+```
+L1    23/23   每支兩跑 byte-identical 且 == canonical
+L2    85 keys ＋ 10 identities
+L3    45/45   24/24 檔有 claim
+audit 20/20   PASS ｜ FAIL 0 ｜ WARN 0（A1–A17 ＋ 2 負控制）
+```
+
+### 38.2 結論（只列最終式）
+
+```
+Ω_Λ  = ⟨W⟩²/Σγ = 61.5/90 = 41/60
+Ω_m  = 1 − Ω_Λ = 19/60
+Ω_dm = B^ℓ/(N_d + B^ℓ) = 16/60        （ℓ = 2，容量填充）
+Ω_b  = Ω_m − Ω_dm = 3/60 = (B−1)/60   （B−1 = 階 4 群非平凡特徵標）
+60   = Σγ/(3/2) = Σγ_odd + γ_max² = 44 + 16
+```
+零參數：兩錨（`⟨W⟩² = 61.5`、`16 = B²`）⟹ 三分量，`60` 係導出量。
+
+### 38.3 保留開放項（狀態 ＋ 承接入口）
+
+| 碼 | 項 | 狀態 | 承接入口 |
+|:--|:--|:--|:--|
+| **R2** | `Ω_b = 3/60` 之觀測判詞 | 🟡 結構側已閉；正式統計 `z = +2.40σ`（三獨立通道，χ²=2.02）；Planck 嵌套 ρ≥0.5 ⟹ 2.05–2.60σ | `docs/24 §2–§4`、`01_problem_record §三十七` |
+| **R7** | 上游 O163 `χ² = 9.63` 不自洽 | 🟡 已收窄：反解 `σ_EE = 5.6964e-4`（表列 0.00120，比值 2.107）⟹ 缺陷位置指名 | `docs/23 §1`、`docs/24 §3` |
+| **R4** | `⊕` 三分同構 | 🔴 判死（`2:16:42 ≠ 3:16:41`，逐項 `[否,是,否]`）| `docs/13 §2`、`docs/22 §4` |
+
+（R1／R3／R5／R6／R8 已結案，不列殘留；台帳全集見 §三十四、§三十六。）
+
+### 38.4 重開觸發器（封閉集，每條附准入閘）
+
+| # | 觸發器（可觀測事件）| 准入閘 |
+|:-:|:--|:--|
+| **T1** | 新 CMB likelihood／新通道發佈（Planck 更新、ACT／SPT 新版、CMB-S4 DR）| 須給出 `ω_b ± σ` 且 `σ_ω ≲ 1e-4` 才足以判 R2；`σ_ω ≥ 3e-4` 只更新通道值、不重開結構 |
+| **T2** | 上游 O163（或任何承載該 `χ²` 之記錄）自行審計／改檔 | 只核其新 `σ_EE` 是否 = 5.6964e-4；本 M 不代修（版本禁令）|
+| **T3** | 出現**新算子種類**或**新強迫恆等式**（例：新載體、新代數層），可直接作用於 `κ = B⁻²`／`ℓ` 判準 | 須同時過：① 給出中心化子或等價可算形式 ② 不落入已知簽名類 ③ 有可盲測預言 ④ 不違禁區表 |
+| **T4** | 上游 O215／O39 對 `Σγ`、`⟨W⟩²` 給出**新歸一化或新錨** | 須核版本／歸一化，並重跑 L1 全鏈（40+ 數字）|
+
+**不作觸發器（明列，免得下輪重推已死路線）**
+1. 更精細／更大族掃描（如擴大 MC-null 空間）—— 只會降 p，不改判詞；
+2. 舊式拆細（同一代數式改寫）—— `60 = 2Σγ/3` 與 `60 = 41Σγ/⟨W⟩²` 已判同一式兩寫法；
+3. 已被判為陷阱之族：φ 冪律、畢氏和積、`1/45` 當 `ω_b`、鏈門檻供 `3`；
+4. 對已由代數恆等鎖死之常數作「微調」（如 60 vs 61 份、`ℓ` 取 1/3）；
+5. 「再掃精啲」型主觀重攻（無新算子／新數據）；
+6. 判詞級常駐項（R2 屬「等數據」狀態，唔係每輪重開）。
+
+### 38.5 邊界與發還
+
+- 本檔只覆蓋 v11 `M3`；跨版本數字引用前必核歸一化。
+- `R7` 屬 v10 `O163` 之內部缺陷：**只在 register 記錄／回報，不改其檔、不推送**（v11→v10 禁令）。
+- 不宣稱 5σ：零參數整數閉合空間僅 1711 三分 ⟹ 統計上限 3.25σ（方法層已定，非 bug）。
+- 能量型容量／`Σγ` 作 sector 定義：**否證**（`ℓ` 隨歸一化 `t` 跳 1→4）。
+
+### 38.6 產物清單（本階段全鏈）
+
+```
+scripts 27（23 輪次 ＋ 18 審計器 ＋ L2 ＋ L3 ＋ driver）
+docs    24 ｜ data 29 ｜ 四件套 4
+四件套：01_problem_record（§一–§三十八）｜SESSION_START（§一–§三十二）
+        README（狀態 v2）｜final_result（verdict partial ＋ 保留開放）
+```
+
+### 38.7 檔案閉合水位（close-out watermark）
+
+| 輪 | 腳本 | 腳本 mtime | 文檔 | 文檔 mtime | canonical log | 狀態 |
+|:-:|:--|:--|:--|:--|:--|:--|
+| 01 | `01_round1_spectral_identities.py` | 2026-10-24 18:06:46 | `01_round1_partition_null.md` | 2026-10-24 18:07:46 | `01_round1.out` | ✅ 已驗（本輪）|
+| 02 | `02_round2_g3_assignment.py` | 2026-10-24 18:24:14 | `02_round2_g3_assignment.md` | 2026-12-01 17:56:12 | `02_round2.out` | ✅ 已驗（本輪）|
+| 03 | `03_round3_r3_operatorization.py` | 2026-10-24 18:36:21 | `03_round3_r3_operatorization.md` | 2026-11-03 16:52:36 | `03_round3.out` | ✅ 已驗（本輪）|
+| 04 | `04_round4_oplus_legitimacy.py` | 2026-10-24 18:48:01 | `04_round4_oplus_legitimacy.md` | 2026-10-24 18:48:30 | `04_round4.out` | ✅ 已驗（本輪）|
+| 05 | `05_round5_chain_length_origin.py` | 2026-10-24 18:53:51 | `05_round5_chain_length_origin.md` | 2026-10-24 18:54:34 | `05_round5.out` | ✅ 已驗（本輪）|
+| 06 | `06_round6_f2_onedim.py` | 2026-10-24 19:05:42 | `06_round6_f2_onedim.md` | 2026-10-24 19:07:35 | `06_round6.out` | ✅ 已驗（本輪）|
+| 07 | `07_round7_single_component.py` | 2026-10-25 00:16:56 | `07_round7_single_component.md` | 2026-10-25 00:17:25 | `07_round7.out` | ✅ 已驗（本輪）|
+| 08 | `08_round8_correction_k.py` | 2026-10-25 00:39:18 | `08_round8_correction_k.md` | 2026-10-25 00:41:15 | `08_round8.out` | ✅ 已驗（本輪）|
+| 09 | `09_round9_gamma1_identity.py` | 2026-12-01 11:59:09 | `09_round9_gamma1_identity.md` | 2026-12-01 11:59:09 | `09_round9.out` | ✅ 已驗（本輪）|
+| 10 | `10_round10_omega_b_fork.py` | 2026-10-25 01:38:31 | `10_round10_omega_b_fork.md` | 2026-10-25 01:38:55 | `10_round10.out` | ✅ 已驗（本輪）|
+| 11 | `11_round11_g3_fork.py` | 2026-10-25 04:46:38 | `11_round11_g3_fork.md` | 2026-11-03 16:52:36 | `11_round11.out` | ✅ 已驗（本輪）|
+| 12 | `12_round12_g3a_p4.py` | 2026-10-25 10:23:40 | `12_round12_g3a_p4.md` | 2026-12-01 17:56:12 | `12_round12.out` | ✅ 已驗（本輪）|
+| 13 | `13_round13_index_audit.py` | 2026-11-03 14:58:45 | `13_round13_index_audit.md` | 2026-11-03 16:48:00 | `13_round13.out` | ✅ 已驗（本輪）|
+| 14 | `14_round14_r5_mc_null.py` | 2026-11-03 15:03:36 | `14_round14_r5_mc_null.md` | 2026-11-03 15:04:23 | `14_round14.out` | ✅ 已驗（本輪）|
+| 15 | `15_round15_r1_gate_identity.py` | 2026-11-03 16:13:29 | `15_round15_r1_gate_identity.md` | 2026-11-03 16:13:49 | `15_round15.out` | ✅ 已驗（本輪）|
+| 16 | `16_round16_a3_scale_invariance.py` | 2026-11-03 16:19:23 | `16_round16_a3_dimension_capacity.md` | 2026-11-03 16:20:20 | `16_round16.out` | ✅ 已驗（本輪）|
+| 17 | `17_round17_pythagoras_audit.py` | 2026-11-03 16:35:51 | `17_round17_pythagoras_audit.md` | 2026-11-03 16:36:09 | `17_round17.out` | ✅ 已驗（本輪）|
+| 19 | `19_round19_m16_handoff.py` | 2026-11-22 00:40:34 | `19_round19_m16_handoff.md` | 2026-12-01 12:07:49 | `19_round19.out` | ✅ 已驗（本輪）|
+| 20 | `20_round20_upstream_reframe.py` | 2026-11-23 15:54:20 | `20_round20_omega_b_reframe.md` | 2026-11-23 16:03:18 | `20_round20.out` | ✅ 已驗（本輪）|
+| 21 | `21_round21_handoff_verify.py` | 2026-12-01 12:07:49 | `21_round21_handoff_processing.md` | 2026-12-01 12:07:49 | `21_round21.out` | ✅ 已驗（本輪）|
+| 22 | `22_round22_residual_push.py` | 2026-12-01 13:37:11 | `22_round22_residual_push.md` | 2026-12-01 13:41:08 | `22_round22.out` | ✅ 已驗（本輪）|
+| 23 | `23_round23_residual_final.py` | 2026-12-01 16:43:34 | `23_round23_residual_final.md` | 2026-12-01 16:43:51 | `23_round23.out` | ✅ 已驗（本輪）|
+| 24 | `24_round24_joint_likelihood.py` | 2026-12-01 17:54:56 | `24_round24_joint_likelihood.md` | 2026-12-01 17:55:28 | `24_round24.out` | ✅ 已驗（本輪）|
+
+### 38.8 收尾後補記：M6 精度通知（入向）⟹ L2 四數更新
+
+```
+M6 2026-12-01 16:05（m6/docs/21_omega_ring_selfcorrection）：
+  「c = R·ω_ring」定義嘅係 ω_ring = 72.590027 km/s/Mpc，非 H₀
+  H₀^CMB = (ω_ring/100)(1 − π/44) = 0.6740711119 ⟹ h = 0.674071（投影）
+本 M 獨立重算：0.6740711119（對 0.674071 偏差 1.12e-7）⟹ 通知成立，零數值改動
+處置：docs/11 §G3、docs/10 括註各加更正節（原文保留）；L2 加 omega_ring_kms、h_proj_from_omega_ring
+⟹ **L2 85 → 87 keys**；其餘四數不變（L1 23/23、L3 45/45、audit 20/20）
 ```

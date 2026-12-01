@@ -89,6 +89,11 @@ CLAIMS = [
     ("22_round22_residual_push.md","chi2 diag",  "chi2_tri", "χ² = 3.247", 5e-3, "num"),
     ("22_round22_residual_push.md","shrink",     "r7_sigma_shrink", "1.7221", 5e-3, "num"),
     ("22_round22_residual_push.md","sumsq",      "r8_deg_sumsq", "Σd² = 60", 5e-3, "num"),
+    ("23_round23_residual_final.md","sigma_ee",  "r7_sigma_ee", "σ_EE = 5.6964e-4", 5e-3, "num"),
+    ("24_round24_joint_likelihood.md","z_comb3",  "z_comb3",   "z = +2.40σ", 5e-3, "num"),
+    ("24_round24_joint_likelihood.md","omega_comb","omega_b_comb3", "0.022521417", 5e-3, "num"),
+    ("24_round24_joint_likelihood.md","z_rho1",   "z_rho1",    "**+2.05σ**", 5e-3, "num"),
+    ("24_round24_joint_likelihood.md","z_fake",   "z_fake_indep", "**+4.14σ**", 5e-3, "num"),
 ]
 
 report = {"claims": [], "per_doc": {}, "pass": True}

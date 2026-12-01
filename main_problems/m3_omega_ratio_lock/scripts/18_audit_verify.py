@@ -89,6 +89,23 @@ chk("每份 doc 有 ≥1 claim", disk <= withc and (withc - disk) <= {"final_res
 n3 = sum(1 for c in l3["claims"] if c["pass"])
 chk(f"L3 claims {n3}/{len(l3['claims'])} PASS", n3 == len(l3["claims"]), "")
 
+print("\n§A16 四件套四數 vs 實測")
+_l2log = (DATA/"run_l2_independent_verify.log").read_text(encoding="utf-8")
+_m = re.search(r"keys (\d+)", _l2log)
+_nkeys = int(_m.group(1)) if _m else -1   # 與 L2 自報一致（json 含 identities，不可直接計）
+_nl1, _nclm, _npass3 = len(L1), len(l3["claims"]), n3
+_pat = (rf"L1\s+{_nl1}/{_nl1}", rf"L2\s+{_nkeys}\s+keys", rf"L3\s+{_npass3}/{_nclm}")
+_fr = (ROOT/"final_result.md").read_text(encoding="utf-8")
+_rd = (ROOT/"README.md").read_text(encoding="utf-8")
+_ss = (ROOT/"SESSION_START.md").read_text(encoding="utf-8")
+_ss_tail = _ss[_ss.rfind("L1 "):] if "L1 " in _ss else ""
+_ok_fr = all(re.search(k, _fr) for k in _pat)
+_ok_rd = all(re.search(k, _rd) for k in _pat)
+_ok_ss = all(re.search(k, _ss_tail) for k in _pat)
+chk("四件套四數 == 實測（final_result／README／SESSION_START 末節）",
+    _ok_fr and _ok_rd and _ok_ss,
+    f"final={_ok_fr} readme={_ok_rd} session={_ok_ss}｜期望 {_pat}")
+
 print("\n§A7 撤回前向指針")
 ptr = []
 for name in ("03_round3_r3_operatorization.md", "11_round11_g3_fork.md"):
@@ -101,6 +118,21 @@ rd = (ROOT/"README.md").read_text(encoding="utf-8")
 refs = set(re.findall(r"docs/[0-9A-Za-z_]+\.md", rd))
 gone = [r for r in refs if not (ROOT/r).exists()]
 chk("README 引用之 docs 全部存在", not gone, f"缺檔 {gone}")
+
+print("\n§A17 L2/L3 獨立性（AST 靜態核）")
+import ast as _ast
+def _imports(pth):
+    tr = _ast.parse(pth.read_text(encoding="utf-8")); out = []
+    for nd in _ast.walk(tr):
+        if isinstance(nd, _ast.Import): out += [a.name for a in nd.names]
+        elif isinstance(nd, _ast.ImportFrom): out.append(nd.module or "")
+    return out
+_bad_l1 = [m for m in _imports(SCRIPTS/"l2_independent_verify.py") + _imports(SCRIPTS/"l3_doc_crosscheck.py")
+           if re.match(r"(0\d|1\d|2\d)_", m)]
+chk("L2/L3 不 import 任何 L1 模組", not _bad_l1, f"{_bad_l1}")
+_def_strs = [nd.value for nd in _ast.walk(_ast.parse((SCRIPTS/"l2_independent_verify.py").read_text(encoding="utf-8")))
+             if isinstance(nd, _ast.Constant) and isinstance(nd.value, str) and "docs/" in nd.value]
+chk("L2 不以程式方式讀 docs（注釋／docstring 不計）", not _def_strs, f"{_def_strs[:3]}")
 
 print("\n§A9 四件套")
 four = ["01_problem_record.md", "SESSION_START.md", "README.md", "final_result.md"]
@@ -137,7 +169,17 @@ chk("無點號式內部碼（m14.1 型）", not bad_code, f"{bad_code[:5]}")
 print("\n§A13 反向覆蓋（docs 4+位小數 → data 池）")
 def _toks(txt):
     txt = txt.replace("\u2212", "-")
-    return {float(m.group(0)) for m in re.finditer(r"-?\d+\.\d{4,}", txt)}
+    out = set()
+    for m in re.finditer(r"-?\d+\.\d{4,}(?![\d])", txt):
+        if m.end() < len(txt) and txt[m.end()] in "eE":
+            exp = re.match(r"[eE][-+]?\d+", txt[m.end():])
+            if exp:                       # 科學記法整體，勿把 mantissa 當獨立值
+                try: out.add(float(m.group(0) + exp.group(0)))
+                except ValueError: pass
+                continue
+        try: out.add(float(m.group(0)))
+        except ValueError: pass
+    return out
 _pool = set()
 for f in list(DATA.glob("*.out")) + list(DATA.glob("*.json")) + list(DATA.glob("*.log")):
     if f.name.startswith("run_l3") or f.name in ("l3_doc_crosscheck.json", "run_18_audit_verify.log"):

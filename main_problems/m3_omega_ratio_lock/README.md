@@ -1,8 +1,19 @@
 # M3 — Ω 比例硬性鎖定：Ω_b=3/60、Ω_dm=16/60、Ω_Λ=41/60
 
-## 狀態: 🟡 階段性收尾 v1（2026-11-03；18 輪 ＋ 全鏈審計 L1 17/17、L2 47 keys、L3 27/27、audit 14/14；開放項全保留）
+## 狀態: 🟡 階段性收尾（stage closeout, 2026-12-01；24 輪 ＋ 全鏈審計 L1 23/23、L2 87 keys、L3 45/45、audit 20/20（A1–A17）；殘留 3（R2／R7／R4）、內部可推項 0；R2 正式統計 z=+2.40σ）
 
 Ω 比例硬性鎖定：Ω_b=3/60、Ω_dm=16/60、Ω_Λ=41/60（只開不推）。詳見 `01_problem_record.md`／`SESSION_START.md`。
+
+## 階段性收尾摘要（stage closeout 2026-12-01）
+
+```
+verdict partial（唔升）｜開放項 3：R2（Ω_b 觀測判詞，z=+2.40σ）｜R7（v10 O163 χ² 不自洽）
+                        ｜R4（⊕ 三分同構，判死）
+重開觸發器（封閉集）：T1 新 likelihood（σ_ω≲1e-4 才動 R2）｜T2 O163 自審 σ_EE
+                      ｜T3 新算子種類／新強迫恆等式（四閘）｜T4 上游新歸一化
+不作觸發器：大族掃描／同式改寫／φ 冪律等陷阱族／常數微調／「再掃精細」／判詞級常駐項
+詳見 01_problem_record §三十八；final_result 為活摘要
+```
 
 ## 階段性收尾摘要（2026-11-03）
 
@@ -61,6 +72,10 @@
 | `scripts/21_round21_handoff_verify.py` | 13/13 PASS | — |
 | `docs/22_round22_residual_push.md` | 第二十二輪 殘留攻堅：R3 天花板定理、R8 GAP-free 唯一性（兩者收口）、R7 診斷 | — |
 | `scripts/22_round22_residual_push.py` | 15/15 PASS | — |
+| `docs/23_round23_residual_final.md` | 第二十三輪（續）殘留最終核：R7 反解 σ_EE、R2 合併偽精度、台帳三向無缺口 | — |
+| `scripts/23_round23_residual_final.py` | 6/6 PASS | — |
+| `docs/24_round24_joint_likelihood.md` | 第二十四輪 Ω_b 正式統計：ρ 掃描、三獨立通道 z=+2.40σ、CMB-S4 判別力條件化 | 更正 |
+| `scripts/24_round24_joint_likelihood.py` | 7/7 PASS | — |
 | `docs/18_round18_audit_verify.md` | 第十八輪 **Audit-Verify**（首建 L2/L3/audit/driver）：L1 17/17、L2 45 keys、L3 27/27、audit 14/14 | 審計 |
 | `scripts/18_audit_verify.py` | audit 14/14（含 2 負控制）| — |
 | `scripts/l2_independent_verify.py` | 45 keys ＋ 10 identities | — |

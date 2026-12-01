@@ -359,6 +359,51 @@
    "nearest": 60.0,
    "dev": 0.0,
    "pass": true
+  },
+  {
+   "doc": "23_round23_residual_final.md",
+   "label": "sigma_ee",
+   "key": "r7_sigma_ee",
+   "expected": "0.00056964416",
+   "nearest": 0.00056964,
+   "dev": 7.302804614154516e-06,
+   "pass": true
+  },
+  {
+   "doc": "24_round24_joint_likelihood.md",
+   "label": "z_comb3",
+   "key": "z_comb3",
+   "expected": "2.396634932839931823567990663231121929995",
+   "nearest": 2.4,
+   "dev": 0.0014040799931430293,
+   "pass": true
+  },
+  {
+   "doc": "24_round24_joint_likelihood.md",
+   "label": "omega_comb",
+   "key": "omega_b_comb3",
+   "expected": "0.02252141702921068986948415164698570540709",
+   "nearest": 0.022521417,
+   "dev": 1.2970184271448827e-09,
+   "pass": true
+  },
+  {
+   "doc": "24_round24_joint_likelihood.md",
+   "label": "z_rho1",
+   "key": "z_rho1",
+   "expected": "2.050218331018538116319970889684031778757",
+   "nearest": 2.05,
+   "dev": 0.00010649159420485784,
+   "pass": true
+  },
+  {
+   "doc": "24_round24_joint_likelihood.md",
+   "label": "z_fake",
+   "key": "z_fake_indep",
+   "expected": "4.144303883601805195130289065161600428861",
+   "nearest": 4.14,
+   "dev": 0.0010385057955896637,
+   "pass": true
   }
  ],
  "per_doc": {
@@ -453,10 +498,18 @@
   "22_round22_residual_push.md": [
    3,
    3
+  ],
+  "23_round23_residual_final.md": [
+   1,
+   1
+  ],
+  "24_round24_joint_likelihood.md": [
+   4,
+   4
   ]
  },
  "pass": true,
- "docs_on_disk": 22,
- "docs_with_claim": 23,
+ "docs_on_disk": 24,
+ "docs_with_claim": 25,
  "docs_missing_claim": []
 }
