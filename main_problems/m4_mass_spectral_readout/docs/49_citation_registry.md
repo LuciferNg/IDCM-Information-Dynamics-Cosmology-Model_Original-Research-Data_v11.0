@@ -76,3 +76,9 @@ M4 現有 **51 支腳本**（NN 49 支 ＋ `l2`／`l3`）、**45 份 docs**、**
 
 `docs/51` 立：任何密度／覆蓋率引用一律 **`(k, 測度, 域, N, δ)`** 五元組；因為 `coverage(8, uniform) ≈ coverage(4, log-uniform 池內)`（34.229% vs 35.155%，差 0.926pp）⟹ 單報支撐數或單報測度皆可製造「等效」錯覺。
 本 registry 之 `density_F1`／`density_legacy` 兩項亦按此格式引用（其 `k` 為 `0`／`族級`，測度為 log-uniform／legacy）。
+
+
+### 附註二（2026-12-01；`density_F1` canonical 定為 20.61%，append-only）
+
+本檔 §三 registry 列 `density_F1 = 20.54`（`scripts/48`，`seed = 20261122`）。依 `docs/20` **原協定**（`seed = 20261034`）重跑得 **20.61%**（`scripts/52` A2，與 `docs/20` §四 逐位同）⟹ **canonical = 20.61%**；20.543% 屬**同協定不同 seed 之 MC 變體**（差 0.07pp，SE ≈ 0.09pp）。
+**規則**：`F1` 池密度引用一律 **`(F1, 1 892, log-uniform, [1e−2,1e4], N=2×10⁵, δ=1e−3) = 20.61%`**；引 20.54% 須標「另 seed 變體」。本項之產權屬 **M4**（非 M10）。

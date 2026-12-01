@@ -2,8 +2,8 @@
 M4 docs/23 — 全量審計（22 支腳本 × 22 份文檔）
 ================================================================================================
 
-配對：47 組（scripts 全部=48，含本審計腳本自身 → 排除），docs=48，logs=44）
-臨時工作目錄：/tmp/m4audit_a9ek63hp
+配對：48 組（scripts 全部=49，含本審計腳本自身 → 排除），docs=49，logs=44）
+臨時工作目錄：/tmp/m4audit_sno97xad
   [01] exit=0 重跑一致=True docstring=True T3 meta/external/pending=2/9/26 未解釋=1 結構=True json=—
   [02] exit=0 重跑一致=True docstring=True T3 meta/external/pending=1/8/2 未解釋=0 結構=True json=—
   [03] exit=0 重跑一致=True docstring=True T3 meta/external/pending=1/2/3 未解釋=0 結構=True json=—
@@ -51,11 +51,12 @@ M4 docs/23 — 全量審計（22 支腳本 × 22 份文檔）
   [48] exit=0 重跑一致=None docstring=None T3 meta/external/pending=None/None/None 未解釋=None 結構=True json=—
   [49] exit=0 重跑一致=None docstring=None T3 meta/external/pending=None/None/None 未解釋=None 結構=True json=—
   [51] exit=1 重跑一致=None docstring=None T3 meta/external/pending=None/None/None 未解釋=None 結構=True json=—
+  [52] exit=1 重跑一致=None docstring=None T3 meta/external/pending=None/None/None 未解釋=None 結構=True json=—
 
-[計數] actual: docs=48 scripts=48 logs=44 json=43
+[計數] actual: docs=49 scripts=49 logs=44 json=44
         README 宣稱: {'docs_claim': [], 'scripts_claim': [], 'log_claim': [], 'json_claim': ['14', '33']}
 
-[違規] 14
+[違規] 15
   - 24: exit 1
   - 24: 重跑非 byte-identical
   - 26: docstring 與 docs §一 不一致
@@ -70,5 +71,6 @@ M4 docs/23 — 全量審計（22 支腳本 × 22 份文檔）
   - 46: JSON 46_handoff_adjudication_round4.json 不一致
   - 47: exit 1
   - 51: exit 1
+  - 52: exit 1
 
 → data/23_full_audit.json

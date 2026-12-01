@@ -1,0 +1,120 @@
+{
+ "checks": [
+  {
+   "label": "A1 F1 池大小 = 1 892（docs/20 §四）",
+   "ok": true,
+   "got": "1892",
+   "expect": "1892"
+  },
+  {
+   "label": "A2 coverage 重現 20.61%（±0.15pp）⟹ 20.61% 屬 M4 產權",
+   "ok": true,
+   "got": "20.61%",
+   "expect": "20.61 ± 0.15"
+  },
+  {
+   "label": "B1 n−p E_old = −1.2667（docs/26 表）",
+   "ok": true,
+   "got": "-1.2667",
+   "expect": "−1.2667"
+  },
+  {
+   "label": "B2 Ξ⁻−Ξ⁰ |E_old| = 4.2900（docs/26 表；E 本身 +4.29）",
+   "ok": true,
+   "got": "4.2900",
+   "expect": "|E| = 4.2900"
+  },
+  {
+   "label": "B3 抽取式無 S／P（scripts/18 只含 Δm 與 X）",
+   "ok": true,
+   "got": "Δm − coeff·X",
+   "expect": "無重疊因子"
+  },
+  {
+   "label": "C1 H2 明寫 S, P ∈ (0,1] ⟹ 自由重疊（非 S ≡ 1）",
+   "ok": true,
+   "got": "S, P ∈ (0,1]",
+   "expect": "自由"
+  },
+  {
+   "label": "C2 M4 corpus 無『S ≡ 1』或『自項精確』之主張（H2 範圍內）",
+   "ok": true,
+   "got": "0",
+   "expect": "0"
+  },
+  {
+   "label": "D1 M4 零引用『符號封鎖』⟹ ③ 無動作",
+   "ok": false,
+   "got": "['docs/52_handoff_adjudication_round7.md', '01_problem_record.md']",
+   "expect": "0"
+  },
+  {
+   "label": "E1 M8 存在且以 M₀ 重新推導為主題（v11 同版本）",
+   "ok": true,
+   "got": "m8_m0_fan_rederivation",
+   "expect": "存在"
+  },
+  {
+   "label": "E2 M8 狀態 = partial（可承接發還）",
+   "ok": true,
+   "got": "partial",
+   "expect": "partial"
+  },
+  {
+   "label": "F1 M4 未引 M11 v2 正典 ⟹ 無需換算",
+   "ok": false,
+   "got": "1/1",
+   "expect": "0/0"
+  },
+  {
+   "label": "F2 docs/26 之 a₀ = 0.377422 屬 M5（非 M11）",
+   "ok": true,
+   "got": "8 處",
+   "expect": "≥1"
+  }
+ ],
+ "data": {
+  "A_F1_provenance": {
+   "pool_size": 1892,
+   "coverage_pct": 20.607,
+   "docs20_documented": 20.61,
+   "verdict": "20.61% 屬 M4 產權；先前 register note 44776604 之相反陳述為錯，自我更正"
+  },
+  "B_em_extraction": {
+   "E_old": {
+    "n−p": -1.2667,
+    "K⁺−K⁰": -1.374,
+    "Σ⁻−Σ⁰": 2.247,
+    "Ξ⁻−Ξ⁰": 4.29
+   },
+   "E_new": {
+    "n−p": -1.2212,
+    "K⁺−K⁰": -1.4195,
+    "Σ⁻−Σ⁰": 2.2925,
+    "Ξ⁻−Ξ⁰": 4.3355
+   },
+   "verdict": "E_ch = Δm − coeff·X；不含 S/P ⟹ 與 H2 無關"
+  },
+  "C_q5c": {
+   "H2_text": "- H2 能量差可寫成 `ΔE = (α ħc/a)·[Δ(Σ_i q_i²)·S + Δ(Σ_{i<j} q_iq_j)·P]`，`S, P` 為歸一化重疊期望（`∈ (0, 1]`）。",
+   "cell": "C1（自項自由 ＋ 全域單一 P）",
+   "n_no_go": 5
+  },
+  "D_symbol_block": {
+   "hits": [
+    "docs/52_handoff_adjudication_round7.md",
+    "01_problem_record.md"
+   ]
+  },
+  "E_ob7": {
+   "owner": "M8 (m8_m0_fan_rederivation, v11, partial)"
+  },
+  "F_m11_v2": {
+   "cite_a0": 1,
+   "cite_k0": 1,
+   "m5_a0": 8
+  },
+  "n_pass": 10,
+  "n_total": 12
+ }
+}

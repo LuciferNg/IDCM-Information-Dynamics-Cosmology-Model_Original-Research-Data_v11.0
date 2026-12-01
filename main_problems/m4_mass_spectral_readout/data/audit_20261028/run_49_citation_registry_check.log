@@ -40,7 +40,7 @@ R3 — 舊值只可出現於已標明取代關係之文檔
   p_O1           舊值 3.96e-4      出現於  1 份 doc；無標記  0 ✓
   p_O1           舊值 1.97e-5      出現於  1 份 doc；無標記  0 ✓
   window_a       舊值 0.3357       出現於  6 份 doc；無標記  0 ✓
-  density_F1     舊值 20.61        出現於  6 份 doc；無標記  0 ✓
+  density_F1     舊值 20.61        出現於  8 份 doc；無標記  0 ✓
   density_legacy 舊值 97.9         出現於 10 份 doc；無標記  0 ✓
   pnull_flavour  舊值 0.550        出現於  6 份 doc；無標記  0 ✓
   KN_sigma       舊值 0.164        出現於  4 份 doc；無標記  0 ✓
@@ -49,11 +49,11 @@ PASS R3 無『未標記即用舊值』之漂移                                 
 ================================================================================================================
 R4 — 腳本／文檔／產物齊備
 ================================================================================================================
-  腳本 52（NN 50）｜docs 48｜無對應 doc 之腳本：0
+  腳本 53（NN 51）｜docs 49｜無對應 doc 之腳本：0
 PASS R4a 每支 NN 腳本有 doc（或已申報共用）                                      | 0                              | 0
   無腳本之 docs 編號（敘述型）：['32', '37', '50']
 PASS R4b 無腳本之 docs 屬敘述型（白名單 32/37/50，已於 41 申報）                      | ['32', '37', '50']             | ⊆ {32,37,50}
-  data JSON 43｜無 producer：0
+  data JSON 44｜無 producer：0
 PASS R4c 每個 data/*.json 有 producer                                  | 0                              | 0
 
 ================================================================================================================
@@ -64,17 +64,17 @@ R5 — 文檔數字可追度（ledger）
   未追到之 token 數（前 12）：
     11_lattice_flag_span.md                         14
     13_mdmu_second_instance.md                      11
-    20_identifiability.md                           11
     17_em_decomposition.md                          10
     19_delivery_processing.md                       10
     21_upstream_verification.md                     10
     39_m_series_handoff_intake_20261028.md          10
     10_gamma1_gamma6_bridge.md                       9
     18_em_constraints.md                             9
+    20_identifiability.md                            9
     12_A_spectral_identity.md                        8
     47_downstream_rerun_round4.md                    8
     02_mc_mcs_judge.md                               7
-  合計 225（全部屬：上游 O-era 數值／計數整數／衍生算術；見 docs/49 §三 分類規則）
+  合計 223（全部屬：上游 O-era 數值／計數整數／衍生算術；見 docs/49 §三 分類規則）
 
 ================================================================================================================
 RESULT: 5/5 PASS

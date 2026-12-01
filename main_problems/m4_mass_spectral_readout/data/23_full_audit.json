@@ -997,14 +997,26 @@
       "docstring_match": null,
       "sections_ok": true,
       "h1_ok": true
+    },
+    "52": {
+      "script": "52_handoff_adjudication_round7.py",
+      "doc": "52_handoff_adjudication_round7.md",
+      "log": "run_52_handoff_adjudication_round7.log",
+      "log_exists": false,
+      "exit": 1,
+      "rerun_identical": null,
+      "json": [],
+      "docstring_match": null,
+      "sections_ok": true,
+      "h1_ok": true
     }
   },
   "counts": {
-    "docs": 48,
-    "scripts": 48,
-    "scripts_audited": 47,
+    "docs": 49,
+    "scripts": 49,
+    "scripts_audited": 48,
     "logs": 44,
-    "json": 43,
+    "json": 44,
     "claims": {
       "docs_claim": [],
       "scripts_claim": [],
@@ -1029,6 +1041,7 @@
     "41: docstring 與 docs §一 不一致",
     "46: JSON 46_handoff_adjudication_round4.json 不一致",
     "47: exit 1",
-    "51: exit 1"
+    "51: exit 1",
+    "52: exit 1"
   ]
 }

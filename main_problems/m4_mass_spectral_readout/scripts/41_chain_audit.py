@@ -70,7 +70,8 @@ DECLARED_SHARED = {"31b": "docs/31_flavour_insertion_negative.md（enum 附於�
                    "48": "docs/48_handoff_adjudication_round5.md（第五輪入站裁定）",
                    "49": "docs/49_citation_registry.md（canonical registry ＋ 漂移檢查）",
                    "50": "docs/50_residual_and_open_problems.md（殘留與開放問題總表；無腳本）",
-                   "51": "docs/51_handoff_adjudication_round6.md（第六輪入站裁定）"}
+                   "51": "docs/51_handoff_adjudication_round6.md（第六輪入站裁定）",
+                   "52": "docs/52_handoff_adjudication_round7.md（第七輪入站裁定）"}
 add("1a 每支 NN 腳本都有 doc（或已申報共用）",
     all(n in DECLARED_DOC_ONLY or n in DECLARED_SHARED or n in doc_nums for n in script_no_doc),
     "script-only = %s" % {n: DECLARED_SHARED.get(n, "未申報") for n in script_no_doc})
