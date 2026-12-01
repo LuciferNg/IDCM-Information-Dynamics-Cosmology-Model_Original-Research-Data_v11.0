@@ -256,7 +256,7 @@ print(f"  κ/M₀ ∈ [{kl:.6f}, {kh:.6f}]")
 npass = sum([ok_a1, ok_a2, ok_a3, ok_a4])
 print(f"\n{'=' * 100}\n(B) 判：A1={ok_a1} A2={ok_a2} A3={ok_a3} A4={ok_a4}  ⟹ {npass}/4 PASS\n{'=' * 100}")
 
-out = {"checks": {"A1_ring_identities": bool(ok_a1), "A2_exact_determinacy": bool(ok_a2),
+out = {"pass": npass, "fail": 4 - npass, "checks": {"A1_ring_identities": bool(ok_a1), "A2_exact_determinacy": bool(ok_a2),
                   "A3_transcendental_bad": bool(ok_a3), "A4_adequacy": bool(ok_a4)},
        "summary": {"pass": npass, "total": 4}, "phi88": "x^40 - x^36 + ... (Φ11(−x^4))",
        "functionals": res, "calibration": rows, "kappa_over_M0": [kl, kh],

@@ -74,7 +74,7 @@ print(f"  ⟹ K3 判：**κ 之「算子身份」問題 ill-posed** —— 需**
 npass = sum([ok_k1, ok_k2, ok_k3])
 print(f"\n{'=' * 96}\n判：K1={ok_k1} K2={ok_k2} K3={ok_k3} ⟹ {npass}/3 PASS\n{'=' * 96}")
 
-out = {"checks": {"K1_window_density": bool(ok_k1), "K2_random_baseline": bool(ok_k2),
+out = {"pass": npass, "fail": 3 - npass, "summary_total": 3, "checks": {"K1_window_density": bool(ok_k1), "K2_random_baseline": bool(ok_k2),
                   "K3_ill_posed": bool(ok_k3)},
        "summary": {"pass": npass, "total": 3},
        "window": [float(LO), float(HI)], "width_pct": float((HI - LO) / LO * 100),

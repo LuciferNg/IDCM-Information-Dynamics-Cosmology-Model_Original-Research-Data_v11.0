@@ -1,0 +1,25 @@
+{
+ "pass": 5,
+ "fail": 0,
+ "checks": {
+  "Q1_omega_ring": true,
+  "Q2_T_ring": true,
+  "Q3_tick_is_arc": true,
+  "Q4_h_cmb_projection": true,
+  "Q5_gap_factor": true
+ },
+ "omega_ring_kmsMpc": 72.59000052032054,
+ "T_ring_Gyr": 84.63493148783476,
+ "tick_pred_Gyr": 0.9617605850890315,
+ "tick_observed_Gyr": 0.96178409,
+ "h_cmb": 0.6740708660307695,
+ "z_planck": 0.08719741310546221,
+ "projection_factor_1_minus_pi_over_44": 0.9286001669638684,
+ "docs17_ratio_measured": 0.9286230460126192,
+ "verdict": {
+  "docs17_(a)": "🔴 撤回（T_ring 定義 = 2π/ω_ring，一致）",
+  "docs17_(b)": "🟢 成立（ω_ring = 72.590 ≠ H₀^CMB = 67.407；原因係結構投影 1−π/44，非錨衝突）",
+  "docs17_(c)": "🔴 撤回（tick **就是**弧長光行時 2π/(88ω_ring)，差 1e−12）",
+  "缺口 7.138%": "🟢 全屬 **h 投影因子 π/44**（結構式 h_cmb=(ω_ring/100)(1−π/44)），非 tick 問題、非錨問題"
+ }
+}

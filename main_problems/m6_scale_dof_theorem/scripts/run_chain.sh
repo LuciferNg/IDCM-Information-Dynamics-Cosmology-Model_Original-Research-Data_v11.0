@@ -16,3 +16,12 @@ for s in scripts/0[1-9]_*.py scripts/1[0-9]_*.py; do
     printf '  -> exit=%d  %s\n' "$rc" "$(grep -oE '[0-9]+/[0-9]+ PASS' "data/run_${num}.log" | tail -1)"
   fi
 done
+for s in scripts/l2_independent_verify.py scripts/l3_doc_crosscheck.py; do
+  base=${s##*/}; stem=${base%%_*}
+  echo "run data/run_${stem}.log ${s}"
+  if [ "$DO" -eq 1 ]; then
+    PYTHONDONTWRITEBYTECODE=1 /usr/bin/python3 "$s" > "data/run_${stem}.log" 2>&1
+    rc=$?
+    printf '  -> exit=%d  %s\n' "$rc" "$(grep -oE '[0-9]+/[0-9]+ PASS' "data/run_${stem}.log" | tail -1)"
+  fi
+done

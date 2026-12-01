@@ -1,0 +1,46 @@
+{
+ "pass": 3,
+ "fail": 0,
+ "checks": {
+  "S1_laplacian_spectrum": true,
+  "S2_zt_feasibility": true,
+  "S3_tick_provenance": true
+ },
+ "laplacian_max_dev": 4.591774807899561e-41,
+ "nesting": [
+  {
+   "map": "88→44",
+   "coarse_modes": 45,
+   "fine_modes": 89,
+   "subset": true,
+   "coarse_distinct": 23,
+   "fine_distinct": 45
+  },
+  {
+   "map": "44→22",
+   "coarse_modes": 23,
+   "fine_modes": 45,
+   "subset": true,
+   "coarse_distinct": 12,
+   "fine_distinct": 23
+  }
+ ],
+ "zt": {
+  "mc_n8_C2_delta1e-10_hit_rate": 0.0,
+  "candidates_n8_C2": 390624,
+  "candidates_n21_C2": 476837158203125,
+  "candidates_n21_C1": 10460353203,
+  "expected_spurious_n21_C2": 867.119988743434,
+  "verdict": "C=2,n=21 不可判；收窄至 |c_i| ≤ 1"
+ },
+ "tick_provenance": {
+  "v11_users": [
+   "m17_cmb_large_scale_anomalies",
+   "m2_sync_desync_exchange",
+   "m6_scale_dof_theorem"
+  ],
+  "value_lines": 15,
+  "unmarked": 0,
+  "chain": "M6 ← v10 O235 T1 → M2/M17"
+ }
+}

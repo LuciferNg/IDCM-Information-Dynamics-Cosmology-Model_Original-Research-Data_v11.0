@@ -1,6 +1,6 @@
 # M6 — 尺度自由度定理（兩界）：`dof_scale = 1` **恰**（條件性定理）
 
-## 狀態: 🟢 closed（2026-10-28；第一輪 40/40 ＋ 第二輪 13/13 ＋ 自審 4/4 ＋ 四路 ①②④ ＋ H2 判定 9/9 ＋ **(B) 尺度軸定理 4/4** ＋ 入站 handoff 裁定 10 條（4/4）＋ 全鏈審計 ＋ M8 T3 回交已收訖）
+## 狀態: 🟡 **partial — 階段性 closeout（2026-12-01）**（權威摘要 `docs/24`；殘留只 R2；觸發器見 `docs/24` §4）｜歷史（2026-10-28；第一輪 40/40 ＋ 第二輪 13/13 ＋ 自審 4/4 ＋ 四路 ①②④ ＋ H2 判定 9/9 ＋ **(B) 尺度軸定理 4/4** ＋ 入站 handoff 裁定 10 條（4/4）＋ 全鏈審計 ＋ M8 T3 回交已收訖） ｜ **2026-12-01 最新閘：`04` 32/32｜`L2` 14/14｜`L3` 59/59（27 檔）｜覆蓋 28/28｜`12` 60/60（0 FAIL／0 WARN）；scripts 25／docs 23**
 
 > **地位演進**：原 T2 = 定義性歸約（`docs/08` 自審）→ **T2′ = 定理**（`docs/10` 上界 ＋ `docs/12` §2 下界 ＋ `docs/11` β no-go）。
 > **T2″ = 定理（`docs/14`，2026-10-27）**：代數剛性（B1，唔需 H1）＋ 適足性（B2）⟹ 尺度軸恰一；帳本（B3）為判準 ⟹ ≤9。
@@ -37,23 +37,32 @@
 | `docs/12_economy_and_homogeneity.md` | 參數經濟（速率軸 ≤6）＋ **齊次性 no-go**（dof=0 不可能） | 🟢 4/4 |
 | `scripts/01–07_*.py` | 推導腳本（精確算術） | 🟢 40/40 ＋ 13/13 |
 | `scripts/08`–`11_*.py` | 自審／對稱／強制單一標度／β＋齊次性 | 🟢 25/25 |
-| `scripts/12_audit_chain.py` | 全鏈審計（十項，唯讀） | 🟢 37/37 |
+| `scripts/12_audit_chain.py` | 全鏈審計（十項，唯讀；**A2 逆向綁定 31 條／20 支推導腳本**） | 🟢 60/60 |
 | `docs/13_h2_verdict.md` | **H2 判定**：核非加性 20/20 ⟹ 強子層加性假；dof_scale 以弱理由存活 | 🟢 9/9 |
 | `scripts/13_h2_layer_scope.py` | H2 判定腳本（核加性 ＋ M₀ 標度身份 ＋ 帳本 ＋ 約定穩健性） | 🟢 9/9 |
 | `docs/14_scale_axis_theorem.md` | **(B) 尺度軸定理**：B1 代數剛性（精確分圓環）＋ B2 適足性 ＋ B3 帳本判準；T2″ | 🟢 4/4 |
 | `scripts/14_scale_axis_theorem.py` | (B) 腳本：`ℚ[x]/(Φ₈₈)` 精確環 12/12 ＋ 超越反例負控制 3/3 ＋ H₀ 0.087σ | 🟢 4/4 |
+| `docs/24_stage_closeout.md` | **階段性 closeout 權威摘要**：五數／8 判詞／殘留／觸發器 4 類／不作觸發器 5 類／邊界 | — |
+| `docs/23_b1_broadened.md` | **B1 加厚**：60 功能（max dev 1.7e−59）｜冪次恆等 135 例｜6 超越負控制 0 命中 | 🟢 3/3 |
+| `scripts/23_b1_broadened_functionals.py` | B1 擴充核：環元素 ζ 求值／冪次恆等／負控制池 531 440 | 🟢 3/3 |
+| `docs/22_r2_b2_ledger.md` | **R2 可判性**（`n≥21 ∧ δ≤1e−10 ∧ |c|≤1`）＋ **B2 台賬**（2 真預言） | 🟢 4/4 |
+| `scripts/22_r2_readiness_and_b2_ledger.py` | 可判性核（C≤3 掃描／H 表）＋ 尺度預言台賬 | 🟢 4/4 |
+| `docs/21_omega_ring_selfcorrection.md` | **自我更正**：`docs/17` 判錯（用錯 `ω_ring`）；tick ≡ 弧長光行時；缺口 = `h` 投影 `π/44` | 🟢 5/5 |
+| `scripts/21_omega_ring_vs_h0.py` | 更正核：ω_ring／T_ring／tick／h_cmb 投影／缺口因子 | 🟢 5/5 |
+| `docs/20_residual_push2.md` | **殘留第二輪**：γ ≡ Laplacian 譜（譜無標度）｜ℤ-關係判準收窄至 `|c_i|≤1`｜tick 來源定案 | 🟢 3/3 |
+| `scripts/20_residual_push2.py` | 第二輪攻堅核：Laplacian/嵌套/重數｜ℤ-關係可行性 MC｜tick 來源掃描 | 🟢 3/3 |
 | `docs/19_r6_r9_closure.md` | **R6／R9 收口**：κ 身份 ill-posed（窗內密度=隨機）｜`N_d` 錨獲第二旁證 | 🟢 3/3 |
 | `scripts/19_kappa_window_density.py` | κ 窗密度核（32 230 候選／窗內 125／隨機 110） | 🟢 3/3 |
 | `docs/18_residual_push.md` | **殘留攻堅**：離散錨 3→1 類（自我更正）｜譜自相似恆等＋「譜唔選 N」旁證｜tick 槽數不變 | 🟢 3/3 |
 | `scripts/18_residual_push.py` | 攻堅核：錨歸約／譜自相似／tick 敏感度 | 🟢 3/3 |
 | `docs/17_na10_time_sector.md` | **M17 NA-10 裁定**：`L_ring=2πR_world` 屬定義級重述；−7.138% 缺口全歸 tick（非錨） | 🟢 4/4 |
 | `scripts/17_na10_time_sector.py` | 裁定核：錨週期／弧長光行時／tick 掃描（含隨機期望） | 🟢 4/4 |
-| `docs/16_full_chain_audit.md` | **全鏈審計**：齊備度／覆蓋矩陣／漂移掃描／四件套／殘留 9＋新開 3 | 🟢 37/37 |
+| `docs/16_full_chain_audit.md` | **全鏈審計**：齊備度／覆蓋矩陣／漂移掃描／四件套／殘留 9＋新開 3 | 🟢 42/42 |
 | `docs/15_m_series_handoff_adjudication.md` | **入站 handoff 裁定**（M5/M8/M1/M15/M18，10 條）：κ 不可定值、dof 兩賬分立、`ħc/a₀` no-go、五處自查更正 | 🟢 4/4 |
 | `scripts/15_handoff_adjudication_scan.py` | 裁定機器核：零交叉／支撐 43+1／n_q ≥／算子身份掃描（含隨機期望） | 🟢 4/4 |
-| `scripts/l2_independent_verify.py` | **L2 獨立閘**：由原始輸入重算（Σγ、配對、λ_max、零根、n_q、T_A/T_t、κ/M₀、H₀ z、**rank_ℚ=20**、7 軌道、Σγ²=272、Δα⁻¹） | 🟢 12/12 |
-| `scripts/l3_doc_crosscheck.py` | **L3 唯讀交叉核**：32 claims／11 檔，期望值只取 L2 | 🟢 32/32 |
-| `scripts/16_claim_coverage.py` | **宣稱覆蓋台賬**：逐檔列 04／L3 覆蓋數，零覆蓋須豁免並寫理由 | 🟢 19/19 |
+| `scripts/l2_independent_verify.py` | **L2 獨立閘**：由原始輸入重算（Σγ、配對、λ_max、零根、n_q、T_A/T_t、κ/M₀、H₀ z、rank_ℚ=20、7 軌道、Σγ²=272、Δα⁻¹、**時間扇區 4 值**、**錨類=1**、**κ 窗寬**） | 🟢 14/14 |
+| `scripts/l3_doc_crosscheck.py` | **L3 唯讀交叉核**：49 claims／**24 檔**，期望值只取 L2 | 🟢 49/49 |
+| `scripts/16_claim_coverage.py` | **宣稱覆蓋台賬**：逐檔列 04／L3 覆蓋數，零覆蓋須豁免並寫理由 | 🟢 27/27 |
 | `scripts/04_doc_consistency.py` | 文檔↔數據一致性（32 claims） | 🟢 32/32 |
 | `scripts/run_chain.sh` | 全鏈 driver（預設 dry-run，`--run` 才跑） | 🟢 |
 | `data/01–12_*.json`、`data/run_*.log` | 輸出數據與執行記錄（重跑 byte-identical） | 🟢 |

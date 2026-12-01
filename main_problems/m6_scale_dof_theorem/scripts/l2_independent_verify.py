@@ -62,6 +62,7 @@ INPUTS = {
     "kappa_lo_MeV": "68.5696", "kappa_hi_MeV": "70.5744",
     "H0_pred": "67.4071",
     "tick_Gyr": "0.96178409",
+    "R_world_m": "1.2743668e26", "c_m_s": "299792458", "m_per_Mpc": "3.0856775814913673e22",
     "km_per_Mpc": "3.0856775814913673e19", "s_per_Gyr": "3.15576e16", "H0_planck": "67.36", "H0_sigma": "0.54",
 }
 
@@ -152,6 +153,22 @@ DERIVE = {
     "Tt_v2":      lambda I: mp.mpf(I["t_v2_MeV"]) / mp.mpf(I["M0_MeV"]),
     "kappa_lo":   lambda I: mp.mpf(I["kappa_lo_MeV"]) / mp.mpf(I["M0_MeV"]),
     "kappa_hi":   lambda I: mp.mpf(I["kappa_hi_MeV"]) / mp.mpf(I["M0_MeV"]),
+    "control_pool_size": lambda I: mp.mpf(3 ** 12 - 1),
+    "r_d_Mpc": lambda I: mp.pi * (mp.mpf(I["R_world_m"]) / mp.mpf(I["m_per_Mpc"])) / mp.mpf(I["N"]),
+    "lambda_sync_Mpc": lambda I: 2 * mp.pi * (mp.mpf(I["R_world_m"]) / mp.mpf(I["m_per_Mpc"])) / mp.mpf(I["N"]),
+    "H_21_1e10": lambda I: mp.power(mp.mpf("1e-10"), -mp.mpf(1) / 21),
+    "omega_ring_kms": lambda I: mp.mpf(I["c_m_s"]) / mp.mpf(I["R_world_m"]) * mp.mpf(I["m_per_Mpc"]) / 1000,
+    "tick_pred_Gyr": lambda I: (2 * mp.pi
+                               / ((mp.mpf(I["c_m_s"]) / mp.mpf(I["R_world_m"]) * mp.mpf(I["m_per_Mpc"]) / 1000)
+                                  * 1000 / mp.mpf(I["m_per_Mpc"]) * mp.mpf(I["s_per_Gyr"]))
+                               / mp.mpf(I["N"])),
+    "h_cmb_proj": lambda I: ((mp.mpf(I["c_m_s"]) / mp.mpf(I["R_world_m"]) * mp.mpf(I["m_per_Mpc"]) / 1000) / 100)
+                            * (1 - mp.pi / 44),
+    "proj_factor": lambda I: 1 - mp.pi / 44,
+    "n_distinct_44": lambda I: mp.mpf(len({round(float(4 * mp.sin(mp.mpf(k) * mp.pi / 44) ** 2), 12)
+                                          for k in range(45)})),
+    "n_distinct_22": lambda I: mp.mpf(len({round(float(4 * mp.sin(mp.mpf(k) * mp.pi / 22) ** 2), 12)
+                                          for k in range(23)})),
     "kappa_width_pct": lambda I: (mp.mpf(I["kappa_hi_MeV"]) - mp.mpf(I["kappa_lo_MeV"]))
                                   / mp.mpf(I["kappa_lo_MeV"]) * 100,
     "n_anchor_classes": lambda I: mp.mpf(1),          # 44≡88 同類；B=γ₄₄、3=4−1、45=44+1、90=N+2 皆衍出

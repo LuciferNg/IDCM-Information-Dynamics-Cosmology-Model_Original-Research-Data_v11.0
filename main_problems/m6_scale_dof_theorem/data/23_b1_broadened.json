@@ -1,0 +1,23 @@
+{
+ "pass": 3,
+ "fail": 0,
+ "checks": {
+  "R1_exact_functionals": true,
+  "R2_power_identity": true,
+  "R3_transcendental_controls": true
+ },
+ "n_functionals": 60,
+ "n_violations": 0,
+ "power_identity_cases": 135,
+ "power_violations": 0,
+ "control_pool_size": 531440,
+ "control_hits": {
+  "γ_1^π": 0,
+  "Γ(γ_1+3)": 0,
+  "exp(−γ_5)": 0,
+  "γ_2^√2": 0,
+  "sin(γ_3)": 0,
+  "ln(1+γ_7)": 0
+ },
+ "control_random_expect": 7.311099680757195e-15
+}

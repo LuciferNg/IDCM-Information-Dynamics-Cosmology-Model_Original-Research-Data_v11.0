@@ -83,7 +83,7 @@ print(f"  ⟹ {'PASS' if ok_h3 else 'FAIL'}：槽數（≤6）與 tick 無關；
 npass = sum([ok_h1, ok_h2, ok_h3])
 print(f"\n{'=' * 96}\n判：H1={ok_h1} H2={ok_h2} H3={ok_h3} ⟹ {npass}/3 PASS\n{'=' * 96}")
 
-out = {"checks": {"H1_anchor_reduction": bool(ok_h1), "H2_spectrum_self_similar": bool(ok_h2),
+out = {"pass": npass, "fail": 3 - npass, "summary_total": 3, "checks": {"H1_anchor_reduction": bool(ok_h1), "H2_spectrum_self_similar": bool(ok_h2),
                   "H3_tick_slot_invariance": bool(ok_h3)},
        "summary": {"pass": npass, "total": 3},
        "anchor_rows": rows, "n_independent_anchor_classes": 1,

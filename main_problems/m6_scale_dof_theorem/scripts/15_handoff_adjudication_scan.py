@@ -194,7 +194,7 @@ print("  X = 2.56：M5 docs/45 定位為未計算之硬 EM 量 ⟹ 不入 M6 參
 npass = sum([ok_a1, ok_a2, ok_a3, ok_a4])
 print(f"\n{'=' * 100}\n判：A1={ok_a1} A2={ok_a2} A3={ok_a3} A4={ok_a4} ⟹ {npass}/4 PASS\n{'=' * 100}")
 
-out = {"checks": {"A1_zero_crossing": bool(ok_a1), "A2_support_theorem": bool(ok_a2),
+out = {"pass": npass, "fail": 4 - npass, "checks": {"A1_zero_crossing": bool(ok_a1), "A2_support_theorem": bool(ok_a2),
                   "A3_nq_bound": bool(ok_a3), "A4_operator_identity": bool(ok_a4)},
        "summary": {"pass": npass, "total": 4},
        "zero_crossing": {"root": float(root), "g18": float(g(18)), "g19": float(g(19))},

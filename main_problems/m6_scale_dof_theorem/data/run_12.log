@@ -2,11 +2,11 @@
 M6 全鏈審計（唯讀）
 ================================================================================================
   目錄：/home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m6_scale_dof_theorem
-  檔案數：docs 13｜scripts 13｜data json 12｜logs 13
+  檔案數：docs 24｜scripts 25｜data json 24｜logs 27
 
 A1 腳本集對稱
-  [PASS] A1a｜四件套所列 13 支腳本全部在磁碟
-  [PASS] A1b｜磁碟 13 支腳本全部被記錄引用  ⟹ （允許：['12_audit_chain.py']）
+  [PASS] A1a｜四件套所列 25 支腳本全部在磁碟
+  [PASS] A1b｜磁碟 25 支腳本全部被記錄引用  ⟹ （允許：['12_audit_chain.py']）
 
 A2 逆向綁定（headline 數字 → producer）
   [PASS] A2｜Σγ = 90 / 配對和 4 / rank 20 / 核 24 ← scripts/01
@@ -17,23 +17,46 @@ A2 逆向綁定（headline 數字 → producer）
   [PASS] A2｜b₀ = L₄ = 7（Tr(Q^B) 跡身份） ← scripts/11
   [PASS] A2｜齊次性 no-go（λ 全保關係） ← scripts/11
   [PASS] A2｜速率軸 ≤ 6 ← scripts/10
+  [PASS] A2｜環周光行時 91.1424719 Gyr（= 2π/H₀） ← scripts/17
+  [PASS] A2｜tick ≠ 弧長光行時（−7.1377%） ← scripts/17
+  [PASS] A2｜離散錨 = 1 類 {44≡88} ← scripts/18
+  [PASS] A2｜譜自相似（偶 n 差 0） ← scripts/18
+  [PASS] A2｜κ 窗內候選 125 ≈ 隨機 110 ⟹ ill-posed ← scripts/19
+  [PASS] A2｜標度 dof = 1（22 變數 22 方程） ← scripts/02
+  [PASS] A2｜M_Pl/M₀ = 4.3758063898e20 ← scripts/02
+  [PASS] A2｜帳本：尺度 free 1 ← scripts/05
+  [PASS] A2｜κ 窗命中 1817 / 2^44 態 ← scripts/06
+  [PASS] A2｜支撐定理閉式 dev < 1e−45（k=1..12 表） ← scripts/07
+  [PASS] A2｜H2 判假（強子層） ← scripts/13
+  [PASS] A2｜B1 精確可定 12/12 ＋ B2 適足（A4） ← scripts/14
+  [PASS] A2｜B1 加厚：60 功能 0 違例 ＋ 冪次 135 例 ← scripts/23
+  [PASS] A2｜超越負控制 6 個 0 命中（池 531 440） ← scripts/23
+  [PASS] A2｜R2 未啟動：n=4 < 21（C≤3 掃描 0 命中） ← scripts/22
+  [PASS] A2｜B2 台賬：r_d −0.231%／H₀ 0.087σ ← scripts/22
+  [PASS] A2｜tick ≡ 弧長光行時 2π/(88ω_ring)（rel < 5e−5） ← scripts/21
+  [PASS] A2｜h 投影因子 1−π/44 = 0.9286（缺口之源） ← scripts/21
+  [PASS] A2｜γ ≡ 無質量 Laplacian 譜（dev < 1e−35） ← scripts/20
+  [PASS] A2｜ℤ-關係 C=2,n=21 期望假命中 ≈ 867 ⟹ 不可判 ← scripts/20
+  [PASS] A2｜tick 於 v11 零處獨立定義 ← scripts/20
+  [PASS] A2｜自審：標度恆等式零鑑別力（real=0） ← scripts/08
+  [PASS] A2｜零交叉 18.5933 ／ 支撐 43+1 ／ n_q ≥ ← scripts/15
 
 A3 路徑衛生
-  [PASS] A3｜13 支腳本零 /tmp 寫入
+  [PASS] A3｜25 支腳本零 /tmp 寫入
 
 A4 產物綁定
-  [PASS] A4a｜12 個 data JSON 全部有 producer
-  [PASS] A4b｜13 個 log 全部對應腳本
+  [PASS] A4a｜24 個 data JSON 全部有 producer
+  [PASS] A4b｜27 個 log 全部對應腳本
 
 A5 driver
   [PASS] A5｜scripts/run_chain.sh 存在
 
 A6 data ↔ stdout 一致
-  [PASS] A6｜12 個 JSON 的 pass/fail 與 run log 逐一致（log 為 通過/總數）  ⟹ （另：10 個 JSON md5 重跑後 byte-identical）
+  [PASS] A6｜24 個 JSON 的 pass/fail 與 run log 逐一致（log 為 通過/總數）  ⟹ （另：10 個 JSON md5 重跑後 byte-identical）
 
 A7 四件套狀態同步
-    01_problem_record.md=closed｜README.md=closed｜final_result.md=closed｜SESSION_START.md=closed
-  [PASS] A7a｜四件套狀態值全一致  ⟹ {'01_problem_record.md': 'closed', 'README.md': 'closed', 'final_result.md': 'closed', 'SESSION_START.md': 'closed'}
+    01_problem_record.md=partial｜README.md=partial｜final_result.md=partial｜SESSION_START.md=partial
+  [PASS] A7a｜四件套狀態值全一致  ⟹ {'01_problem_record.md': 'partial', 'README.md': 'partial', 'final_result.md': 'partial', 'SESSION_START.md': 'partial'}
   [PASS] A7b｜final_result.md 內容已達最終態（含 T2′／未閉清單／審計節）
   [PASS] A7c｜SESSION_START 已 append 修正行（第 1 輪快照未改）  ⟹ 無「修正點 append」節 ⟹ §0.1 要求結論反轉須 append 一行
   [PASS] A7d｜append 位置在檔尾（第 1 輪快照段落之前未被插入新內容）
@@ -41,13 +64,13 @@ A7 四件套狀態同步
 A8 append-only 完整性 / 編碼衛生
   [PASS] A8a｜docs/05 原文各節仍在，附註更正位於檔尾（append-only）
   [PASS] A8b｜docs/08 原文各節仍在，附註更正位於檔尾（append-only）
-  [PASS] A8c｜42 檔零 U+FFFD
-  [PASS] A8d｜17 檔 markdown 圍欄全偶數
+  [PASS] A8c｜77 檔零 U+FFFD
+  [PASS] A8d｜28 檔 markdown 圍欄全偶數
 
 A9 pre-patch backup
   [PASS] A9a｜6 個**就地改動**檔全部有 pre-patch 備份  ⟹ 路徑 /home/wsl/.hermes/backups/m6_audit_20261026_2310
   [PASS] A9b｜備份 MANIFEST（sha256 前 16 位）存在
-  [PASS] A9c｜其餘 11 個 md 檔係本 session 新建 ⟹ 免備份（無前版可覆寫）  ⟹ 例：['docs/01_t1_composite_additivity.md', 'docs/02_t2_scale_dof_theorem.md', 'docs/03_r4_counterexample_hunt.md']
+  [PASS] A9c｜其餘 22 個 md 檔係本 session 新建 ⟹ 免備份（無前版可覆寫）  ⟹ 例：['docs/01_t1_composite_additivity.md', 'docs/02_t2_scale_dof_theorem.md', 'docs/03_r4_counterexample_hunt.md']
 
 A10 prose 值重算
   [PASS] A10｜關係數 25 = 22 + 3
@@ -63,6 +86,6 @@ A10 prose 值重算
   [PASS] A10｜獨立重算軌道結構 = [20, 10, 5, 5, 2, 1, 1]（|G| = 40）
 
 ================================================================================================
-審計：PASS 37｜FAIL 0｜WARN 0
+審計：PASS 60｜FAIL 0｜WARN 0
 ================================================================================================
 → data/12_audit_chain.json

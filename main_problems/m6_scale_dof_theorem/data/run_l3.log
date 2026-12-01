@@ -2,7 +2,7 @@
 ==============================================================================
 §0 讀 L2（期望值唯一來源）
 ==============================================================================
-[PASS] E1 L2 有 _derived 且非空  |  keys = ['H0_z', 'TA_v1', 'TA_v2', 'Tt_v1', 'Tt_v2', 'arc_tick']...
+[PASS] E1 L2 有 _derived 且非空  |  keys = ['H0_z', 'H_21_1e10', 'TA_v1', 'TA_v2', 'Tt_v1', 'Tt_v2']...
 
 ==============================================================================
 §1 逐 claim 交叉核（唯讀）
@@ -36,28 +36,68 @@
 [PASS] C.18_residual_push.m.偶 n 譜自相似 max 差 0.0  |  L2 0 ↔ 文檔 0（rel 0.0e+00）
 [PASS] C.18_residual_push.m.獨立離散錨 1 類  |  L2 1 ↔ 文檔 1（rel 0.0e+00）
 [PASS] C.19_r6_r9_closure.m.κ 窗寬 2.924%  |  L2 2.92374 ↔ 文檔 2.924（rel 8.7e-05）
+[PASS] C.20_residual_push2..C_44 互異譜值 23  |  L2 23 ↔ 文檔 23（rel 0.0e+00）
+[PASS] C.20_residual_push2..C_22 互異譜值 12  |  L2 12 ↔ 文檔 12（rel 0.0e+00）
+[PASS] C.21_omega_ring_self.h_cmb = (ω/100)(1−π/44) = 0.67407087  |  L2 0.674071 ↔ 文檔 0.674071（rel 5.9e-09）
+[PASS] C.21_omega_ring_self.結構因子 1−π/44 = 0.928600167  |  L2 0.9286 ↔ 文檔 0.9286（rel 3.9e-11）
+[PASS] C.21_omega_ring_self.ω_ring = 72.59000052 km/s/Mpc  |  L2 72.59 ↔ 文檔 72.59（rel 4.4e-12）
+[PASS] C.22_r2_b2_ledger.md.r_d = 147.438568 Mpc  |  L2 147.439 ↔ 文檔 147.439（rel 4.2e-10）
+[PASS] C.22_r2_b2_ledger.md.λ_sync = 294.877136 Mpc  |  L2 294.877 ↔ 文檔 294.877（rel 4.2e-10）
+[PASS] C.22_r2_b2_ledger.md.H(21, 1e−10) = 2.994  |  L2 2.99358 ↔ 文檔 2.994（rel 1.4e-04）
+[PASS] C.23_b1_broadened.md.負控制池 531 440 值  |  L2 531440 ↔ 文檔 531440（rel 0.0e+00）
+[PASS] C.24_stage_closeout..B2 預言 H0 0.0872 sigma  |  L2 0.0872222 ↔ 文檔 0.0872（rel 2.5e-04）
 
 ==============================================================================
 §2 逐檔命中率
 ==============================================================================
+    docs/14_scale_axis_theorem.md                        2/2
 [PASS] F.docs/14_scale_axis_theorem.md 全命中（2/2）
+    docs/13_h2_verdict.md                                2/2
 [PASS] F.docs/13_h2_verdict.md 全命中（2/2）
+    docs/07_hidden_layer_mechanism.md                    3/3
 [PASS] F.docs/07_hidden_layer_mechanism.md 全命中（3/3）
+    docs/15_m_series_handoff_adjudication.md             4/4
 [PASS] F.docs/15_m_series_handoff_adjudication.md 全命中（4/4）
+    final_result.md                                      2/2
 [PASS] F.final_result.md 全命中（2/2）
+    01_problem_record.md                                 1/1
 [PASS] F.01_problem_record.md 全命中（1/1）
+    docs/08_framework_self_audit.md                      1/1
 [PASS] F.docs/08_framework_self_audit.md 全命中（1/1）
+    docs/09_upgrade_routes.md                            1/1
 [PASS] F.docs/09_upgrade_routes.md 全命中（1/1）
+    docs/10_forced_single_scale.md                       2/2
 [PASS] F.docs/10_forced_single_scale.md 全命中（2/2）
+    docs/12_economy_and_homogeneity.md                   1/1
 [PASS] F.docs/12_economy_and_homogeneity.md 全命中（1/1）
+    docs/11_beta_no_go.md                                1/1
 [PASS] F.docs/11_beta_no_go.md 全命中（1/1）
+    README.md                                            1/1
 [PASS] F.README.md 全命中（1/1）
+    docs/16_full_chain_audit.md                          1/1
 [PASS] F.docs/16_full_chain_audit.md 全命中（1/1）
+    docs/17_na10_time_sector.md                          4/4
 [PASS] F.docs/17_na10_time_sector.md 全命中（4/4）
+    docs/18_residual_push.md                             2/2
 [PASS] F.docs/18_residual_push.md 全命中（2/2）
+    docs/19_r6_r9_closure.md                             1/1
 [PASS] F.docs/19_r6_r9_closure.md 全命中（1/1）
+    docs/20_residual_push2.md                            2/2
+[PASS] F.docs/20_residual_push2.md 全命中（2/2）
+    docs/21_omega_ring_selfcorrection.md                 3/3
+[PASS] F.docs/21_omega_ring_selfcorrection.md 全命中（3/3）
+    docs/22_r2_b2_ledger.md                              3/3
+[PASS] F.docs/22_r2_b2_ledger.md 全命中（3/3）
+    docs/23_b1_broadened.md                              1/1
+[PASS] F.docs/23_b1_broadened.md 全命中（1/1）
+    docs/24_stage_closeout.md                            1/1
+[PASS] F.docs/24_stage_closeout.md 全命中（1/1）
 
 ==============================================================================
 §3 匯總
 ==============================================================================
-46/46 PASS（L3）
+檢查項 = 61，FAIL = 0
+61/61 PASS（L3）
+
+寫出: data/l3_doc_crosscheck.json
+data/run_l3.log

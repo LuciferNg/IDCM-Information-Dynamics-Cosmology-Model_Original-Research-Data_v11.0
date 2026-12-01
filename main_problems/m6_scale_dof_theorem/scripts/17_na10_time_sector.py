@@ -119,7 +119,7 @@ for k, v in verdict.items():
 npass = sum([ok_g1, ok_g2, ok_g3, ok_g5])
 print(f"\n{'=' * 96}\n判：G1={ok_g1} G2={ok_g2} G3={ok_g3} G5={ok_g5} ⟹ {npass}/4 PASS\n{'=' * 96}")
 
-out = {"checks": {"G1_anchor_period": bool(ok_g1), "G2_arc_identity": bool(ok_g2),
+out = {"pass": npass, "fail": 4 - npass, "summary_total": 4, "checks": {"G1_anchor_period": bool(ok_g1), "G2_arc_identity": bool(ok_g2),
                   "G3_tick_not_arc": bool(ok_g3), "G5_tick_no_identity": bool(ok_g5)},
        "summary": {"pass": npass, "total": 4},
        "H0_Gyr_inv": float(H0_gyr), "T_ring_anchor_Gyr": float(t_ring_anchor),

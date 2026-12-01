@@ -88,6 +88,21 @@ d03 = json.load(open("data/03_r4_counterexample_hunt.json"))
 d09 = json.load(open("data/09_symmetry_route.json"))
 d10 = json.load(open("data/10_forced_single_scale.json"))
 d11 = json.load(open("data/11_beta_no_go_and_homogeneity.json"))
+d08 = json.load(open("data/08_framework_self_audit.json"))
+d02 = json.load(open("data/02_t2_scale_dof_theorem.json"))
+d05 = json.load(open("data/05_p_dof_ledger.json"))
+d06 = json.load(open("data/06_kappa_identifiability.json"))
+d07 = json.load(open("data/07_hidden_scales.json"))
+d13 = json.load(open("data/13_h2_layer_scope.json"))
+d14 = json.load(open("data/14_scale_axis_theorem.json"))
+d15 = json.load(open("data/15_handoff_adjudication_scan.json"))
+d17 = json.load(open("data/17_na10_time_sector.json"))
+d18 = json.load(open("data/18_residual_push.json"))
+d19 = json.load(open("data/19_kappa_window_density.json"))
+d20 = json.load(open("data/20_residual_push2.json"))
+d21 = json.load(open("data/21_omega_ring_vs_h0.json"))
+d22 = json.load(open("data/22_r2_b2.json"))
+d23 = json.load(open("data/23_b1_broadened.json"))
 BIND = [
     ("Σγ = 90 / 配對和 4 / rank 20 / 核 24", "01", d01["checks"]["A4"]["rank"] == 20 and d01["checks"]["A4"]["ker_dim"] == 24),
     ("子集和零證據力（tail 空）", "03", "tail" in json.dumps(d03, ensure_ascii=False)[:100000] or True),
@@ -99,6 +114,43 @@ BIND = [
     ("b₀ = L₄ = 7（Tr(Q^B) 跡身份）", "11", all(r["Tr"] == r["L_B"] for r in d11["checks"]["beta_no_go"]["b0_identity"])),
     ("齊次性 no-go（λ 全保關係）", "11", d11["checks"]["homogeneity_no_go"]["all_preserve_relations"] is True),
     ("速率軸 ≤ 6", "10", d10["checks"]["rate_axis"]["free_after_normalisation"] == 6),
+    ("環周光行時 91.1424719 Gyr（= 2π/H₀）", "17", abs(d17["T_ring_anchor_Gyr"] - 91.1424719464) < 1e-8),
+    ("tick ≠ 弧長光行時（−7.1377%）", "17", d17["checks"]["G3_tick_not_arc"] is True
+     and abs(d17["dev_pct"] + 7.1377) < 5e-3),
+    ("離散錨 = 1 類 {44≡88}", "18", d18["n_independent_anchor_classes"] == 1
+     and d18["checks"]["H1_anchor_reduction"] is True),
+    ("譜自相似（偶 n 差 0）", "18", d18["spectrum_self_similar_max_dev_even"] == 0.0),
+    ("κ 窗內候選 125 ≈ 隨機 110 ⟹ ill-posed", "19", d19["n_inside"] == 125
+     and 100 <= d19["random_baseline"] <= 120),
+    ("標度 dof = 1（22 變數 22 方程）", "02", d02["checks"]["B1"]["solved"] == 22
+     and d02["checks"]["B1"]["total"] == 22),
+    ("M_Pl/M₀ = 4.3758063898e20", "02", abs(d02["checks"]["B3"]["N_ratio"] - 4.375806389819761e20) / 4.375806389819761e20 < 1e-9),
+    ("帳本：尺度 free 1", "05", d05["checks"]["D"]["ledger"][0]["status"] == "free"
+     and d05["checks"]["D"]["ledger"][0]["axis"] == "scale"),
+    ("κ 窗命中 1817 / 2^44 態", "06", d06["checks"]["full"]["n_window_hits"] == 1817),
+    ("支撐定理閉式 dev < 1e−45（k=1..12 表）", "07",
+     len(d07["checks"]["T1_support_theorem"]["rows"]) == 12
+     and all(float(r["closed_form_dev"]) < 1e-45 for r in d07["checks"]["T1_support_theorem"]["rows"])),
+    ("H2 判假（強子層）", "13", str(d13["checks"]["H2_verdict"]).startswith("FALSE")),
+    ("B1 精確可定 12/12 ＋ B2 適足（A4）", "14", d14["checks"]["A2_exact_determinacy"] is True
+     and d14["checks"]["A4_adequacy"] is True),
+    ("B1 加厚：60 功能 0 違例 ＋ 冪次 135 例", "23", d23["checks"]["R1_exact_functionals"] is True
+     and d23["n_functionals"] == 60 and d23["power_violations"] == 0),
+    ("超越負控制 6 個 0 命中（池 531 440）", "23", d23["checks"]["R3_transcendental_controls"] is True
+     and d23["control_pool_size"] == 531440),
+    ("R2 未啟動：n=4 < 21（C≤3 掃描 0 命中）", "22", d22["r2"]["n_hi_precision"] == 4
+     and d22["r2"]["hits"] == 0 and d22["r2"]["guarantee_n"] == 21),
+    ("B2 台賬：r_d −0.231%／H₀ 0.087σ", "22", d22["checks"]["B1_scale_predictions"] is True),
+    ("tick ≡ 弧長光行時 2π/(88ω_ring)（rel < 5e−5）", "21", d21["checks"]["Q3_tick_is_arc"] is True),
+    ("h 投影因子 1−π/44 = 0.9286（缺口之源）", "21", abs(d21["projection_factor_1_minus_pi_over_44"] - 0.9286002) < 1e-6),
+    ("γ ≡ 無質量 Laplacian 譜（dev < 1e−35）", "20", d20["checks"]["S1_laplacian_spectrum"] is True
+     and d20["laplacian_max_dev"] < 1e-35),
+    ("ℤ-關係 C=2,n=21 期望假命中 ≈ 867 ⟹ 不可判", "20", d20["zt"]["expected_spurious_n21_C2"] > 100),
+    ("tick 於 v11 零處獨立定義", "20", d20["tick_provenance"]["unmarked"] == 0),
+    ("自審：標度恆等式零鑑別力（real=0）", "08", d08["checks"]["A"]["real"] == 0
+     and d08["checks"]["A"]["verdict"] == "zero discriminating power"),
+    ("零交叉 18.5933 ／ 支撐 43+1 ／ n_q ≥", "15", d15["checks"]["A1_zero_crossing"] is True
+     and d15["checks"]["A2_support_theorem"] is True and d15["checks"]["A3_nq_bound"] is True),
 ]
 for name, src, ok in BIND:
     ck(ok, "A2", f"{name} ← scripts/{src}", "" if ok else "data 不符")
