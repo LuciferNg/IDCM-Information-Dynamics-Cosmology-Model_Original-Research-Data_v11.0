@@ -86,6 +86,9 @@ CLAIMS = [
     ("21_round21_handoff_processing.md","e1",      "e1_g1",     "**40** = 2·deg", 5e-3, "num"),
     ("21_round21_handoff_processing.md","z axis",  "z_axis",    "z = +2.36σ", 5e-3, "num"),
     ("21_round21_handoff_processing.md","z axis sh","z_axis_sh", "z ≈ +0.88σ", 5e-3, "num"),
+    ("22_round22_residual_push.md","chi2 diag",  "chi2_tri", "χ² = 3.247", 5e-3, "num"),
+    ("22_round22_residual_push.md","shrink",     "r7_sigma_shrink", "1.7221", 5e-3, "num"),
+    ("22_round22_residual_push.md","sumsq",      "r8_deg_sumsq", "Σd² = 60", 5e-3, "num"),
 ]
 
 report = {"claims": [], "per_doc": {}, "pass": True}

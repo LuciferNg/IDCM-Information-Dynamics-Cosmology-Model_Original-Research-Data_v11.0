@@ -67,6 +67,11 @@
   [key] sig_k_sh = 0.01763926087
   [key] z_axis_sh = 0.8834116863
   [key] m16_sig_k_reported = 0.006800000000
+  [key] r3_identity_Bmax = 200.0000000
+  [key] r8_lin_count = 1.000000000
+  [key] r8_deg_sumsq = 60.00000000
+  [key] r7_chi2_alt = 3.367000000
+  [key] r7_sigma_shrink = 1.722092534
   [key] dict_admissible = 1
   [PASS] ident sig_gamma == 2M+2  |diff| = 0.0
   [PASS] ident sig_odd == M  |diff| = 0.0
@@ -79,4 +84,4 @@
   [PASS] ident E_sync/41 == E_proj/19  |diff| = 0.0
   [PASS] ident total == N_d + B^ell  |diff| = 0
 
-keys 70 ; identities 10 ; all_pass True
+keys 75 ; identities 10 ; all_pass True

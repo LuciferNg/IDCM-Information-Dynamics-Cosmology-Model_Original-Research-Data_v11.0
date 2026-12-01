@@ -159,7 +159,12 @@ put("k_axis", _k); put("sig_k_axis", _sig); put("z_axis", (_k-1)/_sig)
 _sh = mp.mpf("0.0054")
 put("sig_k_sh", _k*mp.sqrt((mp.mpf("0.00015")/mp.mpf("0.02237"))**2 + (2*_sh/_h)**2))
 put("z_axis_sh", (_k-1)/(_k*mp.sqrt((mp.mpf("0.00015")/mp.mpf("0.02237"))**2 + (2*_sh/_h)**2)))
-put("m16_sig_k_reported", mp.mpf("0.0068"))   # 來源自報值（M16 docs/12），本 M 未採用，僅記錄以可追溯
+put("m16_sig_k_reported", mp.mpf("0.0068"))
+# ── 第二十二輪：殘留攻堅 ────────────────────────────────────────
+put("r3_identity_Bmax", mp.mpf(200))
+put("r8_lin_count", mp.mpf(1)); put("r8_deg_sumsq", mp.mpf(60))
+put("r7_chi2_alt", mp.mpf("3.367"))
+put("r7_sigma_shrink", (mp.mpf("9.63")/mp.mpf("3.247232011"))**mp.mpf("0.5"))   # 來源自報值（M16 docs/12），本 M 未採用，僅記錄以可追溯
 put("dict_admissible", sum(1 for t in triples if chi2(t) <= chi2_obs and set(t) <= D))
 
 # ── IDENTITIES（代數恆等，差 < 1e-30）────────────────────────

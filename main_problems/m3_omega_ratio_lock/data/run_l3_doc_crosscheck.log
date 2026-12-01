@@ -35,7 +35,10 @@
   [PASS] 21_round21_handoff_processing.md             e1                     L2=40.0  最近=40.0  dev=0.00e+00
   [PASS] 21_round21_handoff_processing.md             z axis                 L2=2.360117119110005563761734465802413947247  最近=2.36  dev=4.96e-05
   [PASS] 21_round21_handoff_processing.md             z axis sh              L2=0.8834116862809968547580668570324252798842  最近=0.88  dev=3.86e-03
+  [PASS] 22_round22_residual_push.md                  chi2 diag              L2=3.247232010619403764726126314366307974999  最近=3.247  dev=7.14e-05
+  [PASS] 22_round22_residual_push.md                  shrink                 L2=1.722092533530554931723237336955472623266  最近=1.7221  dev=4.34e-06
+  [PASS] 22_round22_residual_push.md                  sumsq                  L2=60.0  最近=60.0  dev=0.00e+00
 
-  docs 在碟 = 21 ；有 claim = 22 ；缺 claim = []
+  docs 在碟 = 22 ；有 claim = 23 ；缺 claim = []
 
-L3 37/37 ；all_pass=True
+L3 40/40 ；all_pass=True

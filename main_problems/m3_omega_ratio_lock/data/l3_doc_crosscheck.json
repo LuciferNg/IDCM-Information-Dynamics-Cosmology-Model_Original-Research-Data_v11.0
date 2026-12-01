@@ -332,6 +332,33 @@
    "nearest": 0.88,
    "dev": 0.00386194379583028,
    "pass": true
+  },
+  {
+   "doc": "22_round22_residual_push.md",
+   "label": "chi2 diag",
+   "key": "chi2_tri",
+   "expected": "3.247232010619403764726126314366307974999",
+   "nearest": 3.247,
+   "dev": 7.144873499808138e-05,
+   "pass": true
+  },
+  {
+   "doc": "22_round22_residual_push.md",
+   "label": "shrink",
+   "key": "r7_sigma_shrink",
+   "expected": "1.722092533530554931723237336955472623266",
+   "nearest": 1.7221,
+   "dev": 4.335695846512662e-06,
+   "pass": true
+  },
+  {
+   "doc": "22_round22_residual_push.md",
+   "label": "sumsq",
+   "key": "r8_deg_sumsq",
+   "expected": "60.0",
+   "nearest": 60.0,
+   "dev": 0.0,
+   "pass": true
   }
  ],
  "per_doc": {
@@ -422,10 +449,14 @@
   "21_round21_handoff_processing.md": [
    5,
    5
+  ],
+  "22_round22_residual_push.md": [
+   3,
+   3
   ]
  },
  "pass": true,
- "docs_on_disk": 21,
- "docs_with_claim": 22,
+ "docs_on_disk": 22,
+ "docs_with_claim": 23,
  "docs_missing_claim": []
 }

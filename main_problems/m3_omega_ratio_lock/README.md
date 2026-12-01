@@ -59,6 +59,8 @@
 | `scripts/20_round20_upstream_reframe.py` | 7/7 PASS | — |
 | `docs/21_round21_handoff_processing.md` | 第二十一輪 入向 4 條：M32 缺陷已修、M16 裁決回應、M15／M2 ACK | — |
 | `scripts/21_round21_handoff_verify.py` | 13/13 PASS | — |
+| `docs/22_round22_residual_push.md` | 第二十二輪 殘留攻堅：R3 天花板定理、R8 GAP-free 唯一性（兩者收口）、R7 診斷 | — |
+| `scripts/22_round22_residual_push.py` | 15/15 PASS | — |
 | `docs/18_round18_audit_verify.md` | 第十八輪 **Audit-Verify**（首建 L2/L3/audit/driver）：L1 17/17、L2 45 keys、L3 27/27、audit 14/14 | 審計 |
 | `scripts/18_audit_verify.py` | audit 14/14（含 2 負控制）| — |
 | `scripts/l2_independent_verify.py` | 45 keys ＋ 10 identities | — |
