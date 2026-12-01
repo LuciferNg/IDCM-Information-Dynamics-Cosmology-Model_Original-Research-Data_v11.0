@@ -243,7 +243,7 @@
     "detail": "未申報 = []"
   },
   "_D": {
-    "traced": 177,
+    "traced": 178,
     "untraced": [
       {
         "doc": "04_r2prime_two_chart_results.md",
@@ -334,6 +334,21 @@
         "doc": "01_problem_record.md",
         "num": "1.5e-5",
         "reason": "§三十·2 FAM2 陷阱地板（單底+有理指數 q≤44 對 R 之最佳 dev = 0.00149%；data/21 _z2_floor_pct）"
+      },
+      {
+        "doc": "01_problem_record.md",
+        "num": "4.115594919e-6",
+        "reason": "§三十四·1 M25 T3a 對 variant B 之 dev（scripts/24 重算，data/24 _m25.dev_B）"
+      },
+      {
+        "doc": "01_problem_record.md",
+        "num": "1.395822178e-8",
+        "reason": "§三十四·1 M25 T3b 對 A 之 dev（scripts/24 重算，data/24 _m25.dev_A）"
+      },
+      {
+        "doc": "01_problem_record.md",
+        "num": "6.061978738e-9",
+        "reason": "§三十四·1 該位移之 dex（scripts/24 重算，data/24 _m25.dex）"
       },
       {
         "doc": "01_problem_record.md",
@@ -489,6 +504,41 @@
         "doc": "01_problem_record.md",
         "num": "5.28e-4",
         "reason": "§三十二·2 D1 最近可達值距 log10R（data/23 _D1 nearest_dex）"
+      },
+      {
+        "doc": "01_problem_record.md",
+        "num": "6.8717e9",
+        "reason": "§二十七·4／docs/18：M25 T3a 之 convention variant 值（CY₃=134；data/18 B_cy134 = 6871728281.25）"
+      },
+      {
+        "doc": "01_problem_record.md",
+        "num": "4.1e-6",
+        "reason": "§三十四·1 M25 回執自報值（跨記錄引用，register 11-30 11:59）"
+      },
+      {
+        "doc": "01_problem_record.md",
+        "num": "4.115594919e-6",
+        "reason": "§三十四·1 M25 T3a 對 variant B 之 dev（scripts/24 重算，data/24 _m25.dev_B）"
+      },
+      {
+        "doc": "01_problem_record.md",
+        "num": "1.4e-8",
+        "reason": "§三十四·1 M25 回執自報值（跨記錄引用，同上）"
+      },
+      {
+        "doc": "01_problem_record.md",
+        "num": "1.395822178e-8",
+        "reason": "§三十四·1 M25 T3b 對 A 之 dev（scripts/24 重算，data/24 _m25.dev_A）"
+      },
+      {
+        "doc": "01_problem_record.md",
+        "num": "6.1e-9",
+        "reason": "§三十四·1 M25 回執自報值（跨記錄引用，同上）"
+      },
+      {
+        "doc": "01_problem_record.md",
+        "num": "6.061978738e-9",
+        "reason": "§三十四·1 該位移之 dex（scripts/24 重算，data/24 _m25.dex）"
       }
     ]
   },
@@ -545,7 +595,7 @@
   "E4 docs 編號連續 01–09": {
     "pass": true,
     "warn": false,
-    "detail": "24 個檔案"
+    "detail": "26 個檔案"
   },
   "_E": {
     "docs": [
@@ -572,7 +622,9 @@
       "21_n2_m30_zone_alignment.md",
       "22_n3_m20_scope.md",
       "23_dome_gate_prereg.md",
-      "24_deliverable_summary.md"
+      "24_deliverable_summary.md",
+      "25_inbound_2026_11_30.md",
+      "26_stage_closeout.md"
     ],
     "scripts": [
       "01_fan_geometry.py",
@@ -597,20 +649,21 @@
       "20_n1_crosscheck.py",
       "21_n2_zone_alignment.py",
       "22_n3_m20_scope.py",
-      "23_dome_gate.py"
+      "23_dome_gate.py",
+      "24_handoff_verify.py"
     ],
     "dangling": [],
     "missing_readme": []
   },
-  "F1 每個 docs/01–24 至少被時序表或結果節引用一次": {
+  "F1 每個 docs/01–26 至少被時序表或結果節引用一次": {
     "pass": true,
     "warn": false,
     "detail": "未引用 = []"
   },
-  "F2 時序 row 數 = 21（+交付摘要）": {
+  "F2 時序 row 數 = 24（+階段性 closeout）": {
     "pass": true,
     "warn": false,
-    "detail": "rows = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20', '21']"
+    "detail": "rows = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20', '21', '22', '23', '24']"
   },
   "F3 時序表保留『推翻／撤回／撤銷』字樣（append-only 更正可見）": {
     "pass": true,
@@ -639,7 +692,10 @@
       "18",
       "19",
       "20",
-      "21"
+      "21",
+      "22",
+      "23",
+      "24"
     ],
     "cited_docs": [
       "01",
@@ -665,7 +721,9 @@
       "21",
       "22",
       "23",
-      "24"
+      "24",
+      "25",
+      "26"
     ]
   },
   "G1 兩檔 block state 一致且 = partial": {
@@ -681,7 +739,7 @@
   "G3 register check 可執行（全域基線：只記錄，不作為本記錄判據）": {
     "pass": true,
     "warn": false,
-    "detail": "全域 HARD DRIFT = 18（他人域明細見 _G.foreign）"
+    "detail": "全域 HARD DRIFT = 20（他人域明細見 _G.foreign）"
   },
   "G4 M8 零漂移（本記錄域硬判據；seed/provenance 行唔算）": {
     "pass": true,
@@ -715,7 +773,7 @@
         "source": "調律者 2026-10-26「v11.0 不逆交接回 v10.0，而且 M_0 可能並不符合 O38 的框架，開 M8 重新推 M_0，標度可能並非一個個點，而是江恩角度線反向交疊三角函數？」"
       }
     },
-    "hard_drift": 18,
+    "hard_drift": 20,
     "foreign": [
       {
         "pid": "M4",
@@ -844,15 +902,15 @@
     "warn": false,
     "detail": "skill §3.1 ⑥"
   },
-  "K6b driver dry-run 可執行且列出全部 23 支腳本": {
+  "K6b driver dry-run 可執行且列出全部 24 支腳本": {
     "pass": true,
     "warn": false,
-    "detail": "exit=0，[dry] 行數=23／磁碟 .py = 23"
+    "detail": "exit=0，[dry] 行數=24／磁碟 .py = 24"
   },
   "M1 四件套水位一致且等於實測（L1／L2／L3）": {
     "pass": true,
     "warn": false,
-    "detail": "實測 L1=227 L2=34 L3=42；缺=[]；不符=[]"
+    "detail": "實測 L1=233 L2=34 L3=42；缺=[]；不符=[]"
   },
   "M2 清冊 docs/15 覆蓋磁碟全部腳本": {
     "pass": true,

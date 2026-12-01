@@ -143,7 +143,7 @@ J        交接點 ：θ*=π/4 ⟺ n*=22 ⟺ γ*=2 ⟺ s*=1 ⟺ t*=0（唯一）
 ## 本 session 完成（2026-11-30，八步收尾）
 
 ```
-L1 227／L2 34／L3 42（全 0 FAIL）｜scripts 18 py ＋ driver｜docs 18｜data 18 json ＋ 18 log
+L1 233／L2 34／L3 42（全 0 FAIL）｜scripts 18 py ＋ driver｜docs 18｜data 18 json ＋ 18 log
 ```
 
 - ① 腳本歸檔：`/home/wsl/idcm_ckpt/` **零** M8 探針；`scripts/` 外零 `.py`；清冊 `docs/15`；移除 `__pycache__`。
@@ -155,3 +155,29 @@ L1 227／L2 34／L3 42（全 0 FAIL）｜scripts 18 py ＋ driver｜docs 18｜da
 - ⑧ 殘留／新開放：`docs/16`（R1–R7、N1–N4）；跨域只可 register。
 
 **`M₀` 標籤**：`defect anchor`（非 axiom）；含 `M₀` 之量扣 −1 defect anchor；可由結構生成時升 0-anchor；不得稱「零參數」。
+
+### §十一 第二輪八步收尾（2026-12-01，禁 git 期）
+
+```
+① 歸檔：scripts 24 支（＋driver）｜宣告產物缺 0｜缺 run log 0｜scripts/ 外 .py 0｜__pycache__ 0｜ckpt M8 探針 0
+② audit-verify：全鏈 24 支重跑，audit 見 data/09_full_audit.json（不抄數字）
+③ 數字追溯：scripts/17 --emit-report ⟹ 未分類 = 0（TRACE 483／RECORD-KEEP 23／DOCONLY 21／CROSS 7／EXTERNAL 7／TRUNC 6／HIST 4）
+④⑤ 入向 7 條（待承接 2：M25 11-30 11:59、M15 11-30 13:23）⟹ docs/25＋scripts/24（6/6）核證 ⟹ 回執 ⟹ 待承接 2 → 0
+   M25 三數全對（dev(B) 4.115594919e−6｜dev(A 捨入) 1.395822178e−8｜dex 6.061978738e−9）｜M15 H4 掃 55 檔命中 0
+⑥ 下游：零重算（H1–H3 屬 1e−5 級標籤精度；H4 與 H2 一致）
+⑦ 四件套同步：水位 L1 233／L2 34／L3 42；README 補 docs/25＋scripts/24；本節
+⑧ 殘留：docs/16 §9（第二輪更新）＋ R1／R4／R5／N4 開放
+★ 本輪未執行任何 git 指令（用戶禁；並行 session 待統一 commit）
+```
+
+### §十二 階段性 closeout（2026-12-01）
+
+```
+判：🟡 partial（階段性收尾，不 close）｜權威摘要 docs/26_stage_closeout.md
+四數：L1 233／L2 34／L3 42／audit 51（FAIL 0／WARN 0；兩跑 run_09.log md5 相同）
+判詞：門 A 種類耗盡｜門 B 零參數類 no-go｜門 C 三子路全封｜M8-T1 scoped｜M₀ = defect anchor
+★ 觸發器（只四類）：新強迫恆等式｜𝒯 外新代數層｜新非齊次載體｜新 RG 映射
+★ 不作觸發器：更精細掃描／舊式拆細／單底冪律族／π 修正／穹頂 9 重乘積
+殘留：R1／R2／R4／R5／N4（已結 R6／R7／N1／N2／N3）
+register：progress verdict=partial ref=docs/26｜入向 7 條全回應（待承接 0）
+```

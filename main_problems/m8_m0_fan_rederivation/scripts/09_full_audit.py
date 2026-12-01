@@ -266,7 +266,13 @@ ALLOW = {
     "1.5e-5": "§三十·2 FAM2 陷阱地板（單底+有理指數 q≤44 對 R 之最佳 dev = 0.00149%；data/21 _z2_floor_pct）",
 
     "1.0e-5": "§三十二·2 D1 bitset 解析度（data/23 _D1 resolution_dex）",
-    "5.28e-4": "§三十二·2 D1 最近可達值距 log10R（data/23 _D1 nearest_dex）",}
+    "5.28e-4": "§三十二·2 D1 最近可達值距 log10R（data/23 _D1 nearest_dex）",
+    "4.115594919e-6": "§三十四·1 M25 T3a 對 variant B 之 dev（scripts/24 重算，data/24 _m25.dev_B）",
+    "1.395822178e-8": "§三十四·1 M25 T3b 對 A 之 dev（scripts/24 重算，data/24 _m25.dev_A）",
+    "6.061978738e-9": "§三十四·1 該位移之 dex（scripts/24 重算，data/24 _m25.dex）",
+    "4.1e-6": "§三十四·1 M25 回執自報值（跨記錄引用，register 11-30 11:59）",
+    "1.4e-8": "§三十四·1 M25 回執自報值（跨記錄引用，同上）",
+    "6.1e-9": "§三十四·1 M25 回執自報值（跨記錄引用，同上）",}
 unexplained = [(f, n) for f, n in untraced if norm_minus(n) not in ALLOW]
 print(f"  可追溯 = {traced}，未對應 = {len(untraced)}，其中未申報 = {len(unexplained)}")
 for f, n in untraced:
@@ -368,9 +374,9 @@ rows = re.findall(r"^\| (\d+) \| 2026-\d\d-\d\d \|", rec, re.M)
 print(f"  時序 row 數 = {len(rows)}：{rows}")
 cited = set(re.findall(r"`docs/(\d+)_[\w_]+\.md`", norm_minus(rec)))
 print(f"  被引用 docs = {sorted(cited)}")
-missing_docs = sorted(set(f"{i:02d}" for i in range(1, 25)) - cited)
-chk("F1 每個 docs/01–24 至少被時序表或結果節引用一次", not missing_docs, f"未引用 = {missing_docs}")
-chk("F2 時序 row 數 = 21（+交付摘要）", len(rows) == 21, f"rows = {rows}")
+missing_docs = sorted(set(f"{i:02d}" for i in range(1, 27)) - cited)
+chk("F1 每個 docs/01–26 至少被時序表或結果節引用一次", not missing_docs, f"未引用 = {missing_docs}")
+chk("F2 時序 row 數 = 24（+階段性 closeout）", len(rows) == 24, f"rows = {rows}")
 chk("F3 時序表保留『推翻／撤回／撤銷』字樣（append-only 更正可見）",
     (rec.count("推翻") + rec.count("撤回") + rec.count("撤銷")) >= 3,
     f"推翻={rec.count('推翻')} 撤回={rec.count('撤回')} 撤銷={rec.count('撤銷')}")
@@ -556,7 +562,7 @@ def _pass_of(num):
     return sum(1 for ln in f.read_text(encoding="utf-8").splitlines() if ln.startswith("[PASS]"))
 
 l1 = sum(_pass_of(n) or 0 for n in ["01", "02", "03", "04", "05", "06", "07", "08",
-                                    "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23"])
+                                    "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24"])
 l2 = _pass_of("10") or 0
 l3 = _pass_of("11") or 0
 FOUR_NAMES = ("01_problem_record.md", "final_result.md", "README.md", "SESSION_START.md")
@@ -587,8 +593,18 @@ chk("M3 defect-anchor 申報（四件套皆含『defect anchor』＋『M₀』�
 viol = []
 for k, v in four.items():
     for ln in norm_minus(v).splitlines():
-        if "M₀" in ln and "零參數" in ln and not any(k in ln for k in ("禁：", "不得稱", "不得寫", "禁**", "§M3", "§M4", "defect anchor 硬規",
-                           "不主張")):
+        # ★ 只攔「宣稱本量係零參數」之句式；判詞標籤「零參數類／零參數族／零參數化」屬合法術語（2026-12-01）
+        def _bad_zero_param(t):
+            import re as _re
+            for m in _re.finditer("零參數", t):
+                tail = t[m.end():m.end() + 1]
+                if tail not in ("類", "族", "化"):
+                    return True
+            return False
+
+        if ("M₀" in ln and _bad_zero_param(ln)
+                and not any(k in ln for k in ("禁：", "不得稱", "不得寫", "禁**", "§M3", "§M4",
+                                              "defect anchor 硬規", "不主張"))):
             viol.append((k, ln.strip()[:60]))
 chk("M4 含 M₀ 之句不得寫『零參數』（defect anchor 硬規）", not viol, f"違規 = {viol}")
 

@@ -1,35 +1,28 @@
 ==============================================================================
 §1 分類統計
 ==============================================================================
-  TRACE         409
-  TRUNC          26
+  TRACE         422
   RECORD-KEEP    23
-  DOCONLY        21
-  CROSS           7
-  EXTERNAL        7
-  HIST            4
+  DOCONLY        19
+  TRUNC          13
+  CROSS           4
+  EXTERNAL        4
+  HIST            2
 
   未分類 = 0
 [PASS] V1 未分類數字 = 0  |  未分類 = 0
 
-§2 TRUNC（可升精度）＝ 26：
-    01_problem_record.md                         1.6435  ← .console_04.log：1.643452676
-    01_problem_record.md                       0.000412  ← 18_ekchain_convention.json：0.000411561
-    01_problem_record.md                        0.01048  ← 21_n2_zone_alignment.json：0.01047555
-    README.md                                    1.6435  ← .console_04.log：1.643452676
-    05_r3prime_r4prime_audit.md                  1.6435  ← .console_04.log：1.643452676
-    17_numeric_trace_report.md                   1.6435  ← .console_04.log：1.643452676
-    17_numeric_trace_report.md                 0.000412  ← 18_ekchain_convention.json：0.000411561
-    17_numeric_trace_report.md                   1.6435  ← .console_04.log：1.643452676
-    17_numeric_trace_report.md                   1.6435  ← .console_04.log：1.643452676
-    17_numeric_trace_report.md              4.060247045  ← 18_ekchain_convention.json：4.0602470447590907715
-    17_numeric_trace_report.md                 0.000412  ← 18_ekchain_convention.json：0.000411561
-    17_numeric_trace_report.md           6.4170065086e9  ← 18_ekchain_convention.json：6417006508.5661191844
-    17_numeric_trace_report.md                   1.6435  ← .console_04.log：1.643452676
-    17_numeric_trace_report.md              4.060247045  ← 18_ekchain_convention.json：4.0602470447590907715
-    17_numeric_trace_report.md                 0.000412  ← 18_ekchain_convention.json：0.000411561
-    17_numeric_trace_report.md           6.4170065086e9  ← 18_ekchain_convention.json：6417006508.5661191844
-    17_numeric_trace_report.md                   1.6435  ← .console_04.log：1.643452676
+§2 TRUNC（可升精度）＝ 13：
+    SESSION_START.md                             6.6644  ← 02_two_chart_junction.json：6.664363948470389
+    06_r5prime_hierarchy_reduction.md         6.417006e9  ← 05_hierarchy_reduction.json：6417006419.321625
+    07_r6prime_three_input_falsifiability.md       0.3683270740  ← 06_three_input_falsifiability.json：0.3683270739914212
+    09_r8prime_forcing_candidates.md   1.44189258884e12  ← 08_forcing_candidates.json：1441892588839.605
+    11_step_ratio_prereg.md                    90.00493  ← 14_step_ratio.json：90.004928982544310545
+    11_step_ratio_prereg.md                      4.9319  ← 14_step_ratio.json：4.9318883
     18_ekchain_convention.md                4.060247045  ← 18_ekchain_convention.json：4.0602470447590907715
-    18_ekchain_convention.md                   0.000412  ← 18_ekchain_convention.json：0.000411561
     18_ekchain_convention.md             6.4170065086e9  ← 18_ekchain_convention.json：6417006508.5661191844
+    21_n2_m30_zone_alignment.md                 0.02676  ← 21_n2_zone_alignment.json：0.02675557
+    21_n2_m30_zone_alignment.md                 0.03037  ← 21_n2_zone_alignment.json：0.030367225
+    21_n2_m30_zone_alignment.md                 0.09211  ← 21_n2_zone_alignment.json：0.092109281
+    21_n2_m30_zone_alignment.md                  0.1266  ← 21_n2_zone_alignment.json：0.1265908064
+    22_n3_m20_scope.md                     0.0050957708  ← 02_two_chart_junction.json：0.005095770779492918

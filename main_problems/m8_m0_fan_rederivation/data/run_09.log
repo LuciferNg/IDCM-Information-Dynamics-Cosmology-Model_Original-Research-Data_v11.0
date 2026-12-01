@@ -45,6 +45,9 @@
     [申報] 01_problem_record.md 5.223686e35 — D2.3 重算值（更正後）
     [申報] 01_problem_record.md 6.5e4 — §二十四·1 |Δ|/tol 比值（data/16 K4.2 = 65360.1）
     [申報] 01_problem_record.md 1.5e-5 — §三十·2 FAM2 陷阱地板（單底+有理指數 q≤44 對 R 之最佳 dev = 0.00149%；data/21 _z2_floor_pct）
+    [申報] 01_problem_record.md 4.115594919e-6 — §三十四·1 M25 T3a 對 variant B 之 dev（scripts/24 重算，data/24 _m25.dev_B）
+    [申報] 01_problem_record.md 1.395822178e-8 — §三十四·1 M25 T3b 對 A 之 dev（scripts/24 重算，data/24 _m25.dev_A）
+    [申報] 01_problem_record.md 6.061978738e-9 — §三十四·1 該位移之 dex（scripts/24 重算，data/24 _m25.dex）
     [申報] 01_problem_record.md 6.875e9 — 約定變體：O34 (1−CY₃/45²)（docs/06 E2.4 披露）
     [申報] 01_problem_record.md 2.22e-06 — D2.5 重算值（3 s.f.）
     [申報] 01_problem_record.md 2.3e35 — ❌ 已被 docs/04 附註更正為 5.223686e35（D2.3 把關）
@@ -76,6 +79,13 @@
     [申報] 01_problem_record.md 1.5e-5 — §三十·2 FAM2 陷阱地板（單底+有理指數 q≤44 對 R 之最佳 dev = 0.00149%；data/21 _z2_floor_pct）
     [申報] 01_problem_record.md 1.0e-5 — §三十二·2 D1 bitset 解析度（data/23 _D1 resolution_dex）
     [申報] 01_problem_record.md 5.28e-4 — §三十二·2 D1 最近可達值距 log10R（data/23 _D1 nearest_dex）
+    [申報] 01_problem_record.md 6.8717e9 — §二十七·4／docs/18：M25 T3a 之 convention variant 值（CY₃=134；data/18 B_cy134 = 6871728281.25）
+    [申報] 01_problem_record.md 4.1e-6 — §三十四·1 M25 回執自報值（跨記錄引用，register 11-30 11:59）
+    [申報] 01_problem_record.md 4.115594919e-6 — §三十四·1 M25 T3a 對 variant B 之 dev（scripts/24 重算，data/24 _m25.dev_B）
+    [申報] 01_problem_record.md 1.4e-8 — §三十四·1 M25 回執自報值（跨記錄引用，同上）
+    [申報] 01_problem_record.md 1.395822178e-8 — §三十四·1 M25 T3b 對 A 之 dev（scripts/24 重算，data/24 _m25.dev_A）
+    [申報] 01_problem_record.md 6.1e-9 — §三十四·1 M25 回執自報值（跨記錄引用，同上）
+    [申報] 01_problem_record.md 6.061978738e-9 — §三十四·1 該位移之 dex（scripts/24 重算，data/24 _m25.dex）
 [PASS] D1 未對應數字全部屬『跨記錄引用』或『已重算』（零未申報）  |  未申報 = []
 
 ==============================================================================
@@ -95,13 +105,13 @@
 [PASS] E1 每個 docs/*.md 皆列於 README  |  缺 = []
 [PASS] E2 每個 scripts/*.py 皆列於 README  |  缺 = []
 [PASS] E3 README 引用之檔案路徑全部存在（無斷鏈；已剔模板／裸前綴）  |  斷鏈 = []
-[PASS] E4 docs 編號連續 01–09  |  24 個檔案
+[PASS] E4 docs 編號連續 01–09  |  26 個檔案
 
 ==============================================================================
 §F 時序表：01_problem_record 每 row 必須引用存在之文檔
 ==============================================================================
-[PASS] F1 每個 docs/01–24 至少被時序表或結果節引用一次  |  未引用 = []
-[PASS] F2 時序 row 數 = 21（+交付摘要）  |  rows = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20', '21']
+[PASS] F1 每個 docs/01–26 至少被時序表或結果節引用一次  |  未引用 = []
+[PASS] F2 時序 row 數 = 24（+階段性 closeout）  |  rows = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20', '21', '22', '23', '24']
 [PASS] F3 時序表保留『推翻／撤回／撤銷』字樣（append-only 更正可見）  |  推翻=2 撤回=2 撤銷=5
 
 ==============================================================================
@@ -109,7 +119,7 @@
 ==============================================================================
 [PASS] G1 兩檔 block state 一致且 = partial  |  partial / partial
 [PASS] G2 兩檔 block updated = 2026-10-26  |  ok
-[PASS] G3 register check 可執行（全域基線：只記錄，不作為本記錄判據）  |  全域 HARD DRIFT = 18（他人域明細見 _G.foreign）
+[PASS] G3 register check 可執行（全域基線：只記錄，不作為本記錄判據）  |  全域 HARD DRIFT = 20（他人域明細見 _G.foreign）
 [PASS] G4 M8 零漂移（本記錄域硬判據；seed/provenance 行唔算）  |  漂移行 pid 集 = ['M4', 'O124', 'O140', 'O142', 'O148']
 
 ==============================================================================
@@ -132,12 +142,12 @@
 [PASS] K4 產物綁定：無孤兒 JSON、無無輸出腳本  |  孤兒=[]；無輸出=[]
 [PASS] K5 無 inline 幽靈推導：session 內算過之關鍵值全部已入 script  |  幽靈 = []
 [PASS] K6 driver 存在（scripts/run_chain.sh，預設 dry-run）  |  skill §3.1 ⑥
-[PASS] K6b driver dry-run 可執行且列出全部 23 支腳本  |  exit=0，[dry] 行數=23／磁碟 .py = 23
+[PASS] K6b driver dry-run 可執行且列出全部 24 支腳本  |  exit=0，[dry] 行數=24／磁碟 .py = 24
 
 ==============================================================================
 §M 八步收尾核
 ==============================================================================
-[PASS] M1 四件套水位一致且等於實測（L1／L2／L3）  |  實測 L1=227 L2=34 L3=42；缺=[]；不符=[]
+[PASS] M1 四件套水位一致且等於實測（L1／L2／L3）  |  實測 L1=233 L2=34 L3=42；缺=[]；不符=[]
 [PASS] M2 清冊 docs/15 覆蓋磁碟全部腳本  |  缺列 = []
 [PASS] M3 defect-anchor 申報（四件套皆含『defect anchor』＋『M₀』）  |  未申報 = []
 [PASS] M4 含 M₀ 之句不得寫『零參數』（defect anchor 硬規）  |  違規 = []

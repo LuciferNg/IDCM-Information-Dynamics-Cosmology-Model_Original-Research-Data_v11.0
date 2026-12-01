@@ -64,11 +64,17 @@ def clean(s):
 
 def data_tokens():
     toks = []
+    SELF_DATA = {"17_trace_reconcile.json"}          # ★ 自身產物排除（防自指：上輪清單會自食）
     for p in sorted(DATA.glob("*.json")):
+        if p.name in SELF_DATA:
+            continue
         txt = p.read_text(encoding="utf-8", errors="ignore")
         toks += [(clean(t), p.name) for t in re.findall(r"-?\d+\.?\d*(?:[eE]-?\d+)?", txt)]
         toks += [(clean(t), p.name) for t in re.findall(r"-?\d+\.\d+", txt)]
+    SELF_LOGS = {"run_17.log"}
     for p in sorted(DATA.glob("*.log")):
+        if p.name in SELF_LOGS:
+            continue
         txt = p.read_text(encoding="utf-8", errors="ignore")
         toks += [(clean(t), p.name) for t in re.findall(r"-?\d+\.?\d*(?:[eE]-?\d+)?", txt)]
     return toks
@@ -109,7 +115,9 @@ def classify(doc_tok, toks):
 def main():
     emit = "--emit-report" in sys.argv
     files = [ROOT / "01_problem_record.md", ROOT / "final_result.md", ROOT / "README.md",
-             ROOT / "SESSION_START.md"] + sorted((ROOT / "docs").glob("*.md"))
+             ROOT / "SESSION_START.md"] + sorted(
+                 q for q in (ROOT / "docs").glob("*.md")
+                 if q.name != "17_numeric_trace_report.md")   # ★ 自身報告排除（同防自指）
     toks = data_tokens()
     rows, counts = [], {}
     for f in files:

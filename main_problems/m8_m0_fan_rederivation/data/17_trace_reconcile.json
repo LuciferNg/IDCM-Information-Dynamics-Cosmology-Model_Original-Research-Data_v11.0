@@ -1,115 +1,49 @@
 {
   "_counts": {
-    "TRACE": 409,
+    "TRACE": 422,
     "RECORD-KEEP": 23,
-    "CROSS": 7,
-    "TRUNC": 26,
-    "EXTERNAL": 7,
-    "HIST": 4,
-    "DOCONLY": 21
+    "CROSS": 4,
+    "EXTERNAL": 4,
+    "HIST": 2,
+    "TRUNC": 13,
+    "DOCONLY": 19
   },
   "_trunc": [
     {
-      "file": "01_problem_record.md",
-      "token": "1.6435",
+      "file": "SESSION_START.md",
+      "token": "6.6644",
       "class": "TRUNC",
-      "why": ".console_04.log：1.643452676"
+      "why": "02_two_chart_junction.json：6.664363948470389"
     },
     {
-      "file": "01_problem_record.md",
-      "token": "0.000412",
+      "file": "06_r5prime_hierarchy_reduction.md",
+      "token": "6.417006e9",
       "class": "TRUNC",
-      "why": "18_ekchain_convention.json：0.000411561"
+      "why": "05_hierarchy_reduction.json：6417006419.321625"
     },
     {
-      "file": "01_problem_record.md",
-      "token": "0.01048",
+      "file": "07_r6prime_three_input_falsifiability.md",
+      "token": "0.3683270740",
       "class": "TRUNC",
-      "why": "21_n2_zone_alignment.json：0.01047555"
+      "why": "06_three_input_falsifiability.json：0.3683270739914212"
     },
     {
-      "file": "README.md",
-      "token": "1.6435",
+      "file": "09_r8prime_forcing_candidates.md",
+      "token": "1.44189258884e12",
       "class": "TRUNC",
-      "why": ".console_04.log：1.643452676"
+      "why": "08_forcing_candidates.json：1441892588839.605"
     },
     {
-      "file": "05_r3prime_r4prime_audit.md",
-      "token": "1.6435",
+      "file": "11_step_ratio_prereg.md",
+      "token": "90.00493",
       "class": "TRUNC",
-      "why": ".console_04.log：1.643452676"
+      "why": "14_step_ratio.json：90.004928982544310545"
     },
     {
-      "file": "17_numeric_trace_report.md",
-      "token": "1.6435",
+      "file": "11_step_ratio_prereg.md",
+      "token": "4.9319",
       "class": "TRUNC",
-      "why": ".console_04.log：1.643452676"
-    },
-    {
-      "file": "17_numeric_trace_report.md",
-      "token": "0.000412",
-      "class": "TRUNC",
-      "why": "18_ekchain_convention.json：0.000411561"
-    },
-    {
-      "file": "17_numeric_trace_report.md",
-      "token": "1.6435",
-      "class": "TRUNC",
-      "why": ".console_04.log：1.643452676"
-    },
-    {
-      "file": "17_numeric_trace_report.md",
-      "token": "1.6435",
-      "class": "TRUNC",
-      "why": ".console_04.log：1.643452676"
-    },
-    {
-      "file": "17_numeric_trace_report.md",
-      "token": "4.060247045",
-      "class": "TRUNC",
-      "why": "18_ekchain_convention.json：4.0602470447590907715"
-    },
-    {
-      "file": "17_numeric_trace_report.md",
-      "token": "0.000412",
-      "class": "TRUNC",
-      "why": "18_ekchain_convention.json：0.000411561"
-    },
-    {
-      "file": "17_numeric_trace_report.md",
-      "token": "6.4170065086e9",
-      "class": "TRUNC",
-      "why": "18_ekchain_convention.json：6417006508.5661191844"
-    },
-    {
-      "file": "17_numeric_trace_report.md",
-      "token": "1.6435",
-      "class": "TRUNC",
-      "why": ".console_04.log：1.643452676"
-    },
-    {
-      "file": "17_numeric_trace_report.md",
-      "token": "4.060247045",
-      "class": "TRUNC",
-      "why": "18_ekchain_convention.json：4.0602470447590907715"
-    },
-    {
-      "file": "17_numeric_trace_report.md",
-      "token": "0.000412",
-      "class": "TRUNC",
-      "why": "18_ekchain_convention.json：0.000411561"
-    },
-    {
-      "file": "17_numeric_trace_report.md",
-      "token": "6.4170065086e9",
-      "class": "TRUNC",
-      "why": "18_ekchain_convention.json：6417006508.5661191844"
-    },
-    {
-      "file": "17_numeric_trace_report.md",
-      "token": "1.6435",
-      "class": "TRUNC",
-      "why": ".console_04.log：1.643452676"
+      "why": "14_step_ratio.json：4.9318883"
     },
     {
       "file": "18_ekchain_convention.md",
@@ -119,21 +53,9 @@
     },
     {
       "file": "18_ekchain_convention.md",
-      "token": "0.000412",
-      "class": "TRUNC",
-      "why": "18_ekchain_convention.json：0.000411561"
-    },
-    {
-      "file": "18_ekchain_convention.md",
       "token": "6.4170065086e9",
       "class": "TRUNC",
       "why": "18_ekchain_convention.json：6417006508.5661191844"
-    },
-    {
-      "file": "21_n2_m30_zone_alignment.md",
-      "token": "0.01048",
-      "class": "TRUNC",
-      "why": "21_n2_zone_alignment.json：0.01047555"
     },
     {
       "file": "21_n2_m30_zone_alignment.md",
@@ -167,7 +89,7 @@
     }
   ],
   "_unclassified": [],
-  "_total": 497,
+  "_total": 487,
   "_summary": {
     "unclassified": 0,
     "fail": 0

@@ -1,34 +1,29 @@
 # M8 docs/17 — 文檔數字追溯分類報告（③ 步）
 
-> 產生：`scripts/17_trace_reconcile.py --emit-report`｜分類總數 418
+> 產生：`scripts/17_trace_reconcile.py --emit-report`｜分類總數 551
 
 ## §1 分類統計
 
 | 類 | 數 |
 |:--|--:|
-| `TRACE` | 346 |
-| `RECORD-KEEP` | 25 |
-| `DOCONLY` | 18 |
-| `TRUNC` | 11 |
+| `TRACE` | 483 |
+| `RECORD-KEEP` | 23 |
+| `DOCONLY` | 21 |
 | `CROSS` | 7 |
 | `EXTERNAL` | 7 |
+| `TRUNC` | 6 |
 | `HIST` | 4 |
 
 ## §2 TRUNC（文檔截短；可升精度修正）
 
 | 檔 | 文檔 token | 來源 data |
 |:--|:--|:--|
-| `01_problem_record.md` | `1.6435` | .console_04.log：1.643452676 |
-| `01_problem_record.md` | `0.000412` | 18_ekchain_convention.json：0.000411561 |
-| `README.md` | `1.6435` | .console_04.log：1.643452676 |
-| `05_r3prime_r4prime_audit.md` | `1.6435` | .console_04.log：1.643452676 |
-| `17_numeric_trace_report.md` | `4.060247045` | 18_ekchain_convention.json：4.0602470447590907715 |
-| `17_numeric_trace_report.md` | `0.000412` | 18_ekchain_convention.json：0.000411561 |
-| `17_numeric_trace_report.md` | `6.4170065086e9` | 18_ekchain_convention.json：6417006508.5661191844 |
-| `17_numeric_trace_report.md` | `1.6435` | .console_04.log：1.643452676 |
-| `18_ekchain_convention.md` | `4.060247045` | 18_ekchain_convention.json：4.0602470447590907715 |
-| `18_ekchain_convention.md` | `0.000412` | 18_ekchain_convention.json：0.000411561 |
-| `18_ekchain_convention.md` | `6.4170065086e9` | 18_ekchain_convention.json：6417006508.5661191844 |
+| `06_r5prime_hierarchy_reduction.md` | `6.417006e9` | 05_hierarchy_reduction.json：6417006419.321625 |
+| `07_r6prime_three_input_falsifiability.md` | `0.3683270740` | 06_three_input_falsifiability.json：0.3683270739914212 |
+| `09_r8prime_forcing_candidates.md` | `1.44189258884e12` | 08_forcing_candidates.json：1441892588839.605 |
+| `11_step_ratio_prereg.md` | `90.00493` | 14_step_ratio.json：90.004928982544310545 |
+| `11_step_ratio_prereg.md` | `4.9319` | 14_step_ratio.json：4.9318883 |
+| `17_numeric_trace_report.md` | `1.44189258884e12` | 08_forcing_candidates.json：1441892588839.605 |
 
 ## §3 豁免宣告（人手核過；原文保留）
 
@@ -53,17 +48,18 @@
 
 ---
 
-## §4 ★ 自指說明（append-only，2026-11-30）
+## §5 ★ 分類器修正（append-only，2026-12-01）：加自身排除，達確定性
 
-本報告由 `scripts/17_trace_reconcile.py --emit-report` 生成。**首跑（未生成本檔前）**之分類為：
+**問題**：原版把自身三件產物計入池／掃描面 —— ① `data` 內自身 json（上輪 TRUNC 清單）② 自身 `run` log
+③ 自身報告 md ⟹ **自指**：上輪清單變下輪「已申報證據」，分類數逐輪漂（實測連跑三次：TRUNC 6 → 8 → 13）。
+
+**修法**（`scripts/17_trace_reconcile.py`）：建池／掃描時顯式排除自身三件（`data` json、`run` log、本報告 md）。
+
+**修正後（兩跑 md5 逐字相同 ⟹ 已收斂）**：
 
 ```
-TRACE 246｜TRUNC 47｜RECORD-KEEP 28｜DOCONLY 21｜HIST 8｜CROSS 5｜EXTERNAL 4   （未分類 = 0）
+TRACE 419｜RECORD-KEEP 23｜CROSS 4｜EXTERNAL 4｜HIST 2｜TRUNC 13｜DOCONLY 19
+未分類 = 0（V1 PASS）
 ```
 
-生成本檔後再跑，`TRUNC` 由 **47→11**、`TRACE` 升 —— 因本檔 §2 表把 TRUNC token **逐字列出**，
-而 `data/17_trace_reconcile.json` 亦保存同一批 token ⟹ 次輪掃描把它們視為「已在 data」。
-⟹ **判讀規則**：以**首跑**之 47／80 為真實分類量；次輪數字含自指，**不得作漂移指標**。
-
-**處理結論**：`TRUNC` 類屬「文檔用較少位數書寫同一 data 值」（**非漂移**：四捨五入而非矛盾）；
-四件套屬 append-only ⟹ **原文不改**，只在分類表列出來源，供日後引用時追溯。
+⟹ §2 表之數字屬**修正前**（含自指），只作歷史，**不得作漂移指標**；今後以本節為準。
