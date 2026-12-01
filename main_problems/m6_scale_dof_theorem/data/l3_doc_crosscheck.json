@@ -115,6 +115,10 @@
     "pass": true,
     "detail": "L2 1 ↔ 文檔 1（rel 0.0e+00）"
   },
+  "C.19_r6_r9_closure.m.κ 窗寬 2.924%": {
+    "pass": true,
+    "detail": "L2 2.92374 ↔ 文檔 2.924（rel 8.7e-05）"
+  },
   "F.docs/14_scale_axis_theorem.md 全命中（2/2）": {
     "pass": true,
     "detail": ""
@@ -175,8 +179,12 @@
     "pass": true,
     "detail": ""
   },
+  "F.docs/19_r6_r9_closure.md 全命中（1/1）": {
+    "pass": true,
+    "detail": ""
+  },
   "_summary": {
-    "checks": 44,
+    "checks": 46,
     "fail": 0,
     "by_doc": {
       "docs/14_scale_axis_theorem.md": [
@@ -238,9 +246,13 @@
       "docs/18_residual_push.md": [
         2,
         2
+      ],
+      "docs/19_r6_r9_closure.md": [
+        1,
+        1
       ]
     }
   },
-  "pass": 44,
+  "pass": 46,
   "fail": 0
 }

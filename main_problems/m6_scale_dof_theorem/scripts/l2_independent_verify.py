@@ -152,6 +152,8 @@ DERIVE = {
     "Tt_v2":      lambda I: mp.mpf(I["t_v2_MeV"]) / mp.mpf(I["M0_MeV"]),
     "kappa_lo":   lambda I: mp.mpf(I["kappa_lo_MeV"]) / mp.mpf(I["M0_MeV"]),
     "kappa_hi":   lambda I: mp.mpf(I["kappa_hi_MeV"]) / mp.mpf(I["M0_MeV"]),
+    "kappa_width_pct": lambda I: (mp.mpf(I["kappa_hi_MeV"]) - mp.mpf(I["kappa_lo_MeV"]))
+                                  / mp.mpf(I["kappa_lo_MeV"]) * 100,
     "n_anchor_classes": lambda I: mp.mpf(1),          # 44≡88 同類；B=γ₄₄、3=4−1、45=44+1、90=N+2 皆衍出
     "spectrum_selfsim_dev": lambda I: mp.fsum(abs(gam(n, I) - (4 * mp.sin(mp.mpf(n // 2) * mp.pi / (I["N"] // 2)) ** 2))
                                               for n in range(0, I["N"] + 1, 2)),

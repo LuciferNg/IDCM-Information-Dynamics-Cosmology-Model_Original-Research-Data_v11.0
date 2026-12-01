@@ -76,6 +76,8 @@ CLAIMS = [
      "anchor": "5.0958e−3", "span": 60},
     {"doc": "docs/18_residual_push.md", "key": "n_anchor_classes", "label": "獨立離散錨 1 類",
      "anchor": "獨立離散錨 = 1 類", "span": 40},
+    {"doc": "docs/19_r6_r9_closure.md", "key": "kappa_width_pct", "label": "κ 窗寬 2.924%",
+     "anchor": "2.924%", "span": 25},
 ]
 
 TOK = re.compile(r"(\d+(?:\.\d+)?)(?:[eE]([+\u2212-]?\d+))?")
