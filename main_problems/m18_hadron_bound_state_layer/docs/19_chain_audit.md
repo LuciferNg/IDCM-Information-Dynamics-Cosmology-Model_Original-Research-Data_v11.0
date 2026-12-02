@@ -1,6 +1,6 @@
 # M18 docs/19 — 鏈審計（六項核對 ＋ L1／L2／L3b ＋ 時序 ＋ driver）
 > 腳本：`scripts/19_chain_audit.py`｜log：`data/run_19_chain_audit.log`｜JSON：`data/19_chain_audit.json`
-> 狀態：**20 checks：20 PASS**｜實作閘 FAIL 0｜2026-11-20
+> 狀態：**24 checks：24 PASS**｜實作閘 FAIL 0｜2026-11-22（含 `Q11a–d` 衛生四項）
 > ｜2026-11-20
 
 ## 一、前設問題
@@ -26,14 +26,14 @@
 ## 三、執行結果
 
 ```
-Q1  推導腳本 20 支 ↔ docs 20 份；全腳本（含審計支）23 支 ↔ docs 23 份
-Q2  23 JSON 全部有 producer ＋ canonical log；零孤兒（含 `Q2d` 反向：零孤兒 log）
+Q1  推導腳本 21 支 ↔ docs 21 份；全腳本（含審計支）24 支 ↔ docs 24 份
+Q2  24 JSON 全部有 producer ＋ canonical log；零孤兒（含 `Q2d` 反向：零孤兒 log）
 Q3  零 /tmp／快取引用（本支偵測器自身 pattern 行已排除，附理由）
-Q4  L1：20/20 exit 0｜20/20 JSON byte-identical｜20/20 stdout == canonical log（逐字節）
-Q5  L2：20/20 log 匯總 ↔ JSON 一致
+Q4  L1：**21/21** exit 0｜**21/21** JSON byte-identical｜**21/21** stdout == canonical log（逐字節）
+Q5  L2：21/21 log 匯總 ↔ JSON 一致
 Q6  時序：零遲產物
-Q7  driver 覆蓋 01–23（含 08/19/20/21/22/23）；三條線程鎖齊；預設 dry-run
-Q8  L3b：掃 97 個數值 token，ORPHAN = 0（白名單 6 條附理由，含 4 條跨記錄值出處）
+Q7  driver 覆蓋 01–24（含 08/19/20）；三條線程鎖齊；預設 dry-run
+Q8  L3b：掃 **97** 個數值 token，ORPHAN = 0（白名單 6 條附理由）
 Q9  四件套 4/4；狀態行四態 emoji ✓
 Q10 無 execute_code headline
 ```
@@ -56,3 +56,18 @@ Q10 無 execute_code headline
 3. **L3b 成立**：docs 全部 3+ 小數位數值可反溯（ORPHAN 0）；跨記錄值 4 條入白名單並附出處。
 4. **driver 補齊**：`run_chain.sh` 存在且覆蓋全集（此前全鏈無 driver，屬 §3.1⑥ 缺口）。
 5. **一項實質修正**：`docs/06` `0.0014%` → `0.00137%`（顯示精度 ≠ 值；修正對齊 log）。
+
+---
+
+## 七、append：八步收尾輪追加（2026-11-22）
+
+**新增閘**：`Q11a` H1（無字面 `chk(..., True, ...)` 假 PASS 洞）｜`Q11b` H2（文檔零 U+FFFD）｜
+`Q11c` H3（每份 md 圍欄偶數）｜`Q11d` H4（`run_*.log` 無 NUL ⟹ 單一寫者）。
+
+**本輪實捉並修正**：
+1. `scripts/01` E5 原以**字面 `True`** 混過，實際命題錯（`λ₃₃ + λ₃₄` 並非配對；正解 = 16 對 `λ_k+λ_{34−k}=4` ＋ 自對點 `λ₁₇=2`）⟹ 已改為真檢查。
+2. 另 7 條字面 `True` 全部改為 `verdict(...)`（`integrity=False`）或真計算，H1 歸零。
+3. `scripts/08` §A6 原用 `git status` 歸因 ⟹ 改**無 git 版**（A6a 硬閘結構／A6b 靜態路徑／A6c mtime 報告並行寫入）。
+
+**並行寫入事故（本輪）**：曾同時開兩條 `run_chain.sh` ⟹ `Q5a`／`Q8a` 假 FAIL（日誌被另一進程截斷）。
+判「時序非漂移」；單獨重跑 `19` 得 **24/24 PASS、ORPHAN 0** ⟹ 以單跑為準。**今後同一記錄只准一條 chain**。

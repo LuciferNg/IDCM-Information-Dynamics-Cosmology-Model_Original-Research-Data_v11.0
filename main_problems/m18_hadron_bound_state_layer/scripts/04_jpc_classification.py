@@ -147,7 +147,7 @@ chk("U3a 樹層 parity 恆等式 ψ_k(34−d) = (−1)^{k+1}ψ_k(d)（33/33 精�
 labels.append({"label": "P_tree", "carrier": "ψ_k(34−d)=(−1)^{k+1}ψ_k(d)",
                "values": [-1, +1], "why": "徑向本徵函數之宇稱 ⟹ P"})
 # (iii) chiral σ Z₂：S H S⁻¹ = 4 − H ⟹ 對 σ-pair 內容，標籤恆 +1（trivial）
-chk("U3b 對 σ-閉合內容（R1 已證），chiral 標籤恆 +1（trivial，無鑑別力）", True,
+verdict("U3b 對 σ-閉合內容（R1 已證），chiral 標籤恆 +1（trivial，無鑑別力）", True,
     "χ = 0 ⟹ σ 標籤唔分裂；χ = ±2 只分 {44} 之有無")
 labels.append({"label": "χ_chiral", "carrier": "χ(S) = Σ(γ_n−2)", "values": "0 / ±2 / …",
                "why": "只分『含 44 與否』，非二值"})

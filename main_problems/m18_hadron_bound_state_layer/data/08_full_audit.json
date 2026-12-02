@@ -9,7 +9,7 @@
     {
       "name": "A1b 全部 data JSON byte-identical（重跑）",
       "pass": true,
-      "detail": "20/20 identical"
+      "detail": "22/22 identical"
     },
     {
       "name": "A2 01_reproduction_gate.py docstring + docs 存在",
@@ -212,6 +212,26 @@
       "detail": "['script', 'checks', 'integrity_fail', 'cap_by_J', 'canonical_dim_F0F1', 'canonical_dim_F1F2']"
     },
     {
+      "name": "A2 24_handoff_absorption.py docstring + docs 存在",
+      "pass": true,
+      "detail": "docstring=True docs=True"
+    },
+    {
+      "name": "A3 24_handoff_absorption.py JSON 可解析且含 checks/pass",
+      "pass": true,
+      "detail": "['script', 'checks', 'integrity_fail', 'linear_min_faithful', 'permutation_min_faithful', 'MC10_scope']"
+    },
+    {
+      "name": "A2 25_m5_receipt_round2.py docstring + docs 存在",
+      "pass": true,
+      "detail": "docstring=True docs=True"
+    },
+    {
+      "name": "A3 25_m5_receipt_round2.py JSON 可解析且含 checks/pass",
+      "pass": true,
+      "detail": "['script', 'checks', 'integrity_fail', 'cap', 'scale_mult_v2', 'scale_mult_v1']"
+    },
+    {
       "name": "A5 01_reproduction_gate.md 數字雙向可溯",
       "pass": true,
       "detail": "docs 缺 []｜JSON 缺 []"
@@ -312,45 +332,61 @@
       "detail": "docs 缺 []｜JSON 缺 []"
     },
     {
+      "name": "A5 24_handoff_absorption.md 數字雙向可溯",
+      "pass": true,
+      "detail": "docs 缺 []｜JSON 缺 []"
+    },
+    {
+      "name": "A5 25_m5_receipt_round2.md 數字雙向可溯",
+      "pass": true,
+      "detail": "docs 缺 []｜JSON 缺 []"
+    },
+    {
       "name": "A6a 硬閘結構證明：mode=enforce、本 session 恰 1 scope、roots 只含 m18 ⟹ 越界寫入結構上不可能",
       "pass": true,
       "detail": "mode=enforce｜scope 數=1｜roots=['~/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m18_hadron_bound_state_layer']"
     },
     {
-      "name": "A6b 本 M 外變更全部落喺他 M 目錄（並行 session）⟹ 本 session 可歸因寫入 = 0",
+      "name": "A6b 靜態路徑審計：腳本內寫入目標全部落喺本記錄（禁界外絕對路徑）",
       "pass": true,
-      "detail": "無法歸屬 0 行"
+      "detail": "0 處界外"
+    },
+    {
+      "name": "A6c 本 M 以外變更屬並行 session（無 git 可歸因；本記錄零外寫由 A6a/A6b 保證）",
+      "pass": true,
+      "detail": "2524 個外部檔",
+      "integrity": false
     }
   ],
-  "pass": 64,
+  "pass": 71,
   "fail": 0,
   "rerun": [
     {
       "script": "01_reproduction_gate.py",
       "exit": 0,
-      "sha_before": "72b48eae603dda02e3fa1c7e757ad64aadca0f6ca22cc722654b2cd43efdc732",
-      "sha_after": "72b48eae603dda02e3fa1c7e757ad64aadca0f6ca22cc722654b2cd43efdc732",
+      "sha_before": "28ab1417c51a58550fb950f87567328f96265e7d20a1cfff2fb582ec8235d0e4",
+      "sha_after": "28ab1417c51a58550fb950f87567328f96265e7d20a1cfff2fb582ec8235d0e4",
       "identical": true
     },
     {
       "script": "02_support_theorem.py",
       "exit": 0,
-      "sha_before": "0e236ac88ee4cc4fdb80bb6c69f67e2c32ff18c4b2b97ca3afc727d3081bce33",
-      "sha_after": "0e236ac88ee4cc4fdb80bb6c69f67e2c32ff18c4b2b97ca3afc727d3081bce33",
+      "sha_before": "d5f6ab63ee0edd7d8a60cd56d20aa9d2a5732fd25a4abc86eb4d374b0952b77e",
+      "sha_after": "d5f6ab63ee0edd7d8a60cd56d20aa9d2a5732fd25a4abc86eb4d374b0952b77e",
       "identical": true
     },
     {
       "script": "03_composition_law.py",
       "exit": 0,
-      "sha_before": "1a839d36d37fa90396f04c694b80c8ab7c2d3ee82dc7c2ebc6646da852d4dbce",
-      "sha_after": "1a839d36d37fa90396f04c694b80c8ab7c2d3ee82dc7c2ebc6646da852d4dbce",
+      "sha_before": "1d44dbe0d85d48784076ce3212babec02d094886e35fcf2febfaaee51b138076",
+      "sha_after": "1d44dbe0d85d48784076ce3212babec02d094886e35fcf2febfaaee51b138076",
       "identical": true
     },
     {
       "script": "04_jpc_classification.py",
       "exit": 0,
-      "sha_before": "f6d91da893a26f9418d99cc3e7a3dbe78b31689e29aa135e11dbae4c7efb0e93",
-      "sha_after": "f6d91da893a26f9418d99cc3e7a3dbe78b31689e29aa135e11dbae4c7efb0e93",
+      "sha_before": "28306ea317ae3f0b2c196a1c1b3c777bdcb849a37844da8b00cadc7f89ae5f86",
+      "sha_after": "28306ea317ae3f0b2c196a1c1b3c777bdcb849a37844da8b00cadc7f89ae5f86",
       "identical": true
     },
     {
@@ -363,8 +399,8 @@
     {
       "script": "06_shape_parameter_identity.py",
       "exit": 0,
-      "sha_before": "da3b3abbcf37ee00547ca76a415d43c49aeb5f0764605a8d63e0fbc1f41fa793",
-      "sha_after": "da3b3abbcf37ee00547ca76a415d43c49aeb5f0764605a8d63e0fbc1f41fa793",
+      "sha_before": "fa3e1001c63519cb4d05940d63083b564a2a9e7865feb7cb0cf33cdb4e079c76",
+      "sha_after": "fa3e1001c63519cb4d05940d63083b564a2a9e7865feb7cb0cf33cdb4e079c76",
       "identical": true
     },
     {
@@ -384,8 +420,8 @@
     {
       "script": "10_residual_census.py",
       "exit": 0,
-      "sha_before": "3af2fe8271bc9b1e8f6127feeb11547f4c235fad69f06176d0062fe166849255",
-      "sha_after": "3af2fe8271bc9b1e8f6127feeb11547f4c235fad69f06176d0062fe166849255",
+      "sha_before": "b8eb22ec3e0d6ca9583ebaacd8603a626ec80666c56a38d9161dfa76043d251a",
+      "sha_after": "b8eb22ec3e0d6ca9583ebaacd8603a626ec80666c56a38d9161dfa76043d251a",
       "identical": true
     },
     {
@@ -405,8 +441,8 @@
     {
       "script": "13_ma1_tower.py",
       "exit": 0,
-      "sha_before": "21e4bd25586962ecbd86532441615b3d71eea7f9332f2aa9dbb67a3abd25d4e9",
-      "sha_after": "21e4bd25586962ecbd86532441615b3d71eea7f9332f2aa9dbb67a3abd25d4e9",
+      "sha_before": "71aa17f716b1b258a8de38a49ee607030c35b7f8d7de2f617a20a8c26fb7520f",
+      "sha_after": "71aa17f716b1b258a8de38a49ee607030c35b7f8d7de2f617a20a8c26fb7520f",
       "identical": true
     },
     {
@@ -433,8 +469,8 @@
     {
       "script": "17_connection_law.py",
       "exit": 0,
-      "sha_before": "033aa457bff0b73491ab2980e88ba0eab4848adbfc18ddbb5f67adc7a5e286dd",
-      "sha_after": "033aa457bff0b73491ab2980e88ba0eab4848adbfc18ddbb5f67adc7a5e286dd",
+      "sha_before": "b8b963573e8abb53ec1af3d1eb3054ebf968e3f894e9e90e4cb19bac4563cf68",
+      "sha_after": "b8b963573e8abb53ec1af3d1eb3054ebf968e3f894e9e90e4cb19bac4563cf68",
       "identical": true
     },
     {
@@ -463,6 +499,20 @@
       "exit": 0,
       "sha_before": "f8101359244b97e94854d0cbc9bbbd6b98f9b82403c61c52b473ae4a698fcd6e",
       "sha_after": "f8101359244b97e94854d0cbc9bbbd6b98f9b82403c61c52b473ae4a698fcd6e",
+      "identical": true
+    },
+    {
+      "script": "24_handoff_absorption.py",
+      "exit": 0,
+      "sha_before": "cf1d4c5cd3249a92939131683da1ae7ac8354cc55f243e4d7b11c01e68f0f7e8",
+      "sha_after": "cf1d4c5cd3249a92939131683da1ae7ac8354cc55f243e4d7b11c01e68f0f7e8",
+      "identical": true
+    },
+    {
+      "script": "25_m5_receipt_round2.py",
+      "exit": 0,
+      "sha_before": "be186c13ffede338eeb2ac4c6993aafb7517a7e5df9a2958a6515aabd752ec7f",
+      "sha_after": "be186c13ffede338eeb2ac4c6993aafb7517a7e5df9a2958a6515aabd752ec7f",
       "identical": true
     }
   ]

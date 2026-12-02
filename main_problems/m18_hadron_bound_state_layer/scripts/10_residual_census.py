@@ -102,8 +102,9 @@ for nm, m in (("π", 139.57039), ("K", 493.677), ("ρ", 775.26), ("p", 938.272),
                 "dev_pct": float(100 * abs(r - mp.nint(r)) / mp.nint(r))})
     print("   %-6s m/M₀ = %8.4f ｜最近整數 %2d ｜dev %6.3f%%"
           % (nm, float(r), fam[-1]["nearest_int"], fam[-1]["dev_pct"]))
-chk("RA2a π 為整數倍而 K/ρ/p/Δ 皆非（<0.1%）⟹ 非普遍律", True,
-    "同族 4/5 非整數 ⟹ 若係律，全族應整數")
+chk("RA2a π 為整數倍而 K/ρ/p/Δ 皆非（>0.1%）⟹ 非普遍律（1/5 命中）",
+    sum(1 for f in fam if f["dev_pct"] > 0.1) == 4 and fam[0]["dev_pct"] <= 0.1,
+    "同族 4/5 非整數（π dev %.3f%%）⟹ 若係律，全族應整數" % fam[0]["dev_pct"])
 # ★ 判準紀律：本項 p_eff 未達事前門檻（0.75% < 1%）⟹ 唔可以用「巧合」名義殺；
 # 但形式層已否證（1/5 命中 ⟹ 若 m = k·M₀ 係律，全族應整數）⟹ 判詞改由形式層承擔。
 verdict("RA2b π = 5M₀ **不得升格**：形式層 1/5 ⟹ 非律；單點 p_eff = %.2f%%（< 1%% 門檻，亦未達 5σ）"
@@ -124,7 +125,7 @@ jpc = 12
 print("  23 槽（21 對 + {22} + {44}）｜22 中性兩體內容｜12 J^PC 類")
 print("  包含：12 ⊂ 22 ⊂ 23 ?  %s" % (jpc <= neutral2 <= slots))
 chk("RA3a 12 ≤ 22 ≤ 23（算術容許）", jpc <= neutral2 <= slots, "12 / 22 / 23")
-chk("RA3b 三者係**唔同層**（J^PC 標籤容量 ≠ 內容數 ≠ 槽數）⟹ 唔可以互證", True,
+verdict("RA3b 三者係**唔同層**（J^PC 標籤容量 ≠ 內容數 ≠ 槽數）⟹ 唔可以互證", True,
     "22 內容 = χ=0 之 mode 集；12 = 可命 irrep ×P×C；23 = 對極槽 ⟹ 層唔同")
 verdict("RA3c 殘項：由內容（22）到 irrep（12）之映射**未導出**（(n,k)→irrep）",
         False, "容量一致 ≠ 有映射 ⟹ 列 MB 類", "RA3")
@@ -200,28 +201,28 @@ verdict("RA6b 判詞：『χ=0 ⟺ 在殼』係 **N_q = 2 專屬**；N_q=3 斷�
 
 # 殘留清單編碼（本 script 為權威定義處；docs/10 逐條鏡像）
 REG = [
-    {"code": "MA1", "kind": "MA", "item": "耦合機制形式層閉合（MD7/MD9/MD10/MD11/MD14）；殘 = 束上動力學（→M5 handoff）＋ P1–P3 待測", "status": "spec", "ref": "docs/17 E4"},
+    {"code": "MA1", "kind": "MA", "item": "耦合機制形式層閉合 ＋ cap(J) 與 M5 一致核 ⟹ ⚫ 結案（否證出口未觸發）", "status": "closed", "ref": "docs/25 X1-X3/X6"},
     {"code": "MA2", "kind": "MA", "item": "content→irrep 映射 —— ⚫ DISSOLVED（MD15：鏈表示盲，映射唔存在）", "status": "dissolved", "ref": "docs/18 F4/F5a"},
     {"code": "MA3", "kind": "MA", "item": "P 絕對符號 —— ⚫ 升禁區 MC11（A₅⊂SO(3)，60 元素全 det=+1）", "status": "dead", "ref": "docs/18 F2/F5b"},
     {"code": "MA4", "kind": "MA", "item": "C 絕對指派 —— ⚫ 升禁區 MC12（纖維全實置換模塊 ⟹ 共軛平凡）", "status": "dead", "ref": "docs/18 F3/F5c"},
-    {"code": "MA5", "kind": "MA", "item": "baryon 非鏈譜算子 —— 已發還 M5（MB5），非本 M 範圍", "status": "handed", "ref": "docs/10 十一"},
-    {"code": "MA6", "kind": "MA", "item": "質量載體 ħc/a₀ —— 已發還 M6（MB4），非本 M 範圍", "status": "handed", "ref": "docs/10 十一"},
-    {"code": "MB1", "kind": "MB", "item": "徑向塔標度 t*", "status": "handoff", "target": "M5", "ref": "docs/05 W4"},
-    {"code": "MB2", "kind": "MB", "item": "強子形狀 2 帳本（a₀, t）", "status": "handoff", "target": "M6", "ref": "docs/06 X4"},
-    {"code": "MB3", "kind": "MB", "item": "A_req 缺口 → V_self", "status": "note", "target": "M5", "ref": "docs/07 Y4b"},
-    {"code": "MB4", "kind": "MB", "item": "質量載體 ħc/a₀（原 MA6）", "status": "handoff", "target": "M6", "ref": "docs/10 十一"},
-    {"code": "MB5", "kind": "MB", "item": "baryon 三體非鏈譜載體算子（原 MA5）＋ P1-P3 核", "status": "handoff", "target": "M5", "ref": "docs/10 十一"},
-    {"code": "MB6", "kind": "MB", "item": "三向張力裁決 MD3×M16×MC10", "status": "handoff", "target": "M16", "ref": "docs/10 十一"},
+    {"code": "MA5", "kind": "MA", "item": "baryon 非鏈譜算子 —— ⚫ 併入 MB5（已發還 M5，等回覆）", "status": "closed", "ref": "docs/10 十一"},
+    {"code": "MA6", "kind": "MA", "item": "質量載體 ħc/a₀ —— ⚫ 結案 no-go（M6 H9 判無算子身份；本記錄 0 命中同向）", "status": "closed_nogo", "ref": "docs/24 三-3"},
+    {"code": "MB1", "kind": "MB", "item": "徑向塔標度 t* —— ⚫ 結案：M5 無 radial dof（倍數 v2 = 5530×–25663×）", "status": "closed", "target": "M5", "ref": "docs/25 §三"},
+    {"code": "MB2", "kind": "MB", "item": "強子形狀 2 帳本 —— ⚫ 結案：≤9 維持，措辭「不可識別」（M6 H8 回執）", "status": "closed", "target": "M6", "ref": "docs/24 三-4"},
+    {"code": "MB3", "kind": "MB", "item": "A_req 缺口 → V_self —— ⚫ 結案：外部輸入（供給層定理級 no-go）", "status": "closed", "target": "M5", "ref": "docs/25 §三"},
+    {"code": "MB4", "kind": "MB", "item": "質量載體 ħc/a₀ —— ⚫ 結案 no-go（M6 H9）", "status": "closed_nogo", "target": "M6", "ref": "docs/24 三-3"},
+    {"code": "MB5", "kind": "MB", "item": "baryon 算子 ＋ P1–P3 ＋ 耦合維數 —— ⚫ 結案：雙邊阻塞（附重開條件）", "status": "closed", "target": "M5", "ref": "docs/25 §三"},
+    {"code": "MB6", "kind": "MB", "item": "三向張力裁決 —— ⚫ 結案：前提不存在 ⟹ 張力解消（M16 V1/V2）", "status": "closed", "target": "M16", "ref": "docs/24 三-2"},
     {"code": "MC1", "kind": "MC", "item": "chain 能量作質量", "status": "dead", "ref": "docs/02 V6"},
     {"code": "MC2", "kind": "MC", "item": "M₀ 整數量子化", "status": "dead", "ref": "RA2"},
     {"code": "MC3", "kind": "MC", "item": "Λ_IDCM 作質量量子", "status": "dead", "ref": "RA4a"},
     {"code": "MC4", "kind": "MC", "item": "Cayley 算子作徑向塔", "status": "dead", "ref": "docs/05 W3b"},
-    {"code": "MC5", "kind": "MC", "item": "λ_k 直接配觀測間距", "status": "dead", "ref": "docs/05 W4"},
+    {"code": "MC5", "kind": "MC", "item": "λ_k 直接配觀測間距（dead）；★ 標度差 v2 = 5530×（舊 12424× 屬 v1 t）", "status": "dead", "ref": "docs/05 W4 + §九"},
     {"code": "MC6", "kind": "MC", "item": "F_proj = 17 放大", "status": "dead", "ref": "O144 撤回"},
     {"code": "MC7", "kind": "MC", "item": "(d,s) 交換作 J^PC", "status": "dead", "ref": "docs/04 U1d/U1e"},
     {"code": "MC8", "kind": "MC", "item": "A₅ 頂點着色作味標籤", "status": "forbidden", "ref": "M12 docs/03"},
     {"code": "MC9", "kind": "MC", "item": "A₅ 多 orbit 分解（44/34）作零參數耦合（M(44)=249、≥1 bit）；★ 範圍限多 orbit，單 orbit 典範（MD8）", "status": "dead", "ref": "docs/11 Y4 ＋ docs/13 X2"},
-    {"code": "MC10", "kind": "MC", "item": "A₅ 保結構忠實作用於樹(B=4)／鏈(C₄₄,C₈₈)：最小忠實度 5 > B=4；60 ∤ 88/176", "status": "dead", "ref": "docs/12 W2/W3"},
+    {"code": "MC10", "kind": "MC", "item": "A₅ 保結構忠實**置換**作用於樹(B=4)／鏈(88,176)不可能；★範圍限置換載體（線性最小忠實度 3，docs/24 Y1/Y3）", "status": "dead", "ref": "docs/12 W2/W3 + docs/24"},
     {"code": "MC11", "kind": "MC", "item": "絕對 P 由幾何層導出：A₅ ⊂ SO(3)，60 元素全 det=+1 ⟹ 無宇稱算子（O(3) 才有，120 群半數 det=−1）", "status": "dead", "ref": "docs/18 F1/F2"},
     {"code": "MC12", "kind": "MC", "item": "絕對 C 指派由束提供：纖維全實置換模塊（元素∈{0,1}）⟹ 復共軛平凡", "status": "dead", "ref": "docs/18 F3"},
     {"code": "MD1", "kind": "MD", "item": "N_q=2 三判準等價（χ=0 ⟺ 在殼 ⟺ a+b=N_c）", "status": "theorem", "ref": "RA5a"},

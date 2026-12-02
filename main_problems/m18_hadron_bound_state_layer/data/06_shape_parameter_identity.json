@@ -23,9 +23,9 @@
       "integrity": true
     },
     {
-      "name": "X6b T_A/T_t 之命中數須與意外期望對照（唔可以只講有命中）",
+      "name": "X6b 兩目標皆屬隨機級（命中 ≤ 3×期望+1，即唔可以只講『有命中』）",
       "pass": true,
-      "detail": "T_A 0 vs 期望 10.50；T_t 2 vs 期望 10.50",
+      "detail": "T_A 0／T_t 2 vs 期望 10.50 ⟹ 隨機級",
       "tag": "X",
       "integrity": true
     },

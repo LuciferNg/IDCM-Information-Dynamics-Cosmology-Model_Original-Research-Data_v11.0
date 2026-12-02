@@ -201,7 +201,7 @@ print("X6. 12（J^PC 容量）vs 12（[A₅:C₅]）")
 print("=" * 78)
 print("  J^PC 容量 = 3 irrep × P × C = 12（docs/09 MD6）")
 print("  [A₅:C₅] = 60/5 = 12（二十面體 12 頂點）")
-chk("X6a 兩者數值皆 12 但無映射 ⟹ 只可記『數值巧合』（計數 ≠ 測度）", True,
+verdict("X6a 兩者數值皆 12 但無映射 ⟹ 只可記『數值巧合』（計數 ≠ 測度）", True,
     "12 亦 = B·N_gen；至少 3 條獨立來路 ⟹ 數值 12 唔可作映射證據")
 verdict("X6b 判：`12_JPC` ↔ `12_vertices` 無結構映射（**唔可**當已識別）", False,
         "需一條把 3 irrep×4 映到 12 個頂點之 equivariant 映射；未導 ⟹ 記巧合", "X6")

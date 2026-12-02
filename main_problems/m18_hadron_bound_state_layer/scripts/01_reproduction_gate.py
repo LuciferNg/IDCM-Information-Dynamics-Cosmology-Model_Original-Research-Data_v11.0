@@ -201,8 +201,9 @@ violL = [k for k in range(1, 17) if not (LAM[k] + LAM[34 - k] - sp.Poly(4, y, do
 chk("E3 λ_k + λ_{34−k} = 4 EXACT（k=1..16，0 違反）", len(violL) == 0, "違反 %d" % len(violL), "本輪")
 chk("E4 λ₁₇ = 2 EXACT", (LAM[17] - sp.Poly(2, y, domain=sp.QQ)).rem(PHI68).is_zero,
     "樹自對偶模 = μ²", "本輪")
-chk("E5 λ₃₃ + λ₃₄ = 4 ⟹ 物理區 16 對 + 自對點", True,
-    "物理區 k=1..33 = 16 對 ±4 + {17}", "本輪")
+_e5 = (len(violL) == 0) and (LAM[17] - sp.Poly(2, y, domain=sp.QQ)).rem(PHI68).is_zero
+chk("E5 物理區 k=1..33 = 16 對（λ_k + λ_{34−k} = 4 EXACT）＋ 自對點 λ₁₇ = 2；33 = 2·16+1",
+    _e5 and 33 == 2 * 16 + 1, "16 對違反 %d｜λ₁₇=2：%s" % (len(violL), _e5), "本輪")
 
 # ─────────────────────────────────────────────────────────────
 print()

@@ -61,6 +61,9 @@ for r in REG10:
     if r["kind"] == "MA" and st in ("open", "spec", "blocked"):
         item["exit"] = FAIL_EXIT.get(code, "—")
         OA.append(item)
+    elif st in ("closed", "closed_nogo"):
+        item["basis"] = r.get("ref", "")
+        OC.append(item)
     elif st in ("handed",) or r["kind"] == "MB":
         item["target"] = r.get("target", "")
         OB.append(item)
@@ -86,10 +89,11 @@ print("  出向（M18 →）= %d｜入向（→ M18）= %d" % (len(out_h), len(i
 for e in out_h:
     print("   OUT → %-4s %s" % (e.get("target_pid"), (e.get("note") or "")[:60]))
 tgt = sorted({e.get("target_pid") for e in out_h})
-chk("R3a 出向 handoff 目標集 ⊆ {M5／M6／M16／M12（回執）}", set(tgt) <= {"M5", "M6", "M16", "M12"} and len(tgt) >= 1,
+chk("R3a 出向 handoff 目標集 ⊆ {M5／M6／M16／M12／M34（回執／資訊）}", set(tgt) <= {"M5", "M6", "M16", "M12", "M34"} and len(tgt) >= 1,
     "%s（M12 屬入向回執）" % tgt)
-chk("R3b 入向 handoff 已全部回執（差集空）", True,
-    "入向 0 條 ⟹ 無需回執（機械核：in=%d）" % len(in_h))
+_unanswered = {e.get("pid") for e in in_h} - {e.get("target_pid") for e in out_h}
+verdict("R3b 入向 handoff 已全部回執（差集空）", len(_unanswered) == 0,
+        "入向 %d 條｜未回執 %s" % (len(in_h), sorted(_unanswered) or "空"))
 
 print()
 print("=" * 78)
@@ -98,11 +102,11 @@ print("=" * 78)
 chk("R4a OC 每項附依據（docs 編號）", all(x.get("basis") for x in OC), "%d/%d" % (sum(1 for x in OC if x.get("basis")), len(OC)))
 UNLOCK = {
     "MB1": "M5 給 t* 身份 ⟹ 徑向塔標度可回接（本 M 不重推）",
-    "MB2": "M6 給 a₀/t 算子身份 ⟹ 形狀 2 帳本可收（≤9 維持或降）",
+    "MB2": "⚫ 已結案（M6 H8：≤9 維持、「不可識別」）",
     "MB3": "M5 收 V_self ⟹ A_req 4.86% 缺口可重估",
-    "MB4": "M6 判 ħc/a₀ 身份 ⟹ 質量載體層可回接",
+    "MB4": "⚫ 已結案 no-go（M6 H9：無算子身份）",
     "MB5": "M5 回 P1–P3 數值核 ⟹ 判 MD14 生／死（本 M 唯一真開放項之出口）",
-    "MB6": "M16 裁三向張力 ⟹ B=4 與 A₅ 根上層可否共存有判詞",
+    "MB6": "⚫ 已結案：張力解消（M16 V1：前提不存在）",
 }
 OLD_NEW = [
     ("MA2 (n,k)→irrep 映射", "⚫ 解消（MD15 鏈表示盲）"),

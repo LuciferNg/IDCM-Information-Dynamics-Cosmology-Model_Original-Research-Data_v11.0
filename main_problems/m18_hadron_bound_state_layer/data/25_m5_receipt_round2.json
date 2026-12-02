@@ -1,0 +1,132 @@
+{
+  "script": "25_m5_receipt_round2.py",
+  "checks": [
+    {
+      "name": "X1a 每 J 成分維數和 = 2J+1（9/9）",
+      "pass": true,
+      "detail": "9/9",
+      "tag": "X",
+      "integrity": true
+    },
+    {
+      "name": "X1b 與 docs/23 表逐 J 一致（9/9）",
+      "pass": true,
+      "detail": "獨立重算 == 已刊表",
+      "tag": "X",
+      "integrity": true
+    },
+    {
+      "name": "X2a `cap(1)=cap(2)=cap(5)=0` 且 `cap(0)=1`（精確有理數）",
+      "pass": true,
+      "detail": "0,0,0 ／ 1",
+      "tag": "X",
+      "integrity": true
+    },
+    {
+      "name": "X3a 八值全一致（Δ ≤ 5e-5）",
+      "pass": true,
+      "detail": "違例 無",
+      "tag": "X",
+      "integrity": true
+    },
+    {
+      "name": "X4a 舊刊倍數（12424×/57649×）係以 v1 `t=0.7884` 計 ⟹ 版本落後",
+      "pass": true,
+      "detail": "v1 重現舊刊值",
+      "tag": "X",
+      "integrity": true
+    },
+    {
+      "name": "X4b ★ 以 M5 現行 `t=1.7711` 計：缺口 = 5530×–25663×（非 12424×–57649×）；T4 🔴 判死結論不變（仍屬新標度）",
+      "pass": false,
+      "detail": "5530×–25663×",
+      "tag": "X4",
+      "integrity": false
+    },
+    {
+      "name": "X5a `A_req` ≠ `A_eff`（差 3.34 倍）⟹ 禁等同、禁互換",
+      "pass": true,
+      "detail": "1.3335 vs 4.4492",
+      "tag": "X",
+      "integrity": true
+    },
+    {
+      "name": "X6a 出口 = 「M5 核得 J=1,2 於 d=0 振幅 ≠ 0 ⟹ MD14 錯」；M5 報 24 態全 P₀>0 且無 J=1,2,5 載體 ⟹ **未觸發**",
+      "pass": true,
+      "detail": "MD14 不生否證",
+      "tag": "X6",
+      "integrity": false
+    },
+    {
+      "name": "X7a `MA1` 結案（兩路一致核，非獨立互證）｜`MB1` 結案（M5 無徑向 dof）｜`MB3` 結案（供給層定理級 no-go ⟹ 外部輸入）｜`MB5` 結案（阻塞雙邊，附條件重開）",
+      "pass": true,
+      "detail": "OA 1→0｜OB 3→0",
+      "tag": "X7",
+      "integrity": false
+    }
+  ],
+  "integrity_fail": 0,
+  "cap": {
+    "0": [
+      1,
+      1
+    ],
+    "1": [
+      0,
+      1
+    ],
+    "2": [
+      0,
+      1
+    ],
+    "3": [
+      4,
+      7
+    ],
+    "4": [
+      4,
+      9
+    ],
+    "5": [
+      0,
+      1
+    ],
+    "6": [
+      5,
+      13
+    ],
+    "7": [
+      4,
+      15
+    ],
+    "8": [
+      4,
+      17
+    ]
+  },
+  "scale_mult_v2": [
+    5530.5,
+    25662.6
+  ],
+  "scale_mult_v1": [
+    12423.9,
+    57649.7
+  ],
+  "t_m5": {
+    "v2": 1.7711,
+    "v1_superseded": 0.7884
+  },
+  "a0_m5": {
+    "v2_fm": 0.384184,
+    "v1_fm_superseded": 0.377422
+  },
+  "m5_quoted_P0": {
+    "pi": 0.717254,
+    "K": 0.000103,
+    "D": 0.38911,
+    "B": 0.000162
+  },
+  "symbol_note": "A_req (M18) vs A_eff (M5) are different objects",
+  "MB5": "blocked bilateral",
+  "MA1": "closed by two-way consistency (not independent re-derivation)"
+}

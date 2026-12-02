@@ -65,11 +65,11 @@
       "integrity": true
     },
     {
-      "name": "V4c 支撐自由度 = 0（支撐只由 23 個布爾槽決定，冇連續參數）",
+      "name": "V4c 支撐自由度 = 0（支撐只由 23 個布爾槽決定，冇連續參數；構造性斷言）",
       "pass": true,
       "detail": "決策變量 = 23 個 {0,1}（21 對 + {22} + {44}）⟹ 零連續 dof",
       "tag": "V4",
-      "integrity": true
+      "integrity": false
     },
     {
       "name": "V5a 全部兩體 χ=0 內容 E = 4 精確（退化）",

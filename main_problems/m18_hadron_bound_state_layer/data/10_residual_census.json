@@ -4,9 +4,9 @@
     {
       "code": "MA1",
       "kind": "MA",
-      "item": "耦合機制形式層閉合（MD7/MD9/MD10/MD11/MD14）；殘 = 束上動力學（→M5 handoff）＋ P1–P3 待測",
-      "status": "spec",
-      "ref": "docs/17 E4"
+      "item": "耦合機制形式層閉合 ＋ cap(J) 與 M5 一致核 ⟹ ⚫ 結案（否證出口未觸發）",
+      "status": "closed",
+      "ref": "docs/25 X1-X3/X6"
     },
     {
       "code": "MA2",
@@ -32,64 +32,64 @@
     {
       "code": "MA5",
       "kind": "MA",
-      "item": "baryon 非鏈譜算子 —— 已發還 M5（MB5），非本 M 範圍",
-      "status": "handed",
+      "item": "baryon 非鏈譜算子 —— ⚫ 併入 MB5（已發還 M5，等回覆）",
+      "status": "closed",
       "ref": "docs/10 十一"
     },
     {
       "code": "MA6",
       "kind": "MA",
-      "item": "質量載體 ħc/a₀ —— 已發還 M6（MB4），非本 M 範圍",
-      "status": "handed",
-      "ref": "docs/10 十一"
+      "item": "質量載體 ħc/a₀ —— ⚫ 結案 no-go（M6 H9 判無算子身份；本記錄 0 命中同向）",
+      "status": "closed_nogo",
+      "ref": "docs/24 三-3"
     },
     {
       "code": "MB1",
       "kind": "MB",
-      "item": "徑向塔標度 t*",
-      "status": "handoff",
+      "item": "徑向塔標度 t* —— ⚫ 結案：M5 無 radial dof（倍數 v2 = 5530×–25663×）",
+      "status": "closed",
       "target": "M5",
-      "ref": "docs/05 W4"
+      "ref": "docs/25 §三"
     },
     {
       "code": "MB2",
       "kind": "MB",
-      "item": "強子形狀 2 帳本（a₀, t）",
-      "status": "handoff",
+      "item": "強子形狀 2 帳本 —— ⚫ 結案：≤9 維持，措辭「不可識別」（M6 H8 回執）",
+      "status": "closed",
       "target": "M6",
-      "ref": "docs/06 X4"
+      "ref": "docs/24 三-4"
     },
     {
       "code": "MB3",
       "kind": "MB",
-      "item": "A_req 缺口 → V_self",
-      "status": "note",
+      "item": "A_req 缺口 → V_self —— ⚫ 結案：外部輸入（供給層定理級 no-go）",
+      "status": "closed",
       "target": "M5",
-      "ref": "docs/07 Y4b"
+      "ref": "docs/25 §三"
     },
     {
       "code": "MB4",
       "kind": "MB",
-      "item": "質量載體 ħc/a₀（原 MA6）",
-      "status": "handoff",
+      "item": "質量載體 ħc/a₀ —— ⚫ 結案 no-go（M6 H9）",
+      "status": "closed_nogo",
       "target": "M6",
-      "ref": "docs/10 十一"
+      "ref": "docs/24 三-3"
     },
     {
       "code": "MB5",
       "kind": "MB",
-      "item": "baryon 三體非鏈譜載體算子（原 MA5）＋ P1-P3 核",
-      "status": "handoff",
+      "item": "baryon 算子 ＋ P1–P3 ＋ 耦合維數 —— ⚫ 結案：雙邊阻塞（附重開條件）",
+      "status": "closed",
       "target": "M5",
-      "ref": "docs/10 十一"
+      "ref": "docs/25 §三"
     },
     {
       "code": "MB6",
       "kind": "MB",
-      "item": "三向張力裁決 MD3×M16×MC10",
-      "status": "handoff",
+      "item": "三向張力裁決 —— ⚫ 結案：前提不存在 ⟹ 張力解消（M16 V1/V2）",
+      "status": "closed",
       "target": "M16",
-      "ref": "docs/10 十一"
+      "ref": "docs/24 三-2"
     },
     {
       "code": "MC1",
@@ -122,9 +122,9 @@
     {
       "code": "MC5",
       "kind": "MC",
-      "item": "λ_k 直接配觀測間距",
+      "item": "λ_k 直接配觀測間距（dead）；★ 標度差 v2 = 5530×（舊 12424× 屬 v1 t）",
       "status": "dead",
-      "ref": "docs/05 W4"
+      "ref": "docs/05 W4 + §九"
     },
     {
       "code": "MC6",
@@ -157,9 +157,9 @@
     {
       "code": "MC10",
       "kind": "MC",
-      "item": "A₅ 保結構忠實作用於樹(B=4)／鏈(C₄₄,C₈₈)：最小忠實度 5 > B=4；60 ∤ 88/176",
+      "item": "A₅ 保結構忠實**置換**作用於樹(B=4)／鏈(88,176)不可能；★範圍限置換載體（線性最小忠實度 3，docs/24 Y1/Y3）",
       "status": "dead",
-      "ref": "docs/12 W2/W3"
+      "ref": "docs/12 W2/W3 + docs/24"
     },
     {
       "code": "MC11",
@@ -318,9 +318,9 @@
       "integrity": false
     },
     {
-      "name": "RA2a π 為整數倍而 K/ρ/p/Δ 皆非（<0.1%）⟹ 非普遍律",
+      "name": "RA2a π 為整數倍而 K/ρ/p/Δ 皆非（>0.1%）⟹ 非普遍律（1/5 命中）",
       "pass": true,
-      "detail": "同族 4/5 非整數 ⟹ 若係律，全族應整數",
+      "detail": "同族 4/5 非整數（π dev 0.047%）⟹ 若係律，全族應整數",
       "tag": "R",
       "integrity": true
     },
@@ -350,7 +350,7 @@
       "pass": true,
       "detail": "22 內容 = χ=0 之 mode 集；12 = 可命 irrep ×P×C；23 = 對極槽 ⟹ 層唔同",
       "tag": "R",
-      "integrity": true
+      "integrity": false
     },
     {
       "name": "RA3c 殘項：由內容（22）到 irrep（12）之映射**未導出**（(n,k)→irrep）",

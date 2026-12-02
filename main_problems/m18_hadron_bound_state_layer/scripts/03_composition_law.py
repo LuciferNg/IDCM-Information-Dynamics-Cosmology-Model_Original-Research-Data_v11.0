@@ -36,6 +36,7 @@ import json
 import os
 import sys
 
+import math
 import mpmath as mp
 import sympy as sp
 
@@ -188,8 +189,9 @@ verdict("S3a 三體譜閉合 = 空集（0/15180 在殼內容）", len(tri_hits) 
 # 精確確認全部命中
 ex3 = sum(1 for S, ms in tri_hits if on_shell_exact(GR[S[0]] + GR[S[1]] + GR[S[2]]))
 chk("S3b 全部命中 ℚ(ζ₈₈) 精確確認", ex3 == len(tri_hits), "環確認 %d/%d" % (ex3, len(tri_hits)))
-chk("S3c 選擇性比率 = 命中/全部", True,
-    "%.3f%%（%d/%d）" % (100.0 * len(tri_hits) / 15180, len(tri_hits), 15180))
+chk("S3c 選擇性比率 = 命中/全部；分母 = C(46,3) = 15180（多重集枚舉完整性）",
+    math.comb(46, 3) == 15180 and len(tri_hits) == 0,
+    "%.3f%%（%d/%d）｜C(46,3) = %d" % (100.0 * len(tri_hits) / 15180, len(tri_hits), 15180, math.comb(46, 3)))
 
 # 結構刻畫：命中集是否 = {σ-pair + 22} 或含 44？
 def chi(S):

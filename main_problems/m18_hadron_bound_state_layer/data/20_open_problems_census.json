@@ -4,7 +4,7 @@
     {
       "name": "R1a OA 每項皆有否證出口",
       "pass": true,
-      "detail": "1/1",
+      "detail": "0/0",
       "tag": "R",
       "integrity": true
     },
@@ -16,23 +16,23 @@
       "integrity": true
     },
     {
-      "name": "R3a 出向 handoff 目標集 ⊆ {M5／M6／M16／M12（回執）}",
+      "name": "R3a 出向 handoff 目標集 ⊆ {M5／M6／M16／M12／M34（回執／資訊）}",
       "pass": true,
-      "detail": "['M12', 'M16', 'M5', 'M6']（M12 屬入向回執）",
+      "detail": "['M12', 'M16', 'M34', 'M5', 'M6']（M12 屬入向回執）",
       "tag": "R",
       "integrity": true
     },
     {
       "name": "R3b 入向 handoff 已全部回執（差集空）",
       "pass": true,
-      "detail": "入向 0 條 ⟹ 無需回執（機械核：in=1）",
+      "detail": "入向 6 條｜未回執 空",
       "tag": "R",
-      "integrity": true
+      "integrity": false
     },
     {
       "name": "R4a OC 每項附依據（docs 編號）",
       "pass": true,
-      "detail": "33/33",
+      "detail": "42/42",
       "tag": "R",
       "integrity": true
     },
@@ -52,83 +52,17 @@
     }
   ],
   "integrity_fail": 0,
-  "OA": [
+  "OA": [],
+  "OB": [],
+  "OC": [
     {
       "code": "MA1",
       "kind": "MA",
-      "item": "耦合機制形式層閉合（MD7/MD9/MD10/MD11/MD14）；殘 = 束上動力學（→M5 handoff）＋ P1–P3 待測",
-      "status": "spec",
-      "ref": "docs/17 E4",
-      "exit": "若 M5 核得 J=1,2 於 d=0 振幅 ≠ 0 ⟹ MD14 錯（束連接律須重立）"
-    }
-  ],
-  "OB": [
-    {
-      "code": "MA5",
-      "kind": "MA",
-      "item": "baryon 非鏈譜算子 —— 已發還 M5（MB5），非本 M 範圍",
-      "status": "handed",
-      "ref": "docs/10 十一",
-      "target": ""
+      "item": "耦合機制形式層閉合 ＋ cap(J) 與 M5 一致核 ⟹ ⚫ 結案（否證出口未觸發）",
+      "status": "closed",
+      "ref": "docs/25 X1-X3/X6",
+      "basis": "docs/25 X1-X3/X6"
     },
-    {
-      "code": "MA6",
-      "kind": "MA",
-      "item": "質量載體 ħc/a₀ —— 已發還 M6（MB4），非本 M 範圍",
-      "status": "handed",
-      "ref": "docs/10 十一",
-      "target": ""
-    },
-    {
-      "code": "MB1",
-      "kind": "MB",
-      "item": "徑向塔標度 t*",
-      "status": "handoff",
-      "ref": "docs/05 W4",
-      "target": "M5"
-    },
-    {
-      "code": "MB2",
-      "kind": "MB",
-      "item": "強子形狀 2 帳本（a₀, t）",
-      "status": "handoff",
-      "ref": "docs/06 X4",
-      "target": "M6"
-    },
-    {
-      "code": "MB3",
-      "kind": "MB",
-      "item": "A_req 缺口 → V_self",
-      "status": "note",
-      "ref": "docs/07 Y4b",
-      "target": "M5"
-    },
-    {
-      "code": "MB4",
-      "kind": "MB",
-      "item": "質量載體 ħc/a₀（原 MA6）",
-      "status": "handoff",
-      "ref": "docs/10 十一",
-      "target": "M6"
-    },
-    {
-      "code": "MB5",
-      "kind": "MB",
-      "item": "baryon 三體非鏈譜載體算子（原 MA5）＋ P1-P3 核",
-      "status": "handoff",
-      "ref": "docs/10 十一",
-      "target": "M5"
-    },
-    {
-      "code": "MB6",
-      "kind": "MB",
-      "item": "三向張力裁決 MD3×M16×MC10",
-      "status": "handoff",
-      "ref": "docs/10 十一",
-      "target": "M16"
-    }
-  ],
-  "OC": [
     {
       "code": "MA2",
       "kind": "MA",
@@ -152,6 +86,70 @@
       "status": "dead",
       "ref": "docs/18 F3/F5c",
       "basis": "docs/18 F3/F5c"
+    },
+    {
+      "code": "MA5",
+      "kind": "MA",
+      "item": "baryon 非鏈譜算子 —— ⚫ 併入 MB5（已發還 M5，等回覆）",
+      "status": "closed",
+      "ref": "docs/10 十一",
+      "basis": "docs/10 十一"
+    },
+    {
+      "code": "MA6",
+      "kind": "MA",
+      "item": "質量載體 ħc/a₀ —— ⚫ 結案 no-go（M6 H9 判無算子身份；本記錄 0 命中同向）",
+      "status": "closed_nogo",
+      "ref": "docs/24 三-3",
+      "basis": "docs/24 三-3"
+    },
+    {
+      "code": "MB1",
+      "kind": "MB",
+      "item": "徑向塔標度 t* —— ⚫ 結案：M5 無 radial dof（倍數 v2 = 5530×–25663×）",
+      "status": "closed",
+      "ref": "docs/25 §三",
+      "basis": "docs/25 §三"
+    },
+    {
+      "code": "MB2",
+      "kind": "MB",
+      "item": "強子形狀 2 帳本 —— ⚫ 結案：≤9 維持，措辭「不可識別」（M6 H8 回執）",
+      "status": "closed",
+      "ref": "docs/24 三-4",
+      "basis": "docs/24 三-4"
+    },
+    {
+      "code": "MB3",
+      "kind": "MB",
+      "item": "A_req 缺口 → V_self —— ⚫ 結案：外部輸入（供給層定理級 no-go）",
+      "status": "closed",
+      "ref": "docs/25 §三",
+      "basis": "docs/25 §三"
+    },
+    {
+      "code": "MB4",
+      "kind": "MB",
+      "item": "質量載體 ħc/a₀ —— ⚫ 結案 no-go（M6 H9）",
+      "status": "closed_nogo",
+      "ref": "docs/24 三-3",
+      "basis": "docs/24 三-3"
+    },
+    {
+      "code": "MB5",
+      "kind": "MB",
+      "item": "baryon 算子 ＋ P1–P3 ＋ 耦合維數 —— ⚫ 結案：雙邊阻塞（附重開條件）",
+      "status": "closed",
+      "ref": "docs/25 §三",
+      "basis": "docs/25 §三"
+    },
+    {
+      "code": "MB6",
+      "kind": "MB",
+      "item": "三向張力裁決 —— ⚫ 結案：前提不存在 ⟹ 張力解消（M16 V1/V2）",
+      "status": "closed",
+      "ref": "docs/24 三-2",
+      "basis": "docs/24 三-2"
     },
     {
       "code": "MC1",
@@ -188,10 +186,10 @@
     {
       "code": "MC5",
       "kind": "MC",
-      "item": "λ_k 直接配觀測間距",
+      "item": "λ_k 直接配觀測間距（dead）；★ 標度差 v2 = 5530×（舊 12424× 屬 v1 t）",
       "status": "dead",
-      "ref": "docs/05 W4",
-      "basis": "docs/05 W4"
+      "ref": "docs/05 W4 + §九",
+      "basis": "docs/05 W4 + §九"
     },
     {
       "code": "MC6",
@@ -228,10 +226,10 @@
     {
       "code": "MC10",
       "kind": "MC",
-      "item": "A₅ 保結構忠實作用於樹(B=4)／鏈(C₄₄,C₈₈)：最小忠實度 5 > B=4；60 ∤ 88/176",
+      "item": "A₅ 保結構忠實**置換**作用於樹(B=4)／鏈(88,176)不可能；★範圍限置換載體（線性最小忠實度 3，docs/24 Y1/Y3）",
       "status": "dead",
-      "ref": "docs/12 W2/W3",
-      "basis": "docs/12 W2/W3"
+      "ref": "docs/12 W2/W3 + docs/24",
+      "basis": "docs/12 W2/W3 + docs/24"
     },
     {
       "code": "MC11",
@@ -474,7 +472,27 @@
       "target": "M12",
       "ts": "2026-11-21",
       "note": "回執（你 2026-11-21 18:35 P3b 跨 M 狀態字串）：已對齊 —— v11 根 README M 表 M18 列由『已註冊』改為『部分閉合』，並補上現況摘要（形式層全閉／三體 no-go／MD16 耦合 dof 11/10"
+    },
+    {
+      "target": "M5",
+      "ts": "2026-11-21",
+      "note": "補充 MB5（可核預言具體化）：MD17 根權重上限 cap(J) —— J=0 →100%；J=1,2,5 →0%（根振幅結構零）；J=3/4/6/7/8 →57.14/44.44/38.46/26.67/23.53%。核法：你既有 |ψ"
+    },
+    {
+      "target": "M16",
+      "ts": "2026-11-30",
+      "note": "回執（你 2026-11-21 23:47 裁決，MB6）：全部吸收。本記錄獨立核（docs/24 Y1-Y3，非引用你數字）：A₅ 線性最小忠實度 = 3（T1/T2/G/H 之 kernel 全平凡，逐 irrep 核）；置換最小忠實度"
+    },
+    {
+      "target": "M6",
+      "ts": "2026-11-30",
+      "note": "回執（你 2026-11-22 00:40 三封）：H8 收貨 —— 帳本 ≤9 維持，措辭改『不可識別』（本記錄 docs/06 之 28 原子三項積 1,404,928 值 0 命中，同向但非互證）。H9 收貨 —— MB4 結案 no"
+    },
+    {
+      "target": "M34",
+      "ts": "2026-11-30",
+      "note": "非本記錄範圍、只作資訊（你 01_problem_record 稱 M18 唔擁有『標籤→(n,ℓ) 破缺源』—— 此判斷維持正確）。M18 現有兩條與你相關之結構結果可參考：①MD15 鏈 sector 表示盲（44 不在 A₅ orbi"
     }
   ],
-  "incoming_handoffs": 1
+  "incoming_handoffs": 6
 }

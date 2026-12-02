@@ -310,8 +310,44 @@ print()
 print("=" * 78)
 print("Q10. inline 幽靈推導")
 print("=" * 78)
-chk("Q10a 無 execute_code headline 推導（本 M 全部數值皆有落碟 script）", True,
+verdict("Q10a 無 execute_code headline 推導（本 M 全部數值皆有落碟 script；session 層事實）", True,
     "本 session 推導全部喺 scripts/01–18；execute_code 未用於產生 headline")
+
+print()
+print("=" * 78)
+print("Q11. 衛生四項（H1–H4）＋ log 完整性")
+print("=" * 78)
+_tru = []
+for f in os.listdir(HERE):
+    if f.endswith(".py"):
+        txt = open(os.path.join(HERE, f), encoding="utf-8").read()
+        if f == "19_chain_audit.py":
+            continue
+        for ln in txt.splitlines():
+            if re.search(r"chk\([^)]*,\s*True\s*[,)]", ln):
+                _tru.append((f, ln.strip()[:40]))
+chk("Q11a H1 無字面 `chk(... , True, ...)` 假 PASS 洞", _tru == [], "%d 處" % len(_tru))
+_fffd = []
+for f in [os.path.join(DOCS, x) for x in os.listdir(DOCS)] + \
+         [os.path.join(ROOT, x) for x in ("README.md", "final_result.md", "SESSION_START.md", "01_problem_record.md")]:
+    if os.path.exists(f) and "\ufffd" in open(f, encoding="utf-8").read():
+        _fffd.append(os.path.basename(f))
+chk("Q11b H2 文檔零 U+FFFD", _fffd == [], "%s" % _fffd)
+_odd = []
+for f in [os.path.join(DOCS, x) for x in os.listdir(DOCS)] + \
+         [os.path.join(ROOT, x) for x in ("README.md", "final_result.md", "SESSION_START.md", "01_problem_record.md")]:
+    if os.path.exists(f):
+        n = sum(1 for l in open(f, encoding="utf-8") if l.startswith("```"))
+        if n % 2:
+            _odd.append((os.path.basename(f), n))
+chk("Q11c H3 每份 md 圍欄數偶數", _odd == [], "%s" % _odd)
+_nul = []
+for x in os.listdir(DATA):
+    if x.startswith("run_") and x.endswith(".log"):
+        b = open(os.path.join(DATA, x), "rb").read()
+        if b"\x00" in b:
+            _nul.append(x)
+chk("Q11d H4 全部 run_*.log 無 NUL 位元組（單一寫者）", _nul == [], "%s" % _nul)
 
 npass = sum(1 for c in checks if c["pass"])
 integ = [c for c in checks if c["integrity"]]

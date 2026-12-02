@@ -189,9 +189,10 @@ for nm, idx in (("T_A", 0), ("T_t", 1)):
     obs = len(hit_dump[nm])
     print("   %s 觀測命中 = %d｜期望 = %.2f ⟹ %s"
           % (nm, obs, exp_hits, "隨機級" if obs <= exp_hits * 2 + 1 else "超出隨機"))
-chk("X6b T_A/T_t 之命中數須與意外期望對照（唔可以只講有命中）", True,
-    "T_A %d vs 期望 %.2f；T_t %d vs 期望 %.2f"
-    % (len(hit_dump["T_A"]), exp_hits, len(hit_dump["T_t"]), exp_hits))
+_obsA, _obsT = len(hit_dump["T_A"]), len(hit_dump["T_t"])
+chk("X6b 兩目標皆屬隨機級（命中 ≤ 3×期望+1，即唔可以只講『有命中』）",
+    _obsA <= 3 * exp_hits + 1 and _obsT <= 3 * exp_hits + 1,
+    "T_A %d／T_t %d vs 期望 %.2f ⟹ 隨機級" % (_obsA, _obsT, exp_hits))
 chk("X6a 隨機目標之 coverage 量級與目標掃描一致（密度估算無偏）",
     abs(100 * np.mean(cov) - 100 * rows[0]["density_0.1pct"]) < 5,
     "mean %.3f%% vs T_A %.3f%%" % (100 * np.mean(cov), 100 * rows[0]["density_0.1pct"]))

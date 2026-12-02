@@ -1,0 +1,67 @@
+{
+  "script": "24_handoff_absorption.py",
+  "checks": [
+    {
+      "name": "Y1a 忠實 irrep dim 集 = {3,3,4,5}（1 維 triv 之 ker = A₅）",
+      "pass": true,
+      "detail": "[3, 3, 4, 5]",
+      "tag": "Y",
+      "integrity": true
+    },
+    {
+      "name": "Y1b ★ `A₅` 線性**最小忠實度 = 3**",
+      "pass": true,
+      "detail": "3",
+      "tag": "Y",
+      "integrity": true
+    },
+    {
+      "name": "Y2a k=1..4：`A₅` 之 hom 只平凡（60 ∤ k!）⟹ 置換忠實需 k ≥ 5",
+      "pass": true,
+      "detail": "k! = 1/2/6/24 皆 < 60；5! = 120 可",
+      "tag": "Y",
+      "integrity": true
+    },
+    {
+      "name": "Y3a ★「忠實 ⟹ B ≥ 5」只成立於**置換**載體；線性最小忠實度 3 < B = 4 ⟹ 一般線性耦合無此下界",
+      "pass": true,
+      "detail": "線性 3｜置換 5｜B = 4",
+      "tag": "Y",
+      "integrity": true
+    },
+    {
+      "name": "Y3b `MC10` 原文（樹 B=4／鏈環保結構**置換**作用）維持有效；「⟹ B ≥ 5」之推廣句作廢",
+      "pass": false,
+      "detail": "範圍收窄，非推翻",
+      "tag": "Y3",
+      "integrity": false
+    },
+    {
+      "name": "Y4a 本記錄獨立掃描：`a₀`／`t` 於 28 原子三項積族 0 命中（與 M6 `H9` no-go 同向）",
+      "pass": true,
+      "detail": "兩路同向，非互證（M6 之結構理由屬其域）",
+      "tag": "Y",
+      "integrity": true
+    },
+    {
+      "name": "Y5a ★ 張力**解消**：`M16` V1 證 `B=4` 非由「`A₅` 保結構置換作用」定 ⟹ 第三腿前提不存在",
+      "pass": false,
+      "detail": "本記錄原 docs/12 之張力為**前提錯**，非真衝突",
+      "tag": "Y5",
+      "integrity": false
+    },
+    {
+      "name": "Y5b `MD14`（`A₅` 只作用根上一層）與 `B = 4` 相容（`M16` V2）；`E2` 路線成立",
+      "pass": true,
+      "detail": "`E1`（棄 `MD3`）亦非必要",
+      "tag": "Y5",
+      "integrity": false
+    }
+  ],
+  "integrity_fail": 0,
+  "linear_min_faithful": 3,
+  "permutation_min_faithful": 5,
+  "MC10_scope": "permutation carriers only",
+  "tension": "dissolved (premise absent)",
+  "H9": "a0 no operator identity (M6) — consistent with docs/06 0-hit scan"
+}

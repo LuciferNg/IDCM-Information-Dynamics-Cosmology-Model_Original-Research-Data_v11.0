@@ -2,8 +2,8 @@
 
 ## 狀態: 🟡 partial — verdict `partial`（2026-11-21）
 
-**四數**：`L1 20/20`（byte-identical ＋ stdout 逐字節）｜`L2 20/20`｜`L3b ORPHAN 0（掃 97）`｜
-`audit 08 64/64 ・ 19 20/20 ・ 20 7/7 ・ 21 18/18 ・ 22 12/13 ・ 23 13/13`｜checks 總 **354**（PASS 334 ＋ 誠實 negative 20）｜實作閘 FAIL 0。
+**四數**：`L1 22/22`（byte-identical ＋ stdout 逐字節）｜`L2 21/21`｜`L3b ORPHAN 0（掃 97）`｜
+`audit 08 71/71 ・ 19 24/24 ・ 20 7/7 ・ 21 18/18 ・ 22 12/13 ・ 23 13/13 ・ 24 6/8 ・ 25 8/9`｜checks 總 **382**（PASS 359 ＋ 誠實 negative 23）｜實作閘 FAIL 0。
 
 ## 結論
 
@@ -89,11 +89,12 @@ J 載體：I ≅ A₅（J=2 ⟹ dim 5 唯一）
 | 類 | 數 | 內容 |
 |:-:|:-:|:--|
 | **OA 本 M 可推** | 1 | `MA1` 之 `cap(J)` 數值核（`MD17`；出口：`M5` 回核；若 `J=2` 根權重 ≠ 0 ⟹ `MD14`/`MD17` 錯）|
-| **OB 已發還** | 6 | `MB1` `t*`→M5｜`MB2` `a₀/t`→M6｜`MB3` `V_self`→M5｜`MB4` `ħc/a₀`→M6｜`MB5` baryon 算子＋`P1–P3`→M5｜`MB6` 三向張力→M16（各附解鎖條件）|
-| **OC 已封** | 32 | `MA2` 解消（`MD15`）｜`MA3`／`MA4`→`MC11`／`MC12`｜`MC1`–`MC12`｜`MD1`–`MD18`（`MD12` withdrawn）|
+| **OB 待回覆** | **0** | 全部結案（`docs/25`：`MB1` M5 無徑向 dof｜`MB3` 外部輸入｜`MB5` 雙邊阻塞）|
+| **OC 已封** | 38 | `MA2` 解消（`MD15`）｜`MA3`／`MA4`→`MC11`／`MC12`｜`MC1`–`MC12`｜`MD1`–`MD18`（`MD12` withdrawn）｜**結案 3**（`MB2`／`MB4`／`MB6`，`docs/24`）|
 
-**三向張力（活）**：`MD3`（`J` 載體 = `A₅`）× M16（`B = 4`）× `MC10`（忠實 ⟹ `B ≥ 5`）⟹ 三者唔可同時為真；
-逃生 `E1` 🔴 無替代｜`E2` 🟡 已由 `MD14` 實現｜`E3` 🔴 斷 6/6 恆等式。裁決已發還 `M16`（`MB6`）。
+**三向張力（⚫ 已解消，2026-11-22）**：`M16` V1 證 `B=4` 非由「`A₅` 對 `B` 點保結構置換作用」定 ⟹ 第三腿前提不存在；
+`MD14` 與 `B=4` 相容（V2）。本記錄獨立核（`docs/24` Y1–Y3）：`A₅` **線性**最小忠實度 = **3**，故「忠實 ⟹ `B ≥ 5`」**只限置換載體**（`MC10` 範圍收窄）。
+⟹ `MB6` 結案；`E2`（`MD14`）成立，`E1` 非必要。
 
 ## 指針（唯一權威）
 
@@ -102,6 +103,7 @@ J 載體：I ≅ A₅（J=2 ⟹ dim 5 唯一）
 開放問題   docs/20_open_problems_inventory.md（OA 1／OB 6／OC 30 ＋ handoff 解鎖分析）
 推導鏈     docs/19_chain_audit.md（六項核對 ＋ L1/L2/L3b）；driver scripts/run_chain.sh
 獨立驗證   docs/21_closeout_verify.md（換算法，18/18）｜docs/23（`cap(J)`＋典範耦合，13/13）
+入向吸收   docs/24_handoff_absorption.md（M16／M6）｜docs/25_m5_receipt_round2.md（M5 四結案；8 PASS／1 negative）
 ```
 
 ## 依賴
