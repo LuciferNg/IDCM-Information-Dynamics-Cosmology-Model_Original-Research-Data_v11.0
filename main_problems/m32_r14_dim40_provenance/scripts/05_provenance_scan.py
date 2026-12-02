@@ -50,10 +50,20 @@ for root, _dirs, files in os.walk(REPO):
 
 
 def classify(h):
+    # 路徑名假陽性：命中僅來自目錄名 m32_r14_dim40（他記錄之 log／清單列檔名）
+    txt2 = h["text"].replace("m32_r14_dim40_provenance", "").replace("m32_r14_dim40", "")
+    if not PAT.search(txt2):
+        return "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
     if h["ext"] in DATA_EXT:
         t = h["text"]
         if "dim40 = 28" in t or '"ref_m88_dim40"' in t:
             return "δ 計數之標籤字串（非維數計算值）"
+        if re.search(r"φ\(176\)\s*/\s*2\s*=\s*40|deg\s*@?176\s*=\s*40|φ\(176\)\s*/\s*2\s*（|e₁40", t):
+            return "176 鏈之 40（正確陳述）"
+        if re.search(r'"dim40_hits"\s*:\s*0', t):
+            return "零計數鍵（非宣告）"
+        if re.search(r"已開\s*M32|上界", t) and "dim 40" in t:
+            return "矛盾引述（記錄本 M 已開，非宣告值）"
         if "m31_record" in h["file"] or "scan_layer_tags" in h["file"]:
             return "M31 索引快照（轉錄）"
         if "dim = φ(176)/2" in t:

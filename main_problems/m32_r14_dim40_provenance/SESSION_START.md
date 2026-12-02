@@ -8,12 +8,12 @@ verdict: closed
 flags:   closed-with-followups; append-only-rounds
 owner:   M32
 created: 2026-11-27
-updated: 2026-11-30
+updated: 2026-12-03
 prereq:  M14 §四十七／§二十
 source:  調律者 2026-11-27「各自分派到新M另開session執行」
 -->
 
-> **狀態（2026-11-30 審計輪同步）**: 🟡 溯源完成（closed）＋ 二十七輪 append-only 延伸
+> **狀態（2026-12-03 第三十一輪同步）**: 🟡 溯源完成（closed）＋ 三十一輪 append-only 延伸
 >
 > 主判：`m88 dim 40` = **別對象 ＋ 標籤錯**（`40 = φ(176)/2`；`m88` 真維數 `20`）
 > 延伸：δ 之**分佈級描述**（中位律 ＋ 乘性噪聲）；逐點公式已判死（L81）
@@ -80,4 +80,16 @@ scripts/54_audit_verify.py：C1 鏈完整性｜C2／C3 腳本→log／data｜C5 
 C7 表格數字漂移（SELF 同列自洽／DERIVED 算式重算／ERRATA 勘誤核對／DECLARED 逐條理由）｜C9 registry 欄位
 本輪修正（append-only）：docs/61 四格轉抄 ＋ S2 區間端點｜docs/37 §一 表標為 v1 值｜docs/63 引 L83 區間
 報告與傳播表：docs/64（審計報告）＋ 01_problem_record.md §四十九
+```
+
+## 七、第三十至三十一輪（2026-12-03，殘留 AA1／AB1）
+
+```
+L95 純 Poisson（1 維族＋獨立）判死｜L96 右尾超額、sd 相符｜L97 窗選假說否
+L98 α 非穩定｜L99 β 穩定｜L100 AA1 收窄為 m 方向 d_eff 之窗依性
+L101 固定窗 a=2.032 ≈ 全局 2.016（局部 1.793 非獨立值）
+L102 ★(a,b) 不可辨識（Δb 0.910 ≫ 0.20）—— 方法論級
+L103 曲率不顯著（RSS 僅降 3.6%）｜L104 CK1 重述
+入口（下一輪）：CM1 可辨識性設計（固定 n 絕對值跨 m／固定 m 掃全 n）
+產物：docs/66–69｜scripts/55,56｜data/55,56｜logs/55,56
 ```

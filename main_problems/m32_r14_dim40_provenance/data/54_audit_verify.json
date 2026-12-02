@@ -38,12 +38,12 @@
   {
    "name": "C10 腳本→docs 引用無斷鏈",
    "pass": true,
-   "detail": "57 條引用，斷 0：[]"
+   "detail": "63 條引用，斷 0：[]"
   },
   {
    "name": "C10b docs→scripts 引用無斷鏈（缺號申報豁免）",
    "pass": true,
-   "detail": "93 條引用，斷 0：[]"
+   "detail": "97 條引用，斷 0：[]"
   },
   {
    "name": "C9 SESSION_START registry 必填欄齊",
@@ -235,14 +235,69 @@
    "doc": "65_open_problems_inventory.md",
    "val": "（全表）",
    "why": "META：審計／殘留報告之數字係【引用值】，C7 不掃（設計聲明）"
+  },
+  {
+   "doc": "66_exponential_freeze.md",
+   "val": "3.321928",
+   "why": "DERIVED ln10/ln2（Exp(1) 之 q90/q50） = 3.32193"
+  },
+  {
+   "doc": "66_exponential_freeze.md",
+   "val": "0.152003",
+   "why": "DERIVED ln(10/9)/ln2（q10/q50） = 0.152003"
+  },
+  {
+   "doc": "66_exponential_freeze.md",
+   "val": "1.282549",
+   "why": "DERIVED π/√6（sd ln ξ） = 1.28255"
+  },
+  {
+   "doc": "66_exponential_freeze.md",
+   "val": "2.000",
+   "why": "DERIVED ln4/ln2（q75/q50） = 2"
+  },
+  {
+   "doc": "66_exponential_freeze.md",
+   "val": "4.321928",
+   "why": "DERIVED ln20/ln2（q95/q50） = 4.32193"
+  },
+  {
+   "doc": "67_exponential_verdict.md",
+   "val": "2.016",
+   "why": "DECLARED: 跨 doc：docs/57 α（源 logs/50）"
+  },
+  {
+   "doc": "67_exponential_verdict.md",
+   "val": "3.033",
+   "why": "DECLARED: 跨 doc：docs/57 β（源 logs/50）"
+  },
+  {
+   "doc": "67_exponential_verdict.md",
+   "val": "0.48",
+   "why": "DERIVED β 三值跨距 3.033−2.555 = 0.478"
+  },
+  {
+   "doc": "69_fixed_window_result.md",
+   "val": "2.016",
+   "why": "DECLARED: 跨 doc：docs/57 α（源 logs/50）"
+  },
+  {
+   "doc": "69_fixed_window_result.md",
+   "val": "1.793",
+   "why": "DECLARED: 跨 doc：docs/67 α_L（源 logs/55）"
+  },
+  {
+   "doc": "69_fixed_window_result.md",
+   "val": "3.6",
+   "why": "DERIVED RSS 降幅 100×(5.5976−5.3961)/5.5976 = 3.59976"
   }
  ],
  "counts": {
-  "scripts": 54,
-  "docs": 65,
-  "data": 54,
-  "logs": 55,
-  "chain": 54
+  "scripts": 56,
+  "docs": 69,
+  "data": 56,
+  "logs": 57,
+  "chain": 56
  },
  "fail": 0
 }

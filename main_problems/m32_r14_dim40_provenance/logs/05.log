@@ -1,15 +1,19 @@
 ==============================================================================
 M32/05 — provenance 掃描（40 之全部出處 ＋ 源頭自洽性）
 ==============================================================================
-  總命中 30 條（排除本 M32 記錄自身）
-    ├ 原創宣告源 : 1
-    ├ 下游宣告   : 3
-    ├ 下游引用   : 17
-    └ 資料檔     : 9
+  總命中 81 條（排除本 M32 記錄自身）
+    ├ 原創宣告源 : 3
+    ├ 下游宣告   : 15
+    ├ 下游引用   : 27
+    └ 資料檔     : 36
 ------------------------------------------------------------------------------
   【原創宣告源】
     main_problems/m3_omega_ratio_lock/scripts/09_round9_gamma1_identity.py:11  ⌊★宣告源（M3 script header，原創）⌋
         §5 γ_1 之代數次數 = φ(176)/2 = 40（非有理 ⟹ 唔屬 ℚ(B, N_gen, L₅)）
+    main_problems/m3_omega_ratio_lock/scripts/09_round9_gamma1_identity.py:14  ⌊★宣告源（M3 script header，原創）⌋
+        上句「φ(176)/2 = 40」有誤。本腳本 §5 實算 = deg 20 = φ(88)/2（ℚ(ζ88)⁺）。
+    main_problems/m3_omega_ratio_lock/scripts/09_round9_gamma1_identity.py:15  ⌊★宣告源（M3 script header，原創）⌋
+        40 = φ(176)/2 屬【176 鏈】（γ_1^(88) = γ_2^(176) ⟹ 176 鏈之次數）；
 ------------------------------------------------------------------------------
   【下游宣告】
     main_problems/m14_uds_assignment/docs/49_final_push.md:1028  ⌊下游宣告／轉抄（M14）⌋
@@ -18,25 +22,103 @@ M32/05 — provenance 掃描（40 之全部出處 ＋ 源頭自洽性）
         m=88（dim=φ(176)/2=40）              ⟹ distinct δ = 28
     main_problems/m14_uds_assignment/scripts/oneoff/probes_m14/probe_oos_dim.py:7  ⌊下游宣告／轉抄（M14）⌋
         ★ 事前凍結預言（鏈 B，/88）：γ_n = 4sin²(πn/88)，γ ∈ ℚ(ζ₁₇₆)^+，dim = φ(176)/2 = 40
+    main_problems/m3_omega_ratio_lock/SESSION_START.md:484  ⌊下游宣告／轉抄（M14）⌋
+        | 1 | **M32** 11-28 | ✅ 成立：`scripts/09` 檔頭「φ(176)/2 = 40」誤（實算 20）；已加更正註（原句保留），輸出不變 |
+    main_problems/m3_omega_ratio_lock/01_problem_record.md:1255  ⌊下游宣告／轉抄（M14）⌋
+        原句（保留）: §5 γ_1 之代數次數 = φ(176)/2 = 40
+    main_problems/m3_omega_ratio_lock/01_problem_record.md:1263  ⌊下游宣告／轉抄（M14）⌋
+        | `deg(γ_1)` @ m=176 | **40** | = φ(176)/2（176 鏈）|
+    main_problems/m3_omega_ratio_lock/docs/09_round9_gamma1_identity.md:105  ⌊下游宣告／轉抄（M14）⌋
+        本輪腳本 `scripts/09` 之**檔頭 docstring** 曾寫「`§5 γ_1 之代數次數 = φ(176)/2 = 40`」，
+    main_problems/m3_omega_ratio_lock/docs/09_round9_gamma1_identity.md:110  ⌊下游宣告／轉抄（M14）⌋
+        deg(γ_1) | m=176 = 40 = φ(176)/2       （176 鏈；γ_1^(88) = γ_2^(176)）
+    main_problems/m3_omega_ratio_lock/docs/21_round21_handoff_processing.md:12  ⌊下游宣告／轉抄（M14）⌋
+        | 1 | **M32** | 11-28 20:25 | `scripts/09` 檔頭「deg = φ(176)/2 = 40」與其 §5 輸出（20）矛盾 | ★ 是 |
+    main_problems/m3_omega_ratio_lock/docs/21_round21_handoff_processing.md:20  ⌊下游宣告／轉抄（M14）⌋
+        scripts/09 檔頭第 11 行：§5 γ_1 之代數次數 = φ(176)/2 = 40
+    main_problems/m3_omega_ratio_lock/docs/21_round21_handoff_processing.md:29  ⌊下游宣告／轉抄（M14）⌋
+        | `deg(γ_1)` @ m=176 | **40** = φ(176)/2 | 176 鏈（γ₁^(88) = γ₂^(176)）|
+    main_problems/m3_omega_ratio_lock/scripts/l3_doc_crosscheck.py:85  ⌊下游宣告／轉抄（M14）⌋
+        ("21_round21_handoff_processing.md","deg@176", "deg_g1_176","**40** = φ(176)/2", 5e-3, "num"),
+    main_problems/m3_omega_ratio_lock/scripts/21_round21_handoff_verify.py:27  ⌊下游宣告／轉抄（M14）⌋
+        chk("φ(88)/2 = 20 且 φ(176)/2 = 40", totient(88)//2 == 20 and totient(176)//2 == 40)
+    main_problems/m3_omega_ratio_lock/scripts/21_round21_handoff_verify.py:37  ⌊下游宣告／轉抄（M14）⌋
+        chk("deg @176 = 40（= φ(176)/2）", d176 == 40)
+    main_problems/m3_omega_ratio_lock/scripts/21_round21_handoff_verify.py:44  ⌊下游宣告／轉抄（M14）⌋
+        chk("三者（deg20／deg40／e₁40）數值重合但身份不同 ⟹ 原句 φ(176)/2=40 對 m=88 為誤", True)
 ------------------------------------------------------------------------------
   【資料檔命中】
+    main_problems/m18_hadron_bound_state_layer/data/run_08_full_audit.log:110  ⌊路徑名假陽性（m32_r14_dim40 目錄名，非維數值）⌋
+        [parallel] main_problems/m32_r14_dim40_provenance/final_result.md
+    main_problems/m18_hadron_bound_state_layer/data/run_08_full_audit.log:111  ⌊路徑名假陽性（m32_r14_dim40 目錄名，非維數值）⌋
+        [parallel] main_problems/m32_r14_dim40_provenance/SESSION_START.md
+    main_problems/m18_hadron_bound_state_layer/data/run_08_full_audit.log:112  ⌊路徑名假陽性（m32_r14_dim40 目錄名，非維數值）⌋
+        [parallel] main_problems/m32_r14_dim40_provenance/01_problem_record.md
+    main_problems/m18_hadron_bound_state_layer/data/run_08_full_audit.log:113  ⌊路徑名假陽性（m32_r14_dim40 目錄名，非維數值）⌋
+        [parallel] main_problems/m32_r14_dim40_provenance/README.md
+    main_problems/m18_hadron_bound_state_layer/data/run_08_full_audit.log:114  ⌊路徑名假陽性（m32_r14_dim40 目錄名，非維數值）⌋
+        [parallel] main_problems/m32_r14_dim40_provenance/data/13_coincidence_anatomy.json
+    main_problems/m18_hadron_bound_state_layer/data/run_08_full_audit.log:115  ⌊路徑名假陽性（m32_r14_dim40 目錄名，非維數值）⌋
+        [parallel] main_problems/m32_r14_dim40_provenance/data/49_density_wide.json
+    main_problems/m18_hadron_bound_state_layer/data/run_08_full_audit.log:116  ⌊路徑名假陽性（m32_r14_dim40 目錄名，非維數值）⌋
+        [parallel] main_problems/m32_r14_dim40_provenance/data/18_partner_containment.json
+    main_problems/m18_hadron_bound_state_layer/data/run_08_full_audit.log:117  ⌊路徑名假陽性（m32_r14_dim40 目錄名，非維數值）⌋
+        [parallel] main_problems/m32_r14_dim40_provenance/data/45_kappa_bridge.json
     main_problems/m14_uds_assignment/data/mrB_oos_dim2.log:18  ⌊δ 計數之標籤字串（非維數計算值）⌋
         對照：m45 dim6 = 20｜m90 dim12 = 22｜m180 dim24 = 42｜m88 dim40 = 28
     main_problems/m14_uds_assignment/data/mrB_oos_dim2.json:417  ⌊δ 計數之標籤字串（非維數計算值）⌋
         "ref_m88_dim40": 28,
-    main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json:1512  ⌊M31 索引快照（轉錄）⌋
+    main_problems/m3_omega_ratio_lock/data/21_round21.out:3  ⌊176 鏈之 40（正確陳述）⌋
+        [PASS] φ(88)/2 = 20 且 φ(176)/2 = 40
+    main_problems/m3_omega_ratio_lock/data/21_round21.out:8  ⌊176 鏈之 40（正確陳述）⌋
+        [PASS] deg @176 = 40（= φ(176)/2）
+    main_problems/m3_omega_ratio_lock/data/21_round21.out:13  ⌊176 鏈之 40（正確陳述）⌋
+        [PASS] 三者（deg20／deg40／e₁40）數值重合但身份不同 ⟹ 原句 φ(176)/2=40 對 m=88 為誤
+    main_problems/m21_algebra_generator/data/05_registry_Nd.json:533  ⌊路徑名假陽性（m32_r14_dim40 目錄名，非維數值）⌋
+        "IDCM-v11.0--Reality-Architecture/main_problems/m32_r14_dim40_provenance/final_result.md",
+    main_problems/m21_algebra_generator/data/05_registry_Nd.json:534  ⌊路徑名假陽性（m32_r14_dim40 目錄名，非維數值）⌋
+        "IDCM-v11.0--Reality-Architecture/main_problems/m32_r14_dim40_provenance/SESSION_START.md",
+    main_problems/m21_algebra_generator/data/05_registry_Nd.json:535  ⌊路徑名假陽性（m32_r14_dim40 目錄名，非維數值）⌋
+        "IDCM-v11.0--Reality-Architecture/main_problems/m32_r14_dim40_provenance/01_problem_record.md",
+    main_problems/m21_algebra_generator/data/05_registry_Nd.json:536  ⌊路徑名假陽性（m32_r14_dim40 目錄名，非維數值）⌋
+        "IDCM-v11.0--Reality-Architecture/main_problems/m32_r14_dim40_provenance/README.md",
+    main_problems/m21_algebra_generator/data/05_registry_Nd.json:537  ⌊路徑名假陽性（m32_r14_dim40 目錄名，非維數值）⌋
+        "IDCM-v11.0--Reality-Architecture/main_problems/m32_r14_dim40_provenance/docs/50_odd_m_universality.md",
+    main_problems/m21_algebra_generator/data/05_registry_Nd.json:538  ⌊路徑名假陽性（m32_r14_dim40 目錄名，非維數值）⌋
+        "IDCM-v11.0--Reality-Architecture/main_problems/m32_r14_dim40_provenance/docs/22_involution_freeze.md",
+    main_problems/m21_algebra_generator/data/05_registry_Nd.json:539  ⌊路徑名假陽性（m32_r14_dim40 目錄名，非維數值）⌋
+        "IDCM-v11.0--Reality-Architecture/main_problems/m32_r14_dim40_provenance/docs/19_parity_law_freeze.md",
+    main_problems/m21_algebra_generator/data/05_registry_Nd.json:540  ⌊路徑名假陽性（m32_r14_dim40 目錄名，非維數值）⌋
+        "IDCM-v11.0--Reality-Architecture/main_problems/m32_r14_dim40_provenance/docs/49_odd_m_freeze.md",
+    main_problems/m21_algebra_generator/data/05_registry_Nd.json:541  ⌊路徑名假陽性（m32_r14_dim40 目錄名，非維數值）⌋
+        "IDCM-v11.0--Reality-Architecture/main_problems/m32_r14_dim40_provenance/docs/20_parity_two_state_law.md",
+    main_problems/m21_algebra_generator/data/05_registry_Nd.json:542  ⌊路徑名假陽性（m32_r14_dim40 目錄名，非維數值）⌋
+        "IDCM-v11.0--Reality-Architecture/main_problems/m32_r14_dim40_provenance/docs/65_open_problems_inventory.md",
+    main_problems/m21_algebra_generator/data/05_registry_Nd.json:543  ⌊路徑名假陽性（m32_r14_dim40 目錄名，非維數值）⌋
+        "IDCM-v11.0--Reality-Architecture/main_problems/m32_r14_dim40_provenance/docs/63_residual_shape_result.md",
+    main_problems/m21_algebra_generator/data/05_registry_Nd.json:544  ⌊路徑名假陽性（m32_r14_dim40 目錄名，非維數值）⌋
+        "IDCM-v11.0--Reality-Architecture/main_problems/m32_r14_dim40_provenance/docs/37_galois_noncovariance.md",
+    main_problems/m21_algebra_generator/data/05_registry_Nd.json:545  ⌊路徑名假陽性（m32_r14_dim40 目錄名，非維數值）⌋
+        "IDCM-v11.0--Reality-Architecture/main_problems/m32_r14_dim40_provenance/docs/23_channel_and_involution_result.md",
+    main_problems/m21_algebra_generator/data/05_registry_Nd.json:546  ⌊路徑名假陽性（m32_r14_dim40 目錄名，非維數值）⌋
+        "IDCM-v11.0--Reality-Architecture/main_problems/m32_r14_dim40_provenance/scripts/24_involution_merges.py",
+    main_problems/m12_cy3_flavour_operator/data/57_r35_upstream_reconciliation.json:9  ⌊零計數鍵（非宣告）⌋
+        "dim40_hits": 0,
+    main_problems/m12_cy3_flavour_operator/data/run_57_r35_upstream_reconciliation.log:21  ⌊矛盾引述（記錄本 M 已開，非宣告值）⌋
+        φ(88) = 40 ⟹ φ(88)/2 = 20（M14 報 corpus 記 dim 40 > 上界 20 ⟹ 其側內部矛盾，已開 M32）
+    main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json:1512  ⌊路徑名假陽性（m32_r14_dim40 目錄名，非維數值）⌋
         "window": "### 13.1 殘留終態（R1–R14）\n```\nR1    ✅ 完結：雙法認證（有序 44⁴ 去重 == 多重集）＋ 16 遮罩代數（基數律／符號同質／∩-封閉）\nR2    🔴 結案：對象不合法（17 值聚合 vs per-path 必然 ∈[−3,+9]）⟹ 閉式不存在\nR3/R4 ✅ 完結：支撐 4／5 全 0，完整支
-    main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json:19681  ⌊M31 索引快照（轉錄）⌋
+    main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json:19681  ⌊矛盾引述（記錄本 M 已開，非宣告值）⌋
         "line_text": "| 93 | `docs/49 §四十七` | **★12 之必然：φ(90)/2＝12（§二十 由計算升定理）** | γ_n = 2 − c_n，c_n ∈ ℤ[c₁]，c₁ = 2cos(2π/90) = 1.9951281005196484952 ⟹ span ⊆ ℚ(2cos 4°)；域次數 φ(90)/2 = 12（上
-    main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json:41353  ⌊M31 索引快照（轉錄）⌋
+    main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json:41353  ⌊176 鏈之 40（正確陳述）⌋
         "line_text": "  ★ 事前凍結預言（鏈 B，/88）：γ_n = 4sin²(πn/88)，γ ∈ ℚ(ζ₁₇₆)^+，dim = φ(176)/2 = 40",
-    main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json:64780  ⌊M31 索引快照（轉錄）⌋
+    main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json:64780  ⌊路徑名假陽性（m32_r14_dim40 目錄名，非維數值）⌋
         "file": "main_problems/m32_r14_dim40_provenance/01_problem_record.md",
-    main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json:64805  ⌊M31 索引快照（轉錄）⌋
+    main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json:64805  ⌊路徑名假陽性（m32_r14_dim40 目錄名，非維數值）⌋
         "file": "main_problems/m32_r14_dim40_provenance/01_problem_record.md",
     main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json:64824  ⌊M31 索引快照（轉錄）⌋
         "line_text": "| Q1 | corpus 之「m88 dim 40」出自何檔何輪？其 γ 定義係 `/88` 抑或別？ |",
-    main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json:64830  ⌊M31 索引快照（轉錄）⌋
+    main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json:64830  ⌊路徑名假陽性（m32_r14_dim40 目錄名，非維數值）⌋
         "file": "main_problems/m32_r14_dim40_provenance/01_problem_record.md",
 ------------------------------------------------------------------------------
   【源頭 script 之實際輸出】（M3 data/09_round9.out）
@@ -45,7 +127,7 @@ M32/05 — provenance 掃描（40 之全部出處 ＋ 源頭自洽性）
     [PASS] 共軛數 = 20 = φ(88)/2
     [PASS] deg q = 20
 ------------------------------------------------------------------------------
-  [PASS] G1 鎖定原創宣告源 ≥1 檔:行  1 條
+  [PASS] G1 鎖定原創宣告源 ≥1 檔:行  3 條
   [PASS] G2 源頭自相矛盾（header 40／輸出 20）  M3 §5 輸出 deg = 20 = φ(88)/2；header §5 宣告 φ(176)/2 = 40
   [PASS] G3 無資料檔記錄 dim(m=88) 之計算值 40  未歸類資料命中 0 條；其餘皆 δ 標籤／索引快照
   data/05_provenance_scan.json ｜ FAIL = 0

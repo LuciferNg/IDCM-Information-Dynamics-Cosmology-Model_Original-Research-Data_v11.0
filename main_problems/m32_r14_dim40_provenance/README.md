@@ -126,3 +126,14 @@ docs/58_rigidity_scatter_freeze.md　docs/59_rigidity_random.md　docs/60_shape_
 docs/61_shape_result.md　docs/62_residual_shape_freeze.md　docs/63_residual_shape_result.md
 docs/64_audit_report.md　docs/65_open_problems_inventory.md
 ```
+
+## 第三十至三十一輪（殘留 AA1／AB1 攻堅；2026-11-30 續）
+
+```
+docs/66 凍結：指數間距模型（零參數）之 Exp(1) 精確預言
+docs/67 結果：L95–L100 —— 純 Poisson 判死、右尾超額、α 非穩定；§六 自我更正
+docs/68 凍結：固定窗判別（H_A 冪律 vs H_B 曲率）
+docs/69 結果：L101–L104 —— 固定窗 a=2.032 ≈ 2.016；(a,b) 不可辨識（Δb 0.910）；曲率不顯著
+scripts/55_exponential_model.py｜scripts/56_fixed_window.py
+殘留更新：docs/65 §G（CK1 重述、新增 CM1 可辨識性設計、CL1 尾部超額）
+```

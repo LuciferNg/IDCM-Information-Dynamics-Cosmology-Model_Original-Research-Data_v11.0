@@ -6,7 +6,7 @@
    "dim_exact": 12,
    "n_generators": 45,
    "achieved_bound": true,
-   "seconds": 0.03
+   "seconds": 0.02
   },
   "60": {
    "phi": 16,
@@ -14,7 +14,7 @@
    "dim_exact": 8,
    "n_generators": 60,
    "achieved_bound": true,
-   "seconds": 0.03
+   "seconds": 0.02
   },
   "88": {
    "phi": 40,
@@ -22,7 +22,7 @@
    "dim_exact": 20,
    "n_generators": 88,
    "achieved_bound": true,
-   "seconds": 0.13
+   "seconds": 0.07
   },
   "90": {
    "phi": 24,
@@ -30,7 +30,7 @@
    "dim_exact": 12,
    "n_generators": 90,
    "achieved_bound": true,
-   "seconds": 0.06
+   "seconds": 0.03
   },
   "176": {
    "phi": 80,
@@ -38,7 +38,7 @@
    "dim_exact": 40,
    "n_generators": 176,
    "achieved_bound": true,
-   "seconds": 0.37
+   "seconds": 0.22
   },
   "180": {
    "phi": 48,
@@ -46,7 +46,7 @@
    "dim_exact": 24,
    "n_generators": 180,
    "achieved_bound": true,
-   "seconds": 0.14
+   "seconds": 0.15
   }
  },
  "gates": [

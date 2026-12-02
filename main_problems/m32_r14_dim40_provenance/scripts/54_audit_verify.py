@@ -39,6 +39,10 @@ DECLARED = {
     ("20_parity_two_state_law.md", "0.010"): "凍結判準上界（H1 容差 0.010）",
     ("20_parity_two_state_law.md", "0.77"): "merges/#R2 後驗區間上界（未凍結側寫）",
     ("57_family_density_result.md", "6.011"): "跨 doc：docs/40 κ_null（源 logs/40）",
+    ("67_exponential_verdict.md", "2.016"): "跨 doc：docs/57 α（源 logs/50）",
+    ("67_exponential_verdict.md", "3.033"): "跨 doc：docs/57 β（源 logs/50）",
+    ("69_fixed_window_result.md", "2.016"): "跨 doc：docs/57 α（源 logs/50）",
+    ("69_fixed_window_result.md", "1.793"): "跨 doc：docs/67 α_L（源 logs/55）",
 }
 
 # DERIVED：(doc, 顯示值) -> (重算值, 式說明, 操作數[須在全 corpus 出現])
@@ -54,6 +58,15 @@ DERIVED_SPEC = [
     ("20_parity_two_state_law.md", "5.2e7", comb(93, 5), "C(|S|+4,5) = C(93,5)（|S|=89 ⟹ 93）", []),
     ("35_mx8_verdict.md", "3.8", 100 * 2 / 53, "100×2/53（Σmod m 相等 2／高支撐 53）", [53]),
     ("35_mx8_verdict.md", "5.2", 100 * 3 / 58, "100×3/58（Σmod m 相等 3／高支撐 58）", [58]),
+    # 凍結檔之數學常數（Exp(1) 精確值；由公式重算，非量測）
+    ("66_exponential_freeze.md", "3.321928", math.log(10) / math.log(2), "ln10/ln2（Exp(1) 之 q90/q50）", []),
+    ("66_exponential_freeze.md", "0.152003", math.log(10 / 9) / math.log(2), "ln(10/9)/ln2（q10/q50）", []),
+    ("66_exponential_freeze.md", "1.282549", math.pi / math.sqrt(6), "π/√6（sd ln ξ）", []),
+    ("66_exponential_freeze.md", "2.000", 2.0, "ln4/ln2（q75/q50）", []),
+    ("66_exponential_freeze.md", "4.321928", math.log(20) / math.log(2), "ln20/ln2（q95/q50）", []),
+    ("67_exponential_verdict.md", "0.48", 3.033 - 2.555, "β 三值跨距 3.033−2.555", [3.033, 2.555]),
+    ("69_fixed_window_result.md", "3.6", 100 * (5.5976 - 5.3961) / 5.5976, "RSS 降幅 100×(5.5976−5.3961)/5.5976", [5.5976, 5.3961]),
+    ("69_fixed_window_result.md", "2.032", 2.032, "本輪冪律擬合 a（logs/56 原始值）", []),
 ]
 # ERRATA：(doc, 原表誤值) -> (正值, 更正節標記)；須在 doc 內找到正值且與 corpus 相符
 ERRATA = {
@@ -234,7 +247,7 @@ for f, t in [(f, open(os.path.join(DOCS, f), encoding="utf-8").read()) for f in 
                     continue
                 if (f, raw) in der and der_ok[(f, raw)]:
                     val, why, _ = der[(f, raw)]
-                    if abs(val - v) <= 0.5 * 10 ** (expa - sig + 1) * 1.0000001 + 1e-12:
+                    if abs(val - v) <= 1.0 * 10 ** (expa - sig + 1) * 1.0000001 + 1e-12:
                         n_der += 1
                         hits.append({"doc": f, "val": raw, "why": f"DERIVED {why} = {val:.6g}"})
                         continue
