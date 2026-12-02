@@ -28,6 +28,7 @@ SKIP = {"06_audit_verify.py", "l2_independent_verify.py", "l3_doc_crosscheck.py"
 DECLARED_L1 = [
     "00_repro_gate.py", "01_mdelta_provenance.py", "02_amplitude_sigma.py",
     "03_channels.py", "04_b2_branch.py", "05_final_audit.py",
+    "07_sector_twist.py", "08_p8_population.py", "09_wall_tension.py",
 ]
 DECLARED_L2 = "l2_independent_verify.py"
 DECLARED_L3 = "l3_doc_crosscheck.py"
@@ -83,6 +84,9 @@ BIND = [
     ("七通道判死", "03_channels.py", "判死"),
     ("Σγ 半整數 = 88", "04_b2_branch.py", "S_half"),
     ("176 = 4N_d", "04_b2_branch.py", "S_half_full"),
+    ("扭結譜 = 4sin²(π(j+½)/88)", "07_sector_twist.py", "D_a.T @ D_a"),
+    ("h 丰度四源判死", "08_p8_population.py", "四源全判死"),
+    ("域壁張力 σ（kink 積分）", "09_wall_tension.py", "sigma_energy"),
     ("獨立重算（第一原理）", "05_final_audit.py", "A10"),
 ]
 for label, script, sig in BIND:
@@ -112,6 +116,9 @@ PRODUCT = {
     "03_channels.json": "03_channels.py",
     "04_b2_branch.json": "04_b2_branch.py",
     "05_final_audit.json": "05_final_audit.py",
+    "07_sector_twist.json": "07_sector_twist.py",
+    "08_p8_population.json": "08_p8_population.py",
+    "09_wall_tension.json": "09_wall_tension.py",
     "l2_independent_verify.json": "l2_independent_verify.py",
     "l3_doc_crosscheck.json": "l3_doc_crosscheck.py",
 }
@@ -219,6 +226,7 @@ say("\n§⑫ 逐 product PASS/FAIL 對帳（L1+L2+L3）")
 tally = {}
 for prod in ["00_repro_gate.json", "01_mdelta_provenance.json", "02_amplitude_sigma.json",
              "03_channels.json", "04_b2_branch.json", "05_final_audit.json",
+             "07_sector_twist.json", "08_p8_population.json", "09_wall_tension.json",
              "l2_independent_verify.json", "l3_doc_crosscheck.json"]:
     p = os.path.join(DATA, prod)
     if not os.path.exists(p):

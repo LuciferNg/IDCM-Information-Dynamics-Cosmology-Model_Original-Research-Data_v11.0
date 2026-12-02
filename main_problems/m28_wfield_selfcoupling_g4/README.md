@@ -32,3 +32,11 @@ L1 138/138｜L2 17/17｜L3 81/81｜audit 45/45（兩跑 byte-identical）
 基建設於 scripts/l2_independent_verify.py、l3_doc_crosscheck.py、06_audit_verify.py、run_chain.sh
 報告：docs/05_audit_verify.md
 ```
+
+## 第二／三輪（2026-12-03）
+
+```
+P5 扇區角色（週期／反週期 BC）：docs/06｜P8 h 丰度 no-go：docs/06
+域壁張力 σ = 8M₀³/(3√123) = 5222.4166 MeV³（M35／M22 入站作答）：docs/07
+四數：L1 190/190｜L2 17/17｜L3 105/105｜audit 51/51
+```

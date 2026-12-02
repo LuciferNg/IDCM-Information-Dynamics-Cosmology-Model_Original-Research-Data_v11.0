@@ -1,7 +1,7 @@
 {
   "E1 L2 有 _derived 且非空": {
     "pass": true,
-    "detail": "keys = 41"
+    "detail": "keys = 58"
   },
   "E1b L2 有 _fractions（精確式）": {
     "pass": true,
@@ -275,7 +275,95 @@
     "pass": true,
     "detail": "L2 27.8664 ↔ 文檔 27.9（rel 1.2e-03）"
   },
-  "N1 負控制：無零鑑別力 claim（67/67）": {
+  "C.06_residual_p5_p.Σγ = 90": {
+    "pass": true,
+    "detail": "L2 90 ↔ 文檔 90（rel 0.0e+00）"
+  },
+  "C.06_residual_p5_p.Σγ = 88": {
+    "pass": true,
+    "detail": "L2 88 ↔ 文檔 88（rel 0.0e+00）"
+  },
+  "C.06_residual_p5_p.176 = 4N_d": {
+    "pass": true,
+    "detail": "L2 176 ↔ 文檔 176（rel 0.0e+00）"
+  },
+  "C.06_residual_p5_p.最低 44 個之和 = 31.9656": {
+    "pass": true,
+    "detail": "L2 31.9656 ↔ 文檔 31.9656（rel 1.3e-06）"
+  },
+  "C.06_residual_p5_p.γ₁(88 整數)": {
+    "pass": true,
+    "detail": "L2 0.00509577 ↔ 文檔 0.00509577（rel 8.0e-11）"
+  },
+  "C.06_residual_p5_p.γ₁(90 鏈)": {
+    "pass": true,
+    "detail": "L2 0.0048719 ↔ 文檔 0.0048719（rel 7.2e-11）"
+  },
+  "C.06_residual_p5_p.γ_min(半整數)": {
+    "pass": true,
+    "detail": "L2 0.00127435 ↔ 文檔 0.00127435（rel 1.3e-11）"
+  },
+  "C.06_residual_p5_p.3.9987": {
+    "pass": true,
+    "detail": "L2 3.99873 ↔ 文檔 3.9987（rel 6.4e-06）"
+  },
+  "C.06_residual_p5_p.2m_h = 20.1259 MeV": {
+    "pass": true,
+    "detail": "L2 20.1259 ↔ 文檔 20.1259（rel 1.3e-06）"
+  },
+  "C.06_residual_p5_p.Γ/H = 1.04417e17": {
+    "pass": true,
+    "detail": "L2 1.04416e+17 ↔ 文檔 1.04417e+17（rel 6.7e-06）"
+  },
+  "C.06_residual_p5_p.m_h/T = 4.28576e10": {
+    "pass": true,
+    "detail": "L2 4.28576e+10 ↔ 文檔 4.28576e+10（rel 1.3e-07）"
+  },
+  "C.06_residual_p5_p.τ = 7.812e−19 s": {
+    "pass": true,
+    "detail": "L2 7.81173e-19 ↔ 文檔 7.812e-19（rel 3.5e-05）"
+  },
+  "C.06_residual_p5_p.T_kd = 8.553e−14 MeV": {
+    "pass": true,
+    "detail": "L2 8.55339e-14 ↔ 文檔 8.553e-14（rel 4.6e-05）"
+  },
+  "C.07_wall_tension_.σ = 5222.4166 MeV³": {
+    "pass": true,
+    "detail": "L2 5222.42 ↔ 文檔 5222.42（rel 1.3e-13）"
+  },
+  "C.07_wall_tension_.0.2404452359 M₀³": {
+    "pass": true,
+    "detail": "L2 0.240445 ↔ 文檔 0.240445（rel 4.7e-11）"
+  },
+  "C.07_wall_tension_.σ^{1/3} = 17.3496 MeV": {
+    "pass": true,
+    "detail": "L2 17.3496 ↔ 文檔 17.3496（rel 9.2e-10）"
+  },
+  "C.07_wall_tension_.v = 27.900915 MeV": {
+    "pass": true,
+    "detail": "L2 27.9009 ↔ 文檔 27.9009（rel 0.0e+00）"
+  },
+  "C.07_wall_tension_.√123/4 = 2.7726341": {
+    "pass": true,
+    "detail": "L2 2.77263 ↔ 文檔 2.77263（rel 9.6e-09）"
+  },
+  "C.07_wall_tension_.層 A v = 38.6795145": {
+    "pass": true,
+    "detail": "L2 38.6795 ↔ 文檔 38.6795（rel 1.2e-09）"
+  },
+  "C.07_wall_tension_.3.6936035": {
+    "pass": true,
+    "detail": "L2 3.6936 ↔ 文檔 3.6936（rel 4.2e-09）"
+  },
+  "C.07_wall_tension_.78.9157 MeV": {
+    "pass": true,
+    "detail": "L2 78.9157 ↔ 文檔 78.9157（rel 6.1e-08）"
+  },
+  "C.07_wall_tension_.39.4579 MeV": {
+    "pass": true,
+    "detail": "L2 39.4579 ↔ 文檔 39.4579（rel 1.2e-06）"
+  },
+  "N1 負控制：無零鑑別力 claim（89/89）": {
     "pass": true,
     "detail": "[]"
   },
@@ -311,6 +399,14 @@
     "pass": true,
     "detail": ""
   },
+  "F.docs/06_residual_p5_p8.md 全命中（13/13）": {
+    "pass": true,
+    "detail": ""
+  },
+  "F.docs/07_wall_tension_handoff.md 全命中（9/9）": {
+    "pass": true,
+    "detail": ""
+  },
   "E2 無未覆蓋文檔（額外清單須空）": {
     "pass": true,
     "detail": "額外 = []"
@@ -324,7 +420,7 @@
     "detail": "11 條"
   },
   "_summary": {
-    "checks": 81,
+    "checks": 105,
     "fail": 0,
     "by_doc": {
       "docs/01_conventions_and_layer_ledger.md": [
@@ -358,10 +454,18 @@
       "docs/05_audit_verify.md": [
         11,
         11
+      ],
+      "docs/06_residual_p5_p8.md": [
+        13,
+        13
+      ],
+      "docs/07_wall_tension_handoff.md": [
+        9,
+        9
       ]
     },
-    "claims": 67
+    "claims": 89
   },
-  "pass": 81,
+  "pass": 105,
   "fail": 0
 }

@@ -1,0 +1,37 @@
+{
+ "sources": {
+  "condensate_oscillation": {
+   "omega_pump_MeV": 0,
+   "resonance": "2 m_h = 20.12592627 MeV (not met)",
+   "verdict": "dead (static VEV, O39)"
+  },
+  "thermal": {
+   "Gamma_over_H_at_mh": "1.0441652e+17",
+   "exp_minus_mh_over_Tcmb": "underflow → 0",
+   "verdict": "dead"
+  },
+  "chain_mode_decay": {
+   "two_body_phi_n_to_phi_n_h": "kinematically forbidden (44/44)",
+   "phi_n_to_phi_m_h": "mode-diagonal vertex forbids m≠n",
+   "cubic_phi_vertex": "none in vertex inventory",
+   "verdict": "dead"
+  },
+  "inverse_decay_today": {
+   "n_phi": "Boltzmann-suppressed at T_cmb",
+   "verdict": "dead"
+  }
+ },
+ "early_universe": {
+  "tau_h_s": "7.81173e-19",
+  "BBN_imprint": false,
+  "T_kd_MeV": "8.55292e-14",
+  "free_streaming_cutoff": false
+ },
+ "verdict": {
+  "P8": "closed as no-go (no sustainable h population)",
+  "consequence": "g4 remains untestable (T2 🔴 unchanged)"
+ },
+ "pass": 15,
+ "fail": 0,
+ "checks": 15
+}

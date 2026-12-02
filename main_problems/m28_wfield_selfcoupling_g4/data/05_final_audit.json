@@ -44,9 +44,24 @@
    "pass": 19,
    "fail": 0,
    "checks": 19
+  },
+  "07_sector_twist.json": {
+   "pass": 19,
+   "fail": 0,
+   "checks": 19
+  },
+  "08_p8_population.json": {
+   "pass": 15,
+   "fail": 0,
+   "checks": 15
+  },
+  "09_wall_tension.json": {
+   "pass": 18,
+   "fail": 0,
+   "checks": 18
   }
  },
- "total_checks_all_scripts": 117,
+ "total_checks_all_scripts": 169,
  "pass": 21,
  "fail": 0,
  "checks": 21

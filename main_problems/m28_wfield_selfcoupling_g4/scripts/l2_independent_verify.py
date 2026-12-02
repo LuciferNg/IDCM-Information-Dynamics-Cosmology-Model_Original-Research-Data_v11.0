@@ -66,6 +66,14 @@ INPUTS = {
     "Omega_L_den": 60,
     "sum_gamma": 90,           # 環鏈 Σγ（已封，O211/O124）
     "M0_MeV": "27.900915",     # O38 標度錨
+    "T_cmb_MeV": "2.348e-10",  # 2.7255 K
+    "g_star": "106.75",        # 早期宇宙相對論自由度
+    "M_Pl_MeV": "1.220890e22",
+    "MeV2_to_cm2": "3.89379e-22",
+    "MeV_to_g": "1.78266192e-27",
+    "c_cm_s": "2.99792458e10",
+    "Omega_h2_thermal_ref": "0.12",
+    "sigv_ref": "3e-26",
 }
 
 # ============================================================================
@@ -101,6 +109,26 @@ def _sig_low_times_m2(I):
 
 def _sigv_cm3_s(I):
     return 8 * mp.pi * _am(I) ** 2 / _mh(I) ** 2 * mp.mpf("3.89379e-22") * mp.mpf("2.99792458e10")
+
+
+def _m_mode(n, I):
+    return 2 * mp.mpf(I["M0_MeV"]) * mp.sin(mp.pi * n / I["C_ring"])
+
+
+def _amp_nn(n, I):
+    """O125 樹層振幅 M = M₀ω_n²/(4m_n² − m_h²)，單位 MeV^-1。"""
+    mn = _m_mode(n, I)
+    return mp.mpf(I["M0_MeV"]) * (mn / mp.mpf(I["M0_MeV"])) ** 2 / (4 * mn ** 2 - _mh(I) ** 2)
+
+
+def _sigma_MeV2(n, I):
+    mn = _m_mode(n, I)
+    return _amp_nn(n, I) ** 2 / (32 * mp.pi * 4 * mn ** 2)
+
+
+def _sm(n, I):
+    """σ/m（cm²/g）。"""
+    return _sigma_MeV2(n, I) * mp.mpf(I["MeV2_to_cm2"]) / (_m_mode(n, I) * mp.mpf(I["MeV_to_g"]))
 
 
 DERIVE = {
@@ -150,6 +178,29 @@ DERIVE = {
     "sigma_v_cm3_s": lambda I: _sigv_cm3_s(I),
     "Omega_h2_thermal": lambda I: mp.mpf("0.12") * mp.mpf("3e-26") / _sigv_cm3_s(I),
     "frac_h_dm": lambda I: (mp.mpf("0.12") * mp.mpf("3e-26") / _sigv_cm3_s(I)) / mp.mpf("0.12"),
+    # ---- 第二輪（P5／P8）
+    "two_mh": lambda I: 2 * _mh(I),
+    "low44_twisted": lambda I: 2 * mp.fsum(4 * mp.sin(mp.pi * (j + mp.mpf("0.5")) / I["C_ring"]) ** 2 for j in range(22)),
+    "gamma_ratio": lambda I: (4 * mp.sin(mp.pi / I["C_ring"]) ** 2) / (4 * mp.sin(mp.pi * mp.mpf("0.5") / I["C_ring"]) ** 2),
+    "tau_h_s": lambda I: mp.mpf("6.582119569e-22") / (mp.mpf("0.008479") / _mh(I)),
+    "Gamma_over_H": lambda I: (mp.mpf("0.2436") * _mh(I) ** 3 * (_sig_low_times_m2(I) / _mh(I) ** 2))
+                             / (mp.mpf("1.66") * mp.sqrt(mp.mpf(I["g_star"])) * _mh(I) ** 2 / mp.mpf(I["M_Pl_MeV"])),
+    "mh_over_Tcmb": lambda I: _mh(I) / mp.mpf(I["T_cmb_MeV"]),
+    "sigma_over_m_max": lambda I: max(_sm(n, I) for n in range(1, I["N_d"] + 1)),
+    "T_kd_MeV": lambda I: mp.mpf("1.66") * mp.sqrt(mp.mpf(I["g_star"]))
+                          / (mp.mpf("0.2436") * max(_sigma_MeV2(n, I) for n in range(1, I["N_d"] + 1))
+                             * mp.mpf(I["M_Pl_MeV"])),
+    # ---- 第三輪（域壁張力）
+    "v_phys": lambda I: mp.mpf(I["M0_MeV"]),
+    "v_A": lambda I: mp.mpf(I["M0_MeV"]) * mp.sqrt(123) / 8,
+    "mh_sqrt2": lambda I: mp.sqrt(2) * mp.mpf(I["M0_MeV"]),
+    "mh_implied_by_v": lambda I: mp.sqrt(8) * mp.mpf(I["M0_MeV"]),
+    "v_over_mh": lambda I: mp.sqrt(123) / 4,
+    "sigma_wall_MeV3": lambda I: 8 * mp.mpf(I["M0_MeV"]) ** 3 / (3 * mp.sqrt(123)),
+    "sigma_over_M03": lambda I: 8 / (3 * mp.sqrt(123)),
+    "sigma_cuberoot": lambda I: (8 * mp.mpf(I["M0_MeV"]) ** 3 / (3 * mp.sqrt(123))) ** (mp.mpf(1) / 3),
+    "ratio_wall_A_over_C": lambda I: (mp.sqrt(mp.mpf(1) / 32) / mp.sqrt(_lam(I)))
+                                     * ((mp.mpf(I["M0_MeV"]) * mp.sqrt(123) / 8) / mp.mpf(I["M0_MeV"])) ** 3,
 }
 
 # ============================================================================

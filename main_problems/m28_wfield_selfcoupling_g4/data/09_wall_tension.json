@@ -1,0 +1,43 @@
+{
+ "kink_check": {
+  "eom_residual": "1.468e-58",
+  "sigma_energy_MeV3": "5222.4166175",
+  "closed_form_MeV3": "5222.4166175",
+  "rel_dev": "9.228e-14"
+ },
+ "prefactor_convention": {
+  "V_type": "lambda*phi^4",
+  "prefactor": "4*sqrt(2)/3",
+  "m35_prefactor": "2*sqrt(2)/3 (halves; matches V=(lam/4)phi^4)"
+ },
+ "v_mh_relation": {
+  "v_over_mh": "2.7726341266",
+  "layerC_v_MeV": "27.900915",
+  "layerC_mh_MeV": "10.062963134",
+  "layerA_v_MeV": "38.6795145462"
+ },
+ "m35_audit": {
+  "mh_claim_MeV": "39.4578524",
+  "mh_implied_by_v_MeV": "78.91570479",
+  "sigma_M35_M03": "57.98275606",
+  "verdict": "arithmetic self-consistent; prefactor 2x off; v<->m_h relation 2x off"
+ },
+ "canonical_sigma": {
+  "exact": "8 M0^3/(3 sqrt(123))",
+  "MeV3": "5222.4166175",
+  "sigma_over_M03": "0.2404452359",
+  "cube_root_MeV": "17.34964148",
+  "cube_root_over_M0": "0.6218305559",
+  "layerA_MeV3": "19289.53638",
+  "ratio_A_over_C": "3.693603516"
+ },
+ "answer_to_M22": {
+  "position_structure": "fixed (not M28's)",
+  "amplitude_structure": "closed in units of M0: 0.240445 M0^3",
+  "absolute_value": "gated by M0 scale gap (M8/M6/O38)",
+  "prohibitions_respected": true
+ },
+ "pass": 18,
+ "fail": 0,
+ "checks": 18
+}

@@ -1,0 +1,41 @@
+{
+ "sector_split": {
+  "periodic": {
+   "sum_k1_44": "90.0",
+   "cycle": "W 週期 ⟹ 整數 k"
+  },
+  "twisted": {
+   "sum_j0_43": "88.0",
+   "full_88": "176.0",
+   "cycle": "θ 反週期 ⟹ 半整數 j+½"
+  },
+  "disjoint_min_gap": "0.0012743487",
+  "gapless": {
+   "gamma_min_twisted": "0.001274348686",
+   "gamma_1_periodic": "0.005095770779"
+  }
+ },
+ "operator_check": {
+  "periodic_dev": 3.9968028886505635e-15,
+  "twisted_dev": 3.1086244689504383e-15,
+  "lowest44_sum_twisted": 31.965558289837794,
+  "sector_rule": "one representative per ±pair, NOT lowest-44"
+ },
+ "symmetry": {
+  "|W|": "even under W→-W",
+  "theta": "odd (shift by pi)",
+  "twist_cost": "pi phase slip (O7)"
+ },
+ "gamma1_three_chains": {
+  "ring88_integer": "0.00509577077949",
+  "dirichlet90": "0.00487189948035",
+  "ring88_half": "0.00127434868602"
+ },
+ "verdict": {
+  "P5": "🔴 -> 🟡+ (operator carrier found; twist existence is O7's)",
+  "usable_as_basis": false
+ },
+ "pass": 19,
+ "fail": 0,
+ "checks": 19
+}

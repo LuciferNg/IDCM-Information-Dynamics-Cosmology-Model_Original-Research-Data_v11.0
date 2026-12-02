@@ -2,7 +2,7 @@
 ==============================================================================
 §0 讀 L2（期望值唯一來源）
 ==============================================================================
-[PASS] E1 L2 有 _derived 且非空  |  keys = 41
+[PASS] E1 L2 有 _derived 且非空  |  keys = 58
 [PASS] E1b L2 有 _fractions（精確式）  |  keys = 9
 
 ==============================================================================
@@ -75,23 +75,57 @@
 [PASS] C.05_audit_verify..−7.5747e−5  |  L2 -7.57468e-05 ↔ 文檔 7.5747e-05（rel 2.2e-06）
 [PASS] C.05_audit_verify..1.9219×  |  L2 1.92188 ↔ 文檔 1.9219（rel 1.3e-05）
 [PASS] C.05_audit_verify..−27.9%  |  L2 27.8664 ↔ 文檔 27.9（rel 1.2e-03）
+[PASS] C.06_residual_p5_p.Σγ = 90  |  L2 90 ↔ 文檔 90（rel 0.0e+00）
+[PASS] C.06_residual_p5_p.Σγ = 88  |  L2 88 ↔ 文檔 88（rel 0.0e+00）
+[PASS] C.06_residual_p5_p.176 = 4N_d  |  L2 176 ↔ 文檔 176（rel 0.0e+00）
+[PASS] C.06_residual_p5_p.最低 44 個之和 = 31.9656  |  L2 31.9656 ↔ 文檔 31.9656（rel 1.3e-06）
+[PASS] C.06_residual_p5_p.γ₁(88 整數)  |  L2 0.00509577 ↔ 文檔 0.00509577（rel 8.0e-11）
+[PASS] C.06_residual_p5_p.γ₁(90 鏈)  |  L2 0.0048719 ↔ 文檔 0.0048719（rel 7.2e-11）
+[PASS] C.06_residual_p5_p.γ_min(半整數)  |  L2 0.00127435 ↔ 文檔 0.00127435（rel 1.3e-11）
+[PASS] C.06_residual_p5_p.3.9987  |  L2 3.99873 ↔ 文檔 3.9987（rel 6.4e-06）
+[PASS] C.06_residual_p5_p.2m_h = 20.1259 MeV  |  L2 20.1259 ↔ 文檔 20.1259（rel 1.3e-06）
+[PASS] C.06_residual_p5_p.Γ/H = 1.04417e17  |  L2 1.04416e+17 ↔ 文檔 1.04417e+17（rel 6.7e-06）
+[PASS] C.06_residual_p5_p.m_h/T = 4.28576e10  |  L2 4.28576e+10 ↔ 文檔 4.28576e+10（rel 1.3e-07）
+[PASS] C.06_residual_p5_p.τ = 7.812e−19 s  |  L2 7.81173e-19 ↔ 文檔 7.812e-19（rel 3.5e-05）
+[PASS] C.06_residual_p5_p.T_kd = 8.553e−14 MeV  |  L2 8.55339e-14 ↔ 文檔 8.553e-14（rel 4.6e-05）
+[PASS] C.07_wall_tension_.σ = 5222.4166 MeV³  |  L2 5222.42 ↔ 文檔 5222.42（rel 1.3e-13）
+[PASS] C.07_wall_tension_.0.2404452359 M₀³  |  L2 0.240445 ↔ 文檔 0.240445（rel 4.7e-11）
+[PASS] C.07_wall_tension_.σ^{1/3} = 17.3496 MeV  |  L2 17.3496 ↔ 文檔 17.3496（rel 9.2e-10）
+[PASS] C.07_wall_tension_.v = 27.900915 MeV  |  L2 27.9009 ↔ 文檔 27.9009（rel 0.0e+00）
+[PASS] C.07_wall_tension_.√123/4 = 2.7726341  |  L2 2.77263 ↔ 文檔 2.77263（rel 9.6e-09）
+[PASS] C.07_wall_tension_.層 A v = 38.6795145  |  L2 38.6795 ↔ 文檔 38.6795（rel 1.2e-09）
+[PASS] C.07_wall_tension_.3.6936035  |  L2 3.6936 ↔ 文檔 3.6936（rel 4.2e-09）
+[PASS] C.07_wall_tension_.78.9157 MeV  |  L2 78.9157 ↔ 文檔 78.9157（rel 6.1e-08）
+[PASS] C.07_wall_tension_.39.4579 MeV  |  L2 39.4579 ↔ 文檔 39.4579（rel 1.2e-06）
 
 ==============================================================================
 §1b 負控制（數值 claim 期望值 ×1.01 必須 FAIL；str claim 期望值末字元改動必須 FAIL）
 ==============================================================================
-[PASS] N1 負控制：無零鑑別力 claim（67/67）  |  []
+[PASS] N1 負控制：無零鑑別力 claim（89/89）  |  []
 
 ==============================================================================
 §2 逐檔命中率
 ==============================================================================
+    docs/01_conventions_and_layer_ledger.md          11/11
 [PASS] F.docs/01_conventions_and_layer_ledger.md 全命中（11/11）
+    docs/02_amplitude_and_cross_section.md           12/12
 [PASS] F.docs/02_amplitude_and_cross_section.md 全命中（12/12）
+    docs/03_channel_survey.md                        5/5
 [PASS] F.docs/03_channel_survey.md 全命中（5/5）
+    docs/04_b2_branch.md                             6/6
 [PASS] F.docs/04_b2_branch.md 全命中（6/6）
+    final_result.md                                  11/11
 [PASS] F.final_result.md 全命中（11/11）
+    README.md                                        5/5
 [PASS] F.README.md 全命中（5/5）
+    SESSION_START.md                                 6/6
 [PASS] F.SESSION_START.md 全命中（6/6）
+    docs/05_audit_verify.md                          11/11
 [PASS] F.docs/05_audit_verify.md 全命中（11/11）
+    docs/06_residual_p5_p8.md                        13/13
+[PASS] F.docs/06_residual_p5_p8.md 全命中（13/13）
+    docs/07_wall_tension_handoff.md                  9/9
+[PASS] F.docs/07_wall_tension_handoff.md 全命中（9/9）
 
 ==============================================================================
 §3 文檔覆蓋（磁碟 docs/*.md ↔ DOCS_COVERED）
@@ -103,18 +137,9 @@
 ==============================================================================
 §4 匯總
 ==============================================================================
-81/81 PASS（L3）
-                                                                        
-[PASS] E2 無未覆蓋文檔（額外清單須空）  |  額外 = []
-[PASS] E3 無懸空宣告（宣告而未落碟須空）  |  缺 = []
-[PASS] E4 docs/05 有 claims（納入覆蓋分母）  |  11 條
-
-==============================================================================
-§4 匯總
-==============================================================================
-檢查項 = 81，FAIL = 0
-81/81 PASS（L3）
+檢查項 = 105，FAIL = 0
+105/105 PASS（L3）
 
 寫出: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m28_wfield_selfcoupling_g4/data/l3_doc_crosscheck.json
 寫出: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m28_wfield_selfcoupling_g4/data/run_l3.log
-81/81 PASS（L3）
+105/105 PASS（L3）
