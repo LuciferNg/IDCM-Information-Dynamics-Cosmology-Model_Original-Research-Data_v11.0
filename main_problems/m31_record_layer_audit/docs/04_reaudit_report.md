@@ -159,3 +159,17 @@ w=+3：88 = 對角 44（(k;k,k,k)，k=1..44）＋ 反射 44（每項 (k; 45−k,
 - `register.py mirror` → `REGISTER.md` 564 rows。
 - 最終 `check`：**HARD DRIFT 18**（`REF-MISSING 18` 全屬他 pid；`BLOCK-DRIFT 0`、`PID-NO-FOLDER 0`、`BLOCK-UNREGISTERED 0`）⟹ 18 < 11-28 基線 20，零新增漂移。
 - git：`7c53fef`（本輪 16 檔，scoped add；`git show --stat` 已核只列 m31）。
+
+### 9.3 更正（append-only；2026-12-03 —— 附註套用狀態＋量測 bug）
+
+```
+① 套用狀態更新：1/7 → 3/8
+   D5 ✅ M26 01_problem_record §十二｜D6 ✅ M28 01_problem_record §十一｜D7 ✅ M28 SESSION_START §七
+   D1–D4、D8 ⛔ 待 M14
+② 量測 bug（自報）：scripts/06 原本用「附註（append-only；M31 記錄層審計…）」作 D6/D7 marker，
+   而 M28 實際標題為「## §十一 M31 入站 handoff 附註（append-only，2026-11-28 D6）」／
+   「## §七 M31 入站 handoff 附註（append-only，2026-11-28 D7）」⟹ 產生假「未套用」。
+   已改 marker 為實際字串，06 重跑 77/77 PASS，D6/D7 判為已套用。
+③ 教訓：套用狀態量測不可假設對方沿用自己 draft 之標題；marker 應以「對方檔案之實際字串」為準，
+   並在首次量到「未套」時雙向核（對方 file:line 有內容但 marker 不匹配 = 量測錯，非對方未做）。
+```

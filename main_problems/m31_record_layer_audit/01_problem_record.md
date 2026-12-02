@@ -238,4 +238,5 @@ M7 BLOCK-DRIFT 2（block=closed vs register=partial）—— 範圍閘禁代改 
 ```
 state = closed（第三輪）｜scripts 8｜docs 5｜data 16（含 8 run log）｜diff 8 份（D8 新增）
 本輪零寫入他 M 檔案；77/77 三向一致 PASS
+附註套用 = 3/8（D5→M26；D6/D7→M28）；D1–D4、D8 待 M14（06 之 D6/D7 marker 已按 M28 實際標題修正，見 docs/04 §9.3）
 ```

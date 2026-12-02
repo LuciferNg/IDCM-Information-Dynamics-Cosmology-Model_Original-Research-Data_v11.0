@@ -163,8 +163,8 @@ def main():
         "D3": (f"{M14}/docs/57_residual_and_physics_application.md", "## §十四 M31 記錄層附註"),
         "D4": (f"{M14}/final_result.md", "## §七 M31 記錄層附註"),
         "D5": (f"{M26}/01_problem_record.md", "附註（append-only；應 M31 記錄層審計 D5"),
-        "D6": (f"{M28}/01_problem_record.md", "附註（append-only；M31 記錄層審計 2026-11-28）"),
-        "D7": (f"{M28}/SESSION_START.md", "## §七 M31 記錄層附註"),
+        "D6": (f"{M28}/01_problem_record.md", "M31 入站 handoff 附註（append-only，2026-11-28 D6"),
+        "D7": (f"{M28}/SESSION_START.md", "M31 入站 handoff 附註（append-only，2026-11-28 D7"),
         "D8": (f"{M14}/docs/49_final_push.md", "## §五十一 ★ 約定標註總表"),
     }
     status = {}
