@@ -8,9 +8,14 @@ L1 雙跑重現性
 [PASS] L1 py 07_variational_axiom_attack.py  |  rc=0/0 bytes=2148 identical=True
 [PASS] L1 py 08_mf1prime_mf2_attack.py  |  rc=0/0 bytes=2215 identical=True
 [PASS] L1 py 09_mf1prime_dissolution.py  |  rc=0/0 bytes=1296 identical=True
+[PASS] L1 py 12_m18_faithfulness_adjudication.py  |  rc=0/0 bytes=2187 identical=True
+[PASS] L1 py 13_m3_sigma_convention.py  |  rc=0/0 bytes=2925 identical=True
+[PASS] L1 py 14_m3_non_enumerative_uniqueness.py  |  rc=0/0 bytes=2996 identical=True
 [PASS] L1 gap 00_gap_named_degrees.g  |  rc=0/0 bytes=1867 identical=True
 [PASS] L1 gap 02c_order_counts.g  |  rc=0/0 bytes=3046 identical=True
 [PASS] L1 gap 04_gap_alternative_principles.g  |  rc=0/0 bytes=1236 identical=True
+[PASS] L1 gap 12_gap_m18_facts.g  |  rc=0/0 bytes=493 identical=True
+[PASS] L1 gap 14_gap_m3_uniqueness.g  |  rc=0/0 bytes=2151 identical=True
 [PASS] L1 gap 02_gap_full_scan.g（md5 ≡ 入庫）  |  3dfd5d214f279707fba4390eb42b00e8 vs 3dfd5d214f279707fba4390eb42b00e8
 
-L1 PASS=11 FAIL=0
+L1 PASS=16 FAIL=0

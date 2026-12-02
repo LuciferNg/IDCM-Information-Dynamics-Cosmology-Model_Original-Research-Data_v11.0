@@ -1,0 +1,35 @@
+# === A：階 60 之 13 群，逐群 #linear 與 |G:G'| ===
+# M3_ORDER60_COUNT 13
+# M3_G60 1 [ [ 1, 20 ], [ 2, 10 ] ] linear=20 index=20 solvable=true
+# M3_G60 2 [ [ 1, 12 ], [ 2, 12 ] ] linear=12 index=12 solvable=true
+# M3_G60 3 [ [ 1, 4 ], [ 2, 14 ] ] linear=4 index=4 solvable=true
+# M3_G60 4 [ [ 1, 60 ] ] linear=60 index=60 solvable=true
+# M3_G60 5 [ [ 1, 1 ], [ 3, 2 ], [ 4, 1 ], [ 5, 1 ] ] linear=1 index=1 solvable=false
+# M3_G60 6 [ [ 1, 12 ], [ 4, 3 ] ] linear=12 index=12 solvable=true
+# M3_G60 7 [ [ 1, 4 ], [ 2, 2 ], [ 4, 3 ] ] linear=4 index=4 solvable=true
+# M3_G60 8 [ [ 1, 4 ], [ 2, 6 ], [ 4, 2 ] ] linear=4 index=4 solvable=true
+# M3_G60 9 [ [ 1, 15 ], [ 3, 5 ] ] linear=15 index=15 solvable=true
+# M3_G60 10 [ [ 1, 12 ], [ 2, 12 ] ] linear=12 index=12 solvable=true
+# M3_G60 11 [ [ 1, 20 ], [ 2, 10 ] ] linear=20 index=20 solvable=true
+# M3_G60 12 [ [ 1, 4 ], [ 2, 14 ] ] linear=4 index=4 solvable=true
+# M3_G60 13 [ [ 1, 60 ] ] linear=60 index=60 solvable=true
+# === B：階 30 與 42（<60 且含 3 個相異質因子者）===
+# M3_ORDER30_COUNT 4
+# M3_G30 id=[ 30, 1 ] solvable=true nontrivial_normal=4 degrees=[ [ 1, 10 ], [ 2, 5 ] ]
+# M3_G30 id=[ 30, 2 ] solvable=true nontrivial_normal=4 degrees=[ [ 1, 6 ], [ 2, 6 ] ]
+# M3_G30 id=[ 30, 3 ] solvable=true nontrivial_normal=3 degrees=[ [ 1, 2 ], [ 2, 7 ] ]
+# M3_G30 id=[ 30, 4 ] solvable=true nontrivial_normal=6 degrees=[ [ 1, 30 ] ]
+# M3_ORDER42_COUNT 6
+# M3_G42 id=[ 42, 1 ] solvable=true nontrivial_normal=3 degrees=[ [ 1, 6 ], [ 6, 1 ] ]
+# M3_G42 id=[ 42, 2 ] solvable=true nontrivial_normal=4 degrees=[ [ 1, 6 ], [ 3, 4 ] ]
+# M3_G42 id=[ 42, 3 ] solvable=true nontrivial_normal=4 degrees=[ [ 1, 14 ], [ 2, 7 ] ]
+# M3_G42 id=[ 42, 4 ] solvable=true nontrivial_normal=4 degrees=[ [ 1, 6 ], [ 2, 9 ] ]
+# M3_G42 id=[ 42, 5 ] solvable=true nontrivial_normal=3 degrees=[ [ 1, 2 ], [ 2, 10 ] ]
+# M3_G42 id=[ 42, 6 ] solvable=true nontrivial_normal=6 degrees=[ [ 1, 42 ] ]
+# === C：階 ≤ 60 之非阿貝爾單群 ===
+# M3_SIMPLE_NA 1 order=60 id=[ 60, 5 ] degrees=[ [ 1, 1 ], [ 3, 2 ], [ 4, 1 ], [ 5, 1 ] ]
+# M3_SIMPLE_NA_COUNT 1
+# === D：A5 之字符次數（權威讀出）===
+# M3_A5_DEGREES [ [ 1, 1 ], [ 3, 2 ], [ 4, 1 ], [ 5, 1 ] ]
+# M3_A5_LINEAR 1
+# DONE

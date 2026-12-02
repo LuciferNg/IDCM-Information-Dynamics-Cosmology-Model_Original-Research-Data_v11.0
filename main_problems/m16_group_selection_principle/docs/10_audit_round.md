@@ -103,3 +103,25 @@ bash scripts/gap_setup.sh      # 一次性（冪等）
 bash scripts/run_chain.sh      # L1 → L2 → L3 → audit（約 4 分鐘）
 bash scripts/run_chain.sh --heavy   # 另加重跑 92,570 群全量掃描（~35 分鐘）
 ```
+
+---
+
+## 附註（append-only，2026-11-30）：第二輪重跑 ＋ 新增兩支腳本
+
+```
+L1 13/13（新增 scripts/12_m18_faithfulness_adjudication.py、13_m3_sigma_convention.py）
+L2 18/18 ｜ L3 64/64（docs/12 之 σ 慣例 8 條 claim 入 L3）｜ audit 33/33（FAIL 0）
+新閘：A12 改 no-git 版（a 檔案完整／b log 無 NUL／c 每份 docs 被 README-01 提及／
+      d 全鏈零 git 依賴）—— 用戶 2026-11-30 明禁任何 git 命令（並行 agent），commit 由用戶執行
+driver 補：GAP 側 canonical log（run_00／order_counts／run_04）改由 run_chain.sh 重生成
+數字追溯：全 docs 掃描孤兒 0（docs/09 之 H₀ 數值已改引 h = 0.674071，可追溯）
+跨記錄引用 10 條：全部有效（0 斷鏈）
+```
+
+### 附註（append-only，2026-11-30 第三輪）：closeout 態重跑
+
+```
+L1 16/16（GAP 側加 12_gap、14_gap 兩支入雙跑範圍）｜ L2 18/18 ｜ L3 68/68 ｜ audit 33/33（FAIL 0）
+新增：scripts/14_m3_non_enumerative_uniqueness.py ＋ 14_gap_m3_uniqueness.g（docs/14）
+修：audit ①b 曾報 14_gap 未宣告（宣告清單漏加）→ 已補；L1 GAP 清單同補
+```

@@ -226,6 +226,17 @@ DERIVE = {
     "z_k3": lambda I: (DERIVE["k_center"](I) - 3) / DERIVE["k_sigma"](I),
     "z_k4": lambda I: (DERIVE["k_center"](I) - 4) / DERIVE["k_sigma"](I),
     "k_with_h_idcm": lambda I: 1 / (20 * (mp.mpf(I["om_bh2"]) / mp.mpf(I["h_idcm"]) ** 2)),
+    # σ 慣例並列（A 含 σ_h；B 不含 σ_h）＋ IDCM-H₀ 口徑
+    "sigma_k_convA": lambda I: DERIVE["k_center"](I) * DERIVE["sigma_rel_omega_b"](I),
+    "sigma_k_convB": lambda I: DERIVE["k_center"](I) * (mp.mpf(I["s_om_bh2"]) / mp.mpf(I["om_bh2"])),
+    "z_k1_convB": lambda I: (DERIVE["k_center"](I) - 1) / DERIVE["sigma_k_convB"](I),
+    "z_k2_convB": lambda I: (DERIVE["k_center"](I) - 2) / DERIVE["sigma_k_convB"](I),
+    "z_k3_convB": lambda I: (DERIVE["k_center"](I) - 3) / DERIVE["sigma_k_convB"](I),
+    "n_lt60_three_primes": lambda I: len([n for n in range(2, 60)
+                                          if len({p for p in range(2, n + 1) if n % p == 0
+                                                  and all(p % q for q in range(2, p))}) >= 3]),
+    "z_k1_idcm_h": lambda I: (DERIVE["k_with_h_idcm"](I) - 1)
+                              / (DERIVE["k_with_h_idcm"](I) * (mp.mpf(I["s_om_bh2"]) / mp.mpf(I["om_bh2"]))),
     # look-elsewhere
     "family_frac": lambda I: mp.mpf(17) / 45,
     "le_6": lambda I: mp.mpf(1) / 6,

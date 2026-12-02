@@ -28,7 +28,13 @@ fi
 # 前置：GAP 部署（冪等）
 run data/run_gap_setup.log bash scripts/gap_setup.sh
 
+# GAP 側 canonical log（由 driver 重生成；L1 另以 stdout byte-identical 雙跑核）
+run data/run_00_named_degrees.log bash scripts/gap_run.sh scripts/00_gap_named_degrees.g
+run data/order_counts.txt bash scripts/gap_run.sh scripts/02c_order_counts.g
+run data/run_04_gap_alt.log bash scripts/gap_run.sh scripts/04_gap_alternative_principles.g
+
 # L1 重現性（雙跑）
+run data/run_14.log /usr/bin/python3 scripts/14_m3_non_enumerative_uniqueness.py
 run data/run_l1_boot.log /usr/bin/python3 scripts/11_l1_reproducibility.py
 
 # L2 獨立重推導

@@ -44,6 +44,16 @@
 [PASS] 07_mf2_closed_mf1prime_narrowed.md :: z(k=4) = −169.41  |  exp=-169.4081712 best=169.41 rel=1.080e-05 tol=1e-04
 [PASS] 07_mf2_closed_mf1prime_narrowed.md :: k(H₀=0.674071) = 1.0156  |  exp=1.015582729 best=1.0156 rel=1.701e-05 tol=1e-04
 [PASS] 07_mf2_closed_mf1prime_narrowed.md :: 1/56 → 1.79%（級聯）  |  exp=1.785714286 best=1.79 rel=2.400e-03 tol=5e-03
+[PASS] 14_m3_round22_absorption.md :: {30,42} 共 2 個  |  exp=2 best=2.0 rel=0.000e+00 tol=5e-03
+[PASS] 14_m3_round22_absorption.md :: σ_k = 0.0068004（本 O 口徑）  |  exp=0.00680038424 best=0.0068004 rel=2.318e-06 tol=1e-05
+[PASS] 14_m3_round22_absorption.md :: z = +2.08σ  |  exp=2.082819015 best=2.08 rel=1.353e-03 tol=1e-02
+[PASS] 12_m3_sigma_convention_adjudication.md :: σ_k 慣例A = 0.0176251  |  exp=0.01762510043 best=0.0176251 rel=2.420e-08 tol=1e-05
+[PASS] 12_m3_sigma_convention_adjudication.md :: σ_k 慣例B = 0.0068004  |  exp=0.00680038424 best=0.0068004 rel=2.318e-06 tol=1e-05
+[PASS] 12_m3_sigma_convention_adjudication.md :: z(k=1) 慣例B = +2.08σ  |  exp=2.082819015 best=2.0828 rel=9.129e-06 tol=1e-02
+[PASS] 12_m3_sigma_convention_adjudication.md :: IDCM-H₀ 口徑 = +2.29σ  |  exp=2.28824721 best=2.2882 rel=2.063e-05 tol=1e-02
+[PASS] 12_m3_sigma_convention_adjudication.md :: z(k=2) 慣例B = −144.97σ  |  exp=-144.9676953 best=144.97 rel=1.590e-05 tol=1e-03
+[PASS] 12_m3_sigma_convention_adjudication.md :: z(k=3) 慣例B = −292.02σ  |  exp=-292.0182096 best=292.02 rel=6.131e-06 tol=1e-03
+[PASS] 12_m3_sigma_convention_adjudication.md :: z(k=2) 慣例A = −55.93σ  |  exp=-55.93364046 best=55.93 rel=6.509e-05 tol=1e-04
 [PASS] 08_mf1prime_dissolution.md :: 8 集  |  exp=8 best=8.0 rel=0.000e+00 tol=5e-03
 [PASS] 08_mf1prime_dissolution.md :: 生還 1 集  |  exp=1 best=1.0 rel=0.000e+00 tol=5e-03
 [PASS] 08_mf1prime_dissolution.md :: 1/8 = 12.5%  |  exp=12.5 best=12.5 rel=0.000e+00 tol=5e-03
@@ -61,6 +71,8 @@
 [PASS] 06_variational_axiom_attack.md 命中 11/11  |  100.0%
 [PASS] 07_mf2_closed_mf1prime_narrowed.md 命中 9/9  |  100.0%
 [PASS] 08_mf1prime_dissolution.md 命中 5/5  |  100.0%
+[PASS] 12_m3_sigma_convention_adjudication.md 命中 7/7  |  100.0%
+[PASS] 14_m3_round22_absorption.md 命中 3/3  |  100.0%
 
 ==============================================================================
 §3 負控制（期望值 +1 必須 FAIL）

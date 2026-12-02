@@ -93,6 +93,18 @@ CLAIMS = [
     {"doc": "docs/07_mf2_closed_mf1prime_narrowed.md", "key": "k_with_h_idcm", "label": "k(H₀=0.674071) = 1.0156", "tol": 1e-4},
     {"doc": "docs/07_mf2_closed_mf1prime_narrowed.md", "key": "le_56", "label": "1/56 → 1.79%（級聯）", "anchor": "1.79", "scale": 100},
     # ── docs/08 MF1′ 撤回
+    # ── docs/14 入向吸收（M16-2 升格）
+    {"doc": "docs/14_m3_round22_absorption.md", "key": "n_lt60_three_primes", "label": "{30,42} 共 2 個", "tol": 0},
+    {"doc": "docs/14_m3_round22_absorption.md", "key": "sigma_k_convB", "label": "σ_k = 0.0068004（本 O 口徑）", "tol": 1e-5},
+    {"doc": "docs/14_m3_round22_absorption.md", "key": "z_k1_convB", "label": "z = +2.08σ", "tol": 1e-2},
+    # ── docs/12 M3 σ 慣例裁決
+    {"doc": "docs/12_m3_sigma_convention_adjudication.md", "key": "sigma_k_convA", "label": "σ_k 慣例A = 0.0176251", "tol": 1e-5},
+    {"doc": "docs/12_m3_sigma_convention_adjudication.md", "key": "sigma_k_convB", "label": "σ_k 慣例B = 0.0068004", "tol": 1e-5},
+    {"doc": "docs/12_m3_sigma_convention_adjudication.md", "key": "z_k1_convB", "label": "z(k=1) 慣例B = +2.08σ", "tol": 1e-2},
+    {"doc": "docs/12_m3_sigma_convention_adjudication.md", "key": "z_k1_idcm_h", "label": "IDCM-H₀ 口徑 = +2.29σ", "tol": 1e-2},
+    {"doc": "docs/12_m3_sigma_convention_adjudication.md", "key": "z_k2_convB", "label": "z(k=2) 慣例B = −144.97σ", "tol": 1e-3},
+    {"doc": "docs/12_m3_sigma_convention_adjudication.md", "key": "z_k3_convB", "label": "z(k=3) 慣例B = −292.02σ", "tol": 1e-3},
+    {"doc": "docs/12_m3_sigma_convention_adjudication.md", "key": "z_k2", "label": "z(k=2) 慣例A = −55.93σ", "tol": 1e-4},
     {"doc": "docs/08_mf1prime_dissolution.md", "key": "n_sets_sum12", "label": "8 集", "anchor": "8 個"},
     {"doc": "docs/08_mf1prime_dissolution.md", "key": "n_surv_L2", "label": "生還 1 集", "anchor": "唯一"},
     {"doc": "docs/08_mf1prime_dissolution.md", "key": "le_8", "label": "1/8 = 12.5%", "anchor": "12.5", "scale": 100},

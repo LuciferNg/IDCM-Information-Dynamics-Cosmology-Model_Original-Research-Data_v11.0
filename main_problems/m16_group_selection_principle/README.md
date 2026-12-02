@@ -2,7 +2,7 @@
 
 **狀態**: 🟢 已閉合（2026-11-03；追加輪 1–4 ＋ 全鏈審計後仍 closed）｜ **version** v11.0
 **性質** 公理層缺口 → 已歸約至上游 ｜ **本 O 自身殘項**: 0（剩餘 3 項全部屬 `O171`）
-**四數**: L1 11/11 ｜ L2 18/18 ｜ L3 56/56 ｜ audit 31/31（FAIL 0）
+**四數**: L1 16/16 ｜ L2 18/18 ｜ L3 68/68 ｜ audit 33/33（FAIL 0）（2026-11-30 階段性 closeout 態；25 支腳本）
 
 ---
 
@@ -30,7 +30,8 @@ C(G) ⟺ G ≅ A₅          （覆蓋所有階；零自由度、零新增假設
 ```
 ① Σ_{表面三扇區} d = 12 = γ_max(γ_max−1)   唯一數字級輸入（來源 = O171 家族識別，MR3）
 ② 非平凡（trivial channel 不作區分）        M15 docs/17 §4 🟢
-③ 層閉合 ∏ = |G|                            Ω_b 測定 k = |G:G'| = 1.0142 ± 0.0176（+0.80σ）⟹ 🟢
+③ 層閉合 ∏ = |G|                            k = |G:G'| = 1.0142；k≥2 兩 σ 慣例皆 >50σ 排除 ⟹ 🟡
+                                            （「+0.80σ 無張力」已撤回：殘餘 = R2 H₀ 張力，見 docs/12）
 ④ Burnside（|G| = Σχ(1)²）                  定理
 ⟹ DNT = {3,4,5} ∧ |G| = 60 ⟹ G ≅ A₅
 ```
@@ -44,8 +45,14 @@ C(G) ⟺ G ≅ A₅          （覆蓋所有階；零自由度、零新增假設
 | 判詞 ＋ R5 ＋ 發還 M3 | `docs/04` |
 | 最低成本原理 = 同一選擇定理之另一形式（|G| = k·∏DNT，k = \|G:G'\|） | `docs/05` |
 | 變分公理 MF1 被反證並撤回；唯一真極值 = Nyquist γ_max | `docs/06` |
-| MF2 閉合：perfect 係 Ω_b 測定值（k=2 排除 55.9σ） | `docs/07` |
+| MF2：perfect 判別成立（k=2 排除 −55.9σ／−145.0σ）；「無張力」撤回、殘餘 = R2 | `docs/07`（附註）＋`docs/12` |
 | MF1′ 撤回：γ-AP／三帶連續係**結果**非前提（Σ=12 → 8 集 → L2 殺 7） | `docs/08` |
+| 開放問題權威清單（OA 空集／OB1–7／OC1–10） | `docs/09` |
+| 全鏈審計記錄（四閘定義、三真缺陷、漂移檢查） | `docs/10` |
+| M18 三向張力裁決（置換 vs 線性載體；E3 判死） | `docs/11` |
+| M3 反駁裁決（σ 慣例；「定義式」指控反駁；錯誤歸因自我更正） | `docs/12` |
+| 腳本清冊（每支 ↔ 產物 ↔ 文檔節；缺口聲明） | `docs/13` |
+| 四條入向回執吸收 ＋ M16-2 升格為非枚舉定理（M3 五步，本方 21/21 機核） | `docs/14` |
 
 ## 目錄
 
@@ -63,6 +70,12 @@ m16_group_selection_principle/
 ├── docs/06_variational_axiom_attack.md
 ├── docs/07_mf2_closed_mf1prime_narrowed.md
 ├── docs/08_mf1prime_dissolution.md
+├── docs/09_open_problems_inventory.md
+├── docs/10_audit_round.md
+├── docs/11_m18_faithfulness_adjudication.md
+├── docs/12_m3_sigma_convention_adjudication.md
+├── docs/13_scripts_manifest.md
+├── docs/14_m3_round22_absorption.md
 ├── scripts/00_gap_named_degrees.g   具名群維數（GAP 權威）
 ├── scripts/01_arithmetic_reduction.py
 ├── scripts/02_gap_full_scan.g ｜ 02b_chunk_driver.py ｜ 02c_order_counts.g
@@ -71,6 +84,8 @@ m16_group_selection_principle/
 ├── scripts/05_candidate_principles.py
 ├── scripts/06_minimum_cost_principle.py ｜ 07_variational_axiom_attack.py
 ├── scripts/08_mf1prime_mf2_attack.py ｜ 09_mf1prime_dissolution.py
+├── scripts/12_m18_faithfulness_adjudication.py ｜ 12_gap_m18_facts.g
+├── scripts/13_m3_sigma_convention.py ｜ 14_m3_non_enumerative_uniqueness.py ｜ 14_gap_m3_uniqueness.g
 ├── scripts/l2_independent_verify.py ｜ l3_doc_crosscheck.py ｜ 10_audit_verify.py
 ├── scripts/11_l1_reproducibility.py ｜ run_chain.sh
 ├── scripts/gap_setup.sh ｜ gap_run.sh ｜ run_02_parallel.sh

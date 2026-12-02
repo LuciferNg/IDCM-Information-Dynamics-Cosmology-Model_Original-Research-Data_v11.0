@@ -56,9 +56,11 @@ def sh(cmd):
 CORE_PY = ["01_arithmetic_reduction.py", "03_variants_and_lookelsewhere.py",
            "05_candidate_principles.py", "06_minimum_cost_principle.py",
            "07_variational_axiom_attack.py", "08_mf1prime_mf2_attack.py",
-           "09_mf1prime_dissolution.py", "12_m18_faithfulness_adjudication.py"]
+           "09_mf1prime_dissolution.py", "12_m18_faithfulness_adjudication.py",
+           "13_m3_sigma_convention.py", "14_m3_non_enumerative_uniqueness.py"]
 CORE_G = ["00_gap_named_degrees.g", "02_gap_full_scan.g", "02c_order_counts.g",
-          "04_gap_alternative_principles.g", "12_gap_m18_facts.g"]
+          "04_gap_alternative_principles.g", "12_gap_m18_facts.g",
+          "14_gap_m3_uniqueness.g"]
 INFRA = ["02b_chunk_driver.py", "run_02_parallel.sh", "gap_run.sh", "gap_setup.sh",
          "run_chain.sh", "l2_independent_verify.py", "l3_doc_crosscheck.py",
          "10_audit_verify.py", "11_l1_reproducibility.py"]
@@ -154,6 +156,8 @@ def main():
                 "run_08.log": "08_mf1prime_mf2_attack.py",
                 "run_09.log": "09_mf1prime_dissolution.py",
                 "run_12.log": "12_m18_faithfulness_adjudication.py",
+                "run_13.log": "13_m3_sigma_convention.py",
+                "run_14.log": "14_m3_non_enumerative_uniqueness.py",
                 "l2_independent_verify.json": "l2_independent_verify.py",
                 "l3_doc_crosscheck.json": "l3_doc_crosscheck.py"}
     orphan = [k for k in PRODUCER if not (DATA / k).exists()]
@@ -264,25 +268,30 @@ def main():
             stale.append(f"{prod} < {scr}")
     chk("A10 全部產物新於 producer", not stale, f"{stale}")
 
-    # ───────── A12 commit 完整性 ─────────
-    sec("A12 commit 完整性")
-    AUDIT_OUT = ("data/run_audit.log data/audit_verify.json data/run_l1.json data/run_l1.log "
-                 "data/run_l1_boot.log data/run_l2.log data/run_l3.log data/l2_independent_verify.json "
-                 "data/l3_doc_crosscheck.json data/run_l2_boot.log data/run_l3_boot.log "
-                 "data/run_audit_boot.log data/run_gap_setup.log data/run_l2_raw.log")
-    excl = " ".join(f'| grep -v "{p}"' for p in AUDIT_OUT.split())
-    dirty = sh(f'git status --porcelain . | grep -v "data/backup/" | grep -v "data/gap/" '
-               f'| grep -v "^?? data/chunk_" {excl} | wc -l')
-    chk("A12a 工作樹乾淨（排除審計輸出）", dirty.strip() in ("0", ""), f"dirty={dirty}")
-    tracked_missing = []
-    for p in ["01_problem_record.md", "SESSION_START.md", "README.md", "final_result.md"] + \
-             [f"docs/{p.name}" for p in sorted(DOCS.glob("*.md"))] + \
-             [f"scripts/{p.name}" for p in sorted(HERE.iterdir()) if p.suffix in (".py", ".g", ".sh")]:
-        if not (ROOT / p).exists():
-            tracked_missing.append(f"NODISC {p}")
-        elif not sh(f'git ls-files --error-unmatch "{p}" 2>/dev/null'):
-            tracked_missing.append(f"UNTRACKED {p}")
-    chk("A12b 全部文檔／腳本已入 git", not tracked_missing, f"{tracked_missing[:6]}")
+    # ───────── A12（no-git 版；用戶 2026-11-30 明禁任何 git 命令） ─────────
+    sec("A12 完整性（no-git 版）")
+    declared_files = ["01_problem_record.md", "SESSION_START.md", "README.md", "final_result.md"] \
+        + [f"docs/{p.name}" for p in sorted(DOCS.glob("*.md"))] \
+        + [f"scripts/{p.name}" for p in sorted(HERE.iterdir()) if p.suffix in (".py", ".g", ".sh")]
+    nodisc = [f for f in declared_files if not (ROOT / f).exists()]
+    chk("A12a 全部宣告檔在磁碟（取代 git ls-files）", not nodisc, f"缺 {nodisc[:5]}")
+    nul = []
+    for lp in sorted(DATA.glob("*.log")):
+        if b"\x00" in lp.read_bytes():
+            nul.append(lp.name)
+    chk("A12b data/*.log 無 NUL 位元組", not nul, f"{nul}")
+    stale_self = [f.name for f in DOCS.glob("*.md")
+                  if "docs/" in f.read_text(encoding="utf-8") and
+                  not any(f.name in x.read_text(encoding="utf-8")
+                          for x in [ROOT / "README.md", ROOT / "01_problem_record.md"])]
+    chk("A12c 每份 docs 至少被 README／01 提及一次", not stale_self, f"{stale_self}")
+    git_hits = []
+    for f in HERE.iterdir():
+        if f.suffix in (".py", ".g", ".sh") and f.name != "10_audit_verify.py":
+            for i, ln in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
+                if re.search(r"\bgit\s+(status|add|commit|push|ls-files|log|diff|check-ignore)", ln):
+                    git_hits.append(f"{f.name}:{i}")
+    chk("A12d 全鏈零 git 依賴（用戶 2026-11-30 禁 git）", not git_hits, f"{git_hits}")
 
     # ───────── G1 GAP 部署 ─────────
     sec("G1 GAP 部署")

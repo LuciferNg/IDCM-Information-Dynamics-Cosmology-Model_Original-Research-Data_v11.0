@@ -133,7 +133,7 @@ README.md              定位
 
 ```
 2026-11-07  §8「產物」所述之 docs/scripts 已落地（docs/01–08、scripts/00–11 ＋ 三個審計腳本）
-            四數：L1 11/11 ｜ L2 18/18 ｜ L3 56/56（9 檔 100%）｜ audit 31/31（FAIL 0）
+            四數：L1 13/13 ｜ L2 18/18 ｜ L3 64/64 ｜ audit 33/33（FAIL 0）（2026-11-30 重跑；L1 13 支含 scripts/12、13）
             狀態維持 🟢 closed（追加輪不改變 closed；本 O 自身殘項 = 0）
             路徑衛生缺陷（GAP 指向會被 prune 嘅 scratch）已修並納入 audit ③
 ```
@@ -149,3 +149,33 @@ README.md              定位
 ```
 
 狀態維持 🟢 closed；M16 定理與四數不變。
+
+### 附註（append-only，2026-11-30）：M3 反駁之裁決
+
+```
+| 序 | 事件 | 位置 |
+|:-:|:--|:--|
+| 17 | M3（11-22）對 MF2 兩點反駁：σ_k 慣例差 2.93×；k 之反演屬定義式 | m3 docs/19 §1 |
+| 18 | 裁決：接受「+0.80σ 無張力」過強（殘餘 = R2 H₀ 張力，兩口徑差 0.042σ）；反駁「定義式」指控（1/20 = 3/60 零參數） | scripts/13、docs/12 |
+| 19 | MF2 由 🟢 降 🟡；自我更正錯誤歸因（M3 κ=B⁻² 出自容量界，與 perfect 無關） | docs/07 附註、docs/09 OC6 |
+```
+
+狀態維持 🟢 closed（本 O 定理不變；MF2 屬追加輪殘項之收窄）。
+
+產物補列（2026-11-30）：`docs/09_open_problems_inventory.md`、`docs/10_audit_round.md`、
+`docs/11_m18_faithfulness_adjudication.md`、`docs/12_m3_sigma_convention_adjudication.md`；
+`scripts/12_m18_faithfulness_adjudication.py`、`scripts/12_gap_m18_facts.g`、`scripts/13_m3_sigma_convention.py`。
+
+### 附註（append-only，2026-11-30 closeout）：四條入向 ＋ `M16-2` 升格
+
+```
+| 序 | 事件 | 位置 |
+|:-:|:--|:--|
+| 20 | M18 回執（11-30 13:43）：全部吸收 MB6；三向張力解消 | 本檔 §9 附註／docs/14 §1 |
+| 21 | M17 回執（11-30 15:32）：CQ5 改判結構 no-go（屬其域） | docs/09 §7 |
+| 22 | M3 回執（12-01 12:25）：σ 口徑對賬 ⟹ 爭議消解 | docs/14 §3 |
+| 23 | M3 追補（12-01 13:40）：階 60 唯一性**非枚舉五步證明** | docs/14 §2 |
+| 24 | 本 O 機核五步支點 21/21 PASS ⟹ M16-2 升格；92,570 枚舉降為冗餘 | scripts/14、docs/03 附註 |
+```
+
+階段性 closeout（verdict = partial；可推集 = 空集，待新結構再開）。
