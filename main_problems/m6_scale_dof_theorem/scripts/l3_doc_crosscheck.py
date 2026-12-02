@@ -98,6 +98,8 @@ CLAIMS = [
      "anchor": "531 440", "span": 25},
     {"doc": "docs/24_stage_closeout.md", "key": "H0_z", "label": "B2 預言 H0 0.0872 sigma",
      "anchor": "0.0872", "span": 25},
+    {"doc": "docs/25_handoff_round.md", "key": "x_over_M0", "label": "X/M0 = 0.09175326329",
+     "anchor": "0.09175326329", "span": 25},
 ]
 
 TOK = re.compile(r"(\d+(?:\.\d+)?)(?:[eE]([+\u2212-]?\d+))?")

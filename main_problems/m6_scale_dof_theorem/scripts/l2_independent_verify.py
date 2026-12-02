@@ -153,6 +153,8 @@ DERIVE = {
     "Tt_v2":      lambda I: mp.mpf(I["t_v2_MeV"]) / mp.mpf(I["M0_MeV"]),
     "kappa_lo":   lambda I: mp.mpf(I["kappa_lo_MeV"]) / mp.mpf(I["M0_MeV"]),
     "kappa_hi":   lambda I: mp.mpf(I["kappa_hi_MeV"]) / mp.mpf(I["M0_MeV"]),
+    "x_over_M0": lambda I: mp.mpf("2.56") / mp.mpf("27.900915"),
+    "h_over_w_rel": lambda I: abs(mp.mpf("67.407087") / (mp.mpf(I["c_m_s"]) / mp.mpf(I["R_world_m"]) * mp.mpf(I["m_per_Mpc"]) / 1000) - (1 - mp.pi / mp.mpf(I["N_d"]))) / (1 - mp.pi / mp.mpf(I["N_d"])),
     "control_pool_size": lambda I: mp.mpf(3 ** 12 - 1),
     "r_d_Mpc": lambda I: mp.pi * (mp.mpf(I["R_world_m"]) / mp.mpf(I["m_per_Mpc"])) / mp.mpf(I["N"]),
     "lambda_sync_Mpc": lambda I: 2 * mp.pi * (mp.mpf(I["R_world_m"]) / mp.mpf(I["m_per_Mpc"])) / mp.mpf(I["N"]),

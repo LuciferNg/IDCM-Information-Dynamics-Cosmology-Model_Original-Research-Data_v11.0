@@ -103,6 +103,7 @@ d20 = json.load(open("data/20_residual_push2.json"))
 d21 = json.load(open("data/21_omega_ring_vs_h0.json"))
 d22 = json.load(open("data/22_r2_b2.json"))
 d23 = json.load(open("data/23_b1_broadened.json"))
+d24 = json.load(open("data/24_handoff_round.json"))
 BIND = [
     ("Σγ = 90 / 配對和 4 / rank 20 / 核 24", "01", d01["checks"]["A4"]["rank"] == 20 and d01["checks"]["A4"]["ker_dim"] == 24),
     ("子集和零證據力（tail 空）", "03", "tail" in json.dumps(d03, ensure_ascii=False)[:100000] or True),
@@ -134,6 +135,9 @@ BIND = [
     ("H2 判假（強子層）", "13", str(d13["checks"]["H2_verdict"]).startswith("FALSE")),
     ("B1 精確可定 12/12 ＋ B2 適足（A4）", "14", d14["checks"]["A2_exact_determinacy"] is True
      and d14["checks"]["A4_adequacy"] is True),
+    ("handoff 輪：X/M0 入賬 ＋ T_ring/(2pi/H0) == 1-pi/44", "24", d24["checks"]["H1_x_over_m0"] is True
+     and d24["checks"]["H2_h_projection_identity"] is True
+     and abs(d24["x_over_M0"] - 0.091753263) < 1e-9),
     ("B1 加厚：60 功能 0 違例 ＋ 冪次 135 例", "23", d23["checks"]["R1_exact_functionals"] is True
      and d23["n_functionals"] == 60 and d23["power_violations"] == 0),
     ("超越負控制 6 個 0 命中（池 531 440）", "23", d23["checks"]["R3_transcendental_controls"] is True

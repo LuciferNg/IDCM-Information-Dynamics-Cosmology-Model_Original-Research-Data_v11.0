@@ -1,0 +1,14 @@
+{
+ "pass": 3,
+ "fail": 0,
+ "checks": {
+  "H1_x_over_m0": true,
+  "H2_h_projection_identity": true,
+  "H3_spectrum_scale_free": true
+ },
+ "x_over_M0": 0.0917532632890355,
+ "x_over_M0_unc": 0.0033690651363942723,
+ "h0_over_omega_ring": 0.9286001724359817,
+ "one_minus_pi_over_44": 0.9286001669638684,
+ "rel_diff": 5.892862764509819e-09
+}

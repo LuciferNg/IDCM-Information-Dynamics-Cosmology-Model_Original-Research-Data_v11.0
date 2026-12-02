@@ -159,6 +159,10 @@
     "pass": true,
     "detail": "L2 0.0872222 ↔ 文檔 0.0872（rel 2.5e-04）"
   },
+  "C.25_handoff_round.m.X/M0 = 0.09175326329": {
+    "pass": true,
+    "detail": "L2 0.0917533 ↔ 文檔 0.0917533（rel 1.1e-11）"
+  },
   "F.docs/14_scale_axis_theorem.md 全命中（2/2）": {
     "pass": true,
     "detail": ""
@@ -243,8 +247,12 @@
     "pass": true,
     "detail": ""
   },
+  "F.docs/25_handoff_round.md 全命中（1/1）": {
+    "pass": true,
+    "detail": ""
+  },
   "_summary": {
-    "checks": 61,
+    "checks": 63,
     "fail": 0,
     "by_doc": {
       "docs/14_scale_axis_theorem.md": [
@@ -330,9 +338,13 @@
       "docs/24_stage_closeout.md": [
         1,
         1
+      ],
+      "docs/25_handoff_round.md": [
+        1,
+        1
       ]
     }
   },
-  "pass": 61,
+  "pass": 63,
   "fail": 0
 }
