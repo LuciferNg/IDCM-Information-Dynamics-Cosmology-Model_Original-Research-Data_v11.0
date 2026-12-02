@@ -41,7 +41,7 @@ M17 問：**v11 現有結構常數之中，邊幾個能對這 11 項異常給出
 🔴 **否證 — state closed｜verdict falsified**（2026-11-30 收尾）
 
 ```
-scripts 26 支｜data json 26 個｜docs 12 份
+scripts 27 支｜data json 27 個｜docs 13 份
 判詞：v11「A₅ 不變場」CMB 預言層三通道全否證
       f（模型 ℓ≤5 恰零）4.904702414741901σ｜κ₃ χ²=183.511（7/9 判死）｜零位帶 6/10（ℓ=17 達 5.15σ）
 其後填補（docs/07）：不變 Gaussian ⟹ F_lad ≡ 1 亦被否證（觀測 0.3447340095014572，null 0.3249520561051091）；
@@ -66,6 +66,7 @@ scripts 26 支｜data json 26 個｜docs 12 份
 | `docs/10_na8_na9.md` | NA-8：L_ring = 2πR_world 由假設升為推導｜NA-9：奇 ladder 通道建成（結果為負） |
 | `docs/11_t3_debias.md` | T3 去偏：遮罩耦合校正 ⟹ 域壁上界 6.67% → 8.11%（6.67% 過緊） |
 | `docs/12_handoff_round_dec2026.md` | 2026-12-02 入向五封處理：M6（NA-8 降級／NA-10 撤）＋M22（基底至 ℓ=58 交付）＋M16 回執 |
+| `docs/13_kappa3_high_l_and_t3_wording.md` | NA-5 判（域壁無載體）⟹ T3 口徑改＋κ₃ 高 ℓ 遮罩版（無判別力、M22 數值不可重現） |
 
 ## scripts 索引
 
@@ -97,6 +98,7 @@ scripts 26 支｜data json 26 個｜docs 12 份
 | `24_t3_band_debiased.py` | T3 去偏：MASTER 校正至 ℓ=44 ⟹ 域壁上界 8.11% | `data/24_t3_band_debiased.json` |
 | `25_invariant_basis_58.py` | A₅ 不變基底擴至 ℓ=58（M22 HS5 請求） | `data/25_invariant_basis_58.json` |
 | `26_na10_projection_check.py` | NA-10 撤：7.138% 係 h 投影 1−π/44 | `data/26_na10_projection_check.json` |
+| `27_kappa3_high_l_masked.py` | κ₃ 高 ℓ 通道遮罩版：模型區間 14–18× GRF sd ⟹ 無判別力 | `data/27_kappa3_high_l_masked.json` |
 
 **收口條件**：CQ1 完成 ＋ CQ2–CQ4 輸入門審計 —— 已全部落定；本 M 以 **falsified** 閉合（見 `final_result.md`）。
 

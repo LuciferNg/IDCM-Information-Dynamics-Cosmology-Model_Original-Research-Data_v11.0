@@ -1,0 +1,10 @@
+[PASS] obs_finite :: obs κ₃（ℓ=30/42/58）= -4.417096e-03／+8.805115e-04／-2.822167e-05
+/home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m17_cmb_large_scale_anomalies/scripts/27_kappa3_high_l_masked.py:116: HealpyDeprecationWarning: "verbose" was deprecated in version 1.15.0 and will be removed in a future version. 
+  m = hp.alm2map(alm_full, nside=nside, lmax=lmax_src, verbose=False)
+[PASS] model_fullsky_recorded :: 模型 full-sky κ₃（ℓ=30/42/58）= [-3.771e-02,+3.925e-02]／[-2.554e-02,+2.749e-02]／[-1.988e-02,+2.009e-02]
+[PASS] mask_mixing_recorded :: 遮罩值／full-sky 均值比（ℓ=30/42/58）= 1.017／0.962／0.958
+[PASS] null_offset_stable_across_halves :: 半樣本均值差／se：ℓ=30 1.03｜ℓ=42 0.62｜ℓ=58 1.05（遮罩偏移穩定；均值/sd = -0.083／+0.050／-0.071）
+[PASS] model_interval_width_recorded :: 模型區間寬（遮罩）（ℓ=30/42/58）= 7.155e-02／5.077e-02／3.774e-02；對 null sd 之比 = 14.03／17.17／18.47
+[PASS] masked_joint_significance :: 遮罩版 P(GRF 落入 11 個 ℓ 之模型區間) = 1.000000e+00 ⟹ ≈ 0.00σ（M22 全天空版 9.45σ）
+[PASS] obs_inside_consistent_with_wide_interval :: obs 落入模型區間 11/11（區間寬 ≈ 12.1–23.5× null sd ⟹ 預期幾乎全 IN）；30:IN；36:IN；40:IN；42:IN；46:IN；48:IN；50:IN；52:IN；54:IN；56:IN；58:IN
+檢查項 = 7，PASS = 7，FAIL = 0

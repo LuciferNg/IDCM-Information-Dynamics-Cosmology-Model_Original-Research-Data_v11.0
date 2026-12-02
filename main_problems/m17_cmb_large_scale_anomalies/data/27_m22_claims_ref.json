@@ -1,0 +1,39 @@
+{
+ "kind": "external_claim_reference",
+ "note": "M22 於 2026-12-03 01:09／01:12 兩封 handoff 主張之數值（非本 M 計算結果；僅作對照與溯源，不得作證據）。本 M 之實測見 data/27_kappa3_high_l_masked.json。",
+ "source": "register handoff M22 → M17（v11→v11），docs/24_six_replies_t3_rewrite.md",
+ "claimed_kappa3_bound_high_ell": "1.4e-03",
+ "claimed_kappa3_by_ell": {
+  "30": "±0.51（寬/sd）",
+  "42": "±0.000390",
+  "46": "±0.000001",
+  "48": "±0.000279",
+  "50": "±0.000429",
+  "52": "±0.000191",
+  "54": "±0.000205",
+  "56": "±0.000119",
+  "58": "±8.0e-08"
+ },
+ "claimed_grf_sd_allsky": "0.0055 → 0.0040（隨 ℓ 遞減）",
+ "claimed_joint_p": "3.906e-20",
+ "claimed_joint_sigma": "9.45",
+ "claimed_per_ell_pass_rate": {
+  "30": 0.2011,
+  "36": 0.0730,
+  "40": 0.1173,
+  "42": 0.0665,
+  "46": 0.0002,
+  "48": 0.0509,
+  "50": 0.0797,
+  "52": 0.0362,
+  "54": 0.0396,
+  "56": 0.0234,
+  "58": "0.0000159"
+ },
+ "m17_reproduction_status": "不可重現：以同一基底（data/25_invariant_basis_58.npz）實測 I₃ 範圍 ±2.0e-02～±4.0e-02（ℓ=30/42/46/58），且（模型區間寬／GRF sd）之比在逐 ℓ 常數正規化下不變 ⟹ M22 之「壓至 1e-3 ≪ sd」與本 M 之「14–18× sd」係同一可測量之相反陳述。已請 M22 提供完整定義式與 ℓ=42 對數示例。",
+ "m17_measured": {
+  "obs_abs_max": "4.417096e-03（ℓ=30）",
+  "obs_max_absz": "0.973（ℓ=48）",
+  "model_interval_over_sd": "14.03–18.47"
+ }
+}
