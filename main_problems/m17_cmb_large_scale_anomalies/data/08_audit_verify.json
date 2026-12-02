@@ -25,7 +25,9 @@
       "21_shape_subspace.py",
       "22_odd_ladder_u.py",
       "23_lring_derivation.py",
-      "24_t3_band_debiased.py"
+      "24_t3_band_debiased.py",
+      "25_invariant_basis_58.py",
+      "26_na10_projection_check.py"
     ],
     "data_json": [
       "01_ingest.json",
@@ -51,7 +53,9 @@
       "21_shape_subspace.json",
       "22_odd_ladder_u.json",
       "23_lring_derivation.json",
-      "24_t3_band_debiased.json"
+      "24_t3_band_debiased.json",
+      "25_invariant_basis_58.json",
+      "26_na10_projection_check.json"
     ],
     "docs": [
       "01_handoff_intake_and_gates.md",
@@ -64,10 +68,11 @@
       "08_residual_push.md",
       "09_invariant_basis_and_na7.md",
       "10_na8_na9.md",
-      "11_t3_debias.md"
+      "11_t3_debias.md",
+      "12_handoff_round_dec2026.md"
     ]
   },
-  "ledger_script_checks": 189,
+  "ledger_script_checks": 199,
   "result_line": "結果：15/15 PASS ｜ 0 FAIL",
   "own_checks": {
     "script": "08_audit_verify",
@@ -79,22 +84,22 @@
     {
       "tag": "A1_script_coverage",
       "ok": true,
-      "detail": "24 支正典；未提及 = []"
+      "detail": "26 支正典；未提及 = []"
     },
     {
       "tag": "A2_doc_ref_scripts_exist",
       "ok": true,
-      "detail": "本地引用 15 支；缺檔 = []"
+      "detail": "本地引用 17 支；缺檔 = []"
     },
     {
       "tag": "A3_data_mentioned",
       "ok": true,
-      "detail": "24 個 json；未提及 = []"
+      "detail": "26 個 json；未提及 = []"
     },
     {
       "tag": "A4_log_json_agree",
       "ok": true,
-      "detail": "檢查 24 個 json；問題 = []"
+      "detail": "檢查 26 個 json；問題 = []"
     },
     {
       "tag": "A5_doc_shortrefs",
@@ -104,12 +109,12 @@
     {
       "tag": "A6_four_docs_watermark",
       "ok": true,
-      "detail": "ledger(scripts)=24 data=24 docs=11；缺水位 = []"
+      "detail": "ledger(scripts)=26 data=26 docs=12；缺水位 = []"
     },
     {
       "tag": "A7_docs_reachable",
       "ok": true,
-      "detail": "11 份；未被索引 = []"
+      "detail": "12 份；未被索引 = []"
     },
     {
       "tag": "A8_key_constants",

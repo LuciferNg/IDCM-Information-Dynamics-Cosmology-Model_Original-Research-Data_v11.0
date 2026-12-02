@@ -1,0 +1,48 @@
+{
+ "h0": 67.4071,
+ "t_ring_gyr": 84.63699992,
+ "tick_gyr": 0.96178409,
+ "two_pi_over_h0_gyr": 91.14247194568938,
+ "ratio": 0.9286230460200168,
+ "one_minus_pi_over_44": 0.9286001669638684,
+ "rel_diff_ratio_vs_proj": 2.4638221015186543e-05,
+ "omega_ring_km_s_mpc": {
+  "from_tick": 72.58822650256197,
+  "from_projection": 72.59001494732964,
+  "from_geometry": 72.58822650256197
+ },
+ "omega_ring_spread": 2.4638018669519103e-05,
+ "omega_ring_crosscheck_m6_km_s_mpc": 72.590027,
+ "h_cmb_reconstructed": 0.6740710000000001,
+ "verdict": "NA-10 撤：7.138% 非缺口，係 h 投影因子 1−π/44；ω_ring ≠ H₀（ω_ring = c/R_world）⟹ docs/10 之『缺口屬 tick 定義差異』改判為『屬 h 投影』（M6 更正版為準）",
+ "na8_downgrade": "接受 M6【A】：L_ring = 2πR_world 為定義級恆等（k_n、ω_ring、c = R_world·ω_ring 皆定義），ℓ_d = 88/2 = 44 係算術；結構前提仍是『環＝世界球之大圓』，非導出",
+ "numerology_note": "13/14 之差 5.2e-5 < π/44 之差 2.2e-5 之同一量級；本 M 只取有結構來源者",
+ "own_checks": {
+  "script": "26_na10_projection_check",
+  "n_pass": 4,
+  "n_total": 4,
+  "n_fail": 0
+ },
+ "checks": [
+  {
+   "tag": "ratio_equals_one_minus_pi_over_44",
+   "ok": true,
+   "detail": "T_ring/(2π/H₀) = 0.928623046020；1−π/44 = 0.928600166964；相對差 = 2.464e-05"
+  },
+  {
+   "tag": "omega_ring_three_routes_consistent",
+   "ok": true,
+   "detail": "ω_ring：tick 路 72.588227｜投影路 72.590015｜幾何路 72.588227（km/s/Mpc）；相對散佈 = 2.464e-05"
+  },
+  {
+   "tag": "h_cmb_reconstructs",
+   "ok": true,
+   "detail": "(ω_ring/100)(1−π/44) = 0.674071000000 vs H₀/100 = 0.674071000000（恆等，相對差 1.65e-16）"
+  },
+  {
+   "tag": "numerology_reference_only",
+   "ok": true,
+   "detail": "13/14 = 0.928571428571（差 5.16e-05）；1−π/44 差 2.29e-05 ⟹ 取結構式 π/44，13/14 **不採用**"
+  }
+ ]
+}

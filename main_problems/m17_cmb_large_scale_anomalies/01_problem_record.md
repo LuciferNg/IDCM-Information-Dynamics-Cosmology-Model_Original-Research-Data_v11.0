@@ -363,3 +363,13 @@ commit f9a222e（146 檔：24 scripts＋lib、24 data json＋npz、11 docs、四
 register：closed／falsified 不變；入向 9 全已回應；待承接 0
 重開條件六項見 SESSION_START 末節（NA-5／NA-6／RA-3／NA-10／NA-11／NA-7）
 ```
+
+### §10.21 入向 handoff 處理（append-only，2026-12-02）
+
+```
+入向 5 封：M6×2、M22×2、M16×1 ⟹ 全部處置並回執（詳 docs/12）
+scripts/25（6/6）：A₅ 不變基底擴至 ℓ=58，秩與字符法全對，Gram 真核 1e-16 級
+scripts/26（4/4）：NA-10 撤 —— ratio 0.928623046020 vs 1−π/44 0.928600166964（相對差 2.464e-05）
+NA-8 降級：定義級恆等（M6【A】）；T3 位置條件於「環＝大圓」
+水位：scripts 26 支｜data json 26 個｜docs 12 份
+```

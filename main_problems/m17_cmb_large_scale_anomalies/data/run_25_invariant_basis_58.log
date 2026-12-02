@@ -1,0 +1,7 @@
+[PASS] character_table_covers_58 :: 字符法維數覆蓋至 ℓ = 60
+[PASS] rank_matches_character_dim_0_58 :: ℓ=0..58 秩 vs 字符法：不符 = 無
+[PASS] target_ells_dim_two :: ℓ=50/52/54/56/58 之維數 = {50: 2, 52: 2, 54: 2, 56: 2, 58: 2}（M22 標皆 m_ℓ = 2）
+[PASS] gram_identity_52_58 :: max|G−I|：ℓ=52 → 2.011e-16；ℓ=58 → 2.220e-16
+[PASS] consistent_with_script20_overlap :: 重疊 ℓ（49 個）秩差 = 無
+[PASS] multiplicity_gt1_listed :: 維數 > 1 之 ℓ（≤58）= [30, 36, 40, 42, 45, 46, 48, 50, 51, 52, 54, 55, 56, 57, 58]
+檢查項 = 6，PASS = 6，FAIL = 0

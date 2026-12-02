@@ -1,0 +1,5 @@
+[PASS] ratio_equals_one_minus_pi_over_44 :: T_ring/(2π/H₀) = 0.928623046020；1−π/44 = 0.928600166964；相對差 = 2.464e-05
+[PASS] omega_ring_three_routes_consistent :: ω_ring：tick 路 72.588227｜投影路 72.590015｜幾何路 72.588227（km/s/Mpc）；相對散佈 = 2.464e-05
+[PASS] h_cmb_reconstructs :: (ω_ring/100)(1−π/44) = 0.674071000000 vs H₀/100 = 0.674071000000（恆等，相對差 1.65e-16）
+[PASS] numerology_reference_only :: 13/14 = 0.928571428571（差 5.16e-05）；1−π/44 差 2.29e-05 ⟹ 取結構式 π/44，13/14 **不採用**
+檢查項 = 4，PASS = 4，FAIL = 0
