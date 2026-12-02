@@ -1,0 +1,54 @@
+{
+ "sector_weights": {
+  "periodic": "90.0",
+  "twisted": "88.0"
+ },
+ "K1_condensate": {
+  "base_twist_forbidden": true,
+  "reason": "<W> = -<W> => <W>=0; M0 != 0"
+ },
+ "K2_potential_carrier": {
+  "amplitude_only": true,
+  "phase_V": 0
+ },
+ "K3_budget": {
+  "W2_periodic": "61.5",
+  "W2_twisted": "60.1333333333",
+  "dev_twisted_pct": "-2.22222",
+  "lambda_twisted": "0.0166297117517",
+  "g4_twisted": "0.39911308204",
+  "E_J": "123 (registered)"
+ },
+ "enumeration": [
+  {
+   "assignment": "A: amp=P, phase=P",
+   "survives": false
+  },
+  {
+   "assignment": "B: amp=P, phase=T",
+   "survives": true
+  },
+  {
+   "assignment": "C: amp=T, phase=P",
+   "survives": false
+  },
+  {
+   "assignment": "D: amp=T, phase=T",
+   "survives": false
+  }
+ ],
+ "survivors": [
+  "B: amp=P, phase=T"
+ ],
+ "gaps": {
+  "gamma_min_phase": "0.001274348686",
+  "gamma_1_amplitude": "0.005095770779"
+ },
+ "verdict": {
+  "P5": "✅ unique role assignment (amp=P/90, phase=T/88)",
+  "residual": "pi-slip existence/rate = O7 (P11)"
+ },
+ "pass": 15,
+ "fail": 0,
+ "checks": 15
+}

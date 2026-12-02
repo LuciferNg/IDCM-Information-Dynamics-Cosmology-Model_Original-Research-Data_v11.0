@@ -31,6 +31,8 @@ run data/run_05_final_audit.log         scripts/05_final_audit.py
 run data/run_07_sector_twist.log        scripts/07_sector_twist.py
 run data/run_08_p8_population.log       scripts/08_p8_population.py
 run data/run_09_wall_tension.log        scripts/09_wall_tension.py
+run data/run_10_p5_uniqueness.log       scripts/10_p5_uniqueness.py
+run data/run_11_string_tension.log      scripts/11_string_tension.py
 run data/run_l2.log                     scripts/l2_independent_verify.py
 run data/run_l3.log                     scripts/l3_doc_crosscheck.py
 run data/run_06_audit.log               scripts/06_audit_verify.py

@@ -14,7 +14,9 @@
    "05_final_audit.py",
    "07_sector_twist.py",
    "08_p8_population.py",
-   "09_wall_tension.py"
+   "09_wall_tension.py",
+   "10_p5_uniqueness.py",
+   "11_string_tension.py"
   ],
   "L2": "l2_independent_verify.py",
   "L3": "l3_doc_crosscheck.py"
@@ -56,17 +58,25 @@
    18,
    0
   ],
+  "10_p5_uniqueness.json": [
+   15,
+   0
+  ],
+  "11_string_tension.json": [
+   14,
+   0
+  ],
   "l2_independent_verify.json": [
    17,
    0
   ],
   "l3_doc_crosscheck.json": [
-   105,
+   122,
    0
   ]
  },
- "pass": 51,
+ "pass": 55,
  "fail": 0,
- "checks": 51,
- "verdict": "audit 51/51"
+ "checks": 55,
+ "verdict": "audit 55/55"
 }

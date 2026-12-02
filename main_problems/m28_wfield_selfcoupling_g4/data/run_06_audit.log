@@ -3,7 +3,7 @@ M28 scripts/06 — 審計哈尼斯（六項核對 + 帳本 + 版本閘）
 ====================================================================================
 
 §① 腳本集對稱（磁碟 ↔ 宣告）
-  ✅ ①a 磁碟 L1 集 == 宣告 L1 集                                          disk=9｜decl=9
+  ✅ ①a 磁碟 L1 集 == 宣告 L1 集                                          disk=11｜decl=11
   ✅ ①b L2／L3 各一支且在碟                                                True / True
   ✅ ①c 無未宣告腳本（差集空）                                                 []
   ✅ ①d SKIP 清單顯式（自身/l2/l3）                                         ['06_audit_verify.py', 'l2_independent_verify.py', 'l3_doc_crosscheck.py']
@@ -21,10 +21,12 @@ M28 scripts/06 — 審計哈尼斯（六項核對 + 帳本 + 版本閘）
   ✅ ② 扭結譜 = 4sin²(π(j+½)/88) ← 07_sector_twist.py                  簽名 'D_a.T @ D_a'
   ✅ ② h 丰度四源判死 ← 08_p8_population.py                               簽名 '四源全判死'
   ✅ ② 域壁張力 σ（kink 積分） ← 09_wall_tension.py                         簽名 'sigma_energy'
+  ✅ ② P5 角色唯一性（四枚舉） ← 10_p5_uniqueness.py                          簽名 '四種指派中恰一組存活'
+  ✅ ② 弦張力 μ 與 Gμ ← 11_string_tension.py                            簽名 '2 * mp.pi * M0 ** 2'
   ✅ ② 獨立重算（第一原理） ← 05_final_audit.py                               簽名 'A10'
 
 §③ 路徑衛生（scripts 內禁 /tmp、/var/tmp、快取、/mnt 讀寫）
-  ✅ ③ 路徑衛生違規 = 0（掃 9 支，排除 SKIP）                                    []
+  ✅ ③ 路徑衛生違規 = 0（掃 11 支，排除 SKIP）                                   []
 
 §④ 產物綁定（data/*.json ↔ producer；宣告輸檔存在）
   ✅ ④ 00_repro_gate.json ← 00_repro_gate.py                        存在=True｜腳本宣告=True
@@ -36,6 +38,8 @@ M28 scripts/06 — 審計哈尼斯（六項核對 + 帳本 + 版本閘）
   ✅ ④ 07_sector_twist.json ← 07_sector_twist.py                    存在=True｜腳本宣告=True
   ✅ ④ 08_p8_population.json ← 08_p8_population.py                  存在=True｜腳本宣告=True
   ✅ ④ 09_wall_tension.json ← 09_wall_tension.py                    存在=True｜腳本宣告=True
+  ✅ ④ 10_p5_uniqueness.json ← 10_p5_uniqueness.py                  存在=True｜腳本宣告=True
+  ✅ ④ 11_string_tension.json ← 11_string_tension.py                存在=True｜腳本宣告=True
   ✅ ④ l2_independent_verify.json ← l2_independent_verify.py        存在=True｜腳本宣告=True
   ✅ ④ l3_doc_crosscheck.json ← l3_doc_crosscheck.py                存在=True｜腳本宣告=True
   ✅ ④ 無孤兒 data/*.json                                              []
@@ -49,8 +53,8 @@ M28 scripts/06 — 審計哈尼斯（六項核對 + 帳本 + 版本閘）
   ✅ ⑤ y_f 表（m_f/M₀） ← 04_b2_branch.py                              簽名 'fermions'
 
 §⑥ driver（run_chain.sh 所跑集 == 宣告集）
-  ✅ ⑥a driver 存在且可解析                                               run 行 = 12
-  ✅ ⑥b driver 集 == 宣告 L1+L2+L3+audit                               ['00_repro_gate.py', '01_mdelta_provenance.py', '02_amplitude_sigma.py', '03_channels.py', '04_b2_branch.py', '05_final_audit.py', '06_audit_verify.py', '07_sector_twist.py', '08_p8_population.py', '09_wall_tension.py', 'l2_independent_verify.py', 'l3_doc_crosscheck.py']
+  ✅ ⑥a driver 存在且可解析                                               run 行 = 14
+  ✅ ⑥b driver 集 == 宣告 L1+L2+L3+audit                               ['00_repro_gate.py', '01_mdelta_provenance.py', '02_amplitude_sigma.py', '03_channels.py', '04_b2_branch.py', '05_final_audit.py', '06_audit_verify.py', '07_sector_twist.py', '08_p8_population.py', '09_wall_tension.py', '10_p5_uniqueness.py', '11_string_tension.py', 'l2_independent_verify.py', 'l3_doc_crosscheck.py']
   ✅ ⑥c driver 鎖單線程（OMP/OPENBLAS/MKL = 1）                           已鎖
   ✅ ⑥d driver 預設 dry-run（--go 才執行）                                 已實作
 
@@ -69,7 +73,7 @@ M28 scripts/06 — 審計哈尼斯（六項核對 + 帳本 + 版本閘）
   ✅ ⑨b v10.0 近 3 日無本 M 寫入痕（只讀）                                     命中 = 0
 
 §⑩ 引用 → 存在（README／docs 內 docs/*.md 與 scripts/*.py 引用）
-  ✅ ⑩ 引用斷鏈 = 0（19 條）                                               []
+  ✅ ⑩ 引用斷鏈 = 0（23 條）                                               []
 
 §⑪ chk(..., True) 硬編碼掃描（L1 全支）
   ✅ ⑪ chk(..., True) = 0                                           []
@@ -84,9 +88,11 @@ M28 scripts/06 — 審計哈尼斯（六項核對 + 帳本 + 版本閘）
   07_sector_twist.json             pass=19 fail=0
   08_p8_population.json            pass=15 fail=0
   09_wall_tension.json             pass=18 fail=0
+  10_p5_uniqueness.json            pass=15 fail=0
+  11_string_tension.json           pass=14 fail=0
   l2_independent_verify.json       pass=17 fail=0
-  l3_doc_crosscheck.json           pass=105 fail=0
+  l3_doc_crosscheck.json           pass=122 fail=0
   ✅ ⑫ 全部 product fail = 0                                          {}
 
 ====================================================================================
-RESULT: 51/51 PASS
+RESULT: 55/55 PASS

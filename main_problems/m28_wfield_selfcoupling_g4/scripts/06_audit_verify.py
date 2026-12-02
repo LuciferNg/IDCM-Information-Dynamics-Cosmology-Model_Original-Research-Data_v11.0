@@ -28,7 +28,8 @@ SKIP = {"06_audit_verify.py", "l2_independent_verify.py", "l3_doc_crosscheck.py"
 DECLARED_L1 = [
     "00_repro_gate.py", "01_mdelta_provenance.py", "02_amplitude_sigma.py",
     "03_channels.py", "04_b2_branch.py", "05_final_audit.py",
-    "07_sector_twist.py", "08_p8_population.py", "09_wall_tension.py",
+    "07_sector_twist.py", "08_p8_population.py", "09_wall_tension.py", "10_p5_uniqueness.py",
+    "11_string_tension.py",
 ]
 DECLARED_L2 = "l2_independent_verify.py"
 DECLARED_L3 = "l3_doc_crosscheck.py"
@@ -62,7 +63,7 @@ say("=" * 84)
 # ---------------------------------------------------------------- ① 腳本集對稱
 say("\n§① 腳本集對稱（磁碟 ↔ 宣告）")
 disk_all = sorted(os.path.basename(p) for p in glob.glob(os.path.join(HERE, "*.py")))
-disk_l1 = [n for n in disk_all if re.match(r"^0\d_", n) and n != "06_audit_verify.py"]
+disk_l1 = [n for n in disk_all if re.match(r"^\d\d_", n) and n != "06_audit_verify.py"]
 chk("①a 磁碟 L1 集 == 宣告 L1 集", disk_l1 == sorted(DECLARED_L1),
     "disk=%d｜decl=%d" % (len(disk_l1), len(DECLARED_L1)))
 chk("①b L2／L3 各一支且在碟", DECLARED_L2 in disk_all and DECLARED_L3 in disk_all,
@@ -87,6 +88,8 @@ BIND = [
     ("扭結譜 = 4sin²(π(j+½)/88)", "07_sector_twist.py", "D_a.T @ D_a"),
     ("h 丰度四源判死", "08_p8_population.py", "四源全判死"),
     ("域壁張力 σ（kink 積分）", "09_wall_tension.py", "sigma_energy"),
+    ("P5 角色唯一性（四枚舉）", "10_p5_uniqueness.py", "四種指派中恰一組存活"),
+    ("弦張力 μ 與 Gμ", "11_string_tension.py", "2 * mp.pi * M0 ** 2"),
     ("獨立重算（第一原理）", "05_final_audit.py", "A10"),
 ]
 for label, script, sig in BIND:
@@ -119,6 +122,8 @@ PRODUCT = {
     "07_sector_twist.json": "07_sector_twist.py",
     "08_p8_population.json": "08_p8_population.py",
     "09_wall_tension.json": "09_wall_tension.py",
+    "10_p5_uniqueness.json": "10_p5_uniqueness.py",
+    "11_string_tension.json": "11_string_tension.py",
     "l2_independent_verify.json": "l2_independent_verify.py",
     "l3_doc_crosscheck.json": "l3_doc_crosscheck.py",
 }
@@ -227,6 +232,7 @@ tally = {}
 for prod in ["00_repro_gate.json", "01_mdelta_provenance.json", "02_amplitude_sigma.json",
              "03_channels.json", "04_b2_branch.json", "05_final_audit.json",
              "07_sector_twist.json", "08_p8_population.json", "09_wall_tension.json",
+             "10_p5_uniqueness.json", "11_string_tension.json",
              "l2_independent_verify.json", "l3_doc_crosscheck.json"]:
     p = os.path.join(DATA, prod)
     if not os.path.exists(p):

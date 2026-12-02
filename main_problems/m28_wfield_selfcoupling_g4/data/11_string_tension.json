@@ -1,0 +1,32 @@
+{
+ "coefficient": {
+  "value_MeV2": "4891.21508081",
+  "form": "2 pi M0^2 (zero new constants)"
+ },
+ "core": {
+  "xi_fm": "19.60923217",
+  "xi_cm": "1.9609232e-12",
+  "form": "hbarc/m_h"
+ },
+ "IR": {
+  "L_ring_fm": "8.007072435e+41",
+  "ln_ring": "93.51031353",
+  "ln_1Mpc": "85.64900432",
+  "log_spread_pct": "9.17852"
+ },
+ "magnitude": {
+  "mu_MeV2": "457379.0558",
+  "Gmu": "3.0684793e-39",
+  "Gmu_1Mpc": "2.8105156e-39",
+  "CMB_bound": "1e-7",
+  "orders_below_bound": "31.5131"
+ },
+ "verdict": {
+  "structure": "coefficient+core structural; log NOT structural",
+  "channel": "T3b 🔴 (Gmu ~ 3e-39, unobservable)",
+  "answer_to_M22": "declare string tension non-structural AND dead by magnitude"
+ },
+ "pass": 14,
+ "fail": 0,
+ "checks": 14
+}

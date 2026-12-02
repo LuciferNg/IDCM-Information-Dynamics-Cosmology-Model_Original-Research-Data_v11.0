@@ -66,6 +66,7 @@ INPUTS = {
     "Omega_L_den": 60,
     "sum_gamma": 90,           # 環鏈 Σγ（已封，O211/O124）
     "M0_MeV": "27.900915",     # O38 標度錨
+    "N_O38": "1.80188e40",     # M₀/(ħω_ring)（已註冊 O38）
     "T_cmb_MeV": "2.348e-10",  # 2.7255 K
     "g_star": "106.75",        # 早期宇宙相對論自由度
     "M_Pl_MeV": "1.220890e22",
@@ -201,6 +202,28 @@ DERIVE = {
     "sigma_cuberoot": lambda I: (8 * mp.mpf(I["M0_MeV"]) ** 3 / (3 * mp.sqrt(123))) ** (mp.mpf(1) / 3),
     "ratio_wall_A_over_C": lambda I: (mp.sqrt(mp.mpf(1) / 32) / mp.sqrt(_lam(I)))
                                      * ((mp.mpf(I["M0_MeV"]) * mp.sqrt(123) / 8) / mp.mpf(I["M0_MeV"])) ** 3,
+    # ---- 第四輪（P5 唯一性）
+    "W2_twisted": lambda I: mp.mpf(I["Omega_L_num"]) / I["Omega_L_den"] * (2 * I["N_d"]),
+    "dev_twisted_pct": lambda I: (mp.mpf(I["Omega_L_num"]) / I["Omega_L_den"] * (2 * I["N_d"]) / _W2(I) - 1) * 100,
+    "lam_twisted": lambda I: mp.mpf(I["mu2"]) / (2 * (mp.mpf(I["Omega_L_num"]) / I["Omega_L_den"] * (2 * I["N_d"]))),
+    "g4_twisted": lambda I: 24 * (mp.mpf(I["mu2"]) / (2 * (mp.mpf(I["Omega_L_num"]) / I["Omega_L_den"] * (2 * I["N_d"])))),
+    "E_J_twisted": lambda I: 2 * (mp.mpf(I["Omega_L_num"]) / I["Omega_L_den"] * (2 * I["N_d"])),
+    # ---- 第五輪（弦張力）
+    "hw_ring_MeV": lambda I: mp.mpf(I["M0_MeV"]) / mp.mpf(I["N_O38"]),
+    "xi_fm": lambda I: mp.mpf("197.3269804") / _mh(I),
+    "L_ring_fm": lambda I: 2 * mp.pi * mp.mpf("197.3269804") / (mp.mpf(I["M0_MeV"]) / mp.mpf(I["N_O38"])),
+    "ln_ring_over_xi": lambda I: mp.log((2 * mp.pi * mp.mpf("197.3269804") / (mp.mpf(I["M0_MeV"]) / mp.mpf(I["N_O38"])))
+                                       / (mp.mpf("197.3269804") / _mh(I))),
+    "mu_string_MeV2": lambda I: 2 * mp.pi * mp.mpf(I["M0_MeV"]) ** 2
+                                 * mp.log((2 * mp.pi * mp.mpf("197.3269804") / (mp.mpf(I["M0_MeV"]) / mp.mpf(I["N_O38"])))
+                                          / (mp.mpf("197.3269804") / _mh(I))),
+    "Gmu": lambda I: (2 * mp.pi * mp.mpf(I["M0_MeV"]) ** 2
+                      * mp.log((2 * mp.pi * mp.mpf("197.3269804") / (mp.mpf(I["M0_MeV"]) / mp.mpf(I["N_O38"])))
+                               / (mp.mpf("197.3269804") / _mh(I)))) / mp.mpf(I["M_Pl_MeV"]) ** 2,
+    "Gmu_orders_below_1e-7": lambda I: mp.log10(mp.mpf("1e-7")
+                                                 / ((2 * mp.pi * mp.mpf(I["M0_MeV"]) ** 2
+                                                     * mp.log((2 * mp.pi * mp.mpf("197.3269804") / (mp.mpf(I["M0_MeV"]) / mp.mpf(I["N_O38"])))
+                                                              / (mp.mpf("197.3269804") / _mh(I)))) / mp.mpf(I["M_Pl_MeV"]) ** 2)),
 }
 
 # ============================================================================

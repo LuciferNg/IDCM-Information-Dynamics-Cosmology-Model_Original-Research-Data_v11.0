@@ -146,6 +146,23 @@ CLAIMS = [
     {"doc": "docs/07_wall_tension_handoff.md", "key": "ratio_wall_A_over_C", "label": "3.6936035", "anchor": "3.6936035"},
     {"doc": "docs/07_wall_tension_handoff.md", "key": "mh_implied_by_v", "label": "78.9157 MeV", "anchor": "78.9157"},
     {"doc": "docs/07_wall_tension_handoff.md", "key": "mh_sqrt2", "label": "39.4579 MeV", "anchor": "39.4579"},
+    # ---------------- docs/08 P5 唯一性
+    {"doc": "docs/08_p5_uniqueness.md", "key": "W2_twisted", "label": "Ω_Λ·88 = 60.1333", "anchor": "60.1333333"},
+    {"doc": "docs/08_p5_uniqueness.md", "key": "dev_twisted_pct", "label": "−2.2222%", "anchor": "−2.2222%"},
+    {"doc": "docs/08_p5_uniqueness.md", "key": "lam_twisted", "label": "0.0166297118", "anchor": "0.0166297118"},
+    {"doc": "docs/08_p5_uniqueness.md", "key": "g4_twisted", "label": "0.399113082", "anchor": "0.399113082"},
+    {"doc": "docs/08_p5_uniqueness.md", "key": "E_J_twisted", "label": "120.2666667", "anchor": "120.2666667"},
+    {"doc": "docs/08_p5_uniqueness.md", "key": "gamma_min_half", "label": "1.2743487e−3", "anchor": "1.2743487e−3"},
+    {"doc": "docs/08_p5_uniqueness.md", "key": "gamma_ratio", "label": "3.9987257", "anchor": "3.9987257"},
+    {"doc": "docs/08_p5_uniqueness.md", "key": "gamma1_int", "label": "5.0957708e−3", "anchor": "5.0957708e−3"},
+    # ---------------- docs/09 弦張力
+    {"doc": "docs/09_string_tension.md", "key": "xi_fm", "label": "ξ = 19.609232 fm", "anchor": "19.609232"},
+    {"doc": "docs/09_string_tension.md", "key": "ln_ring_over_xi", "label": "93.510314", "anchor": "93.510314"},
+    {"doc": "docs/09_string_tension.md", "key": "Gmu", "label": "3.06848e−39", "anchor": "3.06848e−39"},
+    {"doc": "docs/09_string_tension.md", "key": "Gmu_orders_below_1e-7", "label": "31.51", "anchor": "31.51"},
+    {"doc": "docs/09_string_tension.md", "key": "hw_ring_MeV", "label": "1.54843e−39", "anchor": "1.54843e−39"},
+    {"doc": "docs/09_string_tension.md", "key": "mu_string_MeV2", "label": "457379.06", "anchor": "457379.06"},
+    {"doc": "docs/09_string_tension.md", "key": "L_ring_fm", "label": "8.0070724e41", "anchor": "8.0070724e41"},
 ]
 
 DOCS_COVERED = {
@@ -156,6 +173,8 @@ DOCS_COVERED = {
     "docs/05_audit_verify.md",
     "docs/06_residual_p5_p8.md",
     "docs/07_wall_tension_handoff.md",
+    "docs/08_p5_uniqueness.md",
+    "docs/09_string_tension.md",
     "final_result.md",
     "README.md",
     "SESSION_START.md",

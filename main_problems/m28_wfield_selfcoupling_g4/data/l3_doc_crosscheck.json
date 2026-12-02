@@ -1,7 +1,7 @@
 {
   "E1 L2 有 _derived 且非空": {
     "pass": true,
-    "detail": "keys = 58"
+    "detail": "keys = 70"
   },
   "E1b L2 有 _fractions（精確式）": {
     "pass": true,
@@ -363,7 +363,67 @@
     "pass": true,
     "detail": "L2 39.4579 ↔ 文檔 39.4579（rel 1.2e-06）"
   },
-  "N1 負控制：無零鑑別力 claim（89/89）": {
+  "C.08_p5_uniqueness.Ω_Λ·88 = 60.1333": {
+    "pass": true,
+    "detail": "L2 60.1333 ↔ 文檔 60.1333（rel 5.5e-10）"
+  },
+  "C.08_p5_uniqueness.−2.2222%": {
+    "pass": true,
+    "detail": "L2 -2.22222 ↔ 文檔 2.2222（rel 1.0e-05）"
+  },
+  "C.08_p5_uniqueness.0.0166297118": {
+    "pass": true,
+    "detail": "L2 0.0166297 ↔ 文檔 0.0166297（rel 2.9e-09）"
+  },
+  "C.08_p5_uniqueness.0.399113082": {
+    "pass": true,
+    "detail": "L2 0.399113 ↔ 文檔 0.399113（rel 1.0e-10）"
+  },
+  "C.08_p5_uniqueness.120.2666667": {
+    "pass": true,
+    "detail": "L2 120.267 ↔ 文檔 120.267（rel 2.8e-10）"
+  },
+  "C.08_p5_uniqueness.1.2743487e−3": {
+    "pass": true,
+    "detail": "L2 0.00127435 ↔ 文檔 0.00127435（rel 1.1e-08）"
+  },
+  "C.08_p5_uniqueness.3.9987257": {
+    "pass": true,
+    "detail": "L2 3.99873 ↔ 文檔 3.99873（rel 1.2e-08）"
+  },
+  "C.08_p5_uniqueness.5.0957708e−3": {
+    "pass": true,
+    "detail": "L2 0.00509577 ↔ 文檔 0.00509577（rel 4.0e-09）"
+  },
+  "C.09_string_tensio.ξ = 19.609232 fm": {
+    "pass": true,
+    "detail": "L2 19.6092 ↔ 文檔 19.6092（rel 8.6e-09）"
+  },
+  "C.09_string_tensio.93.510314": {
+    "pass": true,
+    "detail": "L2 93.5103 ↔ 文檔 93.5103（rel 5.0e-09）"
+  },
+  "C.09_string_tensio.3.06848e−39": {
+    "pass": true,
+    "detail": "L2 3.06848e-39 ↔ 文檔 3.06848e-39（rel 2.2e-07）"
+  },
+  "C.09_string_tensio.31.51": {
+    "pass": true,
+    "detail": "L2 31.5131 ↔ 文檔 31.51（rel 9.8e-05）"
+  },
+  "C.09_string_tensio.1.54843e−39": {
+    "pass": true,
+    "detail": "L2 1.54843e-39 ↔ 文檔 1.54843e-39（rel 2.3e-06）"
+  },
+  "C.09_string_tensio.457379.06": {
+    "pass": true,
+    "detail": "L2 457379 ↔ 文檔 457379（rel 9.3e-09）"
+  },
+  "C.09_string_tensio.8.0070724e41": {
+    "pass": true,
+    "detail": "L2 8.00707e+41 ↔ 文檔 8.00707e+41（rel 4.4e-09）"
+  },
+  "N1 負控制：無零鑑別力 claim（104/104）": {
     "pass": true,
     "detail": "[]"
   },
@@ -407,6 +467,14 @@
     "pass": true,
     "detail": ""
   },
+  "F.docs/08_p5_uniqueness.md 全命中（8/8）": {
+    "pass": true,
+    "detail": ""
+  },
+  "F.docs/09_string_tension.md 全命中（7/7）": {
+    "pass": true,
+    "detail": ""
+  },
   "E2 無未覆蓋文檔（額外清單須空）": {
     "pass": true,
     "detail": "額外 = []"
@@ -420,7 +488,7 @@
     "detail": "11 條"
   },
   "_summary": {
-    "checks": 105,
+    "checks": 122,
     "fail": 0,
     "by_doc": {
       "docs/01_conventions_and_layer_ledger.md": [
@@ -462,10 +530,18 @@
       "docs/07_wall_tension_handoff.md": [
         9,
         9
+      ],
+      "docs/08_p5_uniqueness.md": [
+        8,
+        8
+      ],
+      "docs/09_string_tension.md": [
+        7,
+        7
       ]
     },
-    "claims": 89
+    "claims": 104
   },
-  "pass": 105,
+  "pass": 122,
   "fail": 0
 }
