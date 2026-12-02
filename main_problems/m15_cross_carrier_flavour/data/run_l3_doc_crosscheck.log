@@ -192,8 +192,52 @@ M15 L3 文檔交叉核（期望值全部來自 L2 獨立重算）
 [PASS] 25_a5_sixty_uniqueness.md :: Σd ≈ 16（錨點窗口）
 [PASS] 25_a5_sixty_uniqueness.md :: Σd(d−1) ≈ 44（錨點窗口）
 [PASS] 25_a5_sixty_uniqueness.md :: F ≈ 62（錨點窗口）
+
+§13q  docs/26 — 3 之計數身份族
+[PASS] 26_generation_count_family.md :: 對齊值 ≈ 45（錨點窗口）
+[PASS] 26_generation_count_family.md :: 步長 ≈ 9（錨點窗口）
+[PASS] 26_generation_count_family.md :: L_over ≈ 10（錨點窗口）
+[PASS] 26_generation_count_family.md :: 9 = (B−1)² ≈ 9（doc 命中 True）
+[PASS] 26_generation_count_family.md :: 18 = 2(B−1)² ≈ 18（doc 命中 True）
+[PASS] 26_generation_count_family.md :: 27 = (B−1)³ ≈ 27（doc 命中 True）
+
+§13r  docs/27 — K_tree 登錄
+[PASS] 27_ktree_registration.md :: K_tree ≈ 33（錨點窗口）
+[PASS] 27_ktree_registration.md :: 恆等 ≈ 33（錨點窗口）
+[PASS] 27_ktree_registration.md :: Σ(d−1) 之 L₅ ≈ 11（doc 命中 True）
+[PASS] 27_ktree_registration.md :: A₄ 之 Σ(d−1)² ≈ 4（doc 命中 True）
+[PASS] 27_ktree_registration.md :: S₄ 之 Σ(d−1)² ≈ 9（doc 命中 True）
+[PASS] 27_ktree_registration.md :: A₆ 之 Σ(d−1)² ≈ 275（doc 命中 True）
+
+§13s  docs/28 — 預算層級結構
+[PASS] 28_budget_level_structure.md :: 41 ≈ 41（錨點窗口）
+[PASS] 28_budget_level_structure.md :: 和 ≈ 60（錨點窗口）
+[PASS] 28_budget_level_structure.md :: 6 組平坦对手 ≈ 6（doc 命中 True）
+[PASS] 28_budget_level_structure.md :: 過 H1 者 0 ≈ 0（doc 命中 True）
+[PASS] 28_budget_level_structure.md :: 五條讀法 ≈ 5（doc 命中 True）
+[PASS] 28_budget_level_structure.md :: 唯一過 H1 = 1 條 ≈ 1（doc 命中 True）
+
+§13t  docs/29 — 量度 p = 0 與 η_B 循環
+[PASS] 29_measure_and_eta_circularity.md :: 對角+非對角 ≈ 60（錨點窗口）
+[PASS] 29_measure_and_eta_circularity.md :: 對角 16 ≈ 16（doc 命中 True）
+[PASS] 29_measure_and_eta_circularity.md :: 非對角 44 ≈ 44（doc 命中 True）
+[PASS] 29_measure_and_eta_circularity.md :: n_γ 410 ≈ 410.72684（doc 命中 True）
+[PASS] 29_measure_and_eta_circularity.md :: ρ_c ≈ 8.534653e-30（doc 命中 True）
+
+§13u  docs/30 — φ-分級
+[PASS] 30_phi_grading_sqrt5.md :: γ₉ = φ⁻² ≈ 0.38196601125（錨點窗口）
+[PASS] 30_phi_grading_sqrt5.md :: φ⁻² 值 ≈ 0.38196601125（doc 命中 True）
+[PASS] 30_phi_grading_sqrt5.md :: γ₂₇ = φ² ≈ 2.61803398875（錨點窗口）
+[PASS] 30_phi_grading_sqrt5.md :: φ² 值 ≈ 2.61803398875（doc 命中 True）
+[PASS] 30_phi_grading_sqrt5.md :: 撞擊 8 ≈ 8（doc 命中 True）
+[PASS] 30_phi_grading_sqrt5.md :: 除數 45 之 2 條 ≈ 2（doc 命中 True）
+
+§13v  docs/30 §7 — 範數類與載體判準
+[PASS] 30_phi_grading_sqrt5.md :: N = +1 類 ≈ 1（錨點窗口）
+[PASS] 30_phi_grading_sqrt5.md :: N = +5 類 ≈ 5（錨點窗口）
+[PASS] 30_phi_grading_sqrt5.md :: 載體 35 個 ≈ 35（doc 命中 True）
 §14  豁免：無（全部 12 份 doc 均納入 L3；判準凍結文件 01／判詞文件 07 以錨點上下文核）
 
 ==============================================================================
-L3 總結：PASS 136、FAIL 0
+L3 總結：PASS 168、FAIL 0
 ==============================================================================

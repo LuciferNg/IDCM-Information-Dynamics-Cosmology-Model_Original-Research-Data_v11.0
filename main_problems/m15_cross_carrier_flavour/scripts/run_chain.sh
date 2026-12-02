@@ -1,5 +1,5 @@
 #!/bin/bash
-# M15 全鏈 driver —— 依序跑 L1（01–05、07–25）→ L2 → L3 → audit（06）
+# M15 全鏈 driver —— 依序跑 L1（01–05、07–28）→ L2 → L3 → audit（06）
 # 用法：bash scripts/run_chain.sh
 set -u
 cd "$(dirname "$0")/.." || exit 1
@@ -37,6 +37,12 @@ run 22_capacity_vs_energy.py       run_22_capacity.log
 run 23_capacity_saturation.py      run_23_saturation.log
 run 24_abelian_branch_group.py     run_24_abelian.log
 run 25_a5_sixty_uniqueness.py      run_25_a5.log
+run 26_generation_count_family.py run_26_family.log
+run 27_ktree_registration.py    run_27_ktree.log
+run 28_budget_level_structure.py run_28_budget.log
+run 29_measure_and_eta_circularity.py run_29_measure_eta.log
+run 30_phi_grading_sqrt5.py      run_30_phi.log
+run 31_norm_class_carrier_scan.py run_31_norms.log
 run l2_independent_verify.py        run_l2_independent_verify.log
 run l3_doc_crosscheck.py            run_l3_doc_crosscheck.log
 

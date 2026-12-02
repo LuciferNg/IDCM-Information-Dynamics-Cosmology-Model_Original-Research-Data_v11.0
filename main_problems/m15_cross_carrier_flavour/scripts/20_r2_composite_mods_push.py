@@ -128,6 +128,10 @@ for b in BAD:
     "obs_ratios": {k: round(v, 4) for k, v in obs.items()},
     "obs_sigma": {k: round(v, 4) for k, v in obs_s.items()},
     "best_perm": list(best[1]), "best_chi2": round(best[0], 2),
+    "model_ratios": {k: mp.nstr(v, 10) for k, v in
+                     {"d/u": V[int(best[1][1])] / V[int(best[1][0])],
+                      "s/d": V[int(best[1][2])] / V[int(best[1][1])],
+                      "s/u": V[int(best[1][2])] / V[int(best[1][0])]}.items()},
     "best_z": {k: round(v, 2) for k, v in best[2].items()},
     "verdict": "R2 red: mass/flavour reading refuted (best S3 permutation chi2 = %.1f)" % best[0],
     "n_pass": len(OK), "n_fail": len(BAD),

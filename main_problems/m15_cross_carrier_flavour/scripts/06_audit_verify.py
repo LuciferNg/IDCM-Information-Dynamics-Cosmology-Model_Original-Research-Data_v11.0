@@ -54,6 +54,12 @@ LOGS = {
     "23_capacity_saturation": "run_23_saturation.log",
     "24_abelian_branch_group": "run_24_abelian.log",
     "25_a5_sixty_uniqueness": "run_25_a5.log",
+    "26_generation_count_family": "run_26_family.log",
+    "27_ktree_registration": "run_27_ktree.log",
+    "28_budget_level_structure": "run_28_budget.log",
+    "29_measure_and_eta_circularity": "run_29_measure_eta.log",
+    "30_phi_grading_sqrt5": "run_30_phi.log",
+    "31_norm_class_carrier_scan": "run_31_norms.log",
 }
 EXTRA = [("L2", "l2_independent_verify.py", "run_l2_independent_verify.log"),
          ("L3", "l3_doc_crosscheck.py", "run_l3_doc_crosscheck.log")]
@@ -83,6 +89,11 @@ DOC_PROD = {
     "23_capacity_saturation.md": ["23"],
     "24_abelian_branch_group.md": ["24"],
     "25_a5_sixty_uniqueness.md": ["25"],
+    "26_generation_count_family.md": ["26"],
+    "27_ktree_registration.md": ["27"],
+    "28_budget_level_structure.md": ["28"],
+    "29_measure_and_eta_circularity.md": ["29"],
+    "30_phi_grading_sqrt5.md": ["30"],
 }
 EXEMPT_DOCS = set()      # 全部 doc 納入 L3（2026-11-01 全面審計）
 L3_COVERED = {d for d in DOC_PROD if d not in EXEMPT_DOCS}

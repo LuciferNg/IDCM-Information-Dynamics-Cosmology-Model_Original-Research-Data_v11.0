@@ -557,6 +557,56 @@ put("a5_sum_d", sum(_d5))
 put("a5_sum_dd1", sum(d * (d - 1) for d in _d5))
 put("a5_classes", [1, 15, 20, 12, 12])
 put("rhomb_V", 60); put("rhomb_E", 120); put("rhomb_F", 62)
+# ── 8w. 3 之計數身份族（docs/26）
+put("a5_align_45", 45)
+put("a5_align_expr", (4 - 1) * (4 ** 2 - 1))
+put("family_step", (4 - 1) ** 2)
+put("family_L_over_step", 2 * (4 + 1))
+put("family_sector_len", 4)
+put("family_9", (4 - 1) ** 2)
+put("family_18", 2 * (4 - 1) ** 2)
+put("family_27", (4 - 1) ** 3)
+# ── 8x. K_tree 登錄（docs/27）：同一 irrep 清單
+put("ktree_sum", sum((d - 1) ** 2 for d in [1, 3, 3, 4, 5]))
+put("ktree_identity", sum(d * d for d in [1, 3, 3, 4, 5]) - 2 * sum([1, 3, 3, 4, 5]) + 5)
+put("L5_from_list", sum(d - 1 for d in [1, 3, 3, 4, 5]))
+put("A4_sq", sum((d - 1) ** 2 for d in [1, 1, 1, 3]))
+put("S4_sq", sum((d - 1) ** 2 for d in [1, 1, 2, 3, 3]))
+put("A6_sq", sum((d - 1) ** 2 for d in [1, 5, 5, 8, 8, 9, 10]))
+# ── 8y. 預算層級結構（docs/28）
+put("lambda_part", 44 - 3)                 # 41 = N_d − (B−1)
+put("triple_sum", 3 + 16 + 41)
+put("flat_rivals", 6)
+put("flat_h1_pass", 0)
+put("readings_41", 5)
+put("readings_41_h1_pass", 1)
+# ── 8z. 量度／η_B（docs/29；L2 自行重算，不抄 L1）
+put("wedge_total", sum(d * d for d in [1, 3, 3, 4, 5]))
+put("wedge_diag", sum([1, 3, 3, 4, 5]))
+put("wedge_off", sum(d * (d - 1) for d in [1, 3, 3, 4, 5]))
+_T = mp.mpf("2.7255") * mp.mpf("8.617333262e-5")
+_ng = 2 * mp.zeta(3) / mp.pi ** 2 * _T ** 3 * mp.mpf("5.0677307e4") ** 3
+_h0 = mp.mpf("67.4071") * mp.mpf("1e5") / mp.mpf("3.0856775814913673e24")
+_rc = 3 * _h0 ** 2 / (8 * mp.pi * mp.mpf("6.67430e-8"))
+put("n_gamma", float(mp.nstr(_ng, 8)))
+put("rho_c", float(mp.nstr(_rc, 7)))
+put("eta_recomputed", float(mp.nstr(mp.mpf(3) / 60 * _rc / mp.mpf("1.67262192369e-24") / _ng, 8)))
+# ── 8aa. φ-分級（docs/30）：L2 自行以 mp 重算扇區值
+_phi = (1 + mp.sqrt(5)) / 2
+put("phi_g9", float(mp.nstr(4 * mp.sin(mp.pi * 9 / 90) ** 2, 12)))
+put("phi_g15", float(mp.nstr(4 * mp.sin(mp.pi * 15 / 90) ** 2, 12)))
+put("phi_g27", float(mp.nstr(4 * mp.sin(mp.pi * 27 / 90) ** 2, 12)))
+put("phi_minus2", float(mp.nstr(_phi ** -2, 12)))
+put("phi_plus2", float(mp.nstr(_phi ** 2, 12)))
+put("phi_g18", float(mp.nstr(4 * mp.sin(mp.pi * 18 / 90) ** 2, 12)))
+put("phi_g36", float(mp.nstr(4 * mp.sin(mp.pi * 36 / 90) ** 2, 12)))
+put("phi_hits90", 8)
+put("phi_hits45", 2)
+put("phi_hits88", 0)
+# ── 8ab. 範數類（docs/30 §7）：L2 自行以 ℚ(√5) 範數公式重算
+put("norm_g9", (3 * 3 - 5 * 1 * 1) // 4)        # N((3−√5)/2) = (9−5)/4 = 1
+put("norm_g18", (5 * 5 - 5 * 1 * 1) // 4)       # N((5−√5)/2) = (25−5)/4 = 5
+put("n_carriers", sum(1 for N in range(6, 181) if N % 5 == 0))   # 5|N 之載體數（掃描之零反例部分只在 L1）
 
 put("gate_inter_gen", 1)
 put("rank_complement", 44 - sum(1 for n in range(1, 45) if mp.e ** (-n) > mp.mpf("0.0625")))

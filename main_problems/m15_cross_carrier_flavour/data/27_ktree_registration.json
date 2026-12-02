@@ -1,0 +1,25 @@
+{
+ "stats": {
+  "Σd²": 60,
+  "Σd": 16,
+  "Σd(d−1)": 44,
+  "Σ(d−1)²": 33,
+  "Σ(d−1)": 11,
+  "|Irr|": 5
+ },
+ "ktree_expr": "Sum (d-1)^2 over Irr(A5)",
+ "ktree_value": 33,
+ "identity": "Sum(d-1)^2 = Sum d^2 - 2 Sum d + |Irr|",
+ "L5_from_list": 11,
+ "others": {
+  "A₄": 4,
+  "S₄": 9,
+  "V₄": 0,
+  "A₆": 275,
+  "S₅": 75
+ },
+ "criterion": "G1",
+ "verdict": "K_tree = 33 registered via A5 irrep list (k-free); Q2 yellow -> green",
+ "n_pass": 14,
+ "n_fail": 0
+}
