@@ -29,7 +29,7 @@ DECLARED_L1 = [
     "00_repro_gate.py", "01_mdelta_provenance.py", "02_amplitude_sigma.py",
     "03_channels.py", "04_b2_branch.py", "05_final_audit.py",
     "07_sector_twist.py", "08_p8_population.py", "09_wall_tension.py", "10_p5_uniqueness.py",
-    "11_string_tension.py",
+    "11_string_tension.py", "12_p11_slip_rate.py",
 ]
 DECLARED_L2 = "l2_independent_verify.py"
 DECLARED_L3 = "l3_doc_crosscheck.py"
@@ -90,6 +90,7 @@ BIND = [
     ("域壁張力 σ（kink 積分）", "09_wall_tension.py", "sigma_energy"),
     ("P5 角色唯一性（四枚舉）", "10_p5_uniqueness.py", "四種指派中恰一組存活"),
     ("弦張力 μ 與 Gμ", "11_string_tension.py", "2 * mp.pi * M0 ** 2"),
+    ("P11 相滑為 BC 類（trace 176）", "12_p11_slip_rate.py", "tr L"),
     ("獨立重算（第一原理）", "05_final_audit.py", "A10"),
 ]
 for label, script, sig in BIND:
@@ -124,6 +125,7 @@ PRODUCT = {
     "09_wall_tension.json": "09_wall_tension.py",
     "10_p5_uniqueness.json": "10_p5_uniqueness.py",
     "11_string_tension.json": "11_string_tension.py",
+    "12_p11_slip_rate.json": "12_p11_slip_rate.py",
     "l2_independent_verify.json": "l2_independent_verify.py",
     "l3_doc_crosscheck.json": "l3_doc_crosscheck.py",
 }
@@ -232,7 +234,7 @@ tally = {}
 for prod in ["00_repro_gate.json", "01_mdelta_provenance.json", "02_amplitude_sigma.json",
              "03_channels.json", "04_b2_branch.json", "05_final_audit.json",
              "07_sector_twist.json", "08_p8_population.json", "09_wall_tension.json",
-             "10_p5_uniqueness.json", "11_string_tension.json",
+             "10_p5_uniqueness.json", "11_string_tension.json", "12_p11_slip_rate.json",
              "l2_independent_verify.json", "l3_doc_crosscheck.json"]:
     p = os.path.join(DATA, prod)
     if not os.path.exists(p):

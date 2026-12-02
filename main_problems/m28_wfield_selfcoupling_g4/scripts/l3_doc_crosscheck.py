@@ -163,6 +163,11 @@ CLAIMS = [
     {"doc": "docs/09_string_tension.md", "key": "hw_ring_MeV", "label": "1.54843e−39", "anchor": "1.54843e−39"},
     {"doc": "docs/09_string_tension.md", "key": "mu_string_MeV2", "label": "457379.06", "anchor": "457379.06"},
     {"doc": "docs/09_string_tension.md", "key": "L_ring_fm", "label": "8.0070724e41", "anchor": "8.0070724e41"},
+    # ---------------- docs/10 P11 內部解決
+    {"doc": "docs/10_p11_internal_and_m0_status.md", "key": "trace_L", "label": "trace = 176", "anchor": "176"},
+    {"doc": "docs/10_p11_internal_and_m0_status.md", "key": "sum_P_rep", "label": "Σ_P = 90", "anchor": "90 = N + 2"},
+    {"doc": "docs/10_p11_internal_and_m0_status.md", "key": "sum_T_rep", "label": "Σ_T = 88", "anchor": "N = 88"},
+    {"doc": "docs/10_p11_internal_and_m0_status.md", "key": "delta_P_T", "label": "差 2", "anchor": "= 2，且 2 為 N-無關"},
 ]
 
 DOCS_COVERED = {
@@ -175,6 +180,7 @@ DOCS_COVERED = {
     "docs/07_wall_tension_handoff.md",
     "docs/08_p5_uniqueness.md",
     "docs/09_string_tension.md",
+    "docs/10_p11_internal_and_m0_status.md",
     "final_result.md",
     "README.md",
     "SESSION_START.md",

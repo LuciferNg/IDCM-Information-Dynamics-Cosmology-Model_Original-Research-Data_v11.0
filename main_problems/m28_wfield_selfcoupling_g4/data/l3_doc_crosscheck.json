@@ -1,7 +1,7 @@
 {
   "E1 L2 有 _derived 且非空": {
     "pass": true,
-    "detail": "keys = 70"
+    "detail": "keys = 74"
   },
   "E1b L2 有 _fractions（精確式）": {
     "pass": true,
@@ -423,7 +423,23 @@
     "pass": true,
     "detail": "L2 8.00707e+41 ↔ 文檔 8.00707e+41（rel 4.4e-09）"
   },
-  "N1 負控制：無零鑑別力 claim（104/104）": {
+  "C.10_p11_internal_.trace = 176": {
+    "pass": true,
+    "detail": "L2 176 ↔ 文檔 176（rel 0.0e+00）"
+  },
+  "C.10_p11_internal_.Σ_P = 90": {
+    "pass": true,
+    "detail": "L2 90 ↔ 文檔 90（rel 0.0e+00）"
+  },
+  "C.10_p11_internal_.Σ_T = 88": {
+    "pass": true,
+    "detail": "L2 88 ↔ 文檔 88（rel 0.0e+00）"
+  },
+  "C.10_p11_internal_.差 2": {
+    "pass": true,
+    "detail": "L2 2 ↔ 文檔 2（rel 0.0e+00）"
+  },
+  "N1 負控制：無零鑑別力 claim（108/108）": {
     "pass": true,
     "detail": "[]"
   },
@@ -475,6 +491,10 @@
     "pass": true,
     "detail": ""
   },
+  "F.docs/10_p11_internal_and_m0_status.md 全命中（4/4）": {
+    "pass": true,
+    "detail": ""
+  },
   "E2 無未覆蓋文檔（額外清單須空）": {
     "pass": true,
     "detail": "額外 = []"
@@ -488,7 +508,7 @@
     "detail": "11 條"
   },
   "_summary": {
-    "checks": 122,
+    "checks": 127,
     "fail": 0,
     "by_doc": {
       "docs/01_conventions_and_layer_ledger.md": [
@@ -538,10 +558,14 @@
       "docs/09_string_tension.md": [
         7,
         7
+      ],
+      "docs/10_p11_internal_and_m0_status.md": [
+        4,
+        4
       ]
     },
-    "claims": 104
+    "claims": 108
   },
-  "pass": 122,
+  "pass": 127,
   "fail": 0
 }

@@ -2,7 +2,7 @@
 
 > 日期：2026-11-30｜範圍：M28 全部腳本（L1／L2／L3／audit）＋全部文檔（docs/01–05、四件套）
 > 方法：`idcm-audit-verify`（§0.00 上游身份閘 → §2.4 L2/L3 必跑閘 → §3.1 六項核對 → §4 傳播）
-> 四數（第五輪最終值）：**L1 219/219｜L2 17/17｜L3 122/122｜audit 55/55**
+> 四數（第六輪最終值）：**L1 237/237｜L2 17/17｜L3 127/127｜audit 57/57**
 > 產物：`data/l2_independent_verify.json`、`data/l3_doc_crosscheck.json`、`data/06_audit_verify.json`
 
 ---
@@ -22,11 +22,11 @@ append／寫入工具                  （本 M 無）
 ## §一 四數與水位
 
 ```
-L1 = 219 checks（00 34｜01 21｜02 24｜03 19｜04 19｜05 21｜07 19｜08 15｜09 18｜10 15｜11 14）—— 全 EXIT 0
+L1 = 237 checks（00 34｜01 21｜02 24｜03 19｜04 19｜05 21｜07 19｜08 15｜09 18｜10 15｜11 14｜12 18）—— 全 EXIT 0
     anchor 值：M_thr = 64/41、g₄ = 16/41、m_h = 10.0629631 MeV、a·m_h = −2/(41π)
 L2 = 17/17（獨立重推導；41 個 DERIVE key、9 條 IDENTITIES 差 < 1e−30）
-L3 = 122/122（95 claim × 12 檔 100% 命中＋負控制 1＋逐檔 12＋覆蓋 3＋L2 讀取 2）
-audit = 55/55（①–⑥ 六項核對 29 項＋⑦四件套 4＋⑧帳本 2＋⑨版本閘 2＋⑩引用 1＋⑪硬編碼 1＋⑫對帳 1）
+L3 = 127/127（99 claim × 13 檔 100% 命中；負控制 0 漏網）
+audit = 57/57（①–⑥ 六項核對 31 項＋⑦四件套 4＋⑧帳本 2＋⑨版本閘 2＋⑩引用 1＋⑪硬編碼 1＋⑫對帳 1）
 兩跑 byte-identical：data/*.json 與 data/run_*.log（sha256 對照）
 ```
 
@@ -168,8 +168,9 @@ scripts/08_p8_population.py      15/15   data/08_p8_population.json
 scripts/09_wall_tension.py       18/18   data/09_wall_tension.json
 scripts/10_p5_uniqueness.py      15/15   data/10_p5_uniqueness.json
 scripts/11_string_tension.py     14/14   data/11_string_tension.json
+scripts/12_p11_slip_rate.py      18/18   data/12_p11_slip_rate.json
 scripts/l2_independent_verify.py 17/17   data/l2_independent_verify.json
-scripts/l3_doc_crosscheck.py    122/122  data/l3_doc_crosscheck.json
+scripts/l3_doc_crosscheck.py    127/127  data/l3_doc_crosscheck.json
 scripts/run_chain.sh（driver，--go）
 本報告（docs/05）＋ register：note → M31（reply）、handoff → M14
 ```
@@ -191,5 +192,8 @@ scripts/run_chain.sh（driver，--go）
 第四輪四數：L1 205/205｜L2 17/17｜L3 114/114｜audit 53/53
 
 第五輪：弦張力 μ（scripts/11 14/14）→ docs/09_string_tension.md（回覆 M22 之 T3b）
-最終四數：L1 219/219｜L2 17/17｜L3 122/122｜audit 55/55
+第五輪四數：L1 219/219｜L2 17/17｜L3 122/122｜audit 55/55
+
+第六輪：P11 相滑率內部解決（scripts/12 18/18）→ docs/10
+最終四數：L1 237/237｜L2 17/17｜L3 127/127｜audit 57/57
 ```

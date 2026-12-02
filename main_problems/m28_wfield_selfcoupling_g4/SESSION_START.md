@@ -185,3 +185,14 @@ scripts/11_string_tension.py（14/14）｜docs/09_string_tension.md
 四數 L1 219/219｜L2 17/17｜L3 122/122｜audit 55/55
 狀態不變：partial（T1 ✅／T2 🔴／T3 ✅）
 ```
+
+---
+
+## §十二 第六輪快照（2026-12-03）
+
+```
+scripts/12_p11_slip_rate.py（18/18）｜docs/10_p11_internal_and_m0_status.md
+P11：🔴 → ✅（相滑 = ℤ₂ holonomy 類；trace 176/176；無速率）｜M₀：v11 暫時擱置一致
+四數 L1 237/237｜L2 17/17｜L3 127/127｜audit 57/57
+狀態不變：partial（T1 ✅／T2 🔴／T3 ✅）
+```

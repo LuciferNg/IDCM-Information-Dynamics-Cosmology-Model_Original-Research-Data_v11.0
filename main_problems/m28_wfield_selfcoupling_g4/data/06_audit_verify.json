@@ -16,7 +16,8 @@
    "08_p8_population.py",
    "09_wall_tension.py",
    "10_p5_uniqueness.py",
-   "11_string_tension.py"
+   "11_string_tension.py",
+   "12_p11_slip_rate.py"
   ],
   "L2": "l2_independent_verify.py",
   "L3": "l3_doc_crosscheck.py"
@@ -66,17 +67,21 @@
    14,
    0
   ],
+  "12_p11_slip_rate.json": [
+   18,
+   0
+  ],
   "l2_independent_verify.json": [
    17,
    0
   ],
   "l3_doc_crosscheck.json": [
-   122,
+   127,
    0
   ]
  },
- "pass": 55,
+ "pass": 57,
  "fail": 0,
- "checks": 55,
- "verdict": "audit 55/55"
+ "checks": 57,
+ "verdict": "audit 57/57"
 }

@@ -2,7 +2,7 @@
 ==============================================================================
 §0 讀 L2（期望值唯一來源）
 ==============================================================================
-[PASS] E1 L2 有 _derived 且非空  |  keys = 70
+[PASS] E1 L2 有 _derived 且非空  |  keys = 74
 [PASS] E1b L2 有 _fractions（精確式）  |  keys = 9
 
 ==============================================================================
@@ -112,11 +112,15 @@
 [PASS] C.09_string_tensio.1.54843e−39  |  L2 1.54843e-39 ↔ 文檔 1.54843e-39（rel 2.3e-06）
 [PASS] C.09_string_tensio.457379.06  |  L2 457379 ↔ 文檔 457379（rel 9.3e-09）
 [PASS] C.09_string_tensio.8.0070724e41  |  L2 8.00707e+41 ↔ 文檔 8.00707e+41（rel 4.4e-09）
+[PASS] C.10_p11_internal_.trace = 176  |  L2 176 ↔ 文檔 176（rel 0.0e+00）
+[PASS] C.10_p11_internal_.Σ_P = 90  |  L2 90 ↔ 文檔 90（rel 0.0e+00）
+[PASS] C.10_p11_internal_.Σ_T = 88  |  L2 88 ↔ 文檔 88（rel 0.0e+00）
+[PASS] C.10_p11_internal_.差 2  |  L2 2 ↔ 文檔 2（rel 0.0e+00）
 
 ==============================================================================
 §1b 負控制（數值 claim 期望值 ×1.01 必須 FAIL；str claim 期望值末字元改動必須 FAIL）
 ==============================================================================
-[PASS] N1 負控制：無零鑑別力 claim（104/104）  |  []
+[PASS] N1 負控制：無零鑑別力 claim（108/108）  |  []
 
 ==============================================================================
 §2 逐檔命中率
@@ -145,6 +149,8 @@
 [PASS] F.docs/08_p5_uniqueness.md 全命中（8/8）
     docs/09_string_tension.md                        7/7
 [PASS] F.docs/09_string_tension.md 全命中（7/7）
+    docs/10_p11_internal_and_m0_status.md            4/4
+[PASS] F.docs/10_p11_internal_and_m0_status.md 全命中（4/4）
 
 ==============================================================================
 §3 文檔覆蓋（磁碟 docs/*.md ↔ DOCS_COVERED）
@@ -156,9 +162,9 @@
 ==============================================================================
 §4 匯總
 ==============================================================================
-檢查項 = 122，FAIL = 0
-122/122 PASS（L3）
+檢查項 = 127，FAIL = 0
+127/127 PASS（L3）
 
 寫出: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m28_wfield_selfcoupling_g4/data/l3_doc_crosscheck.json
 寫出: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m28_wfield_selfcoupling_g4/data/run_l3.log
-122/122 PASS（L3）
+127/127 PASS（L3）

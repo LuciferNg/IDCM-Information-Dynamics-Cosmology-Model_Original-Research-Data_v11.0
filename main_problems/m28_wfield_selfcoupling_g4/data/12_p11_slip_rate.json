@@ -1,0 +1,48 @@
+{
+ "closed_forms": {
+  "sum_periodic": "N + 2 = 90",
+  "sum_twisted": "N = 88",
+  "symbolic_verified": true,
+  "numeric_M2_50_max_dev": 1.4210854715202004e-14
+ },
+ "trace": {
+  "sum_eig_periodic": 176.0,
+  "sum_eig_twisted": 176.0,
+  "delta": 0.0
+ },
+ "z2_classes": {
+  "counts": {
+   "4": 2,
+   "6": 2,
+   "8": 2
+  },
+  "holonomy": "+1 (periodic) / -1 (twisted)"
+ },
+ "no_boltzmann": {
+  "dV_dtheta": 0,
+  "reason": "phase sector carries no potential energy"
+ },
+ "parameter_audit": {
+  "registered": [
+   "M0",
+   "N",
+   "N_d",
+   "lambda_C",
+   "langleW>",
+   "mu2"
+  ],
+  "required_for_rate": [
+   "Gamma_slip",
+   "g_dual"
+  ],
+  "overlap": 0
+ },
+ "verdict": {
+  "P11": "dissolved (category error: BC class, not event)",
+  "abundance_if_defect_picture": "1 per ring (O(1)), no new parameter",
+  "O7_relation": "not borrowed; O7's bit-write picture is a different object"
+ },
+ "pass": 18,
+ "fail": 0,
+ "checks": 18
+}

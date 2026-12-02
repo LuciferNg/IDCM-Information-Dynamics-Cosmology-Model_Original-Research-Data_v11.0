@@ -60,6 +60,7 @@ def ser(x):
 # ============================================================================
 INPUTS = {
     "N_d": 44,                 # 鏈自由度計數
+    "N_ring": 88,              # 環站點數 = 2N_d（已封 O211）
     "C_ring": 88,              # 環鏈長 = 2 N_d
     "mu2": 2,                  # 上游已封：Σγ_even − Σγ_odd（O34/O39）
     "Omega_L_num": 41,         # 能量份額 41/60（3:16:41，已封）
@@ -220,6 +221,11 @@ DERIVE = {
     "Gmu": lambda I: (2 * mp.pi * mp.mpf(I["M0_MeV"]) ** 2
                       * mp.log((2 * mp.pi * mp.mpf("197.3269804") / (mp.mpf(I["M0_MeV"]) / mp.mpf(I["N_O38"])))
                                / (mp.mpf("197.3269804") / _mh(I)))) / mp.mpf(I["M_Pl_MeV"]) ** 2,
+    # ---- 第六輪（P11）
+    "trace_L": lambda I: 2 * I["N_ring"],
+    "sum_P_rep": lambda I: I["N_ring"] + 2,
+    "sum_T_rep": lambda I: I["N_ring"],
+    "delta_P_T": lambda I: (I["N_ring"] + 2) - I["N_ring"],
     "Gmu_orders_below_1e-7": lambda I: mp.log10(mp.mpf("1e-7")
                                                  / ((2 * mp.pi * mp.mpf(I["M0_MeV"]) ** 2
                                                      * mp.log((2 * mp.pi * mp.mpf("197.3269804") / (mp.mpf(I["M0_MeV"]) / mp.mpf(I["N_O38"])))
