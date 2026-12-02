@@ -57,10 +57,11 @@ CORE_PY = ["01_arithmetic_reduction.py", "03_variants_and_lookelsewhere.py",
            "05_candidate_principles.py", "06_minimum_cost_principle.py",
            "07_variational_axiom_attack.py", "08_mf1prime_mf2_attack.py",
            "09_mf1prime_dissolution.py", "12_m18_faithfulness_adjudication.py",
-           "13_m3_sigma_convention.py", "14_m3_non_enumerative_uniqueness.py"]
+           "13_m3_sigma_convention.py", "14_m3_non_enumerative_uniqueness.py",
+           "15_na5_potential_symmetry.py"]
 CORE_G = ["00_gap_named_degrees.g", "02_gap_full_scan.g", "02c_order_counts.g",
           "04_gap_alternative_principles.g", "12_gap_m18_facts.g",
-          "14_gap_m3_uniqueness.g"]
+          "14_gap_m3_uniqueness.g", "15_gap_a5_12points.g"]
 INFRA = ["02b_chunk_driver.py", "run_02_parallel.sh", "gap_run.sh", "gap_setup.sh",
          "run_chain.sh", "l2_independent_verify.py", "l3_doc_crosscheck.py",
          "10_audit_verify.py", "11_l1_reproducibility.py"]
@@ -158,6 +159,7 @@ def main():
                 "run_12.log": "12_m18_faithfulness_adjudication.py",
                 "run_13.log": "13_m3_sigma_convention.py",
                 "run_14.log": "14_m3_non_enumerative_uniqueness.py",
+                "run_15.log": "15_na5_potential_symmetry.py",
                 "l2_independent_verify.json": "l2_independent_verify.py",
                 "l3_doc_crosscheck.json": "l3_doc_crosscheck.py"}
     orphan = [k for k in PRODUCER if not (DATA / k).exists()]
@@ -186,27 +188,38 @@ def main():
             pool_vals.append(float(m.group(1) + (("e" + m.group(2)) if m.group(2) else "")))
         except ValueError:
             pass
-    TOK = re.compile(r"(\d+(?:\.\d+)?)(?:[eE]([+\u2212-]?\d+))?")
+    # 令牌含逗號時有兩種解讀（千分位／列表）；只要有一種解讀之全部高位數分量可追溯即通過。
+    # 修（2026-12-03）：舊版先全局去逗號，會把「72,120,144,180」併成 72120144180 之假孤兒。
+    TOK = re.compile(r"\d[\d,]*(?:\.\d+)?(?:[eE][+\u2212-]?\d+)?")
+
+    def _sig(tok_):
+        mant = re.split(r"[eE]", tok_)[0].replace(",", ".")
+        return len(mant.replace(".", "").lstrip("0"))
+
+    def _trace(tok_):
+        try:
+            v = float(re.split(r"[eE]", tok_.replace(",", ""))[0]
+                      + (("e" + re.split(r"[eE]", tok_)[1]) if re.search(r"[eE]", tok_) else ""))
+        except ValueError:
+            return False
+        if v == 0:
+            return True
+        return any(abs(abs(pv) - abs(v)) / abs(v) <= 1e-3 for pv in pool_vals if pv != 0)
+
     orphan_tokens = {}
     for f in sorted(DOCS.glob("*.md")):
         txt = f.read_text(encoding="utf-8").replace("\u2212", "-")
-        txt = re.sub(r"(?<=\d),(?=\d{3})", "", txt)
         bad = []
         for m in TOK.finditer(txt):
-            mant, exp = m.group(1), m.group(2)
-            sig = len(mant.replace(".", "").lstrip("0"))
-            if sig < 6:
-                continue
-            if re.match(r"\s*ms", txt[m.end():m.end() + 4]) or " ms" in txt[max(0, m.start() - 40):m.start()]:
-                continue  # 執行時間屬環境量，非推導值
-            try:
-                v = float(mant + (("e" + exp) if exp else ""))
-            except ValueError:
-                continue
-            if v == 0:
-                continue
-            if not any(abs(abs(pv) - abs(v)) / abs(v) <= 1e-3 for pv in pool_vals if pv != 0):
-                bad.append(m.group(0))
+            tok = m.group(0)
+            if " ms" in txt[max(0, m.start() - 40):m.start()] or \
+                    re.match(r"\s*ms", txt[m.end():m.end() + 4]):
+                continue  # 執行時間屬環境量
+            interps = [[tok.replace(",", "")]] if "," not in tok else \
+                      [[tok.replace(",", "")], [x for x in tok.split(",") if x]]
+            ok = any(all(_sig(c) < 6 or _trace(c) for c in interp) for interp in interps)
+            if not ok:
+                bad.append(tok)
         if bad:
             orphan_tokens[f.name] = sorted(set(bad))[:8]
     chk("⑤⑦ docs 高精度數值全部可追溯", not orphan_tokens, f"{orphan_tokens}")

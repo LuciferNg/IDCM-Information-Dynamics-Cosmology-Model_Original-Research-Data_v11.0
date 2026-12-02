@@ -1,7 +1,7 @@
 {
-  "pass": 16,
+  "pass": 18,
   "fail": 0,
-  "total": 16,
+  "total": 18,
   "detail": {
     "L1 py 01_arithmetic_reduction.py": {
       "pass": true,
@@ -43,6 +43,10 @@
       "pass": true,
       "detail": "rc=0/0 bytes=2996 identical=True"
     },
+    "L1 py 15_na5_potential_symmetry.py": {
+      "pass": true,
+      "detail": "rc=0/0 bytes=3052 identical=True"
+    },
     "L1 gap 00_gap_named_degrees.g": {
       "pass": true,
       "detail": "rc=0/0 bytes=1867 identical=True"
@@ -62,6 +66,10 @@
     "L1 gap 14_gap_m3_uniqueness.g": {
       "pass": true,
       "detail": "rc=0/0 bytes=2151 identical=True"
+    },
+    "L1 gap 15_gap_a5_12points.g": {
+      "pass": true,
+      "detail": "rc=0/0 bytes=381 identical=True"
     },
     "L1 gap 02_gap_full_scan.g（md5 ≡ 入庫）": {
       "pass": true,

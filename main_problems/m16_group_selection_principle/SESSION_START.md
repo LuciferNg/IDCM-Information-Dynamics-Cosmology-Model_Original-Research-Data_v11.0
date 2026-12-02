@@ -1,7 +1,7 @@
 # SESSION_START — M16 群選擇原理（公理層缺口）
 
 > **承接狀態**: 🟢 **已閉合（2026-11-03；含追加輪 1–4 與全鏈審計）**。不要重推；要接就接殘項 `MR1–MR3`（全部在上游 `O171`）。
-> **四數**: L1 16/16 ｜ L2 18/18 ｜ L3 68/68 ｜ audit 33/33（FAIL 0）（2026-11-30 階段性 closeout 態）
+> **四數**: L1 18/18 ｜ L2 18/18 ｜ L3 68/68 ｜ audit 33/33（FAIL 0）（2026-12-03）
 > **先讀**: `final_result.md` →（要細節）`docs/01`–`docs/08`
 > **一鍵重跑**: `bash scripts/run_chain.sh`（前置 `bash scripts/gap_setup.sh`，冪等）
 

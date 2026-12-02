@@ -179,3 +179,14 @@ README.md              定位
 ```
 
 階段性 closeout（verdict = partial；可推集 = 空集，待新結構再開）。
+
+### 附註（append-only，2026-12-03）：NA-5 入向
+
+```
+| 序 | 事件 | 位置 |
+|:-:|:--|:--|
+| 25 | M22 外部發還 NA-5（T3 勢能對稱群 A₅ vs SO(3)） | register 12-02 23:48 |
+| 26 | 判：二擇皆假 —— V(W) 對稱群 = U(1)；A₅ perfect ⟹ 單分量不能破缺 A₅；π₀ = 0 ⟹ 無域壁 | scripts/15（16/16）、docs/15 |
+```
+
+狀態維持 partial（階段性 closeout）；NA-5 已答，下游屬 M17／M22。

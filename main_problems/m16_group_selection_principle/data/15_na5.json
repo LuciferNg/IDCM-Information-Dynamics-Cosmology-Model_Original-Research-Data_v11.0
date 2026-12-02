@@ -1,0 +1,76 @@
+{
+  "G0 GAP 正常結束": {
+    "pass": true,
+    "detail": "rc=0"
+  },
+  "A1 ⟨W⟩² = 123/2 = 61.5": {
+    "pass": true,
+    "detail": "123/2 = 61.5"
+  },
+  "A2 M28 之 g₄ = 24λ = 16/41（同一 λ 之交叉核）": {
+    "pass": true,
+    "detail": "24λ = 16/41"
+  },
+  "B1 記號 |W|² 與 W = (W₀+ρ)e^{iθ} 相容（單複分量）": {
+    "pass": true,
+    "detail": "corpus 引文見上"
+  },
+  "C1 V(e^{iα}W) = V(W)（α 取 5 值，偏差 < 1e−35）": {
+    "pass": true,
+    "detail": "max|ΔV| = 7.35e-40"
+  },
+  "C2 W₀ 係極小（V'(W₀) = 0 且 V''(W₀) > 0）": {
+    "pass": true,
+    "detail": ""
+  },
+  "C3 GAP：A₅ perfect、|G:G′| = 1、線性特徵標數 = 1": {
+    "pass": true,
+    "detail": "perfect=true, index=1, nlin=1"
+  },
+  "C4 ⟹ A₅ 無非平凡 1 維表示 ⟹ 單分量 W 上 A₅ 作用 = 平凡（不可破缺 A₅）": {
+    "pass": true,
+    "detail": ""
+  },
+  "D1 π₀(S¹) = 0 ⟹ 域壁通道在 W-field 上不存在": {
+    "pass": true,
+    "detail": "引用，非計算"
+  },
+  "E1 12 點作用之 degree = 12": {
+    "pass": true,
+    "detail": "12"
+  },
+  "E2 C(12,2) = 66": {
+    "pass": true,
+    "detail": "66"
+  },
+  "E3 配對軌道數 = 3（30／30／6）": {
+    "pass": true,
+    "detail": "6, 30, 30"
+  },
+  "E4 66 ≠ 型數：66 係原始對數，A₅-相異壁型只有 3": {
+    "pass": true,
+    "detail": ""
+  },
+  "F1 兩分支皆假（C1 連續 U(1) 成立 ∧ C4 A₅ 僅平凡 1 維 ∧ W 單分量）": {
+    "pass": true,
+    "detail": "見 §C"
+  },
+  "F2 T3 域壁通道在 W-field 上判死（π₀(S¹) = 0 ∧ 真空流形連通）": {
+    "pass": true,
+    "detail": ""
+  },
+  "F3 若 12 點真空成立，壁型 = 3（非 66）": {
+    "pass": true,
+    "detail": "orbits = 3"
+  },
+  "_summary": {
+    "pass": 16,
+    "fail": 0
+  },
+  "_verdict": {
+    "symmetry_group": "U(1)",
+    "pi0": 0,
+    "pi1": "Z",
+    "n_wall_types_if_12pt": 3
+  }
+}

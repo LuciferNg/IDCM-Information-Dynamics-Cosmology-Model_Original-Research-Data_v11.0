@@ -2,7 +2,7 @@
 
 **狀態**: 🟢 已閉合（2026-11-03；追加輪 1–4 ＋ 全鏈審計後仍 closed）｜ **version** v11.0
 **性質** 公理層缺口 → 已歸約至上游 ｜ **本 O 自身殘項**: 0（剩餘 3 項全部屬 `O171`）
-**四數**: L1 16/16 ｜ L2 18/18 ｜ L3 68/68 ｜ audit 33/33（FAIL 0）（2026-11-30 階段性 closeout 態；25 支腳本）
+**四數**: L1 18/18 ｜ L2 18/18 ｜ L3 68/68 ｜ audit 33/33（FAIL 0）（2026-12-03 NA-5 輪；27 支腳本）
 
 ---
 
@@ -53,6 +53,7 @@ C(G) ⟺ G ≅ A₅          （覆蓋所有階；零自由度、零新增假設
 | M3 反駁裁決（σ 慣例；「定義式」指控反駁；錯誤歸因自我更正） | `docs/12` |
 | 腳本清冊（每支 ↔ 產物 ↔ 文檔節；缺口聲明） | `docs/13` |
 | 四條入向回執吸收 ＋ M16-2 升格為非枚舉定理（M3 五步，本方 21/21 機核） | `docs/14` |
+| NA-5 裁決：`V(W)` 對稱群 = U(1)（非 A₅、非 SO(3)）；π₀ = 0 ⟹ 無域壁，缺陷為弦 | `docs/15` |
 
 ## 目錄
 
@@ -76,6 +77,7 @@ m16_group_selection_principle/
 ├── docs/12_m3_sigma_convention_adjudication.md
 ├── docs/13_scripts_manifest.md
 ├── docs/14_m3_round22_absorption.md
+├── docs/15_na5_potential_symmetry_verdict.md
 ├── scripts/00_gap_named_degrees.g   具名群維數（GAP 權威）
 ├── scripts/01_arithmetic_reduction.py
 ├── scripts/02_gap_full_scan.g ｜ 02b_chunk_driver.py ｜ 02c_order_counts.g
@@ -86,6 +88,7 @@ m16_group_selection_principle/
 ├── scripts/08_mf1prime_mf2_attack.py ｜ 09_mf1prime_dissolution.py
 ├── scripts/12_m18_faithfulness_adjudication.py ｜ 12_gap_m18_facts.g
 ├── scripts/13_m3_sigma_convention.py ｜ 14_m3_non_enumerative_uniqueness.py ｜ 14_gap_m3_uniqueness.g
+├── scripts/15_na5_potential_symmetry.py ｜ 15_gap_a5_12points.g
 ├── scripts/l2_independent_verify.py ｜ l3_doc_crosscheck.py ｜ 10_audit_verify.py
 ├── scripts/11_l1_reproducibility.py ｜ run_chain.sh
 ├── scripts/gap_setup.sh ｜ gap_run.sh ｜ run_02_parallel.sh
