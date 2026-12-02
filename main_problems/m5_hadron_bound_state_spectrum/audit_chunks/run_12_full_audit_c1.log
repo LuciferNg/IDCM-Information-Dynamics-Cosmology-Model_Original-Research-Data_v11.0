@@ -1,0 +1,43 @@
+================================================================================================
+M5 docs/11 — 全量審計（62 支腳本（不含本審計器） × 61 份推導文檔（不含 docs/11 本身））
+================================================================================================
+[harness] RANGE 01-16 ⟹ 只跑 15/64 組
+
+配對 15 組；deprecated（按設計排除，只列 INFO）=['10_v1_minE_bug.py']
+docs=62 scripts=63 logs=70 json=65
+[harness] 有效 per-pair timeout = 7200s；TAG = _c1
+臨時目錄：/tmp/m5audit_72wamtpq
+  [01] exit=0 重跑=True docstring=True T3 2/0/0 未解釋=0 結構=True json=[True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True]
+  [02] exit=0 重跑=True docstring=True T3 1/0/0 未解釋=0 結構=True json=[True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True]
+  [03] exit=0 重跑=True docstring=True T3 1/0/0 未解釋=0 結構=True json=[True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True]
+  [04] exit=0 重跑=True docstring=True T3 0/0/0 未解釋=0 結構=True json=[True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True]
+  [05] exit=0 重跑=True docstring=True T3 0/0/0 未解釋=0 結構=True json=[True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True]
+  [06] exit=0 重跑=True docstring=True T3 2/0/0 未解釋=0 結構=True json=[True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True]
+  [07] exit=0 重跑=True docstring=True T3 1/0/0 未解釋=0 結構=True json=[True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True]
+  [08] exit=0 重跑=True docstring=True T3 0/0/0 未解釋=0 結構=True json=[True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True]
+  [09] exit=0 重跑=True docstring=True T3 0/0/0 未解釋=0 結構=True json=[True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True]
+  [10] exit=0 重跑=True docstring=True T3 3/0/0 未解釋=0 結構=True json=[True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True]
+  [11] exit=0 重跑=True docstring=True T3 3/0/0 未解釋=0 結構=True json=[True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True]
+  [13] exit=0 重跑=True docstring=True T3 5/0/0 未解釋=0 結構=True json=[True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True]
+  [14] exit=124 重跑=False docstring=True T3 0/0/0 未解釋=0 結構=True json=[True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True]
+  [15] exit=124 重跑=False docstring=True T3 3/0/0 未解釋=0 結構=True json=[True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True]
+  [16] exit=0 重跑=False docstring=True T3 0/0/0 未解釋=0 結構=True json=[True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True]
+
+[完整性掃描]
+  I1_tmp_write: 0 
+  I2_ghost_path: 0 
+  I3_vacuous_check: 0 
+  I4_orphan_json: 0 
+  I5_nondocumented_script: 0 
+  I6_missing_root_files: 0 
+
+[計數] actual docs=62 scripts=63 logs=70 json=65；README 宣稱 {'docs': ['62'], 'scripts': ['65'], 'log_json': []}
+
+[違規] 5
+  - 14: exit 124
+  - 14: 重跑非 byte-identical (diff={'canon_lines': 53, 'rerun_lines': 0, 'first_diff': None})
+  - 15: exit 124
+  - 15: 重跑非 byte-identical (diff={'canon_lines': 49, 'rerun_lines': 0, 'first_diff': None})
+  - 16: 重跑非 byte-identical (diff={'canon_lines': 89, 'rerun_lines': 89, 'first_diff': 81})
+
+→ data/12_full_audit.json

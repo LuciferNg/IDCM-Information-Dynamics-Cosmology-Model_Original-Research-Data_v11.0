@@ -281,7 +281,17 @@
         "27",
         "55"
       ],
-      "59_basis_identification.md": []
+      "59_basis_identification.md": [],
+      "60_handoff_round3.md": [
+        "49",
+        "52",
+        "54",
+        "56"
+      ],
+      "61_handoff_round4.md": [],
+      "62_residual_and_upstream.md": [
+        "45"
+      ]
     },
     "edges_out": {
       "01_chain_coulomb_kernel.md": [],
@@ -405,20 +415,21 @@
         "54"
       ],
       "58_drift_check.md": [],
-      "59_basis_identification.md": []
+      "59_basis_identification.md": [],
+      "60_handoff_round3.md": [],
+      "61_handoff_round4.md": [
+        "54",
+        "60",
+        "62"
+      ],
+      "62_residual_and_upstream.md": []
     },
     "forward_violations": [],
     "mutual": [],
-    "reachable_from_last": [],
-    "leaves": [
+    "reachable_from_last": [
       "01_chain_coulomb_kernel.md",
       "02_ktree_radial_kernel.md",
       "03_ultrametric_nogo.md",
-      "04_signed_kernel_nogo.md",
-      "05_state_kernel_probe.md",
-      "06_state_sign_reachability.md",
-      "07_sign_structure_audit.md",
-      "08_sampleout_spin_test.md",
       "09_contact_term_derivation.md",
       "10_tree_two_body.md",
       "11_full_audit.md",
@@ -429,10 +440,6 @@
       "16_d2_strong_ib.md",
       "17_g_kernel_first_pass.md",
       "18_two_sector.md",
-      "19_shape_ratio_ceiling.md",
-      "20_registered_family.md",
-      "21_sign_theorem.md",
-      "22_assignment_scope.md",
       "23_family_resolution.md",
       "24_downstream_recompute.md",
       "25_rederivation_theorem.md",
@@ -450,12 +457,23 @@
       "37_sigma_propagation.md",
       "38_heavy_hfs_kappa.md",
       "39_chiral_log_nogo.md",
-      "40_scale_pair_operator.md",
       "41_contact_ml_v3.md",
       "42_em_decomposition_retraction.md",
       "43_one_body_em_necessary.md",
+      "45_vself_class_isospin.md"
+    ],
+    "leaves": [
+      "04_signed_kernel_nogo.md",
+      "05_state_kernel_probe.md",
+      "06_state_sign_reachability.md",
+      "07_sign_structure_audit.md",
+      "08_sampleout_spin_test.md",
+      "19_shape_ratio_ceiling.md",
+      "20_registered_family.md",
+      "21_sign_theorem.md",
+      "22_assignment_scope.md",
+      "40_scale_pair_operator.md",
       "44_ml_exponent_stability.md",
-      "45_vself_class_isospin.md",
       "46_sign_structure.md",
       "47_B_anomaly.md",
       "48_fractal_34_law_test.md",
@@ -468,7 +486,10 @@
       "55_inbound_adjudication.md",
       "56_branch_rederivation.md",
       "57_inbound_round2.md",
-      "58_drift_check.md"
+      "58_drift_check.md",
+      "59_basis_identification.md",
+      "60_handoff_round3.md",
+      "61_handoff_round4.md"
     ]
   },
   "K2": [],

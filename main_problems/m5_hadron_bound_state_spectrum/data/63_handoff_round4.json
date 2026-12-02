@@ -1,0 +1,67 @@
+{
+  "G1": {
+    "pairs_A1": 0,
+    "d_sumsq": "1/3",
+    "kappa_model_MeV": 13.74130157887352,
+    "self_energy_MeV": 4.580433859624507,
+    "sigma_off": 35.25248786834582,
+    "verdict": "two-body channel CLASS-MISMATCHED (pairs(A=1)=0); q2 self-energy is the only class-matched candidate and is excluded at 35.25 sigma"
+  },
+  "G2a": {
+    "exponents": [
+      {
+        "term": "兩體上限 A_max = α ħc|Δ(q_h q_l)|/(3a₀)",
+        "a0": -1,
+        "t": 0,
+        "status": "EM（已判死）"
+      },
+      {
+        "term": "自能 κ·Δ(Σq²) = (α/2)(ħc/a₀)g(0)Δ",
+        "a0": -1,
+        "t": 0,
+        "status": "EM（已判死）"
+      },
+      {
+        "term": "hop／contact（V_d ∝ 1/t）",
+        "a0": 0,
+        "t": -1,
+        "status": "已判死（docs/49/51）"
+      },
+      {
+        "term": "k₀ = α ħc/(a₀ t)",
+        "a0": -1,
+        "t": -1,
+        "status": "唯一無量綱組合"
+      }
+    ],
+    "verdict": "no live handle to separate (a0,t): both EM channels ~ a0^-1 with t^0; t only in dead sector; requires a length-carrying operator (none registered)"
+  },
+  "G2b": {
+    "hardcoded_scripts": [
+      "scripts/16_independent_verification.py",
+      "scripts/37_third_family.py",
+      "scripts/39_sigma_propagation.py"
+    ],
+    "X": 2.56,
+    "sigma_X": 0.094,
+    "Aeff_over_X": 1.73796875,
+    "sqrt3_dev_pct": 0.3416725655657457,
+    "verdict": "external input (FLAG24); not derivable (M7 no-go + M5 scans); ratio 1.738 refused as numerology"
+  },
+  "G2c": {
+    "kappa_model": 13.74130157887352,
+    "points": {
+      "π": null,
+      "K": -11.802,
+      "D": -14.46,
+      "B": -0.93,
+      "重子": 3.8001
+    },
+    "span": 15.548387096774194,
+    "negative": 3,
+    "verdict": "no single kappa: sign not uniform, |kappa| spans >3x -> identity ill-posed on data side too"
+  },
+  "G3": {
+    "verdict": "ACK only"
+  }
+}

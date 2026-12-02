@@ -1,0 +1,57 @@
+{
+  "H1": {
+    "delta_xi": 3.425,
+    "delta_sigma": 3.272,
+    "diff": 0.153,
+    "sigma_comb": 0.1292749008895385,
+    "z": 1.1835244037876609,
+    "need_coeff": 3.578,
+    "hits": [],
+    "best": "A_D×3 = 3.607500",
+    "best_dev": 0.008244829513694825,
+    "verdict": "channel-blind structurally (g depends on d only); z<3 ⟹ data do not require spectator dependence"
+  },
+  "H2": {
+    "g0_exact": "2581/352",
+    "g44_exact": "-1291/352",
+    "match": true,
+    "m7_decimals": [
+      "7.332386",
+      "-3.667614"
+    ]
+  },
+  "H3": {
+    "self_energy_sigma": 35.25212765957447,
+    "ratio": 3.6160101049972373,
+    "w1_gap_sigma": 0.18435106382978647,
+    "band": [
+      1.1726999999999999,
+      1.3607
+    ],
+    "amax_in_band": true
+  },
+  "H4H5H6": {
+    "numeric_cites": [],
+    "mentions": [
+      "docs/55_inbound_adjudication.md:57",
+      "docs/62_residual_and_upstream.md:28",
+      "SESSION_START.md:259"
+    ],
+    "canon_match": true
+  },
+  "H6b": {
+    "C1": "5/8",
+    "C2": "3/8",
+    "C3": "2/8",
+    "C4": "7/8",
+    "C5": "7/8",
+    "C6": "6/8"
+  },
+  "H7": {
+    "upsilon": 9460.0,
+    "mb": 4180.0,
+    "mt": 172760.0,
+    "t_over_upsilon": 18.26215644820296,
+    "verdict": "out of M5 scope -> register handoff only"
+  }
+}

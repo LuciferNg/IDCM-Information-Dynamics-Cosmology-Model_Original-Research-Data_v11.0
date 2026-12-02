@@ -28,7 +28,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DOCS, SCRIPTS, DATA = ROOT / "docs", ROOT / "scripts", ROOT / "data"
 PY = "/usr/bin/python3"
 NUM = re.compile(r"-?\d+(?:\.\d+)?(?:[eE][-+]?\d+)?")
-PAIR_OVERRIDE = {"11": "10", "13": "12", "14": "13", "15": "14", "16": "15", "17": "16", "18": "17", "19": "18", "20": "19", "21": "19", "22": "20", "23": "21", "24": "22", "25": "23", "26": "24", "27": "25", "28": "26", "29": "27", "30": "28", "31": "29", "32": "30", "33": "31", "34": "32", "35": "33", "36": "34", "37": "35", "38": "36", "39": "37", "40": "38", "41": "39", "42": "40", "43": "41", "44": "42", "45": "43", "46": "44", "47": "45", "48": "46", "49": "47", "50": "48", "51": "49", "52": "50", "53": "51", "54": "52", "55": "53", "56": "54", "57": "55", "58": "56", "59": "57", "60": "58", "61": "59"}
+PAIR_OVERRIDE = {"11": "10", "13": "12", "14": "13", "15": "14", "16": "15", "17": "16", "18": "17", "19": "18", "20": "19", "21": "19", "22": "20", "23": "21", "24": "22", "25": "23", "26": "24", "27": "25", "28": "26", "29": "27", "30": "28", "31": "29", "32": "30", "33": "31", "34": "32", "35": "33", "36": "34", "37": "35", "38": "36", "39": "37", "40": "38", "41": "39", "42": "40", "43": "41", "44": "42", "45": "43", "46": "44", "47": "45", "48": "46", "49": "47", "50": "48", "51": "49", "52": "50", "53": "51", "54": "52", "55": "53", "56": "54", "57": "55", "58": "56", "59": "57", "60": "58", "61": "59", "62": "60", "63": "61"}
 #   11→10（同 doc 兩腳本）；13→12；14→13；15→14；16→15（docs 比 scripts 少 1）
 
 
@@ -81,11 +81,20 @@ for _extra in ("l2_independent_verify.py", "l3_doc_crosscheck.py"):
         pairs.append(("L2" if "l2" in _extra else "L3", _p, None,
                       DATA / f"run_{_p.stem}.log"))
 
+_rng = os.environ.get("M5_AUDIT_RANGE", "")
+if _rng:
+    _a, _b = (int(x) for x in _rng.split("-"))
+    _n0 = len(pairs)
+    pairs = [t for t in pairs if t[0].isdigit() and _a <= int(t[0]) <= _b]
+    print(f"[harness] RANGE {_rng} ⟹ 只跑 {len(pairs)}/{_n0} 組")
 dep = sorted((SCRIPTS / "deprecated").glob("*.py")) if (SCRIPTS / "deprecated").is_dir() else []
 print(f"\n配對 {len(pairs)} 組；deprecated（按設計排除，只列 INFO）={[p.name for p in dep]}")
 print(f"docs={len(list(DOCS.glob('[0-9][0-9]_*.md')))} scripts={len(list(SCRIPTS.glob('[0-9][0-9]_*.py')))} "
       f"logs={len(list(DATA.glob('run_*.log')))} json={len(list(DATA.glob('*.json')))}")
 
+EFF_TMO = int(os.environ.get("M5_AUDIT_TIMEOUT", "1800"))
+TAG = os.environ.get("M5_AUDIT_TAG", "")
+print(f"[harness] 有效 per-pair timeout = {EFF_TMO}s；TAG = {TAG or '(none)'}")
 tmp = Path(tempfile.mkdtemp(prefix="m5audit_", dir=os.environ.get("BH_AGENT_WORKSPACE", "/tmp")))
 print(f"臨時目錄：{tmp}")
 
@@ -112,10 +121,10 @@ for nn, sc, doc, log in pairs:
     for f in SCRIPTS.glob("*.py"):
         shutil.copy(f, work / "scripts" / f.name)
     try:
-        r = subprocess.run([PY, sc.name], cwd=work, capture_output=True, text=True, timeout=1800)
+        r = subprocess.run([PY, sc.name], cwd=work, capture_output=True, text=True, timeout=int(os.environ.get("M5_AUDIT_TIMEOUT", "1800")))
         out, err, rc = r.stdout, r.stderr, r.returncode
     except subprocess.TimeoutExpired:
-        out, err, rc = "", "TIMEOUT>1800s", 124
+        out, err, rc = "", f"TIMEOUT>{int(os.environ.get('M5_AUDIT_TIMEOUT', '1800'))}s", 124
     rec["exit"] = rc
     rec["stderr_tail"] = err.strip().splitlines()[-2:] if err.strip() else []
     rec["rerun_identical"] = None
@@ -126,6 +135,8 @@ for nn, sc, doc, log in pairs:
             cl, ol = canon.splitlines(), out.splitlines()
             rec["diff"] = {"canon_lines": len(cl), "rerun_lines": len(ol),
                            "first_diff": next((i for i, (a, b) in enumerate(zip(cl, ol)) if a != b), None)}
+            rec["canon_stdout_tail"] = cl[-60:]
+            rec["rerun_stdout_tail"] = ol[-60:]
     rec["json"] = []
     for jf in sorted((work / "data").glob("*.json")):
         cj = DATA / jf.name
@@ -284,6 +295,6 @@ report["violations"] = viol
 print(f"\n[違規] {len(viol)}")
 for v in viol[:40]:
     print("  -", v)
-with open(DATA / "12_full_audit.json", "w") as f:
+with open(DATA / f"12_full_audit{TAG}.json", "w") as f:
     json.dump(report, f, ensure_ascii=False, indent=2, default=str)
 print("\n→ data/12_full_audit.json")
