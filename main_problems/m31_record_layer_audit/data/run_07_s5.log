@@ -1,75 +1,81 @@
 ==============================================================================
 M31 S5 — 零參數宣稱 ∧ M₀ 引用（defect-anchor 標註掃描）
 ==============================================================================
-block 命中 = 47｜檔數 = 34｜已帶 anchor 標註 = 14｜未標 = 33
-  strict（同句）= 29｜weak（block 內鄰行）= 18
+block 命中 = 106｜檔數 = 61｜已帶 anchor 標註 = 37｜未標 = 69
+  strict（同句）= 31｜weak（block 內鄰行）= 75
 按記錄分佈：
+   17  m8_m0_fan_rederivation
    15  m30_m0_scale_live_routes
-    6  m8_m0_fan_rederivation
-    5  m11_em_channel_operator_layer
-    3  m2_sync_desync_exchange
+   12  m7_hadron_model_basis
+   12  m25_m0_hadamard_zero_reconstruction
+   10  m11_em_channel_operator_layer
+    7  m4_mass_spectral_readout
+    6  m2_sync_desync_exchange
+    6  m28_wfield_selfcoupling_g4
+    3  m22_observational_field_layer
     3  m21_algebra_generator
-    3  m28_wfield_selfcoupling_g4
+    2  ROOT
     2  m33_mass_channel_reestablishment
-    2  m4_mass_spectral_readout
     2  m5_hadron_bound_state_spectrum
+    2  m19_mode_index_registry
+    1  m35_stage2_pair_extension_audit
     1  m1_mass_file_schema
-    1  m7_hadron_model_basis
     1  m9_lepton_sector_audit
     1  m10_existence_legality
     1  m14_uds_assignment
+    1  m6_scale_dof_theorem
     1  m12_cy3_flavour_operator
 
 未標（候選違規）前 25 行：
+  README.md:110-115  zp=['零參數']  M₀×1
+      - **G1 缺定義**（M1 拓撲層 `faces`；M19 `k_q`）⟹ M19 已閉合：`k_q` 係**混合量** —— 模式集／輕子類別有結構（合共 `4.392 bit`），逐粒子值（`14.077 bit
+  README.md:253-288  zp=['零參數']  M₀×5
+      | 編號 | 標題 | 核心發現 | 狀態 |
+  main_problems/m22_observational_field_layer/docs/24_six_replies_t3_rewrite.md:9-15  zp=['零參數']  M₀×2
+      | 時戳 | 來源 | 判詞 |
+  main_problems/m22_observational_field_layer/docs/24_six_replies_t3_rewrite.md:37-44  zp=['零參數']  M₀×1
+      | 項 | 判定 | 處置 |
+  main_problems/m22_observational_field_layer/docs/25_t3_final.md:9-13  zp=['零參數']  M₀×2
+      | 時戳 | 來源 | 判詞 |
   main_problems/m33_mass_channel_reestablishment/final_result.md:14-14  zp=['零參數']  M₀×1
       **⟹ `m_f = M₀ × 結構函數（零參數）` 之路線關閉；質量差異必來自譜外層（Yukawa／味標籤座標），本 M 不推。**
   main_problems/m1_mass_file_schema/final_result.md:31-36  zp=['零參數']  M₀×1
       ## 🔴 否證（不得重推）
-  main_problems/m4_mass_spectral_readout/01_problem_record.md:209-218  zp=['零參數']  M₀×1
+  main_problems/m4_mass_spectral_readout/final_result.md:24-32  zp=['零參數']  M₀×2
+      | 項 | 類 | 狀態 |
+  main_problems/m4_mass_spectral_readout/SESSION_START.md:121-125  zp=['零參數']  M₀×1
+      **終值**：`Q1` `m_u = 2.149815 MeV`（`R = 12.0055 ± 0.0398`，0.141σ）｜`span = 12` 候選｜γ 動差 `Σ_{1..43}γ²=256=B^B`、`Σ_{
+  main_problems/m4_mass_spectral_readout/01_problem_record.md:211-220  zp=['零參數']  M₀×1
       | # | 開放問題 | 類型 | 狀態 | 現有證據／數字 | 阻塞 | 解鎖條件 | 產權／去向 |
+  main_problems/m4_mass_spectral_readout/01_problem_record.md:1195-1205  zp=['零參數']  M₀×1
+      | 封 | 來源 | 判決 | 落地 |
+  main_problems/m4_mass_spectral_readout/docs/55_stage_closeout.md:57-63  zp=['零參數']  M₀×1
+      | 項 | 歸屬 | 現況 |
+  main_problems/m4_mass_spectral_readout/docs/55_stage_closeout.md:76-83  zp=['零參數']  M₀×1
+      | # | 觸發器 | 恢復之推導 |
   main_problems/m4_mass_spectral_readout/docs/20_identifiability.md:80-89  zp=['零參數']  M₀×1
       | # | 問題 | 狀態 | 現時證據 | 阻塞 | 下一步 |
-  main_problems/m7_hadron_model_basis/docs/19_o120_import.md:9-18  zp=['零參數']  M₀×1
+  main_problems/m7_hadron_model_basis/data/snapshots/36_stage_closeout.md:53-57  zp=['零參數']  M₀×1
+      | # | 項 | 歸屬 | 現況 |
+  main_problems/m7_hadron_model_basis/data/snapshots/36_stage_closeout.md:68-72  zp=['零參數']  M₀×1
+      1. O38／O170 對 `M₀` 標度身份作出裁定 ⟹ 重開 #2 之域外半（連續夸克質量參數）。
+  main_problems/m7_hadron_model_basis/data/snapshots/32_unresolved_inventory.md:8-12  zp=['零參數']  M₀×1
+      | # | 問題 | 現狀 | 卡點 | 下一步 |
+  main_problems/m7_hadron_model_basis/data/snapshots/32_unresolved_inventory.md:50-54  zp=['零參數']  M₀×2
+      | # | 項 | 歸屬 | 現況 |
+  main_problems/m7_hadron_model_basis/data/snapshots/32_unresolved_inventory.md:75-79  zp=['零參數']  M₀×1
+      | # | 項 | 歸屬 | 現況 |
+  main_problems/m7_hadron_model_basis/data/snapshots/19_o120_import.md:9-18  zp=['零參數']  M₀×1
       | # | 問題 | O120 判 |
-  main_problems/m9_lepton_sector_audit/01_problem_record.md:50-51  zp=['零參數']  M₀×1
-      ### Q4（優勢可否轉成預言）
-  main_problems/m2_sync_desync_exchange/docs/01_exchange_law.md:78-81  zp=['零參數']  M₀×4
-      ```
-  main_problems/m2_sync_desync_exchange/docs/01_exchange_law.md:193-198  zp=['零參數']  M₀×2
-      ```
-  main_problems/m2_sync_desync_exchange/docs/01_exchange_law.md:225-229  zp=['零參數']  M₀×1
-      1. **`ΔE = 2|h_i|` 唔係每 mode 互換量子** — 三重阻斷：(a) `123/88` 唔屬 `{γ_n}` 任何一個（代數整數論證，唔係數值比較）；(b) 差 6.15e12 個數量級（μK 讀數
-  main_problems/m30_m0_scale_live_routes/final_result.md:164-169  zp=['零參數']  M₀×2
-      ```
-  main_problems/m30_m0_scale_live_routes/SESSION_START.md:275-281  zp=['零參數']  M₀×3
-      ```
-  main_problems/m30_m0_scale_live_routes/01_problem_record.md:187-195  zp=['零參數']  M₀×2
-      ```
-  main_problems/m30_m0_scale_live_routes/docs/11_anchor_number_hardening.md:3-4  zp=['零參數']  M₀×1
-      > 2026-11-30 ｜ `scripts/16`（4/4 PASS）｜ `data/16_anchor_number_hardening.json`
-  main_problems/m30_m0_scale_live_routes/docs/11_anchor_number_hardening.md:40-40  zp=['零參數']  M₀×1
-      ## §2 P2 — 漂白掃描（「零參數」×「M₀／N_O38」並存句）
-  main_problems/m30_m0_scale_live_routes/docs/11_anchor_number_hardening.md:51-57  zp=['零參數']  M₀×4
-      | 記錄 | 已標 | 未標 | 性質 |
-  main_problems/m30_m0_scale_live_routes/docs/08_scripts_manifest.md:75-80  zp=['零參數']  M₀×1
-      ```
-  main_problems/m10_existence_legality/01_problem_record.md:163-169  zp=['零參數']  M₀×1
-      | # | 命題 | 原 | 判 | 依據 |
-  main_problems/m14_uds_assignment/docs/57_residual_and_physics_application.md:314-324  zp=['零自由參數']  M₀×1
-      ```
-  main_problems/m5_hadron_bound_state_spectrum/SESSION_START.md:89-94  zp=['零自由參數']  M₀×1
-      **任務：A3 ＝ 層釘重校後再盲測**
-  main_problems/m5_hadron_bound_state_spectrum/docs/31_scale_identifiability.md:64-68  zp=['零參數']  M₀×1
-      1. `(u, v)` 係兩體問題之**全部**輸入（等價於 `(g, h) = (1.410841, 0.511501)` 兩個無量綱耦合）。校準後 `g = 1.410841` 距 `√2 = 1.414214` 0
-  main_problems/m21_algebra_generator/final_result.md:11-11  zp=['零參數']  M₀×1
-      **`N_d = 44` 唔係天上掉下來 —— 佢係 A₅ 三條群不變量之零參數算術後果：`Σ_χ d(d−1) = |G| − #\{g: g²=e\} = 60 − 16 = 44`，而度多重集 `{1,3,3,4,
-  main_problems/m21_algebra_generator/final_result.md:15-28  zp=['零參數']  M₀×3
-      ```
-  main_problems/m21_algebra_generator/docs/03_two_factor_audit.md:60-64  zp=['零參數']  M₀×1
-      ```
-  main_problems/m11_em_channel_operator_layer/01_problem_record.md:32-37  zp=['零參數']  M₀×1
-      1. **R2-Q1｜`Ô` 之 inventory**：零參數結構算子之候選族 `ℐ` 須事前封閉（來源限 `{K_chain γ_n, K_tree, M₀/ħω_ring, N_d=88, A₅ 節點, q 標籤}
-  main_problems/m11_em_channel_operator_layer/01_problem_record.md:64-73  zp=['零參數']  M₀×1
-      | 項 | 判詞 |
+  main_problems/m7_hadron_model_basis/docs/36_stage_closeout.md:53-57  zp=['零參數']  M₀×1
+      | # | 項 | 歸屬 | 現況 |
+  main_problems/m7_hadron_model_basis/docs/36_stage_closeout.md:68-72  zp=['零參數']  M₀×1
+      1. O38／O170 對 `M₀` 標度身份作出裁定 ⟹ 重開 #2 之域外半（連續夸克質量參數）。
+  main_problems/m7_hadron_model_basis/docs/32_unresolved_inventory.md:8-12  zp=['零參數']  M₀×1
+      | # | 問題 | 現狀 | 卡點 | 下一步 |
+  main_problems/m7_hadron_model_basis/docs/32_unresolved_inventory.md:50-54  zp=['零參數']  M₀×2
+      | # | 項 | 歸屬 | 現況 |
+  main_problems/m7_hadron_model_basis/docs/32_unresolved_inventory.md:75-79  zp=['零參數']  M₀×1
+      | # | 項 | 歸屬 | 現況 |
 
 written: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m31_record_layer_audit/data/07_s5_defect_anchor.json

@@ -1,0 +1,84 @@
+── S4b M14 γ 除數普查 ──
+檔數（有 γ 記法）= 134｜全 /90 = 71｜全 /88 = 16｜混合 = 47
+   mixed d90=  55 d88= 47  README.md
+   mixed d90=  58 d88= 18  scripts/l2_independent_verify.py
+   mixed d90=  24 d88= 17  docs/49_final_push.md
+   mixed d90=  20 d88= 19  scripts/21_odd_even_phase_gap.py
+   mixed d90=  19 d88= 11  01_problem_record.md
+   mixed d90=  11 d88= 15  docs/26_fourwave_88_and_duality.md
+   mixed d90=  15 d88= 11  scripts/l3_doc_crosscheck.py
+   mixed d90=  13 d88= 12  scripts/22_budget_defect_and_dyadic_depth.py
+   mixed d90=  12 d88= 12  scripts/28_sublattice_divisibility.py
+   mixed d90=  12 d88= 11  scripts/16_convention_and_three_triples.py
+   混合檔：
+     d90=  55 d88= 47  README.md
+     d90=  58 d88= 18  scripts/l2_independent_verify.py
+     d90=  24 d88= 17  docs/49_final_push.md
+     d90=  20 d88= 19  scripts/21_odd_even_phase_gap.py
+     d90=  19 d88= 11  01_problem_record.md
+     d90=  11 d88= 15  docs/26_fourwave_88_and_duality.md
+     d90=  15 d88= 11  scripts/l3_doc_crosscheck.py
+     d90=  13 d88= 12  scripts/22_budget_defect_and_dyadic_depth.py
+     d90=  12 d88= 12  scripts/28_sublattice_divisibility.py
+     d90=  12 d88= 11  scripts/16_convention_and_three_triples.py
+     d90=  12 d88=  8  docs/34_residue_five_items.md
+     d90=   8 d88= 11  docs/28_quadratic_field_criterion.md
+     d90=   7 d88= 12  scripts/29_qsqrt2_sector_and_field_criterion.py
+     d90=   9 d88= 10  scripts/35_residue_five_items.py
+     d90=   9 d88=  9  docs/20_odd_even_phase_gap.md
+     d90=   8 d88=  9  docs/29_additive_vs_multiplicative.md
+     d90=   8 d88=  9  scripts/17_chi3_charge_coefficient.py
+     d90=   7 d88=  9  docs/27_sublattice_divisibility.md
+     d90=   6 d88= 10  scripts/27_fourwave_88_and_duality.py
+     d90=   7 d88=  9  scripts/26_odd_sector_and_partition_separability.py
+     d90=   8 d88=  8  scripts/oneoff/probes_m14/probe_op_z_normalization.py
+     d90=   7 d88=  8  docs/30_ap_gp_general_criterion.md
+     d90=  11 d88=  4  scripts/01_reproduction_gate.py
+     d90=   7 d88=  8  scripts/30_ladder_ap_vs_gp.py
+     d90=   6 d88=  8  scripts/31_general_ap_gp_criterion.py
+     d90=   5 d88=  8  docs/25_odd_sector_and_separability.md
+     d90=  11 d88=  1  docs/22_audit_report.md
+     d90=   6 d88=  6  docs/21_budget_defect_dyadic_depth.md
+     d90=   9 d88=  3  scripts/24_charge_kernel_and_complement.py
+     d90=  10 d88=  1  docs/36_q1_m2_m3.md
+     d90=   6 d88=  5  docs/15_convention_gate_three_triples.md
+     d90=  10 d88=  1  scripts/38_q1_m2_m3.py
+     d90=   3 d88=  8  scripts/02_q1_station_gauge.py
+     d90=   6 d88=  4  docs/23_green_kernel_and_complement.md
+     d90=   5 d88=  5  docs/57_residual_and_physics_application.md
+     d90=   7 d88=  3  scripts/oneoff/probes_m14/probe_degen5.py
+     d90=   4 d88=  5  scripts/oneoff/probes_m14/probe_op_dual_chain_nogo.py
+     d90=   4 d88=  4  docs/02_q1_station_gauge.md
+     d90=   3 d88=  4  docs/16_chi3_charge_nogo.md
+     d90=   3 d88=  4  docs/01_reproduction_gate.md
+     d90=   6 d88=  1  scripts/43_second_order_selfenergy.py
+     d90=   4 d88=  3  scripts/20_single_label_theorem.py
+     d90=   3 d88=  3  docs/19_single_label_theorem.md
+     d90=   3 d88=  3  scripts/oneoff/probes_m14/probe_oos_dim.py
+     d90=   2 d88=  2  final_result.md
+     d90=   3 d88=  1  docs/33_phi_ladder_identity.md
+     d90=   3 d88=  1  scripts/34_phi_ladder_identity.py
+   docs/49 逐節（d90,d88）：
+     ( 1, 0)  §六 MR-B 判詞：符號律之真身份 = `rel = ⟨p₂⁵|B p₂⁵⟩ / E_5^{no55}`（2026-1
+     ( 1, 0)  §十二 ★ `CS` 非輸入：`c = ∏ε` 之結構推導（2026-11-24）
+     ( 1, 0)  §二十 ★ 量子化之根源：γ 只張 12 維 ℚ-空間（ℚ(ζ₉₀)^+）＋ 360 重數簇 = 五餘弦零和（2026-
+     ( 1, 1)  §二十三 四腿頂點 W 之全域精確分類（取代 §十二 之抽樣分佈；2026-11-26）
+     ( 2, 0)  §四十 ★★ 物理應用第一級判死：質量比不可由 /90 譜 γ 承載（2026-11-27）
+     ( 0, 1)  §四十三 ★ S3：味站指派之良定義性（軌道結構 ＋ 自由度量化）（2026-11-27）
+     ( 3, 0)  §四十五 算子化 I：ℓ²(Z₉₀) 上之 γ 與四腿頂點（2026-11-27）
+     ( 1, 0)  §四十六 算子化 II：不變量、正規化與兩條界線（2026-11-27）
+     ( 3, 0)  §四十七 ★ 12 之必然：φ(90)/2 = 12（§二十 由計算升為定理）（2026-11-27）
+     ( 8,11)  §四十八 ★ 唯一出路之攻堅：⑤ 之「Z」並非未知，但鏈錯配（2026-11-27）
+     ( 3, 4)  §四十九 ★ ⑤ 之終局：雙鏈不可譯（no-go）（2026-11-27）
+
+── S6 E_kchain 慣例普查 ──
+block 命中 = 22｜檔數 = 14
+    17  族 ('A',)
+     5  族 ('A', 'B', 'C')
+   B／C 未標 variant = 0
+
+── S5b defect-anchor（M30 §4 規格；含 N_O38／M_Pl/M₀ 變體）──
+block = 58｜檔數 = 35｜已標 = 33｜未標 = 25
+   未標按記錄： {'m33_mass_channel_reestablishment': 1, 'm4_mass_spectral_readout': 1, 'm9_lepton_sector_audit': 1, 'm2_sync_desync_exchange': 2, 'm30_m0_scale_live_routes': 4, 'm21_algebra_generator': 1, 'm19_mode_index_registry': 1, 'm11_em_channel_operator_layer': 5, 'm12_cy3_flavour_operator': 1, 'm25_m0_hadamard_zero_reconstruction': 2, 'm28_wfield_selfcoupling_g4': 2, 'm8_m0_fan_rederivation': 4}
+
+written: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m31_record_layer_audit/data/08_handoff_scans.json

@@ -63,3 +63,15 @@ source:  調律者 2026-11-27「各自分派到新M另開session執行」
 ⑥ 影響：無下游重算（audit 層產物，無推導引用）
 ⑦ 四件套已同步｜⑧ 殘留 RA1–RA4／N1–N3 見 docs/04 §八
 ```
+
+---
+
+## 六、入向 handoff 處理（2026-12-03；append-only）
+
+```
+H1 M28 回執（D6/D7 已套）→ 接受｜H2 M27（M14 兩譜約定）→ TRUE，但「舊記法」REJECT ⟹ 出 D8
+H3 M25(a) defect-anchor → S5 v3 執行：106 block／strict 31／真缺口 5（全已通報，0 新增）
+H4 M25(b) E_kchain → 0 未標（22 block 全標 variant）⟹ 零行動
+N1 M21（M7 BLOCK-DRIFT）→ 範圍外，note M7｜N2 M25 交付包 → 已核
+scripts 08 新增（S4b／S6／S5b）｜docs/05 裁定｜D8 進 docs/03｜06 = 77/77 PASS
+```

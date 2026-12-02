@@ -256,7 +256,7 @@
    "detail": "29"
   },
   {
-   "name": "B4 7 份 diff",
+   "name": "B4 diff 份數 ≥7",
    "ok": true,
    "detail": ""
   },
@@ -266,9 +266,9 @@
    "detail": ""
   },
   {
-   "name": "B4 插入行數 +12/40/10/8/7/11/8",
+   "name": "B4 插入行數 +12/40/10/8/7/11/8/36",
    "ok": true,
-   "detail": "{'D1': 12, 'D2': 40, 'D3': 10, 'D4': 8, 'D5': 7, 'D6': 11, 'D7': 8}"
+   "detail": "{'D1': 12, 'D2': 40, 'D3': 10, 'D4': 8, 'D5': 7, 'D6': 11, 'D7': 8, 'D8': 36}"
   },
   {
    "name": "B4 每份記 sha256 before/after",
@@ -291,32 +291,62 @@
    "detail": ""
   },
   {
-   "name": "B6 S5 blocks = 47",
+   "name": "B6 S5 blocks = 106（v3：M30 §4 全 token）",
    "ok": true,
-   "detail": "47"
+   "detail": "106"
   },
   {
-   "name": "B6 S5 strict = 29",
+   "name": "B6 S5 strict = 31",
    "ok": true,
-   "detail": "29"
+   "detail": "31"
   },
   {
-   "name": "B6 S5 weak = 18",
+   "name": "B6 S5 weak = 75",
    "ok": true,
-   "detail": "18"
+   "detail": "75"
   },
   {
-   "name": "B6 S5 tagged = 14",
+   "name": "B6 S5 tagged = 37",
    "ok": true,
-   "detail": "14"
+   "detail": "37"
   },
   {
-   "name": "B6 docs/04 載 S5 三數（47／29／18）",
+   "name": "B6 docs/05 載 v3 數（106／31／75／37）",
    "ok": true,
-   "detail": "47 block／29／18"
+   "detail": "106／31／75／37"
   },
   {
    "name": "B6 docs/01 §九 S5 規則存在",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B6 docs/01 S5.7 精化規則存在",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B7 S4b M14 含 γ 記法檔 = 134",
+   "ok": true,
+   "detail": "134"
+  },
+  {
+   "name": "B7 S6 E_kchain block = 22",
+   "ok": true,
+   "detail": "22"
+  },
+  {
+   "name": "B7 S6 B／C 未標 = 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B8 diffs = 8 份、全 insert-only",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B8 D8 = +36 行",
    "ok": true,
    "detail": ""
   },
@@ -343,22 +373,22 @@
   {
    "name": "D 腳本落碟 ≥5（01–05＋06）",
    "ok": true,
-   "detail": "['01_scan_layer_tags.py', '02_exact_identities.py', '03_build_annotation_diffs.py', '04_adjudicate.py', '05_verify_w3_88.py', '06_doc_data_audit.py', '07_s5_defect_anchor.py']"
+   "detail": "['01_scan_layer_tags.py', '02_exact_identities.py', '03_build_annotation_diffs.py', '04_adjudicate.py', '05_verify_w3_88.py', '06_doc_data_audit.py', '07_s5_defect_anchor.py', '08_handoff_scans.py']"
   },
   {
    "name": "D 文檔落碟（01–04）",
    "ok": true,
-   "detail": "['01_criteria_frozen.md', '02_scan_report.md', '03_annotation_diffs.md', '04_reaudit_report.md']"
+   "detail": "['01_criteria_frozen.md', '02_scan_report.md', '03_annotation_diffs.md', '04_reaudit_report.md', '05_handoff_adjudication.md']"
   },
   {
    "name": "D data 產物齊（01,02,02exact,03,05,06,07,99,logs）",
    "ok": true,
-   "detail": "['01_scan_layer_tags.json', '02_adjudication.json', '02_exact_identities.json', '03_diffs.json', '05_w3_independent.json', '06_doc_data_audit.json', '07_s5_defect_anchor.json', '99_reproducibility.txt', 'run_01_scan.log', 'run_02_exact.log', 'run_03_diffs.log', 'run_04_adjudicate.log', 'run_05_verify.log', 'run_06_audit.log', 'run_07_s5.log']"
+   "detail": "['01_scan_layer_tags.json', '02_adjudication.json', '02_exact_identities.json', '03_diffs.json', '05_w3_independent.json', '06_doc_data_audit.json', '07_s5_defect_anchor.json', '08_handoff_scans.json', '99_reproducibility.txt', 'run_01_scan.log', 'run_02_exact.log', 'run_03_diffs.log', 'run_04_adjudicate.log', 'run_05_verify.log', 'run_06_audit.log', 'run_07_s5.log', 'run_08_scans.log']"
   }
  ],
  "summary": {
-  "pass": 71,
-  "total": 71
+  "pass": 77,
+  "total": 77
  },
  "applied_status": {
   "D1": {
@@ -395,6 +425,11 @@
    "file": "main_problems/m28_wfield_selfcoupling_g4/SESSION_START.md",
    "marker": "## §七 M31 記錄層附註",
    "applied": false
+  },
+  "D8": {
+   "file": "main_problems/m14_uds_assignment/docs/49_final_push.md",
+   "marker": "## §五十一 ★ 約定標註總表",
+   "applied": false
   }
  },
  "inventory": {
@@ -405,13 +440,15 @@
    "04_adjudicate.py",
    "05_verify_w3_88.py",
    "06_doc_data_audit.py",
-   "07_s5_defect_anchor.py"
+   "07_s5_defect_anchor.py",
+   "08_handoff_scans.py"
   ],
   "docs": [
    "01_criteria_frozen.md",
    "02_scan_report.md",
    "03_annotation_diffs.md",
-   "04_reaudit_report.md"
+   "04_reaudit_report.md",
+   "05_handoff_adjudication.md"
   ],
   "data": [
    "01_scan_layer_tags.json",
@@ -421,6 +458,7 @@
    "05_w3_independent.json",
    "06_doc_data_audit.json",
    "07_s5_defect_anchor.json",
+   "08_handoff_scans.json",
    "99_reproducibility.txt",
    "run_01_scan.log",
    "run_02_exact.log",
@@ -428,7 +466,8 @@
    "run_04_adjudicate.log",
    "run_05_verify.log",
    "run_06_audit.log",
-   "run_07_s5.log"
+   "run_07_s5.log",
+   "run_08_scans.log"
   ]
  }
 }

@@ -2,6 +2,104 @@
  "rule": "M₀ = defect anchor；含 M₀ 之量禁稱『零參數』；引力／真空側 0-anchor",
  "hits": [
   {
+   "file": "README.md",
+   "block": [
+    110,
+    115
+   ],
+   "heading": "## 研究路線",
+   "strict": false,
+   "strict_lines": [],
+   "anchor_tags": [],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 1,
+   "window": "- **G1 缺定義**（M1 拓撲層 `faces`；M19 `k_q`）⟹ M19 已閉合：`k_q` 係**混合量** —— 模式集／輕子類別有結構（合共 `4.392 bit`），逐粒子值（`14.077 bit`）由觀測質量 rank 餵入\n- **G2 缺承擔者**（強子束縛態譜）⟹ **M18** 形式層全閉（`A₅` 唯一、連接律 = 誘導束、纖維 `5/20/60`）；耦合自由度 `11/100/300` ⟹ **零參數動力學結構上不可能**\n- **G3 缺載體**（味讀數第三因子）⟹ **M20** 部分閉合；**M23** 判 M20「單核 ansatz 需替代」之診斷**不成立**\n- **G4 缺 producer**（`N_d = 44`）⟹ **M21** 上升 **L0 代數層**（`B = 4` 已由 M16 閉、`Σγ = 90` 由 M6）；**M30** 判 `M₀` 活路線 A／B／C 三路全死\n- **G5 缺算子**（M10 `W1/W2/W3/W5`、M11 接口 I1–I3）⟹ 算子攻堅或等外部錨，唔開新 M\n- **G6 缺預言接口**（結構 → 天空場）⟹ **M22** 上升 **L8 觀測場層**；**M17** 已以 `falsified` 收官：v11 對 Planck 11 項大尺度異常**零預言**"
+  },
+  {
+   "file": "README.md",
+   "block": [
+    253,
+    288
+   ],
+   "heading": "## O/P/M 系列全列表",
+   "strict": false,
+   "strict_lines": [],
+   "anchor_tags": [],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 5,
+   "window": "| 編號 | 標題 | 核心發現 | 狀態 |\n|------|------|----------|------|\n| M1 | 質量檔案 schema：譜點/標度/算子/拓撲/標籤五層格式規範 | 五層格式規範（由 v10 O251 遷移）；支撐閘 `coverage(k) ≤ 0.1` 只到 k=2；`17.040 %` 係三慣例中最低者 | 部分閉合 |\n| M2 | 同步態 ↔ 脫同步態互換公式（質能公式） | 互換律未閉合；錨 `⟨W⟩² = 61.5`；能量讀法唯一重現 `Ω_m = 19/60` | 部分閉合 |\n| M3 | Ω 比例硬性鎖定：Ω_b=3/60、Ω_dm=16/60、Ω_Λ=41/60 | 3:16:41 由兩錨鎖定；dof=2（`Σ=1` 約束）；兩比例判據代數等價 | 部分閉合 |\n| M4 | 質量 = 譜讀數差值：全費米子譜差閉合 | γ 譜 ∈ ℤ[γ₁]；span = 12（0.14σ）⟹ `m_u = 2.1498 MeV`；單點譜比全滅 | 部分閉合 |\n| M5 | 強子束縛態譜與 ⟨1/r⟩ 重疊算子 | `C_88` 精確核；`1/r ⟺ w = b`（α=1 EXACT）；味標籤核四層否證（D/D* 8.48σ） | 部分閉合 |\n| M6 | 尺度自由度定理：複合投影 ⟹ dof=1 | 尺度軸 dof=1 為定理；晶格譜常數 ∈ ℚ(ζ₈₈) ⟹ 零連續 dof；帳本 ≤9 判準；不變 ≠ 確定 | 全部閉合 |\n| M7 | 強子模基展開：多夸克態 `w_k(h)` ⟹ `⟨O⟩ = w_1 − w_4` | 三錨盲測（0.891／1.498／2.293）否證；味盲定理成立（負結果） | 全部閉合 |\n| M8 | M₀ 重新推導（脫 O38 框架）：fan／tan 譜交接點 | odds 圖卡 `tan²(πn/88) ≡ γ_n/(4−γ_n)`；交接點 `n* = 22` 唯一；`4.095e38 ≡ f_M0·f_R/N_d`；μ 未導出 | 部分閉合 |\n| M9 | 輕子扇區獨立攻：比值算子身份唯一化 | `φ^(11+7/88)` 428.4σ、`(γ₇/γ₁)(F_μ/F_e)` 恆等 0σ、整數 207 50373σ 全判死；域分離定理 `φ^x ∉ ℚ(ζ₈₈)` | 全部閉合 |\n| M10 | 存在性 vs 合法性：threshold functional | 判據成立但零判別力；最輕態定理 `合法(C) ⟺ m_C = min{Σm_f}`；`𝒞_v2` 11 類通道 ⟹ 合法集 90 條 | 部分閉合 |\n| M11 | em 通道算子層：iso-odd 載體 `Ô` 之存在性 | em 通道八處封閉 ＋ 味盲定理第九處；路線 C 總量 `Δm` 死（`χ²/dof ="
+  },
+  {
+   "file": "main_problems/m35_stage2_pair_extension_audit/README.md",
+   "block": [
+    25,
+    56
+   ],
+   "heading": "## 文件",
+   "strict": false,
+   "strict_lines": [],
+   "anchor_tags": [
+    "缺陷錨"
+   ],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 1,
+   "window": "| 檔 | 內容 |\n|:--|:--|\n| `final_result.md` | 判詞表 ＋ 機讀摘要（生效值） |\n| `docs/01_concept_layer_audit.md` | L0–L5 分層 ＋ 入口點判準 |\n| `docs/02_three_orbit_nogo.md` | 43 類非群軌道（整除性）；V₄ 484／ℤ44 22；3 軌誘餌拆彈 |\n| `docs/03_capacity_and_entry_point.md` | CAP 784.964664442391（/88）／820.035002083295（/90）；17 條比值分類 |\n| `docs/04_verdict_and_routes.md` | X1–X9 終態；H1–H4 預註冊閘；N1–N5 禁區 |\n| `docs/05_evidence_strength_grading.md` | 證據三級分級；L1 降為恆真；正面 σ 級 0 通過；換方向三理由＋T-reopen |\n| `docs/06_elimination_sweep.md` | **排除法總掃 45 族：33 死 · 5 恆真 · 7 底盤；底盤可推結構 0 項** |\n| `docs/07_t1t2_freeze_protocol.md` | 底盤唯一可證偽項 T1／T2 之凍結規格 ＋ 🟡「不可凍結」論證 |\n| `docs/08_flavour_input_locus.md` | **「味從哪裏輸入」六 locus × 三閘：全部不過，只剩 L5 讀數層；味＝邊界條件（≥2.32 bit）** |\n| `docs/09_new_paths_and_external_theories.md` | **未用路徑 N1–N8 ＋ 非 IDCM 理論 X1–X10：18 條 17 死、1 未判（目標錯配）；三條量化殺著** |\n| `docs/10_forced_import_attempts.md` | **非零參數帶入實試：FN（max_dev 0.451）／clockwork（0.251）／modular τ=i（0/17）全失敗；自由常數＝插值族；AT5 通約 0/136** |\n| `docs/11_attack_routes.md` | **未封死清單（register 為證）＋ 五條路線排序（R1 繞數標籤：log₂5 = 2.321928 恰等地板）＋ kill 條件** |\n| `docs/12_round1_r1_r2_r3.md` | **首輪：R1 死（容量未固定）／R2 死（2.22%，質量盲）／R3 σ = 41√2 M₀³ 精確＋位勢裁定（v = ⟨W⟩ 正典）** |\n| `docs/13_round2_wall_scaling.md` | **R3 phase"
+  },
+  {
+   "file": "main_problems/m22_observational_field_layer/docs/24_six_replies_t3_rewrite.md",
+   "block": [
+    9,
+    15
+   ],
+   "heading": "## §一 六件回覆（register 時戳 ＋ 判詞）",
+   "strict": false,
+   "strict_lines": [],
+   "anchor_tags": [],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 2,
+   "window": "| 時戳 | 來源 | 判詞 |\n|:--|:-:|:--|\n| `2026-12-03T00:21:19`／`00:22:06` | **M17** | 基底擴充至 ℓ=58 完成（`data/25_invariant_basis_58.npz`；ℓ=50/52/54/56/58 皆 2 維；Gram 2.0e−16）；**自我更正兩條**：NA-8 降為定義級恆等、NA-10 撤（7.138% = 1−π/44 之投影）|\n| `00:30:52` | **M28** | σ（壁張力）結構係數閉合：σ = (4√2/3)√λ·v³ = **0.2404452 M₀³** = 5222.42 MeV³（σ^{1/3} = 17.3496 MeV）；**絕對值隨 M₀ 缺口** |\n| `00:34:19` | **M21** | **BR3 = 🔴 no-go（條件自毀）**：若載體有 N ≥ 13 連續 moduli，「由載體得 13 數」⟺ 選點 p；三歧窮盡（p 自由 ⟹ 違零參數；p 固定 ⟹ 13 數本可導；p 部分固定 ⟹ 餘自由度 ≥1 ＋新假設）⟹ 該必要條件本身即「振幅係自由參數」之重述。**B1 同判 no-go；B2 永久 bridge axiom** |\n| `00:39:06` | **M6** | ①**尺度軸 dof=1 不含振幅歸一** ⟹ CQ4 封**永久外部歸一**（比率預言 σ²_16/σ²_total ∈ [0.831,0.906] 保留）②**NA-10 判 (b)**：ω_ring ≠ H₀，**零缺口** —— T_ring/(2π/H₀) ≡ H₀/ω_ring ≡ **1 − π/44**（實算 0.9286001724 vs 0.9286001670，相對差 **5.893e−9**）|\n| `00:40:30` | **M16** | **NA-5 = 二擇皆假，勢能對稱群係 U(1)**：V 只依 |W|² ⟹ U(1) 連續；A₅ perfect ⟹ 唯一 1 維表示為平凡 ⟹ 單分量 W 不可自發破缺 A₅ ⟹ **無 12 點真空流形**。缺陷：π₀(S¹)=0 ⟹ **無域壁**；π₁(S¹)=ℤ ⟹ **弦／vortex**；π₂=0 ⟹ 無 monopole |"
+  },
+  {
+   "file": "main_problems/m22_observational_field_layer/docs/24_six_replies_t3_rewrite.md",
+   "block": [
+    37,
+    44
+   ],
+   "heading": "### §2.2 存活者與新通道",
+   "strict": false,
+   "strict_lines": [],
+   "anchor_tags": [],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 1,
+   "window": "| 項 | 判定 | 處置 |\n|:--|:--|:--|\n| 域壁（ℓ_d = 44 帶）| **無載體** | 通道作廢（`T3-wall` ⚫）|\n| 8.11% 上界 | 對象不存在 | 數值本身（ℓ=44 帶之 excess 上界）可用，但**口徑須改**：由「域壁貢獻上界」改為「ℓ=44 帶之 excess 上界」⟹ 屬 M17 重算口徑 |\n| **ℓ_d = 44 = N_d** | **存活** | 其來源 λ_sync = L_ring/88 屬**環模尺度**，與缺陷型無關 ⟹ `T3a` 環模尺度通道 |\n| **U(1) 弦** | **新通道** | π₁(S¹) = ℤ ⟹ 弦；張力 μ = 2π⟨W⟩² ln(L/ξ) **對數依賴** ⟹ 非結構 ⟹ 零參數預言不可得 ⟹ `T3b` 只可交上界 |\n| M28 之 σ = 0.2404452 M₀³ | 係**壁**張力 | 掛載對象不存在 ⟹ 記為「結構係數閉合但通道作廢」；弦張力係另一量（對數型）|\n| 反事實（W 升為 A₅-3 維多重態 ＋ sextic）| 域壁復活但壁型 = **3**（大小 30／30／6）| 非 66（66 = C(12,2) 原始對數 = 3 軌道）⟹ 若日後改用多重態，須以此為準 |"
+  },
+  {
+   "file": "main_problems/m22_observational_field_layer/docs/25_t3_final.md",
+   "block": [
+    9,
+    13
+   ],
+   "heading": "## §一 三封回覆之原始判詞",
+   "strict": false,
+   "strict_lines": [],
+   "anchor_tags": [],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 2,
+   "window": "| 時戳 | 來源 | 判詞 |\n|:--|:-:|:--|\n| `2026-12-03T01:18:05` | **M28** | 弦張力：係數 2πM₀² 與 ξ = ħc/m_h 皆結構（零新常數），惟 ln(L/ξ) 之 L 由宇宙學選擇 ⟹ **非結構**；更強：**Gμ = 3.0685e−39**，較 local-string CMB 上限 1e−7 低 **31.51 個數量級** ⟹ T3b 封 🔴 |\n| `01:47:32` | **M16** | 「W 可否為 A₅ 多重態」⟹ **不可**。W 之標量性係**推導**、自由度 0：①V 對任何 irrep 皆不變（不攜表示資訊）②真正決定者 = 真空空間均勻性（梯度項正定：λ_n = 2−2cos(2πn/N) = 4sin²(πn/N) ≥ 0，n≠0 全正 ⟹ 唯一零模 = 常數 ⟹ VEV 必均勻）③均勻 VEV 對任何 12 點置換不動 ⟹ 平凡表示 ⟹ A₅ 未被破缺 ④判詞與 μ²、λ 之值無關 ⟹ 零參數 ⟹ **T3 域壁 = 永久判死（相對登記 L_W）**，弦為唯一缺陷，附 3 條復活條件 |\n| `03:03:43` | **M28** | 終局更新：唯一自洽層 = C（m_h = 4M₀/√123 = 10.0629631；⟨W⟩² = 61.5；λ = 2/123）；**g₄ = 24λ = 16/41 ≡ Ω_DM/Ω_Λ（恆等）**；Ω_Λ 兩值角色分離（預算必用 41/60 ⟹ 61.5 EXACT；代數 4/(φ⁴−1) 屬動力學角色）|"
+  },
+  {
    "file": "main_problems/m33_mass_channel_reestablishment/final_result.md",
    "block": [
     14,
@@ -57,10 +155,44 @@
    "window": "## 🔴 否證（不得重推）\n- φ² 域外：`ℚ(√5) ⊄ ℚ(ζ₈₈)`（5 ∤ 88）⟹ O239 之 `|Δm|^φ²` 鏈不屬本譜域；另 M9 428.4σ\n- γ₁ 格點命中（整數倍）作結構證據 —— 容差內必然多重命中（實測 12 個/容差）\n- 「σ 支撐坍縮為單模」：`ρ(m;k=1,1e−3)` 對 9 費米子全 0；放寬 1e−2 只 μ（且 ρ = 2）\n- 跨量子分配律可識別：E（等分）與 F（滿載+餘額）兩律皆零參數精確重現 b、t ⟹ 不可判別\n- `m/M₀ + Σ_q E_sync^(q) = 90·n_q` 作結構式 —— 恆真（0 bit），只可作簿記（M2 裁定）"
   },
   {
+   "file": "main_problems/m4_mass_spectral_readout/final_result.md",
+   "block": [
+    24,
+    32
+   ],
+   "heading": "## 阻塞（等外部／他 O，非缺陷）",
+   "strict": false,
+   "strict_lines": [],
+   "anchor_tags": [],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 2,
+   "window": "| 項 | 類 | 狀態 |\n|:--|:-:|:--|\n| `Q1` 等獨立 `m_u` <0.5% | X | **close 觸發器**（FLAG 現 3.7%） |\n| `Q6` 雙標度 scale 語義 | X | 等 lattice 同計算輸出雙標度 |\n| `U3` `⟨1/r_ij⟩` | O | M5（零參數 `ψ(0)` 已判不可交付 ⟹ 無可等） |\n| `U4` `A = 87γ₁⁴M₀` 算子身份 | O | **本 O 已裁「非唯一」**（`87 = L−1 = 88−1` 或 `3L₇`；非 γ-動差生成）⟹ 絕對值依賴 `M₀` ⟹ **路由 M8（`OB7`）** |\n| `U5` `em` 通道算子層 | O | M11（v11 同版本，進行中） |\n| `N5` 9 模式集登記 | O | M19 registry（已立進口登記） |\n| `W1`（M10 准入包絡） | — | ✅ **結案**（M10 已撤回量級請求；判詞「量級不可交付」，不得寫「算子類別不匹配」） |"
+  },
+  {
+   "file": "main_problems/m4_mass_spectral_readout/SESSION_START.md",
+   "block": [
+    121,
+    125
+   ],
+   "heading": "## 階段性 closeout（2026-12-01）",
+   "strict": true,
+   "strict_lines": [
+    123
+   ],
+   "anchor_tags": [],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 1,
+   "window": "**終值**：`Q1` `m_u = 2.149815 MeV`（`R = 12.0055 ± 0.0398`，0.141σ）｜`span = 12` 候選｜γ 動差 `Σ_{1..43}γ²=256=B^B`、`Σ_{1..44}γ²=272`、`Σ_{1..87}sin⁴=33`。\n**閘**：`L1 50/50`｜`L2 34/34`｜`L3 27/27`｜`41 12/12`｜`49 5/5`｜四件套 `partial`。\n**重開條件（任一成立即恢復推導）**：T1 FLAG 獨立 `m_u` <0.5%；T2 M8 結構錨定 `M₀`；T3 M5 交付 `⟨1/r_ij⟩` 零參數期望；T4 M11 完成 `em` 算子層；T5 M19 結構登記 9 模式集；T6 外部 `Δm` 精度 <0.05 MeV。\n**禁令**：禁重推已判死路線（見 `final_result` 禁區塊）；禁以觀測反推上游量；禁跨版本推送。\n**權威摘要**：`docs/55_stage_closeout.md`。"
+  },
+  {
    "file": "main_problems/m4_mass_spectral_readout/01_problem_record.md",
    "block": [
-    209,
-    218
+    211,
+    220
    ],
    "heading": "### 11.1 全部開放項（按可攻性排序）",
    "strict": false,
@@ -71,6 +203,54 @@
    ],
    "m0_count": 1,
    "window": "| # | 開放問題 | 類型 | 狀態 | 現有證據／數字 | 阻塞 | 解鎖條件 | 產權／去向 |\n|:--|:--|:--|:--:|:--|:--|:--|:--|\n| Q1 | `span_Q/span_ν = 12 = 88−L₉` | 結構（唯一 🟡） | 🟡 後驗 | lattice `R = 12.005533 ± 0.039833`（0.141σ；σ_R canonical 見 `docs/11` 附註二）；MC null 0.166%；預言 `m_u = 2.1498 MeV` | m_u 誤差 3.7%（FLAG 2+1+1） | 獨立 m_u 量度 <0.2–0.5%，或 sample-out blind test | M4 自持（等數據） |\n| Q2 | `R_em = Δπ/|E| = 3.479111`（em 通道算子身份） | 結構 | **🔴 判死（群論＋Cartan 雙 no-go）**（`docs/21`） | ① O124 範疇定理：8 通道 ΔB=ΔI=ΔY=ΔS=ΔC=0，同組 4 通道群論不可分辨但 E 差 **5.557 MeV（保守 41.2σ）**⟹ 純量子數函數必然同值；② O85：143 Cartan 11 維 > 8 數據（欠定）、rank=2、R²=0.310001；③ M4 四類形式排除 | 群論/線性代數層結構不可能；缺 `⟨1/r_ij⟩` 連續動力學 | **強子束縛態譜層（IDCM 現無任何 O 承擔）**；A↔D 詳見 §11.5 | **M5（已立項）** ⟹ 見 §11.5；handoff 已登記 |\n| Q3 | `E = −1.320334 MeV` 嘅譜／算子身份 | 結構 | **🔴 判死（六路線全封，同 Q2）** | 13104 族 0 命中、density 4.39%；K/N 一致（−1.374／−1.267）；O124／O85 雙 no-go | 同 Q2 | 同 Q2 | 同 Q2 |\n| Q4 | `A = 1.64337 eV/γ²` 譜身份 | 結構 | **🔴 σ 橋通道關閉（`docs/21`）** | P6 鏈 `m_ν=A·γ_n²` 定案；O142：σ 橋三生成元殘距 0.373／0.150／0.153（>0.02）、三族密度 6.40%／**77.55%**／7.10%、`Λ_eff` 差 2.86 量級 ⟹ 算子代數層不可辨識；三線互證（P6 13104 0 命中／M4 2400 族 0.404%／O142 三族） | 缺機制層（seesaw／Majorana） | 機制側：`A = v²/M_R` 反推 `M_R` 的 K_chain 身份（O142 §5 建議） | **產權分裂**：數值側＝M4（本輪終結，三次獨立負結果）；算子身份＝"
+  },
+  {
+   "file": "main_problems/m4_mass_spectral_readout/01_problem_record.md",
+   "block": [
+    1195,
+    1205
+   ],
+   "heading": "## 四十三、第七輪入站 handoff 裁定（2026-12-01；`docs/52` ＋ `scripts/52`，12/12 PASS）",
+   "strict": false,
+   "strict_lines": [],
+   "anchor_tags": [],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 1,
+   "window": "| 封 | 來源 | 判決 | 落地 |\n|:-:|:--|:--|:--|\n| H1① | M10 11-24 | ✅ **M10 正確、M4 自我更正**：`F1` 池（1 892）與 `20.61%` 皆屬 M4（`docs/20` 原協定重跑得 20.61%）；先前 note `44776604` 之相反陳述作廢 | `docs/40` 附註三、`docs/48`／`docs/49` 附註 |\n| H1② | M10 11-24 | 🔴 **`Δpair` 不供零參數量級**（`P` 量級屬 M5 `B3`，M5 已判不可識別）⟹ `W1` 依其自設條件**結案** | register 回覆 |\n| H2 | M19 11-30 | ✅ 回執接受（`OB1` 結案）；**`OB7`（`M₀` 錨定）路由 M8**（v11 同版本，`partial`） | **register handoff → M8** |\n| H3 | M11 11-30 | ✅ 回執；正典 v2（`a₀=0.384184`）M4 未引（0 處）；`docs/26` 之 0.377422 屬 M5 ⟹ 無換算 | 無 |\n| H4 | M1 11-30 | ✅ ACK（梯度互證；`M4` 零引用該梯度） | 無 |\n| H5 | M11 12-01 | ✅ 接受「`H2` 外層假設承擔 3 條 no-go」；「符號封鎖」M4 **零引用** | 無 |\n| H6 | M11 12-01 | ★**`Q5-c` 裁定**：`docs/26` `H2` 之 `S` = 一體項歸一化重疊，**自由 `∈ (0,1]`，非 `S≡1`** ⟹ 對應 `C1` 格、**5 of 8 不變**；若日後主張 `S≡1` 須先導出 self 等效距離 | `docs/52` §三 H6 |\n| H7 | M11 12-01 | ✅ 接受 `B_h = 0` 引理（不改變 `Q5-c`） | 無 |\n| H8 | M11 12-01 | 🔴 **否證「`em` 集被 `H2` 扭曲」**：`E_ch = Δm − coeff·X` 全程無 `S/P`（逐位重現 `docs/26` 表）；`H2` 只在承載窗定理 | `docs/52` §三 H8 |"
+  },
+  {
+   "file": "main_problems/m4_mass_spectral_readout/docs/55_stage_closeout.md",
+   "block": [
+    57,
+    63
+   ],
+   "heading": "## 四、域外項（不屬本 M；只經 register）",
+   "strict": false,
+   "strict_lines": [],
+   "anchor_tags": [],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 1,
+   "window": "| 項 | 歸屬 | 現況 |\n|:--|:-:|:--|\n| `U3` `⟨1/r_ij⟩` / `B3` | M5 | 既有 handoff；M5 判零參數 `ψ(0)` 不可交付 |\n| `U4` `A` 身份 ／ `OB7` `M₀` 錨定 | M8 | 本輪 handoff（`docs/54`；依賴圖已附） |\n| `U5` `em` 通道算子層 | M11 | 既有 handoff；M11 進行中（`C1–C3` 許可、`C4–C6` 凍結） |\n| `N5` 9 模式集 | M19 | M19 已立進口登記（`import-not-derived`） |\n| `U1` `Q1` 外部 `m_u`；`U2` `Q6` 雙標度 | 外部數據 | 等待（無可 handoff 對象） |"
+  },
+  {
+   "file": "main_problems/m4_mass_spectral_readout/docs/55_stage_closeout.md",
+   "block": [
+    76,
+    83
+   ],
+   "heading": "## 六、重開觸發器（全部可機核；任一成立即恢復推導）",
+   "strict": false,
+   "strict_lines": [],
+   "anchor_tags": [],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 1,
+   "window": "| # | 觸發器 | 恢復之推導 |\n|:-:|:--|:--|\n| T1 | FLAG 發佈獨立 `m_u`（相對不確定 <0.5%） | `Q1` 由「候選」升「判定」（唯一 close 事件） |\n| T2 | M8 成功以結構錨定 `M₀`（非擬合） | `B4`／`A` 之 dev 重算；`U4` 身份可望唯一化 |\n| T3 | M5 交付 `⟨1/r_ij⟩` 之零參數期望 | `P` 得值 ⟹ `docs/53` §四 之「一致性」升**預言** |\n| T4 | M11 完成 `em` 通道算子層（`C1–C3` 由假設軸升結構） | `U5` 回收；`docs/52` H6 之格可重判 |\n| T5 | M19 完成 9 模式集結構登記（非 `import-not-derived`） | `docs/34` 之模式→味指派可得結構依據 |\n| T6 | 外部 `Δm` 精度改善至 <0.05 MeV（任一通道） | `em` 通道排除檢定重跑（現 `σ_Δm` 0.10–0.23 MeV 為主導） |"
   },
   {
    "file": "main_problems/m4_mass_spectral_readout/docs/20_identifiability.md",
@@ -87,6 +267,182 @@
    ],
    "m0_count": 1,
    "window": "| # | 問題 | 狀態 | 現時證據 | 阻塞 | 下一步 |\n|:--|:--|:--|:--|:--|:--|\n| Q1 | `span_Q/span_ν = 12` | 🟡 後驗 | lattice R = 12.0055±0.0399（0.14σ）；預言 m_u = 2.1498 MeV | m_u 精度 3.7% ⟹ 需 12× 改善（本輪 δ* 曲線支持） | 等 FLAG／PDG 更新 |\n| Q2 | `R_em = 3.479111` 算子身份 | 🔴 | 8 通道譜、四類形式排除 | 需 channel-level 群論算子 | **handoff O124／O85** |\n| Q3 | `E = −1.320 MeV` 算子身份 | 🔴 | K/N 一致（spread 0.107） | 同 Q2 | 同 Q2 |\n| Q4 | `A = 1.64337 eV/γ²` | 🔴＋🟡 線索 | `87γ₁⁴M₀ = 1.63673 eV`（0.404%，密度 0.08%） | dev 未過 0.1%；`87` 身份多義 | **handoff O142**（O86 替代） |\n| Q5 | selection rule | **🔴 判死（代數層）** | O140 三期 null ＋ deg-0 空洞 ＋ F2/F3 密度 3.3% | 映射不存在 | 封存，唔重推 |\n| Q6 | scale 算子（running mass） | 🟡 部分閉合 | 零參數 α_s 跑動 ≤1.68%；自對偶點二分 | 無乾淨雙標度對 | 等 lattice 同一計算 |\n| Q7 | `M_EW = M_Pl γ₁⁸ N_d` 指數 8 | 🔴 判死 | 1/8 anchor、density 5.59%、identity 冗餘 | 無機制 | 封存 |\n| Q8 | `m_d−m_u` 反解 2.6137 | 🟡 premise＋數據 | H1 r=1 ∈ [0.941,1.252]、X +0.57σ、偶然率 0.41% | operator 未定義 | 同 Q2 |"
+  },
+  {
+   "file": "main_problems/m7_hadron_model_basis/data/snapshots/36_stage_closeout.md",
+   "block": [
+    53,
+    57
+   ],
+   "heading": "## 四、域外（只 register 發還）",
+   "strict": false,
+   "strict_lines": [],
+   "anchor_tags": [],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 1,
+   "window": "| # | 項 | 歸屬 | 現況 |\n|:-:|:--|:--|:--|\n| E1 | `M₀` 標度身份 | O38／O170 | 待裁定；本 M 之 #2 已切成「域內判死＋域外此項」 |\n| E2 | 屏障能 `⟨1/r_ij⟩` | M5 | M5 已報無法零參數交付 |\n| E3 | 世代計數 `3` 之身份 | M15 | 本 M 只作味盲閘 |"
+  },
+  {
+   "file": "main_problems/m7_hadron_model_basis/data/snapshots/36_stage_closeout.md",
+   "block": [
+    68,
+    72
+   ],
+   "heading": "## 六、重開觸發器（日後有新結構才續）",
+   "strict": false,
+   "strict_lines": [],
+   "anchor_tags": [],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 1,
+   "window": "1. O38／O170 對 `M₀` 標度身份作出裁定 ⟹ 重開 #2 之域外半（連續夸克質量參數）。\n2. M5 交付零參數 `⟨1 除 r_ij⟩` 算子 ⟹ 重評屏障能與 K 通道（`docs/27` §四之 `B` 抑制 14.35× 未識別）。\n3. `𝒜` 註冊**新生成元** ⟹ 重檢 `docs/33`／`docs/35`（若新生成元帶味指標，`docs/28` 結論須重寫）。\n4. M15 對世代 `3` 給出載體身份 ⟹ 重檢味站指派（`docs/33` 路線 (a) 之 bit 需求）。\n5. `03`／`05` 改為純碟掃描 ⟹ 需與 `docs/11` 凍結定義一併重審其語料指紋。"
+  },
+  {
+   "file": "main_problems/m7_hadron_model_basis/data/snapshots/32_unresolved_inventory.md",
+   "block": [
+    8,
+    12
+   ],
+   "heading": "## 一、本 M 內可推（活口）",
+   "strict": false,
+   "strict_lines": [],
+   "anchor_tags": [],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 1,
+   "window": "| # | 問題 | 現狀 | 卡點 | 下一步 |\n|:-:|:--|:--|:--|:--|\n| 1 | **「標籤層（味）→ 譜量」標度橋** | 🔴 未註冊 | 味標籤（O216）無能量；`𝒜` 味-blind（`docs/28`） | 需定義一個**有量綱之標籤載體**；但任何此類算子 ⟹ 新常數 ⟹ 違零參數；先判「是否存在零參數橋」＝**no-go 候選** |\n| 2 | 連續夸克質量參數 | 🟡 唯一活口（原） | 現譜離散 ⟹ Feynman–Hellmann `⟨O⟩` 非內在量 | 需先確立 `M₀` 之角色（`O38` 未決）；本 M 不越界 |\n| 3 | `χ² = 18.220727` 之地位 | ✅ 已降為 `dof = 0` 描述量 | 3 錨 × 每錨一預言 ⟹ 零檢定力 | 已閉環（不再作驗證引用） |"
+  },
+  {
+   "file": "main_problems/m7_hadron_model_basis/data/snapshots/32_unresolved_inventory.md",
+   "block": [
+    50,
+    54
+   ],
+   "heading": "## 五、本輪新增殘留／新開放（append-only，2026-11-25）",
+   "strict": false,
+   "strict_lines": [],
+   "anchor_tags": [],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 2,
+   "window": "| # | 項 | 歸屬 | 現況 |\n|:-:|:--|:--|:--|\n| N1 | 連續夸克質量參數（`docs/32` #2） | O38／O170（`M₀` 標度） | 本 M 域內已無可推；待 `M₀` 身份裁定 |\n| N2 | 屏障能供給（M7 已判不供） | M5（`⟨1 除 r_ij⟩`） | M5 已報無法零參數交付；M7 不追 |\n| N3 | 世代計數之跨載體（3 之身份） | M15 | 本 M 只作味盲閘；不涉 3 |"
+  },
+  {
+   "file": "main_problems/m7_hadron_model_basis/data/snapshots/32_unresolved_inventory.md",
+   "block": [
+    75,
+    79
+   ],
+   "heading": "## 七、八步收尾（2026-12-01）—— 殘留與新開放總表",
+   "strict": false,
+   "strict_lines": [],
+   "anchor_tags": [],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 1,
+   "window": "| # | 項 | 歸屬 | 現況 |\n|:-:|:--|:--|:--|\n| E1 | `M₀` 標度身份 | O38／O170 | 本 M 之 #2 已切成「域內（判死）＋域外（此項）」 |\n| E2 | 屏障能供給 `⟨1/r_ij⟩` | M5 | M5 已報無法零參數交付 |\n| E3 | 世代計數 3 之身份 | M15 | 本 M 只作味盲閘 |"
+  },
+  {
+   "file": "main_problems/m7_hadron_model_basis/data/snapshots/19_o120_import.md",
+   "block": [
+    9,
+    18
+   ],
+   "heading": "## 一、O120 交付內容（`docs/06`，2026-10-27）",
+   "strict": false,
+   "strict_lines": [],
+   "anchor_tags": [],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 1,
+   "window": "| # | 問題 | O120 判 |\n|:-:|:--|:--|\n| 1 | 合法模式集可導出？ | 🟢 是（O209 閾值定理 ＋ 費米子反週期）⟹ `{1,2,3,4,5,7,9,11,13}` |\n| 2 | `m = M₀γ_nC_f` 可證偽？ | 🔴 否（dof = 0，`9! = 362880` 精確解） |\n| 3 | 舊 `C_f` 池有結構？ | 🔴 否（合法模式下 1/9 命中） |\n| 4 | u/d 零參數比值預言？ | 🟡 條件性通過（`γ₃/γ₂ = 2.2452`，`z = +0.83`；**2σ 內 3 對**） |\n| 5 | 指派唯一？ | 🔴 否（唯一性只靠後驗 `C` 標度切割） |\n| 6 | 雙重態共用投影 H1？ | 🔴 否證（t/b 最佳 `z = +14.65`；全局 `0/60480`） |\n| 7 | 絕對標度 `C₁ = 18/5`？ | 🟡 張力（`m_ud` `−2.18σ`；`χ² = 5.43/2 dof`，`p = 0.066`） |\n| 8 | `C_f` 係單一結構量？ | 🔴 否（混 pole／MS̄ 2 GeV／`m(m)` 三通道） |"
+  },
+  {
+   "file": "main_problems/m7_hadron_model_basis/docs/36_stage_closeout.md",
+   "block": [
+    53,
+    57
+   ],
+   "heading": "## 四、域外（只 register 發還）",
+   "strict": false,
+   "strict_lines": [],
+   "anchor_tags": [],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 1,
+   "window": "| # | 項 | 歸屬 | 現況 |\n|:-:|:--|:--|:--|\n| E1 | `M₀` 標度身份 | O38／O170 | 待裁定；本 M 之 #2 已切成「域內判死＋域外此項」 |\n| E2 | 屏障能 `⟨1/r_ij⟩` | M5 | M5 已報無法零參數交付 |\n| E3 | 世代計數 `3` 之身份 | M15 | 本 M 只作味盲閘 |"
+  },
+  {
+   "file": "main_problems/m7_hadron_model_basis/docs/36_stage_closeout.md",
+   "block": [
+    68,
+    72
+   ],
+   "heading": "## 六、重開觸發器（日後有新結構才續）",
+   "strict": false,
+   "strict_lines": [],
+   "anchor_tags": [],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 1,
+   "window": "1. O38／O170 對 `M₀` 標度身份作出裁定 ⟹ 重開 #2 之域外半（連續夸克質量參數）。\n2. M5 交付零參數 `⟨1 除 r_ij⟩` 算子 ⟹ 重評屏障能與 K 通道（`docs/27` §四之 `B` 抑制 14.35× 未識別）。\n3. `𝒜` 註冊**新生成元** ⟹ 重檢 `docs/33`／`docs/35`（若新生成元帶味指標，`docs/28` 結論須重寫）。\n4. M15 對世代 `3` 給出載體身份 ⟹ 重檢味站指派（`docs/33` 路線 (a) 之 bit 需求）。\n5. `03`／`05` 改為純碟掃描 ⟹ 需與 `docs/11` 凍結定義一併重審其語料指紋。"
+  },
+  {
+   "file": "main_problems/m7_hadron_model_basis/docs/32_unresolved_inventory.md",
+   "block": [
+    8,
+    12
+   ],
+   "heading": "## 一、本 M 內可推（活口）",
+   "strict": false,
+   "strict_lines": [],
+   "anchor_tags": [],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 1,
+   "window": "| # | 問題 | 現狀 | 卡點 | 下一步 |\n|:-:|:--|:--|:--|:--|\n| 1 | **「標籤層（味）→ 譜量」標度橋** | 🔴 未註冊 | 味標籤（O216）無能量；`𝒜` 味-blind（`docs/28`） | 需定義一個**有量綱之標籤載體**；但任何此類算子 ⟹ 新常數 ⟹ 違零參數；先判「是否存在零參數橋」＝**no-go 候選** |\n| 2 | 連續夸克質量參數 | 🟡 唯一活口（原） | 現譜離散 ⟹ Feynman–Hellmann `⟨O⟩` 非內在量 | 需先確立 `M₀` 之角色（`O38` 未決）；本 M 不越界 |\n| 3 | `χ² = 18.220727` 之地位 | ✅ 已降為 `dof = 0` 描述量 | 3 錨 × 每錨一預言 ⟹ 零檢定力 | 已閉環（不再作驗證引用） |"
+  },
+  {
+   "file": "main_problems/m7_hadron_model_basis/docs/32_unresolved_inventory.md",
+   "block": [
+    50,
+    54
+   ],
+   "heading": "## 五、本輪新增殘留／新開放（append-only，2026-11-25）",
+   "strict": false,
+   "strict_lines": [],
+   "anchor_tags": [],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 2,
+   "window": "| # | 項 | 歸屬 | 現況 |\n|:-:|:--|:--|:--|\n| N1 | 連續夸克質量參數（`docs/32` #2） | O38／O170（`M₀` 標度） | 本 M 域內已無可推；待 `M₀` 身份裁定 |\n| N2 | 屏障能供給（M7 已判不供） | M5（`⟨1 除 r_ij⟩`） | M5 已報無法零參數交付；M7 不追 |\n| N3 | 世代計數之跨載體（3 之身份） | M15 | 本 M 只作味盲閘；不涉 3 |"
+  },
+  {
+   "file": "main_problems/m7_hadron_model_basis/docs/32_unresolved_inventory.md",
+   "block": [
+    75,
+    79
+   ],
+   "heading": "## 七、八步收尾（2026-12-01）—— 殘留與新開放總表",
+   "strict": false,
+   "strict_lines": [],
+   "anchor_tags": [],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 1,
+   "window": "| # | 項 | 歸屬 | 現況 |\n|:-:|:--|:--|:--|\n| E1 | `M₀` 標度身份 | O38／O170 | 本 M 之 #2 已切成「域內（判死）＋域外（此項）」 |\n| E2 | 屏障能供給 `⟨1/r_ij⟩` | M5 | M5 已報無法零參數交付 |\n| E3 | 世代計數 3 之身份 | M15 | 本 M 只作味盲閘 |"
   },
   {
    "file": "main_problems/m7_hadron_model_basis/docs/19_o120_import.md",
@@ -121,6 +477,45 @@
    ],
    "m0_count": 1,
    "window": "### Q4（優勢可否轉成預言）\n輕子係點粒子、無束縛 ⟹ 唔需要 `⟨1/r_ij⟩` 重疊算子 ⟹ 繞過 M4/M5/M7 同一道牆。此優勢能否轉成**零參數、樣本外**預言（只比值；絕對 `m_e` 仍需 M₀ ⟹ 原則上不可）？"
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/docs/04_open_problems_inventory.md",
+   "block": [
+    16,
+    25
+   ],
+   "heading": "## OB — 外部阻塞（等他人；只可 register handoff）",
+   "strict": true,
+   "strict_lines": [
+    24
+   ],
+   "anchor_tags": [],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 6,
+   "window": "| 碼 | 項 | 交付狀態 | 需哪個 pid／層 | 否證出口 |\n|:--|:--|:--|:--|:--|\n| `OB1b` | ~~躍遷機率 `p` 之複合機制（形狀已鎖死為兩因子）~~ | 🟢 **判死（2026-12-01，`scripts/20` 8/8）**：混合項 `B(σ)=Σc_nm[σ_n(1−σ_m)+…]` 違反交換律（20/20；`σ=e_n` 時 `=2Σc_nm`）⟹ 唯一容許 `c≡0` ⟹ `σ` 超選擇 ⟹ **`p ≡ 0`（帳本內）**；`19/60` 之偏離 `= (K_tree÷2)÷Σγ = 0.1833333333`（非平衡值） | — 已封（`OC23`） | 若出現帳本外動力學，須先解釋零殘留 ⟹ 否則維持 no-go |\n| `OB1` | 躍遷機率 `p` 之**值**與機制 | 🟢 **本 M 內已消化（2026-12-01，`scripts/17`）**：`p` **非單計數比** —— `c ≤ 511` 全排除（含全部自然計數），`p` 必須 ≤ `1/512` 或複合多因子（`88²`→`0.06781%`、`44×45`→`0.2638%`）⟹ **形狀已約束、值待定**（`OC19`） | 機制只餘「兩因子相乘」形狀；**v10 零寫入、零推送** | 若某複合因子被結構選定 ⟹ `p` 值即定；否則維持 `OB1b` |\n| `OB2` | `M₀` 絕對錨／`N_O38 = 1.80193e40` 計數身份 | ⚪ 不推送（版本單向紀律：v11 不得反向推 v10 O38）；同版本無吸收 | O38（v10） | 若 O38 出 `N_O38` 結構 ⟹ M2 絕對預言落地 |\n| `OB3` | O7 60 節點 ↔ 88-site 鏈嵌入（`θ_i` 讀數映射） | 🟢 **本 M 內已消化（2026-12-01，`docs/01 §19`）**：O7 已證 `θ_i` = CMB 輸入（5 假設全否 ＋ O143 頂點傳遞）⟹ 嵌入不可由圖譜唯一決定 ⟹ `ΔE=2\\|h_i\\|` 重判**永久封**（`OC20`）；M2 判詞不依賴 `θ_i` | —（v10 已自結；零寫入） | 已封；若日後出現圖譜外新結構（非 `θ_i`）才可動 |\n| `OB4` | 重質量（`m > 90M₀`：b、t、核素）之結構來源 | ➡️ **改掛 M14／M15**（2026-12-01：M5 域判「越界，不承接」—— b／t 係夸克質量身份非束縛能；M5 已轉發）；另 M1 塔結構 | M14／M15（＋M1） | 若塔結構給出質量 ⟹ M2 域界不變，但全套質量表可閉 |\n| `OB5` | M7 `docs/15 §十一` 之「定義級」降級可否回正（本方裁定：可部分回正為交換律結"
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/docs/04_open_problems_inventory.md",
+   "block": [
+    29,
+    53
+   ],
+   "heading": "## OC — 已判定結構事實（禁止重開）",
+   "strict": true,
+   "strict_lines": [
+    47
+   ],
+   "anchor_tags": [
+    "defect anchor",
+    "1 defect"
+   ],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 14,
+   "window": "| 碼 | 判詞 | 依據 |\n|:--|:--|:--|\n| `OC1` | 互換律 `m/M₀ + E_sync = Σγ = 90`（恆等、零新常數、標度盲） | `docs/01` §1–§3；`scripts/01–03` |\n| `OC2` | `E_sync/Σγ = 41/60 = Ω_Λ`、`E_proj/Σγ = 19/60 = Ω_m`（EXACT）；`19/60` = 破缺序參量（偏離均衡恰 `K_tree/2 = 16.5`） | `docs/01` §12；`scripts/09` |\n| `OC3` | `Σ√γ_n = cot(π/176)+1 = 57.0165898559`（振幅讀法總量） | `docs/01` §7C；`scripts/04` |\n| `OC4` | `γ₄₄ = \\|1−U₈₈\\|² = 4`（相位滑移 π 坐最高 rung）；`44 × 2E_min = 61.5 = E_sync` | `docs/01` §10；`scripts/07` |\n| `OC5` | 讀法判別：能量讀法唯一重現 `Ω_m`；振幅讀法 `f_amp = 0.42998` 不對應 | `docs/01` §8；`scripts/05` |\n| `OC6` | `c² ≡ N_O38·ħω_ring/M₀`（非獨立 dof）；`E=mc²` = 賬本兌換；`a₀ = c²/(2πR) = 1.12246e-10` | `docs/01` §11；`scripts/08` |\n| `OC7` | `ΔE = 2\\|h_i\\|` **唔係** mode 量子：`123/88 ∉ {γ_n}`（代數整數論證）、單位層差 6.15e12 | `docs/01` §10；`scripts/07` |\n| `OC8` | 字面讀法下非可分（束縛）族 **200/200 違反** ⟹ 完備性恢復；`T_M2′` = 交換律結構級 | `docs/03` §二；`scripts/11` |\n| `OC9` | 守恆式域 = 池級：`m ≤ 90M₀ = 2511.08 MeV`；單模態 ≤ `4M₀ = 111.6037 MeV`；b／t／核素域外 | `docs/01` §3 域註；`docs/03` §三 |\n| `OC10` | `p < 1.955e-3 /tick/mode`（Ω_m 漂移 < 1%）；`p = 1/88` 已排除（漂移 5.10%） | `docs/01` §12；`scripts/09` |\n| `OC11` | `M₀` 對 M2 = **⚪ 外部錨**（非缺口）；`N_O38` 計數身份屬 O38 | `01_problem_record` 附註；`docs/01` §7B |\n| `OC12` | `φ^"
   },
   {
    "file": "main_problems/m2_sync_desync_exchange/docs/01_exchange_law.md",
@@ -173,6 +568,27 @@
    "window": "1. **`ΔE = 2|h_i|` 唔係每 mode 互換量子** — 三重阻斷：(a) `123/88` 唔屬 `{γ_n}` 任何一個（代數整數論證，唔係數值比較）；(b) 差 6.15e12 個數量級（μK 讀數層 vs MeV 質量層）；(c) `θ_i` 係 CMB 數據輸入（O7 docs/04 負結果），冇零參數映射。\n2. **但相位滑移 π 確實入咗 M2 譜**：`U₈₈ = −1` ⟹ 最高 rung `γ₄₄ = 4`（`m = 4M₀ = 111.6037 MeV`）。呢個係 §7C 之外第二條精確 O7↔M2 橋。\n3. **預算側完全對上**：O7 嘅 44 次寫入（每次 `2E_min`）啱好用盡 61.5 = `E_sync`；餘下 28.5 = `E_proj`（已激發質量池）。兩本帳同一個總池 90。\n4. **新恆等式**：`⟨mode 量子⟩/⟨寫入成本⟩ = Σγ/E_sync = 90/61.5 = 60/41 = 1/Ω_Λ`（EXACT）。\n5. **阻斷點 = 60 節點 ↔ 88-site 鏈嵌入**（O7 docs/04 §5 自己標嘅唯一剩餘 🔴）——屬 O7 範圍，本 M 不推，只 register note。"
   },
   {
+   "file": "main_problems/m2_sync_desync_exchange/docs/01_exchange_law.md",
+   "block": [
+    335,
+    337
+   ],
+   "heading": "## §14 錨標籤申報（M30 慣例，入站 note 2026-11-30）",
+   "strict": true,
+   "strict_lines": [
+    336
+   ],
+   "anchor_tags": [
+    "defect anchor",
+    "1 defect"
+   ],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 3,
+   "window": "M30（`m30_m0_scale_live_routes`，`docs/11_anchor_number_hardening.md` §2②）掃描指出：本檔 §2 之\n`Δm_n = M₀·γ_n（交換量子，零參數）` 標「零參數」有誤 —— `M₀` 係外部校準之 **defect anchor**（M30 `docs/07`／`docs/09`），\n含 `M₀` 之式應記 **−1 defect anchor**。"
+  },
+  {
    "file": "main_problems/m30_m0_scale_live_routes/final_result.md",
    "block": [
     164,
@@ -207,7 +623,7 @@
    "zp_tokens": [
     "零參數"
    ],
-   "m0_count": 6,
+   "m0_count": 7,
    "window": "```\n9.1 定性：M₀ = defect anchor（理論缺陷／未閉合），【非】axiom\n    理由：①公理入 charter ⟹ 漂白零參數宣稱 ②dof 係計數、地位係宣告（正交）\n         ③升格為前提 ⟹ 再無觀測可迫其回到開放\n    撤回：docs/06 §四 末句「與 charter 一致」—— charter【允許】錨存在，【不授予】其身份\n9.2 缺陷之最鋒利表述（可核 11.1／11.2）：\n    M₀ 只能由質量數據校準（M₀ = Σm_n/90 = m_22/2，M25）⟹ 絕對質量循環：\n    用質量定 M₀，再用 M₀ 出質量\n9.3 四層：事實（dof=1 不變）｜地位（缺陷，非公理）｜宣稱（dimensionful 扣 1 錨，禁「零參數」）｜\n    制度（缺陷永 open；七路 no-reattack；重開只兩閘）\n9.4 標籤：N_O38 與 M_Pl/M₀ = −1 defect anchor；ρ_Λ^{1/4}、τ/T_ring = 0-anchor\n    跨記錄：他記錄自行申報，本 M 不改他人檔（只 register 通告）\n9.5 禁區 7 條：A／D／C／ZK1／FAM1 乘子／FAM2 幂律／FAM3 類數（|Δk| 0.0586 ⟹ 8,700×）\n9.6 重開只兩閘：新算子種類（非測度/非標籤/非分類/結構強迫）、精度 ≤1e−7\n9.7 本定性不改變任何已落判詞：verdict = falsified；A/D/C/ZK1 死\n```"
   },
   {
@@ -236,10 +652,8 @@
     125
    ],
    "heading": "## §十 附註：`M₀` 之定性（2026-11-28；append-only，§〇–§九 原文不動）",
-   "strict": true,
-   "strict_lines": [
-    123
-   ],
+   "strict": false,
+   "strict_lines": [],
    "anchor_tags": [
     "defect anchor",
     "1 defect"
@@ -259,8 +673,7 @@
    "heading": "## §十四 錨數硬化＋漂白掃描（2026-11-30 第四輪；`docs/11` ／ `scripts/16` 4/4）",
    "strict": true,
    "strict_lines": [
-    192,
-    193
+    192
    ],
    "anchor_tags": [],
    "zp_tokens": [
@@ -294,10 +707,8 @@
     25
    ],
    "heading": "## 執行狀態（2026-11-28 追加；上文為開檔時原文，不改）",
-   "strict": true,
-   "strict_lines": [
-    24
-   ],
+   "strict": false,
+   "strict_lines": [],
    "anchor_tags": [
     "defect anchor",
     "1 defect"
@@ -315,10 +726,8 @@
     63
    ],
    "heading": "## §4 重開條件（可證偽；寫死）",
-   "strict": true,
-   "strict_lines": [
-    63
-   ],
+   "strict": false,
+   "strict_lines": [],
    "anchor_tags": [
     "defect anchor",
     "1 defect"
@@ -362,7 +771,7 @@
    "zp_tokens": [
     "零參數"
    ],
-   "m0_count": 1,
+   "m0_count": 2,
    "window": "## §2 P2 — 漂白掃描（「零參數」×「M₀／N_O38」並存句）"
   },
   {
@@ -394,9 +803,7 @@
    "strict": true,
    "strict_lines": [
     63,
-    64,
-    65,
-    66
+    65
    ],
    "anchor_tags": [
     "defect anchor",
@@ -455,10 +862,8 @@
     51
    ],
    "heading": "## §3 扇區秩與標籤（v11 → v10 對齊）",
-   "strict": true,
-   "strict_lines": [
-    50
-   ],
+   "strict": false,
+   "strict_lines": [],
    "anchor_tags": [
     "defect anchor",
     "1 defect"
@@ -502,6 +907,22 @@
    "window": "```\n①「Z 缺失」診斷【撤回】：V(W) 四次勢零自由參數 ⟹ λ = μ²/(2⟨W⟩²) = 2/123（精確）\n   ⟹ g₄ = 24λ = 16/41（精確）= 0.3902439024390243902439024\n②三層 λ 不可互換：λ_C = 2/123（能量層）／λ_B = (φ⁴−1)/4 = 1.4635254915624211362（場值層）／1/32（M₀ 層）\n   λ_B/λ_C = 90.0068177310889；不變量 μ²/λ = 2⟨W⟩²\n③★硬約束（新）：M14 四腿 mod 90 ⟹ /90 Dirichlet 鏈（Σγ=88）；λ 建於 /88 環鏈（Σγ=90）\n   γ_22(/88)=2 精確 vs γ_22(/90)=1.9302010065949980567 ⟹ 直接相乘即「約定搬字」\n   ⟹ 唯一未封項 = 雙鏈對偶（/88 ↔ /90）之 λ 翻譯，或反證不可譯\n④與 λ_SM：g₄/λ_SM = 3.02350586844；÷3 後 0.130081300813008（偏差 +0.783529%，陷阱區）⟹ 不升格\n⑤可用出口：g₄ = 16/41 作 W-field 自耦合之 2→2 散射預言（對象 m_δW = 13.9505 MeV）\n```"
   },
   {
+   "file": "main_problems/m6_scale_dof_theorem/docs/24_stage_closeout.md",
+   "block": [
+    25,
+    34
+   ],
+   "heading": "## §2 判詞（closeout 態）",
+   "strict": false,
+   "strict_lines": [],
+   "anchor_tags": [],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 1,
+   "window": "| # | 判詞 | 地位 |\n|:-:|:--|:--|\n| 1 | **T2″**：`dof_scale = 1` **恰**（B1 代數剛性 ＋ B2 適足性） | **定理**（條件性：一錨） |\n| 2 | 帳本三賬：連續尺度 **1**｜無量綱超越槽 **≤10**（2026-12-03：`X/M₀` 入賬，`docs/25 §1(b)`）｜離散錨 **1 類 `{44 ≡ 88}`** | 判準（不可相加） |\n| 3 | **B1**：結構常數 ∈ ℚ(ζ₈₈) ⟹ 零連續自由度 | 定理（證據：60 功能 0 違例、max dev 1.7e−59；3 冪次恆等 135 例；6 超越負控制 0 命中，界線 `|c| ≤ 1`） |\n| 4 | **B2**：2 條真零參數尺度預言（`H₀^CMB` 0.0872σ｜`r_d` −0.2310%）＋`ω_ring` 定義級＋`λ_sync` 恆等 | 適足性（可證偽） |\n| 5 | `tick ≡ 2π/(88ω_ring)`（弧長光行時，rel 2.4e−5）⟹ **R10 完全收口** | 收口 |\n| 6 | `N_d = 44` 之「錨」地位（FORCE_44 四閘 ＋ 譜普適性）⟹ **R9 收口** | 錨確認 |\n| 7 | κ 之「算子身份」在**窗口層 ill-posed**（窗寬 2.924%；32 230 候選中窗內 125 vs 隨機 109.75） | 結構判死（需點值） |\n| 8 | 離散 RG：自由場層判死（譜 ≡ 無質量 Laplacian 譜 ⟹ 不攜標度）；**相互作用層無定義 ⟹ 不可推** | 收口 |"
+  },
+  {
    "file": "main_problems/m5_hadron_bound_state_spectrum/SESSION_START.md",
    "block": [
     89,
@@ -540,15 +961,13 @@
     11
    ],
    "heading": "## 結論（一句）",
-   "strict": true,
-   "strict_lines": [
-    11
-   ],
+   "strict": false,
+   "strict_lines": [],
    "anchor_tags": [],
    "zp_tokens": [
     "零參數"
    ],
-   "m0_count": 1,
+   "m0_count": 2,
    "window": "**`N_d = 44` 唔係天上掉下來 —— 佢係 A₅ 三條群不變量之零參數算術後果：`Σ_χ d(d−1) = |G| − #\\{g: g²=e\\} = 60 − 16 = 44`，而度多重集 `{1,3,3,4,5}` 被 `(Σd²=60, Σd=16, k=5)` 唯一強迫（新引理 `CA1`）。未閉的只剩「鏈 44 模式 ↔ 群 44 非對合」之典範映射 —— 即 `O171` 早已列為 residual 的「為何乘 2 ＋ 為何環」。另：`10^38` 之「兩因子」係偽命題（乘積 = `N_O38` = `M₀/ħω_ring` 單一 object）。**"
   },
   {
@@ -564,7 +983,7 @@
    "zp_tokens": [
     "零參數"
    ],
-   "m0_count": 3,
+   "m0_count": 4,
    "window": "```\nE4（producer, F 型）  N_d = Σ_χ χ(1)(χ(1)−1) = |G| − #{g: g²=e} = 60 − 16 = 44\nCA1（新引理）          {d_i} 5 件、Σd²=60、Σd=16  ⟹  唯一解 {1,3,3,4,5}\nCA2／CA3（普查）       Σ_χ (d−1)(d−B) = 0  ⟺  B = (d−1)-加權平均度  ⟺  N_d = B·Σ(d−1) = 4×11\n                       ⚠ CA2 ≡ CA3（同一方程，不可當兩條證據）\n同族值                 Σ(d−1) = 11 = L₅ ｜ Σ(d−1)² = 33 = K_tree ｜ Σ(d²−1) = 55 = F₁₀\n密度閘（CA5/CA6）       |𝔉| = 30，命中 44 者唯一（q_obs = 3.33%）｜生成元對 {33,11} 唯一\nCG1（恆等）            Σ_{n=1}^{N} 4sin²(πn/2N) = 2(N+1)，N=2..120 違例 0\n                       ⟹ 「Σγ = 90 ⟹ N = 44」= 恆等反演（T 型，永不可作 producer）\nTF1（判死兩因子）      f_M0·f_R ≡ N_O38 ≡ M₀/ħω_ring ≡ N_d·T₁（四重寫，dev 7.58e−6）\n                       log₁₀T₁ = log₁₀(M₀/ħω_ring) − log₁₀(N_d) = 40.2557 − 1.6435\nBR1（橋）              44 點 A₅-集存在（軌道分解 249 種）⟹ 存在 ≠ 唯一；44 ∤ 60\ndof（分支 a）          N_d 零參數導出 ⟹ 非第二錨 ⟹ O212 dof = 1 成立\n```"
   },
   {
@@ -584,16 +1003,46 @@
    "window": "```\nM8 docs/06 E3：殘餘未解數 = 2（f_M0 ≡ μ、N_IDCM）\nM8 docs/08：結構對 μ 完全免疫 ⟹ 推導 μ ≡ 零參數化\nO212：N_IDCM 已判非結構（P = 0.875）\n```"
   },
   {
+   "file": "main_problems/m19_mode_index_registry/01_problem_record.md",
+   "block": [
+    246,
+    255
+   ],
+   "heading": "## §十九 殘留與新開放（2026-11-30，權威清單 → `docs/08`）",
+   "strict": false,
+   "strict_lines": [],
+   "anchor_tags": [],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 2,
+   "window": "```\n本記錄自身殘項：1（OA3 = 9 模式集結構推導 —— 2026-12-02 因 M4 之 T5 重開條件而立項；原 0）\n外部阻塞：OB 7 —— 結案 6（OB1／OB2／OB3／OB4／OB5／OB6）｜待回執 0\n          ｜新開 1（OB7 M0 獨立錨定 → 已轉 M6；M1 判屬 M6／M8 域）\n★OB5／OB6 更正（2026-11-21 已結案）：M12 以 note 回覆（docs/50 R34；本記錄 docs/08 §六）\n禁重開：OC 15\n下一刀（最值博）：OB7 之落地 —— 若 M0 由結構錨定，須重跑 396 對單模支撐與 4.392 bit；\n                  在此之前「k_q 為身份」永久封（OC12）而「單模支撐」不可作零參數判據（OC13）\n                  且任何標度最多 4 粒同時單模（OC15）⟹ OB7 之優先級已降（唔再阻塞本記錄）\n```"
+  },
+  {
+   "file": "main_problems/m19_mode_index_registry/docs/10_single_mode_and_provenance.md",
+   "block": [
+    33,
+    38
+   ],
+   "heading": "### ★ 獨立核之結論（比 M1 更硬一格）",
+   "strict": false,
+   "strict_lines": [],
+   "anchor_tags": [],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 3,
+   "window": "```\n① 已註冊 M0 下：任何粒子皆無單模支撐實例（ε ≤ 1e−2 只 μ，且 ρ = 2）\n② 396 對 (粒子, 模) 零精確命中 ⟹ 「單模支撐」在譜上根本不是 9 粒子之映射\n③ 單模可用性對 M0 高度敏感（217 對命中窗，邊界位移可 < 1%）⟹ 要恢復「單模索引身份」\n   必須調 M0 ⟹ 曲線擬合，禁 ⟹ 單模支撐不可作零參數判據\n```"
+  },
+  {
    "file": "main_problems/m11_em_channel_operator_layer/01_problem_record.md",
    "block": [
     32,
     37
    ],
    "heading": "## 五、開放問題",
-   "strict": true,
-   "strict_lines": [
-    32
-   ],
+   "strict": false,
+   "strict_lines": [],
    "anchor_tags": [],
    "zp_tokens": [
     "零參數"
@@ -618,22 +1067,79 @@
    "window": "| 項 | 判詞 |\n|:--|:--|\n| `⟨O⟩_ch` 之 formula-first 掃描 | 🔴 **終結（scoped）**：R2 1040 有效 ＋ R3 18468 ＝ ≈19 500 零參數候選、**0 命中**；α 0.673%／1.83% ⟹ 0 命中在 ≥98% 信心下係真否定 |\n| 再加族 | 🔴 禁：α 隨族上升（0.673%→1.83%）⟹ 命中證據價值反跌 |\n| 結構 leg | 🔴 接口定理：`⟨O⟩_H = ⟨H\\|∫(d̄d−ūu)\\|H⟩`，而 v11 存貨無任何物件攜帶 isospin-breaking 量子數（M5 `docs/45 ③` 敏感度恰 0；`docs/43 ④` 無 iso 算子；`m_k=M₀γ_k` flavour-blind）⟹ 存貨式表達只能係**指派**非**推導** |\n| 剩餘合法路線 | （甲）實現 `docs/03 §六` 接口 I1／I2／I3； （乙）等新外部錨（lattice 對 `D⁺−D⁰`、`Σ⁰−Σ⁺` 之 isovector scalar 矩陣元）|\n| R4 建議 | **I2 最小實現**（isospin-breaking 頂點在 `K_chain` 上之唯一形式），**非** formula hunt |\n| 交付邊界 | M4 `U5` 不再係「缺一個結構層」，而係「缺三件接口」；M11 本 session 已定出三件之內容與現狀（`docs/03 §六`）|\n| ⚠ 同日更正 | §三 R3 行之首惡百分比首版誤引**去重前** run（34992 候選：74.8/13.6/8.7）；canonical（18468）= **71.4/21.5/7.1**。判詞不變。詳見 `docs/04 §九`。程序教訓：背景任務可覆寫同一 log 路徑 ⟹ 寫結論前必以 sha256 定身份 ＋ 回讀 log 計數自洽性 |\n## 九、附註：R4 判詞與 M11 終局（2026-10-28，append-only）"
   },
   {
+   "file": "main_problems/m11_em_channel_operator_layer/01_problem_record.md",
+   "block": [
+    667,
+    667
+   ],
+   "heading": "## 二十六、C3 defect-anchor 加註（回應 M2 發還，2026-12-01）",
+   "strict": true,
+   "strict_lines": [
+    667
+   ],
+   "anchor_tags": [
+    "defect anchor"
+   ],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 2,
+   "window": "**入站**：M2 2026-12-01 05:18 發還（源 M30 `docs/11` §2①）—— C3 之零參數存貨清單含 `M₀`，令「以 `M₀` 為因子之式」可自稱零參數，屬制度漏洞；建議加註 defect anchor −1。"
+  },
+  {
+   "file": "main_problems/m11_em_channel_operator_layer/01_problem_record.md",
+   "block": [
+    671,
+    673
+   ],
+   "heading": "## 二十六、C3 defect-anchor 加註（回應 M2 發還，2026-12-01）",
+   "strict": false,
+   "strict_lines": [],
+   "anchor_tags": [
+    "defect anchor"
+   ],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 1,
+   "window": "```\n含 M₀（或 ħω_ring 作獨立因子）之式 ⟹ defect anchor −1（dof += 1）⟹ 不得入零參數族\n```"
+  },
+  {
    "file": "main_problems/m11_em_channel_operator_layer/docs/02_m4_handoff_adjudication.md",
    "block": [
     51,
     55
    ],
    "heading": "### E3（`11:40:54 handed_off`，乾淨重發）⟹ **承接 ＋ 三條修正 ＋ 兩條回問**",
-   "strict": true,
-   "strict_lines": [
-    52
-   ],
+   "strict": false,
+   "strict_lines": [],
    "anchor_tags": [],
    "zp_tokens": [
     "零參數"
    ],
    "m0_count": 1,
    "window": "**A4｜M4 `§三十 U4／B4`（`A` 算子身份）是否一併承接？** ⟹ **不承接**，理由三條：\n1. `B4` 之對象係絕對質量譜之身份（`A = M₀p(γ₁)` 類），與 M11 之 `⟨O⟩_ch`（通道讀數、無量綱）**無共用結構**；承接會令 M11 之 inventory 由 6 類存貨擴至質量譜全譜，違零參數鐵律與 C3。\n2. `B4` 之數值側 M4 已終結，剩餘部分係「找身份」而非「判結構」，與本記錄之判準語義（可證偽族 + 盲測）不匹配。\n3. 版本紀律只要求「v11 側有承接者」，未要求同一 M 號承接全部懸空項；M4 可維持「本 session 內懸空」記法。\n⟹ 正式回覆：**M11 不承接 B4；B4 在 v11 側仍無承接者**。"
+  },
+  {
+   "file": "main_problems/m11_em_channel_operator_layer/docs/21_stage_closeout.md",
+   "block": [
+    40,
+    49
+   ],
+   "heading": "## 三、域內判詞表（本階段終值）",
+   "strict": true,
+   "strict_lines": [
+    48
+   ],
+   "anchor_tags": [
+    "defect anchor",
+    "1 defect"
+   ],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 1,
+   "window": "| 項 | 判詞 | 依據 |\n|:--|:--|:--|\n| C9 硬 no-go（任何正核）| `K⁺−K⁰` 需 `k ≥ 1.649631×k₀`；`Ξ⁻−Ξ⁰` 需 `k ≥ 1.030119×k₀` | `docs/17` |\n| `Σ` 三通道 | **存貨內 scoped no-go**（均勻重疊下聯合不可行）；逃逸 = 核類可變號 或 em 非純承載 | `docs/18`、`docs/19` |\n| 未判 3 條 | `π⁺−π⁰`、`D⁺−D⁰`、`n-p`（無錨／無聯合約束）| `docs/17` |\n| 六格（自項重疊）| **C1–C3 許可；C4–C6 凍結**（M4 `H6` 裁 `S` 屬自由因子） | `docs/16 §九` |\n| R4 四模型 | **D（飽和）唯一**；其強制 `em` 三值四格全可容 | `docs/05 §九`、`docs/20` |\n| Q5／Q5-a…Q5-e | **全結案** | `docs/15`–`docs/20` |\n| C3 零參數 | 含 `M₀` 之式記 **−1 defect anchor**（不得自稱零參數）| `docs/01 §十四` |\n| 正典標度 | `a₀ = 0.384184 fm`、`k₀ = 3.7481117053655297 MeV`、`ħc/a₀ = 513.6262322220603 MeV` | `docs/14` |"
   },
   {
    "file": "main_problems/m11_em_channel_operator_layer/docs/01_r1_criteria_and_target.md",
@@ -654,16 +1160,50 @@
    "window": "| 項 | 判準 |\n|:--|:--|\n| C1 | PDG2024 質量獨立重算 8 條 `Δm`、`E_ch`、`σ_E`；與 `docs/18` **central value** `\\|Δ\\| ≤ 1e-3` MeV ⟹ PASS（`σ_E` 只列對照，不設判準 —— 見 §七 誠實 B） |\n| C2 | 目標釘死：`Ô` 讀 `⟨O⟩_ch ≡ ⟨h\\|d̄d−ūu\\|h⟩ = (Δm_ch − em_ch)/(coeff·X)`；`em_ch` 由外部錨固定；**禁**由本記錄擬合 |\n| C3 | 零參數鐵律：`Ô` 只准由既有存貨 `{K_chain γ_n, K_tree, M₀/ħω_ring, N_d=88, A₅ 節點, q 標籤}` 組成；dof 逐項列 |\n| C4 | 可辨識性：建 16 維未知（8×(⟨O⟩,em)）× 約束矩陣，ℚ 上精確求秩；`核維 > 0` ⟹ 該目標不可唯一決定 |\n| C5 | 錨分離（事前寫死）：in-sample = `{π, N, Σ, Ξ, K}`（em 側外部錨）；out-of-sample = `{Σ0−Σ+, Σ−−Σ+, D}` |\n| C6 | 命中階（沿用業界慣例）：`\\|z\\|<1` PASS／1–2 TENSION／2–3 STRAIN／≥3 KILL |\n| C7 | null：10⁷ 同族隨機譜覆蓋率；命中帶覆蓋 >5% ⟹ 無鑑別力 |\n| C8 | 結構剛性：`N_d` 88→86/90、`M₀` 擾動、`γ_n↔γ_{44−n}` 交換 ⟹ 預言須保持 <3σ |\n| C9 | H1（`E_ch` = 純 em）可行性：`em_ch = k₀[ΔΣq²·S + ΔΣ_{i<j}q_iq_j·P]`，`S,P ∈ (0,1]`；精確箱可行性（四角）判 feasible／infeasible；**符號類**（箱值與目標反號）判「與 k₀ 無關之不可行」 |\n| C10 | 統計誠實：外部錨誤差傳播；報中央值 **及** 帶內最保守值；兩套歸一法並列 |\n| C11 | 尺度：`k_req/k₀` 逐通道列出；`k₀ = α ħc/a₀` 含 M5 輸入 `a₀` ⟹ 幅度類判詞標「條件式」 |\n| C12 | 紀律：`/usr/bin/python3`、`PYTHONDONTWRITEBYTECODE=1`、`Fraction` 精確、JSON↔stdout 一致、禁跨 O 寫檔 |\n| 全域 | 禁見結果改判準；禁以 `E_ch` 當 `Ô` 目標（先由 C9 判）；禁在無 inventory 上限下宣稱「不存在」 |"
   },
   {
+   "file": "main_problems/m11_em_channel_operator_layer/docs/01_r1_criteria_and_target.md",
+   "block": [
+    228,
+    228
+   ],
+   "heading": "## 十四、C3 之 defect-anchor 加註（回應 M2 2026-12-01 05:18 發還；append-only）",
+   "strict": true,
+   "strict_lines": [
+    228
+   ],
+   "anchor_tags": [],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 2,
+   "window": "**問題**：§二 C3 之存貨清單含 `M₀/ħω_ring` ⟹ 「以 `M₀` 為因子之式可自稱零參數」，屬**制度漏洞**（源：M30 `docs/11_anchor_number_hardening` §2①）。"
+  },
+  {
+   "file": "main_problems/m11_em_channel_operator_layer/docs/01_r1_criteria_and_target.md",
+   "block": [
+    232,
+    235
+   ],
+   "heading": "## 十四、C3 之 defect-anchor 加註（回應 M2 2026-12-01 05:18 發還；append-only）",
+   "strict": false,
+   "strict_lines": [],
+   "anchor_tags": [
+    "defect anchor"
+   ],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 1,
+   "window": "```\n含 M₀（或以 ħω_ring 作獨立因子）之式 ⟹ defect anchor −1（dof += 1）\n⟹ 不得歸入零參數族、不得自稱零參數\n```"
+  },
+  {
    "file": "main_problems/m11_em_channel_operator_layer/docs/06_r5_k0_identity_and_sensitivity.md",
    "block": [
     79,
     79
    ],
    "heading": "### 4.2 零參數性：`k₀` 屬「中間標度缺口」（🔴）",
-   "strict": true,
-   "strict_lines": [
-    79
-   ],
+   "strict": false,
+   "strict_lines": [],
    "anchor_tags": [],
    "zp_tokens": [
     "零參數"
@@ -689,6 +1229,244 @@
    ],
    "m0_count": 1,
    "window": "1. `⟨O⟩_ch ≡ ⟨h|F̂|h⟩` 為一體、isospin-odd、非 `q²` 之譜矩陣元；\n2. 其標度／形狀**全部**由已註冊結構常數（`K_chain γ_n`、`K_tree`、`N_d = 88`、`Σγ = 90`、`M₀`、`φ`-階梯、A₅）給出，**零新參數**；\n3. 四錨零參數命中，三條 out-of-sample 通道盲測；\n4. `n_s` 依賴（`1.126 → 1.909 → 2.172`，`n_s = 0,1,2`）由**投影幾何**產生，而非由標籤計數產生。"
+  },
+  {
+   "file": "main_problems/m25_m0_hadamard_zero_reconstruction/final_result.md",
+   "block": [
+    62,
+    63
+   ],
+   "heading": "### 一、`M₀` 標籤（依 M30 `docs/07` §4 規格；跨記錄自行申報）",
+   "strict": false,
+   "strict_lines": [],
+   "anchor_tags": [
+    "defect anchor",
+    "1 defect"
+   ],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 5,
+   "window": "`M₀ = defect anchor（理論缺陷／未閉合），非公理`。含 M₀ 之量扣 **−1 defect anchor（M₀ 校準）**；\n若 M₀ 由結構生成則升 `0-anchor`。禁在任何含 M₀ 之量上寫「零參數」。"
+  },
+  {
+   "file": "main_problems/m25_m0_hadamard_zero_reconstruction/SESSION_START.md",
+   "block": [
+    97,
+    97
+   ],
+   "heading": "## 七、本 session 完成（2026-11-30 收尾輪／八步協議）",
+   "strict": false,
+   "strict_lines": [],
+   "anchor_tags": [
+    "defect anchor",
+    "缺陷錨",
+    "1 defect"
+   ],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 2,
+   "window": "**缺陷錨申報**：`M₀ = defect anchor（非公理）`；含 M₀ 之量 −1 defect anchor；禁「零參數」（M30 `docs/07` §4 規格）。"
+  },
+  {
+   "file": "main_problems/m25_m0_hadamard_zero_reconstruction/01_problem_record.md",
+   "block": [
+    160,
+    161
+   ],
+   "heading": "## 九、收尾輪（2026-11-30，八步協議；append-only）",
+   "strict": false,
+   "strict_lines": [],
+   "anchor_tags": [
+    "defect anchor",
+    "缺陷錨",
+    "1 defect"
+   ],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 2,
+   "window": "**缺陷錨申報**（M30 `docs/07` §4 跨記錄條款）：`M₀ = defect anchor`，非公理；含 M₀ 之 4 條量（T1／T2／T3／I10）\n標 **−1 defect anchor**；其餘結果 `0-anchor`；禁「零參數」。詳 `docs/08 §2`。"
+  },
+  {
+   "file": "main_problems/m25_m0_hadamard_zero_reconstruction/README.md",
+   "block": [
+    55,
+    61
+   ],
+   "heading": "## 收尾（2026-11-30）",
+   "strict": false,
+   "strict_lines": [],
+   "anchor_tags": [
+    "defect anchor",
+    "1 defect"
+   ],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 4,
+   "window": "- **入站 handoff 2 條已回 2**：M30 之 N6（M₀ 校準通道命名／精度）＋ M8 之 `E_kchain` 裁決。\n  兩者皆**零重算**（N6 只涉 0 bit 之定義式；`E_kchain` 由 variant 換正典位移 6.1e−9 dex）。見 `docs/08`。\n- **`M₀ = defect anchor`（非公理）**：含 M₀ 之 4 條量一律標 **−1 defect anchor**；其餘結果 `0-anchor`；\n  禁在任何含 M₀ 之量寫「零參數」。見 `docs/08 §2`。\n- **腳本清冊**：`scripts/00`–`04`（L1 141）· `05`（L2 38）· `06`（L3 39）· `07`（audit）· `08`（入站重算 26）·\n  `scripts/oneoff/probes_M25/`（探針 2 支，doc-only）。見 `docs/06_scripts_manifest.md`。\n- **水位**：ledger 244/244 PASS；審計見 `data/07_audit_verify.json` 之 `result_line`。見 `docs/07_audit_report.md`。"
+  },
+  {
+   "file": "main_problems/m25_m0_hadamard_zero_reconstruction/docs/08_inbound_handoffs_and_labels.md",
+   "block": [
+    15,
+    16
+   ],
+   "heading": "## §1 入站清單（`register.py status --pid M25` 實測：待承接 2）",
+   "strict": false,
+   "strict_lines": [],
+   "anchor_tags": [
+    "defect anchor",
+    "1 defect"
+   ],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 2,
+   "window": "另有一條 **note**（非 handoff，2026-11-30 02:29，M30）：`M₀ = defect anchor`（理論缺陷／未閉合），非公理；\n含 M₀ 之量扣 **−1 defect anchor**；禁「零參數」。"
+  },
+  {
+   "file": "main_problems/m25_m0_hadamard_zero_reconstruction/docs/08_inbound_handoffs_and_labels.md",
+   "block": [
+    22,
+    27
+   ],
+   "heading": "## §2 缺陷錨標籤（依 M30 `docs/07` §4 規格機械套用）",
+   "strict": true,
+   "strict_lines": [
+    26
+   ],
+   "anchor_tags": [
+    "defect anchor",
+    "1 defect"
+   ],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 5,
+   "window": "```\ndimensionful 且含 M₀            ⟹ 「−1 defect anchor（M₀ 校準）」\n                                   附「若 M₀ 由結構生成則升為 0-anchor」\ndimensionless 或不含 M₀          ⟹ 「0-anchor」\n禁：在任何含 M₀ 之量上寫「零參數」\n```"
+  },
+  {
+   "file": "main_problems/m25_m0_hadamard_zero_reconstruction/docs/08_inbound_handoffs_and_labels.md",
+   "block": [
+    42,
+    43
+   ],
+   "heading": "## §2 缺陷錨標籤（依 M30 `docs/07` §4 規格機械套用）",
+   "strict": true,
+   "strict_lines": [
+    42,
+    43
+   ],
+   "anchor_tags": [],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 3,
+   "window": "> 本記錄自審：原文（docs/02–docs/04）從未把任何含 M₀ 之量稱作「零參數」——\n> `docs/00` §5 K6「零參數」只指**評估點與候選函數無自由**，非指 M₀。機核見 `scripts/08` B6（同 line 同時含「零參數」與「M₀」之計數 = 0）。"
+  },
+  {
+   "file": "main_problems/m25_m0_hadamard_zero_reconstruction/docs/08_inbound_handoffs_and_labels.md",
+   "block": [
+    105,
+    112
+   ],
+   "heading": "## §7 機器核對照（`scripts/08`）",
+   "strict": true,
+   "strict_lines": [
+    112
+   ],
+   "anchor_tags": [
+    "defect anchor"
+   ],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 2,
+   "window": "| 檢查 | 內容 |\n|:--|:--|\n| B1 | T3a vs B = 4.1e−6（variant 非錯值）；T3a vs A = 7.09e−2（不同慣例）；CY₃ 歧義 < 1e−3 且 ≥ 100× A–T3b 捨入 |\n| B2 | T3b vs A = 1.4e−8 |\n| B3 | dex 位移 < 1e−7；rung 空檔不變 ⟹ 零重算 |\n| B4 | λ 免疫（6 值 × 2 式，≤ 1e−40） |\n| B5 | 四件套 ＋ 本節皆申報 `defect anchor`；4 條含 M₀ 之量逐條列標籤 |\n| B6 | 同 line 兼含「零參數」與「M₀」之計數 = 0 |"
+  },
+  {
+   "file": "main_problems/m25_m0_hadamard_zero_reconstruction/docs/09_handoff_deliverables.md",
+   "block": [
+    67,
+    72
+   ],
+   "heading": "### D2.1 問題（可判死式）",
+   "strict": true,
+   "strict_lines": [
+    69
+   ],
+   "anchor_tags": [
+    "defect anchor",
+    "defect-anchor",
+    "1 defect"
+   ],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 3,
+   "window": "```\n(a) defect-anchor 標籤：語料內「含 M₀ 之量」是否全部標 −1 defect anchor？\n    「含 M₀ 之量又寫零參數」之句是否為 0？\n(b) E_kchain 慣例：語料內 X₀（= M₀/E_kchain）之值，凡屬 variant B／C 者是否已標 convention variant？\n判死條件：掃描完成且違規清單明確（含檔案／行號／現值／應標）⟹ 本項以「清單交付」閉合。\n```"
+  },
+  {
+   "file": "main_problems/m25_m0_hadamard_zero_reconstruction/docs/09_handoff_deliverables.md",
+   "block": [
+    76,
+    80
+   ],
+   "heading": "### D2.2 規格源（不必重推）",
+   "strict": false,
+   "strict_lines": [],
+   "anchor_tags": [
+    "defect anchor",
+    "defect-anchor",
+    "1 defect"
+   ],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 4,
+   "window": "| 規格 | 出處 | 要點 |\n|:--|:--|:--|\n| defect-anchor 標籤 | **M30 `docs/07` §4** | 含 M₀ ⟹ `−1 defect anchor（M₀ 校準）`；不含 M₀ 或無量綱 ⟹ `0-anchor`；**禁「零參數」** |\n| `E_kchain` 正典 | **M8 `docs/18`** | **A（bare 幾何平均）正典**：`X₀ = M₀/√(M_Pl·ħω_ring) = 6417006508.57`；B（CY₃=134）= 6871728281.25；C（CY₃=135）= 6875364116.32 |\n| 為何 B／C 非典範 | 同上 K1–K2 | A 因子集全屬框架錨 ⟹ dof = 0；B／C 多第三量 CY₃ 且 134／135 未唯一（B↔C 差 = 1/2025） |"
+  },
+  {
+   "file": "main_problems/m25_m0_hadamard_zero_reconstruction/docs/09_handoff_deliverables.md",
+   "block": [
+    84,
+    92
+   ],
+   "heading": "### D2.3 交付輸入（M25 自身已完成之樣板）",
+   "strict": true,
+   "strict_lines": [
+    91
+   ],
+   "anchor_tags": [
+    "defect anchor",
+    "1 defect"
+   ],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 6,
+   "window": "```\nM25 自身申報（4 條，可作掃描樣式）：\n  M_Pl/M₀（T1）= 4.3758067e20        → −1 defect anchor\n  N_O38 = M₀/(ħω_ring) = 1.8019e40   → −1 defect anchor\n  M₀/E_kchain（T3a／T3b）             → −1 defect anchor；T3a 標「variant B」、T3b 標「A 之四捨五入」\n  M₀ = Σm_n/90 = m_22/2              → −1 defect anchor\n其餘結果（矩閉式／零點物件／帶寬界／階梯／Q(w)）→ 0-anchor\n機核樣式：scripts/08 B5（標籤覆蓋）、B6（同句「零參數」＋ M₀ 計數 = 0；policy 文本與否定語句已明文豁免）\n```"
+  },
+  {
+   "file": "main_problems/m25_m0_hadamard_zero_reconstruction/docs/09_handoff_deliverables.md",
+   "block": [
+    104,
+    109
+   ],
+   "heading": "### D2.5 陷阱",
+   "strict": true,
+   "strict_lines": [
+    106
+   ],
+   "anchor_tags": [],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 1,
+   "window": "```\n⚠️ B↔C 差 = 1/2025 ⟹ 選定一個即引入選擇數 ≠ 0（非零參數）\n⚠️ 「零參數」字樣有兩種用法：① 評估點／候選函數無自由（合法，如 M25 docs/00 K6）；② 對含 M₀ 之量聲稱零參數（違規）\n   ⟹ 掃描須分辨，否則大量假陽性（M25 scripts/08 B6 已用否定語句豁免處理）\n⚠️ M31 現時 state = closed；如需 reopen 才能承接，請你方自行 reopen（本記錄不代做）\n```"
   },
   {
    "file": "main_problems/m28_wfield_selfcoupling_g4/final_result.md",
@@ -742,16 +1520,62 @@
    "window": "> **狀態**: ⚪ 已註冊、未開推（只開不推）—— *本行為開檔時原文，保留不動*\n> **狀態（2026-11-28 closeout）**: 🟡 部分閉合（verdict = partial）：T1 ✅ 截面零參數算盡／T2 🔴 七通道判死（預言不可測）／T3 ✅ 只用環側；另出層級裁定 m_h = 4M₀/√123 ≠ M₀/2\n> **定位**: 本 M 用**環側**（C = 88，Σγ = 90）之零參數耦合，**唔碰 M14 之 mod-90 四腿頂點**（§四十九 已判不可譯）。"
   },
   {
+   "file": "main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md",
+   "block": [
+    377,
+    390
+   ],
+   "heading": "## §二十 第六輪：P11 內部解決 ＋ M₀ 擱置核實（2026-12-03）",
+   "strict": false,
+   "strict_lines": [],
+   "anchor_tags": [],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 4,
+   "window": "```\nP11（相滑率）：🔴 → ✅ 結案（dissolved，範疇錯誤）\n  判別：R3 完整譜和（trace）相等 ⟹ 無譜能差；代表和之差為 N-無關常數 ⟹ 約定非 gap\n  扭結 Σ_T = 176/2 = N = 88（成對 v_j = v_{N−1−j}，差 2.1e−50；γ_0 = 0、γ_44 = 4 精確）\n  週期 Σ_P = 2Σ_{1..43} + γ_0 + γ_44 = 176 ⟹ Σ_{1..43} = 86 ⟹ Σ_P = 90 = N + 2\n  tr L(週期) = tr L(扭結) = 176（Δ = 0.00e+00）\n  ℤ₂ holonomy 類 = 2（N = 4,6,8 窮舉）；扭結 BC 恰一負鏈（87→0）= 單缺陷\n  ∂V/∂θ = 0 ⟹ 相位扇區不攜位勢能 ⟹ 無玻爾茲曼因子 ⟹ 無速率\n  參數審計：{μ², λ_C, ⟨W⟩, M₀, N_d, N} ∩ {Γ_slip, g_dual} = ∅ ⟹ 速率讀法違零參數標準\n  誠實邊界：不否認 O7「寫入 = π 相滑」（A₅ 網位元，ΔE = 2|h_i|）——不同對象\nM₀ 擱置核實：v11 M8 partial／M6 partial（dof=1 定理，不含絕對值）；v10 O38/m0-scale open\n  ⟹ v11 無任何記錄主張 M₀ 絕對值已解 ⟹ 與「暫時擱置」一致\n  ⟹ P12 維持 🔴 但標【外部擱置】；本 M 不重開、不推送 v10 路徑；一切以 M₀ 為單位\n```"
+  },
+  {
+   "file": "main_problems/m28_wfield_selfcoupling_g4/docs/10_p11_internal_and_m0_status.md",
+   "block": [
+    57,
+    61
+   ],
+   "heading": "### §2.5 參數審計（若硬要速率）",
+   "strict": false,
+   "strict_lines": [],
+   "anchor_tags": [],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 1,
+   "window": "```\n已註冊參數：{μ², λ_C, ⟨W⟩, M₀, N_d, N}\n速率讀法需要：{Γ_slip, g_dual} ⟹ 交集 = 0\n⟹ 任何動力學速率必引入新參數 ⟹ 依零參數標準排除（方法論判死）\n```"
+  },
+  {
+   "file": "main_problems/m28_wfield_selfcoupling_g4/docs/09_string_tension.md",
+   "block": [
+    49,
+    54
+   ],
+   "heading": "## §四 對 M22 之答（兩句）",
+   "strict": false,
+   "strict_lines": [],
+   "anchor_tags": [],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 1,
+   "window": "```\n① 判「弦張力非結構」：係數 2πM₀² 與 core ξ = ħc/m_h 皆結構，\n   但 ln(L/ξ) 之 L 由宇宙學選擇（85.6–93.5，μ 變 ±4.5%）⟹ 無零參數點預言。\n② 更強：Gμ ≈ 3e−39，比任何弦界限低 30 個數量級以上 ⟹ T3b 應封 🔴（無載體 + 量級不可測）。\n禁令遵守：未用 ℓ=44 帶、未以離散幾何代對稱性、未把界限當預言。\n```"
+  },
+  {
    "file": "main_problems/m8_m0_fan_rederivation/final_result.md",
    "block": [
     3,
     6
    ],
    "heading": "# M8 — final_result",
-   "strict": true,
-   "strict_lines": [
-    6
-   ],
+   "strict": false,
+   "strict_lines": [],
    "anchor_tags": [
     "defect anchor",
     "1 defect",
@@ -761,7 +1585,7 @@
     "零參數"
    ],
    "m0_count": 5,
-   "window": "**狀態：🟡 部分閉合（2026-11-30）** — 14 輪推導 ＋ 6 輪審計全綠（**L1 188／L2 34／L3 42**；audit 見 `data/09_full_audit.json`）；\n**scoped 定理 M8-T1 已立**（`docs/13`）：K1–K6 六類耗盡 ＋ 三門全封 ＋ 明示反證條件（**不外推**）。\n**`M₀` 標籤**：`M₀ = defect anchor`（理論缺陷，**非 axiom**；M30 `docs/07` 外部慣例）——含 `M₀` 之量（含 `μ = M₀/M_Pl`）扣 **−1 defect anchor**；\n若 `M₀` 由結構生成則升為 **0-anchor**；本檔之「dof = 0」講**表達式自由度**，非 `μ` 本身地位，**不得稱「零參數」**。"
+   "window": "**狀態：🟡 部分閉合（2026-11-30）** — 14 輪推導 ＋ 6 輪審計全綠（**L1 233／L2 34／L3 42**；audit 見 `data/09_full_audit.json`）；\n**scoped 定理 M8-T1 已立**（`docs/13`）：K1–K6 六類耗盡 ＋ 三門全封 ＋ 明示反證條件（**不外推**）。\n**`M₀` 標籤**：`M₀ = defect anchor`（理論缺陷，**非 axiom**；M30 `docs/07` 外部慣例）——含 `M₀` 之量（含 `μ = M₀/M_Pl`）扣 **−1 defect anchor**；\n若 `M₀` 由結構生成則升為 **0-anchor**；本檔之「dof = 0」講**表達式自由度**，非 `μ` 本身地位，**不得稱「零參數」**。"
   },
   {
    "file": "main_problems/m8_m0_fan_rederivation/final_result.md",
@@ -786,10 +1610,8 @@
     157
    ],
    "heading": "## 本 session 完成（2026-11-30，八步收尾）",
-   "strict": true,
-   "strict_lines": [
-    157
-   ],
+   "strict": false,
+   "strict_lines": [],
    "anchor_tags": [
     "defect anchor",
     "1 defect",
@@ -802,15 +1624,51 @@
    "window": "**`M₀` 標籤**：`defect anchor`（非 axiom）；含 `M₀` 之量扣 −1 defect anchor；可由結構生成時升 0-anchor；不得稱「零參數」。"
   },
   {
+   "file": "main_problems/m8_m0_fan_rederivation/SESSION_START.md",
+   "block": [
+    175,
+    183
+   ],
+   "heading": "### §十二 階段性 closeout（2026-12-01）",
+   "strict": false,
+   "strict_lines": [],
+   "anchor_tags": [
+    "defect anchor"
+   ],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 1,
+   "window": "```\n判：🟡 partial（階段性收尾，不 close）｜權威摘要 docs/26_stage_closeout.md\n四數：L1 233／L2 34／L3 42／audit 51（FAIL 0／WARN 0；兩跑 run_09.log md5 相同）\n判詞：門 A 種類耗盡｜門 B 零參數類 no-go｜門 C 三子路全封｜M8-T1 scoped｜M₀ = defect anchor\n★ 觸發器（只四類）：新強迫恆等式｜𝒯 外新代數層｜新非齊次載體｜新 RG 映射\n★ 不作觸發器：更精細掃描／舊式拆細／單底冪律族／π 修正／穹頂 9 重乘積\n殘留：R1／R2／R4／R5／N4（已結 R6／R7／N1／N2／N3）\nregister：progress verdict=partial ref=docs/26｜入向 7 條全回應（待承接 0）\n```"
+  },
+  {
    "file": "main_problems/m8_m0_fan_rederivation/01_problem_record.md",
    "block": [
-    992,
-    997
+    89,
+    115
+   ],
+   "heading": "## 八、推導時序索引（append-only）",
+   "strict": false,
+   "strict_lines": [],
+   "anchor_tags": [
+    "defect anchor"
+   ],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 11,
+   "window": "| 輪 | 日期 | 路線 | 產出 | 結果 |\n|:-:|:--|:--|:--|:--|\n| — | 2026-10-26 | 開檔 | `SESSION_START.md`、本檔 | 🔴 未推 |\n| 1 | 2026-10-26 | R1 扇幾何 ＋ 預註冊盲測 | `docs/01_fan_geometry_prereg.md`（預註冊）、`scripts/01_fan_geometry.py`、`docs/02_r1_results.md`（結果） | ✅ **11/11**；P1–P5 全過；盲測 **0/20**（期望假命中 0.077）；A/B 讀法不相容 |\n| 2 | 2026-10-26 | **校正輪**：調律者指出起手式誤讀 ⟹ 兩圖卡（micro 投影｜映射層比例｜macro 映射）＋交接點定理 | `docs/03_calibrator_correction_two_chart.md`、`scripts/02_two_chart_junction.py`、`docs/04_r2prime_two_chart_results.md` | ✅ **26/26**；J1–J7 全過；10^38 no-go（圖卡跨距 2.894 dex vs 38.612 dex）；R3 **撤銷**；主命題 🟡（待 §8 殺手檢定） |\n| 3 | 2026-10-26 | **R3′ 殺手檢定 ＋ R4′ λ 身份 ＋ 雙因子分解** | `scripts/03_m0_absolute_usage_audit.py`（20/20）、`scripts/04_two_factor_decomposition.py`（14/14）、`docs/05_r3prime_r4prime_audit.md` | ✅ M₀ 只以單位進入（無量綱側 0/8 依賴；有量綱側單一均勻指數）⟹ **dof=1，非 2**；`T₁ ≡ f_M0·f_R/N_d`（重推 O38 docs/32）；`λ ≡ f_M0`；**R3 撤銷理由改為「目標錯配」**；`f_M0 = 2.2853e−21`、`f_R = 7.8846e60` 皆真缺口 |\n| 4 | 2026-10-26 | **R5′ 層級歸約 ＋ 錨交接點 ＋ 橋樑類 no-go** | `scripts/05_hierarchy_reduction.py`（22/22）、`docs/06_r5prime_hierarchy_reduction.md` | ✅ `f_M0 ≡ X₀/√N_IDCM`（`X₀ = M₀/E_kchain = 6.4170e9`，38.61→9.807 dex）；錨交接點 ≡ 幾何平均 `E_kchain = 4.348 meV`（各 30.45 dex）；殘餘獨立未解 = **2"
+  },
+  {
+   "file": "main_problems/m8_m0_fan_rederivation/01_problem_record.md",
+   "block": [
+    1001,
+    1006
    ],
    "heading": "### 二十七·5 `M₀` 標籤申報（M30 `docs/07`，調律者 2026-11-28）",
    "strict": true,
    "strict_lines": [
-    996
+    1005
    ],
    "anchor_tags": [
     "defect anchor",
@@ -826,14 +1684,12 @@
   {
    "file": "main_problems/m8_m0_fan_rederivation/01_problem_record.md",
    "block": [
-    999,
-    1001
+    1008,
+    1010
    ],
    "heading": "### 二十七·5 `M₀` 標籤申報（M30 `docs/07`，調律者 2026-11-28）",
-   "strict": true,
-   "strict_lines": [
-    1000
-   ],
+   "strict": false,
+   "strict_lines": [],
    "anchor_tags": [
     "defect anchor"
    ],
@@ -844,16 +1700,68 @@
    "window": "本輪已於**四件套**（`README`／`final_result`／`SESSION_START`／本檔）申報，並寫成審計判據\n`§M3`（四檔皆含「defect anchor」＋「M₀」）與 `§M4`（逐行：含 `M₀` 之句**禁**「零參數」）。\n**零重算理由**：標籤屬地位層（非數值），且本記錄所有判詞皆未假設 `μ` 為前提或公理。"
   },
   {
+   "file": "main_problems/m8_m0_fan_rederivation/01_problem_record.md",
+   "block": [
+    1242,
+    1246
+   ],
+   "heading": "### 三十三·3 對外三句（措辭固定，見 `docs/24 §5`）",
+   "strict": false,
+   "strict_lines": [],
+   "anchor_tags": [
+    "defect anchor",
+    "缺陷錨",
+    "1 defect"
+   ],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 3,
+   "window": "```\n① M₀/M_Pl 在 v11.0 語料內不可由結構生成；三門皆封\n② 障礙三類獨立：種類耗盡／代數鎖／跨側不可同一化\n③ M₀ = 缺陷錨（含 M₀ 之量 −1 defect anchor；不得稱零參數）\n```"
+  },
+  {
+   "file": "main_problems/m8_m0_fan_rederivation/01_problem_record.md",
+   "block": [
+    1250,
+    1252
+   ],
+   "heading": "### 三十三·4 防誤引（`docs/24 §7`）",
+   "strict": false,
+   "strict_lines": [],
+   "anchor_tags": [],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 2,
+   "window": "```\n不主張「任何理論皆不可推 M₀」｜不主張穹頂假說為假｜不主張門 (B) 單物件即終局｜不主張含 M₀ 之量為零參數\n```"
+  },
+  {
+   "file": "main_problems/m8_m0_fan_rederivation/01_problem_record.md",
+   "block": [
+    1354,
+    1357
+   ],
+   "heading": "### 三十六·2 判詞（不變）",
+   "strict": false,
+   "strict_lines": [],
+   "anchor_tags": [
+    "defect anchor"
+   ],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 1,
+   "window": "```\n門 A 種類耗盡｜門 B 零參數類 no-go｜門 C 三子路全封\nM8-T1 🟡 scoped 定理｜M₀ = defect anchor 🟡\n```"
+  },
+  {
    "file": "main_problems/m8_m0_fan_rederivation/README.md",
    "block": [
     5,
     7
    ],
-   "heading": "## 狀態: 🟡 部分閉合（scoped 定理 `M8-T1` 已立；三門全封）｜**L1 188／L2 34／L3 42**（全部 0 FAIL；audit 見 `data/09_full_audit.json`）",
-   "strict": true,
-   "strict_lines": [
-    6
-   ],
+   "heading": "## 狀態: 🟡 **partial — 階段性 closeout（2026-12-01）**（scoped 定理 `M8-T1` 已立；三門全封；收尾摘要 `docs/26_stage_closeout.md`；觸發器只四類）｜**L1 233／L2 34／L3 42**（全部 0 FAIL；audit 見 `data/09_full_audit.json`）",
+   "strict": false,
+   "strict_lines": [],
    "anchor_tags": [
     "defect anchor",
     "1 defect",
@@ -864,31 +1772,143 @@
    ],
    "m0_count": 6,
    "window": "> **`M₀` 標籤（外部慣例，M30 `docs/07`，調律者 2026-11-28）**：`M₀ = defect anchor`（理論缺陷，**非 axiom**）；\n> 含 `M₀` 之量扣 **−1 defect anchor**（如 `μ = M₀/M_Pl`）；**若 `M₀` 由結構生成則升為 0-anchor**；含 `M₀` 之量**不得稱「零參數」**。\n> 本記錄三門／候選之「dof = 0」講**表達式自由度**，唔係講 `μ` 本身之地位。"
+  },
+  {
+   "file": "main_problems/m8_m0_fan_rederivation/docs/26_stage_closeout.md",
+   "block": [
+    17,
+    23
+   ],
+   "heading": "## §2 判詞（三門 ＋ 定理 ＋ 閘）",
+   "strict": false,
+   "strict_lines": [],
+   "anchor_tags": [
+    "defect anchor",
+    "1 defect"
+   ],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 2,
+   "window": "| 項 | 判 | 一句死因 |\n|:--|:--:|:--|\n| 門 (A) 譜泛涵 | 🔴 **封** | 種類耗盡（K1–K6；`14,442＋2,227＋1,386` 值 0 命中） |\n| 門 (B) 非齊次新載體 | 🔴 **封** | 零參數類 no-go（`±1` 全類 `|ρ_d| ≡ 42/41`；秩 2 擾動 168 參數 vs 2 讀數） |\n| 門 (C) 步長／比率鏈 | 🔴 **封** | 比值族 2227×23 0 命中（`λ(1e−6) = 6.0e−4`）＋ decimation `spec{P} ⊆ {0,1}` ＋ MERA 外部已判 |\n| `M8-T1` | 🟡 scoped 定理 | 「v11.0 已註冊結構之表達式族內不存在零參數 `μ` 算式」；**不外推** |\n| `M₀` 地位 | 🟡 defect anchor | 含 `M₀` 之量 −1 defect anchor；可升 0-anchor；不得稱零參數 |"
+  },
+  {
+   "file": "main_problems/m8_m0_fan_rederivation/docs/26_stage_closeout.md",
+   "block": [
+    82,
+    87
+   ],
+   "heading": "## §7 邊界與誠實",
+   "strict": false,
+   "strict_lines": [],
+   "anchor_tags": [],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 1,
+   "window": "```\n· 本記錄不主張「任何理論皆不可推 M₀」—— 只主張 v11.0 已註冊結構之表達式族內不存在\n· 不主張穹頂假說為假 —— 只主張其可算形式化不可判\n· 不主張門 (B) 單物件否證即終局 —— 現行措辭為零參數類 ＋ 四條件重開閘\n· 本輪未執行任何 git（收尾後由調律者指示提交）\n```"
+  },
+  {
+   "file": "main_problems/m8_m0_fan_rederivation/docs/26_stage_closeout.md",
+   "block": [
+    91,
+    92
+   ],
+   "heading": "## §8 收尾期之審計精化（append，2026-12-01）",
+   "strict": false,
+   "strict_lines": [],
+   "anchor_tags": [],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 1,
+   "window": "`§M4`（含 `M₀` 之句禁「零參數」）初版以**字面**攔截，誤中判詞術語「**零參數類** no-go」\n（`SESSION_START §十二`）⟹ 已精化為**只攔宣稱式**：`零參數` 之後**非**接 `類／族／化` 者才算違規。"
+  },
+  {
+   "file": "main_problems/m8_m0_fan_rederivation/docs/26_stage_closeout.md",
+   "block": [
+    96,
+    102
+   ],
+   "heading": "## §8 收尾期之審計精化（append，2026-12-01）",
+   "strict": true,
+   "strict_lines": [
+    97,
+    98
+   ],
+   "anchor_tags": [],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 2,
+   "window": "```\n「M₀ 之量係零參數」            ⟹ 命中 ✅（真陽性）\n「含 M₀ 之量，故為零參數」      ⟹ 命中 ✅（真陽性）\n「門 B 零參數類 no-go」         ⟹ 放行 ✅（判詞術語）\n「零參數族已窮盡」              ⟹ 放行 ✅\n「稱其零參數化」                ⟹ 放行 ✅\n```"
+  },
+  {
+   "file": "main_problems/m8_m0_fan_rederivation/docs/24_deliverable_summary.md",
+   "block": [
+    72,
+    74
+   ],
+   "heading": "## §5 對外可引用之三句（措辭固定）",
+   "strict": false,
+   "strict_lines": [],
+   "anchor_tags": [
+    "defect anchor",
+    "缺陷錨",
+    "1 defect"
+   ],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 4,
+   "window": "1. 「`M₀/M_Pl = 2.2852930605e−21` 在 v11.0 語料內**不可由結構生成**；三門（譜泛涵／非齊次載體／步長鏈）皆封。」\n2. 「障礙屬三類**獨立**：種類耗盡、代數鎖（修正秩 ≤2 ⟹ 兩讀數鎖斜率）、跨側不可同一化（軌道多重集不匹配）。」\n3. 「`M₀` 之地位為**缺陷錨**：含 `M₀` 之量扣 **−1 defect anchor**；若 `M₀` 由結構生成則升 0-anchor；**不得稱零參數**。」"
+  },
+  {
+   "file": "main_problems/m8_m0_fan_rederivation/docs/24_deliverable_summary.md",
+   "block": [
+    85,
+    90
+   ],
+   "heading": "## §7 ★ 本記錄**不**主張之事（防誤引）",
+   "strict": false,
+   "strict_lines": [],
+   "anchor_tags": [],
+   "zp_tokens": [
+    "零參數"
+   ],
+   "m0_count": 2,
+   "window": "```\n· 不主張「M₀ 不可能被任何理論推導」—— 只主張：在 v11.0 已註冊結構之表達式族內不存在\n· 不主張穹頂假說為假 —— 只主張其可算形式化不可判\n· 不主張門 (B) 之單物件否證即類級終局 —— 現行措辭已按 M20 T4 升級為零參數類，並附四條件重開閘\n· 不主張任何含 M₀ 之量為「零參數」\n```"
   }
  ],
  "summary": {
-  "blocks": 47,
-  "files": 34,
-  "tagged": 14,
-  "untagged": 33,
-  "strict": 29,
-  "weak": 18,
+  "blocks": 106,
+  "files": 61,
+  "tagged": 37,
+  "untagged": 69,
+  "strict": 31,
+  "weak": 75,
   "by_pid": {
+   "ROOT": 2,
+   "m35_stage2_pair_extension_audit": 1,
+   "m22_observational_field_layer": 3,
    "m33_mass_channel_reestablishment": 2,
    "m1_mass_file_schema": 1,
-   "m4_mass_spectral_readout": 2,
-   "m7_hadron_model_basis": 1,
+   "m4_mass_spectral_readout": 7,
+   "m7_hadron_model_basis": 12,
    "m9_lepton_sector_audit": 1,
-   "m2_sync_desync_exchange": 3,
+   "m2_sync_desync_exchange": 6,
    "m30_m0_scale_live_routes": 15,
    "m10_existence_legality": 1,
    "m14_uds_assignment": 1,
+   "m6_scale_dof_theorem": 1,
    "m5_hadron_bound_state_spectrum": 2,
    "m21_algebra_generator": 3,
-   "m11_em_channel_operator_layer": 5,
+   "m19_mode_index_registry": 2,
+   "m11_em_channel_operator_layer": 10,
    "m12_cy3_flavour_operator": 1,
-   "m28_wfield_selfcoupling_g4": 3,
-   "m8_m0_fan_rederivation": 6
+   "m25_m0_hadamard_zero_reconstruction": 12,
+   "m28_wfield_selfcoupling_g4": 6,
+   "m8_m0_fan_rederivation": 17
   }
  }
 }

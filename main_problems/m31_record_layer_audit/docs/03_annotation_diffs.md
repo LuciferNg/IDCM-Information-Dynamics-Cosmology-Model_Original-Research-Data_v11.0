@@ -155,16 +155,16 @@
 
 - 目的：S4 820.035 鏈名（M26 歸屬審計引用）
 - 模式：`append`
-- 行數：188 → 195（插入 7 行，刪除 0）
-- sha256 before：`60bfda80ca8f581523cb2ea20e36bb099cb9c346f61087cddf29947a820a960a`
-- sha256 after ：`864a419d4457571e9ddaeefdb6986180e0034443f0a4401133324522b89bbb5b`
+- 行數：278 → 285（插入 7 行，刪除 0）
+- sha256 before：`210c6d7c15693ba9ee5d9dc725003b09c1f92ab78a6246bc3bb5420337babe42`
+- sha256 after ：`6e96c5753e1b9235f870e0cfc41b5a152d00fec700084c0ce6ad87135e30ee69`
 - 檢定：opcodes 只含 equal／insert = PASS；反向還原 = PASS
 
 ```diff
 --- a/main_problems/m26_product_spectrum_mass_carrier/01_problem_record.md
 +++ b/main_problems/m26_product_spectrum_mass_carrier/01_problem_record.md
-@@ -187,3 +187,10 @@
- verdict = falsified（路線 Ⅰ）
+@@ -277,3 +277,10 @@
+ 權威檔：docs/09_audit_round.md
  ```
  
 +---
@@ -180,16 +180,16 @@
 
 - 目的：S4 半整數扇區 ＋ S3 16/41 雙對象 ＋ λ_B/Ω_Λ 標籤
 - 模式：`append`
-- 行數：187 → 198（插入 11 行，刪除 0）
-- sha256 before：`0fc39c34545f1ec966cf6bbbf78c8710fde06027a116f72a28f1d343453df9d5`
-- sha256 after ：`37901e17f976ae8cb6edfa961313f225cce6f3c575ad657f07b6c4a60592963e`
+- 行數：457 → 468（插入 11 行，刪除 0）
+- sha256 before：`6daacff77fdd0d9ea509665661f5a165bd7cf6b3eba22c998b2583a0e4aabeab`
+- sha256 after ：`1c29cb3d42b98511788052f83ebb24bf13e354f17fcfa32a57103c8891f5343c`
 - 檢定：opcodes 只含 equal／insert = PASS；反向還原 = PASS
 
 ```diff
 --- a/main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md
 +++ b/main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md
-@@ -186,3 +186,14 @@
- 新增 P6 O125 下游重算 ......... 🔴 外部（版本閘）
+@@ -456,3 +456,14 @@
+ 殘留：P6 🔴 外部（v10.0 版本閘）｜P12 🔴 外部擱置（M₀ 缺口）
  ```
  
 +---
@@ -209,16 +209,16 @@
 
 - 目的：S4 半整數扇區 ＋ S3 λ 恆等標籤
 - 模式：`append`
-- 行數：129 → 137（插入 8 行，刪除 0）
-- sha256 before：`a804bfa6001c3fdff31c3a0b60abf01b146d757c0dea2cacd419b20fa97f2a94`
-- sha256 after ：`8868c436d07381641c305f90a26a01e0a6c6c1ab63a0928703986f6412aaecb9`
+- 行數：209 → 217（插入 8 行，刪除 0）
+- sha256 before：`8fb707fe0ba41e979245762e49034f8b1a1b8214b5e192a4a4a683512b9c6437`
+- sha256 after ：`a1ff200fd1492376ac71cd26b87b919c9bbe0fd30c22888e3316458e98fb98e7`
 - 檢定：opcodes 只含 equal／insert = PASS；反向還原 = PASS
 
 ```diff
 --- a/main_problems/m28_wfield_selfcoupling_g4/SESSION_START.md
 +++ b/main_problems/m28_wfield_selfcoupling_g4/SESSION_START.md
-@@ -128,3 +128,11 @@
- verdict = partial（T1 ✅｜T2 🔴｜T3 ✅）｜register：incoming 0
+@@ -208,3 +208,11 @@
+ 狀態不變：partial（T1 ✅／T2 🔴／T3 ✅）
  ```
  
 +---
@@ -228,6 +228,60 @@
 +- §六 之「整數 Σγ = 90／半整數 Σγ = 88」：前者 = **/88 鏈整數扇區**，後者 = **/88 鏈半整數扇區**（n＋½），
 +  **非** Dirichlet /90 之 Σγ = 88；三者不要互混（M31 `scripts/02` D1／D2／D3）。
 +- `λ_B/λ_C = 90.0068177310889` ≠ 90，亦 ≠ `61.5/Ω_Λ`（恰 90）；見 `01_problem_record §十一` 附註。
++
+```
+
+## D8 — `main_problems/m14_uds_assignment/docs/49_final_push.md`
+
+- 目的：S4b 約定標註總表（/90 ↔ /88；回應 M27 handoff）
+- 模式：`append`
+- 行數：2401 → 2437（插入 36 行，刪除 0）
+- sha256 before：`f3fb185d330b6f4b56a1d5960e4b018be46e94d2ad9ea57ec70d9027acb1b939`
+- sha256 after ：`4a07ffb5498e4e50b13e6809af58b1c1e3a49c73affaa3b529bff18d3bf3c593`
+- 檢定：opcodes 只含 equal／insert = PASS；反向還原 = PASS
+
+```diff
+--- a/main_problems/m14_uds_assignment/docs/49_final_push.md
++++ b/main_problems/m14_uds_assignment/docs/49_final_push.md
+@@ -2400,3 +2400,39 @@
+ data/op_dual_chain_nogo.json｜探針 probe_op_dual_chain_nogo.py
+ ```
+ 
++---
++
++## §五十一 ★ 約定標註總表：`/90`（Dirichlet Z₉₀）↔ `/88`（環鏈）（append-only；M31 記錄層審計 2026-12-03）
++
++> 起因：M27 handoff（2026-11-30 11:53）指出本記錄內 Σγ 兩值（88／90）並存而未標約定。本節只加註，**不改任何數字／判詞**。
++
++### 51.1 事實（機械普查，M31 `scripts/08` S4b）
++
++```
++本記錄 134 檔含 γ 記法：全 /90 = 71｜全 /88 = 16｜兩者並存 = 47
++docs/49 逐節（該節內 /90 次數, /88 次數）：
++  §40 (2,0)｜§45 (3,0)｜§46 (1,0)｜§47 (3,0)｜§48 (8,11)｜§49 (3,4)｜其餘各節 ≤1
++```
++
++### 51.2 兩鏈之定義與歸屬（不可互換）
++
++| 鏈 | 定義 | Σγ(k=1..44) | γ₄₄ | 本記錄用途 |
++|:--|:--|:--:|:--:|:--|
++| **/90 = Dirichlet** | γ_n = 4sin²(πn/90) = \|e^{2πin/90}−1\|²（ℓ²(Z₉₀)，§45.1） | **88** | 3.9951281005 | 四腿頂點之**自身**鏈（mod 90 同餘）；§40／§41 之 span 數字 |
++| **/88 = 環鏈** | γ_k = 4sin²(πk/88)（88-cycle Laplacian） | **90** | 4 | v11 **正典**（M26 `docs/02 §三` 裁定） |
++
++```
++⟹ 「/90 = 舊記法」之措辭 **不成立**（M31 駁回 M27 之標籤建議）：/90 係本記錄四腿頂點
++   所處之鏈（Z₉₀），非被取代之寫法；v11 正典 /88 係另一鏈。兩者並存係【雙鏈結構】，
++   而 §四十九 已證不可譯（45k = 44n 只 m = 0；4 ∤ 90 ⟹ Dirichlet 無 γ = 2）。
++```
++
++### 51.3 引用規則（下游適用）
++
++```
++① 引用任何 γ 數值必連鏈名：/90（Σγ=88、γ₄₄=3.9951…）或 /88（Σγ=90、γ₄₄=4）
++② 不得以任一鏈之 Σγ 反推另一鏈（值 88 另有 /88 半整數扇區實現，M31 `scripts/02` D3）
++③ 跨鏈乘積（如 λ 乘落四腿振幅）屬禁區（§四十九 no-go 未解）
++④ 本記錄之判詞對兩約定皆穩健（span 785／820 皆 ≪ 需要之 8e4）⟹ 判詞不變
++```
 +
 ```
 

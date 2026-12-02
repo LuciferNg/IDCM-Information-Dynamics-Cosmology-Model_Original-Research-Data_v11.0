@@ -22,9 +22,28 @@ SELF = "main_problems/m31_record_layer_audit/"
 EXCL = (".git/", "_backup/", "data/gap/")
 
 PAT_ZP = re.compile(r"零參數|零自由參數|零新參數|zero-parameter|0 參數|無自由參數")
-PAT_M0 = re.compile(r"M₀|M0|M_0")
+PAT_M0 = re.compile(r"M₀|M0|M_0|N_O38|M_Pl\s*/\s*M₀")
 TAG_ANCHOR = ["defect anchor", "defect-anchor", "缺陷錨", "缺陷標註", "扣 1", "−1 anchor",
               "-1 anchor", "1 defect", "非 axiom", "非公設"]
+
+
+NEG = ("非", "不", "禁", "違", "無", "放行", "豁免", "缺口", "類", "族", "化")
+NEG_BEFORE = ("不主張", "不能說", "不得稱", "不宜寫", "禁", "防")
+
+
+def claimed_zp(line: str) -> bool:
+    """回 True 僅當該行存在「宣稱式」零參數（排否定式／術語式）。"""
+    for m in PAT_ZP.finditer(line):
+        i, j = m.start(), m.end()
+        if j < len(line) and line[j] in "類族化":      # 零參數類/族/化 = 判詞術語
+            continue
+        win = line[max(0, i - 14):min(len(line), j + 8)]
+        if any(n in win for n in NEG):
+            continue
+        if any(b in line[max(0, i - 10):i] for b in NEG_BEFORE):
+            continue
+        return True
+    return False
 
 
 def blocks(lines):
@@ -62,7 +81,7 @@ def main():
             for (a, b, head) in blocks(lines):
                 blk = "\n".join(lines[a:b + 1])
                 strict_lines = [i + 1 for i in range(a, b + 1)
-                                if PAT_ZP.search(lines[i]) and PAT_M0.search(lines[i])]
+                                if claimed_zp(lines[i]) and PAT_M0.search(lines[i])]
                 weak = False
                 if not strict_lines:
                     # 鄰行（±1）判定：避免大表 block 假陽性，但仍捕捉「宣稱句→數字行」之相鄰寫法

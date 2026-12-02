@@ -119,11 +119,11 @@ def main():
         chk(f"B3 {k} 裁定總數 = {v}", got == v, str(got))
 
     # B4 附註 diff
-    chk("B4 7 份 diff", diffs["summary"]["n"] == 7 and len(diffs["targets"]) == 7)
+    chk("B4 diff 份數 ≥7", diffs["summary"]["n"] >= 7 and len(diffs["targets"]) == diffs["summary"]["n"])
     chk("B4 全 insert-only", diffs["summary"]["all_insert_only"] is True)
     ins = {t["id"]: t["insert_lines"] for t in diffs["targets"]}
-    chk("B4 插入行數 +12/40/10/8/7/11/8", ins ==
-        {"D1": 12, "D2": 40, "D3": 10, "D4": 8, "D5": 7, "D6": 11, "D7": 8}, str(ins))
+    chk("B4 插入行數 +12/40/10/8/7/11/8/36", ins ==
+        {"D1": 12, "D2": 40, "D3": 10, "D4": 8, "D5": 7, "D6": 11, "D7": 8, "D8": 36}, str(ins))
     # 反向還原：每份重算 opcodes（用現行原文＋notes 由 scripts/03 重建，這裡只核 sha 記錄格式）
     chk("B4 每份記 sha256 before/after",
         all(len(t["sha256_before"]) == 64 and len(t["sha256_after"]) == 64 for t in diffs["targets"]))
@@ -137,13 +137,24 @@ def main():
     # B6 S5（scripts/07）vs docs/04 宣稱
     s5 = jload("data/07_s5_defect_anchor.json")["summary"]
     d04 = read(os.path.join(HERE, "docs", "04_reaudit_report.md"))
-    chk("B6 S5 blocks = 47", s5["blocks"] == 47, str(s5["blocks"]))
-    chk("B6 S5 strict = 29", s5["strict"] == 29, str(s5["strict"]))
-    chk("B6 S5 weak = 18", s5["weak"] == 18, str(s5["weak"]))
-    chk("B6 S5 tagged = 14", s5["tagged"] == 14, str(s5["tagged"]))
-    chk("B6 docs/04 載 S5 三數（47／29／18）",
-        all(x in d04 for x in ("47 block", "29", "18")), "47 block／29／18")
+    d05 = read(os.path.join(HERE, "docs", "05_handoff_adjudication.md"))
+    chk("B6 S5 blocks = 106（v3：M30 §4 全 token）", s5["blocks"] == 106, str(s5["blocks"]))
+    chk("B6 S5 strict = 31", s5["strict"] == 31, str(s5["strict"]))
+    chk("B6 S5 weak = 75", s5["weak"] == 75, str(s5["weak"]))
+    chk("B6 S5 tagged = 37", s5["tagged"] == 37, str(s5["tagged"]))
+    chk("B6 docs/05 載 v3 數（106／31／75／37）",
+        all(x in d05 for x in ("106", "31", "75", "37")), "106／31／75／37")
     chk("B6 docs/01 §九 S5 規則存在", "§九 S5" in crit and "defect anchor" in crit)
+    chk("B6 docs/01 S5.7 精化規則存在", "S5.7" in crit)
+    # B7 S4b／S6（scripts/08）
+    s8 = jload("data/08_handoff_scans.json")
+    chk("B7 S4b M14 含 γ 記法檔 = 134", len(s8["s4b"]["files"]) == 134,
+        str(len(s8["s4b"]["files"])))
+    chk("B7 S6 E_kchain block = 22", len(s8["s6"]["hits"]) == 22, str(len(s8["s6"]["hits"])))
+    chk("B7 S6 B／C 未標 = 0", len(s8["s6"]["untagged_BC"]) == 0)
+    # B8 D8（新增第 8 份 diff）
+    chk("B8 diffs = 8 份、全 insert-only", diffs["summary"]["n"] == 8 and diffs["summary"]["all_insert_only"])
+    chk("B8 D8 = +36 行", {t["id"]: t["insert_lines"] for t in diffs["targets"]}.get("D8") == 36)
 
     # ---------------- C. docs/03 套用狀態（斷鏈偵測） ----------------
     applied = {
@@ -154,6 +165,7 @@ def main():
         "D5": (f"{M26}/01_problem_record.md", "附註（append-only；應 M31 記錄層審計 D5"),
         "D6": (f"{M28}/01_problem_record.md", "附註（append-only；M31 記錄層審計 2026-11-28）"),
         "D7": (f"{M28}/SESSION_START.md", "## §七 M31 記錄層附註"),
+        "D8": (f"{M14}/docs/49_final_push.md", "## §五十一 ★ 約定標註總表"),
     }
     status = {}
     for k, (path, marker) in applied.items():

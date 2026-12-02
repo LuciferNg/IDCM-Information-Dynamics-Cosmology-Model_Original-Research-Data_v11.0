@@ -192,3 +192,50 @@ reopen（07:37）→ note ×6：M24（維持 violation）／M26（D5 收訖）�
 交付後 audit-verify：scripts/06 71/71 PASS；register check HARD DRIFT 18（11-28 基線 20；BLOCK-DRIFT 0）
 過程缺陷（自報）：--note 含反引號經 bash 展開致文字流失；已重發「更正前條（完整版）」；今後 --note 用單引號且避反引號
 ```
+
+---
+
+## §十二 入向 handoff 處理（2026-12-03；append-only；§〇–§十一 不動）
+
+> 詳版：`docs/05_handoff_adjudication.md`｜證據：`scripts/08`（S4b／S6／S5b）、`scripts/07`（S5 v3 精化）
+
+### 12.1 賬目（`status --pid M31`）
+
+```
+incoming 5｜待承接 3 → 本輪清零
+  H1 M28 handoff（11-30 07:42）D6/D7 落地回執
+  H2 M27 handoff（11-30 11:53）層級審計項回送（M14 兩譜約定）
+  H3 M25 handoff（12-03 01:52）(a) defect-anchor corpus-wide
+  H4 M25 handoff（同上）(b) E_kchain 慣例傳播
+  N1 M21 note（12-03 00:35）M7 BLOCK-DRIFT 通報｜N2 M25 note（12-03 03:09）交付包
+```
+
+### 12.2 四條裁定
+
+| # | 斷言 | M31 判定 |
+|:-:|:--|:--|
+| H1 | M28 已套 D6/D7、chk 標籤已改 | ✅ **接受**（L196–201 在檔；`scripts/00:111` 已改；三項與 `scripts/02` A7/B1/D3 一致） |
+| H2 | M14 內 除數90 與 除數88 並存未標 | ✅ **TRUE（且更嚴重：134 檔中 47 檔並存）**；但建議標「舊記法」**REJECT** —— 除數90 係四腿頂點自身鏈（ℓ²(Z₉₀)），非被取代寫法 ⟹ 出 **D8**（`docs/49` §五十一 約定總表，+36 行 insert-only） |
+| H3 | corpus-wide defect-anchor 執行 | ✅ **已執行**（S5 v3：106 block／strict 31／tagged 37）；真缺口 **5 條已全部通報**（m2／m11 由 M30；m12／m28／m33 由 M31 11-30）⟹ 本輪 **0 新增** |
+| H4 | E_kchain B/C 須標 variant | ✅ **0 未標**（22 block：17 全 A、5 為 A/B/C 對照且皆標 variant）⟹ 零行動 |
+
+### 12.3 S5 精化（採 M8／M25 之反假陽性規則）
+
+```
+只攔「宣稱式」：排除 零參數類/族/化（術語）、否定式（非/不/禁/違/無/放行/豁免/缺口）、
+                前置「不主張/不得稱/不宜寫」；token 擴至 N_O38、M_Pl/M₀
+strict 29 → 31｜假陽性 17 → 14｜真缺口仍 5
+```
+
+### 12.4 範圍外（只 register）
+
+```
+M7 BLOCK-DRIFT 2（block=closed vs register=partial）—— 範圍閘禁代改 ⟹ note M7 自查
+```
+
+### 12.5 狀態
+
+```
+state = closed（第三輪）｜scripts 8｜docs 5｜data 16（含 8 run log）｜diff 8 份（D8 新增）
+本輪零寫入他 M 檔案；77/77 三向一致 PASS
+```

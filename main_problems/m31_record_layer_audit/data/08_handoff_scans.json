@@ -1,0 +1,2215 @@
+{
+ "s4b": {
+  "files": [
+   {
+    "file": "README.md",
+    "d90": 55,
+    "d88": 47,
+    "verdict": "mixed"
+   },
+   {
+    "file": "scripts/l2_independent_verify.py",
+    "d90": 58,
+    "d88": 18,
+    "verdict": "mixed"
+   },
+   {
+    "file": "docs/49_final_push.md",
+    "d90": 24,
+    "d88": 17,
+    "verdict": "mixed"
+   },
+   {
+    "file": "scripts/21_odd_even_phase_gap.py",
+    "d90": 20,
+    "d88": 19,
+    "verdict": "mixed"
+   },
+   {
+    "file": "01_problem_record.md",
+    "d90": 19,
+    "d88": 11,
+    "verdict": "mixed"
+   },
+   {
+    "file": "docs/26_fourwave_88_and_duality.md",
+    "d90": 11,
+    "d88": 15,
+    "verdict": "mixed"
+   },
+   {
+    "file": "scripts/l3_doc_crosscheck.py",
+    "d90": 15,
+    "d88": 11,
+    "verdict": "mixed"
+   },
+   {
+    "file": "scripts/22_budget_defect_and_dyadic_depth.py",
+    "d90": 13,
+    "d88": 12,
+    "verdict": "mixed"
+   },
+   {
+    "file": "scripts/28_sublattice_divisibility.py",
+    "d90": 12,
+    "d88": 12,
+    "verdict": "mixed"
+   },
+   {
+    "file": "scripts/16_convention_and_three_triples.py",
+    "d90": 12,
+    "d88": 11,
+    "verdict": "mixed"
+   },
+   {
+    "file": "docs/34_residue_five_items.md",
+    "d90": 12,
+    "d88": 8,
+    "verdict": "mixed"
+   },
+   {
+    "file": "docs/28_quadratic_field_criterion.md",
+    "d90": 8,
+    "d88": 11,
+    "verdict": "mixed"
+   },
+   {
+    "file": "scripts/29_qsqrt2_sector_and_field_criterion.py",
+    "d90": 7,
+    "d88": 12,
+    "verdict": "mixed"
+   },
+   {
+    "file": "scripts/35_residue_five_items.py",
+    "d90": 9,
+    "d88": 10,
+    "verdict": "mixed"
+   },
+   {
+    "file": "docs/20_odd_even_phase_gap.md",
+    "d90": 9,
+    "d88": 9,
+    "verdict": "mixed"
+   },
+   {
+    "file": "docs/29_additive_vs_multiplicative.md",
+    "d90": 8,
+    "d88": 9,
+    "verdict": "mixed"
+   },
+   {
+    "file": "scripts/17_chi3_charge_coefficient.py",
+    "d90": 8,
+    "d88": 9,
+    "verdict": "mixed"
+   },
+   {
+    "file": "docs/27_sublattice_divisibility.md",
+    "d90": 7,
+    "d88": 9,
+    "verdict": "mixed"
+   },
+   {
+    "file": "scripts/27_fourwave_88_and_duality.py",
+    "d90": 6,
+    "d88": 10,
+    "verdict": "mixed"
+   },
+   {
+    "file": "scripts/26_odd_sector_and_partition_separability.py",
+    "d90": 7,
+    "d88": 9,
+    "verdict": "mixed"
+   },
+   {
+    "file": "scripts/oneoff/probes_m14/probe_op_z_normalization.py",
+    "d90": 8,
+    "d88": 8,
+    "verdict": "mixed"
+   },
+   {
+    "file": "docs/30_ap_gp_general_criterion.md",
+    "d90": 7,
+    "d88": 8,
+    "verdict": "mixed"
+   },
+   {
+    "file": "scripts/01_reproduction_gate.py",
+    "d90": 11,
+    "d88": 4,
+    "verdict": "mixed"
+   },
+   {
+    "file": "scripts/30_ladder_ap_vs_gp.py",
+    "d90": 7,
+    "d88": 8,
+    "verdict": "mixed"
+   },
+   {
+    "file": "scripts/31_general_ap_gp_criterion.py",
+    "d90": 6,
+    "d88": 8,
+    "verdict": "mixed"
+   },
+   {
+    "file": "docs/25_odd_sector_and_separability.md",
+    "d90": 5,
+    "d88": 8,
+    "verdict": "mixed"
+   },
+   {
+    "file": "docs/40_energy_vs_selection.md",
+    "d90": 12,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "docs/22_audit_report.md",
+    "d90": 11,
+    "d88": 1,
+    "verdict": "mixed"
+   },
+   {
+    "file": "docs/39_fourwave_overlap_closed_form.md",
+    "d90": 12,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "docs/21_budget_defect_dyadic_depth.md",
+    "d90": 6,
+    "d88": 6,
+    "verdict": "mixed"
+   },
+   {
+    "file": "scripts/24_charge_kernel_and_complement.py",
+    "d90": 9,
+    "d88": 3,
+    "verdict": "mixed"
+   },
+   {
+    "file": "docs/36_q1_m2_m3.md",
+    "d90": 10,
+    "d88": 1,
+    "verdict": "mixed"
+   },
+   {
+    "file": "docs/15_convention_gate_three_triples.md",
+    "d90": 6,
+    "d88": 5,
+    "verdict": "mixed"
+   },
+   {
+    "file": "scripts/48_fifth_order.py",
+    "d90": 11,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "scripts/38_q1_m2_m3.py",
+    "d90": 10,
+    "d88": 1,
+    "verdict": "mixed"
+   },
+   {
+    "file": "scripts/02_q1_station_gauge.py",
+    "d90": 3,
+    "d88": 8,
+    "verdict": "mixed"
+   },
+   {
+    "file": "scripts/oneoff/probes_m14/probe_mrB_48.py",
+    "d90": 11,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "scripts/oneoff/probes_m14/probe_mrB_terms.py",
+    "d90": 11,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "scripts/oneoff/probes_m14/probe_mrB_split.py",
+    "d90": 11,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "docs/37_k3_closed_form_theorem.md",
+    "d90": 10,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "docs/23_green_kernel_and_complement.md",
+    "d90": 6,
+    "d88": 4,
+    "verdict": "mixed"
+   },
+   {
+    "file": "docs/57_residual_and_physics_application.md",
+    "d90": 5,
+    "d88": 5,
+    "verdict": "mixed"
+   },
+   {
+    "file": "scripts/18_triples_vs_tpipe.py",
+    "d90": 10,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "scripts/oneoff/probes_m14/probe_op_w_fourier.py",
+    "d90": 10,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "scripts/oneoff/probes_m14/probe_degen5.py",
+    "d90": 7,
+    "d88": 3,
+    "verdict": "mixed"
+   },
+   {
+    "file": "scripts/oneoff/probes_m14/probe_mrB_law_L3.py",
+    "d90": 10,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "scripts/45_third_order.py",
+    "d90": 9,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "scripts/41_energy_vs_selection.py",
+    "d90": 9,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "scripts/39_k3_closed_form_proof.py",
+    "d90": 9,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "scripts/40_fourwave_overlap_theorem.py",
+    "d90": 9,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "scripts/oneoff/probes_m14/probe_gammadim.py",
+    "d90": 9,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "scripts/oneoff/probes_m14/probe_op_dual_chain_nogo.py",
+    "d90": 4,
+    "d88": 5,
+    "verdict": "mixed"
+   },
+   {
+    "file": "docs/02_q1_station_gauge.md",
+    "d90": 4,
+    "d88": 4,
+    "verdict": "mixed"
+   },
+   {
+    "file": "scripts/46_fourth_order.py",
+    "d90": 8,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "scripts/47_quint_sector.py",
+    "d90": 8,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "scripts/oneoff/probes_m14/probe_offdelta.py",
+    "d90": 8,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "scripts/oneoff/probes_m14/probe_rank1.py",
+    "d90": 8,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "scripts/oneoff/probes_m14/probe_r1reason.py",
+    "d90": 8,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "scripts/oneoff/probes_m14/probe_tail5.py",
+    "d90": 8,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "scripts/oneoff/probes_m14/probe_sign_bound.py",
+    "d90": 8,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "scripts/oneoff/probes_m14/probe_discord.py",
+    "d90": 8,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "scripts/oneoff/probes_m14/probe_r1support.py",
+    "d90": 8,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "scripts/oneoff/probes_m14/probe_sign_mech.py",
+    "d90": 8,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "scripts/oneoff/probes_m14/probe_a1_cancel.py",
+    "d90": 8,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "docs/35_parity_and_delta_theorems.md",
+    "d90": 7,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "docs/16_chi3_charge_nogo.md",
+    "d90": 3,
+    "d88": 4,
+    "verdict": "mixed"
+   },
+   {
+    "file": "docs/01_reproduction_gate.md",
+    "d90": 3,
+    "d88": 4,
+    "verdict": "mixed"
+   },
+   {
+    "file": "scripts/43_second_order_selfenergy.py",
+    "d90": 6,
+    "d88": 1,
+    "verdict": "mixed"
+   },
+   {
+    "file": "scripts/20_single_label_theorem.py",
+    "d90": 4,
+    "d88": 3,
+    "verdict": "mixed"
+   },
+   {
+    "file": "scripts/oneoff/probes_m14/probe_vsign35.py",
+    "d90": 7,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "scripts/oneoff/probes_m14/probe_delta_alg.py",
+    "d90": 7,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "docs/19_single_label_theorem.md",
+    "d90": 3,
+    "d88": 3,
+    "verdict": "mixed"
+   },
+   {
+    "file": "scripts/08_classification_partitions.py",
+    "d90": 0,
+    "d88": 6,
+    "verdict": "d88"
+   },
+   {
+    "file": "scripts/42_cross_section_machine.py",
+    "d90": 6,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "scripts/oneoff/m0_resid_gate.py",
+    "d90": 0,
+    "d88": 6,
+    "verdict": "d88"
+   },
+   {
+    "file": "scripts/oneoff/probes_m14/probe_vinter.py",
+    "d90": 6,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "scripts/oneoff/probes_m14/probe_oos_dim.py",
+    "d90": 3,
+    "d88": 3,
+    "verdict": "mixed"
+   },
+   {
+    "file": "scripts/oneoff/probes_m14/probe_mass.py",
+    "d90": 6,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "scripts/oneoff/probes_m14/probe_op_ring_identities.py",
+    "d90": 6,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "scripts/51_precise_vertex.py",
+    "d90": 5,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "scripts/14_three_wave_resonance.py",
+    "d90": 0,
+    "d88": 5,
+    "verdict": "d88"
+   },
+   {
+    "file": "scripts/09_pair_galois_orbits.py",
+    "d90": 0,
+    "d88": 5,
+    "verdict": "d88"
+   },
+   {
+    "file": "final_result.md",
+    "d90": 2,
+    "d88": 2,
+    "verdict": "mixed"
+   },
+   {
+    "file": "docs/41_dynamics_machine.md",
+    "d90": 4,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "docs/33_phi_ladder_identity.md",
+    "d90": 3,
+    "d88": 1,
+    "verdict": "mixed"
+   },
+   {
+    "file": "scripts/53_vertex_gpu.py",
+    "d90": 4,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "scripts/34_phi_ladder_identity.py",
+    "d90": 3,
+    "d88": 1,
+    "verdict": "mixed"
+   },
+   {
+    "file": "scripts/36_parity_and_delta_theorems.py",
+    "d90": 4,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "scripts/oneoff/gpu_op.py",
+    "d90": 4,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "docs/42_second_order_selfenergy.md",
+    "d90": 3,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "docs/12_three_wave_resonance.md",
+    "d90": 0,
+    "d88": 3,
+    "verdict": "d88"
+   },
+   {
+    "file": "docs/55_m0_scale_attack.md",
+    "d90": 0,
+    "d88": 3,
+    "verdict": "d88"
+   },
+   {
+    "file": "docs/10_classification_first_step.md",
+    "d90": 0,
+    "d88": 3,
+    "verdict": "d88"
+   },
+   {
+    "file": "scripts/44_bubble_and_sign.py",
+    "d90": 3,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "scripts/03_q2a_label_provenance.py",
+    "d90": 0,
+    "d88": 3,
+    "verdict": "d88"
+   },
+   {
+    "file": "scripts/52_fourwave_operator.py",
+    "d90": 3,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "scripts/oneoff/e7chain.py",
+    "d90": 3,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "scripts/oneoff/probes_m14/probe_phys_mass_ceiling.py",
+    "d90": 3,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "scripts/oneoff/probes_m14/e7chain.py",
+    "d90": 3,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "docs/43_bubble_and_sign.md",
+    "d90": 2,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "docs/47_fifth_order.md",
+    "d90": 2,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "docs/03_q2a_label_provenance.md",
+    "d90": 0,
+    "d88": 2,
+    "verdict": "d88"
+   },
+   {
+    "file": "docs/44_third_order.md",
+    "d90": 2,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "docs/17_tpipe_filter_and_phi_ladder.md",
+    "d90": 2,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "scripts/13_channel_fate_classification.py",
+    "d90": 0,
+    "d88": 2,
+    "verdict": "d88"
+   },
+   {
+    "file": "scripts/04_q2b_permutation_uniqueness.py",
+    "d90": 2,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "scripts/19_four_wave_and_mod3.py",
+    "d90": 2,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "scripts/oneoff/probes_m14/probe_w17_check.py",
+    "d90": 2,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "scripts/oneoff/probes_m14/probe_r4_support45.py",
+    "d90": 2,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "docs/52_e7_full_cpu_chain.md",
+    "d90": 1,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "docs/14_universal_resonance_law.md",
+    "d90": 0,
+    "d88": 1,
+    "verdict": "d88"
+   },
+   {
+    "file": "docs/53_e7_matrix_cpu_gpu.md",
+    "d90": 1,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "docs/13_channel_fate_correction.md",
+    "d90": 0,
+    "d88": 1,
+    "verdict": "d88"
+   },
+   {
+    "file": "docs/04_q2b_permutation_uniqueness.md",
+    "d90": 1,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "docs/32_gp_classification.md",
+    "d90": 0,
+    "d88": 1,
+    "verdict": "d88"
+   },
+   {
+    "file": "docs/18_four_wave_mod3_reduction.md",
+    "d90": 1,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "scripts/10_symmetry_group_irreps.py",
+    "d90": 0,
+    "d88": 1,
+    "verdict": "d88"
+   },
+   {
+    "file": "scripts/11_pair_physical_classification.py",
+    "d90": 0,
+    "d88": 1,
+    "verdict": "d88"
+   },
+   {
+    "file": "scripts/06_q4_third_slot.py",
+    "d90": 1,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "scripts/oneoff/probes_m14/probe_s3_assignment_dof.py",
+    "d90": 1,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "scripts/oneoff/probes_m14/probe_phys_lattice_membership.py",
+    "d90": 1,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "scripts/oneoff/probes_m14/probe_dominance.py",
+    "d90": 1,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "scripts/oneoff/probes_m14/probe_delta_22.py",
+    "d90": 1,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "scripts/oneoff/probes_m14/e8_97b.py",
+    "d90": 1,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "scripts/oneoff/probes_m14/e8b_97.py",
+    "d90": 1,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "scripts/oneoff/probes_m14/probe_mrA_raw.py",
+    "d90": 1,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "scripts/oneoff/probes_m14/probe_phys_power_fit2.py",
+    "d90": 1,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "scripts/oneoff/probes_m14/probe_s3_pair_orbits.py",
+    "d90": 0,
+    "d88": 1,
+    "verdict": "d88"
+   },
+   {
+    "file": "scripts/oneoff/probes_m14/probe_op_fourwave_H.py",
+    "d90": 1,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "scripts/oneoff/probes_m14/e8_79p.py",
+    "d90": 1,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "scripts/oneoff/probes_m14/probe_delta_support.py",
+    "d90": 1,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "scripts/oneoff/probes_m14/probe_phys_power_fit.py",
+    "d90": 1,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "scripts/oneoff/probes_m14/e8_97c.py",
+    "d90": 1,
+    "d88": 0,
+    "verdict": "d90"
+   },
+   {
+    "file": "scripts/oneoff/probes_m14/probe_phys_power_null.py",
+    "d90": 1,
+    "d88": 0,
+    "verdict": "d90"
+   }
+  ],
+  "docs49_sections": [
+   {
+    "head": "§五 MR-A 窄縫封閉：多重度公約 = ∏C（2026-11-23）",
+    "d90": 0,
+    "d88": 0
+   },
+   {
+    "head": "§六 MR-B 判詞：符號律之真身份 = `rel = ⟨p₂⁵|B p₂⁵⟩ / E_5^{no55}`（2026-1",
+    "d90": 1,
+    "d88": 0
+   },
+   {
+    "head": "§七 MR-B2：`E_5^{no55}` 四項分解 —— 三例外之機制係「三模鏈 vs 五模鏈」競爭（2026-11-",
+    "d90": 0,
+    "d88": 0
+   },
+   {
+    "head": "§八 全 44 n 掃描：★ 更正 §七 之「符號固定」claim（2026-11-24）",
+    "d90": 0,
+    "d88": 0
+   },
+   {
+    "head": "§九 ★ 三層還原完成：律之真正載體係 `t2`，`E_2` 只係代理（2026-11-24）",
+    "d90": 0,
+    "d88": 0
+   },
+   {
+    "head": "§十 `L3` 之證明嘗試：兩條結構通道皆否（2026-11-24）",
+    "d90": 0,
+    "d88": 0
+   },
+   {
+    "head": "§十一 `V^{3↔5}` 之 ± 結構：符號律喺頂點層，唔係干涉層（2026-11-24）",
+    "d90": 0,
+    "d88": 0
+   },
+   {
+    "head": "§十二 ★ `CS` 非輸入：`c = ∏ε` 之結構推導（2026-11-24）",
+    "d90": 1,
+    "d88": 0
+   },
+   {
+    "head": "§十三 ★ L3 最後一環：`A2 = ‖w‖² ≥ 0` 結構定律 ＋ 一個數值不等式（2026-11-24）",
+    "d90": 0,
+    "d88": 0
+   },
+   {
+    "head": "§十四 Cauchy–Schwarz／譜隙界之充分條件：🔴 失敗，但換得 A1 相消結構（2026-11-24）",
+    "d90": 0,
+    "d88": 0
+   },
+   {
+    "head": "§十五 `A1` 相消之逐項分析：相消來自頂點 ± 結構，唔係譜隙翻轉（2026-11-24）",
+    "d90": 0,
+    "d88": 0
+   },
+   {
+    "head": "§十六 最終關卡之第三路：符號失諧假說亦否（2026-11-24）",
+    "d90": 0,
+    "d88": 0
+   },
+   {
+    "head": "§十七 ★ L3 之真身：秩一 ＋ 主導項 —— 唔係符號律，係量級主導（2026-11-26）",
+    "d90": 0,
+    "d88": 0
+   },
+   {
+    "head": "§十八 秩一之因：三假設審判（H1／H2 否，H3 立）＋ 越界身份（2026-11-26）",
+    "d90": 0,
+    "d88": 0
+   },
+   {
+    "head": "§十九 ★ 譜隙之算術量子化：44 個 n 只有 22 個精確 δ（2026-11-26）",
+    "d90": 0,
+    "d88": 0
+   },
+   {
+    "head": "§二十 ★ 量子化之根源：γ 只張 12 維 ℚ-空間（ℚ(ζ₉₀)^+）＋ 360 重數簇 = 五餘弦零和（2026-",
+    "d90": 1,
+    "d88": 0
+   },
+   {
+    "head": "§二十一 ★ 樣本外檢定：維數機制【定量 FAIL、定性有限成立】—— 單調律否證（2026-11-26）",
+    "d90": 0,
+    "d88": 0
+   },
+   {
+    "head": "§二十二 ★ 機制修正：控制量係【內部反射關係數】，唔係 ℚ-維數（2026-11-26）",
+    "d90": 0,
+    "d88": 0
+   },
+   {
+    "head": "§二十三 四腿頂點 W 之全域精確分類（取代 §十二 之抽樣分佈；2026-11-26）",
+    "d90": 1,
+    "d88": 1
+   },
+   {
+    "head": "§二十四 ★ w=+3 之 88 個簽名 = 2·N_d：對角線 44 ＋ 反射配對 44（2026-11-26）",
+    "d90": 0,
+    "d88": 0
+   },
+   {
+    "head": "§二十五 ★ 四腿 W 之完整分類：全部只 16 個遮罩（65,536 中）＋ |w| ≤ 3 之結構理由（2026-1",
+    "d90": 0,
+    "d88": 0
+   },
+   {
+    "head": "§二十六 ★ 更正 §十一 之「w ∈ ℤ，17 值 [−10,+30]」：逐路徑頂點整數只 5 值（2026-11-2",
+    "d90": 0,
+    "d88": 0
+   },
+   {
+    "head": "§二十七 δ 枚舉規則審判：A 型機制（池去伴侶）只覆蓋 1/4 —— 規則【異質】（2026-11-26）",
+    "d90": 0,
+    "d88": 0
+   },
+   {
+    "head": "§二十八 ★ 主導不等式之結構判據：邊際 m = 1/ratio（§十七 殘留 2 解除）（2026-11-26）",
+    "d90": 0,
+    "d88": 0
+   },
+   {
+    "head": "§二十九 ★ 頂點對比尾部之結構：Cz/Cu 與 |E₂| 同向（corr 0.746048）（2026-11-26）",
+    "d90": 0,
+    "d88": 0
+   },
+   {
+    "head": "§三十 ★ §十二 恆等式升級為全域成立（667,920 全枚舉）＋ 三層負份額之定量換算（2026-11-26）",
+    "d90": 0,
+    "d88": 0
+   },
+   {
+    "head": "§三十一 m 之封閉來源審判：非單一冪律（R² 0.556587）—— 負結果（2026-11-26）",
+    "d90": 0,
+    "d88": 0
+   },
+   {
+    "head": "§三十二 ★ A 型之結構證明（R2 吸收 n-依賴）＋ 2↔2 等和替換測試失敗（2026-11-26）",
+    "d90": 0,
+    "d88": 0
+   },
+   {
+    "head": "§三十三 ★ 枚舉規則之總結：五個候選機制全部否證（負結果，2026-11-26）",
+    "d90": 0,
+    "d88": 0
+   },
+   {
+    "head": "§三十四 ★ δ 之最小支撐普查：支撐 ≤3 全否（負結果，2026-11-26）",
+    "d90": 0,
+    "d88": 0
+   },
+   {
+    "head": "§三十五 R1：遮罩計數第二法（有序 44⁴ 全枚舉）＋ 遮罩僅 16 個（2026-11-27）",
+    "d90": 0,
+    "d88": 0
+   },
+   {
+    "head": "§三十六 R5：m 之全域分佈結構（分位 ＋ 對比分箱）（2026-11-27）",
+    "d90": 0,
+    "d88": 0
+   },
+   {
+    "head": "§三十七 R2／R12 結案：元素層 w 非規範量（結構不相容證明）（2026-11-27）",
+    "d90": 0,
+    "d88": 0
+   },
+   {
+    "head": "§三十八 ★ R3／R4 結案：22 個 δ 之最小支撐恰為 6（支撐 4／5 全零）（2026-11-27）",
+    "d90": 0,
+    "d88": 0
+   },
+   {
+    "head": "§三十九 R1 餘項：16 個實現遮罩之代數結構（2026-11-27）",
+    "d90": 0,
+    "d88": 0
+   },
+   {
+    "head": "§四十 ★★ 物理應用第一級判死：質量比不可由 /90 譜 γ 承載（2026-11-27）",
+    "d90": 2,
+    "d88": 0
+   },
+   {
+    "head": "§四十一 物理應用 3.2 判準之直接檢定：觀測質量比不在 {γ_b/γ_a}（2026-11-27）",
+    "d90": 0,
+    "d88": 0
+   },
+   {
+    "head": "§四十二 S2：④／⑤ 出口之可行性判定（凑數陷阱 ＋ 容差掃描）（2026-11-27）",
+    "d90": 0,
+    "d88": 0
+   },
+   {
+    "head": "§四十三 ★ S3：味站指派之良定義性（軌道結構 ＋ 自由度量化）（2026-11-27）",
+    "d90": 0,
+    "d88": 1
+   },
+   {
+    "head": "§四十四 S4：E₈ 分塊外存之機制驗證 ＋ 規模設計（2026-11-27）",
+    "d90": 0,
+    "d88": 0
+   },
+   {
+    "head": "§四十五 算子化 I：ℓ²(Z₉₀) 上之 γ 與四腿頂點（2026-11-27）",
+    "d90": 3,
+    "d88": 0
+   },
+   {
+    "head": "§四十六 算子化 II：不變量、正規化與兩條界線（2026-11-27）",
+    "d90": 1,
+    "d88": 0
+   },
+   {
+    "head": "§四十七 ★ 12 之必然：φ(90)/2 = 12（§二十 由計算升為定理）（2026-11-27）",
+    "d90": 3,
+    "d88": 0
+   },
+   {
+    "head": "§四十八 ★ 唯一出路之攻堅：⑤ 之「Z」並非未知，但鏈錯配（2026-11-27）",
+    "d90": 8,
+    "d88": 11
+   },
+   {
+    "head": "§四十九 ★ ⑤ 之終局：雙鏈不可譯（no-go）（2026-11-27）",
+    "d90": 3,
+    "d88": 4
+   }
+  ]
+ },
+ "s6": {
+  "hits": [
+   {
+    "file": "main_problems/m25_m0_hadamard_zero_reconstruction/final_result.md",
+    "block": [
+     48,
+     50
+    ],
+    "heading": "## ⚪️ 未推導",
+    "families": [
+     "A"
+    ],
+    "tags": [],
+    "window": "- M₀ 之數值結構（= μ = M₀/M_Pl）：屬 M8 open-1，需不含行列式／冪律／一致性／計數族之新算子\n- `E_kchain` 兩慣例（`6.8717e9` vs `6.417006419e9`）之正典裁定：屬 M8／O38\n- 質量算子跡歸一化之物理命名：結構完備後另一步（本 M 不命名）"
+   },
+   {
+    "file": "main_problems/m25_m0_hadamard_zero_reconstruction/final_result.md",
+    "block": [
+     65,
+     70
+    ],
+    "heading": "### 一、`M₀` 標籤（依 M30 `docs/07` §4 規格；跨記錄自行申報）",
+    "families": [
+     "A"
+    ],
+    "tags": [],
+    "window": "| 量 | 值 | 標籤 |\n|:--|:--|:--:|\n| `M_Pl/M₀`（T1） | 4.3758067e20 | −1 defect anchor |\n| `N_O38 = M₀/(ħω_ring)`（T2） | 1.8019e40 | −1 defect anchor |\n| `M₀/E_kchain`（T3a／T3b） | 6.8717e9／6.417006419e9 | −1 defect anchor |\n| `M₀ = Σm_n/90 = m_22/2`（I10） | 27.9009145112 MeV | −1 defect anchor |"
+   },
+   {
+    "file": "main_problems/m25_m0_hadamard_zero_reconstruction/final_result.md",
+    "block": [
+     76,
+     88
+    ],
+    "heading": "### 二、入站 handoff 收據（`register.py status --pid M25`：待承接 2 → 已回 2）",
+    "families": [
+     "A",
+     "B",
+     "C"
+    ],
+    "tags": [
+     "variant"
+    ],
+    "window": "```\nIN-1  M30 → M25  N6（M₀ 校準通道之命名與精度）\n      處置：I10 恆等式經本記錄獨立重算確認為 0 bit（λ 免疫，6 值 ≤ 1e−40）；\n            該式【不可】作 M₀ 已閉合之證據（docs/04 §4 收窄，append-only）。\n            測量通道：框架唯一錨由 O212 持有（G ≡ ω_ring ≡ M_Pl）⟹ M₀ = μ·M_Pl，μ 未導出；\n            M25 不提供 δ（本記錄無測量）。δ 賬本屬質量數據源（O120／M5）＋ O212。\n            ⟹ 已 handoff 回 M30（名義已答；δ 未解，指明去向）\nIN-2  M8 → M25  E_kchain 裁決：A（bare 幾何平均）為正典\n      A = 6417006508.57 ｜ B(CY₃=134) = 6871728281.25 ｜ C(CY₃=135) = 6875364116.32\n      本記錄 T3a 6.8717e9 = B 之 variant（vs B dev 4.1e−6）；T3b = A 之四捨五入（dev 1.4e−8）\n      下游影響：dex 位移 6.1e−9、rung 空檔 8.58 dex 不變 ⟹ 【零重算】，判詞不變\n      ⟹ 已 handoff 回 M8（收據）\n```"
+   },
+   {
+    "file": "main_problems/m25_m0_hadamard_zero_reconstruction/SESSION_START.md",
+    "block": [
+     73,
+     77
+    ],
+    "heading": "## 六、未閉項（屬他處，勿在本 M 重開）",
+    "families": [
+     "A"
+    ],
+    "tags": [],
+    "window": "| 項 | 歸屬 |\n|:--|:--|\n| M₀ 之數值結構（μ = M₀/M_Pl） | M8 open-1（需不含行列式／冪律／一致性／計數族之新算子） |\n| `E_kchain` 兩慣例（6.8717e9 vs 6.417006419e9，差 7.09%） | M8／O38（已 register `note` 請求裁正典） |\n| 質量算子跡歸一化之物理命名 | 結構完備後另一步（依 SOUL 不命名） |"
+   },
+   {
+    "file": "main_problems/m25_m0_hadamard_zero_reconstruction/01_problem_record.md",
+    "block": [
+     151,
+     158
+    ],
+    "heading": "## 九、收尾輪（2026-11-30，八步協議；append-only）",
+    "families": [
+     "A"
+    ],
+    "tags": [
+     "variant"
+    ],
+    "window": "```\nIN-1  M30 → M25  N6（M₀ 校準通道命名／精度；宣稱 I10 = 0 bit）\n      處置：獨立重算確認 0 bit（λ 免疫）⟹ docs/04 §4 收窄；δ 不在本記錄，指回 O120／M5／O212\n      交付：handoff M25 → M30（2026-11-30）\nIN-2  M8  → M25  E_kchain 裁決（A 正典 = 6417006508.57；T3a 屬 B variant）\n      處置：T3a 今後標「variant B（CY₃=134）」；T3b 標「A 之四捨五入（1.4e−8）」；零重算\n      交付：handoff M25 → M8（收據，2026-11-30）\n```"
+   },
+   {
+    "file": "main_problems/m25_m0_hadamard_zero_reconstruction/docs/00_preregistration.md",
+    "block": [
+     44,
+     49
+    ],
+    "heading": "## §3 凍結目標（三個；T3 存在兩個上游慣例，兩個都報）",
+    "families": [
+     "A"
+    ],
+    "tags": [],
+    "window": "| | 值 | 定義 | 來源 |\n|:-:|:--|:--|:--|\n| **T1** | `4.3758067e20` | `M_Pl/M₀` | M25 `01_problem_record` §二；M8 `docs/06` (log₁₀ 20.6410) |\n| **T2** | `1.8019e40` | `N_O38 = M₀/(ħω_ring)` | O38（v10）；O212 |\n| **T3a** | `6.8717e9` | `M₀/E_kchain`（本 M 記錄原文） | M25 `01_problem_record` §二 |\n| **T3b** | `6.417006419e9` | `M₀/E_kchain`（M8 幾何平均錨慣例，log₁₀ 9.8073） | M8 `docs/06` |"
+   },
+   {
+    "file": "main_problems/m25_m0_hadamard_zero_reconstruction/docs/05_audit_and_verdict.md",
+    "block": [
+     78,
+     83
+    ],
+    "heading": "## §5 結構殘留（gap analysis）",
+    "families": [
+     "A"
+    ],
+    "tags": [],
+    "window": "| # | 項 | 歸屬 |\n|:-:|:--|:--|\n| R1 | M₀ 之數值結構（= μ = M₀/M_Pl） | M8 open-1（四路已封，需新算子）；M25 判詞不改其狀態 |\n| R2 | `E_kchain` 兩慣例：`6.8717e9`（本記錄 T3a）vs `6.417006419e9`（M8 docs/06），差 7.09% | → register `note` M8 請求裁正典 |\n| R3 | O212 dof = 1 之獨立來源 | O212（本 M 只引用與定位） |\n| R4 | 質量算子之物理標籤（跡歸一化之命名） | 依 SOUL：結構完備後另一步，本 M 不命名 |"
+   },
+   {
+    "file": "main_problems/m25_m0_hadamard_zero_reconstruction/docs/08_inbound_handoffs_and_labels.md",
+    "block": [
+     10,
+     13
+    ],
+    "heading": "## §1 入站清單（`register.py status --pid M25` 實測：待承接 2）",
+    "families": [
+     "A",
+     "B",
+     "C"
+    ],
+    "tags": [
+     "variant"
+    ],
+    "window": "| # | 來源 | 時間 | 類型 | 要旨 |\n|:-:|:--|:--|:--|:--|\n| **IN-1** | M30 | 2026-11-30 03:19 | `handed_off` | N6 新登記：M₀ 校準通道之命名與精度。宣稱 `M₀ = Σm_n/90 = m_22/2` 係【單位命名】非量測（`m_n = λM₀γ_n` ⟹ `tr/tr = λM₀` 對任意 λ 成立，dev 2.3e−41）⟹ **該恆等式 0 bit**。問：究竟哪一個【實測】量（及其 δ）定出 M₀？ |\n| **IN-2** | M8 | 2026-11-30 06:46 | `handed_off`（裁決回覆） | `E_kchain` 裁決：**A（bare 幾何平均）為正典**，`X₀ = M₀/√(M_Pl·ħω_ring) = 6417006508.57`；B（CY₃=134）= 6871728281.25；C（CY₃=135）= 6875364116.32。本記錄 T3a = 6.8717e9 屬 **B 之 variant**（dev 0.000412%）⟹ 判詞不敏感 ⟹ 零重算。措辭更新由本記錄 append-only 自理 |"
+   },
+   {
+    "file": "main_problems/m25_m0_hadamard_zero_reconstruction/docs/08_inbound_handoffs_and_labels.md",
+    "block": [
+     31,
+     36
+    ],
+    "heading": "## §2 缺陷錨標籤（依 M30 `docs/07` §4 規格機械套用）",
+    "families": [
+     "A"
+    ],
+    "tags": [],
+    "window": "| 量 | 值 | 標籤 | 理由 |\n|:--|:--|:--:|:--|\n| `M_Pl/M₀`（T1） | 4.3758067e20 | **−1 defect anchor** | 缺口本身；無量綱但含 M₀ 校準 |\n| `N_O38 = M₀/(ħω_ring)`（T2） | 1.8019e40 | **−1 defect anchor** | 同上（條件式） |\n| `M₀/E_kchain`（T3a／T3b） | 6.8717e9／6.417006419e9 | **−1 defect anchor** | 同上 |\n| `M₀ = Σm_n/90 = m_22/2`（I10） | 27.9009145112 MeV | **−1 defect anchor** | dimensionful 且含 M₀ |"
+   },
+   {
+    "file": "main_problems/m25_m0_hadamard_zero_reconstruction/docs/08_inbound_handoffs_and_labels.md",
+    "block": [
+     76,
+     78
+    ],
+    "heading": "## §4 IN-2 處置（`E_kchain` 裁決）",
+    "families": [
+     "A"
+    ],
+    "tags": [
+     "variant"
+    ],
+    "window": "**措辭更新（本節生效）**：T3b 之引用今後一律寫「正典 A ＝ `M₀/√(M_Pl·ħω_ring)` ＝ 6417006508.57；\n本記錄 `docs/00` §3 凍結值 6.417006419e9 係 M8 `docs/06` 之四捨五入（1.4e−8）」；T3a 一律標「= variant B（CY₃=134）」。\n**`docs/00` §3 凍結行原文保留、不改**（凍結合約紀律）。"
+   },
+   {
+    "file": "main_problems/m25_m0_hadamard_zero_reconstruction/docs/09_handoff_deliverables.md",
+    "block": [
+     76,
+     80
+    ],
+    "heading": "### D2.2 規格源（不必重推）",
+    "families": [
+     "A",
+     "B",
+     "C"
+    ],
+    "tags": [
+     "B↔C"
+    ],
+    "window": "| 規格 | 出處 | 要點 |\n|:--|:--|:--|\n| defect-anchor 標籤 | **M30 `docs/07` §4** | 含 M₀ ⟹ `−1 defect anchor（M₀ 校準）`；不含 M₀ 或無量綱 ⟹ `0-anchor`；**禁「零參數」** |\n| `E_kchain` 正典 | **M8 `docs/18`** | **A（bare 幾何平均）正典**：`X₀ = M₀/√(M_Pl·ħω_ring) = 6417006508.57`；B（CY₃=134）= 6871728281.25；C（CY₃=135）= 6875364116.32 |\n| 為何 B／C 非典範 | 同上 K1–K2 | A 因子集全屬框架錨 ⟹ dof = 0；B／C 多第三量 CY₃ 且 134／135 未唯一（B↔C 差 = 1/2025） |"
+   },
+   {
+    "file": "main_problems/m25_m0_hadamard_zero_reconstruction/docs/03_forced_points.md",
+    "block": [
+     83,
+     88
+    ],
+    "heading": "## §5 目標 vs 最近階梯（dex 讀數）",
+    "families": [
+     "A"
+    ],
+    "tags": [],
+    "window": "| 目標 | 值 | dex | 最近 rung | 空檔 |\n|:--|:--|:--|:--|:--|\n| **T1** M_Pl/M₀ | 4.3758067e20 | 20.641058 | 18.390912（φ¹） | **2.250 dex** |\n| **T2** N_O38 | 1.8019e40 | 40.255731 | 41.986670（u=3） | **1.731 dex** |\n| **T3a** M₀/E_kchain | 6.8717e9 | 9.837064 | 18.390912（φ¹） | **8.554 dex**（低於最低 rung） |\n| **T3b** M₀/E_kchain（M8 慣例） | 6.417006419e9 | 9.807332 | 18.390912（φ¹） | **8.584 dex** |"
+   },
+   {
+    "file": "main_problems/m8_m0_fan_rederivation/01_problem_record.md",
+    "block": [
+     194,
+     196
+    ],
+    "heading": "### 十一·2 層級歸約（目標 38.6123 → 9.8073 dex）",
+    "families": [
+     "A"
+    ],
+    "tags": [],
+    "window": "```\nf_M0 = M₀/M_Pl ≡ X₀/√N_IDCM ，  X₀ ≡ M₀/E_kchain = 6.417006419e9   （log₁₀ = 9.8073325）\n```"
+   },
+   {
+    "file": "main_problems/m8_m0_fan_rederivation/01_problem_record.md",
+    "block": [
+     994,
+     997
+    ],
+    "heading": "### 二十七·4 M25 `E_kchain` 慣例裁定（11-25 `note`）",
+    "families": [
+     "A",
+     "B",
+     "C"
+    ],
+    "tags": [
+     "convention variant",
+     "variant"
+    ],
+    "window": "三候選：A bare `√(M_Pl·ħω_ring)`（`X_A = 6417006508.57`）｜B `CY₃=134`（`6871728281.25`）｜C `CY₃=135`（`6875364116.32`）。\n**判：A 為正典**（因子集全屬框架錨 ⟹ dof = 0；`CY₃ ∈ {134,135}` 未唯一 ⟹ B／C 屬 convention variant）。\nM25 之 `6.8717e9` 對 B 之 dev = `0.000412%` ⟹ 係 variant 而非錯值；其判詞（皆 `1e9.8` 級）**零重算**。\n詳 `docs/18`＋`scripts/18`（7/7）。"
+   },
+   {
+    "file": "main_problems/m8_m0_fan_rederivation/README.md",
+    "block": [
+     29,
+     49
+    ],
+    "heading": "## 核心結果",
+    "families": [
+     "A"
+    ],
+    "tags": [],
+    "window": "- **映射層 = γ 之 odds 圖卡**：`tan²(πn/88) ≡ γ_n/(4−γ_n)`（符號恆等）；鏡射 = **已證** `γ_n+γ_{44−n}=4`（非新假設）。\n- **交接點唯一**：`θ*=π/4 ⟺ n*=22 ⟺ γ*=2 ⟺ s*=1 ⟺ t*=0`；同點上 `dγ/dθ` 極大（=4=γ₄₄）、`dt/dγ` 極小（=1/2）。\n- **非線性交接係必然**（J4）：鏡射奇仿射膠合 `a(θ−π/4)` 與乘法膠合 `λ·ln tan θ` **互斥** ⟹ 交接必不可為線性。\n- **10^38 no-go（圖卡層）**（J5）：圖卡內跨距 2.894 dex vs 目標 38.612 dex（差 35.72 dex）；T₁ 需 13.34 次迭代（非整數）⟹ 4.095e38 唔係任何圖卡之 on-chart 比值。\n- **R3′ 殺手檢定**（A1–A6，20/20）：8/8 無量綱預言零 M₀ 依賴；6 個有量綱入口之 M₀ 指數 = 各自質量維 ⟹ M₀ 只係**單位** ⟹ **dof_scale = 1（非 2）** ⟹ M₀ **唔係**獨立標度。\n- **★ 雙因子分解**（D1–D5，14/14）：`4.095e38 ≡ f_M0·f_R/N_d`，`f_M0 = M₀/E_Pl = 2.2853e−21`、`f_R = R_world/L_Pl = 7.8846e60` —— 兩者**皆係既有未閉合無量綱因子**（O212 表列 2.29e−21 / 7.88e60）。`38.6123 = −20.6411 + 60.8968 − 1.6435`。\n- **λ ≡ f_M0**（🟡 唯一性論證）：映射層單位 = 質量層級因子。\n- **★ R5′ 歸約**（E1–E7，22/22）：`f_M0 ≡ X₀/√N_I"
+   },
+   {
+    "file": "main_problems/m8_m0_fan_rederivation/README.md",
+    "block": [
+     125,
+     129
+    ],
+    "heading": "## 下一步（未做，不得當已完成）",
+    "families": [
+     "A"
+    ],
+    "tags": [],
+    "window": "1. **強迫型 identity（唯一路線）**— 🔴 未得。規格凍結於 `docs/07 §7` ＋ `docs/08 §7`：`S` 須獨立定義（不得含 `μ, M₀, M_Pl, ω_ring, R_world`）、**零自由係數**（每結構只產生**一個**候選）、identity-level（dev < 1e−10）、閉式；含新常數須過四 Hard Tests。**不得**以「擴大候選族」代替強迫性。\n2. `X₀ = 6.417006419e9` 之結構 — 🔴 未得（＝第 1 項之等價形式；`X₀ = M₀/E_kchain`，9.8073 dex）。\n3. `N_IDCM = 7.88462687096e60` 之結構 — 🔴 未得；O212 已判非結構（null P=0.875），本 M 不重推。\n4. `λ ≡ f_M0` 之推導 — 與第 2 項同一問題（同 dof），非獨立項。\n5. `E_kchain = 4.348 meV` 之物理身份 — 🟡 幾何身份已定（＝兩錨幾何平均）；命名留待結構完備後。"
+   },
+   {
+    "file": "main_problems/m8_m0_fan_rederivation/docs/18_ekchain_convention.md",
+    "block": [
+     3,
+     4
+    ],
+    "heading": "# M8 docs/18 — `E_kchain` 兩慣例裁定（回覆 M25 `note` 2026-11-25）",
+    "families": [
+     "A"
+    ],
+    "tags": [],
+    "window": "> **日期**：2026-11-30｜**腳本**：`scripts/18_ekchain_convention.py`（**7/7 PASS**）｜`data/18_ekchain_convention.json`\n> **問題來源**：M25 `note`（11-25 04:22）「M25 記錄目標 T3a `M₀/E_kchain = 6.8717e9` 與 M8 `docs/06` `X₀ = 6.417006419e9` 差 7.09%…請 M8 裁何者正典」"
+   },
+   {
+    "file": "main_problems/m8_m0_fan_rederivation/docs/18_ekchain_convention.md",
+    "block": [
+     8,
+     12
+    ],
+    "heading": "## §1 三候選（同輸入，差在因子集）",
+    "families": [
+     "A",
+     "B",
+     "C"
+    ],
+    "tags": [
+     "134/2025",
+     "135/2025"
+    ],
+    "window": "| 候選 | 定義 | 因子集 | `E`（meV） | `X = M₀/E` |\n|:-:|:--|:--|--:|--:|\n| **A bare** | `E₀ = √(M_Pl·ħω_ring)` | `{M_Pl, ħω_ring}`（框架兩錨） | **4.347964181** | **6417006508.57** |\n| B `CY₃=134` | `E₀·(1 − 134/2025)`（`134 = h11+h21 = 36+98`） | ＋`CY₃` | 4.060247045 | 6871728281.0 |\n| C `CY₃=135` | `E₀·(1 − 135/2025)`（本記錄 `scripts/05` 舊寫法） | ＋`CY₃` | 4.05809990195382 | 6875364116.3208419 |"
+   },
+   {
+    "file": "main_problems/m8_m0_fan_rederivation/docs/18_ekchain_convention.md",
+    "block": [
+     30,
+     31
+    ],
+    "heading": "## §2 裁定：**A（`X₀` = bare 幾何平均）為正典**",
+    "families": [
+     "A"
+    ],
+    "tags": [
+     "convention variant",
+     "variant",
+     "敏感度"
+    ],
+    "window": "⟹ **判**：`X₀ = M₀/√(M_Pl·ħω_ring) = 6.417006419e9`（`docs/06` 值）為正典；\nB／C 屬 **convention variant**，可作**敏感度披露**，**不可作判據**。"
+   },
+   {
+    "file": "main_problems/m8_m0_fan_rederivation/docs/06_r5prime_hierarchy_reduction.md",
+    "block": [
+     39,
+     42
+    ],
+    "heading": "## §3 E2 — 層級歸約：目標由 38.6 dex 縮到 9.81 dex",
+    "families": [
+     "A"
+    ],
+    "tags": [],
+    "window": "```\nf_M0 = M₀/M_Pl ≡ X₀ / √N_IDCM          （由定義可證，simplify = 0）\nX₀ ≡ M₀/E_kchain = 6.417006419e9       （log₁₀ = 9.8073325）\n```"
+   },
+   {
+    "file": "main_problems/m8_m0_fan_rederivation/docs/16_residual_open.md",
+    "block": [
+     8,
+     16
+    ],
+    "heading": "## §1 殘留（R 系列）",
+    "families": [
+     "A"
+    ],
+    "tags": [
+     "convention variant",
+     "variant"
+    ],
+    "window": "| 碼 | 內容 | 狀態 | 依據／限制 |\n|:--|:--|:--:|:--|\n| **R1** | **`μ = M₀/M_Pl` 不可由現註冊 corpus 導出** | 🟡 **open（scoped 定理）** | `docs/13` M8-T1：K1–K6 耗盡 ＋ 三門全封；反證條件明示（dof=0 ∧ dev ≤ 0.1% ∧ 該族 λ ≤ 0.1） |\n| **R2** | 門 (B) 唯一候選 `+L_(2,4)`（`ρ_d = 85/41`，z = **+47.6**） | 🔴 已死 | 判準屬 **M20**（`𝒞 = Comm(K)`）⟹ 本記錄**唯讀**，不重推 |\n| **R3** | 「離散 RG／MERA 步數錨」 | 🔴 **外部先驗已判死** | **M30 `docs/07 §5` ZK1**：「`R ≡ B − γ₁(176)` ⟹ 自相似；整數深度全偏 ≥30%」；本項由「未排除」收窄為「**外部已判**」（唯讀引用，不改 M30） |\n| **R4** | 「`𝒯` 外新代數層」 | 🟡 已掃無典範 | **M24 第九輪**：`scripts 00–20`（**21 支**）／`docs 00–23`（**24 篇**）／ledger **164/0**／audit 9/9；`N6 = 🔴 同值同型、不可升`；L1/L2 否證、L3 收窄 ⟹ **無典範跨側物件** |\n| **R5** | `M₀` 之地位標籤 | 🟡 **已申報（外部慣例）** | **M30 `docs/07`**（調律者 2026-11-28）：`M₀ = defect anchor`（理論缺陷，**非 axiom**）；含 `M₀` 之量扣 **−1 defect anchor**；本記錄已於四件套申報（見 `§二十七·5`） |\n| **R6"
+   },
+   {
+    "file": "main_problems/m8_m0_fan_rederivation/docs/24_deliverable_summary.md",
+    "block": [
+     58,
+     68
+    ],
+    "heading": "## §4 殘留與開放（`docs/16`）",
+    "families": [
+     "A"
+    ],
+    "tags": [],
+    "window": "```\nR1 🔴 M₀ 不可推導（open）—— 已升級為「三扇區（質量／時間／真空能）皆不承載 M₀」\nR2 🔴 門 (B) 47.6σ 屬 M20 域（本記錄只引用）\nR3 🔴 MERA —— M30 ZK1 外部已判（整數深度偏 ≥30%）\nR4 🟡 𝒯 外代數層 —— M24 九輪無典範物件（「無典範 ≠ 不可能」）\nR5 🟡 M₀ = defect anchor（制度層 open；穹頂三形式死；永不 close-as-axiom）\nR6 ✅ E_kchain 慣例 = A（bare 幾何平均；`X₀ = 6417006508.57`）\nR7 ✅ det 缺口 78.55→79.5538（已閉）\nN1 ✅ 已結（M24 N6 不影響門 B）｜N2 ✅ 已結（M30 七禁區零衝突）｜N3 ✅ 已結（M20 判準，作用域升級）\nN4 🟡 低值（M25 慣例後續）\n```"
+   }
+  ],
+  "untagged_BC": []
+ },
+ "s5b": {
+  "hits": [
+   {
+    "file": "main_problems/m33_mass_channel_reestablishment/final_result.md",
+    "block": [
+     14,
+     14
+    ],
+    "heading": "## 結論",
+    "strict_lines": [
+     14
+    ],
+    "tags": []
+   },
+   {
+    "file": "main_problems/m33_mass_channel_reestablishment/docs/07_inbound_and_anchor.md",
+    "block": [
+     32,
+     37
+    ],
+    "heading": "### 標籤規格（依 M30 `docs/07 §4`，逐字採用）",
+    "strict_lines": [
+     36
+    ],
+    "tags": [
+     "defect anchor",
+     "−1 defect",
+     "0-anchor",
+     "1 defect",
+     "M₀ 校準"
+    ]
+   },
+   {
+    "file": "main_problems/m4_mass_spectral_readout/SESSION_START.md",
+    "block": [
+     121,
+     125
+    ],
+    "heading": "## 階段性 closeout（2026-12-01）",
+    "strict_lines": [
+     123
+    ],
+    "tags": []
+   },
+   {
+    "file": "main_problems/m9_lepton_sector_audit/01_problem_record.md",
+    "block": [
+     50,
+     51
+    ],
+    "heading": "### Q4（優勢可否轉成預言）",
+    "strict_lines": [
+     51
+    ],
+    "tags": []
+   },
+   {
+    "file": "main_problems/m2_sync_desync_exchange/docs/04_open_problems_inventory.md",
+    "block": [
+     16,
+     25
+    ],
+    "heading": "## OB — 外部阻塞（等他人；只可 register handoff）",
+    "strict_lines": [
+     24
+    ],
+    "tags": []
+   },
+   {
+    "file": "main_problems/m2_sync_desync_exchange/docs/04_open_problems_inventory.md",
+    "block": [
+     29,
+     53
+    ],
+    "heading": "## OC — 已判定結構事實（禁止重開）",
+    "strict_lines": [
+     47
+    ],
+    "tags": [
+     "defect anchor",
+     "−1 defect",
+     "1 defect"
+    ]
+   },
+   {
+    "file": "main_problems/m2_sync_desync_exchange/docs/01_exchange_law.md",
+    "block": [
+     78,
+     81
+    ],
+    "heading": "## §3 互換律",
+    "strict_lines": [
+     79
+    ],
+    "tags": []
+   },
+   {
+    "file": "main_problems/m2_sync_desync_exchange/docs/01_exchange_law.md",
+    "block": [
+     335,
+     337
+    ],
+    "heading": "## §14 錨標籤申報（M30 慣例，入站 note 2026-11-30）",
+    "strict_lines": [
+     336
+    ],
+    "tags": [
+     "defect anchor",
+     "−1 defect",
+     "1 defect"
+    ]
+   },
+   {
+    "file": "main_problems/m30_m0_scale_live_routes/final_result.md",
+    "block": [
+     164,
+     169
+    ],
+    "heading": "### 錨數硬化＋漂白掃描（2026-11-30 第四輪；`docs/11` ／ `scripts/16` 4/4）",
+    "strict_lines": [
+     167
+    ],
+    "tags": [
+     "0-anchor"
+    ]
+   },
+   {
+    "file": "main_problems/m30_m0_scale_live_routes/SESSION_START.md",
+    "block": [
+     275,
+     281
+    ],
+    "heading": "## §十二 錨數硬化＋漂白掃描（append-only；`docs/11` ／ `scripts/16`）",
+    "strict_lines": [
+     278,
+     279
+    ],
+    "tags": [
+     "0-anchor"
+    ]
+   },
+   {
+    "file": "main_problems/m30_m0_scale_live_routes/01_problem_record.md",
+    "block": [
+     119,
+     125
+    ],
+    "heading": "## §十 附註：`M₀` 之定性（2026-11-28；append-only，§〇–§九 原文不動）",
+    "strict_lines": [
+     123
+    ],
+    "tags": [
+     "defect anchor",
+     "0-anchor",
+     "1 defect"
+    ]
+   },
+   {
+    "file": "main_problems/m30_m0_scale_live_routes/01_problem_record.md",
+    "block": [
+     187,
+     195
+    ],
+    "heading": "## §十四 錨數硬化＋漂白掃描（2026-11-30 第四輪；`docs/11` ／ `scripts/16` 4/4）",
+    "strict_lines": [
+     192,
+     193
+    ],
+    "tags": [
+     "0-anchor"
+    ]
+   },
+   {
+    "file": "main_problems/m30_m0_scale_live_routes/README.md",
+    "block": [
+     19,
+     25
+    ],
+    "heading": "## 執行狀態（2026-11-28 追加；上文為開檔時原文，不改）",
+    "strict_lines": [
+     24
+    ],
+    "tags": [
+     "defect anchor",
+     "1 defect"
+    ]
+   },
+   {
+    "file": "main_problems/m30_m0_scale_live_routes/docs/05_verdict_and_residuals.md",
+    "block": [
+     60,
+     63
+    ],
+    "heading": "## §4 重開條件（可證偽；寫死）",
+    "strict_lines": [
+     63
+    ],
+    "tags": [
+     "defect anchor",
+     "1 defect"
+    ]
+   },
+   {
+    "file": "main_problems/m30_m0_scale_live_routes/docs/11_anchor_number_hardening.md",
+    "block": [
+     3,
+     4
+    ],
+    "heading": "# docs/11 — 錨數硬化（137^{28.5}）＋ 漂白掃描（v11 corpus）",
+    "strict_lines": [
+     4
+    ],
+    "tags": []
+   },
+   {
+    "file": "main_problems/m30_m0_scale_live_routes/docs/11_anchor_number_hardening.md",
+    "block": [
+     40,
+     40
+    ],
+    "heading": "## §2 P2 — 漂白掃描（「零參數」×「M₀／N_O38」並存句）",
+    "strict_lines": [
+     40
+    ],
+    "tags": []
+   },
+   {
+    "file": "main_problems/m30_m0_scale_live_routes/docs/11_anchor_number_hardening.md",
+    "block": [
+     51,
+     57
+    ],
+    "heading": "## §2 P2 — 漂白掃描（「零參數」×「M₀／N_O38」並存句）",
+    "strict_lines": [
+     53,
+     56
+    ],
+    "tags": []
+   },
+   {
+    "file": "main_problems/m30_m0_scale_live_routes/docs/11_anchor_number_hardening.md",
+    "block": [
+     61,
+     67
+    ],
+    "heading": "## §2 P2 — 漂白掃描（「零參數」×「M₀／N_O38」並存句）",
+    "strict_lines": [
+     63,
+     64,
+     65,
+     66
+    ],
+    "tags": [
+     "defect anchor",
+     "缺陷錨",
+     "−1 defect",
+     "1 defect"
+    ]
+   },
+   {
+    "file": "main_problems/m30_m0_scale_live_routes/docs/07_defect_anchor_status.md",
+    "block": [
+     53,
+     58
+    ],
+    "heading": "## §4 標籤規格（corpus-wide，但本 M 只寫規格＋自身清單）",
+    "strict_lines": [
+     57
+    ],
+    "tags": [
+     "defect anchor",
+     "−1 defect",
+     "0-anchor",
+     "1 defect",
+     "M₀ 校準"
+    ]
+   },
+   {
+    "file": "main_problems/m30_m0_scale_live_routes/docs/08_scripts_manifest.md",
+    "block": [
+     75,
+     80
+    ],
+    "heading": "## §8 更新節四（append-only）",
+    "strict_lines": [
+     77
+    ],
+    "tags": []
+   },
+   {
+    "file": "main_problems/m30_m0_scale_live_routes/docs/10_v10_anchor_alignment.md",
+    "block": [
+     48,
+     51
+    ],
+    "heading": "## §3 扇區秩與標籤（v11 → v10 對齊）",
+    "strict_lines": [
+     50
+    ],
+    "tags": [
+     "defect anchor",
+     "−1 defect",
+     "0-anchor",
+     "1 defect"
+    ]
+   },
+   {
+    "file": "main_problems/m21_algebra_generator/final_result.md",
+    "block": [
+     11,
+     11
+    ],
+    "heading": "## 結論（一句）",
+    "strict_lines": [
+     11
+    ],
+    "tags": []
+   },
+   {
+    "file": "main_problems/m19_mode_index_registry/docs/10_single_mode_and_provenance.md",
+    "block": [
+     33,
+     38
+    ],
+    "heading": "### ★ 獨立核之結論（比 M1 更硬一格）",
+    "strict_lines": [
+     37
+    ],
+    "tags": []
+   },
+   {
+    "file": "main_problems/m11_em_channel_operator_layer/01_problem_record.md",
+    "block": [
+     32,
+     37
+    ],
+    "heading": "## 五、開放問題",
+    "strict_lines": [
+     32
+    ],
+    "tags": []
+   },
+   {
+    "file": "main_problems/m11_em_channel_operator_layer/01_problem_record.md",
+    "block": [
+     667,
+     667
+    ],
+    "heading": "## 二十六、C3 defect-anchor 加註（回應 M2 發還，2026-12-01）",
+    "strict_lines": [
+     667
+    ],
+    "tags": [
+     "defect anchor"
+    ]
+   },
+   {
+    "file": "main_problems/m11_em_channel_operator_layer/01_problem_record.md",
+    "block": [
+     671,
+     673
+    ],
+    "heading": "## 二十六、C3 defect-anchor 加註（回應 M2 發還，2026-12-01）",
+    "strict_lines": [
+     672
+    ],
+    "tags": [
+     "defect anchor"
+    ]
+   },
+   {
+    "file": "main_problems/m11_em_channel_operator_layer/docs/02_m4_handoff_adjudication.md",
+    "block": [
+     51,
+     55
+    ],
+    "heading": "### E3（`11:40:54 handed_off`，乾淨重發）⟹ **承接 ＋ 三條修正 ＋ 兩條回問**",
+    "strict_lines": [
+     52
+    ],
+    "tags": []
+   },
+   {
+    "file": "main_problems/m11_em_channel_operator_layer/docs/21_stage_closeout.md",
+    "block": [
+     40,
+     49
+    ],
+    "heading": "## 三、域內判詞表（本階段終值）",
+    "strict_lines": [
+     48
+    ],
+    "tags": [
+     "defect anchor",
+     "−1 defect",
+     "1 defect"
+    ]
+   },
+   {
+    "file": "main_problems/m11_em_channel_operator_layer/docs/01_r1_criteria_and_target.md",
+    "block": [
+     28,
+     42
+    ],
+    "heading": "## 二、事前判準（寫死後才落數）",
+    "strict_lines": [
+     32
+    ],
+    "tags": []
+   },
+   {
+    "file": "main_problems/m11_em_channel_operator_layer/docs/01_r1_criteria_and_target.md",
+    "block": [
+     228,
+     228
+    ],
+    "heading": "## 十四、C3 之 defect-anchor 加註（回應 M2 2026-12-01 05:18 發還；append-only）",
+    "strict_lines": [
+     228
+    ],
+    "tags": []
+   },
+   {
+    "file": "main_problems/m11_em_channel_operator_layer/docs/06_r5_k0_identity_and_sensitivity.md",
+    "block": [
+     79,
+     79
+    ],
+    "heading": "### 4.2 零參數性：`k₀` 屬「中間標度缺口」（🔴）",
+    "strict_lines": [
+     79
+    ],
+    "tags": []
+   },
+   {
+    "file": "main_problems/m12_cy3_flavour_operator/01_problem_record.md",
+    "block": [
+     13,
+     16
+    ],
+    "heading": "## 二、問題陳述",
+    "strict_lines": [
+     14
+    ],
+    "tags": []
+   },
+   {
+    "file": "main_problems/m25_m0_hadamard_zero_reconstruction/final_result.md",
+    "block": [
+     62,
+     63
+    ],
+    "heading": "### 一、`M₀` 標籤（依 M30 `docs/07` §4 規格；跨記錄自行申報）",
+    "strict_lines": [
+     63
+    ],
+    "tags": [
+     "defect anchor",
+     "−1 defect",
+     "0-anchor",
+     "1 defect",
+     "M₀ 校準"
+    ]
+   },
+   {
+    "file": "main_problems/m25_m0_hadamard_zero_reconstruction/SESSION_START.md",
+    "block": [
+     97,
+     97
+    ],
+    "heading": "## 七、本 session 完成（2026-11-30 收尾輪／八步協議）",
+    "strict_lines": [
+     97
+    ],
+    "tags": [
+     "defect anchor",
+     "缺陷錨",
+     "−1 defect",
+     "1 defect"
+    ]
+   },
+   {
+    "file": "main_problems/m25_m0_hadamard_zero_reconstruction/README.md",
+    "block": [
+     55,
+     61
+    ],
+    "heading": "## 收尾（2026-11-30）",
+    "strict_lines": [
+     58
+    ],
+    "tags": [
+     "defect anchor",
+     "−1 defect",
+     "0-anchor",
+     "1 defect",
+     "M₀ 校準"
+    ]
+   },
+   {
+    "file": "main_problems/m25_m0_hadamard_zero_reconstruction/docs/08_inbound_handoffs_and_labels.md",
+    "block": [
+     15,
+     16
+    ],
+    "heading": "## §1 入站清單（`register.py status --pid M25` 實測：待承接 2）",
+    "strict_lines": [
+     16
+    ],
+    "tags": [
+     "defect anchor",
+     "−1 defect",
+     "1 defect"
+    ]
+   },
+   {
+    "file": "main_problems/m25_m0_hadamard_zero_reconstruction/docs/08_inbound_handoffs_and_labels.md",
+    "block": [
+     22,
+     27
+    ],
+    "heading": "## §2 缺陷錨標籤（依 M30 `docs/07` §4 規格機械套用）",
+    "strict_lines": [
+     26
+    ],
+    "tags": [
+     "defect anchor",
+     "−1 defect",
+     "0-anchor",
+     "1 defect",
+     "M₀ 校準"
+    ]
+   },
+   {
+    "file": "main_problems/m25_m0_hadamard_zero_reconstruction/docs/08_inbound_handoffs_and_labels.md",
+    "block": [
+     42,
+     43
+    ],
+    "heading": "## §2 缺陷錨標籤（依 M30 `docs/07` §4 規格機械套用）",
+    "strict_lines": [
+     42,
+     43
+    ],
+    "tags": []
+   },
+   {
+    "file": "main_problems/m25_m0_hadamard_zero_reconstruction/docs/08_inbound_handoffs_and_labels.md",
+    "block": [
+     105,
+     112
+    ],
+    "heading": "## §7 機器核對照（`scripts/08`）",
+    "strict_lines": [
+     112
+    ],
+    "tags": [
+     "defect anchor"
+    ]
+   },
+   {
+    "file": "main_problems/m25_m0_hadamard_zero_reconstruction/docs/09_handoff_deliverables.md",
+    "block": [
+     67,
+     72
+    ],
+    "heading": "### D2.1 問題（可判死式）",
+    "strict_lines": [
+     69
+    ],
+    "tags": [
+     "defect anchor",
+     "defect-anchor",
+     "−1 defect",
+     "1 defect"
+    ]
+   },
+   {
+    "file": "main_problems/m25_m0_hadamard_zero_reconstruction/docs/09_handoff_deliverables.md",
+    "block": [
+     76,
+     80
+    ],
+    "heading": "### D2.2 規格源（不必重推）",
+    "strict_lines": [
+     78
+    ],
+    "tags": [
+     "defect anchor",
+     "defect-anchor",
+     "−1 defect",
+     "0-anchor",
+     "1 defect",
+     "M₀ 校準"
+    ]
+   },
+   {
+    "file": "main_problems/m25_m0_hadamard_zero_reconstruction/docs/09_handoff_deliverables.md",
+    "block": [
+     84,
+     92
+    ],
+    "heading": "### D2.3 交付輸入（M25 自身已完成之樣板）",
+    "strict_lines": [
+     91
+    ],
+    "tags": [
+     "defect anchor",
+     "−1 defect",
+     "0-anchor",
+     "1 defect"
+    ]
+   },
+   {
+    "file": "main_problems/m25_m0_hadamard_zero_reconstruction/docs/09_handoff_deliverables.md",
+    "block": [
+     104,
+     109
+    ],
+    "heading": "### D2.5 陷阱",
+    "strict_lines": [
+     106
+    ],
+    "tags": []
+   },
+   {
+    "file": "main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md",
+    "block": [
+     16,
+     18
+    ],
+    "heading": "# M28 — W-field 自耦合 g₄ = 16/41 之散射預言",
+    "strict_lines": [
+     17
+    ],
+    "tags": []
+   },
+   {
+    "file": "main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md",
+    "block": [
+     377,
+     390
+    ],
+    "heading": "## §二十 第六輪：P11 內部解決 ＋ M₀ 擱置核實（2026-12-03）",
+    "strict_lines": [
+     385
+    ],
+    "tags": []
+   },
+   {
+    "file": "main_problems/m8_m0_fan_rederivation/final_result.md",
+    "block": [
+     3,
+     6
+    ],
+    "heading": "# M8 — final_result",
+    "strict_lines": [
+     6
+    ],
+    "tags": [
+     "defect anchor",
+     "−1 defect",
+     "0-anchor",
+     "1 defect",
+     "非 axiom"
+    ]
+   },
+   {
+    "file": "main_problems/m8_m0_fan_rederivation/SESSION_START.md",
+    "block": [
+     157,
+     157
+    ],
+    "heading": "## 本 session 完成（2026-11-30，八步收尾）",
+    "strict_lines": [
+     157
+    ],
+    "tags": [
+     "defect anchor",
+     "−1 defect",
+     "0-anchor",
+     "1 defect",
+     "非 axiom"
+    ]
+   },
+   {
+    "file": "main_problems/m8_m0_fan_rederivation/SESSION_START.md",
+    "block": [
+     175,
+     183
+    ],
+    "heading": "### §十二 階段性 closeout（2026-12-01）",
+    "strict_lines": [
+     178
+    ],
+    "tags": [
+     "defect anchor"
+    ]
+   },
+   {
+    "file": "main_problems/m8_m0_fan_rederivation/01_problem_record.md",
+    "block": [
+     1001,
+     1006
+    ],
+    "heading": "### 二十七·5 `M₀` 標籤申報（M30 `docs/07`，調律者 2026-11-28）",
+    "strict_lines": [
+     1005
+    ],
+    "tags": [
+     "defect anchor",
+     "−1 defect",
+     "0-anchor",
+     "1 defect",
+     "非 axiom"
+    ]
+   },
+   {
+    "file": "main_problems/m8_m0_fan_rederivation/01_problem_record.md",
+    "block": [
+     1008,
+     1010
+    ],
+    "heading": "### 二十七·5 `M₀` 標籤申報（M30 `docs/07`，調律者 2026-11-28）",
+    "strict_lines": [
+     1009
+    ],
+    "tags": [
+     "defect anchor"
+    ]
+   },
+   {
+    "file": "main_problems/m8_m0_fan_rederivation/01_problem_record.md",
+    "block": [
+     1242,
+     1246
+    ],
+    "heading": "### 三十三·3 對外三句（措辭固定，見 `docs/24 §5`）",
+    "strict_lines": [
+     1245
+    ],
+    "tags": [
+     "defect anchor",
+     "缺陷錨",
+     "−1 defect",
+     "1 defect"
+    ]
+   },
+   {
+    "file": "main_problems/m8_m0_fan_rederivation/01_problem_record.md",
+    "block": [
+     1250,
+     1252
+    ],
+    "heading": "### 三十三·4 防誤引（`docs/24 §7`）",
+    "strict_lines": [
+     1251
+    ],
+    "tags": []
+   },
+   {
+    "file": "main_problems/m8_m0_fan_rederivation/README.md",
+    "block": [
+     5,
+     7
+    ],
+    "heading": "## 狀態: 🟡 **partial — 階段性 closeout（2026-12-01）**（scoped 定理 `M8-T1` 已立；三門全封；收尾摘要 `docs/26_stage_closeout.md`；觸發器只四類）｜**L1 233／L2 34／L3 42**（全部 0 FAIL；audit 見 `data/09_full_audit.json`）",
+    "strict_lines": [
+     6
+    ],
+    "tags": [
+     "defect anchor",
+     "−1 defect",
+     "0-anchor",
+     "1 defect",
+     "非 axiom"
+    ]
+   },
+   {
+    "file": "main_problems/m8_m0_fan_rederivation/docs/26_stage_closeout.md",
+    "block": [
+     17,
+     23
+    ],
+    "heading": "## §2 判詞（三門 ＋ 定理 ＋ 閘）",
+    "strict_lines": [
+     23
+    ],
+    "tags": [
+     "defect anchor",
+     "−1 defect",
+     "0-anchor",
+     "1 defect"
+    ]
+   },
+   {
+    "file": "main_problems/m8_m0_fan_rederivation/docs/26_stage_closeout.md",
+    "block": [
+     91,
+     92
+    ],
+    "heading": "## §8 收尾期之審計精化（append，2026-12-01）",
+    "strict_lines": [
+     91
+    ],
+    "tags": []
+   },
+   {
+    "file": "main_problems/m8_m0_fan_rederivation/docs/26_stage_closeout.md",
+    "block": [
+     96,
+     102
+    ],
+    "heading": "## §8 收尾期之審計精化（append，2026-12-01）",
+    "strict_lines": [
+     97,
+     98
+    ],
+    "tags": []
+   },
+   {
+    "file": "main_problems/m8_m0_fan_rederivation/docs/24_deliverable_summary.md",
+    "block": [
+     72,
+     74
+    ],
+    "heading": "## §5 對外可引用之三句（措辭固定）",
+    "strict_lines": [
+     74
+    ],
+    "tags": [
+     "defect anchor",
+     "缺陷錨",
+     "−1 defect",
+     "0-anchor",
+     "1 defect"
+    ]
+   },
+   {
+    "file": "main_problems/m8_m0_fan_rederivation/docs/24_deliverable_summary.md",
+    "block": [
+     85,
+     90
+    ],
+    "heading": "## §7 ★ 本記錄**不**主張之事（防誤引）",
+    "strict_lines": [
+     89
+    ],
+    "tags": []
+   }
+  ],
+  "tagged": 33,
+  "untagged": 25
+ }
+}

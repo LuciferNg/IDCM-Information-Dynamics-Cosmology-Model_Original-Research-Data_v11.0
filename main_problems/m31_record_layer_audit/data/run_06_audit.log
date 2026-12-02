@@ -49,19 +49,25 @@
 [PASS] B3 S1 裁定總數 = 22  22
 [PASS] B3 S3 裁定總數 = 10  10
 [PASS] B3 S4 裁定總數 = 29  29
-[PASS] B4 7 份 diff
+[PASS] B4 diff 份數 ≥7
 [PASS] B4 全 insert-only
-[PASS] B4 插入行數 +12/40/10/8/7/11/8  {'D1': 12, 'D2': 40, 'D3': 10, 'D4': 8, 'D5': 7, 'D6': 11, 'D7': 8}
+[PASS] B4 插入行數 +12/40/10/8/7/11/8/36  {'D1': 12, 'D2': 40, 'D3': 10, 'D4': 8, 'D5': 7, 'D6': 11, 'D7': 8, 'D8': 36}
 [PASS] B4 每份記 sha256 before/after
 [PASS] B5 scripts/05 22/22 PASS  {'pass': 22, 'total': 22}
 [PASS] B5 w=+3 = 88
 [PASS] B5 4-多重集相異 = 66
-[PASS] B6 S5 blocks = 47  47
-[PASS] B6 S5 strict = 29  29
-[PASS] B6 S5 weak = 18  18
-[PASS] B6 S5 tagged = 14  14
-[PASS] B6 docs/04 載 S5 三數（47／29／18）  47 block／29／18
+[PASS] B6 S5 blocks = 106（v3：M30 §4 全 token）  106
+[PASS] B6 S5 strict = 31  31
+[PASS] B6 S5 weak = 75  75
+[PASS] B6 S5 tagged = 37  37
+[PASS] B6 docs/05 載 v3 數（106／31／75／37）  106／31／75／37
 [PASS] B6 docs/01 §九 S5 規則存在
+[PASS] B6 docs/01 S5.7 精化規則存在
+[PASS] B7 S4b M14 含 γ 記法檔 = 134  134
+[PASS] B7 S6 E_kchain block = 22  22
+[PASS] B7 S6 B／C 未標 = 0
+[PASS] B8 diffs = 8 份、全 insert-only
+[PASS] B8 D8 = +36 行
     D1: ⛔ 未套用  main_problems/m14_uds_assignment/docs/49_final_push.md
     D2: ⛔ 未套用  main_problems/m14_uds_assignment/docs/49_final_push.md
     D3: ⛔ 未套用  main_problems/m14_uds_assignment/docs/57_residual_and_physics_application.md
@@ -69,13 +75,14 @@
     D5: ✅ 已套用  main_problems/m26_product_spectrum_mass_carrier/01_problem_record.md
     D6: ⛔ 未套用  main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md
     D7: ⛔ 未套用  main_problems/m28_wfield_selfcoupling_g4/SESSION_START.md
+    D8: ⛔ 未套用  main_problems/m14_uds_assignment/docs/49_final_push.md
 [PASS] C 附註套用狀態已量（D1–D7，現況 1/7）
 [PASS] C2 D1 anchor（§二十五 標題）仍在 docs/49
 [PASS] C3 §11.2:488 原文處仍無層標（維持 violation）  路徑數 = 58,442,310｜w 之相異值 17 個，範圍 [−10, +30]，w ∈ ℤ（max|w−round(w)| = 3.553e−15）
 [PASS] C3 §11.4:514 原文處仍無層標（維持 violation）  ① 頂點權 w ∈ ℤ ∩ [−10, 30]（17 值）② 符號由模 90 簽名規則決定（非隨機、非干涉）
-[PASS] D 腳本落碟 ≥5（01–05＋06）  ['01_scan_layer_tags.py', '02_exact_identities.py', '03_build_annotation_diffs.py', '04_adjudicate.py', '05_verify_w3_88.py', '06_doc_data_audit.py', '07_s5_defect_anchor.py']
-[PASS] D 文檔落碟（01–04）  ['01_criteria_frozen.md', '02_scan_report.md', '03_annotation_diffs.md', '04_reaudit_report.md']
-[PASS] D data 產物齊（01,02,02exact,03,05,06,07,99,logs）  ['01_scan_layer_tags.json', '02_adjudication.json', '02_exact_identities.json', '03_diffs.json', '05_w3_independent.json', '06_doc_data_audit.json', '07_s5_defect_anchor.json', '99_reproducibility.txt', 'run_01_scan.log', 'run_02_exact.log', 'run_03_diffs.log', 'run_04_adjudicate.log', 'run_05_verif
+[PASS] D 腳本落碟 ≥5（01–05＋06）  ['01_scan_layer_tags.py', '02_exact_identities.py', '03_build_annotation_diffs.py', '04_adjudicate.py', '05_verify_w3_88.py', '06_doc_data_audit.py', '07_s5_defect_anchor.py', '08_handoff_scans.py']
+[PASS] D 文檔落碟（01–04）  ['01_criteria_frozen.md', '02_scan_report.md', '03_annotation_diffs.md', '04_reaudit_report.md', '05_handoff_adjudication.md']
+[PASS] D data 產物齊（01,02,02exact,03,05,06,07,99,logs）  ['01_scan_layer_tags.json', '02_adjudication.json', '02_exact_identities.json', '03_diffs.json', '05_w3_independent.json', '06_doc_data_audit.json', '07_s5_defect_anchor.json', '08_handoff_scans.json', '99_reproducibility.txt', 'run_01_scan.log', 'run_02_exact.log', 'run_03_diffs.log', 'run_04_adjud
 
-CHECKS 71/71 PASS
+CHECKS 77/77 PASS
 written: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m31_record_layer_audit/data/06_doc_data_audit.json

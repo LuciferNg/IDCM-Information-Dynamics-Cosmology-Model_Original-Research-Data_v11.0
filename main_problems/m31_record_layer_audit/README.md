@@ -12,3 +12,7 @@
 
 ✅ `scripts/05` §二十四 w=+3 全枚舉獨立重推 22/22｜`scripts/06` 判準↔腳本↔文檔↔數據 71/71｜`scripts/07` 新增 S5（`M₀` defect-anchor）47 block／違規 6。
 漂移 1 處已修；附註套用 1/7（D5 已落 M26 §十二）；入向 M24／M26／M30 已處理。詳見 `docs/04_reaudit_report.md`。
+
+## 入向 handoff（2026-12-03）
+
+✅ 3 條待承接清零：M28 回執接受｜M27 兩譜約定成立（**但駁回「舊記法」措辭**，出 D8 約定總表）｜M25 defect-anchor 掃描（真缺口 5 全部已通報、0 新增）＋ `E_kchain` 0 未標。詳見 `docs/05_handoff_adjudication.md`。
