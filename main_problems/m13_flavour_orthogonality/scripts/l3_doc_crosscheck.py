@@ -64,11 +64,13 @@ def tokens(text):
 def match(toks, target, tol_override=None):
     t = abs(target)
     best, best_d = None, float("inf")
+    # ★ target == 0 之情形（如 case B 強制 ρ_d = 0）：改用絕對差，禁 0/0
+    zero_target = (t == 0)
     for v, sig in toks:
         if v == 0:
             continue
-        rel = abs(abs(v) - t)/t
         tol = tol_override if tol_override else (1e-4 if sig >= 6 else (5e-4 if sig >= 4 else 5e-3))
+        rel = abs(abs(v) - t) if zero_target else abs(abs(v) - t) / t
         if rel <= tol and rel < best_d:
             best, best_d = v, rel
     return (best is not None), best, best_d
@@ -185,16 +187,47 @@ CLAIMS = [
     {"doc": "docs/18_full_push.md", "key": "trace", "label": "迹（Ξ 通道）"},
     {"doc": "docs/18_full_push.md", "key": "Xi_c_split", "label": "Ξc⁰−Ξc⁺"},
     {"doc": "docs/18_full_push.md", "key": "Xi_c_sigma", "label": "σ(Ξc 分裂)"},
-    {"doc": "docs/18_full_push.md", "key": "sigma_Xi0_needed_B5", "label": "σ(Ξ⁰) 需 ≤（vs B=5）"},
+    {"doc": "docs/18_full_push.md", "key": "sigma_Xi0_max_3sigma_B5", "label": "σ(Ξ⁰) 上限（3σ，B=5）"},
     # docs/19 續推（R1 鏈譜比／R2 天花板）
     {"doc": "docs/19_chain_ratio_and_besiii.md", "key": "gamma2_over_gamma1", "label": "γ₂/γ₁"},
     {"doc": "docs/19_chain_ratio_and_besiii.md", "key": "z_B5_ceiling", "label": "z(B=5) 天花板"},
-    {"doc": "docs/19_chain_ratio_and_besiii.md", "key": "sigma_Xi0_needed_B5", "label": "σ(Ξ⁰) 需 ≤"},
+    {"doc": "docs/19_chain_ratio_and_besiii.md", "key": "sigma_Xi0_max_8sigma_B5", "label": "σ(Ξ⁰) 上限（8σ）"},
     # docs/20 handoff 處理（M20 請求／M15 回執）
     {"doc": "docs/20_handoff_m20_m15.md", "key": "rho_d", "label": "ρ_d 正典"},
     {"doc": "docs/20_handoff_m20_m15.md", "key": "sigma_rho_d", "label": "σ_ρd 正典"},
     {"doc": "docs/20_handoff_m20_m15.md", "key": "z_x2_d", "label": "z(ρ_d vs 3/8)"},
     {"doc": "docs/20_handoff_m20_m15.md", "key": "gamma2_over_gamma1", "label": "γ₂/γ₁"},
+    # docs/21 八步收尾（2026-11-25）
+    {"doc": "docs/21_eight_step_closeout.md", "key": "alpha_ratio", "label": "α_s/α_u"},
+    {"doc": "docs/21_eight_step_closeout.md", "key": "rho_d", "label": "ρ_d"},
+    {"doc": "docs/21_eight_step_closeout.md", "key": "trace", "label": "迹"},
+    {"doc": "docs/21_eight_step_closeout.md", "key": "sigma_rho_d", "label": "σ_ρd"},
+    {"doc": "docs/21_eight_step_closeout.md", "key": "ratio_inv_abs_rho_u_rho_d", "label": "ρ_d/|ρ_u|"},
+    # docs/22 B=5 目標更正（2026-11-30）
+    {"doc": "docs/22_r2_target_correction.md", "key": "z_B5_current", "label": "z(B=5) 現值"},
+    {"doc": "docs/22_r2_target_correction.md", "key": "z_B5_ceiling", "label": "z(B=5) 漸近天花板"},
+    {"doc": "docs/22_r2_target_correction.md", "key": "sigma_Xi0_max_3sigma_B5", "label": "σ(Ξ⁰) 上限 3σ"},
+    {"doc": "docs/22_r2_target_correction.md", "key": "sigma_Xi0_max_8sigma_B5", "label": "σ(Ξ⁰) 上限 8σ"},
+    {"doc": "docs/22_r2_target_correction.md", "key": "z_B5_current", "label": "z(B=5) 現值（重覆核）"},
+    # docs/23 R4 收官（2026-12-01）
+    {"doc": "docs/23_r4_handoff.md", "key": "z_delta_gap", "label": "z(δ 通道差)"},
+    {"doc": "docs/23_r4_handoff.md", "key": "delta_gap_MeV", "label": "Δδ"},
+    {"doc": "docs/23_r4_handoff.md", "key": "raw_ratio_Xi_over_Sigma", "label": "Δ_Ξ/Δ_Σ raw"},
+    {"doc": "docs/23_r4_handoff.md", "key": "marginal_two_dXi_minus_dSigma", "label": "2δ_Ξ−δ_Σ"},
+    # docs/24 M4 裁定收到（2026-12-01）
+    {"doc": "docs/24_m4_handoff.md", "key": "rho_d_caseA", "label": "case A 強制 ρ_d"},
+    {"doc": "docs/24_m4_handoff.md", "key": "z_rho_d_caseA", "label": "z(case A)"},
+    # 註：case B 之強制值為 0，tokenizer 會跳過 0 值 ⟹ 不設「值」claim（只核其 z）
+    {"doc": "docs/24_m4_handoff.md", "key": "z_rho_d_caseB", "label": "z(case B)"},
+    {"doc": "docs/24_m4_handoff.md", "key": "rho_d", "label": "觀測 ρ_d"},
+    # docs/25 新入向核（2026-12-02）
+    {"doc": "docs/25_new_inbound_r5.md", "key": "R_L5_target", "label": "R = 2ρ_d+ρ_u−2"},
+    {"doc": "docs/25_new_inbound_r5.md", "key": "two_rho_sum", "label": "2ρ_d+ρ_u"},
+    {"doc": "docs/25_new_inbound_r5.md", "key": "rho_d", "label": "M20 引 ρ_d"},
+    {"doc": "docs/25_new_inbound_r5.md", "key": "rho_u", "label": "M20 引 ρ_u"},
+    # docs/26 階段性 closeout（2026-12-02）：只重述正典值，不新增推導
+    {"doc": "docs/26_stage_closeout.md", "key": "z_trace", "label": "迹律 z"},
+    {"doc": "docs/26_stage_closeout.md", "key": "z_trace_15_4", "label": "15/4 族迹之 z"},
 ]
 
 

@@ -126,18 +126,22 @@ INV = {                     # 已註冊正整數不變量
     "B": 4, "2(=√B)": 2, "N_gen": 3, "N_d": 44, "γ44": 4,
     "rank(A₂)": 2, "log2B": 2, "B−1": 3, "N_d+1": 45,
 }
-vals = {k: mp.mpf(v) for k, v in INV.items()}
+# 全部不變量皆為正整數 ⟹ 用**整數**分子／分母精確枚舉（禁浮點、禁 mpf 逐項冪）：
+# 舊版逐項 mp.mpf 乘冪（5⁹×9 次 mp 運算）在負載下需 >280 s；整數版等效精確而快兩個數量級。
+vals = {k: int(v) for k, v in INV.items()}
 names = list(INV)
 EXPS = range(-2, 3)
 hits = []
 for combo in itertools.product(EXPS, repeat=len(names)):
     if all(e == 0 for e in combo):
         continue
-    v = mp.mpf(1)
+    num, den = 1, 1
     for e, nm in zip(combo, names):
-        if e:
-            v *= vals[nm] ** e
-    if abs(v - 2) < mp.mpf("1e-30"):
+        if e > 0:
+            num *= vals[nm] ** e
+        elif e < 0:
+            den *= vals[nm] ** (-e)
+    if num == 2 * den:                     # 精確：product == 2 ⟺ num == 2·den
         hits.append((sum(abs(e) for e in combo), combo))
 hits.sort()
 say(f"  共 {len(hits)} 個指數向量（e ∈ [−2,2]^9，共 {5**9} 個）給每代因子恰為 2")

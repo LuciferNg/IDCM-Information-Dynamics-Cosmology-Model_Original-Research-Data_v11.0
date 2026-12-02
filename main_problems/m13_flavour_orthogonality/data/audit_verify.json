@@ -14,10 +14,10 @@
     "warn": false,
     "detail": "未宣告 []"
   },
-  "A1d 腳本數 = log 數（23）": {
+  "A1d 腳本數 = log 數（33）": {
     "pass": true,
     "warn": false,
-    "detail": "23 vs 23"
+    "detail": "33 vs 33"
   },
   "A2 rho_d 0.403503649635 ← 01_reproduction_gate.py": {
     "pass": true,
@@ -84,7 +84,7 @@
     "warn": false,
     "detail": "[]"
   },
-  "A4 全部 L1（22 支，排除本檔）重跑 byte-identical": {
+  "A4 全部 L1（32 支，排除本檔）重跑 byte-identical": {
     "pass": true,
     "warn": false,
     "detail": "[]"
@@ -109,10 +109,10 @@
     "warn": false,
     "detail": ""
   },
-  "A6 全部 21 份 doc 命中率 100%": {
+  "A6 全部 27 份 doc 命中率 100%": {
     "pass": true,
     "warn": false,
-    "detail": "{'docs/01_reproduction_gate.md': '5/5', 'docs/02_null_capacity.md': '5/5', 'docs/03_closure_scan.md': '2/2', 'docs/04_carry_by_2_candidate.md': '6/6', 'docs/05_universality.md': '3/3', 'docs/06_ktree_alpha_probe.md': '2/2', 'docs/07_alpha_source.md': '1/1', 'docs/08_precision_budget.md': '5/5', 'docs/09_completeness_audit.md': '6/6', 'docs/10_sector_extension.md': '2/2', 'docs/11_t1_provenance_theorem.md': '2/2', 'docs/12_rival_lattice_audit.md': '4/4', 'docs/13_symmetric_trace_closure.md': '8/8', 'docs/14_hypothesis_verification.md': '6/6', 'docs/15_audit_report.md': '6/6', 'docs/16_propagation_audit.md': '5/5', 'docs/17_handoff_replies.md': '9/9', 'final_result.md': '8/8', 'docs/18_full_push.md': '4/4', 'docs/19_chain_ratio_and_besiii.md': '3/3', 'docs/20_handoff_m20_m15.md': '4/4'}"
+    "detail": "{'docs/01_reproduction_gate.md': '5/5', 'docs/02_null_capacity.md': '5/5', 'docs/03_closure_scan.md': '2/2', 'docs/04_carry_by_2_candidate.md': '6/6', 'docs/05_universality.md': '3/3', 'docs/06_ktree_alpha_probe.md': '2/2', 'docs/07_alpha_source.md': '1/1', 'docs/08_precision_budget.md': '5/5', 'docs/09_completeness_audit.md': '6/6', 'docs/10_sector_extension.md': '2/2', 'docs/11_t1_provenance_theorem.md': '2/2', 'docs/12_rival_lattice_audit.md': '4/4', 'docs/13_symmetric_trace_closure.md': '8/8', 'docs/14_hypothesis_verification.md': '6/6', 'docs/15_audit_report.md': '6/6', 'docs/16_propagation_audit.md': '5/5', 'docs/17_handoff_replies.md': '9/9', 'final_result.md': '8/8', 'docs/18_full_push.md': '4/4', 'docs/19_chain_ratio_and_besiii.md': '3/3', 'docs/20_handoff_m20_m15.md': '4/4', 'docs/21_eight_step_closeout.md': '5/5', 'docs/22_r2_target_correction.md': '5/5', 'docs/23_r4_handoff.md': '4/4', 'docs/24_m4_handoff.md': '4/4', 'docs/25_new_inbound_r5.md': '4/4', 'docs/26_stage_closeout.md': '2/2'}"
   },
   "A6b L3 FAIL = 0": {
     "pass": true,
@@ -147,7 +147,7 @@
   "A7c4 final_result 四數與 audit 一致": {
     "pass": true,
     "warn": false,
-    "detail": ""
+    "detail": "L1 32｜L3 148｜audit audit  38/38"
   },
   "A7d 問題記錄載明 🟡 狀態": {
     "pass": true,
@@ -167,7 +167,22 @@
   "A9 跨記錄引用已列舉（供傳播表）": {
     "pass": true,
     "warn": false,
-    "detail": "52 處: ['_backup/m14_pre_docs52_1322/01_problem_record.md:40', '_backup/m14_pre_docs52_1322/l2_independent_verify.py:79', '_backup/m14_pre_docs50/01_problem_record.md:40', '_backup/m14_pre_docs50/l2_independent_verify.py:79', 'main_problems/m14_uds_assignment/final_result.md:20', 'main_problems/m14_uds_assignment/SESSION_START.md:35']"
+    "detail": "71 處: ['_backup/m14_pre_docs52_1322/01_problem_record.md:40', '_backup/m14_pre_docs52_1322/l2_independent_verify.py:79', '_backup/m14_pre_docs50/01_problem_record.md:40', '_backup/m14_pre_docs50/l2_independent_verify.py:79', 'main_problems/m14_uds_assignment/final_result.md:20', 'main_problems/m14_uds_assignment/SESSION_START.md:35']"
+  },
+  "A11a 文檔數值零 UNTRACED": {
+    "pass": true,
+    "warn": false,
+    "detail": "{'traced': 449, 'untraced': 0}"
+  },
+  "A11b 溯源覆蓋 ≥250 個 token": {
+    "pass": true,
+    "warn": false,
+    "detail": "449"
+  },
+  "A11c 覆蓋 ≥20 份檔": {
+    "pass": true,
+    "warn": false,
+    "detail": "29"
   },
   "A10 全部 log／json 喺其 producer 修改之後重算": {
     "pass": true,
@@ -175,10 +190,10 @@
     "detail": "[]"
   },
   "_summary": {
-    "checks": 35,
+    "checks": 38,
     "fail": 0,
     "warn": 0,
-    "n_scripts": 23,
-    "n_logs": 23
+    "n_scripts": 33,
+    "n_logs": 33
   }
 }

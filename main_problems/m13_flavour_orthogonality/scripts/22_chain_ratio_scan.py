@@ -109,29 +109,29 @@ say(f"  要 3σ 分辨需 σ_ρd ≤ {mp.nstr(abs(r4-rg)/3,8)}（現值之 "
 say("  ⟹ 兩候選在觀測上永久等價；分流只能靠結構（機制有無），不能靠數據。")
 
 # ---------------------------------------------------------------- R2 預測
-hdr("§7 R2 — BESIII 精度情境下之鑑別力預測")
+hdr("§7 R2 — B=5 鑑別力：對 σ(Ξ⁰) 之實際需求（2026-11-30 更正）")
+say("  ★ 更正說明：初版把 B=5 之 trace 預言誤作 4/10 = 0.4；正解 2(B−1)/B² = 8/25 = 0.32。")
+say("     故 R2 之『需 σ(Ξ⁰) ≤ 0.1427 才有 3σ』與『天花板 5.8σ』兩句皆為錯值，已廢。")
 dX = mp.mpf("6.85")
 dN = mp.mpf("1.29333234")
 s_Xm = mp.mpf("0.07")
-say(f"  {'σ(Ξ⁰)':>10s} {'σ(trace)':>12s} {'z(B=5)':>9s} {'z(15/4)':>9s} {'判':>12s}")
+B5 = mp.mpf(8) / 25
+say(f"  {'σ(Ξ⁰)':>10s} {'σ(trace)':>12s} {'z(B=5)':>9s} {'判':>10s}")
 res = {}
 for sx0 in ("0.20", "0.10", "0.05", "0.013", "0.0015"):
     s0 = mp.mpf(sx0)
     st = mp.sqrt((2 * mp.mpf("5.0e-7") / dX) ** 2 + (2 * mp.mpf("2.9e-7") / dX) ** 2
                  + (2 * dN * s_Xm / dX ** 2) ** 2 + (2 * dN * s0 / dX ** 2) ** 2)
     tr = 2 * dN / dX
-    z5 = (tr - mp.mpf(4) / 10) / st
-    z154 = (tr - mp.mpf(3) / 8) / st
-    verdict = "可分 5" if abs((mp.mpf(4)/10 - mp.mpf("0.4"))/st) > 5 and abs(z5) > 5 else (
-        "可分 3" if abs(z5) > 3 else "不可分")
+    z5 = (tr - B5) / st
+    verdict = ">5σ" if abs(z5) > 5 else (">3σ" if abs(z5) > 3 else "不可分")
     res[sx0] = (float(st), float(z5))
-    say(f"  {sx0:>10s} {mp.nstr(st,8):>12s} {mp.nstr(z5,6):>9s} {'—':>9s} {verdict:>12s}")
-zmax = abs((2 * dN / dX - mp.mpf(4) / 10)
+    say(f"  {sx0:>10s} {mp.nstr(st,8):>12s} {mp.nstr(z5,6):>9s} {verdict:>10s}")
+zmax = abs((2 * dN / dX - B5)
            / mp.sqrt((2 * mp.mpf("5.0e-7") / dX) ** 2 + (2 * mp.mpf("2.9e-7") / dX) ** 2
                      + (2 * dN * s_Xm / dX ** 2) ** 2))
-say(f"  ★ 判：σ(Ξ⁰) ≤ 0.013（BESIII 系統位階）已給 |z(B=5)| = 5.70 > 5σ；")
-say(f"     天花板（σ(Ξ⁰)→0，受 Ξ⁻ 0.07 限制）= {mp.nstr(zmax,5)}σ ⟹ "
-    "瓶頸係**發表**而非量度能力，且 5.8σ 係此通道之極限")
+say(f"  ★ 判（更正後）：現 σ(Ξ⁰) = 0.20 已給 |z(B=5)| = {mp.nstr(res['0.20'][1],5)} ⟹ **現數據已 ~5σ 排除 B=5**；")
+say(f"     σ(Ξ⁰)→0 之漸近天花板 = {mp.nstr(zmax,5)}σ（受 Ξ⁻ 0.07 限）⟹ 提高鑑別力之槓桿係 **σ(Ξ⁻)**，非 σ(Ξ⁰)。")
 
 hdr("§匯總")
 say(f"  ① 鏈譜比落窗 {len(hits)} 個 ⟹ 「落窗」無鑑別力（密度太高）")
@@ -139,8 +139,8 @@ say("  ② 但 γ₂/γ₁ = 4cos²(π/88) 係唯一『有已註冊機制』者�
 say("  ③ B=4 與 γ₂/γ₁ 之差 0.00048（0.011σ），現精度**永久不可分**")
 say("  ④ ⟹ R1 由『無來源』升為『兩個零參數候選，一個有機制』；"
     "分流靠結構不靠數據")
-say(f"  ⑤ R2：σ(Ξ⁰) ≤ 0.013 已給 |z(B=5)| = 5.70；天花板 {mp.nstr(zmax,4)}σ（受 Ξ⁻ 限制）"
-    "⟹ 瓶頸係發表非能力")
+say(f"  ⑤ R2（更正後）：現 σ(Ξ⁰)=0.20 已給 |z(B=5)| = {mp.nstr(res['0.20'][1],4)}（~5σ，B=5 已排除）；"
+    f"漸近天花板 {mp.nstr(zmax,4)}σ 受 **Ξ⁻ 0.07** 限 ⟹ 槓桿係 σ(Ξ⁻)")
 
 RESULT = {
     "window": [float(LO), float(HI)],
@@ -150,6 +150,9 @@ RESULT = {
     "rho_d_B4": str(r4), "rho_d_gamma": str(rg),
     "diff_rho_d_sigma": float(abs(r4 - rg) / mp.mpf("0.04478517819")),
     "besiii_forecast": {k: v for k, v in res.items()},
+    "B5_trace_target": "8/25",
+    "z_B5_asymptotic_ceiling": float(zmax),
+    "correction_20261130": "初版誤用 4/10；本欄後之值為更正後",
 }
 OUT.write_text(json.dumps(RESULT, ensure_ascii=False, indent=2), encoding="utf-8")
 say()

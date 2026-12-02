@@ -1,0 +1,49 @@
+{
+  "_meta": {
+    "purpose": "M4 裁定（d 不獨立於 k）之 M13 側獨立覆核",
+    "v9_paths": {
+      "fermion/12_dirac_lattice_verify.py": "read-only",
+      "03_extended_derivation.md": "read-only",
+      "paper/17_paper.md": "read-only"
+    },
+    "rule": "|z|≥3 ⟹ 排除；dof = |labels| − 1"
+  },
+  "z2_map": {
+    "1": 3,
+    "4": 2,
+    "5": 0
+  },
+  "D1_table": {
+    "1": [
+      2,
+      3
+    ],
+    "4": [
+      1,
+      2
+    ],
+    "5": [
+      0,
+      2
+    ]
+  },
+  "paper17_table": {
+    "1": 3,
+    "4": 2,
+    "5": 0
+  },
+  "d_k4_source_conflict": false,
+  "d_k5_source_conflict": true,
+  "n_distinct_labels": 3,
+  "readout_sectors": [
+    1,
+    4
+  ],
+  "label_alpha_dof_case_A": 1,
+  "rho_d": "0.403503649635036",
+  "sigma_rho_d": "0.0447851781853",
+  "case_A_rho_d": "3/4",
+  "case_A_z": "7.736853227",
+  "case_B_rho_d": "0",
+  "case_B_z": "-9.009758719"
+}

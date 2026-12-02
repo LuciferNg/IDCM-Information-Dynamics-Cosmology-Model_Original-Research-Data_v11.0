@@ -1,0 +1,64 @@
+{
+  "_meta": {
+    "source_file": "main_problems/m1_mass_file_schema/data/run_l2_independent_verify.log",
+    "source_line": "coverage k=1..8 monotone  |  0.196779 / 5.53525 / 12.269 / 17.0396 / 21.4821 / 25.8069 / 30.0554 / 34.2289",
+    "source_mode": "live",
+    "live_vs_snapshot": "identical",
+    "rederived": false,
+    "why_not_rederived": "coverage(k,ε) 屬 M1 之 sampler；本 M 不重現他記錄工具（禁代算／代改）",
+    "independent_check": "strict monotone in k",
+    "monotone": true,
+    "used_for": "docs/10 閘位標註（比值型預言豁免身份閘）之外部前提"
+  },
+  "coverage_percent_k1_to_k8": [
+    0.196779,
+    5.53525,
+    12.269,
+    17.0396,
+    21.4821,
+    25.8069,
+    30.0554,
+    34.2289
+  ],
+  "eps": 0.001,
+  "k3_uniform_percent": 12.269,
+  "k2_uniform_percent": 5.53525,
+  "coverage_tail_and_eps": {
+    "_source": "M1 docs/18_coverage_tail_r5.md（2026-11-30）、docs/19_nq_capacity_r6.md（2026-12-01）",
+    "rederived": false,
+    "k9_percent": 38.32157255,
+    "k8_percent": 34.228943259,
+    "eps_1e-6": {
+      "k3_percent": 0.1762,
+      "k4_percent": 2.1316
+    },
+    "eps_1e-4": {
+      "k3_percent": 8.4619,
+      "k4_percent": 15.4673
+    },
+    "k8_by_eps": {
+      "1e-3": 34.23,
+      "1e-6": 33.19,
+      "1e-8": 28.72
+    },
+    "saturation_S_eps_1e-3": {
+      "k1": 0.9838937,
+      "k2": 0.6290062,
+      "k3": 0.064778205,
+      "k4": 0.0064116623
+    },
+    "kmax_eps": {
+      "1e-2": 2,
+      "1e-3": 2,
+      "1e-4": 3,
+      "1e-6": 5
+    }
+  },
+  "bandwidth_from_m1_docs": {
+    "_source": "M1 docs/09 §3（±0.1% 窗 20.595%、±1e−6 0.0266%、±1e−8 0.000266%）",
+    "eps_1e-3_ratio_type_percent": 20.595,
+    "eps_1e-6": 0.0266,
+    "eps_1e-8": 0.000266,
+    "rederived": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "_meta": {
+    "purpose": "R4／M5 回覆之 M13 側獨立核",
+    "rule": "z<3 ⟹ 未要求相依；rel ≤ 1e−4 ⟹ 算式命中"
+  },
+  "delta_gap_MeV": "0.153",
+  "sigma_comb": "0.12927490089",
+  "z_delta_gap": "1.183524404",
+  "channel_dependence_required": false,
+  "raw_ratio": "2.0935207824",
+  "marginal_3p578_owner": "2δ_Ξ − δ_Σ = 3.578",
+  "n_formula_hits": 0,
+  "hits": [],
+  "closest_any": {
+    "name": "A_D",
+    "coef": "3",
+    "product": "3.6075",
+    "dev_percent": "0.824483"
+  }
+}

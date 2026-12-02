@@ -1,0 +1,22 @@
+{
+  "_meta": {
+    "purpose": "M1 S／M20 L5／M4 軌跡 之唯讀對賬",
+    "rule": "rel<1e-6 ⟹ 同物件；L5 適用類含本對 若 2ρ_d+ρ_u≈2"
+  },
+  "rho_d": "0.403503649635036496",
+  "rho_u": "-0.0258883678832116788",
+  "R_L5_target": "-1.21888106861313869",
+  "R_M20_claim": "-1.2188810700",
+  "R_rel": "1.13782e-9",
+  "two_rho_sum": "0.781118931387",
+  "in_L5_class": false,
+  "m20_source_lines": [
+    13,
+    15,
+    88,
+    89
+  ],
+  "m1_S_doc_match": true,
+  "m1_kmax_doc_match": true,
+  "m4_formal_handoff_rows": 1
+}

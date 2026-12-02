@@ -68,6 +68,9 @@ INPUTS = {
     "m_X0": "1314.86",  "s_X0": "0.20",      # Ξ⁰
     "m_Xc0": "2470.44", "s_Xc0": "0.28",     # Ξc⁰（PDG 2.47044E+00 GeV，±2.8E-04）
     "m_Xcp": "2467.71", "s_Xcp": "0.23",     # Ξc⁺（PDG 2.46771E+00 GeV，±2.3E-04）
+    # M12／M5 之 δ 參數（2026-12-01 R4 核用；來源 M12 docs/14、M5 docs/60）
+    "d_xi": "3.425", "s_d_xi": "0.106",      # δ_s（Ξ 通道）
+    "d_sig": "3.272", "s_d_sig": "0.074",    # δ_s（Σ 通道）
     # 結構計數（已註冊）
     "N_d": 44, "B": 4, "N_gen": 3, "gamma44": 4, "sum_gamma_even": 90,
 }
@@ -158,6 +161,20 @@ def _cov(f1, f2, I):
     return mp.fsum(g1[i]*g2[i]*mpf(I[SIG[k]])**2 for i, k in enumerate(MASS))
 
 
+B5_TRACE = mp.mpf(8) / 25          # 2(B−1)/B²，B=5（2026-11-30 更正：曾誤作 4/10）
+
+
+def _sig0_max(I, z_target):
+    """求 σ(Ξ⁰) 之上限 s.t. z(trace vs 8/25) = z_target（二次解；無解則 0）"""
+    dX, dN = _dX(I), _dN(I)
+    diff = mp.fabs(2 * dN / dX - B5_TRACE)
+    need = diff / z_target
+    base = (2 * _s_dN(I) / dX) ** 2 + (2 * dN * mpf(I["s_Xm"]) / dX ** 2) ** 2
+    if need ** 2 <= base:
+        return mp.mpf(0)           # 已達標，σ(Ξ⁰) 無上限
+    return dX ** 2 / (2 * dN) * mp.sqrt(need ** 2 - base)
+
+
 DERIVE = {
     "dN": lambda I: _dN(I),
     "dS": lambda I: _dS(I),
@@ -184,16 +201,45 @@ DERIVE = {
     "target_3_16": lambda I: mpf(I["N_gen"])/mpf(I["B"])**2,
     "target_3_8": lambda I: mp.mpf(3)/8,
     "trace_sigma_chan": lambda I: _dN(I)/_dS2(I),
+    # 2026-11-25 新增：ℤ₂-odd 定理之量值比 |ρ_u|/ρ_d（docs/02 引 15.5863）
+    "ratio_abs_rho_u_rho_d": lambda I: mp.fabs(_rho_u(I)) / _rho_d(I),
+    "ratio_inv_abs_rho_u_rho_d": lambda I: _rho_d(I) / mp.fabs(_rho_u(I)),
     # 2026-11-04 新增：鏈譜翻倍比 γ₂/γ₁（R1 候選）＋ B=5 之 z 天花板（R2）
     "gamma2_over_gamma1": lambda I: (mp.sin(2 * mp.pi / 88) / mp.sin(mp.pi / 88)) ** 2,
-    "z_B5_ceiling": lambda I: ((_rho_u(I) + _rho_d(I)) - mp.mpf(4) / 10)
+    # 2026-11-30 更正：B=5 之 trace 預言 = 2(B−1)/B² = 8/25（曾誤作 4/10）
+    #   z_B5_current = 現精度下之 z（4.93）；z_B5_ceiling = σ(Ξ⁰)→0 之漸近天花板（14.93）
+    "z_B5_current": lambda I: ((_rho_u(I) + _rho_d(I)) - mp.mpf(8) / 25)
+    / mp.sqrt((2 * _s_dN(I) / _dX(I)) ** 2 + (2 * _dN(I) * mp.mpf(I["s_Xm"]) / _dX(I) ** 2) ** 2
+              + (2 * _dN(I) * mpf(I["s_X0"]) / _dX(I) ** 2) ** 2),
+    "z_B5_ceiling": lambda I: ((_rho_u(I) + _rho_d(I)) - mp.mpf(8) / 25)
     / mp.sqrt((2 * _s_dN(I) / _dX(I)) ** 2 + (2 * _dN(I) * mpf(I["s_Xm"]) / _dX(I) ** 2) ** 2),
     # 2026-11-03 新增：Ξc 分裂（R3）＋ B=5 之 3σ 所需 σ(Ξ⁰)（R2 定界）
     "Xi_c_split": lambda I: mpf(I["m_Xc0"]) - mpf(I["m_Xcp"]),
     "Xi_c_sigma": lambda I: mp.sqrt(mpf(I["s_Xc0"]) ** 2 + mpf(I["s_Xcp"]) ** 2),
-    "sigma_Xi0_needed_B5": lambda I: (
-        mp.mpf("0.20") * (mp.mpf(4) / 10 - mp.mpf(3) / 8) / 3
-        / mp.sqrt((2 * _s_dN(I) / _dX(I)) ** 2 + (2 * _dN(I) * _s_dX(I) / _dX(I) ** 2) ** 2)),
+    # 2026-11-30 更正：舊 key `sigma_Xi0_needed_B5`（線性比例、且用 4/10）已廢；
+    # 改為「σ(Ξ⁰) 之**上限**」三閾值（二次解，B=5 之 trace 目標 = 8/25）
+    "sigma_Xi0_max_3sigma_B5": lambda I: _sig0_max(I, 3),
+    "sigma_Xi0_max_5sigma_B5": lambda I: _sig0_max(I, 5),
+    "sigma_Xi0_max_8sigma_B5": lambda I: _sig0_max(I, 8),
+    # 2026-12-02 新增（closeout 用）：迹對 15/4 族目標 0.4 之 z（(obs−target)/σ）
+    "z_trace_15_4": lambda I: ((_rho_u(I) + _rho_d(I)) - mp.mpf(4) / 10) / mp.sqrt(
+        _var(_rho_u, I) + _var(_rho_d, I) + 2 * _cov(_rho_u, _rho_d, I)),
+    # 2026-12-02 新增（M20 L5 對賬）：2ρ_d+ρ_u−2 與其和
+    "R_L5_target": lambda I: 2 * _rho_d(I) + _rho_u(I) - 2,
+    "two_rho_sum": lambda I: 2 * _rho_d(I) + _rho_u(I),
+    # 2026-12-01 新增（R4／M4 核）：v9 標籤層 case A／B 之強制值與其 z
+    "rho_d_caseA": lambda I: mp.mpf(3) / 4,
+    "z_rho_d_caseA": lambda I: (mp.mpf(3) / 4 - _rho_d(I)) / mp.sqrt(_var(_rho_d, I)),
+    "rho_d_caseB": lambda I: mp.mpf(0),
+    "z_rho_d_caseB": lambda I: (mp.mpf(0) - _rho_d(I)) / mp.sqrt(_var(_rho_d, I)),
+    # 2026-12-01 新增（R4／M5 核）：δ 之通道差、其 z、raw 比率、多一粒 s 之邊際
+    "delta_gap_MeV": lambda I: mpf(I["d_xi"]) - mpf(I["d_sig"]),
+    "sigma_comb_delta": lambda I: mp.sqrt(mpf(I["s_d_xi"]) ** 2 + mpf(I["s_d_sig"]) ** 2),
+    "z_delta_gap": lambda I: (mpf(I["d_xi"]) - mpf(I["d_sig"]))
+    / mp.sqrt(mpf(I["s_d_xi"]) ** 2 + mpf(I["s_d_sig"]) ** 2),
+    # ★ 口徑：M5 note 之「6.85/3.272」= raw Δ_Ξ ÷ Σ 通道 δ_s（非 Σ raw 對差 8.079）
+    "raw_ratio_Xi_over_Sigma": lambda I: _dX(I) / mpf(I["d_sig"]),
+    "marginal_two_dXi_minus_dSigma": lambda I: 2 * mpf(I["d_xi"]) - mpf(I["d_sig"]),
     # 2026-11-02 新增：α 組合 = 1/(2·trace)（與迹恆等）；σ 由 σ(trace) 傳播
     "alpha_sum_ratio": lambda I: 1 / (2 * (_rho_u(I) + _rho_d(I))),
     "sigma_alpha_sum_ratio": lambda I: (mp.sqrt(_var(_rho_u, I) + _var(_rho_d, I)

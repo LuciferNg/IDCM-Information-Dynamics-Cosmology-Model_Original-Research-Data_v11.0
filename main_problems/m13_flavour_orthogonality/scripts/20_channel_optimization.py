@@ -83,7 +83,8 @@ for i in range(len(names)):
 
 hdr("§1 通道表：trace_c = 2Δ_N / D_c  vs 3/8 = 0.375（B=4）")
 say(f"  {'通道':16s} {'D (MeV)':>12s} {'σ(D)':>9s} {'trace_c':>12s} {'σ(t)':>10s} {'z(3/8)':>9s}")
-TARGET = mp.mpf(3) / 8
+TARGET = mp.mpf(3) / 8            # B=4：2(B−1)/B²
+B5TRACE = mp.mpf(8) / 25         # B=5：2(B−1)/B² = 0.32（2026-11-30 更正；曾誤作 4/10）
 rows = []
 for nm, d, sd in CH:
     if d < 2:                       # 分母太小 ⟹ 無意義
@@ -104,8 +105,9 @@ hdr("§2 裁決力排序（|z| 最小 = 最貼 3/8；另列 4 vs 5 分離度）"
 rows.sort(key=lambda r: abs(r["z"]))
 say(f"  {'#':>2s} {'通道':16s} {'trace_c':>12s} {'σ(t)':>10s} {'z':>9s} {'σ需縮':>8s}")
 for i, r in enumerate(rows[:12], 1):
-    # 要把 B=4(0.375) vs B=5(0.4) 分到 3σ：需 σ_t ≤ |0.4−0.375|/3
-    need = abs(mp.mpf(4) / 10 - TARGET) / 3
+    # ★ 2026-11-30 更正：B=5 之 trace 預言 = 2(B−1)/B² = 8/25 = 0.32（初版誤用 4/10 = 0.4）
+    # 要把 B=4(3/8=0.375) vs B=5(8/25=0.32) 分到 3σ：需 σ_t ≤ |3/8 − 8/25|/3
+    need = abs(B5TRACE - TARGET) / 3
     fac = r["st"] / need
     say(f"  {i:2d} {r['chan']:16s} {mp.nstr(r['t'],10):>12s} {mp.nstr(r['st'],6):>10s} "
         f"{mp.nstr(r['z'],6):>9s} {mp.nstr(fac,5):>8s}×")
@@ -141,10 +143,11 @@ xi = [r for r in rows if r["chan"] in ("Xi-−Xi0",)]
 for r in xi:
     say(f"  {r['chan']}: trace = {mp.nstr(r['t'],12)} ± {mp.nstr(r['st'],8)}，"
         f"z(3/8) = {mp.nstr(r['z'],6)}")
-need3 = abs(mp.mpf(4) / 10 - TARGET) / 3
-say(f"  要把 4 vs 5 分到 3σ：需 σ(trace) ≤ {mp.nstr(need3,8)}"
-    f"（現 {mp.nstr(xi[0]['st'],8)} ⟹ 需縮 {mp.nstr(xi[0]['st']/need3,5)}×）")
-say(f"  折算 σ(Ξ⁰)：現 0.20 ⟹ 需 ≤ {mp.nstr(mp.mpf('0.20')/(xi[0]['st']/need3),5)} MeV")
+need3 = abs(B5TRACE - TARGET) / 3
+say(f"  要把 B=4 vs B=5 分到 3σ：需 σ(trace) ≤ {mp.nstr(need3,8)}"
+    f"（現 {mp.nstr(xi[0]['st'],8)} ⟹ **已達標**，餘裕 {mp.nstr(need3/xi[0]['st'],5)}×）")
+say("  ★ 2026-11-30 更正：初版誤用 4/10 並作線性折算（得 σ(Ξ⁰)≤0.1427）—— 兩者皆已廢；")
+say("     二次解之 σ(Ξ⁰) 上限（3σ／5σ／8σ）見 scripts/29 與 L2 key `sigma_Xi0_max_*_B5`。")
 
 # ------------------------------------------------------------------ 匯總
 hdr("§匯總")

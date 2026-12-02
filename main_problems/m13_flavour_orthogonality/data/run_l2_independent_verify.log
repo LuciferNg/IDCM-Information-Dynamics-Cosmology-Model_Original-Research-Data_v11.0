@@ -39,11 +39,28 @@
   target_3_16              = 0.1875
   target_3_8               = 0.375
   trace_sigma_chan         = 0.395272720048899756
+  ratio_abs_rho_u_rho_d    = 0.0641589435600578871
+  ratio_inv_abs_rho_u_rho_d = 15.5862915520720858
   gamma2_over_gamma1       = 3.99490422922050708
-  z_B5_ceiling             = -5.80088962282343808
+  z_B5_current             = 4.93236865856585249
+  z_B5_ceiling             = 14.9307168544529264
   Xi_c_split               = 2.73
   Xi_c_sigma               = 0.362353418639868775
-  sigma_Xi0_needed_B5      = 0.142681146060397777
+  sigma_Xi0_max_3sigma_B5  = 0.34127846244597187
+  sigma_Xi0_max_5sigma_B5  = 0.196960798151858223
+  sigma_Xi0_max_8sigma_B5  = 0.110307730056215467
+  z_trace_15_4             = -1.9163263523332408
+  R_L5_target              = -1.21888106861313869
+  two_rho_sum              = 0.781118931386861314
+  rho_d_caseA              = 0.75
+  z_rho_d_caseA            = 7.73685322700762158
+  rho_d_caseB              = 0.0
+  z_rho_d_caseB            = -9.00975871895894925
+  delta_gap_MeV            = 0.153
+  sigma_comb_delta         = 0.129274900889538492
+  z_delta_gap              = 1.18352440378766092
+  raw_ratio_Xi_over_Sigma  = 2.09352078239608802
+  marginal_two_dXi_minus_dSigma = 3.578
   alpha_sum_ratio          = 1.32409895510692944
   sigma_alpha_sum_ratio    = 0.0409593486671580807
   sigma_trace_sigma_chan   = 0.00893954195709614361
@@ -89,7 +106,7 @@
   nclass_K6                = 451779328.0
   sigma_floor_sigma        = 0.0109906745837773499
   n_trials_alpha           = 216.0
-[PASS] D 全部可推導（71）  |  71/71
+[PASS] D 全部可推導（88）  |  88/88
 
 ==============================================================================
 §2 IDENTITIES（兩路徑差 < 1e−30）

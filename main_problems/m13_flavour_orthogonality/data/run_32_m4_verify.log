@@ -1,0 +1,31 @@
+① v9 源碼：z2_map 是否 k→d 之字典
+   fermion/12_dirac_lattice_verify.py:289  z2_map = {1: 3, 4: 2, 5: 0}
+   lagrangian/14_full_sm_verify.py:392  z2_map = {1: 3, 4: 2, 5: 0}
+   解析 z2_map = {1: 3, 4: 2, 5: 0} ⟹ distinct d = 3，(k,d) 對數 = 3 ⟹ **一維**（每個 k 恰一個 d）
+
+② §D.1 與 paper/17 §5.2 之表
+   03_extended_derivation.md:206  - k=1 (s=2, d=3): Up sector (c, t)
+   03_extended_derivation.md:207  - k=4 (s=1, d=2): Down sector (s, b)
+   03_extended_derivation.md:208  - k=5 (s=0, d=2): Lepton sector (e, μ, τ)
+   paper/17_paper.md:221  | 1st (heavy) | 1 | 0.0051 | 3 | Up (c, t) |
+   paper/17_paper.md:222  | 2nd | 4 | 0.0810 | 2 | Down (s, b) |
+   paper/17_paper.md:223  | 3rd | 5 | 0.1261 | 0 | Lepton (e, μ, τ) |
+
+   比較：
+     k     §D.1 (s,d)  paper/17 d  一致？
+     1         (2, 3)           3  ✓
+     4         (1, 2)           2  ✓
+     5         (0, 2)           0  ✗
+   ⟹ d(k=4) = 2（兩源一致）；d(k=5) = 2 vs 0（**兩源衝突**）⟹ M4 之兩點皆成立
+
+③ 由該標籤集重算 case A／B
+   觀測 ρ_d = 0.403503649635 ± 0.044785178（ρ_u = -0.025888368）
+   case A（α 只依 k ⟹ α_d≡α_s ⟹ ρ_u=0 逼 ρ_d=3/4）：0.75 ⟹ z = 7.73685  ⟹ 排除
+   case B（α 只依 d ⟹ α_u≡α_d ⟹ ρ_d=0）：0.0 ⟹ z = -9.00976  ⟹ 排除
+
+   有效標籤（源自 z2_map）共 3 個：[(1, 3), (4, 2), (5, 0)]
+   讀出所涉扇區 k ∈ [1, 4] ⟹ case A 之 α dof = 1（非 case C 之 2 ⟹ 違 T2 之說法不適用）
+   ⟹ 結論：v9 標籤層任何 α 皆塌為 g(k) ⟹ ρ_d 被強制 3/4 ⟹ 觀測 7.74σ 排除
+      ⟹ **v9 (k,d) 標籤層不可能係觀測 ρ_d 之來源**（與 M14「producer 不存在」同向、且更強）
+
+寫出: run_32_m4_verify.json

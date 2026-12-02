@@ -1,0 +1,57 @@
+{
+  "D": "0.188807640875912",
+  "sigma_D": "0.00584052873377",
+  "z_now_vs_B5": "4.9323687",
+  "grid": [
+    {
+      "sigma_Xi_minus": "0.070",
+      "z_ceiling": "14.9307",
+      "sigma_Xi_0_required": {
+        "3sigma": "0.341278",
+        "5sigma": "0.196961",
+        "8sigma": "0.110308"
+      }
+    },
+    {
+      "sigma_Xi_minus": "0.050",
+      "z_ceiling": "20.903",
+      "sigma_Xi_0_required": {
+        "3sigma": "0.344777",
+        "5sigma": "0.202962",
+        "8sigma": "0.120697"
+      }
+    },
+    {
+      "sigma_Xi_minus": "0.030",
+      "z_ceiling": "34.8383",
+      "sigma_Xi_0_required": {
+        "3sigma": "0.347089",
+        "5sigma": "0.206866",
+        "8sigma": "0.127153"
+      }
+    },
+    {
+      "sigma_Xi_minus": "0.020",
+      "z_ceiling": "52.2575",
+      "sigma_Xi_0_required": {
+        "3sigma": "0.347809",
+        "5sigma": "0.208071",
+        "8sigma": "0.129104"
+      }
+    },
+    {
+      "sigma_Xi_minus": "0.010",
+      "z_ceiling": "104.515",
+      "sigma_Xi_0_required": {
+        "3sigma": "0.34824",
+        "5sigma": "0.208791",
+        "8sigma": "0.13026"
+      }
+    }
+  ],
+  "stat_extrapolation": {
+    "n0": 3120,
+    "sigma_stat0": "0.06",
+    "n_for_0.013": "66461.538"
+  }
+}

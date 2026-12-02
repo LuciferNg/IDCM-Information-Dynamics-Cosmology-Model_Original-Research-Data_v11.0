@@ -51,7 +51,7 @@ def hdr(s):
     LOG.append("\n" + "=" * 78 + f"\n{s}\n" + "=" * 78)
 
 
-L1 = sorted(p for p in SCRIPTS.glob("[0-2][0-9]_*.py"))
+L1 = sorted(p for p in SCRIPTS.glob("[0-3][0-9]_*.py"))
 EXTRA = [SCRIPTS / "l2_independent_verify.py", SCRIPTS / "l3_doc_crosscheck.py"]
 
 # 正典映射（2026-10-30 審計建立）：腳本 stem → log stem
@@ -80,6 +80,16 @@ LOGMAP = {
     "21_r1_r3_push": "run_21_r1_r3",
     "22_chain_ratio_scan": "run_22_chain_ratio",
     "23_handoff_m20": "run_23_handoff_m20",
+    "24_doc_number_provenance": "run_24_doc_provenance",
+    "25_inputs_literature": "run_25_literature",
+    "26_retired_values": "run_26_retired",
+    "27_cross_record_quotes": "run_27_xrecord",
+    "28_family_scan": "run_28_family_scan",
+    "29_precision_requirement": "run_29_precision",
+    "30_sector_applicability": "run_30_sector",
+    "31_r4_m5_verify": "run_31_r4_m5",
+    "32_m4_verify": "run_32_m4_verify",
+    "33_new_inbound": "run_33_new_inbound",
 }
 CANON = {p: DATA / f"{LOGMAP[p.stem]}.log" for p in L1 if p.stem in LOGMAP}
 # A4 排除本檔自身（否則 18→18 無限遞歸）；本檔之可重現性由「跑兩次 cmp」外部驗證
@@ -112,7 +122,7 @@ def main():
     on_disk = {p.stem for p in L1}
     declared = {LOGMAP[s] for s in on_disk if s in LOGMAP}
     actual = {p.stem for p in DATA.glob("run_*.log")}
-    actual_l1 = {s for s in actual if re.match(r"^run_[0-2][0-9]_", s)}
+    actual_l1 = {s for s in actual if re.match(r"^run_[0-3][0-9]_", s)}
     missing_log = sorted(s for s in declared if s not in actual_l1)
     orphan_log = sorted(actual_l1 - declared)
     undeclared = sorted(s for s in on_disk if s not in LOGMAP)
@@ -146,7 +156,7 @@ def main():
     e = dict(os.environ); e.update(env)
     drift = []
     for p in L1_RUN:
-        r = subprocess.run([sys.executable, str(p)], capture_output=True, env=e, timeout=280)
+        r = subprocess.run([sys.executable, str(p)], capture_output=True, env=e, timeout=900)
         canon = CANON[p].read_bytes()
         if r.returncode != 0:
             drift.append((p.name, f"rc={r.returncode}"))
@@ -156,8 +166,8 @@ def main():
         not drift, f"{drift}")
 
     hdr("§A5 產物綁定（L2／L3 納入審計；trap §7.3）")
-    r2 = subprocess.run([sys.executable, str(EXTRA[0])], capture_output=True, env=e, timeout=280)
-    r3 = subprocess.run([sys.executable, str(EXTRA[1])], capture_output=True, env=e, timeout=280)
+    r2 = subprocess.run([sys.executable, str(EXTRA[0])], capture_output=True, env=e, timeout=900)
+    r3 = subprocess.run([sys.executable, str(EXTRA[1])], capture_output=True, env=e, timeout=900)
     chk("A5a L2 重跑 rc=0", r2.returncode == 0, f"rc={r2.returncode}")
     chk("A5b L3 重跑 rc=0", r3.returncode == 0, f"rc={r3.returncode}")
     for f in ("l2_independent_verify.json", "l3_doc_crosscheck.json"):
@@ -186,8 +196,17 @@ def main():
         chk("A7c2 final_result 載 verdict `partial`（可 grep）", "verdict `partial`" in ftxt)
         chk("A7c3 final_result 保留判死／禁區段",
             all(k in ftxt for k in ("判死", "禁區", "已否證")) or ("判死／禁區" in ftxt))
+        # 動態取真值（禁硬編碼：加腳本／claim 後此檢查會靜靜失效）
+        n_l1 = len([q for q in L1 if q.name != Path(__file__).name])  # A4 之口徑：排除審計器自身
+        l3log = (DATA / "run_l3_doc_crosscheck.log").read_text(encoding="utf-8")
+        m_l3 = re.search(r"檢查項 = (\d+)", l3log)
+        n_l3 = int(m_l3.group(1)) if m_l3 else len(json.loads(
+            (DATA / "l3_doc_crosscheck.json").read_text(encoding="utf-8")))
+        m_aud = re.search(r"audit\s+(\d+)/(\d+)", ftxt)
         chk("A7c4 final_result 四數與 audit 一致",
-            all(k in ftxt for k in ("23/23", "118/118", "35/35")))
+            f"{n_l1}/{n_l1}" in ftxt and f"{n_l3}/{n_l3}" in ftxt
+            and m_aud is not None and m_aud.group(1) == m_aud.group(2),
+            f"L1 {n_l1}｜L3 {n_l3}｜audit {m_aud.group(0) if m_aud else None}")
     txt = pr.read_text(encoding="utf-8")
     chk("A7d 問題記錄載明 🟡 狀態", "🟡" in txt)
 
@@ -247,6 +266,17 @@ def main():
             if pat.search(line):
                 refs.append(f"{f.relative_to(V11)}:{i}")
     chk("A9 跨記錄引用已列舉（供傳播表）", True, f"{len(refs)} 處: {refs[:6]}")
+
+    hdr("§A11 文檔數字溯源（每個 ≥6 位有效數字必須係 canonical 之忠實捨入）")
+    p24 = DATA / "24_doc_number_provenance.json"
+    if p24.exists():
+        j24 = json.loads(p24.read_text(encoding="utf-8"))
+        tot = j24["totals"]
+        chk("A11a 文檔數值零 UNTRACED", tot["untraced"] == 0, f"{tot}")
+        chk("A11b 溯源覆蓋 ≥250 個 token", tot["traced"] >= 250, f"{tot['traced']}")
+        chk("A11c 覆蓋 ≥20 份檔", len(j24["docs"]) >= 20, f"{len(j24['docs'])}")
+    else:
+        chk("A11 溯源 JSON 存在", False, "缺 data/24_doc_number_provenance.json")
 
     hdr("§A10 時序閘（修正後下游必須重算）")
     late = []

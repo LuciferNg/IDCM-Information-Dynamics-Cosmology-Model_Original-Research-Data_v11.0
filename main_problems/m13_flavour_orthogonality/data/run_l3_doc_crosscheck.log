@@ -2,7 +2,7 @@
 ==============================================================================
 §0 讀 L2（期望值唯一來源）
 ==============================================================================
-[PASS] E1 L2 有 _derived 且非空  |  71 keys
+[PASS] E1 L2 有 _derived 且非空  |  88 keys
 
 ==============================================================================
 §1 逐 claim 交叉核（唯讀）
@@ -84,25 +84,49 @@
 [PASS] C.17_handoff_repli.σ(α 組合)  |  L2 0.0409593 ↔ 文檔 0.0409593（rel 8.1e-09）
 [PASS] C.13_symmetric_tra.α 組合（附註5）  |  L2 1.3241 ↔ 文檔 1.3241（rel 2.3e-12）
 [PASS] C.13_symmetric_tra.σ（附註5）  |  L2 0.0409593 ↔ 文檔 0.0409593（rel 8.1e-09）
-[PASS] C.final_result.α_s/α_u 中心  |  L2 3.71744 ↔ 文檔 3.71744（rel 1.8e-11）
+[PASS] C.final_result.α_s/α_u 中心  |  L2 3.71744 ↔ 文檔 3.71744（rel 0.0e+00）
 [PASS] C.final_result.ρ_d  |  L2 0.403504 ↔ 文檔 0.403504（rel 9.0e-14）
-[PASS] C.final_result.迹  |  L2 0.377615 ↔ 文檔 0.377615（rel 6.6e-10）
-[PASS] C.final_result.Δ_N/Δ_Ξ  |  L2 0.188808 ↔ 文檔 0.188808（rel 6.6e-10）
-[PASS] C.final_result.α 組合  |  L2 1.3241 ↔ 文檔 1.3241（rel 2.3e-12）
+[PASS] C.final_result.迹  |  L2 0.377615 ↔ 文檔 0.377615（rel 1.3e-10）
+[PASS] C.final_result.Δ_N/Δ_Ξ  |  L2 0.188808 ↔ 文檔 0.188808（rel 1.3e-10）
+[PASS] C.final_result.α 組合  |  L2 1.3241 ↔ 文檔 1.3241（rel 0.0e+00）
 [PASS] C.final_result.σ(α 組合)  |  L2 0.0409593 ↔ 文檔 0.0409593（rel 8.1e-09）
-[PASS] C.final_result.σ_ρd  |  L2 0.0447852 ↔ 文檔 0.0447852（rel 1.1e-10）
+[PASS] C.final_result.σ_ρd  |  L2 0.0447852 ↔ 文檔 0.0447852（rel 2.5e-13）
 [PASS] C.final_result.σ_迹  |  L2 0.0116811 ↔ 文檔 0.0116811（rel 4.0e-08）
 [PASS] C.18_full_push.迹（Ξ 通道）  |  L2 0.377615 ↔ 文檔 0.377615（rel 1.3e-10）
 [PASS] C.18_full_push.Ξc⁰−Ξc⁺  |  L2 2.73 ↔ 文檔 2.73（rel 0.0e+00）
 [PASS] C.18_full_push.σ(Ξc 分裂)  |  L2 0.362353 ↔ 文檔 0.3624（rel 1.3e-04）
-[PASS] C.18_full_push.σ(Ξ⁰) 需 ≤（vs B=5）  |  L2 0.142681 ↔ 文檔 0.1427（rel 1.3e-04）
+[PASS] C.18_full_push.σ(Ξ⁰) 上限（3σ，B=5）  |  L2 0.341278 ↔ 文檔 0.341278（rel 1.4e-06）
 [PASS] C.19_chain_ratio_a.γ₂/γ₁  |  L2 3.9949 ↔ 文檔 3.9949（rel 5.5e-11）
-[PASS] C.19_chain_ratio_a.z(B=5) 天花板  |  L2 -5.80089 ↔ 文檔 5.8（rel 1.5e-04）
-[PASS] C.19_chain_ratio_a.σ(Ξ⁰) 需 ≤  |  L2 0.142681 ↔ 文檔 0.1427（rel 1.3e-04）
+[PASS] C.19_chain_ratio_a.z(B=5) 天花板  |  L2 14.9307 ↔ 文檔 14.931（rel 1.9e-05）
+[PASS] C.19_chain_ratio_a.σ(Ξ⁰) 上限（8σ）  |  L2 0.110308 ↔ 文檔 0.110308（rel 2.4e-06）
 [PASS] C.20_handoff_m20_m.ρ_d 正典  |  L2 0.403504 ↔ 文檔 0.403504（rel 9.0e-14）
 [PASS] C.20_handoff_m20_m.σ_ρd 正典  |  L2 0.0447852 ↔ 文檔 0.0447852（rel 1.1e-10）
 [PASS] C.20_handoff_m20_m.z(ρ_d vs 3/8)  |  L2 -0.636453 ↔ 文檔 0.6365（rel 7.4e-05）
 [PASS] C.20_handoff_m20_m.γ₂/γ₁  |  L2 3.9949 ↔ 文檔 3.9949（rel 5.5e-11）
+[PASS] C.21_eight_step_cl.α_s/α_u  |  L2 3.71744 ↔ 文檔 3.71744（rel 0.0e+00）
+[PASS] C.21_eight_step_cl.ρ_d  |  L2 0.403504 ↔ 文檔 0.403504（rel 0.0e+00）
+[PASS] C.21_eight_step_cl.迹  |  L2 0.377615 ↔ 文檔 0.377615（rel 0.0e+00）
+[PASS] C.21_eight_step_cl.σ_ρd  |  L2 0.0447852 ↔ 文檔 0.0447852（rel 0.0e+00）
+[PASS] C.21_eight_step_cl.ρ_d/|ρ_u|  |  L2 15.5863 ↔ 文檔 15.5863（rel 4.6e-12）
+[PASS] C.22_r2_target_cor.z(B=5) 現值  |  L2 4.93237 ↔ 文檔 4.932（rel 7.5e-05）
+[PASS] C.22_r2_target_cor.z(B=5) 漸近天花板  |  L2 14.9307 ↔ 文檔 14.931（rel 1.9e-05）
+[PASS] C.22_r2_target_cor.σ(Ξ⁰) 上限 3σ  |  L2 0.341278 ↔ 文檔 0.341278（rel 1.4e-06）
+[PASS] C.22_r2_target_cor.σ(Ξ⁰) 上限 8σ  |  L2 0.110308 ↔ 文檔 0.110308（rel 2.4e-06）
+[PASS] C.22_r2_target_cor.z(B=5) 現值（重覆核）  |  L2 4.93237 ↔ 文檔 4.932（rel 7.5e-05）
+[PASS] C.23_r4_handoff.z(δ 通道差)  |  L2 1.18352 ↔ 文檔 1.18352（rel 3.2e-09）
+[PASS] C.23_r4_handoff.Δδ  |  L2 0.153 ↔ 文檔 0.153（rel 0.0e+00）
+[PASS] C.23_r4_handoff.Δ_Ξ/Δ_Σ raw  |  L2 2.09352 ↔ 文檔 2.09352（rel 8.4e-09）
+[PASS] C.23_r4_handoff.2δ_Ξ−δ_Σ  |  L2 3.578 ↔ 文檔 3.578（rel 0.0e+00）
+[PASS] C.24_m4_handoff.case A 強制 ρ_d  |  L2 0.75 ↔ 文檔 0.75（rel 0.0e+00）
+[PASS] C.24_m4_handoff.z(case A)  |  L2 7.73685 ↔ 文檔 7.73685（rel 2.9e-08）
+[PASS] C.24_m4_handoff.z(case B)  |  L2 -9.00976 ↔ 文檔 9.00976（rel 3.1e-08）
+[PASS] C.24_m4_handoff.觀測 ρ_d  |  L2 0.403504 ↔ 文檔 0.403504（rel 9.0e-14）
+[PASS] C.25_new_inbound_r.R = 2ρ_d+ρ_u−2  |  L2 -1.21888 ↔ 文檔 1.21888（rel 1.1e-15）
+[PASS] C.25_new_inbound_r.2ρ_d+ρ_u  |  L2 0.781119 ↔ 文檔 0.781119（rel 1.8e-13）
+[PASS] C.25_new_inbound_r.M20 引 ρ_d  |  L2 0.403504 ↔ 文檔 0.403504（rel 1.2e-15）
+[PASS] C.25_new_inbound_r.M20 引 ρ_u  |  L2 -0.0258884 ↔ 文檔 0.0258884（rel 8.0e-16）
+[PASS] C.26_stage_closeou.迹律 z  |  L2 0.223891 ↔ 文檔 0.224（rel 4.9e-04）
+[PASS] C.26_stage_closeou.15/4 族迹之 z  |  L2 -1.91633 ↔ 文檔 1.916（rel 1.7e-04）
 
 ==============================================================================
 §2 逐檔命中率（必須 100%）
@@ -147,12 +171,24 @@
 [PASS] F.19_chain_ratio_and_besiii 全命中（3/3）
     docs/20_handoff_m20_m15.md                   4/4
 [PASS] F.20_handoff_m20_m15 全命中（4/4）
+    docs/21_eight_step_closeout.md               5/5
+[PASS] F.21_eight_step_closeout 全命中（5/5）
+    docs/22_r2_target_correction.md              5/5
+[PASS] F.22_r2_target_correction 全命中（5/5）
+    docs/23_r4_handoff.md                        4/4
+[PASS] F.23_r4_handoff 全命中（4/4）
+    docs/24_m4_handoff.md                        4/4
+[PASS] F.24_m4_handoff 全命中（4/4）
+    docs/25_new_inbound_r5.md                    4/4
+[PASS] F.25_new_inbound_r5 全命中（4/4）
+    docs/26_stage_closeout.md                    2/2
+[PASS] F.26_stage_closeout 全命中（2/2）
     final_result.md                              8/8
 [PASS] F.final_result 全命中（8/8）
 
 ==============================================================================
 §3 匯總
 ==============================================================================
-檢查項 = 118，FAIL = 0
+檢查項 = 148，FAIL = 0
 
 寫出: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m13_flavour_orthogonality/data/l3_doc_crosscheck.json

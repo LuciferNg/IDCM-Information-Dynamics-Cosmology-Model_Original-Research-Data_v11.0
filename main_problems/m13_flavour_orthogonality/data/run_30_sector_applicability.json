@@ -1,0 +1,59 @@
+{
+  "delta_N_MeV": "1.29333234",
+  "law": "3/16",
+  "rows": [
+    {
+      "sector": "輕",
+      "pair": "Ξ⁻(dss) − Ξ⁰(uss)",
+      "delta_MeV": "6.85",
+      "sigma": "0.211896",
+      "ratio": "0.1888076409",
+      "sigma_ratio": "0.0058405287",
+      "z_vs_3_16": "0.223891",
+      "in_window": true
+    },
+    {
+      "sector": "粲",
+      "pair": "Ξc⁰(4132) − Ξc⁺(4232)",
+      "delta_MeV": "2.73",
+      "sigma": "0.362353",
+      "ratio": "0.4737481099",
+      "sigma_ratio": "0.062880677",
+      "z_vs_3_16": "4.55224",
+      "in_window": false
+    },
+    {
+      "sector": "底",
+      "pair": "Ξb⁰(5232) − Ξb⁻(5132)",
+      "delta_MeV": "-5.1",
+      "sigma": "0.781025",
+      "ratio": "0.2535945765",
+      "sigma_ratio": "0.038836019",
+      "z_vs_3_16": "1.70189",
+      "in_window": false
+    },
+    {
+      "sector": "輕(對照)",
+      "pair": "Σ⁻ − Σ⁺",
+      "delta_MeV": "8.079",
+      "sigma": "0.0757694",
+      "ratio": "0.1600856962",
+      "sigma_ratio": "0.0015013733",
+      "z_vs_3_16": "-18.2595",
+      "in_window": false
+    },
+    {
+      "sector": "粲(對照)",
+      "pair": "Σc⁰ − Σc⁺",
+      "delta_MeV": "1.1",
+      "sigma": "0.260768",
+      "ratio": "1.175756673",
+      "sigma_ratio": "0.27872712",
+      "z_vs_3_16": "3.54561",
+      "in_window": false
+    }
+  ],
+  "hits": [
+    "輕"
+  ]
+}

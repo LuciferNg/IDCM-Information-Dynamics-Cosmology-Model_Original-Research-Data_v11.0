@@ -183,6 +183,8 @@ say("  ④ 3 vs 3/16：接受分開（N_gen=B−1 用於迹 law；γ_max−1 屬
 say("  ⑤ M12 任務書：兩選一皆未能產出結構算子 ⟹ existence test 誠實報負")
 say("  ⑥ M14 H1：M13 0/216 與 M14 0 bit 同向 ⟹ 殘餘已發還")
 
+# legacy：2026-11-02 首版使用、同日已廢之 α 通道值（僅作追溯，禁引用）
+RESULT_LEGACY = {"r3_obsolete_value": "1.239146", "r3_obsolete_sigma": "0.137534"}
 RESULT = {"r": str(r_rho), "sigma_r": str(sig_r), "trace": str(tr), "sigma_trace": str(s_tr),
           "geo_partial_12": str(p12), "geo_tail": str(tail), "ratio_44_33": str(F(44, 33)),
           "z_trace_B4": float((q - mp.mpf(3) / 16) / s_q),
@@ -197,6 +199,7 @@ RESULT = {"r": str(r_rho), "sigma_r": str(sig_r), "trace": str(tr), "sigma_trace
           "z_familyB_B5": float((q - mp.mpf(4) / 25) / s_q)}
 say()
 say("JSON → data/run_19_handoff_replies.json")
+RESULT.update(RESULT_LEGACY)
 (ROOT / "data/run_19_handoff_replies.json").write_text(
     json.dumps(RESULT, ensure_ascii=False, indent=2), encoding="utf-8")
 (ROOT / "data/run_19_handoff_replies.log").write_text("\n".join(out) + "\n", encoding="utf-8")

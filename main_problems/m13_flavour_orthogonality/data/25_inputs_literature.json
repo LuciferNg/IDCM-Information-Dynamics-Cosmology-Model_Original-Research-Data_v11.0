@@ -1,0 +1,29 @@
+{
+  "_meta": {
+    "purpose": "外部文獻輸入登記（非本記錄計算結果）",
+    "provenance": "docs/08_precision_budget.md §七（2026-10-30 由 web 文獻核）",
+    "rule": "凡 docs 引用之外部量測一律登記在此，禁與 run_*.json 之計算產物混用"
+  },
+  "Xi0": {
+    "pdg2024_our_fit": {
+      "value": 1314.86,
+      "sigma": 0.2,
+      "source": "PDG 2024 mass_width_2024.txt (MC 3322) OUR FIT"
+    },
+    "na48_fanti00": {
+      "value": 1314.82,
+      "stat": 0.06,
+      "syst": 0.2,
+      "events": 3120,
+      "beam": "p Be 450 GeV",
+      "source": "NA48 FANTI 00（PDG 2024 之唯一輸入）；docs/08 §七"
+    },
+    "note": "PDG OUR FIT 之 σ 即該單一實驗之系統誤差 ⟹ 精度瓶頸屬 26 年未更新"
+  },
+  "besiii_context": {
+    "dataset": "1e10 J/psi（全集）",
+    "sigma_stat_mev": 0.0015,
+    "sigma_syst_mev": 0.013,
+    "source": "docs/08 §七（BESIII 粲／超子重建能力，非 Ξ⁰ 質量論文）"
+  }
+}
