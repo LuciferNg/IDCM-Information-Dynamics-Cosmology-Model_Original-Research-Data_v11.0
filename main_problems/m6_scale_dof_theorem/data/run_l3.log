@@ -47,6 +47,8 @@
 [PASS] C.23_b1_broadened.md.負控制池 531 440 值  |  L2 531440 ↔ 文檔 531440（rel 0.0e+00）
 [PASS] C.24_stage_closeout..B2 預言 H0 0.0872 sigma  |  L2 0.0872222 ↔ 文檔 0.0872（rel 2.5e-04）
 [PASS] C.25_handoff_round.m.X/M0 = 0.09175326329  |  L2 0.0917533 ↔ 文檔 0.0917533（rel 1.1e-11）
+[PASS] C.26_t3_forensics.md.tick = 84.637/88  |  L2 0.961784 ↔ 文檔 0.961784（rel 9.5e-14）
+[PASS] C.27_r2_criterion_v2.稀疏候選 11 522  |  L2 11522 ↔ 文檔 11522（rel 0.0e+00）
 
 ==============================================================================
 §2 逐檔命中率
@@ -95,12 +97,16 @@
 [PASS] F.docs/24_stage_closeout.md 全命中（1/1）
     docs/25_handoff_round.md                             1/1
 [PASS] F.docs/25_handoff_round.md 全命中（1/1）
+    docs/26_t3_forensics.md                              1/1
+[PASS] F.docs/26_t3_forensics.md 全命中（1/1）
+    docs/27_r2_criterion_v2.md                           1/1
+[PASS] F.docs/27_r2_criterion_v2.md 全命中（1/1）
 
 ==============================================================================
 §3 匯總
 ==============================================================================
-檢查項 = 63，FAIL = 0
-63/63 PASS（L3）
+檢查項 = 67，FAIL = 0
+67/67 PASS（L3）
 
 寫出: data/l3_doc_crosscheck.json
 data/run_l3.log

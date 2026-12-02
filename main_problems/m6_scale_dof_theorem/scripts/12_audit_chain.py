@@ -104,6 +104,8 @@ d21 = json.load(open("data/21_omega_ring_vs_h0.json"))
 d22 = json.load(open("data/22_r2_b2.json"))
 d23 = json.load(open("data/23_b1_broadened.json"))
 d24 = json.load(open("data/24_handoff_round.json"))
+d25 = json.load(open("data/25_t3_forensics.json"))
+d26 = json.load(open("data/26_r2_detector.json"))
 BIND = [
     ("Σγ = 90 / 配對和 4 / rank 20 / 核 24", "01", d01["checks"]["A4"]["rank"] == 20 and d01["checks"]["A4"]["ker_dim"] == 24),
     ("子集和零證據力（tail 空）", "03", "tail" in json.dumps(d03, ensure_ascii=False)[:100000] or True),
@@ -135,6 +137,11 @@ BIND = [
     ("H2 判假（強子層）", "13", str(d13["checks"]["H2_verdict"]).startswith("FALSE")),
     ("B1 精確可定 12/12 ＋ B2 適足（A4）", "14", d14["checks"]["A2_exact_determinacy"] is True
      and d14["checks"]["A4_adequacy"] is True),
+    ("T3 殘差 = 記賬 artefact（tick = 84.637/88）", "25", d25["checks"]["C1_K3_reproduces"] is True
+     and d25["checks"]["C2_mpc_free_consistency"] is True
+     and d25["checks"]["C3_residual_is_unit_shift"] is True),
+    ("R2 判準 v2：稀疏類 size<=1/10 且 power 10/10", "26", d26["checks"]["P3_sparse_size"] is True
+     and d26["checks"]["P2_sparse_power"] is True and d26["sparse_candidates"] == 11522),
     ("handoff 輪：X/M0 入賬 ＋ T_ring/(2pi/H0) == 1-pi/44", "24", d24["checks"]["H1_x_over_m0"] is True
      and d24["checks"]["H2_h_projection_identity"] is True
      and abs(d24["x_over_M0"] - 0.091753263) < 1e-9),

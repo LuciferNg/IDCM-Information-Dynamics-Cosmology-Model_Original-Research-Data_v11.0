@@ -100,6 +100,10 @@ CLAIMS = [
      "anchor": "0.0872", "span": 25},
     {"doc": "docs/25_handoff_round.md", "key": "x_over_M0", "label": "X/M0 = 0.09175326329",
      "anchor": "0.09175326329", "span": 25},
+    {"doc": "docs/26_t3_forensics.md", "key": "tick_from_rounded_T", "label": "tick = 84.637/88",
+     "anchor": "0.961784090909", "span": 25},
+    {"doc": "docs/27_r2_criterion_v2.md", "key": "sparse_candidates", "label": "稀疏候選 11 522",
+     "anchor": "11 522", "span": 30},
 ]
 
 TOK = re.compile(r"(\d+(?:\.\d+)?)(?:[eE]([+\u2212-]?\d+))?")

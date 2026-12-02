@@ -1,0 +1,23 @@
+{
+ "pass": 4,
+ "fail": 0,
+ "checks": {
+  "P1_full_support_size_nonzero": true,
+  "P2_sparse_power": true,
+  "P3_sparse_size": true,
+  "P4_C2_unusable": true
+ },
+ "n": 21,
+ "delta": 1e-10,
+ "n_trial": 10,
+ "full_support_hits": 2,
+ "sparse_power_hits": 10,
+ "sparse_size_hits": 0,
+ "sparse_candidates": 11522,
+ "density0": 0.0041333333333333335,
+ "expected_C2_hits": 11825.5615234375,
+ "expected_C1_hits": 0.2594167594344,
+ "analytic_C2_hits_docs22": 867,
+ "criterion_v2": "n>=21 & delta<=1e-10 & ||c||_0<=3 & |c_i|=1",
+ "method": "全支撐 meet-in-middle 完全枚舉 3^21；稀疏類 Σ C(21,k)2^k 完全枚舉；C=2 零點密度估計"
+}

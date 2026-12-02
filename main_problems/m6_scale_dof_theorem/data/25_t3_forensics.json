@@ -1,0 +1,20 @@
+{
+ "pass": 3,
+ "fail": 0,
+ "checks": {
+  "C1_K3_reproduces": true,
+  "C2_mpc_free_consistency": true,
+  "C3_residual_is_unit_shift": true
+ },
+ "omega_ring_IAU": 72.59000052032054,
+ "omega_ring_oldMpc": 72.58817542993117,
+ "K": {
+  "K1": 0.9617605850890315,
+  "K2": 0.9617605850890315,
+  "K3": 0.9617840909090909,
+  "K4": 0.9617605850890315
+ },
+ "observed_residual": 2.4438864444097842e-05,
+ "mpc_constant_shift": 2.5142449046735262e-05,
+ "verdict": "T3 残差 = 記賬 artefact（3 位小數 T_ring）＋ Mpc 常數差；錨一致、非物理"
+}
