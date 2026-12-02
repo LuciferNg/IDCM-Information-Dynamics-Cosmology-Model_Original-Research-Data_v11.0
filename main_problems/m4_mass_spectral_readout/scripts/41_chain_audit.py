@@ -74,7 +74,8 @@ DECLARED_SHARED = {"31b": "docs/31_flavour_insertion_negative.md（enum 附於�
                    "51": "docs/51_handoff_adjudication_round6.md（第六輪入站裁定）",
                    "52": "docs/52_handoff_adjudication_round7.md（第七輪入站裁定）",
                    "53": "docs/53_round8_m10_pair_withdrawal.md（第八輪：M10 撤回＋理由核）",
-                   "54": "docs/54_spectral_moment_identities.md（γ 動差恆等式＋A 因子歧義）"}
+                   "54": "docs/54_spectral_moment_identities.md（γ 動差恆等式＋A 因子歧義）",
+                   "56": "docs/56_m35_mass_law_portability.md（M35 請求：φ² 質量律 v11 裁定）"}
 add("1a 每支 NN 腳本都有 doc（或已申報共用）",
     all(n in DECLARED_DOC_ONLY or n in DECLARED_SHARED or n in doc_nums for n in script_no_doc),
     "script-only = %s" % {n: DECLARED_SHARED.get(n, "未申報") for n in script_no_doc})
