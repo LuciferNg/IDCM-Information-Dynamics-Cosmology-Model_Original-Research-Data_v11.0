@@ -196,3 +196,14 @@ P11：🔴 → ✅（相滑 = ℤ₂ holonomy 類；trace 176/176；無速率）
 四數 L1 237/237｜L2 17/17｜L3 127/127｜audit 57/57
 狀態不變：partial（T1 ✅／T2 🔴／T3 ✅）
 ```
+
+---
+
+## §十三 第七輪快照（2026-12-03）
+
+```
+scripts/13_residual_adjudication.py（24/24）｜docs/11_residual_adjudication.md
+P4→✅（層 C 唯一）｜P7→✅（兩位勢）｜P9→✅（角色分離）｜P10→✅（g₄≡Ω_DM/Ω_Λ）｜P13→✅（記錄）
+四數 L1 261/261｜L2 17/17｜L3 137/137｜audit 59/59
+狀態不變：partial（T1 ✅／T2 🔴／T3 ✅）
+```

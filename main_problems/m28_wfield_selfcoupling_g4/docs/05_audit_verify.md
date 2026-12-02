@@ -2,7 +2,7 @@
 
 > 日期：2026-11-30｜範圍：M28 全部腳本（L1／L2／L3／audit）＋全部文檔（docs/01–05、四件套）
 > 方法：`idcm-audit-verify`（§0.00 上游身份閘 → §2.4 L2/L3 必跑閘 → §3.1 六項核對 → §4 傳播）
-> 四數（第六輪最終值）：**L1 237/237｜L2 17/17｜L3 127/127｜audit 57/57**
+> 四數（第七輪最終值）：**L1 261/261｜L2 17/17｜L3 137/137｜audit 59/59**
 > 產物：`data/l2_independent_verify.json`、`data/l3_doc_crosscheck.json`、`data/06_audit_verify.json`
 
 ---
@@ -22,11 +22,11 @@ append／寫入工具                  （本 M 無）
 ## §一 四數與水位
 
 ```
-L1 = 237 checks（00 34｜01 21｜02 24｜03 19｜04 19｜05 21｜07 19｜08 15｜09 18｜10 15｜11 14｜12 18）—— 全 EXIT 0
+L1 = 261 checks（00 34｜01 21｜02 24｜03 19｜04 19｜05 21｜07 19｜08 15｜09 18｜10 15｜11 14｜12 18｜13 24）—— 全 EXIT 0
     anchor 值：M_thr = 64/41、g₄ = 16/41、m_h = 10.0629631 MeV、a·m_h = −2/(41π)
 L2 = 17/17（獨立重推導；41 個 DERIVE key、9 條 IDENTITIES 差 < 1e−30）
-L3 = 127/127（99 claim × 13 檔 100% 命中；負控制 0 漏網）
-audit = 57/57（①–⑥ 六項核對 31 項＋⑦四件套 4＋⑧帳本 2＋⑨版本閘 2＋⑩引用 1＋⑪硬編碼 1＋⑫對帳 1）
+L3 = 137/137（108 claim × 14 檔 100% 命中；負控制 0 漏網）
+audit = 59/59（①–⑥ 六項核對 33 項＋⑦四件套 4＋⑧帳本 2＋⑨版本閘 2＋⑩引用 1＋⑪硬編碼 1＋⑫對帳 1）
 兩跑 byte-identical：data/*.json 與 data/run_*.log（sha256 對照）
 ```
 
@@ -136,13 +136,13 @@ F3 λ_B/λ_C = 123(φ⁴−1)/8 = 90.0068177310888998734…
 ## §七 殘留與新開放問題（本主題）
 
 ```
-P4  m_h 層級正典（κ = B⁻²／B⁻⁴／λ 反解）.......... 🟡 部分（本 M 採 λ 反解；等 O37 κ 裁定）
+P4  m_h 層級正典（κ = B⁻²／B⁻⁴／λ 反解）.......... 🟡 部分（本 M 採 λ 反解；等 O37 κ 裁定）→ ✅ 已裁決（docs/11：層 C 唯一自洽）
 P5  扇區 → 物理角色指派（B2 §5.5 殘餘）........... 🔴 未證
 P6  O125 下游重算（v10.0，版本閘外）.............. 🔴 外部
-P7  O37 §7.2「單位制統一 🟢」判讀差異............. 🟡 記錄（本 M 判為兩位勢；不改他 O）
+P7  O37 §7.2「單位制統一 🟢」判讀差異............. 🟡 記錄（本 M 判為兩位勢；不改他 O）→ ✅（docs/11：λ 比 123/64）
 P8  h 之非熱丰度來源（凝聚振盪 → h 群）........... 🔴 未證（唯一可令 g₄ 可測之路）
-P9  Ω_Λ 兩值（41/60 vs 4/(φ⁴−1)）之正典與換算 ..... 🟡 已定位（差 −7.5747e−5），未裁決
-P10 16/41 雙對象之全域標籤（耦合／份額）........... 🟡 本 M 已標；他 M 由 M31 掃描跟進
+P9  Ω_Λ 兩值（41/60 vs 4/(φ⁴−1)）之正典與換算 ..... 🟡 已定位（差 −7.5747e−5），未裁決 → ✅（docs/11：角色分離）
+P10 16/41 雙對象之全域標籤（耦合／份額）........... 🟡 本 M 已標；他 M 由 M31 掃描跟進 → ✅（docs/11：g₄ ≡ Ω_DM/Ω_Λ 恆等式）
 ```
 
 ---
@@ -169,8 +169,9 @@ scripts/09_wall_tension.py       18/18   data/09_wall_tension.json
 scripts/10_p5_uniqueness.py      15/15   data/10_p5_uniqueness.json
 scripts/11_string_tension.py     14/14   data/11_string_tension.json
 scripts/12_p11_slip_rate.py      18/18   data/12_p11_slip_rate.json
+scripts/13_residual_adjudication.py 24/24 data/13_residual_adjudication.json
 scripts/l2_independent_verify.py 17/17   data/l2_independent_verify.json
-scripts/l3_doc_crosscheck.py    127/127  data/l3_doc_crosscheck.json
+scripts/l3_doc_crosscheck.py    137/137  data/l3_doc_crosscheck.json
 scripts/run_chain.sh（driver，--go）
 本報告（docs/05）＋ register：note → M31（reply）、handoff → M14
 ```
@@ -195,5 +196,8 @@ scripts/run_chain.sh（driver，--go）
 第五輪四數：L1 219/219｜L2 17/17｜L3 122/122｜audit 55/55
 
 第六輪：P11 相滑率內部解決（scripts/12 18/18）→ docs/10
-最終四數：L1 237/237｜L2 17/17｜L3 127/127｜audit 57/57
+第六輪四數：L1 237/237｜L2 17/17｜L3 127/127｜audit 57/57
+
+第七輪：殘留終局 P4／P7／P9／P10／P13（scripts/13 24/24）→ docs/11
+最終四數：L1 261/261｜L2 17/17｜L3 137/137｜audit 59/59
 ```

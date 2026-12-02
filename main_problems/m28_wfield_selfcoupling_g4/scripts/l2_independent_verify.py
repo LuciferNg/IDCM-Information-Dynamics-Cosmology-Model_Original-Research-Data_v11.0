@@ -222,6 +222,17 @@ DERIVE = {
                       * mp.log((2 * mp.pi * mp.mpf("197.3269804") / (mp.mpf(I["M0_MeV"]) / mp.mpf(I["N_O38"])))
                                / (mp.mpf("197.3269804") / _mh(I)))) / mp.mpf(I["M_Pl_MeV"]) ** 2,
     # ---- 第六輪（P11）
+    # ---- 第七輪（P4/P7/P9/P10/P13）
+    "OmL_alg": lambda I: 4 / (((1 + mp.sqrt(5)) / 2) ** 4 - 1),
+    "OmL_rel_diff": lambda I: (4 / (((1 + mp.sqrt(5)) / 2) ** 4 - 1)) / (mp.mpf(I["Omega_L_num"]) / I["Omega_L_den"]) - 1,
+    "W2_alg": lambda I: (4 / (((1 + mp.sqrt(5)) / 2) ** 4 - 1)) * I["sum_gamma"],
+    "lam_A": lambda I: mp.mpf(1) / 32,
+    "lam_B": lambda I: mp.mpf(1) / 512,
+    "lam_ratio_A_C": lambda I: (mp.mpf(1) / 32) / _lam(I),
+    "m_ratio_A_C": lambda I: mp.sqrt(123) / 8,
+    "W2_layerA": lambda I: mp.mpf(32),
+    "W2_layerB": lambda I: mp.mpf(512),
+    "g4_over_OmDM": lambda I: (24 * _lam(I)) / ((mp.mpf(16) / 60) / (mp.mpf(I["Omega_L_num"]) / I["Omega_L_den"])),
     "trace_L": lambda I: 2 * I["N_ring"],
     "sum_P_rep": lambda I: I["N_ring"] + 2,
     "sum_T_rep": lambda I: I["N_ring"],

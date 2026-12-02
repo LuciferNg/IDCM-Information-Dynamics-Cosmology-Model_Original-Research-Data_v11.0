@@ -1,7 +1,7 @@
 {
   "E1 L2 有 _derived 且非空": {
     "pass": true,
-    "detail": "keys = 74"
+    "detail": "keys = 83"
   },
   "E1b L2 有 _fractions（精確式）": {
     "pass": true,
@@ -439,7 +439,43 @@
     "pass": true,
     "detail": "L2 2 ↔ 文檔 2（rel 0.0e+00）"
   },
-  "N1 負控制：無零鑑別力 claim（108/108）": {
+  "C.11_residual_adju.λ_A = 1/32": {
+    "pass": true,
+    "detail": "L2 0.03125 ↔ 文檔 0.03125（rel 0.0e+00）"
+  },
+  "C.11_residual_adju.1/512": {
+    "pass": true,
+    "detail": "L2 0.00195312 ↔ 文檔 0.001953（rel 6.4e-05）"
+  },
+  "C.11_residual_adju.123/64 = 1.921875": {
+    "pass": true,
+    "detail": "L2 1.92188 ↔ 文檔 1.92188（rel 0.0e+00）"
+  },
+  "C.11_residual_adju.0.683281573": {
+    "pass": true,
+    "detail": "L2 0.683282 ↔ 文檔 0.683282（rel 3.7e-13）"
+  },
+  "C.11_residual_adju.61.49534157": {
+    "pass": true,
+    "detail": "L2 61.4953 ↔ 文檔 61.4953（rel 3.7e-13）"
+  },
+  "C.11_residual_adju.⟨W⟩²=32": {
+    "pass": true,
+    "detail": "L2 32 ↔ 文檔 32（rel 0.0e+00）"
+  },
+  "C.11_residual_adju.=512": {
+    "pass": true,
+    "detail": "L2 512 ↔ 文檔 512（rel 0.0e+00）"
+  },
+  "C.11_residual_adju.m_A/m_C = 1.3863171": {
+    "pass": true,
+    "detail": "L2 1.38632 ↔ 文檔 1.38632（rel 2.6e-08）"
+  },
+  "C.11_residual_adju.g₄ = 16/41": {
+    "pass": true,
+    "detail": "L2 0.390244 ↔ 文檔 0.390244（rel 6.3e-14）"
+  },
+  "N1 負控制：無零鑑別力 claim（117/117）": {
     "pass": true,
     "detail": "[]"
   },
@@ -495,6 +531,10 @@
     "pass": true,
     "detail": ""
   },
+  "F.docs/11_residual_adjudication.md 全命中（9/9）": {
+    "pass": true,
+    "detail": ""
+  },
   "E2 無未覆蓋文檔（額外清單須空）": {
     "pass": true,
     "detail": "額外 = []"
@@ -508,7 +548,7 @@
     "detail": "11 條"
   },
   "_summary": {
-    "checks": 127,
+    "checks": 137,
     "fail": 0,
     "by_doc": {
       "docs/01_conventions_and_layer_ledger.md": [
@@ -562,10 +602,14 @@
       "docs/10_p11_internal_and_m0_status.md": [
         4,
         4
+      ],
+      "docs/11_residual_adjudication.md": [
+        9,
+        9
       ]
     },
-    "claims": 108
+    "claims": 117
   },
-  "pass": 127,
+  "pass": 137,
   "fail": 0
 }

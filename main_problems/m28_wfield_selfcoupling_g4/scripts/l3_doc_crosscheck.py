@@ -168,6 +168,16 @@ CLAIMS = [
     {"doc": "docs/10_p11_internal_and_m0_status.md", "key": "sum_P_rep", "label": "Σ_P = 90", "anchor": "90 = N + 2"},
     {"doc": "docs/10_p11_internal_and_m0_status.md", "key": "sum_T_rep", "label": "Σ_T = 88", "anchor": "N = 88"},
     {"doc": "docs/10_p11_internal_and_m0_status.md", "key": "delta_P_T", "label": "差 2", "anchor": "= 2，且 2 為 N-無關"},
+    # ---------------- docs/11 殘留裁決
+    {"doc": "docs/11_residual_adjudication.md", "key": "lam_A", "label": "λ_A = 1/32", "anchor": "1/32 = 0.031250"},
+    {"doc": "docs/11_residual_adjudication.md", "key": "lam_B", "label": "1/512", "anchor": "1/512 = 0.001953"},
+    {"doc": "docs/11_residual_adjudication.md", "key": "lam_ratio_A_C", "label": "123/64 = 1.921875", "anchor": "123/64 = 1.921875"},
+    {"doc": "docs/11_residual_adjudication.md", "key": "OmL_alg", "label": "0.683281573", "anchor": "0.683281573"},
+    {"doc": "docs/11_residual_adjudication.md", "key": "W2_alg", "label": "61.49534157", "anchor": "61.49534157"},
+    {"doc": "docs/11_residual_adjudication.md", "key": "W2_layerA", "label": "⟨W⟩²=32", "anchor": "=32"},
+    {"doc": "docs/11_residual_adjudication.md", "key": "W2_layerB", "label": "=512", "anchor": "=512"},
+    {"doc": "docs/11_residual_adjudication.md", "key": "m_ratio_A_C", "label": "m_A/m_C = 1.3863171", "anchor": "1.3863171"},
+    {"doc": "docs/11_residual_adjudication.md", "key": "g4", "label": "g₄ = 16/41", "anchor": "16/41 = 0.390243902439"},
 ]
 
 DOCS_COVERED = {
@@ -181,6 +191,7 @@ DOCS_COVERED = {
     "docs/08_p5_uniqueness.md",
     "docs/09_string_tension.md",
     "docs/10_p11_internal_and_m0_status.md",
+    "docs/11_residual_adjudication.md",
     "final_result.md",
     "README.md",
     "SESSION_START.md",

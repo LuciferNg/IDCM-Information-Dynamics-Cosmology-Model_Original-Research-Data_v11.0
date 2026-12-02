@@ -1,0 +1,68 @@
+{
+ "P4": {
+  "readings": [
+   {
+    "name": "A: κ = B⁻² = 1/16 ⟹ m = 2M₀√κ",
+    "m_h_MeV": "13.9504575",
+    "v_MeV": "5.656854249",
+    "lambda": "0.03125",
+    "W_ok": false,
+    "lam_ok": false,
+    "survives": false
+   },
+   {
+    "name": "B: κ = B⁻⁴ = 1/256 ⟹ m = 2M₀√κ",
+    "m_h_MeV": "3.487614375",
+    "v_MeV": "22.627417",
+    "lambda": "0.001953125",
+    "W_ok": false,
+    "lam_ok": false,
+    "survives": false
+   },
+   {
+    "name": "C: λ 反解 ⟹ m = 4M₀/√123",
+    "m_h_MeV": "10.06296313",
+    "v_MeV": "7.842193571",
+    "lambda": "0.0162601626",
+    "W_ok": true,
+    "lam_ok": true,
+    "survives": true
+   }
+  ],
+  "canonical": "C: m_h = 4M0/sqrt(123) = 10.0629631 MeV",
+  "kappa_check": {
+   "k_crit": "0.004551320178",
+   "A_over_crit": "13.732279",
+   "B_over_crit": "0.85826746"
+  }
+ },
+ "P7": {
+  "lambda_ratio": "1.921875",
+  "m_ratio": "1.386317063",
+  "verdict": "two potentials; unit unification only within a single lambda"
+ },
+ "P9": {
+  "Omega_L_rational": "41/60",
+  "Omega_L_algebraic": "4/(phi^4-1)",
+  "rel_diff": "-7.574682964e-5",
+  "W2_rat": "61.5",
+  "W2_alg": "61.49534157",
+  "verdict": "role separation: budget=41/60 exact; algebraic=dynamical role"
+ },
+ "P10": {
+  "g4": "0.390243902439",
+  "share_ratio": "0.390243902439",
+  "identity": "g4 = 24*lambda = 12*mu2/<W>^2 = Omega_DM/Omega_Lambda",
+  "label_rule": "coupling (M28) / share (O215); path written"
+ },
+ "P13": {
+  "ln_range": [
+   "85.649004",
+   "93.510314"
+  ],
+  "verdict": "closed as record"
+ },
+ "pass": 24,
+ "fail": 0,
+ "checks": 24
+}
