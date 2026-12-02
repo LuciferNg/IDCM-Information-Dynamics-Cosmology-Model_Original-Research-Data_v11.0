@@ -1,7 +1,7 @@
 # docs/13 — 腳本清冊（scripts manifest）
 
 **用途**: 每一支腳本 ↔ 其資料產物 ↔ 對應文檔節。任何人要核／重跑，由此表入手。
-**日期**: 2026-11-30 ｜ **腳本數**: 27（正典推導 11 ＋ GAP 8 ＋ 審計基建 8）
+**日期**: 2026-11-30 ｜ **腳本數**: 28（正典推導 12 ＋ GAP 8 ＋ 審計基建 8）
 
 ---
 
@@ -20,6 +20,7 @@
 | `13_m3_sigma_convention.py` | `run_13.log`、`13_m3_sigma.json` | `docs/12`（並修正 `docs/07`） |
 | `14_m3_non_enumerative_uniqueness.py` | `run_14.log`、`14_m3_uniqueness.json`、`14_gap_raw.txt` | `docs/14`（M16-2 升格） |
 | `15_na5_potential_symmetry.py` | `run_15.log`、`15_na5.json`、`15_gap_raw.txt` | `docs/15`（NA-5 裁決） |
+| `16_ob8_w_representation.py` | `run_16.log`、`16_ob8.json` | `docs/16`（OB8 判結） |
 
 ## §2 GAP 掃描腳本（`data/gap/root`，版本釘見 `scripts/gap_setup.sh`）
 
@@ -52,12 +53,12 @@
 ① `data/gap/`（GAP 二進位，~500 MB）不入庫，由 gap_setup.sh 冪等重建（版本釘 gap 4.14.0-3 / smallgrp 1.5.4-2）。
 ② `data/chunks/`、`data/chunk_*.txt`、`data/backup/` 為中間物，git 忽略；合併檔 `run_02_scan_all_500.txt` 入庫作證據。
 ③ GAP 側 canonical log（run_00／order_counts／run_04）由 run_chain.sh 重生成；L1 另以 stdout byte-identical 雙跑核。
-④ 本清冊之腳本數（27）每新增一支即需 append-only 更新節（勿改原行）。
+④ 本清冊之腳本數（28）每新增一支即需 append-only 更新節（勿改原行）。
 ```
 
 ## §5 更新節
 
 ```
-2026-11-30  首版：23 支；同日追加 14×2 ⟹ 25 支（M16-2 升格）；12-03 追加 15×2 ⟹ 27 支（NA-5）（正典 9 ＋ GAP 6 ＋ 基建 7 之去重計法見 §1–§3）；
+2026-11-30  首版：23 支；同日追加 14×2 ⟹ 25 支（M16-2 升格）；12-03 追加 15×2 ⟹ 27 支（NA-5）；同日 16 ⟹ 28 支（OB8）（正典 9 ＋ GAP 6 ＋ 基建 7 之去重計法見 §1–§3）；
             新增 scripts/12（M18 裁決）、13（M3 σ 慣例）與 docs/11、12、13。
 ```

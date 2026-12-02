@@ -22,7 +22,7 @@ PY = ["01_arithmetic_reduction.py", "03_variants_and_lookelsewhere.py",
       "07_variational_axiom_attack.py", "08_mf1prime_mf2_attack.py",
       "09_mf1prime_dissolution.py", "12_m18_faithfulness_adjudication.py",
       "13_m3_sigma_convention.py", "14_m3_non_enumerative_uniqueness.py",
-      "15_na5_potential_symmetry.py"]
+      "15_na5_potential_symmetry.py", "16_ob8_w_representation.py"]
 G = ["00_gap_named_degrees.g", "02c_order_counts.g", "04_gap_alternative_principles.g",
      "12_gap_m18_facts.g", "14_gap_m3_uniqueness.g", "15_gap_a5_12points.g"]
 

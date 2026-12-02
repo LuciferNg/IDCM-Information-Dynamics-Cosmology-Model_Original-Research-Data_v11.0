@@ -36,6 +36,7 @@ run data/run_04_gap_alt.log bash scripts/gap_run.sh scripts/04_gap_alternative_p
 # L1 重現性（雙跑）
 run data/run_14.log /usr/bin/python3 scripts/14_m3_non_enumerative_uniqueness.py
 run data/run_15.log /usr/bin/python3 scripts/15_na5_potential_symmetry.py
+run data/run_16.log /usr/bin/python3 scripts/16_ob8_w_representation.py
 run data/run_l1_boot.log /usr/bin/python3 scripts/11_l1_reproducibility.py
 
 # L2 獨立重推導

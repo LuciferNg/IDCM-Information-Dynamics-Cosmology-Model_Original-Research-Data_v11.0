@@ -54,6 +54,7 @@ C(G) ⟺ G ≅ A₅          （覆蓋所有階；零自由度、零新增假設
 | 腳本清冊（每支 ↔ 產物 ↔ 文檔節；缺口聲明） | `docs/13` |
 | 四條入向回執吸收 ＋ M16-2 升格為非枚舉定理（M3 五步，本方 21/21 機核） | `docs/14` |
 | NA-5 裁決：`V(W)` 對稱群 = U(1)（非 A₅、非 SO(3)）；π₀ = 0 ⟹ 無域壁，缺陷為弦 | `docs/15` |
+| OB8 判結：`W` 之標量性係推導（零參數）⟹ T3 域壁永久判死；復活需新結構 | `docs/16` |
 
 ## 目錄
 
@@ -78,6 +79,7 @@ m16_group_selection_principle/
 ├── docs/13_scripts_manifest.md
 ├── docs/14_m3_round22_absorption.md
 ├── docs/15_na5_potential_symmetry_verdict.md
+├── docs/16_ob8_w_representation_verdict.md
 ├── scripts/00_gap_named_degrees.g   具名群維數（GAP 權威）
 ├── scripts/01_arithmetic_reduction.py
 ├── scripts/02_gap_full_scan.g ｜ 02b_chunk_driver.py ｜ 02c_order_counts.g
@@ -89,6 +91,7 @@ m16_group_selection_principle/
 ├── scripts/12_m18_faithfulness_adjudication.py ｜ 12_gap_m18_facts.g
 ├── scripts/13_m3_sigma_convention.py ｜ 14_m3_non_enumerative_uniqueness.py ｜ 14_gap_m3_uniqueness.g
 ├── scripts/15_na5_potential_symmetry.py ｜ 15_gap_a5_12points.g
+├── scripts/16_ob8_w_representation.py
 ├── scripts/l2_independent_verify.py ｜ l3_doc_crosscheck.py ｜ 10_audit_verify.py
 ├── scripts/11_l1_reproducibility.py ｜ run_chain.sh
 ├── scripts/gap_setup.sh ｜ gap_run.sh ｜ run_02_parallel.sh

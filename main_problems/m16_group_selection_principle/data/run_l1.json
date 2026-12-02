@@ -1,7 +1,7 @@
 {
-  "pass": 18,
+  "pass": 19,
   "fail": 0,
-  "total": 18,
+  "total": 19,
   "detail": {
     "L1 py 01_arithmetic_reduction.py": {
       "pass": true,
@@ -46,6 +46,10 @@
     "L1 py 15_na5_potential_symmetry.py": {
       "pass": true,
       "detail": "rc=0/0 bytes=3052 identical=True"
+    },
+    "L1 py 16_ob8_w_representation.py": {
+      "pass": true,
+      "detail": "rc=0/0 bytes=2382 identical=True"
     },
     "L1 gap 00_gap_named_degrees.g": {
       "pass": true,

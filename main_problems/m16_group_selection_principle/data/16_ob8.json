@@ -1,0 +1,65 @@
+{
+  "A1 R(72°) 正交（RᵀR = I）": {
+    "pass": true,
+    "detail": ""
+  },
+  "A2 R(72°) 之階 = 5（A₅ 之生成元；R⁵ = I 至 1e−35）": {
+    "pass": true,
+    "detail": "max|R⁵−I| = 0.00e+00"
+  },
+  "A3 V(RW) ≡ V(W)（精確，非數值）": {
+    "pass": true,
+    "detail": ""
+  },
+  "A4 以 μ²、λ 為自由符號仍恆等 ⟹ 判詞與其值無關（零參數）": {
+    "pass": true,
+    "detail": "符號恆等，非數值巧合"
+  },
+  "B1 88 站環：λ_n ≡ 4sin²(πn/88) ≥ 0（符號恆等），且 n ≠ 0 時 λ_n > 0（逐 n）": {
+    "pass": true,
+    "detail": "min(λ_{n≠0}) = λ_1 = 0.005096"
+  },
+  "B1 16 站拍環：λ_n ≡ 4sin²(πn/16) ≥ 0（符號恆等），且 n ≠ 0 時 λ_n > 0（逐 n）": {
+    "pass": true,
+    "detail": "min(λ_{n≠0}) = λ_1 = 0.152241"
+  },
+  "C1 常數場在任意 12 點置換下不變（200 隨機取樣）": {
+    "pass": true,
+    "detail": ""
+  },
+  "C2 故 VEV 屬平凡同型分量 ⟹ A₅ 未被 W 破缺": {
+    "pass": true,
+    "detail": ""
+  },
+  "D1 標量性係推導（A3 ∧ B1(88) ∧ B1(16) ∧ C1 同時成立）": {
+    "pass": true,
+    "detail": ""
+  },
+  "D2 零參數：判詞與 μ²、λ 之值無關（A4 符號恆等）": {
+    "pass": true,
+    "detail": ""
+  },
+  "D4 T3 域壁在現行 L_W 下永久判死": {
+    "pass": true,
+    "detail": ""
+  },
+  "D5 復活路徑①之機核：κ < 0 時 dispersion q²+κq⁴ 之極小在 q² = −1/(2κ) > 0（有限 q）": {
+    "pass": true,
+    "detail": "q_min² = 1.0 ⟹ 修正真空可能，均勻性不再被逼"
+  },
+  "_summary": {
+    "pass": 12,
+    "fail": 0
+  },
+  "_verdict": {
+    "W_scalar": "derived (not axiom)",
+    "free_parameters": 0,
+    "residual_input": "form of L_W (registered O80/O210)",
+    "T3_domain_wall": "permanently dead relative to registered L_W",
+    "revival": [
+      "Lifshitz-type gradient potential",
+      "multi-mode condensate",
+      "A5-3-dim multiplet + sextic"
+    ]
+  }
+}
