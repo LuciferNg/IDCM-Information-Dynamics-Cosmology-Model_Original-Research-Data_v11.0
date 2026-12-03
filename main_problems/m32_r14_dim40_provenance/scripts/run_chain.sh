@@ -83,6 +83,11 @@ run 60 scripts/60_cq1_bootstrap.py
 run 61 scripts/61_tail_mixture.py
 run 62 scripts/62_cs1_bootstrap.py
 run 63 scripts/63_ct1_fisher.py
+run 64 scripts/64_cu1a_inhomog.py
+run 65 scripts/65_cu1b_slope.py
+run 66 scripts/66_cu1c_number_variance.py
+run 67 scripts/67_cu1c_v2_distinct.py
+run 68 scripts/68_cu1d_ratio.py
 run 54 scripts/54_audit_verify.py
 echo "# chain_fail=$fail" >> "$out"
 cat "$out"

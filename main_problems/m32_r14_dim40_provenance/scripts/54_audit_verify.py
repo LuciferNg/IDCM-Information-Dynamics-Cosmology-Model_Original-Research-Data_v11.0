@@ -52,6 +52,7 @@ DECLARED = {
     ("79_cs1_result.md", "0.048"): "跨 doc：docs/67 之 m123 異常值（該結論已降級）",
     ("79_cs1_result.md", "3.321928"): "Exp(1) 之 q90/q50 = ln10/ln2（凍結常數）",
     ("81_ct1_result.md", "1.36"): "ΔX² = 44.40 − 43.04",
+    ("84_cu1ab_result.md", "1e-5"): "跨 doc：docs/81 Fisher p（Exp1 1e-5）",
 
 }
 

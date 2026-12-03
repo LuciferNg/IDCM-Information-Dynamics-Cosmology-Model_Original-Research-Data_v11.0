@@ -38,12 +38,12 @@
   {
    "name": "C10 腳本→docs 引用無斷鏈",
    "pass": true,
-   "detail": "82 條引用，斷 0：[]"
+   "detail": "88 條引用，斷 0：[]"
   },
   {
    "name": "C10b docs→scripts 引用無斷鏈（缺號申報豁免）",
    "pass": true,
-   "detail": "112 條引用，斷 0：[]"
+   "detail": "120 條引用，斷 0：[]"
   },
   {
    "name": "C9 SESSION_START registry 必填欄齊",
@@ -385,14 +385,19 @@
    "doc": "81_ct1_result.md",
    "val": "1.36",
    "why": "DECLARED: ΔX² = 44.40 − 43.04"
+  },
+  {
+   "doc": "84_cu1ab_result.md",
+   "val": "1e-5",
+   "why": "DECLARED: 跨 doc：docs/81 Fisher p（Exp1 1e-5）"
   }
  ],
  "counts": {
-  "scripts": 63,
-  "docs": 81,
-  "data": 65,
-  "logs": 64,
-  "chain": 63
+  "scripts": 68,
+  "docs": 86,
+  "data": 70,
+  "logs": 69,
+  "chain": 68
  },
  "fail": 0
 }
