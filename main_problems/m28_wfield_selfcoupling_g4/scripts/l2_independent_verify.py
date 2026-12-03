@@ -133,6 +133,20 @@ def _sm(n, I):
     return _sigma_MeV2(n, I) * mp.mpf(I["MeV2_to_cm2"]) / (_m_mode(n, I) * mp.mpf(I["MeV_to_g"]))
 
 
+def _Gamma_tot(I):
+    """Γ_total = Σ_n |M_n|²β_n/(32π m_h)，M_n = (m_h²−2m_n²)/v（導數耦合）。"""
+    mh = mp.sqrt(8) * mp.mpf(I["M0_MeV"])
+    v = mp.sqrt(mp.mpf(I["Omega_L_num"]) / I["Omega_L_den"] * I["sum_gamma"]) * mp.mpf(I["M0_MeV"])
+    tot = mp.mpf(0)
+    for n in range(1, I["N_d"]):
+        mn = _m_mode(n, I)
+        if 2 * mn >= mh:
+            continue
+        b = mp.sqrt(1 - 4 * mn ** 2 / mh ** 2)
+        tot += ((mh ** 2 - 2 * mn ** 2) / v) ** 2 * b / (32 * mp.pi * mh)
+    return tot
+
+
 def _sigma_MeV2_D(n, I):
     """Layer D（m_h = √8M₀）之 σ，MeV^-2。"""
     mn = _m_mode(n, I)
@@ -230,6 +244,14 @@ DERIVE = {
                       * mp.log((2 * mp.pi * mp.mpf("197.3269804") / (mp.mpf(I["M0_MeV"]) / mp.mpf(I["N_O38"])))
                                / (mp.mpf("197.3269804") / _mh(I)))) / mp.mpf(I["M_Pl_MeV"]) ** 2,
     # ---- 第六輪（P11）
+    # ---- 第十輪（P14）
+    "n_open_channels": lambda I: max(n for n in range(1, I["N_d"]) if 2 * _m_mode(n, I) < mp.sqrt(8) * mp.mpf(I["M0_MeV"]) - mp.mpf("1e-30")),
+    "beta_21": lambda I: mp.sqrt(1 - 4 * _m_mode(21, I) ** 2 / (mp.sqrt(8) * mp.mpf(I["M0_MeV"])) ** 2),
+    "g0_single": lambda I: (mp.sqrt(8) * mp.mpf(I["M0_MeV"])) ** 3
+                           / (32 * mp.pi * (mp.sqrt(mp.mpf(I["Omega_L_num"]) / I["Omega_L_den"] * I["sum_gamma"]) * mp.mpf(I["M0_MeV"])) ** 2),
+    "Gamma_total_MeV": lambda I: _Gamma_tot(I),
+    "Gamma_over_mh": lambda I: _Gamma_tot(I) / (mp.sqrt(8) * mp.mpf(I["M0_MeV"])),
+    "tau_thr_s": lambda I: mp.mpf("6.582119569e-22") / _Gamma_tot(I),
     # ---- 第九輪（Layer D）
     "mh_D": lambda I: mp.sqrt(8) * mp.mpf(I["M0_MeV"]),
     "v_D": lambda I: mp.sqrt(mp.mpf(I["Omega_L_num"]) / I["Omega_L_den"] * I["sum_gamma"]) * mp.mpf(I["M0_MeV"]),

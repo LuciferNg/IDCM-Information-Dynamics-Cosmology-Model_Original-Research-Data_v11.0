@@ -1,7 +1,7 @@
 {
   "E1 L2 有 _derived 且非空": {
     "pass": true,
-    "detail": "keys = 99"
+    "detail": "keys = 105"
   },
   "E1b L2 有 _fractions（精確式）": {
     "pass": true,
@@ -535,7 +535,35 @@
     "pass": true,
     "detail": "L2 3.36098e+11 ↔ 文檔 3.36098e+11（rel 1.3e-06）"
   },
-  "N1 負控制：無零鑑別力 claim（132/132）": {
+  "C.13_threshold_deg.γ_22 = 2": {
+    "pass": true,
+    "detail": "L2 2 ↔ 文檔 2（rel 0.0e+00）"
+  },
+  "C.13_threshold_deg.m_h = 78.9157047912": {
+    "pass": true,
+    "detail": "L2 78.9157 ↔ 文檔 78.9157（rel 4.8e-13）"
+  },
+  "C.13_threshold_deg.β_21 = 0.267094": {
+    "pass": true,
+    "detail": "L2 0.267094 ↔ 文檔 0.267094（rel 1.5e-07）"
+  },
+  "C.13_threshold_deg.g₀ = 0.10211239": {
+    "pass": true,
+    "detail": "L2 0.102112 ↔ 文檔 0.102112（rel 4.3e-08）"
+  },
+  "C.13_threshold_deg.Γ = 1.2578976": {
+    "pass": true,
+    "detail": "L2 1.2579 ↔ 文檔 1.2579（rel 2.0e-08）"
+  },
+  "C.13_threshold_deg.0.0159398": {
+    "pass": true,
+    "detail": "L2 0.0159398 ↔ 文檔 0.0159398（rel 2.4e-06）"
+  },
+  "C.13_threshold_deg.τ = 5.23264e−22": {
+    "pass": true,
+    "detail": "L2 5.23264e-22 ↔ 文檔 5.23264e-22（rel 8.5e-07）"
+  },
+  "N1 負控制：無零鑑別力 claim（139/139）": {
     "pass": true,
     "detail": "[]"
   },
@@ -599,6 +627,10 @@
     "pass": true,
     "detail": ""
   },
+  "F.docs/13_threshold_degeneracy.md 全命中（7/7）": {
+    "pass": true,
+    "detail": ""
+  },
   "E2 無未覆蓋文檔（額外清單須空）": {
     "pass": true,
     "detail": "額外 = []"
@@ -612,7 +644,7 @@
     "detail": "11 條"
   },
   "_summary": {
-    "checks": 153,
+    "checks": 161,
     "fail": 0,
     "by_doc": {
       "docs/01_conventions_and_layer_ledger.md": [
@@ -674,10 +706,14 @@
       "docs/12_layer_correction.md": [
         15,
         15
+      ],
+      "docs/13_threshold_degeneracy.md": [
+        7,
+        7
       ]
     },
-    "claims": 132
+    "claims": 139
   },
-  "pass": 153,
+  "pass": 161,
   "fail": 0
 }

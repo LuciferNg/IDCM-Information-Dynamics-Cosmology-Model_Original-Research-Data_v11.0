@@ -1,0 +1,36 @@
+{
+ "identity": {
+  "mu2": "2.0",
+  "gamma_Nd2": "2.0",
+  "equal": true,
+  "source_mu2": "Σγ_even − Σγ_odd",
+  "source_gamma": "4sin²(π/4)"
+ },
+ "masses": {
+  "m_h_MeV": "78.9157047912",
+  "m_22_MeV": "39.4578523956",
+  "two_m22_MeV": "78.9157047912"
+ },
+ "channels": {
+  "open": 21,
+  "threshold_n": [
+   22
+  ],
+  "beta_threshold": "0.0",
+  "closed_from": 23
+ },
+ "width": {
+  "Gamma_total_MeV": "1.257897575",
+  "Gamma_over_mh": "0.015939762",
+  "single_channel_max_MeV": "0.1021123944",
+  "tau_s": "5.2326355e-22"
+ },
+ "verdict": {
+  "P14": "closed: structural identity + width-regulated narrow resonance",
+  "new_prediction": "m_h = 2 m_{N_d/2} (zero parameter)",
+  "residual": "NLO threshold log (record only)"
+ },
+ "pass": 17,
+ "fail": 0,
+ "checks": 17
+}

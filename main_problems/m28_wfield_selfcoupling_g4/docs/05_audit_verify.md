@@ -2,7 +2,7 @@
 
 > 日期：2026-11-30｜範圍：M28 全部腳本（L1／L2／L3／audit）＋全部文檔（docs/01–05、四件套）
 > 方法：`idcm-audit-verify`（§0.00 上游身份閘 → §2.4 L2/L3 必跑閘 → §3.1 六項核對 → §4 傳播）
-> 四數（第九輪最終值）：**L1 286/286｜L2 17/17｜L3 153/153｜audit 61/61**
+> 四數（第十輪最終值）：**L1 303/303｜L2 17/17｜L3 161/161｜audit 63/63**
 > 產物：`data/l2_independent_verify.json`、`data/l3_doc_crosscheck.json`、`data/06_audit_verify.json`
 
 ---
@@ -22,11 +22,11 @@ append／寫入工具                  （本 M 無）
 ## §一 四數與水位
 
 ```
-L1 = 286 checks（00 34｜01 21｜02 24｜03 19｜04 19｜05 21｜07 19｜08 15｜09 18｜10 15｜11 14｜12 18｜13 24｜14 25）—— 全 EXIT 0
+L1 = 303 checks（00 34｜01 21｜02 24｜03 19｜04 19｜05 21｜07 19｜08 15｜09 18｜10 15｜11 14｜12 18｜13 24｜14 25｜15 17）—— 全 EXIT 0
     anchor 值：M_thr = 64/41、g₄ = 16/41、m_h = 10.0629631 MeV、a·m_h = −2/(41π)
 L2 = 17/17（獨立重推導；41 個 DERIVE key、9 條 IDENTITIES 差 < 1e−30）
-L3 = 153/153（123 claim × 15 檔 100% 命中；負控制 0 漏網）
-audit = 61/61（①–⑥ 六項核對 35 項＋⑦四件套 4＋⑧帳本 2＋⑨版本閘 2＋⑩引用 1＋⑪硬編碼 1＋⑫對帳 1）
+L3 = 161/161（130 claim × 16 檔 100% 命中；負控制 0 漏網）
+audit = 63/63（①–⑥ 六項核對 37 項＋⑦四件套 4＋⑧帳本 2＋⑨版本閘 2＋⑩引用 1＋⑪硬編碼 1＋⑫對帳 1）
 兩跑 byte-identical：data/*.json 與 data/run_*.log（sha256 對照）
 ```
 
@@ -171,8 +171,9 @@ scripts/11_string_tension.py     14/14   data/11_string_tension.json
 scripts/12_p11_slip_rate.py      18/18   data/12_p11_slip_rate.json
 scripts/13_residual_adjudication.py 24/24 data/13_residual_adjudication.json
 scripts/14_layer_rederivation.py    25/25 data/14_layer_rederivation.json
+scripts/15_threshold_degeneracy.py  17/17 data/15_threshold_degeneracy.json
 scripts/l2_independent_verify.py 17/17   data/l2_independent_verify.json
-scripts/l3_doc_crosscheck.py    153/153  data/l3_doc_crosscheck.json
+scripts/l3_doc_crosscheck.py    161/161  data/l3_doc_crosscheck.json
 scripts/run_chain.sh（driver，--go）
 本報告（docs/05）＋ register：note → M31（reply）、handoff → M14
 ```
@@ -203,5 +204,8 @@ scripts/run_chain.sh（driver，--go）
 第七輪四數：L1 261/261｜L2 17/17｜L3 137/137｜audit 59/59
 
 第九輪：層級更正 Layer C → D（scripts/14 25/25）→ docs/12（M35 反修正成立；M22 1 Mpc 單位錯）
-最終四數：L1 286/286｜L2 17/17｜L3 153/153｜audit 61/61
+第九輪四數：L1 286/286｜L2 17/17｜L3 153/153｜audit 61/61
+
+第十輪：P14 閉環（scripts/15 17/17）→ docs/13（μ² ≡ γ_{N_d/2} = 2 ⟹ m_h = 2m_22；Γ/m_h = 1.594%）
+最終四數：L1 303/303｜L2 17/17｜L3 161/161｜audit 63/63
 ```

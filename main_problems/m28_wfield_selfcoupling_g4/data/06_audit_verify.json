@@ -19,7 +19,8 @@
    "11_string_tension.py",
    "12_p11_slip_rate.py",
    "13_residual_adjudication.py",
-   "14_layer_rederivation.py"
+   "14_layer_rederivation.py",
+   "15_threshold_degeneracy.py"
   ],
   "L2": "l2_independent_verify.py",
   "L3": "l3_doc_crosscheck.py"
@@ -81,17 +82,21 @@
    25,
    0
   ],
+  "15_threshold_degeneracy.json": [
+   17,
+   0
+  ],
   "l2_independent_verify.json": [
    17,
    0
   ],
   "l3_doc_crosscheck.json": [
-   153,
+   161,
    0
   ]
  },
- "pass": 61,
+ "pass": 63,
  "fail": 0,
- "checks": 61,
- "verdict": "audit 61/61"
+ "checks": 63,
+ "verdict": "audit 63/63"
 }

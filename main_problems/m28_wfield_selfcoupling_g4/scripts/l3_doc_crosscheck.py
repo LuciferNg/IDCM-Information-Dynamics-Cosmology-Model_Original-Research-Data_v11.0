@@ -194,6 +194,14 @@ CLAIMS = [
     {"doc": "docs/12_layer_correction.md", "key": "tau_D_s", "label": "τ = 9.9615e−20", "anchor": "9.9615e−20"},
     {"doc": "docs/12_layer_correction.md", "key": "T_kd_D_MeV", "label": "T_kd = 2.13625e−13", "anchor": "2.13625e−13"},
     {"doc": "docs/12_layer_correction.md", "key": "mh_over_T_D", "label": "3.36098e11", "anchor": "3.36098e11"},
+    # ---------------- docs/13 P14 閾值
+    {"doc": "docs/13_threshold_degeneracy.md", "key": "gamma_22", "label": "γ_22 = 2", "anchor": "4sin²(π/4) = 2"},
+    {"doc": "docs/13_threshold_degeneracy.md", "key": "mh_D", "label": "m_h = 78.9157047912", "anchor": "78.9157047912"},
+    {"doc": "docs/13_threshold_degeneracy.md", "key": "beta_21", "label": "β_21 = 0.267094", "anchor": "0.267094"},
+    {"doc": "docs/13_threshold_degeneracy.md", "key": "g0_single", "label": "g₀ = 0.10211239", "anchor": "0.10211239"},
+    {"doc": "docs/13_threshold_degeneracy.md", "key": "Gamma_total_MeV", "label": "Γ = 1.2578976", "anchor": "1.2578976"},
+    {"doc": "docs/13_threshold_degeneracy.md", "key": "Gamma_over_mh", "label": "0.0159398", "anchor": "0.0159398"},
+    {"doc": "docs/13_threshold_degeneracy.md", "key": "tau_thr_s", "label": "τ = 5.23264e−22", "anchor": "5.23264e−22"},
 ]
 
 DOCS_COVERED = {
@@ -209,6 +217,7 @@ DOCS_COVERED = {
     "docs/10_p11_internal_and_m0_status.md",
     "docs/11_residual_adjudication.md",
     "docs/12_layer_correction.md",
+    "docs/13_threshold_degeneracy.md",
     "final_result.md",
     "README.md",
     "SESSION_START.md",

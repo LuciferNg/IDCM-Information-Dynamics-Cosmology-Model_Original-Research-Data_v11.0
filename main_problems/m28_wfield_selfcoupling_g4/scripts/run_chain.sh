@@ -36,6 +36,7 @@ run data/run_11_string_tension.log      scripts/11_string_tension.py
 run data/run_12_p11_slip_rate.log       scripts/12_p11_slip_rate.py
 run data/run_13_residual_adjudication.log scripts/13_residual_adjudication.py
 run data/run_14_layer_rederivation.log  scripts/14_layer_rederivation.py
+run data/run_15_threshold_degeneracy.log scripts/15_threshold_degeneracy.py
 run data/run_l2.log                     scripts/l2_independent_verify.py
 run data/run_l3.log                     scripts/l3_doc_crosscheck.py
 run data/run_06_audit.log               scripts/06_audit_verify.py
