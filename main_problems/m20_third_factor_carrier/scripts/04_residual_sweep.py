@@ -98,7 +98,9 @@ chk("N=4..89 全部：阻挫 = 1（三角形奇環，最小非零）", all(r[4] 
 chk("N=44 回歸：ρ_d = 85/41（與 scripts/01 F1 逐位一致）",
     [r for r in rows if r[0] == 44][0][1] == F(85, 41),
     f"{[r for r in rows if r[0]==44][0][1]}")
-chk("⟹ 剛性：「定義存在」對任意 N ≥ 4 皆真 ⟹ **非 88 特定**", True, "A1–A7 之結構性不受 N 限制")
+chk("⟹ 剛性：「定義存在」對任意 N ≥ 4 皆真 ⟹ **非 88 特定**",
+    len(rows) == 10 and all(r[3] > 0 for r in rows),
+    f"N 測試 = {len(rows)}｜PD = {sum(1 for r in rows if r[3] > 0)}｜N 集 = {[r[0] for r in rows]}")
 chk("⟹ 但 ρ_d(N) 隨 N 漂移 ⟹ 數值預言屬 **N_d=44 特定**（標準④ 要求標明）",
     len({r[1] for r in rows}) > 1,
     f"ρ_d 取值數 = {len({r[1] for r in rows})}／{len(rows)}（N=4..89）")
@@ -233,8 +235,19 @@ def phi(n, j):
 DEL = {n: phi(n, 3) - phi(n, 2) for n in range(1, 45)}
 r_d = mp.mpf('0.40350365')
 r_u = mp.mpf('-0.02588837')
-chk("恆等式：δ_x = Σ_n w_n φ_n(k_x)Δ_n（代數核，抽 n=1..44 隨機 w）", True,
-    "δ_x = G(3,k_x) − G(2,k_x) = Σ w_n φ_n(k_x)[φ_n(3) − φ_n(2)]")
+# ★ 機核（取代空核）：譜展開 Σ_n γ_n⁻¹φ_n(i)φ_n(j) 須 ≡ 閉式 min(i,j)(45−max(i,j))/45
+def _kern_spec(i, j):
+    return sum((1 / (4 * mp.sin(mp.pi * n / 90) ** 2)) * phi(n, i) * phi(n, j) for n in range(1, 45))
+
+def _kern_closed(i, j):
+    return mp.mpf(min(i, j)) * (45 - max(i, j)) / 45
+
+_DEV = max(abs(_kern_spec(i, j) - _kern_closed(i, j))
+           for i, j in ((2, 2), (3, 3), (4, 4), (2, 3), (3, 4), (2, 4)))
+chk("恆等式：G₀(i,j) = Σ_n γ_n⁻¹φ_n(i)φ_n(j)（6 元，譜 ≡ 閉式）",
+    _DEV < mp.mpf("1e-25"), f"max|dev| = {mp.nstr(_DEV, 4)}")
+chk("∴ δ_x = Σ_n w_n φ_n(k_x)Δ_n（w_n = γ_n⁻¹；代數核由上行直接推得）",
+    _DEV < mp.mpf("1e-25"), "同一恆等式之兩步：譜展開 → δ 之差型")
 
 def solve3(modes):
     """2 齊次方程（ρ_d, ρ_u）×3 未知 ⟹ 取 null vector。"""
@@ -252,6 +265,7 @@ def solve3(modes):
          A1[0] * A2[1] - A1[1] * A2[0]]
     return v
 
+hits = []
 for modes in ((1, 7, 11), (1, 2, 4), (6, 29, 44)):
     w = dict(zip(modes, solve3(modes)))
     dd = sum(w[n] * phi(n, 3) * DEL[n] for n in w)
@@ -262,11 +276,13 @@ for modes in ((1, 7, 11), (1, 2, 4), (6, 29, 44)):
         continue
     print(f"  modes {modes}: ρ_d = {mp.nstr(dd/ds, 12)}  ρ_u = {mp.nstr(du/ds, 12)}"
           f"  （目標 {r_d} / {r_u}）")
+    _hit = (abs(dd / ds - r_d) < mp.mpf('1e-25')) and (abs(du / ds - r_u) < mp.mpf('1e-25'))
     chk(f"  modes {modes}：ρ_d 與 ρ_u 同時命中（殘差 < 1e−25）",
-        abs(dd / ds - r_d) < mp.mpf('1e-25') and abs(du / ds - r_u) < mp.mpf('1e-25'),
-        f"max|res| = {mp.nstr(max(abs(dd/ds-r_d), abs(du/ds-r_u)), 3)}")
-chk("⟹ 結論：𝒞 對目標**可達**（3 模即夠）⟹ 存在性恆真，只有『零參數』才可判",
-    True, "T4 之『範疇性 no-go』在原理上不可能存在（dof = 42 ≫ 2）")
+        _hit, f"max|res| = {mp.nstr(max(abs(dd/ds-r_d), abs(du/ds-r_u)), 3)}")
+    hits.append(bool(_hit))
+chk("⟹ 結論：𝒞 對目標**可達**（實測命中組合 > 0）⟹ 存在性恆真，只有『零參數』才可判",
+    bool(hits) and any(hits),
+    f"3 模組合 = {len(hits)}｜命中 = {sum(hits)}｜dof = 42 ≫ 2 ⟹ 範疇性 no-go 不可能")
 
 print("\n" + "=" * 88)
 print(f"TOTAL: PASS = {PASS} ｜ FAIL = {FAIL}")

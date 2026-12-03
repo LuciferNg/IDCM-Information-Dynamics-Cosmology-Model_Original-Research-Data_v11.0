@@ -17,6 +17,8 @@ SESSION_START §二 重現閘（硬性）。跑前凍結；數唔對 ⟹ 停，�
 """
 
 import sys
+import os
+import re
 from fractions import Fraction as F
 import mpmath as mp
 
@@ -205,7 +207,14 @@ print()
 print("=" * 78)
 print("§3 重現閘④：禁重跑 M12／M13／M14 腳本")
 print("=" * 78)
-chk("本腳本零 import、零讀他 M 產物", True, "只用 mpmath / fractions / sys")
+_src = open(__file__, encoding="utf-8").read()
+_imports = sorted(set(re.findall(r"^\s*(?:from|import)\s+([A-Za-z_][\w.]*)", _src, re.M)))
+chk("本腳本零『他 M 產物』import（只 stdlib ＋ mpmath）",
+    set(_imports) <= {"mpmath", "fractions", "sys", "os", "re", "json", "hashlib", "math"},
+    f"imports = {_imports}")
+chk("本腳本源碼無跨記錄路徑（父層他 M 資料夾）",
+    re.search(r"\.\./m\d", _src) is None,
+    "零 ../m* 字串")
 
 print()
 print("=" * 78)

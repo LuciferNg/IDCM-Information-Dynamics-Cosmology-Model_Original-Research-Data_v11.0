@@ -1,0 +1,523 @@
+{
+ "result_line": "103/103 PASS | 0 FAIL",
+ "n_pass": 103,
+ "n_total": 103,
+ "n_fail": 0,
+ "checks": [
+  {
+   "tag": "A1 00_reproduction_gate.py 已被 README/docs 覆蓋",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A1 01_family_evaluation.py 已被 README/docs 覆蓋",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A1 02_single_chord_exhaustive.py 已被 README/docs 覆蓋",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A1 03_structural_lemmas.py 已被 README/docs 覆蓋",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A1 04_residual_sweep.py 已被 README/docs 覆蓋",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A1 05_tradeoff_frontier.py 已被 README/docs 覆蓋",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A1 06_unit_strength_class.py 已被 README/docs 覆蓋",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A1 06b_unit_strength_complete.py 已被 README/docs 覆蓋",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A1 07_fractional_weights.py 已被 README/docs 覆蓋",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A1 08_audit_verify.py 已被 README/docs 覆蓋",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A1 09_rez_sigma27.py 已被 README/docs 覆蓋",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A1 10_display_table.py 已被 README/docs 覆蓋",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A1 11_trace_sweep.py 已被 README/docs 覆蓋",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A1 12_class_line_geometry.py 已被 README/docs 覆蓋",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A1 13_sl3_coincidence.py 已被 README/docs 覆蓋",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A2 03_residual_register.md → scripts/04_residual_sweep.py",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A2 03_residual_register.md → scripts/05_tradeoff_frontier.py",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A2 06_r7_fractional_weights.md → scripts/07_fractional_weights.py",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A2 08_sigma_r27_recompute.md → scripts/09_rez_sigma27.py",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A2 10_direction_geometry.md → scripts/12_class_line_geometry.py",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A2 11_sl3_closure.md → scripts/13_sl3_coincidence.py",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A2 12_audit_spec.md → scripts/08_audit_verify.py",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A3 run_00_reproduction_gate.log 被文檔引用",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A3 run_01_family_evaluation.log 被文檔引用",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A3 run_02_single_chord_exhaustive.log 被文檔引用",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A3 run_03_structural_lemmas.log 被文檔引用",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A3 run_04_residual_sweep.log 被文檔引用",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A3 run_05_tradeoff_frontier.log 被文檔引用",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A3 run_06_unit_strength_class.log 被文檔引用",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A3 run_06b_unit_strength_complete.log 被文檔引用",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A3 run_07_fractional_weights.log 被文檔引用",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A3 run_08_audit_verify.log 被文檔引用（自身 log 豁免，⑦⑤）",
+   "ok": true,
+   "note": "self-reference exempt"
+  },
+  {
+   "tag": "A3 run_09_rez_sigma27.log 被文檔引用",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A3 run_10_display_table.log 被文檔引用",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A3 run_11_trace_sweep.log 被文檔引用",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A3 run_12_class_line_geometry.log 被文檔引用",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A3 run_13_sl3_coincidence.log 被文檔引用",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A4 00_reproduction_gate.py ≡ run_00_reproduction_gate.log（逐字）",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A4 01_family_evaluation.py ≡ run_01_family_evaluation.log（逐字）",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A4 02_single_chord_exhaustive.py ≡ run_02_single_chord_exhaustive.log（逐字）",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A4 03_structural_lemmas.py ≡ run_03_structural_lemmas.log（md5，一次性雙跑）",
+   "ok": true,
+   "note": "慢支 ~150s+；md5=0482e8912786；雙跑同值=True"
+  },
+  {
+   "tag": "A4 04_residual_sweep.py ≡ run_04_residual_sweep.log（逐字）",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A4 05_tradeoff_frontier.py ≡ run_05_tradeoff_frontier.log（逐字）",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A4 06_unit_strength_class.py ≡ run_06_unit_strength_class.log（逐字）",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A4 06b_unit_strength_complete.py ≡ run_06b_unit_strength_complete.log（逐字）",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A4 07_fractional_weights.py ≡ run_07_fractional_weights.log（逐字）",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A4 08_audit_verify.py 自身（自指，豁免重跑）",
+   "ok": true,
+   "note": "self-reference exempt"
+  },
+  {
+   "tag": "A4 09_rez_sigma27.py ≡ run_09_rez_sigma27.log（md5，一次性雙跑）",
+   "ok": true,
+   "note": "慢支 62.7s；md5=cf30a5aeecd5；雙跑同值=True"
+  },
+  {
+   "tag": "A4 10_display_table.py ≡ run_10_display_table.log（逐字）",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A4 11_trace_sweep.py 非逐字決定性（輸出含 data 池檔案數／清單）—— 只核判詞",
+   "ok": true,
+   "note": "見 data/11_trace_sweep.json"
+  },
+  {
+   "tag": "A4 12_class_line_geometry.py ≡ run_12_class_line_geometry.log（逐字）",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A4 13_sl3_coincidence.py ≡ run_13_sl3_coincidence.log（逐字）",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A5 02_r1r3_results.md → docs/06_handback_S4_S5.md（跨記錄：M19）",
+   "ok": true,
+   "note": "他 M 之 doc，本地無此檔 ⟹ 不核內容"
+  },
+  {
+   "tag": "A5 02_r1r3_results.md → docs/08_sigma_r27_recompute.md",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A5 03_residual_register.md → docs/03_r5_readout_layer_nogo.md（跨記錄：M23）",
+   "ok": true,
+   "note": "他 M 之 doc，本地無此檔 ⟹ 不核內容"
+  },
+  {
+   "tag": "A5 03_residual_register.md → docs/05_r6_unit_strength_complete.md",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A5 03_residual_register.md → docs/06_r7_fractional_weights.md",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A5 03_residual_register.md → docs/07_handoff_upstream.md",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A5 07_handoff_upstream.md → docs/04_handoff_S5_status.md",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A6 四件套齊全",
+   "ok": true,
+   "note": "['01_problem_record.md', 'final_result.md', 'README.md', 'SESSION_START.md']"
+  },
+  {
+   "tag": "A6 01_problem_record.md 有可辨識狀態詞（partial|closed）",
+   "ok": true,
+   "note": "partial"
+  },
+  {
+   "tag": "A6 final_result.md 有可辨識狀態詞（partial|closed）",
+   "ok": true,
+   "note": "partial"
+  },
+  {
+   "tag": "A6 README.md 有可辨識狀態詞（partial|closed）",
+   "ok": true,
+   "note": "partial"
+  },
+  {
+   "tag": "A6 SESSION_START.md 有可辨識狀態詞（partial|closed）",
+   "ok": true,
+   "note": "partial"
+  },
+  {
+   "tag": "A6 四件套狀態一致",
+   "ok": true,
+   "note": "{'01_problem_record.md': 'partial', 'final_result.md': 'partial', 'README.md': 'partial', 'SESSION_START.md': 'partial'}"
+  },
+  {
+   "tag": "A7 docs/01_phi_axiom_freeze.md 被提及",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A7 docs/02_r1r3_results.md 被提及",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A7 docs/03_residual_register.md 被提及",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A7 docs/04_handoff_S5_status.md 被提及",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A7 docs/05_r6_unit_strength_complete.md 被提及",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A7 docs/06_r7_fractional_weights.md 被提及",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A7 docs/07_handoff_upstream.md 被提及",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A7 docs/08_sigma_r27_recompute.md 被提及",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A7 docs/09_handoff_processing.md 被提及",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A7 docs/10_direction_geometry.md 被提及",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A7 docs/11_sl3_closure.md 被提及",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A7 docs/12_audit_spec.md 被提及",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A8 「42/41」在 data pool",
+   "ok": true,
+   "note": "指定源 data/run_00_reproduction_gate.log：✅"
+  },
+  {
+   "tag": "A8 「2/41」在 data pool",
+   "ok": true,
+   "note": "指定源 data/run_00_reproduction_gate.log：✅"
+  },
+  {
+   "tag": "A8 「3.99512810052」在 data pool",
+   "ok": true,
+   "note": "指定源 data/run_00_reproduction_gate.log：✅"
+  },
+  {
+   "tag": "A8 「85/41」在 data pool",
+   "ok": true,
+   "note": "指定源 data/run_01_family_evaluation.log：✅"
+  },
+  {
+   "tag": "A8 「3606」在 data pool",
+   "ok": true,
+   "note": "指定源 data/run_02_single_chord_exhaustive.log：✅"
+  },
+  {
+   "tag": "A8 「3.097」在 data pool",
+   "ok": true,
+   "note": "指定源 data/run_02_single_chord_exhaustive.log：✅"
+  },
+  {
+   "tag": "A8 「20700」在 data pool",
+   "ok": true,
+   "note": "指定源 data/run_06b_unit_strength_complete.log：✅"
+  },
+  {
+   "tag": "A8 「48/119」在 data pool",
+   "ok": true,
+   "note": "指定源 data/run_06b_unit_strength_complete.log：✅"
+  },
+  {
+   "tag": "A8 「138/329」在 data pool",
+   "ok": true,
+   "note": "指定源 data/run_06b_unit_strength_complete.log：✅"
+  },
+  {
+   "tag": "A8 「24.995」在 data pool",
+   "ok": true,
+   "note": "指定源 data/run_07_fractional_weights.log：（不在該檔，另一 log）"
+  },
+  {
+   "tag": "A8 「0.04478518」在 data pool",
+   "ok": true,
+   "note": "指定源 data/run_09_rez_sigma27.log：✅"
+  },
+  {
+   "tag": "A8 「1.8362」在 data pool",
+   "ok": true,
+   "note": "指定源 data/run_09_rez_sigma27.log：（不在該檔，另一 log）"
+  },
+  {
+   "tag": "A8 「17.058」在 data pool",
+   "ok": true,
+   "note": "指定源 data/run_09_rez_sigma27.log：✅"
+  },
+  {
+   "tag": "A8 「13.847」在 data pool",
+   "ok": true,
+   "note": "指定源 data/run_09_rez_sigma27.log：✅"
+  },
+  {
+   "tag": "A9 有宣稱可核",
+   "ok": true,
+   "note": "['05_tradeoff_frontier.py', '07_fractional_weights.py', '08_audit_verify.py', '09_rez_sigma27.py', '12_class_line_geometry.py', '13_sl3_coincidence.py']"
+  },
+  {
+   "tag": "A9 05_tradeoff_frontier.py 宣稱 EXIT=0 ⟹ log 無 FAIL",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A9 07_fractional_weights.py 宣稱 EXIT=0 ⟹ log 無 FAIL",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A9 08_audit_verify.py 宣稱 EXIT=0 ⟹ log 無 FAIL",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A9 09_rez_sigma27.py 宣稱 EXIT=0 ⟹ log 無 FAIL",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A9 12_class_line_geometry.py 宣稱 EXIT=0 ⟹ log 無 FAIL",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A9 13_sl3_coincidence.py 宣稱 EXIT=0 ⟹ log 無 FAIL",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "tag": "A10 跨記錄依賴清單（唯讀；不代跑）",
+   "ok": true,
+   "note": "24 檔：['m12_cy3_flavour_operator/scripts/55_r32_coverage_audit.py', 'm12_cy3_flavour_operator/scripts/56_r34_handoff_processing.py', 'm12_cy3_flavour_operator/scripts/57_r35_upstream_reconciliation.py', 'm12_cy3_flavour_operator/scripts/59_r37_residual_push.py', 'm13_flavour_orthogonality/scripts/23_handoff_m20.py', 'm13_flavour_orthogonality/scripts/26_retired_values.py']"
+  },
+  {
+   "tag": "H1 scripts 無 /tmp（排除自身）",
+   "ok": true,
+   "note": "[]"
+  },
+  {
+   "tag": "H2 scripts 無字面 True 判據",
+   "ok": true,
+   "note": "[]"
+  },
+  {
+   "tag": "H3 docs 無 U+FFFD",
+   "ok": true,
+   "note": "[]"
+  },
+  {
+   "tag": "H4 docs 圍欄數偶數",
+   "ok": true,
+   "note": "[]"
+  }
+ ]
+}

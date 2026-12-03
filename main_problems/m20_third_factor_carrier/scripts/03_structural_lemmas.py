@@ -106,7 +106,8 @@ chk(f"  ⟹ L1b：ρ_x = (s_x/s_s)·[s₃G(3,k_x) − s₂G(2,k_x)]/[s₃G(3,4) 
 chk("  ⟹ L1c：任意簽名 |ρ_d| ≡ 42/41（簽名只能動 ρ_u，動不了 ρ_d）",
     worst_sign == 0, f"max||ρ_d| − 42/41| = {worst_sign}")
 chk("  ⟹ 結構結論：鏈上 ±1 簽名（path 恆平衡）對 ㈡ 無能 ⟹ 非載體",
-    True, "ρ_d 之絕對值不變")
+    worst == 0 and worst_sign == 0,
+    f"兩恆等式皆精確（max|dev| = {worst}；max|Δ|ρ_d|| = {worst_sign}）⟹ ρ_d 之絕對值不變")
 
 # ---- L1d：kink 之「和型」亦同值（兩情形同 42/41 之結構原因）
 print("  L1d：kink 之兩情形 —— 同號（差型）vs 反號（和型）：")

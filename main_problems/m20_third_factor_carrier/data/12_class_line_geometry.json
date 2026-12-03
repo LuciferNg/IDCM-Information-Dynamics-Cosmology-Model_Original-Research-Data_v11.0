@@ -1,0 +1,40 @@
+{
+ "n_members": 3606,
+ "f1_point2_in_class": false,
+ "f1_n_members_with_rho_d_48_119": 0,
+ "subfamily": {
+  "L+1": {
+   "n": 903
+  },
+  "L-1": {
+   "n": 901
+  },
+  "M+1": {
+   "n": 903
+  },
+  "M-1": {
+   "n": 899
+  }
+ },
+ "slope_data": "-669226355373/895703560000",
+ "slope_data_dec": -0.7471516082541863,
+ "hull_vertices": 9,
+ "hull_min_maha2": 16860.677699000174,
+ "hull_nearest_point": [
+  6.200893467763173,
+  -4.386607102149122
+ ],
+ "discrete_min_maha2": 13.8466,
+ "n_negative_results": 6,
+ "R_baseline": "0",
+ "R_target": "-1218881068613/1000000000000",
+ "n_R_zero": 3158,
+ "n_far_anchored": 3119,
+ "n_R_nonzero": 448,
+ "invariant_line_slope": -2,
+ "own_checks": {
+  "n_pass": 5,
+  "n_total": 5,
+  "n_fail": 0
+ }
+}

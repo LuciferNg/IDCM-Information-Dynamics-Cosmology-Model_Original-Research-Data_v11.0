@@ -1,0 +1,33 @@
+{
+ "n_tokens": 298,
+ "n_orphans": 0,
+ "orphans": {},
+ "pool_files": 20,
+ "pool_names": [
+  "08_audit_verify.json",
+  "08_determinism.json",
+  "09_rez_sigma27.json",
+  "10_display_table.json",
+  "12_class_line_geometry.json",
+  "13_sl3_coincidence.json",
+  "run_00_reproduction_gate.log",
+  "run_01_family_evaluation.log",
+  "run_02_single_chord_exhaustive.log",
+  "run_03_structural_lemmas.log",
+  "run_04_residual_sweep.log",
+  "run_05_tradeoff_frontier.log",
+  "run_06_unit_strength_class.log",
+  "run_06b_unit_strength_complete.log",
+  "run_07_fractional_weights.log",
+  "run_08_audit_verify.log",
+  "run_09_rez_sigma27.log",
+  "run_10_display_table.log",
+  "run_12_class_line_geometry.log",
+  "run_13_sl3_coincidence.log"
+ ],
+ "own_checks": {
+  "n_pass": 1,
+  "n_total": 1,
+  "n_fail": 0
+ }
+}
