@@ -1,4 +1,4 @@
-# M32 全鏈重跑 2026-12-03T23:00:47+08:00
+# M32 全鏈重跑 2026-12-03T23:16:22+08:00
 # interpreter: Python 3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]
 00  EXIT=0  PASS=10  FAIL=0
 01  EXIT=0  PASS=8  FAIL=0
@@ -73,5 +73,6 @@
 72  EXIT=0  PASS=1  FAIL=0
 73  EXIT=0  PASS=1  FAIL=0
 74  EXIT=0  PASS=2  FAIL=0
-54  EXIT=0  PASS=10  FAIL=0
-# chain_fail=0
+75  EXIT=0  PASS=5  FAIL=0
+54  EXIT=1  PASS=8  FAIL=2
+# chain_fail=1
