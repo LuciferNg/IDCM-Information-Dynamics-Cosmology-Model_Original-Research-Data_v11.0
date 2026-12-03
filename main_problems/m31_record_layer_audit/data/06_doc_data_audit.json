@@ -351,29 +351,14 @@
    "detail": ""
   },
   {
-   "name": "B9 S7 檔數 = 474",
+   "name": "B9 data/09 ≡ 凍結快照（漂移閘）",
    "ok": true,
-   "detail": "474"
+   "detail": "now={'files': 491, 'records': 33, 'records_risky': 9, 'canon_declared': 27}｜snap={'files': 491, 'records': 33, 'records_risky': 9, 'canon_declared': 27}"
   },
   {
-   "name": "B9 S7 記錄 = 33",
+   "name": "B9 docs/06 載 S7 v2 快照",
    "ok": true,
-   "detail": "33"
-  },
-  {
-   "name": "B9 S7 風險記錄 = 10",
-   "ok": true,
-   "detail": "10"
-  },
-  {
-   "name": "B9 S7 四件套宣告 = 27",
-   "ok": true,
-   "detail": "27"
-  },
-  {
-   "name": "B9 docs/06 載 S7 三數（474／33／10）",
-   "ok": true,
-   "detail": "474／33／10"
+   "detail": "files=491"
   },
   {
    "name": "B9 docs/06 存在 N1 結案段",
@@ -393,7 +378,7 @@
   {
    "name": "C 已套用 ≥3（D5/D6/D7 已知落地）",
    "ok": true,
-   "detail": "n_app=3"
+   "detail": "n_app=8"
   },
   {
    "name": "C2 D1 anchor（§二十五 標題）仍在 docs/49",
@@ -423,33 +408,33 @@
   {
    "name": "D data 產物齊（01,02,02exact,03,05,06,07,99,logs）",
    "ok": true,
-   "detail": "['01_scan_layer_tags.json', '02_adjudication.json', '02_exact_identities.json', '03_diffs.json', '05_w3_independent.json', '06_doc_data_audit.json', '07_s5_defect_anchor.json', '07_snapshot.json', '08_handoff_scans.json', '09_divisor_census.json', '99_reproducibility.txt', 'run_01_scan.log', 'run_02_exact.log', 'run_03_diffs.log', 'run_04_adjudicate.log', 'run_05_verify.log', 'run_06_audit.log', '"
+   "detail": "['01_scan_layer_tags.json', '02_adjudication.json', '02_exact_identities.json', '03_diffs.json', '05_w3_independent.json', '06_doc_data_audit.json', '07_s5_defect_anchor.json', '07_snapshot.json', '08_handoff_scans.json', '09_divisor_census.json', '09_snapshot.json', '99_reproducibility.txt', 'run_01_scan.log', 'run_02_exact.log', 'run_03_diffs.log', 'run_04_adjudicate.log', 'run_05_verify.log', '"
   }
  ],
  "summary": {
-  "pass": 85,
-  "total": 85
+  "pass": 82,
+  "total": 82
  },
  "applied_status": {
   "D1": {
    "file": "main_problems/m14_uds_assignment/docs/49_final_push.md",
    "marker": "### 24.5 附註（append-only；M31",
-   "applied": false
+   "applied": true
   },
   "D2": {
    "file": "main_problems/m14_uds_assignment/docs/49_final_push.md",
    "marker": "## §五十 ★ M31 記錄層審計附註",
-   "applied": false
+   "applied": true
   },
   "D3": {
    "file": "main_problems/m14_uds_assignment/docs/57_residual_and_physics_application.md",
    "marker": "## §十四 M31 記錄層附註",
-   "applied": false
+   "applied": true
   },
   "D4": {
    "file": "main_problems/m14_uds_assignment/final_result.md",
    "marker": "## §七 M31 記錄層附註",
-   "applied": false
+   "applied": true
   },
   "D5": {
    "file": "main_problems/m26_product_spectrum_mass_carrier/01_problem_record.md",
@@ -469,7 +454,7 @@
   "D8": {
    "file": "main_problems/m14_uds_assignment/docs/49_final_push.md",
    "marker": "## §五十一 ★ 約定標註總表",
-   "applied": false
+   "applied": true
   }
  },
  "inventory": {
@@ -503,6 +488,7 @@
    "07_snapshot.json",
    "08_handoff_scans.json",
    "09_divisor_census.json",
+   "09_snapshot.json",
    "99_reproducibility.txt",
    "run_01_scan.log",
    "run_02_exact.log",

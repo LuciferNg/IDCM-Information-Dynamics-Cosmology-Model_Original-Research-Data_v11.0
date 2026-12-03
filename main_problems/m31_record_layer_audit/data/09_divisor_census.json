@@ -76,7 +76,7 @@
   },
   "m33_mass_channel_reestablishment": {
    "d90": 2,
-   "d88": 12,
+   "d88": 13,
    "files": 5,
    "files_d90_only_named": 0,
    "files_d90_only_unnamed": 0,
@@ -128,8 +128,8 @@
   },
   "m30_m0_scale_live_routes": {
    "d90": 1,
-   "d88": 7,
-   "files": 7,
+   "d88": 10,
+   "files": 10,
    "files_d90_only_named": 0,
    "files_d90_only_unnamed": 0,
    "unnamed_d90_files": []
@@ -155,9 +155,9 @@
    "unnamed_d90_files": []
   },
   "m14_uds_assignment": {
-   "d90": 317,
-   "d88": 135,
-   "files": 108,
+   "d90": 335,
+   "d88": 152,
+   "files": 109,
    "files_d90_only_named": 39,
    "files_d90_only_unnamed": 23,
    "unnamed_d90_files": [
@@ -215,15 +215,15 @@
    "unnamed_d90_files": []
   },
   "m15_cross_carrier_flavour": {
-   "d90": 61,
+   "d90": 69,
    "d88": 64,
-   "files": 29,
-   "files_d90_only_named": 1,
+   "files": 32,
+   "files_d90_only_named": 4,
    "files_d90_only_unnamed": 3,
    "unnamed_d90_files": [
-    "main_problems/m15_cross_carrier_flavour/docs/20_r2_composite_mods_push.md",
-    "main_problems/m15_cross_carrier_flavour/scripts/21_upstream_identity_reconcile.py",
-    "main_problems/m15_cross_carrier_flavour/scripts/20_r2_composite_mods_push.py"
+    "main_problems/m15_cross_carrier_flavour/data/backup_prep_chain_label/21_upstream_identity_reconcile.py",
+    "main_problems/m15_cross_carrier_flavour/data/backup_prep_chain_label/20_r2_composite_mods_push.md",
+    "main_problems/m15_cross_carrier_flavour/data/backup_prep_chain_label/20_r2_composite_mods_push.py"
    ]
   },
   "m3_omega_ratio_lock": {
@@ -251,10 +251,10 @@
    "unnamed_d90_files": []
   },
   "m27_delta_generation_trisection": {
-   "d90": 18,
+   "d90": 20,
    "d88": 30,
-   "files": 13,
-   "files_d90_only_named": 0,
+   "files": 14,
+   "files_d90_only_named": 1,
    "files_d90_only_unnamed": 0,
    "unnamed_d90_files": []
   },
@@ -267,10 +267,10 @@
    "unnamed_d90_files": []
   },
   "m12_cy3_flavour_operator": {
-   "d90": 27,
+   "d90": 34,
    "d88": 73,
-   "files": 39,
-   "files_d90_only_named": 0,
+   "files": 43,
+   "files_d90_only_named": 4,
    "files_d90_only_unnamed": 3,
    "unnamed_d90_files": [
     "main_problems/m12_cy3_flavour_operator/scripts/44_r22_omega_ledger.py",
@@ -280,14 +280,11 @@
   },
   "m25_m0_hadamard_zero_reconstruction": {
    "d90": 4,
-   "d88": 16,
-   "files": 10,
+   "d88": 23,
+   "files": 15,
    "files_d90_only_named": 0,
-   "files_d90_only_unnamed": 2,
-   "unnamed_d90_files": [
-    "main_problems/m25_m0_hadamard_zero_reconstruction/docs/04_scale_theorem.md",
-    "main_problems/m25_m0_hadamard_zero_reconstruction/docs/08_inbound_handoffs_and_labels.md"
-   ]
+   "files_d90_only_unnamed": 0,
+   "unnamed_d90_files": []
   },
   "m28_wfield_selfcoupling_g4": {
    "d90": 8,
@@ -705,7 +702,7 @@
   {
    "file": "main_problems/m33_mass_channel_reestablishment/scripts/06_audit_verify.py",
    "d90": 0,
-   "d88": 1,
+   "d88": 2,
    "named": true
   },
   {
@@ -1075,6 +1072,12 @@
    "named": true
   },
   {
+   "file": "main_problems/m30_m0_scale_live_routes/docs/13_zero_param_gate.md",
+   "d90": 0,
+   "d88": 1,
+   "named": false
+  },
+  {
    "file": "main_problems/m30_m0_scale_live_routes/docs/06_cross_record_absorption.md",
    "d90": 0,
    "d88": 1,
@@ -1099,6 +1102,12 @@
    "named": true
   },
   {
+   "file": "main_problems/m30_m0_scale_live_routes/scripts/19_cross_closure_absorption.py",
+   "d90": 0,
+   "d88": 1,
+   "named": true
+  },
+  {
    "file": "main_problems/m30_m0_scale_live_routes/scripts/08_L2_independent_verifier.py",
    "d90": 1,
    "d88": 1,
@@ -1106,6 +1115,12 @@
   },
   {
    "file": "main_problems/m30_m0_scale_live_routes/scripts/14_residual_attack.py",
+   "d90": 0,
+   "d88": 1,
+   "named": false
+  },
+  {
+   "file": "main_problems/m30_m0_scale_live_routes/scripts/18_zero_param_gate.py",
    "d90": 0,
    "d88": 1,
    "named": false
@@ -1250,8 +1265,8 @@
   },
   {
    "file": "main_problems/m14_uds_assignment/01_problem_record.md",
-   "d90": 9,
-   "d88": 4,
+   "d90": 14,
+   "d88": 8,
    "named": true
   },
   {
@@ -1280,8 +1295,8 @@
   },
   {
    "file": "main_problems/m14_uds_assignment/docs/49_final_push.md",
-   "d90": 15,
-   "d88": 10,
+   "d90": 26,
+   "d88": 21,
    "named": true
   },
   {
@@ -1765,6 +1780,12 @@
    "named": false
   },
   {
+   "file": "main_problems/m14_uds_assignment/scripts/oneoff/probes_m14/probe_xcheck_corrections.py",
+   "d90": 2,
+   "d88": 2,
+   "named": true
+  },
+  {
    "file": "main_problems/m14_uds_assignment/scripts/oneoff/probes_m14/probe_op_z_normalization.py",
    "d90": 7,
    "d88": 7,
@@ -2078,7 +2099,7 @@
   },
   {
    "file": "main_problems/m15_cross_carrier_flavour/01_problem_record.md",
-   "d90": 6,
+   "d90": 7,
    "d88": 5,
    "named": true
   },
@@ -2089,10 +2110,28 @@
    "named": true
   },
   {
-   "file": "main_problems/m15_cross_carrier_flavour/docs/20_r2_composite_mods_push.md",
+   "file": "main_problems/m15_cross_carrier_flavour/data/backup_prep_chain_label/21_upstream_identity_reconcile.py",
    "d90": 1,
    "d88": 0,
    "named": false
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/data/backup_prep_chain_label/20_r2_composite_mods_push.md",
+   "d90": 1,
+   "d88": 0,
+   "named": false
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/data/backup_prep_chain_label/20_r2_composite_mods_push.py",
+   "d90": 2,
+   "d88": 0,
+   "named": false
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/docs/20_r2_composite_mods_push.md",
+   "d90": 2,
+   "d88": 0,
+   "named": true
   },
   {
    "file": "main_problems/m15_cross_carrier_flavour/docs/13_remaining_four_q1_q2_q3_q5.md",
@@ -2138,9 +2177,9 @@
   },
   {
    "file": "main_problems/m15_cross_carrier_flavour/scripts/21_upstream_identity_reconcile.py",
-   "d90": 1,
+   "d90": 2,
    "d88": 0,
-   "named": false
+   "named": true
   },
   {
    "file": "main_problems/m15_cross_carrier_flavour/scripts/23_capacity_saturation.py",
@@ -2210,9 +2249,9 @@
   },
   {
    "file": "main_problems/m15_cross_carrier_flavour/scripts/20_r2_composite_mods_push.py",
-   "d90": 2,
+   "d90": 3,
    "d88": 0,
-   "named": false
+   "named": true
   },
   {
    "file": "main_problems/m15_cross_carrier_flavour/scripts/13_remaining_four.py",
@@ -2444,14 +2483,20 @@
   },
   {
    "file": "main_problems/m27_delta_generation_trisection/SESSION_START.md",
-   "d90": 1,
+   "d90": 0,
    "d88": 1,
-   "named": false
+   "named": true
   },
   {
    "file": "main_problems/m27_delta_generation_trisection/01_problem_record.md",
-   "d90": 1,
+   "d90": 2,
    "d88": 2,
+   "named": true
+  },
+  {
+   "file": "main_problems/m27_delta_generation_trisection/docs/09_handoff_and_residuals.md",
+   "d90": 1,
+   "d88": 0,
    "named": true
   },
   {
@@ -2462,7 +2507,7 @@
   },
   {
    "file": "main_problems/m27_delta_generation_trisection/docs/01_repro_gate_and_conventions.md",
-   "d90": 7,
+   "d90": 8,
    "d88": 7,
    "named": true
   },
@@ -2605,8 +2650,14 @@
    "named": true
   },
   {
-   "file": "main_problems/m12_cy3_flavour_operator/docs/36_r23_z4_sector_kernels.md",
+   "file": "main_problems/m12_cy3_flavour_operator/docs/34_r21_omega_identity.md",
    "d90": 1,
+   "d88": 0,
+   "named": true
+  },
+  {
+   "file": "main_problems/m12_cy3_flavour_operator/docs/36_r23_z4_sector_kernels.md",
+   "d90": 2,
    "d88": 2,
    "named": true
   },
@@ -2647,9 +2698,21 @@
    "named": false
   },
   {
+   "file": "main_problems/m12_cy3_flavour_operator/docs/61_r44_inbound_processing.md",
+   "d90": 2,
+   "d88": 0,
+   "named": true
+  },
+  {
    "file": "main_problems/m12_cy3_flavour_operator/docs/17_r8_sign_gate.md",
    "d90": 0,
    "d88": 1,
+   "named": true
+  },
+  {
+   "file": "main_problems/m12_cy3_flavour_operator/docs/35_r22_omega_ledger.md",
+   "d90": 1,
+   "d88": 0,
    "named": true
   },
   {
@@ -2821,6 +2884,12 @@
    "named": false
   },
   {
+   "file": "main_problems/m12_cy3_flavour_operator/scripts/oneoff/r45_inbound_apply.py",
+   "d90": 2,
+   "d88": 0,
+   "named": true
+  },
+  {
    "file": "main_problems/m25_m0_hadamard_zero_reconstruction/final_result.md",
    "d90": 1,
    "d88": 1,
@@ -2847,17 +2916,35 @@
   {
    "file": "main_problems/m25_m0_hadamard_zero_reconstruction/docs/04_scale_theorem.md",
    "d90": 1,
-   "d88": 0,
-   "named": false
+   "d88": 1,
+   "named": true
+  },
+  {
+   "file": "main_problems/m25_m0_hadamard_zero_reconstruction/docs/05_audit_and_verdict.md",
+   "d90": 0,
+   "d88": 1,
+   "named": true
   },
   {
    "file": "main_problems/m25_m0_hadamard_zero_reconstruction/docs/08_inbound_handoffs_and_labels.md",
    "d90": 1,
-   "d88": 0,
-   "named": false
+   "d88": 1,
+   "named": true
   },
   {
    "file": "main_problems/m25_m0_hadamard_zero_reconstruction/docs/09_handoff_deliverables.md",
+   "d90": 0,
+   "d88": 1,
+   "named": true
+  },
+  {
+   "file": "main_problems/m25_m0_hadamard_zero_reconstruction/docs/10_m0_category_impossibility.md",
+   "d90": 0,
+   "d88": 1,
+   "named": false
+  },
+  {
+   "file": "main_problems/m25_m0_hadamard_zero_reconstruction/docs/07_audit_report.md",
    "d90": 0,
    "d88": 1,
    "named": true
@@ -2876,6 +2963,18 @@
   },
   {
    "file": "main_problems/m25_m0_hadamard_zero_reconstruction/scripts/09_m1_delta_co_propagation.py",
+   "d90": 0,
+   "d88": 1,
+   "named": true
+  },
+  {
+   "file": "main_problems/m25_m0_hadamard_zero_reconstruction/scripts/10_m0_category_impossibility.py",
+   "d90": 0,
+   "d88": 1,
+   "named": false
+  },
+  {
+   "file": "main_problems/m25_m0_hadamard_zero_reconstruction/scripts/13_reflection_parity_factorisation.py",
    "d90": 0,
    "d88": 1,
    "named": true
@@ -3199,9 +3298,9 @@
   "m23_readout_source_structure": false
  },
  "summary": {
-  "files": 474,
+  "files": 491,
   "records": 33,
-  "records_risky": 10,
+  "records_risky": 9,
   "canon_declared": 27
  }
 }

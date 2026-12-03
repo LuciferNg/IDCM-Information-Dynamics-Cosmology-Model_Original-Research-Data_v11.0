@@ -1,14 +1,14 @@
 ==============================================================================
 M31 S7 — corpus-wide γ 除數普查（/90 Dirichlet ‖ /88 環鏈正典）
 ==============================================================================
-命中檔 = 474｜記錄 = 33
+命中檔 = 491｜記錄 = 33
 
 記錄                                       d90   d88     僅90且已標     僅90未標
-m14_uds_assignment                       317   135         39        23
-m15_cross_carrier_flavour                 61    64          1         3
-m12_cy3_flavour_operator                  27    73          0         3
+m14_uds_assignment                       335   152         39        23
+m15_cross_carrier_flavour                 69    64          4         3
+m12_cy3_flavour_operator                  34    73          4         3
 m28_wfield_selfcoupling_g4                 8    85          1         0
-m27_delta_generation_trisection           18    30          0         0
+m27_delta_generation_trisection           20    30          1         0
 m26_product_spectrum_mass_carrier         17    26          0         0
 m8_m0_fan_rederivation                     0    43          0         0
 m9_lepton_sector_audit                    15    27          0         0
@@ -19,17 +19,17 @@ m7_hadron_model_basis                      0    30          0         0
 m4_mass_spectral_readout                   0    28          0         0
 m2_sync_desync_exchange                    0    28          0         0
 m3_omega_ratio_lock                        0    28          0         0
+m25_m0_hadamard_zero_reconstruction        4    23          0         0
 m19_mode_index_registry                    0    24          0         0
 m20_third_factor_carrier                  16     7          2         1
 m29_e8_blocked_enumeration                14     8          2         1
 m1_mass_file_schema                       11    10          1         3
-m25_m0_hadamard_zero_reconstruction        4    16          0         2
 m36_alternate_carrier_flavour_source       6    13          1         0
 m10_existence_legality                     0    19          0         0
 m18_hadron_bound_state_layer               0    18          0         0
 m24_structural_language_layer              0    16          0         0
-m33_mass_channel_reestablishment           2    12          0         0
-m30_m0_scale_live_routes                   1     7          0         0
+m33_mass_channel_reestablishment           2    13          0         0
+m30_m0_scale_live_routes                   1    10          0         0
 m21_algebra_generator                      0     8          0         0
 m23_readout_source_structure               7     0          1         2
 m32_r14_dim40_provenance                   0     6          0         0
@@ -37,15 +37,14 @@ m22_observational_field_layer              0     5          0         0
 m34_a5_breaking_label_source               1     3          0         0
 m5_hadron_bound_state_spectrum             0     4          0         0
 ROOT                                       0     3          0         0
-合計（≥2 命中之記錄）                             553   850
+合計（≥2 命中之記錄）                             588   878
 
-★ 僅用 /90 且檔內無鏈名之記錄 = 10
+★ 僅用 /90 且檔內無鏈名之記錄 = 9
   m14_uds_assignment: 23 檔（例：main_problems/m14_uds_assignment/docs/29_additive_vs_multiplicative.md）
   m1_mass_file_schema: 3 檔（例：main_problems/m1_mass_file_schema/docs/08_downstream_impact.md）
   m13_flavour_orthogonality: 3 檔（例：main_problems/m13_flavour_orthogonality/SESSION_START.md）
-  m15_cross_carrier_flavour: 3 檔（例：main_problems/m15_cross_carrier_flavour/docs/20_r2_composite_mods_push.md）
+  m15_cross_carrier_flavour: 3 檔（例：main_problems/m15_cross_carrier_flavour/data/backup_prep_chain_label/21_upstream_identity_reconcile.py）
   m12_cy3_flavour_operator: 3 檔（例：main_problems/m12_cy3_flavour_operator/scripts/44_r22_omega_ledger.py）
-  m25_m0_hadamard_zero_reconstruction: 2 檔（例：main_problems/m25_m0_hadamard_zero_reconstruction/docs/04_scale_theorem.md）
   m23_readout_source_structure: 2 檔（例：main_problems/m23_readout_source_structure/SESSION_START.md）
   m29_e8_blocked_enumeration: 1 檔（例：main_problems/m29_e8_blocked_enumeration/scripts/e7chain_frozen.py）
   m6_scale_dof_theorem: 1 檔（例：main_problems/m6_scale_dof_theorem/scripts/17_na10_time_sector.py）

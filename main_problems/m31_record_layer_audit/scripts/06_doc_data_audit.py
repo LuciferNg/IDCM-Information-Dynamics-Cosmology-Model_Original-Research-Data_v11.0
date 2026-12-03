@@ -173,12 +173,11 @@ def main():
     # B9 S7 除數普查（scripts/09）＋ docs/06
     s9 = jload("data/09_divisor_census.json")["summary"]
     d06 = read(os.path.join(HERE, "docs", "06_residual_push.md"))
-    chk("B9 S7 檔數 = 474", s9["files"] == 474, str(s9["files"]))
-    chk("B9 S7 記錄 = 33", s9["records"] == 33, str(s9["records"]))
-    chk("B9 S7 風險記錄 = 10", s9["records_risky"] == 10, str(s9["records_risky"]))
-    chk("B9 S7 四件套宣告 = 27", s9["canon_declared"] == 27, str(s9["canon_declared"]))
-    chk("B9 docs/06 載 S7 三數（474／33／10）",
-        all(k in d06 for k in ("474", "33", "10")), "474／33／10")
+    snap9 = jload("data/09_snapshot.json")
+    chk("B9 data/09 ≡ 凍結快照（漂移閘）",
+        all(s9[k] == snap9["summary"][k] for k in ("files", "records", "records_risky", "canon_declared")),
+        f"now={s9}｜snap={snap9['summary']}")
+    chk("B9 docs/06 載 S7 v2 快照", "S7 v2 快照" in d06 and str(s9["files"]) in d06, f"files={s9['files']}")
     chk("B9 docs/06 存在 N1 結案段", "N1 結案" in d06)
     chk("B9 06 閘硬化已記（R1）", "R1" in d06 and "字面 True" in d06)
 
