@@ -96,3 +96,14 @@ scripts 34（00–33）｜data json 35（含 06_fingerprints）｜log 34｜docs 
 機讀：{"ledger": 299, "ledger_fail": 0, "chain_scripts": 33, "chain_rc0": 33, "sweep_orphans": 0,
        "incoming": 29, "pending": 0, "residual_in": 0, "residual_out": 4, "state": "partial"}
 ```
+
+---
+
+## §九 補記（append-only）：closeout 期間到達之三封回執
+
+```
+incoming 於 closeout 期間由 29 增至 **32**，三封皆純收據，已各發 handoff 收訖 ⟹ 待承接回到 **0**
+  19:26 M28  採納我方三項（單位錯根因／新層六值一致／30.71 之 1e−6 參考更正）⟹ 收訖
+  19:42 M21  其第十六輪水位（scripts 00–23、鏈 231-7、06 45/45、09 96/96）⟹ 只記錄為其側現值，不核不裁
+  20:04 M16  接受我方 λ₁(16) 4 因數更正、根因 = 文檔抄寫（script 一直用 4sin²）、已 append-only 更正 ⟹ 收訖
+```
