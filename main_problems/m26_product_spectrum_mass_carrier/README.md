@@ -10,9 +10,9 @@
 - 結論：`final_result.md`
 - 判準（執行前凍結）：`docs/01_r1_gate_and_frozen_criteria.md`
 - 分節：`docs/02`（R1 裁定＋承載力）｜`docs/03`（格點＋密度殺＋ε★）｜`docs/04`（律＋null）｜`docs/05`（剛性＋封閉表）｜`docs/06`（R5：完備可達集＋逐比硬排除＋P6 等變 no-go＋差值讀法）｜`docs/07`（入站 handoff 裁定）｜`docs/08`（ZK1 分形遞歸判死）｜**`docs/09`（收尾審計：全鏈重跑／漂移掃描／殘留盤點）**
-- 腳本：`scripts/00`–`12`｜數據：`data/*.json`（13）＋ `data/run_*.log`（含 `audit_rerun.log`）
+- 腳本：`scripts/00`–`14`｜數據：`data/*.json`（15）＋ `data/run_*.log`（含 `audit_rerun.log`）
 - 前置：M14 `docs/49` §四十／§四十一（裸 γ 三判死）、P10（樹譜 34 模）、M6（dof=1）
 
-狀態：closed ｜ verdict = falsified ｜ scripts 13 ｜ docs 9 ｜ data 13 JSON ＋ 14 log
+狀態：closed ｜ verdict = falsified ｜ scripts 15 ｜ docs 11 ｜ data 15 JSON ＋ 16 log
 生效值：池 = 126,831（完備）｜`ε★(5σ) = 3.816e−11`｜μ/e 6 組合全排除（最弱 375.7σ）｜τ/μ 排除限 88/90 環（176 環 0.26σ）
 殘留：P5／P7（M26 側已封 docs/11）｜P8／P9（外部）｜N1／N2（須指示）、N4（M34 引理例）｜**N3 已封**（docs/10）
