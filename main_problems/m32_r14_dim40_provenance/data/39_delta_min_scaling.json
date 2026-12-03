@@ -19,105 +19,105 @@
    "distinct": 28,
    "delta_min": "4.79455171521e-7",
    "argmin_n": 44,
-   "sec": 0.3
+   "sec": 0.2
   },
   "100": {
    "S": 50,
    "distinct": 32,
    "delta_min": "6.16456701159e-7",
    "argmin_n": 39,
-   "sec": 0.4
+   "sec": 0.3
   },
   "120": {
    "S": 60,
    "distinct": 33,
    "delta_min": "7.19716247322e-7",
    "argmin_n": 43,
-   "sec": 0.6
+   "sec": 0.5
   },
   "132": {
    "S": 66,
    "distinct": 42,
    "delta_min": "9.86123489795e-7",
    "argmin_n": 52,
-   "sec": 0.7
+   "sec": 0.6
   },
   "144": {
    "S": 72,
    "distinct": 46,
    "delta_min": "7.20049477304e-7",
    "argmin_n": 41,
-   "sec": 1.0
+   "sec": 0.8
   },
   "160": {
    "S": 80,
    "distinct": 56,
    "delta_min": "4.21541717661e-8",
    "argmin_n": 80,
-   "sec": 1.4
+   "sec": 1.0
   },
   "176": {
    "S": 88,
    "distinct": 57,
    "delta_min": "1.89370891495e-8",
    "argmin_n": 73,
-   "sec": 1.9
+   "sec": 1.4
   },
   "180": {
    "S": 90,
    "distinct": 56,
    "delta_min": "2.68700942646e-8",
    "argmin_n": 73,
-   "sec": 1.9
+   "sec": 1.5
   },
   "200": {
    "S": 100,
    "distinct": 66,
    "delta_min": "4.81911913172e-8",
    "argmin_n": 66,
-   "sec": 2.8
+   "sec": 2.0
   },
   "210": {
    "S": 105,
    "distinct": 65,
    "delta_min": "2.45381396406e-8",
    "argmin_n": 48,
-   "sec": 3.2
+   "sec": 2.3
   },
   "220": {
    "S": 110,
    "distinct": 69,
    "delta_min": "1.98301897179e-8",
    "argmin_n": 76,
-   "sec": 3.4
+   "sec": 2.8
   },
   "240": {
    "S": 120,
    "distinct": 75,
    "delta_min": "2.68969148175e-8",
    "argmin_n": 43,
-   "sec": 5.1
+   "sec": 3.5
   },
   "264": {
    "S": 132,
    "distinct": 80,
    "delta_min": "1.09782765309e-8",
    "argmin_n": 79,
-   "sec": 6.4
+   "sec": 4.8
   },
   "280": {
    "S": 140,
    "distinct": 96,
    "delta_min": "9.22842487775e-9",
    "argmin_n": 103,
-   "sec": 7.3
+   "sec": 5.7
   },
   "300": {
    "S": 150,
    "distinct": 95,
    "delta_min": "2.99311338383e-9",
    "argmin_n": 89,
-   "sec": 8.8
+   "sec": 6.7
   }
  },
  "gates": [
