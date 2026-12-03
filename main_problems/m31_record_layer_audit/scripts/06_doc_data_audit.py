@@ -181,6 +181,16 @@ def main():
     chk("B9 docs/06 存在 N1 結案段", "N1 結案" in d06)
     chk("B9 06 閘硬化已記（R1）", "R1" in d06 and "字面 True" in d06)
 
+    # B10 S8 同檔自我否定（scripts/10）＋ docs/06 §十二
+    s10 = jload("data/10_s8_supersede.json")
+    d06b = read(os.path.join(HERE, "docs", "06_residual_push.md"))
+    chk("B10 S8 掃描 md ≥ 1000", s10["files"] >= 1000, str(s10["files"]))
+    chk("B10 S8 有命中（篩檢器非空）", s10["hits"] > 0, f"hits={s10['hits']}")
+    chk("B10 S8 Tier A ≤ hits", s10["tierA"] <= s10["hits"], f"{s10['tierA']}／{s10['hits']}")
+    chk("B10 docs/06 載 S8 五記錄（M28／M2／M20／M12／M5）",
+        all(k in d06b for k in ("M28", "M2", "M20", "M12", "M5")) and "S8" in d06b)
+    chk("B10 docs/06 載精度 6.8%", "6.8%" in d06b)
+
     # ---------------- C. docs/03 套用狀態（斷鏈偵測） ----------------
     applied = {
         "D1": (f"{M14}/docs/49_final_push.md", "### 24.5 附註（append-only；M31"),
@@ -225,7 +235,7 @@ def main():
     chk("D data 產物齊（01,02,02exact,03,05,06,07,99,logs）",
         all(any(f.startswith(p) for f in data) for p in
             ("01_scan", "02_adjudication", "02_exact", "03_diffs", "05_w3", "06_doc",
-             "07_s5", "09_divisor", "99_")),
+             "07_s5", "09_divisor", "10_s8", "99_")),
         str(data))
 
     ok = sum(1 for c in CHECKS if c["ok"])

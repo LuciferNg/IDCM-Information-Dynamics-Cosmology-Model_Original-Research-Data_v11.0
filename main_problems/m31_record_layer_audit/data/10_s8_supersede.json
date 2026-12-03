@@ -1,0 +1,1742 @@
+{
+ "files": 1124,
+ "hit_files": 49,
+ "hits": 95,
+ "tierA": 73,
+ "found": [
+  {
+   "file": "main_problems/m5_hadron_bound_state_spectrum/final_result.md",
+   "record": "m5_hadron_bound_state_spectrum",
+   "hits": [
+    {
+     "retired_at": 42,
+     "token": "1.2718",
+     "live_lines": [
+      38,
+      143,
+      489
+     ],
+     "n_live": 3,
+     "tierA": [
+      38,
+      489
+     ],
+     "n_tierA": 2,
+     "tierA_sample": "| **自旋標度解耦（D1）** | 7 條結構自旋標度 **0 命中**；**1-D 曲線閘**：K 系 Coulomb 前因子 1.2718 MeV < `A_K = 1.3335 ± 0.2570` ⟹ 中心值**不可達**（`⟨B⟩* = 1.0486 > 1`）；1σ 下限需 `⟨B⟩ = 0.8464` ⟹",
+     "retire_line": "1. **路線終述（無活口）**：A1–A3、D1、D2 全部判死。`⟨1/r⟩` 重疊算子已建立並獨立驗證，但**強子質量差之 em 閉合唔成立**：K 系電荷分裂 1.374 超本核 em 硬上限 1.2718（4.86%），且非線性強 IB 只給 1.46%。⟹ ~~建議 D3 收檔~~（**已撤回**，見 `d",
+     "live_sample": "| **自旋標度解耦（D1）** | 7 條結構自旋標度 **0 命中**；**1-D 曲線閘**：K 系 Coulomb 前因子 1.2718 MeV < `A_K = 1.3335 ± 0.2570` ⟹ 中心值**不可達**（`⟨B⟩* = 1.0486 > 1`）；1σ 下限需 `⟨B⟩ = 0.8464` ⟹"
+    },
+    {
+     "retired_at": 335,
+     "token": "4.4492",
+     "live_lines": [
+      321,
+      386,
+      396,
+      419,
+      431,
+      446
+     ],
+     "n_live": 8,
+     "tierA": [
+      386,
+      396,
+      419,
+      431,
+      446,
+      452
+     ],
+     "n_tierA": 6,
+     "tierA_sample": "`A_f` = π **4.5936**、K **3.9340**、D **4.8200** ⟹ **`A* = 4.4492 ± 0.4603 MeV`（10.35%）** ⟹ 通用標度**成立**（三族）。",
+     "retire_line": "| `docs/42` 自審 | 「通用 `A_EM = 4.4492` MeV」**撤回**：Dashen 分解得 `q = (0, +8.53, −0.23, +4.90)`，`q_D/q_K` 與 `q_B/q_D` 皆與 `1/m_h` 不相容，且無 `A ∈ [4.3,5]` 可救；3 點 10.3% 離散不",
+     "live_sample": "| E2 副產物 | `|ΔM|(π/K/D) = 4.4492 ± 0.4603 MeV`（10.3%），`B` 抑制 **14.4×** | ★ 新目標：`A_EM^univ` |"
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m4_mass_spectral_readout/01_problem_record.md",
+   "record": "m4_mass_spectral_readout",
+   "hits": [
+    {
+     "retired_at": 777,
+     "token": "1.64337",
+     "live_lines": [
+      131,
+      216,
+      300
+     ],
+     "n_live": 3,
+     "tierA": [
+      131,
+      216
+     ],
+     "n_tierA": 2,
+     "tierA_sample": "| R4 | A = 1.64337 eV/γ²（v_SM）；族 13104 組合 **0 命中 <0.1%**，密度 5.21% ⟹ 🔴 未閉合 | docs/12_A_spectral_identity.md |",
+     "retire_line": "| 1 | `P6` | 10-24 05:16 | `m_ν = A·γ_n²` 標度 A 發還 | 撤回；已於 `docs/13/14` 消化（A = 1.64337 死：密度 34.73%＋恆等還原） |",
+     "live_sample": "| R4 | A = 1.64337 eV/γ²（v_SM）；族 13104 組合 **0 命中 <0.1%**，密度 5.21% ⟹ 🔴 未閉合 | docs/12_A_spectral_identity.md |"
+    },
+    {
+     "retired_at": 783,
+     "token": "0.310001",
+     "live_lines": [
+      178,
+      214,
+      246,
+      389,
+      404,
+      837
+     ],
+     "n_live": 6,
+     "tierA": [
+      214,
+      404
+     ],
+     "n_tierA": 2,
+     "tierA_sample": "| Q2 | `R_em = Δπ/|E| = 3.479111`（em 通道算子身份） | 結構 | **🔴 判死（群論＋Cartan 雙 no-go）**（`docs/21`） | ① O124 範疇定理：8 通道 ΔB=ΔI=ΔY=ΔS=ΔC=0，同組 4 通道群論不可分辨但 E 差 **5.557 MeV（保守",
+     "retire_line": "| 7 | `O85` | 10-24 13:50 | 同上（第二上游） | 撤回；`docs/21` 已核 `R² = 0.310001` |",
+     "live_sample": "| `21_upstream_verification.py` | `docs/21_upstream_verification.md` | `run_21_upstream_verification.log` `ae45045aeb7d` | 43 行 | ✅ O142 十項全核／O124 41.2σ／O85 R² "
+    },
+    {
+     "retired_at": 785,
+     "token": "1.64337",
+     "live_lines": [
+      131,
+      216,
+      300
+     ],
+     "n_live": 3,
+     "tierA": [
+      131,
+      216
+     ],
+     "n_tierA": 2,
+     "tierA_sample": "| R4 | A = 1.64337 eV/γ²（v_SM）；族 13104 組合 **0 命中 <0.1%**，密度 5.21% ⟹ 🔴 未閉合 | docs/12_A_spectral_identity.md |",
+     "retire_line": "| 9 | `O86` | 10-24 13:50 | A = 1.64337 譜身份（N8） | 撤回；`docs/22` 已接其交付；算子身份留 v11 側 |",
+     "live_sample": "| R4 | A = 1.64337 eV/γ²（v_SM）；族 13104 組合 **0 命中 <0.1%**，密度 5.21% ⟹ 🔴 未閉合 | docs/12_A_spectral_identity.md |"
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m12_cy3_flavour_operator/docs/06_r2c_readout_sigma_budget.md",
+   "record": "m12_cy3_flavour_operator",
+   "hits": [
+    {
+     "retired_at": 75,
+     "token": "2.5600",
+     "live_lines": [
+      15,
+      16,
+      17,
+      18,
+      22,
+      23
+     ],
+     "n_live": 11,
+     "tierA": [
+      23,
+      87
+     ],
+     "n_tierA": 2,
+     "tierA_sample": "⟹ `⟨O⟩ − 1 = (QCD 分割 − 2.5600)/2.5600`",
+     "retire_line": "🔴 **§一 之「普適數 2.5600 MeV = 普適預言」講錯，須撤回。**",
+     "live_sample": "| n−p | 1.2933 | −1.5900 | −1.2667 | **2.5600** | 1.126289 | 1.1263 |"
+    },
+    {
+     "retired_at": 99,
+     "token": "0.2318",
+     "live_lines": [
+      43,
+      92
+     ],
+     "n_live": 2,
+     "tierA": [
+      43,
+      92
+     ],
+     "n_tierA": 2,
+     "tierA_sample": "⟹ Ξ 通道：按表中 `σ_E = 0.2318` 傳播應得 `0.2076`，報告 `0.1038` 差 2× ⟹ 已 register 發還 M11 核（疑 typo，或表中 `σ_E` 屬另一組合量）。",
+     "retire_line": "1. §二 之 `σ_E(Ξ)=0.2318` 與 §五 之「傳播應得 `0.2076`」**均撤回**。M11 §14.6（23:10）判定：`σ_O(Ξ)=0.103777` 係正典（不含 `σ_Δm`），本記錄之 `0.2076` 屬**導式錯**（把 `σ_E` 當相對誤差 ⟹ 多乘一個 `⟨O⟩=2.172`",
+     "live_sample": "⟹ Ξ 通道：按表中 `σ_E = 0.2318` 傳播應得 `0.2076`，報告 `0.1038` 差 2× ⟹ 已 register 發還 M11 核（疑 typo，或表中 `σ_E` 屬另一組合量）。"
+    },
+    {
+     "retired_at": 99,
+     "token": "0.2076",
+     "live_lines": [
+      43
+     ],
+     "n_live": 1,
+     "tierA": [
+      43
+     ],
+     "n_tierA": 1,
+     "tierA_sample": "⟹ Ξ 通道：按表中 `σ_E = 0.2318` 傳播應得 `0.2076`，報告 `0.1038` 差 2× ⟹ 已 register 發還 M11 核（疑 typo，或表中 `σ_E` 屬另一組合量）。",
+     "retire_line": "1. §二 之 `σ_E(Ξ)=0.2318` 與 §五 之「傳播應得 `0.2076`」**均撤回**。M11 §14.6（23:10）判定：`σ_O(Ξ)=0.103777` 係正典（不含 `σ_Δm`），本記錄之 `0.2076` 屬**導式錯**（把 `σ_E` 當相對誤差 ⟹ 多乘一個 `⟨O⟩=2.172`",
+     "live_sample": "⟹ Ξ 通道：按表中 `σ_E = 0.2318` 傳播應得 `0.2076`，報告 `0.1038` 差 2× ⟹ 已 register 發還 M11 核（疑 typo，或表中 `σ_E` 屬另一組合量）。"
+    },
+    {
+     "retired_at": 99,
+     "token": "0.2076",
+     "live_lines": [
+      43
+     ],
+     "n_live": 1,
+     "tierA": [
+      43
+     ],
+     "n_tierA": 1,
+     "tierA_sample": "⟹ Ξ 通道：按表中 `σ_E = 0.2318` 傳播應得 `0.2076`，報告 `0.1038` 差 2× ⟹ 已 register 發還 M11 核（疑 typo，或表中 `σ_E` 屬另一組合量）。",
+     "retire_line": "1. §二 之 `σ_E(Ξ)=0.2318` 與 §五 之「傳播應得 `0.2076`」**均撤回**。M11 §14.6（23:10）判定：`σ_O(Ξ)=0.103777` 係正典（不含 `σ_Δm`），本記錄之 `0.2076` 屬**導式錯**（把 `σ_E` 當相對誤差 ⟹ 多乘一個 `⟨O⟩=2.172`",
+     "live_sample": "⟹ Ξ 通道：按表中 `σ_E = 0.2318` 傳播應得 `0.2076`，報告 `0.1038` 差 2× ⟹ 已 register 發還 M11 核（疑 typo，或表中 `σ_E` 屬另一組合量）。"
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m11_em_channel_operator_layer/01_problem_record.md",
+   "record": "m11_em_channel_operator_layer",
+   "hits": [
+    {
+     "retired_at": 408,
+     "token": "0.384184",
+     "live_lines": [
+      109,
+      210,
+      261,
+      414,
+      419,
+      434
+     ],
+     "n_live": 7,
+     "tierA": [
+      109,
+      261,
+      414,
+      434,
+      677
+     ],
+     "n_tierA": 5,
+     "tierA_sample": "| Q13 | M5 `docs/52` 之對接（跨檔）| 🟢 **已對接（`docs/07`）** | ① 算子槽位盤點（一體／iso-odd／非 `q²`／4.4492 MeV）為空 ⟹ 為 `T-N1` 之算子版確認；② 與 M11 `R2／R3` 合併為「同一空槽的兩個自由度（強度／形狀）雙雙無形式」；🔴 **",
+     "retire_line": "**我方錯誤（append 記錄，原文不刪）**：§六 Q11／`docs/06` §八.1 曾以「v2 支污染」定性 M5 `scripts/54` 之 `A0 = 0.384184`。此定性**僅基於 `docs/13` 之重校記錄**（歷來如此），非結構證明 ⟹ 措辭過寬，予以撤回；M11 之實質判詞（`k₀^c",
+     "live_sample": "| Q13 | M5 `docs/52` 之對接（跨檔）| 🟢 **已對接（`docs/07`）** | ① 算子槽位盤點（一體／iso-odd／非 `q²`／4.4492 MeV）為空 ⟹ 為 `T-N1` 之算子版確認；② 與 M11 `R2／R3` 合併為「同一空槽的兩個自由度（強度／形狀）雙雙無形式」；🔴 **"
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m5_hadron_bound_state_spectrum/docs/54_m10_w1_channels.md",
+   "record": "m5_hadron_bound_state_spectrum",
+   "hits": [
+    {
+     "retired_at": 93,
+     "token": "1.2718",
+     "live_lines": [
+      111,
+      127
+     ],
+     "n_live": 2,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "v1 支（`w = N_d v²`，已作廢）`A_max = 1.2718` **≥ 1.2667**（在上限內，餘裕 0.40%）；",
+     "live_sample": "正確表述：「結構封（IDCM 內無 em 算子）＋ 兩支約定閘（`v1` 1.2718 在上限內、`v2` 貼線）＋ 自能同號但 `3.62×` 數值否證 ＋ `γ` 路線兩支皆不足」。"
+    },
+    {
+     "retired_at": 93,
+     "token": "1.2667",
+     "live_lines": [
+      4,
+      8,
+      17,
+      31,
+      45,
+      56
+     ],
+     "n_live": 10,
+     "tierA": [
+      8,
+      45,
+      61,
+      125
+     ],
+     "n_tierA": 4,
+     "tierA_sample": "> ②需求 `1.2667 ± 0.094` ⟹ `A_max(v2) = 1.2494` 缺口 `0.0173 MeV` = **0.184σ** ⟹ **唔構成排除**。",
+     "retire_line": "v1 支（`w = N_d v²`，已作廢）`A_max = 1.2718` **≥ 1.2667**（在上限內，餘裕 0.40%）；",
+     "live_sample": "> 背景：M10（`docs/14` §W1）要求 `em(n) − em(p) ≥ 1.2667 MeV`（FLAG 中性）或 `1.3963`（`γ` 比值）；"
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m5_hadron_bound_state_spectrum/docs/47_B_anomaly.md",
+   "record": "m5_hadron_bound_state_spectrum",
+   "hits": [
+    {
+     "retired_at": 84,
+     "token": "4.4492",
+     "live_lines": [
+      5,
+      38,
+      43,
+      78,
+      92,
+      116
+     ],
+     "n_live": 7,
+     "tierA": [
+      5,
+      38,
+      43,
+      116
+     ],
+     "n_tierA": 4,
+     "tierA_sample": "> 正確係按**符號**：`A_f ≡ Δ0/(−sign q_h)` ⟹ **`A* = 4.4492 ± 0.4603 MeV`（π/K/D，離散 10.35%）**",
+     "retire_line": "- 本檔顯示：**通用 `A* = 4.4492` 於 π/K/D 有三族支持（10.35%）**，撤回之論證只對**固定符號**之 EM 項成立；",
+     "live_sample": "> 正確係按**符號**：`A_f ≡ Δ0/(−sign q_h)` ⟹ **`A* = 4.4492 ± 0.4603 MeV`（π/K/D，離散 10.35%）**"
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m5_hadron_bound_state_spectrum/docs/27_weight_convention.md",
+   "record": "m5_hadron_bound_state_spectrum",
+   "hits": [
+    {
+     "retired_at": 82,
+     "token": "0.377422",
+     "live_lines": [
+      55,
+      98
+     ],
+     "n_live": 2,
+     "tierA": [
+      98
+     ],
+     "n_tierA": 1,
+     "tierA_sample": "2. ✅ **M7 交接核實**：其重校值（0.384184／1.7711／0.4812／0.3891）與本腳本獨立求解逐位一致；且 v1 分支同時重現 `docs/13` 記錄（0.377422／0.7884）⟹ 兩邊實作皆無誤，分歧純係約定。",
+     "retire_line": "| `docs/13`（D1 重校）| `a₀ = 0.377422`、`t = 0.7884` | 🔴 作廢（v2 = 0.384184／1.7711）|",
+     "live_sample": "| `w = N_d·v²`（記錄）| 0.377422 | 0.7884 | 0.4728 | 0.3689 | ✅ 與 `docs/13` 記錄逐位一致（實作驗證通過）|"
+    },
+    {
+     "retired_at": 82,
+     "token": "0.7884",
+     "live_lines": [
+      55,
+      98
+     ],
+     "n_live": 2,
+     "tierA": [
+      98
+     ],
+     "n_tierA": 1,
+     "tierA_sample": "2. ✅ **M7 交接核實**：其重校值（0.384184／1.7711／0.4812／0.3891）與本腳本獨立求解逐位一致；且 v1 分支同時重現 `docs/13` 記錄（0.377422／0.7884）⟹ 兩邊實作皆無誤，分歧純係約定。",
+     "retire_line": "| `docs/13`（D1 重校）| `a₀ = 0.377422`、`t = 0.7884` | 🔴 作廢（v2 = 0.384184／1.7711）|",
+     "live_sample": "| `w = N_d·v²`（記錄）| 0.377422 | 0.7884 | 0.4728 | 0.3689 | ✅ 與 `docs/13` 記錄逐位一致（實作驗證通過）|"
+    },
+    {
+     "retired_at": 82,
+     "token": "0.384184",
+     "live_lines": [
+      56,
+      98
+     ],
+     "n_live": 2,
+     "tierA": [
+      98
+     ],
+     "n_tierA": 1,
+     "tierA_sample": "2. ✅ **M7 交接核實**：其重校值（0.384184／1.7711／0.4812／0.3891）與本腳本獨立求解逐位一致；且 v1 分支同時重現 `docs/13` 記錄（0.377422／0.7884）⟹ 兩邊實作皆無誤，分歧純係約定。",
+     "retire_line": "| `docs/13`（D1 重校）| `a₀ = 0.377422`、`t = 0.7884` | 🔴 作廢（v2 = 0.384184／1.7711）|",
+     "live_sample": "| `w = v²`（新）| **0.384184** | **1.7711** | **0.4812** | **0.3891** | ✅ 與 M7 交接值逐位一致（4 dp）|"
+    },
+    {
+     "retired_at": 82,
+     "token": "1.7711",
+     "live_lines": [
+      56,
+      98
+     ],
+     "n_live": 2,
+     "tierA": [
+      98
+     ],
+     "n_tierA": 1,
+     "tierA_sample": "2. ✅ **M7 交接核實**：其重校值（0.384184／1.7711／0.4812／0.3891）與本腳本獨立求解逐位一致；且 v1 分支同時重現 `docs/13` 記錄（0.377422／0.7884）⟹ 兩邊實作皆無誤，分歧純係約定。",
+     "retire_line": "| `docs/13`（D1 重校）| `a₀ = 0.377422`、`t = 0.7884` | 🔴 作廢（v2 = 0.384184／1.7711）|",
+     "live_sample": "| `w = v²`（新）| **0.384184** | **1.7711** | **0.4812** | **0.3891** | ✅ 與 M7 交接值逐位一致（4 dp）|"
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md",
+   "record": "m28_wfield_selfcoupling_g4",
+   "hits": [
+    {
+     "retired_at": 471,
+     "token": "10.0629631",
+     "live_lines": [
+      144,
+      447
+     ],
+     "n_live": 2,
+     "tierA": [
+      144
+     ],
+     "n_tierA": 1,
+     "tierA_sample": "3. 與 g₄ = 16/41 自洽之 λ 反解：λ = m²/(8⟨φ⟩²) ⟹ m_h = 4M₀/√123 = 10.0629631339748326 MeV",
+     "retire_line": "m_h = √8M₀ = 78.9157047912 MeV（舊 10.0629631 作廢）",
+     "live_sample": "3. 與 g₄ = 16/41 自洽之 λ 反解：λ = m²/(8⟨φ⟩²) ⟹ m_h = 4M₀/√123 = 10.0629631339748326 MeV"
+    },
+    {
+     "retired_at": 585,
+     "token": "13.9505",
+     "live_lines": [
+      62,
+      81,
+      152,
+      446,
+      559
+     ],
+     "n_live": 5,
+     "tierA": [
+      152,
+      446,
+      559
+     ],
+     "n_tierA": 3,
+     "tierA_sample": "O125：樹層表／Π_h／閾值表以 m_h = 13.9505 算出 ⟹ 需其自身重算",
+     "retire_line": "M14  closed（13.9505 作廢之更正已入其隊列，待承接 14 由該 session 處理，非本 M）",
+     "live_sample": "| `m_δW` | 13.9505 MeV | O37 記錄（**須核精度**）|"
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/SESSION_START.md",
+   "record": "m2_sync_desync_exchange",
+   "hits": [
+    {
+     "retired_at": 181,
+     "token": "0.0106211256217",
+     "live_lines": [
+      136,
+      178
+     ],
+     "n_live": 2,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "- **作廢**：`δ_min = 0.0106211256217`｜`dev_min = 585.609229546 MeV`｜「45 不可達」。",
+     "live_sample": "- 全 2⁴⁴ meet-in-middle（兩半各 2²²，float 粗篩 → 60 位精算）：`δ_min = 0.0106211256217`、`|σ|=20`、`S_σ=45.0106211256`；`dev_min = 585.609229546 MeV`（per unit λ）。"
+    },
+    {
+     "retired_at": 181,
+     "token": "585.609229546",
+     "live_lines": [
+      136,
+      156,
+      172
+     ],
+     "n_live": 3,
+     "tierA": [
+      156,
+      172
+     ],
+     "n_tierA": 2,
+     "tierA_sample": "- 為何重要：`Q` 非自由參 ⟹ §17 頂點常數 `1889` 與下限 `585.609229546 MeV` 皆為**結構數**（非擬合）。",
+     "retire_line": "- **作廢**：`δ_min = 0.0106211256217`｜`dev_min = 585.609229546 MeV`｜「45 不可達」。",
+     "live_sample": "- 全 2⁴⁴ meet-in-middle（兩半各 2²²，float 粗篩 → 60 位精算）：`δ_min = 0.0106211256217`、`|σ|=20`、`S_σ=45.0106211256`；`dev_min = 585.609229546 MeV`（per unit λ）。"
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/docs/01_exchange_law.md",
+   "record": "m2_sync_desync_exchange",
+   "hits": [
+    {
+     "retired_at": 376,
+     "token": "1213.37977108",
+     "live_lines": [
+      369
+     ],
+     "n_live": 1,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "> **更正（append-only，2026-12-01；M7 回執 ＋ 本方 `scripts/16` 7/7 PASS）**：**冇 90 因子**。M7 之 `A_σ = [(Σσγ)² − Σσ²γ²] ÷ (2Σγ)` **已含除數 `Σγ`**（＝本方 `W_σ` 之半，其 `dev` 報告值等效含 ×2",
+     "live_sample": "min dev = 585.642895987 MeV｜max dev = 1213.37977108 MeV（= M₀·W_full）"
+    },
+    {
+     "retired_at": 580,
+     "token": "0.0106211256217",
+     "live_lines": [
+      415
+     ],
+     "n_live": 1,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "| `δ_min = 0.0106211256217` | 🔴 **作廢** —— 係錯誤遮罩重建之产物；真值 `0` |",
+     "live_sample": "δ_min = min |S_σ − 45| = 0.0106211256217      （|σ| = 20，S_σ = 45.0106211256）"
+    },
+    {
+     "retired_at": 581,
+     "token": "585.609229546",
+     "live_lines": [
+      417,
+      420,
+      499,
+      547
+     ],
+     "n_live": 4,
+     "tierA": [
+      499,
+      547
+     ],
+     "n_tierA": 2,
+     "tierA_sample": "**結構讀數**：第二矩被 `B^B` 鎖死 —— 令 `Q` 唔係自由參數，故 §17 之頂點常數 `1889 = (2·45² − 272) ÷ 2` 亦被鎖死 ⟹ 「半分不可達」之下限 `585.609229546 MeV` 係**結構數**，非擬合。",
+     "retire_line": "| `dev_min = 585.609229546 MeV` | 🔴 **作廢**（次小值）—— 真值 `585.609194574 MeV` |",
+     "live_sample": "dev_min（per unit λ）= 585.609229546 MeV"
+    },
+    {
+     "retired_at": 581,
+     "token": "585.609194574",
+     "live_lines": [
+      585
+     ],
+     "n_live": 1,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "| `dev_min = 585.609229546 MeV` | 🔴 **作廢**（次小值）—— 真值 `585.609194574 MeV` |",
+     "live_sample": "**⑤ 判詞不變**：`λ ≠ 0` 之排除**完好** —— `dev ≥ 585.609194574 × |λ| MeV > 0`；`S_σ = 45` 時 `A_σ + A_{1−σ} = 1889`（仍 `> 0`），故「半分可達」**不**打開任何漏洞，只係把下限由「次小」修正為「閉式最小」。"
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m16_group_selection_principle/docs/14_m3_round22_absorption.md",
+   "record": "m16_group_selection_principle",
+   "hits": [
+    {
+     "retired_at": 15,
+     "token": "1.01558",
+     "live_lines": [
+      53
+     ],
+     "n_live": 1,
+     "tierA": [
+      53
+     ],
+     "n_tierA": 1,
+     "tierA_sample": "M3  ：k = 1.01558、σ_k = 0.00660、z = +2.36σ    ⟹ 反解 h ≈ 0.67494（h 口徑差）",
+     "retire_line": "| 2026-12-01 12:25 | **M3** | 回執：接納我方裁決；重算 `k = 1.01558`、`σ_k = 0.00660`、`z = +2.36σ`；含 `σ_h` ⟹ `σ_k = 0.01764`、`z = +0.88σ`；撤回其「恆真」暗示，保留「非獨立通道」 | ✅ 已對賬（§3） |",
+     "live_sample": "M3  ：k = 1.01558、σ_k = 0.00660、z = +2.36σ    ⟹ 反解 h ≈ 0.67494（h 口徑差）"
+    },
+    {
+     "retired_at": 15,
+     "token": "0.00660",
+     "live_lines": [
+      53
+     ],
+     "n_live": 1,
+     "tierA": [
+      53
+     ],
+     "n_tierA": 1,
+     "tierA_sample": "M3  ：k = 1.01558、σ_k = 0.00660、z = +2.36σ    ⟹ 反解 h ≈ 0.67494（h 口徑差）",
+     "retire_line": "| 2026-12-01 12:25 | **M3** | 回執：接納我方裁決；重算 `k = 1.01558`、`σ_k = 0.00660`、`z = +2.36σ`；含 `σ_h` ⟹ `σ_k = 0.01764`、`z = +0.88σ`；撤回其「恆真」暗示，保留「非獨立通道」 | ✅ 已對賬（§3） |",
+     "live_sample": "M3  ：k = 1.01558、σ_k = 0.00660、z = +2.36σ    ⟹ 反解 h ≈ 0.67494（h 口徑差）"
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m20_third_factor_carrier/README.md",
+   "record": "m20_third_factor_carrier",
+   "hits": [
+    {
+     "retired_at": 89,
+     "token": "0.04478518",
+     "live_lines": [
+      10,
+      43
+     ],
+     "n_live": 2,
+     "tierA": [
+      10
+     ],
+     "n_tierA": 1,
+     "tierA_sample": "**σ 生效值**：`σ_ρd = 0.04478518`／`σ_ρu = 0.03358390`／`corr = −0.99635`（`docs/08`；M12 R27）⟹ 類級排除 2.43σ（獨立相加）／**≥3.3σ**（Mahalanobis）",
+     "retire_line": "| `docs/08_sigma_r27_recompute.md` | **σ(R27) 更正後全量重算**（生效值 `0.04478518`／`corr −0.99635`）；★ §六 之「15×」**已作廢**（`§九`） |",
+     "live_sample": "**σ 生效值**：`σ_ρd = 0.04478518`／`σ_ρu = 0.03358390`／`corr = −0.99635`（`docs/08`；M12 R27）⟹ 類級排除 2.43σ（獨立相加）／**≥3.3σ**（Mahalanobis）"
+    },
+    {
+     "retired_at": 89,
+     "token": "0.99635",
+     "live_lines": [
+      10
+     ],
+     "n_live": 1,
+     "tierA": [
+      10
+     ],
+     "n_tierA": 1,
+     "tierA_sample": "**σ 生效值**：`σ_ρd = 0.04478518`／`σ_ρu = 0.03358390`／`corr = −0.99635`（`docs/08`；M12 R27）⟹ 類級排除 2.43σ（獨立相加）／**≥3.3σ**（Mahalanobis）",
+     "retire_line": "| `docs/08_sigma_r27_recompute.md` | **σ(R27) 更正後全量重算**（生效值 `0.04478518`／`corr −0.99635`）；★ §六 之「15×」**已作廢**（`§九`） |",
+     "live_sample": "**σ 生效值**：`σ_ρd = 0.04478518`／`σ_ρu = 0.03358390`／`corr = −0.99635`（`docs/08`；M12 R27）⟹ 類級排除 2.43σ（獨立相加）／**≥3.3σ**（Mahalanobis）"
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m20_third_factor_carrier/docs/10_direction_geometry.md",
+   "record": "m20_third_factor_carrier",
+   "hits": [
+    {
+     "retired_at": 94,
+     "token": "0.7472",
+     "live_lines": [
+      119
+     ],
+     "n_live": 1,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "④ 幾何比：不變線斜率 −2 vs 資料線斜率 −0.7472 ⟹ 斜率比 **2.6768×**（取代作廢之 15×）。",
+     "live_sample": "| **SL1** | 「資料線斜率是否結構量」 | 改述：斜率 −0.7472 屬**觀測協方差**；結構側之量係 **L5 不變線（−2）**。兩者之關係 = 2.6768× |"
+    },
+    {
+     "retired_at": 100,
+     "token": "1.218881",
+     "live_lines": [
+      15,
+      88,
+      89,
+      90,
+      148,
+      149
+     ],
+     "n_live": 6,
+     "tierA": [
+      15,
+      90
+     ],
+     "n_tierA": 2,
+     "tierA_sample": "③ 目標 R := 2ρ_d + ρ_u − 2 = **−1.218881068613**（≠ 0）⟹ **任何候選必須破壞 L5 恆等式**，",
+     "retire_line": "**對 `SL1`／`SL2`**：原「15× 斜率錯配」作廢；生效陳述 = **「L5 不變線（斜率 −2）＋目標偏離 1.218881」**。",
+     "live_sample": "③ 目標 R := 2ρ_d + ρ_u − 2 = **−1.218881068613**（≠ 0）⟹ **任何候選必須破壞 L5 恆等式**，"
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m5_hadron_bound_state_spectrum/01_problem_record.md",
+   "record": "m5_hadron_bound_state_spectrum",
+   "hits": [
+    {
+     "retired_at": 94,
+     "token": "0.299337",
+     "live_lines": [
+      121
+     ],
+     "n_live": 1,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "| 10 | `docs/10` | 樹層兩體精確解：`a = 0.299337 fm`、`P₀ = 0.276048`；**K 通道盲測失敗 z = +3.20**（⚠️ 該 z 已作廢：K 目標正規化缺陷，見 #13）|",
+     "live_sample": "| 校準（唯一根，⚠️ K 目標 0.5287 已更正 → 0.3525／見 #13 #14）| `a₀ = 0.299337 fm`、`t = 1.3424 MeV`；A_D = 1.202500、K_D = 0.528700 |"
+    },
+    {
+     "retired_at": 143,
+     "token": "68.5696",
+     "live_lines": [
+      38
+     ],
+     "n_live": 1,
+     "tierA": [
+      38
+     ],
+     "n_tierA": 1,
+     "tierA_sample": "| H4b | 態＋號依賴核之**精確**可達集分析 | 🟡 1/8 號組合有解（s_u=+1, s_d=−1, s_s=+1；κ ∈ [68.5696, 70.5744] MeV）⟹ 族不可否證、8 通道無鑑別力；pipeline 自測通過 | `docs/06` |",
+     "retire_line": "| ② | §七 #06 | 「態＋號依賴**精確否證**（κ 區間交集空集）」| 反了。空集係**首版 `[:4000]` 截斷 bug** 之產物（`docs/06` §三 已作廢重寫）；正解 = **1/8 號組合有解**（κ ∈ [68.5696, 70.5744] MeV）⟹ 族**未**否證、8 通道**無",
+     "live_sample": "| H4b | 態＋號依賴核之**精確**可達集分析 | 🟡 1/8 號組合有解（s_u=+1, s_d=−1, s_s=+1；κ ∈ [68.5696, 70.5744] MeV）⟹ 族不可否證、8 通道無鑑別力；pipeline 自測通過 | `docs/06` |"
+    },
+    {
+     "retired_at": 143,
+     "token": "70.5744",
+     "live_lines": [
+      38
+     ],
+     "n_live": 1,
+     "tierA": [
+      38
+     ],
+     "n_tierA": 1,
+     "tierA_sample": "| H4b | 態＋號依賴核之**精確**可達集分析 | 🟡 1/8 號組合有解（s_u=+1, s_d=−1, s_s=+1；κ ∈ [68.5696, 70.5744] MeV）⟹ 族不可否證、8 通道無鑑別力；pipeline 自測通過 | `docs/06` |",
+     "retire_line": "| ② | §七 #06 | 「態＋號依賴**精確否證**（κ 區間交集空集）」| 反了。空集係**首版 `[:4000]` 截斷 bug** 之產物（`docs/06` §三 已作廢重寫）；正解 = **1/8 號組合有解**（κ ∈ [68.5696, 70.5744] MeV）⟹ 族**未**否證、8 通道**無",
+     "live_sample": "| H4b | 態＋號依賴核之**精確**可達集分析 | 🟡 1/8 號組合有解（s_u=+1, s_d=−1, s_s=+1；κ ∈ [68.5696, 70.5744] MeV）⟹ 族不可否證、8 通道無鑑別力；pipeline 自測通過 | `docs/06` |"
+    },
+    {
+     "retired_at": 146,
+     "token": "0.299337",
+     "live_lines": [
+      121
+     ],
+     "n_live": 1,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "| ⑤ | §三 子問題表 | 缺 A1／A2／A3 三列 | 補記：A1 = `docs/09`（Fermi 磁接觸、on-site、r = 0.314 fm，🟡）；A2 = `docs/10`（樹層兩體 `a = 0.299337 fm`，K 通道 z = +3.20〔已作廢，見 §十一〕，🔴）；A3 = `doc",
+     "live_sample": "| 校準（唯一根，⚠️ K 目標 0.5287 已更正 → 0.3525／見 #13 #14）| `a₀ = 0.299337 fm`、`t = 1.3424 MeV`；A_D = 1.202500、K_D = 0.528700 |"
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m5_hadron_bound_state_spectrum/docs/20_registered_family.md",
+   "record": "m5_hadron_bound_state_spectrum",
+   "hits": [
+    {
+     "retired_at": 90,
+     "token": "66.9921",
+     "live_lines": [
+      43,
+      71,
+      80
+     ],
+     "n_live": 3,
+     "tierA": [
+      43
+     ],
+     "n_tierA": 1,
+     "tierA_sample": "⟹ F_7/F_0 = (9/235)·(99/254) = 891/59690 = 1/66.9921",
+     "retire_line": "★ 附帶：曾記之「66.948 ≈ 66.9921（0.066%）巧合」**同時作廢**（漏項假象）。",
+     "live_sample": "⟹ F_7/F_0 = (9/235)·(99/254) = 891/59690 = 1/66.9921"
+    },
+    {
+     "retired_at": 94,
+     "token": "13.4034",
+     "live_lines": [
+      12
+     ],
+     "n_live": 1,
+     "tierA": [
+      12
+     ],
+     "n_tierA": 1,
+     "tierA_sample": "背景（`docs/19` T4）：形狀比天花板 `r_K ≤ 13.4034`，數據 98.7778 ⟹ 差 7.37×。",
+     "retire_line": "本檔 docstring 及背景段所引之 `r_K ≤ 13.4034`（差 7.37×）**作廢**：該值取自已撤回之非束縛 K 態",
+     "live_sample": "背景（`docs/19` T4）：形狀比天花板 `r_K ≤ 13.4034`，數據 98.7778 ⟹ 差 7.37×。"
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m12_cy3_flavour_operator/docs/61_r44_inbound_processing.md",
+   "record": "m12_cy3_flavour_operator",
+   "hits": [
+    {
+     "retired_at": 50,
+     "token": "1.218881068613",
+     "live_lines": [
+      12,
+      93,
+      99
+     ],
+     "n_live": 3,
+     "tierA": [
+      12,
+      99
+     ],
+     "n_tierA": 2,
+     "tierA_sample": "| **P1** | M20 定理 L5 一致性：`2ρ_d+ρ_u−2 = −1.21888107072` vs M20 `−1.218881068613` | 差 `2.11e−9` ⟹ **相容** |",
+     "retire_line": "| C2 | `03` 答 `OP11`：「禁帶內含 0」≡ 開區間成員數 = 0；`15×` 作廢；`R = −1.218881068613` | **`OP11` 結案**（語義釘死）；`R` 之 12 位權威值採 M20；本 M 只保留 `|z|` 讀法 |",
+     "live_sample": "| **P1** | M20 定理 L5 一致性：`2ρ_d+ρ_u−2 = −1.21888107072` vs M20 `−1.218881068613` | 差 `2.11e−9` ⟹ **相容** |"
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m28_wfield_selfcoupling_g4/SESSION_START.md",
+   "record": "m28_wfield_selfcoupling_g4",
+   "hits": [
+    {
+     "retired_at": 17,
+     "token": "78.9157048",
+     "live_lines": [
+      235
+     ],
+     "n_live": 1,
+     "tierA": [
+      235
+     ],
+     "n_tierA": 1,
+     "tierA_sample": "κ 裁定：κ ≡ μ² = 2 ⟹ m_δW = √8M₀ = 78.9157048 MeV = m_h",
+     "retire_line": "> `m_h = √8M₀ = 78.9157048 MeV`（舊 10.0629631 作廢，因層 C 令 μ² = 2 失效）、",
+     "live_sample": "κ 裁定：κ ≡ μ² = 2 ⟹ m_δW = √8M₀ = 78.9157048 MeV = m_h"
+    },
+    {
+     "retired_at": 17,
+     "token": "10.0629631",
+     "live_lines": [
+      123
+     ],
+     "n_live": 1,
+     "tierA": [
+      123
+     ],
+     "n_tierA": 1,
+     "tierA_sample": "裁定：與 g₄ = 16/41 自洽之值 = 4M₀/√123 = 10.0629631339748326 MeV（λ = m²/(8⟨φ⟩²) 反解）",
+     "retire_line": "> `m_h = √8M₀ = 78.9157048 MeV`（舊 10.0629631 作廢，因層 C 令 μ² = 2 失效）、",
+     "live_sample": "裁定：與 g₄ = 16/41 自洽之值 = 4M₀/√123 = 10.0629631339748326 MeV（λ = m²/(8⟨φ⟩²) 反解）"
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m28_wfield_selfcoupling_g4/docs/14_ban_audit_kappa_m0.md",
+   "record": "m28_wfield_selfcoupling_g4",
+   "hits": [
+    {
+     "retired_at": 73,
+     "token": "78.9157",
+     "live_lines": [
+      35,
+      40
+     ],
+     "n_live": 2,
+     "tierA": [
+      35,
+      40
+     ],
+     "n_tierA": 2,
+     "tierA_sample": "★ κ = μ² = 2        ⟹ m = 78.91570 MeV = m_h（Layer D）EXACT",
+     "retire_line": "κ 裁定：✅ 完成 —— κ ≡ μ² = 2；O37 之式得回 m_h = 78.9157 MeV（13.9505 作廢）",
+     "live_sample": "★ κ = μ² = 2        ⟹ m = 78.91570 MeV = m_h（Layer D）EXACT"
+    },
+    {
+     "retired_at": 73,
+     "token": "13.9505",
+     "live_lines": [
+      83
+     ],
+     "n_live": 1,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "κ 裁定：✅ 完成 —— κ ≡ μ² = 2；O37 之式得回 m_h = 78.9157 MeV（13.9505 作廢）",
+     "live_sample": "κ 相關：O37 §4c.3 之 13.9505 判死 ⟹ 下游引用者須更正（經 register handoff）"
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m4_mass_spectral_readout/docs/10_gamma1_gamma6_bridge.md",
+   "record": "m4_mass_spectral_readout",
+   "hits": [
+    {
+     "retired_at": 86,
+     "token": "0.8051",
+     "live_lines": [
+      68
+     ],
+     "n_live": 1,
+     "tierA": [
+      68
+     ],
+     "n_tierA": 1,
+     "tierA_sample": "**僅存項**：`M_EW = M_Pl·γ₁⁸·N_d = 244.2372173 GeV`（vs v_SM 246.2196，dev **0.8051%**）；族 1638 組合 multiplicity：thr 0.5%／0.8% → **0**、thr 1.0% → **1**（γ₁⁸×44）。γ₁ 級距 = ",
+     "retire_line": "| O89 三階梯 | 🔴 硬編碼目標（O85 作廢）；僅 M_EW 式 🟡 0.8051% |",
+     "live_sample": "**僅存項**：`M_EW = M_Pl·γ₁⁸·N_d = 244.2372173 GeV`（vs v_SM 246.2196，dev **0.8051%**）；族 1638 組合 multiplicity：thr 0.5%／0.8% → **0**、thr 1.0% → **1**（γ₁⁸×44）。γ₁ 級距 = "
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m10_existence_legality/SESSION_START.md",
+   "record": "m10_existence_legality",
+   "hits": [
+    {
+     "retired_at": 422,
+     "token": "1.27175",
+     "live_lines": [
+      498,
+      714
+     ],
+     "n_live": 2,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "| v1（`w=N_d v²`，作廢） | 0.377422 | **1.27175** | 裕量 **0.00505** | 0.054σ |",
+     "live_sample": "| `A_max` | 1.271754／1.249371 | **1.27175／1.24937** | ✅ |"
+    },
+    {
+     "retired_at": 422,
+     "token": "0.00505",
+     "live_lines": [
+      499
+     ],
+     "n_live": 1,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "| v1（`w=N_d v²`，作廢） | 0.377422 | **1.27175** | 裕量 **0.00505** | 0.054σ |",
+     "live_sample": "| 裕量／缺口 | —— | **0.00505／0.01733** | —— |"
+    },
+    {
+     "retired_at": 558,
+     "token": "1.2718",
+     "live_lines": [
+      425
+     ],
+     "n_live": 1,
+     "tierA": [
+      425
+     ],
+     "n_tierA": 1,
+     "tierA_sample": "`1.2494 < 1.2667 < 1.2718` ⟹ **判詞由約定裁決**；兩支差 0.02238 MeV（缺口佔 **77.4%**）⟹ 貼線。",
+     "retire_line": "| 兩體 `A_max`（v1 作廢） | 1.2718 | +0.1σ | 亦在帶內 |",
+     "live_sample": "`1.2494 < 1.2667 < 1.2718` ⟹ **判詞由約定裁決**；兩支差 0.02238 MeV（缺口佔 **77.4%**）⟹ 貼線。"
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m10_existence_legality/01_problem_record.md",
+   "record": "m10_existence_legality",
+   "hits": [
+    {
+     "retired_at": 539,
+     "token": "1.27175",
+     "live_lines": [
+      615,
+      885
+     ],
+     "n_live": 2,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "| v1（`w=N_d v²`，作廢） | 0.377422 | **1.27175** | 裕量 **0.00505** | 0.054σ |",
+     "live_sample": "| `A_max` | 1.271754／1.249371 | **1.27175／1.24937** | ✅ |"
+    },
+    {
+     "retired_at": 539,
+     "token": "0.00505",
+     "live_lines": [
+      616
+     ],
+     "n_live": 1,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "| v1（`w=N_d v²`，作廢） | 0.377422 | **1.27175** | 裕量 **0.00505** | 0.054σ |",
+     "live_sample": "| 裕量／缺口 | —— | **0.00505／0.01733** | —— |"
+    },
+    {
+     "retired_at": 729,
+     "token": "1.2718",
+     "live_lines": [
+      182,
+      542
+     ],
+     "n_live": 2,
+     "tierA": [
+      542
+     ],
+     "n_tierA": 1,
+     "tierA_sample": "`1.2494 < 1.2667 < 1.2718` ⟹ **判詞由約定裁決**；兩支差 0.02238 MeV（缺口佔 **77.4%**）⟹ 貼線。",
+     "retire_line": "| 兩體 `A_max`（v1 作廢） | 1.2718 | +0.1σ | 亦在帶內 |",
+     "live_sample": "| P8 | **M5 v2 公約之副作用**：`w=|v|²` 令 `A_max` 由 1.2718 降至 1.2494，把 n−p 通道**由「上限內」翻成「超上限」** | 未見於 M5 記錄 | **M5（handoff）** |"
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m10_existence_legality/docs/20_status_audit.md",
+   "record": "m10_existence_legality",
+   "hits": [
+    {
+     "retired_at": 134,
+     "token": "1.27175",
+     "live_lines": [
+      110,
+      224
+     ],
+     "n_live": 2,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "| **v1**（`w=N_d v²`，已作廢） | 0.377422 | 522.828 | **1.27175** | 裕量 **0.00505** | **0.054σ** |",
+     "live_sample": "本 M 獨立重算：`A_max(v1) = 1.27175`、`A_max(v2) = 1.24937` ✅ 與其值一致（9/9 PASS）。"
+    },
+    {
+     "retired_at": 134,
+     "token": "0.00505",
+     "live_lines": [
+      19,
+      146
+     ],
+     "n_live": 2,
+     "tierA": [
+      146
+     ],
+     "n_tierA": 1,
+     "tierA_sample": "B. 兩體上限（**約定相依**）：v2（正典）封 0.01733 MeV（0.184σ）；v1 則有 +0.00505 MeV 裕量。",
+     "retire_line": "| **v1**（`w=N_d v²`，已作廢） | 0.377422 | 522.828 | **1.27175** | 裕量 **0.00505** | **0.054σ** |",
+     "live_sample": "| P7 | `em` 算子（W1） | **約定閘**：v2 封 0.01733（0.184σ）；v1 裕量 0.00505 | 🟡 **開放（見 §五）** |"
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m20_third_factor_carrier/docs/03_residual_register.md",
+   "record": "m20_third_factor_carrier",
+   "hits": [
+    {
+     "retired_at": 378,
+     "token": "0.7472",
+     "live_lines": [
+      298,
+      336,
+      486
+     ],
+     "n_live": 3,
+     "tierA": [
+      298
+     ],
+     "n_tierA": 1,
+     "tierA_sample": "新增結構結果（`docs/08 §六`）：資料線斜率 −0.7472 vs 類內鎖鏈 −11.1883 ⟹ **15×** 斜率錯配；",
+     "retire_line": "| **SL1** | 新開放（資料線斜率是否結構量） | **改述**：結構側之量 = L5 不變線斜率 **−2**；觀測側 = **−0.7472**；比 **2.6768×**（取代作廢之 15×） |",
+     "live_sample": "新增結構結果（`docs/08 §六`）：資料線斜率 −0.7472 vs 類內鎖鏈 −11.1883 ⟹ **15×** 斜率錯配；"
+    },
+    {
+     "retired_at": 378,
+     "token": "2.6768",
+     "live_lines": [
+      486
+     ],
+     "n_live": 1,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "| **SL1** | 新開放（資料線斜率是否結構量） | **改述**：結構側之量 = L5 不變線斜率 **−2**；觀測側 = **−0.7472**；比 **2.6768×**（取代作廢之 15×） |",
+     "live_sample": "| **SL1** | 資料線斜率 `−0.7472` 是否結構量 | 🟡 改述（結構側量 = L5 線 `−2`；比 2.6768×） |"
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m5_hadron_bound_state_spectrum/docs/12_layer_pin_a3.md",
+   "record": "m5_hadron_bound_state_spectrum",
+   "hits": [
+    {
+     "retired_at": 161,
+     "token": "0.9924",
+     "live_lines": [
+      104,
+      169
+     ],
+     "n_live": 2,
+     "tierA": [
+      104
+     ],
+     "n_tierA": 1,
+     "tierA_sample": "χ²_min = **15.49**（2 dof）於 s = 0.9924 ⟹ 最佳點 = **無層標度**（s ≈ 1），且仍然 1.95σ／3.88σ 失敗；",
+     "retire_line": "`χ²_min = 15.49 @ s = 0.9924`、反解 `a_C = 0.1564 / a_K = 0.3369 fm`）**一律作廢**，以 `docs/13` §四.4 取代。",
+     "live_sample": "χ²_min = **15.49**（2 dof）於 s = 0.9924 ⟹ 最佳點 = **無層標度**（s ≈ 1），且仍然 1.95σ／3.88σ 失敗；"
+    },
+    {
+     "retired_at": 161,
+     "token": "0.1564",
+     "live_lines": [
+      115
+     ],
+     "n_live": 1,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "`χ²_min = 15.49 @ s = 0.9924`、反解 `a_C = 0.1564 / a_K = 0.3369 fm`）**一律作廢**，以 `docs/13` §四.4 取代。",
+     "live_sample": "數值反解：**a_C = 0.1564 fm（0.522 a₀，需縮小；該點束縛 ✅）**、**a_K = 0.3369 fm（需放大；該點束縛 🔴 否）**"
+    },
+    {
+     "retired_at": 161,
+     "token": "0.3369",
+     "live_lines": [
+      115
+     ],
+     "n_live": 1,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "`χ²_min = 15.49 @ s = 0.9924`、反解 `a_C = 0.1564 / a_K = 0.3369 fm`）**一律作廢**，以 `docs/13` §四.4 取代。",
+     "live_sample": "數值反解：**a_C = 0.1564 fm（0.522 a₀，需縮小；該點束縛 ✅）**、**a_K = 0.3369 fm（需放大；該點束縛 🔴 否）**"
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m5_hadron_bound_state_spectrum/docs/55_inbound_adjudication.md",
+   "record": "m5_hadron_bound_state_spectrum",
+   "hits": [
+    {
+     "retired_at": 64,
+     "token": "1.2718",
+     "live_lines": [
+      6,
+      69,
+      104,
+      118
+     ],
+     "n_live": 4,
+     "tierA": [
+      104
+     ],
+     "n_tierA": 1,
+     "tierA_sample": "2. ★ **`n−p` 通道之生／死由約定裁決決定**（`1.2718 ≥ 1.2667 ≥ 1.2494`）；M5 正典 v2 ⟹ W1 阻塞，但**可逆**（唯一槓桿 = 約定）。",
+     "retire_line": "| v1（`w = N_d v²`，**已作廢**）| 0.37742216816391860 | 522.8283 | 3.8152622418 | **1.2718** | **−0.40%** | ✅ 在上限內 |",
+     "live_sample": "> ★ **`n−p` 通道之生／死完全由約定裁決決定**：`A_max(v1) = 1.2718 ≥ 1.2667 ≥ 1.2494 = A_max(v2)`"
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m5_hadron_bound_state_spectrum/docs/56_branch_rederivation.md",
+   "record": "m5_hadron_bound_state_spectrum",
+   "hits": [
+    {
+     "retired_at": 66,
+     "token": "1.166158",
+     "live_lines": [
+      42
+     ],
+     "n_live": 1,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "| v1（作廢）| 1.166158 | 0 | 0.9812 | 同上 |",
+     "live_sample": "| `T₂ = A_eff/(α ħc/a₀)` | 1.166158 | **1.187051** | -1.760% |"
+    },
+    {
+     "retired_at": 66,
+     "token": "0.9812",
+     "live_lines": [
+      6
+     ],
+     "n_live": 1,
+     "tierA": [
+      6
+     ],
+     "n_tierA": 1,
+     "tierA_sample": "> ✅ **`T₂` 閉式掃描兩支皆 0 命中**（`P(N=0) = 0.9813`／`0.9812`）⟹ 「無閉式」結論**分支穩健**",
+     "retire_line": "| v1（作廢）| 1.166158 | 0 | 0.9812 | 同上 |",
+     "live_sample": "> ✅ **`T₂` 閉式掃描兩支皆 0 命中**（`P(N=0) = 0.9813`／`0.9812`）⟹ 「無閉式」結論**分支穩健**"
+    },
+    {
+     "retired_at": 90,
+     "token": "0.125079",
+     "live_lines": [
+      50
+     ],
+     "n_live": 1,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "| v1（作廢）| 0.125079 | **+0.06%（在界外）** | ✗ **不成立** |",
+     "live_sample": "| `r_h/a₀ (B)` | 0.125079 | **0.122877** | +1.792% |"
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m11_em_channel_operator_layer/docs/12_handoff_adjudication.md",
+   "record": "m11_em_channel_operator_layer",
+   "hits": [
+    {
+     "retired_at": 104,
+     "token": "0.1363",
+     "live_lines": [
+      111
+     ],
+     "n_live": 1,
+     "tierA": [
+      111
+     ],
+     "n_tierA": 1,
+     "tierA_sample": "⟹ **M12 正確**。我方 10-29 之 `0.1363` 反解需要 `cX` ≈ 2.623（非 2.56），屬算術滑落（非定義差異）；原文不刪，以本節為準。核心結論（`σ_O ≤ 0.017` 不可達、`σ_X` 地板四值）**不受影響**。",
+     "retire_line": "### 6.1 M12 之 CONV 提問：我方 **0.1363 為算術滑落，撤回**",
+     "live_sample": "⟹ **M12 正確**。我方 10-29 之 `0.1363` 反解需要 `cX` ≈ 2.623（非 2.56），屬算術滑落（非定義差異）；原文不刪，以本節為準。核心結論（`σ_O ≤ 0.017` 不可達、`σ_X` 地板四值）**不受影響**。"
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m12_cy3_flavour_operator/SESSION_START.md",
+   "record": "m12_cy3_flavour_operator",
+   "hits": [
+    {
+     "retired_at": 107,
+     "token": "0.2076",
+     "live_lines": [
+      51
+     ],
+     "n_live": 1,
+     "tierA": [
+      51
+     ],
+     "n_tierA": 1,
+     "tierA_sample": "- `n−p` 之 σ 有 **97.5%** 來自 em 錨（`σ_em = 0.4610`）；Ξ 通道 σ 傳播（0.2076）與報告（0.1038）**不自洽** ⟹ 已發還 M11 核",
+     "retire_line": "- 🔴 **F1 σ_O(Ξ) 傳播錯**：`0.2076` 撤回，正典 = `0.103777`（M11 §14.6 判＋本輪 L2 C7 獨立確認 `0.1037768`）；已 append `docs/05 §六`、`docs/06 §七`；handoff 結案。route (A) 瓶頸換位為 `σ_X` 地板（",
+     "live_sample": "- `n−p` 之 σ 有 **97.5%** 來自 em 錨（`σ_em = 0.4610`）；Ξ 通道 σ 傳播（0.2076）與報告（0.1038）**不自洽** ⟹ 已發還 M11 核"
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m28_wfield_selfcoupling_g4/final_result.md",
+   "record": "m28_wfield_selfcoupling_g4",
+   "hits": [
+    {
+     "retired_at": 5,
+     "token": "10.0629631",
+     "live_lines": [
+      48,
+      59
+     ],
+     "n_live": 2,
+     "tierA": [
+      48
+     ],
+     "n_tierA": 1,
+     "tierA_sample": "絕對值（採用層 C，m_h = 10.0629631 MeV）：",
+     "retire_line": "> `m_h = √8M₀ = 78.9157048 MeV`（舊 10.0629631 作廢，因層 C 令 μ² = 2 失效）、",
+     "live_sample": "絕對值（採用層 C，m_h = 10.0629631 MeV）："
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m28_wfield_selfcoupling_g4/README.md",
+   "record": "m28_wfield_selfcoupling_g4",
+   "hits": [
+    {
+     "retired_at": 12,
+     "token": "10.0629631",
+     "live_lines": [
+      26
+     ],
+     "n_live": 1,
+     "tierA": [
+      26
+     ],
+     "n_tierA": 1,
+     "tierA_sample": "未裁定、無獨立推導）；與 `g₄ = 16/41` 自洽之值為 `m_h = 4M₀/√123 = 10.0629631 MeV`（λ_C = 2/123 反解）。",
+     "retire_line": "> `m_h = √8M₀ = 78.9157048 MeV`（舊 10.0629631 作廢，因層 C 令 μ² = 2 失效）、",
+     "live_sample": "未裁定、無獨立推導）；與 `g₄ = 16/41` 自洽之值為 `m_h = 4M₀/√123 = 10.0629631 MeV`（λ_C = 2/123 反解）。"
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m18_hadron_bound_state_layer/docs/05_radial_ladder.md",
+   "record": "m18_hadron_bound_state_layer",
+   "hits": [
+    {
+     "retired_at": 101,
+     "token": "0.7884",
+     "live_lines": [
+      61
+     ],
+     "n_live": 1,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "| v1 | 0.377422 | 0.7884 | 🔴 **作廢**（M5 `docs/27/28`）|",
+     "live_sample": "| 觀測 | ΔE (MeV) | 所需 `t` (MeV) | vs M5 `t = 0.7884` ⚠ **此欄版本落後，見 §更正（v2 `t = 1.7711`）** |"
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m22_observational_field_layer/docs/24_six_replies_t3_rewrite.md",
+   "record": "m22_observational_field_layer",
+   "hits": [
+    {
+     "retired_at": 43,
+     "token": "0.2404452",
+     "live_lines": [
+      12
+     ],
+     "n_live": 1,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "| M28 之 σ = 0.2404452 M₀³ | 係**壁**張力 | 掛載對象不存在 ⟹ 記為「結構係數閉合但通道作廢」；弦張力係另一量（對數型）|",
+     "live_sample": "| `00:30:52` | **M28** | σ（壁張力）結構係數閉合：σ = (4√2/3)√λ·v³ = **0.2404452 M₀³** = 5222.42 MeV³（σ^{1/3} = 17.3496 MeV）；**絕對值隨 M₀ 缺口** |"
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m4_mass_spectral_readout/docs/39_m_series_handoff_intake_20261028.md",
+   "record": "m4_mass_spectral_readout",
+   "hits": [
+    {
+     "retired_at": 66,
+     "token": "1.2095",
+     "live_lines": [
+      93
+     ],
+     "n_live": 1,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "| M4 之 `ψ_Ds/ψ_D = 1.2095` 檢定：M5 無法給零參數值 | ✅ **接受 ⟹ 該檢定作廢**（見 §三 B3 收窄） |",
+     "live_sample": "**永久禁用**：`ψ_Ds/ψ_D = 1.2095`（無可行載體）；`K` 系比值（`σ_c/|c| = 6.09`，609% 噪聲）。"
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m4_mass_spectral_readout/docs/04_lepton_anchor.md",
+   "record": "m4_mass_spectral_readout",
+   "hits": [
+    {
+     "retired_at": 50,
+     "token": "4.30688",
+     "live_lines": [
+      42
+     ],
+     "n_live": 1,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "2. **memory 先例 0.031% 唔成立為結構**：`F_μ/F_e = 4.30688` 對任何結構常數偏差 ≥3.96%（最好 L7/F7 = 3.9592%）⟹ 「兩因子相乘剛好命中」= 後驗凑因子，該先例作廢為結構聲明。",
+     "live_sample": "| [B] | `γ7/γ1 = 48.008835`；反解 `F_μ/F_e = 4.306880`；候選 dev：L5 60.85%、F5 13.86%、12 64.11%、L5/F5 95.77%、**B=4 → 7.6720%**、3 → 43.56%、**L7/F7 = 4.1429 → 3.9592%** "
+    },
+    {
+     "retired_at": 50,
+     "token": "3.9592",
+     "live_lines": [
+      42
+     ],
+     "n_live": 1,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "2. **memory 先例 0.031% 唔成立為結構**：`F_μ/F_e = 4.30688` 對任何結構常數偏差 ≥3.96%（最好 L7/F7 = 3.9592%）⟹ 「兩因子相乘剛好命中」= 後驗凑因子，該先例作廢為結構聲明。",
+     "live_sample": "| [B] | `γ7/γ1 = 48.008835`；反解 `F_μ/F_e = 4.306880`；候選 dev：L5 60.85%、F5 13.86%、12 64.11%、L5/F5 95.77%、**B=4 → 7.6720%**、3 → 43.56%、**L7/F7 = 4.1429 → 3.9592%** "
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m14_uds_assignment/docs/52_e7_full_cpu_chain.md",
+   "record": "m14_uds_assignment",
+   "hits": [
+    {
+     "retired_at": 106,
+     "token": "546.319250994",
+     "live_lines": [
+      4,
+      90
+     ],
+     "n_live": 2,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "🔴 docs/51 之 E_6 = −546.319250994 作廢（保留原文，附註更正）",
+     "live_sample": "> **★ 本文附帶一項更正**：`docs/51` 之 `E_6 = −546.319250994` 建於 GPU `V^{7→5}` 通道，該通道有標度錯；"
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m14_uds_assignment/docs/49_final_push.md",
+   "record": "m14_uds_assignment",
+   "hits": [
+    {
+     "retired_at": 2558,
+     "token": "13.9505",
+     "live_lines": [
+      2336
+     ],
+     "n_live": 1,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "① §48.5 之「m_δW = 13.9505 MeV 可用」【作廢】（M28 12-03 更正／撤回）：",
+     "live_sample": "可用於 m_δW（= 13.9505 MeV，O37 記錄）之 2→2 散射截面預言"
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m14_uds_assignment/docs/51_precise_vertex_e6.md",
+   "record": "m14_uds_assignment",
+   "hits": [
+    {
+     "retired_at": 5,
+     "token": "546.319250994",
+     "live_lines": [
+      67
+     ],
+     "n_live": 1,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "> 1. `E_6 = −546.319250994` **作廢** —— 該值建於 GPU `V^{7→5}` 通道，此通道標度錯",
+     "live_sample": "E_6      −545.054173272       **−546.319250994**"
+    },
+    {
+     "retired_at": 104,
+     "token": "546.319250994",
+     "live_lines": [
+      67
+     ],
+     "n_live": 1,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "本文 §四 之 E_6 = −546.319250994    ⟹ 作廢（原文保留，不刪）",
+     "live_sample": "E_6      −545.054173272       **−546.319250994**"
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m20_third_factor_carrier/SESSION_START.md",
+   "record": "m20_third_factor_carrier",
+   "hits": [
+    {
+     "retired_at": 102,
+     "token": "0.99635",
+     "live_lines": [
+      121
+     ],
+     "n_live": 1,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "2. **σ 生效值** = `docs/08`（`0.04478518`／`0.03358390`／`corr −0.99635`）；舊 `0.03510` 已作廢。",
+     "live_sample": "邊界：corr −0.99635 屬外部自報；R 無 σ 化；39 例機制未逐步展開"
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m20_third_factor_carrier/01_problem_record.md",
+   "record": "m20_third_factor_carrier",
+   "hits": [
+    {
+     "retired_at": 305,
+     "token": "0.7472",
+     "live_lines": [
+      368
+     ],
+     "n_live": 1,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "⑤ 不變線斜率 −2 vs 資料線 −0.7472 ⟹ 比 2.6768×（取代作廢之 15×）。",
+     "live_sample": "| SL1 | 資料線斜率是否結構量 | 🟡 改述：結構側 = L5 線（−2）vs 觀測（−0.7472），比 2.6768× | `docs/10 §六` |"
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m5_hadron_bound_state_spectrum/README.md",
+   "record": "m5_hadron_bound_state_spectrum",
+   "hits": [
+    {
+     "retired_at": 78,
+     "token": "1.1898",
+     "live_lines": [
+      84
+     ],
+     "n_live": 1,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "- 🔴 **K 通道盲測失敗**：`|ΔE_K|` 預言 1.1898 vs 0.0540 ± 0.3545（**z = +3.20** —— ⚠️ 此 z 已作廢，源於 K 目標正規化缺陷，見 `docs/13`）；`E(K*⁰−K*⁺)` 3.73σ",
+     "live_sample": "- ✅ P6 等價檢定：新腳本逐位重現 A2（1.1863／−0.0035／1.1898），且重跑 byte-identical"
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m5_hadron_bound_state_spectrum/docs/42_em_decomposition_retraction.md",
+   "record": "m5_hadron_bound_state_spectrum",
+   "hits": [
+    {
+     "retired_at": 4,
+     "token": "4.4492",
+     "live_lines": [
+      13,
+      51,
+      85
+     ],
+     "n_live": 3,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "> 狀態：🔴 **撤回** `docs/39` §四 之「通用 `A_EM^univ ≈ 4.4492 MeV` 為新首務」——3 點 10.3% 聚類唔足以區分「通用常數」與「抵消」",
+     "live_sample": "觸發：`docs/39` 提出 `|ΔM|(π/K/D) = 4.4492 ± 0.4603 MeV` 為「通用 EM 項」並列為新首務。"
+    },
+    {
+     "retired_at": 57,
+     "token": "4.4492",
+     "live_lines": [
+      13,
+      51,
+      85
+     ],
+     "n_live": 3,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "1. 🔴 **撤回**：`docs/39` §四 之「通用 `A_EM^univ ≈ 4.4492 MeV`」列為新首務**不成立**（統計不可判、標度檢失敗）。",
+     "live_sample": "觸發：`docs/39` 提出 `|ΔM|(π/K/D) = 4.4492 ± 0.4603 MeV` 為「通用 EM 項」並列為新首務。"
+    },
+    {
+     "retired_at": 81,
+     "token": "4.5936",
+     "live_lines": [
+      15,
+      19,
+      32,
+      51
+     ],
+     "n_live": 4,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "本檔之撤回論證建基於**固定符號**之 EM 項（`A_EM = 4.5936` 恆令電荷態變重 ⟹ 夸克項",
+     "live_sample": "判法＝**Dashen 分解**（`A` 由外部固定，不擬合）：`ΔM_f = s_f·A_EM + q_f`，`A_EM = 4.5936 MeV`（＝`|ΔM_π|`，"
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m5_hadron_bound_state_spectrum/docs/15_independent_verification.md",
+   "record": "m5_hadron_bound_state_spectrum",
+   "hits": [
+    {
+     "retired_at": 22,
+     "token": "0.5287",
+     "live_lines": [
+      117
+     ],
+     "n_live": 1,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "V3 root docs：必要數字必須出現；`0.5287` 只許出現於「作廢／舊／缺陷／附註」語境；",
+     "live_sample": "| `0.5287` 出現且未標示更正語境 | **0** 處 ✅ |"
+    },
+    {
+     "retired_at": 37,
+     "token": "0.5287",
+     "live_lines": [
+      117
+     ],
+     "n_live": 1,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "| V3 | root docs 必須載齊 8 個更正後關鍵數字；`0.5287` 只許出現於「作廢／舊／缺陷／附註／誤／多除／更正」語境；舊 `z = +3.20` 必須標示作廢 |",
+     "live_sample": "| `0.5287` 出現且未標示更正語境 | **0** 處 ✅ |"
+    },
+    {
+     "retired_at": 128,
+     "token": "0.5287",
+     "live_lines": [
+      117
+     ],
+     "n_live": 1,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "3. ✅ **記錄層已清污**：`0.5287` 與舊 `z = +3.20` 在 root docs 全部標示作廢，更正後數字齊備 ⇒ 後續 session 唔會誤用舊值。",
+     "live_sample": "| `0.5287` 出現且未標示更正語境 | **0** 處 ✅ |"
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m5_hadron_bound_state_spectrum/docs/24_downstream_recompute.md",
+   "record": "m5_hadron_bound_state_spectrum",
+   "hits": [
+    {
+     "retired_at": 4,
+     "token": "12.4774",
+     "live_lines": [
+      39
+     ],
+     "n_live": 1,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "> 狀態：🟡 **v1 之 1.4754／66.95× 作廢**（漏鏈旁觀者項）；正確：天花板 **12.4774**、短缺 **7.92×**、`P₀` 比 **1/10.79**、所需 `Δd` **0.6374**",
+     "live_sample": "| `r_K` 天花板 | 13.4034 | **12.4774** | 1.074× |"
+    },
+    {
+     "retired_at": 4,
+     "token": "0.6374",
+     "live_lines": [
+      51
+     ],
+     "n_live": 1,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "> 狀態：🟡 **v1 之 1.4754／66.95× 作廢**（漏鏈旁觀者項）；正確：天花板 **12.4774**、短缺 **7.92×**、`P₀` 比 **1/10.79**、所需 `Δd` **0.6374**",
+     "live_sample": "| 所需 `d_K − d_D` | 1.3097 | **0.6374** |"
+    },
+    {
+     "retired_at": 70,
+     "token": "66.9921",
+     "live_lines": [
+      60
+     ],
+     "n_live": 1,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "| 短缺 66.948 ≈ 目標 66.9921「🔍 待查」| 🔴 **作廢**：漏項產物，巧合消失 |",
+     "live_sample": "| `docs/20` 目標 `F_7/F_0` | `(c_K/c_D)/(m_c/m_s) = 1/66.9921` —— **純數據，天花板從未入式** | ✅ **66.99 保留**（僅背景句改 7.92×）|"
+    },
+    {
+     "retired_at": 93,
+     "token": "12.4774",
+     "live_lines": [
+      39
+     ],
+     "n_live": 1,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "本檔 v1 之 12.4774／7.92×／1/10.79／0.6374 全部作廢（連同更早之 1.4754／66.95×）。",
+     "live_sample": "| `r_K` 天花板 | 13.4034 | **12.4774** | 1.074× |"
+    },
+    {
+     "retired_at": 93,
+     "token": "0.6374",
+     "live_lines": [
+      51
+     ],
+     "n_live": 1,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "本檔 v1 之 12.4774／7.92×／1/10.79／0.6374 全部作廢（連同更早之 1.4754／66.95×）。",
+     "live_sample": "| 所需 `d_K − d_D` | 1.3097 | **0.6374** |"
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m5_hadron_bound_state_spectrum/docs/19_shape_ratio_ceiling.md",
+   "record": "m5_hadron_bound_state_spectrum",
+   "hits": [
+    {
+     "retired_at": 152,
+     "token": "1.4754",
+     "live_lines": [
+      143
+     ],
+     "n_live": 1,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "附註二之 1.4754／66.95×／「方向翻轉」**全部作廢**：`scripts/26` v1 漏咗**鏈旁觀者項**（`ch = κ g q`），",
+     "live_sample": "| `r_K` 天花板 | 13.4034 | **1.4754** |"
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m5_hadron_bound_state_spectrum/docs/22_assignment_scope.md",
+   "record": "m5_hadron_bound_state_spectrum",
+   "hits": [
+    {
+     "retired_at": 91,
+     "token": "0.6460",
+     "live_lines": [
+      84
+     ],
+     "n_live": 1,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "前附註之 `1/10.66`、`1/2.449`、`0.6460` 作廢（漏鏈項）。正確（`docs/24` v2、`docs/25` §六）：",
+     "live_sample": "| 所需 `d_K − d_D` | 1.3097 | **0.6460** |"
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m5_hadron_bound_state_spectrum/docs/45_vself_class_isospin.md",
+   "record": "m5_hadron_bound_state_spectrum",
+   "hits": [
+    {
+     "retired_at": 123,
+     "token": "0.1814",
+     "live_lines": [
+      60,
+      86
+     ],
+     "n_live": 2,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "> **附註（2026-10-28，`docs/56`）**：本檔全部 `a₀` 相關數值（`r*/a₀` π 0.1814／K 0.3103／D 0.3589、`ħc/a₀ = 0.514 GeV`）均已核為 **v2 正典**（`a₀ = 0.384184 fm`）；若用已作廢之 v1（0.377422）全部 ×1",
+     "live_sample": "下一個結構目標：**IDCM 需存在一個長度 `≈ 0.0697 fm = 0.1814 a₀`（`a₀/5.52`）**。此長度**未**在模型中識別"
+    },
+    {
+     "retired_at": 123,
+     "token": "0.3103",
+     "live_lines": [
+      55
+     ],
+     "n_live": 1,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "> **附註（2026-10-28，`docs/56`）**：本檔全部 `a₀` 相關數值（`r*/a₀` π 0.1814／K 0.3103／D 0.3589、`ħc/a₀ = 0.514 GeV`）均已核為 **v2 正典**（`a₀ = 0.384184 fm`）；若用已作廢之 v1（0.377422）全部 ×1",
+     "live_sample": "| K | 0.1192 | 0.3103（`a₀/3.22`）|"
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m27_delta_generation_trisection/docs/04_null_mc_and_criteria.md",
+   "record": "m27_delta_generation_trisection",
+   "hits": [
+    {
+     "retired_at": 9,
+     "token": "2.081047",
+     "live_lines": [
+      22
+     ],
+     "n_live": 1,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "> 初版 §一 之 sd[A] 係 **iid 假設**值（`data/05` 之 `sd_A_iid_wrong` = 2.081047；把 20 個 σ-對當互相獨立），已作廢。實際 20 對共用同一 14/14/14 分割 ⟹ 存在負相關。",
+     "live_sample": "sd[A] = 2.10624（**相依修正**；iid 假設之 2.081047 為錯值，見 §更正）"
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m11_em_channel_operator_layer/docs/01_r1_criteria_and_target.md",
+   "record": "m11_em_channel_operator_layer",
+   "hits": [
+    {
+     "retired_at": 195,
+     "token": "0.384184",
+     "live_lines": [
+      205
+     ],
+     "n_live": 1,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "M5 於 2026-10-28 `docs/55` 裁定：**M5 正典 = v2**（`a₀ = 0.384184`、`ħc/a₀ = 513.6262 MeV`、`k₀ = 3.748112 MeV`），並於 `docs/56` 全量重推 19 項（`+1.792%`／`−1.760%`）。M11 已撤回「v2 支",
+     "live_sample": "| `a₀` | `0.384184` fm |"
+    },
+    {
+     "retired_at": 195,
+     "token": "513.6262",
+     "live_lines": [
+      207
+     ],
+     "n_live": 1,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "M5 於 2026-10-28 `docs/55` 裁定：**M5 正典 = v2**（`a₀ = 0.384184`、`ħc/a₀ = 513.6262 MeV`、`k₀ = 3.748112 MeV`），並於 `docs/56` 全量重推 19 項（`+1.792%`／`−1.760%`）。M11 已撤回「v2 支",
+     "live_sample": "| `ħc/a₀` | `513.6262322220603` MeV |"
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m17_cmb_large_scale_anomalies/final_result.md",
+   "record": "m17_cmb_large_scale_anomalies",
+   "hits": [
+    {
+     "retired_at": 98,
+     "token": "0.08109263266752165",
+     "live_lines": [
+      128,
+      147,
+      161
+     ],
+     "n_live": 3,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "域壁貢獻上界 0.08109263266752165（8.11%，95%，MASTER 去偏；pseudo 版 6.67% 已作廢）",
+     "live_sample": "T3 🟡 位置固定 —— ℓ_d = 44 = N_d；域壁上界 0.08109263266752165（8.11%，MASTER 去偏）"
+    }
+   ]
+  }
+ ]
+}

@@ -371,6 +371,31 @@
    "detail": ""
   },
   {
+   "name": "B10 S8 掃描 md ≥ 1000",
+   "ok": true,
+   "detail": "1124"
+  },
+  {
+   "name": "B10 S8 有命中（篩檢器非空）",
+   "ok": true,
+   "detail": "hits=95"
+  },
+  {
+   "name": "B10 S8 Tier A ≤ hits",
+   "ok": true,
+   "detail": "73／95"
+  },
+  {
+   "name": "B10 docs/06 載 S8 五記錄（M28／M2／M20／M12／M5）",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B10 docs/06 載精度 6.8%",
+   "ok": true,
+   "detail": ""
+  },
+  {
    "name": "C 套用狀態量測完整（8 份，每份 bool）",
    "ok": true,
    "detail": ""
@@ -398,7 +423,7 @@
   {
    "name": "D 腳本落碟 ≥5（01–05＋06）",
    "ok": true,
-   "detail": "['01_scan_layer_tags.py', '02_exact_identities.py', '03_build_annotation_diffs.py', '04_adjudicate.py', '05_verify_w3_88.py', '06_doc_data_audit.py', '07_s5_defect_anchor.py', '08_handoff_scans.py', '09_divisor_census.py']"
+   "detail": "['01_scan_layer_tags.py', '02_exact_identities.py', '03_build_annotation_diffs.py', '04_adjudicate.py', '05_verify_w3_88.py', '06_doc_data_audit.py', '07_s5_defect_anchor.py', '08_handoff_scans.py', '09_divisor_census.py', '10_s8_supersede_scan.py']"
   },
   {
    "name": "D 文檔落碟（01–06）",
@@ -408,12 +433,12 @@
   {
    "name": "D data 產物齊（01,02,02exact,03,05,06,07,99,logs）",
    "ok": true,
-   "detail": "['01_scan_layer_tags.json', '02_adjudication.json', '02_exact_identities.json', '03_diffs.json', '05_w3_independent.json', '06_doc_data_audit.json', '07_s5_defect_anchor.json', '07_snapshot.json', '08_handoff_scans.json', '09_divisor_census.json', '09_snapshot.json', '99_reproducibility.txt', 'run_01_scan.log', 'run_02_exact.log', 'run_03_diffs.log', 'run_04_adjudicate.log', 'run_05_verify.log', '"
+   "detail": "['01_scan_layer_tags.json', '02_adjudication.json', '02_exact_identities.json', '03_diffs.json', '05_w3_independent.json', '06_doc_data_audit.json', '07_s5_defect_anchor.json', '07_snapshot.json', '08_handoff_scans.json', '09_divisor_census.json', '09_snapshot.json', '10_s8_supersede.json', '99_reproducibility.txt', 'run_01_scan.log', 'run_02_exact.log', 'run_03_diffs.log', 'run_04_adjudicate.log'"
   }
  ],
  "summary": {
-  "pass": 82,
-  "total": 82
+  "pass": 87,
+  "total": 87
  },
  "applied_status": {
   "D1": {
@@ -467,7 +492,8 @@
    "06_doc_data_audit.py",
    "07_s5_defect_anchor.py",
    "08_handoff_scans.py",
-   "09_divisor_census.py"
+   "09_divisor_census.py",
+   "10_s8_supersede_scan.py"
   ],
   "docs": [
    "01_criteria_frozen.md",
@@ -489,6 +515,7 @@
    "08_handoff_scans.json",
    "09_divisor_census.json",
    "09_snapshot.json",
+   "10_s8_supersede.json",
    "99_reproducibility.txt",
    "run_01_scan.log",
    "run_02_exact.log",
@@ -498,7 +525,8 @@
    "run_06_audit.log",
    "run_07_s5.log",
    "run_08_scans.log",
-   "run_09_census.log"
+   "run_09_census.log",
+   "run_10_s8.log"
   ]
  }
 }
