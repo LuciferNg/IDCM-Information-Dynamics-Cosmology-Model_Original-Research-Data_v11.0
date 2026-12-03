@@ -1,0 +1,72 @@
+{
+ "files": 3168,
+ "tokens": 5,
+ "rows": [
+  {
+   "token": "10.0629631",
+   "src": "main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md",
+   "retire_line": 471,
+   "n_same_residue": 37,
+   "cross_residue": {
+    "m35_stage2_pair_extension_audit": 3,
+    "m22_observational_field_layer": 3,
+    "m14_uds_assignment": 2
+   },
+   "n_cross_residue": 8,
+   "status": "open"
+  },
+  {
+   "token": "0.0106211256217",
+   "src": "main_problems/m2_sync_desync_exchange/docs/01_exchange_law.md",
+   "retire_line": 580,
+   "n_same_residue": 6,
+   "cross_residue": {
+    "m7_hadron_model_basis": 5
+   },
+   "n_cross_residue": 5,
+   "status": "open"
+  },
+  {
+   "token": "585.609229546",
+   "src": "main_problems/m2_sync_desync_exchange/docs/01_exchange_law.md",
+   "retire_line": 581,
+   "n_same_residue": 8,
+   "cross_residue": {
+    "m7_hadron_model_basis": 3
+   },
+   "n_cross_residue": 3,
+   "status": "open"
+  },
+  {
+   "token": "546.319250994",
+   "src": "main_problems/m14_uds_assignment/docs/52_e7_full_cpu_chain.md",
+   "retire_line": 106,
+   "n_same_residue": 8,
+   "cross_residue": {},
+   "n_cross_residue": 0,
+   "status": "open"
+  },
+  {
+   "token": "585.688458716",
+   "src": "main_problems/m2_sync_desync_exchange/docs/01_exchange_law.md",
+   "retire_line": 376,
+   "n_same_residue": 0,
+   "cross_residue": {},
+   "n_cross_residue": 0,
+   "status": "closed"
+  }
+ ],
+ "open": 4,
+ "receipts": {
+  "M26": "2026-12-04T01:52:55",
+  "M28": "2026-12-03T18:55:03",
+  "M27": "2026-12-04T02:18:58",
+  "M25": "2026-12-04T00:37:51",
+  "M29": "2026-12-03T23:31:53",
+  "M14": "2026-12-04T00:50:00",
+  "M12": "2026-12-04T01:41:51",
+  "M15": "2026-12-04T01:02:39",
+  "M34": "2026-12-04T01:11:00",
+  "M35": "2026-12-04T02:17:01"
+ }
+}

@@ -220,6 +220,16 @@ def main():
         all(k in s13["by_class"] for k in ("B2d", "B2m", "B3")), str(s13["by_class"]))
     chk("B13 docs/06 載 V₄ 反例與收窄", "V₄" in d06b and "收窄" in d06b)
 
+    # B14 S12 生命週期（scripts/14）
+    s14 = jload("data/14_s12_lifecycle.json")
+    chk("B14 S12 掃描檔 ≥ 3000（含 data 產物）", s14["files"] >= 3000, str(s14["files"]))
+    chk("B14 S12 token ≥ 1 且已判 open／closed",
+        s14["tokens"] >= 1 and all(r["status"] in ("open", "closed") for r in s14["rows"]))
+    chk("B14 S12 10.0629631 之跨檔含 m22（data 產物）",
+        any(r["token"] == "10.0629631" and "m22_observational_field_layer" in r["cross_residue"]
+            for r in s14["rows"]))
+    chk("B14 docs/06 載 S12 覆蓋教訓（json／log）", "S12" in d06b and "json" in d06b)
+
     # ---------------- C. docs/03 套用狀態（斷鏈偵測） ----------------
     applied = {
         "D1": (f"{M14}/docs/49_final_push.md", "### 24.5 附註（append-only；M31"),
@@ -264,7 +274,7 @@ def main():
     chk("D data 產物齊（01,02,02exact,03,05,06,07,99,logs）",
         all(any(f.startswith(p) for f in data) for p in
             ("01_scan", "02_adjudication", "02_exact", "03_diffs", "05_w3", "06_doc",
-             "07_s5", "09_divisor", "10_s8", "11_s9", "12_s10", "13_s11", "99_")),
+             "07_s5", "09_divisor", "10_s8", "11_s9", "12_s10", "13_s11", "14_s12", "99_")),
         str(data))
 
     ok = sum(1 for c in CHECKS if c["ok"])

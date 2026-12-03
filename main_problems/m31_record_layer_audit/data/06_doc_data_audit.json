@@ -461,6 +461,26 @@
    "detail": ""
   },
   {
+   "name": "B14 S12 掃描檔 ≥ 3000（含 data 產物）",
+   "ok": true,
+   "detail": "3168"
+  },
+  {
+   "name": "B14 S12 token ≥ 1 且已判 open／closed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B14 S12 10.0629631 之跨檔含 m22（data 產物）",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B14 docs/06 載 S12 覆蓋教訓（json／log）",
+   "ok": true,
+   "detail": ""
+  },
+  {
    "name": "C 套用狀態量測完整（8 份，每份 bool）",
    "ok": true,
    "detail": ""
@@ -488,7 +508,7 @@
   {
    "name": "D 腳本落碟 ≥5（01–05＋06）",
    "ok": true,
-   "detail": "['01_scan_layer_tags.py', '02_exact_identities.py', '03_build_annotation_diffs.py', '04_adjudicate.py', '05_verify_w3_88.py', '06_doc_data_audit.py', '07_s5_defect_anchor.py', '08_handoff_scans.py', '09_divisor_census.py', '10_s8_supersede_scan.py', '11_s9_retired_propagation.py', '12_s10_fence_scan.py', '13_s11_generation_gate.py']"
+   "detail": "['01_scan_layer_tags.py', '02_exact_identities.py', '03_build_annotation_diffs.py', '04_adjudicate.py', '05_verify_w3_88.py', '06_doc_data_audit.py', '07_s5_defect_anchor.py', '08_handoff_scans.py', '09_divisor_census.py', '10_s8_supersede_scan.py', '11_s9_retired_propagation.py', '12_s10_fence_scan.py', '13_s11_generation_gate.py', '14_s12_lifecycle.py']"
   },
   {
    "name": "D 文檔落碟（01–06）",
@@ -498,12 +518,12 @@
   {
    "name": "D data 產物齊（01,02,02exact,03,05,06,07,99,logs）",
    "ok": true,
-   "detail": "['01_scan_layer_tags.json', '02_adjudication.json', '02_exact_identities.json', '03_diffs.json', '05_w3_independent.json', '06_doc_data_audit.json', '07_s5_defect_anchor.json', '07_snapshot.json', '08_handoff_scans.json', '09_divisor_census.json', '09_snapshot.json', '10_s8_supersede.json', '11_s9_propagation.json', '12_s10_fence.json', '13_s11_generation.json', '99_reproducibility.txt', 'run_01_s"
+   "detail": "['01_scan_layer_tags.json', '02_adjudication.json', '02_exact_identities.json', '03_diffs.json', '05_w3_independent.json', '06_doc_data_audit.json', '07_s5_defect_anchor.json', '07_snapshot.json', '08_handoff_scans.json', '09_divisor_census.json', '09_snapshot.json', '10_s8_supersede.json', '11_s9_propagation.json', '12_s10_fence.json', '13_s11_generation.json', '14_s12_lifecycle.json', '99_reprod"
   }
  ],
  "summary": {
-  "pass": 100,
-  "total": 100
+  "pass": 104,
+  "total": 104
  },
  "applied_status": {
   "D1": {
@@ -561,7 +581,8 @@
    "10_s8_supersede_scan.py",
    "11_s9_retired_propagation.py",
    "12_s10_fence_scan.py",
-   "13_s11_generation_gate.py"
+   "13_s11_generation_gate.py",
+   "14_s12_lifecycle.py"
   ],
   "docs": [
    "01_criteria_frozen.md",
@@ -587,6 +608,7 @@
    "11_s9_propagation.json",
    "12_s10_fence.json",
    "13_s11_generation.json",
+   "14_s12_lifecycle.json",
    "99_reproducibility.txt",
    "run_01_scan.log",
    "run_02_exact.log",
@@ -600,7 +622,8 @@
    "run_10_s8.log",
    "run_11_s9.log",
    "run_12_s10.log",
-   "run_13_s11.log"
+   "run_13_s11.log",
+   "run_14_s12.log"
   ]
  }
 }
