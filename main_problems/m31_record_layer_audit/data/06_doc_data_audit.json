@@ -541,6 +541,26 @@
    "detail": ""
   },
   {
+   "name": "B18 S15 掃描檔 >= 2000",
+   "ok": true,
+   "detail": "2351"
+  },
+  {
+   "name": "B18 S15 命中 <= 20（賦值式已收斂）",
+   "ok": true,
+   "detail": "14"
+  },
+  {
+   "name": "B18 S15 命中集中於 N_d 與 E_6",
+   "ok": true,
+   "detail": "['E_6', 'N_d']"
+  },
+  {
+   "name": "B18 docs/06 載 N_d 正典實算",
+   "ok": true,
+   "detail": ""
+  },
+  {
    "name": "C 套用狀態量測完整（8 份，每份 bool）",
    "ok": true,
    "detail": ""
@@ -582,8 +602,8 @@
   }
  ],
  "summary": {
-  "pass": 116,
-  "total": 116
+  "pass": 120,
+  "total": 120
  },
  "applied_status": {
   "D1": {
@@ -644,7 +664,8 @@
    "13_s11_generation_gate.py",
    "14_s12_lifecycle.py",
    "15_s13_residue_lines.py",
-   "16_s14_convention_mirror.py"
+   "16_s14_convention_mirror.py",
+   "17_s15_pair_mirror.py"
   ],
   "docs": [
    "01_criteria_frozen.md",
@@ -675,6 +696,8 @@
    "15_residue_lines.json",
    "16_s14_history.jsonl",
    "16_s14_mirror.json",
+   "17_s15_history.jsonl",
+   "17_s15_pair.json",
    "99_reproducibility.txt",
    "run_01_scan.log",
    "run_02_exact.log",
@@ -691,7 +714,8 @@
    "run_13_s11.log",
    "run_14_s12.log",
    "run_15_s13.log",
-   "run_16_s14.log"
+   "run_16_s14.log",
+   "run_17_s15.log"
   ]
  }
 }

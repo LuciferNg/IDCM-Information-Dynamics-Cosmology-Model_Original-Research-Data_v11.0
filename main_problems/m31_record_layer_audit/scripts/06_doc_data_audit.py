@@ -259,6 +259,15 @@ def main():
         str(sorted({h["record"] for h in s16["found"]})))
     chk("B17 docs/06 載根因位置", "17_na10_time_sector.py:65" in d06b)
 
+    # B18 S15 配對表鏡像（scripts/17）
+    s17 = jload("data/17_s15_pair.json")
+    chk("B18 S15 掃描檔 >= 2000", s17["files"] >= 2000, str(s17["files"]))
+    chk("B18 S15 命中 <= 20（賦值式已收斂）", s17["hits"] <= 20, str(s17["hits"]))
+    chk("B18 S15 命中集中於 N_d 與 E_6",
+        {h["symbol"] for h in s17["found"]} <= {"N_d", "E_6"},
+        str(sorted({h["symbol"] for h in s17["found"]})))
+    chk("B18 docs/06 載 N_d 正典實算", "178" in d06b and "1.5e−39" in d06b.replace("1.47e−39", "1.5e−39"))
+
     # ---------------- C. docs/03 套用狀態（斷鏈偵測） ----------------
     applied = {
         "D1": (f"{M14}/docs/49_final_push.md", "### 24.5 附註（append-only；M31"),
@@ -303,7 +312,7 @@ def main():
     chk("D data 產物齊（01,02,02exact,03,05,06,07,99,logs）",
         all(any(f.startswith(p) for f in data) for p in
             ("01_scan", "02_adjudication", "02_exact", "03_diffs", "05_w3", "06_doc",
-             "07_s5", "09_divisor", "10_s8", "11_s9", "12_s10", "13_s11", "14_s12", "15_residue", "16_s14", "99_")),
+             "07_s5", "09_divisor", "10_s8", "11_s9", "12_s10", "13_s11", "14_s12", "15_residue", "16_s14", "17_s15", "99_")),
         str(data))
 
     ok = sum(1 for c in CHECKS if c["ok"])

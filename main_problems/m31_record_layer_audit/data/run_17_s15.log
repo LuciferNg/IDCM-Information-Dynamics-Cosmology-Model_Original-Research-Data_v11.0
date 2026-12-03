@@ -1,0 +1,36 @@
+==============================================================================
+M31 S15 — 同型配對表鏡像（符號 ↔ 數值身份誤配）
+==============================================================================
+掃描檔 = 2351｜可疑行 = 14｜按符號 {'N_d': 10, 'E_6': 4}
+按記錄 {'m4_mass_spectral_readout': 5, 'm13_flavour_orthogonality': 1, 'm14_uds_assignment': 4, 'm11_em_channel_operator_layer': 2, 'm12_cy3_flavour_operator': 1, 'm17_cmb_large_scale_anomalies': 1}
+
+main_problems/m4_mass_spectral_readout/01_problem_record.md:571  [N_d ← N_d=88  正典 44（88 = 2N_d）]
+   **判別力檢定**：12 個結構形式（係數只由 `B=4`、`N_q=3`、`N_d=88`、`N_gen=3` 構成）中 **7 個通過 χ²<3**
+main_problems/m4_mass_spectral_readout/01_problem_record.md:746  [N_d ← N_d=88  正典 44（88 = 2N_d）]
+   - `l2_independent_verify.py`：**零 L1 import、零 docs 讀**，由原始輸入（FLAG24／PDG／O257 R7／`N_d=88`／`L9=76`）重推 33 項；其中譜代數由 **pslq 精確最小多項式 ＋ Fraction 精確消元** 得出 `ra
+main_problems/m4_mass_spectral_readout/docs/30_prediction_envelope.md:18  [N_d ← N_d = 88  正典 44（88 = 2N_d）]
+   ## 二、模型類（12 個，全部係數只由已註冊整數 `B = 4`、`N_q = 3`、`N_d = 88`、`N_gen = 3` 構成）
+main_problems/m4_mass_spectral_readout/scripts/30_prediction_envelope.py:10  [N_d ← N_d = 88  正典 44（88 = 2N_d）]
+   P1 模型類**事前寫死**（見 MODELS），每個形式之係數只能由已註冊整數 `B = 4`、`N_q = 3`、`N_d = 88`、`N_gen = 3` 構成。
+main_problems/m4_mass_spectral_readout/scripts/l2_independent_verify.py:47  [N_d ← N_d = 88  正典 44（88 = 2N_d）]
+   N_d = 88                      # IDCM 鏈長（結構常數）
+main_problems/m13_flavour_orthogonality/01_problem_record.md:46  [N_d ← N_d = 88  正典 44（88 = 2N_d）]
+   - (e) 全部標度可追溯至已註冊常數（`K_chain γ_n`、`K_tree`、`N_d = 88`、`Σγ = 90`、`M₀`、A₅、`h11 = 36`／`h21 = 98`）。
+main_problems/m14_uds_assignment/01_problem_record.md:137  [E_6 ← E_6 = −546.319  正典 −631.576826694853]
+   | 38 | `docs/51`＋GPU 7 模態 kernel | **E_6 閉合** | 7 模通道 `V^{5→7}`／`V^{7→5}` 建立；kernel 單態 40/40（6e−8）；`E_6 = −546.319250994`、7 模貢獻 `−1.2650777`（0.232%）；比
+main_problems/m14_uds_assignment/README.md:524  [E_6 ← E_6 = −546.319  正典 −631.576826694853]
+   > - **結果（n=1）**：`E_6 = −546.319250994`（5 模截斷為 `−545.054173272`）⟹ **7 模貢獻 = −1.2650777（0.232%）**。
+main_problems/m14_uds_assignment/docs/52_e7_full_cpu_chain.md:90  [E_6 ← E_6 = −546.319  正典 −631.576826694853]
+   `docs/51` 之 `E_6 = −546.319250994` 來自 GPU `V^{7→5}` 通道。全 CPU 重建後分解：
+main_problems/m14_uds_assignment/scripts/l3_doc_crosscheck.py:254  [E_6 ← E_6 = −546.319  正典 −631.576826694853]
+   {"doc": "docs/51_precise_vertex_e6.md", "key": "pv_E6", "label": "E_6 = −546.319250994",
+main_problems/m11_em_channel_operator_layer/docs/01_r1_criteria_and_target.md:32  [N_d ← N_d=88  正典 44（88 = 2N_d）]
+   | C3 | 零參數鐵律：`Ô` 只准由既有存貨 `{K_chain γ_n, K_tree, M₀/ħω_ring, N_d=88, A₅ 節點, q 標籤}` 組成；dof 逐項列 |
+main_problems/m11_em_channel_operator_layer/docs/03_r2_inventory_scan.md:14  [N_d ← N_d=88  正典 44（88 = 2N_d）]
+   存貨（C3）：K_chain γ_n、K_tree、M₀/ħω_ring、N_d=88、A₅ 節點、q 標籤
+main_problems/m12_cy3_flavour_operator/01_problem_record.md:14  [N_d ← N_d = 88  正典 44（88 = 2N_d）]
+   2. 其標度／形狀**全部**由已註冊結構常數（`K_chain γ_n`、`K_tree`、`N_d = 88`、`Σγ = 90`、`M₀`、`φ`-階梯、A₅）給出，**零新參數**；
+main_problems/m17_cmb_large_scale_anomalies/scripts/14_domain_scale.py:8  [N_d ← N_d = 88  正典 44（88 = 2N_d）]
+   ⟹ ℓ_d = N_d = 44（N_d = 88/2 = 44），**零參數**
+
+written: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m31_record_layer_audit/data/17_s15_pair.json
