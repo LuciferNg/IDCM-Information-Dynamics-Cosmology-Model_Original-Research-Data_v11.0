@@ -1,7 +1,0 @@
-M32 第四十七輪（收尾）：鏈綠 78/78；確定性缺口記錄
-
-全鏈 78 支 EXIT=0、chain_fail=0（proc_bba753f20b7e）
-本 commit 之 23 檔變動經逐檔核對，全部只係耗時欄（json "seconds"、log "｜1.5s"）
-⟹ L198：canonical log 含耗時 ⟹ 重跑 byte-identical 結構上不可能
-⟹ L199：修法未施行（比對前剝除，或生產端改寫入 logs/*_meta.txt）；本輪不改 78 支腳本
-M32 剩餘：AB1 之 L57（δ_min 相對泛型 25×）待驗；L69 項已辨正為另一量
