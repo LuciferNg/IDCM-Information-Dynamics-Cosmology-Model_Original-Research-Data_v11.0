@@ -38,12 +38,12 @@
   {
    "name": "C10 腳本→docs 引用無斷鏈",
    "pass": true,
-   "detail": "71 條引用，斷 0：[]"
+   "detail": "78 條引用，斷 0：[]"
   },
   {
    "name": "C10b docs→scripts 引用無斷鏈（缺號申報豁免）",
    "pass": true,
-   "detail": "104 條引用，斷 0：[]"
+   "detail": "108 條引用，斷 0：[]"
   },
   {
    "name": "C9 SESSION_START registry 必填欄齊",
@@ -324,7 +324,7 @@
   {
    "doc": "73_beta_curve_verdict.md",
    "val": "0.16",
-   "why": "DERIVED χ²(dof 5) 之 p 值（7.905；mpmath gammainc 值 0.1618） = 0.1618"
+   "why": "DERIVED χ²(dof 5) 之 p 值（7.905；mpmath gammainc 值 0.16155） = 0.16155"
   },
   {
    "doc": "73_beta_curve_verdict.md",
@@ -340,14 +340,29 @@
    "doc": "73_beta_curve_verdict.md",
    "val": "14.8",
    "why": "DERIVED m·n² sd 差 100×(0.4970/0.4330−1) = 14.7806"
+  },
+  {
+   "doc": "75_cq1_result.md",
+   "val": "0.433",
+   "why": "DECLARED: 跨 doc：docs/73 A 模型 sd"
+  },
+  {
+   "doc": "75_cq1_result.md",
+   "val": "0.24",
+   "why": "DERIVED 62 點自擬 a 2.448 − 池化 a 2.206 = 0.242"
+  },
+  {
+   "doc": "77_tail_mixture_result.md",
+   "val": "1.2826",
+   "why": "DERIVED π/√6（Exp(1) 之 sd ln ξ，四位小數） = 1.28255"
   }
  ],
  "counts": {
-  "scripts": 59,
-  "docs": 73,
-  "data": 59,
-  "logs": 60,
-  "chain": 59
+  "scripts": 61,
+  "docs": 77,
+  "data": 61,
+  "logs": 62,
+  "chain": 61
  },
  "fail": 0
 }

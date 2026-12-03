@@ -47,6 +47,7 @@ DECLARED = {
     ("71_identifiability_result.md", "3.033"): "跨 doc：docs/57 β（源 logs/50）",
     ("71_identifiability_result.md", "2.247"): "跨 doc：docs/57 p（源 logs/50）",
     ("71_identifiability_result.md", "2.555"): "跨 doc：docs/57 q（源 logs/50）",
+    ("75_cq1_result.md", "0.433"): "跨 doc：docs/73 A 模型 sd",
 }
 
 # DERIVED：(doc, 顯示值) -> (重算值, 式說明, 操作數[須在全 corpus 出現])
@@ -76,6 +77,8 @@ DERIVED_SPEC = [
     ("73_beta_curve_verdict.md", "3.5", 100 * (7.905 - 7.629) / 7.905, "對數形式改進 100×(7.905−7.629)/7.905", [7.905, 7.629]),
     ("73_beta_curve_verdict.md", "5.4", 100 * (0.4563 / 0.4330 - 1), "乘積律 sd 差 100×(0.4563/0.4330−1)", [0.4563, 0.4330]),
     ("73_beta_curve_verdict.md", "14.8", 100 * (0.4970 / 0.4330 - 1), "m·n² sd 差 100×(0.4970/0.4330−1)", [0.4970, 0.4330]),
+    ("75_cq1_result.md", "0.24", 2.448 - 2.206, "62 點自擬 a 2.448 − 池化 a 2.206", [2.448, 2.206]),
+    ("77_tail_mixture_result.md", "1.2826", math.pi / math.sqrt(6), "π/√6（Exp(1) 之 sd ln ξ，四位小數）", []),
 ]
 # ERRATA：(doc, 原表誤值) -> (正值, 更正節標記)；須在 doc 內找到正值且與 corpus 相符
 ERRATA = {
