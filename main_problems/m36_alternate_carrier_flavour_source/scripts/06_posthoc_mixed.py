@@ -230,6 +230,30 @@ def main():
         f"C13 全比可達而成本 = {ruleout['C13']['bits_exact']:.2f} bit（式 {ruleout['C13']['bits_formula']:.2f}）；"
         f"C0 有比不可達（成本 ∞）—— 兩種死法")
 
+    # ---------- 後驗：P(8/8) 與得獎子集數（8 比乘積近似） ----------
+    print("\n[後驗] P(8/8) ≈ Π_k E_k/[M(M−1)]（8 比；乘積近似）")
+    for key in ["C12", "C13"]:
+        d = out[key]
+        M = d["M"]
+        p8 = 1.0
+        ok = True
+        for r in d["rows"]:
+            if r["ratio"] not in [f"{a}/{b}" for a, b in R8]:
+                continue
+            if r["E"] == 0:
+                ok = False
+                break
+            p8 *= r["E"] / (M * (M - 1))
+        if ok:
+            nsub = math.comb(M, 9)
+            print(f"  {key}: P(8/8) = {p8:.3e}｜得獎子集 ≈ {p8*nsub:.3e}／{nsub:.3e}"
+                  f"｜成本 = {-math.log2(p8):.2f} bit")
+            d.update({"P_8of8": p8, "n_winning_subsets": p8 * nsub, "n_subsets": nsub,
+                      "bits_8": -math.log2(p8)})
+        else:
+            print(f"  {key}: 有比 E=0 ⟹ P(8/8) = 0")
+            d.update({"P_8of8": 0.0, "n_winning_subsets": 0, "bits_8": float("inf")})
+
     npass = sum(1 for c in checks if c["pass"])
     print("\n" + "=" * 100)
     print(f"RESULT {npass}/{len(checks)} PASS")
