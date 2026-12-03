@@ -1,0 +1,13 @@
+[PASS] G1_frozen_engine_hash: 98a084f3e1a98e05… ≡ 正典
+[PASS] G2_gamma_table: γ_1=np.float64(0.004871899480351504) max|Δ|=0.000e+00 Σγ=88.0
+[PASS] G3_state_space: NQ9=3,679,075,400 NQ7=99,884,400 f64=29,432,603,200B=27.411248 GiB
+[PASS] G4_block_plan: 220 塊 cover=3,679,075,400 末塊=4,865,096
+[PASS] G5_p79f_shards: 12 片全 2452717061±；Σ=3,679,075,400；ledger 完成 50/50；bad=[]
+[PASS] G6_chi4_table: WT13 nz=56466 WT31 nz=56466 300 樣本直算≡表
+[PASS] G7_record_anchors: p97C 8×799,075,328B；錨 ‖V97φ‖=105.8650302892153｜E_8=-199888.18990182542｜paths35=58442310
+[PASS] G8_kernel_equivalence: path 739200000 vs 739200000｜nz 63394475 vs 63394475｜bit=True｜max|Δ|=0.000e+00
+[PASS] G10_kernel_vs_canonical_op: ‖canon‖=3.913692550e-06｜paths=7392000（=3,696×2000）｜bit=True｜max|Δ|=0.000e+00
+[PASS] G11_rankfast_equals_canonical: paths=7392000｜nz=638640｜vs counts-kernel bit=True｜max|Δ|=0.000e+00
+[PASS] G9_resources: cores=12 RAM=54.9GiB avail=50.6GiB disk_free=257.0GB
+
+== 11/11 PASS, 0 FAIL (113.1s)

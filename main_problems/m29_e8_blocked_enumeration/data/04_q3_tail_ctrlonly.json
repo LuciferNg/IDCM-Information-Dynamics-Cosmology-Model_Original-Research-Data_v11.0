@@ -1,0 +1,22 @@
+{
+ "tag": "ctrl-only",
+ "gates": {
+  "Q3-0_engine_hash": {
+   "ok": true,
+   "detail": "\u51cd\u7d50\u5f15\u64ce \u2261 \u7522\u51fa\u4e0b\u6e38\u5feb\u53d6\u4e4b\u5f15\u64ce\uff08\u540c\u4e00\u6a94\uff09"
+  },
+  "Q3-A_control_reproduces_record": {
+   "ok": true,
+   "detail": "\u63a7\u5236\u7d44 E_8=-199888.18990182542\uff5c\u8a18\u9304 -199888.18990182542\uff5c\u76f8\u5c0d\u5dee 0.000e+00"
+  }
+ },
+ "fails": [],
+ "E8_control": -199888.18990182542,
+ "norm_V97_hist": 105.8650302892153,
+ "checks": {
+  "script": "04_q3_tail_compare",
+  "n_pass": 2,
+  "n_total": 2,
+  "n_fail": 0
+ }
+}

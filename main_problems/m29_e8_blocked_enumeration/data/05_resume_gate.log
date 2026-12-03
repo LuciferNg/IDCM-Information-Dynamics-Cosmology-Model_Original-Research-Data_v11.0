@@ -1,0 +1,7 @@
+[PASS] S1_ref_run: 參考跑完成（4 塊 × 2 工人；acc 齊全=True）
+[PASS] S2_crash_checkpoint: 崩後 ledger done=[0]
+[PASS] S3_resume_complete: 續跑後 done=[0, 2]
+[PASS] S4_resume_bit_identical: acc 逐位相同=True｜max|Δ|=0.000e+00
+[PASS] S5_digest_identical: digest jsonl byte-identical=True
+
+== 5/5 PASS；FAIL 0

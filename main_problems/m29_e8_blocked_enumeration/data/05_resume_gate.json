@@ -1,0 +1,50 @@
+{
+ "gates": {
+  "S1_ref_run": {
+   "ok": true,
+   "detail": "\u53c3\u8003\u8dd1\u5b8c\u6210\uff084 \u584a \u00d7 2 \u5de5\u4eba\uff1bacc \u9f4a\u5168=True\uff09"
+  },
+  "S2_crash_checkpoint": {
+   "ok": true,
+   "detail": "\u5d29\u5f8c ledger done=[0]"
+  },
+  "S3_resume_complete": {
+   "ok": true,
+   "detail": "\u7e8c\u8dd1\u5f8c done=[0, 2]"
+  },
+  "S4_resume_bit_identical": {
+   "ok": true,
+   "detail": "acc \u9010\u4f4d\u76f8\u540c=True\uff5cmax|\u0394|=0.000e+00"
+  },
+  "S5_digest_identical": {
+   "ok": true,
+   "detail": "digest jsonl byte-identical=True"
+  }
+ },
+ "fails": [],
+ "sec": 165.5,
+ "blocks": [
+  [
+   0,
+   200000
+  ],
+  [
+   200000,
+   400000
+  ],
+  [
+   2000000000,
+   2000200000
+  ],
+  [
+   2000200000,
+   2000400000
+  ]
+ ],
+ "checks": {
+  "script": "05_resume_gate",
+  "n_pass": 5,
+  "n_total": 5,
+  "n_fail": 0
+ }
+}

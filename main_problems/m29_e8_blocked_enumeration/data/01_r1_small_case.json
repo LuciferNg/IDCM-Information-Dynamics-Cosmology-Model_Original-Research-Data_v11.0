@@ -1,0 +1,38 @@
+{
+ "gates": {
+  "R1-A_paths_anchor": {
+   "ok": true,
+   "detail": "\u8def\u5f91\u6578=58,442,310 \u2261 \u8a18\u9304 58,442,310"
+  },
+  "R1-B_kernel_vs_canonical": {
+   "ok": true,
+   "detail": "\u2016canon\u2016=1.148750836e+02 max|\u0394|=0.000e+00"
+  },
+  "R1-C_source_blocked": {
+   "ok": true,
+   "detail": "8 \u584a\u5347\u5e8f\uff1amax|\u0394|=1.776e-15\uff08\u76f8\u5c0d 1.7e-16\uff0c\u22721 ulp\uff09\u27f9 \u503c\u4e00\u81f4\u3010\u975e\u9010\u4f4d\u3011\uff1b\u9010\u4f4d\u4e4b\u6a5f\u5236\u9598\u898b R1-D\uff08\u8f38\u51fa\u5206\u584a\uff09"
+  },
+  "R1-D_output_blocked": {
+   "ok": true,
+   "detail": "1000 \u6e90 \u00d7 8 \u8f38\u51fa\u584a \u9010\u6bb5 max|\u0394|=0.000e+00"
+  },
+  "R1-E_unpruned_equals_pruned": {
+   "ok": true,
+   "detail": "\u672a\u526a\u679d\u5019\u9078=691,297,200\uff08=3\u00d715,180\u00d715,180=691,297,200\uff09\uff5c\u526a\u679d(W\u22600)=58,442,310\u2261\u9328 58,442,310\uff5c\u8f38\u51fa max|\u0394|=0.000e+00\uff5cbit=True"
+  }
+ },
+ "fails": [],
+ "sec": 449.4,
+ "path_unpruned": 691297200,
+ "path_pruned": 58442310,
+ "nz_path_unpruned": 29221183,
+ "phi3_norm": 149.05944597867543,
+ "out5_norm": 114.87508361176914,
+ "note_elements": "\u8a18\u9304 54,532,500\uff08\u76f8\u7570 (T,Q)\uff09\u5c6c\u542b emb \u6ffe\u4e4b\u53e6\u4e00\u6b78\u7d04\uff1b\u672c\u8f2a\u8def\u5f91\u9328 58,442,310 \u5df2\u9010\u4f4d\u547d\u4e2d",
+ "checks": {
+  "script": "01_r1_small_case",
+  "n_pass": 5,
+  "n_total": 5,
+  "n_fail": 0
+ }
+}

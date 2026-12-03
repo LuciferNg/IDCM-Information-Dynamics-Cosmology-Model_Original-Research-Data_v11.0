@@ -1,0 +1,18 @@
+/home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m29_e8_blocked_enumeration/scripts/08_audit_verify.py:10: SyntaxWarning: invalid escape sequence '\d'
+  A5 跨記錄引用：`M\d+ docs/N` 型引用屬他記錄 ⟹ 跳過（本地無則不判斷鏈）
+[PASS] A1_script_manifest: scripts 9 支；清冊缺 []
+[PASS] A2_doc_to_script: 未解析引用 []（共 0）
+[PASS] A3_data_reachable: json 12 個；未被提及 []
+[PASS] A4_log_json: 配對 11；未帶 checks []；異常 []；自指排除 ['08_audit_verify.json']
+[PASS] A5_cross_record_skip: 本地 docs 引用斷鏈 []；跨記錄（pid 前綴／同行 pid／IDCM-v）27 處
+[PASS] A6_fourpiece_state: state={'01_problem_record.md': 'closed', 'final_result.md': 'closed', 'README.md': 'closed', 'SESSION_START.md': 'closed'}｜ledger 錨={'01_problem_record.md': True, 'final_result.md': True, 'README.md': True, 'SESSION_START.md': True}
+[PASS] A7_doc_reachable: 未被索引 []（索引 = README ∪ 01）
+[PASS] A8_number_trace: 常數缺池 []｜文檔 ≥6dp 未溯 0: []
+[PASS] A9_claim_vs_mech: paths=13597862678400｜nblocks=220｜Σn=3679075400｜sha=9cbf67e089c46fb2…｜異常 []
+[PASS] A10_gamma_chain_label: γ 數值無鏈名 0 行 []
+[PASS] H1_no_tmp_literal: scripts 含 /tmp/ 者 []
+[PASS] H2_no_literal_true_gate: 字面 True 閘 []
+[PASS] H3_no_replacement_char: U+FFFD 檔 []
+[PASS] H4_fence_parity: 圍欄奇數檔 []
+
+== 14/14 PASS；FAIL 0（0.0s）

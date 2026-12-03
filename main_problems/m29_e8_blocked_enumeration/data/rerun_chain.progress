@@ -1,0 +1,11 @@
+[22:54] 00_reproduction_gate rc=0 114s
+[23:02] 01_r1_small_case rc=0 451s
+[23:05] 05_resume_gate rc=0 166s
+[23:07] 03_combine_runA rc=0 118s
+[23:08] 03_combine_runA2 rc=0 119s
+[23:13] 03_combine_runA_vs_runA2 rc=0 245s
+[23:15] 06_audit_runA rc=0 120s
+[23:17] 06_audit_runA2 rc=0 118s
+[23:18] 04_q3_tail_runA rc=0 81s
+[23:19] 04_q3_tail_runA2 rc=0 83s
+CHAIN_DONE 2026-12-03 23:19

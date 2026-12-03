@@ -1,0 +1,31 @@
+{
+ "tag": "runA2",
+ "gates": {
+  "A1_unpruned_paths": {
+   "ok": true,
+   "detail": "220 \u584a\uff0c\u6bcf\u584a paths == 3,696\u00d7n\uff1b\u9055\u4f8b []"
+  },
+  "A2_coverage": {
+   "ok": true,
+   "detail": "\u584a=220\uff5c\u03a3n=3,679,075,400 / 3,679,075,400\uff5cacc \u5168 799,075,328B"
+  },
+  "A3_cross_implementation": {
+   "ok": true,
+   "detail": "b17: bit=True\uff1bb101: bit=True\uff1bb203: bit=True"
+  },
+  "A4_digest_sha": {
+   "ok": true,
+   "detail": "\u91cd\u7b97 9cbf67e089c46fb2\u2026\uff5ccombine \u8a18\u9304 9cbf67e089c46fb2\u2026\uff08\u4f86\u6e90 03_combine_runA2.json\uff09"
+  }
+ },
+ "fails": [],
+ "digest_sha256": "9cbf67e089c46fb2c63ffab23cc2a371a2ae25f9445d41551e49292baced0636",
+ "tot_n": 3679075400,
+ "nblocks": 220,
+ "checks": {
+  "script": "06_audit_independent",
+  "n_pass": 4,
+  "n_total": 4,
+  "n_fail": 0
+ }
+}

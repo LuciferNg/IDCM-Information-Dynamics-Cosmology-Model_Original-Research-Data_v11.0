@@ -1,0 +1,9 @@
+== R1 小態數重驗（V^{3↔5}）==
+φ_3^3: shape=(15180,) ‖·‖=1.490594460e+02 非零=7590
+[PASS] R1-A_paths_anchor: 路徑數=58,442,310 ≡ 記錄 58,442,310
+[PASS] R1-B_kernel_vs_canonical: ‖canon‖=1.148750836e+02 max|Δ|=0.000e+00
+[PASS] R1-C_source_blocked: 8 塊升序：max|Δ|=1.776e-15（相對 1.7e-16，≲1 ulp）⟹ 值一致【非逐位】；逐位之機制閘見 R1-D（輸出分塊）
+[PASS] R1-D_output_blocked: 1000 源 × 8 輸出塊 逐段 max|Δ|=0.000e+00
+[PASS] R1-E_unpruned_equals_pruned: 未剪枝候選=691,297,200（=3×15,180×15,180=691,297,200）｜剪枝(W≠0)=58,442,310≡錨 58,442,310｜輸出 max|Δ|=0.000e+00｜bit=True
+
+== R1-A_paths_anchor/R1-B_kernel_vs_canonical/R1-C_source_blocked/R1-D_output_blocked/R1-E_unpruned_equals_pruned PASS；FAIL 0（449.4s）

@@ -1,0 +1,46 @@
+{
+ "tag": "runA",
+ "gates": {
+  "Q3-0_engine_hash": {
+   "ok": true,
+   "detail": "\u51cd\u7d50\u5f15\u64ce \u2261 \u7522\u51fa\u4e0b\u6e38\u5feb\u53d6\u4e4b\u5f15\u64ce\uff08\u540c\u4e00\u6a94\uff09"
+  },
+  "Q3-A_control_reproduces_record": {
+   "ok": true,
+   "detail": "\u63a7\u5236\u7d44 E_8=-199888.18990182542\uff5c\u8a18\u9304 -199888.18990182542\uff5c\u76f8\u5c0d\u5dee 0.000e+00"
+  },
+  "Q3-B_no_change": {
+   "ok": true,
+   "detail": "\u5be6\u9a57\u7d44 E_8=-199888.18990182545\uff5c\u0394=-2.910e-11\uff5c\u76f8\u5c0d\u5dee=1.456e-16"
+  }
+ },
+ "fails": [],
+ "E8_control": -199888.18990182542,
+ "E8_new": -199888.18990182545,
+ "E8_record": -199888.18990182542,
+ "rel_new_vs_control": 1.4560055034280904e-16,
+ "norm_V97": {
+  "new": 105.86503028921538,
+  "hist": 105.8650302892153,
+  "record": 105.8650302892153
+ },
+ "phi5_7": {
+  "control": 25750.639539127482,
+  "new": 25750.639539127493
+ },
+ "phi6_5": {
+  "control": 859490.0189338896,
+  "new": 859490.0189338898
+ },
+ "phi7_3": {
+  "control": 12111024.433012757,
+  "new": 12111024.433012761
+ },
+ "sec": 78.1,
+ "checks": {
+  "script": "04_q3_tail_compare",
+  "n_pass": 3,
+  "n_total": 3,
+  "n_fail": 0
+ }
+}

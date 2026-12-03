@@ -1,0 +1,62 @@
+{
+ "gates": {
+  "G1_frozen_engine_hash": {
+   "ok": true,
+   "detail": "98a084f3e1a98e05\u2026 \u2261 \u6b63\u5178"
+  },
+  "G2_gamma_table": {
+   "ok": true,
+   "detail": "\u03b3_1=np.float64(0.004871899480351504) max|\u0394|=0.000e+00 \u03a3\u03b3=88.0"
+  },
+  "G3_state_space": {
+   "ok": true,
+   "detail": "NQ9=3,679,075,400 NQ7=99,884,400 f64=29,432,603,200B=27.411248 GiB"
+  },
+  "G4_block_plan": {
+   "ok": true,
+   "detail": "220 \u584a cover=3,679,075,400 \u672b\u584a=4,865,096"
+  },
+  "G5_p79f_shards": {
+   "ok": true,
+   "detail": "12 \u7247\u5168 2452717061\u00b1\uff1b\u03a3=3,679,075,400\uff1bledger \u5b8c\u6210 50/50\uff1bbad=[]"
+  },
+  "G6_chi4_table": {
+   "ok": true,
+   "detail": "WT13 nz=56466 WT31 nz=56466 300 \u6a23\u672c\u76f4\u7b97\u2261\u8868"
+  },
+  "G7_record_anchors": {
+   "ok": true,
+   "detail": "p97C 8\u00d7799,075,328B\uff1b\u9328 \u2016V97\u03c6\u2016=105.8650302892153\uff5cE_8=-199888.18990182542\uff5cpaths35=58442310"
+  },
+  "G8_kernel_equivalence": {
+   "ok": true,
+   "detail": "path 739200000 vs 739200000\uff5cnz 63394475 vs 63394475\uff5cbit=True\uff5cmax|\u0394|=0.000e+00"
+  },
+  "G10_kernel_vs_canonical_op": {
+   "ok": true,
+   "detail": "\u2016canon\u2016=3.913692550e-06\uff5cpaths=7392000\uff08=3,696\u00d72000\uff09\uff5cbit=True\uff5cmax|\u0394|=0.000e+00"
+  },
+  "G11_rankfast_equals_canonical": {
+   "ok": true,
+   "detail": "paths=7392000\uff5cnz=638640\uff5cvs counts-kernel bit=True\uff5cmax|\u0394|=0.000e+00"
+  },
+  "G9_resources": {
+   "ok": true,
+   "detail": "cores=12 RAM=54.9GiB avail=50.6GiB disk_free=257.0GB"
+  }
+ },
+ "fails": [],
+ "sec": 113.1,
+ "anchors": {
+  "V97_norm": 105.8650302892153,
+  "E8": -199888.18990182542,
+  "paths_35": 58442310
+ },
+ "kernel_sha256": "98a084f3e1a98e05aad1b39c08adbc48542ab09906c4afb23d0d2a05e74e0c64",
+ "checks": {
+  "script": "00_reproduction_gate",
+  "n_pass": 11,
+  "n_total": 11,
+  "n_fail": 0
+ }
+}

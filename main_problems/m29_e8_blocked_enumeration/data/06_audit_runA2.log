@@ -1,0 +1,6 @@
+[PASS] A1_unpruned_paths: 220 塊，每塊 paths == 3,696×n；違例 []
+[PASS] A2_coverage: 塊=220｜Σn=3,679,075,400 / 3,679,075,400｜acc 全 799,075,328B
+[PASS] A3_cross_implementation: b17: bit=True；b101: bit=True；b203: bit=True
+[PASS] A4_digest_sha: 重算 9cbf67e089c46fb2…｜combine 記錄 9cbf67e089c46fb2…（來源 03_combine_runA2.json）
+
+== 4/4 PASS；FAIL 0

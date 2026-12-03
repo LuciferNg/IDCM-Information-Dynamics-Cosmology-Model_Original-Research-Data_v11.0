@@ -1,0 +1,38 @@
+{
+ "tag": "runA",
+ "digest_sha256": "9cbf67e089c46fb2c63ffab23cc2a371a2ae25f9445d41551e49292baced0636",
+ "norms": {
+  "new": 105.86503028921538,
+  "hist": 105.8650302892153,
+  "anchor": 105.8650302892153
+ },
+ "rel_vs_hist": 8.054135351236769e-16,
+ "max_abs_diff": 7.105427357601002e-14,
+ "rel_l2_diff": 1.0316447531234992e-15,
+ "n_diff_states": 97767081,
+ "gates": {
+  "C1_run_coverage": {
+   "ok": true,
+   "detail": "12 acc \u5b8c\u6574\uff1b220 \u584a\u7121\u91cd\u7121\u6f0f"
+  },
+  "C2_digest_table": {
+   "ok": true,
+   "detail": "digest sha256=9cbf67e089c46fb2\u2026\uff5c220 \u884c\uff5cn \u57df=True\uff5cpaths\u22613696\u00d7n=True\uff5c\u5168 finite=True"
+  },
+  "C3_vs_historical_pruned": {
+   "ok": true,
+   "detail": "\u2016V97\u03c6_4^9\u2016 \u65b0=105.86503028921538\uff5c\u6b77\u53f2=105.8650302892153\uff5c\u76f8\u5c0d\u5dee=8.054e-16\uff5cmax|\u0394|=7.105e-14\uff5c\u2016\u0394\u2016/\u2016hist\u2016=1.032e-15\uff5c\u5dee\u7570\u614b=97767081"
+  },
+  "C4_anchor_record": {
+   "ok": true,
+   "detail": "\u8a18\u9304\u9328 105.8650302892153 \u27f9 \u76f8\u5c0d\u5dee 8.054e-16"
+  }
+ },
+ "fails": [],
+ "checks": {
+  "script": "03_combine_compare",
+  "n_pass": 4,
+  "n_total": 4,
+  "n_fail": 0
+ }
+}

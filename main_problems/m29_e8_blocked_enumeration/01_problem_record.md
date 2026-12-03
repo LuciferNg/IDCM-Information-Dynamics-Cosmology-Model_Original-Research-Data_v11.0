@@ -3,12 +3,12 @@
 <!-- registry
 pid:     M29
 title:   E₈（V^{9→7}）3,679,075,400 態之分塊全枚舉 —— 未剪枝 kernel
-state:   registered
-verdict: -
-flags:   opened-only; no-derivation; engineering
+state:   closed
+verdict: closed
+flags:   engineering; executed(Q1-Q4)
 owner:   M29
 created: 2026-11-27
-updated: 2026-11-27
+updated: 2026-12-03
 prereq:  M14 §四十四（S4 分塊 bit-identical 機制驗證）＋ R8（資源判死改判可行）
 source:  調律者 2026-11-27「各自分派到新M另開session執行」；缺口出自 M14 docs/57 §十三 路線 Ⅳ
 -->
@@ -111,3 +111,76 @@ state = registered（只開不推）｜verdict = -｜scripts 0｜docs 0｜data 0
 
 - M14 `docs/49` §四十四（S4 分塊驗證）
 - M14 `scripts/oneoff/probes_m14/probe_s4_chunk_validate.py`
+
+---
+
+## §十 執行結果（append-only，2026-12-01）
+
+**Q1 ✅ 可全枚舉**：`runA` 220/220 塊完賽（2026-11-29 01:49 → 12-01 10:38，總耗 **56.8 h**；12 工人 × 18–19 塊；單塊均值 3.10 h，範圍 10,230–12,661 s）。未剪枝路徑 **13,597,862,678,400 = 1.359786e13** 條（每塊 `3,696 × 2^24 = 62,008,590,336`）。
+
+**Q2 🟡 機制過、計劃 1 ulp**：
+- 輸出分塊（rank 區間）**bit-identical**：R1-D 1,000 源 × 8 塊 `max|Δ| = 0`（T1 機制層 ✅）
+- 220 塊（源區間）與歷史稠密：`‖V97φ_4^9‖` 新 105.86503028921538 vs 105.8650302892153，**相對差 8.054e−16、max|Δ| 7.105e−14、‖Δ‖/‖hist‖ 1.032e−15** ⟹ 1 ulp 級，**非逐位**（累加次序不同所致；此不對稱跑前已記於 `docs/00 §0.5`、`docs/01 §1.6`）
+- 未剪枝身份：全 220 塊 `paths ≡ 3,696×n`，違例 0（T2 ✅）
+
+**Q3 ✅ No change**：尾鏈 `E₈` 控制組 −199888.18990182542 vs 實驗組 −199888.18990182545，**Δ = −2.910e−11、相對差 1.456e−16**；`φ_{5,7}`／`φ_{6,5}`／`φ_{7,3}` 相對差 4.24e−16／2.71e−16／3.08e−16。全枚舉**冇**揭出任何被剪枝隱藏之貢獻（與 R1-E「未剪枝 ≡ 剪枝 逐位相同」一致）。
+
+**待辦（T3）**：第二跑 `runA2`（同 `CH=50000`／`NW=12`／`M29_KERNEL=rankfast`／同 plan）已於 2026-12-01 10:59 起跑，完賽後以 C5 比 digest（byte-identical）＋V97（bit-identical）。
+
+證據檔：`docs/03_q3_verdict.md`（判詞）、`data/03_combine_runA.log`（4/4）、`data/06_audit_runA.log`（4/4）、`data/04_q3_tail_runA.log`＋`.json`（3/3）、`docs/02 §2.6`（時序）。
+
+---
+
+## §十一 T3 完成（append-only，2026-12-03）
+
+**runA2 完賽**：2026-12-01 10:59 → 2026-12-03 21:27（**58.5 h**），220/220 塊，12 工人各 19 塊；單塊均值 3.12 h（1,683–14,078 s）。末段塊（216–219）1.7–4.4 ks 係高 rank 塊 nnz 密度低所致（全期 nnz 8.75%–73%），非跳源 —— `06` A1/A2 已機械核。
+
+**T3 ✅ 成立**（`data/03_combine_runA_vs_runA2.log`）：
+```
+[PASS] C1 12 acc / 220 塊無重無漏
+[PASS] C2 digest sha 9cbf67e0…（220 行；n 域、paths≡3,696×n、全 finite）
+[PASS] C3 ‖V97φ_4^9‖=105.86503028921538（rel 8.054e−16 vs 歷史；max|Δ| 7.105e−14；差異態 97,767,081）
+[PASS] C4 錨 105.8650302892153 ⟹ rel 8.054e−16
+[PASS] C5 digest byte-identical=True｜V97 逐位相同=True｜run2 覆蓋 220 塊=True
+== 5/5
+```
+
+**獨立審計 runA2 ✅ 4/4**（`data/06_audit_runA2.log`）：A1 paths 違例 `[]`、A2 Σn = 3,679,075,400 且 12 acc 全 799,075,328 B、A3 naive vs rankfast b17/b101/b203 逐位 `True`、A4 重算 sha ≡ combine 記錄。
+
+**Q3 重算 runA2 ✅ 3/3**（`data/04_q3_tail_runA2.log`，900 s）：控制組 −199888.18990182542（rel 0.000e+00）、實驗組 **−199888.18990182545**、Δ −2.910e−11、rel 1.456e−16 —— 與 runA 下游值**完全相同**。
+
+**同輪閘修正（誠實記錄）**：`03` C2 原為 `gate(..., True)` 恆真閘（不可能 FAIL），已改真斷言並改名 `C2_digest_table`；C5 分支補 `digest_table(tag2, NW)`／`load_run(tag2, NW, NB)` 兩真 bug。詳 `docs/03 §8` 及 `docs/04 §5`。**新舊水位不可比**（舊「4/4」實質 3），但所有數值逐位不變 ⟹ 判詞不動。
+
+**判詞**：T1 ✅／T2 ✅／T3 ✅／T4 ✅ ⟹ **M29 closed**。詳 `docs/04_t3_two_runs.md`、`final_result.md`。
+
+---
+
+## §十二 收尾八步（append-only，2026-12-03）
+
+```
+state: closed ｜ verdict: closed
+ledger：00 11/11｜01 5/5｜03 4/4（runA）｜03 4/4（runA2）｜03 5/5（vs runA2）｜
+        04 3/3（runA／runA2；ctrl-only 2/2）｜05 5/5｜06 4/4（runA／runA2）
+audit：A1–A10 ＋ H1–H4；判詞見 data/08_audit_verify.json（不抄數字，防自指）
+json：00_reproduction_gate.json｜01_r1_small_case.json｜03_combine_runA.json｜
+      03_combine_runA2.json｜03_combine_runA_vs_runA2.json｜04_q3_tail_runA.json｜
+      04_q3_tail_runA2.json｜04_q3_tail_ctrlonly.json｜05_resume_gate.json｜
+      06_audit_runA.json｜06_audit_runA2.json｜08_audit_verify.json
+```
+
+① 腳本清冊：`docs/05_scripts_manifest.md`（逐支 → 產物 → 文檔節；含 `oneoff/probes_m29` 7 檔探針歸檔與「探針 → 落成支」對照）。
+② 審計：`scripts/08_audit_verify.py`（自寫，A1–A10 ＋ H1–H4），報告 `docs/06_audit_report.md`。
+③ 數字無漂移：A8 逐 token 溯源（文檔 ≥6dp 值 vs data 池，半 ulp 判據）＋ A9 宣稱 vs 機核。
+④ 入向 handoff：`status --pid M29` ⟹ **待承接 0**；另有一條 M31 `note`（2026-11-28，γ 鏈名，informational）→ 已於 `docs/00 §0.7` 申報並寫成判據 `A10`。
+⑤ 出向 handoff：M14（R8 措辭過時）／M31（γ 鏈名已申報回執）；詳下表。
+⑥ 下游影響：本輪**零重算**（所有閘值與 12-03 closed 判詞逐位相同）；下游僅措辭級更新，已 register 發還。
+⑦ 四件套：本檔（§十二）＋`README`／`final_result` §八／`SESSION_START` §六 同步；未建 `problem_start.md`（本系列對應檔 = `01_problem_record.md`，依 skill）。
+⑧ 殘留：見 `docs/06_audit_report.md` §殘留。
+
+### 12.1 Handoff 賬目（2026-12-03 23:31）
+
+| 方向 | 對象 | 內容 | ref |
+|---|---|---|---|
+| 出 | M14 | 其 `docs` 第 57 份 §十三「R8 → M29（…落地未做）」措辭過時 ⟹ 請 append-only 改「已落地（M29 closed）」；本 M 未改其檔 | `docs/04_t3_two_runs.md` |
+| 出 | M31 | 回執：其 2026-11-28 γ 鏈名 note 已處理（`docs/00 §0.7` 申報 ＋ 判據 `A10`）⟹ 零重算、零下游影響 | `docs/00_freeze.md` |
+| 入 | — | `status --pid M29` = 待承接 0；唯一 inbound 為 M31 之 `note`（informational，不建立待辦），已如上處理 | — |

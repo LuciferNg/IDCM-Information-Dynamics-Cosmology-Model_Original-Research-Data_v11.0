@@ -1,0 +1,5 @@
+R1-A_paths_anchor	True	路徑數=58,442,310 ≡ 記錄 58,442,310
+R1-B_kernel_vs_canonical	True	‖canon‖=1.148750836e+02 max|Δ|=0.000e+00
+R1-C_source_blocked	True	8 塊升序：max|Δ|=1.776e-15（相對 1.7e-16，≲1 ulp）⟹ 值一致【非逐位】；逐位之機制閘見 R1-D（輸出分塊）
+R1-D_output_blocked	True	1000 源 × 8 輸出塊 逐段 max|Δ|=0.000e+00
+R1-E_unpruned_equals_pruned	True	未剪枝候選=691,297,200（=3×15,180×15,180=691,297,200）｜剪枝(W≠0)=58,442,310≡錨 58,442,310｜輸出 max|Δ|=0.000e+00｜bit=True

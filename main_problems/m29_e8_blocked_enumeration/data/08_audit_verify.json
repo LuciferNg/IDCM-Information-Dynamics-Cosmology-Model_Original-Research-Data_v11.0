@@ -1,0 +1,70 @@
+{
+ "gates": {
+  "A1_script_manifest": {
+   "ok": true,
+   "detail": "scripts 9 \u652f\uff1b\u6e05\u518a\u7f3a []"
+  },
+  "A2_doc_to_script": {
+   "ok": true,
+   "detail": "\u672a\u89e3\u6790\u5f15\u7528 []\uff08\u5171 0\uff09"
+  },
+  "A3_data_reachable": {
+   "ok": true,
+   "detail": "json 12 \u500b\uff1b\u672a\u88ab\u63d0\u53ca []"
+  },
+  "A4_log_json": {
+   "ok": true,
+   "detail": "\u914d\u5c0d 11\uff1b\u672a\u5e36 checks []\uff1b\u7570\u5e38 []\uff1b\u81ea\u6307\u6392\u9664 ['08_audit_verify.json']"
+  },
+  "A5_cross_record_skip": {
+   "ok": true,
+   "detail": "\u672c\u5730 docs \u5f15\u7528\u65b7\u93c8 []\uff1b\u8de8\u8a18\u9304\uff08pid \u524d\u7db4\uff0f\u540c\u884c pid\uff0fIDCM-v\uff0927 \u8655"
+  },
+  "A6_fourpiece_state": {
+   "ok": true,
+   "detail": "state={'01_problem_record.md': 'closed', 'final_result.md': 'closed', 'README.md': 'closed', 'SESSION_START.md': 'closed'}\uff5cledger \u9328={'01_problem_record.md': True, 'final_result.md': True, 'README.md': True, 'SESSION_START.md': True}"
+  },
+  "A7_doc_reachable": {
+   "ok": true,
+   "detail": "\u672a\u88ab\u7d22\u5f15 []\uff08\u7d22\u5f15 = README \u222a 01\uff09"
+  },
+  "A8_number_trace": {
+   "ok": true,
+   "detail": "\u5e38\u6578\u7f3a\u6c60 []\uff5c\u6587\u6a94 \u22656dp \u672a\u6eaf 0: []"
+  },
+  "A9_claim_vs_mech": {
+   "ok": true,
+   "detail": "paths=13597862678400\uff5cnblocks=220\uff5c\u03a3n=3679075400\uff5csha=9cbf67e089c46fb2\u2026\uff5c\u7570\u5e38 []"
+  },
+  "A10_gamma_chain_label": {
+   "ok": true,
+   "detail": "\u03b3 \u6578\u503c\u7121\u93c8\u540d 0 \u884c []"
+  },
+  "H1_no_tmp_literal": {
+   "ok": true,
+   "detail": "scripts \u542b /tmp/ \u8005 []"
+  },
+  "H2_no_literal_true_gate": {
+   "ok": true,
+   "detail": "\u5b57\u9762 True \u9598 []"
+  },
+  "H3_no_replacement_char": {
+   "ok": true,
+   "detail": "U+FFFD \u6a94 []"
+  },
+  "H4_fence_parity": {
+   "ok": true,
+   "detail": "\u570d\u6b04\u5947\u6578\u6a94 []"
+  }
+ },
+ "fails": [],
+ "sec": 0.02,
+ "n_scripts": 9,
+ "n_json": 12,
+ "checks": {
+  "script": "08_audit_verify",
+  "n_pass": 14,
+  "n_total": 14,
+  "n_fail": 0
+ }
+}
