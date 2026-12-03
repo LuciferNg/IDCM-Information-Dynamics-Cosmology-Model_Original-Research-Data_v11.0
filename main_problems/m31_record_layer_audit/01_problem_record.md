@@ -537,3 +537,16 @@ scripts/19：自行重掃（不信 data/17、18）⟹ M1 次數不升／M2 記�
 selftest 不寫 gate.json／history ⟹ 零污染
 接線 06 B20 四閘（gate pass、baseline 在檔、history ≥2 行、selftest log 見 FAIL）
 ```
+
+---
+
+## §二十九 S18 判死／S19 值域註冊（第十九輪；2026-12-04；append-only）
+
+```
+S18（scripts/20）符號多義普查：v1 全檔值域（B 24／N 47／Σγ 27）；v2 只掃 md＋排已標記行
+TOP 未標 4 候選逐核 ⟹ 4/4 非缺陷（N_d=45 已否證分支、N_gen=60 已撤回恆真式、
+  N_q=2 定理條件、h11=134 除數誤配）⟹ 精度 0/4，判「普查不能當偵測器」
+三類結構性 FP：條件式定理／已判死分支／除數誤配
+S19（scripts/21）：改立符號值域註冊 data/21_symbol_domain.json —— 14 符號 ×（canon＋role＋
+  alternates[condition,evidence]＋forbidden[why]）；自檢 A1–A4 14/14 PASS
+```

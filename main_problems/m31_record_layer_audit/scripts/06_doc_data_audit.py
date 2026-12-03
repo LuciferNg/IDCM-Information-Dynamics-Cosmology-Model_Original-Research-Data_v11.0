@@ -290,6 +290,17 @@ def main():
         os.path.exists(hist19) and sum(1 for _ in open(hist19, encoding="utf-8")) >= 2)
     chk("B20 S17 selftest 曾判 FAIL（反向證明在檔）", "[FAIL]" in st19)
 
+    # B21 S19 符號值域註冊（scripts/21）
+    s21 = jload("data/21_symbol_domain.json")
+    chk("B21 S19 符號 >= 12", s21["n"] >= 12, str(s21["n"]))
+    chk("B21 S19 自檢 PASS", s21["selfcheck_pass"] is True)
+    chk("B21 S19 每筆必有 canon 與 role",
+        all(v.get("canon") and v.get("role") for v in s21["symbols"].values()))
+    chk("B21 S19 每筆 alt 必附 condition、forbidden 必附 why",
+        all(x.get("condition") for v in s21["symbols"].values() for x in v["alternates"])
+        and all(x.get("why") for v in s21["symbols"].values() for x in v["forbidden"]))
+    chk("B21 docs/06 載 S18 判死理由（精度 0/4）", "0/4" in d06b)
+
     # ---------------- C. docs/03 套用狀態（斷鏈偵測） ----------------
     applied = {
         "D1": (f"{M14}/docs/49_final_push.md", "### 24.5 附註（append-only；M31"),
@@ -334,7 +345,7 @@ def main():
     chk("D data 產物齊（01,02,02exact,03,05,06,07,99,logs）",
         all(any(f.startswith(p) for f in data) for p in
             ("01_scan", "02_adjudication", "02_exact", "03_diffs", "05_w3", "06_doc",
-             "07_s5", "09_divisor", "10_s8", "11_s9", "12_s10", "13_s11", "14_s12", "15_residue", "16_s14", "17_s15", "18_s16", "19_s17", "99_")),
+             "07_s5", "09_divisor", "10_s8", "11_s9", "12_s10", "13_s11", "14_s12", "15_residue", "16_s14", "17_s15", "18_s16", "19_s17", "20_s18", "21_symbol", "99_")),
         str(data))
 
     ok = sum(1 for c in CHECKS if c["ok"])

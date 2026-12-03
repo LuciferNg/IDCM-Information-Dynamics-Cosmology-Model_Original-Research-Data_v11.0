@@ -1,0 +1,19 @@
+==============================================================================
+M31 S19 — 符號值域註冊表
+==============================================================================
+  [PASS] N                canon 88                   alt 1｜禁 1｜鏈長（88 站環鏈）
+  [PASS] N_d              canon 44                   alt 1｜禁 1｜半維度（= N/2；γ_n + γ_{44−n} = 4 之對稱軸）
+  [PASS] Sigma_gamma      canon 90                   alt 1｜禁 0｜環鏈（除數 88）
+  [PASS] Sigma_gamma_odd  canon 44                   alt 1｜禁 0｜奇 n 對 × 4（s₂ 扇區）
+  [PASS] gamma_max        canon 4                    alt 1｜禁 0｜環鏈 γ₄₄ = 4（最大本徵值）
+  [PASS] h11              canon 36                   alt 0｜禁 1｜CY₃ Hodge 數（鏈側推導）
+  [PASS] h21              canon 98                   alt 0｜禁 1｜CY₃ Hodge 數
+  [PASS] N_gen            canon 3                    alt 2｜禁 0｜世代數 = B − 1 = γ_max − 1
+  [PASS] N_q              canon 3                    alt 1｜禁 0｜夸克數
+  [PASS] L9               canon 76                   alt 0｜禁 0｜Lucas 數 L₉
+  [PASS] L7               canon 29                   alt 0｜禁 0｜Lucas 數 L₇
+  [PASS] E_6              canon -631.576826694853    alt 0｜禁 1｜6 階鏈能和（7 模非 9 模）
+  [PASS] E_7              canon +10325.58894         alt 0｜禁 1｜7 階鏈能和
+  [PASS] m_h              canon 78.9157048           alt 0｜禁 1｜希格斯質量（Layer D，= √8M₀）
+
+PASS｜符號 14｜written /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m31_record_layer_audit/data/21_symbol_domain.json

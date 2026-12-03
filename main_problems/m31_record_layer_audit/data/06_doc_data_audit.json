@@ -601,6 +601,31 @@
    "detail": ""
   },
   {
+   "name": "B21 S19 符號 >= 12",
+   "ok": true,
+   "detail": "14"
+  },
+  {
+   "name": "B21 S19 自檢 PASS",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B21 S19 每筆必有 canon 與 role",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B21 S19 每筆 alt 必附 condition、forbidden 必附 why",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B21 docs/06 載 S18 判死理由（精度 0/4）",
+   "ok": true,
+   "detail": ""
+  },
+  {
    "name": "C 套用狀態量測完整（8 份，每份 bool）",
    "ok": true,
    "detail": ""
@@ -642,8 +667,8 @@
   }
  ],
  "summary": {
-  "pass": 128,
-  "total": 128
+  "pass": 133,
+  "total": 133
  },
  "applied_status": {
   "D1": {
@@ -707,7 +732,9 @@
    "16_s14_convention_mirror.py",
    "17_s15_pair_mirror.py",
    "18_s16_symbol_dual.py",
-   "19_s17_dynamic_gate.py"
+   "19_s17_dynamic_gate.py",
+   "20_s18_symbol_polysemy.py",
+   "21_s19_symbol_registry.py"
   ],
   "docs": [
    "01_criteria_frozen.md",
@@ -744,6 +771,9 @@
    "19_s17_baseline.json",
    "19_s17_gate.json",
    "19_s17_history.jsonl",
+   "20_s18_history.jsonl",
+   "20_s18_polysemy.json",
+   "21_symbol_domain.json",
    "99_reproducibility.txt",
    "run_01_scan.log",
    "run_02_exact.log",
@@ -764,7 +794,9 @@
    "run_17_s15.log",
    "run_18_s16.log",
    "run_19_gate.log",
-   "run_19_selftest.log"
+   "run_19_selftest.log",
+   "run_20_s18.log",
+   "run_21_s19.log"
   ]
  }
 }
