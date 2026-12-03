@@ -895,3 +895,47 @@ label 內含 docs/51 所宣稱之舊值 −546.319250994，用作「文檔 ↔ L
   「未標」判定必須三層作用域 —— ① 行級（±6 行）② 檔級（檔首宣告）③ 產物級（.json/.log 不可改）
   缺任一層即高估缺陷；本輪即為實例（8 → 0）
 ```
+
+---
+
+## §二十九 S24：`m_h = 10.0629631`（層 C）三層作用域去重 ＋ 盯梢（2026-12-04）
+
+### 29.1 併集與分類
+
+```
+來源：data/15（S12 之逐行清單，四記錄）∪ data/22（S20 m_h forbidden）
+併集 54 行 ⟹ artifact 32｜labeled 9｜defect 13
+```
+
+### 29.2 ★ 分類修正：把「層 C」當成「已標」係【假陰性】
+
+```
+v1 之 LAB 含「層 C／舊值」⟹ 凡寫「採用包 C（m_h = 10.0629631）」者被判 labeled（10 行）
+但該句係【仍在採用層 C】，並非標明作廢 ⟹ 屬假陰性（會掩蓋真缺陷）
+v2 收緊：LAB = 作廢／已作廢／superseded／已改／更正／78.9157／Layer D ⟹ 該 10 行中有 1 行轉 defect
+```
+**與 S22 v1 之「假 corrected」係同一根源：把「提及某層／某詞」誤當「已宣告作廢」。**
+
+### 29.3 真殘留 13 行（全部 open）
+
+| 記錄 | 行 | 內容性質 |
+|:--|:--:|:--|
+| **m28** | 11 | ① `01_problem_record.md:144`（λ 反解得 `m_h = 10.0629631339748326`）② `:152` ③ `docs/01_conventions_and_layer_ledger.md:64/72/101`（「**採用包 C**」＋ R1 裁定）④ `docs/05_audit_verify.md:26`（anchor 值）⑤ `docs/06_residual_p5_p8.md:72` ⑥ `docs/09_string_tension.md:14` ⑦ `docs/11_residual_adjudication.md:16` ⑧ `scripts/01_mdelta_provenance.py:172` ⑨ `scripts/l3_doc_crosscheck.py:134` |
+| **m22** | 1 | `docs/25_t3_final.md:13`（「唯一自洽層 = C（m_h = 10.0629631；⟨W⟩² = 61.5；λ = 2/123）」） |
+| **m35** | 1 | `docs/11_attack_routes.md:13`（散射／標度表列） |
+
+### 29.4 要害
+
+```
+m28 之 docs/01_conventions_and_layer_ledger.md:64/72 係【層帳本正本】，仍寫「C（本 M 採用）」＋
+  「裁定（R1）：採用包 C」⟹ 與其 final_result L5 之 Layer D（= √8M₀ = 78.9157048）並存
+⟹ 即 N5 之根源（同檔兩值並存）仍在；帳本未改，其餘 10 處皆由此派生
+⟹ 建議 M28 先改帳本（append 裁定 R2：Layer D 取代 C），其餘逐處加指向
+```
+
+### 29.5 artifact 32 之說明
+
+```
+m28 27 條 data/*.json（repro gate／provenance／amplitude…）＋ m22 2（json/log）＋ m14 2 ＋ m35 1
+⟹ 全部係【層 C 時期之執行紀錄】；不可改，但建議在其 README 加一句「data 內 mh 值屬層 C 時期」
+```

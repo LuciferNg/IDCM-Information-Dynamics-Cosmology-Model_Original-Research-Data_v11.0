@@ -1,0 +1,54 @@
+================================================================================
+M31 S24 — m_h = 10.0629631（層 C）三層作用域去重 ＋ 盯梢
+================================================================================
+併集 54 行 ⟹ {'artifact': 32, 'defect': 13, 'labeled': 9}
+
+[defect] 13｜{'m22_observational_field_layer': 1, 'm28_wfield_selfcoupling_g4': 11, 'm35_stage2_pair_extension_audit': 1}
+   main_problems/m22_observational_field_layer/docs/25_t3_final.md:13  | `03:03:43` | **M28** | 終局更新：唯一自洽層 = C（m_h = 4M₀/√123 = 10.0629631；⟨W⟩² = 61.5；λ = 2/123）；**g₄ = 24
+   main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md:144  3. 與 g₄ = 16/41 自洽之 λ 反解：λ = m²/(8⟨φ⟩²) ⟹ m_h = 4M₀/√123 = 10.0629631339748326 MeV
+   main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md:152  O125：樹層表／Π_h／閾值表以 m_h = 13.9505 算出 ⟹ 需其自身重算
+   main_problems/m28_wfield_selfcoupling_g4/docs/01_conventions_and_layer_ledger.md:101  ① O125（v10.0）樹層表用 m_h = 13.9505 MeV。若改 10.063，其 M⁽⁰⁾、Π_h(0)、閾值表全部位移
+   main_problems/m28_wfield_selfcoupling_g4/docs/01_conventions_and_layer_ledger.md:64  | **C**（本 M 採用） | 4M₀/√123 = 10.0629631 MeV | **2/123** | ✅ | ✅ 三重結構：μ² = Σγ_even−Σγ_odd（譜恆等）；⟨W⟩² =
+   main_problems/m28_wfield_selfcoupling_g4/docs/01_conventions_and_layer_ledger.md:72  **裁定（R1）**：採用包 C —— `m_h = 4M₀/√123 = 10.0629631339748326 MeV`。
+   main_problems/m28_wfield_selfcoupling_g4/docs/05_audit_verify.md:26  anchor 值：M_thr = 64/41、g₄ = 16/41、m_h = 10.0629631 MeV、a·m_h = −2/(41π)
+   main_problems/m28_wfield_selfcoupling_g4/docs/06_residual_p5_p8.md:72  源 1 凝聚相干振盪：⟨W⟩ 靜態（O39）⟹ ω_osc = 0 ≠ 2m_h = 20.1259 MeV
+
+[labeled] 9｜{'m28_wfield_selfcoupling_g4': 7, 'm35_stage2_pair_extension_audit': 2}
+   main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md:447  → M35：層 A/B 排除 ＋ 層 C 鎖定（m_h = 10.0629631、σ = 0.2404452 M₀³ 不變）
+   main_problems/m28_wfield_selfcoupling_g4/README.md:26  未裁定、無獨立推導）；與 `g₄ = 16/41` 自洽之值為 `m_h = 4M₀/√123 = 10.0629631 MeV`（λ_C = 2/123 反解）。
+   main_problems/m28_wfield_selfcoupling_g4/SESSION_START.md:123  裁定：與 g₄ = 16/41 自洽之值 = 4M₀/√123 = 10.0629631339748326 MeV（λ = m²/(8⟨φ⟩²) 反解）
+   main_problems/m28_wfield_selfcoupling_g4/docs/05_audit_verify.md:131  > 量化：m_h 由 13.9505 → 10.0629631（−27.9%）；σ ∝ m_h⁻² ⟹ 全部絕對截面升 1.9219×；
+   main_problems/m28_wfield_selfcoupling_g4/final_result.md:48  絕對值（採用層 C，m_h = 10.0629631 MeV）：
+   main_problems/m28_wfield_selfcoupling_g4/final_result.md:59  與 g₄ = 16/41 並用之自洽值：m_h = 4M₀/√123 = 10.0629631 MeV（λ = 2/123 反解自洽）
+   main_problems/m28_wfield_selfcoupling_g4/final_result.md:65  - O125 樹層表／Π_h／閾值表以 m_h = 13.9505 算出 ⟹ 需其自身 session 重算；
+   main_problems/m35_stage2_pair_extension_audit/docs/12_round1_r1_r2_r3.md:93  本檔真值表列 `v = 2M₀ ⟹ m_h = 10.0630`、`v = √123/4 M₀ ⟹ m_h = 13.9505`，屬**層 C／O37 之歷史公約**。
+
+[artifact] 32｜{'m14_uds_assignment': 2, 'm22_observational_field_layer': 2, 'm28_wfield_selfcoupling_g4': 27, 'm35_stage2_pair_extension_audit': 1}
+   main_problems/m14_uds_assignment/data/xcheck_corrections.json:162  "m_h_layer_C_4M0_over_sqrt123_MeV": "10.062963134",
+   main_problems/m14_uds_assignment/data/xcheck_corrections.json:38  "4M0_over_sqrt123_MeV": "10.062963134",
+   main_problems/m22_observational_field_layer/data/27_t3_final.json:48  "m_h_MeV": "10.062963134",
+   main_problems/m22_observational_field_layer/data/27_t3_final.log:13  m_h = 10.06296313 MeV｜ξ = 19.60923217 fm｜2πM₀² = 4891.215081 MeV²
+   main_problems/m28_wfield_selfcoupling_g4/data/00_repro_gate.json:10  "m_h_C_MeV": "10.062963133975",
+   main_problems/m28_wfield_selfcoupling_g4/data/01_mdelta_provenance.json:6  "adopted_mh_MeV": "10.06296313397483",
+   main_problems/m28_wfield_selfcoupling_g4/data/02_amplitude_sigma.json:14  "mh_MeV": "10.06296313397483",
+   main_problems/m28_wfield_selfcoupling_g4/data/04_b2_branch.json:7  "m_radial_MeV": "10.062963134"
+
+基線建立：13 行 → /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m31_record_layer_audit/data/26_mh_baseline.json
+
+--- 盯梢（真殘留）---
+  🔴 open      main_problems/m22_observational_field_layer/docs/25_t3_final.md:13
+  🔴 open      main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md:144
+  🔴 open      main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md:152
+  🔴 open      main_problems/m28_wfield_selfcoupling_g4/docs/01_conventions_and_layer_ledger.md:101
+  🔴 open      main_problems/m28_wfield_selfcoupling_g4/docs/01_conventions_and_layer_ledger.md:64
+  🔴 open      main_problems/m28_wfield_selfcoupling_g4/docs/01_conventions_and_layer_ledger.md:72
+  🔴 open      main_problems/m28_wfield_selfcoupling_g4/docs/05_audit_verify.md:26
+  🔴 open      main_problems/m28_wfield_selfcoupling_g4/docs/06_residual_p5_p8.md:72
+  🔴 open      main_problems/m28_wfield_selfcoupling_g4/docs/09_string_tension.md:14
+  🔴 open      main_problems/m28_wfield_selfcoupling_g4/docs/11_residual_adjudication.md:16
+  🔴 open      main_problems/m28_wfield_selfcoupling_g4/scripts/01_mdelta_provenance.py:172
+  🔴 open      main_problems/m28_wfield_selfcoupling_g4/scripts/l3_doc_crosscheck.py:134
+  🔴 open      main_problems/m35_stage2_pair_extension_audit/docs/11_attack_routes.md:13
+  進度 0/13｜{'open': 13}
+
+written: docs/10_mh_final_list.md｜data/26_mh_final.json

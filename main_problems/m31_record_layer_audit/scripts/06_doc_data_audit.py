@@ -342,6 +342,15 @@ def main():
         "51_precise_vertex_e6.md:67" in d09 and "artifact" in d09)
     chk("B25 docs/06 載三層作用域教訓", "三層作用域" in d06b)
 
+    # B26 S24 m_h 去重（scripts/26）
+    s26 = jload("data/26_mh_final.json")
+    d10 = read(os.path.join(HERE, "docs", "10_mh_final_list.md"))
+    chk("B26 S24 併集 >= 40 行", sum(s26["classes"].values()) >= 40, str(s26["classes"]))
+    chk("B26 S24 artifact >= 25（data 產物）", s26["classes"].get("artifact", 0) >= 25, str(s26["classes"]))
+    chk("B26 S24 defect == 13（收緊後）", s26["classes"].get("defect") == 13, str(s26["classes"]))
+    chk("B26 S24 盯梢全 open（基線）", s26["counts"].get("open") == 13, str(s26["counts"]))
+    chk("B26 docs/06 載假陰性教訓與帳本要害", "假陰性" in d06b and "層帳本正本" in d06b)
+
     # ---------------- C. docs/03 套用狀態（斷鏈偵測） ----------------
     applied = {
         "D1": (f"{M14}/docs/49_final_push.md", "### 24.5 附註（append-only；M31"),
@@ -386,7 +395,7 @@ def main():
     chk("D data 產物齊（01,02,02exact,03,05,06,07,99,logs）",
         all(any(f.startswith(p) for f in data) for p in
             ("01_scan", "02_adjudication", "02_exact", "03_diffs", "05_w3", "06_doc",
-             "07_s5", "09_divisor", "10_s8", "11_s9", "12_s10", "13_s11", "14_s12", "15_residue", "16_s14", "17_s15", "18_s16", "19_s17", "20_s18", "21_symbol", "22_s20", "23_nd", "24_watch", "25_e6", "99_")),
+             "07_s5", "09_divisor", "10_s8", "11_s9", "12_s10", "13_s11", "14_s12", "15_residue", "16_s14", "17_s15", "18_s16", "19_s17", "20_s18", "21_symbol", "22_s20", "23_nd", "24_watch", "25_e6", "26_mh", "99_")),
         str(data))
 
     ok = sum(1 for c in CHECKS if c["ok"])

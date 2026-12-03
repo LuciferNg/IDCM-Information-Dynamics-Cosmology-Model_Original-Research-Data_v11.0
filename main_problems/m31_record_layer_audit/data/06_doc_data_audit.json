@@ -726,6 +726,31 @@
    "detail": ""
   },
   {
+   "name": "B26 S24 併集 >= 40 行",
+   "ok": true,
+   "detail": "{'artifact': 32, 'defect': 13, 'labeled': 9}"
+  },
+  {
+   "name": "B26 S24 artifact >= 25（data 產物）",
+   "ok": true,
+   "detail": "{'artifact': 32, 'defect': 13, 'labeled': 9}"
+  },
+  {
+   "name": "B26 S24 defect == 13（收緊後）",
+   "ok": true,
+   "detail": "{'artifact': 32, 'defect': 13, 'labeled': 9}"
+  },
+  {
+   "name": "B26 S24 盯梢全 open（基線）",
+   "ok": true,
+   "detail": "{'open': 13}"
+  },
+  {
+   "name": "B26 docs/06 載假陰性教訓與帳本要害",
+   "ok": true,
+   "detail": ""
+  },
+  {
    "name": "C 套用狀態量測完整（8 份，每份 bool）",
    "ok": true,
    "detail": ""
@@ -758,7 +783,7 @@
   {
    "name": "D 文檔落碟（01–06）",
    "ok": true,
-   "detail": "['01_criteria_frozen.md', '02_scan_report.md', '03_annotation_diffs.md', '04_reaudit_report.md', '05_handoff_adjudication.md', '06_residual_push.md', '07_residue_line_lists.md', '08_nd_final_list.md', '09_e6_final_list.md']"
+   "detail": "['01_criteria_frozen.md', '02_scan_report.md', '03_annotation_diffs.md', '04_reaudit_report.md', '05_handoff_adjudication.md', '06_residual_push.md', '07_residue_line_lists.md', '08_nd_final_list.md', '09_e6_final_list.md', '10_mh_final_list.md']"
   },
   {
    "name": "D data 產物齊（01,02,02exact,03,05,06,07,99,logs）",
@@ -767,8 +792,8 @@
   }
  ],
  "summary": {
-  "pass": 153,
-  "total": 153
+  "pass": 158,
+  "total": 158
  },
  "applied_status": {
   "D1": {
@@ -838,7 +863,8 @@
    "22_s20_registry_check.py",
    "23_s21_nd_dedup.py",
    "24_s22_watchlist.py",
-   "25_s23_e6_watch.py"
+   "25_s23_e6_watch.py",
+   "26_s24_mh_watch.py"
   ],
   "docs": [
    "01_criteria_frozen.md",
@@ -849,7 +875,8 @@
    "06_residual_push.md",
    "07_residue_line_lists.md",
    "08_nd_final_list.md",
-   "09_e6_final_list.md"
+   "09_e6_final_list.md",
+   "10_mh_final_list.md"
   ],
   "data": [
    "01_scan_layer_tags.json",
@@ -889,6 +916,9 @@
    "25_e6_baseline.json",
    "25_e6_final.json",
    "25_e6_history.jsonl",
+   "26_mh_baseline.json",
+   "26_mh_final.json",
+   "26_mh_history.jsonl",
    "99_reproducibility.txt",
    "run_01_scan.log",
    "run_02_exact.log",
@@ -916,7 +946,8 @@
    "run_23_s21.log",
    "run_24_s22.log",
    "run_24_selftest.log",
-   "run_25_s23.log"
+   "run_25_s23.log",
+   "run_26_s24.log"
   ]
  }
 }
