@@ -19,10 +19,10 @@
    "expect": "0"
   },
   {
-   "label": "R4b 無腳本之 docs 屬敘述型（白名單 32/37/50/55，已於 41 申報）",
+   "label": "R4b 無腳本之 docs 屬敘述型（白名單 32/37/50/55/57，已於 41 申報）",
    "ok": true,
-   "got": "['32', '37', '50', '55']",
-   "expect": "⊆ {32,37,50,55}"
+   "got": "['32', '37', '50', '55', '57']",
+   "expect": "⊆ {32,37,50,55,57}"
   },
   {
    "label": "R4c 每個 data/*.json 有 producer",
@@ -255,10 +255,11 @@
    "32",
    "37",
    "50",
-   "55"
+   "55",
+   "57"
   ],
   "R4_orphan_json": [],
-  "R5_unresolved_tokens_total": 231,
+  "R5_unresolved_tokens_total": 239,
   "R5_by_doc": [
    {
     "doc": "11_lattice_flag_span.md",
@@ -349,6 +350,14 @@
     "unresolved": 5
    },
    {
+    "doc": "56_m35_mass_law_portability.md",
+    "unresolved": 5
+   },
+   {
+    "doc": "57_m26_difference_readout.md",
+    "unresolved": 5
+   },
+   {
     "doc": "04_lepton_anchor.md",
     "unresolved": 4
    },
@@ -393,7 +402,7 @@
     "unresolved": 3
    },
    {
-    "doc": "56_m35_mass_law_portability.md",
+    "doc": "50_residual_and_open_problems.md",
     "unresolved": 3
    },
    {
@@ -410,10 +419,6 @@
    },
    {
     "doc": "37_closeout_readiness.md",
-    "unresolved": 2
-   },
-   {
-    "doc": "50_residual_and_open_problems.md",
     "unresolved": 2
    },
    {

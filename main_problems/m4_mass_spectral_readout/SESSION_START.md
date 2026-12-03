@@ -5,7 +5,7 @@ pid:     M4
 title:   質量 = 譜讀數差值：全費米子譜差閉合（差值閉合力學 v2, R7 定案承接；只開不推）
 state:   partial
 verdict: -
-flags:   running; r1-gate-pass; r2-bridge-exact; r3-lattice-rejudge; r4-negative; audit-full-20261201; handoff-47-inbox; docs56-m35-mass-law-verdict; w1-closed; u4-non-unique
+flags:   running; r1-gate-pass; r2-bridge-exact; r3-lattice-rejudge; r4-negative; audit-full-20261201; handoff-47-inbox; docs56-m35-mass-law-verdict-selfcorrected; docs57-m26-diff-readout; w1-closed; u4-non-unique
 owner:   M4
 created: 2026-10-21
 updated: 2026-12-01

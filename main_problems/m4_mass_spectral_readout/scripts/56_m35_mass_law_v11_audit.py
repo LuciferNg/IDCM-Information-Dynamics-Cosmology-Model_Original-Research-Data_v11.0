@@ -169,6 +169,68 @@ N19_CANDIDATES = 10   # O239 docs/15 第一節：10 個先驗結構候選全部 
 chk("P8 γ = −19/4 之「19」單點身份未識別（O239 自報 10 EXACT）⟹ γ 非結構鎖定",
     N19_CANDIDATES >= 2, f"{N19_CANDIDATES} 個 EXACT 候選", "單點數值不可用")
 
+# ══════════════════════════════════════════════════════════════════════════════
+# P9–P12（2026-12-03 追加，M35 19:05 三問之回應）★自我更正
+# ══════════════════════════════════════════════════════════════════════════════
+# ① 本支所用「觀測指派」＝ O238 scripts/40 之正典 S2 配對（mode 升序 ↔ 質量降序）
+pair_obs = list(zip(SEL9, NAMES9))
+dm_obs = [admn[n - 1] for n in SEL9]
+m_obs = [MS_S2[p] for p in NAMES9]
+mono_dm_dec = all(dm_obs[i] > dm_obs[i + 1] for i in range(8))
+mono_m_dec = all(m_obs[i] > m_obs[i + 1] for i in range(8))
+chk("P9 披露觀測指派 9 元向量，且 |dm| 與質量沿該序**同向單調遞減**（皆 True ⟹ 正典＝單調配對）",
+    mono_dm_dec and mono_m_dec, f"|dm| 遞減={mono_dm_dec}｜質量遞減={mono_m_dec}",
+    " ".join(f"{n}:{nm}" for n, nm in pair_obs))
+
+# ② 恆真性核：正典配對 == 「排序配對」（α > 0 ⟹ 大 |dm| 配大質量）⟹ p = 1/9! 係後驗配對之產物
+order_dm = sorted(range(9), key=lambda i: dm_obs[i])          # |dm| 升序
+order_m = sorted(range(9), key=lambda i: m_obs[i])            # 質量升序
+perm_sorted = [None] * 9
+for rank, i in enumerate(order_m):
+    perm_sorted[order_dm[rank]] = i
+# 以「模式位置」表述：canonical 指派即 identity；排序配對 perm i → perm_sorted[i]
+taut = all(perm_sorted[i] == i for i in range(9))
+rms_sorted = None
+lm_sorted = np.array([math.log(m_obs[perm_sorted[i]]) for i in range(9)])
+C_s = float(np.exp(np.mean(lm_sorted - PHI2 * logd)))
+rms_sorted = float(math.sqrt(np.mean((lm_sorted - (math.log(C_s) + PHI2 * logd)) ** 2)))
+chk("P10 ★正典配對 ≡ 排序配對（恆等）⟹ P5 之 p = 1/9! 係**後驗單調配對之產物**，不可作證據（自我更正）",
+    taut, f"排序配對=恆等：{taut}｜RMS(sorted)={rms_sorted:.4f}", "M35 ② 之批評成立")
+
+# ③ 先驗指派族：u→2、d→3、s→4（M14）固定；其餘 6 質量 × 6 模式 = 720 全枚舉
+FIXED = {"u": 2, "d": 3, "s": 4}
+modes_free = [n for n in SEL9 if n not in FIXED.values()]
+masses_free = [nm for nm in NAMES9 if nm not in FIXED]
+def rms_of(assign):
+    lm = np.array([math.log(MS_S2[assign[n]]) for n in SEL9])
+    C = float(np.exp(np.mean(lm - PHI2 * logd)))
+    return float(math.sqrt(np.mean((lm - (math.log(C) + PHI2 * logd)) ** 2))), C
+
+# 全 9! 之 RMS 分佈（用於給任一指派之 rank）
+allr = []
+for perm in itertools.permutations(range(9)):
+    lm = np.array([logm_list[q] for q in perm])
+    C = float(np.exp(np.mean(lm - PHI2 * logd)))
+    allr.append(float(math.sqrt(np.mean((lm - (math.log(C) + PHI2 * logd)) ** 2))))
+allr = np.array(sorted(allr))
+def rank_p(v):
+    return int(np.sum(allr <= v + 1e-12)) / len(allr)
+
+fam = []
+for perm6 in itertools.permutations(modes_free):
+    a = {FIXED[nm]: nm for nm in FIXED}
+    for n, nm in zip(perm6, masses_free):
+        a[n] = nm
+    fam.append((rms_of(a)[0], tuple(sorted(a.items()))))
+fam_v = np.array([f[0] for f in fam])
+fam_p = np.array([rank_p(v) for v in fam_v])
+chk("P11 先驗指派族（u→2,d→3,s→4 固定；餘 720 種全枚舉）之 RMS 分佈已得",
+    len(fam) == 720, f"min {fam_v.min():.4f}／median {np.median(fam_v):.4f}／max {fam_v.max():.4f}", f"p 中位 {np.median(fam_p):.4f}")
+chk("P12 ★以先驗指派族論：律 A 之顯著性屬**弱**（族內 p 中位 > 0.01），且最壞 RMS > 1 dex ⟹ 排序律只係後驗產物",
+    np.median(fam_p) > 0.01 and fam_v.max() > 1.0,
+    f"p 中位 {np.median(fam_p):.4f}／最差 RMS {fam_v.max():.3f} dex（{math.exp(fam_v.max()):.0f}×）",
+    "與 M35 ③（2.375 dex、p 0.0126）同量級")
+
 # ── 判定
 verdict = ("① |dm| 物件：**可移植 v11**（純鏈代數，零數據輸入；log|dm| std 對上 1.536211）。"
            "② 律 A 有**真實內容**但只到排序級：置換 null 全枚舉 9! 中觀測為唯一最佳（p ≈ 2.8e−6 ≈ 4.5σ，條件於模式集與 α）。"
@@ -188,6 +250,11 @@ OUT = dict(
     p6=dict(identity_alpha=alpha_ident, note="β ≡ γ/φ² ⟹ α ≡ φ² 為定義重述"),
     p7=rows,
     p8=dict(n19_exact_candidates=N19_CANDIDATES),
+    p9_p12=dict(pair_obs=pair_obs, mono_dm_dec=mono_dm_dec, mono_m_dec=mono_m_dec, tautology=taut,
+                rms_sorted=rms_sorted, family_n=len(fam),
+                family_min=float(fam_v.min()), family_median=float(np.median(fam_v)),
+                family_max=float(fam_v.max()), family_p_median=float(np.median(fam_p)),
+                family_p_min=float(fam_p.min())),
     verdict=verdict,
     checks=[dict(name=n, ok=o, detail=d, note=nt) for n, o, d, nt in checks],
 )

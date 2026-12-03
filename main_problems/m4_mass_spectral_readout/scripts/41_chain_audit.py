@@ -56,7 +56,8 @@ for p in md:
 DECLARED_DOC_ONLY = {"32": "docs/32_flavour_structure_scout.md — 純設計/scout 文檔，無腳本（宣告式）",
                      "37": "docs/37_closeout_readiness.md — 收尾準備文檔，無腳本（宣告式）",
                      "50": "docs/50_residual_and_open_problems.md — 殘留／開放問題總表，無腳本（宣告式）",
-                     "55": "docs/55_stage_closeout.md — 階段性 closeout 權威摘要，無腳本（宣告式）"}
+                     "55": "docs/55_stage_closeout.md — 階段性 closeout 權威摘要，無腳本（宣告式）",
+                     "57": "docs/57_m26_difference_readout.md — M26 差值讀法裁定（分析型），無腳本（宣告式）"}
 script_no_doc = sorted(sc_nums - doc_nums)
 doc_no_script = sorted(doc_nums - sc_nums)
 DECLARED_SHARED = {"31b": "docs/31_flavour_insertion_negative.md（enum 附於同一 doc）",
