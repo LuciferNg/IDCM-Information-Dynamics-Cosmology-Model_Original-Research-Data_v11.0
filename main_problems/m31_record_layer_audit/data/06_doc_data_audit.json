@@ -776,6 +776,31 @@
    "detail": ""
   },
   {
+   "name": "B28 S26 總行數 == 27",
+   "ok": true,
+   "detail": "{'open': 27}"
+  },
+  {
+   "name": "B28 S26 三家族齊（N_d/m_h/conv）",
+   "ok": true,
+   "detail": "['N_d', 'm_h', 'conv']"
+  },
+  {
+   "name": "B28 S26 per_family 行數 11/13/3",
+   "ok": true,
+   "detail": "{'N_d': {'open': 11}, 'm_h': {'open': 13}, 'conv': {'open': 3}}"
+  },
+  {
+   "name": "B28 docs/06 載三次收緊教訓",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B28 S26 selftest 判 fixed",
+   "ok": true,
+   "detail": ""
+  },
+  {
    "name": "C 套用狀態量測完整（8 份，每份 bool）",
    "ok": true,
    "detail": ""
@@ -817,8 +842,8 @@
   }
  ],
  "summary": {
-  "pass": 163,
-  "total": 163
+  "pass": 168,
+  "total": 168
  },
  "applied_status": {
   "D1": {
@@ -890,7 +915,8 @@
    "24_s22_watchlist.py",
    "25_s23_e6_watch.py",
    "26_s24_mh_watch.py",
-   "27_s25_residual_tokens.py"
+   "27_s25_residual_tokens.py",
+   "28_s26_dashboard.py"
   ],
   "docs": [
    "01_criteria_frozen.md",
@@ -948,6 +974,9 @@
    "26_mh_history.jsonl",
    "27_tokens_baseline.json",
    "27_tokens_final.json",
+   "28_dashboard.json",
+   "28_dashboard_baseline.json",
+   "28_dashboard_history.jsonl",
    "99_reproducibility.txt",
    "run_01_scan.log",
    "run_02_exact.log",
@@ -977,7 +1006,9 @@
    "run_24_selftest.log",
    "run_25_s23.log",
    "run_26_s24.log",
-   "run_27_s25.log"
+   "run_27_s25.log",
+   "run_28_dash.log",
+   "run_28_selftest.log"
   ]
  }
 }

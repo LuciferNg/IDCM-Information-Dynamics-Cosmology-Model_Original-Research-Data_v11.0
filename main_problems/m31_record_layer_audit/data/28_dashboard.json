@@ -1,0 +1,263 @@
+{
+ "ts": "2026-12-04T07:01:21+08:00",
+ "counts": {
+  "open": 27
+ },
+ "per_family": {
+  "N_d": {
+   "open": 11
+  },
+  "m_h": {
+   "open": 13
+  },
+  "conv": {
+   "open": 3
+  }
+ },
+ "progress": "0/27",
+ "rows": [
+  {
+   "family": "N_d",
+   "file": "main_problems/m11_em_channel_operator_layer/docs/01_r1_criteria_and_target.md",
+   "line": 32,
+   "text": "| C3 | 零參數鐵律：`Ô` 只准由既有存貨 `{K_chain γ_n, K_tree, M₀/ħω_ring, N_d=88, A₅ 節點, q 標籤}` 組成；dof 逐項列 |",
+   "status": "open",
+   "now_line": 32,
+   "trigger": null
+  },
+  {
+   "family": "N_d",
+   "file": "main_problems/m11_em_channel_operator_layer/docs/03_r2_inventory_scan.md",
+   "line": 14,
+   "text": "存貨（C3）：K_chain γ_n、K_tree、M₀/ħω_ring、N_d=88、A₅ 節點、q 標籤",
+   "status": "open",
+   "now_line": 14,
+   "trigger": null
+  },
+  {
+   "family": "N_d",
+   "file": "main_problems/m13_flavour_orthogonality/01_problem_record.md",
+   "line": 46,
+   "text": "- (e) 全部標度可追溯至已註冊常數（`K_chain γ_n`、`K_tree`、`N_d = 88`、`Σγ = 90`、`M₀`、A₅、`h11 = 36`／`h21 = 98`）。",
+   "status": "open",
+   "now_line": 46,
+   "trigger": null
+  },
+  {
+   "family": "N_d",
+   "file": "main_problems/m4_mass_spectral_readout/01_problem_record.md",
+   "line": 571,
+   "text": "**判別力檢定**：12 個結構形式（係數只由 `B=4`、`N_q=3`、`N_d=88`、`N_gen=3` 構成）中 **7 個通過 χ²<3**",
+   "status": "open",
+   "now_line": 571,
+   "trigger": null
+  },
+  {
+   "family": "N_d",
+   "file": "main_problems/m4_mass_spectral_readout/01_problem_record.md",
+   "line": 746,
+   "text": "- `l2_independent_verify.py`：**零 L1 import、零 docs 讀**，由原始輸入（FLAG24／PDG／O257 R7／`N_d=88`／`L9=76`）重推 33 項；其中譜代數由 **pslq 精確最小多項式 ＋ Fraction 精確消元** 得出 `rank_ℚ = 20`（此前只係",
+   "status": "open",
+   "now_line": 746,
+   "trigger": null
+  },
+  {
+   "family": "N_d",
+   "file": "main_problems/m4_mass_spectral_readout/docs/30_prediction_envelope.md",
+   "line": 18,
+   "text": "## 二、模型類（12 個，全部係數只由已註冊整數 `B = 4`、`N_q = 3`、`N_d = 88`、`N_gen = 3` 構成）",
+   "status": "open",
+   "now_line": 18,
+   "trigger": null
+  },
+  {
+   "family": "N_d",
+   "file": "main_problems/m4_mass_spectral_readout/scripts/30_prediction_envelope.py",
+   "line": 10,
+   "text": "P1 模型類**事前寫死**（見 MODELS），每個形式之係數只能由已註冊整數 `B = 4`、`N_q = 3`、`N_d = 88`、`N_gen = 3` 構成。",
+   "status": "open",
+   "now_line": 10,
+   "trigger": null
+  },
+  {
+   "family": "N_d",
+   "file": "main_problems/m4_mass_spectral_readout/scripts/l2_independent_verify.py",
+   "line": 47,
+   "text": "N_d = 88 # IDCM 鏈長（結構常數）",
+   "status": "open",
+   "now_line": 47,
+   "trigger": null
+  },
+  {
+   "family": "N_d",
+   "file": "main_problems/m10_existence_legality/docs/04_topology_gate.md",
+   "line": 69,
+   "text": "N_d = 88 = 8 × 11，N_gen = 3，88 mod 3 = 1 ≠ 0",
+   "status": "open",
+   "now_line": 69,
+   "trigger": null
+  },
+  {
+   "family": "N_d",
+   "file": "main_problems/m11_em_channel_operator_layer/01_problem_record.md",
+   "line": 32,
+   "text": "1. **R2-Q1｜`Ô` 之 inventory**：零參數結構算子之候選族 `ℐ` 須事前封閉（來源限 `{K_chain γ_n, K_tree, M₀/ħω_ring, N_d=88, A₅ 節點, q 標籤}`）；族上限須先寫死，否則「存在性」不可證偽（C4）。",
+   "status": "open",
+   "now_line": 32,
+   "trigger": null
+  },
+  {
+   "family": "N_d",
+   "file": "main_problems/m4_mass_spectral_readout/docs/29_operator_structure.md",
+   "line": 84,
+   "text": "| V5 | 不得引入未註冊常數；`B = 4`、`N_d = 88`、`N_gen = 3` 之外唔准加 |",
+   "status": "open",
+   "now_line": 84,
+   "trigger": null
+  },
+  {
+   "family": "m_h",
+   "file": "main_problems/m22_observational_field_layer/docs/25_t3_final.md",
+   "line": 13,
+   "text": "| `03:03:43` | **M28** | 終局更新：唯一自洽層 = C（m_h = 4M₀/√123 = 10.0629631；⟨W⟩² = 61.5；λ = 2/123）；**g₄ = 24λ = 16/41 ≡ Ω_DM/Ω_Λ（恆等）**；Ω_Λ 兩值角色分離（預算必用 41/60 ⟹ 61.5 EXACT；代數 4/(φ⁴",
+   "status": "open",
+   "now_line": 13,
+   "trigger": null
+  },
+  {
+   "family": "m_h",
+   "file": "main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md",
+   "line": 144,
+   "text": "3. 與 g₄ = 16/41 自洽之 λ 反解：λ = m²/(8⟨φ⟩²) ⟹ m_h = 4M₀/√123 = 10.0629631339748326 MeV",
+   "status": "open",
+   "now_line": 144,
+   "trigger": null
+  },
+  {
+   "family": "m_h",
+   "file": "main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md",
+   "line": 152,
+   "text": "O125：樹層表／Π_h／閾值表以 m_h = 13.9505 算出 ⟹ 需其自身重算",
+   "status": "open",
+   "now_line": 152,
+   "trigger": null
+  },
+  {
+   "family": "m_h",
+   "file": "main_problems/m28_wfield_selfcoupling_g4/docs/01_conventions_and_layer_ledger.md",
+   "line": 101,
+   "text": "① O125（v10.0）樹層表用 m_h = 13.9505 MeV。若改 10.063，其 M⁽⁰⁾、Π_h(0)、閾值表全部位移",
+   "status": "open",
+   "now_line": 101,
+   "trigger": null
+  },
+  {
+   "family": "m_h",
+   "file": "main_problems/m28_wfield_selfcoupling_g4/docs/01_conventions_and_layer_ledger.md",
+   "line": 64,
+   "text": "| **C**（本 M 採用） | 4M₀/√123 = 10.0629631 MeV | **2/123** | ✅ | ✅ 三重結構：μ² = Σγ_even−Σγ_odd（譜恆等）；⟨W⟩² = Ω_ΛΣγ（能量預算）；且 O204 U3 給機制 `λ = μ²/E_J`（徑向質量² ÷ 相位剛度，E_J = 2⟨W⟩² = 123",
+   "status": "open",
+   "now_line": 64,
+   "trigger": null
+  },
+  {
+   "family": "m_h",
+   "file": "main_problems/m28_wfield_selfcoupling_g4/docs/01_conventions_and_layer_ledger.md",
+   "line": 72,
+   "text": "**裁定（R1）**：採用包 C —— `m_h = 4M₀/√123 = 10.0629631339748326 MeV`。",
+   "status": "open",
+   "now_line": 72,
+   "trigger": null
+  },
+  {
+   "family": "m_h",
+   "file": "main_problems/m28_wfield_selfcoupling_g4/docs/05_audit_verify.md",
+   "line": 26,
+   "text": "anchor 值：M_thr = 64/41、g₄ = 16/41、m_h = 10.0629631 MeV、a·m_h = −2/(41π)",
+   "status": "open",
+   "now_line": 26,
+   "trigger": null
+  },
+  {
+   "family": "m_h",
+   "file": "main_problems/m28_wfield_selfcoupling_g4/docs/06_residual_p5_p8.md",
+   "line": 72,
+   "text": "源 1 凝聚相干振盪：⟨W⟩ 靜態（O39）⟹ ω_osc = 0 ≠ 2m_h = 20.1259 MeV",
+   "status": "open",
+   "now_line": 72,
+   "trigger": null
+  },
+  {
+   "family": "m_h",
+   "file": "main_problems/m28_wfield_selfcoupling_g4/docs/09_string_tension.md",
+   "line": 14,
+   "text": "core：ξ = ħc/m_h = 197.3269804/10.0629631 = 19.609232 fm = 1.96092e−12 cm",
+   "status": "open",
+   "now_line": 14,
+   "trigger": null
+  },
+  {
+   "family": "m_h",
+   "file": "main_problems/m28_wfield_selfcoupling_g4/docs/11_residual_adjudication.md",
+   "line": 16,
+   "text": "m_h = 2√(μ²)·a = 4M₀/√123 = 10.0629631 MeV",
+   "status": "open",
+   "now_line": 16,
+   "trigger": null
+  },
+  {
+   "family": "m_h",
+   "file": "main_problems/m28_wfield_selfcoupling_g4/scripts/01_mdelta_provenance.py",
+   "line": 172,
+   "text": "\"O125_tree_table\": \"uses m_h = 13.9505 -> numbers shift with adopted m_h; O125 own session must re-verify (v11 no-push-to-v10)\",",
+   "status": "open",
+   "now_line": 172,
+   "trigger": null
+  },
+  {
+   "family": "m_h",
+   "file": "main_problems/m28_wfield_selfcoupling_g4/scripts/l3_doc_crosscheck.py",
+   "line": 134,
+   "text": "{\"doc\": \"docs/06_residual_p5_p8.md\", \"key\": \"two_mh\", \"label\": \"2m_h = 20.1259 MeV\", \"anchor\": \"20.1259\"},",
+   "status": "open",
+   "now_line": 134,
+   "trigger": null
+  },
+  {
+   "family": "m_h",
+   "file": "main_problems/m35_stage2_pair_extension_audit/docs/11_attack_routes.md",
+   "line": 13,
+   "text": "| 散射／標度 | **M28-R1 `m_δW=13.9505` 層級**（O37 `κ_lat=B⁻²`，超臨界 13.73×，未裁定；自洽值 `m_h=4M₀/√123=10.0629631`） | 同上；`√123/8 = 1.3863 ≠ 1` ⟹ 不同位勢 | 🟡 未裁（標度層） |",
+   "status": "open",
+   "now_line": 13,
+   "trigger": null
+  },
+  {
+   "family": "conv",
+   "file": "main_problems/m6_scale_dof_theorem/01_problem_record.md",
+   "line": 892,
+   "text": "`scripts/17` 於 `ATOMS` 首次 γ 處標明「環鏈正典（N=88、Σγ=90）；除數 88 = Dirichlet Σγ=88」⟹ 重跑 **4/4 PASS**，零數值變動。",
+   "status": "open",
+   "now_line": 892,
+   "trigger": null
+  },
+  {
+   "family": "conv",
+   "file": "main_problems/m6_scale_dof_theorem/docs/28_handoff_round2.md",
+   "line": 77,
+   "text": "除數 90 ⟹ 環鏈正典 Σγ=90；除數 88 ⟹ Dirichlet 鏈 Σγ=88",
+   "status": "open",
+   "now_line": 77,
+   "trigger": null
+  },
+  {
+   "family": "conv",
+   "file": "main_problems/m6_scale_dof_theorem/scripts/17_na10_time_sector.py",
+   "line": 65,
+   "text": "#   Σγ = 90）。除數 90 ⟹ 環鏈正典之 Σγ=90；除數 88 ⟹ Dirichlet 鏈（Σγ=88）。",
+   "status": "open",
+   "now_line": 65,
+   "trigger": null
+  }
+ ]
+}

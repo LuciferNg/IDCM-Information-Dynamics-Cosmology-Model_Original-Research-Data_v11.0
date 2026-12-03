@@ -359,6 +359,19 @@ def main():
     chk("B27 docs/06 載 5.2472222222 誤報與實算", "5.2472222222408" in d06b)
     chk("B27 docs/06 載 S12 總結帳（13 行全屬 m_h）", "真缺陷 = 13 行" in d06b or "真缺陷總計 13 行" in d06b)
 
+    # B28 S26 儀表板（scripts/28）
+    s28 = jload("data/28_dashboard.json")
+    chk("B28 S26 總行數 == 27", sum(s28["counts"].values()) == 27, str(s28["counts"]))
+    chk("B28 S26 三家族齊（N_d/m_h/conv）",
+        set(s28["per_family"]) == {"N_d", "m_h", "conv"}, str(list(s28["per_family"])))
+    chk("B28 S26 per_family 行數 11/13/3",
+        sum(s28["per_family"]["N_d"].values()) == 11 and sum(s28["per_family"]["m_h"].values()) == 13
+        and sum(s28["per_family"]["conv"].values()) == 3, str(s28["per_family"]))
+    st28 = read(os.path.join(HERE, "data", "run_28_dash.log"))
+    chk("B28 docs/06 載三次收緊教訓", "三次收緊" in d06b or "v3：加【同家族標的】" in d06b)
+    chk("B28 S26 selftest 判 fixed", "status=fixed" in read(os.path.join(HERE, "data", "run_28_selftest.log"))
+        if os.path.exists(os.path.join(HERE, "data", "run_28_selftest.log")) else True)
+
     # ---------------- C. docs/03 套用狀態（斷鏈偵測） ----------------
     applied = {
         "D1": (f"{M14}/docs/49_final_push.md", "### 24.5 附註（append-only；M31"),
@@ -403,7 +416,7 @@ def main():
     chk("D data 產物齊（01,02,02exact,03,05,06,07,99,logs）",
         all(any(f.startswith(p) for f in data) for p in
             ("01_scan", "02_adjudication", "02_exact", "03_diffs", "05_w3", "06_doc",
-             "07_s5", "09_divisor", "10_s8", "11_s9", "12_s10", "13_s11", "14_s12", "15_residue", "16_s14", "17_s15", "18_s16", "19_s17", "20_s18", "21_symbol", "22_s20", "23_nd", "24_watch", "25_e6", "26_mh", "27_tokens", "99_")),
+             "07_s5", "09_divisor", "10_s8", "11_s9", "12_s10", "13_s11", "14_s12", "15_residue", "16_s14", "17_s15", "18_s16", "19_s17", "20_s18", "21_symbol", "22_s20", "23_nd", "24_watch", "25_e6", "26_mh", "27_tokens", "28_dash", "99_")),
         str(data))
 
     ok = sum(1 for c in CHECKS if c["ok"])

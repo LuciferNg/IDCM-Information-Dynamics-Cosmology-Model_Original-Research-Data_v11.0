@@ -1,0 +1,40 @@
+====================================================================================
+M31 S26 — 全庫殘留儀表板（N_d 11 ＋ m_h 13 ＋ conv 3 = 27）
+====================================================================================
+
+[N_d] {'open': 11}
+  🔴 01_r1_criteria_and_target.md:32
+  🔴 03_r2_inventory_scan.md:14
+  🔴 01_problem_record.md:46
+  🔴 01_problem_record.md:571
+  🔴 01_problem_record.md:746
+  🔴 30_prediction_envelope.md:18
+  🔴 30_prediction_envelope.py:10
+  🔴 l2_independent_verify.py:47
+  🔴 04_topology_gate.md:69
+  🔴 01_problem_record.md:32
+  🔴 29_operator_structure.md:84
+
+[m_h] {'open': 13}
+  🔴 25_t3_final.md:13
+  🔴 01_problem_record.md:144
+  🔴 01_problem_record.md:152
+  🔴 01_conventions_and_layer_ledger.md:101
+  🔴 01_conventions_and_layer_ledger.md:64
+  🔴 01_conventions_and_layer_ledger.md:72
+  🔴 05_audit_verify.md:26
+  🔴 06_residual_p5_p8.md:72
+  🔴 09_string_tension.md:14
+  🔴 11_residual_adjudication.md:16
+  🔴 01_mdelta_provenance.py:172
+  🔴 l3_doc_crosscheck.py:134
+  🔴 11_attack_routes.md:13
+
+[conv] {'open': 3}
+  🔴 01_problem_record.md:892
+  🔴 28_handoff_round2.md:77
+  🔴 17_na10_time_sector.py:65
+
+====================================================================================
+總進度 0/27｜{'open': 27}
+written: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m31_record_layer_audit/data/28_dashboard.json
