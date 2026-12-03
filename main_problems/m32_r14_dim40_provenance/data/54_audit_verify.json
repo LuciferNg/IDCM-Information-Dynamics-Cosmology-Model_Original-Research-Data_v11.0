@@ -38,12 +38,12 @@
   {
    "name": "C10 腳本→docs 引用無斷鏈",
    "pass": true,
-   "detail": "88 條引用，斷 0：[]"
+   "detail": "89 條引用，斷 0：[]"
   },
   {
    "name": "C10b docs→scripts 引用無斷鏈（缺號申報豁免）",
    "pass": true,
-   "detail": "121 條引用，斷 0：[]"
+   "detail": "122 條引用，斷 0：[]"
   },
   {
    "name": "C9 SESSION_START registry 必填欄齊",
@@ -393,11 +393,11 @@
   }
  ],
  "counts": {
-  "scripts": 68,
-  "docs": 86,
-  "data": 70,
-  "logs": 69,
-  "chain": 68
+  "scripts": 69,
+  "docs": 88,
+  "data": 71,
+  "logs": 70,
+  "chain": 69
  },
  "fail": 0
 }

@@ -88,6 +88,7 @@ run 65 scripts/65_cu1b_slope.py
 run 66 scripts/66_cu1c_number_variance.py
 run 67 scripts/67_cu1c_v2_distinct.py
 run 68 scripts/68_cu1d_ratio.py
+run 69 scripts/69_cu1e_unfolded.py
 run 54 scripts/54_audit_verify.py
 echo "# chain_fail=$fail" >> "$out"
 cat "$out"
