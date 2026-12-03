@@ -77,6 +77,8 @@ run 53 scripts/53_residual_shape.py
 run 55 scripts/55_exponential_model.py
 run 56 scripts/56_fixed_window.py
 run 57 scripts/57_identifiability.py
+run 58 scripts/58_beta_curve.py
+run 59 scripts/59_pooled_fit.py
 run 54 scripts/54_audit_verify.py
 echo "# chain_fail=$fail" >> "$out"
 cat "$out"

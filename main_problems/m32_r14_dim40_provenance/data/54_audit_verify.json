@@ -38,12 +38,12 @@
   {
    "name": "C10 腳本→docs 引用無斷鏈",
    "pass": true,
-   "detail": "68 條引用，斷 0：[]"
+   "detail": "71 條引用，斷 0：[]"
   },
   {
    "name": "C10b docs→scripts 引用無斷鏈（缺號申報豁免）",
    "pass": true,
-   "detail": "99 條引用，斷 0：[]"
+   "detail": "104 條引用，斷 0：[]"
   },
   {
    "name": "C9 SESSION_START registry 必填欄齊",
@@ -315,14 +315,39 @@
    "doc": "71_identifiability_result.md",
    "val": "2.555",
    "why": "DECLARED: 跨 doc：docs/57 q（源 logs/50）"
+  },
+  {
+   "doc": "73_beta_curve_verdict.md",
+   "val": "1.58",
+   "why": "DERIVED χ²/dof = 7.905/5 = 1.581"
+  },
+  {
+   "doc": "73_beta_curve_verdict.md",
+   "val": "0.16",
+   "why": "DERIVED χ²(dof 5) 之 p 值（7.905；mpmath gammainc 值 0.1618） = 0.1618"
+  },
+  {
+   "doc": "73_beta_curve_verdict.md",
+   "val": "3.5",
+   "why": "DERIVED 對數形式改進 100×(7.905−7.629)/7.905 = 3.49146"
+  },
+  {
+   "doc": "73_beta_curve_verdict.md",
+   "val": "5.4",
+   "why": "DERIVED 乘積律 sd 差 100×(0.4563/0.4330−1) = 5.38106"
+  },
+  {
+   "doc": "73_beta_curve_verdict.md",
+   "val": "14.8",
+   "why": "DERIVED m·n² sd 差 100×(0.4970/0.4330−1) = 14.7806"
   }
  ],
  "counts": {
-  "scripts": 57,
-  "docs": 71,
-  "data": 57,
-  "logs": 58,
-  "chain": 57
+  "scripts": 59,
+  "docs": 73,
+  "data": 59,
+  "logs": 60,
+  "chain": 59
  },
  "fail": 0
 }
