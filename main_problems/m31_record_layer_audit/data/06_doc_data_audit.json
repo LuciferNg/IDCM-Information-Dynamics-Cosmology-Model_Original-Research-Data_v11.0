@@ -501,6 +501,26 @@
    "detail": "md=82 json=82"
   },
   {
+   "name": "B16 S14 掃描 md ≥ 1000",
+   "ok": true,
+   "detail": "1142"
+  },
+  {
+   "name": "B16 S14 命中 ≤ 5（子句級已收斂）",
+   "ok": true,
+   "detail": "2"
+  },
+  {
+   "name": "B16 S14 命中全屬同一記錄（無擴散）",
+   "ok": true,
+   "detail": "['m6_scale_dof_theorem']"
+  },
+  {
+   "name": "B16 docs/06 載回應性錯誤教訓",
+   "ok": true,
+   "detail": ""
+  },
+  {
    "name": "C 套用狀態量測完整（8 份，每份 bool）",
    "ok": true,
    "detail": ""
@@ -528,7 +548,7 @@
   {
    "name": "D 腳本落碟 ≥5（01–05＋06）",
    "ok": true,
-   "detail": "['01_scan_layer_tags.py', '02_exact_identities.py', '03_build_annotation_diffs.py', '04_adjudicate.py', '05_verify_w3_88.py', '06_doc_data_audit.py', '07_s5_defect_anchor.py', '08_handoff_scans.py', '09_divisor_census.py', '10_s8_supersede_scan.py', '11_s9_retired_propagation.py', '12_s10_fence_scan.py', '13_s11_generation_gate.py', '14_s12_lifecycle.py', '15_s13_residue_lines.py']"
+   "detail": "['01_scan_layer_tags.py', '02_exact_identities.py', '03_build_annotation_diffs.py', '04_adjudicate.py', '05_verify_w3_88.py', '06_doc_data_audit.py', '07_s5_defect_anchor.py', '08_handoff_scans.py', '09_divisor_census.py', '10_s8_supersede_scan.py', '11_s9_retired_propagation.py', '12_s10_fence_scan.py', '13_s11_generation_gate.py', '14_s12_lifecycle.py', '15_s13_residue_lines.py', '16_s14_convent"
   },
   {
    "name": "D 文檔落碟（01–06）",
@@ -542,8 +562,8 @@
   }
  ],
  "summary": {
-  "pass": 108,
-  "total": 108
+  "pass": 112,
+  "total": 112
  },
  "applied_status": {
   "D1": {
@@ -603,7 +623,8 @@
    "12_s10_fence_scan.py",
    "13_s11_generation_gate.py",
    "14_s12_lifecycle.py",
-   "15_s13_residue_lines.py"
+   "15_s13_residue_lines.py",
+   "16_s14_convention_mirror.py"
   ],
   "docs": [
    "01_criteria_frozen.md",
@@ -632,6 +653,7 @@
    "13_s11_generation.json",
    "14_s12_lifecycle.json",
    "15_residue_lines.json",
+   "16_s14_mirror.json",
    "99_reproducibility.txt",
    "run_01_scan.log",
    "run_02_exact.log",
@@ -647,7 +669,8 @@
    "run_12_s10.log",
    "run_13_s11.log",
    "run_14_s12.log",
-   "run_15_s13.log"
+   "run_15_s13.log",
+   "run_16_s14.log"
   ]
  }
 }

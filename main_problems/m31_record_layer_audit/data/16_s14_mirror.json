@@ -1,0 +1,25 @@
+{
+ "files": 1142,
+ "hits": 2,
+ "found": [
+  {
+   "file": "main_problems/m6_scale_dof_theorem/01_problem_record.md",
+   "record": "m6_scale_dof_theorem",
+   "line": 892,
+   "rules": [
+    "R2 除數88↔Dirichlet"
+   ],
+   "text": "`scripts/17` 於 `ATOMS` 首次 γ 處標明「環鏈正典（N=88、Σγ=90）；除數 88 = Dirichlet Σγ=88」⟹ 重跑 **4/4 PASS**，零數值變動。"
+  },
+  {
+   "file": "main_problems/m6_scale_dof_theorem/docs/28_handoff_round2.md",
+   "record": "m6_scale_dof_theorem",
+   "line": 77,
+   "rules": [
+    "R1 除數90↔環鏈",
+    "R2 除數88↔Dirichlet"
+   ],
+   "text": "除數 90 ⟹ 環鏈正典 Σγ=90；除數 88 ⟹ Dirichlet 鏈 Σγ=88"
+  }
+ ]
+}

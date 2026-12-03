@@ -240,6 +240,15 @@ def main():
     md_lines = sum(1 for ln2 in d07.split("\n") if ln2.startswith("- `"))
     chk("B15 docs/07 行數與 json 一致（±0）", md_lines == n15, f"md={md_lines} json={n15}")
 
+    # B16 S14 鏡像錯誤（scripts/16）
+    s16 = jload("data/16_s14_mirror.json")
+    chk("B16 S14 掃描 md ≥ 1000", s16["files"] >= 1000, str(s16["files"]))
+    chk("B16 S14 命中 ≤ 5（子句級已收斂）", s16["hits"] <= 5, str(s16["hits"]))
+    chk("B16 S14 命中全屬同一記錄（無擴散）",
+        len({h["record"] for h in s16["found"]}) <= 1,
+        str(sorted({h["record"] for h in s16["found"]})))
+    chk("B16 docs/06 載回應性錯誤教訓", "回應性錯誤" in d06b)
+
     # ---------------- C. docs/03 套用狀態（斷鏈偵測） ----------------
     applied = {
         "D1": (f"{M14}/docs/49_final_push.md", "### 24.5 附註（append-only；M31"),
@@ -284,7 +293,7 @@ def main():
     chk("D data 產物齊（01,02,02exact,03,05,06,07,99,logs）",
         all(any(f.startswith(p) for f in data) for p in
             ("01_scan", "02_adjudication", "02_exact", "03_diffs", "05_w3", "06_doc",
-             "07_s5", "09_divisor", "10_s8", "11_s9", "12_s10", "13_s11", "14_s12", "15_residue", "99_")),
+             "07_s5", "09_divisor", "10_s8", "11_s9", "12_s10", "13_s11", "14_s12", "15_residue", "16_s14", "99_")),
         str(data))
 
     ok = sum(1 for c in CHECKS if c["ok"])
