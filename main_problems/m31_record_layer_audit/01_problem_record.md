@@ -270,3 +270,40 @@ state = closed（第三輪）｜scripts 8｜docs 5｜data 16（含 8 run log）�
 state = closed（第四輪）｜scripts 9｜docs 6｜data 18（含 9 run log）
 06 三向一致 85/85 PASS｜零寫入他 M 檔案
 ```
+
+---
+
+## §十四 非本 M 項轉正式 handoff（第五輪；2026-12-04；append-only）
+
+> 原則：**非本 M 項一律 register handoff，本 M 零改兄弟檔**。本輪把 §十三 之 10 條 note（普查結果）＋2 條標籤建議，全部轉為正式 handoff（含可執行要求、ref、檔案清單）。
+
+### 14.1 出向清單（12 封，ts 2026-12-04T00:35）
+
+| → | 要求 | 標的 | 讀回（目標 incoming 待承接） |
+|:-:|:--|:--|:--|
+| **M14** | 套用 5 份 insert-only diff（D1 §24.5／D2 §50.3／D3 docs/57／D4 final_result／D8 §五十一）＋23 檔加註鏈名 | `docs/03_annotation_diffs.md` | ✅ 待承接 16 |
+| **M2** | `docs/01:193–198` 之 `dm/dt = M₀γ₄₄/Δt`、`M₀Σγ/Δt` 兩列標「−1 defect anchor」 | `data/09` | ✅ |
+| **M28** | `final_result:17` 之 `m_h = 4M₀/√123` 句標 anchor | `data/09` | ✅ |
+| **M15** | 3 檔加鏈名 | `data/09` per_record | ✅ |
+| **M12** | 3 檔加鏈名（連同 11-30 之「零新參數含 M₀」未回項） | 同上 | ✅ |
+| **M13** | 3 檔加鏈名 | 同上 | ✅ |
+| **M1** | 3 檔加鏈名 | 同上 | ✅ |
+| **M29** | 重現閘之 除數90 γ 表標鏈名（RA3 結案） | 同上 | ✅ 待承接 1 |
+| **M25** | 2 檔加鏈名（另確認 §D2 規格已被採用、無需續跟） | 同上 | ✅ 待承接 1 |
+| **M23** | 四件套明示「採 Dirichlet 除數90（Σγ=88）」—— 其 γ 用法 100% 該鏈 | 同上 | ✅ 待承接 2 |
+| **M6** | 1 檔加鏈名 | 同上 | ✅ |
+| **M20** | 1 檔（`scripts/04_residual_sweep.py`）加鏈名 | 同上 | ✅ |
+
+### 14.2 注意（投遞 ≠ 承接）
+
+```
+M14／M29／M25 三記錄 register state 現為 closed ⟹ 已入其 incoming（待承接 16／1／1），
+但須該 session reopen 才會實際處理。M31 不改其 state（範圍閘）。
+```
+
+### 14.3 本 M 自身殘留（不外推）
+
+```
+RA1 之 5 份 diff 已交 M14（14.1 首列）⟹ 由「待套用」轉「待回執」，M31 側無可推進項
+N3（κ／M_P 等 defect anchor 清單）須調律者裁定後才可掃 ⟹ 非 handoff 可解
+```
