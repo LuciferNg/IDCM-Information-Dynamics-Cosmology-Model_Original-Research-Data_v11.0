@@ -98,11 +98,11 @@
 [PASS] B15 S13 m28 列於清單（最大宗）
 [PASS] B15 docs/07 存在且含 m28 節
 [PASS] B15 docs/07 行數與 json 一致（±0）  md=82 json=82
-[PASS] B16 S14 掃描 md ≥ 1000  2346
+[PASS] B16 S14 掃描 md ≥ 1000  2350
 [PASS] B16 S14 命中 ≤ 5（子句級已收斂）  3
 [PASS] B16 S14 命中全屬同一記錄（無擴散）  ['m6_scale_dof_theorem']
 [PASS] B16 docs/06 載回應性錯誤教訓
-[PASS] B17 S14 掃描檔 >= 2000（含 .py）  2346
+[PASS] B17 S14 掃描檔 >= 2000（含 .py）  2350
 [PASS] B17 S14 歷史檔存在且 >=1 行
 [PASS] B17 S14 命中全在 M6（根因＋回聲）  ['m6_scale_dof_theorem']
 [PASS] B17 docs/06 載根因位置
