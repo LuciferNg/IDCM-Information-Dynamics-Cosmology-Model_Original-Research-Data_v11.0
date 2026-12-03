@@ -1,0 +1,415 @@
+{
+ "script": "01_carrier_library.py",
+ "doc01_sha256": "970abf584ecd3c8708137b64a538801ed3191d0017c09acfcf5ae8918e0e4a9f",
+ "constants": {
+  "N": 88,
+  "N_d": 44,
+  "K": 34,
+  "N_dL": "583/2",
+  "P9": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   7,
+   9,
+   11,
+   13
+  ]
+ },
+ "T1_thresholds": {
+  "r1": 79949.5,
+  "rhalf": 282.7534261507719
+ },
+ "library": {
+  "C0": {
+   "M": 1496,
+   "distinct": 1496,
+   "span": 6186460373.54485,
+   "log_range": 22.54562893028701,
+   "min_log_gap": 0.0012642616475773139,
+   "expect_M": 1496,
+   "M_ok": true,
+   "reading": 1.0,
+   "T1_threshold": 79949.5,
+   "T1_pass": true
+  },
+  "C1": {
+   "M": 1496,
+   "distinct": 34,
+   "span": 7881196.000000101,
+   "log_range": 15.87999022696691,
+   "min_log_gap": 0.4812118250596029,
+   "expect_M": 1496,
+   "M_ok": true,
+   "reading": 1.0,
+   "T1_threshold": 79949.5,
+   "T1_pass": true
+  },
+  "C2": {
+   "M": 595,
+   "distinct": 564,
+   "span": 7881196.000000101,
+   "log_range": 15.87999022696691,
+   "min_log_gap": 7.841879323677858e-08,
+   "expect_M": 595,
+   "M_ok": true,
+   "reading": 1.0,
+   "T1_threshold": 79949.5,
+   "T1_pass": true
+  },
+  "C3": {
+   "M": 990,
+   "distinct": 969,
+   "span": 784.9646644423913,
+   "log_range": 6.66563870332009,
+   "min_log_gap": 3.829423584011948e-06,
+   "expect_M": 990,
+   "M_ok": true,
+   "reading": 1.0,
+   "T1_threshold": 79949.5,
+   "T1_pass": false
+  },
+  "C5": {
+   "M": 9,
+   "distinct": 9,
+   "span": 157.27643602074622,
+   "log_range": 5.058004996050214,
+   "min_log_gap": 0.313460650589586,
+   "expect_M": 9,
+   "M_ok": true,
+   "reading": 1.0,
+   "T1_threshold": 79949.5,
+   "T1_pass": false
+  },
+  "C6": {
+   "M": 306,
+   "distinct": 306,
+   "span": 1239526418.460978,
+   "log_range": 20.937995223017126,
+   "min_log_gap": 0.007746846319889755,
+   "expect_M": 306,
+   "M_ok": true,
+   "reading": 1.0,
+   "T1_threshold": 79949.5,
+   "T1_pass": true
+  },
+  "C8": {
+   "M": 44,
+   "distinct": 44,
+   "span": 820.0350020832947,
+   "log_range": 6.709347024814733,
+   "min_log_gap": 0.0036591257811990907,
+   "expect_M": 44,
+   "M_ok": true,
+   "reading": 1.0,
+   "T1_threshold": 79949.5,
+   "T1_pass": false
+  },
+  "C9": {
+   "M": 1,
+   "distinct": 1,
+   "span": 1.0,
+   "log_range": 0.0,
+   "min_log_gap": null,
+   "expect_M": 1,
+   "M_ok": true,
+   "reading": 1.0,
+   "T1_threshold": 79949.5,
+   "T1_pass": false
+  },
+  "C10": {
+   "M": 1496,
+   "distinct": 1496,
+   "span": 78654.05503561054,
+   "log_range": 11.272814465143504,
+   "min_log_gap": 0.0006321308237886569,
+   "expect_M": 1496,
+   "M_ok": true,
+   "reading": 0.5,
+   "T1_threshold": 282.7534261507719,
+   "T1_pass": true
+  },
+  "C11": {
+   "M": 595,
+   "distinct": 564,
+   "span": 2807.3467901205404,
+   "log_range": 7.939995113483455,
+   "min_log_gap": 3.920939661838929e-08,
+   "expect_M": 595,
+   "M_ok": true,
+   "reading": 0.5,
+   "T1_threshold": 282.7534261507719,
+   "T1_pass": true
+  },
+  "C4": {
+   "M": 50864,
+   "construct": "{γ_n·μ_m·μ_m'}",
+   "k_range": [
+    -66,
+    66
+   ],
+   "same_gamma_pair_set_as_C0": true,
+   "strict_superset_witness_min_dist": 0.0012642616475941892,
+   "strict_superset": true,
+   "T1_pass": true,
+   "T1_threshold": 79949.5,
+   "note": "可達 log-比集 = C0 之集 ∪ k∈{|k|>33 之 φ 位移}（γ 對集不變）"
+  },
+  "C7": {
+   "classes": {
+    "2A": [
+     {
+      "irrep": "1",
+      "d": 1,
+      "class": "2A",
+      "size": 15,
+      "eig": 15.0,
+      "mult": 1,
+      "chi": 1.0
+     },
+     {
+      "irrep": "3",
+      "d": 3,
+      "class": "2A",
+      "size": 15,
+      "eig": -5.0,
+      "mult": 9,
+      "chi": -1.0
+     },
+     {
+      "irrep": "3'",
+      "d": 3,
+      "class": "2A",
+      "size": 15,
+      "eig": -5.0,
+      "mult": 9,
+      "chi": -1.0
+     },
+     {
+      "irrep": "4",
+      "d": 4,
+      "class": "2A",
+      "size": 15,
+      "eig": 0.0,
+      "mult": 16,
+      "chi": 0.0
+     },
+     {
+      "irrep": "5",
+      "d": 5,
+      "class": "2A",
+      "size": 15,
+      "eig": 3.0,
+      "mult": 25,
+      "chi": 1.0
+     }
+    ],
+    "3A": [
+     {
+      "irrep": "1",
+      "d": 1,
+      "class": "3A",
+      "size": 20,
+      "eig": 20.0,
+      "mult": 1,
+      "chi": 1.0
+     },
+     {
+      "irrep": "3",
+      "d": 3,
+      "class": "3A",
+      "size": 20,
+      "eig": 0.0,
+      "mult": 9,
+      "chi": 0.0
+     },
+     {
+      "irrep": "3'",
+      "d": 3,
+      "class": "3A",
+      "size": 20,
+      "eig": 0.0,
+      "mult": 9,
+      "chi": 0.0
+     },
+     {
+      "irrep": "4",
+      "d": 4,
+      "class": "3A",
+      "size": 20,
+      "eig": 5.0,
+      "mult": 16,
+      "chi": 1.0
+     },
+     {
+      "irrep": "5",
+      "d": 5,
+      "class": "3A",
+      "size": 20,
+      "eig": -4.0,
+      "mult": 25,
+      "chi": -1.0
+     }
+    ],
+    "5A": [
+     {
+      "irrep": "1",
+      "d": 1,
+      "class": "5A",
+      "size": 12,
+      "eig": 12.0,
+      "mult": 1,
+      "chi": 1.0
+     },
+     {
+      "irrep": "3",
+      "d": 3,
+      "class": "5A",
+      "size": 12,
+      "eig": 6.47213595499958,
+      "mult": 9,
+      "chi": 1.618033988749895
+     },
+     {
+      "irrep": "3'",
+      "d": 3,
+      "class": "5A",
+      "size": 12,
+      "eig": -2.4721359549995796,
+      "mult": 9,
+      "chi": -0.6180339887498949
+     },
+     {
+      "irrep": "4",
+      "d": 4,
+      "class": "5A",
+      "size": 12,
+      "eig": -3.0,
+      "mult": 16,
+      "chi": -1.0
+     },
+     {
+      "irrep": "5",
+      "d": 5,
+      "class": "5A",
+      "size": 12,
+      "eig": 0.0,
+      "mult": 25,
+      "chi": 0.0
+     }
+    ],
+    "5B": [
+     {
+      "irrep": "1",
+      "d": 1,
+      "class": "5B",
+      "size": 12,
+      "eig": 12.0,
+      "mult": 1,
+      "chi": 1.0
+     },
+     {
+      "irrep": "3",
+      "d": 3,
+      "class": "5B",
+      "size": 12,
+      "eig": -2.4721359549995796,
+      "mult": 9,
+      "chi": -0.6180339887498949
+     },
+     {
+      "irrep": "3'",
+      "d": 3,
+      "class": "5B",
+      "size": 12,
+      "eig": 6.47213595499958,
+      "mult": 9,
+      "chi": 1.618033988749895
+     },
+     {
+      "irrep": "4",
+      "d": 4,
+      "class": "5B",
+      "size": 12,
+      "eig": -3.0,
+      "mult": 16,
+      "chi": -1.0
+     },
+     {
+      "irrep": "5",
+      "d": 5,
+      "class": "5B",
+      "size": 12,
+      "eig": 0.0,
+      "mult": 25,
+      "chi": 0.0
+     }
+    ]
+   },
+   "orth_sum_d2": 60,
+   "zero_mass_classes": [
+    "2A",
+    "3A",
+    "5A",
+    "5B"
+   ],
+   "M": 25,
+   "T1_pass": false,
+   "T1_threshold": 79949.5,
+   "note": "譜值為有限代數集（|λ| ≤ 24），span ≪ 79949.5 ⟹ T1 敗"
+  }
+ },
+ "scale_separation_dex": -53.42124501329154,
+ "checks": [
+  {
+   "id": "L1",
+   "pass": true,
+   "detail": "候選表存在（凍結）"
+  },
+  {
+   "id": "L3",
+   "pass": true,
+   "detail": "γ₁ = 0.0050957707794929172754"
+  },
+  {
+   "id": "L4",
+   "pass": true,
+   "detail": "Σγ = 90.0"
+  },
+  {
+   "id": "L5",
+   "pass": true,
+   "detail": "max|γ_n+γ_44−n−4| = 1.0691e-50"
+  },
+  {
+   "id": "L6",
+   "pass": true,
+   "detail": "μ₀/μ₃₃ = φ³³（rel -1.3364e-51）"
+  },
+  {
+   "id": "L7",
+   "pass": true,
+   "detail": "各候選 M 與凍結表一致"
+  },
+  {
+   "id": "L9",
+   "pass": true,
+   "detail": "C4 嚴格大於 C0（witness 1.264e-03 > 1e−6）"
+  },
+  {
+   "id": "L10",
+   "pass": true,
+   "detail": "Σ d_ρ² = 60（A₅ 正則表示維數）"
+  },
+  {
+   "id": "L8",
+   "pass": true,
+   "detail": "T1 逐候選已報（見上表）"
+  }
+ ],
+ "n_pass": 9,
+ "n_total": 9,
+ "verdict": "PASS"
+}

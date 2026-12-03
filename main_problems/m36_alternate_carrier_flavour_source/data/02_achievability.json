@@ -1,0 +1,860 @@
+{
+ "script": "02_achievability.py",
+ "out": {
+  "C0": {
+   "rows": [
+    {
+     "ratio": "t/u",
+     "dev": 6.618782853570579e-05,
+     "three_sigma": 0.05933099452264209,
+     "dev_over_3sigma": 0.0011155691737216198,
+     "E": 4591,
+     "bits": 12.164592716712367,
+     "pass": true,
+     "in_R8": true,
+     "info": null
+    },
+    {
+     "ratio": "tau/e",
+     "dev": 6.153565654160396e-05,
+     "three_sigma": 0.00015194745994496123,
+     "dev_over_3sigma": 0.40497983029063833,
+     "E": 21,
+     "bits": 4.392317422778761,
+     "pass": true,
+     "in_R8": true,
+     "info": null
+    },
+    {
+     "ratio": "b/u",
+     "dev": 0.00010266226555435799,
+     "three_sigma": 0.05917123758935461,
+     "dev_over_3sigma": 0.0017350028449096995,
+     "E": 8819,
+     "bits": 13.106399360305144,
+     "pass": true,
+     "in_R8": true,
+     "info": null
+    },
+    {
+     "ratio": "c/u",
+     "dev": 4.967885028165253e-05,
+     "three_sigma": 0.05946887373242296,
+     "dev_over_3sigma": 0.0008353756707278479,
+     "E": 9889,
+     "bits": 13.271608924151744,
+     "pass": true,
+     "in_R8": true,
+     "info": null
+    },
+    {
+     "ratio": "mu/e",
+     "dev": 2.862718126992757e-05,
+     "three_sigma": 6.530480870991014e-08,
+     "dev_over_3sigma": 438.3625315724007,
+     "E": 0,
+     "bits": 0.0,
+     "pass": false,
+     "in_R8": true,
+     "info": null
+    },
+    {
+     "ratio": "b/s",
+     "dev": 3.1343000778426554e-06,
+     "three_sigma": 0.015865436860778234,
+     "dev_over_3sigma": 0.000197555233136449,
+     "E": 3391,
+     "bits": 11.72749506902543,
+     "pass": true,
+     "in_R8": true,
+     "info": null
+    },
+    {
+     "ratio": "tau/mu",
+     "dev": 0.0003689331839396091,
+     "three_sigma": 0.00015194747397848915,
+     "dev_over_3sigma": 2.428031044411032,
+     "E": 0,
+     "bits": 0.0,
+     "pass": false,
+     "in_R8": true,
+     "info": null
+    },
+    {
+     "ratio": "t/c",
+     "dev": 9.663544080914434e-05,
+     "three_sigma": 0.008408486361876287,
+     "dev_over_3sigma": 0.011492608378041171,
+     "E": 1701,
+     "bits": 10.732167425663386,
+     "pass": true,
+     "in_R8": true,
+     "info": null
+    },
+    {
+     "ratio": "s/d",
+     "dev": 0.00012353085874007572,
+     "three_sigma": 0.03132467842791208,
+     "dev_over_3sigma": 0.003943563507742274,
+     "E": 7221,
+     "bits": 12.817982927195652,
+     "pass": true,
+     "in_R8": false,
+     "info": null
+    }
+   ],
+   "pass_R8": 6,
+   "pass_R9": 7,
+   "max_E": 9889,
+   "bits_total": 78.21256384583248
+  },
+  "C1": {
+   "rows": [
+    {
+     "ratio": "t/u",
+     "dev": 0.1985022871404989,
+     "three_sigma": 0.05933099452264209,
+     "dev_over_3sigma": 3.3456760456753476,
+     "E": 0,
+     "bits": 0.0,
+     "pass": false,
+     "in_R8": true,
+     "info": null
+    },
+    {
+     "ratio": "tau/e",
+     "dev": 0.02696745581916575,
+     "three_sigma": 0.00015194745994496123,
+     "dev_over_3sigma": 177.47881951388965,
+     "E": 0,
+     "bits": 0.0,
+     "pass": false,
+     "in_R8": true,
+     "info": null
+    },
+    {
+     "ratio": "b/u",
+     "dev": 0.140459096003733,
+     "three_sigma": 0.05917123758935461,
+     "dev_over_3sigma": 2.3737731662554027,
+     "E": 0,
+     "bits": 0.0,
+     "pass": false,
+     "in_R8": true,
+     "info": null
+    },
+    {
+     "ratio": "c/u",
+     "dev": 0.11388649932437794,
+     "three_sigma": 0.05946887373242296,
+     "dev_over_3sigma": 1.9150606388949654,
+     "E": 0,
+     "bits": 0.0,
+     "pass": false,
+     "in_R8": true,
+     "info": null
+    },
+    {
+     "ratio": "mu/e",
+     "dev": 0.03754569064823694,
+     "three_sigma": 6.530480870991014e-08,
+     "dev_over_3sigma": 574929.9537039959,
+     "E": 0,
+     "bits": 0.0,
+     "pass": false,
+     "in_R8": true,
+     "info": null
+    },
+    {
+     "ratio": "b/s",
+     "dev": 0.04971575730477557,
+     "three_sigma": 0.015865436860778234,
+     "dev_over_3sigma": 3.1335889292579435,
+     "E": 0,
+     "bits": 0.0,
+     "pass": false,
+     "in_R8": true,
+     "info": null
+    },
+    {
+     "ratio": "tau/mu",
+     "dev": 0.06702982764021607,
+     "three_sigma": 0.00015194747397848915,
+     "dev_over_3sigma": 441.13815047498144,
+     "E": 0,
+     "bits": 0.0,
+     "pass": false,
+     "in_R8": true,
+     "info": null
+    },
+    {
+     "ratio": "t/c",
+     "dev": 0.09549091369401909,
+     "three_sigma": 0.008408486361876287,
+     "dev_over_3sigma": 11.356492665192484,
+     "E": 0,
+     "bits": 0.0,
+     "pass": false,
+     "in_R8": true,
+     "info": null
+    },
+    {
+     "ratio": "s/d",
+     "dev": 0.10278640450003802,
+     "three_sigma": 0.03132467842791208,
+     "dev_over_3sigma": 3.281323533347096,
+     "E": 0,
+     "bits": 0.0,
+     "pass": false,
+     "in_R8": false,
+     "info": null
+    }
+   ],
+   "pass_R8": 0,
+   "pass_R9": 0,
+   "max_E": 0,
+   "bits_total": 0.0
+  },
+  "C2": {
+   "rows": [
+    {
+     "ratio": "t/u",
+     "dev": 0.009294343095046915,
+     "three_sigma": 0.05933099452264209,
+     "dev_over_3sigma": 0.1566524068882745,
+     "E": 471,
+     "bits": 8.879583249612784,
+     "pass": true,
+     "in_R8": true,
+     "info": null
+    },
+    {
+     "ratio": "tau/e",
+     "dev": 0.0008463336293279045,
+     "three_sigma": 0.00015194745994496123,
+     "dev_over_3sigma": 5.569909688746791,
+     "E": 0,
+     "bits": 0.0,
+     "pass": false,
+     "in_R8": true,
+     "info": null
+    },
+    {
+     "ratio": "b/u",
+     "dev": 0.0002547065846876154,
+     "three_sigma": 0.05917123758935461,
+     "dev_over_3sigma": 0.004304567473394188,
+     "E": 868,
+     "bits": 9.761551232444479,
+     "pass": true,
+     "in_R8": true,
+     "info": null
+    },
+    {
+     "ratio": "c/u",
+     "dev": 0.002211013361324184,
+     "three_sigma": 0.05946887373242296,
+     "dev_over_3sigma": 0.0371793380730989,
+     "E": 731,
+     "bits": 9.513727595952437,
+     "pass": true,
+     "in_R8": true,
+     "info": null
+    },
+    {
+     "ratio": "mu/e",
+     "dev": 0.0028963292290852816,
+     "three_sigma": 6.530480870991014e-08,
+     "dev_over_3sigma": 44350.933511665855,
+     "E": 0,
+     "bits": 0.0,
+     "pass": false,
+     "in_R8": true,
+     "info": null
+    },
+    {
+     "ratio": "b/s",
+     "dev": 0.0006985817129841281,
+     "three_sigma": 0.015865436860778234,
+     "dev_over_3sigma": 0.044031672062628674,
+     "E": 604,
+     "bits": 9.238404739325079,
+     "pass": true,
+     "in_R8": true,
+     "info": null
+    },
+    {
+     "ratio": "tau/mu",
+     "dev": 0.00039174361060870927,
+     "three_sigma": 0.00015194747397848915,
+     "dev_over_3sigma": 2.578151517439293,
+     "E": 0,
+     "bits": 0.0,
+     "pass": false,
+     "in_R8": true,
+     "info": null
+    },
+    {
+     "ratio": "t/c",
+     "dev": 0.0019656298237714443,
+     "three_sigma": 0.008408486361876287,
+     "dev_over_3sigma": 0.23376737966580105,
+     "E": 17,
+     "bits": 4.087462841250339,
+     "pass": true,
+     "in_R8": true,
+     "info": null
+    },
+    {
+     "ratio": "s/d",
+     "dev": 0.003115294937449597,
+     "three_sigma": 0.03132467842791208,
+     "dev_over_3sigma": 0.09945177712259261,
+     "E": 575,
+     "bits": 9.167418145831737,
+     "pass": true,
+     "in_R8": false,
+     "info": null
+    }
+   ],
+   "pass_R8": 5,
+   "pass_R9": 6,
+   "max_E": 868,
+   "bits_total": 50.64814780441685
+  },
+  "C4": {
+   "rows": [
+    {
+     "ratio": "t/u",
+     "dev": 6.6187828555247e-05,
+     "three_sigma": 0.05933099452264209,
+     "dev_over_3sigma": 0.0011155691740509792,
+     "E": 6075487,
+     "bits": 22.534568626491133,
+     "pass": true,
+     "in_R8": true,
+     "info": {
+      "L": 0.22133934615,
+      "gamma_pair_mult": 1,
+      "k": 23
+     }
+    },
+    {
+     "ratio": "tau/e",
+     "dev": 6.153565685426201e-05,
+     "three_sigma": 0.00015194745994496123,
+     "dev_over_3sigma": 0.4049798323483104,
+     "E": 27880,
+     "bits": 14.766942940755785,
+     "pass": true,
+     "in_R8": true,
+     "info": {
+      "L": -0.988972358211,
+      "gamma_pair_mult": 1,
+      "k": 19
+     }
+    },
+    {
+     "ratio": "b/u",
+     "dev": 0.00010266226533855279,
+     "three_sigma": 0.05917123758935461,
+     "dev_over_3sigma": 0.0017350028412625694,
+     "E": 9396082,
+     "bits": 23.163627873189093,
+     "pass": true,
+     "in_R8": true,
+     "info": {
+      "L": -0.612745389726,
+      "gamma_pair_mult": 1,
+      "k": 17
+     }
+    },
+    {
+     "ratio": "c/u",
+     "dev": 4.967885047704208e-05,
+     "three_sigma": 0.05946887373242296,
+     "dev_over_3sigma": 0.0008353756740134247,
+     "E": 10095547,
+     "bits": 23.267215745540447,
+     "pass": true,
+     "in_R8": true,
+     "info": {
+      "L": -0.841563098222,
+      "gamma_pair_mult": 1,
+      "k": 15
+     }
+    },
+    {
+     "ratio": "mu/e",
+     "dev": 2.8627181411143898e-05,
+     "three_sigma": 6.530480870991014e-08,
+     "dev_over_3sigma": 438.3625337348192,
+     "E": 0,
+     "bits": 0.0,
+     "pass": false,
+     "in_R8": true,
+     "info": {
+      "L": 3.887934657636,
+      "gamma_pair_mult": 1,
+      "k": 3
+     }
+    },
+    {
+     "ratio": "b/s",
+     "dev": 3.1342996963712198e-06,
+     "three_sigma": 0.015865436860778234,
+     "dev_over_3sigma": 0.000197555209092268,
+     "E": 3134942,
+     "bits": 21.580007321095852,
+     "pass": true,
+     "in_R8": true,
+     "info": {
+      "L": 4.282383871039,
+      "gamma_pair_mult": 1,
+      "k": -1
+     }
+    },
+    {
+     "ratio": "tau/mu",
+     "dev": 0.0003689331836523894,
+     "three_sigma": 0.00015194747397848915,
+     "dev_over_3sigma": 2.4280310425207756,
+     "E": 0,
+     "bits": 0.0,
+     "pass": false,
+     "in_R8": true,
+     "info": {
+      "L": -0.065247927862,
+      "gamma_pair_mult": 1,
+      "k": 6
+     }
+    },
+    {
+     "ratio": "t/c",
+     "dev": 9.663544133134278e-05,
+     "three_sigma": 0.008408486361876287,
+     "dev_over_3sigma": 0.01149260844014491,
+     "E": 1649373,
+     "bits": 20.65348626549075,
+     "pass": true,
+     "in_R8": true,
+     "info": {
+      "L": -0.8621573617,
+      "gamma_pair_mult": 1,
+      "k": 12
+     }
+    },
+    {
+     "ratio": "s/d",
+     "dev": 0.00012353085921918878,
+     "three_sigma": 0.03132467842791208,
+     "dev_over_3sigma": 0.0039435635230373415,
+     "E": 6480591,
+     "bits": 22.62769395556523,
+     "pass": true,
+     "in_R8": false,
+     "info": {
+      "L": 2.033185084945,
+      "gamma_pair_mult": 1,
+      "k": 2
+     }
+    }
+   ],
+   "pass_R8": 6,
+   "pass_R9": 7,
+   "max_E": 10095547,
+   "bits_total": 148.59354272812828
+  },
+  "C6": {
+   "rows": [
+    {
+     "ratio": "t/u",
+     "dev": 0.0029273959656211045,
+     "three_sigma": 0.05933099452264209,
+     "dev_over_3sigma": 0.049340079147062704,
+     "E": 164,
+     "bits": 7.357552004618084,
+     "pass": true,
+     "in_R8": true,
+     "info": null
+    },
+    {
+     "ratio": "tau/e",
+     "dev": 0.0028230775218785155,
+     "three_sigma": 0.00015194745994496123,
+     "dev_over_3sigma": 18.57930052204293,
+     "E": 0,
+     "bits": 0.0,
+     "pass": false,
+     "in_R8": true,
+     "info": null
+    },
+    {
+     "ratio": "b/u",
+     "dev": 0.010425612511546892,
+     "three_sigma": 0.05917123758935461,
+     "dev_over_3sigma": 0.17619392353934044,
+     "E": 354,
+     "bits": 8.467605550082997,
+     "pass": true,
+     "in_R8": true,
+     "info": null
+    },
+    {
+     "ratio": "c/u",
+     "dev": 0.00014903563783705967,
+     "three_sigma": 0.05946887373242296,
+     "dev_over_3sigma": 0.0025061116594815233,
+     "E": 371,
+     "bits": 8.535275376620802,
+     "pass": true,
+     "in_R8": true,
+     "info": null
+    },
+    {
+     "ratio": "mu/e",
+     "dev": 0.0004862845490241259,
+     "three_sigma": 6.530480870991014e-08,
+     "dev_over_3sigma": 7446.3819530388,
+     "E": 0,
+     "bits": 0.0,
+     "pass": false,
+     "in_R8": true,
+     "info": null
+    },
+    {
+     "ratio": "b/s",
+     "dev": 0.0038934897894605616,
+     "three_sigma": 0.015865436860778234,
+     "dev_over_3sigma": 0.24540703313917936,
+     "E": 131,
+     "bits": 7.03342300153745,
+     "pass": true,
+     "in_R8": true,
+     "info": null
+    },
+    {
+     "ratio": "tau/mu",
+     "dev": 0.0024385073339436183,
+     "three_sigma": 0.00015194747397848915,
+     "dev_over_3sigma": 16.048357173011194,
+     "E": 0,
+     "bits": 0.0,
+     "pass": false,
+     "in_R8": true,
+     "info": null
+    },
+    {
+     "ratio": "t/c",
+     "dev": 0.0008356591462693077,
+     "three_sigma": 0.008408486361876287,
+     "dev_over_3sigma": 0.099382827099316,
+     "E": 70,
+     "bits": 6.129283016944966,
+     "pass": true,
+     "in_R8": true,
+     "info": null
+    },
+    {
+     "ratio": "s/d",
+     "dev": 0.005821378645446055,
+     "three_sigma": 0.03132467842791208,
+     "dev_over_3sigma": 0.18584001297388814,
+     "E": 249,
+     "bits": 7.960001932068081,
+     "pass": true,
+     "in_R8": false,
+     "info": null
+    }
+   ],
+   "pass_R8": 5,
+   "pass_R9": 6,
+   "max_E": 371,
+   "bits_total": 45.48314088187238
+  },
+  "C10": {
+   "rows": [
+    {
+     "ratio": "t/u",
+     "dev": 0.016198049238993494,
+     "three_sigma": 0.05933099452264209,
+     "dev_over_3sigma": 0.27301159148464876,
+     "E": 9,
+     "bits": 3.169925001442312,
+     "pass": true,
+     "in_R8": true,
+     "info": null
+    },
+    {
+     "ratio": "tau/e",
+     "dev": 0.0005431054594264371,
+     "three_sigma": 0.00015194745994496123,
+     "dev_over_3sigma": 3.574297718587478,
+     "E": 0,
+     "bits": 0.0,
+     "pass": false,
+     "in_R8": true,
+     "info": null
+    },
+    {
+     "ratio": "b/u",
+     "dev": 7.140621807230923e-05,
+     "three_sigma": 0.05917123758935461,
+     "dev_over_3sigma": 0.0012067724283183795,
+     "E": 2928,
+     "bits": 11.515699838284043,
+     "pass": true,
+     "in_R8": true,
+     "info": null
+    },
+    {
+     "ratio": "c/u",
+     "dev": 3.44466939616638e-05,
+     "three_sigma": 0.05946887373242296,
+     "dev_over_3sigma": 0.0005792390506108266,
+     "E": 6937,
+     "bits": 12.760096169244092,
+     "pass": true,
+     "in_R8": true,
+     "info": null
+    },
+    {
+     "ratio": "mu/e",
+     "dev": 4.5531247812463545e-07,
+     "three_sigma": 6.530480870991014e-08,
+     "dev_over_3sigma": 6.972112576689025,
+     "E": 0,
+     "bits": 0.0,
+     "pass": false,
+     "in_R8": true,
+     "info": null
+    },
+    {
+     "ratio": "b/s",
+     "dev": 1.3811832345498949e-05,
+     "three_sigma": 0.015865436860778234,
+     "dev_over_3sigma": 0.0008705611113453732,
+     "E": 4812,
+     "bits": 12.232420927176076,
+     "pass": true,
+     "in_R8": true,
+     "info": null
+    },
+    {
+     "ratio": "tau/mu",
+     "dev": 0.0001399601698796977,
+     "three_sigma": 0.00015194747397848915,
+     "dev_over_3sigma": 0.9211088951667044,
+     "E": 25,
+     "bits": 4.643856189774724,
+     "pass": true,
+     "in_R8": true,
+     "info": null
+    },
+    {
+     "ratio": "t/c",
+     "dev": 9.918067190921701e-05,
+     "three_sigma": 0.008408486361876287,
+     "dev_over_3sigma": 0.011795306270448136,
+     "E": 1572,
+     "bits": 10.618385502258606,
+     "pass": true,
+     "in_R8": true,
+     "info": null
+    },
+    {
+     "ratio": "s/d",
+     "dev": 0.00020622831577172147,
+     "three_sigma": 0.03132467842791208,
+     "dev_over_3sigma": 0.006583573275822051,
+     "E": 10003,
+     "bits": 13.28814512315342,
+     "pass": true,
+     "in_R8": false,
+     "info": null
+    }
+   ],
+   "pass_R8": 6,
+   "pass_R9": 7,
+   "max_E": 10003,
+   "bits_total": 68.22852875133327
+  },
+  "C11": {
+   "rows": [
+    {
+     "ratio": "t/u",
+     "dev": 0.9648858123419981,
+     "three_sigma": 0.05933099452264209,
+     "dev_over_3sigma": 16.26276148082728,
+     "E": 0,
+     "bits": 0.0,
+     "pass": false,
+     "in_R8": true,
+     "info": null
+    },
+    {
+     "ratio": "tau/e",
+     "dev": 0.19264811969571544,
+     "three_sigma": 0.00015194745994496123,
+     "dev_over_3sigma": 1267.8600864107693,
+     "E": 0,
+     "bits": 0.0,
+     "pass": false,
+     "in_R8": true,
+     "info": null
+    },
+    {
+     "ratio": "b/u",
+     "dev": 0.0032021996358888613,
+     "three_sigma": 0.05917123758935461,
+     "dev_over_3sigma": 0.05411750313745277,
+     "E": 38,
+     "bits": 5.247927513443585,
+     "pass": true,
+     "in_R8": true,
+     "info": null
+    },
+    {
+     "ratio": "c/u",
+     "dev": 0.0011095279329811194,
+     "three_sigma": 0.05946887373242296,
+     "dev_over_3sigma": 0.018657288482936154,
+     "E": 551,
+     "bits": 9.105908508571158,
+     "pass": true,
+     "in_R8": true,
+     "info": null
+    },
+    {
+     "ratio": "mu/e",
+     "dev": 0.0003952481434923023,
+     "three_sigma": 6.530480870991014e-08,
+     "dev_over_3sigma": 6052.358950288489,
+     "E": 0,
+     "bits": 0.0,
+     "pass": false,
+     "in_R8": true,
+     "info": null
+    },
+    {
+     "ratio": "b/s",
+     "dev": 0.002640402312414919,
+     "three_sigma": 0.015865436860778234,
+     "dev_over_3sigma": 0.16642480982937155,
+     "E": 428,
+     "bits": 8.741466986401146,
+     "pass": true,
+     "in_R8": true,
+     "info": null
+    },
+    {
+     "ratio": "tau/mu",
+     "dev": 0.0007089334712985594,
+     "three_sigma": 0.00015194747397848915,
+     "dev_over_3sigma": 4.665648284478369,
+     "E": 0,
+     "bits": 0.0,
+     "pass": false,
+     "in_R8": true,
+     "info": null
+    },
+    {
+     "ratio": "t/c",
+     "dev": 0.0009297352574492276,
+     "three_sigma": 0.008408486361876287,
+     "dev_over_3sigma": 0.11057106088256348,
+     "E": 106,
+     "bits": 6.727920454563199,
+     "pass": true,
+     "in_R8": true,
+     "info": null
+    },
+    {
+     "ratio": "s/d",
+     "dev": 0.0024905388951368236,
+     "three_sigma": 0.03132467842791208,
+     "dev_over_3sigma": 0.07950724540934508,
+     "E": 1390,
+     "bits": 10.44086916761087,
+     "pass": true,
+     "in_R8": false,
+     "info": null
+    }
+   ],
+   "pass_R8": 4,
+   "pass_R9": 5,
+   "max_E": 1390,
+   "bits_total": 40.26409263058996
+  }
+ },
+ "checks": [
+  {
+   "id": "G4a",
+   "pass": true,
+   "detail": "C0 μ/e dev/(3σ) = 438.3625（M26 438.36）"
+  },
+  {
+   "id": "G4b",
+   "pass": true,
+   "detail": "C0 τ/μ dev/(3σ) = 2.4280（M26 2.4280）"
+  },
+  {
+   "id": "S1.C2.mu/e",
+   "pass": true,
+   "detail": "searchsorted 2.896329e-03 vs naive 2.896329e-03"
+  },
+  {
+   "id": "S1.C2.tau/mu",
+   "pass": true,
+   "detail": "searchsorted 3.917436e-04 vs naive 3.917436e-04"
+  },
+  {
+   "id": "S1.C6.mu/e",
+   "pass": true,
+   "detail": "searchsorted 4.862845e-04 vs naive 4.862845e-04"
+  },
+  {
+   "id": "S1.C6.tau/mu",
+   "pass": true,
+   "detail": "searchsorted 2.438507e-03 vs naive 2.438507e-03"
+  },
+  {
+   "id": "S2",
+   "pass": true,
+   "detail": "C0 μ/e 窗內態對數 E = 0（M26：全池最近點仍差 1315σ）"
+  },
+  {
+   "id": "S3.C0.t/u",
+   "pass": true,
+   "detail": "searchsorted E=4591 vs naive E=4591"
+  },
+  {
+   "id": "S3.C0.mu/e",
+   "pass": true,
+   "detail": "searchsorted E=0 vs naive E=0"
+  },
+  {
+   "id": "S3.C2.t/u",
+   "pass": true,
+   "detail": "searchsorted E=471 vs naive E=471"
+  },
+  {
+   "id": "S3.C2.mu/e",
+   "pass": true,
+   "detail": "searchsorted E=0 vs naive E=0"
+  },
+  {
+   "id": "S3.C6.t/u",
+   "pass": true,
+   "detail": "searchsorted E=164 vs naive E=164"
+  },
+  {
+   "id": "S3.C6.mu/e",
+   "pass": true,
+   "detail": "searchsorted E=0 vs naive E=0"
+  }
+ ],
+ "n_pass": 13,
+ "n_total": 13,
+ "verdict": "PASS"
+}

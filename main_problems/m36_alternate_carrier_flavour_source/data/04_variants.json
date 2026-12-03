@@ -1,0 +1,1725 @@
+{
+ "script": "04_variants.py",
+ "legal": {
+  "88": "✅ 正典（88=2N_d，A₅ orbit 錨）",
+  "90": "✅ 正典（Dirichlet N=44；M12 R19）",
+  "176": "⚠ 加倍延拓（非正典；M26 docs/10 判死）"
+ },
+ "cells": {
+  "C0": [
+   {
+    "N": 88,
+    "K": 34,
+    "r": 1.0,
+    "M": 1496,
+    "span": 6186460373.54485,
+    "pass8": 6,
+    "pass9": 7,
+    "rows": [
+     {
+      "ratio": "t/u",
+      "dev": 6.618782853570579e-05,
+      "dev_over_3sigma": 0.0011155691737216198,
+      "E": 4591,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "tau/e",
+      "dev": 6.153565654160396e-05,
+      "dev_over_3sigma": 0.40497983029063833,
+      "E": 21,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "b/u",
+      "dev": 0.00010266226555435799,
+      "dev_over_3sigma": 0.0017350028449096995,
+      "E": 8819,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "c/u",
+      "dev": 4.967885028165253e-05,
+      "dev_over_3sigma": 0.0008353756707278479,
+      "E": 9889,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "mu/e",
+      "dev": 2.862718126992757e-05,
+      "dev_over_3sigma": 438.3625315724007,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "b/s",
+      "dev": 3.1343000778426554e-06,
+      "dev_over_3sigma": 0.000197555233136449,
+      "E": 3391,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "tau/mu",
+      "dev": 0.0003689331839396091,
+      "dev_over_3sigma": 2.428031044411032,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "t/c",
+      "dev": 9.663544080914434e-05,
+      "dev_over_3sigma": 0.011492608378041171,
+      "E": 1701,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "s/d",
+      "dev": 0.00012353085874007572,
+      "dev_over_3sigma": 0.003943563507742274,
+      "E": 7221,
+      "pass": true,
+      "in_R8": false
+     }
+    ]
+   },
+   {
+    "N": 88,
+    "K": 34,
+    "r": 0.5,
+    "M": 1496,
+    "span": 78654.05503561054,
+    "pass8": 6,
+    "pass9": 7,
+    "rows": [
+     {
+      "ratio": "t/u",
+      "dev": 0.016198049238993494,
+      "dev_over_3sigma": 0.27301159148464876,
+      "E": 9,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "tau/e",
+      "dev": 0.0005431054594264371,
+      "dev_over_3sigma": 3.574297718587478,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "b/u",
+      "dev": 7.140621807230923e-05,
+      "dev_over_3sigma": 0.0012067724283183795,
+      "E": 2928,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "c/u",
+      "dev": 3.44466939616638e-05,
+      "dev_over_3sigma": 0.0005792390506108266,
+      "E": 6937,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "mu/e",
+      "dev": 4.5531247812463545e-07,
+      "dev_over_3sigma": 6.972112576689025,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "b/s",
+      "dev": 1.3811832345498949e-05,
+      "dev_over_3sigma": 0.0008705611113453732,
+      "E": 4812,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "tau/mu",
+      "dev": 0.0001399601698796977,
+      "dev_over_3sigma": 0.9211088951667044,
+      "E": 25,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "t/c",
+      "dev": 9.918067190921701e-05,
+      "dev_over_3sigma": 0.011795306270448136,
+      "E": 1572,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "s/d",
+      "dev": 0.00020622831577172147,
+      "dev_over_3sigma": 0.006583573275822051,
+      "E": 10003,
+      "pass": true,
+      "in_R8": false
+     }
+    ]
+   },
+   {
+    "N": 88,
+    "K": 21,
+    "r": 1.0,
+    "M": 924,
+    "span": 11874160.427128404,
+    "pass8": 6,
+    "pass9": 7,
+    "rows": [
+     {
+      "ratio": "t/u",
+      "dev": 0.0008181720262775028,
+      "dev_over_3sigma": 0.013789959748024607,
+      "E": 302,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "tau/e",
+      "dev": 6.153565654160396e-05,
+      "dev_over_3sigma": 0.40497983029063833,
+      "E": 2,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "b/u",
+      "dev": 0.00010266226558277677,
+      "dev_over_3sigma": 0.0017350028453899798,
+      "E": 2718,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "c/u",
+      "dev": 4.967885028165253e-05,
+      "dev_over_3sigma": 0.0008353756707278479,
+      "E": 3739,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "mu/e",
+      "dev": 2.862718126992757e-05,
+      "dev_over_3sigma": 438.3625315724007,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "b/s",
+      "dev": 3.1343000778426554e-06,
+      "dev_over_3sigma": 0.000197555233136449,
+      "E": 1688,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "tau/mu",
+      "dev": 0.0003689331839396091,
+      "dev_over_3sigma": 2.428031044411032,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "t/c",
+      "dev": 9.66354408375633e-05,
+      "dev_over_3sigma": 0.011492608381420966,
+      "E": 755,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "s/d",
+      "dev": 0.00012353085874007572,
+      "dev_over_3sigma": 0.003943563507742274,
+      "E": 3776,
+      "pass": true,
+      "in_R8": false
+     }
+    ]
+   },
+   {
+    "N": 88,
+    "K": 21,
+    "r": 0.5,
+    "M": 924,
+    "span": 3445.890367833603,
+    "pass8": 5,
+    "pass9": 6,
+    "rows": [
+     {
+      "ratio": "t/u",
+      "dev": 0.9568989333805049,
+      "dev_over_3sigma": 16.12814585495158,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "tau/e",
+      "dev": 0.00901232523773505,
+      "dev_over_3sigma": 59.312115128476094,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "b/u",
+      "dev": 0.0010528652750614305,
+      "dev_over_3sigma": 0.01779353141754888,
+      "E": 34,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "c/u",
+      "dev": 0.0014527701719471364,
+      "dev_over_3sigma": 0.024429085011493552,
+      "E": 256,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "mu/e",
+      "dev": 0.00022879554971156577,
+      "dev_over_3sigma": 3503.5023336167524,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "b/s",
+      "dev": 1.3811832345498949e-05,
+      "dev_over_3sigma": 0.0008705611113453732,
+      "E": 1510,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "tau/mu",
+      "dev": 0.00013996016989390654,
+      "dev_over_3sigma": 0.9211088952602159,
+      "E": 12,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "t/c",
+      "dev": 9.918067190921701e-05,
+      "dev_over_3sigma": 0.011795306270448136,
+      "E": 220,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "s/d",
+      "dev": 0.00020622831578592937,
+      "dev_over_3sigma": 0.006583573276275619,
+      "E": 3990,
+      "pass": true,
+      "in_R8": false
+     }
+    ]
+   },
+   {
+    "N": 90,
+    "K": 34,
+    "r": 1.0,
+    "M": 1530,
+    "span": 6470737774.278974,
+    "pass8": 6,
+    "pass9": 7,
+    "rows": [
+     {
+      "ratio": "t/u",
+      "dev": 0.00034910971534590654,
+      "dev_over_3sigma": 0.005884103547475142,
+      "E": 5077,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "tau/e",
+      "dev": 7.58445031287601e-05,
+      "dev_over_3sigma": 0.49914952942439894,
+      "E": 20,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "b/u",
+      "dev": 7.382564779770042e-06,
+      "dev_over_3sigma": 0.00012476610394740546,
+      "E": 8759,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "c/u",
+      "dev": 3.358560051682128e-05,
+      "dev_over_3sigma": 0.0005647593170830492,
+      "E": 10342,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "mu/e",
+      "dev": 4.5388978708461876e-05,
+      "dev_over_3sigma": 695.0327181890053,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "b/s",
+      "dev": 2.5802003020700434e-05,
+      "dev_over_3sigma": 0.001626302713698789,
+      "E": 3549,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "tau/mu",
+      "dev": 0.00015456448961036074,
+      "dev_over_3sigma": 1.0172231598416837,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "t/c",
+      "dev": 6.513134128102608e-07,
+      "dev_over_3sigma": 7.745905562305334e-05,
+      "E": 1819,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "s/d",
+      "dev": 5.417356581527321e-05,
+      "dev_over_3sigma": 0.0017294212912654025,
+      "E": 7128,
+      "pass": true,
+      "in_R8": false
+     }
+    ]
+   },
+   {
+    "N": 90,
+    "K": 34,
+    "r": 0.5,
+    "M": 1530,
+    "span": 80440.89615536972,
+    "pass8": 6,
+    "pass9": 7,
+    "rows": [
+     {
+      "ratio": "t/u",
+      "dev": 0.0006398877795498675,
+      "dev_over_3sigma": 0.010785050624857998,
+      "E": 11,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "tau/e",
+      "dev": 0.00020215069415377147,
+      "dev_over_3sigma": 1.3303986406024488,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "b/u",
+      "dev": 5.5845258982635486e-06,
+      "dev_over_3sigma": 9.437906195269863e-05,
+      "E": 3115,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "c/u",
+      "dev": 9.696842270823488e-05,
+      "dev_over_3sigma": 0.0016305743933295114,
+      "E": 7223,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "mu/e",
+      "dev": 7.047145931487475e-05,
+      "dev_over_3sigma": 1079.1159289343504,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "b/s",
+      "dev": 0.00025991540114788845,
+      "dev_over_3sigma": 0.01638249254834191,
+      "E": 4977,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "tau/mu",
+      "dev": 7.500814590156788e-05,
+      "dev_over_3sigma": 0.4936452310631147,
+      "E": 61,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "t/c",
+      "dev": 3.6702634860206725e-05,
+      "dev_over_3sigma": 0.004364951464584028,
+      "E": 1710,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "s/d",
+      "dev": 3.1029464505908046e-05,
+      "dev_over_3sigma": 0.0009905756758945374,
+      "E": 10892,
+      "pass": true,
+      "in_R8": false
+     }
+    ]
+   },
+   {
+    "N": 90,
+    "K": 21,
+    "r": 1.0,
+    "M": 945,
+    "span": 12419796.422237808,
+    "pass8": 6,
+    "pass9": 7,
+    "rows": [
+     {
+      "ratio": "t/u",
+      "dev": 0.00034910971534590654,
+      "dev_over_3sigma": 0.005884103547475142,
+      "E": 365,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "tau/e",
+      "dev": 7.58445031287601e-05,
+      "dev_over_3sigma": 0.49914952942439894,
+      "E": 7,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "b/u",
+      "dev": 7.382564808191542e-06,
+      "dev_over_3sigma": 0.0001247661044277317,
+      "E": 2631,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "c/u",
+      "dev": 3.358560051682128e-05,
+      "dev_over_3sigma": 0.0005647593170830492,
+      "E": 3931,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "mu/e",
+      "dev": 4.5388978708461876e-05,
+      "dev_over_3sigma": 695.0327181890053,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "b/s",
+      "dev": 2.5802003020700434e-05,
+      "dev_over_3sigma": 0.001626302713698789,
+      "E": 1781,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "tau/mu",
+      "dev": 0.00015456448961036074,
+      "dev_over_3sigma": 1.0172231598416837,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "t/c",
+      "dev": 6.513134128102608e-07,
+      "dev_over_3sigma": 7.745905562305334e-05,
+      "E": 847,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "s/d",
+      "dev": 5.417356581527321e-05,
+      "dev_over_3sigma": 0.0017294212912654025,
+      "E": 3735,
+      "pass": true,
+      "in_R8": false
+     }
+    ]
+   },
+   {
+    "N": 90,
+    "K": 21,
+    "r": 0.5,
+    "M": 945,
+    "span": 3524.1731544062654,
+    "pass8": 5,
+    "pass9": 6,
+    "rows": [
+     {
+      "ratio": "t/u",
+      "dev": 0.9559197752416609,
+      "dev_over_3sigma": 16.11164253915986,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "tau/e",
+      "dev": 0.001896693018432485,
+      "dev_over_3sigma": 12.482558241641616,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "b/u",
+      "dev": 0.005483114862265465,
+      "dev_over_3sigma": 0.09266520501595732,
+      "E": 29,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "c/u",
+      "dev": 0.00020556547626988537,
+      "dev_over_3sigma": 0.003456690254381079,
+      "E": 269,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "mu/e",
+      "dev": 7.047145931487475e-05,
+      "dev_over_3sigma": 1079.1159289343504,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "b/s",
+      "dev": 0.00025991540114788845,
+      "dev_over_3sigma": 0.01638249254834191,
+      "E": 1526,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "tau/mu",
+      "dev": 7.500814590156788e-05,
+      "dev_over_3sigma": 0.4936452310631147,
+      "E": 22,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "t/c",
+      "dev": 3.6702634860206725e-05,
+      "dev_over_3sigma": 0.004364951464584028,
+      "E": 267,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "s/d",
+      "dev": 3.1029464505908046e-05,
+      "dev_over_3sigma": 0.0009905756758945374,
+      "E": 4407,
+      "pass": true,
+      "in_R8": false
+     }
+    ]
+   },
+   {
+    "N": 176,
+    "K": 34,
+    "r": 1.0,
+    "M": 2992,
+    "span": 24737957786.53116,
+    "pass8": 7,
+    "pass9": 8,
+    "rows": [
+     {
+      "ratio": "t/u",
+      "dev": 3.279486173684783e-06,
+      "dev_over_3sigma": 5.527441769804238e-05,
+      "E": 19356,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "tau/e",
+      "dev": 2.3741072459680653e-05,
+      "dev_over_3sigma": 0.15624527365103832,
+      "E": 79,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "b/u",
+      "dev": 1.939488835264867e-05,
+      "dev_over_3sigma": 0.0003277756075890826,
+      "E": 34678,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "c/u",
+      "dev": 4.181839352585584e-05,
+      "dev_over_3sigma": 0.0007031980076504473,
+      "E": 38754,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "mu/e",
+      "dev": 8.177757891400152e-06,
+      "dev_over_3sigma": 125.22443680566452,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "b/s",
+      "dev": 3.1343000778426554e-06,
+      "dev_over_3sigma": 0.000197555233136449,
+      "E": 13254,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "tau/mu",
+      "dev": 1.3245513327138023e-05,
+      "dev_over_3sigma": 0.08717165860232175,
+      "E": 204,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "t/c",
+      "dev": 5.401245151763901e-05,
+      "dev_over_3sigma": 0.006423564146161802,
+      "E": 6171,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "s/d",
+      "dev": 9.873512931541222e-05,
+      "dev_over_3sigma": 0.003151991792753204,
+      "E": 27171,
+      "pass": true,
+      "in_R8": false
+     }
+    ]
+   },
+   {
+    "N": 176,
+    "K": 34,
+    "r": 0.5,
+    "M": 2992,
+    "span": 157283.04990217846,
+    "pass8": 7,
+    "pass9": 8,
+    "rows": [
+     {
+      "ratio": "t/u",
+      "dev": 0.0012736089240106953,
+      "dev_over_3sigma": 0.021466165100682014,
+      "E": 103,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "tau/e",
+      "dev": 1.430883760894001e-05,
+      "dev_over_3sigma": 0.09416964004612509,
+      "E": 8,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "b/u",
+      "dev": 2.1076946986739245e-05,
+      "dev_over_3sigma": 0.00035620257147589494,
+      "E": 12252,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "c/u",
+      "dev": 5.091600639606086e-06,
+      "dev_over_3sigma": 8.56179093371681e-05,
+      "E": 28320,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "mu/e",
+      "dev": 4.5531247812463545e-07,
+      "dev_over_3sigma": 6.972112576689025,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "b/s",
+      "dev": 1.3811832345498949e-05,
+      "dev_over_3sigma": 0.0008705611113453732,
+      "E": 18761,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "tau/mu",
+      "dev": 1.178473353555281e-05,
+      "dev_over_3sigma": 0.07755794306406928,
+      "E": 158,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "t/c",
+      "dev": 2.705460847024629e-05,
+      "dev_over_3sigma": 0.0032175361064876924,
+      "E": 6835,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "s/d",
+      "dev": 7.667186669794712e-06,
+      "dev_over_3sigma": 0.0002447650560065386,
+      "E": 41766,
+      "pass": true,
+      "in_R8": false
+     }
+    ]
+   },
+   {
+    "N": 176,
+    "K": 21,
+    "r": 1.0,
+    "M": 1848,
+    "span": 47481509.88777552,
+    "pass8": 7,
+    "pass9": 8,
+    "rows": [
+     {
+      "ratio": "t/u",
+      "dev": 3.279486173684783e-06,
+      "dev_over_3sigma": 5.527441769804238e-05,
+      "E": 1456,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "tau/e",
+      "dev": 2.3741072459680653e-05,
+      "dev_over_3sigma": 0.15624527365103832,
+      "E": 21,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "b/u",
+      "dev": 1.939488835264867e-05,
+      "dev_over_3sigma": 0.0003277756075890826,
+      "E": 10960,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "c/u",
+      "dev": 4.181839352585584e-05,
+      "dev_over_3sigma": 0.0007031980076504473,
+      "E": 14687,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "mu/e",
+      "dev": 8.17775791982163e-06,
+      "dev_over_3sigma": 125.22443724087715,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "b/s",
+      "dev": 3.1343000778426554e-06,
+      "dev_over_3sigma": 0.000197555233136449,
+      "E": 6523,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "tau/mu",
+      "dev": 1.3245513355560109e-05,
+      "dev_over_3sigma": 0.08717165878937379,
+      "E": 113,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "t/c",
+      "dev": 5.401245151763901e-05,
+      "dev_over_3sigma": 0.006423564146161802,
+      "E": 2707,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "s/d",
+      "dev": 9.873512934383112e-05,
+      "dev_over_3sigma": 0.0031519917936604406,
+      "E": 14133,
+      "pass": true,
+      "in_R8": false
+     }
+    ]
+   },
+   {
+    "N": 176,
+    "K": 21,
+    "r": 0.5,
+    "M": 1848,
+    "span": 6890.682831750096,
+    "pass8": 5,
+    "pass9": 6,
+    "rows": [
+     {
+      "ratio": "t/u",
+      "dev": 0.9138115993017537,
+      "dev_over_3sigma": 15.4019262049117,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "tau/e",
+      "dev": 0.0009800798904818062,
+      "dev_over_3sigma": 6.450123554791985,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "b/u",
+      "dev": 0.0010528652750614305,
+      "dev_over_3sigma": 0.01779353141754888,
+      "E": 267,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "c/u",
+      "dev": 1.4157198234068134e-05,
+      "dev_over_3sigma": 0.0002380606415680192,
+      "E": 1371,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "mu/e",
+      "dev": 4.998262634015594e-05,
+      "dev_over_3sigma": 765.3743625861196,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "b/s",
+      "dev": 1.3811832345498949e-05,
+      "dev_over_3sigma": 0.0008705611113453732,
+      "E": 5840,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "tau/mu",
+      "dev": 1.178473353555281e-05,
+      "dev_over_3sigma": 0.07755794306406928,
+      "E": 80,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "t/c",
+      "dev": 7.022653987226537e-05,
+      "dev_over_3sigma": 0.008351864634123622,
+      "E": 960,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "s/d",
+      "dev": 7.667186669794712e-06,
+      "dev_over_3sigma": 0.0002447650560065386,
+      "E": 16590,
+      "pass": true,
+      "in_R8": false
+     }
+    ]
+   }
+  ],
+  "C2": [
+   {
+    "N": 88,
+    "K": 34,
+    "r": 1.0,
+    "M": 595,
+    "span": 7881196.000000101,
+    "pass8": 5,
+    "pass9": 6,
+    "rows": [
+     {
+      "ratio": "t/u",
+      "dev": 0.009294343095046915,
+      "dev_over_3sigma": 0.1566524068882745,
+      "E": 471,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "tau/e",
+      "dev": 0.0008463336293279045,
+      "dev_over_3sigma": 5.569909688746791,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "b/u",
+      "dev": 0.0002547065846876154,
+      "dev_over_3sigma": 0.004304567473394188,
+      "E": 868,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "c/u",
+      "dev": 0.002211013361324184,
+      "dev_over_3sigma": 0.0371793380730989,
+      "E": 731,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "mu/e",
+      "dev": 0.0028963292290852816,
+      "dev_over_3sigma": 44350.933511665855,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "b/s",
+      "dev": 0.0006985817129841281,
+      "dev_over_3sigma": 0.044031672062628674,
+      "E": 604,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "tau/mu",
+      "dev": 0.00039174361060870927,
+      "dev_over_3sigma": 2.578151517439293,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "t/c",
+      "dev": 0.0019656298237714443,
+      "dev_over_3sigma": 0.23376737966580105,
+      "E": 17,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "s/d",
+      "dev": 0.003115294937449597,
+      "dev_over_3sigma": 0.09945177712259261,
+      "E": 575,
+      "pass": true,
+      "in_R8": false
+     }
+    ]
+   },
+   {
+    "N": 88,
+    "K": 34,
+    "r": 0.5,
+    "M": 595,
+    "span": 2807.3467901205404,
+    "pass8": 4,
+    "pass9": 5,
+    "rows": [
+     {
+      "ratio": "t/u",
+      "dev": 0.9648858123419981,
+      "dev_over_3sigma": 16.26276148082728,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "tau/e",
+      "dev": 0.19264811969571544,
+      "dev_over_3sigma": 1267.8600864107693,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "b/u",
+      "dev": 0.0032021996358888613,
+      "dev_over_3sigma": 0.05411750313745277,
+      "E": 38,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "c/u",
+      "dev": 0.0011095279329811194,
+      "dev_over_3sigma": 0.018657288482936154,
+      "E": 551,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "mu/e",
+      "dev": 0.0003952481434923023,
+      "dev_over_3sigma": 6052.358950288489,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "b/s",
+      "dev": 0.002640402312414919,
+      "dev_over_3sigma": 0.16642480982937155,
+      "E": 428,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "tau/mu",
+      "dev": 0.0007089334712985594,
+      "dev_over_3sigma": 4.665648284478369,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "t/c",
+      "dev": 0.0009297352574492276,
+      "dev_over_3sigma": 0.11057106088256348,
+      "E": 106,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "s/d",
+      "dev": 0.0024905388951368236,
+      "dev_over_3sigma": 0.07950724540934508,
+      "E": 1390,
+      "pass": true,
+      "in_R8": false
+     }
+    ]
+   },
+   {
+    "N": 88,
+    "K": 21,
+    "r": 1.0,
+    "M": 231,
+    "span": 15126.999933892877,
+    "pass8": 4,
+    "pass9": 5,
+    "rows": [
+     {
+      "ratio": "t/u",
+      "dev": 0.8107920559545501,
+      "dev_over_3sigma": 13.665573322643917,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "tau/e",
+      "dev": 0.02696745581916575,
+      "dev_over_3sigma": 177.47881951388965,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "b/u",
+      "dev": 0.0002547065846876154,
+      "dev_over_3sigma": 0.004304567473394188,
+      "E": 62,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "c/u",
+      "dev": 0.0047025501806377545,
+      "dev_over_3sigma": 0.07907582379643895,
+      "E": 107,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "mu/e",
+      "dev": 0.0028963292290852816,
+      "dev_over_3sigma": 44350.933511665855,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "b/s",
+      "dev": 0.0006985817129841281,
+      "dev_over_3sigma": 0.044031672062628674,
+      "E": 123,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "tau/mu",
+      "dev": 0.00039174361060870927,
+      "dev_over_3sigma": 2.578151517439293,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "t/c",
+      "dev": 0.0019656298237714443,
+      "dev_over_3sigma": 0.23376737966580105,
+      "E": 4,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "s/d",
+      "dev": 0.003115294937449597,
+      "dev_over_3sigma": 0.09945177712259261,
+      "E": 133,
+      "pass": true,
+      "in_R8": false
+     }
+    ]
+   },
+   {
+    "N": 88,
+    "K": 21,
+    "r": 0.5,
+    "M": 231,
+    "span": 122.99186938124356,
+    "pass8": 1,
+    "pass9": 2,
+    "rows": [
+     {
+      "ratio": "t/u",
+      "dev": 0.9984616223414009,
+      "dev_over_3sigma": 16.8286682260208,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "tau/e",
+      "dev": 0.9646293370820704,
+      "dev_over_3sigma": 6348.440029412014,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "b/u",
+      "dev": 0.9364443928556258,
+      "dev_over_3sigma": 15.826006536393617,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "c/u",
+      "dev": 0.790816978060247,
+      "dev_over_3sigma": 13.297998237170018,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "mu/e",
+      "dev": 0.40517052420181277,
+      "dev_over_3sigma": 6204298.46141372,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "b/s",
+      "dev": 0.002640402312429092,
+      "dev_over_3sigma": 0.1664248098302649,
+      "E": 25,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "tau/mu",
+      "dev": 0.0007089334712985594,
+      "dev_over_3sigma": 4.665648284478369,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "t/c",
+      "dev": 0.09549091369401909,
+      "dev_over_3sigma": 11.356492665192484,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "s/d",
+      "dev": 0.002490538895150999,
+      "dev_over_3sigma": 0.0795072454097976,
+      "E": 246,
+      "pass": true,
+      "in_R8": false
+     }
+    ]
+   }
+  ],
+  "C6": [
+   {
+    "N": 88,
+    "K": 34,
+    "r": 1.0,
+    "M": 306,
+    "span": 1239526418.460978,
+    "pass8": 5,
+    "pass9": 6,
+    "rows": [
+     {
+      "ratio": "t/u",
+      "dev": 0.0029273959656211045,
+      "dev_over_3sigma": 0.049340079147062704,
+      "E": 164,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "tau/e",
+      "dev": 0.0028230775218785155,
+      "dev_over_3sigma": 18.57930052204293,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "b/u",
+      "dev": 0.010425612511546892,
+      "dev_over_3sigma": 0.17619392353934044,
+      "E": 354,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "c/u",
+      "dev": 0.00014903563783705967,
+      "dev_over_3sigma": 0.0025061116594815233,
+      "E": 371,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "mu/e",
+      "dev": 0.0004862845490241259,
+      "dev_over_3sigma": 7446.3819530388,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "b/s",
+      "dev": 0.0038934897894605616,
+      "dev_over_3sigma": 0.24540703313917936,
+      "E": 131,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "tau/mu",
+      "dev": 0.0024385073339436183,
+      "dev_over_3sigma": 16.048357173011194,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "t/c",
+      "dev": 0.0008356591462693077,
+      "dev_over_3sigma": 0.099382827099316,
+      "E": 70,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "s/d",
+      "dev": 0.005821378645446055,
+      "dev_over_3sigma": 0.18584001297388814,
+      "E": 249,
+      "pass": true,
+      "in_R8": false
+     }
+    ]
+   },
+   {
+    "N": 88,
+    "K": 34,
+    "r": 0.5,
+    "M": 306,
+    "span": 35206.908675158884,
+    "pass8": 4,
+    "pass9": 5,
+    "rows": [
+     {
+      "ratio": "t/u",
+      "dev": 0.5596333155461061,
+      "dev_over_3sigma": 9.432393979718931,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "tau/e",
+      "dev": 0.002694057096112443,
+      "dev_over_3sigma": 17.73018842887068,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "b/u",
+      "dev": 0.0009498471692626653,
+      "dev_over_3sigma": 0.016052514835916677,
+      "E": 103,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "c/u",
+      "dev": 7.426485494657115e-05,
+      "dev_over_3sigma": 0.0012488021091625497,
+      "E": 230,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "mu/e",
+      "dev": 0.0005130670918117014,
+      "dev_over_3sigma": 7856.497889623899,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "b/s",
+      "dev": 1.3811832345498949e-05,
+      "dev_over_3sigma": 0.0008705611113453732,
+      "E": 215,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "tau/mu",
+      "dev": 0.004358770273475176,
+      "dev_over_3sigma": 28.686033135978537,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "t/c",
+      "dev": 0.005720792422769712,
+      "dev_over_3sigma": 0.6803593627394744,
+      "E": 40,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "s/d",
+      "dev": 0.00023657836835615286,
+      "dev_over_3sigma": 0.007552459601479835,
+      "E": 375,
+      "pass": true,
+      "in_R8": false
+     }
+    ]
+   },
+   {
+    "N": 88,
+    "K": 21,
+    "r": 1.0,
+    "M": 189,
+    "span": 2379120.6372887376,
+    "pass8": 5,
+    "pass9": 6,
+    "rows": [
+     {
+      "ratio": "t/u",
+      "dev": 0.012732296075178107,
+      "dev_over_3sigma": 0.21459771874073622,
+      "E": 13,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "tau/e",
+      "dev": 0.003525980908587937,
+      "dev_over_3sigma": 23.205263910730235,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "b/u",
+      "dev": 0.010425612511546892,
+      "dev_over_3sigma": 0.17619392353934044,
+      "E": 108,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "c/u",
+      "dev": 0.0001490356378654856,
+      "dev_over_3sigma": 0.0025061116599595203,
+      "E": 126,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "mu/e",
+      "dev": 0.0004862845490241259,
+      "dev_over_3sigma": 7446.3819530388,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "b/s",
+      "dev": 0.0038934897894605616,
+      "dev_over_3sigma": 0.24540703313917936,
+      "E": 66,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "tau/mu",
+      "dev": 0.0024385073339436183,
+      "dev_over_3sigma": 16.048357173011194,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "t/c",
+      "dev": 0.0008356591462977532,
+      "dev_over_3sigma": 0.09938282710269895,
+      "E": 31,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "s/d",
+      "dev": 0.005821378645446055,
+      "dev_over_3sigma": 0.18584001297388814,
+      "E": 132,
+      "pass": true,
+      "in_R8": false
+     }
+    ]
+   },
+   {
+    "N": 88,
+    "K": 21,
+    "r": 0.5,
+    "M": 189,
+    "span": 1542.4398326316452,
+    "pass8": 3,
+    "pass9": 4,
+    "rows": [
+     {
+      "ratio": "t/u",
+      "dev": 0.9807072208090546,
+      "dev_over_3sigma": 16.529424943901688,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "tau/e",
+      "dev": 0.5564168618163821,
+      "dev_over_3sigma": 3661.9030158051255,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "b/u",
+      "dev": 0.20294975155877232,
+      "dev_over_3sigma": 3.4298716712202864,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "c/u",
+      "dev": 0.0020352089774448925,
+      "dev_over_3sigma": 0.034223096045205216,
+      "E": 8,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "mu/e",
+      "dev": 0.0018862591851045059,
+      "dev_over_3sigma": 28883.924819126867,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "b/s",
+      "dev": 1.3811832345498949e-05,
+      "dev_over_3sigma": 0.0008705611113453732,
+      "E": 73,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "tau/mu",
+      "dev": 0.004358770273475176,
+      "dev_over_3sigma": 28.686033135978537,
+      "E": 0,
+      "pass": false,
+      "in_R8": true
+     },
+     {
+      "ratio": "t/c",
+      "dev": 0.005720792422769712,
+      "dev_over_3sigma": 0.6803593627394744,
+      "E": 5,
+      "pass": true,
+      "in_R8": true
+     },
+     {
+      "ratio": "s/d",
+      "dev": 0.00023657836837036035,
+      "dev_over_3sigma": 0.00755245960193339,
+      "E": 143,
+      "pass": true,
+      "in_R8": false
+     }
+    ]
+   }
+  ]
+ },
+ "best": {
+  "C0": {
+   "N": 176,
+   "K": 34,
+   "r": 1.0,
+   "pass8": 7,
+   "pass9": 8,
+   "legal": false
+  },
+  "C2": {
+   "N": 88,
+   "K": 34,
+   "r": 1.0,
+   "pass8": 5,
+   "pass9": 6,
+   "legal": true
+  },
+  "C6": {
+   "N": 88,
+   "K": 34,
+   "r": 1.0,
+   "pass8": 5,
+   "pass9": 6,
+   "legal": true
+  }
+ },
+ "any8": false,
+ "legal8": false,
+ "only176": true,
+ "checks": [
+  {
+   "id": "S1",
+   "pass": true,
+   "detail": "C0(88,34,r=1) 與 scripts/02 逐比一致"
+  },
+  {
+   "id": "S2",
+   "pass": true,
+   "detail": "γ₁(/90) = 0.004871899480352"
+  },
+  {
+   "id": "U3",
+   "pass": true,
+   "detail": "合法 N 內無 8/8；全體（含 176）有 8/8 = False"
+  }
+ ],
+ "n_pass": 3,
+ "n_total": 3,
+ "verdict": "PASS"
+}

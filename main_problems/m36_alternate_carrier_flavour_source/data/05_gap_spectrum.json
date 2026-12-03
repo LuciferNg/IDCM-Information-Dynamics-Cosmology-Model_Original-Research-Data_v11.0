@@ -1,0 +1,132 @@
+{
+ "script": "05_gap_spectrum.py",
+ "order": [
+  "e",
+  "u",
+  "d",
+  "s",
+  "mu",
+  "c",
+  "tau",
+  "b",
+  "t"
+ ],
+ "rows": [
+  {
+   "pair": "u/e",
+   "ratio": 4.227014556487836,
+   "gap_phi": 2.995553912443013,
+   "nearest_int": 3,
+   "delta_phi": -0.004446087556987166,
+   "rel_dev": 0.0021372227877460934,
+   "sigma_rel": 0.019700551615445233,
+   "dev_over_3sigma": 0.0361618095686639,
+   "ladder_compatible": true
+  },
+  {
+   "pair": "d/u",
+   "ratio": 2.1620370370370368,
+   "gap_phi": 1.6023106869604231,
+   "nearest_int": 2,
+   "delta_phi": -0.3976893130395769,
+   "rel_dev": 0.17417533678796723,
+   "sigma_rel": 0.02168142766333694,
+   "dev_over_3sigma": 2.677796245593425,
+   "ladder_compatible": false
+  },
+  {
+   "pair": "s/d",
+   "ratio": 20.0,
+   "gap_phi": 6.225392057194222,
+   "nearest_int": 6,
+   "delta_phi": 0.22539205719422206,
+   "rel_dev": 0.11456180001682409,
+   "sigma_rel": 0.010441559475970695,
+   "dev_over_3sigma": 3.6572378637650425,
+   "ladder_compatible": false
+  },
+  {
+   "pair": "mu/s",
+   "ratio": 1.1312459903640257,
+   "gap_phi": 0.2562689966749098,
+   "nearest_int": 0,
+   "delta_phi": 0.2562689966749098,
+   "rel_dev": 0.13124599036402573,
+   "sigma_rel": 0.005201306828386172,
+   "dev_over_3sigma": 8.41109069280754,
+   "ladder_compatible": false
+  },
+  {
+   "pair": "c/mu",
+   "ratio": 12.019870587542774,
+   "gap_phi": 5.167290230895147,
+   "nearest_int": 5,
+   "delta_phi": 0.16729023089514694,
+   "rel_dev": 0.08383105475469192,
+   "sigma_rel": 0.002199528672535055,
+   "dev_over_3sigma": 12.704396749701969,
+   "ladder_compatible": false
+  },
+  {
+   "pair": "tau/c",
+   "ratio": 1.3991023622047245,
+   "gap_phi": 0.6978857202616622,
+   "nearest_int": 1,
+   "delta_phi": -0.3021142797383378,
+   "rel_dev": 0.13530718641721404,
+   "sigma_rel": 0.002200111751152993,
+   "dev_over_3sigma": 20.500047531116667,
+   "ladder_compatible": false
+  },
+  {
+   "pair": "b/tau",
+   "ratio": 2.3524644597773596,
+   "gap_phi": 1.7777274796396698,
+   "nearest_int": 2,
+   "delta_phi": -0.22227252036033018,
+   "rel_dev": 0.10143853369120853,
+   "sigma_rel": 0.0009575919051360908,
+   "dev_over_3sigma": 35.310286545217586,
+   "ladder_compatible": false
+  },
+  {
+   "pair": "t/b",
+   "ratio": 41.313397129186605,
+   "gap_phi": 7.7329496892537986,
+   "nearest_int": 8,
+   "delta_phi": -0.26705031074620145,
+   "rel_dev": 0.12059326832683441,
+   "sigma_rel": 0.0019830127962506853,
+   "dev_over_3sigma": 20.27105230230857,
+   "ladder_compatible": false
+  }
+ ],
+ "span_phi": 26.455378773322842,
+ "n_ladder_compatible": 1,
+ "worst": {
+  "pair": "b/tau",
+  "delta_phi": -0.22227252036033018,
+  "rel_dev": 0.10143853369120853,
+  "dev_over_3sigma": 35.310286545217586
+ },
+ "implication": "任何 m_i = A·φ^{k_i}（k_i ∈ ℤ）之載體 ⟹ 全部間隙必為整數 ⟹ 實測唔成立 ⟹ 結構排除",
+ "checks": [
+  {
+   "id": "P1",
+   "pass": true,
+   "detail": "升序 = ['e', 'u', 'd', 's', 'mu', 'c', 'tau', 'b', 't']"
+  },
+  {
+   "id": "S1",
+   "pass": true,
+   "detail": "Σg = 26.455378773322842｜log(t/e)/logφ = 26.455378773322842"
+  },
+  {
+   "id": "P5",
+   "pass": true,
+   "detail": "純 φ-階梯類載體（m ∝ φ^k）結構排除：只有 1/8 個間隙相容"
+  }
+ ],
+ "n_pass": 3,
+ "n_total": 3
+}

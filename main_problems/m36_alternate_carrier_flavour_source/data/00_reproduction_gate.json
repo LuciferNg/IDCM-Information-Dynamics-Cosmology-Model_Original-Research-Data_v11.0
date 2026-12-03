@@ -1,0 +1,131 @@
+{
+ "script": "00_reproduction_gate.py",
+ "source_sha256": {
+  "07": "f0c2f76c1a8f67e586041550750ab8e6efffde1cbddccbfef3c29fc8c7ad3827",
+  "15": "6ac3fd15c88d8c935d451eaef4df9fe905993a41169503fd72925c159442fa13"
+ },
+ "vendor_sha256": {
+  "07": "f0c2f76c1a8f67e586041550750ab8e6efffde1cbddccbfef3c29fc8c7ad3827",
+  "15": "6ac3fd15c88d8c935d451eaef4df9fe905993a41169503fd72925c159442fa13"
+ },
+ "claim": {
+  "mue_dev": 2.8627181e-05,
+  "mue_sig": 1315.0876,
+  "taumu_dev": 0.00036893318,
+  "taumu_sig": 7.2841,
+  "bits_el": 52.252367,
+  "bits_slot": 94.887267
+ },
+ "parsed": {
+  "07_mu_e_dev": 2.8627181285914325e-05,
+  "07_mu_e_dev_over_3sigma": 438.3625318172028,
+  "07_stdout_shown": 2.863e-05,
+  "15_mu_e_dev": 2.8627181e-05,
+  "15_mu_e_sigma": 1315.0876,
+  "15_tau_mu_dev": 0.00036893318,
+  "15_tau_mu_sigma": 7.2840931,
+  "T_DICH_element_bits": 52.252367,
+  "T_DICH_slot_bits": 94.887267
+ },
+ "A_reproduction": [
+  {
+   "id": "A1.exit07",
+   "pass": true,
+   "detail": "exit=0"
+  },
+  {
+   "id": "A1",
+   "pass": true,
+   "detail": "μ/e 相對 dev=2.8627181285914325e-05 vs 2.8627181e-05（log 空間原值 2.862759105148882e-05）"
+  },
+  {
+   "id": "A2",
+   "pass": true,
+   "detail": "dev/(3σ)=438.3625318172028 vs 438.36253333"
+  },
+  {
+   "id": "A3",
+   "pass": true,
+   "detail": "stdout 4s.f.=2.863e-05（%11.3e 格式，末位半寬 5e−9；與 JSON 全精度差 2.82e-09）"
+  },
+  {
+   "id": "A4.exit15",
+   "pass": true,
+   "detail": "exit=0"
+  },
+  {
+   "id": "A4",
+   "pass": true,
+   "detail": "μ/e dev=2.8627181e-05"
+  },
+  {
+   "id": "A5",
+   "pass": true,
+   "detail": "μ/e dev/σ=1315.0876"
+  },
+  {
+   "id": "A6",
+   "pass": true,
+   "detail": "τ/μ dev=0.00036893318"
+  },
+  {
+   "id": "A7",
+   "pass": true,
+   "detail": "τ/μ dev/σ=7.2840931"
+  },
+  {
+   "id": "A8",
+   "pass": true,
+   "detail": "log₂P(60,9)=52.252367｜log₂P(1496,9)=94.887267"
+  }
+ ],
+ "B_provenance": [
+  {
+   "id": "B1.07",
+   "pass": true,
+   "detail": "複本逐字節 identical"
+  },
+  {
+   "id": "B2.07",
+   "pass": true,
+   "detail": "sha 對 docs 縮寫：符合"
+  },
+  {
+   "id": "B1.15",
+   "pass": true,
+   "detail": "複本逐字節 identical"
+  },
+  {
+   "id": "B2.15",
+   "pass": false,
+   "detail": "sha 對 docs 縮寫：🔴 唔符合（doc≠disk）"
+  },
+  {
+   "id": "B5",
+   "pass": true,
+   "detail": "M26 data/ 已存 JSON 與本輪重跑逐值相同（表示重現係同一結果，非巧合）"
+  },
+  {
+   "id": "B6",
+   "pass": true,
+   "detail": "至少一個歷史 blob 對應 docs 所載 sha（判定 doc 係引舊版抑或寫錯）"
+  }
+ ],
+ "provenance": {
+  "07": {
+   "path": "main_problems/m26_product_spectrum_mass_carrier/scripts/07_achievability_exhaustive.py",
+   "last_commit": "2026-11-29 01:14:41 +0800|e0bbcdc82247f2b6bb759f15204744f17953f34e",
+   "uncommitted": ""
+  },
+  "15": {
+   "path": "main_problems/m26_product_spectrum_mass_carrier/scripts/15_source_dichotomy.py",
+   "last_commit": "2026-12-03 18:33:46 +0800|0e6f278411bdd42fc3100e849d442fc4a75abc3d",
+   "uncommitted": ""
+  }
+ },
+ "doc_last_commit": {
+  "docs/12_n1n2_source_dichotomy.md": "2026-12-03 18:33:46 +0800",
+  "docs/06_r5_complete_achievable_and_nogo.md": "2026-11-30 04:37:55 +0800"
+ },
+ "verdict": "PASS"
+}

@@ -1,0 +1,27 @@
+{
+ "script": "15_source_dichotomy.py",
+ "sha256": "6ac3fd15c88d8c935d451eaef4df9fe905993a41169503fd72925c159442fa13",
+ "T_SI": {
+  "mu/e": {
+   "dev": "2.862718129e-5",
+   "dev_over_sigma": "1315.087595",
+   "pairs": 2236520
+  },
+  "tau/mu": {
+   "dev": "0.0003689331839",
+   "dev_over_sigma": "7.284093133"
+  }
+ },
+ "T_DICH": {
+  "equivariant_bits": 0,
+  "element_layer_bits": "52.25236696",
+  "slot_layer_bits": "94.88726694",
+  "saving_pct": "55.0678"
+ },
+ "supply": {
+  "irreps": 5,
+  "classes": 5,
+  "elements": 60
+ },
+ "verdict": "N1/N2 invalid for this carrier (source-independent exclusion + cost dilemma)"
+}

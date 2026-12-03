@@ -1,0 +1,249 @@
+{
+ "script": "06_posthoc_mixed.py",
+ "status": "post-hoc（凍結表外；唔作成立證據）",
+ "out": {
+  "C12": {
+   "M": 26180,
+   "rows": [
+    {
+     "ratio": "t/u",
+     "dev": 1.0409683595095197e-07,
+     "dev_over_3sigma": 1.7545102149134917e-06,
+     "E": 960857,
+     "pass": true,
+     "in_R8": true,
+     "bits": 19.873962211635803
+    },
+    {
+     "ratio": "tau/e",
+     "dev": 7.256173905330975e-07,
+     "dev_over_3sigma": 0.004775449295407323,
+     "E": 4878,
+     "pass": true,
+     "in_R8": true,
+     "bits": 12.252074042796185
+    },
+    {
+     "ratio": "b/u",
+     "dev": 1.2780219630980193e-08,
+     "dev_over_3sigma": 2.1598702598844173e-07,
+     "E": 2483004,
+     "pass": true,
+     "in_R8": true,
+     "bits": 21.24365515495311
+    },
+    {
+     "ratio": "c/u",
+     "dev": 7.02431796075984e-07,
+     "dev_over_3sigma": 1.1811755494757451e-05,
+     "E": 3009491,
+     "pass": true,
+     "in_R8": true,
+     "bits": 21.521088071634182
+    },
+    {
+     "ratio": "mu/e",
+     "dev": 1.5784341480586022e-07,
+     "dev_over_3sigma": 2.4170259116294934,
+     "E": 0,
+     "pass": false,
+     "in_R8": true,
+     "bits": 0.0
+    },
+    {
+     "ratio": "b/s",
+     "dev": 1.2212524399723173e-08,
+     "dev_over_3sigma": 7.697565788380139e-07,
+     "E": 1171229,
+     "pass": true,
+     "in_R8": true,
+     "bits": 20.159591750085934
+    },
+    {
+     "ratio": "tau/mu",
+     "dev": 1.1826022483674026e-07,
+     "dev_over_3sigma": 0.0007782967478188027,
+     "E": 11977,
+     "pass": true,
+     "in_R8": true,
+     "bits": 13.547978966547017
+    },
+    {
+     "ratio": "t/c",
+     "dev": 5.450022449234664e-07,
+     "dev_over_3sigma": 6.48157375142431e-05,
+     "E": 531115,
+     "pass": true,
+     "in_R8": true,
+     "bits": 19.01866474971583
+    },
+    {
+     "ratio": "s/d",
+     "dev": 2.0625492637802507e-08,
+     "dev_over_3sigma": 6.584422785143106e-07,
+     "E": 2523969,
+     "pass": true,
+     "in_R8": false,
+     "bits": 21.267262760222717
+    }
+   ],
+   "pass8": 7,
+   "pass9": 8,
+   "max_E": 3009491,
+   "bits_total": 148.88427770759077
+  },
+  "C13": {
+   "M": 33660,
+   "rows": [
+    {
+     "ratio": "t/u",
+     "dev": 1.1736960225495775e-07,
+     "dev_over_3sigma": 1.978217341530771e-06,
+     "E": 2520535,
+     "pass": true,
+     "in_R8": true,
+     "bits": 21.26529855698859
+    },
+    {
+     "ratio": "tau/e",
+     "dev": 1.5831121115459306e-07,
+     "dev_over_3sigma": 0.0010418812608775226,
+     "E": 10331,
+     "pass": true,
+     "in_R8": true,
+     "bits": 13.334692287693859
+    },
+    {
+     "ratio": "b/u",
+     "dev": 1.4775671911801888e-07,
+     "dev_over_3sigma": 2.4971037473213426e-06,
+     "E": 4395365,
+     "pass": true,
+     "in_R8": true,
+     "bits": 22.067551543981825
+    },
+    {
+     "ratio": "c/u",
+     "dev": 2.1436960880816144e-08,
+     "dev_over_3sigma": 3.6047363158869646e-07,
+     "E": 5032517,
+     "pass": true,
+     "in_R8": true,
+     "bits": 22.26284870994804
+    },
+    {
+     "ratio": "mu/e",
+     "dev": 3.2322162201724405e-08,
+     "dev_over_3sigma": 0.4949430653001737,
+     "E": 18,
+     "pass": true,
+     "in_R8": true,
+     "bits": 4.169925001442312
+    },
+    {
+     "ratio": "b/s",
+     "dev": 2.365089248984029e-07,
+     "dev_over_3sigma": 1.4907180115732511e-05,
+     "E": 1700089,
+     "pass": true,
+     "in_R8": true,
+     "bits": 20.69717884303874
+    },
+    {
+     "ratio": "tau/mu",
+     "dev": 3.92748233163725e-09,
+     "dev_over_3sigma": 2.5847631611126714e-05,
+     "E": 17577,
+     "pass": true,
+     "in_R8": true,
+     "bits": 14.101401235329105
+    },
+    {
+     "ratio": "t/c",
+     "dev": 3.975335340596652e-07,
+     "dev_over_3sigma": 4.727765699449368e-05,
+     "E": 822200,
+     "pass": true,
+     "in_R8": true,
+     "bits": 19.649129846338663
+    },
+    {
+     "ratio": "s/d",
+     "dev": 5.532706228873513e-08,
+     "dev_over_3sigma": 1.7662451800123045e-06,
+     "E": 3543120,
+     "pass": true,
+     "in_R8": false,
+     "bits": 21.756588897459814
+    }
+   ],
+   "pass8": 8,
+   "pass9": 9,
+   "max_E": 5032517,
+   "bits_total": 159.30461492222094
+  },
+  "rulescan": {
+   "C12": {
+    "M": 26180,
+    "n_rules": 26185,
+    "best8": 0,
+    "best_rule": null,
+    "n_ge8": 0,
+    "hits": [],
+    "bits_rules": 14.676452984336713,
+    "mc_trials": 200000,
+    "mc_hits": 0,
+    "mc_frac": 0.0,
+    "look_elsewhere_bits": Infinity,
+    "mc_upper95": 1.5e-05,
+    "L": 22.54562893028701,
+    "bits_exact": Infinity,
+    "bits_formula": 110.783713075422,
+    "n_E_zero": 1
+   },
+   "C13": {
+    "M": 33660,
+    "n_rules": 33665,
+    "best8": 0,
+    "best_rule": null,
+    "n_ge8": 0,
+    "hits": [],
+    "bits_rules": 15.038961844378253,
+    "mc_trials": 200000,
+    "mc_hits": 0,
+    "mc_frac": 0.0,
+    "look_elsewhere_bits": Infinity,
+    "mc_upper95": 1.5e-05,
+    "L": 22.54562893028701,
+    "bits_exact": 111.39245533662336,
+    "bits_formula": 110.783713075422,
+    "n_E_zero": 0
+   }
+  }
+ },
+ "checks": [
+  {
+   "id": "S1",
+   "pass": true,
+   "detail": "M 算術：C12=26,180｜C13=33,660"
+  },
+  {
+   "id": "S2",
+   "pass": true,
+   "detail": "C0 μ/e dev/(3σ) = 438.363（sanity）"
+  },
+  {
+   "id": "H3",
+   "pass": true,
+   "detail": "混合類 μ/e：E 0 → 0；dev/(3σ) 438.4 → 2.42"
+  },
+  {
+   "id": "H4",
+   "pass": true,
+   "detail": "C13 全比可達而成本 = 111.39 bit（式 110.78）；C0 有比不可達（成本 ∞）—— 兩種死法"
+  }
+ ],
+ "n_pass": 4,
+ "n_total": 4,
+ "verdict": "PASS"
+}
