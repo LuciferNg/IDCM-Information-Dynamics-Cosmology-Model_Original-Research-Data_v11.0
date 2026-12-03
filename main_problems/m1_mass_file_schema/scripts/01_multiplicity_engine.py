@@ -151,6 +151,14 @@ def main():
     for name, rec in rows.items():
         t = float(mpf(FERMIONS[name]) / M0)
         rec["closest_dev_k4"] = float(np.min(np.abs(all_sums4 - t)) / t)
+        # 於 k_star（ε=1e−3）之支撐內取**最小相對 dev**（文檔引用之 dev 值落盤）
+        _ks = rec["rho"]["1e-03"]["k_star"]
+        if _ks:
+            import itertools as _it
+            _g = [float(g) for g in GAMMA]
+            _best = min(abs(sum(_c) - t) / t for _c in _it.combinations(_g, _ks)
+                        if abs(sum(_c) - t) / t <= 1e-3)
+            rec["dev_at_kstar"] = {"k_star": _ks, "rel": repr(_best), "abs": repr(_best * t)}
 
     # 覆蓋率（精確 measure）：k ≤ 4 全部子集和之區間聯集 / 90
     def coverage(k, eps):

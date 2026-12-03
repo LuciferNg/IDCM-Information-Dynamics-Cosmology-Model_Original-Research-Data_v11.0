@@ -1,0 +1,12 @@
+[PASS] ① 腳本集對稱（01_problem_record 列出全部數值腳本）  |  磁碟 16 支；未列出 = []
+[PASS] ①b 無殘留臨時腳本  |  extra = []
+[PASS] ② 每個 data/*.json 有 producer  |  22 個 json；孤兒 = []
+[PASS] ②b 每份 docs/NN 綁 data 產物（canon 表除外）  |  未綁 = []
+[PASS] ③ 路徑衛生（/tmp 等命中 0）  |  0 命中：[]
+[PASS] ④ 宣告輸檔存在（無孤兒）  |  缺 = []
+[PASS] ⑤ 無「算而不落碟」腳本  |  []
+[PASS] ⑥a driver 鎖線程
+[PASS] ⑥b driver 含 L1→L2→L3→audit 且次序正確  |  pos = [408, 817, 846, 897]
+[PASS] ⑦ 文檔互引斷鏈 = 0  |  0 條：[]
+[PASS] ⑧ 四件套齊備  |  缺 = []
+[PASS] ⑨ L1 內嵌常數 == data/inputs.json  |  []

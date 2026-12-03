@@ -34,13 +34,13 @@ def nums_of(doc_name):
 
 
 def main():
-    d00, d01, d02, d03, d04, d06, d07 = (load("00_layer_perturbation.json"), load("01_multiplicity.json"),
+    d00, d01, d02, d03, d04, d06, d07, d08 = (load("00_layer_perturbation.json"), load("01_multiplicity.json"),
                                          load("02_mc_null.json"), load("03_canonical.json"),
                                          load("04_three_chain.json"), load("06_multiquantum.json"),
-                                         load("07_downstream.json"))
+                                         load("07_downstream.json"), load("08_handoff_adjudication.json"))
     docs = {n: nums_of(n) for n in ("01_layer_reduction.md", "02_multiplicity.md",
                                     "03_canonical_form.md", "04_three_chain_presets.md",
-                                    "05_prereg_results.md", "06_multiquantum.md", "08_downstream_impact.md", "README.md",
+                                    "05_prereg_results.md", "06_multiquantum.md", "08_downstream_impact.md", "09_handoff_adjudication_r2.md", "README.md",
                                     "01_problem_record.md", "SESSION_START.md")}
     claims = []
 
@@ -106,17 +106,13 @@ def main():
     C("02_multiplicity.md", 45.505650, 6)
 
     # ---- 三件套／README 之數字同步（按各檔實際顯示位數）----
-    b_resid = d03["rows"]["b"]["target_units"]
-    C("README.md", d03["rows"]["mu"]["degeneracy"], 1)
-    C("README.md", d03["rows"]["s"]["degeneracy"], 1)
-    C("README.md", d03["rows"]["tau"]["degeneracy"], 3)
-    C("README.md", d03["rows"]["c"]["degeneracy"], 4)
-    for f, sig in (("e", 10), ("u", 9), ("d", 9)):
-        C("README.md", d03["rows"][f]["sigma44"], sig)
-    C("README.md", d01["coverage"]["k4_e1e-03"] * 100, 4)
-    C("README.md", d02["null_A"]["per_fermion"]["mu"]["p_ge"], 2)
-    C("README.md", 149.815877839 - 90, 5)
-    C("README.md", 69 * 90 - 6185.10192312, 5)
+    # README（精簡版：只留關鍵數，細節交 docs/10）
+    C("README.md", d01["coverage"]["k4_e1e-03"] * 100, 4)                      # 17.0396
+    C("README.md", d07["P3_coverage"]["4"]["loguniform_pool"] * 100, 3)        # 35.155
+    C("README.md", d07["P3_coverage"]["4"]["loguniform_M4conv"] * 100, 3)      # 24.877
+    for f, sig in (("mu", 1), ("s", 1), ("tau", 3), ("c", 4)):
+        C("README.md", d03["rows"][f]["degeneracy"], sig)
+
     for f, sig in (("mu", 3), ("s", 3), ("tau", 3), ("c", 4)):
         C("01_problem_record.md", d03["rows"][f]["degeneracy"], sig)
     for f, sig in (("e", 10), ("u", 9), ("d", 9)):
@@ -157,6 +153,16 @@ def main():
     C("08_downstream_impact.md", d07["P2_M6_nq"]["M_Pl"]["n_q_min"], 8)
     C("08_downstream_impact.md", d07["P4_support_gate"]["max_k_with_coverage_le_0.1"], 2)
     C("08_downstream_impact.md", d07["P6_lattice"]["n_hits"], 2)
+
+    # ---- docs/09（入站裁定 R2）----
+    for nm, rec in d08["A_single_mode_support"].items():
+        C("09_handoff_adjudication_r2.md", rec["t"], 6)
+        C("09_handoff_adjudication_r2.md", float(rec["nearest_dev"]) * 100, 3)
+        C("09_handoff_adjudication_r2.md", rec["rho_k1_e1e-2"], 1)
+        C("09_handoff_adjudication_r2.md", rec["rho_k1_e1e-3"], 1)
+    for b, v in d08["C_cov_by_band"].items():
+        C("09_handoff_adjudication_r2.md", v * 100, 3)
+    C("09_handoff_adjudication_r2.md", d08["C_ratio_pool"]["coverage_recomputed"] * 100, 5)
 
     fails = []
     for doc, val, sig in claims:

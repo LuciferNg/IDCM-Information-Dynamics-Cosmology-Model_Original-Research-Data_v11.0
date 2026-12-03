@@ -1,0 +1,132 @@
+{
+  "meta": {
+    "purpose": "跨記錄引用之數值登錄檔（外部輸入；本記錄不重算）",
+    "date": "2026-12-01",
+    "discipline": "值 ＋ source_file ＋ source_line ＋ rederived:false；引用不代表互證"
+  },
+  "quotes": [
+    {
+      "value": "4.56",
+      "quantity": "M11 R4 模型 B 錨 z",
+      "source": "m11_em_channel_operator_layer/docs/12_handoff_adjudication.md",
+      "rederived": false
+    },
+    {
+      "value": "5.71",
+      "quantity": "M11 R4 模型 A 錨 z",
+      "source": "m11_em_channel_operator_layer/docs/12_handoff_adjudication.md",
+      "rederived": false
+    },
+    {
+      "value": "0.8403",
+      "quantity": "M19 μ 兩模 dev 之一（%）",
+      "source": "m19_mode_index_registry/docs/10_single_mode_and_provenance.md",
+      "rederived": false
+    },
+    {
+      "value": "0.8470",
+      "quantity": "M19 μ 兩模 dev 之二（%）",
+      "source": "m19_mode_index_registry/docs/10_single_mode_and_provenance.md",
+      "rederived": false
+    },
+    {
+      "value": "217",
+      "quantity": "M19 M0 200 點掃描之單模命中對數",
+      "source": "m19_mode_index_registry/docs/10_single_mode_and_provenance.md",
+      "rederived": false
+    },
+    {
+      "value": "0.33",
+      "quantity": "M19 命中窗邊界位移下限（%）",
+      "source": "m19_mode_index_registry/docs/10_single_mode_and_provenance.md",
+      "rederived": false
+    },
+    {
+      "value": "9.15",
+      "quantity": "M19 命中窗邊界位移上限（%）",
+      "source": "m19_mode_index_registry/docs/10_single_mode_and_provenance.md",
+      "rederived": false
+    },
+    {
+      "value": "0.9877",
+      "quantity": "M19/M1 百分比比值（μ）",
+      "source": "m19_mode_index_registry/docs/10_single_mode_and_provenance.md",
+      "rederived": false
+    },
+    {
+      "value": "0.9884",
+      "quantity": "M19/M1 百分比比值（s）",
+      "source": "m19_mode_index_registry/docs/10_single_mode_and_provenance.md",
+      "rederived": false
+    },
+    {
+      "value": "1.0472",
+      "quantity": "M19/M1 百分比比值（u）",
+      "source": "m19_mode_index_registry/docs/10_single_mode_and_provenance.md",
+      "rederived": false
+    },
+    {
+      "value": "1.0797",
+      "quantity": "M19/M1 百分比比值（d）",
+      "source": "m19_mode_index_registry/docs/10_single_mode_and_provenance.md",
+      "rederived": false
+    },
+    {
+      "value": "1.1114",
+      "quantity": "M19/M1 百分比比值（e）",
+      "source": "m19_mode_index_registry/docs/10_single_mode_and_provenance.md",
+      "rederived": false
+    },
+    {
+      "value": "158",
+      "quantity": "M15 corpus N_gen 掃描（11-01 快照）",
+      "source": "m15_cross_carrier_flavour/docs/11_gate_candidate_and_provenance_scan.md",
+      "rederived": false
+    },
+    {
+      "value": "166",
+      "quantity": "M15 corpus N_gen 掃描（11-22 重跑）",
+      "source": "m15_cross_carrier_flavour/docs/11_gate_candidate_and_provenance_scan.md",
+      "rederived": false
+    },
+    {
+      "value": "118",
+      "quantity": "M15 掃描分類 L",
+      "source": "m15_cross_carrier_flavour/docs/11_gate_candidate_and_provenance_scan.md",
+      "rederived": false
+    },
+    {
+      "value": "20.595",
+      "quantity": "M13 比值閘帶寬 ±0.1 %（%）",
+      "source": "m13_flavour_orthogonality/docs/10_sector_extension.md",
+      "rederived": false
+    },
+    {
+      "value": "0.0266",
+      "quantity": "M13 比值閘帶寬 ±1e−6（%）",
+      "source": "m13_flavour_orthogonality/docs/10_sector_extension.md",
+      "rederived": false
+    },
+    {
+      "value": "0.000266",
+      "quantity": "M13 比值閘帶寬 ±1e−8（%）",
+      "source": "m13_flavour_orthogonality/docs/10_sector_extension.md",
+      "rederived": false
+    },
+    {
+      "value": "12.269",
+      "quantity": "本記錄 coverage(k=3)（%，已由 L2 落盤；此處僅列供交叉索引）",
+      "source": "self:L2 coverage_k3_pct",
+      "rederived": true
+    },
+    {
+      "value": "1.6496",
+      "quantity": "M11 C9 一般正核判準：K ± K₀ 之嚴格 no-go 門檻（以 k₀ 之倍數計）",
+      "source_pid": "M11",
+      "source_file": "m11_em_channel_operator_layer/docs/15_q5_general_kernel_criterion.md",
+      "date": "2026-12-01",
+      "rederived": false,
+      "used_in": "docs/15 §M11 更正（2026-12-01）"
+    }
+  ]
+}

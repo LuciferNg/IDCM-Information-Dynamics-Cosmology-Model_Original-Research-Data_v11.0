@@ -1,0 +1,44 @@
+# M1 docs/14 — 腳本清冊（scripts manifest）
+
+**生成日期**：2026-12-01｜**權威**：磁碟實況（`scripts/`、`scripts/oneoff/`）
+**用途**：回答「全推導鏈之腳本是否全部落 `/scripts`，且每支之產物與對應文檔節可查」。
+
+## §1 L1 正典（`scripts/[0-9][0-9]_*.py`；L1 逐支雙跑，byte-identical 閘）
+
+| # | 腳本 | 產物 data | 對應文檔節 | 檢查數 |
+|:-:|:--|:--|:--|:--|
+| 00 | `scripts/00_layer_perturbation.py` | `data/00_layer_perturbation.json` | `docs/01_layer_reduction.md` | 4/4 |
+| 01 | `scripts/01_multiplicity_engine.py` | `data/01_multiplicity.json` | `docs/02_multiplicity.md` | 3/3 |
+| 02 | `scripts/02_mc_null.py` | `data/02_mc_null.json` | `docs/02_multiplicity.md §MC null` | 3/3 |
+| 03 | `scripts/03_canonical_form.py` | `data/03_canonical.json` | `docs/03_canonical_form.md` | 3/3 |
+| 04 | `scripts/04_three_chain_presets.py` | `data/04_three_chain.json` | `docs/04_three_chain_presets.md` | 3/3 |
+| 05 | `scripts/05_doc_consistency.py` | `data/run_05_doc_consistency.log`（對帳彙總） | `docs/11_audit_verify_report.md §4` | 207/207 |
+| 06 | `scripts/06_multiquantum.py` | `data/06_multiquantum.json` | `docs/06_multiquantum.md` | 8/8 |
+| 07 | `scripts/07_downstream_propagation.py` | `data/07_downstream.json` | `docs/08_downstream_impact.md` | 13/13 |
+| 08 | `scripts/08_handoff_adjudication.py` | `data/08_handoff_adjudication.json` | `docs/09_handoff_adjudication_r2.md` | 6/6 |
+| 09 | `scripts/09_canon_table.py` | `docs/10_canonical_values.md`（生成器；輸入 `data/l2_independent_verify.json`） | `docs/10_canonical_values.md` | 生成器 |
+| 10 | `scripts/10_doc_index.py` | `01_problem_record.md`／`README.md` 機器索引塊 | `docs/11 §2` | 生成器 |
+| 11 | `scripts/11_residual_push.py` | `data/11_residual_push.json` | `docs/13_residual_push.md` | 9/9 |
+
+## §2 分層驗證（非 `[0-9][0-9]` 正典編號，屬 harness）
+
+| 腳本 | 作用 | 產物 | 判據數 |
+|:--|:--|:--|:--|
+| `scripts/l1_reproducibility.py` | 每支正典腳本跑兩次、stdout byte-identical | `data/l1_reproducibility.json` | 12/12 |
+| `scripts/l2_independent_verify.py` | 由 `data/inputs.json` 原始量**獨立重推**（禁 import L1、禁讀 docs）；含 coverage k=1..8 MITM | `data/l2_independent_verify.json`（126 keys） | 10/10 |
+| `scripts/l3_doc_crosscheck.py` | 文檔 headline 數字 ↔ L2（唯讀） | `data/l3_doc_crosscheck.json` | 57/57 |
+| `scripts/audit_chain.py` | §3.1 六項結構審計＋斷鏈／四件套／正典常數 | `data/audit_chain.json` | 12/12 |
+| `scripts/run_chain.sh` | driver（15 步；`--run`／`--full`） | `data/run_*.log` | — |
+
+## §3 oneoff（不入 L1 glob）
+
+| 腳本 | 作用 | 為何不入 L1 |
+|:--|:--|:--|
+| `scripts/oneoff/watermark.py` | 重生 `01_problem_record §十五`（檔數／mtime／四數） | 會改寫四件套之一 ⟹ 兩跑必不同步，無法 byte-identical |
+
+## §4 缺口誠實聲明
+
+1. **探針（probe）類**：本記錄之一次性維護助手（水位生成、L3 claims 定位、文檔同步）曾在 scratch 執行；scratch 於 24 h 後自動清除。**已把仍具再生價值者固化為 `scripts/oneoff/watermark.py`**；其餘（L3 claims 定位器）之產物已凍結為 `scripts/l3_doc_crosscheck.py` 內之 CLAIMS 常量表 —— **不補寫歷史探針**（事後補寫屬回溯污染）。
+2. **doc-only 數值**：無。全部 ≥4 位小數之引用值皆可追溯至 `data/*.json`（`docs/10` 為機器生成表）。
+3. **大檔**：本記錄無 `.npy`／`.fits`／runtime 大檔；`data/*.json` 最大為 `data/11_residual_push.json`（< 10 KB）。
+4. **`data/run_*.log`**：皆由 driver 或腳本自寫；無 NUL 位元組（`scripts/audit_chain.py` ④ 判據之一）。

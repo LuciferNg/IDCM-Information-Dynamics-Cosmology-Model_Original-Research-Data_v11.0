@@ -1,0 +1,31 @@
+[run] scripts/00_layer_perturbation.py -> data/run_00_layer_perturbation.log
+      exit=0
+[run] scripts/01_multiplicity_engine.py -> data/run_01_multiplicity_engine.log
+      exit=0
+[run] scripts/02_mc_null.py -> data/run_02_mc_null.log
+      exit=0
+[run] scripts/03_canonical_form.py -> data/run_03_canonical_form.log
+      exit=0
+[run] scripts/04_three_chain_presets.py -> data/run_04_three_chain_presets.log
+      exit=0
+[run] scripts/06_multiquantum.py -> data/run_06_multiquantum.log
+      exit=0
+[run] scripts/07_downstream_propagation.py -> data/run_07_downstream_propagation.log
+      exit=0
+[run] scripts/08_handoff_adjudication.py -> data/run_08_handoff_adjudication.log
+      exit=0
+[run] scripts/11_residual_push.py -> data/run_11_residual_push.log
+      exit=0
+[run] scripts/09_canon_table.py -> data/run_09_canon_table.log
+      exit=0
+[run] scripts/10_doc_index.py -> data/run_10_doc_index.log
+      exit=0
+[run] scripts/l2_independent_verify.py -> data/run_l2_independent_verify.log
+      exit=0
+[run] scripts/l3_doc_crosscheck.py -> data/run_l3_doc_crosscheck.log
+      exit=0
+[run] scripts/05_doc_consistency.py -> data/run_05_doc_consistency.log
+      exit=0
+[run] scripts/audit_chain.py -> data/run_audit_chain.log
+      exit=0
+RC=0

@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "purpose": "已廢／歷史值之登記檔（令『舊值→新值』句可追溯）",
+    "date": "2026-12-01"
+  },
+  "values": [
+    {
+      "value": "1.220910e22",
+      "quantity": "M_Pl（CODATA 2014，MeV）",
+      "status": "retired",
+      "replaced_by": "1.220890e22（CODATA 2018）",
+      "used_in": "docs/08 歷史段"
+    },
+    {
+      "value": "45.5182",
+      "quantity": "c 之 m/M₀（以 m_c = 1270 MeV 計）",
+      "status": "retired",
+      "replaced_by": "45.6257446145（m_c = 1273 MeV，正典）",
+      "note": "0.24 % 差；曾在 L2 首版出現（見 docs/11 §3 F1）"
+    },
+    {
+      "value": "0.0203661",
+      "quantity": "γ₂（文檔錯值）",
+      "status": "retired",
+      "replaced_by": "0.0203571162381345",
+      "note": "差 0.044 %；docs/05 原值，已修正（docs/16 R3-1）"
+    },
+    {
+      "value": "0.0254621",
+      "quantity": "γ₁+γ₂（據錯 γ₂ 之和）",
+      "status": "retired",
+      "replaced_by": "0.025452887018",
+      "note": "docs/05 原值"
+    },
+    {
+      "value": "2511.082350",
+      "quantity": "90·M₀（MeV）",
+      "status": "retired",
+      "replaced_by": "2511.082306008",
+      "note": "docs/09 原值（位數錯）"
+    },
+    {
+      "value": "0.9386",
+      "quantity": "r_t 含量之單模 dev（4 位圓整）",
+      "status": "retired",
+      "replaced_by": "0.938558",
+      "note": "docs/06 原值（圓整致不可追溯；且曾誤改為 τ 值 0.937191，已回正）"
+    },
+    {
+      "value": "7.6101e-04",
+      "quantity": "s 之 enc dev（科學記號形）",
+      "status": "retired",
+      "replaced_by": "0.0007610093",
+      "note": "改寫為 decimal 形以符 data 子串（docs/16 R3-4）"
+    },
+    {
+      "value": "9.6472e-04",
+      "quantity": "τ 之 enc dev（科學記號形）",
+      "status": "retired",
+      "replaced_by": "0.00096471916",
+      "note": "同上"
+    },
+    {
+      "value": "0.167054217321",
+      "quantity": "首版 coverage(k≤4, ε=1e−3)（絕對容差 ±ε 之錯算值）",
+      "status": "retired",
+      "replaced_by": "0.170396336956（相對容差 s(1±ε)，與 scripts/11、14 同慣例）",
+      "used_in": "docs/19 §附註 序 1（誠實 negative）",
+      "cause": "口徑錯：容差定義不同，非數據錯"
+    },
+    {
+      "value": "1.0015504",
+      "quantity": "首版 S(1e−6, k=2)（池用單 k 式之錯算值）",
+      "status": "retired",
+      "replaced_by": "0.97878788（累積精確池 2ε·Σ_{j≤k}C(43,j−1)）",
+      "used_in": "docs/19 §附註 序 3（誠實 negative）",
+      "cause": "判據錯：累積 vs 單 k 之池定義不符"
+    }
+  ]
+}

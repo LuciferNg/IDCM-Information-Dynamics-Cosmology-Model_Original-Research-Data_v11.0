@@ -101,3 +101,7 @@ grep -c "機制 M1|機制 M2" m4/docs/13_mdmu_second_instance.md = 0 ✓（只�
 | M1→M10 W5 供給「未覆」 | 仍屬供給型（無 ask）；M10 已於同日自行重推（`docs/19`），M1 亦已補發 W5 加强版 handoff（`docs/08`） |
 
 **後續引用規則**：M1 全部文件引用 M4 該兩機制時用 **K1**（`γ₁` per-level）／**K2**（`dim su(N_gen)=8`）；舊稱只可出現在引述原文時。
+
+---
+
+**數據 provenance（2026-11-22 append）**：入境／出向計數出自 `problem_register/register.jsonl`（append-only 正本）與 `register.sqlite`；本檔不涉 `data/*.json` 產物，屬 register 事實記錄（非腳本推導）。

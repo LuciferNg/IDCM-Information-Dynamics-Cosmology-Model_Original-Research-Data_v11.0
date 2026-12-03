@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "probe": "ad-hoc (2026-12-04)",
+    "purpose": "n_q 容量下限之支撐收緊",
+    "rule": "n_q ≥ ⌈t / λ_max(k_sup)⌉，k_sup ∈ {4, 8}；λ_max(k)=4k−Σ_{j<k}γ_j",
+    "note": "未納入 L1 腳本集"
+  },
+  "rows": [
+    {
+      "name": "e",
+      "t": "0.018314774227019",
+      "nq_min_sum": 1,
+      "nq_min_sup8": 1,
+      "nq_min_sup4": 1
+    },
+    {
+      "name": "u",
+      "t": "0.0774168172564",
+      "nq_min_sum": 1,
+      "nq_min_sup8": 1,
+      "nq_min_sup4": 1
+    },
+    {
+      "name": "d",
+      "t": "0.16737802619786",
+      "nq_min_sum": 1,
+      "nq_min_sup8": 1,
+      "nq_min_sup4": 1
+    },
+    {
+      "name": "s",
+      "t": "3.3475605239573",
+      "nq_min_sum": 1,
+      "nq_min_sup8": 1,
+      "nq_min_sup4": 1
+    },
+    {
+      "name": "mu",
+      "t": "3.7869144202276",
+      "nq_min_sum": 1,
+      "nq_min_sup8": 1,
+      "nq_min_sup4": 1
+    },
+    {
+      "name": "c",
+      "t": "45.625744614536",
+      "nq_min_sum": 1,
+      "nq_min_sup8": 2,
+      "nq_min_sup4": 3
+    },
+    {
+      "name": "tau",
+      "t": "63.684650884355",
+      "nq_min_sum": 1,
+      "nq_min_sup8": 3,
+      "nq_min_sup4": 4
+    },
+    {
+      "name": "b",
+      "t": "149.81587783877",
+      "nq_min_sum": 2,
+      "nq_min_sup8": 5,
+      "nq_min_sup4": 10
+    },
+    {
+      "name": "t",
+      "t": "6185.1019231189",
+      "nq_min_sum": 69,
+      "nq_min_sup8": 198,
+      "nq_min_sup4": 389
+    }
+  ]
+}

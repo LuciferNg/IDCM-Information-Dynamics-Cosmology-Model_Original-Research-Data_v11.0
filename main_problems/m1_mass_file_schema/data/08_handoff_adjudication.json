@@ -1,0 +1,143 @@
+{
+  "meta": {
+    "script": "08_handoff_adjudication",
+    "sum_gamma": 90
+  },
+  "checks": [
+    {
+      "name": "A_no_single_mode_at_1e-3",
+      "pass": true
+    },
+    {
+      "name": "A_only_mu_at_1e-2_rho2",
+      "pass": true
+    },
+    {
+      "name": "A_min_dev_is_mu_0.83pct",
+      "pass": true
+    },
+    {
+      "name": "B_k3_fails_gate",
+      "pass": true
+    },
+    {
+      "name": "C_band_monotone",
+      "pass": true
+    },
+    {
+      "name": "C_F1_recompute_within_5pct",
+      "pass": true
+    }
+  ],
+  "A_single_mode_support": {
+    "e": {
+      "t": "0.018314774227",
+      "nearest_mode": 2,
+      "nearest_dev": "0.111513",
+      "rho_k1_e1e-2": 0,
+      "rho_k1_e1e-3": 0,
+      "rho_k1_e1e-4": 0
+    },
+    "mu": {
+      "t": "3.78691442023",
+      "nearest_mode": 37,
+      "nearest_dev": "0.00833302",
+      "rho_k1_e1e-2": 2,
+      "rho_k1_e1e-3": 0,
+      "rho_k1_e1e-4": 0
+    },
+    "tau": {
+      "t": "63.6846508844",
+      "nearest_mode": 44,
+      "nearest_dev": "0.937191",
+      "rho_k1_e1e-2": 0,
+      "rho_k1_e1e-3": 0,
+      "rho_k1_e1e-4": 0
+    },
+    "u": {
+      "t": "0.0774168172564",
+      "nearest_mode": 4,
+      "nearest_dev": "0.0464658",
+      "rho_k1_e1e-2": 0,
+      "rho_k1_e1e-3": 0,
+      "rho_k1_e1e-4": 0
+    },
+    "d": {
+      "t": "0.167378026198",
+      "nearest_mode": 6,
+      "nearest_dev": "0.0798073",
+      "rho_k1_e1e-2": 0,
+      "rho_k1_e1e-3": 0,
+      "rho_k1_e1e-4": 0
+    },
+    "s": {
+      "t": "3.34756052396",
+      "nearest_mode": 32,
+      "nearest_dev": "0.0113035",
+      "rho_k1_e1e-2": 0,
+      "rho_k1_e1e-3": 0,
+      "rho_k1_e1e-4": 0
+    },
+    "c": {
+      "t": "45.6257446145",
+      "nearest_mode": 44,
+      "nearest_dev": "0.91233",
+      "rho_k1_e1e-2": 0,
+      "rho_k1_e1e-3": 0,
+      "rho_k1_e1e-4": 0
+    },
+    "b": {
+      "t": "149.815877839",
+      "nearest_mode": 44,
+      "nearest_dev": "0.973301",
+      "rho_k1_e1e-2": 0,
+      "rho_k1_e1e-3": 0,
+      "rho_k1_e1e-4": 0
+    },
+    "t": {
+      "t": "6185.10192312",
+      "nearest_mode": 44,
+      "nearest_dev": "0.999353",
+      "rho_k1_e1e-2": 0,
+      "rho_k1_e1e-3": 0,
+      "rho_k1_e1e-4": 0
+    }
+  },
+  "A_verdict": {
+    "total_rho_k1_e1e-3": 0,
+    "total_rho_k1_e1e-2": 2,
+    "min_dev_over_9": "0.00833302",
+    "ruling": "ρ(m;k=1,1e−3) 對 9 費米子全 0；放寬至 1e−2 只有 μ（ρ=2，模 37/38 皆在帶內 ⟹ 不唯一），其餘最小 dev 4.65%%（u）⟹ 『σ 支撐坍縮為單模』至多係 μ 之 1%% 級近似，且連該近似都不唯一 ⟹ k_q 不可建基於單模支撐（M19 發還成立，並須再降一級）"
+  },
+  "B_k3_gate": {
+    "coverage": {
+      "uniform_t": 0.12268991976099376,
+      "loguniform_pool": 0.28398032975973325,
+      "loguniform_M4conv": 0.20093994132675727
+    },
+    "threshold": 0.1,
+    "pass_uniform": false,
+    "ruling": "α=(1,2,4) 若作 3 模式身份宣稱 ⟹ coverage(k=3) = 12.269%（uniform）／28.398%（log-uniform） 皆 > 10% ⟹ 不合格"
+  },
+  "C_cov_by_band": {
+    "1e-03": 0.20595256116287103,
+    "1e-06": 0.00026593298774656274,
+    "1e-08": 2.659329874994041e-06
+  },
+  "C_ratio_pool": {
+    "family": "F1 = {γ_a/γ_b : 1≤a,b≤44}（1936 值）",
+    "band": "±0.1%",
+    "measure": "log-uniform over [1e−2, 1e4]（M4 docs/20 慣例）",
+    "n_ratios": 1936,
+    "min_ratio": 0.0012739426948732294,
+    "max_ratio": 784.9646644423912,
+    "coverage_recomputed": 0.20595256116287103,
+    "m4_reported": 0.2061,
+    "agree_rel": 0.0007153752408004706,
+    "ruling": "M1 獨立重算 F1 覆蓋率 = 20.5953%（M4 報 20.61%，相對差 0.1%）⟹ 比值型預言之專屬閘可沿用，但須報『比值族 pool＋band＋測度』"
+  },
+  "summary": {
+    "total": 6,
+    "pass": 6
+  }
+}

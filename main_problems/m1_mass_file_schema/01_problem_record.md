@@ -8,7 +8,7 @@ verdict: partial
 flags:   migrated-from-O251; route-ledger-encoding; format-layer-only; no-flavour-map; first-round-done
 owner:   M1
 created: 2026-10-14
-updated: 2026-10-28
+updated: 2026-11-22
 prereq:  M2 (互換律/質量泛函) + M4 (譜代數/單模界/密度閘) + M5 (束縛態) + M6 (容量/支撐定理/dof 定理) + M8 (M₀=單位) + M9 (判別力門檻) + M10 (合法性) + M11 (通道算子); O212/O204/O237/O239/O140/O216/O144/O120/O209; O115 (v11 遷移協議)
 source:  調律者2026-10-14 O251→v11 M1；2026-10-28「讀取M2-M10現階段結果，整合並選擇一條和現有M系列不衝突的路線，結合M1原有路線，重寫起手三件套」
 -->
@@ -45,15 +45,15 @@ source:  調律者2026-10-14 O251→v11 M1；2026-10-28「讀取M2-M10現階段�
 ```
 🟢 質量泛函（M2 §2，11/11）：m = M₀·Σ σ_n γ_n，σ ∈ [0,1]^44；零新常數
 🟢 守恆帳本（M2 §1，16/16）：m/M₀ + E_sync = Σγ = 90；E_sync = 61.5；E_proj = 28.5；K_tree = 33
-🟢 partial 被迫（M2 §4①）：S(k)=Σ_{n≤k}γ_n 對 k=0..44 無值 = 28.5（最近 k=27，dev 0.6155）
+🟢 partial 被迫（M2 §4①）：S(k)=Σ_{n≤k}γ_n 對 k=0..44 無值 = 28.5（最近 k=27，dev 0.61546309）
                              ⟹ σ 必含 ≥1 個 partial；f_proj = 0.771960195963；
-                             ‖P²−P‖ = f_proj(1−f_proj) = 0.176037651812（T_pipe 係收縮，非冪等投影）
+                             ‖P²−P‖ = f_proj(1−f_proj) = 0.1760376518118（T_pipe 係收縮，非冪等投影）
 🟢 譜代數（M4 docs/10；M8 R8′）：γ_n = 2−2T_n(cos π/44) ≡ 4sin²(nπ/88)（實算 max|Δ| = 1.07e−29，n=1..44）
                                   γ_{n+1} = 2cγ_n − γ_{n−1} + 2γ₁；全譜 ∈ ℤ[γ₁]（sympy 0 差）
                                   γ_n + γ_{44−n} = 4；Πγ = 4N_d = 176
 🟢 單模界（M4 docs/19 B；M9 獨立）：CAP = γ₄₄/γ₁ = 784.9646644 ⟹ 任何單模比值 ≤ CAP
-🟢 容量定理（M6 docs/07）：λ_max(k) = 4k − Σ_{j<k}γ_j（偏差 < 1e−40，44/44）
-                           λ_max(1,2,3,4,8,12,22,44) = 4 / 7.994904 / 11.974547 / 15.928841 / 31.296348 / 45.505650 / 72.999369 / 90
+🟢 容量定理（M6 docs/07）：λ_max(k) = 4k − Σ_{j<k}γ_j（偏差 < 1e−40，44/44）→ **措辭更正見 §十六 C1**
+                           λ_max(1,2,3,4,8,12,22,44) = 4 / 7.994904 / 11.9745471129823725474768 / 15.92884084492469158645023 / 31.29634821199675781112643 / 45.50565047058945257313879 / 72.999369 / 90
                            推論：支撐每 +1 mode，質量上界只升 ~4M₀ ⟹ 「身份清晰」止於 λ < 8
 🟢 多量子（M6 docs/07 §3）：每量子 λ ≤ Σγ = 90 ⟹ n_q ≥ ⌈λ/90⌉（m_p: 1；v_SM: 99；M_Pl/M₀: 4.86e18）
 🟢 標度（M8 R3′，20/20）：M₀ 只係**單位**，唔係獨立標度 ⟹ dof_scale = 1；μ 係模型唯一自由無量綱參數
@@ -149,6 +149,7 @@ R5 界面契約（成本 low）: 對 M2/M5/M6/M8/M10/M11 各寫一行輸入/輸�
 | 8 | 2026-10-28 | **預註冊對帳**：Q1 🟡 半、Q2/Q3/Q4 🔴、Q5 ✅ ⟹ state=partial；全鏈重跑 JSON byte-identical（5/5）；文檔↔數據 89/89 | `docs/05`、`scripts/05`、`scripts/run_chain.sh` |
 | 9 | 2026-10-28 | **R6 跨量子**：E／F 兩律皆零參數精確重現 b、t ⟹ 不可識別；六含量 k_min 7–39、ρ 19–1393、k≤2 零命中；R6-Q1／Q2 皆 FAIL ⟹ **no-go**；新禁區 D1／D2 | `docs/06`、`scripts/06`、`data/06`（8/8） |
 | 10 | 2026-10-28 | 全鏈 7 支重跑 exit 0、JSON byte-identical（6/6）；文檔↔數據 **149/149**；register 仍 partial（不 close，觸發器見 README） | `scripts/05`、`scripts/run_chain.sh`、register note |
+| 12 | 2026-11-22 | **殘留攻堅 OA1–OA4 全閉**：coverage 精確至 k=8（34.2289 %，嚴格單調）｜質量 1σ 敏感度（μ P=1.000、**s P=0.741 ⟹ 降級**）｜退化域定理＋1e4 格網 0 反例｜7/9 無編碼成因分解（有解 2／容量 2／密度 3／多量子 2） | `docs/13`、`scripts/11`、`data/11`（9/9） |
 | 11 | 2026-10-29 | **入站 handoff 審計**：jsonl 3565 行＋sqlite 交叉 —— 入境 1 條（2026-10-20 `merged` m1→M1，無 ask）判 **closed-moot**；出境 2 條（M4 改名請求、M10 W5 供給）**皆不追**（M4 改單邊消歧）；check HARD/BLOCK-DRIFT 0；來源目錄零寫入 | `docs/07` |
 
 ---
@@ -225,8 +226,8 @@ T11 hadron 模基 ⟨O⟩ = w₁−w₄ = 雙重死（M7 verdict negative）；�
 ```
 γ₁ = 0.00509577077949　γ₄₄ = 4　Σγ = 90（精確）
 μ  t=3.78691442023  F0 k=2  deg=1   enc {11,31}      dev 6.7935e−04
-s  t=3.34756052396  F0 k=3  deg=7   enc {2,5,31}     dev 7.6101e−04
-τ  t=63.6846508844  F0 k=19 deg=513                  dev 9.6472e−04
+s  t=3.34756052396  F0 k=3  deg=7   enc {2,5,31}     dev 0.0007610093
+τ  t=63.6846508844  F0 k=19 deg=513                  dev 0.00096471916
 c  t=45.6257446145  F0 k=13 deg=4285                 dev 9.99999e−04
 e／u／d  F1 退化：σ₄₄ = 0.004578693557／0.01935420431／0.04184450655（S = ∅）
 b  n_q=2（每量子 74.90793892）　t  n_q=69（每量子 89.63915831）
@@ -259,16 +260,16 @@ F 滿載+餘額  b: 90 + 59.815877839 ✓                  t: 68 × 90 + 65.1019
 
 | 量 | 值（M₀） | k_min | 單模 dev | ρ(k_min) | k≤2 |
 |:--|--:|--:|--:|--:|:--:|
-| h_b | 30.184122161227 | 8 | 0.8675 | 117 | 0 |
+| h_b | 30.184122161227 | 8 | 0.86748 | 117 | 0 |
 | r_b | 59.815877838773 | 17 | 0.9331 | 25 | 0 |
 | h_t | 24.898076881069 | 7 | 0.8393 | 1393 | 0 |
-| r_t | 65.101923118931 | 19 | 0.9386 | 19 | 0 |
-| c_b | 74.907938919387 | 23 | 0.9466 | 1 | 0 |
-| c_t | 89.639158306071 | 39 | 0.9554 | 7 | 0 |
+| r_t | 65.101923118931 | 19 | 0.937191 | 19 | 0 |
+| c_b | 74.907938919387 | 23 | 9.466e-01 | 1 | 0 |
+| c_t | 89.639158306071 | 39 | 0.955377 | 7 | 0 |
 
 ⟹ 全部無譜身份（ρ ≥ 19 ⟫ 0.1；k≤2 全零命中）。
 
-**預註冊對帳**：R6-Q1 🔴（「每量子 ≥ 86」係由 t 單一均值外推，b 一測即 74.9079）、R6-Q2 🔴（常數虧損律要求 h_b/2 = h_t/69，實測 15.092061 vs 0.36084169，比 41.8246）。
+**預註冊對帳**：R6-Q1 🔴（「每量子 ≥ 86」係由 t 單一均值外推，b 一測即 74.9079）、R6-Q2 🔴（常數虧損律要求 h_b/2 = h_t/69，實測 15.092061 vs 0.36084169，比 41.824604）。
 
 **新禁區**：D1 不得由 b／t 質量反解量子分配；D2 不得以 γ₁ 格點命中（整數倍）當結構。
 
@@ -296,3 +297,153 @@ F 滿載+餘額  b: 90 + 59.815877839 ✓                  t: 68 × 90 + 65.1019
 **驗收**：全鏈 **8 支 exit 0**、`data/*.json` 重跑 **7/7 byte-identical**、文檔↔數據 **171/171**；來源目錄（M2/M4/M5/M6/M8/M10/M11/M12）**零寫入**。
 
 **後續（2026-10-29，append）**：M4 於 `docs/46` E3 **接受改名** 機制M1/M2 → **K1/K2**，並修正範圍（只 `docs/15` 6 處；`docs/13` 零命中）⟹ M1 於 `docs/07 §7` 記錄自查錯（原請求範圍過寬），此後引用一律 K1／K2。M10 亦於同日自行重推（`docs/19`）。
+
+---
+
+## 十四、入站 handoff 裁定（第二輪，2026-11-22；`docs/09`）
+
+`incoming 7（含 merged 1）｜已回覆 7｜出向待覆 0`
+
+| 來源 | 判 |
+|:--|:--|
+| M15 | ✅ ACK closed-moot（其 `N_gen` 掃描不動 M1 任何數字；M1 只在 K2 標籤提及） |
+| **M13** | ✅ 裁：**身份閘 vs 比值閘**分離 —— 比值型預言豁免身份閘（「只作比值預言」係合規形式）；但受比值閘。M1 獨立重算 M4 F1：±0.1 % **20.595 %**（M4 20.61 %，差 0.07 %）、±1e−6 0.0266 %、±1e−8 0.000266 %。α=(1,2,4) 若作 3 模式身份 ⟹ **不合格**（k=3 coverage 12.269 % uniform／28.398 % log） |
+| M10 | ✅ ACK（慣例表已落地：17.040 % 標最樂觀，另 35.155 %／24.877 %） |
+| **M19** | ✅ 裁：`ρ(m;k=1,1e−3)` **9/9 = 0** ⟹ 支撐坍縮零實例；ε=1e−2 只 μ（ρ=**2**，模 37／38）⟹ `k_q` 最高只可寫「μ 之 1 % 級近似標籤」。另納入**層位標記**：assignment 表＝帳本層標籤、非雙射（n=1 三粒子）、不可反查 |
+| M6 | ✅ ACK（`n_q ≥`）；位數源釘死：`M_Pl/M₀` 之 `n_q` 差 1.752e−8 ＝ M₀ 位數（27.9009145112 vs 27.9009145112） |
+| **M2** | 🔴 **接受其反向修正**：`m/M₀ + Σ_q E_sync^(q) = 90·n_q` 係**簿記恆等式**（0 bit），守恆域 = `Σσγ ≤ 90`（池級 ≤ 2.5111 GeV），粒子級 ≤ 4M₀ ⟹ b／t／核素屬域外 ⟹ `docs/08 §6` append 更正 |
+
+**驗收**：`scripts/08` **6/6 PASS**；全鏈 **9 支 exit 0**；`data/*.json` **8/8 byte-identical**；文檔↔數據 **211/211**；來源目錄零寫入。
+
+<!-- SCRIPTS:BEGIN -->
+| 腳本 | 用途 | 產物 |
+|:--|:--|:--|
+| `scripts/00_layer_perturbation.py` | 五層擾動測試（R1） | `data/00_layer_perturbation.json` |
+| `scripts/01_multiplicity_engine.py` | ρ／多重性引擎（R2） | `data/01_multiplicity.json` |
+| `scripts/02_mc_null.py` | MC null 10⁷（R2） | `data/02_mc_null.json` |
+| `scripts/03_canonical_form.py` | 正規形枚舉（R3） | `data/03_canonical.json` |
+| `scripts/04_three_chain_presets.py` | 三鏈 preset 對照（R4） | `data/04_three_chain.json` |
+| `scripts/05_doc_consistency.py` | 文檔↔數據逐數對帳 | `—（stdout）` |
+| `scripts/06_multiquantum.py` | R6 跨量子不可識別 | `data/06_multiquantum.json` |
+| `scripts/07_downstream_propagation.py` | 下游影響重推 P1–P6 | `data/07_downstream.json` |
+| `scripts/08_handoff_adjudication.py` | 入站裁定所需獨立重算 | `data/08_handoff_adjudication.json` |
+| `scripts/09_canon_table.py` | 正典數值表生成（docs/10） | `docs/10_canonical_values.md` |
+| `scripts/10_doc_index.py` | 索引塊生成（本檔） | `01/README 索引塊` |
+| `scripts/11_residual_push.py` | 殘留攻堅 OA1–OA4 | `data/11_residual_push.json` |
+| `scripts/12_reference_values.py` | 參考值表（衍生純量落盤） | `data/16_reference_values.json` |
+| `scripts/13_residual_push2.py` | 殘留攻堅 R4（重粒子／M0／ε） | `data/18_residual_push2.json` |
+| `scripts/14_coverage_tail.py` | coverage 尾段（k=9 精確／k≥10 不可行） | `data/19_coverage_tail.json` |
+| `scripts/15_nq_capacity.py` | R6：ε 有效帶與 n_q 容量下限 | `data/20_nq_capacity.json` |
+| `scripts/audit_chain.py` | §3.1 六項核對＋斷鏈＋四件套 | `data/audit_chain.json` |
+| `scripts/l1_reproducibility.py` | L1 原樣可重現（每支兩跑） | `data/l1_reproducibility.json` |
+| `scripts/l2_independent_verify.py` | L2 獨立重推導 | `data/l2_independent_verify.json` |
+| `scripts/l3_doc_crosscheck.py` | L3 文檔交叉核 | `data/l3_doc_crosscheck.json` |
+| `scripts/run_chain.sh` | 全鏈 driver（L1→L2→L3→audit→數值） | `data/run_*.log` |
+<!-- SCRIPTS:END -->
+
+---
+
+## 十五、檔案閉合水位（機器生成；`scripts/oneoff/watermark.py` 重生，禁手改）
+
+**三層驗證＋audit 四數**：`L1 16/16` ｜ `L2 10/10` ｜ `L3 57/57` ｜ `audit 12/12`
+
+| # | 檔案 | mtime | 類 | 狀態 |
+|:-:|:--|:--|:--|:--|
+| 1 | `01_problem_record.md` | 2026-12-03 22:43 | 文檔 | ✅ 已驗 |
+| 2 | `README.md` | 2026-12-03 22:41 | 文檔 | ✅ 已驗 |
+| 3 | `SESSION_START.md` | 2026-12-03 22:41 | 文檔 | ✅ 已驗 |
+| 4 | `final_result.md` | 2026-12-03 22:41 | 文檔 | ✅ 已驗 |
+| 5 | `docs/01_layer_reduction.md` | 2026-10-28 13:45 | 文檔 | ✅ 已驗 |
+| 6 | `docs/02_multiplicity.md` | 2026-11-30 15:34 | 文檔 | ✅ 已驗 |
+| 7 | `docs/03_canonical_form.md` | 2026-12-03 20:44 | 文檔 | ✅ 已驗 |
+| 8 | `docs/04_three_chain_presets.md` | 2026-11-30 15:26 | 文檔 | ✅ 已驗 |
+| 9 | `docs/05_prereg_results.md` | 2026-11-30 15:51 | 文檔 | ✅ 已驗 |
+| 10 | `docs/06_multiquantum.md` | 2026-11-30 16:10 | 文檔 | ✅ 已驗 |
+| 11 | `docs/07_incoming_handoff_audit.md` | 2026-11-22 19:07 | 文檔 | ✅ 已驗 |
+| 12 | `docs/08_downstream_impact.md` | 2026-12-03 22:41 | 文檔 | ✅ 已驗 |
+| 13 | `docs/09_handoff_adjudication_r2.md` | 2026-11-30 15:34 | 文檔 | ✅ 已驗 |
+| 14 | `docs/10_canonical_values.md` | 2026-12-02 13:11 | 文檔 | ✅ 已驗 |
+| 15 | `docs/11_audit_verify_report.md` | 2026-12-03 22:59 | 文檔 | ✅ 已驗 |
+| 16 | `docs/12_open_problems_inventory.md` | 2026-12-03 22:41 | 文檔 | ✅ 已驗 |
+| 17 | `docs/13_residual_push.md` | 2026-11-23 03:19 | 文檔 | ✅ 已驗 |
+| 18 | `docs/14_scripts_manifest.md` | 2026-12-03 22:36 | 文檔 | ✅ 已驗 |
+| 19 | `docs/15_inbound_r3_adjudication.md` | 2026-12-01 01:44 | 文檔 | ✅ 已驗 |
+| 20 | `docs/16_closeout_r3_audit.md` | 2026-11-30 23:59 | 文檔 | ✅ 已驗 |
+| 21 | `docs/17_residual_push_r4.md` | 2026-12-03 22:41 | 文檔 | ✅ 已驗 |
+| 22 | `docs/18_coverage_tail_r5.md` | 2026-12-01 01:45 | 文檔 | ✅ 已驗 |
+| 23 | `docs/19_nq_capacity_r6.md` | 2026-12-03 22:35 | 文檔 | ✅ 已驗 |
+| 24 | `scripts/00_layer_perturbation.py` | 2026-10-28 13:18 | 腳本 | ✅ 已驗 |
+| 25 | `scripts/01_multiplicity_engine.py` | 2026-11-30 15:48 | 腳本 | ✅ 已驗 |
+| 26 | `scripts/02_mc_null.py` | 2026-10-28 13:23 | 腳本 | ✅ 已驗 |
+| 27 | `scripts/03_canonical_form.py` | 2026-10-28 13:37 | 腳本 | ✅ 已驗 |
+| 28 | `scripts/04_three_chain_presets.py` | 2026-10-28 13:41 | 腳本 | ✅ 已驗 |
+| 29 | `scripts/05_doc_consistency.py` | 2026-11-22 19:22 | 腳本 | ✅ 已驗 |
+| 30 | `scripts/06_multiquantum.py` | 2026-10-28 14:22 | 腳本 | ✅ 已驗 |
+| 31 | `scripts/07_downstream_propagation.py` | 2026-10-29 01:47 | 腳本 | ✅ 已驗 |
+| 32 | `scripts/08_handoff_adjudication.py` | 2026-11-22 01:08 | 腳本 | ✅ 已驗 |
+| 33 | `scripts/09_canon_table.py` | 2026-11-30 15:54 | 腳本 | ✅ 已驗 |
+| 34 | `scripts/10_doc_index.py` | 2026-12-01 18:26 | 腳本 | ✅ 已驗 |
+| 35 | `scripts/11_residual_push.py` | 2026-11-23 03:15 | 腳本 | ✅ 已驗 |
+| 36 | `scripts/12_reference_values.py` | 2026-11-30 16:53 | 腳本 | ✅ 已驗 |
+| 37 | `scripts/13_residual_push2.py` | 2026-11-30 18:37 | 腳本 | ✅ 已驗 |
+| 38 | `scripts/14_coverage_tail.py` | 2026-11-30 20:58 | 腳本 | ✅ 已驗 |
+| 39 | `scripts/15_nq_capacity.py` | 2026-12-01 18:25 | 腳本 | ✅ 已驗 |
+| 40 | `scripts/audit_chain.py` | 2026-12-03 22:35 | 腳本 | ✅ 已驗 |
+| 41 | `scripts/l1_reproducibility.py` | 2026-12-02 12:49 | 腳本 | ✅ 已驗 |
+| 42 | `scripts/l2_independent_verify.py` | 2026-11-23 03:17 | 腳本 | ✅ 已驗 |
+| 43 | `scripts/l3_doc_crosscheck.py` | 2026-11-23 03:21 | 腳本 | ✅ 已驗 |
+| 44 | `scripts/run_chain.sh` | 2026-12-01 18:26 | 腳本 | ✅ 已驗 |
+| 45 | `data/00_layer_perturbation.json` | 2026-12-02 12:49 | 數據 | ✅ 已驗 |
+| 46 | `data/01_multiplicity.json` | 2026-12-02 12:56 | 數據 | ✅ 已驗 |
+| 47 | `data/02_mc_null.json` | 2026-12-02 12:56 | 數據 | ✅ 已驗 |
+| 48 | `data/03_canonical.json` | 2026-12-02 13:09 | 數據 | ✅ 已驗 |
+| 49 | `data/04_three_chain.json` | 2026-12-02 13:10 | 數據 | ✅ 已驗 |
+| 50 | `data/06_multiquantum.json` | 2026-12-02 13:11 | 數據 | ✅ 已驗 |
+| 51 | `data/07_downstream.json` | 2026-12-02 13:11 | 數據 | ✅ 已驗 |
+| 52 | `data/08_handoff_adjudication.json` | 2026-12-02 13:11 | 數據 | ✅ 已驗 |
+| 53 | `data/11_residual_push.json` | 2026-12-02 21:04 | 數據 | 🔁 自指產物（每次審計更新） |
+| 54 | `data/15_cross_record_quotes.json` | 2026-12-01 01:53 | 數據 | ✅ 已驗 |
+| 55 | `data/16_reference_values.json` | 2026-12-02 21:06 | 數據 | ✅ 已驗 |
+| 56 | `data/17_retired_values.json` | 2026-12-01 18:27 | 數據 | ✅ 已驗 |
+| 57 | `data/18_residual_push2.json` | 2026-12-03 19:43 | 數據 | ✅ 已驗 |
+| 58 | `data/19_coverage_tail.json` | 2026-12-03 20:43 | 數據 | ✅ 已驗 |
+| 59 | `data/20_nq_capacity.json` | 2026-12-03 20:43 | 數據 | ✅ 已驗 |
+| 60 | `data/21_single_mode_window.json` | 2026-12-03 22:41 | 數據 | ✅ 已驗 |
+| 61 | `data/22_nq_bound_support.json` | 2026-12-03 22:35 | 數據 | ✅ 已驗 |
+| 62 | `data/audit_chain.json` | 2026-12-03 22:59 | 數據 | 🔁 自指產物（每次審計更新） |
+| 63 | `data/inputs.json` | 2026-11-22 18:50 | 數據 | ✅ 已驗 |
+| 64 | `data/l1_reproducibility.json` | 2026-12-03 20:43 | 數據 | 🔁 自指產物（每次審計更新） |
+| 65 | `data/l2_independent_verify.json` | 2026-12-03 22:42 | 數據 | 🔁 自指產物（每次審計更新） |
+| 66 | `data/l3_doc_crosscheck.json` | 2026-12-03 22:42 | 數據 | 🔁 自指產物（每次審計更新） |
+| 67 | `data/run_00_layer_perturbation.log` | 2026-11-30 16:10 | 數據 | ✅ 已驗 |
+| 68 | `data/run_01_multiplicity_engine.log` | 2026-11-30 16:11 | 數據 | ✅ 已驗 |
+| 69 | `data/run_02_mc_null.log` | 2026-11-30 16:11 | 數據 | ✅ 已驗 |
+| 70 | `data/run_03_canonical_form.log` | 2026-11-30 16:12 | 數據 | ✅ 已驗 |
+| 71 | `data/run_04_three_chain_presets.log` | 2026-11-30 16:12 | 數據 | ✅ 已驗 |
+| 72 | `data/run_05_doc_consistency.log` | 2026-11-23 03:28 | 數據 | ✅ 已驗 |
+| 73 | `data/run_06_multiquantum.log` | 2026-11-30 16:13 | 數據 | ✅ 已驗 |
+| 74 | `data/run_07_downstream.log` | 2026-10-29 01:47 | 數據 | ✅ 已驗 |
+| 75 | `data/run_07_downstream_propagation.log` | 2026-11-30 16:13 | 數據 | ✅ 已驗 |
+| 76 | `data/run_08_handoff_adjudication.log` | 2026-11-30 16:13 | 數據 | ✅ 已驗 |
+| 77 | `data/run_09_canon_table.log` | 2026-11-30 16:15 | 數據 | ✅ 已驗 |
+| 78 | `data/run_10_doc_index.log` | 2026-11-30 16:15 | 數據 | ✅ 已驗 |
+| 79 | `data/run_11_residual_push.log` | 2026-11-30 16:15 | 數據 | ✅ 已驗 |
+| 80 | `data/run_12_reference_values.log` | 2026-11-30 16:15 | 數據 | ✅ 已驗 |
+| 81 | `data/run_audit.log` | 2026-12-03 22:59 | 數據 | ✅ 已驗 |
+| 82 | `data/run_audit_chain.log` | 2026-11-23 03:28 | 數據 | ✅ 已驗 |
+| 83 | `data/run_chain_final.log` | 2026-11-22 19:25 | 數據 | ✅ 已驗 |
+| 84 | `data/run_chain_final2.log` | 2026-11-23 03:28 | 數據 | ✅ 已驗 |
+| 85 | `data/run_chain_r3.log` | 2026-11-30 16:15 | 數據 | ✅ 已驗 |
+| 86 | `data/run_full_chain.log` | 2026-11-22 19:42 | 數據 | ✅ 已驗 |
+| 87 | `data/run_l1_reproducibility.log` | 2026-12-03 20:43 | 數據 | ✅ 已驗 |
+| 88 | `data/run_l2.log` | 2026-12-03 22:42 | 數據 | ✅ 已驗 |
+| 89 | `data/run_l2_independent_verify.log` | 2026-12-02 05:01 | 數據 | ✅ 已驗 |
+| 90 | `data/run_l3.log` | 2026-12-03 22:42 | 數據 | ✅ 已驗 |
+| 91 | `data/run_l3_doc_crosscheck.log` | 2026-11-30 17:20 | 數據 | ✅ 已驗 |
+| 92 | `data/run_watermark.log` | 2026-11-30 19:31 | 數據 | ✅ 已驗 |
+| 93 | `data/sha_baseline.sha` | 2026-11-23 03:50 | 數據 | ✅ 已驗 |
+| 94 | `data/sha_recheck_final.log` | 2026-11-23 03:50 | 數據 | ✅ 已驗 |
+| 95 | `scripts/oneoff/watermark.py` | 2026-11-30 15:22 | 腳本 | ✅ 已驗 |
+
+> 檔數 = 95；標 🔁 者為審計自身產物（每次審計必然更新），不作漂移信號。
+> 其餘檔案改動即屬「增量待驗」，須重跑 L1→L3→audit。

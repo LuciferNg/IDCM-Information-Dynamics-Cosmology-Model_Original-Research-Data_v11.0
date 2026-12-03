@@ -1,0 +1,20 @@
+12:49:25 L1 腳本數 = 16  （dir=/home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m1_mass_file_schema）
+12:49:39 [PASS] 00_layer_perturbation.py                     rc=0/0 identical=True (1/16)
+12:56:25 [PASS] 01_multiplicity_engine.py                    rc=0/0 identical=True (2/16)
+12:56:45 [PASS] 02_mc_null.py                                rc=0/0 identical=True (3/16)
+13:10:03 [PASS] 03_canonical_form.py                         rc=0/0 identical=True (4/16)
+13:10:06 [PASS] 04_three_chain_presets.py                    rc=0/0 identical=True (5/16)
+13:10:07 [PASS] 05_doc_consistency.py                        rc=0/0 identical=True (6/16)
+13:11:08 [PASS] 06_multiquantum.py                           rc=0/0 identical=True (7/16)
+13:11:16 [PASS] 07_downstream_propagation.py                 rc=0/0 identical=True (8/16)
+13:11:17 [PASS] 08_handoff_adjudication.py                   rc=0/0 identical=True (9/16)
+13:11:18 [PASS] 09_canon_table.py                            rc=0/0 identical=True (10/16)
+13:11:19 [PASS] 10_doc_index.py                              rc=0/0 identical=True (11/16)
+21:06:16 [PASS] 11_residual_push.py                          rc=0/0 identical=True (12/16)
+21:06:17 [PASS] 12_reference_values.py                       rc=0/0 identical=True (13/16)
+19:43:56 [PASS] 13_residual_push2.py                         rc=0/0 identical=True (14/16)
+20:43:18 [PASS] 14_coverage_tail.py                          rc=0/0 identical=True (15/16)
+20:43:21 [PASS] 15_nq_capacity.py                            rc=0/0 identical=True (16/16)
+20:43:21 
+20:43:21 L1 RESULT: 16/16 PASS
+L1_RC=0

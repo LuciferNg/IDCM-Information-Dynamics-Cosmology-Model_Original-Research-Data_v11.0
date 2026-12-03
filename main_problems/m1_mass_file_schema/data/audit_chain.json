@@ -1,0 +1,275 @@
+{
+  "checks": {
+    "① 腳本集對稱（01_problem_record 列出全部數值腳本）": {
+      "pass": true,
+      "detail": "磁碟 16 支；未列出 = []"
+    },
+    "①b 無殘留臨時腳本": {
+      "pass": true,
+      "detail": "extra = []"
+    },
+    "② 每個 data/*.json 有 producer": {
+      "pass": true,
+      "detail": "22 個 json；孤兒 = []"
+    },
+    "②b 每份 docs/NN 綁 data 產物（canon 表除外）": {
+      "pass": true,
+      "detail": "未綁 = []"
+    },
+    "③ 路徑衛生（/tmp 等命中 0）": {
+      "pass": true,
+      "detail": "0 命中：[]"
+    },
+    "④ 宣告輸檔存在（無孤兒）": {
+      "pass": true,
+      "detail": "缺 = []"
+    },
+    "⑤ 無「算而不落碟」腳本": {
+      "pass": true,
+      "detail": "[]"
+    },
+    "⑥a driver 鎖線程": {
+      "pass": true,
+      "detail": ""
+    },
+    "⑥b driver 含 L1→L2→L3→audit 且次序正確": {
+      "pass": true,
+      "detail": "pos = [408, 817, 846, 897]"
+    },
+    "⑦ 文檔互引斷鏈 = 0": {
+      "pass": true,
+      "detail": "0 條：[]"
+    },
+    "⑧ 四件套齊備": {
+      "pass": true,
+      "detail": "缺 = []"
+    },
+    "⑨ L1 內嵌常數 == data/inputs.json": {
+      "pass": true,
+      "detail": "[]"
+    }
+  },
+  "n_fail": 0,
+  "doc_binding": {
+    "01_layer_reduction.md": [
+      "00_layer_perturbation.json"
+    ],
+    "02_multiplicity.md": [
+      "01_multiplicity.json",
+      "02_mc_null.json"
+    ],
+    "03_canonical_form.md": [
+      "03_canonical.json"
+    ],
+    "04_three_chain_presets.md": [
+      "04_three_chain.json"
+    ],
+    "05_prereg_results.md": [
+      "00_layer_perturbation.json",
+      "01_multiplicity.json",
+      "02_mc_null.json",
+      "03_canonical.json",
+      "04_three_chain.json",
+      "l3_doc_crosscheck.json"
+    ],
+    "06_multiquantum.md": [
+      "06_multiquantum.json"
+    ],
+    "07_incoming_handoff_audit.md": [],
+    "08_downstream_impact.md": [
+      "07_downstream.json"
+    ],
+    "09_handoff_adjudication_r2.md": [
+      "08_handoff_adjudication.json"
+    ],
+    "10_canonical_values.md": [
+      "l2_independent_verify.json"
+    ],
+    "11_audit_verify_report.md": [
+      "01_multiplicity.json",
+      "18_residual_push2.json",
+      "19_coverage_tail.json",
+      "audit_chain.json",
+      "inputs.json",
+      "l1_reproducibility.json",
+      "l2_independent_verify.json",
+      "l3_doc_crosscheck.json"
+    ],
+    "12_open_problems_inventory.md": [
+      "11_residual_push.json",
+      "l2_independent_verify.json",
+      "l3_doc_crosscheck.json"
+    ],
+    "13_residual_push.md": [
+      "11_residual_push.json"
+    ],
+    "14_scripts_manifest.md": [
+      "00_layer_perturbation.json",
+      "01_multiplicity.json",
+      "02_mc_null.json",
+      "03_canonical.json",
+      "04_three_chain.json",
+      "06_multiquantum.json",
+      "07_downstream.json",
+      "08_handoff_adjudication.json",
+      "11_residual_push.json",
+      "15_cross_record_quotes.json",
+      "16_reference_values.json",
+      "17_retired_values.json",
+      "18_residual_push2.json",
+      "19_coverage_tail.json",
+      "20_nq_capacity.json",
+      "21_single_mode_window.json",
+      "22_nq_bound_support.json",
+      "audit_chain.json",
+      "inputs.json",
+      "l1_reproducibility.json",
+      "l2_independent_verify.json",
+      "l3_doc_crosscheck.json"
+    ],
+    "15_inbound_r3_adjudication.md": [
+      "15_cross_record_quotes.json",
+      "inputs.json"
+    ],
+    "16_closeout_r3_audit.md": [
+      "15_cross_record_quotes.json",
+      "16_reference_values.json",
+      "17_retired_values.json",
+      "audit_chain.json",
+      "inputs.json"
+    ],
+    "17_residual_push_r4.md": [
+      "18_residual_push2.json",
+      "21_single_mode_window.json"
+    ],
+    "18_coverage_tail_r5.md": [
+      "19_coverage_tail.json",
+      "l1_reproducibility.json"
+    ],
+    "19_nq_capacity_r6.md": [
+      "20_nq_capacity.json",
+      "22_nq_bound_support.json"
+    ]
+  },
+  "producers": {
+    "00_layer_perturbation.json": [
+      "00_layer_perturbation.py",
+      "05_doc_consistency.py",
+      "10_doc_index.py"
+    ],
+    "01_multiplicity.json": [
+      "01_multiplicity_engine.py",
+      "05_doc_consistency.py",
+      "08_handoff_adjudication.py",
+      "10_doc_index.py"
+    ],
+    "02_mc_null.json": [
+      "02_mc_null.py",
+      "05_doc_consistency.py",
+      "10_doc_index.py"
+    ],
+    "03_canonical.json": [
+      "03_canonical_form.py",
+      "05_doc_consistency.py",
+      "10_doc_index.py"
+    ],
+    "04_three_chain.json": [
+      "04_three_chain_presets.py",
+      "05_doc_consistency.py",
+      "08_handoff_adjudication.py",
+      "10_doc_index.py"
+    ],
+    "06_multiquantum.json": [
+      "05_doc_consistency.py",
+      "06_multiquantum.py",
+      "10_doc_index.py"
+    ],
+    "07_downstream.json": [
+      "05_doc_consistency.py",
+      "07_downstream_propagation.py",
+      "08_handoff_adjudication.py",
+      "10_doc_index.py"
+    ],
+    "08_handoff_adjudication.json": [
+      "05_doc_consistency.py",
+      "08_handoff_adjudication.py",
+      "10_doc_index.py"
+    ],
+    "11_residual_push.json": [
+      "10_doc_index.py",
+      "11_residual_push.py"
+    ],
+    "15_cross_record_quotes.json": [
+      "audit_chain.py"
+    ],
+    "16_reference_values.json": [
+      "10_doc_index.py"
+    ],
+    "17_retired_values.json": [
+      "audit_chain.py"
+    ],
+    "18_residual_push2.json": [
+      "10_doc_index.py"
+    ],
+    "19_coverage_tail.json": [
+      "10_doc_index.py"
+    ],
+    "20_nq_capacity.json": [
+      "10_doc_index.py"
+    ],
+    "21_single_mode_window.json": [
+      "audit_chain.py"
+    ],
+    "22_nq_bound_support.json": [
+      "audit_chain.py"
+    ],
+    "audit_chain.json": [
+      "10_doc_index.py",
+      "audit_chain.py"
+    ],
+    "inputs.json": [
+      "11_residual_push.py",
+      "audit_chain.py",
+      "l2_independent_verify.py"
+    ],
+    "l1_reproducibility.json": [
+      "10_doc_index.py",
+      "l1_reproducibility.py"
+    ],
+    "l2_independent_verify.json": [
+      "09_canon_table.py",
+      "10_doc_index.py",
+      "l2_independent_verify.py",
+      "l3_doc_crosscheck.py"
+    ],
+    "l3_doc_crosscheck.json": [
+      "10_doc_index.py",
+      "l3_doc_crosscheck.py"
+    ]
+  },
+  "broken_refs": [],
+  "numeric_scripts": [
+    "00_layer_perturbation.py",
+    "01_multiplicity_engine.py",
+    "02_mc_null.py",
+    "03_canonical_form.py",
+    "04_three_chain_presets.py",
+    "05_doc_consistency.py",
+    "06_multiquantum.py",
+    "07_downstream_propagation.py",
+    "08_handoff_adjudication.py",
+    "09_canon_table.py",
+    "10_doc_index.py",
+    "11_residual_push.py",
+    "12_reference_values.py",
+    "13_residual_push2.py",
+    "14_coverage_tail.py",
+    "15_nq_capacity.py"
+  ],
+  "harness_scripts": [
+    "audit_chain.py",
+    "l1_reproducibility.py",
+    "l2_independent_verify.py",
+    "l3_doc_crosscheck.py"
+  ]
+}

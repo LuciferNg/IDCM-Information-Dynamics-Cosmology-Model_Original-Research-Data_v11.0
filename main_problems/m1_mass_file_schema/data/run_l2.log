@@ -1,0 +1,10 @@
+[PASS] IDENT sum_gamma_identity_gap  |  dev=0.0
+[PASS] IDENT mirror_max_dev  |  dev=9.18355e-41
+[PASS] IDENT gamma_44  |  dev=0.0
+[PASS] SUM_G == 90  |  90.0
+[PASS] coverage monotone  |  0.0019677874 / 0.055352546 / 0.12268992 / 0.17039634
+[PASS] coverage_k4 reproducible  |  0.170396336956
+[PASS] rho_k1(mu) == 0
+[PASS] k_q count == 1（只有 μ 在 1e−2）
+[PASS] f1 monotone
+[PASS] coverage k=1..8 monotone  |  0.196779 / 5.53525 / 12.269 / 17.0396 / 21.4821 / 25.8069 / 30.0554 / 34.2289

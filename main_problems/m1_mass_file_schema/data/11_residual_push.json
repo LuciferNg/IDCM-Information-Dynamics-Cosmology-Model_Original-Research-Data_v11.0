@@ -1,0 +1,232 @@
+{
+  "meta": {
+    "script": "11_residual_push",
+    "eps": "0.001"
+  },
+  "checks": [
+    {
+      "name": "OA1 控制：k≤4 復現舊值",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "OA1 單調遞增（k 越小越嚴）",
+      "pass": true,
+      "detail": "0.20% / 5.54% / 12.27% / 17.04% / 21.48% / 25.81% / 30.06% / 34.23%"
+    },
+    {
+      "name": "OA2 μ 身份在 1σ 內穩定（P ≥ 0.9）",
+      "pass": true,
+      "detail": "P=1.000"
+    },
+    {
+      "name": "OA2 s 身份穩定性已量化",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "OA3a t∈[γ₁/2,4] ⟹ σ₄₄=t/4 ∈ [0,1] 恆合法",
+      "pass": true,
+      "detail": "fail=0"
+    },
+    {
+      "name": "OA3b t<γ₁ ⟹ 無非退化單模解",
+      "pass": true,
+      "detail": "fail=0"
+    },
+    {
+      "name": "OA4 三類覆蓋全部 9 粒",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "OA4 分解非空（容量／密度／有解／多量子四類皆現）",
+      "pass": true,
+      "detail": "cap=2 dens=3 sol=2 mq=2"
+    },
+    {
+      "name": "OA4『k≤12 無二值編碼』= 7 粒（e/u/d + τ/c + b/t）",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "OA1": {
+    "coverage": {
+      "1": {
+        "coverage": 0.0019677874061140234,
+        "n_sums": 45,
+        "n_subsets": 45
+      },
+      "2": {
+        "coverage": 0.05535254589365306,
+        "n_sums": 991,
+        "n_subsets": 991
+      },
+      "3": {
+        "coverage": 0.12268991976099376,
+        "n_sums": 14235,
+        "n_subsets": 14235
+      },
+      "4": {
+        "coverage": 0.17039633695571774,
+        "n_sums": 149986,
+        "n_subsets": 149986
+      },
+      "5": {
+        "coverage": 0.21482068499930346,
+        "n_sums": 1235994,
+        "n_subsets": 1235994
+      },
+      "6": {
+        "coverage": 0.2580689802644194,
+        "n_sums": 8295046,
+        "n_subsets": 8295046
+      },
+      "7": {
+        "coverage": 0.30055446278076914,
+        "n_sums": 46615614,
+        "n_subsets": 46615614
+      },
+      "8": {
+        "coverage": 0.3422894325950284,
+        "n_sums": 223848241,
+        "n_subsets": 223848241
+      }
+    },
+    "gate": {
+      "k_max_uniform_0.1": 2
+    }
+  },
+  "OA2": {
+    "e": {
+      "sigma_rel": 5.870853550677551e-07,
+      "P(rho>0 at k<=2)": 0.0,
+      "rho_median": 0.0,
+      "rho_max": 0
+    },
+    "u": {
+      "sigma_rel": 0.23148148148148145,
+      "P(rho>0 at k<=2)": 0.0143,
+      "rho_median": 0.0,
+      "rho_max": 1
+    },
+    "d": {
+      "sigma_rel": 0.10706638115631692,
+      "P(rho>0 at k<=2)": 0.0207,
+      "rho_median": 0.0,
+      "rho_max": 1
+    },
+    "s": {
+      "sigma_rel": 0.08565310492505353,
+      "P(rho>0 at k<=2)": 0.7407,
+      "rho_median": 1.0,
+      "rho_max": 4
+    },
+    "mu": {
+      "sigma_rel": 1.8928930059122477e-08,
+      "P(rho>0 at k<=2)": 1.0,
+      "rho_median": 1.0,
+      "rho_max": 1
+    }
+  },
+  "OA3": {
+    "theorem": "t ≤ 4 ⟹ σ₄₄ = t/4 恆為合法解（S=∅）；t < γ₁ ⟹ 無 S≠∅ 解",
+    "grid_points": 10000,
+    "single_mode_hits_on_grid": 435,
+    "measure_of_single_mode_set": 0.0435
+  },
+  "OA4": {
+    "rows": {
+      "e": {
+        "t": 0.018314774227019496,
+        "lambda_max_12": 45.50565047058945,
+        "capacity_12_ok": true,
+        "kstar_le12": -1,
+        "nearest_k2_rel_dist": 0.11151335996826015,
+        "eps": 0.001,
+        "cause": "密度失敗（容量足但 k ≤ 12 無 ε 內解）"
+      },
+      "mu": {
+        "t": 3.786914420227572,
+        "lambda_max_12": 45.50565047058945,
+        "capacity_12_ok": true,
+        "kstar_le12": 2,
+        "nearest_k2_rel_dist": 0.0006793524470032326,
+        "eps": 0.001,
+        "cause": "有解（k* = 2 ≤ 12）"
+      },
+      "tau": {
+        "t": 63.684650884354774,
+        "lambda_max_12": 45.50565047058945,
+        "capacity_12_ok": false,
+        "kstar_le12": -1,
+        "nearest_k2_rel_dist": 0.8744610495904501,
+        "eps": 0.001,
+        "cause": "容量失敗（t > λ_max(12) = 45.5057）"
+      },
+      "u": {
+        "t": 0.07741681725639966,
+        "lambda_max_12": 45.50565047058945,
+        "capacity_12_ok": true,
+        "kstar_le12": -1,
+        "nearest_k2_rel_dist": 0.04646581507854731,
+        "eps": 0.001,
+        "cause": "密度失敗（容量足但 k ≤ 12 無 ε 內解）"
+      },
+      "d": {
+        "t": 0.1673780261978641,
+        "lambda_max_12": 45.50565047058945,
+        "capacity_12_ok": true,
+        "kstar_le12": -1,
+        "nearest_k2_rel_dist": 0.026459816505769757,
+        "eps": 0.001,
+        "cause": "密度失敗（容量足但 k ≤ 12 無 ε 內解）"
+      },
+      "s": {
+        "t": 3.3475605239572817,
+        "lambda_max_12": 45.50565047058945,
+        "capacity_12_ok": true,
+        "kstar_le12": 3,
+        "nearest_k2_rel_dist": 0.0011087416451355866,
+        "eps": 0.001,
+        "cause": "有解（k* = 3 ≤ 12）"
+      },
+      "c": {
+        "t": 45.62574461453554,
+        "lambda_max_12": 45.50565047058945,
+        "capacity_12_ok": false,
+        "kstar_le12": -1,
+        "nearest_k2_rel_dist": 0.8247720821486938,
+        "eps": 0.001,
+        "cause": "容量失敗（t > λ_max(12) = 45.5057）"
+      },
+      "b": {
+        "t": 149.81587783877342,
+        "lambda_max_12": 45.50565047058945,
+        "capacity_12_ok": false,
+        "kstar_le12": -1,
+        "nearest_k2_rel_dist": 0.9466351341089204,
+        "eps": 0.001,
+        "cause": "多量子（t > Σγ = 90）"
+      },
+      "t": {
+        "t": 6185.10192311893,
+        "lambda_max_12": 45.50565047058945,
+        "capacity_12_ok": false,
+        "kstar_le12": -1,
+        "nearest_k2_rel_dist": 0.9987073932930133,
+        "eps": 0.001,
+        "cause": "多量子（t > Σγ = 90）"
+      }
+    },
+    "lambda_max_12": 45.50565047058945,
+    "n_capacity_fail": 2,
+    "n_density_fail": 3,
+    "n_solvable_le12": 2,
+    "n_multiquantum": 2
+  },
+  "summary": {
+    "total": 9,
+    "pass": 9
+  }
+}
