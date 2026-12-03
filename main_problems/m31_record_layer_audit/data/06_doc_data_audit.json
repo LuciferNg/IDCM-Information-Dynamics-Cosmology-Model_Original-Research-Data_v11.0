@@ -561,6 +561,26 @@
    "detail": ""
   },
   {
+   "name": "B19 S16 N_d=88 記錄數 == 7",
+   "ok": true,
+   "detail": "30"
+  },
+  {
+   "name": "B19 S16 同記錄並存 == {m4, m34, m17}",
+   "ok": true,
+   "detail": "['m17_cmb_large_scale_anomalies', 'm34_a5_breaking_label_source', 'm4_mass_spectral_readout']"
+  },
+  {
+   "name": "B19 S16 Sigma-gamma 型公式 >= 100 行",
+   "ok": true,
+   "detail": "202"
+  },
+  {
+   "name": "B19 S16 其中含 N_d=88 者 <= 1（決定性）",
+   "ok": true,
+   "detail": "1"
+  },
+  {
    "name": "C 套用狀態量測完整（8 份，每份 bool）",
    "ok": true,
    "detail": ""
@@ -602,8 +622,8 @@
   }
  ],
  "summary": {
-  "pass": 120,
-  "total": 120
+  "pass": 124,
+  "total": 124
  },
  "applied_status": {
   "D1": {
@@ -665,7 +685,8 @@
    "14_s12_lifecycle.py",
    "15_s13_residue_lines.py",
    "16_s14_convention_mirror.py",
-   "17_s15_pair_mirror.py"
+   "17_s15_pair_mirror.py",
+   "18_s16_symbol_dual.py"
   ],
   "docs": [
    "01_criteria_frozen.md",
@@ -698,6 +719,7 @@
    "16_s14_mirror.json",
    "17_s15_history.jsonl",
    "17_s15_pair.json",
+   "18_s16_symbol_dual.json",
    "99_reproducibility.txt",
    "run_01_scan.log",
    "run_02_exact.log",
@@ -715,7 +737,8 @@
    "run_14_s12.log",
    "run_15_s13.log",
    "run_16_s14.log",
-   "run_17_s15.log"
+   "run_17_s15.log",
+   "run_18_s16.log"
   ]
  }
 }

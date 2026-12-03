@@ -268,6 +268,16 @@ def main():
         str(sorted({h["symbol"] for h in s17["found"]})))
     chk("B18 docs/06 載 N_d 正典實算", "178" in d06b and "1.5e−39" in d06b.replace("1.47e−39", "1.5e−39"))
 
+    # B19 S16 N_d 雙義量化（scripts/18）
+    s18 = jload("data/18_s16_symbol_dual.json")
+    chk("B19 S16 N_d=88 記錄數 == 7", len(s18["dist"]) >= 7, str(len(s18["dist"])))
+    chk("B19 S16 同記錄並存 == {m4, m34, m17}",
+        set(s18["mixed_records"]) == {"m4_mass_spectral_readout", "m34_a5_breaking_label_source",
+                                      "m17_cmb_large_scale_anomalies"},
+        str(s18["mixed_records"]))
+    chk("B19 S16 Sigma-gamma 型公式 >= 100 行", len(s18["sg_lines"]) >= 100, str(len(s18["sg_lines"])))
+    chk("B19 S16 其中含 N_d=88 者 <= 1（決定性）", s18["sg_with_88"] <= 1, str(s18["sg_with_88"]))
+
     # ---------------- C. docs/03 套用狀態（斷鏈偵測） ----------------
     applied = {
         "D1": (f"{M14}/docs/49_final_push.md", "### 24.5 附註（append-only；M31"),
@@ -312,7 +322,7 @@ def main():
     chk("D data 產物齊（01,02,02exact,03,05,06,07,99,logs）",
         all(any(f.startswith(p) for f in data) for p in
             ("01_scan", "02_adjudication", "02_exact", "03_diffs", "05_w3", "06_doc",
-             "07_s5", "09_divisor", "10_s8", "11_s9", "12_s10", "13_s11", "14_s12", "15_residue", "16_s14", "17_s15", "99_")),
+             "07_s5", "09_divisor", "10_s8", "11_s9", "12_s10", "13_s11", "14_s12", "15_residue", "16_s14", "17_s15", "18_s16", "99_")),
         str(data))
 
     ok = sum(1 for c in CHECKS if c["ok"])

@@ -1,0 +1,50 @@
+==============================================================================
+M31 S16 — N_d 符號雙義影響面量化
+==============================================================================
+掃描檔 = 2357
+
+記錄                                              N_d=88  N_d=44
+  m15_cross_carrier_flavour                          0      70
+  m21_algebra_generator                              0      50
+  m3_omega_ratio_lock                                0      39
+  m6_scale_dof_theorem                               0      22
+  m4_mass_spectral_readout                           7      13  ← 同記錄兩義並存
+  m24_structural_language_layer                      0      19
+  m16_group_selection_principle                      0      17
+  m34_a5_breaking_label_source                       1      13  ← 同記錄兩義並存
+  m2_sync_desync_exchange                            0      13
+  m25_m0_hadamard_zero_reconstruction                0      13
+  m8_m0_fan_rederivation                             0      10
+  m7_hadron_model_basis                              0       7
+  m14_uds_assignment                                 0       5
+  m35_stage2_pair_extension_audit                    0       4
+  m26_product_spectrum_mass_carrier                  0       4
+  m27_delta_generation_trisection                    0       4
+  m13_flavour_orthogonality                          1       2
+  m20_third_factor_carrier                           0       3
+  m11_em_channel_operator_layer                      3       0
+  m12_cy3_flavour_operator                           3       0
+  m17_cmb_large_scale_anomalies                      1       2  ← 同記錄兩義並存
+  ROOT                                               0       2
+  m18_hadron_bound_state_layer                       0       2
+  m22_observational_field_layer                      0       2
+  m36_alternate_carrier_flavour_source               0       2
+  m1_mass_file_schema                                0       2
+  m19_mode_index_registry                            0       2
+  m30_m0_scale_live_routes                           0       1
+  m10_existence_legality                             1       0
+  m23_readout_source_structure                       0       1
+
+Σγ 型公式（N_d + 1）出現行 = 202；其中同句含 N_d=88 者 = 1
+  main_problems/m35_stage2_pair_extension_audit/docs/10_forced_import_attempts.md:23  ε 候選（10 個）：1/B=1/4、1/(B−1)=1/3、1/B²=1/16、1/N_d=1/44、1/(N_d+1)=1/45、
+  main_problems/m35_stage2_pair_extension_audit/docs/01_concept_layer_audit.md:64  `45 = N_d+1`（Dirichlet 鏈）；此恆等式解釋 `45` 在 Green 核（M14 `docs/23`：`G(p,q)=min(p,q)(45−max)/45`）之現身，
+  main_problems/m35_stage2_pair_extension_audit/scripts/05_forced_import_attempts.py:44  "1/(N_d+1) = 1/45": mpf(1) / 45,
+  main_problems/m35_stage2_pair_extension_audit/scripts/03_elimination_sweep.py:121  add("F3", "M45 帶（45 = N_d+1）", "σ", "唯一 Φ=+L(2,4) 載體 ρ_d=85/41（47.6σ）（M20）", "DEAD(數據)")
+  main_problems/m24_structural_language_layer/01_problem_record.md:48  | `AB2` | `h11 = N_d − 2B`、`h21 = 2N_d + 10` 屬 M 型；`h21 = Σ_(i<j) d_i d_j` 有維數讀法但係代數恆等 | **拓撲量 ↔ 表示量之函子**（Hodge 數由資料計出） 
+  main_problems/m24_structural_language_layer/scripts/00_reproduction_gate.py:169  ck("①-d  γ_n + γ_{44−n} = B 恆等 ⟹ Σγ = 21·4 + 2 + 4 = 90 = B(N_d+1)/2",
+  main_problems/m24_structural_language_layer/scripts/00_reproduction_gate.py:170  Sigma_gamma == 90 and Sigma_gamma == B * (N_d + 1) / 2, f"Σγ = {Sigma_gamma}")
+  main_problems/m24_structural_language_layer/scripts/06_uniform_rule_search.py:167  MODES = list(range(1, N_d + 1))
+  main_problems/m24_structural_language_layer/scripts/15_highdim_multiplicative.py:267  MODES = list(range(1, N_d + 1))
+  main_problems/m24_structural_language_layer/scripts/04_l0_meta_language.py:174  "S2_probe": f"恒等：Σγ = B(N_d+1)/2 對任意 N_d 成立（{ident_ok}）",
+
+written: data/18_s16_symbol_dual.json

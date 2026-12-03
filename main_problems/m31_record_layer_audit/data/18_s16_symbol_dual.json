@@ -1,0 +1,1547 @@
+{
+ "files": 2357,
+ "dist": {
+  "ROOT": {
+   "nd88": 0,
+   "nd44": 2
+  },
+  "m18_hadron_bound_state_layer": {
+   "nd88": 0,
+   "nd44": 2
+  },
+  "m34_a5_breaking_label_source": {
+   "nd88": 1,
+   "nd44": 13
+  },
+  "m35_stage2_pair_extension_audit": {
+   "nd88": 0,
+   "nd44": 4
+  },
+  "m24_structural_language_layer": {
+   "nd88": 0,
+   "nd44": 19
+  },
+  "m22_observational_field_layer": {
+   "nd88": 0,
+   "nd44": 2
+  },
+  "m36_alternate_carrier_flavour_source": {
+   "nd88": 0,
+   "nd44": 2
+  },
+  "m1_mass_file_schema": {
+   "nd88": 0,
+   "nd44": 2
+  },
+  "m4_mass_spectral_readout": {
+   "nd88": 7,
+   "nd44": 13
+  },
+  "m7_hadron_model_basis": {
+   "nd88": 0,
+   "nd44": 7
+  },
+  "m2_sync_desync_exchange": {
+   "nd88": 0,
+   "nd44": 13
+  },
+  "m30_m0_scale_live_routes": {
+   "nd88": 0,
+   "nd44": 1
+  },
+  "m13_flavour_orthogonality": {
+   "nd88": 1,
+   "nd44": 2
+  },
+  "m10_existence_legality": {
+   "nd88": 1,
+   "nd44": 0
+  },
+  "m14_uds_assignment": {
+   "nd88": 0,
+   "nd44": 5
+  },
+  "m16_group_selection_principle": {
+   "nd88": 0,
+   "nd44": 17
+  },
+  "m6_scale_dof_theorem": {
+   "nd88": 0,
+   "nd44": 22
+  },
+  "m20_third_factor_carrier": {
+   "nd88": 0,
+   "nd44": 3
+  },
+  "m15_cross_carrier_flavour": {
+   "nd88": 0,
+   "nd44": 70
+  },
+  "m3_omega_ratio_lock": {
+   "nd88": 0,
+   "nd44": 39
+  },
+  "m26_product_spectrum_mass_carrier": {
+   "nd88": 0,
+   "nd44": 4
+  },
+  "m21_algebra_generator": {
+   "nd88": 0,
+   "nd44": 50
+  },
+  "m27_delta_generation_trisection": {
+   "nd88": 0,
+   "nd44": 4
+  },
+  "m19_mode_index_registry": {
+   "nd88": 0,
+   "nd44": 2
+  },
+  "m11_em_channel_operator_layer": {
+   "nd88": 3,
+   "nd44": 0
+  },
+  "m12_cy3_flavour_operator": {
+   "nd88": 3,
+   "nd44": 0
+  },
+  "m25_m0_hadamard_zero_reconstruction": {
+   "nd88": 0,
+   "nd44": 13
+  },
+  "m17_cmb_large_scale_anomalies": {
+   "nd88": 1,
+   "nd44": 2
+  },
+  "m8_m0_fan_rederivation": {
+   "nd88": 0,
+   "nd44": 10
+  },
+  "m23_readout_source_structure": {
+   "nd88": 0,
+   "nd44": 1
+  }
+ },
+ "mixed_records": [
+  "m17_cmb_large_scale_anomalies",
+  "m34_a5_breaking_label_source",
+  "m4_mass_spectral_readout"
+ ],
+ "sg_lines": [
+  {
+   "file": "main_problems/m35_stage2_pair_extension_audit/docs/10_forced_import_attempts.md",
+   "line": 23,
+   "text": "ε 候選（10 個）：1/B=1/4、1/(B−1)=1/3、1/B²=1/16、1/N_d=1/44、1/(N_d+1)=1/45、",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m35_stage2_pair_extension_audit/docs/01_concept_layer_audit.md",
+   "line": 64,
+   "text": "`45 = N_d+1`（Dirichlet 鏈）；此恆等式解釋 `45` 在 Green 核（M14 `docs/23`：`G(p,q)=min(p,q)(45−max)/45`）之現身，",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m35_stage2_pair_extension_audit/scripts/05_forced_import_attempts.py",
+   "line": 44,
+   "text": "\"1/(N_d+1) = 1/45\": mpf(1) / 45,",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m35_stage2_pair_extension_audit/scripts/03_elimination_sweep.py",
+   "line": 121,
+   "text": "add(\"F3\", \"M45 帶（45 = N_d+1）\", \"σ\", \"唯一 Φ=+L(2,4) 載體 ρ_d=85/41（47.6σ）（M20）\", \"DEAD(數據)\")",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m24_structural_language_layer/01_problem_record.md",
+   "line": 48,
+   "text": "| `AB2` | `h11 = N_d − 2B`、`h21 = 2N_d + 10` 屬 M 型；`h21 = Σ_(i<j) d_i d_j` 有維數讀法但係代數恆等 | **拓撲量 ↔ 表示量之函子**（Hodge 數由資料計出） | `L1` 上同調 |",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m24_structural_language_layer/scripts/00_reproduction_gate.py",
+   "line": 169,
+   "text": "ck(\"①-d  γ_n + γ_{44−n} = B 恆等 ⟹ Σγ = 21·4 + 2 + 4 = 90 = B(N_d+1)/2\",",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m24_structural_language_layer/scripts/00_reproduction_gate.py",
+   "line": 170,
+   "text": "Sigma_gamma == 90 and Sigma_gamma == B * (N_d + 1) / 2, f\"Σγ = {Sigma_gamma}\")",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m24_structural_language_layer/scripts/06_uniform_rule_search.py",
+   "line": 167,
+   "text": "MODES = list(range(1, N_d + 1))",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m24_structural_language_layer/scripts/15_highdim_multiplicative.py",
+   "line": 267,
+   "text": "MODES = list(range(1, N_d + 1))",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m24_structural_language_layer/scripts/04_l0_meta_language.py",
+   "line": 174,
+   "text": "\"S2_probe\": f\"恒等：Σγ = B(N_d+1)/2 對任意 N_d 成立（{ident_ok}）\",",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m24_structural_language_layer/scripts/01_l2_label_algebra.py",
+   "line": 218,
+   "text": "MODES = list(range(1, N_d + 1))",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/00_reproduction_gate.py",
+   "line": 169,
+   "text": "ck(\"①-d  γ_n + γ_{44−n} = B 恆等 ⟹ Σγ = 21·4 + 2 + 4 = 90 = B(N_d+1)/2\",",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/00_reproduction_gate.py",
+   "line": 170,
+   "text": "Sigma_gamma == 90 and Sigma_gamma == B * (N_d + 1) / 2, f\"Σγ = {Sigma_gamma}\")",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/06_uniform_rule_search.py",
+   "line": 167,
+   "text": "MODES = list(range(1, N_d + 1))",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/15_highdim_multiplicative.py",
+   "line": 267,
+   "text": "MODES = list(range(1, N_d + 1))",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/04_l0_meta_language.py",
+   "line": 174,
+   "text": "\"S2_probe\": f\"恒等：Σγ = B(N_d+1)/2 對任意 N_d 成立（{ident_ok}）\",",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/01_l2_label_algebra.py",
+   "line": 218,
+   "text": "MODES = list(range(1, N_d + 1))",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m22_observational_field_layer/scripts/00_reproduction_gate.py",
+   "line": 133,
+   "text": "g = [mp.mpf(4) * mp.sin(mp.pi * n / N) ** 2 for n in range(0, Nd + 1)]",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m22_observational_field_layer/scripts/00_reproduction_gate.py",
+   "line": 140,
+   "text": "f\"Σγ = {mp.nstr(sum(g[1:]), 20)}（恆等式 2(N_d+1) = 90）\")",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m1_mass_file_schema/final_result.md",
+   "line": 11,
+   "text": "- `Σγ = B(N_d+1)/2 = 90`（EXACT）；`γ_{44−n} = 4 − γ_n`（max dev < 1e−30）；`γ₂₂ = 2`",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m1_mass_file_schema/docs/10_canonical_values.md",
+   "line": 11,
+   "text": "| Σγ − B(N_d+1)/2（恆等殘差） | `0.0` | `sum_gamma_identity_gap` |",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m1_mass_file_schema/scripts/09_canon_table.py",
+   "line": 43,
+   "text": "(\"Σγ − B(N_d+1)/2（恆等殘差）\", \"sum_gamma_identity_gap\", 4),",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m4_mass_spectral_readout/01_problem_record.md",
+   "line": 381,
+   "text": "**M4 指正**：`N_d = 44`（非 88）⟹ `Σγ = B(N_d+1)/2 = 90`，故 `Σγ − N_gen = 87` 成立（首版 M4 誤用 88 得 175，已修）。",
+   "has88": false,
+   "has44": true
+  },
+  {
+   "file": "main_problems/m4_mass_spectral_readout/docs/22_o216_o86_verification.md",
+   "line": 41,
+   "text": "| 修正 | 首版用 `N_d = 88` 計 `Σγ = B(N_d+1)/2` 得 178−3 = 175（錯）；N_d = 44（88 = 2N_d）⟹ Σγ = 90 ⟹ 90−3 = 87 ✅ |",
+   "has88": true,
+   "has44": true
+  },
+  {
+   "file": "main_problems/m4_mass_spectral_readout/scripts/22_o216_o86_verification.py",
+   "line": 63,
+   "text": "N_gen, N_d, B = 3, 44, 4      # N_d = 44（88 = 2N_d）；Σγ(44) = B(N_d+1)/2 = 90",
+   "has88": false,
+   "has44": true
+  },
+  {
+   "file": "main_problems/m4_mass_spectral_readout/scripts/22_o216_o86_verification.py",
+   "line": 64,
+   "text": "S_gam = int(B * (N_d + 1) / 2)",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m9_lepton_sector_audit/scripts/06_numerator_derivation.py",
+   "line": 201,
+   "text": "\"L7\": 29, \"N_d\": 44, \"N_d+1\": 45, \"L8\": 47, \"F10\": 55, \"2N_d\": 88,",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/SESSION_START.md",
+   "line": 86,
+   "text": "正確：`γ_n = B·sin²(πn/88)`、`Σγ = B(N_d+1)/2 = 90`（EXACT）→ **O211** final_result:12；61.5/90 投影守恆前身 → **O33**（closed）。",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/SESSION_START.md",
+   "line": 162,
+   "text": "- primitive 集 = **`{B, N_d}`**：`S = B(N_d+1) ÷ 2`、`Q = B^B + B²`、`A_full = (S² − Q) ÷ 2`、`W_full = A_full ÷ S`、`λ_min = −S² ÷ A_full` 全部導出 ⇒ 帳本無第三個自由常",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/docs/01_exchange_law.md",
+   "line": 14,
+   "text": "Σγ  = B(N_d+1)/2 = 90 (EXACT)                          O211",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/docs/01_exchange_law.md",
+   "line": 319,
+   "text": "γ_n = γ_{88−n}  (n = 1..43)  ⟹ 43 對 + 固定點 {0, 44} = 45 軌道 (= N_d+1)",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/docs/01_exchange_law.md",
+   "line": 441,
+   "text": "B=4｜N_gen=3｜N_d=44｜N_d+1=45｜Σγ=90｜K_tree=33｜2E_sync=123｜2×88=176",
+   "has88": false,
+   "has44": true
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/docs/01_exchange_law.md",
+   "line": 509,
+   "text": "S = B(N_d+1) ÷ 2 = 90                      （一階矩；B=4、N_d=44）",
+   "has88": false,
+   "has44": true
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/docs/01_exchange_law.md",
+   "line": 523,
+   "text": "**方法自覺**：`103` 有十幾個「漂亮分解」（`2N_d+15`、`3N_d−L₇`、`123−20`、`88+15`…）—— 本節**冇**逐一凑，而係先問「`1957` 係唔係 primitive」；答案否 ⟹ 整個問題消解。呢個係 φ-冪陷阱嘅同型防禦。",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/scripts/11_domain_and_literal_reading.py",
+   "line": 23,
+   "text": "gam = [B * mp.sin(mp.pi * k / (2 * Nd)) ** 2 for k in range(1, Nd + 1)]",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/scripts/11_domain_and_literal_reading.py",
+   "line": 51,
+   "text": "sig3 = [1 if (k % 3 == 0) else 0 for k in range(1, Nd + 1)]",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/scripts/10_p_family_completeness.py",
+   "line": 25,
+   "text": "gam = [B * mp.sin(mp.pi * k / (2 * Nd)) ** 2 for k in range(1, Nd + 1)]",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/scripts/21_sigma45_reachable.py",
+   "line": 28,
+   "text": "gam = [2 - 2 * mp.cos(mp.pi * n / Nd) for n in range(1, Nd + 1)]",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/scripts/21_sigma45_reachable.py",
+   "line": 72,
+   "text": "gam_hp = [2 - 2 * mp.cos(mp.pi * n / Nd) for n in range(1, Nd + 1)]",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/scripts/03_null_rigidity.py",
+   "line": 28,
+   "text": "gam_np = np.array([B * np.sin(np.pi * k / (2 * Nd)) ** 2 for k in range(1, Nd + 1)])",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/scripts/03_null_rigidity.py",
+   "line": 64,
+   "text": "ph = (np.arange(1, Nd + 1)[None, :] + delta) * np.pi / (2 * Nd)",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/scripts/20_ob1b_mixing_superselection.py",
+   "line": 26,
+   "text": "gam = [4 * mp.sin(mp.pi * n / (2 * Nd)) ** 2 for n in range(1, Nd + 1)]",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/scripts/19_oa1prime_103_verdict.py",
+   "line": 28,
+   "text": "gam = [4 * mp.sin(mp.pi * n / N) ** 2 for n in range(1, Nd + 1)]",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/scripts/19_oa1prime_103_verdict.py",
+   "line": 69,
+   "text": "\"S=B(N_d+1)÷2=90；Q=B^B+B²=272；A_full、W_full、λ_min 全導出 ⟹ primitive = {B, N_d}\")",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/scripts/19_oa1prime_103_verdict.py",
+   "line": 82,
+   "text": "\"S_form\": \"B(N_d+1)/2 = 90\",",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/scripts/12_operator_form_and_orbit_doubling.py",
+   "line": 20,
+   "text": "gam = [B * mp.sin(mp.pi * k / (2 * Nd)) ** 2 for k in range(1, Nd + 1)]",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/scripts/12_operator_form_and_orbit_doubling.py",
+   "line": 81,
+   "text": "sig = [mp.mpf(1) if k < n_star else (f_proj if k == n_star else mp.mpf(0)) for k in range(1, Nd + 1)]",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/scripts/12_operator_form_and_orbit_doubling.py",
+   "line": 99,
+   "text": "\"orbits\": \"43 對 + 固定點 {0, 44} ⟹ 45 軌道（=N_d+1）\",",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/scripts/15_weakest_violation_mim.py",
+   "line": 29,
+   "text": "gam = [4 * mp.sin(mp.pi * n / (2 * Nd)) ** 2 for n in range(1, Nd + 1)]",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/scripts/18_second_moment_closed_form.py",
+   "line": 26,
+   "text": "gam = gam_all[1:Nd + 1]                       # n = 1..44",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/scripts/01_ledger_exact.py",
+   "line": 7,
+   "text": "Σγ = B(N_d+1)/2 = 90 (EXACT)                          (O211)",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/scripts/01_ledger_exact.py",
+   "line": 35,
+   "text": "gamma_all = [gamma(n) for n in range(1, Nd + 1)]",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/scripts/01_ledger_exact.py",
+   "line": 45,
+   "text": "for n in range(1, Nd + 1)]",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/scripts/02_exchange_operator.py",
+   "line": 48,
+   "text": "gam = [gamma(k) for k in range(1, Nd + 1)]",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/scripts/02_exchange_operator.py",
+   "line": 54,
+   "text": "for k in range(1, Nd + 1)]",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/scripts/02_exchange_operator.py",
+   "line": 83,
+   "text": "dev_gamma = max(abs(abs(1 - zeta**k) ** 2 - gam[k - 1]) for k in range(1, Nd + 1))",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/scripts/04_uniqueness_scaleblind.py",
+   "line": 26,
+   "text": "gam = [B * mp.sin(mp.pi * k / (2 * Nd)) ** 2 for k in range(1, Nd + 1)]",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/scripts/04_uniqueness_scaleblind.py",
+   "line": 32,
+   "text": "for k in range(1, Nd + 1)]",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/scripts/04_uniqueness_scaleblind.py",
+   "line": 64,
+   "text": "beat = [abs(1 - zeta ** k) for k in range(1, Nd + 1)]     # = 2sin(kπ/88)",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/scripts/04_uniqueness_scaleblind.py",
+   "line": 65,
+   "text": "dev_beat = max(abs(beat[k - 1] - mp.sqrt(gam[k - 1])) for k in range(1, Nd + 1))",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/scripts/16_m7_receipt_20261201.py",
+   "line": 30,
+   "text": "gam = [4 * mp.sin(mp.pi * n / (2 * Nd)) ** 2 for n in range(1, Nd + 1)]",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/scripts/16_m7_receipt_20261201.py",
+   "line": 94,
+   "text": "pref = [(k, prefix_dev(k)) for k in range(Nd + 1)]",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/scripts/05_beat_duality.py",
+   "line": 29,
+   "text": "gam = [B * mp.sin(mp.pi * k / (2 * Nd)) ** 2 for k in range(1, Nd + 1)]",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/scripts/05_beat_duality.py",
+   "line": 37,
+   "text": "for k in range(1, Nd + 1)]",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/scripts/05_beat_duality.py",
+   "line": 49,
+   "text": "check_beat_chord = max(abs(beat[k - 1] - abs(1 - mp.expj(mp.pi / 44) ** k)) for k in range(1, Nd + 1)) < mp.mpf(\"1e-45\")",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/scripts/13_all_mask_exclusion_theorem.py",
+   "line": 33,
+   "text": "gam = [2 - 2 * mp.cos(mp.pi * n / Nd) for n in range(1, Nd + 1)]",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/scripts/13_all_mask_exclusion_theorem.py",
+   "line": 61,
+   "text": "for k in range(0, Nd + 1):                       # 45 代表遮罩：前 k 個模",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/scripts/13_all_mask_exclusion_theorem.py",
+   "line": 103,
+   "text": "rep = masks[:Nd + 1]",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/scripts/08_p4_c2_position.py",
+   "line": 33,
+   "text": "gam = [B * mp.sin(mp.pi * k / (2 * Nd)) ** 2 for k in range(1, Nd + 1)]",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/scripts/17_ob1_p_single_count_nogo.py",
+   "line": 11,
+   "text": "C3 自然計數集全數 ≤ 511 ⟹ 全部排除（B、N_d、N_d+1、Σγ、E_sync×2、176、272、K_tree、60、41、19、123…）",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/scripts/17_ob1_p_single_count_nogo.py",
+   "line": 60,
+   "text": "NAT = {\"B\": 4, \"N_gen\": 3, \"N_d\": 44, \"N_d+1\": 45, \"Sigma_gamma\": 90, \"K_tree\": 33,",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/scripts/06_rate_bound.py",
+   "line": 32,
+   "text": "gam = [B * mp.sin(mp.pi * k / (2 * Nd)) ** 2 for k in range(1, Nd + 1)]",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/scripts/07_phase_slip_link.py",
+   "line": 25,
+   "text": "S_E = F(90)            # Σγ = B(N_d+1)/2 = 90 (O211)",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/audit/l2_recompute.py",
+   "line": 27,
+   "text": "gam = [B * mp.sin(mp.pi * k / (2 * Nd)) ** 2 for k in range(1, Nd + 1)]",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/audit/l2_recompute.py",
+   "line": 34,
+   "text": "sig = [mp.mpf(1) if k < n_star else (f_proj if k == n_star else mp.mpf(0)) for k in range(1, Nd + 1)]",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/audit/l2_recompute.py",
+   "line": 80,
+   "text": "sig3 = [1 if k % 3 == 0 else 0 for k in range(1, Nd + 1)]",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/audit/l2_recompute.py",
+   "line": 109,
+   "text": "_ms = [[1 if k < j else 0 for k in range(Nd)] for j in range(Nd + 1)]",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/audit/l2_recompute.py",
+   "line": 160,
+   "text": "put(\"s_from_B\", mp.mpf(4) * (Nd + 1) / 2)",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m13_flavour_orthogonality/01_problem_record.md",
+   "line": 167,
+   "text": "**gen-2^k 權重候選（`docs/04`，🟡 待精度）**：`α = (2⁰,2¹,2²) = (1,2,4)`、`w = K⁻¹(1·v_u+2·v_d+4·v_s)` ⟹ 精確 `(ρ_u,ρ_d) = (0, 3/8)`，`z = (+0.77, -0.64)`；等價 `δ_s = B",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m13_flavour_orthogonality/docs/09_completeness_audit.md",
+   "line": 91,
+   "text": "6. 以 `x=2` 之 `δ_s = B/(N_d+1) = 4/45` 表述，`x=2` 與 `B` 之關係為 `x = log₂B`，故本候選可寫成 **純 `B` 表達**（`α = (1, log₂B, (log₂B)²)`）—— 但 `log₂B = 2` 之出現仍需獨立理由。",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m13_flavour_orthogonality/docs/18_full_push.md",
+   "line": 86,
+   "text": "對 `{B=4, 2(=√B), N_gen=3, N_d=44, γ44=4, rank(A₂)=2, log2B=2, B−1=3, N_d+1=45}` 掃",
+   "has88": false,
+   "has44": true
+  },
+  {
+   "file": "main_problems/m13_flavour_orthogonality/docs/04_carry_by_2_candidate.md",
+   "line": 31,
+   "text": "**等價表述（出處稍佳）**：因 `δ_s = α_s/45`，故 `α_s = B` ⟺ **`δ_s = B/(N_d+1) = 4/45`**。",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m13_flavour_orthogonality/docs/04_carry_by_2_candidate.md",
+   "line": 32,
+   "text": "即「s-讀出之歸一化 = 分支數 ÷ 樹站數」，全為已註冊量（`B=4`、`N_d+1=45`），無自由參數。",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m13_flavour_orthogonality/scripts/07_ktree_alpha_probe.py",
+   "line": 69,
+   "text": "\"Σγ\": 90, \"N_d\": 44, \"N_d+1\": 45, \"L7\": 29, \"F11\": 89, \"B²\": 16, \"60\": 60,",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m13_flavour_orthogonality/scripts/21_r1_r3_push.py",
+   "line": 127,
+   "text": "\"rank(A₂)\": 2, \"log2B\": 2, \"B−1\": 3, \"N_d+1\": 45,",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m14_uds_assignment/README.md",
+   "line": 100,
+   "text": "> - ⚠ **慣例陷阱**：已註冊之 `Σγ = B(N_d+1)/2 = 90` 係**環 /88** 之陳述；",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m14_uds_assignment/README.md",
+   "line": 154,
+   "text": ">   ⟹ 「耦合振幅」= Green 函數，零參數、全有理（分母 `45 = N_d+1`）。",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m14_uds_assignment/README.md",
+   "line": 312,
+   "text": "> - **`P1`**：`3960 = lcm(88,90) = 88·90/2` = 兩鏈相位公分母 ⟹ 強制量，**非** `L_ring·(N_d+1)` 型結構數。",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m14_uds_assignment/docs/23_green_kernel_and_complement.md",
+   "line": 20,
+   "text": "`45 = N_d + 1`（半週期）出現於分母 ⟹ 與 `docs/20` 之 `/90` 慣例自洽。",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m14_uds_assignment/docs/20_odd_even_phase_gap.md",
+   "line": 43,
+   "text": "⚠ **慣例陷阱（本輪新發現，須記錄）**：已註冊之 `Σγ = B(N_d+1)/2 = 90`（O211／M7）",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m14_uds_assignment/docs/20_odd_even_phase_gap.md",
+   "line": 115,
+   "text": "| MR5 | `3960 = 44·90` 之物理地位（是否 `L_ring·(N_d+1)` 型結構數） | 🔴 未做 |",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m14_uds_assignment/docs/34_residue_five_items.md",
+   "line": 64,
+   "text": "⟹ `3960` 係兩鏈相位之**共同週期**（`Δθ_n = nπ/3960`，`7920` 步一週期），屬 `lcm` 之必然，**唔係** `L_ring·(N_d+1)` 型獨立結構數。`44·90` 之形式純屬 `gcd=2` 之算術巧合。",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m14_uds_assignment/scripts/oneoff/m0_resid_gate.py",
+   "line": 24,
+   "text": "45: \"N_d+1\", 47: \"L₈\", 53: \"8L=53\", 55: \"F₁₀\", 60: \"Σγ·2/3\", 61: \"…\", 66: \"Σλ\",",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m16_group_selection_principle/final_result.md",
+   "line": 59,
+   "text": "3² + 4² = 5²                      ｜  Σγ = 2(N_d + 1) = 90",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m16_group_selection_principle/docs/09_open_problems_inventory.md",
+   "line": 91,
+   "text": "| `O171`（v10）11-04／11-06 | 2N 環半譜恆等式：`Σγ_even = N+2`、`Σγ_odd = N`、`Σγ = 2N+2`（N 偶）⟹ N=44 得 46／44／90；並確認 `41/60 = 61.5/90` 係恆等而非獨立式 | **支持** M16 L2 之 I",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m16_group_selection_principle/docs/09_open_problems_inventory.md",
+   "line": 196,
+   "text": "| `O171`（v10）11-04／11-06 | 2N 環半譜恆等式：`Σγ_even = N+2`、`Σγ_odd = N`、`Σγ = 2N+2`（N 偶）⟹ N=44 得 46／44／90；並確認 `41/60 = 61.5/90` 係恆等而非獨立式 | **支持** M16 L2 之 I",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m16_group_selection_principle/docs/10_audit_round.md",
+   "line": 36,
+   "text": "Σd = B²；Σγ = 2(N_d+1)；⟨W⟩²/Σγ = 41/60；Burnside |G| = Σd²）。",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m16_group_selection_principle/scripts/l2_independent_verify.py",
+   "line": 288,
+   "text": "(\"I5 Σγ = 2(N_d + 1)\",",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m6_scale_dof_theorem/final_result.md",
+   "line": 106,
+   "text": "| R1／N1 離散錨判準 | ✅ **已推**：可精確衍出者唔算錨 ⟹ **離散錨 1 類 `{44 ≡ 88}`**（原 `docs/15` 列 3 項，已更正）；`88=2·44`、`B=γ₄₄`、`3=B−1`、`45=N_d+1`、`90=N+2` 全衍出 |",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m6_scale_dof_theorem/01_problem_record.md",
+   "line": 559,
+   "text": "`88 = 2·44`（同類）｜`B = 4 = γ₄₄`（譜值）｜`N_gen = B−1`｜`45 = N_d+1`｜`90 = N+2` ⟹ **獨立離散錨 = 1 類 `{44 ≡ 88}`**。",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m6_scale_dof_theorem/docs/15_m_series_handoff_adjudication.md",
+   "line": 168,
+   "text": "> 精確歸約（`scripts/18` H1）：`88 = 2·N_d` ⟹ 44／88 **同類**；`B = 4 = γ₄₄`（**譜值**，非獨立錨）；`N_gen = B−1`、`45 = N_d+1`、`90 = N+2` 全部衍出。",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m6_scale_dof_theorem/docs/18_residual_push.md",
+   "line": 19,
+   "text": "| `45` | 45 | ⟸ `N_d + 1` | 衍出 |",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m6_scale_dof_theorem/docs/18_residual_push.md",
+   "line": 20,
+   "text": "| `90` | 90 | ⟸ `N + 2 = 2(N_d+1) = Σγ` | 衍出 |",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m6_scale_dof_theorem/scripts/18_residual_push.py",
+   "line": 41,
+   "text": "\"45\":        (mp.mpf(45), \"N_d + 1\"),",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m6_scale_dof_theorem/scripts/18_residual_push.py",
+   "line": 42,
+   "text": "\"90\":        (mp.mpf(90), \"N + 2 = 2(N_d + 1) = Σγ\"),",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m6_scale_dof_theorem/scripts/l2_independent_verify.py",
+   "line": 213,
+   "text": "(\"I8 錨歸約：45 = N_d+1 ∧ 90 = N+2 ∧ 3 = B−1\",",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m20_third_factor_carrier/final_result.md",
+   "line": 44,
+   "text": "| **R20-7** | `δ_d = (3−2)(45−3) = 42`、`δ_s = 41`、`δ_u = −2`（皆 ÷45）⟹ 分母 `41 = 45−4 = (N_d+1)−k_s` | `docs/02 §一`、`scripts/00` |",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m20_third_factor_carrier/docs/02_r1r3_results.md",
+   "line": 28,
+   "text": "| ★ **ℚ/41 之閉式來源** | `G₀(i,j) = min(i,j)(45−max(i,j))/45`；`Fraction` 精確核 `K G₀ = I`（1936 元，**不符 0**）⟹ `ρ_d = 42/41`、`ρ_u = −2/41` **精確**。分母 `41 = 45−4",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m20_third_factor_carrier/docs/03_residual_register.md",
+   "line": 80,
+   "text": "| **MD04** | 分母 41 之閉式來源 | `41 = 45 − 4 = (N_d+1) − k_s`；`δ_d = 42`、`δ_s = 41`、`δ_u = −2`（皆 ÷45） |",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m20_third_factor_carrier/scripts/00_reproduction_gate.py",
+   "line": 158,
+   "text": "chk(\"分母 41 之結構來源 = 45 − 4 = (N_d+1) − k_s\",",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m5_hadron_bound_state_spectrum/final_result.md",
+   "line": 402,
+   "text": "| 結構身份 | `(b−1)/b` 之 `b = 4 = D+1 = N_gen+1` ⟹ `L_n/T_n → 3/4` 精確（n=7 已 0.750011）；即與 **Kleiber/WBE 之 `D/(D+1)` 同源**。另有 `d_H = ln3/ln4 = 0.792481`、`45/",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m5_hadron_bound_state_spectrum/docs/48_fractal_34_law_test.md",
+   "line": 20,
+   "text": "F3 `45/60 = (N_d+1)/|I|`（`|I| = 60` 為二十面體旋轉群階）。",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m5_hadron_bound_state_spectrum/docs/48_fractal_34_law_test.md",
+   "line": 46,
+   "text": "| **F3** | `45/60 = (N_d+1)/|I|`（`|I| = 60` 二十面體旋轉群階）| **0.750000** |",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m5_hadron_bound_state_spectrum/scripts/54_closed_form_scan.py",
+   "line": 33,
+   "text": "\"N_d+1\": 45.0,",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m5_hadron_bound_state_spectrum/scripts/50_fractal_34_test.py",
+   "line": 8,
+   "text": "F3 `45/60 = (N_d+1)/|I|`（`|I| = 60` 為二十面體旋轉群階）。",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m5_hadron_bound_state_spectrum/scripts/50_fractal_34_test.py",
+   "line": 35,
+   "text": "print(f\"[F3] 45/60 = {45/60:.6f}（(N_d+1)/|I|）\")",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/01_problem_record.md",
+   "line": 1137,
+   "text": "B = 4：N_d + 1 = 45 = (B−1)(B²−1) = 3×15 ｜ |A₅| = 60 = B(B²−1)",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/docs/13_remaining_four_q1_q2_q3_q5.md",
+   "line": 222,
+   "text": "N_gen = B−1｜45 = N_d+1｜90 = N+2   ⟹ 全部衍出",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/docs/26_generation_count_family.md",
+   "line": 19,
+   "text": "N_d + 1 = 45 = (B−1)(B²−1) = 3 × 15        ⟹ N_d ≡ −1 mod (B²−1)",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/docs/26_generation_count_family.md",
+   "line": 64,
+   "text": "| `B` | `B²−1` | `N_d+1` | `L` | 步長 | `L/步長` | `5 | (B+1)` | 扇區 |",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/docs/26_generation_count_family.md",
+   "line": 85,
+   "text": "「為何鏈長 L = 90」（= 2(N_d+1)，屬上游 N_d 之範圍）",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/scripts/14_residual_push.py",
+   "line": 55,
+   "text": "vis_phys = [n for n in range(1, N_d + 1) if mp.e ** (-n) > KAPPA]",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/scripts/19_handoff_m14_ids_and_z3.py",
+   "line": 45,
+   "text": "print(f\"  {'N':>4} {'N_d=N/2':>8} {'12|N':>6} {'30|N':>6} {'60=N_d+16':>10} {'3/60':>9} {'z':>8}\")",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/scripts/19_handoff_m14_ids_and_z3.py",
+   "line": 49,
+   "text": "tot = Nd + 16",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/scripts/l3_doc_crosscheck.py",
+   "line": 356,
+   "text": "check_ctx(\"26_generation_count_family.md\", \"N_d + 1 = 45 = (B−1)(B²−1) = 3 × 15\", \"對齊值\", l2[\"a5_align_45\"], 2e-3, 4)",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/scripts/26_generation_count_family.py",
+   "line": 14,
+   "text": "§1  B 之算術對齊：N_d + 1 = (B−1)(B²−1)？｜A₅ = B(B²−1)",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/scripts/26_generation_count_family.py",
+   "line": 48,
+   "text": "print(f\"  B = {B}｜B² − 1 = {B**2 - 1}｜(B−1)(B²−1) = {(B-1)*(B**2-1)}｜N_d + 1 = {ND + 1}\")",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/scripts/26_generation_count_family.py",
+   "line": 50,
+   "text": "chk(\"★ N_d + 1 = (B−1)(B²−1) = 45（B = 4）⟹ N_d ≡ −1 mod (B²−1)\",",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/scripts/26_generation_count_family.py",
+   "line": 53,
+   "text": "chk(\"兩者共用 (B²−1) = 15 ⟹ N_d+1 與 |A₅| 同族（比例 = (B−1)/B）\",",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/scripts/26_generation_count_family.py",
+   "line": 130,
+   "text": "print(f\"  {'B':>3} {'B²−1':>6} {'N_d+1':>7} {'L=2(N_d+1)':>11} {'step=(B−1)²':>12} {'L/step':>7} {'5|(B+1)':>8} {'扇區?':>6}\")",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/scripts/13_remaining_four.py",
+   "line": 54,
+   "text": "gam = [4 * mp.sin(mp.pi * n / 88) ** 2 for n in range(1, N_d + 1)]",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m3_omega_ratio_lock/SESSION_START.md",
+   "line": 130,
+   "text": "| ⚠️ 拆陷阱 | O211 `Σγ=B(N_d+1)/2` 與 `2N_d+2` 只喺 B=4 相等（(B−4)(N_d+1)=0）⟹ B=4 改寫 |",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m3_omega_ratio_lock/01_problem_record.md",
+   "line": 188,
+   "text": "**⚠️ 另一 B=4 改寫**：O211「`Σγ = B(N_d+1)/2`」與普遍式 `2N_d+2` 只喺 B=4 相等（`(B−4)(N_d+1)=0`）。",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m3_omega_ratio_lock/01_problem_record.md",
+   "line": 215,
+   "text": "前兩輪把 `3 = B−1`、`Σγ = B(N_d+1)/2` 判為「B=4 專用後驗改寫」——**地位需修正**：",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m3_omega_ratio_lock/docs/04_round4_oplus_legitimacy.md",
+   "line": 65,
+   "text": "docs/01 §4b、docs/02 §1 曾把 `3 = B−1`、`Σγ = B(N_d+1)/2` 判為「B=4 專用後驗改寫」。**需要修正其地位**：",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m3_omega_ratio_lock/docs/03_round3_r3_operatorization.md",
+   "line": 28,
+   "text": "**⚠️ 順手拆一個陷阱**：O211 記「`Σγ = B(N_d+1)/2 = 90`」——兩式只喺 B=4 相等",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m3_omega_ratio_lock/docs/03_round3_r3_operatorization.md",
+   "line": 29,
+   "text": "（`4N_d+4 = B(N_d+1) ⟹ (B−4)(N_d+1) = 0`）⟹ 同 `(B−1)` 靚式同型，屬 **B=4 改寫**，非獨立律。",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m3_omega_ratio_lock/docs/03_round3_r3_operatorization.md",
+   "line": 85,
+   "text": "| (b) B = N_gen+1 | 🔴 否證 | 🔴 否證（維持）| §2 同型陷阱：`B(N_d+1)/2` 亦係 B=4 改寫 |",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m3_omega_ratio_lock/scripts/13_round13_index_audit.py",
+   "line": 32,
+   "text": "for lo, hi, iname in ((0, Nd, \"0..43 含零模漏Nyquist\"), (1, Nd+1, \"1..44 物理索引\")):",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m3_omega_ratio_lock/scripts/03_round3_r3_operatorization.py",
+   "line": 51,
+   "text": "print(f\"  ⚠️ O211 之「Σγ = B(N_d+1)/2 = {B*(N_d+1)//2}」與 2N_d+2 只喺 B=4 相等\")",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m3_omega_ratio_lock/scripts/03_round3_r3_operatorization.py",
+   "line": 52,
+   "text": "print(f\"     （(B−4)(N_d+1)=0 ⟹ 屬 B=4 改寫, 非獨立律）\")",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m21_algebra_generator/final_result.md",
+   "line": 86,
+   "text": "🔴 h11 = N_d − 2B、h21 = 2N_d + 10 之算子身份（現 M 型；池掃 6 條 k-free ⟹ 零判別力）",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m21_algebra_generator/SESSION_START.md",
+   "line": 24,
+   "text": "② 核 Σγ = B(N_d+1)/2 = 4×45/2 = 90（精確整數）",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m21_algebra_generator/01_problem_record.md",
+   "line": 43,
+   "text": "| `Σγ` | 90 | 🟢 環核 12/12（`= B(N_d+1)/2`） | M6 |",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m21_algebra_generator/01_problem_record.md",
+   "line": 75,
+   "text": "| `Σγ = 90` | 環核 12/12；`= B(N_d+1)/2` | M6 |",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m21_algebra_generator/docs/00_preregistration.md",
+   "line": 22,
+   "text": "M6  final_result.md          Σγ = 90 環核 12/12；= B(N_d+1)/2；殘餘「2」",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m21_algebra_generator/docs/04_derivation_graph.md",
+   "line": 22,
+   "text": "M6 之 Σγ = B(N_d+1)/2 = 90 與 Σγ = 2(N_d+1) 係同一方程（B/2 = 2）⟹ 同一 T 型",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m21_algebra_generator/docs/04_derivation_graph.md",
+   "line": 35,
+   "text": "| E5 | N_d → Σγ | `Σγ = 2(N_d+1) = 90` | **T** | 恆等（CG1） |",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m21_algebra_generator/docs/04_derivation_graph.md",
+   "line": 36,
+   "text": "| E6 | B,N_d → Σγ | `Σγ = B(N_d+1)/2 = 90` | **T** | 與 E5 同一方程 |",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m21_algebra_generator/docs/04_derivation_graph.md",
+   "line": 38,
+   "text": "| E8 | N_d → h21 | `h21 = 2N_d + 10 = 98` | **M** | 10 = 2F₅ 後見 |",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m21_algebra_generator/docs/02_cy3_route_and_pool_gate.md",
+   "line": 76,
+   "text": "h11 = N_d − 2B = 36 ｜ h21 = 2N_d + 10 = 98",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m21_algebra_generator/scripts/00_reproduction_gate.py",
+   "line": 9,
+   "text": "② 核 Σγ = B(N_d+1)/2 = 4×45/2 = 90（精確整數）",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m21_algebra_generator/scripts/00_reproduction_gate.py",
+   "line": 178,
+   "text": "for n in range(0, N_d + 1):",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m21_algebra_generator/scripts/00_reproduction_gate.py",
+   "line": 193,
+   "text": "for n in range(1, N_d + 1):",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m21_algebra_generator/scripts/00_reproduction_gate.py",
+   "line": 209,
+   "text": "# ② Σγ = B(N_d+1)/2",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m21_algebra_generator/scripts/00_reproduction_gate.py",
+   "line": 210,
+   "text": "print(\"\\n── ② Σγ = B(N_d+1)/2 ──\")",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m21_algebra_generator/scripts/00_reproduction_gate.py",
+   "line": 212,
+   "text": "ck(\"gate②-b  B(N_d+1)/2 = 4×45/2 = 90\", B * (N_d + 1) // 2 == 90, f\"{B * (N_d + 1) // 2}\")",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m21_algebra_generator/scripts/00_reproduction_gate.py",
+   "line": 213,
+   "text": "ck(\"gate②-c  兩式相等\", SIG == B * (N_d + 1) // 2, f\"{SIG} vs {B * (N_d + 1) // 2}\")",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m21_algebra_generator/scripts/00_reproduction_gate.py",
+   "line": 214,
+   "text": "# 額外：Σγ = 2(N_d+1)（CG1 之 N=88 特例；恆等反演事實）",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m21_algebra_generator/scripts/00_reproduction_gate.py",
+   "line": 215,
+   "text": "ck(\"gate②-d  Σγ = 2(N_d+1)（恆等，非約束）\", SIG == 2 * (N_d + 1), f\"{SIG} vs {2 * (N_d + 1)}\")",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m21_algebra_generator/scripts/04_derivation_graph.py",
+   "line": 118,
+   "text": "# E5：N_d ⟹ Σγ = 2(N_d+1) —— 恆等反演",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m21_algebra_generator/scripts/04_derivation_graph.py",
+   "line": 119,
+   "text": "edge(\"E5\", \"N_d\", \"Σγ\", \"Σγ = 2(N_d+1) = 90\", \"T\", Sigma == 2 * (N_d + 1),",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m21_algebra_generator/scripts/04_derivation_graph.py",
+   "line": 122,
+   "text": "# E6：B、N_d ⟹ Σγ = B(N_d+1)/2 —— 同一恆等（B/2 = 2）",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m21_algebra_generator/scripts/04_derivation_graph.py",
+   "line": 123,
+   "text": "edge(\"E6\", \"B,N_d\", \"Σγ\", \"Σγ = B(N_d+1)/2 = 90\", \"T\", Sigma == B * (N_d + 1) // 2,",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m21_algebra_generator/scripts/04_derivation_graph.py",
+   "line": 130,
+   "text": "# E8：h21 = 2N_d + 10",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m21_algebra_generator/scripts/04_derivation_graph.py",
+   "line": 131,
+   "text": "edge(\"E8\", \"N_d\", \"h21\", \"h21 = 2N_d + 10 = 98\", \"M\", h21 == 2 * N_d + 10,",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m21_algebra_generator/scripts/02_cy3_pool_gate.py",
+   "line": 20,
+   "text": "N=88, N_d+1=45, F₁₁=89, C(44,2)=946, 45, B²=16, k=5",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m21_algebra_generator/scripts/02_cy3_pool_gate.py",
+   "line": 59,
+   "text": "\"N=88\": 88, \"N_d+1=45\": 45, \"F11=89\": 89, \"C(44,2)=946\": 946,",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m21_algebra_generator/scripts/05_registry_and_dedup.py",
+   "line": 151,
+   "text": "{\"id\": \"E5\", \"stmt\": \"Σγ = 2(N_d+1) = 90\", \"why\": \"循環圖恆等（CG1，N=2..120 違例 0）⟹ 對 N 零約束\"},",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m21_algebra_generator/scripts/05_registry_and_dedup.py",
+   "line": 152,
+   "text": "{\"id\": \"E6\", \"stmt\": \"Σγ = B(N_d+1)/2 = 90\", \"why\": \"與 E5 同一方程（B/2 = 2）\"},",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m21_algebra_generator/scripts/05_registry_and_dedup.py",
+   "line": 156,
+   "text": "{\"id\": \"E8\", \"stmt\": \"h21 = 2N_d + 10 = 98\", \"why\": \"10 = 2F₅ 係後見選項\"},",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m19_mode_index_registry/01_problem_record.md",
+   "line": 77,
+   "text": "| `gen-2^k` 權重候選 | `α = (1,2,4)`、`w = K⁻¹(1·v_u+2·v_d+4·v_s)` ⟹ `(ρ_u,ρ_d) = (0, 3/8)`；等價 `δ_s = B/(N_d+1) = 4/45`；但 `α_s` 整數格 look-elsewhere 1/8 = 12",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m12_cy3_flavour_operator/final_result.md",
+   "line": 120,
+   "text": "- 扇區和：`c=0+c=2 = 45 = N_d+1`、`c=1+c=3 = 43 = N_d−1`（總 88）。",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m12_cy3_flavour_operator/SESSION_START.md",
+   "line": 519,
+   "text": "交叉和 `c0+c2 = 45 = N_d+1`、`c1+c3 = 43 = N_d−1`。",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m12_cy3_flavour_operator/README.md",
+   "line": 59,
+   "text": "| `docs/36_r23_z4_sector_kernels.md` | **R23 ℤ₄ 扇區核**（`N_trials=6`＋2 控制，預註冊）：S1–S4 單扇區、S5/S6 對差 ⟹ **命中 0/6**；★ `S3`（扇區 2）`ρ_u=−0.0005638801`（**z +0.77",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m12_cy3_flavour_operator/docs/36_r23_z4_sector_kernels.md",
+   "line": 50,
+   "text": "奇偶扇區交叉和：`c=0 + c=2 = 45 = N_d+1`、`c=1 + c=3 = 43 = N_d−1`（總和 88）。",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m12_cy3_flavour_operator/docs/38_r25_half_integer_parity.md",
+   "line": 6,
+   "text": "**半整數位移之 ℤ₂ 宇稱**（模反射 `n → 45−n`，即 `n ↔ N_d+1−n` 之零點對偶）。",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m12_cy3_flavour_operator/scripts/46_r25_half_integer_parity.py",
+   "line": 7,
+   "text": "模反射 R：n → N_d+1−n = 45−n（即半整數零點對偶 n ↔ 45−n，已註冊結構）",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m25_m0_hadamard_zero_reconstruction/docs/02_moment_ladder.md",
+   "line": 21,
+   "text": "**前史**：O211／M21 只有 m = 1,2,3 之閉式（`Σγ = 90 = B(N_d+1)/2`、`Σγ² = B²(B²+1)`、`Σγ³ = 3B²(N_d−F₈−B)`），",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m25_m0_hadamard_zero_reconstruction/docs/02_moment_ladder.md",
+   "line": 63,
+   "text": "1 : 90                  2          88          ← O211  Σγ = B(N_d+1)/2",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m25_m0_hadamard_zero_reconstruction/scripts/00_reproduction_gate.py",
+   "line": 10,
+   "text": "P3  sum_{n=1..44} gamma_n = 90 = B(N_d+1)/2          [O211]",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m25_m0_hadamard_zero_reconstruction/scripts/00_reproduction_gate.py",
+   "line": 80,
+   "text": "chk(\"P3\", \"90 = B(N_d+1)/2\", S[1], mp.mpf(B) * (Nd + 1) / 2, mp.mpf(\"1e-40\"))",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m25_m0_hadamard_zero_reconstruction/scripts/09_m1_delta_co_propagation.py",
+   "line": 52,
+   "text": "G = [None] + [g(k) for k in range(1, Nd + 1)]      # γ_1..γ_44 (index 1-based)",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m25_m0_hadamard_zero_reconstruction/scripts/09_m1_delta_co_propagation.py",
+   "line": 61,
+   "text": "\"k*=44 (all)\": list(range(1, Nd + 1)),",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m25_m0_hadamard_zero_reconstruction/scripts/09_m1_delta_co_propagation.py",
+   "line": 159,
+   "text": "m_n = [M0 * G[n] for n in range(1, Nd + 1)]",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m25_m0_hadamard_zero_reconstruction/scripts/09_m1_delta_co_propagation.py",
+   "line": 163,
+   "text": "S_all = S_of(list(range(1, Nd + 1)))",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m25_m0_hadamard_zero_reconstruction/scripts/09_m1_delta_co_propagation.py",
+   "line": 167,
+   "text": "Smin = min(G[n] for n in range(1, Nd + 1))",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m25_m0_hadamard_zero_reconstruction/scripts/11_inverse_taylor_stability.py",
+   "line": 73,
+   "text": "num = mp.fsum(GAM[k] ** m for k in range(1, Nd + 1))",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m25_m0_hadamard_zero_reconstruction/scripts/11_inverse_taylor_stability.py",
+   "line": 198,
+   "text": "lhs = mp.fsum((lam2 * GAM[k]) ** m for k in range(1, Nd + 1))",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m25_m0_hadamard_zero_reconstruction/scripts/11_inverse_taylor_stability.py",
+   "line": 208,
+   "text": "recon_err = max(recon_err, abs(mp.fsum(GAM[k] ** m for k in range(1, Nd + 1)) - Sfun(m)) / Sfun(m))",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m25_m0_hadamard_zero_reconstruction/scripts/12_chebyshev_square_factorisation.py",
+   "line": 109,
+   "text": "for k in range(Nd + 1):                                 # T_44(y) = +-1 at y = cos(k pi/44)",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m25_m0_hadamard_zero_reconstruction/scripts/12_chebyshev_square_factorisation.py",
+   "line": 123,
+   "text": "for k in range(Nd + 1):",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m25_m0_hadamard_zero_reconstruction/scripts/14_o38_anchor_alignment.py",
+   "line": 111,
+   "text": "m = [M0v * G(k) for k in range(1, Nd + 1)]",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m25_m0_hadamard_zero_reconstruction/scripts/10_m0_category_impossibility.py",
+   "line": 51,
+   "text": "GAM = [None] + [G(n) for n in range(1, Nd + 1)]        # γ_1..γ_44",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m25_m0_hadamard_zero_reconstruction/scripts/10_m0_category_impossibility.py",
+   "line": 55,
+   "text": "return [scale * GAM[n] for n in range(1, Nd + 1)]",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m25_m0_hadamard_zero_reconstruction/scripts/10_m0_category_impossibility.py",
+   "line": 145,
+   "text": "dof_operator = (Nd + Nd + 1) - 2 * Nd - 1           # 89 - 88 - 1 = 0",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m25_m0_hadamard_zero_reconstruction/scripts/13_reflection_parity_factorisation.py",
+   "line": 97,
+   "text": "for j in range(Nd + 1):",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m25_m0_hadamard_zero_reconstruction/scripts/13_reflection_parity_factorisation.py",
+   "line": 109,
+   "text": "even_pts = sorted({round(4 * mp.sin(mp.pi * mp.mpf(j) / N) ** 2, 30) for j in range(0, Nd + 1, 2)})",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m25_m0_hadamard_zero_reconstruction/scripts/15_sector_moment_closed_form.py",
+   "line": 146,
+   "text": "devs = [sp[k] - (Nd * C(2 * k, k) + N * C(2 * k, k - Nd)) for k in range(2 * Nd + 1, 2 * Nd + 8)]",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m8_m0_fan_rederivation/scripts/21_n2_zone_alignment.py",
+   "line": 111,
+   "text": "\"60\": 60, \"45\": 45, \"12\": 12, \"33\": 33, \"N_d+1=45\": 45}",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m8_m0_fan_rederivation/scripts/07_target_shift_discriminating_power.py",
+   "line": 85,
+   "text": "\"Σγ\": \"90 = B(N_d+1)/2（譜跡）\",",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m8_m0_fan_rederivation/scripts/10_independent_verifier.py",
+   "line": 236,
+   "text": "chk(\"V5.3 Σγ = B(N_d+1)/2 = 4·45/2 = 90（O211 形式）\", abs(S_gam - (4 * (N_D + 1)) / 2) < mp.mpf(\"1e-40\"),",
+   "has88": false,
+   "has44": false
+  }
+ ],
+ "sg_with_88": 1
+}
