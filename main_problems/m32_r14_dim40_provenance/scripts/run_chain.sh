@@ -100,6 +100,11 @@ run 77 scripts/77_cu4b_shape_ci.py
 run 78 scripts/78_cu4c_r2r1.py
 run 79 scripts/79_cu5_gap_amplify.py
 run 80 scripts/80_cu5b_null_rep.py
+run 81 scripts/81_cu6_per_n.py
+run 82 scripts/82_cu6b_null_fixed.py
+run 83 scripts/83_cu6c_joint.py
+run 84 scripts/84_cu6d_obsmin_check.py
+run 85 scripts/85_cu6e_gtail.py
 run 54 scripts/54_audit_verify.py
 echo "# chain_fail=$fail" >> "$out"
 cat "$out"
