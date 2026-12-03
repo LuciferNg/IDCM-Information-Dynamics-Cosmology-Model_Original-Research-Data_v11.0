@@ -53,6 +53,7 @@ DECLARED = {
     ("79_cs1_result.md", "3.321928"): "Exp(1) 之 q90/q50 = ln10/ln2（凍結常數）",
     ("81_ct1_result.md", "1.36"): "ΔX² = 44.40 − 43.04",
     ("84_cu1ab_result.md", "1e-5"): "跨 doc：docs/81 Fisher p（Exp1 1e-5）",
+    ("90_cu1f_result.md", "0.67"): "P2 更正後之判準界限（1/1.5 = 0.6667，取 0.67）",
 
 }
 
