@@ -137,3 +137,13 @@ docs/69 結果：L101–L104 —— 固定窗 a=2.032 ≈ 2.016；(a,b) 不可�
 scripts/55_exponential_model.py｜scripts/56_fixed_window.py
 殘留更新：docs/65 §G（CK1 重述、新增 CM1 可辨識性設計、CL1 尾部超額）
 ```
+
+## 第三十二輪（CM1 可辨識性；2026-12-03 續）
+
+```
+docs/70 凍結：D1 固定 n 絕對值（變 m）／D2 固定 m 掃 n；P1 乘積律、P2 可辨識性、P3 t ∈ [2.30,2.50]
+docs/71 結果：L105–L110 —— β 隨 m 單調下降（3.028/2.812/2.706，Δ0.32 ≫ SE）⟹ 分離性失敗
+              α、β、p、q 一律降為經驗描述量（L110）；乘積律 t=2.558 未否證但不優（1.082）
+scripts/57_identifiability.py｜data/57_identifiability.json（＋57_points_partial.jsonl）
+殘留更新：docs/65 §H（CK1 判死、CM1 部分完成、新增 CO1/CP1、AD1 撤回追查）
+```

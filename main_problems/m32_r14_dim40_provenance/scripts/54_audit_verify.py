@@ -43,6 +43,10 @@ DECLARED = {
     ("67_exponential_verdict.md", "3.033"): "跨 doc：docs/57 β（源 logs/50）",
     ("69_fixed_window_result.md", "2.016"): "跨 doc：docs/57 α（源 logs/50）",
     ("69_fixed_window_result.md", "1.793"): "跨 doc：docs/67 α_L（源 logs/55）",
+    ("71_identifiability_result.md", "2.016"): "跨 doc：docs/57 α（源 logs/50）",
+    ("71_identifiability_result.md", "3.033"): "跨 doc：docs/57 β（源 logs/50）",
+    ("71_identifiability_result.md", "2.247"): "跨 doc：docs/57 p（源 logs/50）",
+    ("71_identifiability_result.md", "2.555"): "跨 doc：docs/57 q（源 logs/50）",
 }
 
 # DERIVED：(doc, 顯示值) -> (重算值, 式說明, 操作數[須在全 corpus 出現])
