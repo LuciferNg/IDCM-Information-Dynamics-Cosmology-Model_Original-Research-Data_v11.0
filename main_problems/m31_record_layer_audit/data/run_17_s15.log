@@ -1,8 +1,8 @@
 ==============================================================================
 M31 S15 — 同型配對表鏡像（符號 ↔ 數值身份誤配）
 ==============================================================================
-掃描檔 = 2351｜可疑行 = 14｜按符號 {'N_d': 10, 'E_6': 4}
-按記錄 {'m4_mass_spectral_readout': 5, 'm13_flavour_orthogonality': 1, 'm14_uds_assignment': 4, 'm11_em_channel_operator_layer': 2, 'm12_cy3_flavour_operator': 1, 'm17_cmb_large_scale_anomalies': 1}
+掃描檔 = 2368｜可疑行 = 13｜按符號 {'N_d': 9, 'E_6': 4}
+按記錄 {'m4_mass_spectral_readout': 5, 'm13_flavour_orthogonality': 1, 'm14_uds_assignment': 4, 'm11_em_channel_operator_layer': 2, 'm12_cy3_flavour_operator': 1}
 
 main_problems/m4_mass_spectral_readout/01_problem_record.md:571  [N_d ← N_d=88  正典 44（88 = 2N_d）]
    **判別力檢定**：12 個結構形式（係數只由 `B=4`、`N_q=3`、`N_d=88`、`N_gen=3` 構成）中 **7 個通過 χ²<3**
@@ -30,7 +30,5 @@ main_problems/m11_em_channel_operator_layer/docs/03_r2_inventory_scan.md:14  [N_
    存貨（C3）：K_chain γ_n、K_tree、M₀/ħω_ring、N_d=88、A₅ 節點、q 標籤
 main_problems/m12_cy3_flavour_operator/01_problem_record.md:14  [N_d ← N_d = 88  正典 44（88 = 2N_d）]
    2. 其標度／形狀**全部**由已註冊結構常數（`K_chain γ_n`、`K_tree`、`N_d = 88`、`Σγ = 90`、`M₀`、`φ`-階梯、A₅）給出，**零新參數**；
-main_problems/m17_cmb_large_scale_anomalies/scripts/14_domain_scale.py:8  [N_d ← N_d = 88  正典 44（88 = 2N_d）]
-   ⟹ ℓ_d = N_d = 44（N_d = 88/2 = 44），**零參數**
 
 written: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m31_record_layer_audit/data/17_s15_pair.json

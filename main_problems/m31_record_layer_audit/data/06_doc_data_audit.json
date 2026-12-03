@@ -543,12 +543,12 @@
   {
    "name": "B18 S15 掃描檔 >= 2000",
    "ok": true,
-   "detail": "2351"
+   "detail": "2368"
   },
   {
    "name": "B18 S15 命中 <= 20（賦值式已收斂）",
    "ok": true,
-   "detail": "14"
+   "detail": "13"
   },
   {
    "name": "B18 S15 命中集中於 N_d 與 E_6",
@@ -628,12 +628,12 @@
   {
    "name": "B22 S20 掃描檔 >= 2000",
    "ok": true,
-   "detail": "2366"
+   "detail": "2368"
   },
   {
    "name": "B22 S20 forbidden <= 60（五重守衛後）",
    "ok": true,
-   "detail": "42"
+   "detail": "30"
   },
   {
    "name": "B22 S20 unknown <= 150",
@@ -647,6 +647,31 @@
   },
   {
    "name": "B22 docs/06 載 N_d 第三義（族參數）",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B23 S21 交集 == S15 全部（S15 ⊆ S20）",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "B23 S21 合併行數 10–20",
+   "ok": true,
+   "detail": "13"
+  },
+  {
+   "name": "B23 S21 記錄數 == 5",
+   "ok": true,
+   "detail": "{'m11_em_channel_operator_layer': 3, 'm12_cy3_flavour_operator': 2, 'm13_flavour_orthogonality': 1, 'm4_mass_spectral_readout': 6, 'm10_existence_legality': 1}"
+  },
+  {
+   "name": "B23 docs/08 載 m12 結案裁定",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B23 docs/08 真缺陷 11 行在檔",
    "ok": true,
    "detail": ""
   },
@@ -683,7 +708,7 @@
   {
    "name": "D 文檔落碟（01–06）",
    "ok": true,
-   "detail": "['01_criteria_frozen.md', '02_scan_report.md', '03_annotation_diffs.md', '04_reaudit_report.md', '05_handoff_adjudication.md', '06_residual_push.md', '07_residue_line_lists.md']"
+   "detail": "['01_criteria_frozen.md', '02_scan_report.md', '03_annotation_diffs.md', '04_reaudit_report.md', '05_handoff_adjudication.md', '06_residual_push.md', '07_residue_line_lists.md', '08_nd_final_list.md']"
   },
   {
    "name": "D data 產物齊（01,02,02exact,03,05,06,07,99,logs）",
@@ -692,8 +717,8 @@
   }
  ],
  "summary": {
-  "pass": 138,
-  "total": 138
+  "pass": 143,
+  "total": 143
  },
  "applied_status": {
   "D1": {
@@ -760,7 +785,8 @@
    "19_s17_dynamic_gate.py",
    "20_s18_symbol_polysemy.py",
    "21_s19_symbol_registry.py",
-   "22_s20_registry_check.py"
+   "22_s20_registry_check.py",
+   "23_s21_nd_dedup.py"
   ],
   "docs": [
    "01_criteria_frozen.md",
@@ -769,7 +795,8 @@
    "04_reaudit_report.md",
    "05_handoff_adjudication.md",
    "06_residual_push.md",
-   "07_residue_line_lists.md"
+   "07_residue_line_lists.md",
+   "08_nd_final_list.md"
   ],
   "data": [
    "01_scan_layer_tags.json",
@@ -802,6 +829,7 @@
    "21_symbol_domain.json",
    "22_s20_history.jsonl",
    "22_s20_registry_check.json",
+   "23_nd_final.json",
    "99_reproducibility.txt",
    "run_01_scan.log",
    "run_02_exact.log",
@@ -825,7 +853,8 @@
    "run_19_selftest.log",
    "run_20_s18.log",
    "run_21_s19.log",
-   "run_22_s20.log"
+   "run_22_s20.log",
+   "run_23_s21.log"
   ]
  }
 }

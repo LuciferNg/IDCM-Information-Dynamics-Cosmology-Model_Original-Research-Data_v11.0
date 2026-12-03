@@ -1,8 +1,8 @@
 {
- "files": 2366,
+ "files": 2368,
  "stat": {
   "N": {
-   "skipped_not_scanable": 358696
+   "skipped_not_scanable": 359250
   },
   "N_gen": {
    "canon": 131,
@@ -11,17 +11,17 @@
   },
   "N_d": {
    "canon": 334,
-   "refuted_mention": 11,
+   "refuted_mention": 23,
    "unknown": 31,
-   "forbidden": 25,
+   "forbidden": 13,
    "alt": 14
   },
   "Sigma_gamma": {
    "canon": 394,
-   "alt": 114,
+   "alt": 112,
    "alt_conditional": 3,
    "unknown": 24,
-   "refuted_mention": 5
+   "refuted_mention": 7
   },
   "N_q": {
    "alt_conditional": 5,
@@ -38,7 +38,7 @@
    "forbidden": 2
   },
   "h21": {
-   "canon": 80,
+   "canon": 81,
    "unknown": 4
   },
   "m_h": {
@@ -587,88 +587,16 @@
      "text": "存貨（C3）：K_chain γ_n、K_tree、M₀/ħω_ring、N_d=88、A₅ 節點、q 標籤"
     },
     {
-     "file": "main_problems/m12_cy3_flavour_operator/final_result.md",
-     "line": 576,
-     "value": "88",
-     "text": "**`N_d` 更正**：`01_problem_statement` L38／L46 與 `01_problem_record` L14 之 `N_d = 88` 屬誤寫，已 append 更正（原文不動）。"
-    },
-    {
      "file": "main_problems/m12_cy3_flavour_operator/01_problem_record.md",
      "line": 14,
      "value": "88",
      "text": "2. 其標度／形狀**全部**由已註冊結構常數（`K_chain γ_n`、`K_tree`、`N_d = 88`、`Σγ = 90`、`M₀`、`φ`-階梯、A₅）給出，**零新參數**；"
     },
     {
-     "file": "main_problems/m12_cy3_flavour_operator/01_problem_record.md",
-     "line": 261,
-     "value": "88",
-     "text": "上列第 14 行所述 `N_d = 88` 屬**誤寫**。正典：**`N_d = 44`**、**`N = 88 = 2N_d`**。"
-    },
-    {
-     "file": "main_problems/m12_cy3_flavour_operator/01_problem_record.md",
-     "line": 269,
-     "value": "88",
-     "text": "來源：M31 `docs/17`（S15 配對表鏡像）指出；本 M 已獨立重算確認。閱讀上列時，凡 `N_d = 88` 一律讀作 `N = 88`。"
-    },
-    {
      "file": "main_problems/m12_cy3_flavour_operator/docs/01_problem_statement.md",
      "line": 38,
      "value": "88",
      "text": "- **G4 剛性**：算子不得含可調參數；任何標度須追至已註冊常數（`K_chain γ_n`、`K_tree`、`N_d=88`、`Σγ=90`、`M₀`、`φ`-階梯、A₅）。"
-    },
-    {
-     "file": "main_problems/m12_cy3_flavour_operator/docs/01_problem_statement.md",
-     "line": 72,
-     "value": "88",
-     "text": "上列第 38／46 行所述 `N_d = 88` 屬**誤寫**。正典：**`N_d = 44`**、**`N = 88 = 2N_d`**。"
-    },
-    {
-     "file": "main_problems/m12_cy3_flavour_operator/docs/01_problem_statement.md",
-     "line": 80,
-     "value": "88",
-     "text": "來源：M31 `docs/17`（S15 配對表鏡像）指出；本 M 已獨立重算確認。閱讀上列時，凡 `N_d = 88` 一律讀作 `N = 88`。"
-    },
-    {
-     "file": "main_problems/m12_cy3_flavour_operator/docs/61_r44_inbound_processing.md",
-     "line": 195,
-     "value": "88",
-     "text": "本記錄三處寫 `N_d = 88` 屬**誤寫**；正典為 **`N_d = 44`、`N = 88 = 2N_d`**。機核三路自洽："
-    },
-    {
-     "file": "main_problems/m12_cy3_flavour_operator/scripts/68_r48_carrier_arithmetic.py",
-     "line": 17,
-     "value": "88",
-     "text": "`N_d = 88` 三處誤寫 ⟹ 以 append 更正為 `N = 88 = 2N_d`（原文不動）。"
-    },
-    {
-     "file": "main_problems/m12_cy3_flavour_operator/scripts/68_r48_carrier_arithmetic.py",
-     "line": 166,
-     "value": "88",
-     "text": "print(\"   ② N_d = 88 三處（01_problem_statement L38／L46、01_problem_record L14）屬誤寫 ⟹ append 更正（原文不動）\")"
-    },
-    {
-     "file": "main_problems/m12_cy3_flavour_operator/scripts/oneoff/r49_record.py",
-     "line": 50,
-     "value": "88",
-     "text": "本記錄三處寫 `N_d = 88` 屬**誤寫**；正典為 **`N_d = 44`、`N = 88 = 2N_d`**。機核三路自洽："
-    },
-    {
-     "file": "main_problems/m12_cy3_flavour_operator/scripts/oneoff/r49_record.py",
-     "line": 69,
-     "value": "88",
-     "text": "上列第 %s 行所述 `N_d = 88` 屬**誤寫**。正典：**`N_d = 44`**、**`N = 88 = 2N_d`**。"
-    },
-    {
-     "file": "main_problems/m12_cy3_flavour_operator/scripts/oneoff/r49_record.py",
-     "line": 77,
-     "value": "88",
-     "text": "來源：M31 `docs/17`（S15 配對表鏡像）指出；本 M 已獨立重算確認。閱讀上列時，凡 `N_d = 88` 一律讀作 `N = 88`。"
-    },
-    {
-     "file": "main_problems/m12_cy3_flavour_operator/scripts/oneoff/r49_record.py",
-     "line": 121,
-     "value": "88",
-     "text": "**`N_d` 更正**：`01_problem_statement` L38／L46 與 `01_problem_record` L14 之 `N_d = 88` 屬誤寫，已 append 更正（原文不動）。"
     }
    ]
   },
@@ -971,6 +899,6 @@
    ]
   }
  },
- "total_forbidden": 42,
+ "total_forbidden": 30,
  "total_unknown": 103
 }

@@ -71,6 +71,10 @@ def main():
                         mb = bad.search(cl)
                         if not mb:
                             continue
+                        # 守衛：捕獲值後緊接運算子或斜線 ⟹ 屬算式而非賦值（如 N_d = 88/2 = 44）
+                        tail = cl[mb.end():mb.end() + 1]
+                        if tail and (tail[0] in "／·×+−*^" or tail[0] == chr(47)):
+                            continue
                         rec = rel.split("/")[1] if rel.startswith("main_problems/") else "ROOT"
                         hits.append({"file": rel, "record": rec, "line": i + 1,
                                      "symbol": name, "canon": canon,

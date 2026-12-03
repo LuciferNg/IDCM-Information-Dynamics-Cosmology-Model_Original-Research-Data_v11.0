@@ -1,0 +1,96 @@
+{
+ "s15": 9,
+ "s20": 13,
+ "both": [
+  "main_problems/m11_em_channel_operator_layer/docs/01_r1_criteria_and_target.md:32",
+  "main_problems/m11_em_channel_operator_layer/docs/03_r2_inventory_scan.md:14",
+  "main_problems/m12_cy3_flavour_operator/01_problem_record.md:14",
+  "main_problems/m13_flavour_orthogonality/01_problem_record.md:46",
+  "main_problems/m4_mass_spectral_readout/01_problem_record.md:571",
+  "main_problems/m4_mass_spectral_readout/01_problem_record.md:746",
+  "main_problems/m4_mass_spectral_readout/docs/30_prediction_envelope.md:18",
+  "main_problems/m4_mass_spectral_readout/scripts/30_prediction_envelope.py:10",
+  "main_problems/m4_mass_spectral_readout/scripts/l2_independent_verify.py:47"
+ ],
+ "only15": [],
+ "only20": [
+  "main_problems/m10_existence_legality/docs/04_topology_gate.md:69",
+  "main_problems/m11_em_channel_operator_layer/01_problem_record.md:32",
+  "main_problems/m12_cy3_flavour_operator/docs/01_problem_statement.md:38",
+  "main_problems/m4_mass_spectral_readout/docs/29_operator_structure.md:84"
+ ],
+ "final": [
+  {
+   "key": "main_problems/m11_em_channel_operator_layer/docs/01_r1_criteria_and_target.md:32",
+   "src": "both",
+   "text": "| C3 | 零參數鐵律：`Ô` 只准由既有存貨 `{K_chain γ_n, K_tree, M₀/ħω_ring, N_d=88, A₅ 節點, q 標籤}` 組成；dof 逐項列 |"
+  },
+  {
+   "key": "main_problems/m11_em_channel_operator_layer/docs/03_r2_inventory_scan.md:14",
+   "src": "both",
+   "text": "存貨（C3）：K_chain γ_n、K_tree、M₀/ħω_ring、N_d=88、A₅ 節點、q 標籤"
+  },
+  {
+   "key": "main_problems/m12_cy3_flavour_operator/01_problem_record.md:14",
+   "src": "both",
+   "text": "2. 其標度／形狀**全部**由已註冊結構常數（`K_chain γ_n`、`K_tree`、`N_d = 88`、`Σγ = 90`、`M₀`、`φ`-階梯、A₅）給出，**零新參數**；"
+  },
+  {
+   "key": "main_problems/m13_flavour_orthogonality/01_problem_record.md:46",
+   "src": "both",
+   "text": "- (e) 全部標度可追溯至已註冊常數（`K_chain γ_n`、`K_tree`、`N_d = 88`、`Σγ = 90`、`M₀`、A₅、`h11 = 36`／`h21 = 98`）。"
+  },
+  {
+   "key": "main_problems/m4_mass_spectral_readout/01_problem_record.md:571",
+   "src": "both",
+   "text": "**判別力檢定**：12 個結構形式（係數只由 `B=4`、`N_q=3`、`N_d=88`、`N_gen=3` 構成）中 **7 個通過 χ²<3**"
+  },
+  {
+   "key": "main_problems/m4_mass_spectral_readout/01_problem_record.md:746",
+   "src": "both",
+   "text": "- `l2_independent_verify.py`：**零 L1 import、零 docs 讀**，由原始輸入（FLAG24／PDG／O257 R7／`N_d=88`／`L9=76`）重推 33 項；其中譜代數由 **pslq 精確最小多項式 ＋ Fraction 精確消元** 得出 `rank_ℚ = 20`（此前只係"
+  },
+  {
+   "key": "main_problems/m4_mass_spectral_readout/docs/30_prediction_envelope.md:18",
+   "src": "both",
+   "text": "## 二、模型類（12 個，全部係數只由已註冊整數 `B = 4`、`N_q = 3`、`N_d = 88`、`N_gen = 3` 構成）"
+  },
+  {
+   "key": "main_problems/m4_mass_spectral_readout/scripts/30_prediction_envelope.py:10",
+   "src": "both",
+   "text": "P1 模型類**事前寫死**（見 MODELS），每個形式之係數只能由已註冊整數 `B = 4`、`N_q = 3`、`N_d = 88`、`N_gen = 3` 構成。"
+  },
+  {
+   "key": "main_problems/m4_mass_spectral_readout/scripts/l2_independent_verify.py:47",
+   "src": "both",
+   "text": "N_d = 88                      # IDCM 鏈長（結構常數）"
+  },
+  {
+   "key": "main_problems/m10_existence_legality/docs/04_topology_gate.md:69",
+   "src": "s20-only",
+   "text": "N_d = 88 = 8 × 11，N_gen = 3，88 mod 3 = 1 ≠ 0"
+  },
+  {
+   "key": "main_problems/m11_em_channel_operator_layer/01_problem_record.md:32",
+   "src": "s20-only",
+   "text": "1. **R2-Q1｜`Ô` 之 inventory**：零參數結構算子之候選族 `ℐ` 須事前封閉（來源限 `{K_chain γ_n, K_tree, M₀/ħω_ring, N_d=88, A₅ 節點, q 標籤}`）；族上限須先寫死，否則「存在性」不可證偽（C4）。"
+  },
+  {
+   "key": "main_problems/m12_cy3_flavour_operator/docs/01_problem_statement.md:38",
+   "src": "s20-only",
+   "text": "- **G4 剛性**：算子不得含可調參數；任何標度須追至已註冊常數（`K_chain γ_n`、`K_tree`、`N_d=88`、`Σγ=90`、`M₀`、`φ`-階梯、A₅）。"
+  },
+  {
+   "key": "main_problems/m4_mass_spectral_readout/docs/29_operator_structure.md:84",
+   "src": "s20-only",
+   "text": "| V5 | 不得引入未註冊常數；`B = 4`、`N_d = 88`、`N_gen = 3` 之外唔准加 |"
+  }
+ ],
+ "by_record": {
+  "m11_em_channel_operator_layer": 3,
+  "m12_cy3_flavour_operator": 2,
+  "m13_flavour_orthogonality": 1,
+  "m4_mass_spectral_readout": 6,
+  "m10_existence_legality": 1
+ }
+}

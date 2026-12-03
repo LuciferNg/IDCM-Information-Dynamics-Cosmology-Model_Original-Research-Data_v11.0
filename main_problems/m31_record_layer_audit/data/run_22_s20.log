@@ -1,16 +1,16 @@
 ================================================================================
 M31 S20 — 註冊表驅動之賦值檢查（14 符號）
 ================================================================================
-掃描檔 = 2366
+掃描檔 = 2368
 
 符號                canon   alt  altcond  refuted  FORBID   unk
 N                     0     0        0        0       0     0
-N_d                 334    14        0       11      25    31
-Sigma_gamma         394   114        3        5       0    24
+N_d                 334    14        0       23      13    31
+Sigma_gamma         394   112        3        7       0    24
 Sigma_gamma_odd      25     2        0        0       0     0
 gamma_max            86     1        0        0       0     0
 h11                 154     0        0        0       2     3
-h21                  80     0        0        0       0     4
+h21                  81     0        0        0       0     4
 N_gen               131     7        0        0       0     9
 N_q                  40     7        5        0       0     0
 L9                    5     0        0        0       0     0
@@ -19,7 +19,7 @@ E_6                   5     0        0        5       4     0
 E_7                   3     0        0        0       0     0
 m_h                  11     0        0        0      11    32
 
-合計：forbidden 42｜unknown 103
+合計：forbidden 30｜unknown 103
 
 [m_h / forbidden] 11 例：
    main_problems/m35_stage2_pair_extension_audit/docs/12_round1_r1_r2_r3.md:93  13.9505  本檔真值表列 `v = 2M₀ ⟹ m_h = 10.0630`、`v = √123/4 M₀ ⟹ m_h = 13.9505`，屬**層 C／O37 之歷史公約**。
@@ -33,7 +33,7 @@ m_h                  11     0        0        0      11    32
    main_problems/m35_stage2_pair_extension_audit/docs/27_closeout_and_inbound.md:140  1.594  Γ 除 m_h = 1.594%、τ = 5.23264e−22 s ⟹ 重求和後為窄共振，無真發散。
    main_problems/m35_stage2_pair_extension_audit/scripts/28_apply_notes.py:109  10.0630  本檔真值表列 `v = 2M₀ ⟹ m_h = 10.0630`、`v = √123/4 M₀ ⟹ m_h = 13.9505`，屬**層 C／O37 之歷史公約**。
 
-[N_d / forbidden] 25 例：
+[N_d / forbidden] 13 例：
    main_problems/m4_mass_spectral_readout/01_problem_record.md:571  88  **判別力檢定**：12 個結構形式（係數只由 `B=4`、`N_q=3`、`N_d=88`、`N_gen=3` 構成）中 **7 個通過 χ²<3**
    main_problems/m4_mass_spectral_readout/01_problem_record.md:746  88  - `l2_independent_verify.py`：**零 L1 import、零 docs 讀**，由原始輸入（FLAG24／PDG／O257 R7／`N_d=88`／`L9=76`）重推 33 項；其中譜代數由
    main_problems/m4_mass_spectral_readout/docs/29_operator_structure.md:84  88  | V5 | 不得引入未註冊常數；`B = 4`、`N_d = 88`、`N_gen = 3` 之外唔准加 |

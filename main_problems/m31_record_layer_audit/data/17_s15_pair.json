@@ -1,6 +1,6 @@
 {
- "files": 2351,
- "hits": 14,
+ "files": 2368,
+ "hits": 13,
  "found": [
   {
    "file": "main_problems/m4_mass_spectral_readout/01_problem_record.md",
@@ -118,15 +118,6 @@
    "canon": "44（88 = 2N_d）",
    "bad": "N_d = 88",
    "text": "2. 其標度／形狀**全部**由已註冊結構常數（`K_chain γ_n`、`K_tree`、`N_d = 88`、`Σγ = 90`、`M₀`、`φ`-階梯、A₅）給出，**零新參數**；"
-  },
-  {
-   "file": "main_problems/m17_cmb_large_scale_anomalies/scripts/14_domain_scale.py",
-   "record": "m17_cmb_large_scale_anomalies",
-   "line": 8,
-   "symbol": "N_d",
-   "canon": "44（88 = 2N_d）",
-   "bad": "N_d = 88",
-   "text": "⟹ ℓ_d = N_d = 44（N_d = 88/2 = 44），**零參數**"
   }
  ]
 }

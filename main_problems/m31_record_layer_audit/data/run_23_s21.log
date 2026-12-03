@@ -1,0 +1,21 @@
+==============================================================================
+M31 S21 — N_d 禁值清單去重（S15 ∪ S20）
+==============================================================================
+S15 = 9 行｜S20 = 13 行｜交集 = 9｜僅 S15 = 0｜僅 S20 = 4
+
+--- 僅 S15（S20 未計，需裁）---
+
+--- 僅 S20（S15 排除，需裁）---
+  main_problems/m10_existence_legality/docs/04_topology_gate.md:69  N_d = 88 = 8 × 11，N_gen = 3，88 mod 3 = 1 ≠ 0
+  main_problems/m11_em_channel_operator_layer/01_problem_record.md:32  1. **R2-Q1｜`Ô` 之 inventory**：零參數結構算子之候選族 `ℐ` 須事前封閉（來源限 `{K_chain γ_n, K_tree, M₀/ħω_ring, N_d=88, A₅ 節點, q 標籤}`）；族上限須先寫死
+  main_problems/m12_cy3_flavour_operator/docs/01_problem_statement.md:38  - **G4 剛性**：算子不得含可調參數；任何標度須追至已註冊常數（`K_chain γ_n`、`K_tree`、`N_d=88`、`Σγ=90`、`M₀`、`φ`-階梯、A₅）。
+  main_problems/m4_mass_spectral_readout/docs/29_operator_structure.md:84  | V5 | 不得引入未註冊常數；`B = 4`、`N_d = 88`、`N_gen = 3` 之外唔准加 |
+
+--- 按記錄（合併後）---
+  m4_mass_spectral_readout                         6 行
+  m11_em_channel_operator_layer                    3 行
+  m12_cy3_flavour_operator                         2 行
+  m13_flavour_orthogonality                        1 行
+  m10_existence_legality                           1 行
+
+合併後 13 行｜written /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m31_record_layer_audit/docs/08_nd_final_list.md｜/home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m31_record_layer_audit/data/23_nd_final.json

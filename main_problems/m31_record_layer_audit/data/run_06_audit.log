@@ -106,8 +106,8 @@
 [PASS] B17 S14 歷史檔存在且 >=1 行
 [PASS] B17 S14 命中全在 M6（根因＋回聲）  ['m6_scale_dof_theorem']
 [PASS] B17 docs/06 載根因位置
-[PASS] B18 S15 掃描檔 >= 2000  2351
-[PASS] B18 S15 命中 <= 20（賦值式已收斂）  14
+[PASS] B18 S15 掃描檔 >= 2000  2368
+[PASS] B18 S15 命中 <= 20（賦值式已收斂）  13
 [PASS] B18 S15 命中集中於 N_d 與 E_6  ['E_6', 'N_d']
 [PASS] B18 docs/06 載 N_d 正典實算
 [PASS] B19 S16 N_d=88 記錄數 == 7  30
@@ -123,11 +123,16 @@
 [PASS] B21 S19 每筆必有 canon 與 role
 [PASS] B21 S19 每筆 alt 必附 condition、forbidden 必附 why
 [PASS] B21 docs/06 載 S18 判死理由（精度 0/4）
-[PASS] B22 S20 掃描檔 >= 2000  2366
-[PASS] B22 S20 forbidden <= 60（五重守衛後）  42
+[PASS] B22 S20 掃描檔 >= 2000  2368
+[PASS] B22 S20 forbidden <= 60（五重守衛後）  30
 [PASS] B22 S20 unknown <= 150  103
 [PASS] B22 S20 有 >= 10 個符號被計數  14
 [PASS] B22 docs/06 載 N_d 第三義（族參數）
+[PASS] B23 S21 交集 == S15 全部（S15 ⊆ S20）  []
+[PASS] B23 S21 合併行數 10–20  13
+[PASS] B23 S21 記錄數 == 5  {'m11_em_channel_operator_layer': 3, 'm12_cy3_flavour_operator': 2, 'm13_flavour_orthogonality': 1, 'm4_mass_spectral_readout': 6, 'm10_existence_legality': 1}
+[PASS] B23 docs/08 載 m12 結案裁定
+[PASS] B23 docs/08 真缺陷 11 行在檔
     D1: ✅ 已套用  main_problems/m14_uds_assignment/docs/49_final_push.md
     D2: ✅ 已套用  main_problems/m14_uds_assignment/docs/49_final_push.md
     D3: ✅ 已套用  main_problems/m14_uds_assignment/docs/57_residual_and_physics_application.md
@@ -142,8 +147,8 @@
 [PASS] C3 §11.2:488 原文處仍無層標（維持 violation）  路徑數 = 58,442,310｜w 之相異值 17 個，範圍 [−10, +30]，w ∈ ℤ（max|w−round(w)| = 3.553e−15）
 [PASS] C3 §11.4:514 原文處仍無層標（維持 violation）  ① 頂點權 w ∈ ℤ ∩ [−10, 30]（17 值）② 符號由模 90 簽名規則決定（非隨機、非干涉）
 [PASS] D 腳本落碟 ≥5（01–05＋06）  ['01_scan_layer_tags.py', '02_exact_identities.py', '03_build_annotation_diffs.py', '04_adjudicate.py', '05_verify_w3_88.py', '06_doc_data_audit.py', '07_s5_defect_anchor.py', '08_handoff_scans.py', '09_divisor_census.py', '10_s8_supersede_scan.py', '11_s9_retired_propagation.py', '12_s10_fence_scan
-[PASS] D 文檔落碟（01–06）  ['01_criteria_frozen.md', '02_scan_report.md', '03_annotation_diffs.md', '04_reaudit_report.md', '05_handoff_adjudication.md', '06_residual_push.md', '07_residue_line_lists.md']
+[PASS] D 文檔落碟（01–06）  ['01_criteria_frozen.md', '02_scan_report.md', '03_annotation_diffs.md', '04_reaudit_report.md', '05_handoff_adjudication.md', '06_residual_push.md', '07_residue_line_lists.md', '08_nd_final_list.md']
 [PASS] D data 產物齊（01,02,02exact,03,05,06,07,99,logs）  ['01_scan_layer_tags.json', '02_adjudication.json', '02_exact_identities.json', '03_diffs.json', '05_w3_independent.json', '06_doc_data_audit.json', '07_s5_defect_anchor.json', '07_snapshot.json', '08_handoff_scans.json', '09_divisor_census.json', '09_snapshot.json', '10_s8_supersede.json', '11_s9_p
 
-CHECKS 138/138 PASS
+CHECKS 143/143 PASS
 written: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m31_record_layer_audit/data/06_doc_data_audit.json

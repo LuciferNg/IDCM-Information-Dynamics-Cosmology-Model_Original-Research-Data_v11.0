@@ -311,6 +311,15 @@ def main():
         str(sum(1 for v in s22["stat"].values() if sum(v.values()) > 0)))
     chk("B22 docs/06 載 N_d 第三義（族參數）", "族參數" in d06b)
 
+    # B23 S21 N_d 去重（scripts/23）
+    s23 = jload("data/23_nd_final.json")
+    d08 = read(os.path.join(HERE, "docs", "08_nd_final_list.md"))
+    chk("B23 S21 交集 == S15 全部（S15 ⊆ S20）", len(s23["only15"]) == 0, str(s23["only15"]))
+    chk("B23 S21 合併行數 10–20", 10 <= len(s23["final"]) <= 20, str(len(s23["final"])))
+    chk("B23 S21 記錄數 == 5", len(s23["by_record"]) == 5, str(s23["by_record"]))
+    chk("B23 docs/08 載 m12 結案裁定", "m12" in d08 and "結案" in d08)
+    chk("B23 docs/08 真缺陷 11 行在檔", "真缺陷 11 行" in d08)
+
     # ---------------- C. docs/03 套用狀態（斷鏈偵測） ----------------
     applied = {
         "D1": (f"{M14}/docs/49_final_push.md", "### 24.5 附註（append-only；M31"),
@@ -355,7 +364,7 @@ def main():
     chk("D data 產物齊（01,02,02exact,03,05,06,07,99,logs）",
         all(any(f.startswith(p) for f in data) for p in
             ("01_scan", "02_adjudication", "02_exact", "03_diffs", "05_w3", "06_doc",
-             "07_s5", "09_divisor", "10_s8", "11_s9", "12_s10", "13_s11", "14_s12", "15_residue", "16_s14", "17_s15", "18_s16", "19_s17", "20_s18", "21_symbol", "22_s20", "99_")),
+             "07_s5", "09_divisor", "10_s8", "11_s9", "12_s10", "13_s11", "14_s12", "15_residue", "16_s14", "17_s15", "18_s16", "19_s17", "20_s18", "21_symbol", "22_s20", "23_nd", "99_")),
         str(data))
 
     ok = sum(1 for c in CHECKS if c["ok"])
