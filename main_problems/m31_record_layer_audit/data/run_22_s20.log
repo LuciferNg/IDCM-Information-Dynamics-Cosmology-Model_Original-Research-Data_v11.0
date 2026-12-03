@@ -1,0 +1,81 @@
+================================================================================
+M31 S20 — 註冊表驅動之賦值檢查（14 符號）
+================================================================================
+掃描檔 = 2366
+
+符號                canon   alt  altcond  refuted  FORBID   unk
+N                     0     0        0        0       0     0
+N_d                 334    14        0       11      25    31
+Sigma_gamma         394   114        3        5       0    24
+Sigma_gamma_odd      25     2        0        0       0     0
+gamma_max            86     1        0        0       0     0
+h11                 154     0        0        0       2     3
+h21                  80     0        0        0       0     4
+N_gen               131     7        0        0       0     9
+N_q                  40     7        5        0       0     0
+L9                    5     0        0        0       0     0
+L7                    3     0        0        0       0     0
+E_6                   5     0        0        5       4     0
+E_7                   3     0        0        0       0     0
+m_h                  11     0        0        0      11    32
+
+合計：forbidden 42｜unknown 103
+
+[m_h / forbidden] 11 例：
+   main_problems/m35_stage2_pair_extension_audit/docs/12_round1_r1_r2_r3.md:93  13.9505  本檔真值表列 `v = 2M₀ ⟹ m_h = 10.0630`、`v = √123/4 M₀ ⟹ m_h = 13.9505`，屬**層 C／O37 之歷史公約**。
+   main_problems/m35_stage2_pair_extension_audit/scripts/28_apply_notes.py:109  13.9505  本檔真值表列 `v = 2M₀ ⟹ m_h = 10.0630`、`v = √123/4 M₀ ⟹ m_h = 13.9505`，屬**層 C／O37 之歷史公約**。
+   main_problems/m28_wfield_selfcoupling_g4/final_result.md:48  10.0629631  絕對值（採用層 C，m_h = 10.0629631 MeV）：
+   main_problems/m28_wfield_selfcoupling_g4/final_result.md:65  13.9505  - O125 樹層表／Π_h／閾值表以 m_h = 13.9505 算出 ⟹ 需其自身 session 重算；
+
+[m_h / unknown] 32 例：
+   main_problems/m35_stage2_pair_extension_audit/final_result.md:164  1.594  Γ_total = 1.2578976 MeV、Γ 除 m_h = 1.594%、τ = 5.23264e−22 s ⟹ 窄共振，無真發散。
+   main_problems/m35_stage2_pair_extension_audit/docs/12_round1_r1_r2_r3.md:93  10.0630  本檔真值表列 `v = 2M₀ ⟹ m_h = 10.0630`、`v = √123/4 M₀ ⟹ m_h = 13.9505`，屬**層 C／O37 之歷史公約**。
+   main_problems/m35_stage2_pair_extension_audit/docs/27_closeout_and_inbound.md:140  1.594  Γ 除 m_h = 1.594%、τ = 5.23264e−22 s ⟹ 重求和後為窄共振，無真發散。
+   main_problems/m35_stage2_pair_extension_audit/scripts/28_apply_notes.py:109  10.0630  本檔真值表列 `v = 2M₀ ⟹ m_h = 10.0630`、`v = √123/4 M₀ ⟹ m_h = 13.9505`，屬**層 C／O37 之歷史公約**。
+
+[N_d / forbidden] 25 例：
+   main_problems/m4_mass_spectral_readout/01_problem_record.md:571  88  **判別力檢定**：12 個結構形式（係數只由 `B=4`、`N_q=3`、`N_d=88`、`N_gen=3` 構成）中 **7 個通過 χ²<3**
+   main_problems/m4_mass_spectral_readout/01_problem_record.md:746  88  - `l2_independent_verify.py`：**零 L1 import、零 docs 讀**，由原始輸入（FLAG24／PDG／O257 R7／`N_d=88`／`L9=76`）重推 33 項；其中譜代數由
+   main_problems/m4_mass_spectral_readout/docs/29_operator_structure.md:84  88  | V5 | 不得引入未註冊常數；`B = 4`、`N_d = 88`、`N_gen = 3` 之外唔准加 |
+   main_problems/m4_mass_spectral_readout/docs/30_prediction_envelope.md:18  88  ## 二、模型類（12 個，全部係數只由已註冊整數 `B = 4`、`N_q = 3`、`N_d = 88`、`N_gen = 3` 構成）
+
+[N_d / unknown] 31 例：
+   main_problems/m24_structural_language_layer/docs/30_ab3_l0_s1_verdict.md:4  60  > 「族 𝔇 = {d : Σd² = 60}（|𝔇| = 178）；s = Σd、k = |d|、N_d = 60 − s、L = s − k、B = N_d/L；
+   main_problems/m24_structural_language_layer/docs/30_ab3_l0_s1_verdict.md:39  6  s = 1+1+2 = 4｜k = 3｜N_d = 6 − 4 = 2｜L = 4 − 3 = 1｜B = 2｜**B² = 4 = s** ✅
+   main_problems/m24_structural_language_layer/scripts/26_ab3_l0_s1_verdict.py:7  60  請求內容：「族 𝔇 = {正整數多重集 d : Σd² = 60}（|𝔇| = 178）；s = Σd、k = |d|、N_d = 60 − s、
+   main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/26_ab3_l0_s1_verdict.py:7  60  請求內容：「族 𝔇 = {正整數多重集 d : Σd² = 60}（|𝔇| = 178）；s = Σd、k = |d|、N_d = 60 − s、
+
+[h11 / forbidden] 2 例：
+   main_problems/m24_structural_language_layer/scripts/02_l1_hodge_functor.py:193  59  ck("F2-b  除子數 = Σ_非單位元素 1 = |G| − 1 = 59（恆等）⟹ F2 給 h11 = 59 ≠ 36",
+   main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/02_l1_hodge_functor.py:188  59  ck("F2-b  除子數 = Σ_非單位元素 1 = |G| − 1 = 59（恆等）⟹ F2 給 h11 = 59 ≠ 36",
+
+[h11 / unknown] 3 例：
+   main_problems/m24_structural_language_layer/docs/17_audit_report.md:119  43  `h11 = 43` 是否任何已註冊量？（未查；若無，屬新數字，須另案）
+   main_problems/m15_cross_carrier_flavour/docs/08_ninth_candidate_h11_minus_M.md:79  8  h11 = 36  ✅ 有 k-free 路線：h11 = 8 + 3 + 1 + 24（8 = dim SU(3)、3 = dim SU(2)、1 = dim U(1)、24 = GUT 24）
+   main_problems/m15_cross_carrier_flavour/scripts/07_h11_minus_M_candidate.py:147  8  say("  h11 = 36 之 k-free 路線（p10/07 檢查3）：h11 = 8 + 3 + 1 + 24")
+
+[Sigma_gamma / unknown] 24 例：
+   main_problems/m36_alternate_carrier_flavour_source/docs/01_candidate_table_frozen.md:24  55  | **O5** | 9 模式受保護集 | `P = {1,2,3,4,5,7,9,11,13}`，`Σγ = 55 = F₁₀`（`N_gen²=9`） | v10 O137 §五（經 M15 docs/02 §二引用
+   main_problems/m7_hadron_model_basis/data/snapshots/35_residual2_and_completeness.md:11  27.900915  | 能量範圍 | `M₀Σγ = 27.900915 × 90 = 2511.08235 MeV` |
+   main_problems/m7_hadron_model_basis/docs/35_residual2_and_completeness.md:11  27.900915  | 能量範圍 | `M₀Σγ = 27.900915 × 90 = 2511.08235 MeV` |
+   main_problems/m2_sync_desync_exchange/final_result.md:88  585.609194574  `OC18` 之「最弱違反點」數字更正：`S_σ = 45` **可達**（`|σ| ∈ {21,22}`，dps 400 精確），故真下限係**閉式** `M₀ × 1889 ÷ Σγ = 585.609194574 
+
+[N_gen / unknown] 9 例：
+   main_problems/m4_mass_spectral_readout/docs/16_scale_operator.md:49  6  | 結構輸入 | N_gen=3、B=4、L₅=11、n_f=2N_gen=6、C_F=B/N_gen=4/3、γ₀=6C_F=2B=8、γ₁=12+8n_f/9 |
+   main_problems/m4_mass_spectral_readout/docs/16_scale_operator.md:87  6  2. **零參數 α_s 跑動 🟢**：只用 α_s(M_Z)=0.117985（O142）＋ n_f=2N_gen=6＋閾值＝夸克質量，跑到三個低標度，全部 ≤1.68%（0.07–0.21σ）⟹ **跑動機械部分零參
+   main_problems/m10_existence_legality/scripts/04_topology_gate.py:102  88  N_d, N_gen = 88, 3
+   main_problems/m15_cross_carrier_flavour/docs/10_tenth_candidate_downgrade.md:45  2.95837208  實算：r = 0.1888076409 ⟹ B = 3.95837208 ⟹ N_gen = 2.95837208
+
+[E_6 / forbidden] 4 例：
+   main_problems/m14_uds_assignment/01_problem_record.md:137  −546.319250994  | 38 | `docs/51`＋GPU 7 模態 kernel | **E_6 閉合** | 7 模通道 `V^{5→7}`／`V^{7→5}` 建立；kernel 單態 40/40（6e−8）；`E_6 = −546
+   main_problems/m14_uds_assignment/README.md:524  −546.319250994  > - **結果（n=1）**：`E_6 = −546.319250994`（5 模截斷為 `−545.054173272`）⟹ **7 模貢獻 = −1.2650777（0.232%）**。
+   main_problems/m14_uds_assignment/docs/52_e7_full_cpu_chain.md:90  −546.319250994  `docs/51` 之 `E_6 = −546.319250994` 來自 GPU `V^{7→5}` 通道。全 CPU 重建後分解：
+   main_problems/m14_uds_assignment/scripts/l3_doc_crosscheck.py:254  −546.319250994  {"doc": "docs/51_precise_vertex_e6.md", "key": "pv_E6", "label": "E_6 = −546.319250994",
+
+[h21 / unknown] 4 例：
+   main_problems/m15_cross_carrier_flavour/scripts/l2_independent_verify.py:184  36  h11, h21 = 36, 98
+   main_problems/m21_algebra_generator/scripts/00_reproduction_gate.py:196  36  h11, h21 = 36, 98                        # v10 O211 拓撲輸入（唯讀引用）
+   main_problems/m21_algebra_generator/scripts/04_derivation_graph.py:62  36  h11, h21 = 36, 98
+   main_problems/m12_cy3_flavour_operator/scripts/54_r31_m14_reply.py:167  36  h11, h21 = 36, 98
+
+written: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m31_record_layer_audit/data/22_s20_registry_check.json

@@ -301,6 +301,16 @@ def main():
         and all(x.get("why") for v in s21["symbols"].values() for x in v["forbidden"]))
     chk("B21 docs/06 載 S18 判死理由（精度 0/4）", "0/4" in d06b)
 
+    # B22 S20 註冊表驅動（scripts/22）
+    s22 = jload("data/22_s20_registry_check.json")
+    chk("B22 S20 掃描檔 >= 2000", s22["files"] >= 2000, str(s22["files"]))
+    chk("B22 S20 forbidden <= 60（五重守衛後）", s22["total_forbidden"] <= 60, str(s22["total_forbidden"]))
+    chk("B22 S20 unknown <= 150", s22["total_unknown"] <= 150, str(s22["total_unknown"]))
+    chk("B22 S20 有 >= 10 個符號被計數",
+        sum(1 for v in s22["stat"].values() if sum(v.values()) > 0) >= 10,
+        str(sum(1 for v in s22["stat"].values() if sum(v.values()) > 0)))
+    chk("B22 docs/06 載 N_d 第三義（族參數）", "族參數" in d06b)
+
     # ---------------- C. docs/03 套用狀態（斷鏈偵測） ----------------
     applied = {
         "D1": (f"{M14}/docs/49_final_push.md", "### 24.5 附註（append-only；M31"),
@@ -345,7 +355,7 @@ def main():
     chk("D data 產物齊（01,02,02exact,03,05,06,07,99,logs）",
         all(any(f.startswith(p) for f in data) for p in
             ("01_scan", "02_adjudication", "02_exact", "03_diffs", "05_w3", "06_doc",
-             "07_s5", "09_divisor", "10_s8", "11_s9", "12_s10", "13_s11", "14_s12", "15_residue", "16_s14", "17_s15", "18_s16", "19_s17", "20_s18", "21_symbol", "99_")),
+             "07_s5", "09_divisor", "10_s8", "11_s9", "12_s10", "13_s11", "14_s12", "15_residue", "16_s14", "17_s15", "18_s16", "19_s17", "20_s18", "21_symbol", "22_s20", "99_")),
         str(data))
 
     ok = sum(1 for c in CHECKS if c["ok"])

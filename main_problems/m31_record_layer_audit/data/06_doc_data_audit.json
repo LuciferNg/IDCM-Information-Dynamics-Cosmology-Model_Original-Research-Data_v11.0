@@ -626,6 +626,31 @@
    "detail": ""
   },
   {
+   "name": "B22 S20 掃描檔 >= 2000",
+   "ok": true,
+   "detail": "2366"
+  },
+  {
+   "name": "B22 S20 forbidden <= 60（五重守衛後）",
+   "ok": true,
+   "detail": "42"
+  },
+  {
+   "name": "B22 S20 unknown <= 150",
+   "ok": true,
+   "detail": "103"
+  },
+  {
+   "name": "B22 S20 有 >= 10 個符號被計數",
+   "ok": true,
+   "detail": "14"
+  },
+  {
+   "name": "B22 docs/06 載 N_d 第三義（族參數）",
+   "ok": true,
+   "detail": ""
+  },
+  {
    "name": "C 套用狀態量測完整（8 份，每份 bool）",
    "ok": true,
    "detail": ""
@@ -667,8 +692,8 @@
   }
  ],
  "summary": {
-  "pass": 133,
-  "total": 133
+  "pass": 138,
+  "total": 138
  },
  "applied_status": {
   "D1": {
@@ -734,7 +759,8 @@
    "18_s16_symbol_dual.py",
    "19_s17_dynamic_gate.py",
    "20_s18_symbol_polysemy.py",
-   "21_s19_symbol_registry.py"
+   "21_s19_symbol_registry.py",
+   "22_s20_registry_check.py"
   ],
   "docs": [
    "01_criteria_frozen.md",
@@ -774,6 +800,8 @@
    "20_s18_history.jsonl",
    "20_s18_polysemy.json",
    "21_symbol_domain.json",
+   "22_s20_history.jsonl",
+   "22_s20_registry_check.json",
    "99_reproducibility.txt",
    "run_01_scan.log",
    "run_02_exact.log",
@@ -796,7 +824,8 @@
    "run_19_gate.log",
    "run_19_selftest.log",
    "run_20_s18.log",
-   "run_21_s19.log"
+   "run_21_s19.log",
+   "run_22_s20.log"
   ]
  }
 }

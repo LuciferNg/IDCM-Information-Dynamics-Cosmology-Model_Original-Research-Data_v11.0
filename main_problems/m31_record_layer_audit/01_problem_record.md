@@ -550,3 +550,17 @@ TOP 未標 4 候選逐核 ⟹ 4/4 非缺陷（N_d=45 已否證分支、N_gen=60 
 S19（scripts/21）：改立符號值域註冊 data/21_symbol_domain.json —— 14 符號 ×（canon＋role＋
   alternates[condition,evidence]＋forbidden[why]）；自檢 A1–A4 14/14 PASS
 ```
+
+---
+
+## §三十 S20 註冊表驅動檢查（第二十輪；2026-12-04；append-only）
+
+```
+scripts/22 查 data/21_symbol_domain.json ⟹ 13 符號（N 標 not-scanable 排除）；S15 只覆蓋 5
+五重守衛：除數／複合式／非左端／否定語境／條件語境 ⟹ forbidden 195→42、unknown 824→103
+結果：forbidden 42（N_d 25｜m_h 11｜E_6 4｜h11 2）
+unknown 反查三新發現：① Σγ_odd 第三值 88（O163 88-mode，m3 自註「兩者都對」）② m_h 層 C／O37
+  歷史值族（10.0630／13.9505／20.1259，m14 自標歷史）③ ★ N_d 第三義「族參數 N_d = 60 − s」（m21 提案、
+  m24 引用；inline 定義 ⟹ 🟡 命名碰撞）④ h11 = 59（F2 失敗路線）／43（未查）
+N／B 判 not-scanable（單字母多角色）
+```

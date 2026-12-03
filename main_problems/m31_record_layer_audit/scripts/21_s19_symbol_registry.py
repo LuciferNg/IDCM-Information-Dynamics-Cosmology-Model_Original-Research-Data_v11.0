@@ -23,46 +23,51 @@ HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(HERE, "data", "21_symbol_domain.json")
 
 REG = {
-    "N": {"canon": "88", "role": "鏈長（88 站環鏈）",
+    "N": {"scan": "not-scanable", "canon": "88", "role": "鏈長（88 站環鏈）",
           "alternates": [{"value": "176", "condition": "全譜和 Σ_{0..87} 4sin²(πn/88) = 2N",
                           "evidence": "代數恆等"}],
           "forbidden": [{"value": "44", "why": "44 = N_d（半維度），非鏈長"}]},
-    "N_d": {"canon": "44", "role": "半維度（= N/2；γ_n + γ_{44−n} = 4 之對稱軸）",
+    "N_d": {"scan": "strict", "canon": "44", "role": "半維度（= N/2；γ_n + γ_{44−n} = 4 之對稱軸）",
             "alternates": [{"value": "45", "condition": "分母 61 之替代理論（已否證 8/8 整數身份）",
                             "evidence": "m3 docs/10_round10_omega_b_fork.md"}],
             "forbidden": [{"value": "88", "why": "鏈長係 N；此誤用見 M31 S15／S16（17 次／7 記錄）"}]},
-    "Sigma_gamma": {"canon": "90", "role": "環鏈（除數 88）",
+    "Sigma_gamma": {"scan": "strict", "canon": "90", "role": "環鏈（除數 88）",
                     "alternates": [{"value": "88", "condition": "Dirichlet ℓ²(Z₉₀)（除數 90）",
                                     "evidence": "M31 D8 §51.2；M26 docs/02 §三"}],
                     "forbidden": []},
-    "Sigma_gamma_odd": {"canon": "44", "role": "奇 n 對 × 4（s₂ 扇區）",
+    "Sigma_gamma_odd": {"scan": "strict", "canon": "44", "role": "奇 n 對 × 4（s₂ 扇區）",
                         "alternates": [{"value": "46", "condition": "s₀ 扇區（ℤ₄ 橋：Σγ^(c) = N_d + (μ², −sec88, 0, +sec88)）",
-                                        "evidence": "M31 記錄 §ℤ₄ 橋；m28／m3"}],
+                                        "evidence": "M31 記錄 §ℤ₄ 橋；m28／m3"},
+                                       {"value": "88", "condition": "88-mode 分區（O163 寫法；44-mode 時為 44 —— 兩者皆對）",
+                                        "evidence": "m3 docs/01_round1_partition_null.md:22"}],
                         "forbidden": []},
-    "gamma_max": {"canon": "4", "role": "環鏈 γ₄₄ = 4（最大本徵值）",
+    "gamma_max": {"scan": "strict", "canon": "4", "role": "環鏈 γ₄₄ = 4（最大本徵值）",
                   "alternates": [{"value": "3.99512810052", "condition": "Dirichlet γ₄₄（除數 90）",
                                   "evidence": "m20 scripts/00_reproduction_gate.py"}],
                   "forbidden": []},
-    "h11": {"canon": "36", "role": "CY₃ Hodge 數（鏈側推導）",
-            "alternates": [], "forbidden": [{"value": "134", "why": "134 = h11 + h21；係除數誤配（regex 假陽性）"}]},
-    "h21": {"canon": "98", "role": "CY₃ Hodge 數",
+    "h11": {"scan": "strict", "canon": "36", "role": "CY₃ Hodge 數（鏈側推導）",
+            "alternates": [], "forbidden": [{"value": "134", "why": "134 = h11 + h21；係除數誤配（regex 假陽性）"},
+                                            {"value": "59", "why": "F2 失敗路線之輸出（除子數 Σ = |G|−1 = 59 ≠ 36）"}]},
+    "h21": {"scan": "strict", "canon": "98", "role": "CY₃ Hodge 數",
             "alternates": [], "forbidden": [{"value": "134", "why": "134 = h11 + h21"}]},
-    "N_gen": {"canon": "3", "role": "世代數 = B − 1 = γ_max − 1",
+    "N_gen": {"scan": "strict", "canon": "3", "role": "世代數 = B − 1 = γ_max − 1",
               "alternates": [{"value": "2", "condition": "判別力反事實（+40.8σ）"},
                              {"value": "4", "condition": "判別力反事實（−21.1σ）"}],
               "forbidden": []},
-    "N_q": {"canon": "3", "role": "夸克數",
+    "N_q": {"scan": "strict", "canon": "3", "role": "夸克數",
             "alternates": [{"value": "2", "condition": "MD1 定理條件（N_q = 2 時 χ = 0 ⟺ 譜在殼）",
                             "evidence": "m18 SESSION_START:125"}],
             "forbidden": []},
-    "L9": {"canon": "76", "role": "Lucas 數 L₉", "alternates": [], "forbidden": []},
-    "L7": {"canon": "29", "role": "Lucas 數 L₇", "alternates": [], "forbidden": []},
-    "E_6": {"canon": "-631.576826694853", "role": "6 階鏈能和（7 模非 9 模）",
+    "L9": {"scan": "strict", "canon": "76", "role": "Lucas 數 L₉", "alternates": [], "forbidden": []},
+    "L7": {"scan": "strict", "canon": "29", "role": "Lucas 數 L₇", "alternates": [], "forbidden": []},
+    "E_6": {"scan": "strict", "canon": "-631.576826694853", "role": "6 階鏈能和（7 模非 9 模）",
             "alternates": [], "forbidden": [{"value": "-546.319250994", "why": "舊 GPU V^{7→5} 值，已作廢（m14 docs/51）"}]},
-    "E_7": {"canon": "+10325.58894", "role": "7 階鏈能和",
+    "E_7": {"scan": "strict", "canon": "+10325.58894", "role": "7 階鏈能和",
             "alternates": [], "forbidden": [{"value": "-199887.348002301500", "why": "E_8 舊值，非 E_7"}]},
-    "m_h": {"canon": "78.9157048", "role": "希格斯質量（Layer D，= √8M₀）",
-            "alternates": [], "forbidden": [{"value": "10.0629631", "why": "層 C 舊值（4M₀/√123），已作廢"}]},
+    "m_h": {"scan": "strict", "canon": "78.9157048", "role": "希格斯質量（Layer D，= √8M₀）",
+            "alternates": [], "forbidden": [{"value": "10.0629631", "why": "層 C 舊值（4M₀/√123），已作廢"},
+                                            {"value": "13.9505", "why": "層 C／O37 歷史公約（v = √123/4 M₀），已標歷史"},
+                                            {"value": "20.1259", "why": "層 C／O37 歷史公約，已標歷史"}]},
 }
 
 
@@ -77,11 +82,12 @@ def main():
         a2 = all(x.get("condition") for x in e["alternates"])
         a3 = all(x.get("why") for x in e["forbidden"])
         a4 = all(x["value"] != c for x in e["forbidden"])
-        st = all([a1, a2, a3, a4])
+        a5 = e.get("scan") in ("strict", "role-scoped", "not-scanable")
+        st = all([a1, a2, a3, a4, a5])
         ok &= st
-        print(f"  [{'PASS' if st else 'FAIL'}] {sym:16s} canon {c:20s} alt {len(e['alternates'])}｜禁 {len(e['forbidden'])}｜{e['role']}")
+        print(f"  [{'PASS' if st else 'FAIL'}] {sym:16s} [{e.get('scan','?'):12s}] canon {c:20s} alt {len(e['alternates'])}｜禁 {len(e['forbidden'])}｜{e['role']}")
         if not st:
-            print(f"        A1={a1} A2={a2} A3={a3} A4={a4}")
+            print(f"        A1={a1} A2={a2} A3={a3} A4={a4} A5={a5}")
     json.dump({"symbols": REG, "n": len(REG), "selfcheck_pass": ok},
               open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"\n{'PASS' if ok else 'FAIL'}｜符號 {len(REG)}｜written {OUT}")

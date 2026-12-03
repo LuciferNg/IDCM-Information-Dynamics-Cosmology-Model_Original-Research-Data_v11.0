@@ -1,6 +1,7 @@
 {
  "symbols": {
   "N": {
+   "scan": "not-scanable",
    "canon": "88",
    "role": "鏈長（88 站環鏈）",
    "alternates": [
@@ -18,6 +19,7 @@
    ]
   },
   "N_d": {
+   "scan": "strict",
    "canon": "44",
    "role": "半維度（= N/2；γ_n + γ_{44−n} = 4 之對稱軸）",
    "alternates": [
@@ -35,6 +37,7 @@
    ]
   },
   "Sigma_gamma": {
+   "scan": "strict",
    "canon": "90",
    "role": "環鏈（除數 88）",
    "alternates": [
@@ -47,6 +50,7 @@
    "forbidden": []
   },
   "Sigma_gamma_odd": {
+   "scan": "strict",
    "canon": "44",
    "role": "奇 n 對 × 4（s₂ 扇區）",
    "alternates": [
@@ -54,11 +58,17 @@
      "value": "46",
      "condition": "s₀ 扇區（ℤ₄ 橋：Σγ^(c) = N_d + (μ², −sec88, 0, +sec88)）",
      "evidence": "M31 記錄 §ℤ₄ 橋；m28／m3"
+    },
+    {
+     "value": "88",
+     "condition": "88-mode 分區（O163 寫法；44-mode 時為 44 —— 兩者皆對）",
+     "evidence": "m3 docs/01_round1_partition_null.md:22"
     }
    ],
    "forbidden": []
   },
   "gamma_max": {
+   "scan": "strict",
    "canon": "4",
    "role": "環鏈 γ₄₄ = 4（最大本徵值）",
    "alternates": [
@@ -71,6 +81,7 @@
    "forbidden": []
   },
   "h11": {
+   "scan": "strict",
    "canon": "36",
    "role": "CY₃ Hodge 數（鏈側推導）",
    "alternates": [],
@@ -78,10 +89,15 @@
     {
      "value": "134",
      "why": "134 = h11 + h21；係除數誤配（regex 假陽性）"
+    },
+    {
+     "value": "59",
+     "why": "F2 失敗路線之輸出（除子數 Σ = |G|−1 = 59 ≠ 36）"
     }
    ]
   },
   "h21": {
+   "scan": "strict",
    "canon": "98",
    "role": "CY₃ Hodge 數",
    "alternates": [],
@@ -93,6 +109,7 @@
    ]
   },
   "N_gen": {
+   "scan": "strict",
    "canon": "3",
    "role": "世代數 = B − 1 = γ_max − 1",
    "alternates": [
@@ -108,6 +125,7 @@
    "forbidden": []
   },
   "N_q": {
+   "scan": "strict",
    "canon": "3",
    "role": "夸克數",
    "alternates": [
@@ -120,18 +138,21 @@
    "forbidden": []
   },
   "L9": {
+   "scan": "strict",
    "canon": "76",
    "role": "Lucas 數 L₉",
    "alternates": [],
    "forbidden": []
   },
   "L7": {
+   "scan": "strict",
    "canon": "29",
    "role": "Lucas 數 L₇",
    "alternates": [],
    "forbidden": []
   },
   "E_6": {
+   "scan": "strict",
    "canon": "-631.576826694853",
    "role": "6 階鏈能和（7 模非 9 模）",
    "alternates": [],
@@ -143,6 +164,7 @@
    ]
   },
   "E_7": {
+   "scan": "strict",
    "canon": "+10325.58894",
    "role": "7 階鏈能和",
    "alternates": [],
@@ -154,6 +176,7 @@
    ]
   },
   "m_h": {
+   "scan": "strict",
    "canon": "78.9157048",
    "role": "希格斯質量（Layer D，= √8M₀）",
    "alternates": [],
@@ -161,6 +184,14 @@
     {
      "value": "10.0629631",
      "why": "層 C 舊值（4M₀/√123），已作廢"
+    },
+    {
+     "value": "13.9505",
+     "why": "層 C／O37 歷史公約（v = √123/4 M₀），已標歷史"
+    },
+    {
+     "value": "20.1259",
+     "why": "層 C／O37 歷史公約，已標歷史"
     }
    ]
   }
