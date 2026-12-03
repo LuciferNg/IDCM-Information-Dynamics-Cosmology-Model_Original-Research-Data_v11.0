@@ -498,6 +498,48 @@
    "role": "下游引用／摘要"
   },
   {
+   "file": "main_problems/m31_record_layer_audit/data/run_09_census.log",
+   "line": 35,
+   "ext": ".log",
+   "text": "m32_r14_dim40_provenance                   0     6          0         0",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/09_divisor_census.json",
+   "line": 19,
+   "ext": ".json",
+   "text": "\"m32_r14_dim40_provenance\": {",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/09_divisor_census.json",
+   "line": 382,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/01_problem_record.md\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/09_divisor_census.json",
+   "line": 388,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/docs/01_provenance_trace.md\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/09_divisor_census.json",
+   "line": 394,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/scripts/02_structural_identity.py\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/09_divisor_census.json",
+   "line": 3169,
+   "ext": ".json",
+   "text": "\"m32_r14_dim40_provenance\": true,",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
    "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
    "line": 1512,
    "ext": ".json",
@@ -1092,6 +1134,48 @@
    "ext": ".log",
    "text": "φ(88) = 40 ⟹ φ(88)/2 = 20（M14 報 corpus 記 dim 40 > 上界 20 ⟹ 其側內部矛盾，已開 M32）",
    "role": "矛盾引述（記錄本 M 已開，非宣告值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/run_09_census.log",
+   "line": 35,
+   "ext": ".log",
+   "text": "m32_r14_dim40_provenance                   0     6          0         0",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/09_divisor_census.json",
+   "line": 19,
+   "ext": ".json",
+   "text": "\"m32_r14_dim40_provenance\": {",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/09_divisor_census.json",
+   "line": 382,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/01_problem_record.md\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/09_divisor_census.json",
+   "line": 388,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/docs/01_provenance_trace.md\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/09_divisor_census.json",
+   "line": 394,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/scripts/02_structural_identity.py\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/09_divisor_census.json",
+   "line": 3169,
+   "ext": ".json",
+   "text": "\"m32_r14_dim40_provenance\": true,",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",

@@ -38,12 +38,12 @@
   {
    "name": "C10 腳本→docs 引用無斷鏈",
    "pass": true,
-   "detail": "100 條引用，斷 0：[]"
+   "detail": "102 條引用，斷 0：[]"
   },
   {
    "name": "C10b docs→scripts 引用無斷鏈（缺號申報豁免）",
    "pass": true,
-   "detail": "133 條引用，斷 0：[]"
+   "detail": "135 條引用，斷 0：[]"
   },
   {
    "name": "C9 SESSION_START registry 必填欄齊",
@@ -67,6 +67,51 @@
    "doc": "106_cu4c_result.md",
    "val": "2.5",
    "why": "DECLARED: 比值差之下界（3.507/1.517 = 2.31，取 2.5 為敘述近似）"
+  },
+  {
+   "doc": "109_cu5_result.md",
+   "val": "2.5",
+   "why": "DECLARED: 排序統計之理論比（≫ 判界；非擬合值）"
+  },
+  {
+   "doc": "109_cu5_result.md",
+   "val": "3.2",
+   "why": "DECLARED: 132：obs/null 上界 = 9.8612e-7/3.0762e-7 = 3.206（自 data/80）"
+  },
+  {
+   "doc": "109_cu5_result.md",
+   "val": "4.4",
+   "why": "DECLARED: 144：7.2005e-7/1.6163e-7 = 4.455（自 data/80）"
+  },
+  {
+   "doc": "109_cu5_result.md",
+   "val": "3.5",
+   "why": "DECLARED: 240：2.6897e-8/7.7938e-9 = 3.451（自 data/80）"
+  },
+  {
+   "doc": "109_cu5_result.md",
+   "val": "4.25",
+   "why": "DECLARED: 60：obs/null 中位 = 3.2881e-5/7.7308e-6 = 4.253（自 data/80）"
+  },
+  {
+   "doc": "109_cu5_result.md",
+   "val": "1.13",
+   "why": "DECLARED: 88：4.7946e-7/4.2555e-7 = 1.127（自 data/80）"
+  },
+  {
+   "doc": "109_cu5_result.md",
+   "val": "20.3",
+   "why": "DECLARED: 132：9.8612e-7/4.8498e-8 = 20.33（自 data/80）"
+  },
+  {
+   "doc": "109_cu5_result.md",
+   "val": "22.3",
+   "why": "DECLARED: 144：7.2005e-7/3.2358e-8 = 22.25（自 data/80）"
+  },
+  {
+   "doc": "109_cu5_result.md",
+   "val": "22.2",
+   "why": "DECLARED: 240：2.6897e-8/1.2131e-9 = 22.17（自 data/80）"
   },
   {
    "doc": "13_mechanism_and_verdict.md",
@@ -435,11 +480,11 @@
   }
  ],
  "counts": {
-  "scripts": 78,
-  "docs": 104,
-  "data": 80,
-  "logs": 79,
-  "chain": 78
+  "scripts": 80,
+  "docs": 107,
+  "data": 82,
+  "logs": 81,
+  "chain": 80
  },
  "fail": 0
 }

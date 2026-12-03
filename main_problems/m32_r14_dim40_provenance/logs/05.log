@@ -1,11 +1,11 @@
 ==============================================================================
 M32/05 — provenance 掃描（40 之全部出處 ＋ 源頭自洽性）
 ==============================================================================
-  總命中 81 條（排除本 M32 記錄自身）
+  總命中 87 條（排除本 M32 記錄自身）
     ├ 原創宣告源 : 3
     ├ 下游宣告   : 15
     ├ 下游引用   : 27
-    └ 資料檔     : 36
+    └ 資料檔     : 42
 ------------------------------------------------------------------------------
   【原創宣告源】
     main_problems/m3_omega_ratio_lock/scripts/09_round9_gamma1_identity.py:11  ⌊★宣告源（M3 script header，原創）⌋
@@ -106,6 +106,18 @@ M32/05 — provenance 掃描（40 之全部出處 ＋ 源頭自洽性）
         "dim40_hits": 0,
     main_problems/m12_cy3_flavour_operator/data/run_57_r35_upstream_reconciliation.log:21  ⌊矛盾引述（記錄本 M 已開，非宣告值）⌋
         φ(88) = 40 ⟹ φ(88)/2 = 20（M14 報 corpus 記 dim 40 > 上界 20 ⟹ 其側內部矛盾，已開 M32）
+    main_problems/m31_record_layer_audit/data/run_09_census.log:35  ⌊路徑名假陽性（m32_r14_dim40 目錄名，非維數值）⌋
+        m32_r14_dim40_provenance                   0     6          0         0
+    main_problems/m31_record_layer_audit/data/09_divisor_census.json:19  ⌊路徑名假陽性（m32_r14_dim40 目錄名，非維數值）⌋
+        "m32_r14_dim40_provenance": {
+    main_problems/m31_record_layer_audit/data/09_divisor_census.json:382  ⌊路徑名假陽性（m32_r14_dim40 目錄名，非維數值）⌋
+        "file": "main_problems/m32_r14_dim40_provenance/01_problem_record.md",
+    main_problems/m31_record_layer_audit/data/09_divisor_census.json:388  ⌊路徑名假陽性（m32_r14_dim40 目錄名，非維數值）⌋
+        "file": "main_problems/m32_r14_dim40_provenance/docs/01_provenance_trace.md",
+    main_problems/m31_record_layer_audit/data/09_divisor_census.json:394  ⌊路徑名假陽性（m32_r14_dim40 目錄名，非維數值）⌋
+        "file": "main_problems/m32_r14_dim40_provenance/scripts/02_structural_identity.py",
+    main_problems/m31_record_layer_audit/data/09_divisor_census.json:3169  ⌊路徑名假陽性（m32_r14_dim40 目錄名，非維數值）⌋
+        "m32_r14_dim40_provenance": true,
     main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json:1512  ⌊路徑名假陽性（m32_r14_dim40 目錄名，非維數值）⌋
         "window": "### 13.1 殘留終態（R1–R14）\n```\nR1    ✅ 完結：雙法認證（有序 44⁴ 去重 == 多重集）＋ 16 遮罩代數（基數律／符號同質／∩-封閉）\nR2    🔴 結案：對象不合法（17 值聚合 vs per-path 必然 ∈[−3,+9]）⟹ 閉式不存在\nR3/R4 ✅ 完結：支撐 4／5 全 0，完整支
     main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json:19681  ⌊矛盾引述（記錄本 M 已開，非宣告值）⌋
