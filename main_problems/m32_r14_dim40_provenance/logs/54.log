@@ -6,7 +6,7 @@ M32/54 — 記錄級審計 v5
   [PASS] C3 每腳本有 data/NN_*  缺 []
   [PASS] C5 每 doc 至少被四件套引用  未引用 []
   [PASS] C6 每【結果】doc 指明來源腳本  缺 []
-  表格數字 1243｜來源命中 1140｜同列自洽 20｜算式重算 26｜百分比 1｜勘誤已核 8｜已申報 48｜未命中 0
+  表格數字 1294｜來源命中 1191｜同列自洽 19｜算式重算 26｜百分比 1｜勘誤已核 8｜已申報 49｜未命中 0
       · docs/100_cu3b_result.md 0.500 —— DECLARED: U(0,1) 之理論均值（非數據值）
       · docs/106_cu4c_result.md 2.5 —— DECLARED: 比值差之下界（3.507/1.517 = 2.31，取 2.5 為敘述近似）
       · docs/109_cu5_result.md 2.5 —— DECLARED: 排序統計之理論比（≫ 判界；非擬合值）
@@ -18,6 +18,7 @@ M32/54 — 記錄級審計 v5
       · docs/109_cu5_result.md 20.3 —— DECLARED: 132：9.8612e-7/4.8498e-8 = 20.33（自 data/80）
       · docs/109_cu5_result.md 22.3 —— DECLARED: 144：7.2005e-7/3.2358e-8 = 22.25（自 data/80）
       · docs/109_cu5_result.md 22.2 —— DECLARED: 240：2.6897e-8/1.2131e-9 = 22.17（自 data/80）
+      · docs/118_cu7_result.md 0.925 —— DECLARED: m=60 之 obs 百分位（CU5b，data/80_cu5b_null_rep.json）
       · docs/13_mechanism_and_verdict.md 0.936 —— DECLARED: ρ(δ,E)=0.9358 之 3 位顯示（源 logs/12）
       · docs/17_value_set_correction.md 5.2e7 —— DERIVED C(|S|+4,5) = C(93,5)（|S|=89 ⟹ 93） = 5.19713e+07
       · docs/20_parity_two_state_law.md 0.010 —— DECLARED: 凍結判準上界（H1 容差 0.010）
@@ -93,9 +94,9 @@ M32/54 — 記錄級審計 v5
       · docs/96_cu2b_result.md 0.386 —— DECLARED: Poisson ⟨r⟩ = 0.38629（scripts/68、docs/86）
   [PASS] C7 表格數字全部可溯源／可重算／已申報  0 份 doc 未命中
   [PASS] C7b 5.2e7 = C(93,5) 重算  C(93,5)=51971283
-  [PASS] C10 腳本→docs 引用無斷鏈  106 條引用，斷 0：[]
-  [PASS] C10b docs→scripts 引用無斷鏈（缺號申報豁免）  147 條引用，斷 0：[]
-  C8 計數（權威）：{'scripts': 85, 'docs': 112, 'data': 87, 'logs': 86, 'chain': 85}
+  [PASS] C10 腳本→docs 引用無斷鏈  108 條引用，斷 0：[]
+  [PASS] C10b docs→scripts 引用無斷鏈（缺號申報豁免）  149 條引用，斷 0：[]
+  C8 計數（權威）：{'scripts': 87, 'docs': 115, 'data': 89, 'logs': 88, 'chain': 87}
   [PASS] C9 SESSION_START registry 必填欄齊  缺 []｜{'pid': 'M32', 'title': 'R14 溯源：m=88 dim 40 vs φ(88)/2=20', 'state': 'closed', 'verdict': 'closed', 'flags': 'closed-with-followups; append-only-rounds', 'owner': 'M32', 'created': '2026-11-27', 'updated': '2026-12-03', 'prereq': 'M14 §四十七／§二十', 'source': '調律者 2026-11-27「各自分派到新M另開session執行」'}
 ------------------------------------------------------------------------------
   FAIL = 0
