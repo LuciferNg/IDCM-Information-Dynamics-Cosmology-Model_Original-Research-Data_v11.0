@@ -1,0 +1,534 @@
+{
+ "m28_wfield_selfcoupling_g4": {
+  "10.0629631": [
+   {
+    "file": "main_problems/m28_wfield_selfcoupling_g4/final_result.md",
+    "line": 59,
+    "marked": false,
+    "text": "與 g₄ = 16/41 並用之自洽值：m_h = 4M₀/√123 = 10.0629631 MeV（λ = 2/123 反解自洽）"
+   },
+   {
+    "file": "main_problems/m28_wfield_selfcoupling_g4/SESSION_START.md",
+    "line": 123,
+    "marked": false,
+    "text": "裁定：與 g₄ = 16/41 自洽之值 = 4M₀/√123 = 10.0629631339748326 MeV（λ = m²/(8⟨φ⟩²) 反解）"
+   },
+   {
+    "file": "main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md",
+    "line": 144,
+    "marked": false,
+    "text": "3. 與 g₄ = 16/41 自洽之 λ 反解：λ = m²/(8⟨φ⟩²) ⟹ m_h = 4M₀/√123 = 10.0629631339748326 MeV"
+   },
+   {
+    "file": "main_problems/m28_wfield_selfcoupling_g4/README.md",
+    "line": 26,
+    "marked": false,
+    "text": "未裁定、無獨立推導）；與 `g₄ = 16/41` 自洽之值為 `m_h = 4M₀/√123 = 10.0629631 MeV`（λ_C = 2/123 反解）。"
+   },
+   {
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/02_amplitude_sigma.json",
+    "line": 14,
+    "marked": false,
+    "text": "\"mh_MeV\": \"10.06296313397483\","
+   },
+   {
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/13_residual_adjudication.json",
+    "line": 24,
+    "marked": false,
+    "text": "\"m_h_MeV\": \"10.06296313\","
+   },
+   {
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/13_residual_adjudication.json",
+    "line": 32,
+    "marked": false,
+    "text": "\"canonical\": \"C: m_h = 4M0/sqrt(123) = 10.0629631 MeV\","
+   },
+   {
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/l3_doc_crosscheck.json",
+    "line": 18,
+    "marked": false,
+    "text": "\"C.01_conventions_a.m_h[C] = 10.0629631\": {"
+   },
+   {
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/l3_doc_crosscheck.json",
+    "line": 94,
+    "marked": false,
+    "text": "\"C.02_amplitude_and.10.0629631340 MeV\": {"
+   },
+   {
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/l3_doc_crosscheck.json",
+    "line": 142,
+    "marked": false,
+    "text": "\"C.04_b2_branch.md.10.0629631 MeV\": {"
+   },
+   {
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/l3_doc_crosscheck.json",
+    "line": 174,
+    "marked": false,
+    "text": "\"C.final_result.md.10.0629631\": {"
+   },
+   {
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/l3_doc_crosscheck.json",
+    "line": 198,
+    "marked": false,
+    "text": "\"C.README.md.10.0629631 MeV\": {"
+   },
+   {
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/l3_doc_crosscheck.json",
+    "line": 218,
+    "marked": false,
+    "text": "\"C.SESSION_START.md.10.0629631339748326 MeV\": {"
+   },
+   {
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/l3_doc_crosscheck.json",
+    "line": 242,
+    "marked": false,
+    "text": "\"C.05_audit_verify..10.0629631\": {"
+   },
+   {
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/00_repro_gate.json",
+    "line": 10,
+    "marked": false,
+    "text": "\"m_h_C_MeV\": \"10.062963133975\","
+   },
+   {
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/run_05_final_audit.log",
+    "line": 8,
+    "marked": false,
+    "text": "✅ A3 m_h = √(4μ²)·M₀/⟨W⟩ = 4M₀/√123 = 10.062963134 MeV           10.062963133975 MeV"
+   },
+   {
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/run_01_mdelta_provenance.log",
+    "line": 28,
+    "marked": false,
+    "text": "✅ P4e 裁定：λ_C 為結構層 ⟹ m_h = 4M₀/√123 = 10.0629631340 MeV（採用）         10.062963133975 MeV"
+   },
+   {
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/01_mdelta_provenance.json",
+    "line": 6,
+    "marked": false,
+    "text": "\"adopted_mh_MeV\": \"10.06296313397483\","
+   },
+   {
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/05_final_audit.json",
+    "line": 5,
+    "marked": false,
+    "text": "\"mh_MeV\": \"10.06296313397483\","
+   },
+   {
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/04_b2_branch.json",
+    "line": 7,
+    "marked": false,
+    "text": "\"m_radial_MeV\": \"10.062963134\""
+   },
+   {
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/09_wall_tension.json",
+    "line": 16,
+    "marked": false,
+    "text": "\"layerC_mh_MeV\": \"10.062963134\","
+   },
+   {
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/run_l3.log",
+    "line": 13,
+    "marked": false,
+    "text": "[PASS] C.01_conventions_a.m_h[C] = 10.0629631  |  L2 10.063 ↔ 文檔 10.063（rel 3.4e-09）"
+   },
+   {
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/run_l3.log",
+    "line": 32,
+    "marked": false,
+    "text": "[PASS] C.02_amplitude_and.10.0629631340 MeV  |  L2 10.063 ↔ 文檔 10.063（rel 2.5e-12）"
+   },
+   {
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/run_l3.log",
+    "line": 44,
+    "marked": false,
+    "text": "[PASS] C.04_b2_branch.md.10.0629631 MeV  |  L2 10.063 ↔ 文檔 10.063（rel 3.4e-09）"
+   },
+   {
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/run_l3.log",
+    "line": 52,
+    "marked": false,
+    "text": "[PASS] C.final_result.md.10.0629631  |  L2 10.063 ↔ 文檔 10.063（rel 3.4e-09）"
+   },
+   {
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/run_l3.log",
+    "line": 58,
+    "marked": false,
+    "text": "[PASS] C.README.md.10.0629631 MeV  |  L2 10.063 ↔ 文檔 10.063（rel 3.4e-09）"
+   },
+   {
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/run_l3.log",
+    "line": 63,
+    "marked": false,
+    "text": "[PASS] C.SESSION_START.md.10.0629631339748326 MeV  |  L2 10.063 ↔ 文檔 10.063（rel 0.0e+00）"
+   },
+   {
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/run_l3.log",
+    "line": 69,
+    "marked": false,
+    "text": "[PASS] C.05_audit_verify..10.0629631  |  L2 10.063 ↔ 文檔 10.063（rel 3.4e-09）"
+   },
+   {
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/l2_independent_verify.json",
+    "line": 111,
+    "marked": false,
+    "text": "\"float\": 10.062963133974833,"
+   },
+   {
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/l2_independent_verify.json",
+    "line": 112,
+    "marked": false,
+    "text": "\"str\": \"10.06296313397483263212823\""
+   },
+   {
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/run_00_repro_gate.log",
+    "line": 39,
+    "marked": false,
+    "text": "✅ m_h[C] = √8·a = 4M₀/√123 = 10.0629631340 MeV                 10.062963133975 MeV"
+   },
+   {
+    "file": "main_problems/m28_wfield_selfcoupling_g4/docs/01_conventions_and_layer_ledger.md",
+    "line": 64,
+    "marked": false,
+    "text": "| **C**（本 M 採用） | 4M₀/√123 = 10.0629631 MeV | **2/123** | ✅ | ✅ 三重結構：μ² = Σγ_even−Σγ_odd（譜恆等）；⟨W⟩² = Ω_ΛΣγ（能量預算）；且 O204 U3 給機制 `λ = μ²/E_J`（徑向質量² ÷ 相位剛度，E_J = 2⟨W⟩² = 123"
+   },
+   {
+    "file": "main_problems/m28_wfield_selfcoupling_g4/docs/01_conventions_and_layer_ledger.md",
+    "line": 72,
+    "marked": false,
+    "text": "**裁定（R1）**：採用包 C —— `m_h = 4M₀/√123 = 10.0629631339748326 MeV`。"
+   },
+   {
+    "file": "main_problems/m28_wfield_selfcoupling_g4/docs/05_audit_verify.md",
+    "line": 26,
+    "marked": false,
+    "text": "anchor 值：M_thr = 64/41、g₄ = 16/41、m_h = 10.0629631 MeV、a·m_h = −2/(41π)"
+   },
+   {
+    "file": "main_problems/m28_wfield_selfcoupling_g4/docs/05_audit_verify.md",
+    "line": 131,
+    "marked": false,
+    "text": "> 量化：m_h 由 13.9505 → 10.0629631（−27.9%）；σ ∝ m_h⁻² ⟹ 全部絕對截面升 1.9219×；"
+   },
+   {
+    "file": "main_problems/m28_wfield_selfcoupling_g4/docs/11_residual_adjudication.md",
+    "line": 16,
+    "marked": false,
+    "text": "m_h = 2√(μ²)·a = 4M₀/√123 = 10.0629631 MeV"
+   },
+   {
+    "file": "main_problems/m28_wfield_selfcoupling_g4/docs/09_string_tension.md",
+    "line": 14,
+    "marked": false,
+    "text": "core：ξ = ħc/m_h = 197.3269804/10.0629631 = 19.609232 fm = 1.96092e−12 cm"
+   }
+  ]
+ },
+ "m35_stage2_pair_extension_audit": {
+  "10.0629631": [
+   {
+    "file": "main_problems/m35_stage2_pair_extension_audit/data/18_wall_tension_recompute.json",
+    "line": 7,
+    "marked": false,
+    "text": "\"m_h_MeV\": \"10.06296313\""
+   },
+   {
+    "file": "main_problems/m35_stage2_pair_extension_audit/docs/11_attack_routes.md",
+    "line": 13,
+    "marked": false,
+    "text": "| 散射／標度 | **M28-R1 `m_δW=13.9505` 層級**（O37 `κ_lat=B⁻²`，超臨界 13.73×，未裁定；自洽值 `m_h=4M₀/√123=10.0629631`） | 同上；`√123/8 = 1.3863 ≠ 1` ⟹ 不同位勢 | 🟡 未裁（標度層） |"
+   }
+  ]
+ },
+ "m22_observational_field_layer": {
+  "10.0629631": [
+   {
+    "file": "main_problems/m22_observational_field_layer/data/27_t3_final.json",
+    "line": 48,
+    "marked": false,
+    "text": "\"m_h_MeV\": \"10.062963134\","
+   },
+   {
+    "file": "main_problems/m22_observational_field_layer/data/27_t3_final.log",
+    "line": 13,
+    "marked": false,
+    "text": "m_h = 10.06296313 MeV｜ξ = 19.60923217 fm｜2πM₀² = 4891.215081 MeV²"
+   },
+   {
+    "file": "main_problems/m22_observational_field_layer/docs/25_t3_final.md",
+    "line": 13,
+    "marked": false,
+    "text": "| `03:03:43` | **M28** | 終局更新：唯一自洽層 = C（m_h = 4M₀/√123 = 10.0629631；⟨W⟩² = 61.5；λ = 2/123）；**g₄ = 24λ = 16/41 ≡ Ω_DM/Ω_Λ（恆等）**；Ω_Λ 兩值角色分離（預算必用 41/60 ⟹ 61.5 EXACT；代數 4/(φ⁴"
+   }
+  ],
+  "93.510317": [
+   {
+    "file": "main_problems/m22_observational_field_layer/data/27_t3_final.log",
+    "line": 14,
+    "marked": false,
+    "text": "ln(L_ring/ξ) = 93.510317｜ln(1Mpc/ξ) = 83.3464192｜μ 變 10.8693%"
+   },
+   {
+    "file": "main_problems/m22_observational_field_layer/docs/25_t3_final.md",
+    "line": 54,
+    "marked": false,
+    "text": "對數因子：ln(L_ring/ξ) = 93.510317（L_ring = 8.0071e41 fm）"
+   }
+  ]
+ },
+ "m14_uds_assignment": {
+  "10.0629631": [
+   {
+    "file": "main_problems/m14_uds_assignment/data/xcheck_corrections.json",
+    "line": 38,
+    "marked": false,
+    "text": "\"4M0_over_sqrt123_MeV\": \"10.062963134\","
+   },
+   {
+    "file": "main_problems/m14_uds_assignment/data/xcheck_corrections.json",
+    "line": 162,
+    "marked": false,
+    "text": "\"m_h_layer_C_4M0_over_sqrt123_MeV\": \"10.062963134\","
+   }
+  ],
+  "546.319250994": [
+   {
+    "file": "main_problems/m14_uds_assignment/01_problem_record.md",
+    "line": 137,
+    "marked": false,
+    "text": "| 38 | `docs/51`＋GPU 7 模態 kernel | **E_6 閉合** | 7 模通道 `V^{5→7}`／`V^{7→5}` 建立；kernel 單態 40/40（6e−8）；`E_6 = −546.319250994`、7 模貢獻 `−1.2650777`（0.232%）；比值 3.18/11.06/13.44/1"
+   },
+   {
+    "file": "main_problems/m14_uds_assignment/data/run_l3_doc_crosscheck.log",
+    "line": 146,
+    "marked": false,
+    "text": "[PASS] C.51_precise_vertex_.E_6 = −546.319250994  |  L2 -546.319 ↔ 文檔 546.319（rel 1.4e-13）"
+   },
+   {
+    "file": "main_problems/m14_uds_assignment/data/l3_doc_crosscheck.json",
+    "line": 550,
+    "marked": false,
+    "text": "\"C.51_precise_vertex_.E_6 = −546.319250994\": {"
+   },
+   {
+    "file": "main_problems/m14_uds_assignment/data/l2_independent_verify.json",
+    "line": 434,
+    "marked": false,
+    "text": "\"X92 E_6（7 模態）= −546.319250994\": {"
+   },
+   {
+    "file": "main_problems/m14_uds_assignment/data/l2_independent_verify.json",
+    "line": 436,
+    "marked": false,
+    "text": "\"detail\": \"-546.319250994\""
+   },
+   {
+    "file": "main_problems/m14_uds_assignment/docs/52_e7_full_cpu_chain.md",
+    "line": 4,
+    "marked": false,
+    "text": "> **★ 本文附帶一項更正**：`docs/51` 之 `E_6 = −546.319250994` 建於 GPU `V^{7→5}` 通道，該通道有標度錯；"
+   },
+   {
+    "file": "main_problems/m14_uds_assignment/docs/52_e7_full_cpu_chain.md",
+    "line": 90,
+    "marked": false,
+    "text": "`docs/51` 之 `E_6 = −546.319250994` 來自 GPU `V^{7→5}` 通道。全 CPU 重建後分解："
+   },
+   {
+    "file": "main_problems/m14_uds_assignment/docs/51_precise_vertex_e6.md",
+    "line": 67,
+    "marked": false,
+    "text": "E_6      −545.054173272       **−546.319250994**"
+   }
+  ],
+  "0.006584778229912735": [
+   {
+    "file": "main_problems/m14_uds_assignment/data/gpu_chain_B.json",
+    "line": 10,
+    "marked": false,
+    "text": "\"E7\": 0.006584778229912735,"
+   },
+   {
+    "file": "main_problems/m14_uds_assignment/data/e8_chain_clean.json",
+    "line": 47,
+    "marked": false,
+    "text": "\"E7_gpu_legacy_polluted\": 0.006584778229912735"
+   }
+  ],
+  "199887.348002301500": [
+   {
+    "file": "main_problems/m14_uds_assignment/data/chain_matrix.json",
+    "line": 122,
+    "marked": false,
+    "text": "\"old\": \"-199887.348002301500\","
+   }
+  ]
+ },
+ "m2_sync_desync_exchange": {
+  "585.609229546": [
+   {
+    "file": "main_problems/m2_sync_desync_exchange/SESSION_START.md",
+    "line": 156,
+    "marked": false,
+    "text": "- 為何重要：`Q` 非自由參 ⟹ §17 頂點常數 `1889` 與下限 `585.609229546 MeV` 皆為**結構數**（非擬合）。"
+   },
+   {
+    "file": "main_problems/m2_sync_desync_exchange/data/16_m7_receipt_20261201.json",
+    "line": 16,
+    "marked": false,
+    "text": "\"global_min_MeV\": \"585.609229546\","
+   },
+   {
+    "file": "main_problems/m2_sync_desync_exchange/data/l3_doc_crosscheck.json",
+    "line": 615,
+    "marked": false,
+    "text": "\"value\": \"585.609229546\","
+   },
+   {
+    "file": "main_problems/m2_sync_desync_exchange/data/l2_independent_verify.json",
+    "line": 306,
+    "marked": false,
+    "text": "\"value\": \"585.609229546\","
+   },
+   {
+    "file": "main_problems/m2_sync_desync_exchange/data/20_ob1b_mixing_superselection.json",
+    "line": 12,
+    "marked": false,
+    "text": "\"mixing_floor_MeV\": \"585.609229546\","
+   },
+   {
+    "file": "main_problems/m2_sync_desync_exchange/docs/01_exchange_law.md",
+    "line": 417,
+    "marked": false,
+    "text": "dev_min（per unit λ）= 585.609229546 MeV"
+   },
+   {
+    "file": "main_problems/m2_sync_desync_exchange/docs/01_exchange_law.md",
+    "line": 420,
+    "marked": false,
+    "text": "- **口徑一致**：§15 之 245 抽樣最小 `585.642895987` **≥** 真下界 `585.609229546` ✓（抽樣未破下界）。"
+   },
+   {
+    "file": "main_problems/m2_sync_desync_exchange/docs/01_exchange_law.md",
+    "line": 499,
+    "marked": false,
+    "text": "**結構讀數**：第二矩被 `B^B` 鎖死 —— 令 `Q` 唔係自由參數，故 §17 之頂點常數 `1889 = (2·45² − 272) ÷ 2` 亦被鎖死 ⟹ 「半分不可達」之下限 `585.609229546 MeV` 係**結構數**，非擬合。"
+   }
+  ],
+  "0.0106211256217": [
+   {
+    "file": "main_problems/m2_sync_desync_exchange/SESSION_START.md",
+    "line": 178,
+    "marked": false,
+    "text": "- **症狀**：`scripts/15` 用 `argsort` 之**位置索引**當**位元遮罩** ⟹ 重建遮罩錯誤 ⟹ `δ_min = 0.0106211256217` 係假陽。"
+   },
+   {
+    "file": "main_problems/m2_sync_desync_exchange/data/16_m7_receipt_20261201.json",
+    "line": 18,
+    "marked": false,
+    "text": "\"delta_min\": \"0.0106211256217\""
+   },
+   {
+    "file": "main_problems/m2_sync_desync_exchange/data/l3_doc_crosscheck.json",
+    "line": 607,
+    "marked": false,
+    "text": "\"value\": \"0.0106211256217\","
+   },
+   {
+    "file": "main_problems/m2_sync_desync_exchange/data/15_weakest_violation_mim.json",
+    "line": 11,
+    "marked": false,
+    "text": "\"delta_min\": \"0.01062112562173139\","
+   },
+   {
+    "file": "main_problems/m2_sync_desync_exchange/data/l2_independent_verify.json",
+    "line": 302,
+    "marked": false,
+    "text": "\"value\": \"0.0106211256217\","
+   },
+   {
+    "file": "main_problems/m2_sync_desync_exchange/docs/01_exchange_law.md",
+    "line": 415,
+    "marked": false,
+    "text": "δ_min = min |S_σ − 45| = 0.0106211256217      （|σ| = 20，S_σ = 45.0106211256）"
+   }
+  ],
+  "5.2472222222": [
+   {
+    "file": "main_problems/m2_sync_desync_exchange/data/l3_doc_crosscheck.json",
+    "line": 438,
+    "marked": false,
+    "text": "\"value\": \"5.247222222222222222222222\","
+   },
+   {
+    "file": "main_problems/m2_sync_desync_exchange/data/21_sigma45_reachable.json",
+    "line": 13,
+    "marked": false,
+    "text": "\"floor_over_quantum\": \"5.24722222222\","
+   },
+   {
+    "file": "main_problems/m2_sync_desync_exchange/data/l2_independent_verify.json",
+    "line": 222,
+    "marked": false,
+    "text": "\"value\": \"5.247222222222222222222222\","
+   },
+   {
+    "file": "main_problems/m2_sync_desync_exchange/docs/05_stage_closeout.md",
+    "line": 31,
+    "marked": false,
+    "text": "| `OC18`／`§23` | 最弱違反點 = 子集和；`S_σ = 45` **可達**（`|σ|∈{21,22}`）⟹ 真下限**閉式** | `M₀×1889÷Σγ = 585.609194574 MeV`；`÷4M₀ = 5.2472222222` |"
+   }
+  ]
+ },
+ "m7_hadron_model_basis": {
+  "585.609229546": [
+   {
+    "file": "main_problems/m7_hadron_model_basis/data/36_m2_structure_verify.json",
+    "line": 99,
+    "marked": false,
+    "text": "\"m2_dev\": 585.609229546,"
+   }
+  ],
+  "0.0106211256217": [
+   {
+    "file": "main_problems/m7_hadron_model_basis/data/36_m2_structure_verify.json",
+    "line": 41,
+    "marked": false,
+    "text": "\"item\": \"實測 δ 遠細於 M2 之 0.0106211256217\","
+   },
+   {
+    "file": "main_problems/m7_hadron_model_basis/data/36_m2_structure_verify.json",
+    "line": 98,
+    "marked": false,
+    "text": "\"m2_delta\": 0.0106211256217,"
+   },
+   {
+    "file": "main_problems/m7_hadron_model_basis/data/run_25_m2_structure_verify.log",
+    "line": 30,
+    "marked": false,
+    "text": "PASS 實測 δ 遠細於 M2 之 0.0106211256217                    0.0 | want < 0.010621  ⟹ M2 之 δ_min 非最小（其掃描漏解）"
+   }
+  ],
+  "5.2472222222": [
+   {
+    "file": "main_problems/m7_hadron_model_basis/data/34_number_provenance.json",
+    "line": 65,
+    "marked": false,
+    "text": "\"5.2472222222\","
+   },
+   {
+    "file": "main_problems/m7_hadron_model_basis/data/snapshots/37_handoff_adjudication_20261203.md",
+    "line": 67,
+    "marked": false,
+    "text": "| `23_number_provenance` | **3/3**（新增 3 條登記：`0.0072`、`18.2290`、`5.2472222222`） |"
+   },
+   {
+    "file": "main_problems/m7_hadron_model_basis/docs/37_handoff_adjudication_20261203.md",
+    "line": 67,
+    "marked": false,
+    "text": "| `23_number_provenance` | **3/3**（新增 3 條登記：`0.0072`、`18.2290`、`5.2472222222`） |"
+   }
+  ]
+ }
+}

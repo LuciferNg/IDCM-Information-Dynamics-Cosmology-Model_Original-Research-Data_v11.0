@@ -230,6 +230,16 @@ def main():
             for r in s14["rows"]))
     chk("B14 docs/06 載 S12 覆蓋教訓（json／log）", "S12" in d06b and "json" in d06b)
 
+    # B15 S13 逐行清單（scripts/15）
+    s15 = jload("data/15_residue_lines.json")
+    d07 = read(os.path.join(HERE, "docs", "07_residue_line_lists.md"))
+    n15 = sum(len(v) for rec in s15.values() for v in rec.values())
+    chk("B15 S13 未標行 ≥ 1 且記錄 ≥ 3", n15 >= 1 and len(s15) >= 3, f"{n15}／{len(s15)}")
+    chk("B15 S13 m28 列於清單（最大宗）", "m28_wfield_selfcoupling_g4" in s15)
+    chk("B15 docs/07 存在且含 m28 節", "## m28_wfield_selfcoupling_g4" in d07)
+    md_lines = sum(1 for ln2 in d07.split("\n") if ln2.startswith("- `"))
+    chk("B15 docs/07 行數與 json 一致（±0）", md_lines == n15, f"md={md_lines} json={n15}")
+
     # ---------------- C. docs/03 套用狀態（斷鏈偵測） ----------------
     applied = {
         "D1": (f"{M14}/docs/49_final_push.md", "### 24.5 附註（append-only；M31"),
@@ -274,7 +284,7 @@ def main():
     chk("D data 產物齊（01,02,02exact,03,05,06,07,99,logs）",
         all(any(f.startswith(p) for f in data) for p in
             ("01_scan", "02_adjudication", "02_exact", "03_diffs", "05_w3", "06_doc",
-             "07_s5", "09_divisor", "10_s8", "11_s9", "12_s10", "13_s11", "14_s12", "99_")),
+             "07_s5", "09_divisor", "10_s8", "11_s9", "12_s10", "13_s11", "14_s12", "15_residue", "99_")),
         str(data))
 
     ok = sum(1 for c in CHECKS if c["ok"])

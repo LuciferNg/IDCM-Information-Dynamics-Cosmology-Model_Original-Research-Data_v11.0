@@ -90,10 +90,14 @@
 [PASS] B13 S11 B1（算術不可能）= 0  {'B2m': 104, 'B3': 17, 'B2d': 16}
 [PASS] B13 S11 有分類統計（B2d/B2m/B3）  {'B2m': 104, 'B3': 17, 'B2d': 16}
 [PASS] B13 docs/06 載 V₄ 反例與收窄
-[PASS] B14 S12 掃描檔 ≥ 3000（含 data 產物）  3168
+[PASS] B14 S12 掃描檔 ≥ 3000（含 data 產物）  3200
 [PASS] B14 S12 token ≥ 1 且已判 open／closed
 [PASS] B14 S12 10.0629631 之跨檔含 m22（data 產物）
 [PASS] B14 docs/06 載 S12 覆蓋教訓（json／log）
+[PASS] B15 S13 未標行 ≥ 1 且記錄 ≥ 3  82／6
+[PASS] B15 S13 m28 列於清單（最大宗）
+[PASS] B15 docs/07 存在且含 m28 節
+[PASS] B15 docs/07 行數與 json 一致（±0）  md=82 json=82
     D1: ✅ 已套用  main_problems/m14_uds_assignment/docs/49_final_push.md
     D2: ✅ 已套用  main_problems/m14_uds_assignment/docs/49_final_push.md
     D3: ✅ 已套用  main_problems/m14_uds_assignment/docs/57_residual_and_physics_application.md
@@ -108,8 +112,8 @@
 [PASS] C3 §11.2:488 原文處仍無層標（維持 violation）  路徑數 = 58,442,310｜w 之相異值 17 個，範圍 [−10, +30]，w ∈ ℤ（max|w−round(w)| = 3.553e−15）
 [PASS] C3 §11.4:514 原文處仍無層標（維持 violation）  ① 頂點權 w ∈ ℤ ∩ [−10, 30]（17 值）② 符號由模 90 簽名規則決定（非隨機、非干涉）
 [PASS] D 腳本落碟 ≥5（01–05＋06）  ['01_scan_layer_tags.py', '02_exact_identities.py', '03_build_annotation_diffs.py', '04_adjudicate.py', '05_verify_w3_88.py', '06_doc_data_audit.py', '07_s5_defect_anchor.py', '08_handoff_scans.py', '09_divisor_census.py', '10_s8_supersede_scan.py', '11_s9_retired_propagation.py', '12_s10_fence_scan
-[PASS] D 文檔落碟（01–06）  ['01_criteria_frozen.md', '02_scan_report.md', '03_annotation_diffs.md', '04_reaudit_report.md', '05_handoff_adjudication.md', '06_residual_push.md']
+[PASS] D 文檔落碟（01–06）  ['01_criteria_frozen.md', '02_scan_report.md', '03_annotation_diffs.md', '04_reaudit_report.md', '05_handoff_adjudication.md', '06_residual_push.md', '07_residue_line_lists.md']
 [PASS] D data 產物齊（01,02,02exact,03,05,06,07,99,logs）  ['01_scan_layer_tags.json', '02_adjudication.json', '02_exact_identities.json', '03_diffs.json', '05_w3_independent.json', '06_doc_data_audit.json', '07_s5_defect_anchor.json', '07_snapshot.json', '08_handoff_scans.json', '09_divisor_census.json', '09_snapshot.json', '10_s8_supersede.json', '11_s9_p
 
-CHECKS 104/104 PASS
+CHECKS 108/108 PASS
 written: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m31_record_layer_audit/data/06_doc_data_audit.json

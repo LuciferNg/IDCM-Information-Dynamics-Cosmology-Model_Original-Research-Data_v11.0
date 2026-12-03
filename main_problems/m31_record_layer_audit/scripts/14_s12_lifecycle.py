@@ -41,32 +41,40 @@ def read(p):
         return f.read()
 
 
-def extract(s8):
+def extract_all():
+    """★ v2：自行掃全庫找退役宣告（不再依賴 data/10_s8）。"""
     out = {}
-    for f in s8["found"]:
-        p = os.path.join(ROOT, f["file"])
-        if not os.path.exists(p):
-            continue
-        for i, ln in enumerate(read(p).split("\n")):
-            if not MK.search(ln) or COND.search(ln):
+    for dp, dn, fn in os.walk(ROOT):
+        dn[:] = [d for d in dn if d not in (".git", "_backup")]
+        for f in fn:
+            if not f.endswith(".md"):
                 continue
-            cand = []
-            m = POSAFTER.search(ln)
-            if m:
-                cand.append(m.group(1))
-            for k in (x.start() for x in MK.finditer(ln)):
-                seg = ln[max(0, k - 40):k]
-                if NOTRET.search(seg):
+            p = os.path.join(dp, f)
+            rel = os.path.relpath(p, ROOT)
+            if rel.startswith(SELF):
+                continue
+            for i, ln in enumerate(read(p).split("\n")):
+                if not MK.search(ln) or COND.search(ln):
                     continue
-                nums = NUMTOK.findall(seg)
-                if nums:
-                    cand.append(nums[-1])
-            for t in cand:
-                t = t.lstrip("+")
-                if ndigits(t) < 8 or (t.startswith(("20", "19")) and len(t.split(".")[0]) == 4):
-                    continue
-                out.setdefault(t, {"src": f["file"], "retire_line": i + 1,
-                                   "retire_text": ln.strip()[:140]})
+                cand = []
+                m = POSAFTER.search(ln)
+                if m:
+                    cand.append(m.group(1))
+                for k in (x.start() for x in MK.finditer(ln)):
+                    # ★ 緊鄰判定：token 之「結束位置」距退役詞 ≤12 字；視窗取 40 字以保留完整數值
+                    base = max(0, k - 40)
+                    seg = ln[base:k]
+                    if NOTRET.search(seg):
+                        continue
+                    for m2 in NUMTOK.finditer(seg):
+                        if k - (base + m2.end()) <= 12:
+                            cand.append(m2.group(0))
+                for t in cand:
+                    t = t.lstrip("+")
+                    if ndigits(t) < 8 or (t.startswith(("20", "19")) and len(t.split(".")[0]) == 4):
+                        continue
+                    out.setdefault(t, {"src": rel, "retire_line": i + 1,
+                                       "retire_text": ln.strip()[:140]})
     return out
 
 
@@ -90,8 +98,7 @@ def receipts():
 
 
 def main():
-    s8 = json.load(open(os.path.join(HERE, "data", "10_s8_supersede.json"), encoding="utf-8"))
-    tokens = extract(s8)
+    tokens = extract_all()
     rc = receipts()
     print("=" * 80)
     print("M31 S12 — 退役值生命週期總表（token → 同檔殘留 ／ 跨檔殘留 ／ 回執）")
