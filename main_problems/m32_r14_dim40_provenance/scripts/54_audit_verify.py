@@ -59,6 +59,8 @@ DECLARED = {
     ("96_cu2b_result.md", "0.011"): "p_raw 下界（m180 = 0.01136，data/69）",
     ("96_cu2b_result.md", "0.180"): "p_raw 上界（m88 = 0.18367，data/69）",
     ("96_cu2b_result.md", "0.386"): "Poisson ⟨r⟩ = 0.38629（scripts/68、docs/86）",
+    ("96_cu2b_result.md", "4.898"): "跨 doc：C(240)（docs/94、data/69 median_u 3.3950/ln2）",
+    ("100_cu3b_result.md", "0.500"): "U(0,1) 之理論均值（非數據值）",
 
 
 }

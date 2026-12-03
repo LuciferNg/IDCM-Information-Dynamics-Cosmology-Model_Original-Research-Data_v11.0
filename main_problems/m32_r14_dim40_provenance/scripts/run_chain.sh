@@ -94,6 +94,7 @@ run 71 scripts/71_cu1g_scaling.py
 run 72 scripts/72_cu2_scale.py
 run 73 scripts/73_cu2b_oos.py
 run 74 scripts/74_cu3_order.py
+run 75 scripts/75_cu3b_gap.py
 run 54 scripts/54_audit_verify.py
 echo "# chain_fail=$fail" >> "$out"
 cat "$out"

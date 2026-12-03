@@ -1,13 +1,13 @@
 ==============================================================================
 M32/08 — 樣本外盲測（新鏈 δ 首次計算；預言已於 docs/07 凍結）
 ==============================================================================
-  m = 105  dim 24  C_pairs 0   ⟹ distinct δ = 44  [1.0s]
-  m = 100  dim 20  C_pairs 19  ⟹ distinct δ = 31  [1.0s]
+  m = 105  dim 24  C_pairs 0   ⟹ distinct δ = 44  [1.1s]
+  m = 100  dim 20  C_pairs 19  ⟹ distinct δ = 31  [1.1s]
   m = 110  dim 20  C_pairs 17  ⟹ distinct δ = 38  [1.1s]
-  m = 112  dim 24  C_pairs 16  ⟹ distinct δ = 37  [1.0s]
-  m = 120  dim 16  C_pairs 14  ⟹ distinct δ = 31  [1.0s]
-  m = 132  dim 20  C_pairs 11  ⟹ distinct δ = 39  [1.0s]
-  m = 140  dim 24  C_pairs 9   ⟹ distinct δ = 42  [1.1s]
+  m = 112  dim 24  C_pairs 16  ⟹ distinct δ = 37  [1.2s]
+  m = 120  dim 16  C_pairs 14  ⟹ distinct δ = 31  [1.1s]
+  m = 132  dim 20  C_pairs 11  ⟹ distinct δ = 39  [1.1s]
+  m = 140  dim 24  C_pairs 9   ⟹ distinct δ = 42  [1.0s]
   m = 150  dim 20  C_pairs 7   ⟹ distinct δ = 38  [1.1s]
 ------------------------------------------------------------------------------
   對照（六鏈，scripts/06 複現）
