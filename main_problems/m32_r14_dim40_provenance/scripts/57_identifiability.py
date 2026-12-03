@@ -182,5 +182,23 @@ res = {"points": [{"m": m, "n": n, "set": k, "G": G} for m, n, k, G in pts],
        "se_two_exp": se_a, "fail": fail}
 with open(os.path.join(OUT, "57_identifiability.json"), "w", encoding="utf-8") as fh:
     json.dump(res, fh, ensure_ascii=False, indent=1, default=str)
+
+# 逐點累積檔：去重後重寫（鏈重跑不膨脹）
+try:
+    _p = os.path.join(OUT, "57_points_partial.jsonl")
+    _rows = {}
+    for (m2, n2), v in rec.items():
+        _rows[(m2, n2)] = {"m": m2, "n": n2, "G": v["G"], "delta": v["delta"], "N": v["N"]}
+    if os.path.exists(_p):
+        for _line in open(_p, encoding="utf-8"):
+            if _line.strip():
+                _r = json.loads(_line)
+                _rows[(int(_r["m"]), int(_r["n"]))] = _r
+    with open(_p, "w", encoding="utf-8") as _fh:
+        for _k in sorted(_rows):
+            _fh.write(json.dumps(_rows[_k], ensure_ascii=False) + "\n")
+    print(f"  逐點檔重寫：{len(_rows)} 點（去重）")
+except Exception as _e:
+    print(f"  [warn] points file rewrite: {_e}")
 print(f"  FAIL = {fail}")
 sys.exit(1 if fail else 0)
