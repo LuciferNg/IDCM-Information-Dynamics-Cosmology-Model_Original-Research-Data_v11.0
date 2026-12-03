@@ -1,0 +1,122 @@
+{
+ "rows": [
+  {
+   "key": "main_problems/m14_uds_assignment/data/chain_matrix.json:122",
+   "file": "main_problems/m14_uds_assignment/data/chain_matrix.json",
+   "line": 122,
+   "text": "\"old\": \"-199887.348002301500\",",
+   "token": "199887.348002301500",
+   "class": "artifact"
+  },
+  {
+   "key": "main_problems/m14_uds_assignment/data/e8_chain_clean.json:47",
+   "file": "main_problems/m14_uds_assignment/data/e8_chain_clean.json",
+   "line": 47,
+   "text": "\"E7_gpu_legacy_polluted\": 0.006584778229912735",
+   "token": "0.006584778229912735",
+   "class": "artifact"
+  },
+  {
+   "key": "main_problems/m14_uds_assignment/data/gpu_chain_B.json:10",
+   "file": "main_problems/m14_uds_assignment/data/gpu_chain_B.json",
+   "line": 10,
+   "text": "\"E7\": 0.006584778229912735,",
+   "token": "0.006584778229912735",
+   "class": "artifact"
+  },
+  {
+   "key": "main_problems/m22_observational_field_layer/data/27_t3_final.log:14",
+   "file": "main_problems/m22_observational_field_layer/data/27_t3_final.log",
+   "line": 14,
+   "text": "ln(L_ring/ξ) = 93.510317｜ln(1Mpc/ξ) = 83.3464192｜μ 變 10.8693%",
+   "token": "93.510317",
+   "class": "artifact"
+  },
+  {
+   "key": "main_problems/m22_observational_field_layer/docs/25_t3_final.md:54",
+   "file": "main_problems/m22_observational_field_layer/docs/25_t3_final.md",
+   "line": 54,
+   "text": "對數因子：ln(L_ring/ξ) = 93.510317（L_ring = 8.0071e41 fm）",
+   "token": "93.510317",
+   "class": "defect"
+  },
+  {
+   "key": "main_problems/m2_sync_desync_exchange/data/21_sigma45_reachable.json:13",
+   "file": "main_problems/m2_sync_desync_exchange/data/21_sigma45_reachable.json",
+   "line": 13,
+   "text": "\"floor_over_quantum\": \"5.24722222222\",",
+   "token": "5.2472222222",
+   "class": "artifact"
+  },
+  {
+   "key": "main_problems/m2_sync_desync_exchange/data/l2_independent_verify.json:222",
+   "file": "main_problems/m2_sync_desync_exchange/data/l2_independent_verify.json",
+   "line": 222,
+   "text": "\"value\": \"5.247222222222222222222222\",",
+   "token": "5.2472222222",
+   "class": "artifact"
+  },
+  {
+   "key": "main_problems/m2_sync_desync_exchange/data/l3_doc_crosscheck.json:438",
+   "file": "main_problems/m2_sync_desync_exchange/data/l3_doc_crosscheck.json",
+   "line": 438,
+   "text": "\"value\": \"5.247222222222222222222222\",",
+   "token": "5.2472222222",
+   "class": "artifact"
+  },
+  {
+   "key": "main_problems/m2_sync_desync_exchange/docs/05_stage_closeout.md:31",
+   "file": "main_problems/m2_sync_desync_exchange/docs/05_stage_closeout.md",
+   "line": 31,
+   "text": "| `OC18`／`§23` | 最弱違反點 = 子集和；`S_σ = 45` **可達**（`|σ|∈{21,22}`）⟹ 真下限**閉式** | `M₀×1889÷Σγ = 585.609194574 MeV`；`÷4M₀ = 5.2472222222` |",
+   "token": "5.2472222222",
+   "class": "defect"
+  },
+  {
+   "key": "main_problems/m7_hadron_model_basis/data/34_number_provenance.json:65",
+   "file": "main_problems/m7_hadron_model_basis/data/34_number_provenance.json",
+   "line": 65,
+   "text": "\"5.2472222222\",",
+   "token": "5.2472222222",
+   "class": "artifact"
+  },
+  {
+   "key": "main_problems/m7_hadron_model_basis/data/snapshots/37_handoff_adjudication_20261203.md:67",
+   "file": "main_problems/m7_hadron_model_basis/data/snapshots/37_handoff_adjudication_20261203.md",
+   "line": 67,
+   "text": "| `23_number_provenance` | **3/3**（新增 3 條登記：`0.0072`、`18.2290`、`5.2472222222`） |",
+   "token": "5.2472222222",
+   "class": "labeled"
+  },
+  {
+   "key": "main_problems/m7_hadron_model_basis/docs/37_handoff_adjudication_20261203.md:67",
+   "file": "main_problems/m7_hadron_model_basis/docs/37_handoff_adjudication_20261203.md",
+   "line": 67,
+   "text": "| `23_number_provenance` | **3/3**（新增 3 條登記：`0.0072`、`18.2290`、`5.2472222222`） |",
+   "token": "5.2472222222",
+   "class": "labeled"
+  }
+ ],
+ "per_token": {
+  "199887.348002301500": {
+   "artifact": 1
+  },
+  "0.006584778229912735": {
+   "artifact": 2
+  },
+  "93.510317": {
+   "artifact": 1,
+   "defect": 1
+  },
+  "5.2472222222": {
+   "artifact": 4,
+   "defect": 1,
+   "labeled": 2
+  }
+ },
+ "classes": {
+  "defect": 2,
+  "labeled": 2,
+  "artifact": 8
+ }
+}

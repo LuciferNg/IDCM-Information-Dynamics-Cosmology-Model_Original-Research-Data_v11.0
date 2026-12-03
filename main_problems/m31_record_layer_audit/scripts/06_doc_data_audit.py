@@ -351,6 +351,14 @@ def main():
     chk("B26 S24 盯梢全 open（基線）", s26["counts"].get("open") == 13, str(s26["counts"]))
     chk("B26 docs/06 載假陰性教訓與帳本要害", "假陰性" in d06b and "層帳本正本" in d06b)
 
+    # B27 S25 剩餘 token（scripts/27）
+    s27 = jload("data/27_tokens_final.json")
+    chk("B27 S25 token == 4", len(s27["per_token"]) == 4, str(list(s27["per_token"])))
+    chk("B27 S25 併集 10–20 行", 10 <= sum(s27["classes"].values()) <= 20, str(s27["classes"]))
+    chk("B27 S25 artifact >= 6", s27["classes"].get("artifact", 0) >= 6, str(s27["classes"]))
+    chk("B27 docs/06 載 5.2472222222 誤報與實算", "5.2472222222408" in d06b)
+    chk("B27 docs/06 載 S12 總結帳（13 行全屬 m_h）", "真缺陷 = 13 行" in d06b or "真缺陷總計 13 行" in d06b)
+
     # ---------------- C. docs/03 套用狀態（斷鏈偵測） ----------------
     applied = {
         "D1": (f"{M14}/docs/49_final_push.md", "### 24.5 附註（append-only；M31"),
@@ -395,7 +403,7 @@ def main():
     chk("D data 產物齊（01,02,02exact,03,05,06,07,99,logs）",
         all(any(f.startswith(p) for f in data) for p in
             ("01_scan", "02_adjudication", "02_exact", "03_diffs", "05_w3", "06_doc",
-             "07_s5", "09_divisor", "10_s8", "11_s9", "12_s10", "13_s11", "14_s12", "15_residue", "16_s14", "17_s15", "18_s16", "19_s17", "20_s18", "21_symbol", "22_s20", "23_nd", "24_watch", "25_e6", "26_mh", "99_")),
+             "07_s5", "09_divisor", "10_s8", "11_s9", "12_s10", "13_s11", "14_s12", "15_residue", "16_s14", "17_s15", "18_s16", "19_s17", "20_s18", "21_symbol", "22_s20", "23_nd", "24_watch", "25_e6", "26_mh", "27_tokens", "99_")),
         str(data))
 
     ok = sum(1 for c in CHECKS if c["ok"])
