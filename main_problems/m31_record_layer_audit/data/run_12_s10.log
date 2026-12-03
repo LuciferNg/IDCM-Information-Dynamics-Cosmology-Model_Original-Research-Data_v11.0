@@ -1,0 +1,15 @@
+==============================================================================
+M31 S10 — 圍欄完整性（H5：三反引號行必為裸圍欄或語言標籤）
+==============================================================================
+掃描檔（docs ＋ 四件套）= 1088｜違規檔 = 4｜違規行 = 4
+按記錄： {'m22_observational_field_layer': 1, 'm16_group_selection_principle': 1, 'm12_cy3_flavour_operator': 2}
+
+── main_problems/m22_observational_field_layer/SESSION_START.md（1 行）
+   L150: ```2026-12-03  八步收尾（第二輪）：全鏈 33 支 rc=0、CHAIN_EXIT=0；三項判據／確定性缺陷定位修正
+── main_problems/m16_group_selection_principle/docs/09_open_problems_inventory.md（1 行）
+   L128: ```| `OB11` | 表層扇區以質量殼為錨 → ★★ **2026-12-03 消解**：全 127 個角標子集掃描（只用 ④／①＋Burnside／cap `|G|≤60`）唯一存活 = `{3,4,5}`；錨定與自共軛皆係**結果
+── main_problems/m12_cy3_flavour_operator/SESSION_START.md（1 行）
+   L575: - 🟡 **檢查器 bug 3 個**：① A1 logs 側未排除 `EXCL`（15／28 之 log 屬彙總器自身）；② A7 只過濾 `pid == "M12"` 漏 `target_pid`（handoff 事件）⟹ 改以 `re
+── main_problems/m12_cy3_flavour_operator/docs/12_full_chain_audit.md（1 行）
+   L67: | 11 份 docs 之 ``` 圍欄偶數、`U+FFFD` = 0 | 11/11 ✅ |
+written: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m31_record_layer_audit/data/12_s10_fence.json

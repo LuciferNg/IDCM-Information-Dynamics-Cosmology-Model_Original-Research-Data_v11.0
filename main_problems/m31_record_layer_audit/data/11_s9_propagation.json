@@ -1,0 +1,181 @@
+{
+ "files": 1128,
+ "tokens": 5,
+ "rows": [
+  {
+   "token": "10.0629631",
+   "src": "main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md",
+   "n_all": 28,
+   "n_ext": 25,
+   "n_ext_unmarked": 17,
+   "records": [
+    "m14_uds_assignment",
+    "m22_observational_field_layer",
+    "m28_wfield_selfcoupling_g4",
+    "m35_stage2_pair_extension_audit"
+   ],
+   "examples": [
+    {
+     "file": "main_problems/m35_stage2_pair_extension_audit/docs/11_attack_routes.md",
+     "line": 13,
+     "record": "m35_stage2_pair_extension_audit",
+     "marked": false,
+     "is_src": false,
+     "text": "| 散射／標度 | **M28-R1 `m_δW=13.9505` 層級**（O37 `κ_lat=B⁻²`，超臨界 13.73×，未裁定；自洽值 `m_h=4M₀/√123=10.0629631`） | 同上；`√123/8 = 1.3863 ≠ 1` ⟹ 不同位勢 | 🟡 未裁（標度層） |"
+    },
+    {
+     "file": "main_problems/m22_observational_field_layer/docs/25_t3_final.md",
+     "line": 13,
+     "record": "m22_observational_field_layer",
+     "marked": false,
+     "is_src": false,
+     "text": "| `03:03:43` | **M28** | 終局更新：唯一自洽層 = C（m_h = 4M₀/√123 = 10.0629631；⟨W⟩² = 61.5；λ = 2/123）；**g₄ = 24λ = 16/41 ≡ Ω_DM/Ω_Λ（恆等）**；Ω_Λ 兩值角色分離（預算必用 41/60 ⟹"
+    },
+    {
+     "file": "main_problems/m28_wfield_selfcoupling_g4/final_result.md",
+     "line": 48,
+     "record": "m28_wfield_selfcoupling_g4",
+     "marked": false,
+     "is_src": false,
+     "text": "絕對值（採用層 C，m_h = 10.0629631 MeV）："
+    },
+    {
+     "file": "main_problems/m28_wfield_selfcoupling_g4/final_result.md",
+     "line": 59,
+     "record": "m28_wfield_selfcoupling_g4",
+     "marked": false,
+     "is_src": false,
+     "text": "與 g₄ = 16/41 並用之自洽值：m_h = 4M₀/√123 = 10.0629631 MeV（λ = 2/123 反解自洽）"
+    }
+   ]
+  },
+  {
+   "token": "585.609229546",
+   "src": "main_problems/m2_sync_desync_exchange/docs/01_exchange_law.md",
+   "n_all": 21,
+   "n_ext": 16,
+   "n_ext_unmarked": 9,
+   "records": [
+    "m2_sync_desync_exchange",
+    "m7_hadron_model_basis"
+   ],
+   "examples": [
+    {
+     "file": "main_problems/m7_hadron_model_basis/data/snapshots/36_stage_closeout.md",
+     "line": 111,
+     "record": "m7_hadron_model_basis",
+     "marked": false,
+     "is_src": false,
+     "text": "| M2 之「45 不可達」 | 🔴 **否證**（反例）；其 `dev_min = 585.609229546` 高於真最小 `2.5e−5 MeV` |"
+    },
+    {
+     "file": "main_problems/m7_hadron_model_basis/data/snapshots/31_m2_identity_propagation.md",
+     "line": 65,
+     "record": "m7_hadron_model_basis",
+     "marked": false,
+     "is_src": false,
+     "text": "**觸發**：M2（2026-12-01 05:18）自報 2^44 全掃得 `δ_min = 0.0106211256217`、`dev_min = 585.609229546 MeV`、並判「45 不可達」。"
+    },
+    {
+     "file": "main_problems/m7_hadron_model_basis/data/snapshots/31_m2_identity_propagation.md",
+     "line": 93,
+     "record": "m7_hadron_model_basis",
+     "marked": false,
+     "is_src": false,
+     "text": "| `dev_min = 585.609229546 MeV` | 真最小 = `M₀ × 1889 除 90 = 585.609204833333` | 🔴 其值高 `2.5e−5 MeV` |"
+    },
+    {
+     "file": "main_problems/m7_hadron_model_basis/docs/36_stage_closeout.md",
+     "line": 111,
+     "record": "m7_hadron_model_basis",
+     "marked": false,
+     "is_src": false,
+     "text": "| M2 之「45 不可達」 | 🔴 **否證**（反例）；其 `dev_min = 585.609229546` 高於真最小 `2.5e−5 MeV` |"
+    }
+   ]
+  },
+  {
+   "token": "0.0106211256217",
+   "src": "main_problems/m2_sync_desync_exchange/docs/01_exchange_law.md",
+   "n_all": 15,
+   "n_ext": 13,
+   "n_ext_unmarked": 6,
+   "records": [
+    "m2_sync_desync_exchange",
+    "m7_hadron_model_basis"
+   ],
+   "examples": [
+    {
+     "file": "main_problems/m7_hadron_model_basis/data/snapshots/31_m2_identity_propagation.md",
+     "line": 65,
+     "record": "m7_hadron_model_basis",
+     "marked": false,
+     "is_src": false,
+     "text": "**觸發**：M2（2026-12-01 05:18）自報 2^44 全掃得 `δ_min = 0.0106211256217`、`dev_min = 585.609229546 MeV`、並判「45 不可達」。"
+    },
+    {
+     "file": "main_problems/m7_hadron_model_basis/data/snapshots/31_m2_identity_propagation.md",
+     "line": 91,
+     "record": "m7_hadron_model_basis",
+     "marked": false,
+     "is_src": false,
+     "text": "| `δ_min = 0.0106211256217` | 存在遮罩 `S = 45`（`δ = 0`；dps50 判零，另於 **dps = 400** 獨立核 `delta = 0.0`），`|σ| = 22` | 🔴 **非最小** |"
+    },
+    {
+     "file": "main_problems/m7_hadron_model_basis/docs/31_m2_identity_propagation.md",
+     "line": 65,
+     "record": "m7_hadron_model_basis",
+     "marked": false,
+     "is_src": false,
+     "text": "**觸發**：M2（2026-12-01 05:18）自報 2^44 全掃得 `δ_min = 0.0106211256217`、`dev_min = 585.609229546 MeV`、並判「45 不可達」。"
+    },
+    {
+     "file": "main_problems/m7_hadron_model_basis/docs/31_m2_identity_propagation.md",
+     "line": 91,
+     "record": "m7_hadron_model_basis",
+     "marked": false,
+     "is_src": false,
+     "text": "| `δ_min = 0.0106211256217` | 存在遮罩 `S = 45`（`δ = 0`；dps50 判零，另於 **dps = 400** 獨立核 `delta = 0.0`），`|σ| = 22` | 🔴 **非最小** |"
+    }
+   ]
+  },
+  {
+   "token": "546.319250994",
+   "src": "main_problems/m14_uds_assignment/docs/52_e7_full_cpu_chain.md",
+   "n_all": 9,
+   "n_ext": 6,
+   "n_ext_unmarked": 2,
+   "records": [
+    "m14_uds_assignment"
+   ],
+   "examples": [
+    {
+     "file": "main_problems/m14_uds_assignment/01_problem_record.md",
+     "line": 137,
+     "record": "m14_uds_assignment",
+     "marked": false,
+     "is_src": false,
+     "text": "| 38 | `docs/51`＋GPU 7 模態 kernel | **E_6 閉合** | 7 模通道 `V^{5→7}`／`V^{7→5}` 建立；kernel 單態 40/40（6e−8）；`E_6 = −546.319250994`、7 模貢獻 `−1.2650777`（0.232%）；比"
+    },
+    {
+     "file": "main_problems/m14_uds_assignment/docs/51_precise_vertex_e6.md",
+     "line": 67,
+     "record": "m14_uds_assignment",
+     "marked": false,
+     "is_src": false,
+     "text": "E_6      −545.054173272       **−546.319250994**"
+    }
+   ]
+  },
+  {
+   "token": "585.688458716",
+   "src": "main_problems/m2_sync_desync_exchange/docs/01_exchange_law.md",
+   "n_all": 1,
+   "n_ext": 0,
+   "n_ext_unmarked": 0,
+   "records": [],
+   "examples": []
+  }
+ ],
+ "risk_tokens": 4
+}

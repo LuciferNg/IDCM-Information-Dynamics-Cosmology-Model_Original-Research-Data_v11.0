@@ -191,6 +191,27 @@ def main():
         all(k in d06b for k in ("M28", "M2", "M20", "M12", "M5")) and "S8" in d06b)
     chk("B10 docs/06 載精度 6.8%", "6.8%" in d06b)
 
+    # B11 S9 跨檔傳播（scripts/11）
+    s11 = jload("data/11_s9_propagation.json")
+    chk("B11 S9 有 token（≥1）", s11["tokens"] >= 1, str(s11["tokens"]))
+    chk("B11 S9 掃描 md ≥ 1000", s11["files"] >= 1000, str(s11["files"]))
+    top = {r["token"]: r for r in s11["rows"]}
+    chk("B11 S9 首 token = 10.0629631 且外檔未標 > 0",
+        "10.0629631" in top and top["10.0629631"]["n_ext_unmarked"] > 0,
+        f"{top.get('10.0629631', {}).get('n_ext_unmarked')}")
+    chk("B11 S9 546.319250994 有外檔命中",
+        546.0 and "546.319250994" in top and top["546.319250994"]["n_ext"] > 0)
+    chk("B11 docs/06 載 S9 判詞（真 2／精度 50%）", "S9" in d06b and "50%" in d06b)
+
+    # B12 S10 圍欄完整性（scripts/12）＋ docs/06 §十四
+    s12 = jload("data/12_s10_fence.json")
+    chk("B12 S10 掃描檔 ≥ 1000", s12["files"] >= 1000, str(s12["files"]))
+    chk("B12 S10 違規行 ≤ 10（收斂）", s12["bad_lines"] <= 10, str(s12["bad_lines"]))
+    chk("B12 S10 真缺陷 2 記錄在檔（m22／m16）",
+        any("m22" in f["file"] for f in s12["found"]) and any("m16" in f["file"] for f in s12["found"]))
+    chk("B12 docs/06 載採納（S10／S11／商障礙）",
+        "S10" in d06b and "S11" in d06b and "商障礙" in d06b)
+
     # ---------------- C. docs/03 套用狀態（斷鏈偵測） ----------------
     applied = {
         "D1": (f"{M14}/docs/49_final_push.md", "### 24.5 附註（append-only；M31"),
@@ -235,7 +256,7 @@ def main():
     chk("D data 產物齊（01,02,02exact,03,05,06,07,99,logs）",
         all(any(f.startswith(p) for f in data) for p in
             ("01_scan", "02_adjudication", "02_exact", "03_diffs", "05_w3", "06_doc",
-             "07_s5", "09_divisor", "10_s8", "99_")),
+             "07_s5", "09_divisor", "10_s8", "11_s9", "12_s10", "99_")),
         str(data))
 
     ok = sum(1 for c in CHECKS if c["ok"])

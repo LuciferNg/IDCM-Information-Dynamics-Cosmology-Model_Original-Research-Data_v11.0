@@ -1,0 +1,33 @@
+================================================================================
+M31 S9 — 退役值跨檔傳播掃描（N5 第二層；token 顯著位數 ≥7）
+================================================================================
+退役 token（≥8 位、非條件式）= 5
+掃描 md = 1128
+
+token                  源                                      外檔   未標  記錄
+10.0629631             01_problem_record.md                   25   17  m14,m22,m28,m35
+585.609229546          01_exchange_law.md                     16    9  m2,m7
+0.0106211256217        01_exchange_law.md                     13    6  m2,m7
+546.319250994          52_e7_full_cpu_chain.md                 6    2  m14
+585.688458716          01_exchange_law.md                      0    0  
+
+★ 跨檔傳播風險（未標 > 0）= 4
+── 10.0629631（源 main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md）未標 17 行
+     main_problems/m35_stage2_pair_extension_audit/docs/11_attack_routes.md:13  | 散射／標度 | **M28-R1 `m_δW=13.9505` 層級**（O37 `κ_lat=B⁻²`，超臨界 13.73×，未裁定；自洽值 `m_h=4M₀/√123=10.0629631`）
+     main_problems/m22_observational_field_layer/docs/25_t3_final.md:13  | `03:03:43` | **M28** | 終局更新：唯一自洽層 = C（m_h = 4M₀/√123 = 10.0629631；⟨W⟩² = 61.5；λ = 2/123）；**g₄ = 24
+     main_problems/m28_wfield_selfcoupling_g4/final_result.md:48  絕對值（採用層 C，m_h = 10.0629631 MeV）：
+     main_problems/m28_wfield_selfcoupling_g4/final_result.md:59  與 g₄ = 16/41 並用之自洽值：m_h = 4M₀/√123 = 10.0629631 MeV（λ = 2/123 反解自洽）
+── 585.609229546（源 main_problems/m2_sync_desync_exchange/docs/01_exchange_law.md）未標 9 行
+     main_problems/m7_hadron_model_basis/data/snapshots/36_stage_closeout.md:111  | M2 之「45 不可達」 | 🔴 **否證**（反例）；其 `dev_min = 585.609229546` 高於真最小 `2.5e−5 MeV` |
+     main_problems/m7_hadron_model_basis/data/snapshots/31_m2_identity_propagation.md:65  **觸發**：M2（2026-12-01 05:18）自報 2^44 全掃得 `δ_min = 0.0106211256217`、`dev_min = 585.609229546 MeV`、並判「45
+     main_problems/m7_hadron_model_basis/data/snapshots/31_m2_identity_propagation.md:93  | `dev_min = 585.609229546 MeV` | 真最小 = `M₀ × 1889 除 90 = 585.609204833333` | 🔴 其值高 `2.5e−5 MeV` |
+     main_problems/m7_hadron_model_basis/docs/36_stage_closeout.md:111  | M2 之「45 不可達」 | 🔴 **否證**（反例）；其 `dev_min = 585.609229546` 高於真最小 `2.5e−5 MeV` |
+── 0.0106211256217（源 main_problems/m2_sync_desync_exchange/docs/01_exchange_law.md）未標 6 行
+     main_problems/m7_hadron_model_basis/data/snapshots/31_m2_identity_propagation.md:65  **觸發**：M2（2026-12-01 05:18）自報 2^44 全掃得 `δ_min = 0.0106211256217`、`dev_min = 585.609229546 MeV`、並判「45
+     main_problems/m7_hadron_model_basis/data/snapshots/31_m2_identity_propagation.md:91  | `δ_min = 0.0106211256217` | 存在遮罩 `S = 45`（`δ = 0`；dps50 判零，另於 **dps = 400** 獨立核 `delta = 0.0`），`|σ
+     main_problems/m7_hadron_model_basis/docs/31_m2_identity_propagation.md:65  **觸發**：M2（2026-12-01 05:18）自報 2^44 全掃得 `δ_min = 0.0106211256217`、`dev_min = 585.609229546 MeV`、並判「45
+     main_problems/m7_hadron_model_basis/docs/31_m2_identity_propagation.md:91  | `δ_min = 0.0106211256217` | 存在遮罩 `S = 45`（`δ = 0`；dps50 判零，另於 **dps = 400** 獨立核 `delta = 0.0`），`|σ
+── 546.319250994（源 main_problems/m14_uds_assignment/docs/52_e7_full_cpu_chain.md）未標 2 行
+     main_problems/m14_uds_assignment/01_problem_record.md:137  | 38 | `docs/51`＋GPU 7 模態 kernel | **E_6 閉合** | 7 模通道 `V^{5→7}`／`V^{7→5}` 建立；kernel 單態 40/40（6e−8）；`
+     main_problems/m14_uds_assignment/docs/51_precise_vertex_e6.md:67  E_6      −545.054173272       **−546.319250994**
+written: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m31_record_layer_audit/data/11_s9_propagation.json
