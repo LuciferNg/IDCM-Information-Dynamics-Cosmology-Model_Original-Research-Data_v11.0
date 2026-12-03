@@ -130,3 +130,37 @@ scripts/08_handoff_scans.py｜data/08_handoff_scans.json｜data/run_08_scans.log
 scripts/03 + D8｜docs/03（8 份 diff）｜scripts/07 精化（S5 只攔宣稱式）｜docs/01 §九 補 S5.7
 register：handoff → M28（回執）／M27（裁定＋D8）／M25（覆蓋報告）／M14（D8）；note → M7（BLOCK-DRIFT）
 ```
+---
+
+## §八 v4 快照（N1 細分後；append-only；2026-12-03）
+
+> §三 之 v3 數字（106 block／strict 31／weak 75／tagged 37）寫於 12-03 07:5x；此後兩變：
+> （a）S5 加入 **N1 細分**（weak 按 table／code／prose 分類，剔除表列跨行與長 code fence 假陽性）；
+> （b）同儕 session 期內編輯，新增命中（例 m33 `docs/37_handoff_adjudication:26`，係 M33 回應本 M 之 S5 通報）。重算如下（時戳 12-04 00:29）：
+
+| 量 | v3（07:5x） | **v4（12-04 00:29，現行）** |
+|:--|--:|--:|
+| block | 106 | **42** |
+| strict（同句宣稱式） | 31 | **33** |
+| weak（鄰行） | 75 | **9**（prose 7／code-short 2） |
+| 已帶 anchor 標註 | 37 | **13**（標註率 13/42 ≈ 31%；v3 為 37/106 ≈ 35%） |
+| weak 候選（待判） | — | **9** |
+
+### 8.1 weak 9 條逐條裁定（關閉 N1）
+
+| 位置 | 判 | 理由 |
+|:--|:--:|:--|
+| m2 `docs/01_exchange_law.md:193–198`（code-short） | 🟡 **標籤建議** | `R_max = 1/Δt ← 零參數上界` 本身無 M₀（判詞成立）；但同 fence 之 `dm/dt = M₀γ₄₄/Δt`、`M₀Σγ/Δt` 含 M₀ ⟹ 該兩列應標「−1 defect anchor（M₀ 校準）」 |
+| m28 `final_result.md:17`（prose） | 🟡 **標籤建議** | 「`σ(hh→hh)` 可零參數算盡」指 `M_thr = 64/41`（無 M₀，成立）；同句之 `m_h = 4M₀/√123` 含 M₀ ⟹ 須標 anchor（與 11-30 對 `01_problem_record:17` 之通報同源） |
+| m36 `final_result:71–75` | ⚪ FP | MQ4 係「是否入零參數賬 —— 方法論，不裁決」；M₀ 屬域外指認 |
+| m1 `final_result:31–36` | ⚪ FP | 否證清單（「作結構式 —— 恆真」） |
+| m7 `docs/36:68–72`（×2 路徑） | ⚪ FP | 重開條件句（「M5 交付零參數 ⟨1/r_ij⟩」；M₀ 屬條件 1） |
+| m2 `docs/01:225–229` | ⚪ FP | 「冇零參數映射」為否定式 |
+| m5 `SESSION_START:89–94` | ⚪ FP | 判準引用（「零自由參數、δ★ 閘」）＋禁區項「M₀ 絕對值」 |
+| m30 `01_problem_record:119–125`（code-short） | ⚪ 已標 | 同 fence 已載 `M₀ = defect anchor` 規格 |
+
+⟹ **N1 結案**：9 條 weak 候選中 **0 條新違規**、**2 條標籤建議**（已 note M2／M28）、7 條假陽性；門檻寫入 `docs/01 §九 S5.8`（weak 只在 code-short／prose 才計，且須同 fence ≤8 行）。
+
+### 8.2 快照凍結
+
+`data/07_snapshot.json` 記 v4 數字與時戳；`scripts/06` B6 改以「data/07 ≡ snapshot」＋「docs 短語」雙閘（防漂移，非只讀一次）。

@@ -24,6 +24,16 @@ CHECKS = []
 def chk(name, ok, detail=""):
     CHECKS.append({"name": name, "ok": bool(ok), "detail": detail[:400]})
     print(f"[{'PASS' if ok else 'FAIL'}] {name}" + (f"  {detail[:300]}" if detail else ""))
+    return bool(ok)
+
+
+def chk_needle(name, needle, haystack):
+    """D0 守衛（idcm-gate-blindspots §1b）：禁純數值短 needle；須為短語。"""
+    import re as _re
+    if _re.fullmatch(r"[\d.,]+", needle) and len(needle) < 6:
+        chk(name + "｜D0 拒掃（純數值 needle）", False, f"needle={needle}")
+        return False
+    return chk(name, needle in haystack, needle)
 
 
 def read(p):
@@ -138,12 +148,16 @@ def main():
     s5 = jload("data/07_s5_defect_anchor.json")["summary"]
     d04 = read(os.path.join(HERE, "docs", "04_reaudit_report.md"))
     d05 = read(os.path.join(HERE, "docs", "05_handoff_adjudication.md"))
-    chk("B6 S5 blocks = 106（v3：M30 §4 全 token）", s5["blocks"] == 106, str(s5["blocks"]))
-    chk("B6 S5 strict = 31", s5["strict"] == 31, str(s5["strict"]))
-    chk("B6 S5 weak = 75", s5["weak"] == 75, str(s5["weak"]))
-    chk("B6 S5 tagged = 37", s5["tagged"] == 37, str(s5["tagged"]))
-    chk("B6 docs/05 載 v3 數（106／31／75／37）",
-        all(x in d05 for x in ("106", "31", "75", "37")), "106／31／75／37")
+    snap = jload("data/07_snapshot.json")
+    chk("B6 data/07 ≡ 凍結快照（漂移閘）",
+        all(s5[k] == snap["summary"][k] for k in ("blocks", "strict", "weak", "tagged")),
+        f"now={ {k: s5[k] for k in ('blocks','strict','weak','tagged')} } snap={snap['summary']['blocks']}/{snap['summary']['strict']}/{snap['summary']['weak']}/{snap['summary']['tagged']}")
+    ok05 = all([
+        chk_needle("B6 §八 block 列", "| block | 106 | **42** |", d05),
+        chk_needle("B6 §八 strict 列", "| strict（同句宣稱式） | 31 | **33** |", d05),
+        chk_needle("B6 §八 weak 列", "| weak（鄰行） | 75 | **9**（prose 7／code-short 2） |", d05),
+    ])
+    chk("B6 docs/05 §八 三列齊", ok05)
     chk("B6 docs/01 §九 S5 規則存在", "§九 S5" in crit and "defect anchor" in crit)
     chk("B6 docs/01 S5.7 精化規則存在", "S5.7" in crit)
     # B7 S4b／S6（scripts/08）
@@ -155,6 +169,18 @@ def main():
     # B8 D8（新增第 8 份 diff）
     chk("B8 diffs = 8 份、全 insert-only", diffs["summary"]["n"] == 8 and diffs["summary"]["all_insert_only"])
     chk("B8 D8 = +36 行", {t["id"]: t["insert_lines"] for t in diffs["targets"]}.get("D8") == 36)
+
+    # B9 S7 除數普查（scripts/09）＋ docs/06
+    s9 = jload("data/09_divisor_census.json")["summary"]
+    d06 = read(os.path.join(HERE, "docs", "06_residual_push.md"))
+    chk("B9 S7 檔數 = 474", s9["files"] == 474, str(s9["files"]))
+    chk("B9 S7 記錄 = 33", s9["records"] == 33, str(s9["records"]))
+    chk("B9 S7 風險記錄 = 10", s9["records_risky"] == 10, str(s9["records_risky"]))
+    chk("B9 S7 四件套宣告 = 27", s9["canon_declared"] == 27, str(s9["canon_declared"]))
+    chk("B9 docs/06 載 S7 三數（474／33／10）",
+        all(k in d06 for k in ("474", "33", "10")), "474／33／10")
+    chk("B9 docs/06 存在 N1 結案段", "N1 結案" in d06)
+    chk("B9 06 閘硬化已記（R1）", "R1" in d06 and "字面 True" in d06)
 
     # ---------------- C. docs/03 套用狀態（斷鏈偵測） ----------------
     applied = {
@@ -174,7 +200,10 @@ def main():
                      "applied": marker in txt}
         print(f"    {k}: {'✅ 已套用' if status[k]['applied'] else '⛔ 未套用'}  {status[k]['file']}")
     n_app = sum(1 for v in status.values() if v["applied"])
-    chk("C 附註套用狀態已量（D1–D7，現況 %d/7）" % n_app, True)
+    chk("C 套用狀態量測完整（8 份，每份 bool）",
+        set(status) == {f"D{i}" for i in range(1, 9)}
+        and all(isinstance(v["applied"], bool) for v in status.values()))
+    chk("C 已套用 ≥3（D5/D6/D7 已知落地）", n_app >= 3, f"n_app={n_app}")
 
     # C2 anchor 斷鏈：D1 之 anchor 必須仍存在（before 模式）
     anchor = diffs["targets"][0]["anchor"]
@@ -193,11 +222,11 @@ def main():
     docs = sorted(f for f in os.listdir(os.path.join(HERE, "docs")) if f.endswith(".md"))
     data = sorted(f for f in os.listdir(os.path.join(HERE, "data")) if f != ".gitkeep")
     chk("D 腳本落碟 ≥5（01–05＋06）", len(scripts) >= 6, str(scripts))
-    chk("D 文檔落碟（01–04）", len(docs) >= 4, str(docs))
+    chk("D 文檔落碟（01–06）", len(docs) >= 6, str(docs))
     chk("D data 產物齊（01,02,02exact,03,05,06,07,99,logs）",
         all(any(f.startswith(p) for f in data) for p in
             ("01_scan", "02_adjudication", "02_exact", "03_diffs", "05_w3", "06_doc",
-             "07_s5", "99_")),
+             "07_s5", "09_divisor", "99_")),
         str(data))
 
     ok = sum(1 for c in CHECKS if c["ok"])

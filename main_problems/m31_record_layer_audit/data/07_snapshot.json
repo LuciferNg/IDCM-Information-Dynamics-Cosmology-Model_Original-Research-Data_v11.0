@@ -1,0 +1,29 @@
+{
+ "as_of": "2026-12-04T00:29:46+08:00",
+ "summary": {
+  "blocks": 42,
+  "files": 29,
+  "weak_candidates": 9,
+  "tagged": 13,
+  "untagged": 29,
+  "strict": 33,
+  "weak": 9,
+  "by_pid": {
+   "m36_alternate_carrier_flavour_source": 1,
+   "m33_mass_channel_reestablishment": 2,
+   "m1_mass_file_schema": 1,
+   "m4_mass_spectral_readout": 1,
+   "m7_hadron_model_basis": 4,
+   "m9_lepton_sector_audit": 1,
+   "m2_sync_desync_exchange": 6,
+   "m30_m0_scale_live_routes": 10,
+   "m5_hadron_bound_state_spectrum": 1,
+   "m11_em_channel_operator_layer": 4,
+   "m12_cy3_flavour_operator": 1,
+   "m25_m0_hadamard_zero_reconstruction": 6,
+   "m28_wfield_selfcoupling_g4": 2,
+   "m8_m0_fan_rederivation": 2
+  }
+ },
+ "note": "S5 v4（N1 細分後）凍結快照；06 以本檔作漂移閘"
+}

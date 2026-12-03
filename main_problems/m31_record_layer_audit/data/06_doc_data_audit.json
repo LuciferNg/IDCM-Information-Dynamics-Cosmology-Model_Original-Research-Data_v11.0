@@ -291,29 +291,29 @@
    "detail": ""
   },
   {
-   "name": "B6 S5 blocks = 106（v3：M30 §4 全 token）",
+   "name": "B6 data/07 ≡ 凍結快照（漂移閘）",
    "ok": true,
-   "detail": "106"
+   "detail": "now={'blocks': 42, 'strict': 33, 'weak': 9, 'tagged': 13} snap=42/33/9/13"
   },
   {
-   "name": "B6 S5 strict = 31",
+   "name": "B6 §八 block 列",
    "ok": true,
-   "detail": "31"
+   "detail": "| block | 106 | **42** |"
   },
   {
-   "name": "B6 S5 weak = 75",
+   "name": "B6 §八 strict 列",
    "ok": true,
-   "detail": "75"
+   "detail": "| strict（同句宣稱式） | 31 | **33** |"
   },
   {
-   "name": "B6 S5 tagged = 37",
+   "name": "B6 §八 weak 列",
    "ok": true,
-   "detail": "37"
+   "detail": "| weak（鄰行） | 75 | **9**（prose 7／code-short 2） |"
   },
   {
-   "name": "B6 docs/05 載 v3 數（106／31／75／37）",
+   "name": "B6 docs/05 §八 三列齊",
    "ok": true,
-   "detail": "106／31／75／37"
+   "detail": ""
   },
   {
    "name": "B6 docs/01 §九 S5 規則存在",
@@ -351,9 +351,49 @@
    "detail": ""
   },
   {
-   "name": "C 附註套用狀態已量（D1–D7，現況 3/7）",
+   "name": "B9 S7 檔數 = 474",
+   "ok": true,
+   "detail": "474"
+  },
+  {
+   "name": "B9 S7 記錄 = 33",
+   "ok": true,
+   "detail": "33"
+  },
+  {
+   "name": "B9 S7 風險記錄 = 10",
+   "ok": true,
+   "detail": "10"
+  },
+  {
+   "name": "B9 S7 四件套宣告 = 27",
+   "ok": true,
+   "detail": "27"
+  },
+  {
+   "name": "B9 docs/06 載 S7 三數（474／33／10）",
+   "ok": true,
+   "detail": "474／33／10"
+  },
+  {
+   "name": "B9 docs/06 存在 N1 結案段",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "B9 06 閘硬化已記（R1）",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C 套用狀態量測完整（8 份，每份 bool）",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C 已套用 ≥3（D5/D6/D7 已知落地）",
+   "ok": true,
+   "detail": "n_app=3"
   },
   {
    "name": "C2 D1 anchor（§二十五 標題）仍在 docs/49",
@@ -373,22 +413,22 @@
   {
    "name": "D 腳本落碟 ≥5（01–05＋06）",
    "ok": true,
-   "detail": "['01_scan_layer_tags.py', '02_exact_identities.py', '03_build_annotation_diffs.py', '04_adjudicate.py', '05_verify_w3_88.py', '06_doc_data_audit.py', '07_s5_defect_anchor.py', '08_handoff_scans.py']"
+   "detail": "['01_scan_layer_tags.py', '02_exact_identities.py', '03_build_annotation_diffs.py', '04_adjudicate.py', '05_verify_w3_88.py', '06_doc_data_audit.py', '07_s5_defect_anchor.py', '08_handoff_scans.py', '09_divisor_census.py']"
   },
   {
-   "name": "D 文檔落碟（01–04）",
+   "name": "D 文檔落碟（01–06）",
    "ok": true,
-   "detail": "['01_criteria_frozen.md', '02_scan_report.md', '03_annotation_diffs.md', '04_reaudit_report.md', '05_handoff_adjudication.md']"
+   "detail": "['01_criteria_frozen.md', '02_scan_report.md', '03_annotation_diffs.md', '04_reaudit_report.md', '05_handoff_adjudication.md', '06_residual_push.md']"
   },
   {
    "name": "D data 產物齊（01,02,02exact,03,05,06,07,99,logs）",
    "ok": true,
-   "detail": "['01_scan_layer_tags.json', '02_adjudication.json', '02_exact_identities.json', '03_diffs.json', '05_w3_independent.json', '06_doc_data_audit.json', '07_s5_defect_anchor.json', '08_handoff_scans.json', '99_reproducibility.txt', 'run_01_scan.log', 'run_02_exact.log', 'run_03_diffs.log', 'run_04_adjudicate.log', 'run_05_verify.log', 'run_06_audit.log', 'run_07_s5.log', 'run_08_scans.log']"
+   "detail": "['01_scan_layer_tags.json', '02_adjudication.json', '02_exact_identities.json', '03_diffs.json', '05_w3_independent.json', '06_doc_data_audit.json', '07_s5_defect_anchor.json', '07_snapshot.json', '08_handoff_scans.json', '09_divisor_census.json', '99_reproducibility.txt', 'run_01_scan.log', 'run_02_exact.log', 'run_03_diffs.log', 'run_04_adjudicate.log', 'run_05_verify.log', 'run_06_audit.log', '"
   }
  ],
  "summary": {
-  "pass": 77,
-  "total": 77
+  "pass": 85,
+  "total": 85
  },
  "applied_status": {
   "D1": {
@@ -441,14 +481,16 @@
    "05_verify_w3_88.py",
    "06_doc_data_audit.py",
    "07_s5_defect_anchor.py",
-   "08_handoff_scans.py"
+   "08_handoff_scans.py",
+   "09_divisor_census.py"
   ],
   "docs": [
    "01_criteria_frozen.md",
    "02_scan_report.md",
    "03_annotation_diffs.md",
    "04_reaudit_report.md",
-   "05_handoff_adjudication.md"
+   "05_handoff_adjudication.md",
+   "06_residual_push.md"
   ],
   "data": [
    "01_scan_layer_tags.json",
@@ -458,7 +500,9 @@
    "05_w3_independent.json",
    "06_doc_data_audit.json",
    "07_s5_defect_anchor.json",
+   "07_snapshot.json",
    "08_handoff_scans.json",
+   "09_divisor_census.json",
    "99_reproducibility.txt",
    "run_01_scan.log",
    "run_02_exact.log",
@@ -467,7 +511,8 @@
    "run_05_verify.log",
    "run_06_audit.log",
    "run_07_s5.log",
-   "run_08_scans.log"
+   "run_08_scans.log",
+   "run_09_census.log"
   ]
  }
 }

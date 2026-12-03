@@ -92,3 +92,13 @@ policy 正確：gate-scopes.py test 139955 <m14 檔> → WRITE BLOCK
 - **H4 M25(b) E_kchain**：S6 普查 **22 block／14 檔**（17 全 A；5 為 A/B/C 對照表）；**B/C 未標 variant = 0** ⟹ 零行動。
 - **N1 M21**：M7 `BLOCK-DRIFT 2`（block=closed vs register=partial）屬記錄層但範圍外 ⟹ 只 `note` M7 自查，M31 零改其檔。
 - **影響**：無下游推導需重算（D8 只加註；5 條缺口屬標籤層）；`scripts/06` **77/77 PASS**。
+
+## §十 殘留攻堅（2026-12-04）
+
+**R1 審計器自審**（`idcm-gate-blindspots` §1b／§1c）：`scripts/06` 內 1 條字面 `True` 假閘（附註套用狀態）、4 條裸數字 needle（`"106","31","75","37"`）、及 `chk()` 未回傳 bool 導致聚合閘假 FAIL。修法：真斷言（`set(status)` 完整、每值 bool、`n_app ≥ 3`）＋`chk_needle` D0 守衛（純數值 <6 字拒掃）＋`data/07_snapshot.json` 漂移閘＋行級短語 needle。水位 **77 → 85**，0 假閘。
+
+**N1 結案**：S5 weak 細分（表列跨行／長 fence 剔除；只留 code-short ≤8 行與 prose）⟹ 42 block／strict 33／weak 9／tagged 13（13/42 ≈ 31%）；9 條候選 = **0 新違規**、**2 標籤建議**（m2 `docs/01:193–198` 之 `dm/dt = M₀γ/Δt` 列；m28 `final_result:17` 之 `m_h = 4M₀/√123` 句）、7 假陽性。凍結於 `data/07_snapshot.json`。
+
+**RA3 完成並推廣（S7 全庫除數普查，`scripts/09`）**：γ 上下文行內 除數90 = 553 次、除數88 = 850 次，分佈 474 檔／33 記錄；四件套內宣告約定 **27/33**；**「僅用 除數90 且檔內無鏈名」= 10 記錄**（m14 23 檔、m1／m13／m15／m12 各 3、m25／m23 各 2、m29／m6／m20 各 1）⟹ 已逐記錄 note（N4）；m14 另由 D8 覆蓋至記錄層。
+
+**RA1**：D1–D4／D8 anchor 仍在，套用 **3/8**（D5／D6／D7 已落地），餘待 M14。**N3**：待調律者定 defect-anchor 清單，本 M 不擅自擴。

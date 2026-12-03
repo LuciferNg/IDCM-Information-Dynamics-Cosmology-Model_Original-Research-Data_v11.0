@@ -75,3 +75,14 @@ H4 M25(b) E_kchain → 0 未標（22 block 全標 variant）⟹ 零行動
 N1 M21（M7 BLOCK-DRIFT）→ 範圍外，note M7｜N2 M25 交付包 → 已核
 scripts 08 新增（S4b／S6／S5b）｜docs/05 裁定｜D8 進 docs/03｜06 = 77/77 PASS
 ```
+
+---
+
+## 七、殘留攻堅（2026-12-04；append-only）
+
+```
+R1 審計器自審：字面 True 假閘 1／裸數字 needle 4 → 全改真斷言＋D0 守衛＋snapshot 閘（水位 77→85）
+N1 結案：weak 9 候選 → 0 新違規、2 標籤建議、7 FP
+RA3 完成＋推廣：S7 全庫除數普查（474 檔／33 記錄；風險 10 記錄，m14 佔 23 檔）
+RA1 重驗：anchor 仍在，套用 3/8（待 M14）｜N3 待清單
+```

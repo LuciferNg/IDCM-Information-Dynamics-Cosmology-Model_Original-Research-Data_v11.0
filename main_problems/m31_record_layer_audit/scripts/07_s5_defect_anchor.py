@@ -90,12 +90,31 @@ def main():
                         if PAT_ZP.search(win) and PAT_M0.search(win):
                             weak = True
                             break
+                # weak 細分（N1）：表列跨行 = FP；code fence 內相鄰（≤8 行）= 候選；prose 相鄰 = 候選
+                weak_kind, weak_cand = None, None
+                if not strict_lines and weak:
+                    zl = [i for i in range(a, b + 1) if claimed_zp(lines[i])]
+                    ml = [i for i in range(a, b + 1) if PAT_M0.search(lines[i])]
+                    pairs = [(z, m) for z in zl for m in ml if abs(z - m) <= 1]
+                    if not pairs:
+                        continue
+                    z, m = pairs[0]
+                    is_table = lines[z].lstrip().startswith("|") or lines[m].lstrip().startswith("|")
+                    # code fence 判定：向前數 ``` 之奇偶
+                    fences = sum(1 for j in range(0, z) if lines[j].lstrip().startswith("```")) % 2
+                    in_code = fences == 1
+                    short_code = in_code and (b - a) <= 8
+                    weak_kind = "table" if is_table else ("code-short" if short_code else ("code-long" if in_code else "prose"))
+                    weak_cand = weak_kind in ("code-short", "prose")
+                    if not weak_cand:
+                        continue
                 if not strict_lines and not weak:
                     continue
                 any_hit = True
                 hits.append({
                     "file": rel, "block": [a + 1, b + 1], "heading": head,
                     "strict": bool(strict_lines), "strict_lines": strict_lines,
+                    "weak_kind": weak_kind, "weak_candidate": weak_cand,
                     "anchor_tags": [t for t in TAG_ANCHOR if t in blk],
                     "zp_tokens": sorted(set(PAT_ZP.findall(blk))),
                     "m0_count": len(PAT_M0.findall(blk)),
@@ -111,7 +130,11 @@ def main():
     print("M31 S5 — 零參數宣稱 ∧ M₀ 引用（defect-anchor 標註掃描）")
     print("=" * 78)
     print(f"block 命中 = {len(hits)}｜檔數 = {nfiles}｜已帶 anchor 標註 = {tagged}｜未標 = {len(hits) - tagged}")
-    print(f"  strict（同句）= {len(strict)}｜weak（block 內鄰行）= {len(weak)}")
+    import collections as _c
+    wk = _c.Counter(h.get("weak_kind") for h in weak)
+    print(f"  strict（同句）= {len(strict)}｜weak（鄰行）= {len(weak)}  細分 {dict(wk)}")
+    cand = [h for h in hits if h.get("weak_candidate")]
+    print(f"  weak 候選（code-short／prose）= {len(cand)}")
     from collections import Counter
     c = Counter(h["file"].split("/")[1] if "/" in h["file"] else "ROOT" for h in hits)
     print("按記錄分佈：")
@@ -131,6 +154,7 @@ def main():
     out = {"rule": "M₀ = defect anchor；含 M₀ 之量禁稱『零參數』；引力／真空側 0-anchor",
            "hits": hits,
            "summary": {"blocks": len(hits), "files": nfiles,
+                       "weak_candidates": len([h for h in hits if h.get("weak_candidate")]),
                        "tagged": tagged, "untagged": len(hits) - tagged,
                        "strict": len(strict), "weak": len(weak),
                        "by_pid": dict(c)}}
