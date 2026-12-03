@@ -276,3 +276,13 @@ scripts/24：11 行三態（open/corrected/fixed）；文字比對處理行號�
 自查收緊：更正句須【同句含 N_d 或 88】⟹ 3 個假 corrected 回落 open；現 0/11
 --selftest 證明可偵測 fixed
 ```
+
+---
+
+## 二十七、S23 E_6 去重（2026-12-04）
+
+```
+併集 10 行：artifact 4｜labeled 5（含 docs/51 之檔首作廢宣告）｜defect 1
+defect 1 經親核係 l3_doc_crosscheck.py 之【比對錨】（設計必需）⟹ E_6 實質 0 真殘留
+★ 自我更正：先前報 M14「8 處未標」過嚴（6→0）；新判據＝三層作用域
+```

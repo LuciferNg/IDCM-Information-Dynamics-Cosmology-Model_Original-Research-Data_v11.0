@@ -701,6 +701,31 @@
    "detail": ""
   },
   {
+   "name": "B25 S23 併集 8–14 行",
+   "ok": true,
+   "detail": "{'labeled': 5, 'artifact': 4, 'defect': 1}"
+  },
+  {
+   "name": "B25 S23 artifact == 4（.json/.log）",
+   "ok": true,
+   "detail": "{'labeled': 5, 'artifact': 4, 'defect': 1}"
+  },
+  {
+   "name": "B25 S23 defect <= 1（其餘已標）",
+   "ok": true,
+   "detail": "{'labeled': 5, 'artifact': 4, 'defect': 1}"
+  },
+  {
+   "name": "B25 docs/09 載檔級宣告與 artifact 分類",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B25 docs/06 載三層作用域教訓",
+   "ok": true,
+   "detail": ""
+  },
+  {
    "name": "C 套用狀態量測完整（8 份，每份 bool）",
    "ok": true,
    "detail": ""
@@ -733,7 +758,7 @@
   {
    "name": "D 文檔落碟（01–06）",
    "ok": true,
-   "detail": "['01_criteria_frozen.md', '02_scan_report.md', '03_annotation_diffs.md', '04_reaudit_report.md', '05_handoff_adjudication.md', '06_residual_push.md', '07_residue_line_lists.md', '08_nd_final_list.md']"
+   "detail": "['01_criteria_frozen.md', '02_scan_report.md', '03_annotation_diffs.md', '04_reaudit_report.md', '05_handoff_adjudication.md', '06_residual_push.md', '07_residue_line_lists.md', '08_nd_final_list.md', '09_e6_final_list.md']"
   },
   {
    "name": "D data 產物齊（01,02,02exact,03,05,06,07,99,logs）",
@@ -742,8 +767,8 @@
   }
  ],
  "summary": {
-  "pass": 148,
-  "total": 148
+  "pass": 153,
+  "total": 153
  },
  "applied_status": {
   "D1": {
@@ -812,7 +837,8 @@
    "21_s19_symbol_registry.py",
    "22_s20_registry_check.py",
    "23_s21_nd_dedup.py",
-   "24_s22_watchlist.py"
+   "24_s22_watchlist.py",
+   "25_s23_e6_watch.py"
   ],
   "docs": [
    "01_criteria_frozen.md",
@@ -822,7 +848,8 @@
    "05_handoff_adjudication.md",
    "06_residual_push.md",
    "07_residue_line_lists.md",
-   "08_nd_final_list.md"
+   "08_nd_final_list.md",
+   "09_e6_final_list.md"
   ],
   "data": [
    "01_scan_layer_tags.json",
@@ -859,6 +886,9 @@
    "24_watchlist.json",
    "24_watchlist_baseline.json",
    "24_watchlist_history.jsonl",
+   "25_e6_baseline.json",
+   "25_e6_final.json",
+   "25_e6_history.jsonl",
    "99_reproducibility.txt",
    "run_01_scan.log",
    "run_02_exact.log",
@@ -885,7 +915,8 @@
    "run_22_s20.log",
    "run_23_s21.log",
    "run_24_s22.log",
-   "run_24_selftest.log"
+   "run_24_selftest.log",
+   "run_25_s23.log"
   ]
  }
 }

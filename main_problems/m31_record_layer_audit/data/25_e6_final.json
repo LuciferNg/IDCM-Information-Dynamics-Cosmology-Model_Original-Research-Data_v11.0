@@ -1,0 +1,93 @@
+{
+ "rows": [
+  {
+   "key": "main_problems/m14_uds_assignment/01_problem_record.md:137",
+   "file": "main_problems/m14_uds_assignment/01_problem_record.md",
+   "line": 137,
+   "text": "| 38 | `docs/51`＋GPU 7 模態 kernel | **E_6 閉合** | 7 模通道 `V^{5→7}`／`V^{7→5}` 建立；kernel 單態 40/40（6e−8）；`E_6 = −546.319250994`、7 模貢獻 `−1.2650777`（0.232%）；比值 3.18/11.06/13.44/1",
+   "class": "labeled"
+  },
+  {
+   "key": "main_problems/m14_uds_assignment/README.md:524",
+   "file": "main_problems/m14_uds_assignment/README.md",
+   "line": 524,
+   "text": "> - **結果（n=1）**：`E_6 = −546.319250994`（5 模截斷為 `−545.054173272`）⟹ **7 模貢獻 = −1.2650777（0.232%）**。",
+   "class": "labeled"
+  },
+  {
+   "key": "main_problems/m14_uds_assignment/data/l2_independent_verify.json:434",
+   "file": "main_problems/m14_uds_assignment/data/l2_independent_verify.json",
+   "line": 434,
+   "text": "\"X92 E_6（7 模態）= −546.319250994\": {",
+   "class": "artifact"
+  },
+  {
+   "key": "main_problems/m14_uds_assignment/data/l2_independent_verify.json:436",
+   "file": "main_problems/m14_uds_assignment/data/l2_independent_verify.json",
+   "line": 436,
+   "text": "\"detail\": \"-546.319250994\"",
+   "class": "artifact"
+  },
+  {
+   "key": "main_problems/m14_uds_assignment/data/l3_doc_crosscheck.json:550",
+   "file": "main_problems/m14_uds_assignment/data/l3_doc_crosscheck.json",
+   "line": 550,
+   "text": "\"C.51_precise_vertex_.E_6 = −546.319250994\": {",
+   "class": "artifact"
+  },
+  {
+   "key": "main_problems/m14_uds_assignment/data/run_l3_doc_crosscheck.log:146",
+   "file": "main_problems/m14_uds_assignment/data/run_l3_doc_crosscheck.log",
+   "line": 146,
+   "text": "[PASS] C.51_precise_vertex_.E_6 = −546.319250994  |  L2 -546.319 ↔ 文檔 546.319（rel 1.4e-13）",
+   "class": "artifact"
+  },
+  {
+   "key": "main_problems/m14_uds_assignment/docs/51_precise_vertex_e6.md:67",
+   "file": "main_problems/m14_uds_assignment/docs/51_precise_vertex_e6.md",
+   "line": 67,
+   "text": "E_6      −545.054173272       **−546.319250994**",
+   "class": "labeled"
+  },
+  {
+   "key": "main_problems/m14_uds_assignment/docs/52_e7_full_cpu_chain.md:4",
+   "file": "main_problems/m14_uds_assignment/docs/52_e7_full_cpu_chain.md",
+   "line": 4,
+   "text": "> **★ 本文附帶一項更正**：`docs/51` 之 `E_6 = −546.319250994` 建於 GPU `V^{7→5}` 通道，該通道有標度錯；",
+   "class": "labeled"
+  },
+  {
+   "key": "main_problems/m14_uds_assignment/docs/52_e7_full_cpu_chain.md:90",
+   "file": "main_problems/m14_uds_assignment/docs/52_e7_full_cpu_chain.md",
+   "line": 90,
+   "text": "`docs/51` 之 `E_6 = −546.319250994` 來自 GPU `V^{7→5}` 通道。全 CPU 重建後分解：",
+   "class": "labeled"
+  },
+  {
+   "key": "main_problems/m14_uds_assignment/scripts/l3_doc_crosscheck.py:254",
+   "file": "main_problems/m14_uds_assignment/scripts/l3_doc_crosscheck.py",
+   "line": 254,
+   "text": "{\"doc\": \"docs/51_precise_vertex_e6.md\", \"key\": \"pv_E6\", \"label\": \"E_6 = −546.319250994\",",
+   "class": "defect"
+  }
+ ],
+ "classes": {
+  "labeled": 5,
+  "artifact": 4,
+  "defect": 1
+ },
+ "watch": [
+  {
+   "key": "main_problems/m14_uds_assignment/scripts/l3_doc_crosscheck.py:254",
+   "file": "main_problems/m14_uds_assignment/scripts/l3_doc_crosscheck.py",
+   "line": 254,
+   "text": "{\"doc\": \"docs/51_precise_vertex_e6.md\", \"key\": \"pv_E6\", \"label\": \"E_6 = −546.319250994\",",
+   "status": "corrected",
+   "now_line": 254
+  }
+ ],
+ "counts": {
+  "corrected": 1
+ },
+ "baseline": 1
+}

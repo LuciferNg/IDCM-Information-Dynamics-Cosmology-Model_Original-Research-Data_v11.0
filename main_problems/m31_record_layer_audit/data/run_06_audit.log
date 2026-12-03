@@ -138,6 +138,11 @@
 [PASS] B24 S22 selftest 判 fixed 在檔
 [PASS] B24 S22 history >= 2 行
 [PASS] B24 docs/06 載同句判定教訓
+[PASS] B25 S23 併集 8–14 行  {'labeled': 5, 'artifact': 4, 'defect': 1}
+[PASS] B25 S23 artifact == 4（.json/.log）  {'labeled': 5, 'artifact': 4, 'defect': 1}
+[PASS] B25 S23 defect <= 1（其餘已標）  {'labeled': 5, 'artifact': 4, 'defect': 1}
+[PASS] B25 docs/09 載檔級宣告與 artifact 分類
+[PASS] B25 docs/06 載三層作用域教訓
     D1: ✅ 已套用  main_problems/m14_uds_assignment/docs/49_final_push.md
     D2: ✅ 已套用  main_problems/m14_uds_assignment/docs/49_final_push.md
     D3: ✅ 已套用  main_problems/m14_uds_assignment/docs/57_residual_and_physics_application.md
@@ -152,8 +157,8 @@
 [PASS] C3 §11.2:488 原文處仍無層標（維持 violation）  路徑數 = 58,442,310｜w 之相異值 17 個，範圍 [−10, +30]，w ∈ ℤ（max|w−round(w)| = 3.553e−15）
 [PASS] C3 §11.4:514 原文處仍無層標（維持 violation）  ① 頂點權 w ∈ ℤ ∩ [−10, 30]（17 值）② 符號由模 90 簽名規則決定（非隨機、非干涉）
 [PASS] D 腳本落碟 ≥5（01–05＋06）  ['01_scan_layer_tags.py', '02_exact_identities.py', '03_build_annotation_diffs.py', '04_adjudicate.py', '05_verify_w3_88.py', '06_doc_data_audit.py', '07_s5_defect_anchor.py', '08_handoff_scans.py', '09_divisor_census.py', '10_s8_supersede_scan.py', '11_s9_retired_propagation.py', '12_s10_fence_scan
-[PASS] D 文檔落碟（01–06）  ['01_criteria_frozen.md', '02_scan_report.md', '03_annotation_diffs.md', '04_reaudit_report.md', '05_handoff_adjudication.md', '06_residual_push.md', '07_residue_line_lists.md', '08_nd_final_list.md']
+[PASS] D 文檔落碟（01–06）  ['01_criteria_frozen.md', '02_scan_report.md', '03_annotation_diffs.md', '04_reaudit_report.md', '05_handoff_adjudication.md', '06_residual_push.md', '07_residue_line_lists.md', '08_nd_final_list.md', '09_e6_final_list.md']
 [PASS] D data 產物齊（01,02,02exact,03,05,06,07,99,logs）  ['01_scan_layer_tags.json', '02_adjudication.json', '02_exact_identities.json', '03_diffs.json', '05_w3_independent.json', '06_doc_data_audit.json', '07_s5_defect_anchor.json', '07_snapshot.json', '08_handoff_scans.json', '09_divisor_census.json', '09_snapshot.json', '10_s8_supersede.json', '11_s9_p
 
-CHECKS 148/148 PASS
+CHECKS 153/153 PASS
 written: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m31_record_layer_audit/data/06_doc_data_audit.json

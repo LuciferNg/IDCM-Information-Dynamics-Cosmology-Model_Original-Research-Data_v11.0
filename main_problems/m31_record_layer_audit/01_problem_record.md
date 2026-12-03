@@ -588,3 +588,15 @@ scripts/24 讀 S21 真缺陷 11 行（m12 已結案不入）；三態 open／cor
 現況 11/11 open（乾淨基線，06:10:23 凍結）；--selftest 注入不存在文字 ⟹ 判 fixed（證明可偵測消失）
 產物 data/24_watchlist.json ＋ data/24_watchlist_history.jsonl（趨勢）
 ```
+
+---
+
+## §三十三 S23 E_6 去重（第二十三輪；2026-12-04；append-only）
+
+```
+三路併集 10 行（S12 8 ∪ S15 4 ∪ S20 4）：artifact 4｜labeled 5（含檔級 1）｜defect 1
+最後 1 行（scripts/l3_doc_crosscheck.py:254）經親核係【文檔交叉核對註冊表】之 label/anchor，
+  內含舊值作比對錨 ⟹ 設計必需，非殘留
+★ 自我更正：先前對 M14 通報「E_6 舊值 8 處未標」過嚴 —— 實質需改 0
+新增判據：未標判定須三層作用域（行級 ±6 行／檔級檔首 40 行／產物級 .json.log 不可改）
+```

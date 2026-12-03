@@ -332,6 +332,16 @@ def main():
         os.path.exists(hist24) and sum(1 for _ in open(hist24, encoding="utf-8")) >= 2)
     chk("B24 docs/06 載同句判定教訓", "必須要求更正句與標的同句" in d06b or "須與標的同句" in d06b)
 
+    # B25 S23 E_6 去重（scripts/25）
+    s25 = jload("data/25_e6_final.json")
+    d09 = read(os.path.join(HERE, "docs", "09_e6_final_list.md"))
+    chk("B25 S23 併集 8–14 行", 8 <= sum(s25["classes"].values()) <= 14, str(s25["classes"]))
+    chk("B25 S23 artifact == 4（.json/.log）", s25["classes"].get("artifact") == 4, str(s25["classes"]))
+    chk("B25 S23 defect <= 1（其餘已標）", s25["classes"].get("defect", 0) <= 1, str(s25["classes"]))
+    chk("B25 docs/09 載檔級宣告與 artifact 分類",
+        "51_precise_vertex_e6.md:67" in d09 and "artifact" in d09)
+    chk("B25 docs/06 載三層作用域教訓", "三層作用域" in d06b)
+
     # ---------------- C. docs/03 套用狀態（斷鏈偵測） ----------------
     applied = {
         "D1": (f"{M14}/docs/49_final_push.md", "### 24.5 附註（append-only；M31"),
@@ -376,7 +386,7 @@ def main():
     chk("D data 產物齊（01,02,02exact,03,05,06,07,99,logs）",
         all(any(f.startswith(p) for f in data) for p in
             ("01_scan", "02_adjudication", "02_exact", "03_diffs", "05_w3", "06_doc",
-             "07_s5", "09_divisor", "10_s8", "11_s9", "12_s10", "13_s11", "14_s12", "15_residue", "16_s14", "17_s15", "18_s16", "19_s17", "20_s18", "21_symbol", "22_s20", "23_nd", "24_watch", "99_")),
+             "07_s5", "09_divisor", "10_s8", "11_s9", "12_s10", "13_s11", "14_s12", "15_residue", "16_s14", "17_s15", "18_s16", "19_s17", "20_s18", "21_symbol", "22_s20", "23_nd", "24_watch", "25_e6", "99_")),
         str(data))
 
     ok = sum(1 for c in CHECKS if c["ok"])

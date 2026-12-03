@@ -381,3 +381,20 @@ S15（子句賦值式，9 行）∪ S20（全檔＋五重守衛，13 行）：**
 **反向證明**：`--selftest` 注入必然不存在之文字 ⟹ 命中 0 ⟹ 判 `fixed`（exit 0；偵測失效回 2）⟹ 盯梢器真能偵測「消失」，非只會報 open。
 
 產物：`data/24_watchlist.json`、`data/24_watchlist_history.jsonl`（append 趨勢）。
+
+## §三十 S23 `E_6` 去重 ＋ 盯梢（2026-12-04）
+
+三路併集（S12 之 8 行 ∪ S15 之 4 ∪ S20 之 4）⟹ **10 行**，分四類：
+
+| 類 | 數 | 說明 |
+|:--|:--:|:--|
+| artifact | 4 | `data/l2_independent_verify.json:434/436`、`data/l3_doc_crosscheck.json:550`、`data/run_l3_doc_crosscheck.log:146` —— 歷史執行紀錄，不可改 |
+| labeled（行級） | 4 | `01_problem_record:137`、`README:524`、`docs/52:4`、`docs/52:90`（±6 行內有更正／標度錯記述） |
+| labeled（**檔級**） | 1 | `docs/51:67` —— 該檔 `:5` 已聲明作廢 |
+| defect | 1 | `scripts/l3_doc_crosscheck.py:254` |
+
+**最後一條亦非缺陷（親核）**：`l3_doc_crosscheck.py:249–259` 係**文檔交叉核對註冊表**，每筆 `{doc, key, label, anchor}`；`label` 內含 `docs/51` 所宣稱之舊值作為比對錨 ⟹ 係【被檢物】，設計必需。
+
+⟹ **E_6 實質 0 真殘留。**
+
+★ **自我更正**：先前（S12／S15）向 M14 通報「`E_6` 舊值 8 處未標」**過嚴** —— 其中 4 條係 data 產物、3 條有行級更正、1 條係已由自身檔首宣告作廢之 `docs/51`。**新判據：未標判定須三層作用域** —— ① 行級（±6 行）② 檔級（檔首 40 行宣告）③ 產物級（`.json`／`.log` 不可改）；缺任一層即高估缺陷（本輪即 8 → 0 之實例）。
