@@ -37,11 +37,13 @@
 | `docs/12_economy_and_homogeneity.md` | 參數經濟（速率軸 ≤6）＋ **齊次性 no-go**（dof=0 不可能） | 🟢 4/4 |
 | `scripts/01–07_*.py` | 推導腳本（精確算術） | 🟢 40/40 ＋ 13/13 |
 | `scripts/08`–`11_*.py` | 自審／對稱／強制單一標度／β＋齊次性 | 🟢 25/25 |
-| `scripts/12_audit_chain.py` | 全鏈審計（十項，唯讀；**A2 逆向綁定 33 條／22 支推導腳本**） | 🟢 63/63 |
+| `scripts/12_audit_chain.py` | 全鏈審計（十項，唯讀；**A2 逆向綁定 34 條／23 支推導腳本**） | 🟢 64/64 |
 | `docs/13_h2_verdict.md` | **H2 判定**：核非加性 20/20 ⟹ 強子層加性假；dof_scale 以弱理由存活 | 🟢 9/9 |
 | `scripts/13_h2_layer_scope.py` | H2 判定腳本（核加性 ＋ M₀ 標度身份 ＋ 帳本 ＋ 約定穩健性） | 🟢 9/9 |
 | `docs/14_scale_axis_theorem.md` | **(B) 尺度軸定理**：B1 代數剛性（精確分圓環）＋ B2 適足性 ＋ B3 帳本判準；T2″ | 🟢 4/4 |
 | `scripts/14_scale_axis_theorem.py` | (B) 腳本：`ℚ[x]/(Φ₈₈)` 精確環 12/12 ＋ 超越反例負控制 3/3 ＋ H₀ 0.087σ | 🟢 4/4 |
+| `docs/28_handoff_round2.md` | **入向第二輪**（8 封）：投影對象專屬（31σ）／ZK2 adopt ≤10／M₀ 三路不可錨定／R8 關閉／鏈名 | 🟢 3/3 |
+| `scripts/27_projection_scope.py` | 投影適用範圍：`r_d` 錯加投影 31.05σ、`ω_ring` 代 H₀ 9.69σ | 🟢 3/3 |
 | `docs/27_r2_criterion_v2.md` | **R2′ 判準**（稀疏化 `‖c‖₀≤3`）：舊 C=1 假陽 0.20、新類 size 0/10 power 10/10 | 🟢 4/4 |
 | `docs/26_t3_forensics.md` | **T3 收口**：`tick = 84.637/88`，殘差 = 記賬 artefact ＋ Mpc 常數混用 | 🟢 3/3 |
 | `scripts/26_r2_detector_power.py` | R2 測器：全支撐 MITM 完全枚舉 ＋ 稀疏類 ＋ C=2 密度估率 | 🟢 4/4 |

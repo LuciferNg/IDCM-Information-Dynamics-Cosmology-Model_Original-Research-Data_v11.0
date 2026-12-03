@@ -126,7 +126,7 @@ append-only 完整（docs/05、docs/08 原文不動）、U+FFFD 0、圍欄偶數
 | 3 | `run_chain.sh` glob `0[1-9]`／`1[0-9]` ⟹ **l2／l3 唔在 driver** | driver 加 l2／l3 兩行，log 用 canonical `data/run_l2.log`／`run_l3.log` |
 
 **現況**：`04` 32/32｜`L2` **14/14**｜`L3` **61/61**（27 檔）｜`16` 覆蓋 **28/28**｜`12` 審計 **60/60（0 FAIL／0 WARN）**
-檔案：scripts **28**（01–26 ＋ l2 ＋ l3）｜docs **27**｜data JSON **20**｜run log **23**
+檔案：scripts **29**（01–27 ＋ l2 ＋ l3）｜docs **28**｜data JSON **20**｜run log **23**
 
 ## 下一 session 入口
 - ✅ H2 已判死（本輪）：T1/T2′ 之加性主張**不得**推廣至強子層。

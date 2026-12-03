@@ -171,6 +171,10 @@
     "pass": true,
     "detail": "L2 11522 ↔ 文檔 11522（rel 0.0e+00）"
   },
+  "C.28_handoff_round2..r_d（無投影）= 147.438568": {
+    "pass": true,
+    "detail": "L2 147.439 ↔ 文檔 147.439（rel 4.2e-10）"
+  },
   "F.docs/14_scale_axis_theorem.md 全命中（2/2）": {
     "pass": true,
     "detail": ""
@@ -267,8 +271,12 @@
     "pass": true,
     "detail": ""
   },
+  "F.docs/28_handoff_round2.md 全命中（1/1）": {
+    "pass": true,
+    "detail": ""
+  },
   "_summary": {
-    "checks": 67,
+    "checks": 69,
     "fail": 0,
     "by_doc": {
       "docs/14_scale_axis_theorem.md": [
@@ -366,9 +374,13 @@
       "docs/27_r2_criterion_v2.md": [
         1,
         1
+      ],
+      "docs/28_handoff_round2.md": [
+        1,
+        1
       ]
     }
   },
-  "pass": 67,
+  "pass": 69,
   "fail": 0
 }

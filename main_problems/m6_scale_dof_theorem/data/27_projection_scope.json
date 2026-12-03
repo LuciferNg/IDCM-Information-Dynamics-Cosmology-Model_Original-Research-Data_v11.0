@@ -1,0 +1,20 @@
+{
+ "pass": 3,
+ "fail": 0,
+ "checks": {
+  "Q1_rd_projection_free": true,
+  "Q2_rd_with_projection_excluded": true,
+  "Q3_omega_ring_as_H0_excluded": true
+ },
+ "omega_ring": 72.59000052032054,
+ "H0_projected": 67.40708660307695,
+ "projection": 0.9286001669638684,
+ "rd_Mpc": 147.43856793815183,
+ "dev_Q1_frac": -0.002310407780810503,
+ "z_Q1": 0.9755201767090748,
+ "rd_wrong_Mpc": 136.91147880428142,
+ "dev_Q2_frac": -0.07354527808714692,
+ "z_Q2": 31.052917702053062,
+ "z_Q3": 9.685186148741755,
+ "verdict": "投影係對象專屬（H₀ 必用、R_world 錨定量必不用）⟹ 非通用換算；r_d/λ_sync/D_A 不標投影"
+}
