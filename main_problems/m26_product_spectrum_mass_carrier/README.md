@@ -14,5 +14,6 @@
 - 前置：M14 `docs/49` §四十／§四十一（裸 γ 三判死）、P10（樹譜 34 模）、M6（dof=1）
 
 狀態：closed ｜ verdict = falsified ｜ scripts 16 ｜ docs 12 ｜ data 16 JSON ＋ 17 log
+審計：v2（2026-12-03）16/16 stdout identical、16/16 JSON sha256 identical、L3 26/26（docs/09 §十）
 生效值：池 = 126,831（完備）｜`ε★(5σ) = 3.816e−11`｜μ/e 6 組合全排除（最弱 375.7σ）｜τ/μ 排除限 88/90 環（176 環 0.26σ）
 殘留：P5／P7（M26 側已封 docs/11）｜P8 → M4／M33、P9 → M12（已 handoff）｜N1／N2 本載體內判死（docs/12）｜N3 已封（docs/10）｜N4 → M34

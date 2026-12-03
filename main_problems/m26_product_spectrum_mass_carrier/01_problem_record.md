@@ -328,3 +328,16 @@ T-DICH（二難）：等變 0 bit（但 m_u=m_c=m_t，4.9 dex 錯）／非等變
 交：handoff → M34（RZ 對本載體無效）
 殘留現況：P8（差值讀法物理）→ M4／M33｜P9（CY₃ flavour index）→ M12（已 handoff）
 ```
+---
+
+## §十八 第二輪收尾審計（v2；append-only；2026-12-03）
+
+```
+範圍：scripts/00–15（含 docs/10–12 之推導）｜權威 log：data/audit_rerun_v2.log
+重跑 16/16 EXIT 0｜stdout 16/16 逐行 identical｜JSON 16/16 sha256 identical ⟹ 零漂移
+L3 26 項數字全可追溯（2 項屬格式差，值相同）
+覆蓋：16 支腳本 ↔ 12 文檔 ↔ 16 JSON ＋ 17 log，零孤立腳本
+下游：零數值變動 ⟹ M26 內無需重算；已發 handoff（P8→M4/M33、P9→M12、味源→M36）引文與重跑一致
+register：inbound 9 全 [已回應]，待承接 0；本輪無新入站
+殘留：本 M 內 0（全部有主或已封）；M36 待其 session 開推
+```

@@ -132,3 +132,36 @@ M26：closed / falsified（不變）
          ＋ ZK1 限定核 ＋ 殘留/新開放盤點（P5–P9、N1–N4）
 下游影響：本 M 內零（改動全屬限定與措辭）；跨主題只 register handoff（M34 ×1、M30 ×1）
 ```
+
+---
+
+## §十 第二輪收尾審計（v2；append-only；2026-12-03）
+
+> 範圍擴大至 `scripts/13`–`15`（docs/10–12 之推導）。權威 log：`data/audit_rerun_v2.log`。
+
+```
+重跑：16 支（00–15）全 EXIT 0
+stdout 重跑 vs 存檔 log：16/16 逐行 identical（0 drift；03 之 MC 10⁷ 亦然）
+JSON 重算 vs 存檔 sha256：16/16 identical
+L3 數字掃描：26 項（docs/09 §五、docs/10、docs/11、docs/12）全可追溯
+   2 項屬格式差（doc 寫 2.8627181e−05 ← 存 2.8627181285934e-05；doc 寫 4.375806772681111e20 ← 存 4.375806772681111e+20）
+⟹ 全鏈零漂移、零斷鏈
+```
+
+### §十.1 覆蓋表補遺（§二 當時只到 12）
+
+| 腳本 | 主要文檔 | 數據 |
+|:--|:--|:--|
+| 13 N 掃描 | docs/10 §二§三 | 13_n_scaling.json |
+| 14 絕對標度承載力 | docs/11 §二§三 | 14_absolute_scale_capacity.json |
+| 15 味源二難 | docs/12 §一§二 | 15_source_dichotomy.json |
+
+⟹ 16 支腳本全部有文檔段落＋JSON＋log；**零孤立腳本、零無源數字**。
+
+### §十.2 下游影響（v2）
+
+```
+本輪零數值變動（16/16 重算 identical）⟹ M26 內下游無需重算
+跨主題：已 handoff 之四條（P8→M4/M33、P9→M12、另載體味源→M36）內容皆引自已凍結文檔
+        （docs/06 §六、docs/12），與 v2 重跑結果一致 ⟹ handoff 無需更正
+```
