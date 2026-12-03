@@ -236,8 +236,14 @@ M15 L3 文檔交叉核（期望值全部來自 L2 獨立重算）
 [PASS] 30_phi_grading_sqrt5.md :: N = +1 類 ≈ 1（錨點窗口）
 [PASS] 30_phi_grading_sqrt5.md :: N = +5 類 ≈ 5（錨點窗口）
 [PASS] 30_phi_grading_sqrt5.md :: 載體 35 個 ≈ 35（doc 命中 True）
+
+§13w  docs/32 — A5 不變量度數與扭結分裂
+[PASS] 32_a5_invariant_degrees_and_torsion_split.md :: deg δ = 15 ≈ 15（錨點窗口）
+[PASS] 32_a5_invariant_degrees_and_torsion_split.md :: h₆ = 6 ≈ 6（錨點窗口）
+[PASS] 32_a5_invariant_degrees_and_torsion_split.md :: 7 + 2 = 9 ≈ 9（錨點窗口）
+[PASS] 32_a5_invariant_degrees_and_torsion_split.md :: step 9 = (B−1)² ≈ 9（doc 命中 True）
 §14  豁免：無（全部 12 份 doc 均納入 L3；判準凍結文件 01／判詞文件 07 以錨點上下文核）
 
 ==============================================================================
-L3 總結：PASS 168、FAIL 0
+L3 總結：PASS 172、FAIL 0
 ==============================================================================

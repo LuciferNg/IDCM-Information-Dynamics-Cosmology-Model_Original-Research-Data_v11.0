@@ -257,7 +257,7 @@ L2 78 keys｜L3 90/90（13/13 doc、零豁免）｜audit 13/13 PASS（FAIL 0、W
 
 ## 目錄
 
-檔案數：docs/（29 份）｜scripts/（33 支）｜data/（run logs ＋ JSON）
+檔案數：docs/（30 份）｜scripts/（34 支）｜data/（run logs ＋ JSON）
 
 ```
 m15_cross_carrier_flavour/
@@ -301,6 +301,7 @@ m15_cross_carrier_flavour/
 | `docs/23_capacity_saturation.md` | ★★★★★ **容量飽和：四種 currency 全 >40σ（判死穩健）；V₄ 非平凡特徵標恰 3 ⟹ 溢出定義上不可能** | ✅ |
 | `docs/24_abelian_branch_group.md` | ★★★★★ **殘留收束：階 4 群全 abelian（分類定理）⟹ 容量 = B−1；判準 Σdim = |G|−1 ⟺ abelian** | ✅ |
 | `docs/30_phi_grading_sqrt5.md` | ★★★★★ **`ℚ(√5)` 扇區係 φ 之整數分級**（γ₉ = φ⁻²、γ₁₅ = φ⁰、γ₂₇ = φ²、γ₁₈ = √5φ⁻¹、γ₃₆ = √5φ）；8 撞擊 = 6＋2 全解釋 | ✅ |
+| `docs/32_a5_invariant_degrees_and_torsion_split.md` | ★★★★ **A₅ 不變量度數 {2,6,10,15}（Molien 精確）⟹ 9 = 7+2**；9 之雙身份分層（扇區步長 vs 不變量計數）；ℤ₄₄ 無 3 扭結／ℤ₉₀ 有；載體分類標死 | ✅ |
 | `docs/29_measure_and_eta_circularity.md` | ★★★★★ **N2／N3 閉合：`p = 0` 係 Wedderburn 元素計數（60／16／44）；`η_B = f(Ω_b)` 線性可逆 ⟹ 非獨立檢定** | ✅ |
 | `docs/28_budget_level_structure.md` | ★★★★★ **殘留 R2／R3 閉合：`41 = N_d − (B−1)`（同層）；`(3,16,41)` 唯一性屬角色層 —— 平坦池法根本生成不到（`41 ∉` 池）** | ✅ |
 | `docs/27_ktree_registration.md` | ★★★★★ **殘留 R1 閉合：`33 = Σ(d−1)²`（同一 A₅ 清單，k-free）；`33 = N_d − L₅`，`L₅ = Σ(d−1) = 11`；A₅-特定** | ✅ |
@@ -452,4 +453,11 @@ Q4 `m_ρ(n)` 表之其他用途
 > ```
 >
 > N5 閉（φ-分級屬範數類之代數必然；載體 35 個、5∤N 零反例）。
+> ## 🟢 水位（入向第三批後，2026-12-04）
+>
+> ```
+> L1 31/31｜L2 208 keys｜L3 172/172｜audit 18/18（FAIL 0、WARN 0）
+> ```
+>
+> `docs/32`：A₅ 不變量度數 {2,6,10,15} ⟹ `9 = 7 + 2`；ℤ₄₄ 無 3 扭結、ℤ₉₀ 有。
 

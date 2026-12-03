@@ -397,6 +397,12 @@ say("§13v  docs/30 §7 — 範數類與載體判準")
 check_ctx("30_phi_grading_sqrt5.md", "N(γ₉) = N(γ₁₅) = N(γ₂₇) =", "N = +1 類", l2["norm_g9"], 2e-3, 4)
 check_ctx("30_phi_grading_sqrt5.md", "N(γ₁₈) = N(γ₃₆) =", "N = +5 類", l2["norm_g18"], 2e-3, 4)
 check_num("30_phi_grading_sqrt5.md", "載體 35 個", l2["n_carriers"], 2e-3)
+say("")
+say("§13w  docs/32 — A5 不變量度數與扭結分裂")
+check_ctx("32_a5_invariant_degrees_and_torsion_split.md", "(15 − 1)/2 = 7", "deg δ = 15", l2["a5_deg_max"], 2e-3, 2)
+check_ctx("32_a5_invariant_degrees_and_torsion_split.md", "h₆    = 6", "h₆ = 6", l2["a5_h6"], 2e-3, 10)
+check_ctx("32_a5_invariant_degrees_and_torsion_split.md", "7 + 2 = 9", "7 + 2 = 9", l2["nine_inv"], 2e-3, 6)
+check_num("32_a5_invariant_degrees_and_torsion_split.md", "step 9 = (B−1)²", 9, 2e-3)
 
 say("§14  豁免：無（全部 12 份 doc 均納入 L3；判準凍結文件 01／判詞文件 07 以錨點上下文核）")
 

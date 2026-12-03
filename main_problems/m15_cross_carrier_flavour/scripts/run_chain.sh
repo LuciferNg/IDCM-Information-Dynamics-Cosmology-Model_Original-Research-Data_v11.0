@@ -43,6 +43,7 @@ run 28_budget_level_structure.py run_28_budget.log
 run 29_measure_and_eta_circularity.py run_29_measure_eta.log
 run 30_phi_grading_sqrt5.py      run_30_phi.log
 run 31_norm_class_carrier_scan.py run_31_norms.log
+run 32_a5_invariant_degrees.py  run_32_a5.log
 run l2_independent_verify.py        run_l2_independent_verify.log
 run l3_doc_crosscheck.py            run_l3_doc_crosscheck.log
 

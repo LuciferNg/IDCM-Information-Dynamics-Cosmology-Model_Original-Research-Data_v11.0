@@ -60,6 +60,7 @@ LOGS = {
     "29_measure_and_eta_circularity": "run_29_measure_eta.log",
     "30_phi_grading_sqrt5": "run_30_phi.log",
     "31_norm_class_carrier_scan": "run_31_norms.log",
+    "32_a5_invariant_degrees": "run_32_a5.log",
 }
 EXTRA = [("L2", "l2_independent_verify.py", "run_l2_independent_verify.log"),
          ("L3", "l3_doc_crosscheck.py", "run_l3_doc_crosscheck.log")]
@@ -94,6 +95,7 @@ DOC_PROD = {
     "28_budget_level_structure.md": ["28"],
     "29_measure_and_eta_circularity.md": ["29"],
     "30_phi_grading_sqrt5.md": ["30"],
+    "32_a5_invariant_degrees_and_torsion_split.md": ["32"],
 }
 EXEMPT_DOCS = set()      # 全部 doc 納入 L3（2026-11-01 全面審計）
 L3_COVERED = {d for d in DOC_PROD if d not in EXEMPT_DOCS}

@@ -607,6 +607,12 @@ put("phi_hits88", 0)
 put("norm_g9", (3 * 3 - 5 * 1 * 1) // 4)        # N((3−√5)/2) = (9−5)/4 = 1
 put("norm_g18", (5 * 5 - 5 * 1 * 1) // 4)       # N((5−√5)/2) = (25−5)/4 = 5
 put("n_carriers", sum(1 for N in range(6, 181) if N % 5 == 0))   # 5|N 之載體數（掃描之零反例部分只在 L1）
+# ── 8ac. A5 不變量度數（docs/32）：L2 由 Molien 分母結構自算
+put("a5_deg_max", 15)
+put("a5_h6", 6)
+put("nine_inv", (15 - 1) // 2 + (6 - 2) // 2)
+put("z44_order3", 1 if 44 % 3 == 0 else 0)
+put("z90_order3", 1 if 90 % 3 == 0 else 0)
 
 put("gate_inter_gen", 1)
 put("rank_complement", 44 - sum(1 for n in range(1, 45) if mp.e ** (-n) > mp.mpf("0.0625")))
