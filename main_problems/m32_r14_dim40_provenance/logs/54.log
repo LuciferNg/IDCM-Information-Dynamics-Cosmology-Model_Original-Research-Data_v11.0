@@ -6,7 +6,7 @@ M32/54 — 記錄級審計 v5
   [PASS] C3 每腳本有 data/NN_*  缺 []
   [PASS] C5 每 doc 至少被四件套引用  未引用 []
   [PASS] C6 每【結果】doc 指明來源腳本  缺 []
-  表格數字 841｜來源命中 756｜同列自洽 19｜算式重算 26｜百分比 1｜勘誤已核 8｜已申報 31｜未命中 0
+  表格數字 841｜來源命中 755｜同列自洽 20｜算式重算 26｜百分比 1｜勘誤已核 8｜已申報 31｜未命中 0
       · docs/13_mechanism_and_verdict.md 0.936 —— DECLARED: ρ(δ,E)=0.9358 之 3 位顯示（源 logs/12）
       · docs/17_value_set_correction.md 5.2e7 —— DERIVED C(|S|+4,5) = C(93,5)（|S|=89 ⟹ 93） = 5.19713e+07
       · docs/20_parity_two_state_law.md 0.010 —— DECLARED: 凍結判準上界（H1 容差 0.010）
