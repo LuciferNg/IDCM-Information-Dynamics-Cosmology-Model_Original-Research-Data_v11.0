@@ -54,6 +54,12 @@ DECLARED = {
     ("81_ct1_result.md", "1.36"): "ΔX² = 44.40 − 43.04",
     ("84_cu1ab_result.md", "1e-5"): "跨 doc：docs/81 Fisher p（Exp1 1e-5）",
     ("90_cu1f_result.md", "0.67"): "P2 更正後之判準界限（1/1.5 = 0.6667，取 0.67）",
+    ("94_cu2_result.md", "3.481"): "C(120) = median_u 2.4125 / ln2（data/69）",
+    ("94_cu2_result.md", "4.679"): "C(180) = median_u 3.2425 / ln2（data/69）",
+    ("96_cu2b_result.md", "0.011"): "p_raw 下界（m180 = 0.01136，data/69）",
+    ("96_cu2b_result.md", "0.180"): "p_raw 上界（m88 = 0.18367，data/69）",
+    ("96_cu2b_result.md", "0.386"): "Poisson ⟨r⟩ = 0.38629（scripts/68、docs/86）",
+
 
 }
 

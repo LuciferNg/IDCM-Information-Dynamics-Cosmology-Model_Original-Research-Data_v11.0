@@ -6,7 +6,7 @@ M32/54 — 記錄級審計 v5
   [PASS] C3 每腳本有 data/NN_*  缺 []
   [PASS] C5 每 doc 至少被四件套引用  未引用 []
   [PASS] C6 每【結果】doc 指明來源腳本  缺 []
-  表格數字 905｜來源命中 818｜同列自洽 20｜算式重算 26｜百分比 1｜勘誤已核 8｜已申報 32｜未命中 0
+  表格數字 949｜來源命中 857｜同列自洽 20｜算式重算 26｜百分比 1｜勘誤已核 8｜已申報 37｜未命中 0
       · docs/13_mechanism_and_verdict.md 0.936 —— DECLARED: ρ(δ,E)=0.9358 之 3 位顯示（源 logs/12）
       · docs/17_value_set_correction.md 5.2e7 —— DERIVED C(|S|+4,5) = C(93,5)（|S|=89 ⟹ 93） = 5.19713e+07
       · docs/20_parity_two_state_law.md 0.010 —— DECLARED: 凍結判準上界（H1 容差 0.010）
@@ -75,11 +75,16 @@ M32/54 — 記錄級審計 v5
       · docs/81_ct1_result.md 1.36 —— DECLARED: ΔX² = 44.40 − 43.04
       · docs/84_cu1ab_result.md 1e-5 —— DECLARED: 跨 doc：docs/81 Fisher p（Exp1 1e-5）
       · docs/90_cu1f_result.md 0.67 —— DECLARED: P2 更正後之判準界限（1/1.5 = 0.6667，取 0.67）
+      · docs/94_cu2_result.md 3.481 —— DECLARED: C(120) = median_u 2.4125 / ln2（data/69）
+      · docs/94_cu2_result.md 4.679 —— DECLARED: C(180) = median_u 3.2425 / ln2（data/69）
+      · docs/96_cu2b_result.md 0.011 —— DECLARED: p_raw 下界（m180 = 0.01136，data/69）
+      · docs/96_cu2b_result.md 0.180 —— DECLARED: p_raw 上界（m88 = 0.18367，data/69）
+      · docs/96_cu2b_result.md 0.386 —— DECLARED: Poisson ⟨r⟩ = 0.38629（scripts/68、docs/86）
   [PASS] C7 表格數字全部可溯源／可重算／已申報  0 份 doc 未命中
   [PASS] C7b 5.2e7 = C(93,5) 重算  C(93,5)=51971283
-  [PASS] C10 腳本→docs 引用無斷鏈  91 條引用，斷 0：[]
-  [PASS] C10b docs→scripts 引用無斷鏈（缺號申報豁免）  124 條引用，斷 0：[]
-  C8 計數（權威）：{'scripts': 71, 'docs': 92, 'data': 73, 'logs': 72, 'chain': 71}
+  [PASS] C10 腳本→docs 引用無斷鏈  94 條引用，斷 0：[]
+  [PASS] C10b docs→scripts 引用無斷鏈（缺號申報豁免）  126 條引用，斷 0：[]
+  C8 計數（權威）：{'scripts': 73, 'docs': 96, 'data': 75, 'logs': 74, 'chain': 73}
   [PASS] C9 SESSION_START registry 必填欄齊  缺 []｜{'pid': 'M32', 'title': 'R14 溯源：m=88 dim 40 vs φ(88)/2=20', 'state': 'closed', 'verdict': 'closed', 'flags': 'closed-with-followups; append-only-rounds', 'owner': 'M32', 'created': '2026-11-27', 'updated': '2026-12-03', 'prereq': 'M14 §四十七／§二十', 'source': '調律者 2026-11-27「各自分派到新M另開session執行」'}
 ------------------------------------------------------------------------------
   FAIL = 0

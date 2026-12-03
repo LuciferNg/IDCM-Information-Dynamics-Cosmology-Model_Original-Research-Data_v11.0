@@ -38,12 +38,12 @@
   {
    "name": "C10 腳本→docs 引用無斷鏈",
    "pass": true,
-   "detail": "91 條引用，斷 0：[]"
+   "detail": "94 條引用，斷 0：[]"
   },
   {
    "name": "C10b docs→scripts 引用無斷鏈（缺號申報豁免）",
    "pass": true,
-   "detail": "124 條引用，斷 0：[]"
+   "detail": "126 條引用，斷 0：[]"
   },
   {
    "name": "C9 SESSION_START registry 必填欄齊",
@@ -395,14 +395,39 @@
    "doc": "90_cu1f_result.md",
    "val": "0.67",
    "why": "DECLARED: P2 更正後之判準界限（1/1.5 = 0.6667，取 0.67）"
+  },
+  {
+   "doc": "94_cu2_result.md",
+   "val": "3.481",
+   "why": "DECLARED: C(120) = median_u 2.4125 / ln2（data/69）"
+  },
+  {
+   "doc": "94_cu2_result.md",
+   "val": "4.679",
+   "why": "DECLARED: C(180) = median_u 3.2425 / ln2（data/69）"
+  },
+  {
+   "doc": "96_cu2b_result.md",
+   "val": "0.011",
+   "why": "DECLARED: p_raw 下界（m180 = 0.01136，data/69）"
+  },
+  {
+   "doc": "96_cu2b_result.md",
+   "val": "0.180",
+   "why": "DECLARED: p_raw 上界（m88 = 0.18367，data/69）"
+  },
+  {
+   "doc": "96_cu2b_result.md",
+   "val": "0.386",
+   "why": "DECLARED: Poisson ⟨r⟩ = 0.38629（scripts/68、docs/86）"
   }
  ],
  "counts": {
-  "scripts": 71,
-  "docs": 92,
-  "data": 73,
-  "logs": 72,
-  "chain": 71
+  "scripts": 73,
+  "docs": 96,
+  "data": 75,
+  "logs": 74,
+  "chain": 73
  },
  "fail": 0
 }
