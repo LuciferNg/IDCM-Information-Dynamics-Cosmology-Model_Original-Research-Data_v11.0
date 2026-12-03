@@ -61,6 +61,7 @@ DECLARED = {
     ("96_cu2b_result.md", "0.386"): "Poisson ⟨r⟩ = 0.38629（scripts/68、docs/86）",
     ("96_cu2b_result.md", "4.898"): "跨 doc：C(240)（docs/94、data/69 median_u 3.3950/ln2）",
     ("100_cu3b_result.md", "0.500"): "U(0,1) 之理論均值（非數據值）",
+    ("106_cu4c_result.md", "2.5"): "比值差之下界（3.507/1.517 = 2.31，取 2.5 為敘述近似）",
 
 
 }

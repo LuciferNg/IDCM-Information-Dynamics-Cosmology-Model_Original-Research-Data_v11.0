@@ -38,12 +38,12 @@
   {
    "name": "C10 腳本→docs 引用無斷鏈",
    "pass": true,
-   "detail": "99 條引用，斷 0：[]"
+   "detail": "100 條引用，斷 0：[]"
   },
   {
    "name": "C10b docs→scripts 引用無斷鏈（缺號申報豁免）",
    "pass": true,
-   "detail": "131 條引用，斷 0：[]"
+   "detail": "133 條引用，斷 0：[]"
   },
   {
    "name": "C9 SESSION_START registry 必填欄齊",
@@ -53,7 +53,8 @@
  ],
  "doc_gaps": [
   6,
-  103
+  103,
+  105
  ],
  "drift": [],
  "declared": [
@@ -61,6 +62,11 @@
    "doc": "100_cu3b_result.md",
    "val": "0.500",
    "why": "DECLARED: U(0,1) 之理論均值（非數據值）"
+  },
+  {
+   "doc": "106_cu4c_result.md",
+   "val": "2.5",
+   "why": "DECLARED: 比值差之下界（3.507/1.517 = 2.31，取 2.5 為敘述近似）"
   },
   {
    "doc": "13_mechanism_and_verdict.md",
@@ -429,11 +435,11 @@
   }
  ],
  "counts": {
-  "scripts": 77,
-  "docs": 103,
-  "data": 79,
-  "logs": 78,
-  "chain": 77
+  "scripts": 78,
+  "docs": 104,
+  "data": 80,
+  "logs": 79,
+  "chain": 78
  },
  "fail": 0
 }

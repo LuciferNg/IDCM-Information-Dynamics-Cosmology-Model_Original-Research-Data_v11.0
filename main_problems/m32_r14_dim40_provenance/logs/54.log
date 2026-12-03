@@ -6,8 +6,9 @@ M32/54 — 記錄級審計 v5
   [PASS] C3 每腳本有 data/NN_*  缺 []
   [PASS] C5 每 doc 至少被四件套引用  未引用 []
   [PASS] C6 每【結果】doc 指明來源腳本  缺 []
-  表格數字 1085｜來源命中 992｜同列自洽 20｜算式重算 26｜百分比 1｜勘誤已核 8｜已申報 38｜未命中 0
+  表格數字 1105｜來源命中 1011｜同列自洽 20｜算式重算 26｜百分比 1｜勘誤已核 8｜已申報 39｜未命中 0
       · docs/100_cu3b_result.md 0.500 —— DECLARED: U(0,1) 之理論均值（非數據值）
+      · docs/106_cu4c_result.md 2.5 —— DECLARED: 比值差之下界（3.507/1.517 = 2.31，取 2.5 為敘述近似）
       · docs/13_mechanism_and_verdict.md 0.936 —— DECLARED: ρ(δ,E)=0.9358 之 3 位顯示（源 logs/12）
       · docs/17_value_set_correction.md 5.2e7 —— DERIVED C(|S|+4,5) = C(93,5)（|S|=89 ⟹ 93） = 5.19713e+07
       · docs/20_parity_two_state_law.md 0.010 —— DECLARED: 凍結判準上界（H1 容差 0.010）
@@ -83,9 +84,9 @@ M32/54 — 記錄級審計 v5
       · docs/96_cu2b_result.md 0.386 —— DECLARED: Poisson ⟨r⟩ = 0.38629（scripts/68、docs/86）
   [PASS] C7 表格數字全部可溯源／可重算／已申報  0 份 doc 未命中
   [PASS] C7b 5.2e7 = C(93,5) 重算  C(93,5)=51971283
-  [PASS] C10 腳本→docs 引用無斷鏈  99 條引用，斷 0：[]
-  [PASS] C10b docs→scripts 引用無斷鏈（缺號申報豁免）  131 條引用，斷 0：[]
-  C8 計數（權威）：{'scripts': 77, 'docs': 103, 'data': 79, 'logs': 78, 'chain': 77}
+  [PASS] C10 腳本→docs 引用無斷鏈  100 條引用，斷 0：[]
+  [PASS] C10b docs→scripts 引用無斷鏈（缺號申報豁免）  133 條引用，斷 0：[]
+  C8 計數（權威）：{'scripts': 78, 'docs': 104, 'data': 80, 'logs': 79, 'chain': 78}
   [PASS] C9 SESSION_START registry 必填欄齊  缺 []｜{'pid': 'M32', 'title': 'R14 溯源：m=88 dim 40 vs φ(88)/2=20', 'state': 'closed', 'verdict': 'closed', 'flags': 'closed-with-followups; append-only-rounds', 'owner': 'M32', 'created': '2026-11-27', 'updated': '2026-12-03', 'prereq': 'M14 §四十七／§二十', 'source': '調律者 2026-11-27「各自分派到新M另開session執行」'}
 ------------------------------------------------------------------------------
   FAIL = 0
