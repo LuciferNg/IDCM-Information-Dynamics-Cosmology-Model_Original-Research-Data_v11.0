@@ -1410,3 +1410,13 @@ CU7b：同一 null 集合
 ⟹ L218 自記：CU7b 之 P3 為恆真閘（比值 ≡ 1.000）
 ⟹ M32 δ 線無未解項；AB1 4/4 有判
 ```
+
+---
+
+## 第五十二輪附註（L199：canonical 確定性，見 docs/119）
+
+```
+鏈尾正則化：json "seconds"/"sec" → 0.0；log 耗時 → ｜—／刪；原文存 logs/_timing_meta.txt
+L222 冪等 ✅｜L223 保真 ✅｜L224 175/177 byte-identical（唯二為審計自身輸出）
+L225 新增 doc 未同步四件套 ⟹ C5／C6 即 FAIL（審計有效）
+```

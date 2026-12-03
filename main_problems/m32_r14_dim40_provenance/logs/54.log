@@ -6,7 +6,7 @@ M32/54 — 記錄級審計 v5
   [PASS] C3 每腳本有 data/NN_*  缺 []
   [PASS] C5 每 doc 至少被四件套引用  未引用 []
   [PASS] C6 每【結果】doc 指明來源腳本  缺 []
-  表格數字 1294｜來源命中 1191｜同列自洽 19｜算式重算 26｜百分比 1｜勘誤已核 8｜已申報 49｜未命中 0
+  表格數字 1294｜來源命中 1190｜同列自洽 20｜算式重算 26｜百分比 1｜勘誤已核 8｜已申報 49｜未命中 0
       · docs/100_cu3b_result.md 0.500 —— DECLARED: U(0,1) 之理論均值（非數據值）
       · docs/106_cu4c_result.md 2.5 —— DECLARED: 比值差之下界（3.507/1.517 = 2.31，取 2.5 為敘述近似）
       · docs/109_cu5_result.md 2.5 —— DECLARED: 排序統計之理論比（≫ 判界；非擬合值）
@@ -95,8 +95,8 @@ M32/54 — 記錄級審計 v5
   [PASS] C7 表格數字全部可溯源／可重算／已申報  0 份 doc 未命中
   [PASS] C7b 5.2e7 = C(93,5) 重算  C(93,5)=51971283
   [PASS] C10 腳本→docs 引用無斷鏈  108 條引用，斷 0：[]
-  [PASS] C10b docs→scripts 引用無斷鏈（缺號申報豁免）  149 條引用，斷 0：[]
-  C8 計數（權威）：{'scripts': 87, 'docs': 115, 'data': 89, 'logs': 88, 'chain': 87}
+  [PASS] C10b docs→scripts 引用無斷鏈（缺號申報豁免）  151 條引用，斷 0：[]
+  C8 計數（權威）：{'scripts': 87, 'docs': 116, 'data': 89, 'logs': 88, 'chain': 87}
   [PASS] C9 SESSION_START registry 必填欄齊  缺 []｜{'pid': 'M32', 'title': 'R14 溯源：m=88 dim 40 vs φ(88)/2=20', 'state': 'closed', 'verdict': 'closed', 'flags': 'closed-with-followups; append-only-rounds', 'owner': 'M32', 'created': '2026-11-27', 'updated': '2026-12-03', 'prereq': 'M14 §四十七／§二十', 'source': '調律者 2026-11-27「各自分派到新M另開session執行」'}
 ------------------------------------------------------------------------------
   FAIL = 0

@@ -276,3 +276,15 @@ CU7b（docs/117｜87）：同一 null 集合
 ⟹ M32 δ 線無未解項；AB1 4/4 有判（3 ✅ ＋ 1 辨正）
 產物：docs/115,117,118｜scripts/86,87｜data/86,87｜logs/86,87
 ```
+
+## 二十四、第五十二輪（L199：canonical 確定性）
+
+```
+docs/119｜腳本 scripts/normalise_canonical.py（無編號）＋ scripts/54（審計）
+鏈尾加正則化：json "seconds"/"sec" → 0.0；log 耗時 → ｜—／刪；原文存 logs/_timing_meta.txt
+L222 冪等 ✅｜L223 保真 ✅（39.log 前後 diff 只為耗時欄）
+L224 ★ 177 檔 md5 基線 → 全鏈重跑 175/177 byte-identical
+     唯二差異 = logs/54.log、data/54_audit_verify.json（審計自身輸出）
+L225 新增 doc 未同步四件套 ⟹ C5／C6 即 FAIL（審計有效）
+產物：docs/119｜scripts/normalise_canonical.py｜logs/_canonical_md5.txt、_timing_meta.txt
+```

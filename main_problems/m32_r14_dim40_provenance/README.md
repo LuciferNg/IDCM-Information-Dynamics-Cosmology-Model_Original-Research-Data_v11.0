@@ -329,3 +329,14 @@ CU7b（docs/117｜87）：同一 null 集合
 ⟹ 對照 m=60：ρ_eff 4.70 主要來自 U_eff，未達顯著
 ⟹ M32 δ 線：無未解項；AB1 4/4 有判（3 ✅ ＋ 1 辨正）
 ```
+
+## 第五十二輪（L199：canonical 確定性）
+
+```
+docs/119｜腳本 scripts/normalise_canonical.py（無編號）｜鏈尾：87 → normalise → 54
+L222 冪等（第二次 0 檔）｜L223 保真（39.log 前後 diff 只為耗時欄）
+L224 ★ 177 檔 md5 基線，全鏈重跑後 175/177 byte-identical
+     唯二差異 = logs/54.log、data/54_audit_verify.json（審計自身輸出，因新增 doc）
+L225 新增 doc 未同步四件套 ⟹ C5／C6 即 FAIL（審計有效）
+⟹ 耗時欄已剝除；時序原文存 logs/_timing_meta.txt
+```
