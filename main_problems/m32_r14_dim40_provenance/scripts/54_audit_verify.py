@@ -48,6 +48,11 @@ DECLARED = {
     ("71_identifiability_result.md", "2.247"): "跨 doc：docs/57 p（源 logs/50）",
     ("71_identifiability_result.md", "2.555"): "跨 doc：docs/57 q（源 logs/50）",
     ("75_cq1_result.md", "0.433"): "跨 doc：docs/73 A 模型 sd",
+    ("79_cs1_result.md", "0.375"): "跨 doc：docs/77 σ_G 中位",
+    ("79_cs1_result.md", "0.048"): "跨 doc：docs/67 之 m123 異常值（該結論已降級）",
+    ("79_cs1_result.md", "3.321928"): "Exp(1) 之 q90/q50 = ln10/ln2（凍結常數）",
+    ("81_ct1_result.md", "1.36"): "ΔX² = 44.40 − 43.04",
+
 }
 
 # DERIVED：(doc, 顯示值) -> (重算值, 式說明, 操作數[須在全 corpus 出現])

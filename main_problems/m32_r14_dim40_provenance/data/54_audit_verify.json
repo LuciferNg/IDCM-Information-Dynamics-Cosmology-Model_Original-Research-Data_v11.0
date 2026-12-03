@@ -38,12 +38,12 @@
   {
    "name": "C10 腳本→docs 引用無斷鏈",
    "pass": true,
-   "detail": "78 條引用，斷 0：[]"
+   "detail": "82 條引用，斷 0：[]"
   },
   {
    "name": "C10b docs→scripts 引用無斷鏈（缺號申報豁免）",
    "pass": true,
-   "detail": "108 條引用，斷 0：[]"
+   "detail": "112 條引用，斷 0：[]"
   },
   {
    "name": "C9 SESSION_START registry 必填欄齊",
@@ -355,14 +355,44 @@
    "doc": "77_tail_mixture_result.md",
    "val": "1.2826",
    "why": "DERIVED π/√6（Exp(1) 之 sd ln ξ，四位小數） = 1.28255"
+  },
+  {
+   "doc": "79_cs1_result.md",
+   "val": "0.375",
+   "why": "DECLARED: 跨 doc：docs/77 σ_G 中位"
+  },
+  {
+   "doc": "79_cs1_result.md",
+   "val": "0.048",
+   "why": "DECLARED: 跨 doc：docs/67 之 m123 異常值（該結論已降級）"
+  },
+  {
+   "doc": "79_cs1_result.md",
+   "val": "0.048",
+   "why": "DECLARED: 跨 doc：docs/67 之 m123 異常值（該結論已降級）"
+  },
+  {
+   "doc": "79_cs1_result.md",
+   "val": "0.048",
+   "why": "DECLARED: 跨 doc：docs/67 之 m123 異常值（該結論已降級）"
+  },
+  {
+   "doc": "79_cs1_result.md",
+   "val": "3.321928",
+   "why": "DECLARED: Exp(1) 之 q90/q50 = ln10/ln2（凍結常數）"
+  },
+  {
+   "doc": "81_ct1_result.md",
+   "val": "1.36",
+   "why": "DECLARED: ΔX² = 44.40 − 43.04"
   }
  ],
  "counts": {
-  "scripts": 61,
-  "docs": 77,
-  "data": 61,
-  "logs": 62,
-  "chain": 61
+  "scripts": 63,
+  "docs": 81,
+  "data": 65,
+  "logs": 64,
+  "chain": 63
  },
  "fail": 0
 }

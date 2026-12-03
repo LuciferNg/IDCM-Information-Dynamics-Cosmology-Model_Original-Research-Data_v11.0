@@ -81,6 +81,8 @@ run 58 scripts/58_beta_curve.py
 run 59 scripts/59_pooled_fit.py
 run 60 scripts/60_cq1_bootstrap.py
 run 61 scripts/61_tail_mixture.py
+run 62 scripts/62_cs1_bootstrap.py
+run 63 scripts/63_ct1_fisher.py
 run 54 scripts/54_audit_verify.py
 echo "# chain_fail=$fail" >> "$out"
 cat "$out"
