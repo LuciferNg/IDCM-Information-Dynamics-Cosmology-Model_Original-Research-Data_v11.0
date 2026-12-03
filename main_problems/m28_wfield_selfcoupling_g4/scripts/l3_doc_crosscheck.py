@@ -202,6 +202,15 @@ CLAIMS = [
     {"doc": "docs/13_threshold_degeneracy.md", "key": "Gamma_total_MeV", "label": "Γ = 1.2578976", "anchor": "1.2578976"},
     {"doc": "docs/13_threshold_degeneracy.md", "key": "Gamma_over_mh", "label": "0.0159398", "anchor": "0.0159398"},
     {"doc": "docs/13_threshold_degeneracy.md", "key": "tau_thr_s", "label": "τ = 5.23264e−22", "anchor": "5.23264e−22"},
+    # ---------------- docs/14 禁區／κ／M₀
+    {"doc": "docs/14_ban_audit_kappa_m0.md", "key": "g7_over_g1", "label": "γ₇/γ₁ = 48.0088", "anchor": "48.0088"},
+    {"doc": "docs/14_ban_audit_kappa_m0.md", "key": "kappa_lat_over_crit", "label": "13.7323", "anchor": "13.7323"},
+    {"doc": "docs/14_ban_audit_kappa_m0.md", "key": "kappa_canon", "label": "κ = μ² = 2", "anchor": "46 − 44 = 2"},
+    {"doc": "docs/14_ban_audit_kappa_m0.md", "key": "m_deltaW_kappa_mu2", "label": "78.9157048", "anchor": "78.9157048"},
+    {"doc": "docs/14_ban_audit_kappa_m0.md", "key": "m_kappa_lat", "label": "m = 13.95046", "anchor": "13.95046"},
+    {"doc": "docs/14_ban_audit_kappa_m0.md", "key": "sigma_wall_M03_D", "label": "115.96551", "anchor": "115.96551"},
+    {"doc": "docs/14_ban_audit_kappa_m0.md", "key": "Gamma_over_mh", "label": "0.0159398", "anchor": "0.0159398"},
+    {"doc": "docs/14_ban_audit_kappa_m0.md", "key": "Gmu_orders_D", "label": "29.7147", "anchor": "29.7147"},
 ]
 
 DOCS_COVERED = {
@@ -218,6 +227,7 @@ DOCS_COVERED = {
     "docs/11_residual_adjudication.md",
     "docs/12_layer_correction.md",
     "docs/13_threshold_degeneracy.md",
+    "docs/14_ban_audit_kappa_m0.md",
     "final_result.md",
     "README.md",
     "SESSION_START.md",

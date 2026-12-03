@@ -1,7 +1,7 @@
 {
   "E1 L2 有 _derived 且非空": {
     "pass": true,
-    "detail": "keys = 105"
+    "detail": "keys = 112"
   },
   "E1b L2 有 _fractions（精確式）": {
     "pass": true,
@@ -563,7 +563,39 @@
     "pass": true,
     "detail": "L2 5.23264e-22 ↔ 文檔 5.23264e-22（rel 8.5e-07）"
   },
-  "N1 負控制：無零鑑別力 claim（139/139）": {
+  "C.14_ban_audit_kap.γ₇/γ₁ = 48.0088": {
+    "pass": true,
+    "detail": "L2 48.0088 ↔ 文檔 48.0088（rel 7.4e-07）"
+  },
+  "C.14_ban_audit_kap.13.7323": {
+    "pass": true,
+    "detail": "L2 13.7323 ↔ 文檔 13.7323（rel 1.5e-06）"
+  },
+  "C.14_ban_audit_kap.κ = μ² = 2": {
+    "pass": true,
+    "detail": "L2 2 ↔ 文檔 2（rel 0.0e+00）"
+  },
+  "C.14_ban_audit_kap.78.9157048": {
+    "pass": true,
+    "detail": "L2 78.9157 ↔ 文檔 78.9157（rel 1.1e-10）"
+  },
+  "C.14_ban_audit_kap.m = 13.95046": {
+    "pass": true,
+    "detail": "L2 13.9505 ↔ 文檔 13.9505（rel 1.8e-07）"
+  },
+  "C.14_ban_audit_kap.115.96551": {
+    "pass": true,
+    "detail": "L2 115.966 ↔ 文檔 115.966（rel 1.8e-08）"
+  },
+  "C.14_ban_audit_kap.0.0159398": {
+    "pass": true,
+    "detail": "L2 0.0159398 ↔ 文檔 0.0159398（rel 2.4e-06）"
+  },
+  "C.14_ban_audit_kap.29.7147": {
+    "pass": true,
+    "detail": "L2 29.7147 ↔ 文檔 29.7147（rel 1.4e-06）"
+  },
+  "N1 負控制：無零鑑別力 claim（147/147）": {
     "pass": true,
     "detail": "[]"
   },
@@ -631,6 +663,10 @@
     "pass": true,
     "detail": ""
   },
+  "F.docs/14_ban_audit_kappa_m0.md 全命中（8/8）": {
+    "pass": true,
+    "detail": ""
+  },
   "E2 無未覆蓋文檔（額外清單須空）": {
     "pass": true,
     "detail": "額外 = []"
@@ -644,7 +680,7 @@
     "detail": "11 條"
   },
   "_summary": {
-    "checks": 161,
+    "checks": 170,
     "fail": 0,
     "by_doc": {
       "docs/01_conventions_and_layer_ledger.md": [
@@ -710,10 +746,14 @@
       "docs/13_threshold_degeneracy.md": [
         7,
         7
+      ],
+      "docs/14_ban_audit_kappa_m0.md": [
+        8,
+        8
       ]
     },
-    "claims": 139
+    "claims": 147
   },
-  "pass": 161,
+  "pass": 170,
   "fail": 0
 }

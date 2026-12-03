@@ -30,7 +30,7 @@ DECLARED_L1 = [
     "03_channels.py", "04_b2_branch.py", "05_final_audit.py",
     "07_sector_twist.py", "08_p8_population.py", "09_wall_tension.py", "10_p5_uniqueness.py",
     "11_string_tension.py", "12_p11_slip_rate.py", "13_residual_adjudication.py",
-    "14_layer_rederivation.py", "15_threshold_degeneracy.py",
+    "14_layer_rederivation.py", "15_threshold_degeneracy.py", "16_ban_audit.py",
 ]
 DECLARED_L2 = "l2_independent_verify.py"
 DECLARED_L3 = "l3_doc_crosscheck.py"
@@ -95,6 +95,7 @@ BIND = [
     ("P4 三讀法唯一存活", "13_residual_adjudication.py", "三讀法恰一存活"),
     ("Layer D 重定（m_h = √8M₀）", "14_layer_rederivation.py", "m_h² = 8λv²"),
     ("P14 閾值身份 μ²=γ_22", "15_threshold_degeneracy.py", "μ² = Σγ_even − Σγ_odd"),
+    ("禁區審計＋κ 裁定", "16_ban_audit.py", "kappa_crit = mp.sin"),
     ("獨立重算（第一原理）", "05_final_audit.py", "A10"),
 ]
 for label, script, sig in BIND:
@@ -133,6 +134,7 @@ PRODUCT = {
     "13_residual_adjudication.json": "13_residual_adjudication.py",
     "14_layer_rederivation.json": "14_layer_rederivation.py",
     "15_threshold_degeneracy.json": "15_threshold_degeneracy.py",
+    "16_ban_audit.json": "16_ban_audit.py",
     "l2_independent_verify.json": "l2_independent_verify.py",
     "l3_doc_crosscheck.json": "l3_doc_crosscheck.py",
 }
@@ -243,7 +245,7 @@ for prod in ["00_repro_gate.json", "01_mdelta_provenance.json", "02_amplitude_si
              "07_sector_twist.json", "08_p8_population.json", "09_wall_tension.json",
              "10_p5_uniqueness.json", "11_string_tension.json", "12_p11_slip_rate.json",
              "13_residual_adjudication.json", "14_layer_rederivation.json",
-             "15_threshold_degeneracy.json",
+             "15_threshold_degeneracy.json", "16_ban_audit.json",
              "l2_independent_verify.json", "l3_doc_crosscheck.json"]:
     p = os.path.join(DATA, prod)
     if not os.path.exists(p):

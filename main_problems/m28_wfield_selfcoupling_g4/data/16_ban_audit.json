@@ -1,0 +1,59 @@
+{
+ "bans": {
+  "phi_power": {
+   "verdict": "permanent",
+   "reason": "phi ∉ Q(zeta88) (5 ∤ 88)",
+   "refuted_examples": [
+    "134+3+15/(phi*256) (O204)",
+    "M0*phi^(47+37/528) (O136)"
+   ]
+  },
+  "kappa_lat": {
+   "value": "1/16",
+   "over_crit": "13.732279",
+   "verdict": "dead (supercritical)"
+  },
+  "kappa_B4": {
+   "value": "1/256",
+   "verdict": "dead (no derivation; lambda = 1/512 violates registered)"
+  },
+  "M0_zero_reconstruction": {
+   "verdict": "dead (monic; scale free) — M25"
+  },
+  "M0_fan_tan": {
+   "verdict": "dead (2.894 vs 38.612 dex) — M8"
+  },
+  "phi_lock": {
+   "verdict": "dead (0/7 hits); 47 = L8 decoy"
+  },
+  "mu_over_e": {
+   "value": "48.008835",
+   "obs": "206.7682830",
+   "verdict": "dead (428 sigma) - M9"
+  },
+  "info_equals_energy": {
+   "verdict": "dead (O163: 50x mismatch; dimensionless error)"
+  }
+ },
+ "kappa_verdict": {
+  "canonical": "kappa = mu^2 = gamma_{N_d/2} = 2",
+  "m_deltaW_MeV": "78.9157047912",
+  "equals_m_h": true,
+  "new_constants": 0
+ },
+ "M0_scope": {
+  "theorem": "all M28 predictions are dimensionless ratios",
+  "ratios": {
+   "m_h/M₀": "2.828427125",
+   "v/M₀": "7.842193571",
+   "σ_wall/M₀³": "115.9655121",
+   "Γ/m_h": "0.0159398",
+   "ξ·M₀/ħc": "0.3535533906",
+   "m_n/M₀": "0.07138466768"
+  },
+  "conclusion": "M0 not closable inside M28; attack must go via M30 (8 excluded paths)"
+ },
+ "pass": 17,
+ "fail": 0,
+ "checks": 17
+}

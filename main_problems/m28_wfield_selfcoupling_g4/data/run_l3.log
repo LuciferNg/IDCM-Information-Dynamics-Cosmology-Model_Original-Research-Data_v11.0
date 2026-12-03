@@ -2,7 +2,7 @@
 ==============================================================================
 §0 讀 L2（期望值唯一來源）
 ==============================================================================
-[PASS] E1 L2 有 _derived 且非空  |  keys = 105
+[PASS] E1 L2 有 _derived 且非空  |  keys = 112
 [PASS] E1b L2 有 _fractions（精確式）  |  keys = 9
 
 ==============================================================================
@@ -147,47 +147,40 @@
 [PASS] C.13_threshold_deg.Γ = 1.2578976  |  L2 1.2579 ↔ 文檔 1.2579（rel 2.0e-08）
 [PASS] C.13_threshold_deg.0.0159398  |  L2 0.0159398 ↔ 文檔 0.0159398（rel 2.4e-06）
 [PASS] C.13_threshold_deg.τ = 5.23264e−22  |  L2 5.23264e-22 ↔ 文檔 5.23264e-22（rel 8.5e-07）
+[PASS] C.14_ban_audit_kap.γ₇/γ₁ = 48.0088  |  L2 48.0088 ↔ 文檔 48.0088（rel 7.4e-07）
+[PASS] C.14_ban_audit_kap.13.7323  |  L2 13.7323 ↔ 文檔 13.7323（rel 1.5e-06）
+[PASS] C.14_ban_audit_kap.κ = μ² = 2  |  L2 2 ↔ 文檔 2（rel 0.0e+00）
+[PASS] C.14_ban_audit_kap.78.9157048  |  L2 78.9157 ↔ 文檔 78.9157（rel 1.1e-10）
+[PASS] C.14_ban_audit_kap.m = 13.95046  |  L2 13.9505 ↔ 文檔 13.9505（rel 1.8e-07）
+[PASS] C.14_ban_audit_kap.115.96551  |  L2 115.966 ↔ 文檔 115.966（rel 1.8e-08）
+[PASS] C.14_ban_audit_kap.0.0159398  |  L2 0.0159398 ↔ 文檔 0.0159398（rel 2.4e-06）
+[PASS] C.14_ban_audit_kap.29.7147  |  L2 29.7147 ↔ 文檔 29.7147（rel 1.4e-06）
 
 ==============================================================================
 §1b 負控制（數值 claim 期望值 ×1.01 必須 FAIL；str claim 期望值末字元改動必須 FAIL）
 ==============================================================================
-[PASS] N1 負控制：無零鑑別力 claim（139/139）  |  []
+[PASS] N1 負控制：無零鑑別力 claim（147/147）  |  []
 
 ==============================================================================
 §2 逐檔命中率
 ==============================================================================
-    docs/01_conventions_and_layer_ledger.md          11/11
 [PASS] F.docs/01_conventions_and_layer_ledger.md 全命中（11/11）
-    docs/02_amplitude_and_cross_section.md           12/12
 [PASS] F.docs/02_amplitude_and_cross_section.md 全命中（12/12）
-    docs/03_channel_survey.md                        5/5
 [PASS] F.docs/03_channel_survey.md 全命中（5/5）
-    docs/04_b2_branch.md                             6/6
 [PASS] F.docs/04_b2_branch.md 全命中（6/6）
-    final_result.md                                  11/11
 [PASS] F.final_result.md 全命中（11/11）
-    README.md                                        5/5
 [PASS] F.README.md 全命中（5/5）
-    SESSION_START.md                                 6/6
 [PASS] F.SESSION_START.md 全命中（6/6）
-    docs/05_audit_verify.md                          11/11
 [PASS] F.docs/05_audit_verify.md 全命中（11/11）
-    docs/06_residual_p5_p8.md                        13/13
 [PASS] F.docs/06_residual_p5_p8.md 全命中（13/13）
-    docs/07_wall_tension_handoff.md                  9/9
 [PASS] F.docs/07_wall_tension_handoff.md 全命中（9/9）
-    docs/08_p5_uniqueness.md                         8/8
 [PASS] F.docs/08_p5_uniqueness.md 全命中（8/8）
-    docs/09_string_tension.md                        7/7
 [PASS] F.docs/09_string_tension.md 全命中（7/7）
-    docs/10_p11_internal_and_m0_status.md            4/4
 [PASS] F.docs/10_p11_internal_and_m0_status.md 全命中（4/4）
-    docs/11_residual_adjudication.md                 9/9
 [PASS] F.docs/11_residual_adjudication.md 全命中（9/9）
-    docs/12_layer_correction.md                      15/15
 [PASS] F.docs/12_layer_correction.md 全命中（15/15）
-    docs/13_threshold_degeneracy.md                  7/7
 [PASS] F.docs/13_threshold_degeneracy.md 全命中（7/7）
+[PASS] F.docs/14_ban_audit_kappa_m0.md 全命中（8/8）
 
 ==============================================================================
 §3 文檔覆蓋（磁碟 docs/*.md ↔ DOCS_COVERED）
@@ -199,9 +192,18 @@
 ==============================================================================
 §4 匯總
 ==============================================================================
-檢查項 = 161，FAIL = 0
-161/161 PASS（L3）
+170/170 PASS（L3）
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           
+[PASS] E2 無未覆蓋文檔（額外清單須空）  |  額外 = []
+[PASS] E3 無懸空宣告（宣告而未落碟須空）  |  缺 = []
+[PASS] E4 docs/05 有 claims（納入覆蓋分母）  |  11 條
+
+==============================================================================
+§4 匯總
+==============================================================================
+檢查項 = 170，FAIL = 0
+170/170 PASS（L3）
 
 寫出: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m28_wfield_selfcoupling_g4/data/l3_doc_crosscheck.json
 寫出: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m28_wfield_selfcoupling_g4/data/run_l3.log
-161/161 PASS（L3）
+170/170 PASS（L3）

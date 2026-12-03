@@ -244,6 +244,18 @@ DERIVE = {
                       * mp.log((2 * mp.pi * mp.mpf("197.3269804") / (mp.mpf(I["M0_MeV"]) / mp.mpf(I["N_O38"])))
                                / (mp.mpf("197.3269804") / _mh(I)))) / mp.mpf(I["M_Pl_MeV"]) ** 2,
     # ---- 第六輪（P11）
+    # ---- 第十一輪（κ／禁區）
+    "kappa_canon": lambda I: (mp.fsum(4 * mp.sin(k * mp.pi / I["N_ring"]) ** 2 for k in range(2, I["N_d"] + 1, 2))
+                              - mp.fsum(4 * mp.sin(k * mp.pi / I["N_ring"]) ** 2 for k in range(1, I["N_d"] + 1, 2))),
+    "kappa_crit": lambda I: mp.sin(mp.pi / I["N_ring"]) / mp.sqrt(_W2(I)),
+    "kappa_lat_over_crit": lambda I: (mp.mpf(1) / 16) / (mp.sin(mp.pi / I["N_ring"]) / mp.sqrt(_W2(I))),
+    "m_deltaW_kappa_mu2": lambda I: 2 * mp.mpf(I["M0_MeV"]) * mp.sqrt(mp.mpf(2)),
+    "g7_over_g1": lambda I: (mp.sin(7 * mp.pi / I["N_ring"]) / mp.sin(mp.pi / I["N_ring"])) ** 2,
+    "m_kappa_lat": lambda I: 2 * mp.mpf(I["M0_MeV"]) * mp.sqrt(mp.mpf(1) / 16),
+    "Gmu_orders_D": lambda I: mp.log10(mp.mpf("1e-7") / ((2 * mp.pi * (mp.sqrt(mp.mpf(I["Omega_L_num"]) / I["Omega_L_den"] * I["sum_gamma"]) * mp.mpf(I["M0_MeV"])) ** 2)
+                                                     * mp.log((2 * mp.pi * mp.mpf("197.3269804") / (mp.mpf(I["M0_MeV"]) / mp.mpf(I["N_O38"])))
+                                                              / (mp.mpf("197.3269804") / (mp.sqrt(8) * mp.mpf(I["M0_MeV"]))))
+                                                     / mp.mpf(I["M_Pl_MeV"]) ** 2)),
     # ---- 第十輪（P14）
     "n_open_channels": lambda I: max(n for n in range(1, I["N_d"]) if 2 * _m_mode(n, I) < mp.sqrt(8) * mp.mpf(I["M0_MeV"]) - mp.mpf("1e-30")),
     "beta_21": lambda I: mp.sqrt(1 - 4 * _m_mode(21, I) ** 2 / (mp.sqrt(8) * mp.mpf(I["M0_MeV"])) ** 2),
