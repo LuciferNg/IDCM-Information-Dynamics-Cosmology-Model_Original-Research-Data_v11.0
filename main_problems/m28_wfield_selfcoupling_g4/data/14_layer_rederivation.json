@@ -1,0 +1,42 @@
+{
+ "admission": {
+  "M35_claim": "correct (layer error in M28 docs/07)",
+  "M22_claim": "wrong (used metres as fm); M28 original also wrong (10x)"
+ },
+ "layerD": {
+  "a_MeV": "27.900915",
+  "m_h_MeV": "78.9157047912",
+  "v_MeV": "218.804376229",
+  "lambda": "0.0162601626016",
+  "mu2_MeV2": "1556.92211567"
+ },
+ "exact_resonance": {
+  "gamma_22": "2.0",
+  "two_m22_MeV": "78.9157047912",
+  "equals_mh": true,
+  "note": "n = 22 = N_d/2"
+ },
+ "sigma_wall": {
+  "MeV3": "2518744.9243",
+  "M03": "115.965512115",
+  "layerC_MeV3": "5222.4166175",
+  "ratio": "482.294904597"
+ },
+ "sm_max": {
+  "layerD": "0.0001443755723",
+  "n_D": 23,
+  "layerC": "0.002468862968",
+  "n_C": 3
+ },
+ "xi_fm": "2.500477958",
+ "mu_string_coeff_MeV2": "300809.72747",
+ "Gmu": "1.9286776e-37",
+ "log": {
+  "ln_1Mpc": "85.40593781",
+  "ln_Lring": "95.56983212",
+  "spread_pct": "11.900688"
+ },
+ "pass": 25,
+ "fail": 0,
+ "checks": 25
+}

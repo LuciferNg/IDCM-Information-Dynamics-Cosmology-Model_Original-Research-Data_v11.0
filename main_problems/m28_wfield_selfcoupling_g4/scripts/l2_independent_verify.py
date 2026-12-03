@@ -133,6 +133,14 @@ def _sm(n, I):
     return _sigma_MeV2(n, I) * mp.mpf(I["MeV2_to_cm2"]) / (_m_mode(n, I) * mp.mpf(I["MeV_to_g"]))
 
 
+def _sigma_MeV2_D(n, I):
+    """Layer D（m_h = √8M₀）之 σ，MeV^-2。"""
+    mn = _m_mode(n, I)
+    mhD = mp.sqrt(8) * mp.mpf(I["M0_MeV"])
+    amp = mp.mpf(I["M0_MeV"]) * (mn / mp.mpf(I["M0_MeV"])) ** 2 / (4 * mn ** 2 - mhD ** 2)
+    return amp ** 2 / (32 * mp.pi * 4 * mn ** 2)
+
+
 DERIVE = {
     "W2": lambda I: _W2(I),
     "lam_C": lambda I: _lam(I),
@@ -222,6 +230,32 @@ DERIVE = {
                       * mp.log((2 * mp.pi * mp.mpf("197.3269804") / (mp.mpf(I["M0_MeV"]) / mp.mpf(I["N_O38"])))
                                / (mp.mpf("197.3269804") / _mh(I)))) / mp.mpf(I["M_Pl_MeV"]) ** 2,
     # ---- 第六輪（P11）
+    # ---- 第九輪（Layer D）
+    "mh_D": lambda I: mp.sqrt(8) * mp.mpf(I["M0_MeV"]),
+    "v_D": lambda I: mp.sqrt(mp.mpf(I["Omega_L_num"]) / I["Omega_L_den"] * I["sum_gamma"]) * mp.mpf(I["M0_MeV"]),
+    "gamma_22": lambda I: 4 * mp.sin(mp.pi * (I["N_d"] / 2) / I["N_ring"]) ** 2,
+    "two_m22": lambda I: 2 * mp.mpf(I["M0_MeV"]) * mp.sqrt(4 * mp.sin(mp.pi * (I["N_d"] / 2) / I["N_ring"]) ** 2),
+    "mu2_layerC": lambda I: (4 * mp.mpf(I["M0_MeV"]) / mp.sqrt(123)) ** 2 / 4,
+    "sigma_wall_D": lambda I: 4 * mp.sqrt(2) / 3 * mp.sqrt(_lam(I))
+                              * (mp.sqrt(mp.mpf(I["Omega_L_num"]) / I["Omega_L_den"] * I["sum_gamma"]) * mp.mpf(I["M0_MeV"])) ** 3,
+    "sigma_wall_M03_D": lambda I: (4 * mp.sqrt(2) / 3 * mp.sqrt(_lam(I))
+                                   * (mp.sqrt(mp.mpf(I["Omega_L_num"]) / I["Omega_L_den"] * I["sum_gamma"]) * mp.mpf(I["M0_MeV"])) ** 3)
+                                  / mp.mpf(I["M0_MeV"]) ** 3,
+    "xi_D_fm": lambda I: mp.mpf("197.3269804") / (mp.sqrt(8) * mp.mpf(I["M0_MeV"])),
+    "mu_str_coeff_D": lambda I: 2 * mp.pi * (mp.sqrt(mp.mpf(I["Omega_L_num"]) / I["Omega_L_den"] * I["sum_gamma"]) * mp.mpf(I["M0_MeV"])) ** 2,
+    "ln_1Mpc_D": lambda I: mp.log(mp.mpf("3.0856775814913673e37") / (mp.mpf("197.3269804") / (mp.sqrt(8) * mp.mpf(I["M0_MeV"])))),
+    "ln_Lring_D": lambda I: mp.log((2 * mp.pi * mp.mpf("197.3269804") / (mp.mpf(I["M0_MeV"]) / mp.mpf(I["N_O38"])))
+                                   / (mp.mpf("197.3269804") / (mp.sqrt(8) * mp.mpf(I["M0_MeV"])))),
+    "ln_gap_Lring_Mpc": lambda I: mp.log((2 * mp.pi * mp.mpf("197.3269804") / (mp.mpf(I["M0_MeV"]) / mp.mpf(I["N_O38"])))
+                                          / mp.mpf("3.0856775814913673e37")),
+    "Gmu_D": lambda I: (2 * mp.pi * (mp.sqrt(mp.mpf(I["Omega_L_num"]) / I["Omega_L_den"] * I["sum_gamma"]) * mp.mpf(I["M0_MeV"])) ** 2)
+                       * mp.log((2 * mp.pi * mp.mpf("197.3269804") / (mp.mpf(I["M0_MeV"]) / mp.mpf(I["N_O38"])))
+                                / (mp.mpf("197.3269804") / (mp.sqrt(8) * mp.mpf(I["M0_MeV"])))) / mp.mpf(I["M_Pl_MeV"]) ** 2,
+    "tau_D_s": lambda I: mp.mpf("7.812e-19") * (4 * mp.mpf(I["M0_MeV"]) / mp.sqrt(123)) / (mp.sqrt(8) * mp.mpf(I["M0_MeV"])),
+    "T_kd_D_MeV": lambda I: mp.mpf("1.66") * mp.sqrt(mp.mpf(I["g_star"]))
+                            / (mp.mpf("0.2436") * max(_sigma_MeV2_D(n, I) for n in range(1, I["N_d"] + 1) if n != I["N_d"] // 2)
+                               * mp.mpf(I["M_Pl_MeV"])),
+    "mh_over_T_D": lambda I: mp.sqrt(8) * mp.mpf(I["M0_MeV"]) / mp.mpf(I["T_cmb_MeV"]),
     # ---- 第七輪（P4/P7/P9/P10/P13）
     "OmL_alg": lambda I: 4 / (((1 + mp.sqrt(5)) / 2) ** 4 - 1),
     "OmL_rel_diff": lambda I: (4 / (((1 + mp.sqrt(5)) / 2) ** 4 - 1)) / (mp.mpf(I["Omega_L_num"]) / I["Omega_L_den"]) - 1,

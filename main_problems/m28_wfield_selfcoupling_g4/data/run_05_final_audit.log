@@ -36,7 +36,7 @@ M28 scripts/05 — 收尾獨立審計（獨立重算 + 對帳）
   ✅ D3 logs 齊備（10 份，對應 00–04）                                      ['run_00_repro_gate.log', 'run_01_mdelta_provenance.log', 'run_02_amplitude_sigma.log', 'run_03_channels.log', 'run_04_b2_branch.log', 'run_05_final_audit.log', 'run_06_audit.log', 'run_07_sector_twist.log', 'run_08_p8_population.log', 'run_09_wall_tension.log']
 
 §E 檔案與計數自查
-  ✅ E1 docs 存在（11 份）                                               ['01_conventions_and_layer_ledger.md', '02_amplitude_and_cross_section.md', '03_channel_survey.md', '04_b2_branch.md', '05_audit_verify.md', '06_residual_p5_p8.md', '07_wall_tension_handoff.md', '08_p5_uniqueness.md', '09_string_tension.md', '10_p11_internal_and_m0_status.md', '11_residual_adjudication.md']
+  ✅ E1 docs 存在（12 份）                                               ['01_conventions_and_layer_ledger.md', '02_amplitude_and_cross_section.md', '03_channel_survey.md', '04_b2_branch.md', '05_audit_verify.md', '06_residual_p5_p8.md', '07_wall_tension_handoff.md', '08_p5_uniqueness.md', '09_string_tension.md', '10_p11_internal_and_m0_status.md', '11_residual_adjudication.md', '12_layer_correction.md']
   ✅ E2 final_result.md 存在                                          root
   ✅ E3 register 記錄之 pid = M28（由檔案 header 核）                        header
   ✅ E4 本 script 自身 check 數 = 20（機械計數 > 0）                          自查

@@ -1,7 +1,7 @@
 {
   "E1 L2 有 _derived 且非空": {
     "pass": true,
-    "detail": "keys = 83"
+    "detail": "keys = 99"
   },
   "E1b L2 有 _fractions（精確式）": {
     "pass": true,
@@ -475,7 +475,67 @@
     "pass": true,
     "detail": "L2 0.390244 ↔ 文檔 0.390244（rel 6.3e-14）"
   },
-  "N1 負控制：無零鑑別力 claim（117/117）": {
+  "C.12_layer_correct.m_h = 78.9157048": {
+    "pass": true,
+    "detail": "L2 78.9157 ↔ 文檔 78.9157（rel 4.8e-13）"
+  },
+  "C.12_layer_correct.v = 218.8043762": {
+    "pass": true,
+    "detail": "L2 218.804 ↔ 文檔 218.804（rel 2.9e-13）"
+  },
+  "C.12_layer_correct.25.3158 MeV²": {
+    "pass": true,
+    "detail": "L2 25.3158 ↔ 文檔 25.3158（rel 2.7e-07）"
+  },
+  "C.12_layer_correct.σ = 2518744.924": {
+    "pass": true,
+    "detail": "L2 2.51874e+06 ↔ 文檔 2.51874e+06（rel 1.2e-10）"
+  },
+  "C.12_layer_correct.115.9655121": {
+    "pass": true,
+    "detail": "L2 115.966 ↔ 文檔 115.966（rel 1.3e-10）"
+  },
+  "C.12_layer_correct.γ_22 = 2": {
+    "pass": true,
+    "detail": "L2 2 ↔ 文檔 2（rel 0.0e+00）"
+  },
+  "C.12_layer_correct.ξ = 2.500478": {
+    "pass": true,
+    "detail": "L2 2.50048 ↔ 文檔 2.50048（rel 1.7e-08）"
+  },
+  "C.12_layer_correct.300809.7275": {
+    "pass": true,
+    "detail": "L2 300810 ↔ 文檔 300810（rel 9.9e-11）"
+  },
+  "C.12_layer_correct.85.405938": {
+    "pass": true,
+    "detail": "L2 85.4059 ↔ 文檔 85.4059（rel 2.2e-09）"
+  },
+  "C.12_layer_correct.95.569832": {
+    "pass": true,
+    "detail": "L2 95.5698 ↔ 文檔 95.5698（rel 1.3e-09）"
+  },
+  "C.12_layer_correct.ln gap 10.163894": {
+    "pass": true,
+    "detail": "L2 10.1639 ↔ 文檔 10.1639（rel 3.0e-08）"
+  },
+  "C.12_layer_correct.Gμ = 1.9287e−37": {
+    "pass": true,
+    "detail": "L2 1.92868e-37 ↔ 文檔 1.9287e-37（rel 1.2e-05）"
+  },
+  "C.12_layer_correct.τ = 9.9615e−20": {
+    "pass": true,
+    "detail": "L2 9.9615e-20 ↔ 文檔 9.9615e-20（rel 1.4e-07）"
+  },
+  "C.12_layer_correct.T_kd = 2.13625e−13": {
+    "pass": true,
+    "detail": "L2 2.13625e-13 ↔ 文檔 2.13625e-13（rel 2.3e-06）"
+  },
+  "C.12_layer_correct.3.36098e11": {
+    "pass": true,
+    "detail": "L2 3.36098e+11 ↔ 文檔 3.36098e+11（rel 1.3e-06）"
+  },
+  "N1 負控制：無零鑑別力 claim（132/132）": {
     "pass": true,
     "detail": "[]"
   },
@@ -535,6 +595,10 @@
     "pass": true,
     "detail": ""
   },
+  "F.docs/12_layer_correction.md 全命中（15/15）": {
+    "pass": true,
+    "detail": ""
+  },
   "E2 無未覆蓋文檔（額外清單須空）": {
     "pass": true,
     "detail": "額外 = []"
@@ -548,7 +612,7 @@
     "detail": "11 條"
   },
   "_summary": {
-    "checks": 137,
+    "checks": 153,
     "fail": 0,
     "by_doc": {
       "docs/01_conventions_and_layer_ledger.md": [
@@ -606,10 +670,14 @@
       "docs/11_residual_adjudication.md": [
         9,
         9
+      ],
+      "docs/12_layer_correction.md": [
+        15,
+        15
       ]
     },
-    "claims": 117
+    "claims": 132
   },
-  "pass": 137,
+  "pass": 153,
   "fail": 0
 }

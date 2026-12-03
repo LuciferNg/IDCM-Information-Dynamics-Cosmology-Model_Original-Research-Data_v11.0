@@ -178,6 +178,22 @@ CLAIMS = [
     {"doc": "docs/11_residual_adjudication.md", "key": "W2_layerB", "label": "=512", "anchor": "=512"},
     {"doc": "docs/11_residual_adjudication.md", "key": "m_ratio_A_C", "label": "m_A/m_C = 1.3863171", "anchor": "1.3863171"},
     {"doc": "docs/11_residual_adjudication.md", "key": "g4", "label": "g₄ = 16/41", "anchor": "16/41 = 0.390243902439"},
+    # ---------------- docs/12 層級更正（Layer D）
+    {"doc": "docs/12_layer_correction.md", "key": "mh_D", "label": "m_h = 78.9157048", "anchor": "78.9157047912"},
+    {"doc": "docs/12_layer_correction.md", "key": "v_D", "label": "v = 218.8043762", "anchor": "218.804376229"},
+    {"doc": "docs/12_layer_correction.md", "key": "mu2_layerC", "label": "25.3158 MeV²", "anchor": "25.3158"},
+    {"doc": "docs/12_layer_correction.md", "key": "sigma_wall_D", "label": "σ = 2518744.924", "anchor": "2518744.924"},
+    {"doc": "docs/12_layer_correction.md", "key": "sigma_wall_M03_D", "label": "115.9655121", "anchor": "115.9655121"},
+    {"doc": "docs/12_layer_correction.md", "key": "gamma_22", "label": "γ_22 = 2", "anchor": "γ_22 = 4sin²(22π/88) = 4sin²(π/4) = 2"},
+    {"doc": "docs/12_layer_correction.md", "key": "xi_D_fm", "label": "ξ = 2.500478", "anchor": "2.500478"},
+    {"doc": "docs/12_layer_correction.md", "key": "mu_str_coeff_D", "label": "300809.7275", "anchor": "300809.7275"},
+    {"doc": "docs/12_layer_correction.md", "key": "ln_1Mpc_D", "label": "85.405938", "anchor": "85.405938"},
+    {"doc": "docs/12_layer_correction.md", "key": "ln_Lring_D", "label": "95.569832", "anchor": "95.569832"},
+    {"doc": "docs/12_layer_correction.md", "key": "ln_gap_Lring_Mpc", "label": "ln gap 10.163894", "anchor": "10.163894"},
+    {"doc": "docs/12_layer_correction.md", "key": "Gmu_D", "label": "Gμ = 1.9287e−37", "anchor": "1.9287e−37"},
+    {"doc": "docs/12_layer_correction.md", "key": "tau_D_s", "label": "τ = 9.9615e−20", "anchor": "9.9615e−20"},
+    {"doc": "docs/12_layer_correction.md", "key": "T_kd_D_MeV", "label": "T_kd = 2.13625e−13", "anchor": "2.13625e−13"},
+    {"doc": "docs/12_layer_correction.md", "key": "mh_over_T_D", "label": "3.36098e11", "anchor": "3.36098e11"},
 ]
 
 DOCS_COVERED = {
@@ -192,6 +208,7 @@ DOCS_COVERED = {
     "docs/09_string_tension.md",
     "docs/10_p11_internal_and_m0_status.md",
     "docs/11_residual_adjudication.md",
+    "docs/12_layer_correction.md",
     "final_result.md",
     "README.md",
     "SESSION_START.md",
