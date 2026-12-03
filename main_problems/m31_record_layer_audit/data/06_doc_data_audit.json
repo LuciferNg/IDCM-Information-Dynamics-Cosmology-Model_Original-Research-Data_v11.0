@@ -441,6 +441,26 @@
    "detail": ""
   },
   {
+   "name": "B13 S11 掃描 md ≥ 1000",
+   "ok": true,
+   "detail": "1130"
+  },
+  {
+   "name": "B13 S11 B1（算術不可能）= 0",
+   "ok": true,
+   "detail": "{'B2m': 104, 'B3': 17, 'B2d': 16}"
+  },
+  {
+   "name": "B13 S11 有分類統計（B2d/B2m/B3）",
+   "ok": true,
+   "detail": "{'B2m': 104, 'B3': 17, 'B2d': 16}"
+  },
+  {
+   "name": "B13 docs/06 載 V₄ 反例與收窄",
+   "ok": true,
+   "detail": ""
+  },
+  {
    "name": "C 套用狀態量測完整（8 份，每份 bool）",
    "ok": true,
    "detail": ""
@@ -468,7 +488,7 @@
   {
    "name": "D 腳本落碟 ≥5（01–05＋06）",
    "ok": true,
-   "detail": "['01_scan_layer_tags.py', '02_exact_identities.py', '03_build_annotation_diffs.py', '04_adjudicate.py', '05_verify_w3_88.py', '06_doc_data_audit.py', '07_s5_defect_anchor.py', '08_handoff_scans.py', '09_divisor_census.py', '10_s8_supersede_scan.py', '11_s9_retired_propagation.py', '12_s10_fence_scan.py']"
+   "detail": "['01_scan_layer_tags.py', '02_exact_identities.py', '03_build_annotation_diffs.py', '04_adjudicate.py', '05_verify_w3_88.py', '06_doc_data_audit.py', '07_s5_defect_anchor.py', '08_handoff_scans.py', '09_divisor_census.py', '10_s8_supersede_scan.py', '11_s9_retired_propagation.py', '12_s10_fence_scan.py', '13_s11_generation_gate.py']"
   },
   {
    "name": "D 文檔落碟（01–06）",
@@ -478,12 +498,12 @@
   {
    "name": "D data 產物齊（01,02,02exact,03,05,06,07,99,logs）",
    "ok": true,
-   "detail": "['01_scan_layer_tags.json', '02_adjudication.json', '02_exact_identities.json', '03_diffs.json', '05_w3_independent.json', '06_doc_data_audit.json', '07_s5_defect_anchor.json', '07_snapshot.json', '08_handoff_scans.json', '09_divisor_census.json', '09_snapshot.json', '10_s8_supersede.json', '11_s9_propagation.json', '12_s10_fence.json', '99_reproducibility.txt', 'run_01_scan.log', 'run_02_exact.lo"
+   "detail": "['01_scan_layer_tags.json', '02_adjudication.json', '02_exact_identities.json', '03_diffs.json', '05_w3_independent.json', '06_doc_data_audit.json', '07_s5_defect_anchor.json', '07_snapshot.json', '08_handoff_scans.json', '09_divisor_census.json', '09_snapshot.json', '10_s8_supersede.json', '11_s9_propagation.json', '12_s10_fence.json', '13_s11_generation.json', '99_reproducibility.txt', 'run_01_s"
   }
  ],
  "summary": {
-  "pass": 96,
-  "total": 96
+  "pass": 100,
+  "total": 100
  },
  "applied_status": {
   "D1": {
@@ -540,7 +560,8 @@
    "09_divisor_census.py",
    "10_s8_supersede_scan.py",
    "11_s9_retired_propagation.py",
-   "12_s10_fence_scan.py"
+   "12_s10_fence_scan.py",
+   "13_s11_generation_gate.py"
   ],
   "docs": [
    "01_criteria_frozen.md",
@@ -565,6 +586,7 @@
    "10_s8_supersede.json",
    "11_s9_propagation.json",
    "12_s10_fence.json",
+   "13_s11_generation.json",
    "99_reproducibility.txt",
    "run_01_scan.log",
    "run_02_exact.log",
@@ -577,7 +599,8 @@
    "run_09_census.log",
    "run_10_s8.log",
    "run_11_s9.log",
-   "run_12_s10.log"
+   "run_12_s10.log",
+   "run_13_s11.log"
   ]
  }
 }

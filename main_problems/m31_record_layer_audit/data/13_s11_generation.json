@@ -1,0 +1,1107 @@
+{
+ "files": 1130,
+ "hits": 137,
+ "by_class": {
+  "B2m": 104,
+  "B3": 17,
+  "B2d": 16
+ },
+ "found": [
+  {
+   "file": "README.md",
+   "record": "ROOT",
+   "line": 60,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "| `N_gen = 3` 之來源 | 十候選全滅；問題重定型為「典範滿射 τ:F→S」 | M15 |"
+  },
+  {
+   "file": "README.md",
+   "record": "ROOT",
+   "line": 268,
+   "cls": "B3",
+   "why": "群階含 3 ∣ 階",
+   "text": "| M14 | u,d,s 之味標籤與站指派：結構來源與可固定性 | 味分類閉合（946 價對 / 43 類，真群作用 22 軌）、單標籤定理、`δ = Σγ − x` 三分律；Q1 判 ill-posed；`N_gen = 3` 仍屬輸入 | 全部閉合 |"
+  },
+  {
+   "file": "main_problems/m34_a5_breaking_label_source/final_result.md",
+   "record": "m34_a5_breaking_label_source",
+   "line": 12,
+   "cls": "B3",
+   "why": "群階含 3 ∣ 階",
+   "text": "**二歧**（本輪核心）：世代若承 `χ₃` ⟹ Schur ⟹ 等變映射 = 0（強迫三代退化）；"
+  },
+  {
+   "file": "main_problems/m34_a5_breaking_label_source/SESSION_START.md",
+   "record": "m34_a5_breaking_label_source",
+   "line": 27,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "> 等變路已封（Schur ⟹ 等變律強迫三代退化）。**問題唔係「有無律」，而係「破缺源係唔係已註冊結構」。**"
+  },
+  {
+   "file": "main_problems/m34_a5_breaking_label_source/docs/06_theorem_closure.md",
+   "record": "m34_a5_breaking_label_source",
+   "line": 78,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "(i) 若 Hom(G,C) = 1 且世代模為非平凡不可約 → 等變映射 = 0（Schur）⟹ 三代退化"
+  },
+  {
+   "file": "main_problems/m35_stage2_pair_extension_audit/docs/19_free_cf_structure.md",
+   "record": "m35_stage2_pair_extension_audit",
+   "line": 79,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "第三代：b vs τ：471.87 vs 260.32（差 82%）⟹ 不相等"
+  },
+  {
+   "file": "main_problems/m22_observational_field_layer/01_problem_record.md",
+   "record": "m22_observational_field_layer",
+   "line": 12,
+   "cls": "B3",
+   "why": "群階含 3 ∣ 階",
+   "text": "prereq:  M17 (§3 輸入門 CQ2–CQ5) + M6 (dof=1 定理) + M15 (N_gen=3) + M3 (Ω 比例) + M12 (CY₃ 投影) + M16 (A₅ 唯一解)"
+  },
+  {
+   "file": "main_problems/m4_mass_spectral_readout/01_problem_record.md",
+   "record": "m4_mass_spectral_readout",
+   "line": 571,
+   "cls": "B2d",
+   "why": "缺群階聲明",
+   "text": "**判別力檢定**：12 個結構形式（係數只由 `B=4`、`N_q=3`、`N_d=88`、`N_gen=3` 構成）中 **7 個通過 χ²<3**"
+  },
+  {
+   "file": "main_problems/m4_mass_spectral_readout/01_problem_record.md",
+   "record": "m4_mass_spectral_readout",
+   "line": 607,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "`paper/17_paper.md` L217–231 —「Chain eigenmodes 按 Z₂ grading `d = {3,2,0}` 分級 ⟹ 三代」；O216 — 色荷 = 嵌入層標籤。"
+  },
+  {
+   "file": "main_problems/m4_mass_spectral_readout/docs/34_u_d_sector_verdict_citation.md",
+   "record": "m4_mass_spectral_readout",
+   "line": 115,
+   "cls": "B2d",
+   "why": "缺群階聲明",
+   "text": "2. 若例外係真結構，則第一代機制與第二／三代機制必須由**同一算子**在同一譜上分出（例如某譜量跨越閾值）。v9 兩條公式之間冇呢個連接量 ⟹ 屬兩條獨立公式並置。"
+  },
+  {
+   "file": "main_problems/m4_mass_spectral_readout/docs/12_A_spectral_identity.md",
+   "record": "m4_mass_spectral_readout",
+   "line": 24,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "S ∈ 18 個結構常數（B=4, N_d=44, L=88, F/L 數列, N_gen=3 …）"
+  },
+  {
+   "file": "main_problems/m4_mass_spectral_readout/docs/12_A_spectral_identity.md",
+   "record": "m4_mass_spectral_readout",
+   "line": 37,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "S (18): 1, B=4, N_d=44, L=88, N_gen=3, F₅=5, F₇=13, F₈=21, L₅=11, L₇=29, L₉=76,"
+  },
+  {
+   "file": "main_problems/m4_mass_spectral_readout/docs/16_scale_operator.md",
+   "record": "m4_mass_spectral_readout",
+   "line": 18,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "S0 結構輸入（零參數）：N_gen=3、B=4、L₅=11、n_f=2·N_gen=6"
+  },
+  {
+   "file": "main_problems/m4_mass_spectral_readout/docs/16_scale_operator.md",
+   "record": "m4_mass_spectral_readout",
+   "line": 49,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "| 結構輸入 | N_gen=3、B=4、L₅=11、n_f=2N_gen=6、C_F=B/N_gen=4/3、γ₀=6C_F=2B=8、γ₁=12+8n_f/9 |"
+  },
+  {
+   "file": "main_problems/m4_mass_spectral_readout/docs/29_operator_structure.md",
+   "record": "m4_mass_spectral_readout",
+   "line": 84,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "| V5 | 不得引入未註冊常數；`B = 4`、`N_d = 88`、`N_gen = 3` 之外唔准加 |"
+  },
+  {
+   "file": "main_problems/m4_mass_spectral_readout/docs/32_flavour_structure_scout.md",
+   "record": "m4_mass_spectral_readout",
+   "line": 19,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "| `paper/17_paper.md` L217–231 | 「Chain eigenmodes 按 Z₂ grading `d = {3, 2, 0}` 分級 ⟹ 三代，無 fine-tuning」 |"
+  },
+  {
+   "file": "main_problems/m4_mass_spectral_readout/docs/30_prediction_envelope.md",
+   "record": "m4_mass_spectral_readout",
+   "line": 18,
+   "cls": "B2d",
+   "why": "缺群階聲明",
+   "text": "## 二、模型類（12 個，全部係數只由已註冊整數 `B = 4`、`N_q = 3`、`N_d = 88`、`N_gen = 3` 構成）"
+  },
+  {
+   "file": "main_problems/m7_hadron_model_basis/01_problem_record.md",
+   "record": "m7_hadron_model_basis",
+   "line": 73,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "| v9 `paper/17_paper.md` L217–231 | 鏈本徵模按 Z₂ grading `d = {3,2,0}` 分級 ⟹ 三代，無 fine-tuning | ✅ 原文 |"
+  },
+  {
+   "file": "main_problems/m7_hadron_model_basis/data/snapshots/01_problem_record.md",
+   "record": "m7_hadron_model_basis",
+   "line": 73,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "| v9 `paper/17_paper.md` L217–231 | 鏈本徵模按 Z₂ grading `d = {3,2,0}` 分級 ⟹ 三代，無 fine-tuning | ✅ 原文 |"
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/docs/01_exchange_law.md",
+   "record": "m2_sync_desync_exchange",
+   "line": 441,
+   "cls": "B3",
+   "why": "群階含 3 ∣ 階",
+   "text": "B=4｜N_gen=3｜N_d=44｜N_d+1=45｜Σγ=90｜K_tree=33｜2E_sync=123｜2×88=176"
+  },
+  {
+   "file": "main_problems/m13_flavour_orthogonality/01_problem_record.md",
+   "record": "m13_flavour_orthogonality",
+   "line": 171,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "**K_tree 探測（`docs/06`）**：目標窗 `α_s/α_u ∈ [3.3048, 4.1300]`（寬 22.2%），窗內唯一整數 = **4**（`N_gen=3` 於 `z=-1.74` 窗外）。M5 唯一存活核類 `B^{-d_tree}` 移植作 `α` ⟹ `ρ_d = -"
+  },
+  {
+   "file": "main_problems/m13_flavour_orthogonality/docs/18_full_push.md",
+   "record": "m13_flavour_orthogonality",
+   "line": 86,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "對 `{B=4, 2(=√B), N_gen=3, N_d=44, γ44=4, rank(A₂)=2, log2B=2, B−1=3, N_d+1=45}` 掃"
+  },
+  {
+   "file": "main_problems/m13_flavour_orthogonality/docs/05_universality.md",
+   "record": "m13_flavour_orthogonality",
+   "line": 61,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "| `N_gen = 3` | 3 | −1.74 | 🟡 2σ內 |"
+  },
+  {
+   "file": "main_problems/m13_flavour_orthogonality/docs/05_universality.md",
+   "record": "m13_flavour_orthogonality",
+   "line": 90,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "- **精度路線**：`σ_ρd` 需 ≤ `0.0125` 方能分辨 `B=4` 與 `N_gen=3`（差 1.0 = 2.4σ @現精度）⟹ 需 3.6× 改善。"
+  },
+  {
+   "file": "main_problems/m13_flavour_orthogonality/docs/06_ktree_alpha_probe.md",
+   "record": "m13_flavour_orthogonality",
+   "line": 17,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "`N_gen = 3` 落窗外（`z = −1.74`）；故若 `α_s/α_u ∈ ℤ`，則**必為 4**（`= B = γ₄₄ = 180/45 = 176/44 = B²/B`）。"
+  },
+  {
+   "file": "main_problems/m13_flavour_orthogonality/docs/11_t1_provenance_theorem.md",
+   "record": "m13_flavour_orthogonality",
+   "line": 25,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "| `d` | **Z₂ grading = 世代**（`paper/17` L217–231：三代） | `{3,2,0}` |"
+  },
+  {
+   "file": "main_problems/m10_existence_legality/docs/04_topology_gate.md",
+   "record": "m10_existence_legality",
+   "line": 69,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "N_d = 88 = 8 × 11，N_gen = 3，88 mod 3 = 1 ≠ 0"
+  },
+  {
+   "file": "main_problems/m10_existence_legality/docs/04_topology_gate.md",
+   "record": "m10_existence_legality",
+   "line": 79,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "B 反常係數（SM 手徵內容）= N_gen = 3 ≠ 0"
+  },
+  {
+   "file": "main_problems/m10_existence_legality/docs/04_topology_gate.md",
+   "record": "m10_existence_legality",
+   "line": 107,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "- 反常係數 `N_gen = 3` 係引用 SM 手徵內容；IDCM 之費米子表示是否與 SM 完全同（O124 已判 8 個規範反常 = 0）本輪**未重驗**。"
+  },
+  {
+   "file": "main_problems/m14_uds_assignment/final_result.md",
+   "record": "m14_uds_assignment",
+   "line": 7,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "`N_gen = 3` 仍屬輸入；重現閘 `PASS 15 / CONV 1 / FAIL 0`。零上游寫入；發還只經 `register`。"
+  },
+  {
+   "file": "main_problems/m14_uds_assignment/final_result.md",
+   "record": "m14_uds_assignment",
+   "line": 46,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "| **Q4 判** | 🔴 **死**。範圍：{112 三元組}＋{站數 2,3,4,5}。`N_gen = 3` **仍是輸入** | `docs/06 §六` |"
+  },
+  {
+   "file": "main_problems/m14_uds_assignment/01_problem_record.md",
+   "record": "m14_uds_assignment",
+   "line": 33,
+   "cls": "B2d",
+   "why": "缺群階聲明",
+   "text": "⟹ 問：`N_gen = rank(耦合塊)+1` 可否升為**定理**（而非觀察）？若可，`N_gen = 3` 由此得結構解釋。"
+  },
+  {
+   "file": "main_problems/m14_uds_assignment/01_problem_record.md",
+   "record": "m14_uds_assignment",
+   "line": 69,
+   "cls": "B2d",
+   "why": "缺群階聲明",
+   "text": "| R5 | **第三槽定理**：`N_gen = rank(耦合塊)+1` 可否由 Gram 之秩結構證成（而非觀察）；並以 `δ_c≈0` 作唯一可測檢定 | Q4 | 升格門檻高；忌以 `N_gen=3`（已知）作前提再證 `=3` |"
+  },
+  {
+   "file": "main_problems/m14_uds_assignment/README.md",
+   "record": "m14_uds_assignment",
+   "line": 590,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "**四問全滅（scoped no-go）**：`(站指派, 標籤, 序)` 三者**全部係外部輸入**，`N_gen = 3` 亦仍是輸入。"
+  },
+  {
+   "file": "main_problems/m14_uds_assignment/docs/06_q4_third_slot.md",
+   "record": "m14_uds_assignment",
+   "line": 95,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "⟹ **`N_gen = 3` 在現有結構中仍是輸入，而非結論。**"
+  },
+  {
+   "file": "main_problems/m14_uds_assignment/docs/06_q4_third_slot.md",
+   "record": "m14_uds_assignment",
+   "line": 105,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "record 之風險欄「升格門檻高；忌以 `N_gen=3`（已知）作前提再證 `=3`」——"
+  },
+  {
+   "file": "main_problems/m14_uds_assignment/docs/10_classification_first_step.md",
+   "record": "m14_uds_assignment",
+   "line": 60,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "N_gen        = 3    （世代數——M14 docs/06 已判其為輸入）"
+  },
+  {
+   "file": "main_problems/m14_uds_assignment/docs/03_q2a_label_provenance.md",
+   "record": "m14_uds_assignment",
+   "line": 31,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "| `04_extended_verify.py` L262 | `check(\"D6. 3 generations from chain modes k={1,4,5}\", len(gen_modes) == 3)` | `gen_modes` 係字面 `[1,4,5]` ⟹ `len == 3`"
+  },
+  {
+   "file": "main_problems/m14_uds_assignment/docs/21_budget_defect_dyadic_depth.md",
+   "record": "m14_uds_assignment",
+   "line": 68,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "④ ⚠ **「3 層」是否即 `N_gen = 3`：不作主張。** 依 `docs/19` 單標籤定理，3 只能係**計數**；"
+  },
+  {
+   "file": "main_problems/m14_uds_assignment/docs/07_verdicts_and_handoffs.md",
+   "record": "m14_uds_assignment",
+   "line": 22,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "`N_gen = 3` 亦**仍是輸入**。"
+  },
+  {
+   "file": "main_problems/m6_scale_dof_theorem/docs/18_residual_push.md",
+   "record": "m6_scale_dof_theorem",
+   "line": 18,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "| `N_gen = 3` | 3 | ⟸ `B − 1` | 衍出 |"
+  },
+  {
+   "file": "main_problems/m20_third_factor_carrier/docs/06_r7_fractional_weights.md",
+   "record": "m20_third_factor_carrier",
+   "line": 24,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "| `1/3` | `\\|S\\| = N_gen = 3`（味站數） | ✅ |"
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/final_result.md",
+   "record": "m15_cross_carrier_flavour",
+   "line": 1,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "# M15 — 跨載體味結構：「3」之身份（`N_gen = 3`）"
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/final_result.md",
+   "record": "m15_cross_carrier_flavour",
+   "line": 130,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "M14 11-27：N_gen = 3 之缺口 = 分割映射（非數字）⟹ 與本 O 診斷一致。"
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/SESSION_START.md",
+   "record": "m15_cross_carrier_flavour",
+   "line": 149,
+   "cls": "B2d",
+   "why": "缺群階聲明",
+   "text": "V₄ 非平凡特徵標恰 3、每通道 1 維 ⟹ **溢出定義上不可能**；填滿無額外自由度（三代存在 = 三通道佔用）。"
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/01_problem_record.md",
+   "record": "m15_cross_carrier_flavour",
+   "line": 25,
+   "cls": "B2d",
+   "why": "缺群階聲明",
+   "text": "**主問題**：味之「3」（`N_gen = 3`，及其在 u,d,s 之標籤／序上之對應）能否由**本載體以外**之結構給出？"
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/01_problem_record.md",
+   "record": "m15_cross_carrier_flavour",
+   "line": 100,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "| 10 | `docs/07`、`final_result.md` | 判詞 | 四載體全滅（scoped）；`N_gen = 3` 維持**輸入**地位 | 🔴 |"
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/01_problem_record.md",
+   "record": "m15_cross_carrier_flavour",
+   "line": 436,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "② 排除 γ₀：γ₀ = 0 ⟹ m = M₀√γ₀ = 0（無質量，不可能是三代之一）；"
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/01_problem_record.md",
+   "record": "m15_cross_carrier_flavour",
+   "line": 468,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "| `N_gen = 3 = 60·Ω_b` | ✅ 成立，但屬**計數／分支**陳述，非能量陳述 |"
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/01_problem_record.md",
+   "record": "m15_cross_carrier_flavour",
+   "line": 741,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "三代費米子全部存在 ⟺ 三個通道全被佔用"
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/01_problem_record.md",
+   "record": "m15_cross_carrier_flavour",
+   "line": 918,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "| 4 | **M8** | 回執接受「無需行動」；★反向一報：`N_gen = 3 屬輸入層` 之類比與 `3 = γ_max−1` 衝突 | ✅ `docs/07` 加更正（`3` 非輸入層，與 `M₀` 不同類）；⚠ **M8 引「README §221」查無此句**（`README` 全文零"
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/01_problem_record.md",
+   "record": "m15_cross_carrier_flavour",
+   "line": 1072,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "| M14 11-27 | 交付＋通報：`N_gen = 3` 缺口係**分割映射**；3 之身份後續只經 M27 | ✅ 回執 |"
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/01_problem_record.md",
+   "record": "m15_cross_carrier_flavour",
+   "line": 1273,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "未解：B − 1 佔用 3 通道之「為何係 3」= 三代存在，屬現象輸入（docs/17 已定為預言）"
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/README.md",
+   "record": "m15_cross_carrier_flavour",
+   "line": 88,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": ">    ⟹ 整數階梯 k=3 +0.22σ ★｜k=2 −5.18σ｜k=4 +5.63σ ⟹ **唯一選出 N_gen = 3**"
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/README.md",
+   "record": "m15_cross_carrier_flavour",
+   "line": 221,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "⟹ `N_gen = 3` 維持**輸入**地位（與 `M₀` 同類）。"
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/out_of_scope/README.md",
+   "record": "m15_cross_carrier_flavour",
+   "line": 12,
+   "cls": "B2d",
+   "why": "缺群階聲明",
+   "text": "**M15 範圍界線**：味之「3」（`N_gen = 3`）能否由**本載體以外**之結構給出。"
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/docs/04_count_census_and_partition_test.md",
+   "record": "m15_cross_carrier_flavour",
+   "line": 18,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "N_gen = 3 在 SM 之定義 = 費米子表示空間中 (SM rep) 之**重數**"
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/docs/28_budget_level_structure.md",
+   "record": "m15_cross_carrier_flavour",
+   "line": 81,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "④ 未解：`B − 1` 佔用 3 個通道之「為何係 3」（= 三代存在）屬現象輸入；"
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/docs/07_verdicts.md",
+   "record": "m15_cross_carrier_flavour",
+   "line": 61,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "⟹ 定位：**N_gen = 3 屬「輸入」層**（與 M₀ 同類），除非日後註冊出 V_gen 之載體。"
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/docs/06_cy3_verdict.md",
+   "record": "m15_cross_carrier_flavour",
+   "line": 12,
+   "cls": "B2d",
+   "why": "缺群階聲明",
+   "text": "C2：`CY₃`（`h11 = 36`、`h21 = 98`）能否給出 `N_gen = 3`？"
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/docs/06_cy3_verdict.md",
+   "record": "m15_cross_carrier_flavour",
+   "line": 79,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "| **C2 能否供 `N_gen = 3`** | 🔴 **不能**（已註冊 primitive ＋ 已註冊機制） | — |"
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/docs/32_a5_invariant_degrees_and_torsion_split.md",
+   "record": "m15_cross_carrier_flavour",
+   "line": 92,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "| 鏈 | 群 | `3` 之扭結 | 三代扇區可分次？ |"
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/docs/32_a5_invariant_degrees_and_torsion_split.md",
+   "record": "m15_cross_carrier_flavour",
+   "line": 105,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "三代族之實證落點全部在 `/90`（有 3 扭結），`/88`（無 3 扭結）零命中。"
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/docs/10_tenth_candidate_downgrade.md",
+   "record": "m15_cross_carrier_flavour",
+   "line": 81,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "⟹ 此為「N_gen 之量度」，**非**「N_gen = 3 之推導」；不得作 M15 之閉合證據。"
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/docs/08_ninth_candidate_h11_minus_M.md",
+   "record": "m15_cross_carrier_flavour",
+   "line": 16,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "v10 o72 docs/01 §2.2：「33 = h¹¹ − N_gen = 36 − 3」"
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/docs/08_ninth_candidate_h11_minus_M.md",
+   "record": "m15_cross_carrier_flavour",
+   "line": 42,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "⑤ o72/01 §2.2：「33 = h¹¹ − N_gen = 36 − 3」               ← 定義性陳述"
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/docs/12_verification_and_budget_anchor.md",
+   "record": "m15_cross_carrier_flavour",
+   "line": 44,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "⟹ **預算之 3 之結構源 = `γ_max − 1`（Nyquist 減一），唔係 `N_gen`。** `N_gen = 3` 係**識別**（先有 3，後貼世代標籤），非反推。"
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/docs/12_verification_and_budget_anchor.md",
+   "record": "m15_cross_carrier_flavour",
+   "line": 84,
+   "cls": "B2d",
+   "why": "缺群階聲明",
+   "text": "⟹ N_gen = 3 由 γ_max = 4（Nyquist 定理）＋ 預算結構強制，零參數。"
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/docs/01_frozen_criteria.md",
+   "record": "m15_cross_carrier_flavour",
+   "line": 12,
+   "cls": "B3",
+   "why": "群階含 3 ∣ 階",
+   "text": "`N_gen = 3` 之**結構身份**能否由本載體以外之結構給出？"
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/docs/09_tenth_candidate_ngen_equals_B_minus_1.md",
+   "record": "m15_cross_carrier_flavour",
+   "line": 117,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "四載體之判死**不變**；新增者為「強子質量比 ⟹ `N_gen = 3`」之觀測錨定。"
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/docs/16_zero_mode_arbitration.md",
+   "record": "m15_cross_carrier_flavour",
+   "line": 33,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "| `γ₀` | `0` | 常向量（零動量）⟹ 全局真空模；`m = M₀√γ₀ = 0` | ❌ **無質量**，唔可能係三代費米子之一；且真空側已計入 41，再計即**雙重計數** |"
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/docs/16_zero_mode_arbitration.md",
+   "record": "m15_cross_carrier_flavour",
+   "line": 102,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "| `N_gen = 3 = 60·Ω_b` | 🟡 識別 | ✅ 成立，但屬**計數／分支**陳述，**非能量陳述** |"
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/docs/23_capacity_saturation.md",
+   "record": "m15_cross_carrier_flavour",
+   "line": 43,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "觀測側：三代費米子全部存在 ⟹ 三通道全佔用 ⟹ 填滿"
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/docs/23_capacity_saturation.md",
+   "record": "m15_cross_carrier_flavour",
+   "line": 47,
+   "cls": "B2d",
+   "why": "缺群階聲明",
+   "text": "⟹ 唯一經驗輸入係「三代皆存在」；而通道數 3 係本 O 導出（`docs/17`）。"
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/docs/23_capacity_saturation.md",
+   "record": "m15_cross_carrier_flavour",
+   "line": 48,
+   "cls": "B2d",
+   "why": "缺群階聲明",
+   "text": "⟹ 三代存在 = 三通道被佔用，係同一件事之兩種講法 —— 故「填滿」**冇額外自由度**。"
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/docs/23_capacity_saturation.md",
+   "record": "m15_cross_carrier_flavour",
+   "line": 57,
+   "cls": "B2d",
+   "why": "缺群階聲明",
+   "text": "| 填滿 | ✅ 無額外自由度 | 「三代存在」= 三通道佔用 |"
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/docs/11_gate_candidate_and_provenance_scan.md",
+   "record": "m15_cross_carrier_flavour",
+   "line": 36,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "N_gen = 3（散文後綴）        × 2   ⟹ 仍係字面"
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/docs/11_gate_candidate_and_provenance_scan.md",
+   "record": "m15_cross_carrier_flavour",
+   "line": 55,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "`p2/61_p7_tree_forcing.py:21` 亦把 `N_gen = 3` 寫入輸入元組，再「證明」`N_gen = K_tree/L₅ = 3`"
+  },
+  {
+   "file": "main_problems/m15_cross_carrier_flavour/docs/11_gate_candidate_and_provenance_scan.md",
+   "record": "m15_cross_carrier_flavour",
+   "line": 104,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "即：**穿過 κ = B^{−2} 之閘門而仍可見之層數**；三個層 n = 0,1,2 全序 ⟹ 對應三代（保序唯一）。"
+  },
+  {
+   "file": "main_problems/m3_omega_ratio_lock/01_problem_record.md",
+   "record": "m3_omega_ratio_lock",
+   "line": 46,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "🔴 P1: 分子 3/16/41 嘅結構個體原因——N_gen=3、B²=16、⟨W⟩²/Σγ=61.5/90 各自獨立成立, 但點解宏觀份額直接用呢三個量? (需機制: 微觀量 → 宏觀份額嘅鎖定理論)"
+  },
+  {
+   "file": "main_problems/m3_omega_ratio_lock/01_problem_record.md",
+   "record": "m3_omega_ratio_lock",
+   "line": 232,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "**追加（同日，生成閉包）**：全部預算數可塌縮為 `(B=4, N_gen=3, L₅=11)` 之函數 ——"
+  },
+  {
+   "file": "main_problems/m3_omega_ratio_lock/01_problem_record.md",
+   "record": "m3_omega_ratio_lock",
+   "line": 262,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "⟹ N_gen=3 ⟹ N_d=44 ⟹ L₅=11, K_tree=33, Σγ=90, 2⟨W⟩²=123"
+  },
+  {
+   "file": "main_problems/m3_omega_ratio_lock/docs/04_round4_oplus_legitimacy.md",
+   "record": "m3_omega_ratio_lock",
+   "line": 35,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "| **秩路線（本 M）** | chain rank `N_d−N_gen = 41`；tree rank `B² = 16`；閘門 `N_gen = 3` | 份額 41/3/16 |"
+  },
+  {
+   "file": "main_problems/m3_omega_ratio_lock/docs/04_round4_oplus_legitimacy.md",
+   "record": "m3_omega_ratio_lock",
+   "line": 103,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "基礎整數:  B = 4 (≡ γ_max, Nyquist) ;  N_gen = 3 (⌈ln B²⌉) ;  L₅ = 11 (Lucas)"
+  },
+  {
+   "file": "main_problems/m3_omega_ratio_lock/docs/03_round3_r3_operatorization.md",
+   "record": "m3_omega_ratio_lock",
+   "line": 36,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "| **N_gen = 3** | `P_κ`（chain 閘門投影）| `rank{n ≥ 0 : e^{−n} > κ = B⁻²}` | **3**（n=0,1,2）|"
+  },
+  {
+   "file": "main_problems/m26_product_spectrum_mass_carrier/final_result.md",
+   "record": "m26_product_spectrum_mass_carrier",
+   "line": 9,
+   "cls": "B3",
+   "why": "群階含 3 ∣ 階",
+   "text": "② 等變（canonical）選模律**不可能**（`Aut(譜) = {e}` ＋ `Hom(A₅,Z_N) = 0` ＋ Schur `Hom(3,1) = 0` ⟹ 等變律強迫三代退化，違反 4.9 dex）。"
+  },
+  {
+   "file": "main_problems/m26_product_spectrum_mass_carrier/docs/06_r5_complete_achievable_and_nogo.md",
+   "record": "m26_product_spectrum_mass_carrier",
+   "line": 101,
+   "cls": "B3",
+   "why": "群階含 3 ∣ 階",
+   "text": "⟹ Schur：Hom_{A₅}(3, 1) = 0 ⟹ 由三代三重態到（平凡）態集之等變映射【只能為零】"
+  },
+  {
+   "file": "main_problems/m26_product_spectrum_mass_carrier/docs/01_r1_gate_and_frozen_criteria.md",
+   "record": "m26_product_spectrum_mass_carrier",
+   "line": 39,
+   "cls": "B2d",
+   "why": "缺群階聲明",
+   "text": "| **S4** 世代↔釘層（換讀法） | `ℓ = (0, 11, 33)[g]`；`n` 由扇區取極值模 `Up→44, Down→22, Lepton→1` | 三釘層 = 三代之一種讀法 |"
+  },
+  {
+   "file": "main_problems/m26_product_spectrum_mass_carrier/docs/01_r1_gate_and_frozen_criteria.md",
+   "record": "m26_product_spectrum_mass_carrier",
+   "line": 40,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "| **S5** 對角帶 `n + ℓ = N_d` | `ℓ = ℓ_σ`；`n = 44 − ℓ`（Up→44、Down→33、Lepton→11），三代共用 ⟹ 退化 | `N_d = 44` 對角 |"
+  },
+  {
+   "file": "main_problems/m26_product_spectrum_mass_carrier/docs/01_r1_gate_and_frozen_criteria.md",
+   "record": "m26_product_spectrum_mass_carrier",
+   "line": 41,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "| **S6** Z₂ 自對偶配對 | `ℓ = ℓ_σ`；`n(g=1)=1`、`n(g=2)=22`（自對偶）、`n(g=3)=44−1=43` | `γ_{44−n} = 4 − γ_n` ⟹ 三代成 `{n, 44−n}` 對 ＋ 自對偶中項 |"
+  },
+  {
+   "file": "main_problems/m26_product_spectrum_mass_carrier/docs/04_selection_laws_and_null.md",
+   "record": "m26_product_spectrum_mass_carrier",
+   "line": 14,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "S1  ℓ=ℓ_σ ; n=(1,22,44)[g]      S5  ℓ=ℓ_σ ; n=44−ℓ_σ（三代退化）"
+  },
+  {
+   "file": "main_problems/m21_algebra_generator/SESSION_START.md",
+   "record": "m21_algebra_generator",
+   "line": 23,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "① 零 import 重建 {N_d=44, B=4, Σγ=90, h11=36, h21=98, N_gen=3, 88} 七量"
+  },
+  {
+   "file": "main_problems/m21_algebra_generator/docs/02_cy3_route_and_pool_gate.md",
+   "record": "m21_algebra_generator",
+   "line": 18,
+   "cls": "B3",
+   "why": "群階含 3 ∣ 階",
+   "text": "B=4, Σγ=90, N_gen=3, |G|=60, K_tree=33, F₁₀=55, L₄=7, L₅=11 }   （13 項）"
+  },
+  {
+   "file": "main_problems/m27_delta_generation_trisection/final_result.md",
+   "record": "m27_delta_generation_trisection",
+   "line": 21,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "- **T-A7** 無 ℤ/3 分次：ℤ_44 元素階 `{2,4,11,22,44}`、Hom(ℤ_44,ℤ/3)=0、軌空間（22 點）誘導置換恆等 ⟹ 三代扇區必非協變（覆蓋**全部**協變量）"
+  },
+  {
+   "file": "main_problems/m27_delta_generation_trisection/final_result.md",
+   "record": "m27_delta_generation_trisection",
+   "line": 28,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "M14（§四十三 43 類／站指派 ill-posed、§三十二 δ 22 值、§四十五 遮罩代數）→ M15（`N_gen=3` 跨載體全滅）→ M26（約定裁定：新計算一律 `/88`）→ M27"
+  },
+  {
+   "file": "main_problems/m27_delta_generation_trisection/final_result.md",
+   "record": "m27_delta_generation_trisection",
+   "line": 47,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "- **「Δ 之三分解承載 N_gen = 3」** —— mod-3 三分非協變（14/21 軌被切開）；與隨機 14/14/14 不可分（p 0.54／1.00）"
+  },
+  {
+   "file": "main_problems/m27_delta_generation_trisection/SESSION_START.md",
+   "record": "m27_delta_generation_trisection",
+   "line": 80,
+   "cls": "B2d",
+   "why": "缺群階聲明",
+   "text": "**狀態重申**：`closed｜falsified`。路線 Ⅱ（Δ 三分解 ⟹ N_gen=3）判死之理由係**結構不可能**（非協變），非「未找到」。"
+  },
+  {
+   "file": "main_problems/m27_delta_generation_trisection/SESSION_START.md",
+   "record": "m27_delta_generation_trisection",
+   "line": 159,
+   "cls": "B3",
+   "why": "群階含 3 ∣ 階",
+   "text": "禁區：T-A11 ≠「A₅ 已給出 N_gen = 3」"
+  },
+  {
+   "file": "main_problems/m27_delta_generation_trisection/SESSION_START.md",
+   "record": "m27_delta_generation_trisection",
+   "line": 171,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "ledger 195 不變（本輪零新機核）｜全部推送明寫「3 階元素 ≠ 三代扇區」"
+  },
+  {
+   "file": "main_problems/m27_delta_generation_trisection/01_problem_record.md",
+   "record": "m27_delta_generation_trisection",
+   "line": 5,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "title:   Δ 結構之三-代分解（43 軌含唯一單元軌；餘 42 = 3×14）能否承載 N_gen = 3"
+  },
+  {
+   "file": "main_problems/m27_delta_generation_trisection/01_problem_record.md",
+   "record": "m27_delta_generation_trisection",
+   "line": 12,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "prereq:  M14（§四十三 43 軌；§三十五 遮罩代數）+ M15（N_gen=3 跨載體全滅）+ M13（味正交）"
+  },
+  {
+   "file": "main_problems/m27_delta_generation_trisection/01_problem_record.md",
+   "record": "m27_delta_generation_trisection",
+   "line": 38,
+   "cls": "B2d",
+   "why": "缺群階聲明",
+   "text": "| Q2 | 單元軌 `Δ=43`（直徑對 `(1,44)`）之結構身份（真空／基準／對極）？ | 若它係「基準」，則三代 = 餘 42 之三分有結構理由 |"
+  },
+  {
+   "file": "main_problems/m27_delta_generation_trisection/01_problem_record.md",
+   "record": "m27_delta_generation_trisection",
+   "line": 39,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "| Q3 | 若 Q1 命中，三代之**質量序**（14/14/14）能否落 γ 譜？ | 唔能 ⟹ 只係【分類語言】非機制 |"
+  },
+  {
+   "file": "main_problems/m27_delta_generation_trisection/01_problem_record.md",
+   "record": "m27_delta_generation_trisection",
+   "line": 51,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "| T3 | 若命中，三代指派能否產生可盲測之質量比預言 | 唔能 ⟹ 降為分類結果 |"
+  },
+  {
+   "file": "main_problems/m27_delta_generation_trisection/01_problem_record.md",
+   "record": "m27_delta_generation_trisection",
+   "line": 134,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "| **T3** | 三代→可盲測質量比 | ⚪ 不適用 | 前置全滅；指派 = M14 §四十三 ill-posed（禁區） |"
+  },
+  {
+   "file": "main_problems/m27_delta_generation_trisection/01_problem_record.md",
+   "record": "m27_delta_generation_trisection",
+   "line": 287,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "軌空間誘導置換恆等 ⟹ 任何「三代扇區」必然非協變。"
+  },
+  {
+   "file": "main_problems/m27_delta_generation_trisection/01_problem_record.md",
+   "record": "m27_delta_generation_trisection",
+   "line": 539,
+   "cls": "B3",
+   "why": "已聲明商路／細化（豁免）",
+   "text": "⚠ 禁區：T-A11 不等於「A₅ 已給出 N_gen = 3」；3 階元素 ≠ 三代扇區"
+  },
+  {
+   "file": "main_problems/m27_delta_generation_trisection/01_problem_record.md",
+   "record": "m27_delta_generation_trisection",
+   "line": 568,
+   "cls": "B3",
+   "why": "已聲明商路／細化（豁免）",
+   "text": "| 17 | **M31**（層級審計） | T-A11 作層級判據：凡「由群結構得 `N_gen = 3`」，其對稱群階不被 3 整除即可逕判死；警示「母群有 3 ⟹ 44-環像有 3」為無效推論 | `docs/12` |"
+  },
+  {
+   "file": "main_problems/m27_delta_generation_trisection/01_problem_record.md",
+   "record": "m27_delta_generation_trisection",
+   "line": 595,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "T-A11 之範圍聲明在每封都明寫：「3 階元素 ≠ 三代扇區」"
+  },
+  {
+   "file": "main_problems/m27_delta_generation_trisection/01_problem_record.md",
+   "record": "m27_delta_generation_trisection",
+   "line": 665,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "M31 採納 S10（圍欄判據）與 S11（三代算術閘 T-A11＋商障礙）⟹ 屬其判據層，不改本 M 任何數字"
+  },
+  {
+   "file": "main_problems/m27_delta_generation_trisection/docs/09_handoff_and_residuals.md",
+   "record": "m27_delta_generation_trisection",
+   "line": 31,
+   "cls": "B3",
+   "why": "已聲明商路／細化（豁免）",
+   "text": "| 8 | **M31**（`closed`，層級審計） | `docs/12_carrier_arithmetic_criterion.md` | **T-A11 判據推送**：凡「由群結構得 `N_gen = 3`」之句，若其對稱群階不被 3 整除即可逕判死；並警示「母群有 3 ⟹ 44-環像有"
+  },
+  {
+   "file": "main_problems/m27_delta_generation_trisection/docs/04_null_mc_and_criteria.md",
+   "record": "m27_delta_generation_trisection",
+   "line": 60,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "| **T3** | 三代指派能否產生可盲測質量比預言？ | ⚪ **前置失敗（NA1/T1/T2 皆 🔴）⟹ 不適用**；且指派 = M14 §四十三 ill-posed（禁區） |"
+  },
+  {
+   "file": "main_problems/m27_delta_generation_trisection/docs/05_q2_q4_singleton.md",
+   "record": "m27_delta_generation_trisection",
+   "line": 31,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "⟹ 以 Δ=43 為「三代之基準」不成立；排除它只係「刪一個標籤」，唔係「取基準」"
+  },
+  {
+   "file": "main_problems/m27_delta_generation_trisection/docs/05_q2_q4_singleton.md",
+   "record": "m27_delta_generation_trisection",
+   "line": 56,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "排除單元軌 = 對稱破壞之 relabel（令 Z₂ 平衡 21/21），唔係三代機制"
+  },
+  {
+   "file": "main_problems/m27_delta_generation_trisection/docs/05_q2_q4_singleton.md",
+   "record": "m27_delta_generation_trisection",
+   "line": 78,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "⟹ 兩個問題皆已答盡（無殘留可推項），不得再以「Δ 類」為三代載體"
+  },
+  {
+   "file": "main_problems/m27_delta_generation_trisection/docs/06_verdict.md",
+   "record": "m27_delta_generation_trisection",
+   "line": 1,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "# docs/06 — 判詞終局：路線 Ⅱ 死（`Δ` 三分解承載 N_gen=3 之結構入口不存在）"
+  },
+  {
+   "file": "main_problems/m27_delta_generation_trisection/docs/06_verdict.md",
+   "record": "m27_delta_generation_trisection",
+   "line": 23,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "**Q3/Q4：三代之質量序能否落 γ 譜？`3∤43` 之障礙是否解除？**"
+  },
+  {
+   "file": "main_problems/m27_delta_generation_trisection/docs/06_verdict.md",
+   "record": "m27_delta_generation_trisection",
+   "line": 36,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "| T3 | 三代→可盲測質量比 | ⚪ 不適用 | 前置全滅 |"
+  },
+  {
+   "file": "main_problems/m27_delta_generation_trisection/docs/06_verdict.md",
+   "record": "m27_delta_generation_trisection",
+   "line": 43,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "① 「Δ 之三分解（43 ∖ Δ=43 ⟹ 42=3×14）承載 N_gen=3」"
+  },
+  {
+   "file": "main_problems/m27_delta_generation_trisection/docs/03_covariance_no_go.md",
+   "record": "m27_delta_generation_trisection",
+   "line": 59,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "⟹ 結構無法選出「mod-3 三代」；亦無法從 1.33e8 中選出任何一個"
+  },
+  {
+   "file": "main_problems/m27_delta_generation_trisection/docs/03_covariance_no_go.md",
+   "record": "m27_delta_generation_trisection",
+   "line": 82,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "⟹ 「Δ 之三分解承載 N_gen=3」= 🔴 結構上不可能（非「未解」）"
+  },
+  {
+   "file": "main_problems/m27_delta_generation_trisection/docs/10_invariant_algebra_and_no_Z3.md",
+   "record": "m27_delta_generation_trisection",
+   "line": 36,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "⟹ 任何「三代扇區」必然係**非協變選擇**（破壞 ℤ_44 對稱），與 NA1／T1 同源，但覆蓋**全部協變量**，"
+  },
+  {
+   "file": "main_problems/m27_delta_generation_trisection/docs/10_invariant_algebra_and_no_Z3.md",
+   "record": "m27_delta_generation_trisection",
+   "line": 77,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "T-A7 ✅ 定理：ℤ_44 無 3 階元素、軌空間誘導置換恆等 ⟹ 三代扇區必非協變（覆蓋全部協變量）"
+  },
+  {
+   "file": "main_problems/m27_delta_generation_trisection/docs/12_carrier_arithmetic_criterion.md",
+   "record": "m27_delta_generation_trisection",
+   "line": 63,
+   "cls": "B3",
+   "why": "群階含 3 ∣ 階",
+   "text": "**範圍警示（禁區）**：T-A11 **不得**被讀成「A₅ 已給出 N_gen = 3」。它只說「若要用群結構造 3，母群必須 3∣|G|」，"
+  },
+  {
+   "file": "main_problems/m27_delta_generation_trisection/docs/12_carrier_arithmetic_criterion.md",
+   "record": "m27_delta_generation_trisection",
+   "line": 64,
+   "cls": "B3",
+   "why": "群階含 3 ∣ 階",
+   "text": "對 A₅ 而言 3 只是**元素階**，離「三代扇區」尚有選出機制與物理指派兩關。"
+  },
+  {
+   "file": "main_problems/m19_mode_index_registry/SESSION_START.md",
+   "record": "m19_mode_index_registry",
+   "line": 49,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "| M14 | u/d/s 站指派、`N_gen=3` 輸入地位 | 唔改 u/d 已裁值，唔重推站指派 |"
+  },
+  {
+   "file": "main_problems/m19_mode_index_registry/01_problem_record.md",
+   "record": "m19_mode_index_registry",
+   "line": 28,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "| ③ 量之擁有權 | `k_q` 表：M14 只裁 `N_gen = 3`（輸入）與 u/d/s 站指派；**c／b／t 指數無任何 M 擁有** | ✅ 無主（部分） |"
+  },
+  {
+   "file": "main_problems/m19_mode_index_registry/01_problem_record.md",
+   "record": "m19_mode_index_registry",
+   "line": 76,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "| `N_gen = 3` | 仍屬**輸入** | M14 `final_result` L7 |"
+  },
+  {
+   "file": "main_problems/m19_mode_index_registry/docs/09_oa_closure.md",
+   "record": "m19_mode_index_registry",
+   "line": 83,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "✗ 「世代標籤必然係 3 值」—— docs/09 只說「若世代有 3 值則類數恰 9」，未證 N_gen = 3 之結構來源"
+  },
+  {
+   "file": "main_problems/m12_cy3_flavour_operator/docs/47_r31_m14_reply.md",
+   "record": "m12_cy3_flavour_operator",
+   "line": 49,
+   "cls": "B3",
+   "why": "群階含 3 ∣ 階",
+   "text": "| (c) | **冗餘**：`N_gen = 3` 已由 `B − 1 = N_c = 3` 給出（R21；`B = 4` 時唯一） ⟹ `h11/12` 不增資訊 | **否決** |"
+  },
+  {
+   "file": "main_problems/m12_cy3_flavour_operator/docs/61_r44_inbound_processing.md",
+   "record": "m12_cy3_flavour_operator",
+   "line": 82,
+   "cls": "B3",
+   "why": "群階含 3 ∣ 階",
+   "text": "| F9 | M27 | N2 發還：奇偶協變 `Z₂` 可否作味對 `Z₂` 標籤？（Q1–Q3） | **Q1 否**。**Q2 死因**：`Δ` 奇偶只給 `Z₂`，而味對需 `N_gen = 3` 階結構 ⟹ **階 2 與階 3 無同態單射**（`Z₂ ↪ Z₃` 不存在）⟹ 奇偶標籤**"
+  },
+  {
+   "file": "main_problems/m12_cy3_flavour_operator/docs/61_r44_inbound_processing.md",
+   "record": "m12_cy3_flavour_operator",
+   "line": 103,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "> 奇偶協變 `Z₂` **不能**作味對標籤：其階為 2，而味對需 `N_gen = 3` 階結構；`Z₂ → Z₃` 之群同態只有平凡者，故無單射可承載三分味。另 `B − 1 = N_c = 3` 為奇，與 `Z₂` 分級之 `±1` 亦不相容。"
+  },
+  {
+   "file": "main_problems/m12_cy3_flavour_operator/docs/11_r3p3_canonical_incidence.md",
+   "record": "m12_cy3_flavour_operator",
+   "line": 10,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "世代 = 按 n 排序每 N_gen=3 切一塊： g1{1,2,3}  g2{4,5,7}  g3{9,11,13}"
+  },
+  {
+   "file": "main_problems/m12_cy3_flavour_operator/docs/44_inter_m_handoff_audit.md",
+   "record": "m12_cy3_flavour_operator",
+   "line": 100,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "- **M15**（11-02）：CY₃ 不能供 `N_gen = 3` —— 唯一已註冊機制 `N_gen = |χ|/2`，`χ = 2(h11−h21) = −124` ⟹ `|χ|/2 = 62`（差 20.67 倍）；`3 = h11/12` 需 `12 ∉ {36,98,124,62}`"
+  },
+  {
+   "file": "main_problems/m17_cmb_large_scale_anomalies/01_problem_record.md",
+   "record": "m17_cmb_large_scale_anomalies",
+   "line": 103,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "- v11 結構常數（M3 Ω 比例、M6 dof=1、M15 N_gen=3、譜 γ 系列）與異常之對應檢驗"
+  },
+  {
+   "file": "main_problems/m8_m0_fan_rederivation/01_problem_record.md",
+   "record": "m8_m0_fan_rederivation",
+   "line": 529,
+   "cls": "B3",
+   "why": "群階含 3 ∣ 階",
+   "text": "★ **反向一報（跨記錄一致性）**：M15 `README §221` 與 `docs/07 §56` 仍寫「`N_gen = 3` 屬**輸入**層（與 M₀ 同類）」，"
+  },
+  {
+   "file": "main_problems/m8_m0_fan_rederivation/01_problem_record.md",
+   "record": "m8_m0_fan_rederivation",
+   "line": 975,
+   "cls": "B2m",
+   "why": "缺群階聲明",
+   "text": "§十八·2 我寫「M15 `README §221`／`docs/07 §56` 仍寫『N_gen=3 屬輸入層』」——**引文錯**："
+  }
+ ]
+}

@@ -212,6 +212,14 @@ def main():
     chk("B12 docs/06 載採納（S10／S11／商障礙）",
         "S10" in d06b and "S11" in d06b and "商障礙" in d06b)
 
+    # B13 S11 三代閘（scripts/13）
+    s13 = jload("data/13_s11_generation.json")
+    chk("B13 S11 掃描 md ≥ 1000", s13["files"] >= 1000, str(s13["files"]))
+    chk("B13 S11 B1（算術不可能）= 0", s13["by_class"].get("B1", 0) == 0, str(s13["by_class"]))
+    chk("B13 S11 有分類統計（B2d/B2m/B3）",
+        all(k in s13["by_class"] for k in ("B2d", "B2m", "B3")), str(s13["by_class"]))
+    chk("B13 docs/06 載 V₄ 反例與收窄", "V₄" in d06b and "收窄" in d06b)
+
     # ---------------- C. docs/03 套用狀態（斷鏈偵測） ----------------
     applied = {
         "D1": (f"{M14}/docs/49_final_push.md", "### 24.5 附註（append-only；M31"),
@@ -256,7 +264,7 @@ def main():
     chk("D data 產物齊（01,02,02exact,03,05,06,07,99,logs）",
         all(any(f.startswith(p) for f in data) for p in
             ("01_scan", "02_adjudication", "02_exact", "03_diffs", "05_w3", "06_doc",
-             "07_s5", "09_divisor", "10_s8", "11_s9", "12_s10", "99_")),
+             "07_s5", "09_divisor", "10_s8", "11_s9", "12_s10", "13_s11", "99_")),
         str(data))
 
     ok = sum(1 for c in CHECKS if c["ok"])

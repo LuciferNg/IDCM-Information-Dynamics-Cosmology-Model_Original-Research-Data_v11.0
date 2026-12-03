@@ -86,6 +86,10 @@
 [PASS] B12 S10 違規行 ≤ 10（收斂）  4
 [PASS] B12 S10 真缺陷 2 記錄在檔（m22／m16）
 [PASS] B12 docs/06 載採納（S10／S11／商障礙）
+[PASS] B13 S11 掃描 md ≥ 1000  1130
+[PASS] B13 S11 B1（算術不可能）= 0  {'B2m': 104, 'B3': 17, 'B2d': 16}
+[PASS] B13 S11 有分類統計（B2d/B2m/B3）  {'B2m': 104, 'B3': 17, 'B2d': 16}
+[PASS] B13 docs/06 載 V₄ 反例與收窄
     D1: ✅ 已套用  main_problems/m14_uds_assignment/docs/49_final_push.md
     D2: ✅ 已套用  main_problems/m14_uds_assignment/docs/49_final_push.md
     D3: ✅ 已套用  main_problems/m14_uds_assignment/docs/57_residual_and_physics_application.md
@@ -103,5 +107,5 @@
 [PASS] D 文檔落碟（01–06）  ['01_criteria_frozen.md', '02_scan_report.md', '03_annotation_diffs.md', '04_reaudit_report.md', '05_handoff_adjudication.md', '06_residual_push.md']
 [PASS] D data 產物齊（01,02,02exact,03,05,06,07,99,logs）  ['01_scan_layer_tags.json', '02_adjudication.json', '02_exact_identities.json', '03_diffs.json', '05_w3_independent.json', '06_doc_data_audit.json', '07_s5_defect_anchor.json', '07_snapshot.json', '08_handoff_scans.json', '09_divisor_census.json', '09_snapshot.json', '10_s8_supersede.json', '11_s9_p
 
-CHECKS 96/96 PASS
+CHECKS 100/100 PASS
 written: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m31_record_layer_audit/data/06_doc_data_audit.json

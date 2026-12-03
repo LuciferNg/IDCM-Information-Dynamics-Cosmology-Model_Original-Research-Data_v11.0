@@ -1,0 +1,75 @@
+==============================================================================
+S11-A 判據機核（整數）
+==============================================================================
+has_order3": false
+ },
+ "C40": {
+  "n": 40,
+  "3|n": false,
+  "has_order3": false
+ },
+ "C90": {
+  "n": 90,
+  "3|n": true,
+  "has_order3": true
+ },
+ "C60": {
+  "n": 60,
+  "3|n": true,
+  "has_order3": true
+ },
+ "A5_degrees": {
+  "sum_d": 16,
+  "sum_d2": 60,
+  "sum_d(d-1)": 44,
+  "44 = 60 - 16": true
+ },
+ "A5_involutions": {
+  "count": 15,
+  "plus_identity": 16
+ },
+ "A5_sylow3": {
+  "n3_candidates": [
+   1,
+   4,
+   10
+  ],
+  "n3": 10
+ },
+ "A5_order3_elements": {
+  "count": 20
+ },
+ "quotient_obstruction": {
+  "44": 44,
+  "3|44": false
+ },
+ "V4_counterexample": {
+  "order": 4,
+  "3|order": false,
+  "classes(=irreps)": 4,
+  "nontrivial_irreps": 3,
+  "note": "3 = 非平凡特徵標個數；非 3 階元素 ⟹ T-A11 不適用"
+ }
+}
+
+==============================================================================
+S11-B 語料掃描（三代宣稱 × 群階）
+==============================================================================
+掃描 md = 1130｜命中行 = 137｜分類 {'B2m': 104, 'B3': 17, 'B2d': 16}
+按記錄（B1）：{}
+B2d（推導式宣稱、缺群階）= 16｜B2m（其他提及）= 104
+B2d 按記錄： {'m4_mass_spectral_readout': 3, 'm14_uds_assignment': 2, 'm15_cross_carrier_flavour': 8, 'm26_product_spectrum_mass_carrier': 1, 'm27_delta_generation_trisection': 2}
+🟡 main_problems/m4_mass_spectral_readout/01_problem_record.md:571  **判別力檢定**：12 個結構形式（係數只由 `B=4`、`N_q=3`、`N_d=88`、`N_gen=3` 構成）中 **7 個通過 χ²<3**
+🟡 main_problems/m4_mass_spectral_readout/docs/34_u_d_sector_verdict_citation.md:115  2. 若例外係真結構，則第一代機制與第二／三代機制必須由**同一算子**在同一譜上分出（例如某譜量跨越閾值）。v9 兩條公式之間冇呢個連接量 ⟹ 屬兩條獨立公式並置。
+🟡 main_problems/m4_mass_spectral_readout/docs/30_prediction_envelope.md:18  ## 二、模型類（12 個，全部係數只由已註冊整數 `B = 4`、`N_q = 3`、`N_d = 88`、`N_gen = 3` 構成）
+🟡 main_problems/m14_uds_assignment/01_problem_record.md:33  ⟹ 問：`N_gen = rank(耦合塊)+1` 可否升為**定理**（而非觀察）？若可，`N_gen = 3` 由此得結構解釋。
+🟡 main_problems/m14_uds_assignment/01_problem_record.md:69  | R5 | **第三槽定理**：`N_gen = rank(耦合塊)+1` 可否由 Gram 之秩結構證成（而非觀察）；並以 `δ_c≈0` 作唯一可測檢定 | Q4 | 升格門檻高；忌以 `N_gen=3`（已知）作前提再證 `=3` 
+🟡 main_problems/m15_cross_carrier_flavour/SESSION_START.md:149  V₄ 非平凡特徵標恰 3、每通道 1 維 ⟹ **溢出定義上不可能**；填滿無額外自由度（三代存在 = 三通道佔用）。
+🟡 main_problems/m15_cross_carrier_flavour/01_problem_record.md:25  **主問題**：味之「3」（`N_gen = 3`，及其在 u,d,s 之標籤／序上之對應）能否由**本載體以外**之結構給出？
+🟡 main_problems/m15_cross_carrier_flavour/out_of_scope/README.md:12  **M15 範圍界線**：味之「3」（`N_gen = 3`）能否由**本載體以外**之結構給出。
+🟡 main_problems/m15_cross_carrier_flavour/docs/06_cy3_verdict.md:12  C2：`CY₃`（`h11 = 36`、`h21 = 98`）能否給出 `N_gen = 3`？
+🟡 main_problems/m15_cross_carrier_flavour/docs/12_verification_and_budget_anchor.md:84  ⟹ N_gen = 3 由 γ_max = 4（Nyquist 定理）＋ 預算結構強制，零參數。
+🟡 main_problems/m15_cross_carrier_flavour/docs/23_capacity_saturation.md:47  ⟹ 唯一經驗輸入係「三代皆存在」；而通道數 3 係本 O 導出（`docs/17`）。
+🟡 main_problems/m15_cross_carrier_flavour/docs/23_capacity_saturation.md:48  ⟹ 三代存在 = 三通道被佔用，係同一件事之兩種講法 —— 故「填滿」**冇額外自由度**。
+
+written: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m31_record_layer_audit/data/13_s11_generation.json
