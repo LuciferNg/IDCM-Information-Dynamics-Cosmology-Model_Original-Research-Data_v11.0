@@ -1,0 +1,13 @@
+==============================================================================
+M31 S17 — 動態污染閘（N_d 符號雙義）
+==============================================================================
+掃描檔 = 2357｜N_d=88 次數 = 17｜記錄 = 7
+同記錄並存 = ['m17_cmb_large_scale_anomalies', 'm34_a5_breaking_label_source', 'm4_mass_spectral_readout']
+Σγ 型公式行 = 202｜其中同句含 N_d=88 = 1
+  [PASS] M1 N_d=88 次數不升｜17 vs 基線 17
+  [PASS] M2 無新記錄引入 N_d=88｜[]
+  [PASS] M3 無新同記錄兩義並存｜[]
+  [PASS] M4 Σγ 型公式掃描有效｜202
+  [PASS] M5 後門路徑不增（Σγ 行含 N_d=88）｜新增 無｜現 1 行
+
+PASS｜written /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m31_record_layer_audit/data/19_s17_gate.json

@@ -114,6 +114,10 @@
 [PASS] B19 S16 同記錄並存 == {m4, m34, m17}  ['m17_cmb_large_scale_anomalies', 'm34_a5_breaking_label_source', 'm4_mass_spectral_readout']
 [PASS] B19 S16 Sigma-gamma 型公式 >= 100 行  202
 [PASS] B19 S16 其中含 N_d=88 者 <= 1（決定性）  1
+[PASS] B20 S17 判閘 PASS
+[PASS] B20 S17 基線在檔且含 sg88_keys
+[PASS] B20 S17 history >= 2 行
+[PASS] B20 S17 selftest 曾判 FAIL（反向證明在檔）
     D1: ✅ 已套用  main_problems/m14_uds_assignment/docs/49_final_push.md
     D2: ✅ 已套用  main_problems/m14_uds_assignment/docs/49_final_push.md
     D3: ✅ 已套用  main_problems/m14_uds_assignment/docs/57_residual_and_physics_application.md
@@ -131,5 +135,5 @@
 [PASS] D 文檔落碟（01–06）  ['01_criteria_frozen.md', '02_scan_report.md', '03_annotation_diffs.md', '04_reaudit_report.md', '05_handoff_adjudication.md', '06_residual_push.md', '07_residue_line_lists.md']
 [PASS] D data 產物齊（01,02,02exact,03,05,06,07,99,logs）  ['01_scan_layer_tags.json', '02_adjudication.json', '02_exact_identities.json', '03_diffs.json', '05_w3_independent.json', '06_doc_data_audit.json', '07_s5_defect_anchor.json', '07_snapshot.json', '08_handoff_scans.json', '09_divisor_census.json', '09_snapshot.json', '10_s8_supersede.json', '11_s9_p
 
-CHECKS 124/124 PASS
+CHECKS 128/128 PASS
 written: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m31_record_layer_audit/data/06_doc_data_audit.json

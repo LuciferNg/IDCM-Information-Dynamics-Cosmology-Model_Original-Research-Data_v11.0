@@ -278,6 +278,18 @@ def main():
     chk("B19 S16 Sigma-gamma 型公式 >= 100 行", len(s18["sg_lines"]) >= 100, str(len(s18["sg_lines"])))
     chk("B19 S16 其中含 N_d=88 者 <= 1（決定性）", s18["sg_with_88"] <= 1, str(s18["sg_with_88"]))
 
+    # B20 S17 動態污染閘（scripts/19）
+    s19 = jload("data/19_s17_gate.json")
+    base19 = os.path.join(HERE, "data", "19_s17_baseline.json")
+    hist19 = os.path.join(HERE, "data", "19_s17_history.jsonl")
+    st19 = read(os.path.join(HERE, "data", "run_19_selftest.log"))
+    chk("B20 S17 判閘 PASS", s19["pass"] is True)
+    chk("B20 S17 基線在檔且含 sg88_keys",
+        os.path.exists(base19) and "sg88_keys" in json.load(open(base19, encoding="utf-8")))
+    chk("B20 S17 history >= 2 行",
+        os.path.exists(hist19) and sum(1 for _ in open(hist19, encoding="utf-8")) >= 2)
+    chk("B20 S17 selftest 曾判 FAIL（反向證明在檔）", "[FAIL]" in st19)
+
     # ---------------- C. docs/03 套用狀態（斷鏈偵測） ----------------
     applied = {
         "D1": (f"{M14}/docs/49_final_push.md", "### 24.5 附註（append-only；M31"),
@@ -322,7 +334,7 @@ def main():
     chk("D data 產物齊（01,02,02exact,03,05,06,07,99,logs）",
         all(any(f.startswith(p) for f in data) for p in
             ("01_scan", "02_adjudication", "02_exact", "03_diffs", "05_w3", "06_doc",
-             "07_s5", "09_divisor", "10_s8", "11_s9", "12_s10", "13_s11", "14_s12", "15_residue", "16_s14", "17_s15", "18_s16", "99_")),
+             "07_s5", "09_divisor", "10_s8", "11_s9", "12_s10", "13_s11", "14_s12", "15_residue", "16_s14", "17_s15", "18_s16", "19_s17", "99_")),
         str(data))
 
     ok = sum(1 for c in CHECKS if c["ok"])

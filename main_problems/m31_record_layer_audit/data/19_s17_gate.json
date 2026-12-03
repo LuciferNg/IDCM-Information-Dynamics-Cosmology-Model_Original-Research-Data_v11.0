@@ -1,0 +1,53 @@
+{
+ "cur": {
+  "files": 2357,
+  "nd88_occ": 17,
+  "nd88_records": [
+   "m10_existence_legality",
+   "m11_em_channel_operator_layer",
+   "m12_cy3_flavour_operator",
+   "m13_flavour_orthogonality",
+   "m17_cmb_large_scale_anomalies",
+   "m34_a5_breaking_label_source",
+   "m4_mass_spectral_readout"
+  ],
+  "mixed_records": [
+   "m17_cmb_large_scale_anomalies",
+   "m34_a5_breaking_label_source",
+   "m4_mass_spectral_readout"
+  ],
+  "sg_lines": 202,
+  "sg_with_88": 1,
+  "sg88_detail": [
+   {
+    "file": "main_problems/m4_mass_spectral_readout/docs/22_o216_o86_verification.md",
+    "line": 41,
+    "text": "| 修正 | 首版用 `N_d = 88` 計 `Σγ = B(N_d+1)/2` 得 178−3 = 175（錯）；N_d = 44（88 = 2N_d）⟹ Σγ = 90 ⟹ 90−3 = 87 ✅ |"
+   }
+  ]
+ },
+ "baseline": {
+  "nd88_occ": 17,
+  "nd88_records": [
+   "m10_existence_legality",
+   "m11_em_channel_operator_layer",
+   "m12_cy3_flavour_operator",
+   "m13_flavour_orthogonality",
+   "m17_cmb_large_scale_anomalies",
+   "m34_a5_breaking_label_source",
+   "m4_mass_spectral_readout"
+  ],
+  "mixed_records": [
+   "m17_cmb_large_scale_anomalies",
+   "m34_a5_breaking_label_source",
+   "m4_mass_spectral_readout"
+  ],
+  "sg_lines": 202,
+  "sg_with_88": 1,
+  "frozen_at": "2026-12-04T05:15:41+08:00",
+  "sg88_keys": [
+   "main_problems/m4_mass_spectral_readout/docs/22_o216_o86_verification.md:41"
+  ]
+ },
+ "pass": true
+}

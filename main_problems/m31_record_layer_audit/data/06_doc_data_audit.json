@@ -581,6 +581,26 @@
    "detail": "1"
   },
   {
+   "name": "B20 S17 判閘 PASS",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B20 S17 基線在檔且含 sg88_keys",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B20 S17 history >= 2 行",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B20 S17 selftest 曾判 FAIL（反向證明在檔）",
+   "ok": true,
+   "detail": ""
+  },
+  {
    "name": "C 套用狀態量測完整（8 份，每份 bool）",
    "ok": true,
    "detail": ""
@@ -622,8 +642,8 @@
   }
  ],
  "summary": {
-  "pass": 124,
-  "total": 124
+  "pass": 128,
+  "total": 128
  },
  "applied_status": {
   "D1": {
@@ -686,7 +706,8 @@
    "15_s13_residue_lines.py",
    "16_s14_convention_mirror.py",
    "17_s15_pair_mirror.py",
-   "18_s16_symbol_dual.py"
+   "18_s16_symbol_dual.py",
+   "19_s17_dynamic_gate.py"
   ],
   "docs": [
    "01_criteria_frozen.md",
@@ -720,6 +741,9 @@
    "17_s15_history.jsonl",
    "17_s15_pair.json",
    "18_s16_symbol_dual.json",
+   "19_s17_baseline.json",
+   "19_s17_gate.json",
+   "19_s17_history.jsonl",
    "99_reproducibility.txt",
    "run_01_scan.log",
    "run_02_exact.log",
@@ -738,7 +762,9 @@
    "run_15_s13.log",
    "run_16_s14.log",
    "run_17_s15.log",
-   "run_18_s16.log"
+   "run_18_s16.log",
+   "run_19_gate.log",
+   "run_19_selftest.log"
   ]
  }
 }

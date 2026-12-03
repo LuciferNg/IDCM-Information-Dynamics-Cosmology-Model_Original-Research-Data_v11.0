@@ -1,0 +1,15 @@
+==============================================================================
+M31 S17 — 動態污染閘（N_d 符號雙義）
+==============================================================================
+掃描檔 = 2357｜N_d=88 次數 = 17｜記錄 = 7
+同記錄並存 = ['m17_cmb_large_scale_anomalies', 'm34_a5_breaking_label_source', 'm4_mass_spectral_readout']
+Σγ 型公式行 = 202｜其中同句含 N_d=88 = 1
+
+[selftest] 已注入 3 項假回歸 ⟹ 期望 M1／M2／M3／M5 FAIL
+  [FAIL] M1 N_d=88 次數不升｜18 vs 基線 17
+  [FAIL] M2 無新記錄引入 N_d=88｜['m99_synthetic']
+  [FAIL] M3 無新同記錄兩義並存｜['m99_synthetic']
+  [PASS] M4 Σγ 型公式掃描有效｜202
+  [FAIL] M5 後門路徑不增（Σγ 行含 N_d=88）｜新增 ['main_problems/m99_synthetic/x.md:1']｜現 2 行
+
+[selftest] 不寫 gate.json／history（避免污染）
