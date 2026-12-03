@@ -589,3 +589,17 @@ audit（scripts/06）= 見 data/06_audit.json 之 own_checks／result_line（不
 ⑦ 殘留：域內 0｜域外 4（B1／B2／σ²_16／T3b）｜新開放 0
 ⑧ 審計：scripts/06 判詞見 data/06_audit.json；trace_sweep 孤兒 0（519 tokens／35 檔）
 ```
+
+---
+
+## §三十四 階段性 closeout（2026-12-03；append-only）
+
+```
+commit c135ba6（78 檔，全在本目錄；越界 staged = 0）
+四數：ledger 299 PASS／0 FAIL｜audit 見 data/06_audit.json（本輪 149）｜chain 33 支 rc=0｜trace_sweep 孤兒 0
+本階段終值：觀測形狀類通道全封（f／κ₃ 低／κ₃ 高／κ₄／ρ／𝒟）、u 只作上界；結構層四項可引用；
+             域外 B1 ⚫／B2 ⚫／σ²_16 🔴／T3b 🔴
+重開條件索引：R1（ℓ>58 基底）｜R2（M28 層級）｜R3（新統計量須像素核）｜R4（M17 新似然）
+禁令：禁重跑已判死通道｜禁 φ 冪凑數｜禁貼物理標籤｜禁觀測反推常數
+state 保持 partial（本節不改任何判詞）
+```

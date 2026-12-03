@@ -112,3 +112,10 @@ audit（scripts/06）= 見 data/06_audit.json 之 own_checks／result_line（不
 殘留：域內 0｜域外 4（B1 ⚫／B2 ⚫／σ²_16 🔴／T3b 🔴）｜新開放 0
 詳 docs/31_eight_step_closeout.md
 ```
+
+---
+
+```
+階段狀態（2026-12-03）：🟡 **推盡（state partial）**｜commit c135ba6｜內部殘留 0、域外 4 項皆有終局
+重開條件與禁令見 SESSION_START 末節「階段性 closeout」＋ docs/32_stage_closeout.md
+```
