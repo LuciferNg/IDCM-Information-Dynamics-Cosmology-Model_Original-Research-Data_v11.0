@@ -1,11 +1,11 @@
 ==============================================================================
 M32/05 — provenance 掃描（40 之全部出處 ＋ 源頭自洽性）
 ==============================================================================
-  總命中 94 條（排除本 M32 記錄自身）
+  總命中 110 條（排除本 M32 記錄自身）
     ├ 原創宣告源 : 3
     ├ 下游宣告   : 18
     ├ 下游引用   : 31
-    └ 資料檔     : 42
+    └ 資料檔     : 58
 ------------------------------------------------------------------------------
   【原創宣告源】
     main_problems/m3_omega_ratio_lock/scripts/09_round9_gamma1_identity.py:11  ⌊★宣告源（M3 script header，原創）⌋
@@ -112,8 +112,40 @@ M32/05 — provenance 掃描（40 之全部出處 ＋ 源頭自洽性）
         "dim40_hits": 0,
     main_problems/m12_cy3_flavour_operator/data/run_57_r35_upstream_reconciliation.log:21  ⌊矛盾引述（記錄本 M 已開，非宣告值）⌋
         φ(88) = 40 ⟹ φ(88)/2 = 20（M14 報 corpus 記 dim 40 > 上界 20 ⟹ 其側內部矛盾，已開 M32）
+    main_problems/m31_record_layer_audit/data/20_s18_polysemy.json:169  ⌊路徑名假陽性（m32_r14_dim40 目錄名，非維數值）⌋
+        "m32_r14_dim40_provenance": 3
+    main_problems/m31_record_layer_audit/data/20_s18_polysemy.json:172  ⌊路徑名假陽性（m32_r14_dim40 目錄名，非維數值）⌋
+        "m32_r14_dim40_provenance": 5,
+    main_problems/m31_record_layer_audit/data/20_s18_polysemy.json:179  ⌊路徑名假陽性（m32_r14_dim40 目錄名，非維數值）⌋
+        "m32_r14_dim40_provenance": 1
+    main_problems/m31_record_layer_audit/data/20_s18_polysemy.json:182  ⌊路徑名假陽性（m32_r14_dim40 目錄名，非維數值）⌋
+        "m32_r14_dim40_provenance": 1,
+    main_problems/m31_record_layer_audit/data/20_s18_polysemy.json:333  ⌊路徑名假陽性（m32_r14_dim40 目錄名，非維數值）⌋
+        "main_problems/m32_r14_dim40_provenance/01_problem_record.md:306",
+    main_problems/m31_record_layer_audit/data/20_s18_polysemy.json:334  ⌊路徑名假陽性（m32_r14_dim40 目錄名，非維數值）⌋
+        "main_problems/m32_r14_dim40_provenance/docs/17_value_set_correction.md:10",
+    main_problems/m31_record_layer_audit/data/20_s18_polysemy.json:335  ⌊路徑名假陽性（m32_r14_dim40 目錄名，非維數值）⌋
+        "main_problems/m32_r14_dim40_provenance/docs/17_value_set_correction.md:73"
+    main_problems/m31_record_layer_audit/data/20_s18_polysemy.json:338  ⌊路徑名假陽性（m32_r14_dim40 目錄名，非維數值）⌋
+        "main_problems/m32_r14_dim40_provenance/docs/16_convention_freeze.md:8",
+    main_problems/m31_record_layer_audit/data/20_s18_polysemy.json:339  ⌊路徑名假陽性（m32_r14_dim40 目錄名，非維數值）⌋
+        "main_problems/m32_r14_dim40_provenance/docs/16_convention_freeze.md:19",
+    main_problems/m31_record_layer_audit/data/20_s18_polysemy.json:340  ⌊路徑名假陽性（m32_r14_dim40 目錄名，非維數值）⌋
+        "main_problems/m32_r14_dim40_provenance/docs/16_convention_freeze.md:37"
+    main_problems/m31_record_layer_audit/data/20_s18_polysemy.json:343  ⌊路徑名假陽性（m32_r14_dim40 目錄名，非維數值）⌋
+        "main_problems/m32_r14_dim40_provenance/docs/17_value_set_correction.md:11"
+    main_problems/m31_record_layer_audit/data/20_s18_polysemy.json:346  ⌊路徑名假陽性（m32_r14_dim40 目錄名，非維數值）⌋
+        "main_problems/m32_r14_dim40_provenance/docs/17_value_set_correction.md:12",
     main_problems/m31_record_layer_audit/data/run_09_census.log:35  ⌊路徑名假陽性（m32_r14_dim40 目錄名，非維數值）⌋
         m32_r14_dim40_provenance                   0     6          0         0
+    main_problems/m31_record_layer_audit/data/run_20_s18.log:25  ⌊路徑名假陽性（m32_r14_dim40 目錄名，非維數值）⌋
+        44 ×16   〔m14_uds_assignment:7, m32_r14_dim40_provenance:5, m36_alternate_carrier_flavour_source:2, m22_observational_field_layer:1〕  例: main_problems/m32_r14_dim40_provenance/docs
+    main_problems/m31_record_layer_audit/data/run_20_s18.log:32  ⌊路徑名假陽性（m32_r14_dim40 目錄名，非維數值）⌋
+        45 ×7    〔m14_uds_assignment:6, m32_r14_dim40_provenance:1〕  例: main_problems/m32_r14_dim40_provenance/docs/17_value_set_correction.md:12
+    main_problems/m31_record_layer_audit/data/run_20_s18.log:40  ⌊路徑名假陽性（m32_r14_dim40 目錄名，非維數值）⌋
+        22 ×3    〔m32_r14_dim40_provenance:3〕  例: main_problems/m32_r14_dim40_provenance/01_problem_record.md:306
+    main_problems/m31_record_layer_audit/data/run_20_s18.log:46  ⌊路徑名假陽性（m32_r14_dim40 目錄名，非維數值）⌋
+        30 ×1    〔m32_r14_dim40_provenance:1〕  例: main_problems/m32_r14_dim40_provenance/docs/17_value_set_correction.md:11
     main_problems/m31_record_layer_audit/data/09_divisor_census.json:19  ⌊路徑名假陽性（m32_r14_dim40 目錄名，非維數值）⌋
         "m32_r14_dim40_provenance": {
     main_problems/m31_record_layer_audit/data/09_divisor_census.json:379  ⌊路徑名假陽性（m32_r14_dim40 目錄名，非維數值）⌋

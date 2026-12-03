@@ -547,10 +547,122 @@
    "role": "下游引用／摘要"
   },
   {
+   "file": "main_problems/m31_record_layer_audit/data/20_s18_polysemy.json",
+   "line": 169,
+   "ext": ".json",
+   "text": "\"m32_r14_dim40_provenance\": 3",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/20_s18_polysemy.json",
+   "line": 172,
+   "ext": ".json",
+   "text": "\"m32_r14_dim40_provenance\": 5,",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/20_s18_polysemy.json",
+   "line": 179,
+   "ext": ".json",
+   "text": "\"m32_r14_dim40_provenance\": 1",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/20_s18_polysemy.json",
+   "line": 182,
+   "ext": ".json",
+   "text": "\"m32_r14_dim40_provenance\": 1,",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/20_s18_polysemy.json",
+   "line": 333,
+   "ext": ".json",
+   "text": "\"main_problems/m32_r14_dim40_provenance/01_problem_record.md:306\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/20_s18_polysemy.json",
+   "line": 334,
+   "ext": ".json",
+   "text": "\"main_problems/m32_r14_dim40_provenance/docs/17_value_set_correction.md:10\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/20_s18_polysemy.json",
+   "line": 335,
+   "ext": ".json",
+   "text": "\"main_problems/m32_r14_dim40_provenance/docs/17_value_set_correction.md:73\"",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/20_s18_polysemy.json",
+   "line": 338,
+   "ext": ".json",
+   "text": "\"main_problems/m32_r14_dim40_provenance/docs/16_convention_freeze.md:8\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/20_s18_polysemy.json",
+   "line": 339,
+   "ext": ".json",
+   "text": "\"main_problems/m32_r14_dim40_provenance/docs/16_convention_freeze.md:19\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/20_s18_polysemy.json",
+   "line": 340,
+   "ext": ".json",
+   "text": "\"main_problems/m32_r14_dim40_provenance/docs/16_convention_freeze.md:37\"",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/20_s18_polysemy.json",
+   "line": 343,
+   "ext": ".json",
+   "text": "\"main_problems/m32_r14_dim40_provenance/docs/17_value_set_correction.md:11\"",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/20_s18_polysemy.json",
+   "line": 346,
+   "ext": ".json",
+   "text": "\"main_problems/m32_r14_dim40_provenance/docs/17_value_set_correction.md:12\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
    "file": "main_problems/m31_record_layer_audit/data/run_09_census.log",
    "line": 35,
    "ext": ".log",
    "text": "m32_r14_dim40_provenance                   0     6          0         0",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/run_20_s18.log",
+   "line": 25,
+   "ext": ".log",
+   "text": "44 ×16   〔m14_uds_assignment:7, m32_r14_dim40_provenance:5, m36_alternate_carrier_flavour_source:2, m22_observational_field_layer:1〕  例: main_problems/m32_r14_dim40_provenance/docs/16_convention_freeze.md:8",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/run_20_s18.log",
+   "line": 32,
+   "ext": ".log",
+   "text": "45 ×7    〔m14_uds_assignment:6, m32_r14_dim40_provenance:1〕  例: main_problems/m32_r14_dim40_provenance/docs/17_value_set_correction.md:12",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/run_20_s18.log",
+   "line": 40,
+   "ext": ".log",
+   "text": "22 ×3    〔m32_r14_dim40_provenance:3〕  例: main_problems/m32_r14_dim40_provenance/01_problem_record.md:306",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/run_20_s18.log",
+   "line": 46,
+   "ext": ".log",
+   "text": "30 ×1    〔m32_r14_dim40_provenance:1〕  例: main_problems/m32_r14_dim40_provenance/docs/17_value_set_correction.md:11",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
@@ -1234,10 +1346,122 @@
    "role": "矛盾引述（記錄本 M 已開，非宣告值）"
   },
   {
+   "file": "main_problems/m31_record_layer_audit/data/20_s18_polysemy.json",
+   "line": 169,
+   "ext": ".json",
+   "text": "\"m32_r14_dim40_provenance\": 3",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/20_s18_polysemy.json",
+   "line": 172,
+   "ext": ".json",
+   "text": "\"m32_r14_dim40_provenance\": 5,",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/20_s18_polysemy.json",
+   "line": 179,
+   "ext": ".json",
+   "text": "\"m32_r14_dim40_provenance\": 1",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/20_s18_polysemy.json",
+   "line": 182,
+   "ext": ".json",
+   "text": "\"m32_r14_dim40_provenance\": 1,",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/20_s18_polysemy.json",
+   "line": 333,
+   "ext": ".json",
+   "text": "\"main_problems/m32_r14_dim40_provenance/01_problem_record.md:306\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/20_s18_polysemy.json",
+   "line": 334,
+   "ext": ".json",
+   "text": "\"main_problems/m32_r14_dim40_provenance/docs/17_value_set_correction.md:10\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/20_s18_polysemy.json",
+   "line": 335,
+   "ext": ".json",
+   "text": "\"main_problems/m32_r14_dim40_provenance/docs/17_value_set_correction.md:73\"",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/20_s18_polysemy.json",
+   "line": 338,
+   "ext": ".json",
+   "text": "\"main_problems/m32_r14_dim40_provenance/docs/16_convention_freeze.md:8\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/20_s18_polysemy.json",
+   "line": 339,
+   "ext": ".json",
+   "text": "\"main_problems/m32_r14_dim40_provenance/docs/16_convention_freeze.md:19\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/20_s18_polysemy.json",
+   "line": 340,
+   "ext": ".json",
+   "text": "\"main_problems/m32_r14_dim40_provenance/docs/16_convention_freeze.md:37\"",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/20_s18_polysemy.json",
+   "line": 343,
+   "ext": ".json",
+   "text": "\"main_problems/m32_r14_dim40_provenance/docs/17_value_set_correction.md:11\"",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/20_s18_polysemy.json",
+   "line": 346,
+   "ext": ".json",
+   "text": "\"main_problems/m32_r14_dim40_provenance/docs/17_value_set_correction.md:12\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
    "file": "main_problems/m31_record_layer_audit/data/run_09_census.log",
    "line": 35,
    "ext": ".log",
    "text": "m32_r14_dim40_provenance                   0     6          0         0",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/run_20_s18.log",
+   "line": 25,
+   "ext": ".log",
+   "text": "44 ×16   〔m14_uds_assignment:7, m32_r14_dim40_provenance:5, m36_alternate_carrier_flavour_source:2, m22_observational_field_layer:1〕  例: main_problems/m32_r14_dim40_provenance/docs/16_convention_freeze.md:8",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/run_20_s18.log",
+   "line": 32,
+   "ext": ".log",
+   "text": "45 ×7    〔m14_uds_assignment:6, m32_r14_dim40_provenance:1〕  例: main_problems/m32_r14_dim40_provenance/docs/17_value_set_correction.md:12",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/run_20_s18.log",
+   "line": 40,
+   "ext": ".log",
+   "text": "22 ×3    〔m32_r14_dim40_provenance:3〕  例: main_problems/m32_r14_dim40_provenance/01_problem_record.md:306",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/run_20_s18.log",
+   "line": 46,
+   "ext": ".log",
+   "text": "30 ×1    〔m32_r14_dim40_provenance:1〕  例: main_problems/m32_r14_dim40_provenance/docs/17_value_set_correction.md:11",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {

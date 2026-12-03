@@ -1574,3 +1574,14 @@ AB1 4/4 有判：L71 ✅、L88 ✅、L57 ✅（含定量分解）、L69 辨正
 四件套同步 docs/119 之後：連跑 54 兩次 ＋ 正則化 ⟹ md5sum -c = 177/177 OK
 ⟹ L199 閉合：確定性可由 md5sum -c logs/_canonical_md5.txt 機械檢驗
 ```
+
+### 收口二（附註：端到端全鏈 ＋ 外部狀態）
+
+```
+全鏈（88 支 + normalise + 54）：chain_fail=0；54 PASS=*** FAIL=0
+md5sum -c：175/177；差異 logs/05.log、data/05_provenance_scan.json
+歸因（非隨機）：scripts/05 係【全 repo 掃描】，命中數由 94 → 110，
+  因其他 M（m31_record_layer_audit 等）新增引用本目錄名之檔案
+處置：以現行 repo 狀態重設基線；單獨重跑 05 兩次 ⟹ md5 逐位相同 ⟹ 177/177 OK
+⟹ L226 確定性斷言之條件＝「同一 repo 狀態」；05 之輸出隨其他 M 變動（已記錄）
+```
