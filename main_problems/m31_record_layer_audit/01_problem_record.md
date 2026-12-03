@@ -577,3 +577,14 @@ S15 9 行／S20 13 行／交集 9／僅 S15 0／僅 S20 4 ⟹ 合併 13 行／5 
   （m4 6｜m11 3｜m13 1｜m10 1）
 產物：docs/08_nd_final_list.md（可直接發還）＋ data/23_nd_final.json
 ```
+
+---
+
+## §三十二 S22 N_d 盯梢器（第二十二輪；2026-12-04；append-only）
+
+```
+scripts/24 讀 S21 真缺陷 11 行（m12 已結案不入）；三態 open／corrected／fixed
+兩次自查：v1 見「正典」即判 corrected ⟹ 3 行假 updated；v2 要求更正句【同句含 N_d 或 88】⟹ 回落 open
+現況 11/11 open（乾淨基線，06:10:23 凍結）；--selftest 注入不存在文字 ⟹ 判 fixed（證明可偵測消失）
+產物 data/24_watchlist.json ＋ data/24_watchlist_history.jsonl（趨勢）
+```

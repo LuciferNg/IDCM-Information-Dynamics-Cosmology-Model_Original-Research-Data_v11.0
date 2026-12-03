@@ -320,6 +320,18 @@ def main():
     chk("B23 docs/08 載 m12 結案裁定", "m12" in d08 and "結案" in d08)
     chk("B23 docs/08 真缺陷 11 行在檔", "真缺陷 11 行" in d08)
 
+    # B24 S22 盯梢器（scripts/24）
+    s24 = jload("data/24_watchlist.json")
+    st24 = read(os.path.join(HERE, "data", "run_24_selftest.log"))
+    hist24 = os.path.join(HERE, "data", "24_watchlist_history.jsonl")
+    chk("B24 S22 盯梢 11 行（= S21 真缺陷，m12 不入）", len(s24["rows"]) == 11, str(len(s24["rows"])))
+    chk("B24 S22 三態齊備且 sum == 11",
+        sum(s24["counts"].values()) == 11, str(s24["counts"]))
+    chk("B24 S22 selftest 判 fixed 在檔", "status fixed" in st24)
+    chk("B24 S22 history >= 2 行",
+        os.path.exists(hist24) and sum(1 for _ in open(hist24, encoding="utf-8")) >= 2)
+    chk("B24 docs/06 載同句判定教訓", "必須要求更正句與標的同句" in d06b or "須與標的同句" in d06b)
+
     # ---------------- C. docs/03 套用狀態（斷鏈偵測） ----------------
     applied = {
         "D1": (f"{M14}/docs/49_final_push.md", "### 24.5 附註（append-only；M31"),
@@ -364,7 +376,7 @@ def main():
     chk("D data 產物齊（01,02,02exact,03,05,06,07,99,logs）",
         all(any(f.startswith(p) for f in data) for p in
             ("01_scan", "02_adjudication", "02_exact", "03_diffs", "05_w3", "06_doc",
-             "07_s5", "09_divisor", "10_s8", "11_s9", "12_s10", "13_s11", "14_s12", "15_residue", "16_s14", "17_s15", "18_s16", "19_s17", "20_s18", "21_symbol", "22_s20", "23_nd", "99_")),
+             "07_s5", "09_divisor", "10_s8", "11_s9", "12_s10", "13_s11", "14_s12", "15_residue", "16_s14", "17_s15", "18_s16", "19_s17", "20_s18", "21_symbol", "22_s20", "23_nd", "24_watch", "99_")),
         str(data))
 
     ok = sum(1 for c in CHECKS if c["ok"])
