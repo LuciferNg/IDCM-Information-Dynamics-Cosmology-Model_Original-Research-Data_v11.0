@@ -1,0 +1,32 @@
+{
+ "script": "16_self_corrections.py",
+ "sha256": "bf634059bb2b6c73004a6bfc588ccad62eb3fb0eee585ef0bae2cd9f5c12a29e",
+ "C1": {
+  "A5_min_conj": 5,
+  "A6_min_conj": 6,
+  "A6_bound": 6,
+  "PSL27_min_conj": 7,
+  "PSL27_bound": 6,
+  "PSL27_sylow7": 48,
+  "PSL27_NSylow7": 21,
+  "floors_bit": {
+   "A5": "2.3219281",
+   "A6": "2.5849625",
+   "PSL27": "2.8073549"
+  }
+ },
+ "C2": {
+  "T": "4.37580677268e+20",
+  "phi_steps": "84.91510794",
+  "layers_K": "85.91510794",
+  "tree_only": "98.76688455",
+  "dist_to_85": "0.08489206496"
+ },
+ "C3": {
+  "b_u_ratio": "1935.185185",
+  "phi_steps_needed": "1.8750986",
+  "pinned_excluded": 4,
+  "ordered_pairs": 2236520
+ },
+ "verdict": "C1/C2/C3 = self-corrections accepted (M34/M30 right)"
+}

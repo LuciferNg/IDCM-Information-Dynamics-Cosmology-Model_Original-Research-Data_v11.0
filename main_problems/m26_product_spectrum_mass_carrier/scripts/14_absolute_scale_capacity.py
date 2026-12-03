@@ -68,12 +68,16 @@ print(f"    環加倍族：需 N ≈ {mp.nstr(Nreq, 8)}（modes ≈ {mp.nstr(Nre
       f"｜正典 88 之 {mp.nstr(Nreq/88, 6)}×")
 print(f"    對照：span(704) = {mp.nstr(span_N(704), 8)}｜span(10⁶) = {mp.nstr(span_N(mp.mpf(1e6)), 8)}"
       f"｜span(10¹⁰) = {mp.nstr(span_N(mp.mpf(1e10)), 8)}")
-print(f"    樹側：層數需 K ≈ {mp.nstr(mp.log(T)/mp.log(PHI), 8)}（現 34 層，φ^33 只到 7.88e6）")
+steps_comp = mp.log(T / span_chain) / mp.log(PHI)     # 組合需求（鏈固定 88）
+steps_tree = mp.log(T) / mp.log(PHI)                     # 若全靠樹（標籤易誤讀）
+print(f"    樹側（組合）：φ-步數 = ln(T/span_chain)/lnφ = {mp.nstr(steps_comp, 10)}"
+      f" ⟹ 層數 K ≈ {mp.nstr(steps_comp + 1, 10)}（現 34 層）"
+      f"｜若【全靠樹】：{mp.nstr(steps_tree, 8)} 步（此值非組合需求）")
 
 print("\n" + "=" * 88)
 print("判：")
 print(f"  🔴 乘積譜【結構上不可】承載 T = M_Pl/M₀（短欠 {mp.nstr(short,6)} dex；環族需 N≈{mp.nstr(Nreq,4)}，"
-      f"即 88 環之 {mp.nstr(Nreq/88,4)}×；樹側需 K≈{mp.nstr(mp.log(T)/mp.log(PHI),4)} 層 vs 現 34）")
+      f"即 88 環之 {mp.nstr(Nreq/88,4)}×；樹側需 {mp.nstr(steps_comp,6)} 步＝K≈{mp.nstr(steps_comp+1,5)} 層 vs 現 34）")
 print("  ⟹ P5／P7（絕對標度／Λ operator identity）之出口【不在乘積譜】，須由 M30／M8 之譜外機制提供")
 print("  ⟹ 本 M 內封；跨主題只 register handoff（M30 為既有收件方）")
 print("=" * 88)
@@ -83,7 +87,8 @@ out = {"script": "14_absolute_scale_capacity.py", "sha256": sha,
        "span_prod": mp.nstr(span_prod, 16), "T": mp.nstr(T, 16),
        "shortfall_dex": mp.nstr(short, 8), "T_over_span": mp.nstr(T / span_prod, 10),
        "N_required": mp.nstr(Nreq, 8), "N_required_over_88": mp.nstr(Nreq / 88, 6),
-       "K_required_tree": mp.nstr(mp.log(T) / mp.log(PHI), 8),
+       "K_steps_composed": mp.nstr(steps_comp, 12), "K_layers_composed": mp.nstr(steps_comp + 1, 12),
+       "K_steps_tree_only": mp.nstr(steps_tree, 12),
        "verdict": "product spectrum cannot carry absolute scale ratio"}
 os.makedirs(DATA, exist_ok=True)
 with open(os.path.join(DATA, "14_absolute_scale_capacity.json"), "w", encoding="utf-8") as f:

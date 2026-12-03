@@ -1,6 +1,6 @@
 {
  "script": "14_absolute_scale_capacity.py",
- "sha256": "4b8207404f0eae27d65947ba7fa4bda6e4e3a8a57b75d438ae26ce1468c63504",
+ "sha256": "2fd03cf9b1317b7d9a81b89d2852675477288c41af62790d039fdeda201d3e3a",
  "span_chain": "784.9646644423912",
  "span_tree": "7881196.000000127",
  "span_prod": "6186460373.544815",
@@ -9,6 +9,8 @@
  "T_over_span": "7.073199388e+10",
  "N_required": "23409001.0",
  "N_required_over_88": "266011.0",
- "K_required_tree": "98.766885",
+ "K_steps_composed": "84.915107935",
+ "K_layers_composed": "85.915107935",
+ "K_steps_tree_only": "98.7668845461",
  "verdict": "product spectrum cannot carry absolute scale ratio"
 }
