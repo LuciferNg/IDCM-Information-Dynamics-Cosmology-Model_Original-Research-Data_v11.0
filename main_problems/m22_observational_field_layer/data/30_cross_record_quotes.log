@@ -1,0 +1,6 @@
+[PASS] Q-非空 :: 登記 40 條引述值
+[PASS] Q-欄齊 :: 每條皆有 value／source_pid／source_ref／register_ts／rederived
+[PASS] Q-非重算 :: 全部 rederived = False（引述，非本 M 重算）
+
+=== scripts/30：3 PASS ／ 0 FAIL ===
+產物 /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m22_observational_field_layer/data/30_cross_record_quotes.json（40 條）

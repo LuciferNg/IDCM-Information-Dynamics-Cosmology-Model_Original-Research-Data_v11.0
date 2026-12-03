@@ -1,0 +1,348 @@
+{
+ "_kind": "cross-record-quotes",
+ "rederived": false,
+ "note": "本檔只登記引述值，供 trace_sweep 溯源；禁作本 M 判據。本 M 判據一律用 scripts/13／26／27／28／29 之產物。",
+ "count": 40,
+ "quotes": [
+  {
+   "value": "-1.1949",
+   "source_pid": "M17",
+   "source_ref": "final_result（f 之 ΛCDM 相容 z）",
+   "register_ts": "2026-11-30T15:32:02",
+   "semantics": "觀測 f 對 ΛCDM 之 z",
+   "rederived": false
+  },
+  {
+   "value": "0.002618",
+   "source_pid": "M17",
+   "source_ref": "docs/08_residual_push（ZF 模型值）",
+   "register_ts": "2026-11-30T23:42:42",
+   "semantics": "ZF_model",
+   "rederived": false
+  },
+  {
+   "value": "0.1429",
+   "source_pid": "M17",
+   "source_ref": "docs/07_post_falsification_fill（相位相干 R）",
+   "register_ts": "2026-11-30T18:12:56",
+   "semantics": "R_obs",
+   "rederived": false
+  },
+  {
+   "value": "0.1559",
+   "source_pid": "M17",
+   "source_ref": "docs/07_post_falsification_fill（R null sd）",
+   "register_ts": "2026-11-30T18:12:56",
+   "semantics": "R null sd",
+   "rederived": false
+  },
+  {
+   "value": "0.1807",
+   "source_pid": "M17",
+   "source_ref": "docs/07_post_falsification_fill（R null mean）",
+   "register_ts": "2026-11-30T18:12:56",
+   "semantics": "R null mean",
+   "rederived": false
+  },
+  {
+   "value": "0.4043",
+   "source_pid": "M17",
+   "source_ref": "docs/07_post_falsification_fill（F_lad q95）",
+   "register_ts": "2026-11-30T18:12:56",
+   "semantics": "F_lad q95",
+   "rederived": false
+  },
+  {
+   "value": "0.3250",
+   "source_pid": "M17",
+   "source_ref": "docs/07_post_falsification_fill（F_lad null mean）",
+   "register_ts": "2026-11-30T18:12:56",
+   "semantics": "F_lad null mean",
+   "rederived": false
+  },
+  {
+   "value": "0.3146",
+   "source_pid": "M17",
+   "source_ref": "docs/09_invariant_basis_and_na7（幾何下限）",
+   "register_ts": "2026-12-01T00:43:56",
+   "semantics": "ρ_W 幾何下限",
+   "rederived": false
+  },
+  {
+   "value": "0.8413",
+   "source_pid": "M17",
+   "source_ref": "docs/09_invariant_basis_and_na7（null floor）",
+   "register_ts": "2026-12-01T00:43:56",
+   "semantics": "ρ_W null floor",
+   "rederived": false
+  },
+  {
+   "value": "-1.2529613424070876",
+   "source_pid": "M17",
+   "source_ref": "docs/10_na8_na9（U_odd z）",
+   "register_ts": "2026-12-01T01:27:18",
+   "semantics": "U_odd 之 z",
+   "rederived": false
+  },
+  {
+   "value": "0.015549468179893118",
+   "source_pid": "M17",
+   "source_ref": "docs/10_na8_na9（U_odd 觀測）",
+   "register_ts": "2026-12-01T01:27:18",
+   "semantics": "U_odd_obs",
+   "rederived": false
+  },
+  {
+   "value": "0.0998381240306695",
+   "source_pid": "M17",
+   "source_ref": "docs/10_na8_na9（U_odd null mean）",
+   "register_ts": "2026-12-01T01:27:18",
+   "semantics": "U_odd null mean",
+   "rederived": false
+  },
+  {
+   "value": "0.0672715533975277",
+   "source_pid": "M17",
+   "source_ref": "docs/10_na8_na9（U_odd null sd）",
+   "register_ts": "2026-12-01T01:27:18",
+   "semantics": "U_odd null sd",
+   "rederived": false
+  },
+  {
+   "value": "0.928623",
+   "source_pid": "M17",
+   "source_ref": "docs/10_na8_na9（T_ring 對 2π/H₀）",
+   "register_ts": "2026-12-01T01:27:18",
+   "semantics": "時間扇區比值（已被 M6 判為 π/44 投影）",
+   "rederived": false
+  },
+  {
+   "value": "1.0287",
+   "source_pid": "M17",
+   "source_ref": "docs/11_t3_debias（null mean）",
+   "register_ts": "2026-12-01T01:48:09",
+   "semantics": "ℓ=44 帶 null mean",
+   "rederived": false
+  },
+  {
+   "value": "0.0724",
+   "source_pid": "M17",
+   "source_ref": "docs/11_t3_debias（null sd）",
+   "register_ts": "2026-12-01T01:48:09",
+   "semantics": "ℓ=44 帶 null sd",
+   "rederived": false
+  },
+  {
+   "value": "0.2404452",
+   "source_pid": "M28",
+   "source_ref": "docs/07（σ 結構係數，以 M₀³ 為單位）",
+   "register_ts": "2026-12-03T00:30:52",
+   "semantics": "壁張力結構係數（通道已判死、量作廢）",
+   "rederived": false
+  },
+  {
+   "value": "17.3496",
+   "source_pid": "M28",
+   "source_ref": "docs/07（σ^{1/3}，MeV）",
+   "register_ts": "2026-12-03T00:30:52",
+   "semantics": "壁張力立方根",
+   "rederived": false
+  },
+  {
+   "value": "3.0685e-39",
+   "source_pid": "M28",
+   "source_ref": "docs/11（弦 Gμ）",
+   "register_ts": "2026-12-03T00:34:19",
+   "semantics": "弦張力 Gμ（與本 M 實算 3.06848e−39 相符）",
+   "rederived": false
+  },
+  {
+   "value": "0.9286001670",
+   "source_pid": "M6",
+   "source_ref": "docs/25 §4（1 − π/44 之值）",
+   "register_ts": "2026-12-03T00:39:06",
+   "semantics": "H₀/ω_ring 恆等式右邊",
+   "rederived": false
+  },
+  {
+   "value": "0.9286001724",
+   "source_pid": "M6",
+   "source_ref": "docs/25 §4（實算比值）",
+   "register_ts": "2026-12-03T00:39:06",
+   "semantics": "H₀/ω_ring 實算值",
+   "rederived": false
+  },
+  {
+   "value": "-7.57468e-5",
+   "source_pid": "M28",
+   "source_ref": "docs/11（Ω_Λ 兩值之**相對**差）",
+   "register_ts": "2026-12-03T03:03:43",
+   "semantics": "Ω_Λ 兩值相對差",
+   "rederived": false
+  },
+  {
+   "value": "2518744.924",
+   "source_pid": "M28",
+   "source_ref": "docs/12（σ 新層，MeV³）",
+   "register_ts": "2026-12-03T18:55:02",
+   "semantics": "壁張力 σ（新層；舊 5222.42 作廢）",
+   "rederived": false
+  },
+  {
+   "value": "115.9655",
+   "source_pid": "M28",
+   "source_ref": "docs/12（σ 新層，以 M₀³ 為單位）",
+   "register_ts": "2026-12-03T18:55:02",
+   "semantics": "σ 新層之 M₀³ 表示",
+   "rederived": false
+  },
+  {
+   "value": "2.500478",
+   "source_pid": "M28",
+   "source_ref": "docs/12（ξ 新層，fm）",
+   "register_ts": "2026-12-03T18:55:02",
+   "semantics": "弦核 ξ（新層；本 M 已自核 ln 恆等式）",
+   "rederived": false
+  },
+  {
+   "value": "300809.7275",
+   "source_pid": "M28",
+   "source_ref": "docs/12（2πv² 新層，MeV²）",
+   "register_ts": "2026-12-03T18:55:02",
+   "semantics": "2πv²（新層）",
+   "rederived": false
+  },
+  {
+   "value": "1.9287e-37",
+   "source_pid": "M28",
+   "source_ref": "docs/12（Gμ 新層）",
+   "register_ts": "2026-12-03T18:55:02",
+   "semantics": "弦張力 Gμ（新層）",
+   "rederived": false
+  },
+  {
+   "value": "95.569832",
+   "source_pid": "M28",
+   "source_ref": "docs/12（ln(L_ring/ξ) 新層）",
+   "register_ts": "2026-12-03T18:55:02",
+   "semantics": "新層之 ln(L_ring/ξ)",
+   "rederived": false
+  },
+  {
+   "value": "85.405938",
+   "source_pid": "M28",
+   "source_ref": "docs/12（ln(1Mpc/ξ) 新層）",
+   "register_ts": "2026-12-03T18:55:02",
+   "semantics": "新層之 ln(1Mpc/ξ)",
+   "rederived": false
+  },
+  {
+   "value": "30.71",
+   "source_pid": "M28",
+   "source_ref": "docs/12（Gμ 對 1e−6 之量級差）",
+   "register_ts": "2026-12-03T18:55:02",
+   "semantics": "其參考係 1e−6；對 1e−7 為 29.71",
+   "rederived": false
+  },
+  {
+   "value": "85.6490",
+   "source_pid": "M28",
+   "source_ref": "docs/11（其舊報 ln(1Mpc/ξ)，作廢）",
+   "register_ts": "2026-12-03T01:18:05",
+   "semantics": "舊層之 ln(1Mpc/ξ)（10× MPC 錯）",
+   "rederived": false
+  },
+  {
+   "value": "83.346415",
+   "source_pid": "M28",
+   "source_ref": "docs/12（其報「層 C」ln(1Mpc/ξ)）",
+   "register_ts": "2026-12-03T18:55:02",
+   "semantics": "層 C 之 ln（其值；本 M 實算 83.3464192）",
+   "rederived": false
+  },
+  {
+   "value": "10.163894",
+   "source_pid": "M28",
+   "source_ref": "docs/12（其報 ln(L_ring/1Mpc)）",
+   "register_ts": "2026-12-03T18:55:02",
+   "semantics": "其值；本 M 實算 10.1638977（差 4e−6 屬其 L_ring 精度）",
+   "rederived": false
+  },
+  {
+   "value": "3.0857e38",
+   "source_pid": "M28",
+   "source_ref": "docs/12（其自述錯誤之 FM_PER_MPC）",
+   "register_ts": "2026-12-03T18:55:02",
+   "semantics": "其舊常數（大 10×），只作事故記錄",
+   "rederived": false
+  },
+  {
+   "value": "0.005096",
+   "source_pid": "M16",
+   "source_ref": "docs/16（N=88 λ₁；本 M 實算 0.005095771）",
+   "register_ts": "2026-12-03T01:47:32",
+   "semantics": "環梯度 λ₁（正確）",
+   "rederived": false
+  },
+  {
+   "value": "0.038060",
+   "source_pid": "M16",
+   "source_ref": "docs/16（N=16 λ₁；本 M 判為 sin² 而非 4sin²）",
+   "register_ts": "2026-12-03T01:47:32",
+   "semantics": "環梯度 λ₁（N=16，已核為 4 倍誤）",
+   "rederived": false
+  },
+  {
+   "value": "0.30068",
+   "source_pid": "M22",
+   "source_ref": "docs/04 §六（f_obs，N=50 一次性）",
+   "register_ts": "2026-11-20T11:09:13",
+   "semantics": "f 之一次性診斷（非權威）",
+   "rederived": false
+  },
+  {
+   "value": "0.39507",
+   "source_pid": "M22",
+   "source_ref": "docs/04 §六（null mean，N=50）",
+   "register_ts": "2026-11-20T11:09:13",
+   "semantics": "f null mean（一次性）",
+   "rederived": false
+  },
+  {
+   "value": "0.06623",
+   "source_pid": "M22",
+   "source_ref": "docs/04 §六（null sd，N=50）",
+   "register_ts": "2026-11-20T11:09:13",
+   "semantics": "f null sd（一次性）",
+   "rederived": false
+  },
+  {
+   "value": "0.40102",
+   "source_pid": "M22",
+   "source_ref": "docs/04 §六（q95，N=50）",
+   "register_ts": "2026-11-20T11:09:13",
+   "semantics": "f q95（一次性）",
+   "rederived": false
+  }
+ ],
+ "n_pass": 3,
+ "n_fail": 0,
+ "n_total": 3,
+ "checks": [
+  {
+   "tag": "Q-非空",
+   "pass": true,
+   "detail": "登記 40 條引述值"
+  },
+  {
+   "tag": "Q-欄齊",
+   "pass": true,
+   "detail": "每條皆有 value／source_pid／source_ref／register_ts／rederived"
+  },
+  {
+   "tag": "Q-非重算",
+   "pass": true,
+   "detail": "全部 rederived = False（引述，非本 M 重算）"
+  }
+ ]
+}

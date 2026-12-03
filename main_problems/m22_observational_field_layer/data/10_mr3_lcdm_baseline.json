@@ -18,6 +18,16 @@
    0.28798255890211166
   ]
  },
+ "lcdm_params": {
+  "H0": 67.36,
+  "ombh2": 0.02237,
+  "omch2": 0.12,
+  "mnu": 0.06,
+  "tau": 0.0544,
+  "ns": 0.9649,
+  "ln10As": 3.044,
+  "source": "Planck 2018 best-fit（本檔 line 36-37 之 set_cosmology／InitPower）"
+ },
  "f_null_lcdm": {
   "mean": 0.4370571874273732,
   "q001": 0.21574522901871898,

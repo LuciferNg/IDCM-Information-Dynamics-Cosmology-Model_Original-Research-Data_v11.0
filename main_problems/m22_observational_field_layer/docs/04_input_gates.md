@@ -132,7 +132,7 @@ A₅ = I（手性）：400 個 det = −1 元素，**0 個** normalise A₅（sc
 
 ```text
 (1) 用 Planck 官方 mask 算 f（ℓ=2..27 之 anafast），判：
-      f > 0.2166（SW 權重）⟹ 模型於 Bonferroni α=0.05/22 死
+      f > 0.21659（SW 權重）⟹ 模型於 Bonferroni α=0.05/22 死
       f > 0.1143           ⟹ 單邊 5σ 死
 (2) 若 f 判生，再查 𝒟 之其餘零位（ℓ = 7,8,9,11,13,14,17,19,23,29 之 a_ℓm 是否 ~ noise）
 (3) T（不變子空間集中度）須以 3 dof 框架掃描 ＋ look-elsewhere ≈ 1512 校正（docs/03 §三）

@@ -303,7 +303,7 @@ for l, d in alldata.items():
 ck("Iℓ-宇稱", np.isfinite(par_resid) and par_resid < 1e-9, f"max rel |I(−n̂) − (−1)^ℓ I(n̂)| = {par_resid:.2e}")
 
 npass = sum(1 for _, ok, _ in CHECKS if ok)
-print(f"\n=== scripts/01：{npass} PASS ／ {len(CHECKS) - npass} FAIL ｜ {time.time()-T0:.1f}s ===")
+print(f"\n=== scripts/01：{npass} PASS ／ {len(CHECKS) - npass} FAIL ===")  # 2026-12-03 移除耗時欄（該欄令 canonical log 非逐字可重現）
 out = {
     "group": {"order": len(rot_q), "class_angles_deg": {str(k): v for k, v in sorted(cnt.items())}},
     "m_ell": mseq[:LMAX + 1], "m_proj": m_proj, "D": Dset, "D_even": De, "D_odd": Do,

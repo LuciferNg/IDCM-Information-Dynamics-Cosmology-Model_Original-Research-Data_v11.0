@@ -2,7 +2,7 @@
 
 ## 狀態
 
-🟡 **部分閉合（partial）**｜2026-11-20 第一輪 ＋ R6–R16｜298 PASS／0 FAIL
+🟡 **部分閉合（partial）**｜2026-11-20 第一輪 ＋ R6–R16 ＋ 2026-11-30 收尾｜ledger 297 ／ audit 見 data/06_audit.json（本輪 139；全 0 FAIL）
 📎 `T1 ✅`｜`T2 🟡→✅形式`｜`T3 🟡`｜`T4 🔴`
 📎 輸入門：`CQ2 ✅形式`｜`CQ3 🟡（算子有、簽名空）`｜`CQ4 🔴（絕對值須外部歸一）`
 
@@ -21,7 +21,7 @@ v11 七層全部止於「結構常數」；M17 `§3` 三項輸入門（CQ2／CQ3
 |:--|:--|:--|
 | `P` | 存在、唯一、零參數（除 3 框架 dof ＋ 振幅側 dof）| `docs/02 §三` |
 | 支援集 `𝒟` | `{0,6,10,12,15,16,18,20,21,22,24,25,26,27,28,30,…}`；缺 `1–5,7–9,11,13,14,17,19,23,29` | `docs/02 §四` |
-| IR 端 | `ℓ = 1..5` 功率**恰零**（`f ≡ 0`）；門檻 `f < 0.1143`（5σ）／`< 0.2166`（Bonf）| `docs/03 §二` |
+| IR 端 | `ℓ = 1..5` 功率**恰零**（`f ≡ 0`）；門檻 `f < 0.1143`（5σ）／`< 0.21659`（Bonf）| `docs/03 §二` |
 | 宇稱 | 奇度不變存在（`ℓ_odd^min = 15`）；但 `R^27` 帶 `[0.40, 102]` ⟹ 無預言 | `docs/04 §二` |
 | 手性 | A₅ = I（400 反射 0 normaliser）；**觀測簽名空 —— 無條件**（反極點恆等式 ⟹ 鏡像場 = 反極點場∘旋轉）| `scripts/05`／`09` |
 | Ω 落格 | **NA4**：3:16:41 **不可** A₅-等變落 60 格（3 與 41 皆非共軛類之並）| `scripts/08` |
@@ -56,6 +56,22 @@ v11 七層全部止於「結構常數」；M17 `§3` 三項輸入門（CQ2／CQ3
 | `docs/14_r14_end_to_end.md` | R14：端到端（離散化 1.3e−5／null 校準 1.03／提取 5e−6）|
 | `docs/15_r15_frame_freedom.md` | R15：框架自由定理 —— 方向／子空間統計量判死力 ≡ 0 |
 | `docs/16_r16_odd_ell_final.md` | R16：奇 ℓ 盲區終局 —— 四點通道只存活 L=6；結構可見、統計不可見 |
+| `docs/17_numeric_provenance.md` | 數值溯源台賬（191 tokens；孤兒 14→4；4 個宣告例外附 register 時戳）|
+| `docs/18_m21_br1_adjudication.md` | 入站裁定：M21 判 BR1 物死 ⟹ B2 = 振幅全域唯一出處（scripts/21 7/7 獨立核）|
+| `docs/19_scripts_manifest.md` | 腳本清冊：23 支 → 產物 data → 對應文檔節（八步協議第①步）|
+| `docs/20_ab4_bits_and_b2.md` | M21 AB4（3 bits）獨立核 ＋ B2 自由度上界（scripts/22 4/4）|
+| `docs/21_residuals_hs5_nr2.md` | 殘留清剿（一）：NR2 判死（宇稱禁區）／HS5 部分清（scripts/23 6/6、24 3/3）|
+| `docs/23_outbound_delivery.md` | 外部交付賬目（6 件：M21／M17×2／M6／M16／M28，逐件讀回）|
+| `docs/24_six_replies_t3_rewrite.md` | 六件回覆消化：T3 重寫（U(1) 弦）／B1·B2 永久封閉／κ₃ 至 ℓ=58 收官 |
+| `docs/25_t3_final.md` | T3 終局：域壁永久判死（相對 L_W）／環模已檢／弦不可測（31.51 量級）／g₄ ≡ Ω 恆等 |
+| `docs/26_kappa3_kernel_correction.md` | κ₃ 核缺陷更正（像素仲裁 811.5%）：高 ℓ 區間無判別力、撤回 9.454σ；點預言 9/9 保留 |
+| `docs/27_residuals_final.md` | 殘留終局：域內 0／域外 4（皆已處置）；觀測通道全否證、結構層保留 |
+| `docs/28_multiplicity_staircase_theorem.md` | 多重度階梯定理 m_{ℓ+30}=m_ℓ+1（三界線 29／59／60 升為定理）|
+| `docs/29_semigroup_support_theorem.md` | 半群支撐定理 m_ℓ = r(ℓ)−r(ℓ−30)：零位 = ⟨6,10,15⟩ 缺口（genus 15／conductor 30）|
+| `docs/30_kappa4_z4_D_sealed.md` | κ₄^(6) 普查（ℓ≤58 全無力，max \|z\| 2.702）／ℤ₄ 不適用／𝒟 已封 |
+| `docs/31_eight_step_closeout.md` | 八步收尾（第二輪）：三缺陷定位（M6 字面／1 Mpc 單位／01 耗時欄）＋交付與殘留終局 |
+| `docs/32_stage_closeout.md` | **階段性 closeout**（state 保持 partial）：四數、逐項判詞表、域外四項、四條重開觸發器 |
+| `docs/22_m17_inbound_na7_na8_na9_t3.md` | 入站 M17 三件：NA-7（基底/no-go）／NA-8·NA-9／T3 去偏 8.11% |
 | `scripts/00–05,07–20` | 重現閘／A₅＋𝒟／振幅 no-go／comb 統計／null／手性／MR0–MR3／R7–R16 |
 | `run_chain.sh` | 全鏈重跑（任一支非 0 即停）|
 | `data/00–15` ＋ `*.log` | 機器輸出（json ＋ log）|
@@ -71,3 +87,28 @@ v11 七層全部止於「結構常數」；M17 `§3` 三項輸入門（CQ2／CQ3
 ## 註冊
 
 `register.py` pid = `M22`｜state = `partial`｜verdict = `T1-pass; T2-form; T3-partial; T4-fail`
+
+---
+
+## 進展 17（2026-11-30 收尾輪）
+
+- **腳本產物補齊**：`scripts/06` 自此自寫 `data/06_audit.json` ＋ `data/06_audit.log`（此前審計自身檢查不入帳）；`scripts/00–21` 逐支 json＋log 齊。
+- **數值溯源**（`docs/17`）：trace_sweep 首掃 191 tokens／20 檔、孤兒 14 → 修 10（f 門檻 4 處位數不足 → `0.21659`、C_ℓ 表 9dp→12dp、CAMB 參數落盤 `data/10`）→ **餘 4 個宣告例外**（docs/07 之 N=50 f 診斷，provenance = register handoff）。
+- **入站裁定**（`docs/18`）：M21 判 `BR1` 對象層死（三層死因＋三機制全滅）；本記錄 `scripts/21` 獨立核 7/7（元素層/對層分層對賬、ΣΛ²=22、Λ²+Sym²=60、Σ_(i<j)=98、奇偶閘）⟹ **B2 收緊為全域唯一出處**，零數字改動、下游零重算。
+- **水位**：ledger 297（00–05、07–26）／audit 見 `data/06_audit.json`（本輪 139），全 0 FAIL。
+- **腳本清冊**（`docs/19`）：`scripts/00–21` 逐支映射產物與文檔節；外部探針零殘留（scratch／ckpt 掃描）。
+- **未 commit**（依指示：並行 session，待一次過提交）。
+
+
+---
+
+## §本輪水位（2026-12-03 第二輪八步；append-only，取代上列同項數字）
+
+```
+ledger（00–05、07–33）= **299 PASS / 0 FAIL**（33 另有 1 NEG-RESULT 不計）
+audit（scripts/06）= 見 data/06_audit.json 之 own_checks／result_line（不抄自身計數）
+全鏈重跑：33 支 rc=0、CHAIN_EXIT=0；決定性 5 檔有變皆屬本輪合法修正（27／30 內容、01 耗時欄）
+交付：M17（三項新結果）、M21（收訖 ×2）、M28（認我方錯 ＋ 採納其層級更正）｜incoming 29／待承接 0
+殘留：域內 0｜域外 4（B1 ⚫／B2 ⚫／σ²_16 🔴／T3b 🔴）｜新開放 0
+詳 docs/31_eight_step_closeout.md
+```
