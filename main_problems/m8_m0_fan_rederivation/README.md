@@ -1,6 +1,6 @@
 # M8 — M₀ 重新推導（脫 O38 框架）：標度 = 角度反向交疊後之非線性交接點
 
-## 狀態: 🟡 **partial — 階段性 closeout（2026-12-01）**（scoped 定理 `M8-T1` 已立；三門全封；收尾摘要 `docs/26_stage_closeout.md`；觸發器只四類）｜**L1 233／L2 34／L3 42**（全部 0 FAIL；audit 見 `data/09_full_audit.json`）
+## 狀態: 🟡 **partial — 階段性 closeout（2026-12-01）**（scoped 定理 `M8-T1` 已立；三門全封；收尾摘要 `docs/26_stage_closeout.md`；觸發器只四類）｜**L1 255／L2 34／L3 42**（全部 0 FAIL；audit 見 `data/09_full_audit.json`）
 
 > **`M₀` 標籤（外部慣例，M30 `docs/07`，調律者 2026-11-28）**：`M₀ = defect anchor`（理論缺陷，**非 axiom**）；
 > 含 `M₀` 之量扣 **−1 defect anchor**（如 `μ = M₀/M_Pl`）；**若 `M₀` 由結構生成則升為 0-anchor**；含 `M₀` 之量**不得稱「零參數」**。
@@ -110,6 +110,9 @@
 | `docs/25_inbound_2026_11_30.md` | 入向回執機核（M25 三數全對／M15 H4 掃 55 檔 0 命中；其四數不核不引） | ✅ 6/6 |
 | `scripts/24_handoff_verify.py` | M25 三數重算＋M15 active scope 唯讀掃 | 🟢 6/6 |
 | `docs/26_stage_closeout.md` | **★ 階段性 closeout**：四數／判詞／五閘／**觸發器四類**／殘留／邊界 | 🟡 partial |
+| `docs/27_inbound_2026_12_04.md` | 入向 9 條裁定（M4 OB7 判死／U4 的 `N_d`-`N` 混用／M6 R8 併 R1／M25-T9 缺口計數 1／M1 OB9） | ✅ 14/14 |
+| `scripts/25_inbound_adjudication.py` | 入向機核：傳播恆等式、秩 1、譜免疫、缺口計數、87 讀法、單底冪族 | 🟢 14/14 |
+| `scripts/26_sumdiff_family.py` | 和差族（`a±b`）補測：密度地板 1e−6、0 命中真負 | 🟢 8/8 |
 | `scripts/10_independent_verifier.py` | **L2 獨立重推導**（34 檢查；唔 import L1） | 🟢 34/34 |
 | `scripts/11_doc_crosscheck.py` | **L3 文檔交叉核**（42 檢查；唯讀，數值容差） | 🟢 42/42 |
 | `scripts/run_chain.sh` | 推導鏈 driver（預設 dry-run，`--run` 執行） | 🟢 |

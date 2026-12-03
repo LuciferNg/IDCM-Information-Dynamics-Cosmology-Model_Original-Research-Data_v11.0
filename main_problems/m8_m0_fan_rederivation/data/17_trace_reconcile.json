@@ -1,19 +1,157 @@
 {
   "_counts": {
-    "TRACE": 422,
+    "TRACE": 410,
     "RECORD-KEEP": 23,
+    "TRUNC": 53,
     "CROSS": 4,
     "EXTERNAL": 4,
     "HIST": 2,
-    "TRUNC": 13,
-    "DOCONLY": 19
+    "DOCONLY": 25
   },
   "_trunc": [
+    {
+      "file": "01_problem_record.md",
+      "token": "9.0004206",
+      "class": "TRUNC",
+      "why": "14_step_ratio.json：9.0004205585016810032"
+    },
+    {
+      "file": "01_problem_record.md",
+      "token": "0.0654",
+      "class": "TRUNC",
+      "why": "16_moment_ladder.json：0.0653601"
+    },
+    {
+      "file": "01_problem_record.md",
+      "token": "1.6435",
+      "class": "TRUNC",
+      "why": ".console_04.log：1.643452676"
+    },
+    {
+      "file": "01_problem_record.md",
+      "token": "78.4965",
+      "class": "TRUNC",
+      "why": "08_forcing_candidates.json：78.496466"
+    },
+    {
+      "file": "01_problem_record.md",
+      "token": "78.4965",
+      "class": "TRUNC",
+      "why": "08_forcing_candidates.json：78.496466"
+    },
+    {
+      "file": "01_problem_record.md",
+      "token": "1.3788",
+      "class": "TRUNC",
+      "why": "14_step_ratio.json：1.378779"
+    },
+    {
+      "file": "01_problem_record.md",
+      "token": "1.3788",
+      "class": "TRUNC",
+      "why": "14_step_ratio.json：1.378779"
+    },
+    {
+      "file": "01_problem_record.md",
+      "token": "4.9594",
+      "class": "TRUNC",
+      "why": "14_step_ratio.json：4.95938"
+    },
+    {
+      "file": "01_problem_record.md",
+      "token": "9.0004206",
+      "class": "TRUNC",
+      "why": "14_step_ratio.json：9.0004205585016810032"
+    },
+    {
+      "file": "01_problem_record.md",
+      "token": "0.0654",
+      "class": "TRUNC",
+      "why": "16_moment_ladder.json：0.0653601"
+    },
+    {
+      "file": "01_problem_record.md",
+      "token": "1.3788",
+      "class": "TRUNC",
+      "why": "14_step_ratio.json：1.378779"
+    },
+    {
+      "file": "01_problem_record.md",
+      "token": "0.000412",
+      "class": "TRUNC",
+      "why": "18_ekchain_convention.json：0.000411561"
+    },
+    {
+      "file": "01_problem_record.md",
+      "token": "27.90091445",
+      "class": "TRUNC",
+      "why": "18_ekchain_convention.json：27.90091444633845"
+    },
+    {
+      "file": "01_problem_record.md",
+      "token": "0.01048",
+      "class": "TRUNC",
+      "why": "21_n2_zone_alignment.json：0.01047555"
+    },
+    {
+      "file": "01_problem_record.md",
+      "token": "196.539977",
+      "class": "TRUNC",
+      "why": "23_dome_gate.json：196.5399765526914"
+    },
+    {
+      "file": "01_problem_record.md",
+      "token": "196.539977",
+      "class": "TRUNC",
+      "why": "23_dome_gate.json：196.5399765526914"
+    },
+    {
+      "file": "01_problem_record.md",
+      "token": "27.90091445",
+      "class": "TRUNC",
+      "why": "18_ekchain_convention.json：27.90091444633845"
+    },
+    {
+      "file": "01_problem_record.md",
+      "token": "0.0345513",
+      "class": "TRUNC",
+      "why": "25_inbound_adjudication.json：0.034551262"
+    },
+    {
+      "file": "final_result.md",
+      "token": "7.5411317",
+      "class": "TRUNC",
+      "why": "08_forcing_candidates.json：7.541131686492462"
+    },
+    {
+      "file": "final_result.md",
+      "token": "1.3788",
+      "class": "TRUNC",
+      "why": "14_step_ratio.json：1.378779"
+    },
+    {
+      "file": "README.md",
+      "token": "1.6435",
+      "class": "TRUNC",
+      "why": ".console_04.log：1.643452676"
+    },
+    {
+      "file": "README.md",
+      "token": "7.5411317",
+      "class": "TRUNC",
+      "why": "08_forcing_candidates.json：7.541131686492462"
+    },
     {
       "file": "SESSION_START.md",
       "token": "6.6644",
       "class": "TRUNC",
       "why": "02_two_chart_junction.json：6.664363948470389"
+    },
+    {
+      "file": "05_r3prime_r4prime_audit.md",
+      "token": "1.6435",
+      "class": "TRUNC",
+      "why": ".console_04.log：1.643452676"
     },
     {
       "file": "06_r5prime_hierarchy_reduction.md",
@@ -34,6 +172,42 @@
       "why": "08_forcing_candidates.json：1441892588839.605"
     },
     {
+      "file": "09_r8prime_forcing_candidates.md",
+      "token": "78.4965",
+      "class": "TRUNC",
+      "why": "08_forcing_candidates.json：78.496466"
+    },
+    {
+      "file": "09_r8prime_forcing_candidates.md",
+      "token": "78.4965",
+      "class": "TRUNC",
+      "why": "08_forcing_candidates.json：78.496466"
+    },
+    {
+      "file": "09_r8prime_forcing_candidates.md",
+      "token": "78.4965",
+      "class": "TRUNC",
+      "why": "08_forcing_candidates.json：78.496466"
+    },
+    {
+      "file": "11_step_ratio_prereg.md",
+      "token": "1.3788",
+      "class": "TRUNC",
+      "why": "14_step_ratio.json：1.378779"
+    },
+    {
+      "file": "11_step_ratio_prereg.md",
+      "token": "9.0004206",
+      "class": "TRUNC",
+      "why": "14_step_ratio.json：9.0004205585016810032"
+    },
+    {
+      "file": "11_step_ratio_prereg.md",
+      "token": "1.3788",
+      "class": "TRUNC",
+      "why": "14_step_ratio.json：1.378779"
+    },
+    {
       "file": "11_step_ratio_prereg.md",
       "token": "90.00493",
       "class": "TRUNC",
@@ -46,6 +220,36 @@
       "why": "14_step_ratio.json：4.9318883"
     },
     {
+      "file": "13_scoped_nogo_theorem.md",
+      "token": "0.0654",
+      "class": "TRUNC",
+      "why": "16_moment_ladder.json：0.0653601"
+    },
+    {
+      "file": "13_scoped_nogo_theorem.md",
+      "token": "0.0654",
+      "class": "TRUNC",
+      "why": "16_moment_ladder.json：0.0653601"
+    },
+    {
+      "file": "14_m24_applicability.md",
+      "token": "0.0654",
+      "class": "TRUNC",
+      "why": "16_moment_ladder.json：0.0653601"
+    },
+    {
+      "file": "14_m24_applicability.md",
+      "token": "1.3788",
+      "class": "TRUNC",
+      "why": "14_step_ratio.json：1.378779"
+    },
+    {
+      "file": "16_residual_open.md",
+      "token": "0.0345513",
+      "class": "TRUNC",
+      "why": "25_inbound_adjudication.json：0.034551262"
+    },
+    {
       "file": "18_ekchain_convention.md",
       "token": "4.060247045",
       "class": "TRUNC",
@@ -53,9 +257,21 @@
     },
     {
       "file": "18_ekchain_convention.md",
+      "token": "0.000412",
+      "class": "TRUNC",
+      "why": "18_ekchain_convention.json：0.000411561"
+    },
+    {
+      "file": "18_ekchain_convention.md",
       "token": "6.4170065086e9",
       "class": "TRUNC",
       "why": "18_ekchain_convention.json：6417006508.5661191844"
+    },
+    {
+      "file": "21_n2_m30_zone_alignment.md",
+      "token": "0.01048",
+      "class": "TRUNC",
+      "why": "21_n2_zone_alignment.json：0.01047555"
     },
     {
       "file": "21_n2_m30_zone_alignment.md",
@@ -86,10 +302,34 @@
       "token": "0.0050957708",
       "class": "TRUNC",
       "why": "02_two_chart_junction.json：0.005095770779492918"
+    },
+    {
+      "file": "23_dome_gate_prereg.md",
+      "token": "196.539977",
+      "class": "TRUNC",
+      "why": "23_dome_gate.json：196.5399765526914"
+    },
+    {
+      "file": "25_inbound_2026_11_30.md",
+      "token": "27.90091445",
+      "class": "TRUNC",
+      "why": "18_ekchain_convention.json：27.90091444633845"
+    },
+    {
+      "file": "27_inbound_2026_12_04.md",
+      "token": "0.0345513",
+      "class": "TRUNC",
+      "why": "25_inbound_adjudication.json：0.034551262"
+    },
+    {
+      "file": "27_inbound_2026_12_04.md",
+      "token": "27.90091445",
+      "class": "TRUNC",
+      "why": "18_ekchain_convention.json：27.90091444633845"
     }
   ],
   "_unclassified": [],
-  "_total": 487,
+  "_total": 521,
   "_summary": {
     "unclassified": 0,
     "fail": 0

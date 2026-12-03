@@ -217,6 +217,8 @@
       "05_r3prime_r4prime_audit.md": [
         "A1.2",
         "D1.2",
+        "E3.1",
+        "E3.2",
         "J6.1"
       ],
       "06_r5prime_hierarchy_reduction.md": [
@@ -243,7 +245,7 @@
     "detail": "未申報 = []"
   },
   "_D": {
-    "traced": 178,
+    "traced": 180,
     "untraced": [
       {
         "doc": "04_r2prime_two_chart_results.md",
@@ -349,6 +351,11 @@
         "doc": "01_problem_record.md",
         "num": "6.061978738e-9",
         "reason": "§三十四·1 該位移之 dex（scripts/24 重算，data/24 _m25.dex）"
+      },
+      {
+        "doc": "01_problem_record.md",
+        "num": "2.19e-9",
+        "reason": "§三十七·2 M1 錨值取位（scripts/25 V2）"
       },
       {
         "doc": "01_problem_record.md",
@@ -539,6 +546,31 @@
         "doc": "01_problem_record.md",
         "num": "6.061978738e-9",
         "reason": "§三十四·1 該位移之 dex（scripts/24 重算，data/24 _m25.dex）"
+      },
+      {
+        "doc": "01_problem_record.md",
+        "num": "1.74e-41",
+        "reason": "§三十七·2 M1 恆等式 worst dev（scripts/25 V1）"
+      },
+      {
+        "doc": "01_problem_record.md",
+        "num": "2.1935e-9",
+        "reason": "§三十七·2 同上（四位有效）"
+      },
+      {
+        "doc": "01_problem_record.md",
+        "num": "3.97e8",
+        "reason": "§三十七·6 和差族對數（|F| = 19912 ⟹ 3.97e8 對；scripts/26）"
+      },
+      {
+        "doc": "01_problem_record.md",
+        "num": "2.285310850464476e-21",
+        "reason": "§三十七·6 獨立核 N_O38/N_IDCM（scripts/26 §10·3）"
+      },
+      {
+        "doc": "01_problem_record.md",
+        "num": "7.78e-6",
+        "reason": "§三十七·6 上述比值對 μ 之相對差（輸入位數）"
       }
     ]
   },
@@ -595,7 +627,7 @@
   "E4 docs 編號連續 01–09": {
     "pass": true,
     "warn": false,
-    "detail": "26 個檔案"
+    "detail": "27 個檔案"
   },
   "_E": {
     "docs": [
@@ -624,7 +656,8 @@
       "23_dome_gate_prereg.md",
       "24_deliverable_summary.md",
       "25_inbound_2026_11_30.md",
-      "26_stage_closeout.md"
+      "26_stage_closeout.md",
+      "27_inbound_2026_12_04.md"
     ],
     "scripts": [
       "01_fan_geometry.py",
@@ -650,20 +683,22 @@
       "21_n2_zone_alignment.py",
       "22_n3_m20_scope.py",
       "23_dome_gate.py",
-      "24_handoff_verify.py"
+      "24_handoff_verify.py",
+      "25_inbound_adjudication.py",
+      "26_sumdiff_family.py"
     ],
     "dangling": [],
     "missing_readme": []
   },
-  "F1 每個 docs/01–26 至少被時序表或結果節引用一次": {
+  "F1 每個 docs/01–27 至少被時序表或結果節引用一次": {
     "pass": true,
     "warn": false,
     "detail": "未引用 = []"
   },
-  "F2 時序 row 數 = 24（+階段性 closeout）": {
+  "F2 時序 row 數 = 25（+入向裁定）": {
     "pass": true,
     "warn": false,
-    "detail": "rows = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20', '21', '22', '23', '24']"
+    "detail": "rows = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20', '21', '22', '23', '24', '25']"
   },
   "F3 時序表保留『推翻／撤回／撤銷』字樣（append-only 更正可見）": {
     "pass": true,
@@ -695,7 +730,8 @@
       "21",
       "22",
       "23",
-      "24"
+      "24",
+      "25"
     ],
     "cited_docs": [
       "01",
@@ -723,7 +759,8 @@
       "23",
       "24",
       "25",
-      "26"
+      "26",
+      "27"
     ]
   },
   "G1 兩檔 block state 一致且 = partial": {
@@ -739,7 +776,7 @@
   "G3 register check 可執行（全域基線：只記錄，不作為本記錄判據）": {
     "pass": true,
     "warn": false,
-    "detail": "全域 HARD DRIFT = 20（他人域明細見 _G.foreign）"
+    "detail": "全域 HARD DRIFT = 18（他人域明細見 _G.foreign）"
   },
   "G4 M8 零漂移（本記錄域硬判據；seed/provenance 行唔算）": {
     "pass": true,
@@ -773,7 +810,7 @@
         "source": "調律者 2026-10-26「v11.0 不逆交接回 v10.0，而且 M_0 可能並不符合 O38 的框架，開 M8 重新推 M_0，標度可能並非一個個點，而是江恩角度線反向交疊三角函數？」"
       }
     },
-    "hard_drift": 20,
+    "hard_drift": 18,
     "foreign": [
       {
         "pid": "M4",
@@ -902,15 +939,15 @@
     "warn": false,
     "detail": "skill §3.1 ⑥"
   },
-  "K6b driver dry-run 可執行且列出全部 24 支腳本": {
+  "K6b driver dry-run 可執行且列出全部 26 支腳本": {
     "pass": true,
     "warn": false,
-    "detail": "exit=0，[dry] 行數=24／磁碟 .py = 24"
+    "detail": "exit=0，[dry] 行數=26／磁碟 .py = 26"
   },
   "M1 四件套水位一致且等於實測（L1／L2／L3）": {
     "pass": true,
     "warn": false,
-    "detail": "實測 L1=233 L2=34 L3=42；缺=[]；不符=[]"
+    "detail": "實測 L1=255 L2=34 L3=42；缺=[]；不符=[]"
   },
   "M2 清冊 docs/15 覆蓋磁碟全部腳本": {
     "pass": true,

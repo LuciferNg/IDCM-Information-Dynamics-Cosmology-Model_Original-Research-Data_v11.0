@@ -1,10 +1,10 @@
 ==============================================================================
 §1 分類統計
 ==============================================================================
-  TRACE         422
+  TRACE         410
+  TRUNC          53
+  DOCONLY        25
   RECORD-KEEP    23
-  DOCONLY        19
-  TRUNC          13
   CROSS           4
   EXTERNAL        4
   HIST            2
@@ -12,17 +12,24 @@
   未分類 = 0
 [PASS] V1 未分類數字 = 0  |  未分類 = 0
 
-§2 TRUNC（可升精度）＝ 13：
-    SESSION_START.md                             6.6644  ← 02_two_chart_junction.json：6.664363948470389
-    06_r5prime_hierarchy_reduction.md         6.417006e9  ← 05_hierarchy_reduction.json：6417006419.321625
-    07_r6prime_three_input_falsifiability.md       0.3683270740  ← 06_three_input_falsifiability.json：0.3683270739914212
-    09_r8prime_forcing_candidates.md   1.44189258884e12  ← 08_forcing_candidates.json：1441892588839.605
-    11_step_ratio_prereg.md                    90.00493  ← 14_step_ratio.json：90.004928982544310545
-    11_step_ratio_prereg.md                      4.9319  ← 14_step_ratio.json：4.9318883
-    18_ekchain_convention.md                4.060247045  ← 18_ekchain_convention.json：4.0602470447590907715
-    18_ekchain_convention.md             6.4170065086e9  ← 18_ekchain_convention.json：6417006508.5661191844
-    21_n2_m30_zone_alignment.md                 0.02676  ← 21_n2_zone_alignment.json：0.02675557
-    21_n2_m30_zone_alignment.md                 0.03037  ← 21_n2_zone_alignment.json：0.030367225
-    21_n2_m30_zone_alignment.md                 0.09211  ← 21_n2_zone_alignment.json：0.092109281
-    21_n2_m30_zone_alignment.md                  0.1266  ← 21_n2_zone_alignment.json：0.1265908064
-    22_n3_m20_scope.md                     0.0050957708  ← 02_two_chart_junction.json：0.005095770779492918
+§2 TRUNC（可升精度）＝ 53：
+    01_problem_record.md                      9.0004206  ← 14_step_ratio.json：9.0004205585016810032
+    01_problem_record.md                         0.0654  ← 16_moment_ladder.json：0.0653601
+    01_problem_record.md                         1.6435  ← .console_04.log：1.643452676
+    01_problem_record.md                        78.4965  ← 08_forcing_candidates.json：78.496466
+    01_problem_record.md                        78.4965  ← 08_forcing_candidates.json：78.496466
+    01_problem_record.md                         1.3788  ← 14_step_ratio.json：1.378779
+    01_problem_record.md                         1.3788  ← 14_step_ratio.json：1.378779
+    01_problem_record.md                         4.9594  ← 14_step_ratio.json：4.95938
+    01_problem_record.md                      9.0004206  ← 14_step_ratio.json：9.0004205585016810032
+    01_problem_record.md                         0.0654  ← 16_moment_ladder.json：0.0653601
+    01_problem_record.md                         1.3788  ← 14_step_ratio.json：1.378779
+    01_problem_record.md                       0.000412  ← 18_ekchain_convention.json：0.000411561
+    01_problem_record.md                    27.90091445  ← 18_ekchain_convention.json：27.90091444633845
+    01_problem_record.md                        0.01048  ← 21_n2_zone_alignment.json：0.01047555
+    01_problem_record.md                     196.539977  ← 23_dome_gate.json：196.5399765526914
+    01_problem_record.md                     196.539977  ← 23_dome_gate.json：196.5399765526914
+    01_problem_record.md                    27.90091445  ← 18_ekchain_convention.json：27.90091444633845
+    01_problem_record.md                      0.0345513  ← 25_inbound_adjudication.json：0.034551262
+    final_result.md                           7.5411317  ← 08_forcing_candidates.json：7.541131686492462
+    final_result.md                              1.3788  ← 14_step_ratio.json：1.378779

@@ -272,7 +272,13 @@ ALLOW = {
     "6.061978738e-9": "§三十四·1 該位移之 dex（scripts/24 重算，data/24 _m25.dex）",
     "4.1e-6": "§三十四·1 M25 回執自報值（跨記錄引用，register 11-30 11:59）",
     "1.4e-8": "§三十四·1 M25 回執自報值（跨記錄引用，同上）",
-    "6.1e-9": "§三十四·1 M25 回執自報值（跨記錄引用，同上）",}
+    "6.1e-9": "§三十四·1 M25 回執自報值（跨記錄引用，同上）",
+    "2.19e-9": "§三十七·2 M1 錨值取位（scripts/25 V2）",
+    "2.1935e-9": "§三十七·2 同上（四位有效）",
+    "1.74e-41": "§三十七·2 M1 恆等式 worst dev（scripts/25 V1）",
+    "3.97e8": "§三十七·6 和差族對數（|F| = 19912 ⟹ 3.97e8 對；scripts/26）",
+    "2.285310850464476e-21": "§三十七·6 獨立核 N_O38/N_IDCM（scripts/26 §10·3）",
+    "7.78e-6": "§三十七·6 上述比值對 μ 之相對差（輸入位數）",}
 unexplained = [(f, n) for f, n in untraced if norm_minus(n) not in ALLOW]
 print(f"  可追溯 = {traced}，未對應 = {len(untraced)}，其中未申報 = {len(unexplained)}")
 for f, n in untraced:
@@ -374,9 +380,9 @@ rows = re.findall(r"^\| (\d+) \| 2026-\d\d-\d\d \|", rec, re.M)
 print(f"  時序 row 數 = {len(rows)}：{rows}")
 cited = set(re.findall(r"`docs/(\d+)_[\w_]+\.md`", norm_minus(rec)))
 print(f"  被引用 docs = {sorted(cited)}")
-missing_docs = sorted(set(f"{i:02d}" for i in range(1, 27)) - cited)
-chk("F1 每個 docs/01–26 至少被時序表或結果節引用一次", not missing_docs, f"未引用 = {missing_docs}")
-chk("F2 時序 row 數 = 24（+階段性 closeout）", len(rows) == 24, f"rows = {rows}")
+missing_docs = sorted(set(f"{i:02d}" for i in range(1, 28)) - cited)
+chk("F1 每個 docs/01–27 至少被時序表或結果節引用一次", not missing_docs, f"未引用 = {missing_docs}")
+chk("F2 時序 row 數 = 25（+入向裁定）", len(rows) == 25, f"rows = {rows}")
 chk("F3 時序表保留『推翻／撤回／撤銷』字樣（append-only 更正可見）",
     (rec.count("推翻") + rec.count("撤回") + rec.count("撤銷")) >= 3,
     f"推翻={rec.count('推翻')} 撤回={rec.count('撤回')} 撤銷={rec.count('撤銷')}")
@@ -562,14 +568,17 @@ def _pass_of(num):
     return sum(1 for ln in f.read_text(encoding="utf-8").splitlines() if ln.startswith("[PASS]"))
 
 l1 = sum(_pass_of(n) or 0 for n in ["01", "02", "03", "04", "05", "06", "07", "08",
-                                    "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24"])
+                                    "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26"])
 l2 = _pass_of("10") or 0
 l3 = _pass_of("11") or 0
 FOUR_NAMES = ("01_problem_record.md", "final_result.md", "README.md", "SESSION_START.md")
 four = {n: (ROOT / n).read_text(encoding="utf-8") for n in FOUR_NAMES}
 
 pat = re.compile(r"L1\s*\**(\d+)\**／L2\s*\**(\d+)\**／L3\s*\**(\d+)\**")
-water = {k: pat.search(norm_minus(v)) for k, v in four.items()}
+# ★ 取「最後一次陳述」＝當前水位；時序表內歷史 row 之舊水位不得被當成現值（2026-12-04 修）
+water = {k: (pat.findall(norm_minus(v))[-1] if pat.findall(norm_minus(v)) else None) for k, v in four.items()}
+water = {k: (re.match(r"(\d+),(\d+),(\d+)", ",".join(v)) if isinstance(v, tuple) else None)
+         for k, v in water.items()}
 missing_water = [k for k, m in water.items() if not m]
 bad_water = []
 for k, m in water.items():

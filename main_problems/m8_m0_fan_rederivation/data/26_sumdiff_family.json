@@ -1,0 +1,71 @@
+{
+  "A1 族非空且規模合理（≥ 10^4）": {
+    "pass": true,
+    "detail": "|F| = 19912"
+  },
+  "A2 R = 1/μ tol=0.0001：【★無判別力 E=0.917 ≫ 0.1】此容差之命中不可作證據": {
+    "pass": true,
+    "detail": "hits=0｜E=0.9175（密度地板；須收緊至 E ≤ 0.1）"
+  },
+  "_scans": {
+    "R = 1/μ|0.0001": {
+      "hits": 0,
+      "null_per_target": 0.9175,
+      "examples": []
+    },
+    "R = 1/μ|1e-05": {
+      "hits": 0,
+      "null_per_target": 0.3075,
+      "examples": []
+    },
+    "R = 1/μ|1e-06": {
+      "hits": 0,
+      "null_per_target": 0.0475,
+      "examples": []
+    },
+    "N_O38|0.0001": {
+      "hits": 0,
+      "null_per_target": 0.0,
+      "examples": []
+    },
+    "N_O38|1e-05": {
+      "hits": 0,
+      "null_per_target": 0.0,
+      "examples": []
+    },
+    "N_O38|1e-06": {
+      "hits": 0,
+      "null_per_target": 0.0,
+      "examples": []
+    }
+  },
+  "A2 R = 1/μ tol=1e-05：【★無判別力 E=0.307 ≫ 0.1】此容差之命中不可作證據": {
+    "pass": true,
+    "detail": "hits=0｜E=0.3075（密度地板；須收緊至 E ≤ 0.1）"
+  },
+  "A2 R = 1/μ tol=1e-06：【有判別力 E=0.0475】命中數 = 0 ⟹ 真負": {
+    "pass": true,
+    "detail": "hits=0｜E=0.0475"
+  },
+  "A2 N_O38 tol=0.0001：【有判別力 E=0.0000】命中數 = 0 ⟹ 真負": {
+    "pass": true,
+    "detail": "hits=0｜E=0.0000"
+  },
+  "A2 N_O38 tol=1e-05：【有判別力 E=0.0000】命中數 = 0 ⟹ 真負": {
+    "pass": true,
+    "detail": "hits=0｜E=0.0000"
+  },
+  "A2 N_O38 tol=1e-06：【有判別力 E=0.0000】命中數 = 0 ⟹ 真負": {
+    "pass": true,
+    "detail": "hits=0｜E=0.0000"
+  },
+  "B1 四族覆蓋齊備（單值／比值／乘積／和差）": {
+    "pass": true,
+    "detail": "docs/10、docs/11、docs/23、本支"
+  },
+  "_summary": {
+    "checks": 9,
+    "fail": 0,
+    "family_size": 19912
+  }
+}

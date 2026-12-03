@@ -41,6 +41,8 @@
 | 22 | `22_n3_m20_scope.py` | `22_n3_m20_scope.json` | `docs/22`（N3 M20 判準） |
 | 23 | `23_dome_gate.py` | `23_dome_gate.json` | `docs/23`（穹頂閘預檢） |
 | 24 | `24_handoff_verify.py` | `24_handoff_verify.json` | `docs/25`（入向回執機核） |
+| 25 | `25_inbound_adjudication.py` | `25_inbound_adjudication.json` | `docs/27`（入向裁定機核） |
+| 26 | `26_sumdiff_family.py` | `26_sumdiff_family.json` | `docs/27 §10`（和差族補測） |
 
 ## §3 審計層
 

@@ -143,7 +143,7 @@ J        交接點 ：θ*=π/4 ⟺ n*=22 ⟺ γ*=2 ⟺ s*=1 ⟺ t*=0（唯一）
 ## 本 session 完成（2026-11-30，八步收尾）
 
 ```
-L1 233／L2 34／L3 42（全 0 FAIL）｜scripts 18 py ＋ driver｜docs 18｜data 18 json ＋ 18 log
+L1 255／L2 34／L3 42（全 0 FAIL）｜scripts 18 py ＋ driver｜docs 18｜data 18 json ＋ 18 log
 ```
 
 - ① 腳本歸檔：`/home/wsl/idcm_ckpt/` **零** M8 探針；`scripts/` 外零 `.py`；清冊 `docs/15`；移除 `__pycache__`。
@@ -180,4 +180,16 @@ L1 233／L2 34／L3 42（全 0 FAIL）｜scripts 18 py ＋ driver｜docs 18｜da
 ★ 不作觸發器：更精細掃描／舊式拆細／單底冪律族／π 修正／穹頂 9 重乘積
 殘留：R1／R2／R4／R5／N4（已結 R6／R7／N1／N2／N3）
 register：progress verdict=partial ref=docs/26｜入向 7 條全回應（待承接 0）
+```
+
+### §十三 入向裁定後狀態（2026-12-04，append）
+
+```
+入站 16（待承接 9）⟹ docs/27＋scripts/25（14/14）⟹ 回執 6 封（M4／M6／M1／M25／M24／M15）⟹ 待承接 0
+四項裁決：M4 OB7 本域判死（錨定未成立⟹其 B4/A 重算不觸發）｜M4 U4 ★ 其「87=N_d−1=88−1」屬 N_d／N 混用
+          （真值 87=N−1=2N_d−1=3L₇；N_d−1=43）｜M6 R8 併入 R1｜M25-T9 接受⟹缺口計數 1｜M1 OB9 接受
+兩處措辭自我更正：docs/04 §191「兩缺口之積」→「兩因子之積、僅一因子含 μ」｜docs/05 E3.2「=2」→「=1（μ）」
+結構增量：門 (A) 由「枚舉耗盡」升為「範疇＋枚舉」雙重；觸發器四類不動；判詞零變、下游零重算
+
+L1 255／L2 34／L3 42（audit 見 data/09_full_audit.json）
 ```

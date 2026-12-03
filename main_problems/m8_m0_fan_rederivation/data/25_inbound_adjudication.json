@@ -1,0 +1,75 @@
+{
+  "V1 M1 恆等式成立（無 σ 誤差項，比值逐位 = 1）": {
+    "pass": true,
+    "detail": "worst = 1.7421e-41"
+  },
+  "V2 屬取位差（< 1e−8），非分歧": {
+    "pass": true,
+    "detail": "2.1935e-9"
+  },
+  "V3 三 gap 由單一 μ 重現（dev ≤ 1e−30）": {
+    "pass": true,
+    "detail": ""
+  },
+  "V3b 斜率 = (+1,−1,−1) ⟹ 秩 1": {
+    "pass": true,
+    "detail": ""
+  },
+  "V4a 譜不變量在 M₀→λM₀ 下完全不變（dev 0）": {
+    "pass": true,
+    "detail": ""
+  },
+  "V4b μ 恰移 ln λ（dev = 0）": {
+    "pass": true,
+    "detail": "移量 = 1.30833281965; lnλ = 1.30833281965"
+  },
+  "V5a T₁ 對 μ 之斜率 = +1（單一 μ 因子）": {
+    "pass": true,
+    "detail": ""
+  },
+  "V5b T₁ = f_M0·f_R/N_d 重算對上（dev < 1e−12；殘差屬輸入取位）": {
+    "pass": true,
+    "detail": "dev = 1.2997e-16"
+  },
+  "V5c f_R 對 μ 免疫 ⟹ 獨立未解數 = 1（μ）": {
+    "pass": true,
+    "detail": ""
+  },
+  "V6a ★ 87 = N−1 = 2N_d−1 = 3L₇（M4 寫『N_d−1 = 88−1』屬 N_d 與 N 混用）": {
+    "pass": true,
+    "detail": "N_d−1 = 43（≠87）⟹ 其讀法 ② 應改寫為 N−1 = 2N_d−1"
+  },
+  "V6b L₈−1 = 46 ≠ 87（M4 之更正成立）": {
+    "pass": true,
+    "detail": ""
+  },
+  "V6c γ 動差族 0 命中 87（與 M4 一致）": {
+    "pass": true,
+    "detail": ""
+  },
+  "V7 4.095e38 非單底整數冪（最佳 |Δlog₁₀| ≫ 1e−6）": {
+    "pass": true,
+    "detail": "best 3^81 Δ=0.034551"
+  },
+  "V8 判詞零變（三門／M8-T1／defect anchor 全不動）": {
+    "pass": true,
+    "detail": "見 docs/27 §4"
+  },
+  "_numbers": {
+    "mu": "92.69222779485781",
+    "N_O38": "1.801868307281907e+40",
+    "hbarw_MeV": "1.54844359808e-39",
+    "F_e": "54.6007275553",
+    "f_p_inv": "33.6287217339",
+    "R_pl": "4.3758064e+20",
+    "T1": "4.095155243822517e+38",
+    "slope_T1": "1.0",
+    "delta_m1_anchor_rel": "2.193476494e-9",
+    "best_single_power": "3^81",
+    "best_single_power_dex": "0.034551262"
+  },
+  "_summary": {
+    "checks": 14,
+    "fail": 0
+  }
+}
