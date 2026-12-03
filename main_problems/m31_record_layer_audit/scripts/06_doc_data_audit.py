@@ -249,6 +249,16 @@ def main():
         str(sorted({h["record"] for h in s16["found"]})))
     chk("B16 docs/06 載回應性錯誤教訓", "回應性錯誤" in d06b)
 
+    # B17 S14 v2：.py 覆蓋 ＋ 掃描歷史
+    hist = os.path.join(HERE, "data", "16_s14_history.jsonl")
+    chk("B17 S14 掃描檔 >= 2000（含 .py）", s16["files"] >= 2000, str(s16["files"]))
+    chk("B17 S14 歷史檔存在且 >=1 行",
+        os.path.exists(hist) and sum(1 for _ in open(hist, encoding="utf-8")) >= 1)
+    chk("B17 S14 命中全在 M6（根因＋回聲）",
+        {h["record"] for h in s16["found"]} == {"m6_scale_dof_theorem"},
+        str(sorted({h["record"] for h in s16["found"]})))
+    chk("B17 docs/06 載根因位置", "17_na10_time_sector.py:65" in d06b)
+
     # ---------------- C. docs/03 套用狀態（斷鏈偵測） ----------------
     applied = {
         "D1": (f"{M14}/docs/49_final_push.md", "### 24.5 附註（append-only；M31"),

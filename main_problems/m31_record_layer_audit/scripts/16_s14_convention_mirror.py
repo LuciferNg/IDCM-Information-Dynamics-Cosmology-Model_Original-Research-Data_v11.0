@@ -27,8 +27,9 @@ ROOT = "/home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture"
 OUT = os.path.join(HERE, "data", "16_s14_mirror.json")
 SELF = "main_problems/m31_record_layer_audit/"
 
-D90 = re.compile(r"除數\s*90|/90|divisor\s*90")
-D88 = re.compile(r"除數\s*88|/88|divisor\s*88")
+# ★ R1／R2 只用【文字型】除數（「除數 N」）；「/N」型太泛（如「4sin²(nπ/88) ⟹ 43 站 Dirichlet」屬另一個物件）
+D90 = re.compile(r"除數\s*90|divisor\s*90")
+D88 = re.compile(r"除數\s*88|divisor\s*88")
 RING = re.compile(r"環鏈|環\s*鏈|88 站環")
 DIRI = re.compile(r"Dirichlet")
 SG90 = re.compile(r"Σ\s*γ\s*=\s*90|Σγ\s*=\s*90|Σ_gamma.*90")
@@ -41,8 +42,8 @@ def main():
     for dp, dn, fn in os.walk(ROOT):
         dn[:] = [d for d in dn if d not in (".git", "_backup")]
         for f in fn:
-            if not f.endswith(".md"):
-                continue
+            if not (f.endswith(".md") or f.endswith(".py")):
+                continue   # ★ 加 .py：慣例陳述亦藏於註解（M6 scripts/17:65 即根因）
             p = os.path.join(dp, f)
             rel = os.path.relpath(p, ROOT)
             if rel.startswith(SELF):
@@ -86,6 +87,15 @@ def main():
         print(f"   {h['text'][:150]}")
     json.dump({"files": n, "hits": len(hits), "found": hits},
               open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    # ★ 掃描歷史（append）：供追蹤對方修正進度
+    import datetime
+    hist = os.path.join(HERE, "data", "16_s14_history.jsonl")
+    with open(hist, "a", encoding="utf-8") as fh:
+        fh.write(json.dumps({"ts": datetime.datetime.now().astimezone().isoformat(timespec="seconds"),
+                             "files": n, "hits": len(hits),
+                             "records": sorted({h["record"] for h in hits})},
+                            ensure_ascii=False) + "\n")
+    print("history:", hist)
     print()
     print("written:", OUT)
 

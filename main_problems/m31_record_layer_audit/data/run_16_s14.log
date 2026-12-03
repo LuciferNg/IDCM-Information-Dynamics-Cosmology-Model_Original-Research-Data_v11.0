@@ -1,11 +1,14 @@
 ==============================================================================
 M31 S14 — 慣例鏡像錯誤掃描（除數 ↔ 鏈名 配對倒置）
 ==============================================================================
-掃描 md = 1142｜可疑行 = 2｜按記錄 {'m6_scale_dof_theorem': 2}
+掃描 md = 2346｜可疑行 = 3｜按記錄 {'m6_scale_dof_theorem': 3}
 
 main_problems/m6_scale_dof_theorem/01_problem_record.md:892  [R2 除數88↔Dirichlet]
    `scripts/17` 於 `ATOMS` 首次 γ 處標明「環鏈正典（N=88、Σγ=90）；除數 88 = Dirichlet Σγ=88」⟹ 重跑 **4/4 PASS**，零數值變動。
 main_problems/m6_scale_dof_theorem/docs/28_handoff_round2.md:77  [R1 除數90↔環鏈,R2 除數88↔Dirichlet]
    除數 90 ⟹ 環鏈正典 Σγ=90；除數 88 ⟹ Dirichlet 鏈 Σγ=88
+main_problems/m6_scale_dof_theorem/scripts/17_na10_time_sector.py:65  [R1 除數90↔環鏈,R2 除數88↔Dirichlet]
+   #   Σγ = 90）。除數 90 ⟹ 環鏈正典之 Σγ=90；除數 88 ⟹ Dirichlet 鏈（Σγ=88）。
+history: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m31_record_layer_audit/data/16_s14_history.jsonl
 
 written: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m31_record_layer_audit/data/16_s14_mirror.json

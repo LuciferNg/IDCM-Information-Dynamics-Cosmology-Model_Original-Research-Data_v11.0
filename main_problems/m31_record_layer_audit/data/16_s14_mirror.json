@@ -1,6 +1,6 @@
 {
- "files": 1142,
- "hits": 2,
+ "files": 2346,
+ "hits": 3,
  "found": [
   {
    "file": "main_problems/m6_scale_dof_theorem/01_problem_record.md",
@@ -20,6 +20,16 @@
     "R2 除數88↔Dirichlet"
    ],
    "text": "除數 90 ⟹ 環鏈正典 Σγ=90；除數 88 ⟹ Dirichlet 鏈 Σγ=88"
+  },
+  {
+   "file": "main_problems/m6_scale_dof_theorem/scripts/17_na10_time_sector.py",
+   "record": "m6_scale_dof_theorem",
+   "line": 65,
+   "rules": [
+    "R1 除數90↔環鏈",
+    "R2 除數88↔Dirichlet"
+   ],
+   "text": "#   Σγ = 90）。除數 90 ⟹ 環鏈正典之 Σγ=90；除數 88 ⟹ Dirichlet 鏈（Σγ=88）。"
   }
  ]
 }

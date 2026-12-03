@@ -503,12 +503,12 @@
   {
    "name": "B16 S14 掃描 md ≥ 1000",
    "ok": true,
-   "detail": "1142"
+   "detail": "2346"
   },
   {
    "name": "B16 S14 命中 ≤ 5（子句級已收斂）",
    "ok": true,
-   "detail": "2"
+   "detail": "3"
   },
   {
    "name": "B16 S14 命中全屬同一記錄（無擴散）",
@@ -517,6 +517,26 @@
   },
   {
    "name": "B16 docs/06 載回應性錯誤教訓",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B17 S14 掃描檔 >= 2000（含 .py）",
+   "ok": true,
+   "detail": "2346"
+  },
+  {
+   "name": "B17 S14 歷史檔存在且 >=1 行",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B17 S14 命中全在 M6（根因＋回聲）",
+   "ok": true,
+   "detail": "['m6_scale_dof_theorem']"
+  },
+  {
+   "name": "B17 docs/06 載根因位置",
    "ok": true,
    "detail": ""
   },
@@ -562,8 +582,8 @@
   }
  ],
  "summary": {
-  "pass": 112,
-  "total": 112
+  "pass": 116,
+  "total": 116
  },
  "applied_status": {
   "D1": {
@@ -653,6 +673,7 @@
    "13_s11_generation.json",
    "14_s12_lifecycle.json",
    "15_residue_lines.json",
+   "16_s14_history.jsonl",
    "16_s14_mirror.json",
    "99_reproducibility.txt",
    "run_01_scan.log",
