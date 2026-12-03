@@ -64,7 +64,7 @@ for m in CHAINS:
     GB = np.array(GB)
     R = float(np.median(GA) / np.median(GB))
     rho = null.get(str(m), {}).get("ratio")
-    res[str(m)] = {"n": int(GA.size), "median_GA": float(np.median(GA)),
+    res[str(m)] = {"n": int(GA.size), "nmax": int(nmax), "median_GA": float(np.median(GA)),
                    "median_GB": float(np.median(GB)), "R": R,
                    "rho_obs": rho, "R_over_rho": (R / rho) if rho else None,
                    "frac_GA_gt_GB": float((np.median(GA) > np.median(GB)))}
@@ -95,8 +95,9 @@ def gate(name, cond, detail="", kind="machine"):
 
 
 gate("M1 ρ 可得之鏈 ≥ 5", len(mk) >= 5, f"{len(mk)} 鏈")
-gate("M2 每鏈樣本 ≥ 40", all(v["n"] >= 40 for v in res.values()),
-     str({k: v["n"] for k, v in res.items()}))
+gate("M2 每鏈樣本 n ≥ n_max − 2（界外跳過上限 2）",
+     all(v["n"] >= v["nmax"] - 2 for v in res.values()),
+     str({k: f"{v['n']}/{v['nmax']}" for k, v in res.items()}))
 gate("P1 Spearman(ρ, R) ≥ 0.80", rho_s >= 0.80, f"{rho_s:+.4f}", kind="prediction")
 gate("P2 R/ρ ∈ [0.50, 2.00] 之鏈 ≥ 6/8", inband >= 6, f"{inband}/{len(mk)}", kind="prediction")
 exc = ["72", "88", "160"]

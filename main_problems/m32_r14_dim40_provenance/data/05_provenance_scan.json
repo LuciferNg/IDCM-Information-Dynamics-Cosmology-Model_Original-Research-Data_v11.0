@@ -85,6 +85,20 @@
    "role": "下游引用／摘要"
   },
   {
+   "file": "main_problems/m14_uds_assignment/final_result.md",
+   "line": 472,
+   "ext": ".md",
+   "text": "| 1 | dim 欄 | §21.1 m88 dim 40；§21.3 m45 dim 6 | 真值 20／12 ⟹ §二一「單調律否證」係偽否證（但律未證成：同 dim 12 有 20 vs 22） |",
+   "role": "下游引用／摘要"
+  },
+  {
+   "file": "main_problems/m14_uds_assignment/final_result.md",
+   "line": 473,
+   "ext": ".md",
+   "text": "| 2 | §二一 反例 | m88（dim 40） | 換人：m110（dim 20, δ 38）vs m112（dim 24, δ 37） |",
+   "role": "下游引用／摘要"
+  },
+  {
    "file": "main_problems/m14_uds_assignment/01_problem_record.md",
    "line": 162,
    "ext": ".md",
@@ -99,10 +113,24 @@
    "role": "下游引用／摘要"
   },
   {
+   "file": "main_problems/m14_uds_assignment/01_problem_record.md",
+   "line": 199,
+   "ext": ".md",
+   "text": "| 100 | `docs/49 §52.1`（M32 MX2） | **dim 欄兩錯更正** | §21.1「m=88 dim=φ(176)/2=40」真值 20；§21.3「m=45 dim=6」真值 12；六鏈全達上界 45:12/60:8/88:20/90:12/176:40/180:24 ⟹ OOS-1≥40 失據（FAIL 不撤）＋單調序全合 ⟹ §二一係偽否證（律未證成） | ✅ 更正；原文數字不動 |",
+   "role": "下游宣告／轉抄（M14）"
+  },
+  {
    "file": "main_problems/m14_uds_assignment/README.md",
    "line": 554,
    "ext": ".md",
    "text": "> - **序參量修正**：維數機制定量預言 **FAIL**（`m88` dim40 預言 `≥40` ⟹ 實測 `28`；原預言保留）；真序參量 = **內部反射關係數**（`R1: γ_k=γ_{m−k}`；`R2: γ_k+γ_{m/2−k}=4`），六鏈全序 `m60 18｜m45 20｜m90 22｜m88 28｜m180 42｜m176 44`，樣本外 PASS 2/2（`§二十一／§二十二`）。",
+   "role": "下游引用／摘要"
+  },
+  {
+   "file": "main_problems/m14_uds_assignment/README.md",
+   "line": 762,
+   "ext": ".md",
+   "text": "> - **數字更正（M32）**：`§21.1` m88 dim 40 → **20**、`§21.3` m45 dim 6 → **12** ⟹ 「單調律否證」係**偽否證**",
    "role": "下游引用／摘要"
   },
   {
@@ -149,23 +177,37 @@
   },
   {
    "file": "main_problems/m14_uds_assignment/docs/49_final_push.md",
-   "line": 2257,
+   "line": 2270,
    "ext": ".md",
    "text": "m = 88 ：φ(88)/2  = 20，但 corpus 記 m88 dim 40 ⟹ 40 > 20 = 上界 ⟹ 內部矛盾",
    "role": "下游引用／摘要"
   },
   {
    "file": "main_problems/m14_uds_assignment/docs/49_final_push.md",
-   "line": 2258,
+   "line": 2271,
    "ext": ".md",
    "text": "⟹ 標記 R14（待核，不擅自改）：m=88 之「dim 40」不可能為 span{1,γ} 之 ℚ-維數，",
    "role": "下游引用／摘要"
   },
   {
    "file": "main_problems/m14_uds_assignment/docs/49_final_push.md",
-   "line": 2266,
+   "line": 2279,
    "ext": ".md",
    "text": "🟡 新殘留 R14：m=88 之 dim 40 與 φ(88)/2 = 20 矛盾 ⟹ 待核",
+   "role": "下游引用／摘要"
+  },
+  {
+   "file": "main_problems/m14_uds_assignment/docs/49_final_push.md",
+   "line": 2504,
+   "ext": ".md",
+   "text": "§21.1「m=88，dim = φ(176)/2 = 40」  dim ℚ(ζ₈₈)⁺ = φ(88)/2 = 20   欄位用錯對象（176 之域 ≠ 88 之域）",
+   "role": "下游宣告／轉抄（M14）"
+  },
+  {
+   "file": "main_problems/m14_uds_assignment/docs/49_final_push.md",
+   "line": 2521,
+   "ext": ".md",
+   "text": "① §二一 之否證【結論保留、反例換人】：cited 之 m88(dim 40) 已證為別對象；",
    "role": "下游引用／摘要"
   },
   {
@@ -195,6 +237,13 @@
    "ext": ".md",
    "text": "重修 ③ R14（m=88 dim 40）                      → M32 m32_r14_dim40_provenance",
    "role": "下游引用／摘要"
+  },
+  {
+   "file": "main_problems/m14_uds_assignment/docs/57_residual_and_physics_application.md",
+   "line": 457,
+   "ext": ".md",
+   "text": "R14（m=88 dim 40 與上界 20 矛盾）⟹ 已由 M32 溯源：dim 欄用錯對象（φ(176)/2 vs φ(88)/2）",
+   "role": "下游宣告／轉抄（M14）"
   },
   {
    "file": "main_problems/m14_uds_assignment/scripts/oneoff/probes_m14/probe_oos_dim2.py",
@@ -513,28 +562,28 @@
   },
   {
    "file": "main_problems/m31_record_layer_audit/data/09_divisor_census.json",
-   "line": 382,
+   "line": 379,
    "ext": ".json",
    "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/01_problem_record.md\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m31_record_layer_audit/data/09_divisor_census.json",
-   "line": 388,
+   "line": 385,
    "ext": ".json",
    "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/docs/01_provenance_trace.md\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m31_record_layer_audit/data/09_divisor_census.json",
-   "line": 394,
+   "line": 391,
    "ext": ".json",
    "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/scripts/02_structural_identity.py\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m31_record_layer_audit/data/09_divisor_census.json",
-   "line": 3169,
+   "line": 3268,
    "ext": ".json",
    "text": "\"m32_r14_dim40_provenance\": true,",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
@@ -635,10 +684,31 @@
  ],
  "downstream": [
   {
+   "file": "main_problems/m14_uds_assignment/01_problem_record.md",
+   "line": 199,
+   "ext": ".md",
+   "text": "| 100 | `docs/49 §52.1`（M32 MX2） | **dim 欄兩錯更正** | §21.1「m=88 dim=φ(176)/2=40」真值 20；§21.3「m=45 dim=6」真值 12；六鏈全達上界 45:12/60:8/88:20/90:12/176:40/180:24 ⟹ OOS-1≥40 失據（FAIL 不撤）＋單調序全合 ⟹ §二一係偽否證（律未證成） | ✅ 更正；原文數字不動 |",
+   "role": "下游宣告／轉抄（M14）"
+  },
+  {
    "file": "main_problems/m14_uds_assignment/docs/49_final_push.md",
    "line": 1028,
    "ext": ".md",
    "text": "OOS-1：鏈 B（m=88，dim = φ(176)/2 = 40，44 值塞 40 維）預言 distinct δ ≥ 40",
+   "role": "下游宣告／轉抄（M14）"
+  },
+  {
+   "file": "main_problems/m14_uds_assignment/docs/49_final_push.md",
+   "line": 2504,
+   "ext": ".md",
+   "text": "§21.1「m=88，dim = φ(176)/2 = 40」  dim ℚ(ζ₈₈)⁺ = φ(88)/2 = 20   欄位用錯對象（176 之域 ≠ 88 之域）",
+   "role": "下游宣告／轉抄（M14）"
+  },
+  {
+   "file": "main_problems/m14_uds_assignment/docs/57_residual_and_physics_application.md",
+   "line": 457,
+   "ext": ".md",
+   "text": "R14（m=88 dim 40 與上界 20 矛盾）⟹ 已由 M32 溯源：dim 欄用錯對象（φ(176)/2 vs φ(88)/2）",
    "role": "下游宣告／轉抄（M14）"
   },
   {
@@ -770,6 +840,20 @@
    "role": "下游引用／摘要"
   },
   {
+   "file": "main_problems/m14_uds_assignment/final_result.md",
+   "line": 472,
+   "ext": ".md",
+   "text": "| 1 | dim 欄 | §21.1 m88 dim 40；§21.3 m45 dim 6 | 真值 20／12 ⟹ §二一「單調律否證」係偽否證（但律未證成：同 dim 12 有 20 vs 22） |",
+   "role": "下游引用／摘要"
+  },
+  {
+   "file": "main_problems/m14_uds_assignment/final_result.md",
+   "line": 473,
+   "ext": ".md",
+   "text": "| 2 | §二一 反例 | m88（dim 40） | 換人：m110（dim 20, δ 38）vs m112（dim 24, δ 37） |",
+   "role": "下游引用／摘要"
+  },
+  {
    "file": "main_problems/m14_uds_assignment/01_problem_record.md",
    "line": 162,
    "ext": ".md",
@@ -788,6 +872,13 @@
    "line": 554,
    "ext": ".md",
    "text": "> - **序參量修正**：維數機制定量預言 **FAIL**（`m88` dim40 預言 `≥40` ⟹ 實測 `28`；原預言保留）；真序參量 = **內部反射關係數**（`R1: γ_k=γ_{m−k}`；`R2: γ_k+γ_{m/2−k}=4`），六鏈全序 `m60 18｜m45 20｜m90 22｜m88 28｜m180 42｜m176 44`，樣本外 PASS 2/2（`§二十一／§二十二`）。",
+   "role": "下游引用／摘要"
+  },
+  {
+   "file": "main_problems/m14_uds_assignment/README.md",
+   "line": 762,
+   "ext": ".md",
+   "text": "> - **數字更正（M32）**：`§21.1` m88 dim 40 → **20**、`§21.3` m45 dim 6 → **12** ⟹ 「單調律否證」係**偽否證**",
    "role": "下游引用／摘要"
   },
   {
@@ -813,23 +904,30 @@
   },
   {
    "file": "main_problems/m14_uds_assignment/docs/49_final_push.md",
-   "line": 2257,
+   "line": 2270,
    "ext": ".md",
    "text": "m = 88 ：φ(88)/2  = 20，但 corpus 記 m88 dim 40 ⟹ 40 > 20 = 上界 ⟹ 內部矛盾",
    "role": "下游引用／摘要"
   },
   {
    "file": "main_problems/m14_uds_assignment/docs/49_final_push.md",
-   "line": 2258,
+   "line": 2271,
    "ext": ".md",
    "text": "⟹ 標記 R14（待核，不擅自改）：m=88 之「dim 40」不可能為 span{1,γ} 之 ℚ-維數，",
    "role": "下游引用／摘要"
   },
   {
    "file": "main_problems/m14_uds_assignment/docs/49_final_push.md",
-   "line": 2266,
+   "line": 2279,
    "ext": ".md",
    "text": "🟡 新殘留 R14：m=88 之 dim 40 與 φ(88)/2 = 20 矛盾 ⟹ 待核",
+   "role": "下游引用／摘要"
+  },
+  {
+   "file": "main_problems/m14_uds_assignment/docs/49_final_push.md",
+   "line": 2521,
+   "ext": ".md",
+   "text": "① §二一 之否證【結論保留、反例換人】：cited 之 m88(dim 40) 已證為別對象；",
    "role": "下游引用／摘要"
   },
   {
@@ -1151,28 +1249,28 @@
   },
   {
    "file": "main_problems/m31_record_layer_audit/data/09_divisor_census.json",
-   "line": 382,
+   "line": 379,
    "ext": ".json",
    "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/01_problem_record.md\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m31_record_layer_audit/data/09_divisor_census.json",
-   "line": 388,
+   "line": 385,
    "ext": ".json",
    "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/docs/01_provenance_trace.md\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m31_record_layer_audit/data/09_divisor_census.json",
-   "line": 394,
+   "line": 391,
    "ext": ".json",
    "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/scripts/02_structural_identity.py\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m31_record_layer_audit/data/09_divisor_census.json",
-   "line": 3169,
+   "line": 3268,
    "ext": ".json",
    "text": "\"m32_r14_dim40_provenance\": true,",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
