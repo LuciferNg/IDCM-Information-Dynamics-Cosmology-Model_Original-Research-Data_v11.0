@@ -1,0 +1,220 @@
+[PASS] A 判準 token `32\.9260` ∈ scripts/01  32\.9260
+[PASS] A 判準 token `0\.329260` ∈ scripts/01  0\.329260
+[PASS] A 判準 token `19[,\s]?242[,\s]?720` ∈ scripts/01  19[,\s]?242[,\s]?720
+[PASS] A 判準 token `0\.0278356689423883` ∈ scripts/01  0\.0278356689423883
+[PASS] A 判準 token `1162\s*/\s*41745` ∈ scripts/01  1162\s*/\s*41745
+[PASS] A 標註詞 `路徑層` ∈ scripts/01  路徑層
+[PASS] A 標註詞 `路徑加權` ∈ scripts/01  路徑加權
+[PASS] A 標註詞 `簽名層` ∈ scripts/01  簽名層
+[PASS] A 標註詞 `逐簽名` ∈ scripts/01  逐簽名
+[PASS] A 標註詞 `聚合層` ∈ scripts/01  聚合層
+[PASS] A 標註詞 `非規範` ∈ scripts/01  非規範
+[PASS] A 標註詞 `元素層` ∈ scripts/01  元素層
+[PASS] A λ 標籤 `λ_C` ∈ scripts/01  λ_C
+[PASS] A λ 標籤 `λ_B` ∈ scripts/01  λ_B
+[PASS] A λ 標籤 `24\s*λ_B` ∈ scripts/01  24\s*λ_B
+[PASS] A λ 標籤 `90.0068` ∈ scripts/01  90.0068
+[PASS] A γ 記法 token `Σγ\s*=\s*88` ∈ scripts/01  Σγ\s*=\s*88
+[PASS] A γ 記法 token `Σγ\s*=\s*90` ∈ scripts/01  Σγ\s*=\s*90
+[PASS] A γ 記法 token `820\.035` ∈ scripts/01  820\.035
+[PASS] A γ 記法 token `784\.964` ∈ scripts/01  784\.964
+[PASS] A 判準 §八 執行後更正存在
+[PASS] A 判準 §4.4 SHARED-VALUE 規則存在
+[PASS] B1 文檔載 `7.5747e−5`（A6 相對偏差 −7.5747e−5）
+[PASS] B1 文檔載 `615/16`（A7 λ_B/λ_C）
+[PASS] B1 文檔載 `369√5 − 825`（A8 殘差）
+[PASS] B1 文檔載 `3690/41`（A9 61.5/Ω_Λ = 90）
+[PASS] B1 文檔載 `9296/28233`（C1 路徑層）
+[PASS] B1 文檔載 `1162/41745`（C2 簽名層）
+[PASS] B1 文檔載 `183101/545325`（C4 元素層）
+[PASS] B1 文檔載 `1948077/1817750`（C5 路徑／元素）
+[PASS] B1 文檔載 `5/8 + (3/8)√5`（A4 λ_B 閉形）
+[PASS] B1 文檔載 `6√5/5 − 2`（A5 1/λ_B 閉形）
+[PASS] B1 文檔載 `16/41`（A10 g₄）
+[PASS] B2 S1 md 命中 = 62（實測 62）
+[PASS] B2 文檔載 S1 md 命中 之數 62  62
+[PASS] B2 S1 md 未標 = 12（實測 12）
+[PASS] B2 文檔載 S1 md 未標 之數 12  12
+[PASS] B2 S3 md block = 187（實測 187）
+[PASS] B2 文檔載 S3 md block 之數 187  187
+[PASS] B2 S3 md ≥2族 = 8（實測 8）
+[PASS] B2 文檔載 S3 md ≥2族 之數 8  8
+[PASS] B2 S4 md 命中 = 936（實測 936）
+[PASS] B2 文檔載 S4 md 命中 之數 936  936
+[PASS] B2 S4 md 未標 = 11（實測 11）
+[PASS] B2 文檔載 S4 md 未標 之數 11  11
+[PASS] B3 md 需附註 = 20  20
+[PASS] B3 覆蓋声明 missing=0
+[PASS] B3 覆蓋声明 extra=0
+[PASS] B3 S1 裁定總數 = 22  22
+[PASS] B3 S3 裁定總數 = 10  10
+[PASS] B3 S4 裁定總數 = 29  29
+[PASS] B4 diff 份數 ≥7
+[PASS] B4 全 insert-only
+[PASS] B4 插入行數 +12/40/10/8/7/11/8/36  {'D1': 12, 'D2': 40, 'D3': 10, 'D4': 8, 'D5': 7, 'D6': 11, 'D7': 8, 'D8': 36}
+[PASS] B4 每份記 sha256 before/after
+[PASS] B5 scripts/05 22/22 PASS  {'pass': 22, 'total': 22}
+[PASS] B5 w=+3 = 88
+[PASS] B5 4-多重集相異 = 66
+[PASS] B6 data/07 ≡ 凍結快照（漂移閘）  now={'blocks': 42, 'strict': 33, 'weak': 9, 'tagged': 13} snap=42/33/9/13
+[PASS] B6 §八 block 列  | block | 106 | **42** |
+[PASS] B6 §八 strict 列  | strict（同句宣稱式） | 31 | **33** |
+[PASS] B6 §八 weak 列  | weak（鄰行） | 75 | **9**（prose 7／code-short 2） |
+[PASS] B6 docs/05 §八 三列齊
+[PASS] B6 docs/01 §九 S5 規則存在
+[PASS] B6 docs/01 S5.7 精化規則存在
+[PASS] B7 S4b M14 含 γ 記法檔 = 134  134
+[PASS] B7 S6 E_kchain block = 22  22
+[PASS] B7 S6 B／C 未標 = 0
+[PASS] B8 diffs = 8 份、全 insert-only
+[PASS] B8 D8 = +36 行
+[PASS] B9 data/09 ≡ 凍結快照（漂移閘）  now={'files': 491, 'records': 33, 'records_risky': 9, 'canon_declared': 27}｜snap={'files': 491, 'records': 33, 'records_risky': 9, 'canon_declared': 27}
+[PASS] B9 docs/06 載 S7 v2 快照  files=491
+[PASS] B9 docs/06 存在 N1 結案段
+[PASS] B9 06 閘硬化已記（R1）
+[PASS] B10 S8 掃描 md ≥ 1000  1124
+[PASS] B10 S8 有命中（篩檢器非空）  hits=95
+[PASS] B10 S8 Tier A ≤ hits  73／95
+[PASS] B10 docs/06 載 S8 五記錄（M28／M2／M20／M12／M5）
+[PASS] B10 docs/06 載精度 6.8%
+[PASS] B11 S9 有 token（≥1）  5
+[PASS] B11 S9 掃描 md ≥ 1000  1128
+[PASS] B11 S9 首 token = 10.0629631 且外檔未標 > 0  17
+[PASS] B11 S9 546.319250994 有外檔命中
+[PASS] B11 docs/06 載 S9 判詞（真 2／精度 50%）
+[PASS] B12 S10 掃描檔 ≥ 1000  1088
+[PASS] B12 S10 違規行 ≤ 10（收斂）  4
+[PASS] B12 S10 真缺陷 2 記錄在檔（m22／m16）
+[PASS] B12 docs/06 載採納（S10／S11／商障礙）
+[PASS] B13 S11 掃描 md ≥ 1000  1130
+[PASS] B13 S11 B1（算術不可能）= 0  {'B2m': 104, 'B3': 17, 'B2d': 16}
+[PASS] B13 S11 有分類統計（B2d/B2m/B3）  {'B2m': 104, 'B3': 17, 'B2d': 16}
+[PASS] B13 docs/06 載 V₄ 反例與收窄
+[PASS] B14 S12 掃描檔 ≥ 3000（含 data 產物）  3200
+[PASS] B14 S12 token ≥ 1 且已判 open／closed
+[PASS] B14 S12 10.0629631 之跨檔含 m22（data 產物）
+[PASS] B14 docs/06 載 S12 覆蓋教訓（json／log）
+[PASS] B15 S13 未標行 ≥ 1 且記錄 ≥ 3  82／6
+[PASS] B15 S13 m28 列於清單（最大宗）
+[PASS] B15 docs/07 存在且含 m28 節
+[PASS] B15 docs/07 行數與 json 一致（±0）  md=82 json=82
+[PASS] B16 S14 掃描 md ≥ 1000  2350
+[PASS] B16 S14 命中 ≤ 5（子句級已收斂）  3
+[PASS] B16 S14 命中全屬同一記錄（無擴散）  ['m6_scale_dof_theorem']
+[PASS] B16 docs/06 載回應性錯誤教訓
+[PASS] B17 S14 掃描檔 >= 2000（含 .py）  2350
+[PASS] B17 S14 歷史檔存在且 >=1 行
+[PASS] B17 S14 命中全在 M6（根因＋回聲）  ['m6_scale_dof_theorem']
+[PASS] B17 docs/06 載根因位置
+[PASS] B18 S15 掃描檔 >= 2000  2368
+[PASS] B18 S15 命中 <= 20（賦值式已收斂）  13
+[PASS] B18 S15 命中集中於 N_d 與 E_6  ['E_6', 'N_d']
+[PASS] B18 docs/06 載 N_d 正典實算
+[PASS] B19 S16 N_d=88 記錄數 == 7  30
+[PASS] B19 S16 同記錄並存 == {m4, m34, m17}  ['m17_cmb_large_scale_anomalies', 'm34_a5_breaking_label_source', 'm4_mass_spectral_readout']
+[PASS] B19 S16 Sigma-gamma 型公式 >= 100 行  202
+[PASS] B19 S16 其中含 N_d=88 者 <= 1（決定性）  1
+[PASS] B20 S17 判閘 PASS
+[PASS] B20 S17 基線在檔且含 sg88_keys
+[PASS] B20 S17 history >= 2 行
+[PASS] B20 S17 selftest 曾判 FAIL（反向證明在檔）
+[PASS] B21 S19 符號 >= 12  20
+[PASS] B21 S19 自檢 PASS
+[PASS] B21 S19 每筆必有 canon 與 role
+[PASS] B21 S19 每筆 alt 必附 condition、forbidden 必附 why
+[PASS] B21 docs/06 載 S18 判死理由（精度 0/4）
+[PASS] B22 S20 掃描檔 >= 2000  2395
+[PASS] B22 S20 forbidden <= 60（五重守衛後）  25
+[PASS] B22 S20 unknown <= 150  30
+[PASS] B22 S20 有 >= 10 個符號被計數  19
+[PASS] B22 docs/06 載 N_d 第三義（族參數）
+[PASS] B23 S21 交集 == S15 全部（S15 ⊆ S20）  []
+[PASS] B23 S21 合併行數 10–20  13
+[PASS] B23 S21 記錄數 == 5  {'m11_em_channel_operator_layer': 3, 'm12_cy3_flavour_operator': 2, 'm13_flavour_orthogonality': 1, 'm4_mass_spectral_readout': 6, 'm10_existence_legality': 1}
+[PASS] B23 docs/08 載 m12 結案裁定
+[PASS] B23 docs/08 真缺陷 11 行在檔
+[PASS] B24 S22 盯梢 11 行（= S21 真缺陷，m12 不入）  11
+[PASS] B24 S22 三態齊備且 sum == 11  {'open': 11}
+[PASS] B24 S22 selftest 判 fixed 在檔
+[PASS] B24 S22 history >= 2 行
+[PASS] B24 docs/06 載同句判定教訓
+[PASS] B25 S23 併集 8–14 行  {'labeled': 5, 'artifact': 4, 'defect': 1}
+[PASS] B25 S23 artifact == 4（.json/.log）  {'labeled': 5, 'artifact': 4, 'defect': 1}
+[PASS] B25 S23 defect <= 1（其餘已標）  {'labeled': 5, 'artifact': 4, 'defect': 1}
+[PASS] B25 docs/09 載檔級宣告與 artifact 分類
+[PASS] B25 docs/06 載三層作用域教訓
+[PASS] B26 S24 併集 >= 40 行  {'artifact': 32, 'defect': 13, 'labeled': 9}
+[PASS] B26 S24 artifact >= 25（data 產物）  {'artifact': 32, 'defect': 13, 'labeled': 9}
+[PASS] B26 S24 defect == 13（收緊後）  {'artifact': 32, 'defect': 13, 'labeled': 9}
+[PASS] B26 S24 盯梢全 open（基線）  {'open': 13}
+[PASS] B26 docs/06 載假陰性教訓與帳本要害
+[PASS] B27 S25 token == 4  ['199887.348002301500', '0.006584778229912735', '93.510317', '5.2472222222']
+[PASS] B27 S25 併集 10–20 行  {'defect': 2, 'labeled': 2, 'artifact': 8}
+[PASS] B27 S25 artifact >= 6  {'defect': 2, 'labeled': 2, 'artifact': 8}
+[PASS] B27 docs/06 載 5.2472222222 誤報與實算
+[PASS] B27 docs/06 載 S12 總結帳（13 行全屬 m_h）
+[PASS] B28 S26 總行數 == 27  {'open': 15, 'blanket': 8, 'corrected': 2, 'fixed': 2}
+[PASS] B28 S26 三家族齊（N_d/m_h/conv）  ['N_d', 'm_h', 'conv']
+[PASS] B28 S26 per_family 行數 11/13/3  {'N_d': {'open': 11}, 'm_h': {'open': 1, 'blanket': 8, 'corrected': 2, 'fixed': 2}, 'conv': {'open': 3}}
+[PASS] B28 docs/06 載三次收緊教訓
+[PASS] B28 S26 selftest 判 fixed
+[PASS] B29 S27 unknown 條數 <= 60  {'A-結構型': {'clusters': 1, 'hits': 1}, 'B-衍生理': {'clusters': 0, 'hits': 0}, 'C-雜訊型': {'clusters': 17, 'hits': 43}}
+[PASS] B29 S27 A-結構型 <= 2 cluster  {'clusters': 1, 'hits': 1}
+[PASS] B29 註冊表 Sigma_gamma 已有 55/8/178  ['88', '55', '8', '178', '28', '10.0']
+[PASS] B29 註冊表有 collision 欄（m_h／N_d）
+[PASS] B29 docs/06 載第二註冊缺口
+[PASS] B30 儀表板總數 27 且進度 >= 11  12/27
+[PASS] B30 m_h 家族已有 blanket／corrected／fixed  {'open': 1, 'blanket': 8, 'corrected': 2, 'fixed': 2}
+[PASS] B30 m_h 剩餘 open <= 2  {'open': 1, 'blanket': 8, 'corrected': 2, 'fixed': 2}
+[PASS] B30 docs/06 載 blanket 第四態
+[PASS] B31 docs/06 載 M4 自覺實錄（87 = N_d − 1）
+[PASS] B31 docs/06 載 11 行原文清單（含 l2:47）
+[PASS] B31 docs/06 載建議改法（N_CHAIN／N = 88）
+[PASS] B31 儀表板 N_d 仍 11 行  {'open': 11}
+[PASS] B32 docs/06 載 M6 相鄰兩句對照
+[PASS] B32 docs/06 載一句改法
+[PASS] B32 儀表板 conv 仍 3 行  {'open': 3}
+[PASS] B33 m_h open == 1（只剩 m22）  {'open': 1, 'blanket': 8, 'corrected': 2, 'fixed': 2}
+[PASS] B33 N_d open == 11（blanket 誤判已修）  {'open': 11}
+[PASS] B33 docs/06 載 M35 行內標記與 M22 時戳表性質
+[PASS] B33 docs/06 載 blanket 誤判自查
+[PASS] B34 S28 五項全 PASS
+[PASS] B34 S28 清單 11 行仍在檔  11
+[PASS] B34 S28 N_d=88 ⟹ 178 矛盾在檔  {'sum_gamma': 90, 'alt_88': 178, 'C44_2': 946, 'symmetry_ok': True, 'pass': True}
+[PASS] B34 docs/13 存在且含三模板
+[PASS] B35 S29 六項全 PASS
+[PASS] B35 S29 Σγ 90/88 在檔  {'s_ring': 90, 's_diri': 88, 's_ring_num': '90.0', 's_diri_num': '88.0', 'pass': True}
+[PASS] B35 docs/06 載卡自身兩錯自查
+[PASS] B35 docs/14 存在
+[PASS] B36 S30 掃描檔數 >= 2500  2539
+[PASS] B36 Ω 倒置 0 且 verdict = NO_CARD_NEEDED
+[PASS] B36 註冊表 20 符號且自檢全 PASS  20
+[PASS] B36 docs/15 載「入冊 ≠ 生效」教訓
+[PASS] B36 docs/06 載 M8 Ω_b = 1/45 疑點
+[PASS] B37 Σγ unknown == 0  0
+[PASS] B37 Σγ forbidden == 0 且 canon >= 300  {'canon': 352, 'alt': 114, 'alt_conditional': 3, 'refuted_mention': 8}
+[PASS] B37 requires_cue 已入冊（Σγ 之 28 與 10.0）
+[PASS] B37 A6 自檢通過且 20 符號  20
+[PASS] B37 docs/16 載 requires_cue 教訓
+[PASS] B38 S33 八條斷言全 PASS  {'K1_21_has_A6': True, 'K2_registry_20_and_pass': True, 'K3_22_gates_requires_cue': True, 'K4_22_negctx_has_beng': True, 'K5_22_guard3_skips_space': True, 'K6_22_collision_branch': True, 'K7_22_guards_7_8_9_10': True, 'K8_skill_has_four_keys': True}
+[PASS] B38 S33 註冊表 20 符號  20
+[PASS] B38 docs/06 載「先查後寫」與 K7 假 FAIL 教訓
+    D1: ✅ 已套用  main_problems/m14_uds_assignment/docs/49_final_push.md
+    D2: ✅ 已套用  main_problems/m14_uds_assignment/docs/49_final_push.md
+    D3: ✅ 已套用  main_problems/m14_uds_assignment/docs/57_residual_and_physics_application.md
+    D4: ✅ 已套用  main_problems/m14_uds_assignment/final_result.md
+    D5: ✅ 已套用  main_problems/m26_product_spectrum_mass_carrier/01_problem_record.md
+    D6: ✅ 已套用  main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md
+    D7: ✅ 已套用  main_problems/m28_wfield_selfcoupling_g4/SESSION_START.md
+    D8: ✅ 已套用  main_problems/m14_uds_assignment/docs/49_final_push.md
+[PASS] C 套用狀態量測完整（8 份，每份 bool）
+[PASS] C 已套用 ≥3（D5/D6/D7 已知落地）  n_app=8
+[PASS] C2 D1 anchor（§二十五 標題）仍在 docs/49
+[PASS] C3 §11.2:488 原文處仍無層標（維持 violation）  路徑數 = 58,442,310｜w 之相異值 17 個，範圍 [−10, +30]，w ∈ ℤ（max|w−round(w)| = 3.553e−15）
+[PASS] C3 §11.4:514 原文處仍無層標（維持 violation）  ① 頂點權 w ∈ ℤ ∩ [−10, 30]（17 值）② 符號由模 90 簽名規則決定（非隨機、非干涉）
+[PASS] D 腳本落碟 ≥5（01–05＋06）  ['01_scan_layer_tags.py', '02_exact_identities.py', '03_build_annotation_diffs.py', '04_adjudicate.py', '05_verify_w3_88.py', '06_doc_data_audit.py', '07_s5_defect_anchor.py', '08_handoff_scans.py', '09_divisor_census.py', '10_s8_supersede_scan.py', '11_s9_retired_propagation.py', '12_s10_fence_scan
+[PASS] D 文檔落碟（01–06）  ['01_criteria_frozen.md', '02_scan_report.md', '03_annotation_diffs.md', '04_reaudit_report.md', '05_handoff_adjudication.md', '06_residual_push.md', '07_residue_line_lists.md', '08_nd_final_list.md', '09_e6_final_list.md', '10_mh_final_list.md', '11_residual_tokens_list.md', '12_unknown_triage.md',
+[PASS] D data 產物齊（01,02,02exact,03,05,06,07,99,logs）  ['01_scan_layer_tags.json', '02_adjudication.json', '02_exact_identities.json', '03_diffs.json', '05_w3_independent.json', '06_doc_data_audit.json', '07_s5_defect_anchor.json', '07_snapshot.json', '08_handoff_scans.json', '09_divisor_census.json', '09_snapshot.json', '10_s8_supersede.json', '11_s9_p
+
+CHECKS 209/209 PASS
+written: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m31_record_layer_audit/data/06_doc_data_audit.json

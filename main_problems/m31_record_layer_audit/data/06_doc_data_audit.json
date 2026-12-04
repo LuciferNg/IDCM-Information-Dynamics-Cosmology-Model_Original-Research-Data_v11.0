@@ -503,7 +503,7 @@
   {
    "name": "B16 S14 掃描 md ≥ 1000",
    "ok": true,
-   "detail": "2350"
+   "detail": "2395"
   },
   {
    "name": "B16 S14 命中 ≤ 5（子句級已收斂）",
@@ -523,7 +523,7 @@
   {
    "name": "B17 S14 掃描檔 >= 2000（含 .py）",
    "ok": true,
-   "detail": "2350"
+   "detail": "2395"
   },
   {
    "name": "B17 S14 歷史檔存在且 >=1 行",
@@ -1006,6 +1006,26 @@
    "detail": ""
   },
   {
+   "name": "B39 S34 掃描檔數 >= 2300",
+   "ok": true,
+   "detail": "2395"
+  },
+  {
+   "name": "B39 S34 命中全在 M25 且 A 類為 0",
+   "ok": true,
+   "detail": "5"
+  },
+  {
+   "name": "B39 docs/06 載入向七封分流表",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B39 docs/06 載 S34 新類定義",
+   "ok": true,
+   "detail": ""
+  },
+  {
    "name": "C 套用狀態量測完整（8 份，每份 bool）",
    "ok": true,
    "detail": ""
@@ -1047,8 +1067,8 @@
   }
  ],
  "summary": {
-  "pass": 209,
-  "total": 209
+  "pass": 213,
+  "total": 213
  },
  "applied_status": {
   "D1": {
@@ -1127,7 +1147,8 @@
    "31_s29_chain_card.py",
    "32_s30_family3_scan.py",
    "33_s31_family3_verdict.py",
-   "34_s33_skill_code_sync.py"
+   "34_s33_skill_code_sync.py",
+   "35_s34_divisor_value_collision.py"
   ],
   "docs": [
    "01_criteria_frozen.md",
@@ -1200,6 +1221,7 @@
    "33_family3_verdict.json",
    "33_registry_before.json",
    "34_skill_code_sync.json",
+   "35_divisor_value_collision.json",
    "99_reproducibility.txt",
    "run_01_scan.log",
    "run_02_exact.log",
@@ -1207,6 +1229,7 @@
    "run_04_adjudicate.log",
    "run_05_verify.log",
    "run_06_audit.log",
+   "run_06_chain.log",
    "run_07_s5.log",
    "run_08_scans.log",
    "run_09_census.log",
@@ -1222,7 +1245,9 @@
    "run_19_gate.log",
    "run_19_selftest.log",
    "run_20_s18.log",
+   "run_21_chain.log",
    "run_21_s19.log",
+   "run_22_chain.log",
    "run_22_s20.log",
    "run_23_s21.log",
    "run_24_s22.log",
@@ -1230,6 +1255,7 @@
    "run_25_s23.log",
    "run_26_s24.log",
    "run_27_s25.log",
+   "run_28_chain.log",
    "run_28_dash.log",
    "run_28_selftest.log",
    "run_29_s27.log",
@@ -1237,7 +1263,8 @@
    "run_31_s29.log",
    "run_32_s30.log",
    "run_33_s31.log",
-   "run_34_s33.log"
+   "run_34_s33.log",
+   "run_35_s34.log"
   ]
  }
 }

@@ -1,0 +1,64 @@
+{
+ "files": 2395,
+ "hits": [
+  {
+   "file": "main_problems/m25_m0_hadamard_zero_reconstruction/docs/04_scale_theorem.md",
+   "line": 116,
+   "divisor": "90",
+   "value": "Σ",
+   "class": "B-標籤指和",
+   "neg_ctx": true,
+   "text": "`γ_n = 4sin²(πn/88)`；**除數 90 = Σ_{n=1..44} γ_n**（44 模之和，非 88 模之和）。"
+  },
+  {
+   "file": "main_problems/m25_m0_hadamard_zero_reconstruction/docs/05_audit_and_verdict.md",
+   "line": 125,
+   "divisor": "90",
+   "value": "Σ",
+   "class": "B-標籤指和",
+   "neg_ctx": true,
+   "text": "`γ_n = 4sin²(πn/88)`；**除數 90 = Σ_{n=1..44} γ_n**（44 模之和，非 88 模之和）。"
+  },
+  {
+   "file": "main_problems/m25_m0_hadamard_zero_reconstruction/docs/08_inbound_handoffs_and_labels.md",
+   "line": 216,
+   "divisor": "90",
+   "value": "Σ",
+   "class": "B-標籤指和",
+   "neg_ctx": true,
+   "text": "`γ_n = 4sin²(πn/88)`；**除數 90 = Σ_{n=1..44} γ_n**（44 模之和，非 88 模之和）。"
+  },
+  {
+   "file": "main_problems/m25_m0_hadamard_zero_reconstruction/docs/08_inbound_handoffs_and_labels.md",
+   "line": 228,
+   "divisor": "90",
+   "value": "Σ",
+   "class": "B-標籤指和",
+   "neg_ctx": false,
+   "text": "γ_n 指 88 站環鏈（N = 88、S₈₈ 循環移位、L = 2I − S − S⁻¹）、除數 90 = Σ_{n=1..44} γ_n（44 模之和）；"
+  },
+  {
+   "file": "main_problems/m25_m0_hadamard_zero_reconstruction/docs/07_audit_report.md",
+   "line": 126,
+   "divisor": "90",
+   "value": "Σ",
+   "class": "B-標籤指和",
+   "neg_ctx": true,
+   "text": "`γ_n = 4sin²(πn/88)`；**除數 90 = Σ_{n=1..44} γ_n**（44 模之和，非 88 模之和）。"
+  }
+ ],
+ "live": [
+  {
+   "file": "main_problems/m25_m0_hadamard_zero_reconstruction/docs/08_inbound_handoffs_and_labels.md",
+   "line": 228,
+   "divisor": "90",
+   "value": "Σ",
+   "class": "B-標籤指和",
+   "neg_ctx": false,
+   "text": "γ_n 指 88 站環鏈（N = 88、S₈₈ 循環移位、L = 2I − S − S⁻¹）、除數 90 = Σ_{n=1..44} γ_n（44 模之和）；"
+  }
+ ],
+ "by_record": {
+  "m25_m0_hadamard_zero_reconstruction": 1
+ }
+}

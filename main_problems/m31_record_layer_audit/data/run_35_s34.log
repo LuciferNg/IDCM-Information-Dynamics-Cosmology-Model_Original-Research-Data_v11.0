@@ -1,0 +1,19 @@
+================================================================================
+M31 S34 — 「除數 N」標籤／數值碰撞｜掃 2395 檔（.md/.py，排除自身）
+================================================================================
+命中 5 條；其中無否定語境（真碰撞候選）1 條
+
+  [否定語境] 除數 90 = Σ  main_problems/m25_m0_hadamard_zero_reconstruction/docs/04_scale_theorem.md:116
+      `γ_n = 4sin²(πn/88)`；**除數 90 = Σ_{n=1..44} γ_n**（44 模之和，非 88 模之和）。
+  [否定語境] 除數 90 = Σ  main_problems/m25_m0_hadamard_zero_reconstruction/docs/05_audit_and_verdict.md:125
+      `γ_n = 4sin²(πn/88)`；**除數 90 = Σ_{n=1..44} γ_n**（44 模之和，非 88 模之和）。
+  [否定語境] 除數 90 = Σ  main_problems/m25_m0_hadamard_zero_reconstruction/docs/08_inbound_handoffs_and_labels.md:216
+      `γ_n = 4sin²(πn/88)`；**除數 90 = Σ_{n=1..44} γ_n**（44 模之和，非 88 模之和）。
+  [★候選] 除數 90 = Σ  main_problems/m25_m0_hadamard_zero_reconstruction/docs/08_inbound_handoffs_and_labels.md:228
+      γ_n 指 88 站環鏈（N = 88、S₈₈ 循環移位、L = 2I − S − S⁻¹）、除數 90 = Σ_{n=1..44} γ_n（44 模之和）；
+  [否定語境] 除數 90 = Σ  main_problems/m25_m0_hadamard_zero_reconstruction/docs/07_audit_report.md:126
+      `γ_n = 4sin²(πn/88)`；**除數 90 = Σ_{n=1..44} γ_n**（44 模之和，非 88 模之和）。
+
+按記錄（真碰撞）：{'m25_m0_hadamard_zero_reconstruction': 1}
+
+written /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m31_record_layer_audit/data/35_divisor_value_collision.json
