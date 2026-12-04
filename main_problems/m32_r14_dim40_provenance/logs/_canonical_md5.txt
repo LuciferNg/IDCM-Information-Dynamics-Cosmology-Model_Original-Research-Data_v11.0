@@ -52,7 +52,7 @@ a38534ffbd0f06eafb1f2e72d6e6f2b2  logs/50.log
 daac6eb5d8880c47aa91fe3bac271d64  logs/51.log
 493a1559b508db3788136a279a2ce710  logs/52.log
 c34281d6d275a9e6d50d306f7b9bc521  logs/53.log
-ad02e338c960d3018f3d781a702179f5  logs/54.log
+d26aaad01a04372015e5658817ff545b  logs/54.log
 2dfd1a612b3f9352df8dd1483d8f14bb  logs/55.log
 1e978aeddc210aba7b200bac277f313f  logs/56.log
 4eb5d2fc71ce2d0613ce4c50c174c69f  logs/57.log
@@ -86,6 +86,8 @@ bcc3b69a70ae45bb9b6d266b40af277d  logs/81.log
 cab41db1c60f1fcc251907675160a800  logs/85.log
 89e89e84a3bbcd2e08c1f41c1e1ae767  logs/86.log
 d8dc633bd62bd9737723711886ee9bfa  logs/87.log
+eeb002a0f6c35c861c5bfeb33d9e7dae  logs/88.log
+bd7d43b0b7fe844fabd8c44b87d457a4  logs/89.log
 be2f75bb822e577c722d49d2ad61cadc  data/00_reproduction_gate.json
 dfc51c7990a20d50cead452fe6f5e9f9  data/01_exact_dims.json
 4b2008c3eb2bdda46a5e67636f449202  data/02_structural_identity.json
@@ -139,7 +141,7 @@ cfb1136d9668079c9abf2353e2b88a7a  data/49_density_wide.json
 d62da078c83fabebb7a5cddcea7eb4ea  data/51_rigidity_scatter.json
 3f7e8d7048761ab59ed7a187148cbeec  data/52_shape_universality.json
 52a8646011967e2d0517d044e5969f1b  data/53_residual_shape.json
-04e33e4f483b9e1abd9bc7ce0884a129  data/54_audit_verify.json
+ecebb21c4de88b62e57c6a44a79a9a0b  data/54_audit_verify.json
 17aeaf4f2b4cb2226be2aa8f1331e4c2  data/55_exponential_model.json
 7d275422cd883d99cfad766bb4285ec4  data/56_fixed_window.json
 08ec9a0efdc598cb72c424020679412d  data/57_identifiability.json
@@ -175,3 +177,5 @@ fb6668a986d11dca3c1c364981ec52f7  data/75_cu3b_gap.json
 59f1ac3bfa1f961474c0ea5d240a9b41  data/85_cu6e_gtail.json
 7af8b1774e89bef1a7cfa496f45237ef  data/86_cu7_decomp.json
 3e831746f13a5acdb87b1673cef13945  data/87_cu7b_decomp.json
+78d7d9e1c3946c39629f7cfd03dc19c3  data/88_cu8_max_mode.json
+2ef50a5bd1b7f943b01dc958fc5a5972  data/89_theorems.json
