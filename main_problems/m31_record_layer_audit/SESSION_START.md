@@ -396,3 +396,13 @@ scripts/31 6/6 PASS
 ★ 教訓：入冊 ≠ 生效（只寫 registry 不改 PAT ⟹ 零命中）
 副產物：M8 docs/08:24 Ω_b = 1/45 疑與 Ω_bh² 混寫（已發 handoff）
 ```
+
+---
+
+## 三十九、Σγ unknown 歸因（2026-12-04）
+
+```
+12 條全歸因：4 條除號表達式（我漏守衛）、3 條部分和（需綁語境）、1 條條件否定、0 新缺口
+新機制 requires_cue（替代值須命中語境方算 alt）＋NEGCTX 套用至 unknown
+Σγ unknown = 0；全域 unknown 44 → 30
+```

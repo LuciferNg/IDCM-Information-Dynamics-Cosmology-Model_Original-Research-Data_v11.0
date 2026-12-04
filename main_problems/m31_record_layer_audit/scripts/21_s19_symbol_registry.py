@@ -44,7 +44,13 @@ REG = {
                                    {"value": "8", "condition": "子集恆等 Σγ = 2γ_max = 8（同一子扇區內）",
                                     "evidence": "m15 docs/19:74"},
                                    {"value": "178", "condition": "全環分區和 = Σγ_odd(88) + Σγ_even(90)",
-                                    "evidence": "m3 docs/01:18"}],
+                                    "evidence": "m3 docs/01:18"},
+                                   {"value": "28", "condition": "/30 Dirichlet 之完整半譜（M = 30，Σγ = (2M−4)/2 = 28，非截斷）",
+                                    "evidence": "m14 01:116／scripts/28_sublattice_divisibility.py:106",
+                                    "requires_cue": "／30|/30"},
+                                   {"value": "10.0", "condition": "五元子集之部分和（非全鏈；該行同時輸出 Σcos）",
+                                    "evidence": "m14 docs/49_final_push.md:989–991",
+                                    "requires_cue": "Σcos"}],
                     "forbidden": []},
     "Sigma_gamma_odd": {"scan": "strict", "canon": "44", "role": "奇 n 對 × 4（s₂ 扇區）",
                         "alternates": [{"value": "46", "condition": "s₀ 扇區（ℤ₄ 橋：Σγ^(c) = N_d + (μ², −sec88, 0, +sec88)）",
@@ -80,6 +86,43 @@ REG = {
                                             {"value": "13.9505", "why": "層 C／O37 歷史公約（v = √123/4 M₀），已標歷史"},
                                             {"value": "20.1259", "why": "層 C／O37 歷史公約，已標歷史"}],
             "collision": "★ m5／m11 之 `m_h` 指【強子質量】（表列 1.27、0.495、4.18 MeV 等），與希格斯 m_h 同符號不同義 ⟹ 掃描時須排除「強子／介子／表列」語境"},
+    # ---- S31／S32：λ 三層 ／ Ω 三份額（由 scripts/33 同步寫入；此處為單一來源）----
+    "λ_C": {"scan": "strict", "canon": "2/123", "role": "層 C 自耦合（O39／O201）",
+            "alternates": [], "forbidden": [], "collision": "無（λ_C 專指層 C）"},
+    "λ_B": {"scan": "strict", "canon": "1.4635254915624211362",
+            "role": "層 B 場值層；精確式 (φ⁴−1)/4 = (5+3√5)/8（ℚ(√5)）",
+            "alternates": [],
+            "forbidden": [{"value": "0.03125", "why": "此為 λ_P（層 P）；λ_B 配之即三層互換"},
+                          {"value": "2/123", "why": "此為 λ_C（層 C）；λ_B 配之即三層互換"}],
+            "collision_values": ["1/512"],
+            "collision": "★ m28 docs/11:30 之 λ_B = 1/512 係其【候選層 B】之 λ（同句自標「≠ 已註冊」）⟹ 符號碰撞，非倒置"},
+    "λ_P": {"scan": "strict", "canon": "0.03125", "role": "層 P（= 1/32 = κ/2）",
+            "alternates": [{"value": "1/32", "condition": "同一值之分數寫法", "evidence": "1/32 = 0.03125"}],
+            "forbidden": [{"value": "2/123", "why": "此為 λ_C"},
+                          {"value": "1.4635255", "why": "此為 λ_B"}], "collision": "無"},
+    "Ω_b": {"scan": "strict", "canon": "3/60", "role": "重子份額（= 1/20）",
+            "alternates": [{"value": "1/20", "condition": "約分寫法", "evidence": "3/60 = 1/20"},
+                           {"value": "3", "condition": "以 /60 為單位之【分子】寫法", "evidence": "m22 docs/05:42",
+                            "requires_cue": "/60|:.*Ω"},
+                           {"value": "0.049302", "condition": "Planck 2018 觀測值（外部對照）", "evidence": "m16 final_result:34"},
+                           {"value": "0.0493", "condition": "Planck 2018 觀測值（另一寫法）", "evidence": "m3 docs/14:5"},
+                           {"value": "4/60", "condition": "反常規分支「若不減一」（已否證 z = +20.27σ）", "evidence": "m15 docs/17:62"},
+                           {"value": "3/61", "condition": "N_d = 45／分母 61 分支（已判死）", "evidence": "m3 docs/10:14"},
+                           {"value": "0.04918", "condition": "同上 3/61 分支之小數值", "evidence": "m3 scripts/10:7"}],
+            "forbidden": [{"value": "16/60", "why": "此為 Ω_DM"}, {"value": "41/60", "why": "此為 Ω_Λ"}],
+            "collision": "Ω_bh²（= 0.0227186）為另一量，勿混"},
+    "Ω_DM": {"scan": "strict", "canon": "16/60", "role": "暗物質份額（= 4/15）",
+             "alternates": [{"value": "4/15", "condition": "約分寫法", "evidence": "16/60 = 4/15"},
+                            {"value": "16", "condition": "以 /60 為單位之【分子】寫法", "evidence": "m22 docs/05:44",
+                             "requires_cue": "/60|:.*Ω|可達|1\\s*\\+\\s*15"}],
+             "forbidden": [{"value": "3/60", "why": "此為 Ω_b"}, {"value": "41/60", "why": "此為 Ω_Λ"}],
+             "collision": "無"},
+    "Ω_Λ": {"scan": "strict", "canon": "41/60", "role": "暗能量份額",
+            "alternates": [{"value": "41", "condition": "以 /60 為單位之【分子】寫法", "evidence": "m22 docs/05:43",
+                            "requires_cue": "/60|:.*Ω"},
+                           {"value": "0.6847", "condition": "Planck 2018 觀測值（外部對照）", "evidence": "m2 docs/01:103"}],
+            "forbidden": [{"value": "3/60", "why": "此為 Ω_b"}, {"value": "16/60", "why": "此為 Ω_DM"}],
+            "collision": "代數值 4/(φ⁴−1) 屬動力學角色（≠ 41/60，見 M14 docs/49）"},
 }
 
 
@@ -95,7 +138,8 @@ def main():
         a3 = all(x.get("why") for x in e["forbidden"])
         a4 = all(x["value"] != c for x in e["forbidden"])
         a5 = e.get("scan") in ("strict", "role-scoped", "not-scanable")
-        st = all([a1, a2, a3, a4, a5])
+        a6 = all(("requires_cue" not in x) or bool(x.get("requires_cue")) for x in e["alternates"])
+        st = all([a1, a2, a3, a4, a5, a6])
         ok &= st
         print(f"  [{'PASS' if st else 'FAIL'}] {sym:16s} [{e.get('scan','?'):12s}] canon {c:20s} alt {len(e['alternates'])}｜禁 {len(e['forbidden'])}｜{e['role']}")
         if not st:

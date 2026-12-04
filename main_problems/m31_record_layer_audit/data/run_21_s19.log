@@ -3,7 +3,7 @@ M31 S19 — 符號值域註冊表
 ==============================================================================
   [PASS] N                [not-scanable] canon 88                   alt 1｜禁 1｜鏈長（88 站環鏈）
   [PASS] N_d              [strict      ] canon 44                   alt 3｜禁 1｜半維度（= N/2；γ_n + γ_{44−n} = 4 之對稱軸）
-  [PASS] Sigma_gamma      [strict      ] canon 90                   alt 4｜禁 0｜環鏈（除數 88）
+  [PASS] Sigma_gamma      [strict      ] canon 90                   alt 6｜禁 0｜環鏈（除數 88）
   [PASS] Sigma_gamma_odd  [strict      ] canon 44                   alt 2｜禁 0｜奇 n 對 × 4（s₂ 扇區）
   [PASS] gamma_max        [strict      ] canon 4                    alt 1｜禁 0｜環鏈 γ₄₄ = 4（最大本徵值）
   [PASS] h11              [strict      ] canon 36                   alt 0｜禁 2｜CY₃ Hodge 數（鏈側推導）
@@ -15,5 +15,11 @@ M31 S19 — 符號值域註冊表
   [PASS] E_6              [strict      ] canon -631.576826694853    alt 0｜禁 1｜6 階鏈能和（7 模非 9 模）
   [PASS] E_7              [strict      ] canon +10325.58894         alt 0｜禁 1｜7 階鏈能和
   [PASS] m_h              [strict      ] canon 78.9157048           alt 0｜禁 3｜希格斯質量（Layer D，= √8M₀）
+  [PASS] λ_C              [strict      ] canon 2/123                alt 0｜禁 0｜層 C 自耦合（O39／O201）
+  [PASS] λ_B              [strict      ] canon 1.4635254915624211362 alt 0｜禁 2｜層 B 場值層；精確式 (φ⁴−1)/4 = (5+3√5)/8（ℚ(√5)）
+  [PASS] λ_P              [strict      ] canon 0.03125              alt 1｜禁 2｜層 P（= 1/32 = κ/2）
+  [PASS] Ω_b              [strict      ] canon 3/60                 alt 7｜禁 2｜重子份額（= 1/20）
+  [PASS] Ω_DM             [strict      ] canon 16/60                alt 2｜禁 2｜暗物質份額（= 4/15）
+  [PASS] Ω_Λ              [strict      ] canon 41/60                alt 2｜禁 2｜暗能量份額
 
-PASS｜符號 14｜written /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m31_record_layer_audit/data/21_symbol_domain.json
+PASS｜符號 20｜written /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m31_record_layer_audit/data/21_symbol_domain.json

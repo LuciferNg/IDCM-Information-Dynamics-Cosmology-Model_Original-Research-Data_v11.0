@@ -48,7 +48,7 @@ PAT = {
     "Ω_DM": r"Ω_?\{?DM\}?\s*[=＝]\s*([−+-]?\d+(?:\.\d+)?(?:/\d+)?)",
     "Ω_Λ": r"Ω_?\{?Λ\}?\s*[=＝]\s*([−+-]?\d+(?:\.\d+)?(?:/\d+)?)",
 }
-NEGCTX = re.compile(r"失敗|撤回|否證|作廢|禁|已排除|不成立|錯|誤|更正|讀作|已改|補正")
+NEGCTX = re.compile(r"失敗|撤回|否證|作廢|禁|已排除|不成立|錯|誤|更正|讀作|已改|補正|崩|不可達")
 CONDCTX = re.compile(r"時|若|定理|條件|情形|case")
 
 
@@ -125,9 +125,12 @@ def main():
                         # ⑧ 範圍：值後接 `..` 或 `–`（如 `N_d=40..49`）
                         if re.match(r"\s*(?:\.\.|–|~|…|至|到)", after):
                             continue
-                        # ③ 除數誤配：符號前一字為 /
+                        # ③ 除數誤配：符號前（跳空白）為 / ／ ÷
                         j = m.start() - 1
-                        if j >= 0 and ln[j] in "/／":
+                        if j >= 0 and ln[j] in "/／÷":
+                            continue
+                        pre_s = ln[:m.start()].rstrip()
+                        if pre_s[-1:] in ("/", "／", "÷"):
                             continue
                         v = fnum(raw)
                         if v != v:            # NaN ⟹ 零分母碎片，直接跳過（不計入任何態）
@@ -135,14 +138,16 @@ def main():
                         kind = "unknown"
                         if close(v, fnum(e["canon"])):
                             kind = "canon"
-                        elif any(close(v, fnum(a["value"])) for a in e["alternates"]):
+                        elif any(close(v, fnum(a["value"])) and
+                                 (("requires_cue" not in a) or re.search(a["requires_cue"], ln))
+                                 for a in e["alternates"]):
                             kind = "alt"
                         elif any(close(v, fnum(b["value"])) for b in e["forbidden"]):
                             kind = "forbidden"
                         elif any(close(v, fnum(c)) for c in e.get("collision_values", [])):
                             kind = "collision"   # 同符號不同量（已判定，非缺陷）
-                        # ①② 上下文降級
-                        if kind in ("alt", "forbidden") and NEGCTX.search(ln):
+                        # ①② 上下文降級（含 unknown：否定語境屬「提及」而非「主張」）
+                        if kind in ("alt", "forbidden", "unknown") and NEGCTX.search(ln):
                             kind = "refuted_mention"
                         elif kind == "alt" and CONDCTX.search(ln):
                             kind = "alt_conditional"

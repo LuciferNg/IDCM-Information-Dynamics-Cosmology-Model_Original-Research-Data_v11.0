@@ -1,8 +1,8 @@
 {
- "files": 2394,
+ "files": 2395,
  "stat": {
   "N": {
-   "skipped_not_scanable": 363848
+   "skipped_not_scanable": 363964
   },
   "N_gen": {
    "canon": 99,
@@ -13,15 +13,14 @@
    "canon": 281,
    "forbidden": 15,
    "alt": 15,
-   "refuted_mention": 20,
-   "unknown": 3
+   "refuted_mention": 21,
+   "unknown": 2
   },
   "Sigma_gamma": {
    "canon": 352,
-   "alt": 109,
+   "alt": 114,
    "alt_conditional": 3,
-   "refuted_mention": 7,
-   "unknown": 12
+   "refuted_mention": 8
   },
   "N_q": {
    "canon": 37,
@@ -42,7 +41,8 @@
   },
   "Ω_Λ": {
    "canon": 23,
-   "alt": 4
+   "refuted_mention": 1,
+   "alt": 3
   },
   "m_h": {
    "canon": 11,
@@ -55,7 +55,8 @@
   },
   "Ω_b": {
    "canon": 50,
-   "alt": 7,
+   "refuted_mention": 1,
+   "alt": 6,
    "alt_conditional": 1,
    "unknown": 1
   },
@@ -186,12 +187,6 @@
      "line": 12,
      "value": "244.2372173",
      "text": "上游：docs/10 §四（M_EW = M_Pl γ₁⁸ N_d = 244.2372173 GeV vs v_SM 246.2196 ⟹ dev 0.8051%；"
-    },
-    {
-     "file": "main_problems/m4_mass_spectral_readout/docs/15_exponent8.md",
-     "line": 92,
-     "value": "244.2372173",
-     "text": "7. **最終裁定**：`M_EW = M_Pl γ₁⁸ N_d = 244.2372173 GeV`（dev 0.8051%）維持 **🟡 結構實例**，但**指數 8 無事前推導、密度不可辨識** ⟹ 不得作閉合證據、不得升 🟢；Q7 由「🟡 待推導」改為 **🔴 指數反選確認（禁區：不得再以 "
     },
     {
      "file": "main_problems/m4_mass_spectral_readout/scripts/15_exponent8.py",
@@ -375,82 +370,6 @@
     }
    ]
   },
-  "Sigma_gamma": {
-   "unknown": [
-    {
-     "file": "main_problems/m2_sync_desync_exchange/final_result.md",
-     "line": 88,
-     "value": "585.609194574",
-     "text": "`OC18` 之「最弱違反點」數字更正：`S_σ = 45` **可達**（`|σ| ∈ {21,22}`，dps 400 精確），故真下限係**閉式** `M₀ × 1889 ÷ Σγ = 585.609194574 MeV`；÷ `4M₀ = 5.2472222222`。"
-    },
-    {
-     "file": "main_problems/m2_sync_desync_exchange/SESSION_START.md",
-     "line": 180,
-     "value": "585.609194574",
-     "text": "- **真下限（閉式）**：`M₀ × 1889 ÷ Σγ = 585.609194574 MeV`；÷ `4M₀ = 5.2472222222`；排除不變。"
-    },
-    {
-     "file": "main_problems/m2_sync_desync_exchange/docs/05_stage_closeout.md",
-     "line": 31,
-     "value": "585.609194574",
-     "text": "| `OC18`／`§23` | 最弱違反點 = 子集和；`S_σ = 45` **可達**（`|σ|∈{21,22}`）⟹ 真下限**閉式** | `M₀×1889÷Σγ = 585.609194574 MeV`；`÷4M₀ = 5.2472222222` |"
-    },
-    {
-     "file": "main_problems/m2_sync_desync_exchange/docs/04_open_problems_inventory.md",
-     "line": 18,
-     "value": "0.1833333333",
-     "text": "| `OB1b` | ~~躍遷機率 `p` 之複合機制（形狀已鎖死為兩因子）~~ | 🟢 **判死（2026-12-01，`scripts/20` 8/8）**：混合項 `B(σ)=Σc_nm[σ_n(1−σ_m)+…]` 違反交換律（20/20；`σ=e_n` 時 `=2Σc_nm`）⟹ 唯一容許"
-    },
-    {
-     "file": "main_problems/m2_sync_desync_exchange/docs/04_open_problems_inventory.md",
-     "line": 53,
-     "value": "585.609194574",
-     "text": "| `OC18` | **最弱違反點 = 子集和問題（已更正）**：`A_σ+A_{1−σ} = 1889 + (S_σ−45)²` ⟹ 最小違反 ⟺ `S_σ` 最貼 `45`；`S_σ = 45` **可達**（`|σ|∈{21,22}`，dps 400 精確）⟹ 真下限 = **閉式** `M"
-    },
-    {
-     "file": "main_problems/m2_sync_desync_exchange/docs/01_exchange_law.md",
-     "line": 571,
-     "value": "585.6091945739644",
-     "text": "dev ≥ M₀ × 1889 ÷ Σγ = 585.6091945739644 MeV      （本方 M₀ = 27.9009145112）"
-    },
-    {
-     "file": "main_problems/m14_uds_assignment/01_problem_record.md",
-     "line": 116,
-     "value": "28",
-     "text": "| 15 | `docs/27`＋`scripts/28` | **子晶格判準（V1）** | `mod-m ⟺ m\\|N`；`/88` 6 個（無 `mod-3`）、`/90` 9 個；`14 模 /30` Σγ=28=(2M−4)/2 精確 ⟹ 完整半譜非截斷 | ✅ `V1` 結案；含自述修正"
-    },
-    {
-     "file": "main_problems/m14_uds_assignment/docs/49_final_push.md",
-     "line": 989,
-     "value": "10.0",
-     "text": "(10,12,20,33,40) Σcos = 0.0      ｜Σγ = 10.0"
-    },
-    {
-     "file": "main_problems/m14_uds_assignment/docs/49_final_push.md",
-     "line": 990,
-     "value": "10.0",
-     "text": "(5,7,23,37,40)   Σcos = 0.0      ｜Σγ = 10.0"
-    },
-    {
-     "file": "main_problems/m14_uds_assignment/docs/49_final_push.md",
-     "line": 991,
-     "value": "10.0",
-     "text": "(6,16,24,29,36)  Σcos = 1.555753819e−61 ｜Σγ = 10.0"
-    },
-    {
-     "file": "main_problems/m14_uds_assignment/scripts/28_sublattice_divisibility.py",
-     "line": 106,
-     "value": "28",
-     "text": "✅ 14 模 /30 = /30 Dirichlet 之**完整半譜**（Σγ = 28 = (2M−4)/2 精確），非截斷；"
-    },
-    {
-     "file": "main_problems/m3_omega_ratio_lock/01_problem_record.md",
-     "line": 420,
-     "value": "92",
-     "text": "90 已佔用作譜重；若兼任鏈長，`Σγ=92` ⟹ `123 = 33+92` 崩。"
-    }
-   ]
-  },
   "E_6": {
    "forbidden": [
     {
@@ -531,5 +450,5 @@
   }
  },
  "total_forbidden": 25,
- "total_unknown": 43
+ "total_unknown": 30
 }

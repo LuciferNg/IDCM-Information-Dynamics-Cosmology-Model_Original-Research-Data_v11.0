@@ -71,6 +71,18 @@
      "value": "178",
      "condition": "全環分區和 = Σγ_odd(88) + Σγ_even(90)",
      "evidence": "m3 docs/01:18"
+    },
+    {
+     "value": "28",
+     "condition": "/30 Dirichlet 之完整半譜（M = 30，Σγ = (2M−4)/2 = 28，非截斷）",
+     "evidence": "m14 01:116／scripts/28_sublattice_divisibility.py:106",
+     "requires_cue": "／30|/30"
+    },
+    {
+     "value": "10.0",
+     "condition": "五元子集之部分和（非全鏈；該行同時輸出 Σcos）",
+     "evidence": "m14 docs/49_final_push.md:989–991",
+     "requires_cue": "Σcos"
     }
    ],
    "forbidden": []
@@ -223,17 +235,17 @@
    "collision": "★ m5／m11 之 `m_h` 指【強子質量】（表列 1.27、0.495、4.18 MeV 等），與希格斯 m_h 同符號不同義 ⟹ 掃描時須排除「強子／介子／表列」語境"
   },
   "λ_C": {
+   "scan": "strict",
    "canon": "2/123",
    "role": "層 C 自耦合（O39／O201）",
-   "scan": "strict",
    "alternates": [],
    "forbidden": [],
    "collision": "無（λ_C 專指層 C）"
   },
   "λ_B": {
-   "canon": "1.4635254915624211362",
-   "role": "層 B 場值層；精確式 (φ⁴−1)/4 = (5+3√5)/8（ℚ(√5)，fnum 不可解析故列於此）",
    "scan": "strict",
+   "canon": "1.4635254915624211362",
+   "role": "層 B 場值層；精確式 (φ⁴−1)/4 = (5+3√5)/8（ℚ(√5)）",
    "alternates": [],
    "forbidden": [
     {
@@ -248,12 +260,12 @@
    "collision_values": [
     "1/512"
    ],
-   "collision": "★ m28 docs/11_residual_adjudication.md:30 之 λ_B = 1/512 係其【候選層 B】之 λ（同段落自標「≠ 已註冊」）⟹ 符號碰撞，非倒置"
+   "collision": "★ m28 docs/11:30 之 λ_B = 1/512 係其【候選層 B】之 λ（同句自標「≠ 已註冊」）⟹ 符號碰撞，非倒置"
   },
   "λ_P": {
+   "scan": "strict",
    "canon": "0.03125",
    "role": "層 P（= 1/32 = κ/2）",
-   "scan": "strict",
    "alternates": [
     {
      "value": "1/32",
@@ -274,9 +286,9 @@
    "collision": "無"
   },
   "Ω_b": {
+   "scan": "strict",
    "canon": "3/60",
    "role": "重子份額（= 1/20）",
-   "scan": "strict",
    "alternates": [
     {
      "value": "1/20",
@@ -285,33 +297,34 @@
     },
     {
      "value": "3",
-     "condition": "以 /60 為單位之【分子】寫法（Ω_b : Ω_DM : Ω_Λ = 3 : 16 : 41）",
-     "evidence": "m22 docs/05_residuals_r6.md:42「Ω_b = 3 ⟹ 可達」"
+     "condition": "以 /60 為單位之【分子】寫法",
+     "evidence": "m22 docs/05:42",
+     "requires_cue": "/60|:.*Ω"
     },
     {
      "value": "0.049302",
-     "condition": "Planck 2018 觀測值（外部對照，非 IDCM 預言）",
-     "evidence": "m16 final_result.md:34"
+     "condition": "Planck 2018 觀測值（外部對照）",
+     "evidence": "m16 final_result:34"
     },
     {
      "value": "0.0493",
-     "condition": "Planck 2018 觀測值（另一寫法 0.0493±0.0003）",
-     "evidence": "m3 docs/14_round14_r5_mc_null.md:5"
+     "condition": "Planck 2018 觀測值（另一寫法）",
+     "evidence": "m3 docs/14:5"
     },
     {
      "value": "4/60",
-     "condition": "反常規分支「若不減一」（已否證：z = +20.27σ）",
-     "evidence": "m15 docs/17_minus_one_derivation.md:62"
+     "condition": "反常規分支「若不減一」（已否證 z = +20.27σ）",
+     "evidence": "m15 docs/17:62"
     },
     {
      "value": "3/61",
-     "condition": "N_d = 45／分母 61 分支（已判死：8/8 整數身份失敗）",
-     "evidence": "m3 docs/10_round10_omega_b_fork.md:14"
+     "condition": "N_d = 45／分母 61 分支（已判死）",
+     "evidence": "m3 docs/10:14"
     },
     {
      "value": "0.04918",
      "condition": "同上 3/61 分支之小數值",
-     "evidence": "m3 scripts/10_round10_omega_b_fork.py:7"
+     "evidence": "m3 scripts/10:7"
     }
    ],
    "forbidden": [
@@ -327,9 +340,9 @@
    "collision": "Ω_bh²（= 0.0227186）為另一量，勿混"
   },
   "Ω_DM": {
+   "scan": "strict",
    "canon": "16/60",
    "role": "暗物質份額（= 4/15）",
-   "scan": "strict",
    "alternates": [
     {
      "value": "4/15",
@@ -339,7 +352,8 @@
     {
      "value": "16",
      "condition": "以 /60 為單位之【分子】寫法",
-     "evidence": "m22 docs/05_residuals_r6.md:44「Ω_DM = 16 = 1+15 ⟹ 可達」"
+     "evidence": "m22 docs/05:44",
+     "requires_cue": "/60|:.*Ω|可達|1\\s*\\+\\s*15"
     }
    ],
    "forbidden": [
@@ -355,19 +369,20 @@
    "collision": "無"
   },
   "Ω_Λ": {
+   "scan": "strict",
    "canon": "41/60",
    "role": "暗能量份額",
-   "scan": "strict",
    "alternates": [
     {
      "value": "41",
      "condition": "以 /60 為單位之【分子】寫法",
-     "evidence": "m22 docs/05_residuals_r6.md:43「Ω_Λ = 41 ⟹ 不可達」"
+     "evidence": "m22 docs/05:43",
+     "requires_cue": "/60|:.*Ω"
     },
     {
      "value": "0.6847",
      "condition": "Planck 2018 觀測值（外部對照）",
-     "evidence": "m2 docs/01_exchange_law.md:103"
+     "evidence": "m2 docs/01:103"
     }
    ],
    "forbidden": [
@@ -383,6 +398,6 @@
    "collision": "代數值 4/(φ⁴−1) 屬動力學角色（≠ 41/60，見 M14 docs/49）"
   }
  },
- "n": 14,
+ "n": 20,
  "selfcheck_pass": true
 }

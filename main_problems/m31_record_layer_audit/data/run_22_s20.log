@@ -1,12 +1,12 @@
 ================================================================================
 M31 S20 — 註冊表驅動之賦值檢查（14 符號）
 ================================================================================
-掃描檔 = 2394
+掃描檔 = 2395
 
 符號                canon   alt  altcond  refuted  FORBID   unk
 N                     0     0        0        0       0     0
-N_d                 281    15        0       20      15     3
-Sigma_gamma         352   109        3        7       0    12
+N_d                 281    15        0       21      15     2
+Sigma_gamma         352   114        3        8       0     0
 Sigma_gamma_odd      23     2        0        0       0     0
 gamma_max            65     1        0        0       0     0
 h11                 108     0        0        0       2     1
@@ -20,11 +20,11 @@ E_7                   3     0        0        0       0     0
 m_h                  11     0        0        3       4    20
 λ_C                  14     0        0        0       0     0
 λ_B                   0     0        0        0       0     0
-Ω_b                  50     7        1        0       0     1
+Ω_b                  50     6        1        1       0     1
 Ω_DM                  2     2        0        0       0     0
-Ω_Λ                  23     4        0        0       0     0
+Ω_Λ                  23     3        0        1       0     0
 
-合計：forbidden 25｜unknown 43
+合計：forbidden 25｜unknown 30
 
 [N_d / forbidden] 15 例：
    main_problems/m34_a5_breaking_label_source/docs/09_audit_report.md:358  88  M31 報：m34 有 `N_d = 88` 1 處（全庫 17 次／7 記錄之一）。
@@ -32,9 +32,8 @@ m_h                  11     0        0        3       4    20
    main_problems/m4_mass_spectral_readout/01_problem_record.md:571  88  **判別力檢定**：12 個結構形式（係數只由 `B=4`、`N_q=3`、`N_d=88`、`N_gen=3` 構成）中 **7 個通過 χ²<3**
    main_problems/m4_mass_spectral_readout/01_problem_record.md:746  88  - `l2_independent_verify.py`：**零 L1 import、零 docs 讀**，由原始輸入（FLAG24／PDG／O257 R7／`N_d=88`／`L9=76`）重推 33 項；其中譜代數由
 
-[N_d / unknown] 3 例：
+[N_d / unknown] 2 例：
    main_problems/m4_mass_spectral_readout/docs/15_exponent8.md:12  244.2372173  上游：docs/10 §四（M_EW = M_Pl γ₁⁸ N_d = 244.2372173 GeV vs v_SM 246.2196 ⟹ dev 0.8051%；
-   main_problems/m4_mass_spectral_readout/docs/15_exponent8.md:92  244.2372173  7. **最終裁定**：`M_EW = M_Pl γ₁⁸ N_d = 244.2372173 GeV`（dev 0.8051%）維持 **🟡 結構實例**，但**指數 8 無事前推導、密度不可辨識** ⟹ 不得作閉合證據
    main_problems/m4_mass_spectral_readout/scripts/15_exponent8.py:3  244.2372173  上游：docs/10 §四（M_EW = M_Pl γ₁⁸ N_d = 244.2372173 GeV vs v_SM 246.2196 ⟹ dev 0.8051%；
 
 [m_h / forbidden] 4 例：
@@ -55,12 +54,6 @@ m_h                  11     0        0        3       4    20
 
 [h11 / unknown] 1 例：
    main_problems/m24_structural_language_layer/docs/17_audit_report.md:119  43  `h11 = 43` 是否任何已註冊量？（未查；若無，屬新數字，須另案）
-
-[Sigma_gamma / unknown] 12 例：
-   main_problems/m2_sync_desync_exchange/final_result.md:88  585.609194574  `OC18` 之「最弱違反點」數字更正：`S_σ = 45` **可達**（`|σ| ∈ {21,22}`，dps 400 精確），故真下限係**閉式** `M₀ × 1889 ÷ Σγ = 585.609194574 
-   main_problems/m2_sync_desync_exchange/SESSION_START.md:180  585.609194574  - **真下限（閉式）**：`M₀ × 1889 ÷ Σγ = 585.609194574 MeV`；÷ `4M₀ = 5.2472222222`；排除不變。
-   main_problems/m2_sync_desync_exchange/docs/05_stage_closeout.md:31  585.609194574  | `OC18`／`§23` | 最弱違反點 = 子集和；`S_σ = 45` **可達**（`|σ|∈{21,22}`）⟹ 真下限**閉式** | `M₀×1889÷Σγ = 585.609194574 MeV`；`÷
-   main_problems/m2_sync_desync_exchange/docs/04_open_problems_inventory.md:18  0.1833333333  | `OB1b` | ~~躍遷機率 `p` 之複合機制（形狀已鎖死為兩因子）~~ | 🟢 **判死（2026-12-01，`scripts/20` 8/8）**：混合項 `B(σ)=Σc_nm[σ_n(1−σ_m)+…]
 
 [E_6 / forbidden] 4 例：
    main_problems/m14_uds_assignment/01_problem_record.md:137  −546.319250994  | 38 | `docs/51`＋GPU 7 模態 kernel | **E_6 閉合** | 7 模通道 `V^{5→7}`／`V^{7→5}` 建立；kernel 單態 40/40（6e−8）；`E_6 = −546

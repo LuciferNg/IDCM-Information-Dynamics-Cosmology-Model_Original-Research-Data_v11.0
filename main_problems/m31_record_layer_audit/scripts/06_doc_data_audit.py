@@ -451,6 +451,23 @@ def main():
         and "入冊 ≠ 生效" in d06b)
     chk("B36 docs/06 載 M8 Ω_b = 1/45 疑點", "1/45" in d06b)
 
+    # B37 Σγ unknown 全歸因（docs/16 ＋ requires_cue）
+    s22b = jload("data/22_s20_registry_check.json")
+    sg_stat = s22b["stat"].get("Sigma_gamma", {})
+    sg_hits = s22b["hits"].get("Sigma_gamma", {})
+    chk("B37 Σγ unknown == 0", len(sg_hits.get("unknown", [])) == 0, str(len(sg_hits.get("unknown", []))))
+    chk("B37 Σγ forbidden == 0 且 canon >= 300", sg_stat.get("forbidden", 0) == 0
+        and sg_stat.get("canon", 0) >= 300, str(sg_stat))
+    s21b = jload("data/21_symbol_domain.json")
+    reg21 = s21b["symbols"] if "symbols" in s21b else s21b
+    chk("B37 requires_cue 已入冊（Σγ 之 28 與 10.0）",
+        any(a.get("requires_cue") for a in reg21["Sigma_gamma"]["alternates"]))
+    chk("B37 A6 自檢通過且 20 符號",
+        bool(s21b.get("selfcheck_pass")) and s21b.get("n") == 20, str(s21b.get("n")))
+    chk("B37 docs/16 載 requires_cue 教訓",
+        os.path.exists(os.path.join(HERE, "docs", "16_sigma_gamma_unknown_resolution.md"))
+        and "requires_cue" in d06b)
+
     # ---------------- C. docs/03 套用狀態（斷鏈偵測） ----------------
     applied = {
         "D1": (f"{M14}/docs/49_final_push.md", "### 24.5 附註（append-only；M31"),
