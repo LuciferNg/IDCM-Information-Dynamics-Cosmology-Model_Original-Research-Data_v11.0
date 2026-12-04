@@ -1,0 +1,73 @@
+{
+ "out": 96,
+ "in": 38,
+ "results": {
+  "H1": {
+   "n": 96,
+   "missing": 0,
+   "pass": true
+  },
+  "H2": {
+   "broken": 0,
+   "detail": [],
+   "pass": true
+  },
+  "H3": {
+   "dup": 0,
+   "detail": [],
+   "pass": true
+  },
+  "H4": {
+   "reverse": 0,
+   "detail": [],
+   "pass": true
+  },
+  "H5": {
+   "pending": 0,
+   "detail": [],
+   "pass": true
+  },
+  "H6": {
+   "late": 0,
+   "detail": [],
+   "pass": true
+  },
+  "H7": {
+   "self": 0,
+   "pass": true
+  },
+  "H10": {
+   "historical": 6,
+   "pending": 0,
+   "detail": [],
+   "pass": true
+  },
+  "H11": {
+   "hit": 0,
+   "detail": [],
+   "pass": true
+  },
+  "H11b": {
+   "out": 96,
+   "in": 38,
+   "pass": true
+  },
+  "H12": {
+   "dup_heads": 0,
+   "detail": [],
+   "pass": true
+  },
+  "H14": {
+   "oob": 0,
+   "detail": [],
+   "pass": true
+  },
+  "H8": {
+   "n": 38,
+   "median_h": 0.71,
+   "max_h": 68.13,
+   "info_only": true
+  }
+ },
+ "all_pass": true
+}

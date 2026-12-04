@@ -1026,6 +1026,31 @@
    "detail": ""
   },
   {
+   "name": "B40 S36 十二閘全 PASS",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "B40 S36 出向 >= 96 且入向 >= 38",
+   "ok": true,
+   "detail": "96/38"
+  },
+  {
+   "name": "B40 S36 H5 待承接 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B40 S36 H10 待處置 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B40 docs/06 載兩處判據修正",
+   "ok": true,
+   "detail": ""
+  },
+  {
    "name": "C 套用狀態量測完整（8 份，每份 bool）",
    "ok": true,
    "detail": ""
@@ -1067,8 +1092,8 @@
   }
  ],
  "summary": {
-  "pass": 213,
-  "total": 213
+  "pass": 218,
+  "total": 218
  },
  "applied_status": {
   "D1": {
@@ -1148,7 +1173,8 @@
    "32_s30_family3_scan.py",
    "33_s31_family3_verdict.py",
    "34_s33_skill_code_sync.py",
-   "35_s34_divisor_value_collision.py"
+   "35_s34_divisor_value_collision.py",
+   "36_s36_handoff_ledger.py"
   ],
   "docs": [
    "01_criteria_frozen.md",
@@ -1222,6 +1248,7 @@
    "33_registry_before.json",
    "34_skill_code_sync.json",
    "35_divisor_value_collision.json",
+   "36_handoff_audit.json",
    "99_reproducibility.txt",
    "run_01_scan.log",
    "run_02_exact.log",
@@ -1264,7 +1291,8 @@
    "run_32_s30.log",
    "run_33_s31.log",
    "run_34_s33.log",
-   "run_35_s34.log"
+   "run_35_s34.log",
+   "run_36_s36.log"
   ]
  }
 }

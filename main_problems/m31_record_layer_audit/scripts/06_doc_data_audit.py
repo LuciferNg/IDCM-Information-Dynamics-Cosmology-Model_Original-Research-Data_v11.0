@@ -486,6 +486,16 @@ def main():
     chk("B39 docs/06 載入向七封分流表", "入向七封" in d06b and "M30" in d06b and "M27" in d06b)
     chk("B39 docs/06 載 S34 新類定義", "標籤／數值碰撞" in d06b)
 
+    # B40 handoff 賬目審計（S36；H1–H14）
+    s36 = jload("data/36_handoff_audit.json")
+    chk("B40 S36 十二閘全 PASS", s36["all_pass"] and len(s36["results"]) >= 12,
+        str([k for k, v in s36["results"].items() if isinstance(v, dict) and v.get("pass") is False]))
+    chk("B40 S36 出向 >= 96 且入向 >= 38", s36["out"] >= 96 and s36["in"] >= 38,
+        f"{s36['out']}/{s36['in']}")
+    chk("B40 S36 H5 待承接 0", s36["results"]["H5"]["pending"] == 0)
+    chk("B40 S36 H10 待處置 0", s36["results"]["H10"]["pending"] == 0)
+    chk("B40 docs/06 載兩處判據修正", "恆 FAIL" in d06b and "回覆型 note" in d06b)
+
     # ---------------- C. docs/03 套用狀態（斷鏈偵測） ----------------
     applied = {
         "D1": (f"{M14}/docs/49_final_push.md", "### 24.5 附註（append-only；M31"),
@@ -530,7 +540,7 @@ def main():
     chk("D data 產物齊（01,02,02exact,03,05,06,07,99,logs）",
         all(any(f.startswith(p) for f in data) for p in
             ("01_scan", "02_adjudication", "02_exact", "03_diffs", "05_w3", "06_doc",
-             "07_s5", "09_divisor", "10_s8", "11_s9", "12_s10", "13_s11", "14_s12", "15_residue", "16_s14", "17_s15", "18_s16", "19_s17", "20_s18", "21_symbol", "22_s20", "23_nd", "24_watch", "25_e6", "26_mh", "27_tokens", "28_dash", "29_unknown", "30_pattern", "31_chain", "32_family3", "33_family3", "34_skill_code", "35_divisor_value", "99_")),
+             "07_s5", "09_divisor", "10_s8", "11_s9", "12_s10", "13_s11", "14_s12", "15_residue", "16_s14", "17_s15", "18_s16", "19_s17", "20_s18", "21_symbol", "22_s20", "23_nd", "24_watch", "25_e6", "26_mh", "27_tokens", "28_dash", "29_unknown", "30_pattern", "31_chain", "32_family3", "33_family3", "34_skill_code", "35_divisor_value", "36_handoff", "99_")),
         str(data))
 
     ok = sum(1 for c in CHECKS if c["ok"])
