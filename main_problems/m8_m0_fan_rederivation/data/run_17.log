@@ -1,10 +1,10 @@
 ==============================================================================
 §1 分類統計
 ==============================================================================
-  TRACE         410
-  TRUNC          53
-  DOCONLY        25
-  RECORD-KEEP    23
+  TRACE         426
+  TRUNC          46
+  DOCONLY        27
+  RECORD-KEEP    24
   CROSS           4
   EXTERNAL        4
   HIST            2
@@ -12,7 +12,7 @@
   未分類 = 0
 [PASS] V1 未分類數字 = 0  |  未分類 = 0
 
-§2 TRUNC（可升精度）＝ 53：
+§2 TRUNC（可升精度）＝ 46：
     01_problem_record.md                      9.0004206  ← 14_step_ratio.json：9.0004205585016810032
     01_problem_record.md                         0.0654  ← 16_moment_ladder.json：0.0653601
     01_problem_record.md                         1.6435  ← .console_04.log：1.643452676
@@ -25,11 +25,11 @@
     01_problem_record.md                         0.0654  ← 16_moment_ladder.json：0.0653601
     01_problem_record.md                         1.3788  ← 14_step_ratio.json：1.378779
     01_problem_record.md                       0.000412  ← 18_ekchain_convention.json：0.000411561
-    01_problem_record.md                    27.90091445  ← 18_ekchain_convention.json：27.90091444633845
     01_problem_record.md                        0.01048  ← 21_n2_zone_alignment.json：0.01047555
     01_problem_record.md                     196.539977  ← 23_dome_gate.json：196.5399765526914
     01_problem_record.md                     196.539977  ← 23_dome_gate.json：196.5399765526914
-    01_problem_record.md                    27.90091445  ← 18_ekchain_convention.json：27.90091444633845
-    01_problem_record.md                      0.0345513  ← 25_inbound_adjudication.json：0.034551262
     final_result.md                           7.5411317  ← 08_forcing_candidates.json：7.541131686492462
     final_result.md                              1.3788  ← 14_step_ratio.json：1.378779
+    README.md                                    1.6435  ← .console_04.log：1.643452676
+    README.md                                 7.5411317  ← 08_forcing_candidates.json：7.541131686492462
+    SESSION_START.md                             6.6644  ← 02_two_chart_junction.json：6.664363948470389

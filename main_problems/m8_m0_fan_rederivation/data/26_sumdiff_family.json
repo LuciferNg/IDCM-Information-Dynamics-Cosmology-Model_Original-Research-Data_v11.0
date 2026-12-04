@@ -3,68 +3,140 @@
     "pass": true,
     "detail": "|F| = 19912"
   },
-  "A2 R = 1/μ tol=0.0001：【★無判別力 E=0.917 ≫ 0.1】此容差之命中不可作證據": {
-    "pass": true,
-    "detail": "hits=0｜E=0.9175（密度地板；須收緊至 E ≤ 0.1）"
-  },
   "_scans": {
     "R = 1/μ|0.0001": {
       "hits": 0,
-      "null_per_target": 0.9175,
-      "examples": []
+      "lambda_hat": 21.745,
+      "p_zero": 3.599701516496838e-10,
+      "family_S": 1435,
+      "informative": false
     },
     "R = 1/μ|1e-05": {
       "hits": 0,
-      "null_per_target": 0.3075,
-      "examples": []
+      "lambda_hat": 1.927,
+      "p_zero": 0.14558429689962482,
+      "family_S": 1435,
+      "informative": false
     },
     "R = 1/μ|1e-06": {
       "hits": 0,
-      "null_per_target": 0.0475,
-      "examples": []
+      "lambda_hat": 0.1545,
+      "p_zero": 0.8568434921420968,
+      "family_S": 1435,
+      "informative": false
+    },
+    "R = 1/μ|1e-07": {
+      "hits": 0,
+      "lambda_hat": 0.014,
+      "p_zero": 0.9860975442628619,
+      "family_S": 1435,
+      "informative": false
+    },
+    "R = 1/μ|1e-08": {
+      "hits": 0,
+      "lambda_hat": 0.001,
+      "p_zero": 0.999000499833375,
+      "family_S": 1435,
+      "informative": true
     },
     "N_O38|0.0001": {
       "hits": 0,
-      "null_per_target": 0.0,
-      "examples": []
+      "lambda_hat": 0.0,
+      "p_zero": 1.0,
+      "family_S": 0,
+      "informative": true
     },
     "N_O38|1e-05": {
       "hits": 0,
-      "null_per_target": 0.0,
-      "examples": []
+      "lambda_hat": 0.0,
+      "p_zero": 1.0,
+      "family_S": 0,
+      "informative": true
     },
     "N_O38|1e-06": {
       "hits": 0,
-      "null_per_target": 0.0,
-      "examples": []
+      "lambda_hat": 0.0,
+      "p_zero": 1.0,
+      "family_S": 0,
+      "informative": true
+    },
+    "N_O38|1e-07": {
+      "hits": 0,
+      "lambda_hat": 0.0,
+      "p_zero": 1.0,
+      "family_S": 0,
+      "informative": true
+    },
+    "N_O38|1e-08": {
+      "hits": 0,
+      "lambda_hat": 0.0,
+      "p_zero": 1.0,
+      "family_S": 0,
+      "informative": true
     }
   },
-  "A2 R = 1/μ tol=1e-05：【★無判別力 E=0.307 ≫ 0.1】此容差之命中不可作證據": {
+  "A2 R = 1/μ tol=0.0001：【★無判別力 λ̂=21.75】命中不可作證據": {
     "pass": true,
-    "detail": "hits=0｜E=0.3075（密度地板；須收緊至 E ≤ 0.1）"
+    "detail": "hits=0｜λ̂=21.75｜P(0)=0.000"
   },
-  "A2 R = 1/μ tol=1e-06：【有判別力 E=0.0475】命中數 = 0 ⟹ 真負": {
+  "A2 R = 1/μ tol=1e-05：【★無判別力 λ̂=1.927】命中不可作證據": {
     "pass": true,
-    "detail": "hits=0｜E=0.0475"
+    "detail": "hits=0｜λ̂=1.927｜P(0)=0.146"
   },
-  "A2 N_O38 tol=0.0001：【有判別力 E=0.0000】命中數 = 0 ⟹ 真負": {
+  "A3 R = 1/μ λ̂ 線性一致（tol 0.0001→1e-05：比值 11.28，期 10）": {
     "pass": true,
-    "detail": "hits=0｜E=0.0000"
+    "detail": "比值 = 11.28"
   },
-  "A2 N_O38 tol=1e-05：【有判別力 E=0.0000】命中數 = 0 ⟹ 真負": {
+  "A2 R = 1/μ tol=1e-06：【★無判別力 λ̂=0.1545】命中不可作證據": {
     "pass": true,
-    "detail": "hits=0｜E=0.0000"
+    "detail": "hits=0｜λ̂=0.1545｜P(0)=0.857"
   },
-  "A2 N_O38 tol=1e-06：【有判別力 E=0.0000】命中數 = 0 ⟹ 真負": {
+  "A3 R = 1/μ λ̂ 線性一致（tol 1e-05→1e-06：比值 12.47，期 10）": {
     "pass": true,
-    "detail": "hits=0｜E=0.0000"
+    "detail": "比值 = 12.47"
+  },
+  "A2 R = 1/μ tol=1e-07：【★無判別力 λ̂=0.014】命中不可作證據": {
+    "pass": true,
+    "detail": "hits=0｜λ̂=0.014｜P(0)=0.986"
+  },
+  "A3 R = 1/μ λ̂ 線性一致（tol 1e-06→1e-07：比值 11.04，期 10）": {
+    "pass": true,
+    "detail": "比值 = 11.04"
+  },
+  "A2 R = 1/μ tol=1e-08：【有判別力 λ̂=0.001】真目標命中 = 0 ⟹ 真負": {
+    "pass": true,
+    "detail": "hits=0｜λ̂=0.001｜P(0)=0.999"
+  },
+  "A0 N_O38：族可達性 —— 目標超族值上限（max |F| = 1e+25），本族**不能測**此目標": {
+    "pass": true,
+    "detail": "空族掃描 ⟹ 不得報『真負』，只可報『不可達』"
+  },
+  "A2 N_O38 tol=0.0001：空族（|S| = 0）⟹ 本容差對該目標**不可判**": {
+    "pass": true,
+    "detail": "hits=0｜|S|=0"
+  },
+  "A2 N_O38 tol=1e-05：空族（|S| = 0）⟹ 本容差對該目標**不可判**": {
+    "pass": true,
+    "detail": "hits=0｜|S|=0"
+  },
+  "A2 N_O38 tol=1e-06：空族（|S| = 0）⟹ 本容差對該目標**不可判**": {
+    "pass": true,
+    "detail": "hits=0｜|S|=0"
+  },
+  "A2 N_O38 tol=1e-07：空族（|S| = 0）⟹ 本容差對該目標**不可判**": {
+    "pass": true,
+    "detail": "hits=0｜|S|=0"
+  },
+  "A2 N_O38 tol=1e-08：空族（|S| = 0）⟹ 本容差對該目標**不可判**": {
+    "pass": true,
+    "detail": "hits=0｜|S|=0"
   },
   "B1 四族覆蓋齊備（單值／比值／乘積／和差）": {
     "pass": true,
     "detail": "docs/10、docs/11、docs/23、本支"
   },
   "_summary": {
-    "checks": 9,
+    "checks": 17,
     "fail": 0,
     "family_size": 19912
   }

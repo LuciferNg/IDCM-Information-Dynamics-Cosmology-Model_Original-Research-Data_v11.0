@@ -1,12 +1,12 @@
 {
   "_counts": {
-    "TRACE": 410,
-    "RECORD-KEEP": 23,
-    "TRUNC": 53,
+    "TRACE": 426,
+    "RECORD-KEEP": 24,
+    "TRUNC": 46,
     "CROSS": 4,
     "EXTERNAL": 4,
     "HIST": 2,
-    "DOCONLY": 25
+    "DOCONLY": 27
   },
   "_trunc": [
     {
@@ -83,12 +83,6 @@
     },
     {
       "file": "01_problem_record.md",
-      "token": "27.90091445",
-      "class": "TRUNC",
-      "why": "18_ekchain_convention.json：27.90091444633845"
-    },
-    {
-      "file": "01_problem_record.md",
       "token": "0.01048",
       "class": "TRUNC",
       "why": "21_n2_zone_alignment.json：0.01047555"
@@ -104,18 +98,6 @@
       "token": "196.539977",
       "class": "TRUNC",
       "why": "23_dome_gate.json：196.5399765526914"
-    },
-    {
-      "file": "01_problem_record.md",
-      "token": "27.90091445",
-      "class": "TRUNC",
-      "why": "18_ekchain_convention.json：27.90091444633845"
-    },
-    {
-      "file": "01_problem_record.md",
-      "token": "0.0345513",
-      "class": "TRUNC",
-      "why": "25_inbound_adjudication.json：0.034551262"
     },
     {
       "file": "final_result.md",
@@ -244,12 +226,6 @@
       "why": "14_step_ratio.json：1.378779"
     },
     {
-      "file": "16_residual_open.md",
-      "token": "0.0345513",
-      "class": "TRUNC",
-      "why": "25_inbound_adjudication.json：0.034551262"
-    },
-    {
       "file": "18_ekchain_convention.md",
       "token": "4.060247045",
       "class": "TRUNC",
@@ -308,28 +284,10 @@
       "token": "196.539977",
       "class": "TRUNC",
       "why": "23_dome_gate.json：196.5399765526914"
-    },
-    {
-      "file": "25_inbound_2026_11_30.md",
-      "token": "27.90091445",
-      "class": "TRUNC",
-      "why": "18_ekchain_convention.json：27.90091444633845"
-    },
-    {
-      "file": "27_inbound_2026_12_04.md",
-      "token": "0.0345513",
-      "class": "TRUNC",
-      "why": "25_inbound_adjudication.json：0.034551262"
-    },
-    {
-      "file": "27_inbound_2026_12_04.md",
-      "token": "27.90091445",
-      "class": "TRUNC",
-      "why": "18_ekchain_convention.json：27.90091444633845"
     }
   ],
   "_unclassified": [],
-  "_total": 521,
+  "_total": 533,
   "_summary": {
     "unclassified": 0,
     "fail": 0

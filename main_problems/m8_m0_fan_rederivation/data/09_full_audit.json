@@ -245,7 +245,7 @@
     "detail": "未申報 = []"
   },
   "_D": {
-    "traced": 180,
+    "traced": 181,
     "untraced": [
       {
         "doc": "04_r2prime_two_chart_results.md",
@@ -947,7 +947,7 @@
   "M1 四件套水位一致且等於實測（L1／L2／L3）": {
     "pass": true,
     "warn": false,
-    "detail": "實測 L1=255 L2=34 L3=42；缺=[]；不符=[]"
+    "detail": "實測 L1=263 L2=34 L3=42；缺=[]；不符=[]"
   },
   "M2 清冊 docs/15 覆蓋磁碟全部腳本": {
     "pass": true,

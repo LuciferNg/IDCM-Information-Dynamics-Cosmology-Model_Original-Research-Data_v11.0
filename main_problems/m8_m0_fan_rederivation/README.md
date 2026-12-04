@@ -1,6 +1,6 @@
 # M8 — M₀ 重新推導（脫 O38 框架）：標度 = 角度反向交疊後之非線性交接點
 
-## 狀態: 🟡 **partial — 階段性 closeout（2026-12-01）**（scoped 定理 `M8-T1` 已立；三門全封；收尾摘要 `docs/26_stage_closeout.md`；觸發器只四類）｜**L1 255／L2 34／L3 42**（全部 0 FAIL；audit 見 `data/09_full_audit.json`）
+## 狀態: 🟡 **partial — 階段性 closeout（2026-12-01）**（scoped 定理 `M8-T1` 已立；三門全封；收尾摘要 `docs/26_stage_closeout.md`；觸發器只四類）｜**L1 263／L2 34／L3 42**（全部 0 FAIL；audit 見 `data/09_full_audit.json`）
 
 > **`M₀` 標籤（外部慣例，M30 `docs/07`，調律者 2026-11-28）**：`M₀ = defect anchor`（理論缺陷，**非 axiom**）；
 > 含 `M₀` 之量扣 **−1 defect anchor**（如 `μ = M₀/M_Pl`）；**若 `M₀` 由結構生成則升為 0-anchor**；含 `M₀` 之量**不得稱「零參數」**。

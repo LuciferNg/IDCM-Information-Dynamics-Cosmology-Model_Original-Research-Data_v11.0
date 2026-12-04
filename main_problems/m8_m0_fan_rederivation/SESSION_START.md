@@ -191,5 +191,5 @@ register：progress verdict=partial ref=docs/26｜入向 7 條全回應（待承
 兩處措辭自我更正：docs/04 §191「兩缺口之積」→「兩因子之積、僅一因子含 μ」｜docs/05 E3.2「=2」→「=1（μ）」
 結構增量：門 (A) 由「枚舉耗盡」升為「範疇＋枚舉」雙重；觸發器四類不動；判詞零變、下游零重算
 
-L1 255／L2 34／L3 42（audit 見 data/09_full_audit.json）
+L1 263／L2 34／L3 42（audit 見 data/09_full_audit.json）
 ```

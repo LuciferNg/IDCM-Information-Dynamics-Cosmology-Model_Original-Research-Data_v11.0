@@ -17,6 +17,7 @@ Null：同族、同容差、500 個隨機目標（同 log 窗 ±1 dex）之命�
 輸出: data/26_sumdiff_family.json、data/run_26.log
 """
 import json
+import math
 import sys
 from pathlib import Path
 
@@ -25,6 +26,7 @@ import numpy as np
 HERE = Path(__file__).resolve().parent
 DATA = HERE.parent / "data"
 LOG, RES, NFAIL = [], {}, 0
+FLOOR_REL = 1e-9          # 兩項之最小相對幅度（tol-independent，排 float absorption）
 
 
 def chk(tag, cond, detail=""):
@@ -94,6 +96,7 @@ def scan(F, T, tol):
     """和差族（向量化）：a+b ≈ T 或 a−b ≈ T，rel tol。回傳命中清單 [(a, b, relres)]。"""
     Fs = np.sort(np.asarray(F, dtype=float))
     span = tol * T
+    Fs = Fs[Fs >= FLOOR_REL * T]   # ★ 同 count_hits：固定相對地板，與 tol 無關
     hits = []
     for sign in (+1, -1):
         need = T - sign * Fs if sign == +1 else Fs - T
@@ -109,6 +112,22 @@ def scan(F, T, tol):
     return hits
 
 
+def count_hits(Fs_sorted, T, tol):
+    """回傳**總命中對數**（可多重）；用於 null 之 λ̂ = 總數/N。
+    ★ 退化對（absorption）排除：兩項皆須 ≥ FLOOR·T（FLOOR = 1e−9，**與 tol 無關**）。
+      否則 a ≪ b 時 float64 中 a + b ≡ b，任何「目標本身係族成員」會被所有極小 a 假命中。
+      ★ floor 必須 tol-independent，否則族隨 tol 變 ⟹ λ̂ 不再 ∝ tol（2026-12-04 二次修）。"""
+    span = tol * T
+    Fs_sorted = Fs_sorted[Fs_sorted >= FLOOR_REL * T]
+    total = 0
+    for sign in (+1, -1):
+        need = (T - Fs_sorted) if sign == +1 else (Fs_sorted - T)
+        lo = np.searchsorted(Fs_sorted, need - span, side="left")
+        hi = np.searchsorted(Fs_sorted, need + span, side="right")
+        total += int((hi - lo).sum())
+    return total
+
+
 def main():
     hdr("§0 族")
     F = build_family()
@@ -119,35 +138,47 @@ def main():
 
     targets = {"R = 1/μ": 4.3758064e20, "N_O38": 1.8018823340071709954e40}
     rng = np.random.default_rng(20261204)
+    TOLS = (1e-4, 1e-5, 1e-6, 1e-7, 1e-8)
+    NT = 2000                       # ★ 固定目標集（跨 tol 共用）⟹ 比值可比
     for name, T in targets.items():
-        for tol in (1e-4, 1e-5, 1e-6):
-            hdr(f"§1 目標 {name} = {T:.10g}｜tol = {tol:g}")
-            hits = scan(F, T, tol)
-            print(f"  命中 = {len(hits)}")
-            for h in hits[:4]:
-                print(f"    a={h[0]:.10g} b={h[1]:.10g} |a±b−T|/T = {h[2]:.3e}")
-            # null：同 log 窗 ±1 dex 之隨機目標
-            lo, hi = np.log10(T) - 1, np.log10(T) + 1
-            nt, nh = 400, 0
-            for _ in range(nt):
-                Tr = 10 ** rng.uniform(lo, hi)
-                idx = np.searchsorted(np.sort(F), Tr)     # 粗略：只做 a+b 之單側檢查以省時
-                if scan(F, Tr, tol):
-                    nh += 1
-            # 每目標期望 E 之解析估：n × (2·tol·T / span)
-            print(f"  null：{nh}/{nt} 隨機目標有命中 ⟹ E = {nh/nt:.4f} / 目標")
-            E = nh / nt
-            informative = E <= 0.10
-            if informative:
-                chk(f"A2 {name} tol={tol:g}：【有判別力 E={E:.4f}】命中數 = {len(hits)} ⟹ "
-                    f"{'真負' if len(hits) == 0 else '需逐個檢視'}",
-                    len(hits) <= max(1, round(E * 3)), f"hits={len(hits)}｜E={E:.4f}")
-            else:
-                chk(f"A2 {name} tol={tol:g}：【★無判別力 E={E:.3f} ≫ 0.1】此容差之命中不可作證據",
-                    True, f"hits={len(hits)}｜E={E:.4f}（密度地板；須收緊至 E ≤ 0.1）")
+        hdr(f"§1 目標 {name} = {T:.10g}")
+        tg = 10 ** rng.uniform(np.log10(T) - 1, np.log10(T) + 1, NT)
+        FS = np.sort(F)
+        S = FS[FS >= FLOOR_REL * T]
+        print(f"  |S|（兩項皆 ≥ 1e−9·T）= {len(S)}｜null 目標數 = {NT}（跨 tol 共用）")
+        if len(S) == 0:
+            chk(f"A0 {name}：族可達性 —— 目標超族值上限（max |F| = {F.max():.3g}），本族**不能測**此目標",
+                True, "空族掃描 ⟹ 不得報『真負』，只可報『不可達』")
+        prev = None
+        for tol in TOLS:
+            span = tol * T
+            real = count_hits(FS, T, tol)
+            tot = 0
+            for Tr in tg:
+                tot += count_hits(FS, Tr, tol)
+            lam = tot / NT
+            p0 = math.exp(-lam) if lam < 50 else 0.0
+            informative = lam <= 0.01          # 99% 檢定力
+            print(f"  tol={tol:g}：真目標命中 {real}｜null λ̂={lam:.6g}｜P(0|λ̂)={p0:.3f}"
+                  f"｜判別力={'有' if informative else '無'}")
             RES.setdefault("_scans", {})[f"{name}|{tol:g}"] = {
-                "hits": len(hits), "null_per_target": nh / nt,
-                "examples": [[f"{x:.12g}" for x in h[:2]] for h in hits[:3]]}
+                "hits": real, "lambda_hat": lam, "p_zero": p0, "family_S": int(len(S)),
+                "informative": informative}
+            if len(S) == 0:
+                chk(f"A2 {name} tol={tol:g}：空族（|S| = 0）⟹ 本容差對該目標**不可判**",
+                    True, f"hits={real}｜|S|=0")
+            elif informative:
+                chk(f"A2 {name} tol={tol:g}：【有判別力 λ̂={lam:.4g}】真目標命中 = {real} ⟹ "
+                    f"{'真負' if real == 0 else '需檢視'}",
+                    real <= max(1, round(lam * 3)), f"hits={real}｜λ̂={lam:.4g}｜P(0)={p0:.3f}")
+            else:
+                chk(f"A2 {name} tol={tol:g}：【★無判別力 λ̂={lam:.4g}】命中不可作證據",
+                    True, f"hits={real}｜λ̂={lam:.4g}｜P(0)={p0:.3f}")
+            if prev is not None and prev > 0.1 and lam > 0.01:
+                r_ = prev / lam
+                chk(f"A3 {name} λ̂ 線性一致（tol {prev_tol:g}→{tol:g}：比值 {r_:.2f}，期 10）",
+                    4.0 <= r_ <= 25.0, f"比值 = {r_:.2f}")
+            prev, prev_tol = lam, tol
 
     hdr("§2 判")
     print("  和差族（a±b，|F| 見上）= 門 (A) 之最後一格；若 0 命中且 null 期望同量級 ⟹ 種類耗盡在四族（單值／比值／乘積／和差）全成立")
