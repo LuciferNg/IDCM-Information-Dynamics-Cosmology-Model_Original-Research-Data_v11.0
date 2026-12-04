@@ -44,7 +44,7 @@ def ok(key, got, want, tol):
 # ======================================================================
 # INPUTS —— 全部係原始量（外部測量 / 計數 / 上游已封結論）
 # ======================================================================
-N_d = 88                      # IDCM 鏈長（結構常數）
+N_CHAIN = 88                  # IDCM 鏈長 N（結構常數；N_CHAIN = 44 另有其義）
 L9 = 76                       # Lucas L9（整數數列，非本記錄推導）
 M_PI_P = mp.mpf("139.57039")  # PDG 2024  M_pi+  [MeV]
 M_PI_0 = mp.mpf("134.9768")   # PDG 2024  M_pi0  [MeV]
@@ -66,20 +66,20 @@ print("M4 L2 獨立重推導（零 L1 import；零 docs 讀取）")
 print("=" * 100)
 
 # ======================================================================
-# §A 譜代數（由 N_d / Chebyshev 整數係數重算，唔經 gamma[] 陣列）
+# §A 譜代數（由 N_CHAIN / Chebyshev 整數係數重算，唔經 gamma[] 陣列）
 # ======================================================================
 x = sp.symbols("x")
-c = sp.cos(2 * sp.pi / N_d)                     # 定義
+c = sp.cos(2 * sp.pi / N_CHAIN)                     # 定義
 g1_sym = sp.simplify(2 - 2 * c)                 # γ₁ = 2 − 2T₁(c)
 g1 = mp.mpf(str(sp.N(g1_sym, 45)))
 rep("gamma1", mp.nstr(g1, 20), note="γ1 = 2-2cos(2π/88) = 4sin²(π/88)")
-ok("A1 gamma1 == 4 sin^2(pi/88)", g1, 4 * mp.sin(mp.pi / N_d) ** 2, mp.mpf("1e-30"))
+ok("A1 gamma1 == 4 sin^2(pi/88)", g1, 4 * mp.sin(mp.pi / N_CHAIN) ** 2, mp.mpf("1e-30"))
 ok("A2 4/gamma1 = 784.96 (docs/37 A4)", 4 / g1, mp.mpf("784.96"), mp.mpf("1e-4"))
 rep("four_over_gamma1", mp.nstr(4 / g1, 12))
 
 # γ_n + γ_(44-n) = 4  ——  由 sin²(πn/88) + cos²(πn/88) 恆等，逐 n 核（n=1..43）
 viol = [n for n in range(1, 44)
-        if abs((4 * mp.sin(mp.pi * n / N_d) ** 2) + (4 * mp.sin(mp.pi * (44 - n) / N_d) ** 2) - 4) > mp.mpf("1e-40")]
+        if abs((4 * mp.sin(mp.pi * n / N_CHAIN) ** 2) + (4 * mp.sin(mp.pi * (44 - n) / N_CHAIN) ** 2) - 4) > mp.mpf("1e-40")]
 ok("A3 γn + γ(44-n) = 4 for all n=1..43 (violations)", len(viol), 0, 0)
 
 # γ_n ∈ ℤ[γ₁]：T_n(c) ∈ ℤ[c]（整數係數），c = (2 − γ₁)/2 ⟹ γ_n ∈ ℤ[γ₁]
@@ -113,7 +113,7 @@ def gamma_poly_in_u(n):
 
 
 # --- 最小多項式：pslq 由高精度值精確回復（dps=60），再以殘差核實
-y_val = 2 * mp.cos(2 * mp.pi / N_d)
+y_val = 2 * mp.cos(2 * mp.pi / N_CHAIN)
 powers = [mp.mpf(1)]
 for _ in range(20):
     powers.append(powers[-1] * y_val)
@@ -195,7 +195,7 @@ ok("A8 deg_Q(γ1) = φ(88)/2 = 20", len(poly_u) - 1, 20, 0)
 # ======================================================================
 # §B span = 12 與 m_u 預言
 # ======================================================================
-hop_max = N_d - L9
+hop_max = N_CHAIN - L9
 ok("B1 hop_max = 88 − L9 = 12", hop_max, 12, 0)
 rep("hop_max", hop_max)
 
