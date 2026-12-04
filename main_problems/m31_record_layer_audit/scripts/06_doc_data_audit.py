@@ -420,6 +420,15 @@ def main():
         "兩個舊值皆屬作廢" in d06b and "時戳表" in d06b)
     chk("B33 docs/06 載 blanket 誤判自查", "誤判 N_d 3 行" in d06b)
 
+    # B34 N_d 正名範式（docs/13 ＋ scripts/30）
+    s30 = jload("data/30_pattern_check.json")
+    chk("B34 S28 五項全 PASS", all(v["pass"] for v in s30.values()))
+    chk("B34 S28 清單 11 行仍在檔", s30["P3"]["n_ok"] == 11, str(s30["P3"]["n_ok"]))
+    chk("B34 S28 N_d=88 ⟹ 178 矛盾在檔", s30["P1"]["alt_88"] == 178, str(s30["P1"]))
+    chk("B34 docs/13 存在且含三模板",
+        os.path.exists(os.path.join(HERE, "docs", "13_nd_rename_pattern.md"))
+        and s30["P4"]["pass"])
+
     # ---------------- C. docs/03 套用狀態（斷鏈偵測） ----------------
     applied = {
         "D1": (f"{M14}/docs/49_final_push.md", "### 24.5 附註（append-only；M31"),
@@ -464,7 +473,7 @@ def main():
     chk("D data 產物齊（01,02,02exact,03,05,06,07,99,logs）",
         all(any(f.startswith(p) for f in data) for p in
             ("01_scan", "02_adjudication", "02_exact", "03_diffs", "05_w3", "06_doc",
-             "07_s5", "09_divisor", "10_s8", "11_s9", "12_s10", "13_s11", "14_s12", "15_residue", "16_s14", "17_s15", "18_s16", "19_s17", "20_s18", "21_symbol", "22_s20", "23_nd", "24_watch", "25_e6", "26_mh", "27_tokens", "28_dash", "29_unknown", "99_")),
+             "07_s5", "09_divisor", "10_s8", "11_s9", "12_s10", "13_s11", "14_s12", "15_residue", "16_s14", "17_s15", "18_s16", "19_s17", "20_s18", "21_symbol", "22_s20", "23_nd", "24_watch", "25_e6", "26_mh", "27_tokens", "28_dash", "29_unknown", "30_pattern", "99_")),
         str(data))
 
     ok = sum(1 for c in CHECKS if c["ok"])

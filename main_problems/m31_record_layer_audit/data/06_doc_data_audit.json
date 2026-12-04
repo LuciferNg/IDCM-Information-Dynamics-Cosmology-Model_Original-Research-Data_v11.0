@@ -901,6 +901,26 @@
    "detail": ""
   },
   {
+   "name": "B34 S28 五項全 PASS",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B34 S28 清單 11 行仍在檔",
+   "ok": true,
+   "detail": "11"
+  },
+  {
+   "name": "B34 S28 N_d=88 ⟹ 178 矛盾在檔",
+   "ok": true,
+   "detail": "{'sum_gamma': 90, 'alt_88': 178, 'C44_2': 946, 'symmetry_ok': True, 'pass': True}"
+  },
+  {
+   "name": "B34 docs/13 存在且含三模板",
+   "ok": true,
+   "detail": ""
+  },
+  {
    "name": "C 套用狀態量測完整（8 份，每份 bool）",
    "ok": true,
    "detail": ""
@@ -933,7 +953,7 @@
   {
    "name": "D 文檔落碟（01–06）",
    "ok": true,
-   "detail": "['01_criteria_frozen.md', '02_scan_report.md', '03_annotation_diffs.md', '04_reaudit_report.md', '05_handoff_adjudication.md', '06_residual_push.md', '07_residue_line_lists.md', '08_nd_final_list.md', '09_e6_final_list.md', '10_mh_final_list.md', '11_residual_tokens_list.md', '12_unknown_triage.md']"
+   "detail": "['01_criteria_frozen.md', '02_scan_report.md', '03_annotation_diffs.md', '04_reaudit_report.md', '05_handoff_adjudication.md', '06_residual_push.md', '07_residue_line_lists.md', '08_nd_final_list.md', '09_e6_final_list.md', '10_mh_final_list.md', '11_residual_tokens_list.md', '12_unknown_triage.md', '13_nd_rename_pattern.md']"
   },
   {
    "name": "D data 產物齊（01,02,02exact,03,05,06,07,99,logs）",
@@ -942,8 +962,8 @@
   }
  ],
  "summary": {
-  "pass": 188,
-  "total": 188
+  "pass": 192,
+  "total": 192
  },
  "applied_status": {
   "D1": {
@@ -1017,7 +1037,8 @@
    "26_s24_mh_watch.py",
    "27_s25_residual_tokens.py",
    "28_s26_dashboard.py",
-   "29_s27_unknown_triage.py"
+   "29_s27_unknown_triage.py",
+   "30_s28_pattern_check.py"
   ],
   "docs": [
    "01_criteria_frozen.md",
@@ -1031,7 +1052,8 @@
    "09_e6_final_list.md",
    "10_mh_final_list.md",
    "11_residual_tokens_list.md",
-   "12_unknown_triage.md"
+   "12_unknown_triage.md",
+   "13_nd_rename_pattern.md"
   ],
   "data": [
    "01_scan_layer_tags.json",
@@ -1080,6 +1102,7 @@
    "28_dashboard_baseline.json",
    "28_dashboard_history.jsonl",
    "29_unknown_triage.json",
+   "30_pattern_check.json",
    "99_reproducibility.txt",
    "run_01_scan.log",
    "run_02_exact.log",
@@ -1112,7 +1135,8 @@
    "run_27_s25.log",
    "run_28_dash.log",
    "run_28_selftest.log",
-   "run_29_s27.log"
+   "run_29_s27.log",
+   "run_30_s28.log"
   ]
  }
 }

@@ -1,0 +1,10 @@
+================================================================================
+M31 S28 — N_d 正名範式機核（docs/13）
+================================================================================
+P1 機核：Σγ = 90｜N_d=88 ⟹ 178（矛盾）｜C(44,2) = 946｜對稱 OK ⟹ PASS
+P2 m12 先例四句：[True, True, True, True] ⟹ PASS
+P3 清單準確：11/11 ⟹ PASS
+P4 範式完備：{'模板 A': True, '模板 B': True, '模板 C': True, '### M4': True, '### M11': True, '### M13': True, '### M10': True} ⟹ PASS
+P5 儀表板 N_d open = 11 ⟹ PASS
+
+ALL PASS｜written /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m31_record_layer_audit/data/30_pattern_check.json
