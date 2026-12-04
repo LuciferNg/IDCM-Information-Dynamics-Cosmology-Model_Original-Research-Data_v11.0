@@ -2,7 +2,7 @@
 
 問：結構可否供質量之**乘性關係**（sum rule），而唔係數值比？
 
-**狀態**：🟡 `partial`（R1 2026-12-04 ＋ R2 2026-12-05）｜R1 ✅（M38-R3 封；M₀ 型族空，E = 0.9747）｜R2 ✅（φ 冪／γ 比／整數三族全部彩票，E ≫ 0.01）＋ **判準層封死掃描式**（`E_single = 0.975 > 0.01`）｜剩：指名關係（MQ5，須味指數指派）
+**狀態**：🔴 `closed` / **negative**（三輪，2026-12-05）｜R1 ✅（M38-R3 封）｜R2 ✅（三族彩票，E ≫ 0.01 ＋ 判準層地板 `E_single = 0.975`）｜**T4 ✅ 關係層 no-go**：`C_f` 無結構 ∨ `C_f` 全等 兩支皆假（dev O(1)；44P9 = 47.87 bit）⟹ 關係命中 = 1 bit 輸入，非結構預言
 
 ## 首輪一句
 
@@ -22,7 +22,9 @@ R2 504 ordered triples，m_i m_j = M₀ m_k：3σ 命中 4 個、E = 0.843（彩
 | 數據 | `data/01_relation_scan.json` | 504 triples、命中、E、best |
 | 數據 | `data/02_relation_scan_r2.json` | 三族 combos／命中／E／best、E_single、E_ind、null MC |
 | 日誌 | `logs/01.txt`、`logs/02.txt` | canonical stdout |
-| 文檔 | `docs/01_r2_prereg.md`、`docs/02_r2_result.md` | 跑前凍結判準；R2 結果 ＋ T1–T3 判準層結論 |
+| 腳本 | `scripts/03_dof_nogo.py` | T4 二分 no-go：rank/dof、吸收性、(B) γ-格全搜、成本閘（9/9 PASS） |
+| 數據 | `data/03_dof_nogo.json` | (B) 最佳擬合、44P9 bit、吸收 300/300 |
+| 文檔 | `docs/01_r2_prereg.md`、`docs/02_r2_result.md`、`docs/03_dof_nogo_prereg.md`、`docs/04_dof_nogo_result.md` | 兩輪凍結判準；R2 結果；T4 收案 ＋ 反駁條件 |
 
 ## 為何值得立此 M
 

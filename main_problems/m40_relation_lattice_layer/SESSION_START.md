@@ -3,17 +3,17 @@
 <!-- registry
 pid:     M40
 title:   關係格層：結構可否供質量之乘性關係（sum rule），而唔係數值比
-state:   partial
-verdict: -
-flags:   opened-from-M36-M38; relation-lattice; round1-done; r2-done; scan-form-closed
+state:   closed
+verdict: negative
+flags:   opened-from-M36-M38; relation-lattice; round1-done; r2-done; scan-form-closed; t4-nogo
 owner:   M40
 created: 2026-12-04
 updated: 2026-12-05
 -->
 
-> **狀態**：🟡 partial（R1＋R2 兩輪完，2026-12-05）。**掃描式乘性關係族全封**：M₀ 型（R1）＋
-> 非 M₀ 三族（R2）皆無內容；判準層 `E_single = 0.9747 ≫ 0.01` ⟹ 掃描形式結構上不可作證據。
-> 剩餘活路 = 指名關係，阻塞於味指數指派（MQ5，屬 M14／M15 域）。
+> **狀態**：🔴 **closed / negative**（2026-12-05，三輪推完，全部在本 M 內、零交接）。
+> R1（M₀ 族）＋ R2（非 M₀ 三族）掃描式全封；**T4 二分**（(A) `C_f` 有結構 ∨ (B) `C_f` 全等）兩支皆假
+> ⟹ 任何關係命中 = 對 `C_f` 之額外輸入（1 條 = 1 bit），非結構預言。MQ5（味指數）**dissolved**：結論與指派無關。
 
 ## 一、一句話
 
@@ -32,12 +32,14 @@ updated: 2026-12-05
 ⟹ 判準層：E_single = 0.974685 > 0.01 ⟹ 掃描形式整體不可作證據（與族無關）
 ```
 
-## 三、下一步（唯一活路，須外部輸入）
+## 三、T4 收案與反駁條件（2026-12-05，本 M 內推）
 
 ```
-1. 指名關係（fixed i,j,k 與 fixed C）才可驗：E_ind ∈ [9e−06, 4.05e−03] ≤ 0.01（504/504）
-2. 但「邊三質量 × 邊個常數」須由結構寫死 ⟹ 阻塞於味指數 ↔ 質量指派（MQ5；M14 判 ill-posed、M15 未給指派）
-3. 本 M 內禁自行假定指派（範圍閘）；M14／M15 若立指派，本 M 可照 docs/02 §三 T3 之 E_ind 直接驗
+T4  關係 m_i m_j = C m_k 成為結構預言 ⟺ (A) C_f 有結構關係  或  (B) C_f 全等
+(A) 假：v10 O120（antecedent）+ M5/M7/M9/M26/M38 全判死；且提供 (A) 要 ≥1 bit，預算 = 0 bit
+(B) 假：數據閘 max_f dev = 9.9996e−01（除錨定 t 外差 10%–100%）；成本閘 44P9 = 47.87 bit ≫ 0
+T4 死 ⟺ 提供 (A)：{C_f} 之非平凡結構關係（非由 9 質量反解）
+未涉：MQ2 加性（疑與 M26 §六 同型，禁重推）｜MQ3 三體以上（E 爆炸，不建議）
 ```
 
 ## 四、陷阱
@@ -57,7 +59,8 @@ updated: 2026-12-05
 ```
 scripts/01_relation_scan.py（8/8 PASS）｜data/01_relation_scan.json｜logs/01.txt
 scripts/02_relation_scan_r2.py（17/17 PASS）｜data/02_relation_scan_r2.json｜logs/02.txt
-docs/01_r2_prereg.md（跑前凍結）｜docs/02_r2_result.md（R2 結果 ＋ T1–T3）
+scripts/03_dof_nogo.py（9/9 PASS）｜data/03_dof_nogo.json｜logs/03.txt
+docs/01_r2_prereg.md｜docs/02_r2_result.md（R2 ＋ T1–T3）｜docs/03_dof_nogo_prereg.md｜docs/04_dof_nogo_result.md（T4 收案）
 ```
 
 ## 六、本輪動手前須知（M40 scaffold 事故已於 2026-12-05 清理）

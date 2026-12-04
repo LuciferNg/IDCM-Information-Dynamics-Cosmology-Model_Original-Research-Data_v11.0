@@ -3,9 +3,9 @@
 <!-- registry
 pid:     M40
 title:   關係格層：結構可否供質量之乘性關係（sum rule），而唔係數值比
-state:   partial
-verdict: -
-flags:   opened-from-M36-M38; relation-lattice; round1-done
+state:   closed
+verdict: negative
+flags:   opened-from-M36-M38; relation-lattice; round1-done; r2-done; scan-form-closed; t4-nogo
 owner:   M40
 created: 2026-12-04
 updated: 2026-12-05
@@ -121,3 +121,33 @@ T3  單一 triple 之 E_ind ∈ [9e−06, 4.050e−03] ⟹ 504/504 可驗
 | # | 項 | 狀態 |
 |:-:|:--|:--|
 | MQ5 | 指名關係之入口：質量 ↔ 站／味指數之結構指派 | 🔴 阻塞於外部域（M14 判 ill-posed；M15 `3 = rank(P_κ)` 未給指派）—— 本 M 內禁推，只 register |
+
+## §七 T4：關係層 no-go（2026-12-05 三輪，本 M 內推，不交接）
+
+凍結協議 `docs/03_dof_nogo_prereg.md`；結果 `docs/04_dof_nogo_result.md`；`scripts/03_dof_nogo.py` **9/9 PASS**。
+
+**判：🔴 negative（收案）。乘性關係層 no-go，且唔需要味指數。**
+
+```
+T4  關係 m_i m_j = C m_k 成為結構預言 ⟺ (A) C_f 之間有結構關係  或  (B) C_f 全等
+(A) 假：v10 O120（antecedent）dof=0、9! 精確解、質量層零預言力；v11 M5/M7/M9/M26/M38 全判死
+        且提供 (A) 需 ≥1 bit 結構輸入，預算 = 0 bit
+(B) 假：數據閘 max_f dev = 9.9996e−01（除錨定 t 外全部差 10%–100%）；成本閘 44P9 = 47.87 bit ≫ 0
+⟹ 任何關係命中 = 對 C_f 之額外輸入（1 條 = 1 bit），非結構預言
+```
+
+```
+S1 讀出式 m_f = M₀γ_{n_f}C_f：rank = 9 = 未知 9、dof = 0、det = 2.779e−24 ⟹ 零預言（與賦值無關）
+S2 吸收性 300/300：只改 C_k 即令任取關係精確成立（殘差 6.66e−16）⟹ 關係對 C_f 零約束力
+S3 解集 ℝ⁸ ⊂ ℝ⁹（codim 1，測度零）⟹ 唔可能被強制
+S4 γ 嚴格遞增、互異、γ_44 = 4 ⟹ (B) 搜法無歧義（44 個 n_t 全搜）
+S5 R2 地板 E_single = 0.974685 > 0.01（與 T4 獨立）
+```
+
+**殘留狀態更新（原文不動，此處附註）**
+
+| # | 項 | 新狀態 |
+|:-:|:--|:--|
+| MQ1 | 非 M₀ 型族系統掃描 | ✅ 已做（R2 三族，§六）：無內容 |
+| MQ5 | 味指數指派 | ⚪ **dissolved** —— T4 顯示結論與指派無關；反駁條件見 docs/04 §五（提供 (A) 即重開） |
+| MQ2／MQ3 | 加性／三體以上 | 🔴 不變（前者疑與 M26 §六 同型；後者 E 爆炸） |
