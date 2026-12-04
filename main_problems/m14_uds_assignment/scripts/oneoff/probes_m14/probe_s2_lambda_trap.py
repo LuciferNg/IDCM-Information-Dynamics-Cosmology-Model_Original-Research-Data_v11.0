@@ -54,6 +54,6 @@ out = {"lambda_obs": mp.nstr(LAM_OBS, 8), "tol": "0.01", "pool_size": len(POOL),
        "n_ratio_pairs": len(POOL) ** 2, "n_hits": len(hits), "hits": hits[:40],
        "verdict": ("凑數陷阱：命中數 ≫ 1 ⟹ 任何單一命中皆無信息量 ⟹ 該對照不可作可證偽預言"
                    if len(hits) > 3 else "命中稀少，需獨立算子推導核實")}
-with open("/home/wsl/idcm_ckpt/e8/mrB/s2_lambda_trap.json", "w", encoding="utf-8") as fh:
+with open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/s2_lambda_trap.json", "w", encoding="utf-8") as fh:
     json.dump(out, fh, indent=1, ensure_ascii=False)
 print("判詞:", out["verdict"])

@@ -311,5 +311,5 @@ for j in idxs:
     print("     ", tuple(int(x) for x in QP[j]))
 _json.dump({"field_degree_theory": 12, "max_mult": cnt, "max_mult_value": val,
             "sample_sets": [[int(x) for x in QP[j]] for j in o[a:b + 1][:50]]},
-           open("/home/wsl/idcm_ckpt/e8/mrB/gammadim.json", "w"), indent=1, ensure_ascii=False)
-print("\n已寫 /home/wsl/idcm_ckpt/e8/mrB/gammadim.json")
+           open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/gammadim.json", "w"), indent=1, ensure_ascii=False)
+print("\n已寫 /home/wsl/idcm_ckpt/M14/results/e8/mrB/gammadim.json")

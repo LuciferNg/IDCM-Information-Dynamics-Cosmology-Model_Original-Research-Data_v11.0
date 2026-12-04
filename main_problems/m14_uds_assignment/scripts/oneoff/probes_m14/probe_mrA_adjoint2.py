@@ -8,7 +8,7 @@ import os, sys
 os.environ.setdefault("OMP_NUM_THREADS", "1")
 os.environ.setdefault("OPENBLAS_NUM_THREADS", "1")
 os.environ.setdefault("MKL_NUM_THREADS", "1")
-sys.path.insert(0, "/home/wsl/idcm_ckpt/e8")
+sys.path.insert(0, "/home/wsl/idcm_ckpt/M14/data/e8")
 import numpy as np
 import e7chain as C
 
@@ -51,6 +51,6 @@ for a in range(len(T3)):
             print("  {} | {} | {:+.15e} | {:+.15e}".format(
                 tuple(int(x) for x in T3[a]), tuple(int(x) for x in T5[b]), sub53[a, b], sub35[b, a]), flush=True)
 
-np.save("/home/wsl/idcm_ckpt/e8/probe_mrA_sub53.npy", sub53)
-np.save("/home/wsl/idcm_ckpt/e8/probe_mrA_sub35.npy", sub35)
+np.save("/home/wsl/idcm_ckpt/M14/data/e8/probe_mrA_sub53.npy", sub53)
+np.save("/home/wsl/idcm_ckpt/M14/data/e8/probe_mrA_sub35.npy", sub35)
 print("\n已存 probe_mrA_sub53/sub35.npy", flush=True)

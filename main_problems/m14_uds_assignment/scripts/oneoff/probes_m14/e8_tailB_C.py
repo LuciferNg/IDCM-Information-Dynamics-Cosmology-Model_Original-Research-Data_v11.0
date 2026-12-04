@@ -19,15 +19,15 @@ import os, sys, json, time
 import numpy as np
 from math import comb
 
-for _p in ("/home/wsl/idcm_ckpt/e8", "/home/wsl/.hermes/cache/scratch"):
+for _p in ("/home/wsl/idcm_ckpt/M14/data/e8", "/home/wsl/.hermes/cache/scratch"):
     if os.path.exists(_p + "/e7chain.py"):
         sys.path.insert(0, _p); break
 import e7chain as C
 import e7run as R
 
-CK = os.environ.get("CK", "/home/wsl/idcm_ckpt/e8")
-CKB = os.environ.get("CKB", "/home/wsl/idcm_ckpt/e7/e7ckptB")
-TAB7 = os.environ.get("TABLE7", "/home/wsl/idcm_ckpt/e7/table7.npy")
+CK = os.environ.get("CK", "/home/wsl/idcm_ckpt/M14/data/e8")
+CKB = os.environ.get("CKB", "/home/wsl/idcm_ckpt/M14/data/e7/e7ckptB")
+TAB7 = os.environ.get("TABLE7", "/home/wsl/idcm_ckpt/M14/data/e7/table7.npy")
 R.CK = CKB
 C.CK = CKB
 NQ3, NQ5, NQ7 = comb(46, 3), comb(48, 5), comb(50, 7)
@@ -53,9 +53,9 @@ def main():
         V97 += np.load(p)
     log(f"V97(B) 8 片全 {SIZE7} B｜‖V^{{9→7}}φ_4^9(B)‖ = {np.linalg.norm(V97):.6e}")
 
-    E3e = np.load("/home/wsl/idcm_ckpt/e7/e7ckpt2/E_3.npy")
-    E5e = np.load("/home/wsl/idcm_ckpt/e7/e7ckpt2/E_5.npy")
-    E7e = np.load("/home/wsl/idcm_ckpt/e7/e7ckpt2/E_7.npy")
+    E3e = np.load("/home/wsl/idcm_ckpt/M14/data/e7/e7ckpt2/E_3.npy")
+    E5e = np.load("/home/wsl/idcm_ckpt/M14/data/e7/e7ckpt2/E_5.npy")
+    E7e = np.load("/home/wsl/idcm_ckpt/M14/data/e7/e7ckpt2/E_7.npy")
     log(f"E_3/E_5/E_7 形狀 {E3e.shape} / {E5e.shape} / {E7e.shape}")
     DEN3 = C.G[1] - E3e - (1.5 + SH)
     DEN5 = C.G[1] - E5e - (2.5 + SH)

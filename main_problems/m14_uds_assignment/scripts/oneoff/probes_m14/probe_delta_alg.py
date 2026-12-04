@@ -281,7 +281,7 @@ asym = abs(V33 - V33.T).max()
 # ===== δ 之代數身份：有理性、次數、Galois/算術分組
 import json as _json, mpmath as _mp, itertools as _it
 _mp.mp.dps = 80
-J = _json.load(open("/home/wsl/idcm_ckpt/e8/mrB/offdelta.json"))
+J = _json.load(open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/offdelta.json"))
 rows = J["rows"]
 print("\n【§DA】22 個 δ 之代數身份（dps 80）")
 print("  ① 有理性 PSLQ([1, δ])：")
@@ -299,5 +299,5 @@ for off, ns in sorted(groups.items(), key=lambda kv: -len(kv[1])):
                     rational=(str(_mp.nstr(rat, 20)) if rat is not None else None)))
     print("    δ={:>26s}｜n={}｜有理 {}".format(off, ns, ("是 " + str(_mp.nstr(rat, 20))) if rat is not None else "否"))
 print("\n  ② 有理數判定（分母上限 1e14）：{} / {} 命中".format(sum(1 for o in out if o["rational"]), len(out)))
-_json.dump({"rows": out}, open("/home/wsl/idcm_ckpt/e8/mrB/delta_alg.json", "w"), indent=1, ensure_ascii=False)
-print("\n已寫 /home/wsl/idcm_ckpt/e8/mrB/delta_alg.json")
+_json.dump({"rows": out}, open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/delta_alg.json", "w"), indent=1, ensure_ascii=False)
+print("\n已寫 /home/wsl/idcm_ckpt/M14/results/e8/mrB/delta_alg.json")

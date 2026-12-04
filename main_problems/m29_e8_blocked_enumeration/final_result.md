@@ -102,7 +102,7 @@ docs/04_t3_two_runs.md     T3 兩跑同碼（本檔為其摘要）
 data/03_combine_runA.log｜03_combine_runA2.log｜03_combine_runA_vs_runA2.log
 data/04_q3_tail_runA.log＋json｜04_q3_tail_runA2.log＋err｜04_q3_tail_ctrlonly.json
 data/06_audit_runA.log｜06_audit_runA2.log
-/home/wsl/idcm_ckpt/m29/{runA,runA2}/（12 acc × 2 跑 ≈20 GB）｜V97_runA.npy｜V97_runA2.npy
+/home/wsl/idcm_ckpt/M29/data/{runA,runA2}/（12 acc × 2 跑 ≈20 GB）｜V97_runA.npy｜V97_runA2.npy
 雜湊：03_combine_runA_vs_runA2.log 5b6522ee…｜03_combine_runA2.log d3e2d155…｜
       06_audit_runA2.log 463e2ab4…｜04_q3_tail_runA2.log c2bdceb8…｜03_combine_compare.py 5c8f59dc…
 ```
@@ -113,7 +113,7 @@ data/06_audit_runA.log｜06_audit_runA2.log
 
 ```
 docs/02 §2.6 之早期 ETA 估算（33–34 h）已就地附註更正，原文保留（append-only）。
-runA/ 與 runA2/ 共 20 GB 置於 /home/wsl/idcm_ckpt/m29/（非 repo），可日後清理，非本 M 判據。
+runA/ 與 runA2/ 共 20 GB 置於 /home/wsl/idcm_ckpt/M29/data/（非 repo），可日後清理，非本 M 判據。
 ```
 
 ---

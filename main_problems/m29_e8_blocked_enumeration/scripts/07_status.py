@@ -23,7 +23,7 @@ NBLOCK = -(-NQ9 // BLK)
 def main():
     tag = sys.argv[1] if len(sys.argv) > 1 else "run1"
     nw = int(sys.argv[2]) if len(sys.argv) > 2 else 12
-    CK = f"/home/wsl/idcm_ckpt/m29/{tag}"
+    CK = f"/home/wsl/idcm_ckpt/M29/data/{tag}"
     print(f"== M29 狀態 {tag}  {time.strftime('%F %H:%M')}")
     up = subprocess.run(["uptime"], capture_output=True, text=True).stdout.strip()
     print("uptime:", up)

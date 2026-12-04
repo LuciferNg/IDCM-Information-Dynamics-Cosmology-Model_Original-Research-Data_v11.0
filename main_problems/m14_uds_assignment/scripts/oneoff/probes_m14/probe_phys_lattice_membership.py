@@ -30,5 +30,5 @@ out = {"criterion": "|γ_b/γ_a − m_hi/m_lo| / (m_hi/m_lo) < 1e−6（p=1 讀�
        "n_pass": sum(r["meets_1e-6"] for r in rows),
        "verdict": ("判死：無任何觀測質量比落在 946 個 γ 比上（1e−6 級）"
                    if all(not r["meets_1e-6"] for r in rows) else "有命中，需逐一核")}
-json.dump(out, open("/home/wsl/idcm_ckpt/e8/mrB/phys_lattice_membership.json", "w"), indent=1, ensure_ascii=False)
+json.dump(out, open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/phys_lattice_membership.json", "w"), indent=1, ensure_ascii=False)
 print("判詞:", out["verdict"], "｜合格", out["n_pass"], "/", len(rows))

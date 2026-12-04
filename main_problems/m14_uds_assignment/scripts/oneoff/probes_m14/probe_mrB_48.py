@@ -403,6 +403,6 @@ for r in MRB:
     verdict = "符號例外（Δ 與 −E_2 同號）" if r['sign_prod'] > 0 else "符合律 sign(Δ) = −sign(E_2)"
     dom = "⟨p|Bp⟩ 主導" if abs(r['ip_B']) > abs(r['E2_norm2']) else "E_2‖p‖² 主導"
     print(f"  n={r['n']:2d}：E_2 = {r['E2']:+.6f}（{'細小' if abs(r['E2']) < 7 else '不小'}）⟹ {dom}；{verdict}")
-json.dump(MRB, open(os.environ.get("MR_B_OUT", "/home/wsl/idcm_ckpt/e8/mrB/decomp48.json"), "w"),
+json.dump(MRB, open(os.environ.get("MR_B_OUT", "/home/wsl/idcm_ckpt/M14/results/e8/mrB/decomp48.json"), "w"),
           indent=1, ensure_ascii=False)
-print("\n已寫", os.environ.get("MR_B_OUT", "/home/wsl/idcm_ckpt/e8/mrB/decomp48.json"))
+print("\n已寫", os.environ.get("MR_B_OUT", "/home/wsl/idcm_ckpt/M14/results/e8/mrB/decomp48.json"))

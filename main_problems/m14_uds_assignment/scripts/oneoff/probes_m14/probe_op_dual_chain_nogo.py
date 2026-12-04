@@ -48,6 +48,6 @@ out = {"spectral_overlap": overlaps, "overlap_nontrivial": bool(overlaps),
        "verdict": ("不可譯（no-go）：兩譜無非平凡交點（45k=44n 無解）；μ²=2 需四分之一週期模 ⟹ 4|C，"
                    "而 4∤90 ⟹ Dirichlet 鏈無 γ=2 ⟹ λ 無對應物 ⟹ 四腿頂點（mod 90）不可接 W-field 勢"
                    if not overlaps and 88 % 4 == 0 and 90 % 4 != 0 else "需進一步分析")}
-with open("/home/wsl/idcm_ckpt/e8/mrB/op_dual_chain_nogo.json", "w", encoding="utf-8") as fh:
+with open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/op_dual_chain_nogo.json", "w", encoding="utf-8") as fh:
     json.dump(out, fh, indent=1, ensure_ascii=False)
 print("④ 判詞:", out["verdict"])

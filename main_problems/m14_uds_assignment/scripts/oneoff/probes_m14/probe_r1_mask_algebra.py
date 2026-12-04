@@ -62,5 +62,5 @@ out = {"n_masks": len(m16),
        "union_closed": not bU, "inter_closed": not bI, "complement_closed": not comp_bad,
        "union_violations_sample": bU, "inter_violations_sample": bI,
        "cardinality_to_w": {str(k): sorted(v) for k, v in sorted(len_w.items())}}
-json.dump(out, open("/home/wsl/idcm_ckpt/e8/mrB/r1_mask_algebra.json", "w"), indent=1, ensure_ascii=False)
+json.dump(out, open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/r1_mask_algebra.json", "w"), indent=1, ensure_ascii=False)
 print("→ 落 mrB/r1_mask_algebra.json")

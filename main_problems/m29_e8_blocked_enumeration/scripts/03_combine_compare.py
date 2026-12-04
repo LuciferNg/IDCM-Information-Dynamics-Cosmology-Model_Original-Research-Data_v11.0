@@ -22,7 +22,7 @@ SIZE7 = NQ7 * 8 + 128
 PATHS_PER_SRC = 84 * 44                      # 未剪枝：84 移除 × 44 add（T2 身份）
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
-CKH = "/home/wsl/idcm_ckpt/e8"
+CKH = "/home/wsl/idcm_ckpt/M14/data/e8"
 ANCHOR_V97 = 105.8650302892153
 
 res, fails = {}, []
@@ -36,7 +36,7 @@ def gate(name, ok, detail):
 
 
 def load_run(tag, nw, nb):
-    CK = os.environ.get("M29_CK", f"/home/wsl/idcm_ckpt/m29/{tag}")
+    CK = os.environ.get("M29_CK", f"/home/wsl/idcm_ckpt/M29/data/{tag}")
     accs, blocks_done = [], []
     for k in range(nw):
         p = f"{CK}/acc_w{k}.npy"
@@ -55,7 +55,7 @@ def load_run(tag, nw, nb):
 
 
 def digest_table(tag, nw):
-    CK = os.environ.get("M29_CK", f"/home/wsl/idcm_ckpt/m29/{tag}")
+    CK = os.environ.get("M29_CK", f"/home/wsl/idcm_ckpt/M29/data/{tag}")
     rows = []
     for k in range(nw):
         with open(f"{CK}/dig_w{k}.jsonl") as fh:
@@ -127,12 +127,12 @@ def main():
         out["run2"] = {"digest_sha256": hashlib.sha256(tbl2.encode()).hexdigest(),
                        "digest_identical": same_tbl, "vector_bit_identical": bit_vec}
 
-    os.makedirs("/home/wsl/idcm_ckpt/m29", exist_ok=True)
-    np.save(f"/home/wsl/idcm_ckpt/m29/V97_{tag}.npy", v97)
+    os.makedirs("/home/wsl/idcm_ckpt/M29/data", exist_ok=True)
+    np.save(f"/home/wsl/idcm_ckpt/M29/data/V97_{tag}.npy", v97)
     out["checks"] = {"script": "03_combine_compare",
                      "n_pass": sum(1 for v in res.values() if v["ok"]),
                      "n_total": len(res), "n_fail": len(fails)}
-    json.dump(out, open(f"/home/wsl/idcm_ckpt/m29/combine_{tag}.json", "w"), indent=1)
+    json.dump(out, open(f"/home/wsl/idcm_ckpt/M29/results/combine_{tag}.json", "w"), indent=1)
     local = f"03_combine_{tag}.json" if tag2 is None else f"03_combine_{tag}_vs_{tag2}.json"
     os.makedirs(DATA, exist_ok=True)
     json.dump(out, open(os.path.join(DATA, local), "w"), indent=1)

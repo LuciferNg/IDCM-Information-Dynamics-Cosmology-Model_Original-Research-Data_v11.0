@@ -17,7 +17,7 @@ EQ = np.zeros(len(QP), dtype=float)
 for t in range(5):
     EQ += G[QP[:, t]]
 
-d = json.load(open("/home/wsl/idcm_ckpt/e8/mrB/rank1.json"))
+d = json.load(open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/rank1.json"))
 rows = d["rows"]
 res = []
 for r in rows:
@@ -48,5 +48,5 @@ json.dump({"identity_max_rel_dev": dev, "C_max_cz_over_cu": Cmax, "criterion_hit
            "bound_max": max(x["gap"] * Cmax / x["E2"] for x in res),
            "criterion_miss": bad, "ratio_lt1": sum(1 for x in res if x["ratio_obs"] < 1),
            "rows": res},
-          open("/home/wsl/idcm_ckpt/e8/mrB/dominance.json", "w"), indent=1, ensure_ascii=False)
-print("已寫 /home/wsl/idcm_ckpt/e8/mrB/dominance.json")
+          open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/dominance.json", "w"), indent=1, ensure_ascii=False)
+print("已寫 /home/wsl/idcm_ckpt/M14/results/e8/mrB/dominance.json")

@@ -74,5 +74,5 @@ json.dump({
  "flip_invariance": bool(all(same)),
  "E4_16_terms": [list(map(int, e)) for e in E4],
  "PE": [int(x) for x in PE],
-}, open("/home/wsl/idcm_ckpt/m4_cs_sig.json", "w"), indent=1, ensure_ascii=False)
-print("\n已寫 /home/wsl/idcm_ckpt/m4_cs_sig.json")
+}, open("/home/wsl/idcm_ckpt/_admin/misc/m4_cs_sig.json", "w"), indent=1, ensure_ascii=False)
+print("\n已寫 /home/wsl/idcm_ckpt/_admin/misc/m4_cs_sig.json")

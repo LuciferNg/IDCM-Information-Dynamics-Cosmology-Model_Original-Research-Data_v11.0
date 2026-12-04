@@ -25,9 +25,9 @@ DATA = os.path.join(ROOT, "data")
 sys.path.insert(0, HERE)
 import e7chain_frozen as C
 
-CK7 = "/home/wsl/idcm_ckpt/e7/e7ckpt2"
-TABLE7 = "/home/wsl/idcm_ckpt/e7/table7.npy"
-CACHE = "/home/wsl/idcm_ckpt/m29/tail_ck"
+CK7 = "/home/wsl/idcm_ckpt/M14/data/e7/e7ckpt2"
+TABLE7 = "/home/wsl/idcm_ckpt/M14/data/e7/table7.npy"
+CACHE = "/home/wsl/idcm_ckpt/M29/data/tail_ck"
 NQ3, NQ5, NQ7 = comb(46, 3), comb(48, 5), comb(50, 7)
 NQ9 = comb(52, 9)
 REC_E8 = -199888.189901825419
@@ -120,12 +120,12 @@ def main():
     tag = sys.argv[1]
     t0 = time.time()
     h = lambda p: hashlib.sha256(open(p, "rb").read()).hexdigest()
-    gate("Q3-0_engine_hash", h(f"{HERE}/e7chain_frozen.py") == h("/home/wsl/idcm_ckpt/e8/e7chain.py"),
+    gate("Q3-0_engine_hash", h(f"{HERE}/e7chain_frozen.py") == h("/home/wsl/idcm_ckpt/M14/src/e8/e7chain.py"),
          "凍結引擎 ≡ 產出下游快取之引擎（同一檔）")
 
     hist = np.zeros(NQ7)
     for k in range(8):
-        p = f"/home/wsl/idcm_ckpt/e8/p97C_{k}.npy"
+        p = f"/home/wsl/idcm_ckpt/M14/data/e8/p97C_{k}.npy"
         if os.path.getsize(p) != NQ7 * 8 + 128:
             raise SystemExit(f"FATAL p97C_{k} size")
         hist += np.load(p)
@@ -143,7 +143,7 @@ def main():
         print(f"\n== CTRL_ONLY：{sum(1 for v in res.values() if v['ok'])}/{len(res)} PASS；FAIL {len(fails)}")
         sys.exit(1 if fails else 0)
 
-    new = np.load(f"/home/wsl/idcm_ckpt/m29/V97_{tag}.npy")
+    new = np.load(f"/home/wsl/idcm_ckpt/M29/data/V97_{tag}.npy")
 
     E8n, p57n, p65n, p73n = tail(new, tag, recompute=True)
     drel = abs(E8n - E8c) / abs(E8c)

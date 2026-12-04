@@ -316,5 +316,5 @@ _json.dump({"j_star_eq_allowed": ok,
             "frac_max": max(r["frac"] for r in rows),
             "nz_min": min(r["nz"] for r in rows), "nz_med": sorted(r["nz"] for r in rows)[22],
             "nz_max": max(r["nz"] for r in rows), "rows": rows},
-           open("/home/wsl/idcm_ckpt/e8/mrB/r1support.json", "w"), indent=1, ensure_ascii=False)
-print("\n已寫 /home/wsl/idcm_ckpt/e8/mrB/r1support.json")
+           open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/r1support.json", "w"), indent=1, ensure_ascii=False)
+print("\n已寫 /home/wsl/idcm_ckpt/M14/results/e8/mrB/r1support.json")

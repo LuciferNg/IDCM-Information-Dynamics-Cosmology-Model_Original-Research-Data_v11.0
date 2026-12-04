@@ -4,7 +4,7 @@
 
 用法：02_r2_blocked_enum.py <worker> <nworker> <run_tag>
   run_tag = run1 / run2（兩跑同碼；不同目錄）
-env：M29_CK（預設 /home/wsl/idcm_ckpt/m29/<run_tag>）｜CH（內塊，預設 200000）
+env：M29_CK（預設 /home/wsl/idcm_ckpt/M29/data/<run_tag>）｜CH（內塊，預設 200000）
 
 產物（每 worker）：
   acc_w{k}.npy   7 模式累加器（NQ7 float64，原子寫）
@@ -69,7 +69,7 @@ def main():
     wk = int(sys.argv[1])
     nw = int(sys.argv[2])
     tag = sys.argv[3]
-    CK = os.environ.get("M29_CK", f"/home/wsl/idcm_ckpt/m29/{tag}")
+    CK = os.environ.get("M29_CK", f"/home/wsl/idcm_ckpt/M29/data/{tag}")
     os.makedirs(CK, exist_ok=True)
     CH = int(os.environ.get("CH", "200000"))
     T0 = time.time()

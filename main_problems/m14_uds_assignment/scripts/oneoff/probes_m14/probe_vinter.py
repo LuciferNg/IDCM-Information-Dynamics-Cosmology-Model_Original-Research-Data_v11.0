@@ -282,5 +282,5 @@ _json.dump({
  "mixed_frac_all": float(mixed.mean()), "mixed_frac_multi": float(mixed.sum()/max(multi.sum(),1)),
  "entry_neg_frac": float((tot < 0).mean()), "entry_zero": int((tot == 0).sum()),
  "mixed_final_neg": int(mixneg), "mixed_final_pos": int((mixed & (tot > 0)).sum()),
-}, open("/home/wsl/idcm_ckpt/e8/mrB/vinter35.json", "w"), indent=1, ensure_ascii=False)
-print("\n已寫 /home/wsl/idcm_ckpt/e8/mrB/vinter35.json")
+}, open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/vinter35.json", "w"), indent=1, ensure_ascii=False)
+print("\n已寫 /home/wsl/idcm_ckpt/M14/results/e8/mrB/vinter35.json")

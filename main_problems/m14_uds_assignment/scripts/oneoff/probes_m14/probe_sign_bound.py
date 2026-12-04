@@ -285,7 +285,7 @@ asym = abs(V33 - V33.T).max()
 # ⟹ ρ ≤ B' := ‖C35‖·‖p2_3‖ / (min|γ_n−EQ|·√A2·|E2|)
 import json as _json
 print("\n【§B】L3 之充分條件：Cauchy–Schwarz ＋ resolvent 範數")
-D44 = {r["n"]: r for r in _json.load(open("/home/wsl/idcm_ckpt/e8/mrB/decomp48_all_with_E5no.json"))}
+D44 = {r["n"]: r for r in _json.load(open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/decomp48_all_with_E5no.json"))}
 # ‖C35‖₂ 之下界用冪迭代（C53 C35 為 5 扇區算子）
 v = np.ones(NQ); v /= np.linalg.norm(v)
 lam = 0.0
@@ -323,5 +323,5 @@ _json.dump({"NORM35": float(NORM35), "B_lt1": int(okB), "Bp_lt1": int(okBp),
             "Bp_ge1_n": [int(r["n"]) for r in rows if r["Bp"] >= 1],
             "cs_max": float(max(r["cs"] for r in rows)),
             "rows": [{k: (int(v) if k=="n" else float(v)) for k, v in r.items()} for r in rows]},
-           open("/home/wsl/idcm_ckpt/e8/mrB/sign_bound.json", "w"), indent=1, ensure_ascii=False)
-print("\n已寫 /home/wsl/idcm_ckpt/e8/mrB/sign_bound.json")
+           open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/sign_bound.json", "w"), indent=1, ensure_ascii=False)
+print("\n已寫 /home/wsl/idcm_ckpt/M14/results/e8/mrB/sign_bound.json")

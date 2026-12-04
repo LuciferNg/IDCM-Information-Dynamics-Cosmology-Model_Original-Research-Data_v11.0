@@ -54,7 +54,7 @@ cs_sig_gate.py（CS = ∏ε 之閘）｜m0_resid_gate.py（M₀ 殘差族覆蓋�
 ## §五 缺口（誠實聲明）
 
 ```
-① 重計算資料（p97C/p97D、mrB/decomp48_all*.json、terms44 原表）為 runtime 產物，存於 /home/wsl/idcm_ckpt/e8，不入 git（*.npy 由 .gitignore 排除）
+① 重計算資料（p97C/p97D、mrB/decomp48_all*.json、terms44 原表）為 runtime 產物，存於 /home/wsl/idcm_ckpt/M14/data/e8，不入 git（*.npy 由 .gitignore 排除）
 ② scripts/oneoff/probes_m14 為執行時副本（原檔在 idcm_ckpt），兩者內容逐位相同（copy -p）
 ③ 所有文檔引用數字皆有 data/*.json|*.log 落地（37_reverse_coverage 未追溯 = 0）
 ```
@@ -144,7 +144,7 @@ probe_op_dual_chain_nogo         op_dual_chain_nogo                             
 ### 7.5 歸檔動作（本節）
 
 ```
-cp -p /home/wsl/idcm_ckpt/e8/probe_phys_power_fit.py scripts/oneoff/probes_m14/
+cp -p /home/wsl/idcm_ckpt/M14/src/e8/probe_phys_power_fit.py scripts/oneoff/probes_m14/
   理由：ckpt 存在而 scripts/ 缺（①a 差集唯一項）；已被 probe_phys_power_fit2 取代 ⟹ 標【superseded】
   產物 mrB_phys_power_fit.json 由 fit2 產生（fit 為中間版本，保留作歷史）
 複核：ckpt → scripts/ 差集 = 0

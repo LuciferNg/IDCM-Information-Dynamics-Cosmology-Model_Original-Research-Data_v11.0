@@ -68,6 +68,6 @@ out = {"A2": A2, "A4": A4, "A2h": A2h, "A4h": A4h,
        "six_times_A2": 6 * A2, "three_Nd": 132,
        "ordered_4pt_sum": tot,
        "note": "A = Σ_{n=1..44}(S^n − 1)，S = 平移；全部整數精確（90×90 int64）"}
-with open("/home/wsl/idcm_ckpt/e8/mrB/op_fourwave_H.json", "w", encoding="utf-8") as fh:
+with open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/op_fourwave_H.json", "w", encoding="utf-8") as fh:
     json.dump(out, fh, indent=1, ensure_ascii=False)
 print("→ 落 mrB/op_fourwave_H.json")

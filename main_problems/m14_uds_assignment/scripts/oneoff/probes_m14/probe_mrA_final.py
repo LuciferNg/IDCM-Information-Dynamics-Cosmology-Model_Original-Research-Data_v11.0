@@ -5,7 +5,7 @@
 """
 import os, sys, itertools
 os.environ.setdefault("OMP_NUM_THREADS", "1")
-sys.path.insert(0, "/home/wsl/idcm_ckpt/e8")
+sys.path.insert(0, "/home/wsl/idcm_ckpt/M14/data/e8")
 from math import comb
 import numpy as np
 import e7chain as C
@@ -126,6 +126,6 @@ d = s53 - s35.T
 print("  max|A(5→3) − A(3→5)ᵀ| = {:.6e}｜相異元素 = {}/{}".format(np.max(np.abs(d)), int((np.abs(d) > 1e-15).sum()), d.size), flush=True)
 print("  非零元素 = {}/{}".format(int((np.abs(s53) > 0).sum()), s53.size), flush=True)
 print("  ‖A‖ = {:.15e}".format(np.linalg.norm(s53)), flush=True)
-np.save("/home/wsl/idcm_ckpt/e8/probe_mrA4_s53.npy", s53)
-np.save("/home/wsl/idcm_ckpt/e8/probe_mrA4_s35.npy", s35)
+np.save("/home/wsl/idcm_ckpt/M14/data/e8/probe_mrA4_s53.npy", s53)
+np.save("/home/wsl/idcm_ckpt/M14/data/e8/probe_mrA4_s35.npy", s35)
 print("\n已存 probe_mrA4_s53/s35.npy", flush=True)

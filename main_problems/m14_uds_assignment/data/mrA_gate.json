@@ -32,7 +32,7 @@
   "max_abs_A_raw": 0.2635231
  },
  "verdict": "∏C 正典（= 引擎實作、E_2/E_3/E_4 三錨、伴隨差 1.39e−17）；raw ∏c_Q^{c_R} 排除（伴隨差 1.89e−1，160/1120 元素破缺）",
- "engine_source": "/home/wsl/idcm_ckpt/e8/e7chain.py（op 之 noA/fpA、noC/fpC）",
+ "engine_source": "/home/wsl/idcm_ckpt/M14/src/e8/e7chain.py（op 之 noA/fpA、noC/fpC）",
  "probes": [
   "probe_mrA_final.py",
   "probe_mrA_raw.py",
@@ -42,5 +42,5 @@
   "probe_mrA_decode3.py",
   "probe_mrA_rankcheck.py"
  ],
- "probes_dir": "/home/wsl/idcm_ckpt/e8/probes_mrA/"
+ "probes_dir": "/home/wsl/idcm_ckpt/M14/src/e8/probes_mrA/"
 }

@@ -308,5 +308,5 @@ _json.dump({
  "sample": int(len(idx)), "sample_match": int(nmatch), "sample_bad": int(bad),
  "neg_classes": int(len(negcls)), "pos_classes": int(len(poscls)),
  "neg_top": [[list(map(int, rem)), list(map(int, add)), int(cc)] for (rem, add), cc in negcls.most_common(20)],
-}, open("/home/wsl/idcm_ckpt/e8/mrB/vsign35.json", "w"), indent=1, ensure_ascii=False)
-print("\n已寫 /home/wsl/idcm_ckpt/e8/mrB/vsign35.json")
+}, open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/vsign35.json", "w"), indent=1, ensure_ascii=False)
+print("\n已寫 /home/wsl/idcm_ckpt/M14/results/e8/mrB/vsign35.json")

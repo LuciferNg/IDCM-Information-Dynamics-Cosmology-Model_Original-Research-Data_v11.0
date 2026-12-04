@@ -10,7 +10,7 @@
 import os, sys, time
 os.environ.setdefault("OMP_NUM_THREADS", "1")
 os.environ.setdefault("OPENBLAS_NUM_THREADS", "1")
-sys.path.insert(0, "/home/wsl/idcm_ckpt/e8")
+sys.path.insert(0, "/home/wsl/idcm_ckpt/M14/data/e8")
 from math import comb
 import numpy as np
 import e7chain as C
@@ -19,7 +19,7 @@ N = 44
 G = C.G
 S1, TRI, QUI = C.COLEX[1], C.COLEX[3], C.COLEX[5]
 NQ3, NQ5 = comb(N + 2, 3), comb(N + 4, 5)
-OUT = "/home/wsl/idcm_ckpt/e8/mrB"
+OUT = "/home/wsl/idcm_ckpt/M14/results/e8/mrB"
 os.makedirs(OUT, exist_ok=True)
 
 # 能量表（快取）

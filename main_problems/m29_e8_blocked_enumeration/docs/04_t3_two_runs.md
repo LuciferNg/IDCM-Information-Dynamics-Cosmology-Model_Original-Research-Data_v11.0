@@ -107,8 +107,8 @@ data/03_combine_runA2.log           d3e2d1553ae6a13f31de…   （runA2 單跑，
 data/06_audit_runA2.log             463e2ab4e48e6c12ffcf…   （獨立審計 4/4）
 data/04_q3_tail_runA2.log           c2bdceb89d1b245aa09d…   （Q3 重算 3/3）
 scripts/03_combine_compare.py       5c8f59dcf46c5bed5a17…   （已含 C2 真閘＋C5 修復）
-/home/wsl/idcm_ckpt/m29/V97_runA.npy     799,075,328 B (2026-12-03 21:33)
-/home/wsl/idcm_ckpt/m29/V97_runA2.npy    799,075,328 B (2026-12-03 21:43)
+/home/wsl/idcm_ckpt/M29/data/V97_runA.npy     799,075,328 B (2026-12-03 21:33)
+/home/wsl/idcm_ckpt/M29/data/V97_runA2.npy    799,075,328 B (2026-12-03 21:43)
 ```
 
 **資源**：每跑峰值 ≈11.3 GB RAM、9.0 GB 磁碟（12 片 acc）；兩跑共存 ≈20 GB 磁碟。完賽時 `/` 240 GB free。

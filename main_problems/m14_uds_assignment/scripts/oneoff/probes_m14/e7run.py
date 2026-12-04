@@ -21,7 +21,7 @@ QUI = C.COLEX[5]
 NQ3, NQ5, NQ7 = comb(N + 2, 3), comb(N + 4, 5), comb(N + 6, 7)
 _T7 = os.environ.get("TABLE7")
 if _T7 is None or not os.path.exists(_T7):
-    for _c in ("/home/wsl/idcm_ckpt/e7/table7.npy",
+    for _c in ("/home/wsl/idcm_ckpt/M14/data/e7/table7.npy",
                "/home/wsl/.hermes/cache/scratch/e7ckptB/table7.npy",
                "/home/wsl/.hermes/cache/scratch/e7ckpt/table7.npy"):
         if os.path.exists(_c):

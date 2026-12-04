@@ -11,7 +11,7 @@ import sys, json, itertools
 from fractions import Fraction
 import numpy as np
 
-sys.path.insert(0, "/home/wsl/idcm_ckpt/e8")
+sys.path.insert(0, "/home/wsl/idcm_ckpt/M14/data/e8")
 import e7chain as C
 
 N = 44
@@ -56,4 +56,4 @@ out = {
     "per_source_min": int(per_src.min()), "per_source_max": int(per_src.max()),
 }
 print(json.dumps(out, indent=1), flush=True)
-json.dump(out, open("/home/wsl/idcm_ckpt/m29/probe_r1_anchor.json", "w"), indent=1)
+json.dump(out, open("/home/wsl/idcm_ckpt/M29/results/probe_r1_anchor.json", "w"), indent=1)

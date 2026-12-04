@@ -24,7 +24,7 @@ import m29_kernel as K
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(os.path.dirname(HERE), "data")
-CK7 = "/home/wsl/idcm_ckpt/e7/e7ckpt2"
+CK7 = "/home/wsl/idcm_ckpt/M14/data/e7/e7ckpt2"
 M3, M5 = C.MULTI[3], C.MULTI[5]
 NQ3, NQ5 = len(M3), len(M5)
 ANCHOR_PATHS = 58442310

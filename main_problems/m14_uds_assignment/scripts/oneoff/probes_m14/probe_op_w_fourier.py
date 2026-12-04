@@ -96,6 +96,6 @@ out = {"factorization": {"c_eq_s2s3s4": fact_ok, "first_sign_all_plus": first_ok
                      "mp_checked": 50, "mp_max_dev": mp.nstr(mpdev, 8)},
        "invariants": inv, "candidate_identity_devs": cand_hits,
        "dft_formula": "W(v) = (1/90)Σ_{k=0}^{89} e^{2πikv1/90}·Π_{j=2..4}(e^{2πikv_j/90} − e^{−2πikv_j/90})"}
-with open("/home/wsl/idcm_ckpt/e8/mrB/op_w_fourier.json", "w", encoding="utf-8") as fh:
+with open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/op_w_fourier.json", "w", encoding="utf-8") as fh:
     json.dump(out, fh, indent=1, ensure_ascii=False)
 print("→ 落 mrB/op_w_fourier.json")

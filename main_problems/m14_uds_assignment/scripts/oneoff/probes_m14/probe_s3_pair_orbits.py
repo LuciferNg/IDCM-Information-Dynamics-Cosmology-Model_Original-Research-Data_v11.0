@@ -57,6 +57,6 @@ out = {"n_pairs": len(pairs), "n_orbits": len(orbits), "orbit_sizes": sizes,
        "verdict": ("946 = Σ_{Δ=1}^{43}(44−Δ)；每 Δ 恰一軌、軌大小 = 44−Δ、Σ 軌內取 44−Δ 值 ⟹ 味對標籤 = Δ ∈ 1..43（站 = 44）"
                    "⟹ 味對標籤集（43）與站集（44）基數不同 ⟹ 味站指派 ill-posed"
                    if len(orbits) == 43 and size_eq_delta and delta_complete else "需重核")}
-with open("/home/wsl/idcm_ckpt/e8/mrB/s3_pair_orbits.json", "w", encoding="utf-8") as fh:
+with open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/s3_pair_orbits.json", "w", encoding="utf-8") as fh:
     json.dump(out, fh, indent=1, ensure_ascii=False)
 print("判詞:", out["verdict"])

@@ -7,7 +7,7 @@ set -euo pipefail
 TAG="${1:?run_tag 必填（run1/run2）}"
 NW="${2:-12}"
 REPO="$(cd "$(dirname "$0")/.." && pwd)"
-CK="/home/wsl/idcm_ckpt/m29/${TAG}"
+CK="/home/wsl/idcm_ckpt/M29/data/${TAG}"
 mkdir -p "$CK"
 
 export PYTHONDONTWRITEBYTECODE=1

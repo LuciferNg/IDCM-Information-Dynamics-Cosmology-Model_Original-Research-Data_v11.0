@@ -164,7 +164,7 @@ raw 排除：只改移除側因子 ⟹ 伴隨差跳至 1.89e−01（160/1120 破
 
 ```
 判據與數字：data/mrA_gate.json
-探針 8 支：/home/wsl/idcm_ckpt/e8/probes_mrA/
+探針 8 支：/home/wsl/idcm_ckpt/M14/src/e8/probes_mrA/
 （probe_mrA_final.py：恆等式＋伴隨；probe_mrA_raw.py：兩公約判別；其餘為索引／解碼診斷）
 ```
 
@@ -225,7 +225,7 @@ E_2 > 0 之 n 恰 6 個：17, 30, 33, 35, 39, 41
 
 ```
 44 n 原表：data/mrB_decomp.json（rows）
-探針：/home/wsl/idcm_ckpt/e8/probe_mrB_48.py（scripts/48 複本 ＋ §二 診斷）、probe_mrB_split.py
+探針：/home/wsl/idcm_ckpt/M14/src/e8/probe_mrB_48.py（scripts/48 複本 ＋ §二 診斷）、probe_mrB_split.py
 log：/tmp/mrB48_all.log（44 n，04:41→08:57）
 ```
 
@@ -283,7 +283,7 @@ E_5^{no55} 之符號 = （三模鏈 t1 ＋ 二／三階補償 t3+t4） vs （五
 
 ```
 data/mrB_terms6.json、data/mrB_terms6.log
-探針：/home/wsl/idcm_ckpt/e8/probe_mrB_terms.py（MR_B_TERMS=1）
+探針：/home/wsl/idcm_ckpt/M14/src/e8/probe_mrB_terms.py（MR_B_TERMS=1）
 ```
 
 
@@ -350,7 +350,7 @@ E_5^{no55} < 0 之 n ：恰 {17, 30, 33}（3/44）；其餘 41 個 n 為正
 
 ```
 data/mrB_terms44.json（44 n 四項原表）、data/mrB_terms44.log
-探針：/home/wsl/idcm_ckpt/e8/probe_mrB_terms.py（MR_B_NS=1..44、MR_B_TERMS=1）
+探針：/home/wsl/idcm_ckpt/M14/src/e8/probe_mrB_terms.py（MR_B_NS=1..44、MR_B_TERMS=1）
 ```
 
 
@@ -466,7 +466,7 @@ V^{3↔5} 之負元來自 88-site dual chain 之 ± 相位簽名（T_pipe / T_pi
 
 ```
 data/mrB_lawL3_attempt.log（兩條 no-go 之原始輸出）
-探針 /home/wsl/idcm_ckpt/e8/probe_mrB_law_L3.py（代數分解版；因 10.3 不成立而作廢，保留作證據）
+探針 /home/wsl/idcm_ckpt/M14/src/e8/probe_mrB_law_L3.py（代數分解版；因 10.3 不成立而作廢，保留作證據）
 未產生 law_L3.json（腳本於 t2 重算處因形狀不符而終止 ⟹ 作廢屬預期）
 ```
 
@@ -529,7 +529,7 @@ L3（sign(t2) = −sign(E_2)）之證路所需第一件物件（V^{3↔5} 之 ±
 ```
 data/mrB_vinter35.json（路徑／元素／相消／混合統計）、data/mrB_vsign35.json（w 值分佈、抽樣檢定）
 data/mrB_vinter35.log
-探針 /home/wsl/idcm_ckpt/e8/probe_vinter.py（干涉統計）、probe_vsign35.py（w 反算與抽樣）
+探針 /home/wsl/idcm_ckpt/M14/src/e8/probe_vinter.py（干涉統計）、probe_vsign35.py（w 反算與抽樣）
 ```
 
 ## §十二 ★ `CS` 非輸入：`c = ∏ε` 之結構推導（2026-11-24）
@@ -623,7 +623,7 @@ t2 = A1 − E_2 A2，A2 = ‖w‖² ≥ 0
 
 ```
 data/mrB_sign_mech.json（44 n 之 E_2／A1／A2／ρ／t2／rel）
-探針 /home/wsl/idcm_ckpt/e8/probe_sign_mech.py
+探針 /home/wsl/idcm_ckpt/M14/src/e8/probe_sign_mech.py
 ```
 
 ## §十四 Cauchy–Schwarz／譜隙界之充分條件：🔴 失敗，但換得 A1 相消結構（2026-11-24）
@@ -679,7 +679,7 @@ Cauchy–Schwarz 比值 max = 0.229262（≤1 成立，但遠未飽和）
 ```
 data/mrB_sign_bound.json（44 n 之 A1／A2／ρ／cs／B／B'／‖p₂³‖／min|γ−EQ|）
 data/mrB_sign_bound.log
-探針 /home/wsl/idcm_ckpt/e8/probe_sign_bound.py
+探針 /home/wsl/idcm_ckpt/M14/src/e8/probe_sign_bound.py
 ```
 
 ## §十五 `A1` 相消之逐項分析：相消來自頂點 ± 結構，唔係譜隙翻轉（2026-11-24）
@@ -728,7 +728,7 @@ L3 ⟸ ① A2 = ‖w‖² ≥ 0（§十三 已立）＋ ② 相消率越過閾�
 🟡 相消率閾值之結構值（現僅知 44/44 越過、兩例外落於 0.319071 以下側）
 🟡 為何 n=3 之相消近乎零（γ_3 落於 EQ 譜最底端，1,712,304 態中僅 1 態分母為正）
 data/mrB_a1_cancel.json（44 n：A1／Σ|terms|／c_n／f_n／正負群／ρ，另加 corr_canc_rho、canc_asc_first8）
-data/mrB_a1_cancel.log｜探針 /home/wsl/idcm_ckpt/e8/probe_a1_cancel.py
+data/mrB_a1_cancel.log｜探針 /home/wsl/idcm_ckpt/M14/src/e8/probe_a1_cancel.py
 ```
 
 ## §十六 最終關卡之第三路：符號失諧假說亦否（2026-11-24）
@@ -782,7 +782,7 @@ A1 = Σ_j w_j ζ_j，w = D₅C₃₅u，ζ = C₃₅p₂³
 🟡 是否可證「任何 ± 實質混合 × 重尾分部」皆給相消率 > 閾值 —— 一般性問題（非本 M 專屬）
 data/mrB_discord.json（d_n／c_n／ρ 44 n）、data/mrB_mass35.json（計數／質量份額）
 data/mrB_discord.log、data/mrB_mass35.log
-探針 /home/wsl/idcm_ckpt/e8/probe_discord.py、probe_mass.py
+探針 /home/wsl/idcm_ckpt/M14/src/e8/probe_discord.py、probe_mass.py
 ```
 
 ## §十七 ★ L3 之真身：秩一 ＋ 主導項 —— 唔係符號律，係量級主導（2026-11-26）
@@ -840,7 +840,7 @@ data/mrB_discord.log、data/mrB_mass35.log
 data/mrB_rank1.json（44 n：t2／t2_r1／t2_r3／j*／w*／Cz*／share／ratio）
 data/mrB_tail5.json（N_eff、top-10 份額、近退化態數）
 data/mrB_rank1.log、data/mrB_tail5.log
-探針 /home/wsl/idcm_ckpt/e8/probe_rank1.py、probe_tail5.py（已入 scripts/oneoff/probes_m14）
+探針 /home/wsl/idcm_ckpt/M14/src/e8/probe_rank1.py、probe_tail5.py（已入 scripts/oneoff/probes_m14）
 ```
 
 ## §十八 秩一之因：三假設審判（H1／H2 否，H3 立）＋ 越界身份（2026-11-26）

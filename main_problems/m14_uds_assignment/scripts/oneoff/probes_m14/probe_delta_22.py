@@ -37,7 +37,7 @@ print("等和類之大小分佈（前 10）:", sizes[:10])
 print("最大等和類之成員（前 12）:", list(multi[max(multi, key=lambda k: len(multi[k]))])[:12])
 
 # ② 各組之 2↔2 連通性
-d = json.load(open("/home/wsl/idcm_ckpt/e8/mrB/offdelta.json"))
+d = json.load(open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/offdelta.json"))
 rows = {r["n"]: r for r in d["rows"]}
 eq_pairs = {}
 for k, v in multi.items():

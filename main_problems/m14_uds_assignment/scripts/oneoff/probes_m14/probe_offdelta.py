@@ -300,5 +300,5 @@ for r in recs:
     print("    n={:2d}｜j={:8d}｜δ={:>26s}｜指數集={}".format(r["n"], r["j"], r["offset"], tuple(r["set"])))
 _json.dump({"n_distinct_offsets": len(vals),
             "offset_groups": {k: v for k, v in vals.items() if len(v) > 1},
-            "rows": recs}, open("/home/wsl/idcm_ckpt/e8/mrB/offdelta.json", "w"), indent=1, ensure_ascii=False)
-print("\n已寫 /home/wsl/idcm_ckpt/e8/mrB/offdelta.json")
+            "rows": recs}, open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/offdelta.json", "w"), indent=1, ensure_ascii=False)
+print("\n已寫 /home/wsl/idcm_ckpt/M14/results/e8/mrB/offdelta.json")

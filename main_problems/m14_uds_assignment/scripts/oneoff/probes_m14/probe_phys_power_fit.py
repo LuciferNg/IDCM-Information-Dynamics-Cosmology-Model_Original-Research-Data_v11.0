@@ -68,5 +68,5 @@ for k, v in SECT.items():
 out["tolerance"] = "0.001"
 out["verdict"] = ("單一冪 p ＋ 標記：不可能同時容納（容納對數與可注入站數皆不足）"
                   if out["all9"]["n_injectable_no_reuse"] < out["all9"]["n_pairs"] else "全對可容納（需檢注入唯一性）")
-json.dump(out, open("/home/wsl/idcm_ckpt/e8/mrB/phys_power_fit.json", "w"), indent=1, ensure_ascii=False)
+json.dump(out, open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/phys_power_fit.json", "w"), indent=1, ensure_ascii=False)
 print("判詞:", out["verdict"])

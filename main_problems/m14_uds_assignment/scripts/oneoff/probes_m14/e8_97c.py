@@ -14,7 +14,7 @@ import os, sys, json, time
 import numpy as np
 from math import comb
 
-for _p in ("/home/wsl/idcm_ckpt/e8", "/home/wsl/.hermes/cache/scratch"):
+for _p in ("/home/wsl/idcm_ckpt/M14/data/e8", "/home/wsl/.hermes/cache/scratch"):
     if os.path.exists(_p + "/e7chain.py"):
         sys.path.insert(0, _p); break
 import e7chain as C
@@ -22,8 +22,8 @@ import e7chain as C
 N = 44
 NQ7 = comb(50, 7)
 NQ9 = comb(52, 9)
-CK = os.environ.get("CK", "/home/wsl/idcm_ckpt/e8")
-CK_T7 = os.environ.get("CK_T7", "/home/wsl/idcm_ckpt/e7")
+CK = os.environ.get("CK", "/home/wsl/idcm_ckpt/M14/data/e8")
+CK_T7 = os.environ.get("CK_T7", "/home/wsl/idcm_ckpt/M14/data/e7")
 OUTP = os.environ.get("OUT", "p97C")
 G = C.G
 

@@ -62,6 +62,6 @@ out = {"W2": mp.nstr(W2, 20), "lambda": mp.nstr(lam, 25), "lambda_exact": str(la
        "verdicts": {"Z_is_unknown": False,
                     "chain_mismatch": "M14 四腿 mod 90（Dirichlet /90，Σγ=88）vs W-field λ 建於 /88（Σγ=90）",
                     "sm_correspondence": "g₄/λ_SM ≈ 3.02；除 N_gen 才落 0.78% ⟹ 陷阱區（<3%）⟹ 不升格"}}
-with open("/home/wsl/idcm_ckpt/e8/mrB/op_z_normalization.json", "w", encoding="utf-8") as fh:
+with open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/op_z_normalization.json", "w", encoding="utf-8") as fh:
     json.dump(out, fh, indent=1, ensure_ascii=False)
 print("→ 落 mrB/op_z_normalization.json")

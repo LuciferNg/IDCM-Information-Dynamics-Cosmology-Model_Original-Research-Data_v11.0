@@ -11,7 +11,7 @@ import mpmath as mp
 
 mp.mp.dps = 50
 g = [None] + [4 * mp.sin(mp.pi * mp.mpf(k) / 90) ** 2 for k in range(1, 45)]
-d = json.load(open("/home/wsl/idcm_ckpt/e8/mrB/offdelta.json"))
+d = json.load(open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/offdelta.json"))
 groups = d["offset_groups"]
 tol = mp.mpf(10) ** -25
 
@@ -59,6 +59,6 @@ for off, ns in sorted(groups.items(), key=lambda kv: -len(kv[1])):
     print(f"δ={off[:20]}｜最小支撐 {sup}｜例 {h2 or h3}")
 print(f"\n支撐 2 命中 {hits2}｜支撐 3 命中 {hits3}｜其餘 {len(rows)-hits2-hits3}")
 json.dump({"n_offsets": len(rows), "hits_support2": hits2, "hits_support3": hits3,
-           "rows": rows}, open("/home/wsl/idcm_ckpt/e8/mrB/delta_support.json", "w"),
+           "rows": rows}, open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/delta_support.json", "w"),
           indent=1, ensure_ascii=False)
-print("已寫 /home/wsl/idcm_ckpt/e8/mrB/delta_support.json")
+print("已寫 /home/wsl/idcm_ckpt/M14/results/e8/mrB/delta_support.json")

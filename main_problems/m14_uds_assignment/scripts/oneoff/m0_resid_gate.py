@@ -149,7 +149,7 @@ res = {
     "null_expected": {str(t): float(N * (2 * t) / lnspan) for t in TOLS},
     "verdict": "只判覆蓋與 null；任何候選未經【樣本外預言】不得升格",
 }
-OUT = "/home/wsl/idcm_ckpt/m0_resid"
+OUT = "/home/wsl/idcm_ckpt/_admin/misc/m0_resid"
 os.makedirs(OUT, exist_ok=True)
 json.dump(res, open(f"{OUT}/gate.json", "w"), ensure_ascii=False, indent=1)
 print("\n已寫", f"{OUT}/gate.json")

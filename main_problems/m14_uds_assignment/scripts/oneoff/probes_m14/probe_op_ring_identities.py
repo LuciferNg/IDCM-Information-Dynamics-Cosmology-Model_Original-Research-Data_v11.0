@@ -103,6 +103,6 @@ out = {"gamma_operator_identity": {"all_44_match_dev": mp.nstr(dev1, 6),
        "formulas": {"gamma": "γ_n = ‖(S^n − 1)|0⟩‖² = 4sin²(πn/90)",
                     "W": "W(v) = ⟨0|Φ_{v1}Φ_{v2}Φ_{v3}Φ_{v4}|0⟩,  Φ_v = S^v − S^{−v}",
                     "leg": "‖Φ_v|0⟩‖² = 2 ⟹ 四腿正規化因子 = 2^{4/2} = 4"}}
-with open("/home/wsl/idcm_ckpt/e8/mrB/op_ring_identities.json", "w", encoding="utf-8") as fh:
+with open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/op_ring_identities.json", "w", encoding="utf-8") as fh:
     json.dump(out, fh, indent=1, ensure_ascii=False)
 print("→ 落 mrB/op_ring_identities.json")

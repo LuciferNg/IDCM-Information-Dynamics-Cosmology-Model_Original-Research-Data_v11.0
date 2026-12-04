@@ -285,8 +285,8 @@ asym = abs(V33 - V33.T).max()
 #   律 sign(t2) = −sign(E2) ⟺ ρ := |A1|/(|E2|·A2) < 1
 import json as _json
 print("\n【§M】w × resolvent 耦合：A1／A2／ρ 三閘")
-T44 = {r["n"]: r for r in _json.load(open("/home/wsl/idcm_ckpt/e8/mrB/terms44.json"))}
-D44 = {r["n"]: r for r in _json.load(open("/home/wsl/idcm_ckpt/e8/mrB/decomp48_all_with_E5no.json"))}
+T44 = {r["n"]: r for r in _json.load(open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/terms44.json"))}
+D44 = {r["n"]: r for r in _json.load(open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/decomp48_all_with_E5no.json"))}
 print("   n ｜      E_2      ｜       A1       ｜   A2=‖w‖²   ｜    ρ      ｜ t2 實 ｜ 律")
 rows = []; okA = okL = 0; mxrel = 0.0; rhos = []
 for n in range(1, 45):
@@ -317,5 +317,5 @@ _json.dump({"max_rel_t2": mxrel, "rho_lt1": sum(1 for r in rows if r["rho"] < 1)
             "rho_max": max(rhos), "rho_min": min(rhos),
             "rho_ge1_n": [r["n"] for r in rows if r["rho"] >= 1],
             "law_hits": okL, "rows": rows},
-           open("/home/wsl/idcm_ckpt/e8/mrB/sign_mech.json", "w"), indent=1, ensure_ascii=False)
-print("\n已寫 /home/wsl/idcm_ckpt/e8/mrB/sign_mech.json")
+           open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/sign_mech.json", "w"), indent=1, ensure_ascii=False)
+print("\n已寫 /home/wsl/idcm_ckpt/M14/results/e8/mrB/sign_mech.json")

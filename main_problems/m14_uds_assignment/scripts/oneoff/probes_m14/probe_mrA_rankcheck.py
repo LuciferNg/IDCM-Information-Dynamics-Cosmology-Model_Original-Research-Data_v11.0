@@ -2,7 +2,7 @@
 """MR-A 診斷 3：核 rank/COLEX 往返一致性（k=3,5），找出矩陣建構之索引錯。"""
 import os, sys
 os.environ.setdefault("OMP_NUM_THREADS", "1")
-sys.path.insert(0, "/home/wsl/idcm_ckpt/e8")
+sys.path.insert(0, "/home/wsl/idcm_ckpt/M14/data/e8")
 import numpy as np
 import e7chain as C
 

@@ -29,7 +29,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 DATA = os.path.join(ROOT, "data")
 os.makedirs(DATA, exist_ok=True)
-CANON = "/home/wsl/idcm_ckpt/e8/e7chain.py"
+CANON = "/home/wsl/idcm_ckpt/M14/src/e8/e7chain.py"
 FROZEN = os.path.join(HERE, "e7chain_frozen.py")
 
 ANCHOR_V97 = 105.8650302892153          # M14 docs/53 §八 (p97C, A-clean)
@@ -116,7 +116,7 @@ gate("G6_chi4_table", int((WT13 != 0).sum()) == 56466 and int((WT31 != 0).sum())
      f"WT13 nz={int((WT13!=0).sum())} WT31 nz={int((WT31!=0).sum())} 300 樣本直算≡表")
 
 # ---------- G7 ----------
-p97 = [f"/home/wsl/idcm_ckpt/e8/p97C_{k}.npy" for k in range(8)]
+p97 = [f"/home/wsl/idcm_ckpt/M14/data/e8/p97C_{k}.npy" for k in range(8)]
 exp7 = NQ7 * 8 + 128
 sizes_ok = all(os.path.exists(p) and os.path.getsize(p) == exp7 for p in p97)
 gate("G7_record_anchors", sizes_ok,

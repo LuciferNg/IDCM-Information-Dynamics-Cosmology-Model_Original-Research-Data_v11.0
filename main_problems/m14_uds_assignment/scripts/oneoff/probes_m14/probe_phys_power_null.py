@@ -62,5 +62,5 @@ out = {"real_injectable": int(r_inj), "real_max_matched_raw": int(r_cnt),
        "null_inj_p95": float(np.percentile(inj, 95)), "null_inj_max": int(inj.max()),
        "z": float((r_inj - inj.mean()) / inj.std(ddof=1)),
        "eps_log": EPS, "seed": 20261127}
-json.dump(out, open("/home/wsl/idcm_ckpt/e8/mrB/phys_power_null.json", "w"), indent=1, ensure_ascii=False)
+json.dump(out, open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/phys_power_null.json", "w"), indent=1, ensure_ascii=False)
 print(json.dumps(out, indent=1, ensure_ascii=False))

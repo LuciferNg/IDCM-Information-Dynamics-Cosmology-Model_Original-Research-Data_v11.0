@@ -2,7 +2,7 @@
 # M29 runA2 期間之 CPU 禮讓守衛（只降權限，永不 kill）
 # 規則：任何 python3 進程，其 cmdline 唔含 m29_e8_blocked_enumeration、nice==0、且瞬時 CPU>25% ⟹ nice 19
 # 退出：當 runA2 的 02_r2_blocked_enum 進程全部消失即自動結束
-LOG=/home/wsl/idcm_ckpt/m29/renice_guard.log
+LOG=/home/wsl/idcm_ckpt/M29/logs/renice_guard.log
 echo "[$(date '+%F %T')] guard 啟動" >> "$LOG"
 while true; do
   alive=$(ps -eo cmd | grep -c "[0]2_r2_blocked_enum.py .* runA2" || true)

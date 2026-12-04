@@ -21,7 +21,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(os.path.dirname(HERE), "data")
 NQ7 = comb(50, 7)
 SIZE7 = NQ7 * 8 + 128
-BASE = "/home/wsl/idcm_ckpt/m29/gate_resume"
+BASE = "/home/wsl/idcm_ckpt/M29/data/gate_resume"
 NW = 2
 
 res, fails = {}, []

@@ -249,5 +249,5 @@ import json as _j
 _j.dump({"count_frac": float(neg.mean()), "mass_frac": float(ab[neg].sum() / ab.sum()),
          "abs_mean": float(ab.mean()), "neg_abs_mean": float(ab[neg].mean()),
          "pos_abs_mean": float(ab[~neg].mean())},
-        open("/home/wsl/idcm_ckpt/e8/mrB/mass35.json", "w"), indent=1, ensure_ascii=False)
-print("\n已寫 /home/wsl/idcm_ckpt/e8/mrB/mass35.json")
+        open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/mass35.json", "w"), indent=1, ensure_ascii=False)
+print("\n已寫 /home/wsl/idcm_ckpt/M14/results/e8/mrB/mass35.json")

@@ -2,7 +2,7 @@
 # M29 監看（只讀）：只在「塊數變化」時印一行；帳本齊 220 塊即退出
 TAG="${1:-runA}"
 NW="${2:-12}"
-CK="/home/wsl/idcm_ckpt/m29/${TAG}"
+CK="/home/wsl/idcm_ckpt/M29/data/${TAG}"
 REPO="$(cd "$(dirname "$0")/.." && pwd)"
 last_n=-1
 while true; do

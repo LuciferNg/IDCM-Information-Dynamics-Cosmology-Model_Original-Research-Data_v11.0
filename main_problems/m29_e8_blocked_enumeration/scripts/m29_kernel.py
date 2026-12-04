@@ -29,7 +29,7 @@ NQ7 = comb(50, 7)
 NQ9 = comb(52, 9)
 REMS31 = tuple(itertools.combinations(range(9), 3))
 KEEP31 = tuple(tuple(j for j in range(9) if j not in rm) for rm in REMS31)
-SHARD_DIR = "/home/wsl/idcm_ckpt/e8"
+SHARD_DIR = "/home/wsl/idcm_ckpt/M14/data/e8"
 
 _SHARDS = None
 

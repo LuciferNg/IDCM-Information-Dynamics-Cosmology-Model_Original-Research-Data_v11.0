@@ -54,7 +54,7 @@ out = {
         "vram_ref_gib": 1.25,
     },
 }
-with open("/home/wsl/idcm_ckpt/e8/mrB/s4_chunk_validate.json", "w", encoding="utf-8") as fh:
+with open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/s4_chunk_validate.json", "w", encoding="utf-8") as fh:
     json.dump(out, fh, indent=1, ensure_ascii=False)
 os.remove(p)
 e = out["e8_sizing"]

@@ -2,7 +2,7 @@
 """MR-A 診斷 4：直接檢 stored 矩陣 A53[0, :] 與 T5 對照（找出索引錯）。"""
 import os, sys
 os.environ.setdefault("OMP_NUM_THREADS", "1")
-sys.path.insert(0, "/home/wsl/idcm_ckpt/e8")
+sys.path.insert(0, "/home/wsl/idcm_ckpt/M14/data/e8")
 import numpy as np
 import e7chain as C
 

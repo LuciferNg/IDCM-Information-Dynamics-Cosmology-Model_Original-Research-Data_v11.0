@@ -316,5 +316,5 @@ _json.dump({"C35_ones_neg_frac": float((y1 < 0).mean()),
             "max_abs_c_minus_d": float(_np.abs(c - d).max()),
             "median_abs_c_minus_d": float(_np.median(_np.abs(c - d))),
             "c_ge_d": int((c >= d).sum()), "rows": rows},
-           open("/home/wsl/idcm_ckpt/e8/mrB/discord.json", "w"), indent=1, ensure_ascii=False)
-print("\n已寫 /home/wsl/idcm_ckpt/e8/mrB/discord.json")
+           open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/discord.json", "w"), indent=1, ensure_ascii=False)
+print("\n已寫 /home/wsl/idcm_ckpt/M14/results/e8/mrB/discord.json")

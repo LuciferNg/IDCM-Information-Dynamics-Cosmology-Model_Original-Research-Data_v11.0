@@ -281,8 +281,8 @@ asym = abs(V33 - V33.T).max()
 # ============== 秩一檢定：t2 之符號是否由【單一主導 5 模】決定
 import json as _json
 print("\n【§R1】秩一檢定（主導模 j* 截斷）")
-T44 = {r["n"]: r for r in _json.load(open("/home/wsl/idcm_ckpt/e8/mrB/terms44.json"))}
-D44 = {r["n"]: r for r in _json.load(open("/home/wsl/idcm_ckpt/e8/mrB/decomp48_all_with_E5no.json"))}
+T44 = {r["n"]: r for r in _json.load(open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/terms44.json"))}
+D44 = {r["n"]: r for r in _json.load(open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/decomp48_all_with_E5no.json"))}
 ok1 = ok3 = 0; rows = []
 print("   n ｜ sign(t2) ｜ sign(t2_r1) ｜ sign(t2_r3) ｜ Cz*−E2w* 之號 ｜ w* 之號 ｜ |w*| 份額")
 for n in range(1, 45):
@@ -319,5 +319,5 @@ _json.dump({"hits_r1": ok1, "hits_r3": ok3,
             "share_min": min(r["share"] for r in rows),
             "share_med": sorted(r["share"] for r in rows)[22],
             "share_max": max(r["share"] for r in rows), "rows": rows},
-           open("/home/wsl/idcm_ckpt/e8/mrB/rank1.json", "w"), indent=1, ensure_ascii=False)
-print("\n已寫 /home/wsl/idcm_ckpt/e8/mrB/rank1.json")
+           open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/rank1.json", "w"), indent=1, ensure_ascii=False)
+print("\n已寫 /home/wsl/idcm_ckpt/M14/results/e8/mrB/rank1.json")

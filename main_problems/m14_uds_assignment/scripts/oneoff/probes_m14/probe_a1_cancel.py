@@ -320,5 +320,5 @@ _json.dump({"canc_min": float(cc.min()), "canc_med": float(_np.median(cc)), "can
             "f_min": float(ff.min()), "f_med": float(_np.median(ff)), "f_max": float(ff.max()),
             "corr_canc_f": float(_np.corrcoef(cc, ff)[0, 1]),
             "corr_canc_absf": float(_np.corrcoef(cc, _np.abs(ff - 0.5))[0, 1]),
-            "rows": rows}, open("/home/wsl/idcm_ckpt/e8/mrB/a1_cancel.json", "w"), indent=1, ensure_ascii=False)
-print("\n已寫 /home/wsl/idcm_ckpt/e8/mrB/a1_cancel.json")
+            "rows": rows}, open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/a1_cancel.json", "w"), indent=1, ensure_ascii=False)
+print("\n已寫 /home/wsl/idcm_ckpt/M14/results/e8/mrB/a1_cancel.json")

@@ -40,7 +40,7 @@ def gate(name, ok, detail):
 def main():
     tag = sys.argv[1] if len(sys.argv) > 1 else "runA"
     nw = int(os.environ.get("M29_NW", "12"))
-    CK = f"/home/wsl/idcm_ckpt/m29/{tag}"
+    CK = f"/home/wsl/idcm_ckpt/M29/data/{tag}"
 
     rows, bad_paths, tot_n = [], [], 0
     for k in range(nw):
@@ -80,7 +80,7 @@ def main():
     tbl = "\n".join(f"{r['b']:03d} {r['lo']} {r['hi']} {r['n']} {r['paths']} "
                     f"{r['norm']:.17e} {r['sum']:.17e} {r['nnz']}" for r in rows) + "\n"
     h = hashlib.sha256(tbl.encode()).hexdigest()
-    cj = f"/home/wsl/idcm_ckpt/m29/combine_{tag}.json"
+    cj = f"/home/wsl/idcm_ckpt/M29/results/combine_{tag}.json"
     cj_local = os.path.join(DATA, f"03_combine_{tag}.json")
     src = cj_local if os.path.exists(cj_local) else cj
     rec = json.load(open(src))["digest_sha256"] if os.path.exists(src) else None

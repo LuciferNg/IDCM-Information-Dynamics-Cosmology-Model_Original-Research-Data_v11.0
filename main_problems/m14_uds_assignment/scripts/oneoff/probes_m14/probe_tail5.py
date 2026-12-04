@@ -325,5 +325,5 @@ _json.dump({"neff_terms_min": float(n1.min()), "neff_terms_med": float(_np.media
             "top10_min": float(t10.min()), "top10_med": float(_np.median(t10)), "top10_max": float(t10.max()),
             "corr_canc_neff": float(_np.corrcoef(c, n1)[0, 1]),
             "corr_canc_top10": float(_np.corrcoef(c, t10)[0, 1]),
-            "rows": rows}, open("/home/wsl/idcm_ckpt/e8/mrB/tail5.json", "w"), indent=1, ensure_ascii=False)
-print("\n已寫 /home/wsl/idcm_ckpt/e8/mrB/tail5.json")
+            "rows": rows}, open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/tail5.json", "w"), indent=1, ensure_ascii=False)
+print("\n已寫 /home/wsl/idcm_ckpt/M14/results/e8/mrB/tail5.json")

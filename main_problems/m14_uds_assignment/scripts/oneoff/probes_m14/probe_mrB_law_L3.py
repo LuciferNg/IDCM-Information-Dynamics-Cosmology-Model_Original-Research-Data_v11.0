@@ -370,8 +370,8 @@ MRB_TERMS = []
 import json as _json
 print("\n【§L3】非負性與代數分解檢定")
 print("  vals35 之 min = {:.6e}｜qidx/tri 長度 = {:,}".format(float(vals35.min()), len(vals35)))
-T44 = {r["n"]: r for r in _json.load(open("/home/wsl/idcm_ckpt/e8/mrB/terms44.json"))}
-D44 = {r["n"]: r for r in _json.load(open("/home/wsl/idcm_ckpt/e8/mrB/decomp48_all_with_E5no.json"))}
+T44 = {r["n"]: r for r in _json.load(open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/terms44.json"))}
+D44 = {r["n"]: r for r in _json.load(open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/decomp48_all_with_E5no.json"))}
 print("\n   n ｜ sign(inv3) ｜ sign(inv5) ｜      R      ｜      P1      ｜      P2      ｜ P1/(R P2) ｜ pred ｜ t2 實 ｜ E2 實 ｜ ① ｜ ②")
 rows = []
 okA = okB = 0; mxrel = 0.0
@@ -414,5 +414,5 @@ _out = {
  "inv5_negative_n": auto, "inv5_positive_n": need, "inequality_failures": fail,
  "rows": rows,
 }
-_json.dump(_out, open("/home/wsl/idcm_ckpt/e8/mrB/law_L3.json", "w"), indent=1, ensure_ascii=False)
-print("\n已寫 /home/wsl/idcm_ckpt/e8/mrB/law_L3.json")
+_json.dump(_out, open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/law_L3.json", "w"), indent=1, ensure_ascii=False)
+print("\n已寫 /home/wsl/idcm_ckpt/M14/results/e8/mrB/law_L3.json")

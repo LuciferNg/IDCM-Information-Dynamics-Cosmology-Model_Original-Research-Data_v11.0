@@ -2,7 +2,7 @@
 """MR-A 診斷：解碼 op() 之非零目標多重集，核 5→3 與 3→5 之目標是否合乎「去 n 添 m」記賬。"""
 import os, sys
 os.environ.setdefault("OMP_NUM_THREADS", "1")
-sys.path.insert(0, "/home/wsl/idcm_ckpt/e8")
+sys.path.insert(0, "/home/wsl/idcm_ckpt/M14/data/e8")
 import numpy as np
 import e7chain as C
 

@@ -55,7 +55,7 @@ out = {
     "n_masks": {str(w): len(mask_by_w[w]) for w in sorted(mask_by_w)},
     "masks_per_w": {str(w): {",".join(map(str, m)): c for m, c in mask_by_w[w].most_common()} for w in sorted(mask_by_w)},
 }
-json.dump(out, open("/home/wsl/idcm_ckpt/e8/mrB/r1_masks_ordered.json", "w"), indent=1, ensure_ascii=False)
+json.dump(out, open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/r1_masks_ordered.json", "w"), indent=1, ensure_ascii=False)
 print("R1 多重集 W 計數:", dict(sorted(ms_cnt.items())))
 print("R1 有序 W 計數:", dict(sorted(order_cnt.items())))
 print("R1 軌道大小分佈:", dict(sorted(per.items())))
@@ -63,7 +63,7 @@ print("R1 各 W 之遮罩數:", dict(sorted(out["n_masks"].items())))
 
 # ---- R5：m 之 2D 分位結構 ----
 import numpy as np
-d = json.load(open("/home/wsl/idcm_ckpt/e8/mrB/dominance.json"))
+d = json.load(open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/dominance.json"))
 R = d["rows"]
 x = np.log([r["cz_over_cu"] for r in R]); g = np.log([r["gap"] for r in R])
 m = np.exp(np.log([r["E2"] for r in R]) - g - x)
@@ -78,6 +78,6 @@ out5 = {"m_quantiles": {f"p{p}": q(m, p) for p in (5, 10, 25, 50, 75, 90, 95)},
         "contrast_bins": grid,
         "n_lt1": int((m < 1).sum()), "n_lt10": int((m < 10).sum()),
         "spearman_like": "見 docs/49 §二十八 corr(log gap, log|E2|) = −0.036817594735969815"}
-json.dump(out5, open("/home/wsl/idcm_ckpt/e8/mrB/r5_distribution.json", "w"), indent=1, ensure_ascii=False)
+json.dump(out5, open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/r5_distribution.json", "w"), indent=1, ensure_ascii=False)
 print("R5 m 分位:", {k: round(v, 6) for k, v in out5["m_quantiles"].items()})
 print("R5 對比分箱:", json.dumps(grid, ensure_ascii=False))

@@ -8,13 +8,13 @@ import os, sys, time, json
 import numpy as np
 from math import comb
 
-sys.path.insert(0, "/home/wsl/idcm_ckpt/e8")
+sys.path.insert(0, "/home/wsl/idcm_ckpt/M14/data/e8")
 import e7chain as C
 
 N = 44
 NQ7 = comb(50, 7)
 NQ9 = comb(52, 9)
-CK = "/home/wsl/idcm_ckpt/e8"
+CK = "/home/wsl/idcm_ckpt/M14/data/e8"
 G = C.G
 
 SHARDS = []
@@ -117,7 +117,7 @@ def main():
         tot_core = v["sec"] / m * NQ9
         print(f"ETA[{k}]: {per_block/60:8.1f} min / 2^24 block；total {tot_core/86400:8.2f} core-days"
               f" ⟹ 12 cores {tot_core/86400/12:6.2f} d，8 cores {tot_core/86400/8:6.2f} d", flush=True)
-    json.dump(res, open("/home/wsl/idcm_ckpt/m29/probe_timing.json", "w"), indent=1)
+    json.dump(res, open("/home/wsl/idcm_ckpt/M29/results/probe_timing.json", "w"), indent=1)
 
 
 if __name__ == "__main__":

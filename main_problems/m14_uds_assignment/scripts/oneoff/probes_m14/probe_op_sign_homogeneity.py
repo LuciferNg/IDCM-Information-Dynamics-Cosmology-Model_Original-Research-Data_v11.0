@@ -40,6 +40,6 @@ out = {"sigma_value_set": {str(k): v for k, v in sorted(sigma_vals.items())},
        "n_mixed_pairs": mixed, "max_mask_card": maxmask,
        "lemma": "σ_S ∈ {−90,0,90}；σ_S−σ_T = 2(±v_a±v_b) ∈ {0,±90,±180} ⟹ ±v_a±v_b ∈ {0,±45}",
        "verdict": ("律乙為定理：σ 差只取 {0,90,−90} ⟹ 同號；全枚舉混號對 0" if mixed == 0 else "有混號對，律乙非定理")}
-with open("/home/wsl/idcm_ckpt/e8/mrB/op_sign_homogeneity_proof.json", "w", encoding="utf-8") as fh:
+with open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/op_sign_homogeneity_proof.json", "w", encoding="utf-8") as fh:
     json.dump(out, fh, indent=1, ensure_ascii=False)
 print("判詞:", out["verdict"])

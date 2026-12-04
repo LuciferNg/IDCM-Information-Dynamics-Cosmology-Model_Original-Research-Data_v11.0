@@ -14,7 +14,7 @@ mp.mp.dps = 50
 G = np.array([0.0] + [float(4 * mp.sin(mp.pi * mp.mpf(k) / 90) ** 2) for k in range(1, 45)])
 Gmp = [0] + [4 * mp.sin(mp.pi * mp.mpf(k) / 90) ** 2 for k in range(1, 45)]
 
-d = json.load(open("/home/wsl/idcm_ckpt/e8/mrB/offdelta.json"))
+d = json.load(open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/offdelta.json"))
 deltas = sorted({r["offset"] for r in d["rows"]})
 print(f"相異 δ 數 = {len(deltas)}")
 DEL = np.array([float(x) for x in deltas])
@@ -55,6 +55,6 @@ out = {"n_deltas": len(deltas),
        "support4_hits": {k: [list(map(list, v)) for v in vs[:3]] for k, vs in hits[4].items()},
        "support5_hits": {k: [list(map(list, v)) for v in vs[:3]] for k, vs in hits[5].items()},
        "n_support4": len(hits[4]), "n_support5": len(hits[5])}
-json.dump(out, open("/home/wsl/idcm_ckpt/e8/mrB/r4_support45.json", "w"), indent=1, ensure_ascii=False)
+json.dump(out, open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/r4_support45.json", "w"), indent=1, ensure_ascii=False)
 for k in deltas:
     print(f"δ={k[:20]}｜4: {hits[4].get(k, [])[:1]}｜5: {hits[5].get(k, [])[:1]}")

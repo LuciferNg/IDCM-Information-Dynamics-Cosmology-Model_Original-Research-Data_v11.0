@@ -754,7 +754,7 @@ chain：L2（04:29）→ L3（04:29）→ audit（06:03）
 ### 29.1 ① 腳本歸檔檢查
 
 ```
-發現：MR-A／MR-B／± 結構／L3／E_8 之探針共 27 支僅存於 /home/wsl/idcm_ckpt/e8（未入記錄）
+發現：MR-A／MR-B／± 結構／L3／E_8 之探針共 27 支僅存於 /home/wsl/idcm_ckpt/M14/data/e8（未入記錄）
 修：全部 copy -p 至 scripts/oneoff/probes_m14/（27 支；內容逐位相同）
 建：docs/56_scripts_manifest.md —— 全鏈清冊（L1 50／l2-l3 2／oneoff 8／probes_m14 27）＋每支之產物與文檔映射
 ```
@@ -854,7 +854,7 @@ canonical md5 b2a4d375e2ca ← 與 seal23／24／25／27 逐字相同（第六�
 ### 31.2 ① 腳本歸檔
 
 ```
-盤點：/home/wsl/idcm_ckpt/e8/*.py 共 45 支；probes_m14 原 43 ⟹ 缺 e7chain.py／e7run.py（庫／驅動）
+盤點：/home/wsl/idcm_ckpt/M14/data/e8/*.py 共 45 支；probes_m14 原 43 ⟹ 缺 e7chain.py／e7run.py（庫／驅動）
 修：copy -p 兩支入 scripts/oneoff/probes_m14 ⟹ 45 支
 docs/56 §六（append-only）：18 支新探針逐支列「產物 data → 文檔節」；§四 之 27 更正為 45
 引用核查：§十七–§二十六 引用 data 27 檔／探針 16 支／docs 0 支 ⟹ 缺件 0

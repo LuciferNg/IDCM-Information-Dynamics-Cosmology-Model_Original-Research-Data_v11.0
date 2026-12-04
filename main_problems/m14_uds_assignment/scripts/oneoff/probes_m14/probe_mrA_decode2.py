@@ -2,7 +2,7 @@
 """MR-A 診斷 2：單源 (1,1,1,1,3) 之 5→3 全非零表；並核 WT31/WT13 同秩值與 chi4。"""
 import os, sys
 os.environ.setdefault("OMP_NUM_THREADS", "1")
-sys.path.insert(0, "/home/wsl/idcm_ckpt/e8")
+sys.path.insert(0, "/home/wsl/idcm_ckpt/M14/data/e8")
 import numpy as np
 import e7chain as C
 

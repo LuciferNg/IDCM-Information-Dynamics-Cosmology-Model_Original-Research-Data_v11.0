@@ -90,5 +90,5 @@ print("  五鏈總覽（關係多→少 ⟹ δ 少→多）：m45 R1×22 → 20�
       "m60 = {}｜m176 = {}｜m180 R×0 → 42".format(a["n_distinct_delta"], b["n_distinct_delta"]))
 json.dump({"m60": a, "m176": b, "verdict": "PASS" if (ok1 and ok2) else "FAIL",
            "reference": {"m45": 20, "m90": 22, "m88": 28, "m180": 42}},
-          open("/home/wsl/idcm_ckpt/e8/mrB/oos_dim3.json", "w"), indent=1, ensure_ascii=False)
-print("已寫 /home/wsl/idcm_ckpt/e8/mrB/oos_dim3.json")
+          open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/oos_dim3.json", "w"), indent=1, ensure_ascii=False)
+print("已寫 /home/wsl/idcm_ckpt/M14/results/e8/mrB/oos_dim3.json")

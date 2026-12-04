@@ -83,5 +83,5 @@ for x in recs[:6]:
     print("  ", x)
 json.dump({"n_rec": len(recs), "w_table_values": sorted(set(x["w_table"] for x in recs)),
            "w_rec_values": sorted(vals), "n_mismatch": bad, "sample": recs[:50]},
-          open("/home/wsl/idcm_ckpt/e8/mrB/w17_check.json", "w"), indent=1, ensure_ascii=False)
-print("已寫 /home/wsl/idcm_ckpt/e8/mrB/w17_check.json")
+          open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/w17_check.json", "w"), indent=1, ensure_ascii=False)
+print("已寫 /home/wsl/idcm_ckpt/M14/results/e8/mrB/w17_check.json")

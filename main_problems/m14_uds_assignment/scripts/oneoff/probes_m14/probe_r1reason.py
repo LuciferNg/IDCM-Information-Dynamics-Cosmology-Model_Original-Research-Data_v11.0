@@ -329,5 +329,5 @@ _json.dump({"j_star_eq_min": ok,
             "n1e4_min": min(r["n_1e4"] for r in rows), "n1e4_med": sorted(r["n_1e4"] for r in rows)[22],
             "n1e4_max": max(r["n_1e4"] for r in rows),
             "neff_dev_max": mx, "rows": rows},
-           open("/home/wsl/idcm_ckpt/e8/mrB/r1reason.json", "w"), indent=1, ensure_ascii=False)
-print("\n已寫 /home/wsl/idcm_ckpt/e8/mrB/r1reason.json")
+           open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/r1reason.json", "w"), indent=1, ensure_ascii=False)
+print("\n已寫 /home/wsl/idcm_ckpt/M14/results/e8/mrB/r1reason.json")

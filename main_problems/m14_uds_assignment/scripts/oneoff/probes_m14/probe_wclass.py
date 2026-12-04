@@ -53,5 +53,5 @@ json.dump({"n_values": len(vals), "values": vals,
            "pos": {str(w): pos[w] for w in vals},
            "zero_count": zero, "total": tot,
            "weighted_sum": sum(w * c for w, c in cnt.items())},
-          open("/home/wsl/idcm_ckpt/e8/mrB/wclass.json", "w"), indent=1, ensure_ascii=False)
-print("已寫 /home/wsl/idcm_ckpt/e8/mrB/wclass.json")
+          open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/wclass.json", "w"), indent=1, ensure_ascii=False)
+print("已寫 /home/wsl/idcm_ckpt/M14/results/e8/mrB/wclass.json")

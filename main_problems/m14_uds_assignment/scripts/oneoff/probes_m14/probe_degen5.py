@@ -324,5 +324,5 @@ _json.dump({"n_states": int(len(EQ)), "n_distinct": int(len(uniq)), "max_mult": 
             "mult_median": float(np.median(sizes)), "mean_mult": len(EQ) / len(uniq),
             "eq_min": float(EQ.min()), "eq_max": float(EQ.max()),
             "min_distinct_gap": float(d[d > tol].min()), "degenerate_cases": det},
-           open("/home/wsl/idcm_ckpt/e8/mrB/degen5.json", "w"), indent=1, ensure_ascii=False)
-print("\n已寫 /home/wsl/idcm_ckpt/e8/mrB/degen5.json")
+           open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/degen5.json", "w"), indent=1, ensure_ascii=False)
+print("\n已寫 /home/wsl/idcm_ckpt/M14/results/e8/mrB/degen5.json")

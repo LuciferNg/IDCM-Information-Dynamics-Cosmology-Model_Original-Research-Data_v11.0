@@ -38,7 +38,7 @@ out = {"gamma_1": mp.nstr(G1, 20), "gamma_44": mp.nstr(G44, 20),
        "required_power_min_over_all_pairs": mp.nstr(max(mp.log(M[a] / M[b]) / mp.log(R) for a, b in pairs), 10),
        "rows": rows,
        "verdict": "純 γ 比不可能承載觀測質量比（任何標記指派皆不可能）" if not any(r["feasible_p_one"] for r in rows) else "部分可能"}
-json.dump(out, open("/home/wsl/idcm_ckpt/e8/mrB/phys_mass_ceiling.json", "w"), indent=1, ensure_ascii=False)
+json.dump(out, open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/phys_mass_ceiling.json", "w"), indent=1, ensure_ascii=False)
 print(f"γ_1 = {mp.nstr(G1,12)}｜γ_44 = {mp.nstr(G44,12)}｜γ_44/γ_1 = {mp.nstr(R,12)}")
 print(f"m ∝ γ^(1/2) 之質量比天花板 = {mp.nstr(mp.sqrt(R),8)}")
 print(f"m ∝ γ^1   之質量比天花板 = {mp.nstr(R,8)}")

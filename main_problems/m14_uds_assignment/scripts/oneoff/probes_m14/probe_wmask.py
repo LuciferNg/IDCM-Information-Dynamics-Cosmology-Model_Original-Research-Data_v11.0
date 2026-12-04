@@ -35,8 +35,8 @@ for w in sorted(mask_of):
                    "masks": [{"mask_bits": format(m, "08b"), "count": c, "example": list(sample[w][m])}
                              for m, c in mask_of[w].most_common()],
                    "total": tot}
-json.dump(out, open("/home/wsl/idcm_ckpt/e8/mrB/wmask.json", "w"), indent=1, ensure_ascii=False)
-print("\n已寫 /home/wsl/idcm_ckpt/e8/mrB/wmask.json")
+json.dump(out, open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/wmask.json", "w"), indent=1, ensure_ascii=False)
+print("\n已寫 /home/wsl/idcm_ckpt/M14/results/e8/mrB/wmask.json")
 for w in (2, 1, -1):
     print(f"\n=== w={w:+d} 之遮罩（前 5）")
     for m, c in mask_of[w].most_common(5):

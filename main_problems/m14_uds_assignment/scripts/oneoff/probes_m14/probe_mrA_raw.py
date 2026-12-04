@@ -4,7 +4,7 @@
 """
 import os, sys, itertools
 os.environ.setdefault("OMP_NUM_THREADS", "1")
-sys.path.insert(0, "/home/wsl/idcm_ckpt/e8")
+sys.path.insert(0, "/home/wsl/idcm_ckpt/M14/data/e8")
 from math import comb
 import numpy as np
 import e7chain as C

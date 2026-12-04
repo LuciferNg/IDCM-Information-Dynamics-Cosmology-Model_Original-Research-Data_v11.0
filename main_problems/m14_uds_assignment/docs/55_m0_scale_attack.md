@@ -122,5 +122,5 @@ MC 核驗：1e−6 層單目標命中率 0.605%（1e5 抽樣）vs 解析 0.586% 
 data/m0_resid_gate.json        目標、族、n_candidates、分層、null、最佳 12（含 provenance）
 data/m0_resid_gate.log         完整 stdout（含 null 解析與 MC 核驗）
 scripts/oneoff/m0_resid_gate.py  生成器（族定義全在碼內，可重跑；oneoff 不入 L1 腳本集）
-/home/wsl/idcm_ckpt/m0_resid/  原始探針與 log（工作副本）
+/home/wsl/idcm_ckpt/_admin/misc/m0_resid/  原始探針與 log（工作副本）
 ```

@@ -46,6 +46,6 @@ print("γ 嚴格遞增:", strict, "⟹ Aut(H) = {e}")
 out["verdict"] = ("ill-posed：指派自由度 79,464（k=3）／5,082,517,440（k=6）且 Aut(H)={e} 無對稱消去；"
                   "預言比散佈跨 " + mp.nstr(mp.log10(hi / lo), 5) + " 個數量級 ⟹ 無約束力")
 print("判詞:", out["verdict"])
-with open("/home/wsl/idcm_ckpt/e8/mrB/s3_assignment_dof.json", "w", encoding="utf-8") as fh:
+with open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/s3_assignment_dof.json", "w", encoding="utf-8") as fh:
     json.dump(out, fh, indent=1, ensure_ascii=False)
 print("→ 落 mrB/s3_assignment_dof.json")

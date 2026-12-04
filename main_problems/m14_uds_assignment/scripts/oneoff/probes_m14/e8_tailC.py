@@ -17,15 +17,15 @@ import os, sys, json, time
 import numpy as np
 from math import comb
 
-for _p in ("/home/wsl/idcm_ckpt/e8", "/home/wsl/.hermes/cache/scratch"):
+for _p in ("/home/wsl/idcm_ckpt/M14/data/e8", "/home/wsl/.hermes/cache/scratch"):
     if os.path.exists(_p + "/e7chain.py"):
         sys.path.insert(0, _p); break
 import e7chain as C
 import e7run as R
 
-CK = os.environ.get("CK", "/home/wsl/idcm_ckpt/e8")
-CK7 = os.environ.get("CK7", "/home/wsl/idcm_ckpt/e7/e7ckpt2")
-TAB7 = os.environ.get("TAB7", "/home/wsl/idcm_ckpt/e7/table7.npy")
+CK = os.environ.get("CK", "/home/wsl/idcm_ckpt/M14/data/e8")
+CK7 = os.environ.get("CK7", "/home/wsl/idcm_ckpt/M14/data/e7/e7ckpt2")
+TAB7 = os.environ.get("TAB7", "/home/wsl/idcm_ckpt/M14/data/e7/table7.npy")
 R.CK = CK7
 C.CK = CK7
 NQ3, NQ5, NQ7 = comb(46, 3), comb(48, 5), comb(50, 7)

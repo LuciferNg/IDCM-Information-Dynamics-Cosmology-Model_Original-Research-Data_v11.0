@@ -64,5 +64,5 @@ for k, v in SECT.items():
     for a in r["assignment"]:
         print(f"     {a[0]:>4}/{a[1]:<4} → 站 {a[2]},{a[3]}")
 out["eps_log"] = EPS
-json.dump(out, open("/home/wsl/idcm_ckpt/e8/mrB/phys_power_fit.json", "w"), indent=1, ensure_ascii=False)
+json.dump(out, open("/home/wsl/idcm_ckpt/M14/results/e8/mrB/phys_power_fit.json", "w"), indent=1, ensure_ascii=False)
 print("判詞:", "完整注入" if out["all9"]["n_injectable_no_reuse"] == out["all9"]["n_pairs"] else "不完整 ⟹ 單一冪不可能")

@@ -36,7 +36,7 @@
 
    n ｜ sign(inv3) ｜ sign(inv5) ｜      R      ｜      P1      ｜      P2      ｜ P1/(R P2) ｜ pred ｜ t2 實 ｜ E2 實 ｜ ① ｜ ②
 Traceback (most recent call last):
-  File "/home/wsl/idcm_ckpt/e8/probe_mrB_law_L3.py", line 387, in <module>
+  File "/home/wsl/idcm_ckpt/M14/src/e8/probe_mrB_law_L3.py", line 387, in <module>
     t2 = inv3**3 * inv5 * (P1 - inv5 * R * P2)
          ~~~~~~~~^~~~~~
 ValueError: operands could not be broadcast together with shapes (15180,) (1712304,) 

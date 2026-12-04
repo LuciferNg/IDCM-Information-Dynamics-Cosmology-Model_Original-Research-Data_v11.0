@@ -17,7 +17,7 @@ import numpy as np
 from math import comb
 import itertools
 
-for _p in ("/home/wsl/idcm_ckpt/e8", "/home/wsl/.hermes/cache/scratch"):
+for _p in ("/home/wsl/idcm_ckpt/M14/data/e8", "/home/wsl/.hermes/cache/scratch"):
     if os.path.exists(_p + "/e7chain.py"):
         sys.path.insert(0, _p); break
 import e7chain as C
@@ -25,8 +25,8 @@ import e7chain as C
 N = 44
 NQ7 = comb(50, 7)
 NQ9 = comb(52, 9)
-CK = os.environ.get("CK", "/home/wsl/idcm_ckpt/e8")
-CKB = "/home/wsl/idcm_ckpt/e7/e7ckptB"
+CK = os.environ.get("CK", "/home/wsl/idcm_ckpt/M14/data/e8")
+CKB = "/home/wsl/idcm_ckpt/M14/data/e7/e7ckptB"
 SH = 5.5
 D9 = 9 / 2 + SH
 G = C.G

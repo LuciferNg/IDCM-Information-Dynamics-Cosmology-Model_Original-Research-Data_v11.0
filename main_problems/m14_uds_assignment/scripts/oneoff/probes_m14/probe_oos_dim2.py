@@ -21,7 +21,7 @@ import mpmath as mp
 
 mp.mp.dps = 45
 N = 44
-OUT = "/home/wsl/idcm_ckpt/e8/mrB/oos_dim2.json"
+OUT = "/home/wsl/idcm_ckpt/M14/results/e8/mrB/oos_dim2.json"
 
 
 def build(m):
