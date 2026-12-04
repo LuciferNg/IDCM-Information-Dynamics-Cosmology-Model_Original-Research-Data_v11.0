@@ -411,6 +411,15 @@ def main():
     chk("B32 儀表板 conv 仍 3 行", sum(s28b["per_family"]["conv"].values()) == 3,
         str(s28b["per_family"]["conv"]))
 
+    # B33 m_h 餘 2 行（M35 結案／M22 剩 1）
+    chk("B33 m_h open == 1（只剩 m22）", s28b["per_family"]["m_h"].get("open") == 1,
+        str(s28b["per_family"]["m_h"]))
+    chk("B33 N_d open == 11（blanket 誤判已修）", s28b["per_family"]["N_d"].get("open") == 11,
+        str(s28b["per_family"]["N_d"]))
+    chk("B33 docs/06 載 M35 行內標記與 M22 時戳表性質",
+        "兩個舊值皆屬作廢" in d06b and "時戳表" in d06b)
+    chk("B33 docs/06 載 blanket 誤判自查", "誤判 N_d 3 行" in d06b)
+
     # ---------------- C. docs/03 套用狀態（斷鏈偵測） ----------------
     applied = {
         "D1": (f"{M14}/docs/49_final_push.md", "### 24.5 附註（append-only；M31"),

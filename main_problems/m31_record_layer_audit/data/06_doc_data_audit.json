@@ -778,7 +778,7 @@
   {
    "name": "B28 S26 總行數 == 27",
    "ok": true,
-   "detail": "{'open': 16, 'blanket': 7, 'corrected': 2, 'fixed': 2}"
+   "detail": "{'open': 15, 'blanket': 8, 'corrected': 2, 'fixed': 2}"
   },
   {
    "name": "B28 S26 三家族齊（N_d/m_h/conv）",
@@ -788,7 +788,7 @@
   {
    "name": "B28 S26 per_family 行數 11/13/3",
    "ok": true,
-   "detail": "{'N_d': {'open': 11}, 'm_h': {'open': 2, 'blanket': 7, 'corrected': 2, 'fixed': 2}, 'conv': {'open': 3}}"
+   "detail": "{'N_d': {'open': 11}, 'm_h': {'open': 1, 'blanket': 8, 'corrected': 2, 'fixed': 2}, 'conv': {'open': 3}}"
   },
   {
    "name": "B28 docs/06 載三次收緊教訓",
@@ -828,17 +828,17 @@
   {
    "name": "B30 儀表板總數 27 且進度 >= 11",
    "ok": true,
-   "detail": "11/27"
+   "detail": "12/27"
   },
   {
    "name": "B30 m_h 家族已有 blanket／corrected／fixed",
    "ok": true,
-   "detail": "{'open': 2, 'blanket': 7, 'corrected': 2, 'fixed': 2}"
+   "detail": "{'open': 1, 'blanket': 8, 'corrected': 2, 'fixed': 2}"
   },
   {
    "name": "B30 m_h 剩餘 open <= 2",
    "ok": true,
-   "detail": "{'open': 2, 'blanket': 7, 'corrected': 2, 'fixed': 2}"
+   "detail": "{'open': 1, 'blanket': 8, 'corrected': 2, 'fixed': 2}"
   },
   {
    "name": "B30 docs/06 載 blanket 第四態",
@@ -879,6 +879,26 @@
    "name": "B32 儀表板 conv 仍 3 行",
    "ok": true,
    "detail": "{'open': 3}"
+  },
+  {
+   "name": "B33 m_h open == 1（只剩 m22）",
+   "ok": true,
+   "detail": "{'open': 1, 'blanket': 8, 'corrected': 2, 'fixed': 2}"
+  },
+  {
+   "name": "B33 N_d open == 11（blanket 誤判已修）",
+   "ok": true,
+   "detail": "{'open': 11}"
+  },
+  {
+   "name": "B33 docs/06 載 M35 行內標記與 M22 時戳表性質",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B33 docs/06 載 blanket 誤判自查",
+   "ok": true,
+   "detail": ""
   },
   {
    "name": "C 套用狀態量測完整（8 份，每份 bool）",
@@ -922,8 +942,8 @@
   }
  ],
  "summary": {
-  "pass": 184,
-  "total": 184
+  "pass": 188,
+  "total": 188
  },
  "applied_status": {
   "D1": {

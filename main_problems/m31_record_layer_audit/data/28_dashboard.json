@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-04T14:26:18+08:00",
+ "ts": "2026-12-04T15:36:56+08:00",
  "counts": {
-  "open": 16,
-  "blanket": 7,
+  "open": 15,
+  "blanket": 8,
   "corrected": 2,
   "fixed": 2
  },
@@ -11,8 +11,8 @@
    "open": 11
   },
   "m_h": {
-   "open": 2,
-   "blanket": 7,
+   "open": 1,
+   "blanket": 8,
    "corrected": 2,
    "fixed": 2
   },
@@ -20,7 +20,7 @@
    "open": 3
   }
  },
- "progress": "11/27",
+ "progress": "12/27",
  "rows": [
   {
    "family": "N_d",
@@ -234,9 +234,9 @@
    "file": "main_problems/m35_stage2_pair_extension_audit/docs/11_attack_routes.md",
    "line": 13,
    "text": "| 散射／標度 | **M28-R1 `m_δW=13.9505` 層級**（O37 `κ_lat=B⁻²`，超臨界 13.73×，未裁定；自洽值 `m_h=4M₀/√123=10.0629631`） | 同上；`√123/8 = 1.3863 ≠ 1` ⟹ 不同位勢 | 🟡 未裁（標度層） |",
-   "status": "open",
+   "status": "blanket",
    "now_line": 13,
-   "trigger": null
+   "trigger": "11_attack_routes.md: | 散射／標度 | **M28-R1 `m_δW=13.9505` 層級**（O37 `κ_lat=B⁻²`，超臨界 13.73×，未裁定；自洽值 `m_h=4M₀/√123=10.0629631`）**【兩個舊值皆屬舊"
   },
   {
    "family": "conv",

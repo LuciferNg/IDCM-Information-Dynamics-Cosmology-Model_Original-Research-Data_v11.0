@@ -51,7 +51,10 @@ def load_families():
     return base
 
 
-BLANKET_TOK = {"m_h": ("10.0629631", "4M₀/√123"), "N_d": ("N_d",), "conv": ("除數",)}
+# 家族 → (模式, 必須全部出現之 token)。mode "line"＝標記行自身須含全部 token；"window"＝±3 行內
+BLANKET_TOK = {"m_h": ("window", ("10.0629631", "4M₀/√123")),
+               "N_d": ("line", ("N_d", "88")),
+               "conv": ("line", ("除數", "鏈"))}
 _bl_cache = {}
 
 
@@ -72,9 +75,14 @@ def blanket_clause(rec, family):
                     txt = open(os.path.join(dp, f), encoding="utf-8", errors="replace").read()
                 except OSError:
                     continue
-                for ln in txt.split("\n"):
-                    if (re.search(r"一律|全部|凡", ln) and re.search(r"歷史值|作廢", ln)
-                            and any(t in ln for t in BLANKET_TOK.get(family, ()))):
+                lines = txt.split("\n")
+                for idx, ln in enumerate(lines):
+                    if not (re.search(r"一律|全部|凡|皆|均|一概", ln)
+                            and re.search(r"歷史值|作廢|已作廢|舊值", ln)):
+                        continue
+                    mode, toks = BLANKET_TOK.get(family, ("line", ()))
+                    scope = ln if mode == "line" else "\n".join(lines[max(0, idx - 3):idx + 4])
+                    if toks and all(t in scope for t in toks):
                         hit = f"{f}: {ln.strip()[:110]}"
                         break
                 if hit:
