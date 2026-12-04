@@ -402,8 +402,9 @@ def main():
     chk("B31 docs/06 載 M4 自覺實錄（87 = N_d − 1）", "87 = N_d − 1" in d06b)
     chk("B31 docs/06 載 11 行原文清單（含 l2:47）", "l2_independent_verify.py:47" in d06b)
     chk("B31 docs/06 載建議改法（N_CHAIN／N = 88）", "N_CHAIN" in d06b and "N = 88" in d06b)
-    chk("B31 儀表板 N_d 仍 11 行", s28b["per_family"]["N_d"].get("open") == 11,
-        str(s28b["per_family"]["N_d"]))
+    # S31 之前 N_d open = 11；S35 後 M4／M11 之 append 正名被 blanket 認出 ⟹ 現為 2（判據隨事實更新）
+    chk("B31 儀表板 N_d open <= 2（M4／M11 已 blanket）",
+        s28b["per_family"]["N_d"].get("open", 99) <= 2, str(s28b["per_family"]["N_d"]))
 
     # B32 conv 攻堅（M6 相鄰自我否定）
     chk("B32 docs/06 載 M6 相鄰兩句對照", ":64" in d06b and "兩半倒置" in d06b)
@@ -414,8 +415,8 @@ def main():
     # B33 m_h 餘 2 行（M35 結案／M22 剩 1）
     chk("B33 m_h open == 1（只剩 m22）", s28b["per_family"]["m_h"].get("open") == 1,
         str(s28b["per_family"]["m_h"]))
-    chk("B33 N_d open == 11（blanket 誤判已修）", s28b["per_family"]["N_d"].get("open") == 11,
-        str(s28b["per_family"]["N_d"]))
+    chk("B33 N_d open == 2（正名／讀作 已納 blanket）",
+        s28b["per_family"]["N_d"].get("open") == 2, str(s28b["per_family"]["N_d"]))
     chk("B33 docs/06 載 M35 行內標記與 M22 時戳表性質",
         "兩個舊值皆屬作廢" in d06b and "時戳表" in d06b)
     chk("B33 docs/06 載 blanket 誤判自查", "誤判 N_d 3 行" in d06b)

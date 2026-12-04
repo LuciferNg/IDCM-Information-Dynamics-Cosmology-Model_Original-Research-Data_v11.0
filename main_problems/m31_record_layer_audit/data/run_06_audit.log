@@ -153,9 +153,9 @@
 [PASS] B27 S25 artifact >= 6  {'defect': 2, 'labeled': 2, 'artifact': 8}
 [PASS] B27 docs/06 載 5.2472222222 誤報與實算
 [PASS] B27 docs/06 載 S12 總結帳（13 行全屬 m_h）
-[PASS] B28 S26 總行數 == 27  {'open': 15, 'blanket': 8, 'corrected': 2, 'fixed': 2}
+[PASS] B28 S26 總行數 == 27  {'blanket': 16, 'open': 6, 'fixed': 3, 'corrected': 2}
 [PASS] B28 S26 三家族齊（N_d/m_h/conv）  ['N_d', 'm_h', 'conv']
-[PASS] B28 S26 per_family 行數 11/13/3  {'N_d': {'open': 11}, 'm_h': {'open': 1, 'blanket': 8, 'corrected': 2, 'fixed': 2}, 'conv': {'open': 3}}
+[PASS] B28 S26 per_family 行數 11/13/3  {'N_d': {'blanket': 8, 'open': 2, 'fixed': 1}, 'm_h': {'open': 1, 'blanket': 8, 'corrected': 2, 'fixed': 2}, 'conv': {'open': 3}}
 [PASS] B28 docs/06 載三次收緊教訓
 [PASS] B28 S26 selftest 判 fixed
 [PASS] B29 S27 unknown 條數 <= 60  {'A-結構型': {'clusters': 1, 'hits': 1}, 'B-衍生理': {'clusters': 0, 'hits': 0}, 'C-雜訊型': {'clusters': 17, 'hits': 43}}
@@ -163,19 +163,19 @@
 [PASS] B29 註冊表 Sigma_gamma 已有 55/8/178  ['88', '55', '8', '178', '28', '10.0']
 [PASS] B29 註冊表有 collision 欄（m_h／N_d）
 [PASS] B29 docs/06 載第二註冊缺口
-[PASS] B30 儀表板總數 27 且進度 >= 11  12/27
+[PASS] B30 儀表板總數 27 且進度 >= 11  21/27
 [PASS] B30 m_h 家族已有 blanket／corrected／fixed  {'open': 1, 'blanket': 8, 'corrected': 2, 'fixed': 2}
 [PASS] B30 m_h 剩餘 open <= 2  {'open': 1, 'blanket': 8, 'corrected': 2, 'fixed': 2}
 [PASS] B30 docs/06 載 blanket 第四態
 [PASS] B31 docs/06 載 M4 自覺實錄（87 = N_d − 1）
 [PASS] B31 docs/06 載 11 行原文清單（含 l2:47）
 [PASS] B31 docs/06 載建議改法（N_CHAIN／N = 88）
-[PASS] B31 儀表板 N_d 仍 11 行  {'open': 11}
+[PASS] B31 儀表板 N_d open <= 2（M4／M11 已 blanket）  {'blanket': 8, 'open': 2, 'fixed': 1}
 [PASS] B32 docs/06 載 M6 相鄰兩句對照
 [PASS] B32 docs/06 載一句改法
 [PASS] B32 儀表板 conv 仍 3 行  {'open': 3}
 [PASS] B33 m_h open == 1（只剩 m22）  {'open': 1, 'blanket': 8, 'corrected': 2, 'fixed': 2}
-[PASS] B33 N_d open == 11（blanket 誤判已修）  {'open': 11}
+[PASS] B33 N_d open == 2（正名／讀作 已納 blanket）  {'blanket': 8, 'open': 2, 'fixed': 1}
 [PASS] B33 docs/06 載 M35 行內標記與 M22 時戳表性質
 [PASS] B33 docs/06 載 blanket 誤判自查
 [PASS] B34 S28 五項全 PASS

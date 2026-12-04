@@ -55,6 +55,10 @@ def main():
     root = next((h for h in s14["found"] if h["file"].endswith("scripts/17_na10_time_sector.py")), None)
     c5 = s14["hits"] == 3 and root is not None
     c6 = "88 配 90、90 配 88" in card or "數字互相對調" in card
+    # C7 S34：卡已載「除數 ≠ 數值」一節，且與 S34 掃描結果一致（A 類恆為 0）
+    s35 = json.load(open(os.path.join(HERE, "data", "35_divisor_value_collision.json"), encoding="utf-8"))
+    c7 = ("除數 N」≠「數值 N" in card or "除數 N ≠ 數值 N" in card
+          or "標籤與數值共用" in card) and not any(h["class"].startswith("A") for h in s35["hits"])
 
     res = {"C1": {"s_ring": s_ring, "s_diri": s_diri,
                   "s_ring_num": mp.nstr(s_ring_num, 18), "s_diri_num": mp.nstr(s_diri_num, 18),
@@ -64,7 +68,8 @@ def main():
            "C3": {"pass": bool(c3)},
            "C4": {"pass": bool(c4)},
            "C5": {"s14_hits": s14["hits"], "root_found": root is not None, "pass": bool(c5)},
-           "C6": {"pass": bool(c6)}}
+           "C6": {"pass": bool(c6)},
+           "C7": {"pass": bool(c7)}}
 
     print("=" * 80)
     print("M31 S29 — 鏈名配對正典卡機核（docs/14）")
@@ -75,6 +80,7 @@ def main():
     print(f"C4 卡片四型＋口訣＋三樣式＋M6 實錄 ⟹ {'PASS' if c4 else 'FAIL'}")
     print(f"C5 與 S14 一致（hits = {s14['hits']}，根因在 m6 scripts/17）⟹ {'PASS' if c5 else 'FAIL'}")
     print(f"C6 數字互換規則在卡 ⟹ {'PASS' if c6 else 'FAIL'}")
+    print(f"C7 卡載「除數 ≠ 數值」且 S34 A 類為 0 ⟹ {'PASS' if c7 else 'FAIL'}")
     ok = all(v["pass"] for v in res.values())
     json.dump(res, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"\n{'ALL PASS' if ok else 'HAS FAIL'}｜written {OUT}")

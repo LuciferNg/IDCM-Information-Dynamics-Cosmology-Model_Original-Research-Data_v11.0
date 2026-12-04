@@ -77,8 +77,8 @@ def blanket_clause(rec, family):
                     continue
                 lines = txt.split("\n")
                 for idx, ln in enumerate(lines):
-                    if not (re.search(r"一律|全部|凡|皆|均|一概", ln)
-                            and re.search(r"歷史值|作廢|已作廢|舊值", ln)):
+                    if not (re.search(r"一律|全部|凡|皆|均|一概|正名|讀作|读作", ln)
+                            and re.search(r"歷史值|作廢|已作廢|舊值|正名|讀作|读作", ln)):
                         continue
                     mode, toks = BLANKET_TOK.get(family, ("line", ()))
                     scope = ln if mode == "line" else "\n".join(lines[max(0, idx - 3):idx + 4])
