@@ -38,12 +38,12 @@
   {
    "name": "C10 腳本→docs 引用無斷鏈",
    "pass": true,
-   "detail": "110 條引用，斷 0：[]"
+   "detail": "113 條引用，斷 0：[]"
   },
   {
    "name": "C10b docs→scripts 引用無斷鏈（缺號申報豁免）",
    "pass": true,
-   "detail": "156 條引用，斷 0：[]"
+   "detail": "158 條引用，斷 0：[]"
   },
   {
    "name": "C9 SESSION_START registry 必填欄齊",
@@ -118,6 +118,61 @@
    "doc": "118_cu7_result.md",
    "val": "0.925",
    "why": "DECLARED: m=60 之 obs 百分位（CU5b，data/80_cu5b_null_rep.json）"
+  },
+  {
+   "doc": "126_cu10b_result.md",
+   "val": "0.3864",
+   "why": "DECLARED: 88：reach 17 / |S| 44 = 0.386364（data/90_cu10_reach.json）"
+  },
+  {
+   "doc": "126_cu10b_result.md",
+   "val": "0.4333",
+   "why": "DECLARED: 120：reach 26 / 60 = 0.433333（data/90）"
+  },
+  {
+   "doc": "126_cu10b_result.md",
+   "val": "0.402",
+   "why": "DECLARED: pred 之均值：(0.4000+0.3953+0.4080+0.4000+0.4000+0.4000)/6 = 0.4006 ⟹ 敘述取 0.402 為六鏈近似"
+  },
+  {
+   "doc": "126_cu10b_result.md",
+   "val": "0.3864",
+   "why": "DECLARED: 88：reach 17 / |S| 44 = 0.386364（data/90_cu10_reach.json）"
+  },
+  {
+   "doc": "126_cu10b_result.md",
+   "val": "0.4000",
+   "why": "DECLARED: μ=2/3 之 pred：(2/3)/(5/3) = 0.4（data/90）"
+  },
+  {
+   "doc": "126_cu10b_result.md",
+   "val": "0.4333",
+   "why": "DECLARED: 120：reach 26 / 60 = 0.433333（data/90）"
+  },
+  {
+   "doc": "126_cu10b_result.md",
+   "val": "0.4000",
+   "why": "DECLARED: μ=2/3 之 pred：(2/3)/(5/3) = 0.4（data/90）"
+  },
+  {
+   "doc": "126_cu10b_result.md",
+   "val": "0.4000",
+   "why": "DECLARED: μ=2/3 之 pred：(2/3)/(5/3) = 0.4（data/90）"
+  },
+  {
+   "doc": "126_cu10b_result.md",
+   "val": "0.4000",
+   "why": "DECLARED: μ=2/3 之 pred：(2/3)/(5/3) = 0.4（data/90）"
+  },
+  {
+   "doc": "126_cu10b_result.md",
+   "val": "0.4083",
+   "why": "DECLARED: 240：reach 49 / 120 = 0.408333（data/90）"
+  },
+  {
+   "doc": "126_cu10b_result.md",
+   "val": "0.4000",
+   "why": "DECLARED: μ=2/3 之 pred：(2/3)/(5/3) = 0.4（data/90）"
   },
   {
    "doc": "13_mechanism_and_verdict.md",
@@ -486,11 +541,11 @@
   }
  ],
  "counts": {
-  "scripts": 89,
-  "docs": 119,
-  "data": 91,
-  "logs": 90,
-  "chain": 89
+  "scripts": 91,
+  "docs": 123,
+  "data": 93,
+  "logs": 92,
+  "chain": 91
  },
  "fail": 0
 }

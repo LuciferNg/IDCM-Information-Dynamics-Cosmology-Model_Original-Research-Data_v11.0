@@ -109,6 +109,8 @@ run 86 scripts/86_cu7_decomp.py
 run 87 scripts/87_cu7b_decomp.py
 run 88 scripts/88_cu8_max_mode.py
 run 89 scripts/89_theorems.py
+run 90 scripts/90_cu10_reach.py
+run 91 scripts/91_cu10b_odd.py
 /usr/bin/python3 scripts/normalise_canonical.py > logs/_normalise.out 2>&1
 run 54 scripts/54_audit_verify.py
 echo "# chain_fail=$fail" >> "$out"
