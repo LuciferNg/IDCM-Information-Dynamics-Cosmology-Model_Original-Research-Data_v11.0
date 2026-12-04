@@ -1,0 +1,228 @@
+{
+ "symbols": {
+  "N": {
+   "scan": "not-scanable",
+   "canon": "88",
+   "role": "鏈長（88 站環鏈）",
+   "alternates": [
+    {
+     "value": "176",
+     "condition": "全譜和 Σ_{0..87} 4sin²(πn/88) = 2N",
+     "evidence": "代數恆等"
+    }
+   ],
+   "forbidden": [
+    {
+     "value": "44",
+     "why": "44 = N_d（半維度），非鏈長"
+    }
+   ]
+  },
+  "N_d": {
+   "scan": "strict",
+   "canon": "44",
+   "role": "半維度（= N/2；γ_n + γ_{44−n} = 4 之對稱軸）",
+   "alternates": [
+    {
+     "value": "45",
+     "condition": "分母 61 之替代理論（已否證 8/8 整數身份）",
+     "evidence": "m3 docs/10_round10_omega_b_fork.md"
+    },
+    {
+     "value": "60",
+     "condition": "鏈長敏感度測試 N = 120 ⟹ N_d = N/2 = 60（非正典鏈）",
+     "evidence": "m15 scripts/19:55"
+    },
+    {
+     "value": "2",
+     "condition": "族參數義（N_d = 60 − s，inline 定義；建議改名 N_res）",
+     "evidence": "m21 final_result:303；m24 docs/30:4"
+    }
+   ],
+   "forbidden": [
+    {
+     "value": "88",
+     "why": "鏈長係 N；此誤用見 M31 S15／S16（17 次／7 記錄）"
+    }
+   ],
+   "collision": "★ m21／m24 之族參數 `N_d = 60 − s`（inline 定義）係另一物件 ⟹ 建議改名 N_res"
+  },
+  "Sigma_gamma": {
+   "scan": "strict",
+   "canon": "90",
+   "role": "環鏈（除數 88）",
+   "alternates": [
+    {
+     "value": "88",
+     "condition": "Dirichlet ℓ²(Z₉₀)（除數 90）",
+     "evidence": "M31 D8 §51.2；M26 docs/02 §三"
+    },
+    {
+     "value": "55",
+     "condition": "O5 之 9 模式受保護集 P={1,2,3,4,5,7,9,11,13}（Σγ = 55 = F₁₀）",
+     "evidence": "m36 docs/01:24（引 v10 O137 §五）"
+    },
+    {
+     "value": "8",
+     "condition": "子集恆等 Σγ = 2γ_max = 8（同一子扇區內）",
+     "evidence": "m15 docs/19:74"
+    },
+    {
+     "value": "178",
+     "condition": "全環分區和 = Σγ_odd(88) + Σγ_even(90)",
+     "evidence": "m3 docs/01:18"
+    }
+   ],
+   "forbidden": []
+  },
+  "Sigma_gamma_odd": {
+   "scan": "strict",
+   "canon": "44",
+   "role": "奇 n 對 × 4（s₂ 扇區）",
+   "alternates": [
+    {
+     "value": "46",
+     "condition": "s₀ 扇區（ℤ₄ 橋：Σγ^(c) = N_d + (μ², −sec88, 0, +sec88)）",
+     "evidence": "M31 記錄 §ℤ₄ 橋；m28／m3"
+    },
+    {
+     "value": "88",
+     "condition": "88-mode 分區（O163 寫法；44-mode 時為 44 —— 兩者皆對）",
+     "evidence": "m3 docs/01_round1_partition_null.md:22"
+    }
+   ],
+   "forbidden": []
+  },
+  "gamma_max": {
+   "scan": "strict",
+   "canon": "4",
+   "role": "環鏈 γ₄₄ = 4（最大本徵值）",
+   "alternates": [
+    {
+     "value": "3.99512810052",
+     "condition": "Dirichlet γ₄₄（除數 90）",
+     "evidence": "m20 scripts/00_reproduction_gate.py"
+    }
+   ],
+   "forbidden": []
+  },
+  "h11": {
+   "scan": "strict",
+   "canon": "36",
+   "role": "CY₃ Hodge 數（鏈側推導）",
+   "alternates": [],
+   "forbidden": [
+    {
+     "value": "134",
+     "why": "134 = h11 + h21；係除數誤配（regex 假陽性）"
+    },
+    {
+     "value": "59",
+     "why": "F2 失敗路線之輸出（除子數 Σ = |G|−1 = 59 ≠ 36）"
+    }
+   ]
+  },
+  "h21": {
+   "scan": "strict",
+   "canon": "98",
+   "role": "CY₃ Hodge 數",
+   "alternates": [],
+   "forbidden": [
+    {
+     "value": "134",
+     "why": "134 = h11 + h21"
+    }
+   ]
+  },
+  "N_gen": {
+   "scan": "strict",
+   "canon": "3",
+   "role": "世代數 = B − 1 = γ_max − 1",
+   "alternates": [
+    {
+     "value": "2",
+     "condition": "判別力反事實（+40.8σ）"
+    },
+    {
+     "value": "4",
+     "condition": "判別力反事實（−21.1σ）"
+    }
+   ],
+   "forbidden": []
+  },
+  "N_q": {
+   "scan": "strict",
+   "canon": "3",
+   "role": "夸克數",
+   "alternates": [
+    {
+     "value": "2",
+     "condition": "MD1 定理條件（N_q = 2 時 χ = 0 ⟺ 譜在殼）",
+     "evidence": "m18 SESSION_START:125"
+    }
+   ],
+   "forbidden": []
+  },
+  "L9": {
+   "scan": "strict",
+   "canon": "76",
+   "role": "Lucas 數 L₉",
+   "alternates": [],
+   "forbidden": []
+  },
+  "L7": {
+   "scan": "strict",
+   "canon": "29",
+   "role": "Lucas 數 L₇",
+   "alternates": [],
+   "forbidden": []
+  },
+  "E_6": {
+   "scan": "strict",
+   "canon": "-631.576826694853",
+   "role": "6 階鏈能和（7 模非 9 模）",
+   "alternates": [],
+   "forbidden": [
+    {
+     "value": "-546.319250994",
+     "why": "舊 GPU V^{7→5} 值，已作廢（m14 docs/51）"
+    }
+   ]
+  },
+  "E_7": {
+   "scan": "strict",
+   "canon": "+10325.58894",
+   "role": "7 階鏈能和",
+   "alternates": [],
+   "forbidden": [
+    {
+     "value": "-199887.348002301500",
+     "why": "E_8 舊值，非 E_7"
+    }
+   ]
+  },
+  "m_h": {
+   "scan": "strict",
+   "canon": "78.9157048",
+   "role": "希格斯質量（Layer D，= √8M₀）",
+   "alternates": [],
+   "forbidden": [
+    {
+     "value": "10.0629631",
+     "why": "層 C 舊值（4M₀/√123），已作廢"
+    },
+    {
+     "value": "13.9505",
+     "why": "層 C／O37 歷史公約（v = √123/4 M₀），已標歷史"
+    },
+    {
+     "value": "20.1259",
+     "why": "層 C／O37 歷史公約，已標歷史"
+    }
+   ],
+   "collision": "★ m5／m11 之 `m_h` 指【強子質量】（表列 1.27、0.495、4.18 MeV 等），與希格斯 m_h 同符號不同義 ⟹ 掃描時須排除「強子／介子／表列」語境"
+  }
+ },
+ "n": 14,
+ "selfcheck_pass": true
+}

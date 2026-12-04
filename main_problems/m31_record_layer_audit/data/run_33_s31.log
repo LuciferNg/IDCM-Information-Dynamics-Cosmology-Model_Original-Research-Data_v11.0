@@ -1,0 +1,9 @@
+====================================================================================
+M31 S31 — 第三類範式判定 ＋ λ／Ω 入冊
+====================================================================================
+T1 精確核：λ_C = 2/123（0.0162601626016）｜λ_B = (5+3√5)/8 = 1.4635254915624211362｜λ_B 恆等 OK
+     λ_P = 1/32 = 0.03125｜Ω = 3/60 + 16/60 + 41/60 = 1 ⟹ OK｜24λ_B ÷ (16/41) = 90.0068177311 ⟹ PASS
+T2 掃 2539 檔：λ 1（唯一條屬符號碰撞）／Ω 0 ⟹ NO_CARD_NEEDED
+T3 入冊：added []｜skipped ['λ_C', 'λ_B', 'λ_P', 'Ω_b', 'Ω_DM', 'Ω_Λ']｜共 20 符號｜自檢 {'A1_has_canon': True, 'A2_alt_has_cond': True, 'A3_forbidden_has_why': True, 'A4_canon_not_forbidden': True, 'A5_scan_field': True} ⟹ WRITTEN
+
+ALL PASS｜written /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m31_record_layer_audit/data/33_family3_verdict.json

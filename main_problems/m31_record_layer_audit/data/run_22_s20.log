@@ -1,15 +1,15 @@
 ================================================================================
 M31 S20 — 註冊表驅動之賦值檢查（14 符號）
 ================================================================================
-掃描檔 = 2379
+掃描檔 = 2394
 
 符號                canon   alt  altcond  refuted  FORBID   unk
 N                     0     0        0        0       0     0
-N_d                 283    14        0       22      13     3
-Sigma_gamma         354   105        3        7       0    12
+N_d                 281    15        0       20      15     3
+Sigma_gamma         352   109        3        7       0    12
 Sigma_gamma_odd      23     2        0        0       0     0
 gamma_max            65     1        0        0       0     0
-h11                 107     0        0        0       2     1
+h11                 108     0        0        0       2     1
 h21                  72     0        0        0       0     0
 N_gen                99     7        0        0       0     6
 N_q                  37     5        2        0       0     0
@@ -17,9 +17,25 @@ L9                    4     0        0        0       0     0
 L7                    3     0        0        0       0     0
 E_6                   5     0        0        3       4     0
 E_7                   3     0        0        0       0     0
-m_h                  11     0        0        3       4    22
+m_h                  11     0        0        3       4    20
+λ_C                  14     0        0        0       0     0
+λ_B                   0     0        0        0       0     0
+Ω_b                  50     7        1        0       0     1
+Ω_DM                  2     2        0        0       0     0
+Ω_Λ                  23     4        0        0       0     0
 
-合計：forbidden 23｜unknown 44
+合計：forbidden 25｜unknown 43
+
+[N_d / forbidden] 15 例：
+   main_problems/m34_a5_breaking_label_source/docs/09_audit_report.md:358  88  M31 報：m34 有 `N_d = 88` 1 處（全庫 17 次／7 記錄之一）。
+   main_problems/m34_a5_breaking_label_source/docs/09_audit_report.md:359  88  實核：**1 處**＝`scripts/04_rigidity.py:15` docstring「N = 90（N_d = 45）、N = 176（N_d = 88）」。
+   main_problems/m4_mass_spectral_readout/01_problem_record.md:571  88  **判別力檢定**：12 個結構形式（係數只由 `B=4`、`N_q=3`、`N_d=88`、`N_gen=3` 構成）中 **7 個通過 χ²<3**
+   main_problems/m4_mass_spectral_readout/01_problem_record.md:746  88  - `l2_independent_verify.py`：**零 L1 import、零 docs 讀**，由原始輸入（FLAG24／PDG／O257 R7／`N_d=88`／`L9=76`）重推 33 項；其中譜代數由
+
+[N_d / unknown] 3 例：
+   main_problems/m4_mass_spectral_readout/docs/15_exponent8.md:12  244.2372173  上游：docs/10 §四（M_EW = M_Pl γ₁⁸ N_d = 244.2372173 GeV vs v_SM 246.2196 ⟹ dev 0.8051%；
+   main_problems/m4_mass_spectral_readout/docs/15_exponent8.md:92  244.2372173  7. **最終裁定**：`M_EW = M_Pl γ₁⁸ N_d = 244.2372173 GeV`（dev 0.8051%）維持 **🟡 結構實例**，但**指數 8 無事前推導、密度不可辨識** ⟹ 不得作閉合證據
+   main_problems/m4_mass_spectral_readout/scripts/15_exponent8.py:3  244.2372173  上游：docs/10 §四（M_EW = M_Pl γ₁⁸ N_d = 244.2372173 GeV vs v_SM 246.2196 ⟹ dev 0.8051%；
 
 [m_h / forbidden] 4 例：
    main_problems/m35_stage2_pair_extension_audit/docs/12_round1_r1_r2_r3.md:93  13.9505  本檔真值表列 `v = 2M₀ ⟹ m_h = 10.0630`、`v = √123/4 M₀ ⟹ m_h = 13.9505`，屬**層 C／O37 之歷史公約**。
@@ -27,11 +43,11 @@ m_h                  11     0        0        3       4    22
    main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md:447  10.0629631  → M35：層 A/B 排除 ＋ 層 C 鎖定（m_h = 10.0629631、σ = 0.2404452 M₀³ 不變）
    main_problems/m28_wfield_selfcoupling_g4/README.md:10  10.0629631  > 註：`data/*.json` 內含 27 條層 C 時期之執行紀錄（m_h = 10.0629631），屬歷史輸出不可重寫；
 
-[m_h / unknown] 22 例：
-   main_problems/m35_stage2_pair_extension_audit/final_result.md:164  1.594  Γ_total = 1.2578976 MeV、Γ 除 m_h = 1.594%、τ = 5.23264e−22 s ⟹ 窄共振，無真發散。
+[m_h / unknown] 20 例：
    main_problems/m35_stage2_pair_extension_audit/docs/12_round1_r1_r2_r3.md:93  10.0630  本檔真值表列 `v = 2M₀ ⟹ m_h = 10.0630`、`v = √123/4 M₀ ⟹ m_h = 13.9505`，屬**層 C／O37 之歷史公約**。
-   main_problems/m35_stage2_pair_extension_audit/docs/27_closeout_and_inbound.md:140  1.594  Γ 除 m_h = 1.594%、τ = 5.23264e−22 s ⟹ 重求和後為窄共振，無真發散。
    main_problems/m35_stage2_pair_extension_audit/scripts/28_apply_notes.py:109  10.0630  本檔真值表列 `v = 2M₀ ⟹ m_h = 10.0630`、`v = √123/4 M₀ ⟹ m_h = 13.9505`，屬**層 C／O37 之歷史公約**。
+   main_problems/m14_uds_assignment/docs/49_final_push.md:1998  125.25  λ_SM = 0.12907（v_SM = 246.2196 GeV、m_h = 125.25 GeV）
+   main_problems/m14_uds_assignment/scripts/oneoff/probes_m14/probe_s2_lambda_trap.py:22  125.25  LAM_OBS = mp.mpf("0.12907")      # SM Higgs quartic λ = m_h²/(2v²)（v=246.2196 GeV, m_h=125.25）
 
 [h11 / forbidden] 2 例：
    main_problems/m24_structural_language_layer/scripts/02_l1_hodge_functor.py:193  59  ck("F2-b  除子數 = Σ_非單位元素 1 = |G| − 1 = 59（恆等）⟹ F2 給 h11 = 59 ≠ 36",
@@ -39,17 +55,6 @@ m_h                  11     0        0        3       4    22
 
 [h11 / unknown] 1 例：
    main_problems/m24_structural_language_layer/docs/17_audit_report.md:119  43  `h11 = 43` 是否任何已註冊量？（未查；若無，屬新數字，須另案）
-
-[N_d / forbidden] 13 例：
-   main_problems/m4_mass_spectral_readout/01_problem_record.md:571  88  **判別力檢定**：12 個結構形式（係數只由 `B=4`、`N_q=3`、`N_d=88`、`N_gen=3` 構成）中 **7 個通過 χ²<3**
-   main_problems/m4_mass_spectral_readout/01_problem_record.md:746  88  - `l2_independent_verify.py`：**零 L1 import、零 docs 讀**，由原始輸入（FLAG24／PDG／O257 R7／`N_d=88`／`L9=76`）重推 33 項；其中譜代數由
-   main_problems/m4_mass_spectral_readout/docs/29_operator_structure.md:84  88  | V5 | 不得引入未註冊常數；`B = 4`、`N_d = 88`、`N_gen = 3` 之外唔准加 |
-   main_problems/m4_mass_spectral_readout/docs/30_prediction_envelope.md:18  88  ## 二、模型類（12 個，全部係數只由已註冊整數 `B = 4`、`N_q = 3`、`N_d = 88`、`N_gen = 3` 構成）
-
-[N_d / unknown] 3 例：
-   main_problems/m4_mass_spectral_readout/docs/15_exponent8.md:12  244.2372173  上游：docs/10 §四（M_EW = M_Pl γ₁⁸ N_d = 244.2372173 GeV vs v_SM 246.2196 ⟹ dev 0.8051%；
-   main_problems/m4_mass_spectral_readout/docs/15_exponent8.md:92  244.2372173  7. **最終裁定**：`M_EW = M_Pl γ₁⁸ N_d = 244.2372173 GeV`（dev 0.8051%）維持 **🟡 結構實例**，但**指數 8 無事前推導、密度不可辨識** ⟹ 不得作閉合證據
-   main_problems/m4_mass_spectral_readout/scripts/15_exponent8.py:3  244.2372173  上游：docs/10 §四（M_EW = M_Pl γ₁⁸ N_d = 244.2372173 GeV vs v_SM 246.2196 ⟹ dev 0.8051%；
 
 [Sigma_gamma / unknown] 12 例：
    main_problems/m2_sync_desync_exchange/final_result.md:88  585.609194574  `OC18` 之「最弱違反點」數字更正：`S_σ = 45` **可達**（`|σ| ∈ {21,22}`，dps 400 精確），故真下限係**閉式** `M₀ × 1889 ÷ Σγ = 585.609194574 
@@ -68,5 +73,8 @@ m_h                  11     0        0        3       4    22
    main_problems/m15_cross_carrier_flavour/docs/10_tenth_candidate_downgrade.md:49  2.958  ⟹ 回代**恆等**（依構造必然）⟹ 「`N_gen = 2.958 ± 0.185`」不含任何獨立於輸入之信息；
    main_problems/m15_cross_carrier_flavour/docs/09_tenth_candidate_ngen_equals_B_minus_1.md:53  2.95837  r = 0.1888076409 ± 0.005841  ⟹  B = 3.95837 ± 0.18517  ⟹  N_gen = 2.95837 ± 0.18517
    main_problems/m15_cross_carrier_flavour/docs/09_tenth_candidate_ngen_equals_B_minus_1.md:89  2.958  | H2／§3b：整數唯一性 | ✅ | 實測 `N_gen = 2.958 ± 0.185` ⟹ 唯一整數 3；k=2 −5.2σ、k=4 +5.6σ |
+
+[Ω_b / unknown] 1 例：
+   main_problems/m8_m0_fan_rederivation/docs/08_r7prime_power_audit_selfcorrection.md:24  1/45  | 計數比 | `Ω_Λ = 41/60`、`Ω_m = 19/60`、`Ω_b = 1/45`、`Ω_dm/Ω_b = 16/3` | 4 |
 
 written: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m31_record_layer_audit/data/22_s20_registry_check.json

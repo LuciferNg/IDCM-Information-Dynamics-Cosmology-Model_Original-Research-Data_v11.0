@@ -123,10 +123,10 @@
 [PASS] B21 S19 每筆必有 canon 與 role
 [PASS] B21 S19 每筆 alt 必附 condition、forbidden 必附 why
 [PASS] B21 docs/06 載 S18 判死理由（精度 0/4）
-[PASS] B22 S20 掃描檔 >= 2000  2379
-[PASS] B22 S20 forbidden <= 60（五重守衛後）  23
-[PASS] B22 S20 unknown <= 150  44
-[PASS] B22 S20 有 >= 10 個符號被計數  14
+[PASS] B22 S20 掃描檔 >= 2000  2394
+[PASS] B22 S20 forbidden <= 60（五重守衛後）  25
+[PASS] B22 S20 unknown <= 150  43
+[PASS] B22 S20 有 >= 10 個符號被計數  19
 [PASS] B22 docs/06 載 N_d 第三義（族參數）
 [PASS] B23 S21 交集 == S15 全部（S15 ⊆ S20）  []
 [PASS] B23 S21 合併行數 10–20  13
@@ -186,6 +186,11 @@
 [PASS] B35 S29 Σγ 90/88 在檔  {'s_ring': 90, 's_diri': 88, 's_ring_num': '90.0', 's_diri_num': '88.0', 'pass': True}
 [PASS] B35 docs/06 載卡自身兩錯自查
 [PASS] B35 docs/14 存在
+[PASS] B36 S30 掃描檔數 >= 2500  2539
+[PASS] B36 Ω 倒置 0 且 verdict = NO_CARD_NEEDED
+[PASS] B36 註冊表 20 符號且自檢全 PASS  20
+[PASS] B36 docs/15 載「入冊 ≠ 生效」教訓
+[PASS] B36 docs/06 載 M8 Ω_b = 1/45 疑點
     D1: ✅ 已套用  main_problems/m14_uds_assignment/docs/49_final_push.md
     D2: ✅ 已套用  main_problems/m14_uds_assignment/docs/49_final_push.md
     D3: ✅ 已套用  main_problems/m14_uds_assignment/docs/57_residual_and_physics_application.md
@@ -203,5 +208,5 @@
 [PASS] D 文檔落碟（01–06）  ['01_criteria_frozen.md', '02_scan_report.md', '03_annotation_diffs.md', '04_reaudit_report.md', '05_handoff_adjudication.md', '06_residual_push.md', '07_residue_line_lists.md', '08_nd_final_list.md', '09_e6_final_list.md', '10_mh_final_list.md', '11_residual_tokens_list.md', '12_unknown_triage.md',
 [PASS] D data 產物齊（01,02,02exact,03,05,06,07,99,logs）  ['01_scan_layer_tags.json', '02_adjudication.json', '02_exact_identities.json', '03_diffs.json', '05_w3_independent.json', '06_doc_data_audit.json', '07_s5_defect_anchor.json', '07_snapshot.json', '08_handoff_scans.json', '09_divisor_census.json', '09_snapshot.json', '10_s8_supersede.json', '11_s9_p
 
-CHECKS 196/196 PASS
+CHECKS 201/201 PASS
 written: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m31_record_layer_audit/data/06_doc_data_audit.json

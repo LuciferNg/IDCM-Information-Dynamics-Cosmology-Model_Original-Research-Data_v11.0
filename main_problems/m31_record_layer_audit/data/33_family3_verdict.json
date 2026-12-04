@@ -1,0 +1,44 @@
+{
+ "T1": {
+  "lambda_C": "2/123",
+  "lambda_C_dec": "0.0162601626016",
+  "lambda_B_exact_q5": "(5+3√5)/8",
+  "lambda_B_dec": "1.4635254915624211362",
+  "lambda_B_identity_ok": true,
+  "lambda_P": "1/32",
+  "lambda_P_dec": "0.03125",
+  "Omega_b": "1/20",
+  "Omega_DM": "4/15",
+  "Omega_Lambda": "41/60",
+  "Omega_sum_is_1": true,
+  "ratio_24lamB_over_16_41": "90.0068177311",
+  "pass": true
+ },
+ "T2": {
+  "lambda_hits": 1,
+  "omega_hits": 0,
+  "files": 2539,
+  "verdict": "NO_CARD_NEEDED",
+  "sole_lambda_hit_is_collision": true
+ },
+ "T3": {
+  "added": [],
+  "skipped": [
+   "λ_C",
+   "λ_B",
+   "λ_P",
+   "Ω_b",
+   "Ω_DM",
+   "Ω_Λ"
+  ],
+  "n_symbols": 20,
+  "selfchecks": {
+   "A1_has_canon": true,
+   "A2_alt_has_cond": true,
+   "A3_forbidden_has_why": true,
+   "A4_canon_not_forbidden": true,
+   "A5_scan_field": true
+  },
+  "written": true
+ }
+}

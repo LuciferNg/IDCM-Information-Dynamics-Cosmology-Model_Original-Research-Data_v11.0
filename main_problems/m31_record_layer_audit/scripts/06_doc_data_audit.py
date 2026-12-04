@@ -437,6 +437,20 @@ def main():
     chk("B35 docs/06 載卡自身兩錯自查", "機核捉到卡本身兩處錯" in d06b)
     chk("B35 docs/14 存在", os.path.exists(os.path.join(HERE, "docs", "14_chain_naming_card.md")))
 
+    # B36 第三類範式（λ／Ω）判定與接線
+    s32 = jload("data/32_family3_scan.json")
+    s33v = jload("data/33_family3_verdict.json")
+    chk("B36 S30 掃描檔數 >= 2500", s32["files"] >= 2500, str(s32["files"]))
+    chk("B36 Ω 倒置 0 且 verdict = NO_CARD_NEEDED",
+        len(s32["hits"]["omega"]) == 0 and s33v["T2"]["verdict"] == "NO_CARD_NEEDED")
+    chk("B36 註冊表 20 符號且自檢全 PASS",
+        s33v["T3"]["n_symbols"] == 20 and all(s33v["T3"]["selfchecks"].values()),
+        str(s33v["T3"]["n_symbols"]))
+    chk("B36 docs/15 載「入冊 ≠ 生效」教訓",
+        os.path.exists(os.path.join(HERE, "docs", "15_third_family_verdict.md"))
+        and "入冊 ≠ 生效" in d06b)
+    chk("B36 docs/06 載 M8 Ω_b = 1/45 疑點", "1/45" in d06b)
+
     # ---------------- C. docs/03 套用狀態（斷鏈偵測） ----------------
     applied = {
         "D1": (f"{M14}/docs/49_final_push.md", "### 24.5 附註（append-only；M31"),
@@ -481,7 +495,7 @@ def main():
     chk("D data 產物齊（01,02,02exact,03,05,06,07,99,logs）",
         all(any(f.startswith(p) for f in data) for p in
             ("01_scan", "02_adjudication", "02_exact", "03_diffs", "05_w3", "06_doc",
-             "07_s5", "09_divisor", "10_s8", "11_s9", "12_s10", "13_s11", "14_s12", "15_residue", "16_s14", "17_s15", "18_s16", "19_s17", "20_s18", "21_symbol", "22_s20", "23_nd", "24_watch", "25_e6", "26_mh", "27_tokens", "28_dash", "29_unknown", "30_pattern", "31_chain", "99_")),
+             "07_s5", "09_divisor", "10_s8", "11_s9", "12_s10", "13_s11", "14_s12", "15_residue", "16_s14", "17_s15", "18_s16", "19_s17", "20_s18", "21_symbol", "22_s20", "23_nd", "24_watch", "25_e6", "26_mh", "27_tokens", "28_dash", "29_unknown", "30_pattern", "31_chain", "32_family3", "33_family3", "99_")),
         str(data))
 
     ok = sum(1 for c in CHECKS if c["ok"])

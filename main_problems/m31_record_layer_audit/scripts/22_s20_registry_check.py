@@ -40,13 +40,28 @@ PAT = {
     "E_6": r"E_6\s*[=＝]\s*([−+-]?\d+(?:\.\d+)?)",
     "E_7": r"E_7\s*[=＝]\s*([−+-]?\d+(?:\.\d+)?)",
     "m_h": r"m_h\s*[=＝]\s*([−+-]?\d+(?:\.\d+)?)",
+    # ---- S31：λ 三層 ／ Ω 三份額（分數容許）----
+    "λ_C": r"λ_?\{?C\}?\s*[=＝]\s*([−+-]?\d+(?:\.\d+)?(?:/\d+)?)",
+    "λ_B": r"λ_?\{?B\}?\s*[=＝]\s*([−+-]?\d+(?:\.\d+)?(?:/\d+)?)",
+    "λ_P": r"λ_?\{?P\}?\s*[=＝]\s*([−+-]?\d+(?:\.\d+)?(?:/\d+)?)",
+    "Ω_b": r"Ω_?\{?b\}?\s*[=＝]\s*([−+-]?\d+(?:\.\d+)?(?:/\d+)?)",
+    "Ω_DM": r"Ω_?\{?DM\}?\s*[=＝]\s*([−+-]?\d+(?:\.\d+)?(?:/\d+)?)",
+    "Ω_Λ": r"Ω_?\{?Λ\}?\s*[=＝]\s*([−+-]?\d+(?:\.\d+)?(?:/\d+)?)",
 }
 NEGCTX = re.compile(r"失敗|撤回|否證|作廢|禁|已排除|不成立|錯|誤|更正|讀作|已改|補正")
 CONDCTX = re.compile(r"時|若|定理|條件|情形|case")
 
 
 def fnum(s):
-    return float(s.replace("−", "-").replace("＋", "+").replace("+", ""))
+    s = s.replace("−", "-").replace("＋", "+").replace(" ", "")
+    if "/" in s:
+        a, b = s.split("/", 1)
+        try:
+            return float(a) / float(b)
+        except ZeroDivisionError:
+            print(f"[SKIP] 零分母捕獲：{s!r}（多為排版碎片，非賦值）")
+            return float("nan")
+    return float(s.replace("+", ""))
 
 
 def close(a, b):
@@ -85,10 +100,13 @@ def main():
                         continue
                     for m in re.finditer(pat, ln):
                         raw = m.group(1)
+                        # ⑨ 比值表：`Ω_b : Ω_DM : Ω_Λ = 3 : 16 : 41` ⟹ 非賦值
+                        if re.search(r"[:：]\s*Ω", ln):
+                            continue
                         # ④ 複合式誤配：數值後緊接字母／運算子（如 `Σγ = 2N_c + μ²`、`B·N_gen = 12`）
                         UNIT = re.compile(r"(MeV|GeV|TeV|keV|eV|fm|Mpc|Gyr|K\b|%|s\b|Hz)")
                         tail = ln[m.end(1):m.end(1) + 4].lstrip()
-                        if tail and (tail[0] in "·×+−-*/^_（(√∛∑⟨"):
+                        if tail and (tail[0] in "·×+−-*/^_（(√∛∑⟨%％"):
                             continue
                         if tail and tail[0].isalpha() and not UNIT.match(tail):
                             continue
@@ -112,6 +130,8 @@ def main():
                         if j >= 0 and ln[j] in "/／":
                             continue
                         v = fnum(raw)
+                        if v != v:            # NaN ⟹ 零分母碎片，直接跳過（不計入任何態）
+                            continue
                         kind = "unknown"
                         if close(v, fnum(e["canon"])):
                             kind = "canon"
@@ -119,6 +139,8 @@ def main():
                             kind = "alt"
                         elif any(close(v, fnum(b["value"])) for b in e["forbidden"]):
                             kind = "forbidden"
+                        elif any(close(v, fnum(c)) for c in e.get("collision_values", [])):
+                            kind = "collision"   # 同符號不同量（已判定，非缺陷）
                         # ①② 上下文降級
                         if kind in ("alt", "forbidden") and NEGCTX.search(ln):
                             kind = "refuted_mention"
