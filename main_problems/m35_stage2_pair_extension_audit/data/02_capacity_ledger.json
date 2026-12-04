@@ -1,0 +1,193 @@
+{
+  "constants": {
+    "CAP_over_88": "784.96466444239119",
+    "CAP_over_90": "820.035002083294682",
+    "floor_over_88": "0.00127394269487322932",
+    "note": "CAP = gamma_44/gamma_1 ; 4|88 使 gamma_44 = 4 精確；4∤90 使 /90 之 gamma_44 < 4"
+  },
+  "provenance": {
+    "leptons": "CODATA 2022 (m_e, m_mu, m_tau)",
+    "u,d,s,c,b": "PDG 2024 MS-bar (2 GeV for u,d,s ; m_c(m_c), m_b(m_b))",
+    "t": "PDG 2024 direct/pole 172.69 GeV (MS-bar 162.5 GeV 亦在窗內, 結論不變)"
+  },
+  "rows": [
+    {
+      "ratio": "mu/e",
+      "sector": "lepton",
+      "value": "206.768282988",
+      "inside_CAP88": true,
+      "inside_CAP90": true,
+      "factor_vs_CAP88": "0.26341094"
+    },
+    {
+      "ratio": "tau/e",
+      "sector": "lepton",
+      "value": "3477.22828002",
+      "inside_CAP88": false,
+      "inside_CAP90": false,
+      "factor_vs_CAP88": "4.4297896"
+    },
+    {
+      "ratio": "tau/mu",
+      "sector": "lepton",
+      "value": "16.8170293324",
+      "inside_CAP88": true,
+      "inside_CAP90": true,
+      "factor_vs_CAP88": "0.021423932"
+    },
+    {
+      "ratio": "c/u",
+      "sector": "up",
+      "value": "587.962962963",
+      "inside_CAP88": true,
+      "inside_CAP90": true,
+      "factor_vs_CAP88": "0.74903112"
+    },
+    {
+      "ratio": "t/u",
+      "sector": "up",
+      "value": "79949.0740741",
+      "inside_CAP88": false,
+      "inside_CAP90": false,
+      "factor_vs_CAP88": "101.85054"
+    },
+    {
+      "ratio": "t/c",
+      "sector": "up",
+      "value": "135.976377953",
+      "inside_CAP88": true,
+      "inside_CAP90": true,
+      "factor_vs_CAP88": "0.17322611"
+    },
+    {
+      "ratio": "s/d",
+      "sector": "down",
+      "value": "20.0",
+      "inside_CAP88": true,
+      "inside_CAP90": true,
+      "factor_vs_CAP88": "0.025478854"
+    },
+    {
+      "ratio": "b/d",
+      "sector": "down",
+      "value": "895.074946467",
+      "inside_CAP88": false,
+      "inside_CAP90": false,
+      "factor_vs_CAP88": "1.1402742"
+    },
+    {
+      "ratio": "b/s",
+      "sector": "down",
+      "value": "44.7537473233",
+      "inside_CAP88": true,
+      "inside_CAP90": true,
+      "factor_vs_CAP88": "0.057013709"
+    },
+    {
+      "ratio": "t/s",
+      "sector": "cross",
+      "value": "1848.92933619",
+      "inside_CAP88": false,
+      "inside_CAP90": false,
+      "factor_vs_CAP88": "2.35543"
+    },
+    {
+      "ratio": "t/d",
+      "sector": "cross",
+      "value": "36978.5867238",
+      "inside_CAP88": false,
+      "inside_CAP90": false,
+      "factor_vs_CAP88": "47.1086"
+    },
+    {
+      "ratio": "b/u",
+      "sector": "cross",
+      "value": "1935.18518519",
+      "inside_CAP88": false,
+      "inside_CAP90": false,
+      "factor_vs_CAP88": "2.465315"
+    },
+    {
+      "ratio": "b/c",
+      "sector": "cross",
+      "value": "3.29133858268",
+      "inside_CAP88": true,
+      "inside_CAP90": true,
+      "factor_vs_CAP88": "0.0041929767"
+    },
+    {
+      "ratio": "c/d",
+      "sector": "cross",
+      "value": "271.948608137",
+      "inside_CAP88": true,
+      "inside_CAP90": true,
+      "factor_vs_CAP88": "0.34644694"
+    },
+    {
+      "ratio": "s/u",
+      "sector": "cross",
+      "value": "43.2407407407",
+      "inside_CAP88": true,
+      "inside_CAP90": true,
+      "factor_vs_CAP88": "0.055086226"
+    },
+    {
+      "ratio": "c/s",
+      "sector": "cross",
+      "value": "13.5974304069",
+      "inside_CAP88": true,
+      "inside_CAP90": true,
+      "factor_vs_CAP88": "0.017322347"
+    },
+    {
+      "ratio": "d/u",
+      "sector": "cross",
+      "value": "2.16203703704",
+      "inside_CAP88": true,
+      "inside_CAP90": true,
+      "factor_vs_CAP88": "0.0027543113"
+    }
+  ],
+  "outside_CAP88": [
+    "tau/e",
+    "t/u",
+    "b/d",
+    "t/s",
+    "t/d",
+    "b/u"
+  ],
+  "inside_CAP88": [
+    "mu/e",
+    "tau/mu",
+    "c/u",
+    "t/c",
+    "s/d",
+    "b/s",
+    "b/c",
+    "c/d",
+    "s/u",
+    "c/s",
+    "d/u"
+  ],
+  "outside_CAP90": [
+    "tau/e",
+    "t/u",
+    "b/d",
+    "t/s",
+    "t/d",
+    "b/u"
+  ],
+  "counts": {
+    "n_ratios": 17,
+    "outside88": 6,
+    "outside90": 6
+  },
+  "verdict": "窗口外者 = 任何【單一價對 γ 比】模型之結構不可能（不論指派）。窗口內者 ≠ 可承載，只係未被子空間界排除；M14 docs/49 §四十一 已判 0/8 合格（1e−6），M9 已判 μ/e 428σ、M26 已判乘積譜 falsified。",
+  "prior_rulings_cited_not_repushed": [
+    "M14 docs/49 §四十：天花板 820.035 + 單一冪 —— 判死（null z +0.2884）",
+    "M14 docs/49 §四十一：946 γ 比 vs 8 質量比 —— 0/8 合格（1e−6）",
+    "M26 docs/06：乘積譜 λ=γ_n·μ_m —— falsified（μ/e 1315σ；τ/μ 7.3σ 僅 88/90 環）",
+    "M34 handoff：ℓ 分量天花板判死（t/u 超 4.6235 dex）",
+    "M9：輕子 σ 級無結構比值；CAP 784.9646644；τ/e = 4.43×CAP"
+  ]
+}

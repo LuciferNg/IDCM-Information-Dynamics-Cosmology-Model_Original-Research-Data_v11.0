@@ -1,0 +1,20 @@
+=== scripts/15 — K1 殺手檢定：質量不確定度 vs T 信號 ===
+T_obs（自然配對）= 3/8，tol = 0.03 dex
+
+逐對診斷（Δlog₁₀ vs 合併 1σ）：
+  e-u      Δ=0.02453 dex  σ=0.05212  Δ/σ=  0.471  ✓tol
+  u-d      Δ=0.01640 dex  σ=0.05663  Δ/σ=   0.29  ✓tol
+  d-s      Δ=1.05245 dex  σ=0.03226  Δ/σ= 32.626  
+  s-mu     Δ=0.13859 dex  σ=0.02345  Δ/σ=   5.91  
+  mu-c     Δ=0.92357 dex  σ=0.00695  Δ/σ=132.901  
+  c-tau    Δ=0.01436 dex  σ=0.00695  Δ/σ=  2.067  ✓tol
+  tau-b    Δ=0.25832 dex  σ=0.00261  Δ/σ= 99.079  
+  b-t      Δ=1.51712 dex  σ=0.00271  Δ/σ=560.165  
+
+p_noise（自然配對 ＋ PDG 不確定度，N=20,000）= 0.261050
+p_comb （隨機配對 ＋ 不確定度）           = 0.000300
+T 分佈（noise）： {0: 136, 1: 9985, 2: 4658, 3: 5221}
+T 分佈（comb） ： {0: 16826, 1: 2970, 2: 198, 3: 6}
+
+判：見 p_noise／p_comb：若 > 0.01 ⟹ 原 p ≈ 7×10⁻⁴ 係【忽略量度誤差】之產物，信號作廢。若仍 < 0.01 ⟹ 信號對量度誤差穩健，可續追機制。
+data -> /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m35_stage2_pair_extension_audit/data/15_scheme_uncertainty_kill.json

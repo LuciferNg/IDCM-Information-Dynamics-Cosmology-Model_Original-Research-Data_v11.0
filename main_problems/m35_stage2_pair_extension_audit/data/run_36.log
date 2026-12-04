@@ -1,0 +1,22 @@
+=== scripts/36 — 自我攻擊：容量測度依賴性 ===
+需求 = 14.0768156 bits
+     Δ 軌（無序模式對之 A₅ 軌）             count=      43  cap=5.4263
+     模式 44                        count=      44  cap=5.4594
+     無序模式對 C(44,2)                count=     946  cap=9.8857
+     有序模式對 44×43                  count=    1892  cap=10.8857
+     位點 88                        count=      88  cap=6.4594
+     無序位點對 C(88,2)                count=    3828  cap=11.9024
+     有序位點對 88×87                  count=    7656  cap=12.9024
+     模式三元組 C(44,3)                count=   13244  cap=13.6931
+  ≥需求 位點三元組 C(88,3)                count=  109736  cap=16.7437
+  ≥需求 D₈₈ 元素對 176²                 count=   30976  cap=14.9189
+     D₈₈×位點 176×88                count=   15488  cap=13.9189
+     模式×位點 44×88                  count=    3872  cap=11.9189
+  ≥需求 模式四元組 C(44,4)                count=  135751  cap=17.0506
+M1 測度依賴？True（3/13 個候選超需求）
+M2 測度無關死因存在？True
+  · 「容量不足」係測度依賴：13 個純結構候選中 3 個容量 ≥ 需求（最大 17.0506 bits）
+  · ⟹ 該論證只可作『在 Δ 對語言下之輔助』，不可作 RC1 支柱
+  · RC1 支柱改列：①三閘 D1∧D2∧D3 無交集（結構，與 bit 無關）②質量比通道盲測 0/8 ③六出口全關 ④M20／M33 外證
+  · 結論不變（味＝不可識別 BC），但支撐結構更正：一條輔助論證降級，四條獨立支柱保留
+data -> /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m35_stage2_pair_extension_audit/data/36_capacity_measure_attack.json

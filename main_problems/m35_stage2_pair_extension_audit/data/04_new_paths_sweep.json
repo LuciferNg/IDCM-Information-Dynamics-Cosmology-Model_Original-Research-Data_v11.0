@@ -1,0 +1,277 @@
+{
+  "gate": {
+    "G1": "可作用",
+    "G2": "夠 bit ≥ log2(5)=2.321928",
+    "G3": "可達（3σ）"
+  },
+  "group_facts": {
+    "D88_orders": [
+      1,
+      2,
+      4,
+      8,
+      11,
+      22,
+      44,
+      88
+    ],
+    "irrep_dims": [
+      1,
+      2
+    ],
+    "n_irreps": 47,
+    "sum_dim_sq": 176,
+    "max_fusion_channels": 2,
+    "need_bits": 2.321928,
+    "tree_levels_until_4096": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        22
+      ],
+      [
+        4,
+        86
+      ],
+      [
+        5,
+        342
+      ],
+      [
+        6,
+        1366
+      ]
+    ],
+    "orbifold_fixed_points": [
+      0,
+      44
+    ],
+    "orbifold_wilson_values": [
+      "0",
+      "1/2"
+    ],
+    "orbifold_bits": 1.0,
+    "clockwork_q_table": [
+      {
+        "pair": "c/u",
+        "ratio": 587.962963,
+        "q_if_single_step": 587.962963
+      },
+      {
+        "pair": "t/c",
+        "ratio": 135.976378,
+        "q_if_single_step": 135.976378
+      },
+      {
+        "pair": "s/d",
+        "ratio": 20.0,
+        "q_if_single_step": 20.0
+      },
+      {
+        "pair": "b/s",
+        "ratio": 44.753747,
+        "q_if_single_step": 44.753747
+      }
+    ],
+    "clockwork_spread_up": 4.324,
+    "clockwork_spread_down": 2.2377
+  },
+  "ledger": [
+    {
+      "id": "N1",
+      "name": "K_tree 層號 d 作味指數（從未用）",
+      "kind": "N",
+      "G1": "✅（分層存在）",
+      "G2": "❌ 層數 7；log₂7=2.807 < 2.322",
+      "G3": "❌ 層號無比值可達集",
+      "verdict": "DEAD",
+      "note": "層號係單調索引，與質量比無耦合；且 bit 不足"
+    },
+    {
+      "id": "N2",
+      "name": "S¹/ℤ2 orbifold + 離散 Wilson line（從未用）",
+      "kind": "N",
+      "G1": "✅（對合真實存在；不動點 0、44）",
+      "G2": "⚠ 每固定點 1 bit；兩點最多 2.000 bit < 2.322",
+      "G3": "❌ 無比值映射",
+      "verdict": "DEAD",
+      "note": "容量短 0.322 bit；且 Wilson line 只給相位，唔給幅度"
+    },
+    {
+      "id": "N3",
+      "name": "poset order-ideal 標籤（從未用）",
+      "kind": "N",
+      "G1": "✅",
+      "G2": "✅（order ideals 數遠 >5）",
+      "G3": "❌ 無觀測耦合；理想集與 γ 譜無關",
+      "verdict": "DEAD",
+      "note": "純組合計數，無物理通道"
+    },
+    {
+      "id": "N4",
+      "name": "MERA 遞歸深度 d_eff（ZK1；M30→M26 未承接）",
+      "kind": "N",
+      "G1": "⚠ 未建",
+      "G2": "⚠ 未判",
+      "G3": "⚠ 未判",
+      "verdict": "OPEN",
+      "note": "唯一未測之 IDCM 內路徑；但目標係 M₀ 標度，非味；須先證其能給比值譜"
+    },
+    {
+      "id": "N5",
+      "name": "sync/desync 交換律作味源",
+      "kind": "N",
+      "G1": "✅（m/M₀ + E_sync = Σγ = 90 已證）",
+      "G2": "❌ 交換律係恆等，0 bit",
+      "G3": "❌",
+      "verdict": "DEAD",
+      "note": "恆等式（M2）；不可作標籤來源"
+    },
+    {
+      "id": "N6",
+      "name": "m=180／176 鏈作味載體",
+      "kind": "N",
+      "G1": "✅",
+      "G2": "✅（值集大）",
+      "G3": "❌ μ/e 全排除（最弱 176 環 375.7σ）",
+      "verdict": "DEAD",
+      "note": "M34/M26 已判"
+    },
+    {
+      "id": "N7",
+      "name": "算子代數上同調（derivation/Hochschild）作味",
+      "kind": "N",
+      "G1": "⚠ 未建",
+      "G2": "⚠",
+      "G3": "❌ 與 γ 譜無耦合（代數結構不帶質量標度）",
+      "verdict": "DEAD",
+      "note": "無標度耦合；且交換代數已證對角（單標籤定理）"
+    },
+    {
+      "id": "N8",
+      "name": "88 格 30 等價實現（O182）",
+      "kind": "N",
+      "G1": "✅",
+      "G2": "✅ log₂30 = 4.906891",
+      "G3": "❌ CGB 空（P(8/8)=0，M34）",
+      "verdict": "DEAD",
+      "note": "容量有、可達無"
+    },
+    {
+      "id": "X1",
+      "name": "時鐘機制 clockwork（q^N 階梯）",
+      "kind": "X",
+      "G1": "✅（鏈結構同構）",
+      "G2": "✅",
+      "G3": "❌ 單一 q 不成立（見 q 表）",
+      "verdict": "DEAD",
+      "note": "q 跨代差 4.3×/2.2×；且幾何階梯已 13,592σ 排除"
+    },
+    {
+      "id": "X2",
+      "name": "分裂費米子 / 波函數重疊（split fermion、warped bulk mass）",
+      "kind": "X",
+      "G1": "✅（站位存在）",
+      "G2": "✅",
+      "G3": "❌ 需連續位置／bulk mass ⟹ 連續 dof（違零參數）",
+      "verdict": "DEAD",
+      "note": "連續輸入 = 自由參數；且站指派已 ill-posed"
+    },
+    {
+      "id": "X3",
+      "name": "Froggatt–Nielsen U(1)_FN",
+      "kind": "X",
+      "G1": "✅",
+      "G2": "✅",
+      "G3": "❌ 43 電荷 ⟹ dof = 42（違零參數）",
+      "verdict": "DEAD",
+      "note": "外部輸入量與類數同階"
+    },
+    {
+      "id": "X4",
+      "name": "模形式味模型（Γ_N modular flavour）",
+      "kind": "X",
+      "G1": "⚠ ℚ(ζ88) 存在但無 modulus τ",
+      "G2": "✅（τ 可給任意比）",
+      "G3": "❌ τ 係連續輸入 ⟹ dof≥1",
+      "verdict": "DEAD",
+      "note": "以 τ 換取擬合 = 自由參數；非零參數"
+    },
+    {
+      "id": "X5",
+      "name": "非阿貝爾任意子／拓撲序（融合通道 = 世代）",
+      "kind": "X",
+      "G1": "❌ 融合多重度 ≤ max irrep dim = 2",
+      "G2": "❌ < 3",
+      "G3": "❌",
+      "verdict": "DEAD",
+      "note": "D88 全部 irrep 維度 ≤2（4×1 + 43×2）⟹ 冇 3 通道；與 D1 同源"
+    },
+    {
+      "id": "X6",
+      "name": "量子糾錯碼 / 全息碼（邏輯量子位標籤）",
+      "kind": "X",
+      "G1": "❌ 邏輯自由度 = irrep 多重度（同上）",
+      "G2": "❌",
+      "G3": "❌",
+      "verdict": "DEAD",
+      "note": "同上：群論封閉"
+    },
+    {
+      "id": "X7",
+      "name": "中微子無序假設（anarchy，隨機矩陣測度）",
+      "kind": "X",
+      "G1": "✅",
+      "G2": "✅",
+      "G3": "❌ 43 類為離散完備集，非隨機譜；且無 σ 級預言",
+      "verdict": "DEAD",
+      "note": "與 M14 分類結構不相容"
+    },
+    {
+      "id": "X8",
+      "name": "複合希格斯 partial compositing（味來自強動力學）",
+      "kind": "X",
+      "G1": "⚠ 需新 sector",
+      "G2": "⚠",
+      "G3": "❌ 新 sector = 新常數 ⟹ 違零參數",
+      "verdict": "DEAD",
+      "note": "引入新動力學部門 = 新增輸入"
+    },
+    {
+      "id": "X9",
+      "name": "Hosotani / 離散 Wilson line（orbifold 破缺）",
+      "kind": "X",
+      "G1": "⚠ 需 orbifold + 規範結構",
+      "G2": "⚠ 每固定點 1 bit ⟹ ≤2 bit < 2.322",
+      "G3": "❌ 只給相位",
+      "verdict": "DEAD",
+      "note": "與 N2 同容量上限；短 0.32 bit"
+    },
+    {
+      "id": "X10",
+      "name": "額外維度波函數重叠（ADD/RS 之 position-dependent Yukawa）",
+      "kind": "X",
+      "G1": "✅",
+      "G2": "✅",
+      "G3": "❌ 需連續 brane 位置 ⟹ dof",
+      "verdict": "DEAD",
+      "note": "同 X2"
+    }
+  ],
+  "counts": {
+    "DEAD": 17,
+    "OPEN": 1
+  },
+  "verdict": "18 條新路徑／外部理論：DEAD 17、OPEN 1。外部理論全數在 G2 或 G3 或「連續輸入」上失敗；IDCM 內未用路徑僅 N4（MERA）未判，但其目標係 M₀ 標度而非味。★★ 兩條最似可行者（N2/X9 orbifold Wilson line）容量上限 2 bit < 2.321928 bit，結構性不足 0.32 bit。"
+}

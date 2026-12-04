@@ -1,0 +1,26 @@
+=== M35 scripts/02 — 價對比值容量界 + SM 費米子分類 ===
+CAP/88 = 784.964664442391   CAP/90 = 820.035002083295   floor/88 = 0.001273942695
+比值 17 條：窗外 /88 = 6，窗外 /90 = 6
+
+[窗外 · 單一價對 γ 比結構不可能]
+  tau/e     3477.22828002  ratio/CAP88 = 4.4297896
+  t/u       79949.0740741  ratio/CAP88 = 101.85054
+  b/d       895.074946467  ratio/CAP88 = 1.1402742
+  t/s       1848.92933619  ratio/CAP88 = 2.35543
+  t/d       36978.5867238  ratio/CAP88 = 47.1086
+  b/u       1935.18518519  ratio/CAP88 = 2.465315
+
+[窗內 · 未被子空間界排除（但已由 M14/M26/M9 各自判死）]
+  mu/e      206.768282988  ratio/CAP88 = 0.26341094
+  tau/mu    16.8170293324  ratio/CAP88 = 0.021423932
+  c/u       587.962962963  ratio/CAP88 = 0.74903112
+  t/c       135.976377953  ratio/CAP88 = 0.17322611
+  s/d                20.0  ratio/CAP88 = 0.025478854
+  b/s       44.7537473233  ratio/CAP88 = 0.057013709
+  b/c       3.29133858268  ratio/CAP88 = 0.0041929767
+  c/d       271.948608137  ratio/CAP88 = 0.34644694
+  s/u       43.2407407407  ratio/CAP88 = 0.055086226
+  c/s       13.5974304069  ratio/CAP88 = 0.017322347
+  d/u       2.16203703704  ratio/CAP88 = 0.0027543113
+
+data -> /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m35_stage2_pair_extension_audit/data/02_capacity_ledger.json

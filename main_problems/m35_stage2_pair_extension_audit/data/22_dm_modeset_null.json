@@ -1,0 +1,51 @@
+{
+  "construction": "V = Psi^T diag(x−x̄) Psi; |dm|(n) = Σ_{m−n odd} |V|²/(E_n−E_m); E_n = 4sin²(nπ/88)",
+  "log_dm_std_44modes": 2.32333,
+  "m4_reported_log_dm_std": 1.536211,
+  "A5_logscore": 0.587228,
+  "m4_reported_rms": 0.5456,
+  "permutation_p_within_A5": 1.0,
+  "m4_reported_p": 2.756e-06,
+  "modeset_lookelsewhere_p": 0.0144,
+  "modeset_null_median_logscore": 1.251826,
+  "mc_samples": 100000,
+  "loo": [
+    {
+      "drop_n": 1,
+      "logscore8": 3.29485
+    },
+    {
+      "drop_n": 2,
+      "logscore8": 3.260857
+    },
+    {
+      "drop_n": 3,
+      "logscore8": 3.230833
+    },
+    {
+      "drop_n": 4,
+      "logscore8": 3.192135
+    },
+    {
+      "drop_n": 5,
+      "logscore8": 3.194343
+    },
+    {
+      "drop_n": 7,
+      "logscore8": 3.176288
+    },
+    {
+      "drop_n": 9,
+      "logscore8": 3.213682
+    },
+    {
+      "drop_n": 11,
+      "logscore8": 3.245801
+    },
+    {
+      "drop_n": 13,
+      "logscore8": 3.28967
+    }
+  ],
+  "verdict": "S1/S2 若與 M4 報值吻合 ⟹ 重建正確。S4 = 模式集 look-elsewhere 之真實 p（M4 明示其 p 條件於固定模式集）。"
+}

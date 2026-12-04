@@ -1,0 +1,36 @@
+{
+  "R1_winding_capacity": {
+    "w_max_by_nyquist": 43,
+    "n_values_nyquist": 87,
+    "bits_nyquist": "6.4429435",
+    "energy_ratio_w2_w1": 4,
+    "bits_if_only_w_le_1": "1.5849625",
+    "bits_target_log2_5": "2.3219281",
+    "verdict": "兩難：Nyquist 容許 87 值（6.44 bit，即自由整數 ⟹ 需後驗選擇 = dof）；能量自然只得 3 值（1.59 bit < 2.32）。冇任何結構理由把 w 截在 |w|=2（5 值）。⟹ R1 死於「容量未固定」而非容量不足。"
+  },
+  "R2_sector_role": {
+    "sector_sum_gamma": {
+      "integer": "90.0",
+      "half": "88.0"
+    },
+    "sector_shift_frac": "0.022222222",
+    "y_f": {
+      "u": "0.07742",
+      "d": "0.16738",
+      "s": "3.3476",
+      "c": "45.518",
+      "b": "149.82",
+      "t": "5842.1",
+      "e": "0.01832",
+      "mu": "3.7869",
+      "tau": "63.685"
+    },
+    "n_over_1": 6,
+    "shift_factor_88_over_90": "0.9777777778",
+    "y_t_after_shift": "5712.275556",
+    "n_still_over_1_after_shift": 6,
+    "scale_needed_for_y_t_le_1": "5842.1",
+    "verdict": "扇區歸一化只差 2.22%（90→88）；y_t = 5842.1 需 ×5842.1 才降 ≤1 ⟹ 扇區角色在量級上完全無效：B2 之「90|88 角色」唔可以修復線性 Yukawa；同時意味着扇區角色不可由質量譜判別（效應 ≤2.22%，遠低於 5.5 個數量級）"
+  },
+  "conclusion": "兩條首選路線首輪即判死；下一條上線 = R3（T3 域壁 σ，需 M22 8.11% 管線接口）"
+}

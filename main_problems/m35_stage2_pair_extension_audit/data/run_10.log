@@ -1,0 +1,36 @@
+=== M35 scripts/10 — 輸入帳 vs 價對空間容量 ===
+[容量]
+  log2_946_pairs           = 9.8856964 bit
+  log2_43_delta_classes    = 5.4262648 bit
+  log2_44_mode_index       = 5.4594316 bit
+  log2_22_orbits           = 4.4594316 bit
+[需求]
+  M34_orbit_floor          = 2.3219281 bit
+  M19_value_layer          = 14.077 bit
+  M19_structure_side       = 4.392 bit
+  M19_unexplained          = 9.685 bit
+[短缺]
+  value_layer_minus_pairs      = 4.1913036 bit
+  value_layer_minus_classes    = 8.6507352 bit
+  unexplained_minus_pairs      = -0.20069637 bit
+  判：值層需 14.077 bit；946 價對之全部容量只有 9.8857 bit ⟹ 短缺 4.1913 bit。即使把價對空間【全部】用盡（每對一個標籤），都唔夠描述 9 個費米子質量。⟹「價對空間作味輸入通道」在資訊層面已不可能，與 docs/08 之 L5 判定互相印證。
+
+[輸入帳]
+  • 絕對標度錨（M₀ / M_Pl / G 同一錨）           1 continuous (dof=1)       可約簡：否（錨）
+  • A₅ 真空 orbit 選擇                     2.3219281 bit              可約簡：否（群論地板）
+  • 味／質量值指派                            9.685 bit（未解釋部分）           可約簡：否（> 價對容量）
+  • root 錨（冷斑定向）                       ≤1 bit                     可約簡：部分（只影響定向，不影響比值）
+  • 位勢 v 之正典（M28）                      0（待裁，非 bit）                可約簡：待裁
+  • 宇宙學前提（暴脹／SSB 時序）                   0                          可約簡：已消除
+
+[輸出帳（已檢零參數預言）]
+  • Ω_b : Ω_DM : Ω_Λ = 3 : 16 : 41（/60）        ｜M3 鎖定；BBN η_B 17.6σ 排除他值
+  • H₀ = 67.4071 km/s/Mpc                      ｜BBN/CMB 錨
+  • r_d = πR_world/88 = 147.4386 Mpc           ｜DESI DR2 −0.27σ
+  • a₀ / BTFR：v_k² = a₀·r_k 精確                 ｜O180
+  • δ_PMNS = 211.7175°（J_CP < 0）               ｜O123 零參數
+  • sin²θ₂₃ = 0.57298                          ｜R5
+  • Ω_Λ = 41/60 與真空能 61.5/90                   ｜O39/O168
+
+[計分] 連續 1 個；離散 ≥12.006928 bit；預言 7 條
+data -> /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m35_stage2_pair_extension_audit/data/10_input_ledger.json

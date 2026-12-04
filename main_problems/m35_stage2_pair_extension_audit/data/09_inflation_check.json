@@ -1,0 +1,35 @@
+{
+  "inputs": {
+    "lambda": "2/123",
+    "v0_squared": "123/2",
+    "M0_MeV": "27.900915",
+    "M_Pl_MeV": "1.22091e+22",
+    "v_MeV": "218.8043762"
+  },
+  "I1_quartic_slow_roll": [
+    {
+      "N": 50,
+      "eps": "0.02",
+      "r": "0.32",
+      "n_s": "0.94"
+    },
+    {
+      "N": 60,
+      "eps": "0.0166667",
+      "r": "0.266667",
+      "n_s": "0.95"
+    }
+  ],
+  "I2_tensor_bound": {
+    "r_pred_N60": "0.266667",
+    "r_bound": "0.036",
+    "excluded_factor": "7.40742",
+    "verdict": "🔴 r ≈ 0.267 vs 上界 0.036 ⟹ 被排除 7.4×（>5σ 級）"
+  },
+  "small_field_gate": {
+    "M_Pl_squared_times_lambda": "2.42377e+42",
+    "verdict": "|η| ~ M_Pl²λ ≫ 1 ⟹ 任何 φ ≪ M_Pl 之小場慢滾都不可能"
+  },
+  "I3_consequence": "W-field 自身既不能作 quartic inflaton（r 被排除），亦不能作小場慢滾（η ≫ 1）⟹ 暴脹必須引入新部門（inflaton + 其位勢）⟹ 新常數 + 新 Λ 型真空能實體",
+  "verdict": "IDCM 現有 W-field 位勢【不能】提供暴脹；接受暴脹 = 新增部門（違零參數）＋ 重新引入獨立真空能（與 Ω_Λ = 41/60 之結構會計重複）"
+}

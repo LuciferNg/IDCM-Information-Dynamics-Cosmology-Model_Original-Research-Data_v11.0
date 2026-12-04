@@ -1,0 +1,37 @@
+{
+  "input": {
+    "lambda": "2/123",
+    "v_squared": "123/2",
+    "mu_squared": "2"
+  },
+  "exact_identities": {
+    "v2_times_lambda": "1",
+    "v_sqrt_lambda": "1（因 v²λ = 1）"
+  },
+  "wall_tension": {
+    "formula": "σ = (2√2/3)·v³·√λ",
+    "value_in_M0_cubed": "57.9827560572969",
+    "closed_form": "41√2",
+    "check_41sqrt2": "57.9827560572969",
+    "value_MeV_per_fm2": "4.903736583e+10",
+    "value_N_per_m": "7.8566522e+27"
+  },
+  "wall_thickness": {
+    "formula": "δ = √2/(v√λ)",
+    "value_in_inverse_M0": "1.4142135623731",
+    "value_fm": "10.00191183",
+    "note": "v²λ = 1 ⟹ δ = √2/M₀ = 10.002 fm"
+  },
+  "convention_conflict": {
+    "relation": "m_h² = 2λv²（V = (λ/4)(|W|²−v²)² 之徑向質量）；λ = 2/123 固定",
+    "m_h_this_potential_MeV": "39.4578524",
+    "m_h_to_v_map": {
+      "√2 M₀ = 39.4579": "v = √(123/2) M₀ = √61.5 M₀（= 已註冊 ⟨W⟩）",
+      "4M₀/√123 = 10.0630": "v = 2 M₀（未註冊）",
+      "M₀/2 = 13.9505": "v = (√123/4) M₀ = 2.7726341 M₀（未註冊）"
+    },
+    "resolution": "以已註冊 ⟨W⟩² = 123/2 為準 ⟹ v = √61.5 M₀ ⟹ m_h = √2 M₀ = 39.4579 MeV；M28 層 C 之 10.063 隱含 v = 2M₀、O37 之 13.9505 隱含 v = √123/4 M₀ ⟹ 兩者皆非註冊 v",
+    "sigma_sensitivity": "σ ∝ v³√λ；三組 v 給 σ = 57.983／0.9618／2.5625 M₀³（最大／最小差 60.29×）⟹ 位勢未釘則 σ 差兩個數量級"
+  },
+  "verdict": "R3 phase-1 完成：在已註冊位勢（λ = 2/123、v = ⟨W⟩ = √61.5 M₀）下，σ = 41√2 M₀³（精確）、δ = √2/M₀ = 10.002 fm；並裁定 M28／O37 兩個 m_h 對應未註冊 v。"
+}

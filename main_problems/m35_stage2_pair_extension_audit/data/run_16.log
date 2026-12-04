@@ -1,0 +1,10 @@
+=== scripts/16 — 低 dof 族掃描（探索用，准許帶參數）===
+族                                   dof  max|log10|       rms
+F3_m=M0*gamma_n                       0     4.19094   2.16209
+F2_m=M0*A*x^(n-1)                     2    0.505513   0.31046
+F1_m=M0*gamma_n*A*x^(n-1)             3    0.673029  0.370782
+F4_m=M0*gamma_n^s                     1     3.81826   1.84156
+F5_m=M0*gamma_n*(A+B(n-1))_loglin     3    0.673029  0.370782
+
+最佳族 = F2_m=M0*A*x^(n-1)（dof = 2），max|log₁₀| = 0.505513；判準 0.05 dex ⟹ 全族不過。
+data -> /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m35_stage2_pair_extension_audit/data/16_lowdof_families.json

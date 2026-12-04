@@ -1,0 +1,25 @@
+{
+  "spec_check": "log|dm| std over A5 = 1.536211（scripts/23 逐位命中 M4 報值）",
+  "assignment": {
+    "e": 1,
+    "u": 2,
+    "d": 3,
+    "s": 4,
+    "c": 5,
+    "b": 7,
+    "t": 9,
+    "mu": 11,
+    "tau": 13
+  },
+  "T1_actual_assignment_rms": 2.375434,
+  "T1_rank_among_9fact": 4559,
+  "T1_p": 0.01256338,
+  "T2_sorted_pairing_rms": 0.587228,
+  "T2_best_rms": 0.587228,
+  "T2_sorted_is_optimal": true,
+  "T3_A5_best_pairing_rms": 0.587228,
+  "T3_null_median": 1.251826,
+  "T3_null_5pct": 0.729991,
+  "T3_p_modeset": 0.0144,
+  "verdict": "T1 若 ≠ 1/9! ⟹ 實際指派並非集內最優，M4 之 p=2.756e−6 需其原碼方可重現；T3 = 放開模式集後之真實 p（關鍵：M4 明示其 p 條件於固定模式集）。"
+}

@@ -1,0 +1,9 @@
+=== scripts/24 — |dm| 排序律決定性檢定 ===
+指派 = {'e': 1, 'u': 2, 'd': 3, 's': 4, 'c': 5, 'b': 7, 't': 9, 'mu': 11, 'tau': 13}
+[T1] 實際指派 RMS = 2.375434 dex；9! 中名次 = 4559/362880；p = 1.256e-02
+[T2] 排序配對 RMS = 0.587228；集內最佳 = 0.587228；排序即最優 = True
+[T3] ★A₅ 集最佳配對 RMS = 0.587228
+     隨機 9 子集：中位 1.251826｜5% 分位 0.729991
+     p（模式集 look-elsewhere）= 0.014400（N=100000）
+判：T1 若 ≠ 1/9! ⟹ 實際指派並非集內最優，M4 之 p=2.756e−6 需其原碼方可重現；T3 = 放開模式集後之真實 p（關鍵：M4 明示其 p 條件於固定模式集）。
+data -> /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m35_stage2_pair_extension_audit/data/24_dm_ordering_decisive.json

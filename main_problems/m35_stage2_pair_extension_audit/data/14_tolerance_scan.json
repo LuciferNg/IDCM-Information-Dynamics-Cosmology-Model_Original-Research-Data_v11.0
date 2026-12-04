@@ -1,0 +1,62 @@
+{
+  "tolerances": [
+    {
+      "tol_dex": 0.005,
+      "T_obs": 0,
+      "n_ge": 362880,
+      "p": 1.0,
+      "pct_perm_with_T_ge": 100.0
+    },
+    {
+      "tol_dex": 0.01,
+      "T_obs": 0,
+      "n_ge": 362880,
+      "p": 1.0,
+      "pct_perm_with_T_ge": 100.0
+    },
+    {
+      "tol_dex": 0.02,
+      "T_obs": 2,
+      "n_ge": 720,
+      "p": 0.00198413,
+      "pct_perm_with_T_ge": 0.198
+    },
+    {
+      "tol_dex": 0.03,
+      "T_obs": 3,
+      "n_ge": 264,
+      "p": 0.00072751,
+      "pct_perm_with_T_ge": 0.073
+    },
+    {
+      "tol_dex": 0.05,
+      "T_obs": 3,
+      "n_ge": 726,
+      "p": 0.00200066,
+      "pct_perm_with_T_ge": 0.2
+    },
+    {
+      "tol_dex": 0.08,
+      "T_obs": 3,
+      "n_ge": 1584,
+      "p": 0.00436508,
+      "pct_perm_with_T_ge": 0.437
+    },
+    {
+      "tol_dex": 0.12,
+      "T_obs": 3,
+      "n_ge": 4311,
+      "p": 0.01187996,
+      "pct_perm_with_T_ge": 1.188
+    },
+    {
+      "tol_dex": 0.2,
+      "T_obs": 4,
+      "n_ge": 1844,
+      "p": 0.00508157,
+      "pct_perm_with_T_ge": 0.508
+    }
+  ],
+  "n_significant_tolerances": 5,
+  "verdict": "多容差穩健：p<0.01 之容差數 = 5 / 8。"
+}

@@ -1,0 +1,119 @@
+{
+  "targets": {
+    "std": 1.536211,
+    "logscore": 0.5456
+  },
+  "variants": [
+    {
+      "NC": 88,
+      "centered": true,
+      "absden": false,
+      "std_all": 2.32333,
+      "std_A5": 1.536211,
+      "logscore_A5": 0.587228,
+      "dm_1": 16862.47872136
+    },
+    {
+      "NC": 88,
+      "centered": true,
+      "absden": true,
+      "std_all": 0.77021,
+      "std_A5": 0.554073,
+      "logscore_A5": 0.613865,
+      "dm_1": 16862.47872138
+    },
+    {
+      "NC": 88,
+      "centered": false,
+      "absden": false,
+      "std_all": 2.32333,
+      "std_A5": 1.536211,
+      "logscore_A5": 0.587228,
+      "dm_1": 16862.47872136
+    },
+    {
+      "NC": 88,
+      "centered": false,
+      "absden": true,
+      "std_all": 0.77021,
+      "std_A5": 0.554073,
+      "logscore_A5": 0.613865,
+      "dm_1": 16862.47872138
+    },
+    {
+      "NC": 90,
+      "centered": true,
+      "absden": false,
+      "std_all": 2.163088,
+      "std_A5": 1.532416,
+      "logscore_A5": 0.589854,
+      "dm_1": 18437.54756795
+    },
+    {
+      "NC": 90,
+      "centered": true,
+      "absden": true,
+      "std_all": 0.772317,
+      "std_A5": 0.55617,
+      "logscore_A5": 0.613678,
+      "dm_1": 18437.54756797
+    },
+    {
+      "NC": 90,
+      "centered": false,
+      "absden": false,
+      "std_all": 2.163088,
+      "std_A5": 1.532416,
+      "logscore_A5": 0.589854,
+      "dm_1": 18437.54756795
+    },
+    {
+      "NC": 90,
+      "centered": false,
+      "absden": true,
+      "std_all": 0.772317,
+      "std_A5": 0.55617,
+      "logscore_A5": 0.613678,
+      "dm_1": 18437.54756797
+    }
+  ],
+  "hits": [
+    {
+      "NC": 88,
+      "centered": true,
+      "absden": false,
+      "std_all": 2.32333,
+      "std_A5": 1.536211,
+      "logscore_A5": 0.587228,
+      "dm_1": 16862.47872136
+    },
+    {
+      "NC": 88,
+      "centered": false,
+      "absden": false,
+      "std_all": 2.32333,
+      "std_A5": 1.536211,
+      "logscore_A5": 0.587228,
+      "dm_1": 16862.47872136
+    },
+    {
+      "NC": 90,
+      "centered": true,
+      "absden": false,
+      "std_all": 2.163088,
+      "std_A5": 1.532416,
+      "logscore_A5": 0.589854,
+      "dm_1": 18437.54756795
+    },
+    {
+      "NC": 90,
+      "centered": false,
+      "absden": false,
+      "std_all": 2.163088,
+      "std_A5": 1.532416,
+      "logscore_A5": 0.589854,
+      "dm_1": 18437.54756795
+    }
+  ],
+  "verdict": "若有變體命中 ⟹ 重建規格已定；若無 ⟹ M4 docs/56 之 |dm| 規格未足，須取其 scripts 原碼方可供獨立驗證。"
+}

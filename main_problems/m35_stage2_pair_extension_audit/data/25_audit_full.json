@@ -1,0 +1,122 @@
+{
+  "docs": 29,
+  "scripts": 42,
+  "data": 84,
+  "checks": [
+    {
+      "id": "A1",
+      "desc": "docs 編號連續",
+      "pass": true,
+      "detail": "[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29]"
+    },
+    {
+      "id": "A2",
+      "desc": "scripts 編號連續",
+      "pass": true,
+      "detail": "[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42]"
+    },
+    {
+      "id": "A3",
+      "desc": "script 無孤兒（審計器除外，由 docs/27 引用）",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "id": "A4",
+      "desc": "doc 全在 README 索引（且每份恰一行）",
+      "pass": true,
+      "detail": "{'miss': [], 'dupe': []}"
+    },
+    {
+      "id": "A5",
+      "desc": "script 皆有 json（審計器除外）",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "id": "A6a",
+      "desc": "script 皆有 run log",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "id": "A6b",
+      "desc": "log 無 Traceback",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "id": "A7",
+      "desc": "四件套含當前 ledger 字串",
+      "pass": true,
+      "detail": "{'01_problem_record.md': True, 'SESSION_START.md': True, 'README.md': True, 'final_result.md': True}"
+    },
+    {
+      "id": "A8",
+      "desc": "canonical registry 可追溯",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "id": "A9",
+      "desc": "舊值所在檔必含撤回標記（檔級）",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "id": "A10a",
+      "desc": "docs 無 U+FFFD",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "id": "A10b",
+      "desc": "md 圍欄偶數",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "id": "A11",
+      "desc": "無字面 chk(...,True)（審計器除外）",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "id": "A13",
+      "desc": "擴充 registry 全部值皆有來源綁定",
+      "pass": true,
+      "detail": "{'count': 43, 'unbound': []}"
+    },
+    {
+      "id": "A14",
+      "desc": "trace 孤兒全部歸類（U 未溯源 = 0）",
+      "pass": true,
+      "detail": "R=21 X=5 U=0"
+    }
+  ],
+  "result_line": "15/15 PASS",
+  "fail_ids": [],
+  "info_trace_orphan_tokens": 48,
+  "info_trace_sample": [
+    "0.00437",
+    "0.00455132",
+    "0.00487190",
+    "0.01188",
+    "0.0119",
+    "0.016667",
+    "0.0561464",
+    "0.123145",
+    "0.14207",
+    "0.2007",
+    "0.2086",
+    "0.2145",
+    "0.2513",
+    "0.2667",
+    "0.350920",
+    "0.3710",
+    "0.4148",
+    "0.4506",
+    "0.4515",
+    "0.4726"
+  ]
+}

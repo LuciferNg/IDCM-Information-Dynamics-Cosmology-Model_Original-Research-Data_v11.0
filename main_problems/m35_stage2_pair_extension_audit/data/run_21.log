@@ -1,0 +1,13 @@
+=== scripts/21 — 三向對賬 ===
+docs=25 scripts=21 data=42
+  [PASS] A1 docs 編號連續  
+  [PASS] A2 scripts 編號連續  
+  [PASS] A3 script 無孤兒（每支被 doc/README 引用）  
+  [PASS] A4 doc 全在 README 索引  
+  [PASS] A5 script 皆有 data json  
+  [PASS] A6 無 Traceback log  
+  [PASS] A7 每支 script 有 run log  
+  [PASS] A8 18/19/20 verdict 齊備  
+
+result_line = 8/8 PASS
+data -> /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m35_stage2_pair_extension_audit/data/21_audit_verify.json

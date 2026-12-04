@@ -1,0 +1,78 @@
+{
+  "T_obs": 3,
+  "tol_dex": 0.03,
+  "N": 20000,
+  "p_noise_natural_pairing": 0.26105,
+  "p_comb_perm_plus_noise": 0.0003,
+  "Tdist_noise": {
+    "0": 136,
+    "1": 9985,
+    "2": 4658,
+    "3": 5221
+  },
+  "Tdist_comb": {
+    "0": 16826,
+    "1": 2970,
+    "2": 198,
+    "3": 6
+  },
+  "pair_diagnostics": [
+    {
+      "pair": "e-u",
+      "delta_dex": 0.02453,
+      "sigma_dex": 0.05212,
+      "delta_over_sigma": 0.471,
+      "within_tol": true
+    },
+    {
+      "pair": "u-d",
+      "delta_dex": 0.0164,
+      "sigma_dex": 0.05663,
+      "delta_over_sigma": 0.29,
+      "within_tol": true
+    },
+    {
+      "pair": "d-s",
+      "delta_dex": 1.05245,
+      "sigma_dex": 0.03226,
+      "delta_over_sigma": 32.626,
+      "within_tol": false
+    },
+    {
+      "pair": "s-mu",
+      "delta_dex": 0.13859,
+      "sigma_dex": 0.02345,
+      "delta_over_sigma": 5.91,
+      "within_tol": false
+    },
+    {
+      "pair": "mu-c",
+      "delta_dex": 0.92357,
+      "sigma_dex": 0.00695,
+      "delta_over_sigma": 132.901,
+      "within_tol": false
+    },
+    {
+      "pair": "c-tau",
+      "delta_dex": 0.01436,
+      "sigma_dex": 0.00695,
+      "delta_over_sigma": 2.067,
+      "within_tol": true
+    },
+    {
+      "pair": "tau-b",
+      "delta_dex": 0.25832,
+      "sigma_dex": 0.00261,
+      "delta_over_sigma": 99.079,
+      "within_tol": false
+    },
+    {
+      "pair": "b-t",
+      "delta_dex": 1.51712,
+      "sigma_dex": 0.00271,
+      "delta_over_sigma": 560.165,
+      "within_tol": false
+    }
+  ],
+  "verdict": "見 p_noise／p_comb：若 > 0.01 ⟹ 原 p ≈ 7×10⁻⁴ 係【忽略量度誤差】之產物，信號作廢。若仍 < 0.01 ⟹ 信號對量度誤差穩健，可續追機制。"
+}

@@ -1,0 +1,168 @@
+{
+  "note": "有效參數數 = 多項式 degree + 1（另加 M₀ 標度錨，不計入）",
+  "spectrum_log10_range": "5.52902",
+  "table": {
+    "n": [
+      {
+        "degree": 0,
+        "params": 1,
+        "max_abs_res_log10": "3.02427"
+      },
+      {
+        "degree": 1,
+        "params": 2,
+        "max_abs_res_log10": "0.505513"
+      },
+      {
+        "degree": 2,
+        "params": 3,
+        "max_abs_res_log10": "0.525924"
+      },
+      {
+        "degree": 3,
+        "params": 4,
+        "max_abs_res_log10": "0.450595"
+      },
+      {
+        "degree": 4,
+        "params": 5,
+        "max_abs_res_log10": "0.35718"
+      },
+      {
+        "degree": 5,
+        "params": 6,
+        "max_abs_res_log10": "0.35932"
+      },
+      {
+        "degree": 6,
+        "params": 7,
+        "max_abs_res_log10": "0.357627"
+      },
+      {
+        "degree": 7,
+        "params": 8,
+        "max_abs_res_log10": "0.323331"
+      },
+      {
+        "degree": 8,
+        "params": 9,
+        "max_abs_res_log10": "1.36989e-30"
+      }
+    ],
+    "log10_gamma": [
+      {
+        "degree": 0,
+        "params": 1,
+        "max_abs_res_log10": "3.02427"
+      },
+      {
+        "degree": 1,
+        "params": 2,
+        "max_abs_res_log10": "1.25107"
+      },
+      {
+        "degree": 2,
+        "params": 3,
+        "max_abs_res_log10": "0.595723"
+      },
+      {
+        "degree": 3,
+        "params": 4,
+        "max_abs_res_log10": "0.526827"
+      },
+      {
+        "degree": 4,
+        "params": 5,
+        "max_abs_res_log10": "0.479537"
+      },
+      {
+        "degree": 5,
+        "params": 6,
+        "max_abs_res_log10": "0.415601"
+      },
+      {
+        "degree": 6,
+        "params": 7,
+        "max_abs_res_log10": "0.427988"
+      },
+      {
+        "degree": 7,
+        "params": 8,
+        "max_abs_res_log10": "0.168336"
+      },
+      {
+        "degree": 8,
+        "params": 9,
+        "max_abs_res_log10": "2.07406e-27"
+      }
+    ],
+    "n_sq": [
+      {
+        "degree": 0,
+        "params": 1,
+        "max_abs_res_log10": "3.02427"
+      },
+      {
+        "degree": 1,
+        "params": 2,
+        "max_abs_res_log10": "0.71436"
+      },
+      {
+        "degree": 2,
+        "params": 3,
+        "max_abs_res_log10": "0.627978"
+      },
+      {
+        "degree": 3,
+        "params": 4,
+        "max_abs_res_log10": "0.34802"
+      },
+      {
+        "degree": 4,
+        "params": 5,
+        "max_abs_res_log10": "0.357841"
+      },
+      {
+        "degree": 5,
+        "params": 6,
+        "max_abs_res_log10": "0.334264"
+      },
+      {
+        "degree": 6,
+        "params": 7,
+        "max_abs_res_log10": "0.348276"
+      },
+      {
+        "degree": 7,
+        "params": 8,
+        "max_abs_res_log10": "0.301838"
+      },
+      {
+        "degree": 8,
+        "params": 9,
+        "max_abs_res_log10": "1.95864e-30"
+      }
+    ]
+  },
+  "minimal_params_for_threshold": {
+    "n": {
+      "0.30": 9,
+      "0.10": 9,
+      "0.05": 9,
+      "0.02": 9
+    },
+    "log10_gamma": {
+      "0.30": 8,
+      "0.10": 9,
+      "0.05": 9,
+      "0.02": 9
+    },
+    "n_sq": {
+      "0.30": 9,
+      "0.10": 9,
+      "0.05": 9,
+      "0.02": 9
+    }
+  },
+  "verdict": "若『12%（0.05 dex）』需 ≥7 個參數，則質量譜之有效維數接近自由係數數（9），與 docs/14 之 bit 需求（14.077 bit）一致：譜本身近乎任意，唔存在低維定律。"
+}

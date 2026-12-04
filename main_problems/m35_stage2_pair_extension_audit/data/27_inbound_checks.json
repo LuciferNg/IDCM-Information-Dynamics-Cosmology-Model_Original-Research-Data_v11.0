@@ -1,0 +1,63 @@
+{
+  "B1_m28_layer_D": {
+    "gamma_22": 1.9999999999999996,
+    "gamma_22_exact_minus_2": -3.111507638930571e-61,
+    "gamma_22_minus_2_float64": -4.440892098500626e-16,
+    "m22_MeV": 39.45785239561892,
+    "m_h_MeV": 78.91570479123786,
+    "m_h_over_m22": 2.0000000000000004,
+    "identity_4m22sq_minus_mhsq_float64": -1.8189894035458565e-12,
+    "identity_4m22sq_minus_mhsq_dps60": "0.0",
+    "identity_rel_error_dps60": "0.0",
+    "v_over_m_h": 2.7726341266023544,
+    "sqrt123_over_4": 2.7726341266023544,
+    "g4_over_lambda": 24.0,
+    "sigma_MeV3": 2518744.9243020457,
+    "sigma_M0_3": 115.96551211459385,
+    "verdict": "γ_22 = 2 精確 ⟹ m_22 = √2 M₀；m_h = √8 M₀ = 2m_22 ⟹ 4m_22² = m_h² 【精確恆等】。float64 之 −1.8e−12 係 machine epsilon（相對 2.9e−16），非物理分裂，不得記作 gap（M28 2026-12-03 22:34 指正，本 M 已採納）。v/m_h = √123/4；σ 與 docs/20 一致。"
+  },
+  "B2_m4_6fact_enumeration": {
+    "n_assignments": 720,
+    "rms_free_alpha_min": 0.930284314098484,
+    "rms_free_alpha_median": 3.719139773460969,
+    "rms_free_alpha_max": 3.858827420742442,
+    "rms_alpha_locked_min": 4.382208536820436,
+    "rms_alpha_locked_median": 6.03400468543036,
+    "rms_alpha_locked_max": 7.594048892982513,
+    "note": "u→2、d→3、s→4 固定；其餘 6 費米子配 A₅ 集剩餘 6 模全枚舉（6! = 720）",
+    "m4_reported_min": 4.3751,
+    "m4_reported_median": 6.0401,
+    "m4_reported_max": 7.6042
+  },
+  "B3_two_assignments_conflict": {
+    "M14_O233_u_d_s": {
+      "u": 2,
+      "d": 3,
+      "s": 4
+    },
+    "M4_S2_pairing": {
+      "1": "t",
+      "2": "b",
+      "3": "tau",
+      "4": "c",
+      "5": "mu",
+      "7": "s",
+      "9": "d",
+      "11": "u",
+      "13": "e"
+    },
+    "same_u": false,
+    "m14_assignment": {
+      "e": 1,
+      "u": 2,
+      "d": 3,
+      "s": 4,
+      "c": 5,
+      "b": 7,
+      "t": 9,
+      "mu": 11,
+      "tau": 13
+    },
+    "note": "M4 所述 O238 正典 S2 為 mode→fermion：1:t 2:b 3:τ 4:c 5:μ 7:s 9:d 11:u 13:e；而 M14/O233 為 fermion→mode：u→2,d→3,s→4 ⟹ 兩者不相容（u 分別在 11 與 2）。"
+  }
+}

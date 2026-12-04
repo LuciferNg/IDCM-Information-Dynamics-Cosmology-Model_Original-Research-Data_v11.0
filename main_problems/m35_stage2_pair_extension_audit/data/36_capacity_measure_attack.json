@@ -1,0 +1,128 @@
+{
+  "need_bits": 14.0768156,
+  "candidates": [
+    {
+      "object": "Δ 軌（無序模式對之 A₅ 軌）",
+      "count": 43,
+      "capacity_bits": 5.426264754702098,
+      "kind": "pair",
+      "exceeds_need": false
+    },
+    {
+      "object": "模式 44",
+      "count": 44,
+      "capacity_bits": 5.459431618637297,
+      "kind": "mode",
+      "exceeds_need": false
+    },
+    {
+      "object": "無序模式對 C(44,2)",
+      "count": 946,
+      "capacity_bits": 9.885696373339394,
+      "kind": "pair",
+      "exceeds_need": false
+    },
+    {
+      "object": "有序模式對 44×43",
+      "count": 1892,
+      "capacity_bits": 10.885696373339394,
+      "kind": "pair",
+      "exceeds_need": false
+    },
+    {
+      "object": "位點 88",
+      "count": 88,
+      "capacity_bits": 6.459431618637297,
+      "kind": "site",
+      "exceeds_need": false
+    },
+    {
+      "object": "無序位點對 C(88,2)",
+      "count": 3828,
+      "capacity_bits": 11.902375114486025,
+      "kind": "site",
+      "exceeds_need": false
+    },
+    {
+      "object": "有序位點對 88×87",
+      "count": 7656,
+      "capacity_bits": 12.902375114486025,
+      "kind": "site",
+      "exceeds_need": false
+    },
+    {
+      "object": "模式三元組 C(44,3)",
+      "count": 13244,
+      "capacity_bits": 13.693051295397,
+      "kind": "triple",
+      "exceeds_need": false
+    },
+    {
+      "object": "位點三元組 C(88,3)",
+      "count": 109736,
+      "capacity_bits": 16.74367736846697,
+      "kind": "triple",
+      "exceeds_need": true
+    },
+    {
+      "object": "D₈₈ 元素對 176²",
+      "count": 30976,
+      "capacity_bits": 14.918863237274595,
+      "kind": "group",
+      "exceeds_need": true
+    },
+    {
+      "object": "D₈₈×位點 176×88",
+      "count": 15488,
+      "capacity_bits": 13.918863237274595,
+      "kind": "group",
+      "exceeds_need": false
+    },
+    {
+      "object": "模式×位點 44×88",
+      "count": 3872,
+      "capacity_bits": 11.918863237274595,
+      "kind": "mixed",
+      "exceeds_need": false
+    },
+    {
+      "object": "模式四元組 C(44,4)",
+      "count": 135751,
+      "capacity_bits": 17.050603300015084,
+      "kind": "quad",
+      "exceeds_need": true
+    }
+  ],
+  "n_candidates": 13,
+  "n_exceed": 3,
+  "exceed_list": [
+    "位點三元組 C(88,3) = 16.7437 bits",
+    "D₈₈ 元素對 176² = 14.9189 bits",
+    "模式四元組 C(44,4) = 17.0506 bits"
+  ],
+  "under_list": [
+    "Δ 軌（無序模式對之 A₅ 軌） = 5.4263 bits",
+    "模式 44 = 5.4594 bits",
+    "無序模式對 C(44,2) = 9.8857 bits",
+    "有序模式對 44×43 = 10.8857 bits",
+    "位點 88 = 6.4594 bits",
+    "無序位點對 C(88,2) = 11.9024 bits",
+    "有序位點對 88×87 = 12.9024 bits",
+    "模式三元組 C(44,3) = 13.6931 bits",
+    "D₈₈×位點 176×88 = 13.9189 bits",
+    "模式×位點 44×88 = 11.9189 bits"
+  ],
+  "M1_measure_dependent": true,
+  "M2_measure_free_death": true,
+  "death_measure_free": {
+    "blind_0of8": "docs/12 / data/12：1e−6 容差下 0/8 命中（六出口皆關）",
+    "six_exits_closed": "docs/12：分數階／有理／φ 冪／譜比／繞數／扇區 六出口全關",
+    "dual_external": "M20（ρ_d = 85/41, z = +47.57）與 M33（三障）獨立判死同路線"
+  },
+  "verdict": [
+    "「容量不足」係測度依賴：13 個純結構候選中 3 個容量 ≥ 需求（最大 17.0506 bits）",
+    "⟹ 該論證只可作『在 Δ 對語言下之輔助』，不可作 RC1 支柱",
+    "RC1 支柱改列：①三閘 D1∧D2∧D3 無交集（結構，與 bit 無關）②質量比通道盲測 0/8 ③六出口全關 ④M20／M33 外證",
+    "結論不變（味＝不可識別 BC），但支撐結構更正：一條輔助論證降級，四條獨立支柱保留"
+  ]
+}

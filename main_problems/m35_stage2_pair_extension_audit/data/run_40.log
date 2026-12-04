@@ -1,0 +1,7 @@
+=== scripts/40 — RD1 三體算子 ===
+變體 A（X³ 三點矩）：S3 = 1.393368｜9! p = 1.000000｜LEE p = 0.271490
+變體 B（V 三迴路）  ：S3 = 1.940277｜9! p = 1.000000｜LEE p = 0.834040
+二體對照 S2 = 0.587228
+容量：模式三元組 13.6931 bit｜位點三元組 16.7437 bit｜需求 14.0768156
+DM3(A5) = 1:4.70179e+09, 2:4.4781e+09, 3:4.13524e+09, 4:4.13761e+09, 5:1.70577e+09, 7:5.83759e+08, 9:2.50385e+08, 11:1.27011e+08, 13:7.14386e+07
+data -> /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m35_stage2_pair_extension_audit/data/40_rd1_three_body.json

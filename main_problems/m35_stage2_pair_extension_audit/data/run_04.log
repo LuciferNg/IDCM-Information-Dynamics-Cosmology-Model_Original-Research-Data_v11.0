@@ -1,0 +1,28 @@
+=== M35 scripts/04 — 未用路徑（N）＋ 非 IDCM 理論（X）閘掃 ===
+need bits = log2(5) = 2.321928
+D88 irrep dims set = [1, 2]，最大融合通道 = 2
+orbifold 不動點 = [0, 44]；Wilson 取值 ['0', '1/2']；容量 = 2.000 bit (短 0.322)
+clockwork q 表：[{'pair': 'c/u', 'ratio': 587.962963, 'q_if_single_step': 587.962963}, {'pair': 't/c', 'ratio': 135.976378, 'q_if_single_step': 135.976378}, {'pair': 's/d', 'ratio': 20.0, 'q_if_single_step': 20.0}, {'pair': 'b/s', 'ratio': 44.753747, 'q_if_single_step': 44.753747}]
+  上型跨代 q 比 = 4.32×；下型 = 2.24× ⟹ 單一 q 不成立
+
+  N1  [N] K_tree 層號 d 作味指數（從未用）                  → DEAD
+  N2  [N] S¹/ℤ2 orbifold + 離散 Wilson line（從未用）   → DEAD
+  N3  [N] poset order-ideal 標籤（從未用）              → DEAD
+  N4  [N] MERA 遞歸深度 d_eff（ZK1；M30→M26 未承接）       → OPEN
+  N5  [N] sync/desync 交換律作味源                     → DEAD
+  N6  [N] m=180／176 鏈作味載體                        → DEAD
+  N7  [N] 算子代數上同調（derivation/Hochschild）作味       → DEAD
+  N8  [N] 88 格 30 等價實現（O182）                     → DEAD
+  X1  [X] 時鐘機制 clockwork（q^N 階梯）                 → DEAD
+  X2  [X] 分裂費米子 / 波函數重疊（split fermion、warped bul → DEAD
+  X3  [X] Froggatt–Nielsen U(1)_FN               → DEAD
+  X4  [X] 模形式味模型（Γ_N modular flavour）            → DEAD
+  X5  [X] 非阿貝爾任意子／拓撲序（融合通道 = 世代）                 → DEAD
+  X6  [X] 量子糾錯碼 / 全息碼（邏輯量子位標籤）                   → DEAD
+  X7  [X] 中微子無序假設（anarchy，隨機矩陣測度）                → DEAD
+  X8  [X] 複合希格斯 partial compositing（味來自強動力學）     → DEAD
+  X9  [X] Hosotani / 離散 Wilson line（orbifold 破缺） → DEAD
+  X10 [X] 額外維度波函數重叠（ADD/RS 之 position-dependent  → DEAD
+
+總計 18：{'DEAD': 17, 'OPEN': 1}
+data -> /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m35_stage2_pair_extension_audit/data/04_new_paths_sweep.json

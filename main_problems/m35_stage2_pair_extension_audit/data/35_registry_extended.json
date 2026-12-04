@@ -1,0 +1,833 @@
+{
+  "entries": [
+    {
+      "id": "S01",
+      "value": "946",
+      "kind": "結構",
+      "sources": [
+        "docs/01_concept_layer_audit.md",
+        "docs/02_three_orbit_nogo.md",
+        "docs/03_capacity_and_entry_point.md",
+        "docs/04_verdict_and_routes.md",
+        "docs/05_evidence_strength_grading.md",
+        "docs/06_elimination_sweep.md",
+        "docs/11_attack_routes.md",
+        "docs/14_information_ledger.md",
+        "docs/16_concept_epitaph.md",
+        "docs/17_carrier_capacity_inverse.md",
+        "docs/18_coupling_dichotomy.md",
+        "docs/28_residual_register.md",
+        "data/01_pair_structure_audit.json",
+        "data/02_capacity_ledger.json",
+        "data/03_elimination_ledger.json",
+        "data/05_forced_import_attempts.json",
+        "data/10_input_ledger.json",
+        "data/11_carrier_capacity_inverse.json",
+        "data/26_bit_ledger.json",
+        "data/32_residual_register.json"
+      ],
+      "bound": true
+    },
+    {
+      "id": "S02",
+      "value": "43",
+      "kind": "結構",
+      "sources": [
+        "docs/01_concept_layer_audit.md",
+        "docs/02_three_orbit_nogo.md",
+        "docs/03_capacity_and_entry_point.md",
+        "docs/04_verdict_and_routes.md",
+        "docs/05_evidence_strength_grading.md",
+        "docs/06_elimination_sweep.md",
+        "docs/07_t1t2_freeze_protocol.md",
+        "docs/09_new_paths_and_external_theories.md",
+        "docs/10_forced_import_attempts.md",
+        "docs/11_attack_routes.md",
+        "docs/12_round1_r1_r2_r3.md",
+        "docs/14_information_ledger.md",
+        "docs/16_concept_epitaph.md",
+        "docs/17_carrier_capacity_inverse.md",
+        "docs/19_free_cf_structure.md",
+        "docs/22_external_parameter_trichotomy.md",
+        "docs/26_dm_law_recheck.md",
+        "docs/27_closeout_and_inbound.md",
+        "docs/28_residual_register.md",
+        "data/01_pair_structure_audit.json",
+        "data/02_capacity_ledger.json",
+        "data/03_elimination_ledger.json",
+        "data/04_new_paths_sweep.json",
+        "data/05_forced_import_attempts.json",
+        "data/06_route_kills_r1_r2.json",
+        "data/09_inflation_check.json",
+        "data/10_input_ledger.json",
+        "data/11_carrier_capacity_inverse.json",
+        "data/12_free_cf_scan.json",
+        "data/13_cf_null_test.json",
+        "data/14_tolerance_scan.json",
+        "data/15_scheme_uncertainty_kill.json",
+        "data/16_lowdof_families.json",
+        "data/17_spectrum_complexity.json",
+        "data/18_wall_tension_recompute.json",
+        "data/19_m28_crosscheck.json",
+        "data/22_dm_modeset_null.json",
+        "data/23_dm_spec_search.json",
+        "data/24_dm_ordering_decisive.json",
+        "data/25_audit_full.json",
+        "data/26_bit_ledger.json",
+        "data/27_inbound_checks.json",
+        "data/30_handoff_audit.json",
+        "data/32_residual_register.json",
+        "data/34_ra2_pair_null.json"
+      ],
+      "bound": true
+    },
+    {
+      "id": "S03",
+      "value": "44",
+      "kind": "結構",
+      "sources": [
+        "docs/01_concept_layer_audit.md",
+        "docs/02_three_orbit_nogo.md",
+        "docs/03_capacity_and_entry_point.md",
+        "docs/04_verdict_and_routes.md",
+        "docs/05_evidence_strength_grading.md",
+        "docs/06_elimination_sweep.md",
+        "docs/07_t1t2_freeze_protocol.md",
+        "docs/09_new_paths_and_external_theories.md",
+        "docs/10_forced_import_attempts.md",
+        "docs/12_round1_r1_r2_r3.md",
+        "docs/13_round2_wall_scaling.md",
+        "docs/14_information_ledger.md",
+        "docs/16_concept_epitaph.md",
+        "docs/17_carrier_capacity_inverse.md",
+        "docs/18_coupling_dichotomy.md",
+        "docs/19_free_cf_structure.md",
+        "docs/22_external_parameter_trichotomy.md",
+        "docs/24_two_replies_adjudicated.md",
+        "docs/25_audit_and_bit_normalization.md",
+        "docs/26_dm_law_recheck.md",
+        "docs/27_closeout_and_inbound.md",
+        "docs/28_residual_register.md",
+        "data/01_pair_structure_audit.json",
+        "data/02_capacity_ledger.json",
+        "data/03_elimination_ledger.json",
+        "data/04_new_paths_sweep.json",
+        "data/05_forced_import_attempts.json",
+        "data/06_route_kills_r1_r2.json",
+        "data/08_wall_scaling.json",
+        "data/10_input_ledger.json",
+        "data/11_carrier_capacity_inverse.json",
+        "data/12_free_cf_scan.json",
+        "data/14_tolerance_scan.json",
+        "data/18_wall_tension_recompute.json",
+        "data/19_m28_crosscheck.json",
+        "data/20_wall_tension_canonical.json",
+        "data/21_audit_verify.json",
+        "data/22_dm_modeset_null.json",
+        "data/24_dm_ordering_decisive.json",
+        "data/26_bit_ledger.json",
+        "data/27_inbound_checks.json",
+        "data/32_residual_register.json",
+        "data/34_ra2_pair_null.json"
+      ],
+      "bound": true
+    },
+    {
+      "id": "S04",
+      "value": "22",
+      "kind": "結構",
+      "sources": [
+        "docs/01_concept_layer_audit.md",
+        "docs/02_three_orbit_nogo.md",
+        "docs/03_capacity_and_entry_point.md",
+        "docs/04_verdict_and_routes.md",
+        "docs/05_evidence_strength_grading.md",
+        "docs/06_elimination_sweep.md",
+        "docs/09_new_paths_and_external_theories.md",
+        "docs/10_forced_import_attempts.md",
+        "docs/11_attack_routes.md",
+        "docs/12_round1_r1_r2_r3.md",
+        "docs/13_round2_wall_scaling.md",
+        "docs/14_information_ledger.md",
+        "docs/15_r4_readout_nogo.md",
+        "docs/17_carrier_capacity_inverse.md",
+        "docs/19_free_cf_structure.md",
+        "docs/22_external_parameter_trichotomy.md",
+        "docs/23_archaeology_third_factor.md",
+        "docs/24_two_replies_adjudicated.md",
+        "docs/26_dm_law_recheck.md",
+        "docs/27_closeout_and_inbound.md",
+        "docs/28_residual_register.md",
+        "data/01_pair_structure_audit.json",
+        "data/02_capacity_ledger.json",
+        "data/03_elimination_ledger.json",
+        "data/04_new_paths_sweep.json",
+        "data/05_forced_import_attempts.json",
+        "data/06_route_kills_r1_r2.json",
+        "data/07_wall_tension.json",
+        "data/08_wall_scaling.json",
+        "data/09_inflation_check.json",
+        "data/10_input_ledger.json",
+        "data/11_carrier_capacity_inverse.json",
+        "data/12_free_cf_scan.json",
+        "data/13_cf_null_test.json",
+        "data/15_scheme_uncertainty_kill.json",
+        "data/18_wall_tension_recompute.json",
+        "data/19_m28_crosscheck.json",
+        "data/20_wall_tension_canonical.json",
+        "data/21_audit_verify.json",
+        "data/22_dm_modeset_null.json",
+        "data/23_dm_spec_search.json",
+        "data/24_dm_ordering_decisive.json",
+        "data/25_audit_full.json",
+        "data/26_bit_ledger.json",
+        "data/27_inbound_checks.json",
+        "data/30_handoff_audit.json",
+        "data/32_residual_register.json",
+        "data/34_ra2_pair_null.json"
+      ],
+      "bound": true
+    },
+    {
+      "id": "S05",
+      "value": "176",
+      "kind": "結構",
+      "sources": [
+        "docs/01_concept_layer_audit.md",
+        "docs/02_three_orbit_nogo.md",
+        "docs/05_evidence_strength_grading.md",
+        "docs/06_elimination_sweep.md",
+        "docs/08_flavour_input_locus.md",
+        "docs/09_new_paths_and_external_theories.md",
+        "docs/10_forced_import_attempts.md",
+        "docs/28_residual_register.md",
+        "data/01_pair_structure_audit.json",
+        "data/03_elimination_ledger.json",
+        "data/04_new_paths_sweep.json",
+        "data/05_forced_import_attempts.json",
+        "data/12_free_cf_scan.json",
+        "data/22_dm_modeset_null.json",
+        "data/32_residual_register.json"
+      ],
+      "bound": true
+    },
+    {
+      "id": "S06",
+      "value": "88",
+      "kind": "結構",
+      "sources": [
+        "docs/02_three_orbit_nogo.md",
+        "docs/03_capacity_and_entry_point.md",
+        "docs/04_verdict_and_routes.md",
+        "docs/05_evidence_strength_grading.md",
+        "docs/06_elimination_sweep.md",
+        "docs/07_t1t2_freeze_protocol.md",
+        "docs/08_flavour_input_locus.md",
+        "docs/09_new_paths_and_external_theories.md",
+        "docs/10_forced_import_attempts.md",
+        "docs/11_attack_routes.md",
+        "docs/12_round1_r1_r2_r3.md",
+        "docs/14_information_ledger.md",
+        "docs/16_concept_epitaph.md",
+        "docs/17_carrier_capacity_inverse.md",
+        "docs/18_coupling_dichotomy.md",
+        "docs/19_free_cf_structure.md",
+        "docs/21_three_layer_charges.md",
+        "docs/24_two_replies_adjudicated.md",
+        "docs/25_audit_and_bit_normalization.md",
+        "docs/26_dm_law_recheck.md",
+        "docs/27_closeout_and_inbound.md",
+        "docs/28_residual_register.md",
+        "data/01_pair_structure_audit.json",
+        "data/02_capacity_ledger.json",
+        "data/03_elimination_ledger.json",
+        "data/04_new_paths_sweep.json",
+        "data/05_forced_import_attempts.json",
+        "data/06_route_kills_r1_r2.json",
+        "data/08_wall_scaling.json",
+        "data/10_input_ledger.json",
+        "data/11_carrier_capacity_inverse.json",
+        "data/12_free_cf_scan.json",
+        "data/13_cf_null_test.json",
+        "data/14_tolerance_scan.json",
+        "data/17_spectrum_complexity.json",
+        "data/22_dm_modeset_null.json",
+        "data/23_dm_spec_search.json",
+        "data/25_audit_full.json",
+        "data/26_bit_ledger.json",
+        "data/27_inbound_checks.json",
+        "data/32_residual_register.json",
+        "data/34_ra2_pair_null.json"
+      ],
+      "bound": true
+    },
+    {
+      "id": "S07",
+      "value": "90",
+      "kind": "結構",
+      "sources": [
+        "docs/01_concept_layer_audit.md",
+        "docs/03_capacity_and_entry_point.md",
+        "docs/05_evidence_strength_grading.md",
+        "docs/06_elimination_sweep.md",
+        "docs/08_flavour_input_locus.md",
+        "docs/09_new_paths_and_external_theories.md",
+        "docs/10_forced_import_attempts.md",
+        "docs/11_attack_routes.md",
+        "docs/12_round1_r1_r2_r3.md",
+        "docs/14_information_ledger.md",
+        "docs/17_carrier_capacity_inverse.md",
+        "docs/19_free_cf_structure.md",
+        "docs/20_spectrum_complexity.md",
+        "docs/25_audit_and_bit_normalization.md",
+        "docs/27_closeout_and_inbound.md",
+        "data/02_capacity_ledger.json",
+        "data/03_elimination_ledger.json",
+        "data/04_new_paths_sweep.json",
+        "data/05_forced_import_attempts.json",
+        "data/06_route_kills_r1_r2.json",
+        "data/07_wall_tension.json",
+        "data/08_wall_scaling.json",
+        "data/09_inflation_check.json",
+        "data/10_input_ledger.json",
+        "data/11_carrier_capacity_inverse.json",
+        "data/12_free_cf_scan.json",
+        "data/13_cf_null_test.json",
+        "data/15_scheme_uncertainty_kill.json",
+        "data/16_lowdof_families.json",
+        "data/17_spectrum_complexity.json",
+        "data/18_wall_tension_recompute.json",
+        "data/19_m28_crosscheck.json",
+        "data/23_dm_spec_search.json",
+        "data/25_audit_full.json",
+        "data/26_bit_ledger.json",
+        "data/34_ra2_pair_null.json"
+      ],
+      "bound": true
+    },
+    {
+      "id": "S08",
+      "value": "45",
+      "kind": "結構",
+      "sources": [
+        "docs/01_concept_layer_audit.md",
+        "docs/04_verdict_and_routes.md",
+        "docs/06_elimination_sweep.md",
+        "docs/07_t1t2_freeze_protocol.md",
+        "docs/10_forced_import_attempts.md",
+        "docs/12_round1_r1_r2_r3.md",
+        "docs/13_round2_wall_scaling.md",
+        "docs/14_information_ledger.md",
+        "docs/17_carrier_capacity_inverse.md",
+        "docs/19_free_cf_structure.md",
+        "docs/20_spectrum_complexity.md",
+        "docs/23_archaeology_third_factor.md",
+        "docs/24_two_replies_adjudicated.md",
+        "docs/26_dm_law_recheck.md",
+        "docs/27_closeout_and_inbound.md",
+        "data/01_pair_structure_audit.json",
+        "data/03_elimination_ledger.json",
+        "data/05_forced_import_attempts.json",
+        "data/06_route_kills_r1_r2.json",
+        "data/07_wall_tension.json",
+        "data/08_wall_scaling.json",
+        "data/10_input_ledger.json",
+        "data/11_carrier_capacity_inverse.json",
+        "data/12_free_cf_scan.json",
+        "data/15_scheme_uncertainty_kill.json",
+        "data/16_lowdof_families.json",
+        "data/17_spectrum_complexity.json",
+        "data/18_wall_tension_recompute.json",
+        "data/19_m28_crosscheck.json",
+        "data/20_wall_tension_canonical.json",
+        "data/21_audit_verify.json",
+        "data/22_dm_modeset_null.json",
+        "data/23_dm_spec_search.json",
+        "data/24_dm_ordering_decisive.json",
+        "data/25_audit_full.json",
+        "data/27_inbound_checks.json",
+        "data/34_ra2_pair_null.json"
+      ],
+      "bound": true
+    },
+    {
+      "id": "S09",
+      "value": "21",
+      "kind": "結構",
+      "sources": [
+        "docs/05_evidence_strength_grading.md",
+        "docs/08_flavour_input_locus.md",
+        "docs/09_new_paths_and_external_theories.md",
+        "docs/10_forced_import_attempts.md",
+        "docs/11_attack_routes.md",
+        "docs/12_round1_r1_r2_r3.md",
+        "docs/13_round2_wall_scaling.md",
+        "docs/14_information_ledger.md",
+        "docs/15_r4_readout_nogo.md",
+        "docs/16_concept_epitaph.md",
+        "docs/17_carrier_capacity_inverse.md",
+        "docs/19_free_cf_structure.md",
+        "docs/21_three_layer_charges.md",
+        "docs/22_external_parameter_trichotomy.md",
+        "docs/24_two_replies_adjudicated.md",
+        "docs/25_audit_and_bit_normalization.md",
+        "docs/26_dm_law_recheck.md",
+        "docs/27_closeout_and_inbound.md",
+        "docs/28_residual_register.md",
+        "data/01_pair_structure_audit.json",
+        "data/02_capacity_ledger.json",
+        "data/03_elimination_ledger.json",
+        "data/04_new_paths_sweep.json",
+        "data/05_forced_import_attempts.json",
+        "data/06_route_kills_r1_r2.json",
+        "data/07_wall_tension.json",
+        "data/09_inflation_check.json",
+        "data/10_input_ledger.json",
+        "data/11_carrier_capacity_inverse.json",
+        "data/12_free_cf_scan.json",
+        "data/13_cf_null_test.json",
+        "data/15_scheme_uncertainty_kill.json",
+        "data/18_wall_tension_recompute.json",
+        "data/20_wall_tension_canonical.json",
+        "data/21_audit_verify.json",
+        "data/22_dm_modeset_null.json",
+        "data/23_dm_spec_search.json",
+        "data/24_dm_ordering_decisive.json",
+        "data/25_audit_full.json",
+        "data/26_bit_ledger.json",
+        "data/27_inbound_checks.json",
+        "data/30_handoff_audit.json",
+        "data/32_residual_register.json",
+        "data/34_ra2_pair_null.json"
+      ],
+      "bound": true
+    },
+    {
+      "id": "S10",
+      "value": "61.5",
+      "kind": "結構",
+      "sources": [
+        "docs/11_attack_routes.md",
+        "docs/12_round1_r1_r2_r3.md",
+        "docs/13_round2_wall_scaling.md",
+        "docs/14_information_ledger.md",
+        "docs/24_two_replies_adjudicated.md",
+        "docs/28_residual_register.md",
+        "data/07_wall_tension.json",
+        "data/10_input_ledger.json",
+        "data/18_wall_tension_recompute.json",
+        "data/19_m28_crosscheck.json",
+        "data/20_wall_tension_canonical.json",
+        "data/21_audit_verify.json",
+        "data/32_residual_register.json"
+      ],
+      "bound": true
+    },
+    {
+      "id": "S11",
+      "value": "123",
+      "kind": "結構",
+      "sources": [
+        "docs/10_forced_import_attempts.md",
+        "docs/11_attack_routes.md",
+        "docs/12_round1_r1_r2_r3.md",
+        "docs/13_round2_wall_scaling.md",
+        "docs/14_information_ledger.md",
+        "docs/15_r4_readout_nogo.md",
+        "docs/16_concept_epitaph.md",
+        "docs/24_two_replies_adjudicated.md",
+        "docs/25_audit_and_bit_normalization.md",
+        "docs/27_closeout_and_inbound.md",
+        "data/05_forced_import_attempts.json",
+        "data/07_wall_tension.json",
+        "data/09_inflation_check.json",
+        "data/10_input_ledger.json",
+        "data/11_carrier_capacity_inverse.json",
+        "data/12_free_cf_scan.json",
+        "data/18_wall_tension_recompute.json",
+        "data/19_m28_crosscheck.json",
+        "data/21_audit_verify.json",
+        "data/25_audit_full.json",
+        "data/27_inbound_checks.json",
+        "data/34_ra2_pair_null.json"
+      ],
+      "bound": true
+    },
+    {
+      "id": "S12",
+      "value": "27.900915",
+      "kind": "錨",
+      "sources": [
+        "docs/19_free_cf_structure.md",
+        "data/08_wall_scaling.json",
+        "data/09_inflation_check.json",
+        "data/12_free_cf_scan.json",
+        "data/18_wall_tension_recompute.json"
+      ],
+      "bound": true
+    },
+    {
+      "id": "S14",
+      "value": "6.4419",
+      "kind": "結構",
+      "sources": [
+        "docs/28_residual_register.md",
+        "data/32_residual_register.json"
+      ],
+      "bound": true
+    },
+    {
+      "id": "S15",
+      "value": "2.3219",
+      "kind": "結構",
+      "sources": [
+        "docs/08_flavour_input_locus.md",
+        "docs/09_new_paths_and_external_theories.md",
+        "docs/11_attack_routes.md",
+        "docs/12_round1_r1_r2_r3.md",
+        "docs/14_information_ledger.md",
+        "docs/22_external_parameter_trichotomy.md",
+        "docs/28_residual_register.md",
+        "data/04_new_paths_sweep.json",
+        "data/06_route_kills_r1_r2.json",
+        "data/10_input_ledger.json",
+        "data/26_bit_ledger.json",
+        "data/32_residual_register.json"
+      ],
+      "bound": true
+    },
+    {
+      "id": "S16",
+      "value": "9.8856964",
+      "kind": "資訊",
+      "sources": [
+        "docs/14_information_ledger.md",
+        "docs/16_concept_epitaph.md",
+        "docs/28_residual_register.md",
+        "data/10_input_ledger.json",
+        "data/32_residual_register.json"
+      ],
+      "bound": true
+    },
+    {
+      "id": "S17",
+      "value": "14.0768156",
+      "kind": "資訊",
+      "sources": [
+        "docs/25_audit_and_bit_normalization.md",
+        "docs/28_residual_register.md",
+        "data/26_bit_ledger.json",
+        "data/32_residual_register.json"
+      ],
+      "bound": true
+    },
+    {
+      "id": "S18",
+      "value": "4.3923174",
+      "kind": "資訊",
+      "sources": [
+        "docs/25_audit_and_bit_normalization.md",
+        "data/26_bit_ledger.json"
+      ],
+      "bound": true
+    },
+    {
+      "id": "S19",
+      "value": "18.4691330",
+      "kind": "資訊",
+      "sources": [
+        "docs/25_audit_and_bit_normalization.md",
+        "data/26_bit_ledger.json"
+      ],
+      "bound": true
+    },
+    {
+      "id": "S20",
+      "value": "17280",
+      "kind": "資訊",
+      "sources": [
+        "docs/25_audit_and_bit_normalization.md",
+        "docs/27_closeout_and_inbound.md",
+        "data/26_bit_ledger.json"
+      ],
+      "bound": true
+    },
+    {
+      "id": "S21",
+      "value": "362880",
+      "kind": "資訊",
+      "sources": [
+        "docs/25_audit_and_bit_normalization.md",
+        "data/13_cf_null_test.json",
+        "data/14_tolerance_scan.json",
+        "data/26_bit_ledger.json"
+      ],
+      "bound": true
+    },
+    {
+      "id": "S22",
+      "value": "5.4262648",
+      "kind": "資訊",
+      "sources": [
+        "docs/14_information_ledger.md",
+        "data/10_input_ledger.json"
+      ],
+      "bound": true
+    },
+    {
+      "id": "S23",
+      "value": "5.4594316",
+      "kind": "資訊",
+      "sources": [
+        "docs/14_information_ledger.md",
+        "data/10_input_ledger.json"
+      ],
+      "bound": true
+    },
+    {
+      "id": "S24",
+      "value": "4.4594316",
+      "kind": "資訊",
+      "sources": [
+        "docs/14_information_ledger.md",
+        "data/10_input_ledger.json"
+      ],
+      "bound": true
+    },
+    {
+      "id": "S25",
+      "value": "115.9655",
+      "kind": "壁張力",
+      "sources": [
+        "docs/12_round1_r1_r2_r3.md",
+        "docs/24_two_replies_adjudicated.md",
+        "docs/27_closeout_and_inbound.md",
+        "docs/28_residual_register.md",
+        "data/19_m28_crosscheck.json",
+        "data/20_wall_tension_canonical.json",
+        "data/27_inbound_checks.json",
+        "data/32_residual_register.json"
+      ],
+      "bound": true
+    },
+    {
+      "id": "S26",
+      "value": "2518744.9243",
+      "kind": "壁張力",
+      "sources": [
+        "data/27_inbound_checks.json"
+      ],
+      "bound": true
+    },
+    {
+      "id": "S27",
+      "value": "78.9157",
+      "kind": "壁張力",
+      "sources": [
+        "docs/12_round1_r1_r2_r3.md",
+        "docs/13_round2_wall_scaling.md",
+        "docs/24_two_replies_adjudicated.md",
+        "docs/27_closeout_and_inbound.md",
+        "data/18_wall_tension_recompute.json",
+        "data/19_m28_crosscheck.json",
+        "data/20_wall_tension_canonical.json",
+        "data/27_inbound_checks.json"
+      ],
+      "bound": true
+    },
+    {
+      "id": "S28",
+      "value": "39.4578",
+      "kind": "壁張力",
+      "sources": [
+        "docs/27_closeout_and_inbound.md",
+        "data/07_wall_tension.json",
+        "data/19_m28_crosscheck.json",
+        "data/27_inbound_checks.json"
+      ],
+      "bound": true
+    },
+    {
+      "id": "S29",
+      "value": "2.7726341",
+      "kind": "壁張力",
+      "sources": [
+        "docs/27_closeout_and_inbound.md",
+        "data/07_wall_tension.json",
+        "data/27_inbound_checks.json"
+      ],
+      "bound": true
+    },
+    {
+      "id": "S31",
+      "value": "1.536211",
+      "kind": "|dm|",
+      "sources": [
+        "docs/24_two_replies_adjudicated.md",
+        "docs/26_dm_law_recheck.md",
+        "docs/28_residual_register.md",
+        "data/22_dm_modeset_null.json",
+        "data/23_dm_spec_search.json",
+        "data/24_dm_ordering_decisive.json",
+        "data/30_handoff_audit.json",
+        "data/32_residual_register.json"
+      ],
+      "bound": true
+    },
+    {
+      "id": "S32",
+      "value": "0.587228",
+      "kind": "|dm|",
+      "sources": [
+        "docs/26_dm_law_recheck.md",
+        "data/22_dm_modeset_null.json",
+        "data/23_dm_spec_search.json",
+        "data/24_dm_ordering_decisive.json"
+      ],
+      "bound": true
+    },
+    {
+      "id": "S33",
+      "value": "0.0144",
+      "kind": "|dm|",
+      "sources": [
+        "docs/19_free_cf_structure.md",
+        "docs/26_dm_law_recheck.md",
+        "data/22_dm_modeset_null.json",
+        "data/24_dm_ordering_decisive.json"
+      ],
+      "bound": true
+    },
+    {
+      "id": "S34",
+      "value": "0.0126",
+      "kind": "|dm|",
+      "sources": [
+        "docs/26_dm_law_recheck.md",
+        "data/25_audit_full.json"
+      ],
+      "bound": true
+    },
+    {
+      "id": "S35",
+      "value": "0.9303",
+      "kind": "|dm|",
+      "sources": [
+        "docs/27_closeout_and_inbound.md"
+      ],
+      "bound": true
+    },
+    {
+      "id": "S36",
+      "value": "4.3822",
+      "kind": "|dm|",
+      "sources": [
+        "docs/23_archaeology_third_factor.md",
+        "docs/26_dm_law_recheck.md",
+        "docs/27_closeout_and_inbound.md",
+        "docs/28_residual_register.md",
+        "data/27_inbound_checks.json",
+        "data/32_residual_register.json"
+      ],
+      "bound": true
+    },
+    {
+      "id": "S37",
+      "value": "12.0064264",
+      "kind": "資訊",
+      "sources": [
+        "docs/25_audit_and_bit_normalization.md",
+        "docs/28_residual_register.md",
+        "data/26_bit_ledger.json",
+        "data/32_residual_register.json"
+      ],
+      "bound": true
+    },
+    {
+      "id": "S38",
+      "value": "0.2006964",
+      "kind": "資訊",
+      "sources": [
+        "docs/14_information_ledger.md",
+        "data/25_audit_full.json"
+      ],
+      "bound": true
+    },
+    {
+      "id": "S39",
+      "value": "4.1913036",
+      "kind": "資訊",
+      "sources": [
+        "docs/14_information_ledger.md",
+        "docs/15_r4_readout_nogo.md",
+        "docs/16_concept_epitaph.md",
+        "data/10_input_ledger.json"
+      ],
+      "bound": true
+    },
+    {
+      "id": "S40",
+      "value": "2.066858083763371",
+      "kind": "RA2",
+      "sources": [
+        "data/34_ra2_pair_null.json"
+      ],
+      "bound": true
+    },
+    {
+      "id": "S41",
+      "value": "0.014363",
+      "kind": "RA2",
+      "sources": [
+        "data/34_ra2_pair_null.json"
+      ],
+      "bound": true
+    },
+    {
+      "id": "S42",
+      "value": "0.006949",
+      "kind": "RA2",
+      "sources": [
+        "data/34_ra2_pair_null.json"
+      ],
+      "bound": true
+    },
+    {
+      "id": "S43",
+      "value": "1.2578976",
+      "kind": "M28",
+      "sources": [
+        "docs/27_closeout_and_inbound.md",
+        "docs/28_residual_register.md",
+        "data/32_residual_register.json"
+      ],
+      "bound": true
+    },
+    {
+      "id": "S44",
+      "value": "1.594",
+      "kind": "M28",
+      "sources": [
+        "docs/27_closeout_and_inbound.md",
+        "docs/28_residual_register.md",
+        "data/32_residual_register.json"
+      ],
+      "bound": true
+    },
+    {
+      "id": "S45",
+      "value": "5.23264",
+      "kind": "M28",
+      "sources": [
+        "docs/27_closeout_and_inbound.md",
+        "docs/28_residual_register.md",
+        "data/32_residual_register.json"
+      ],
+      "bound": true
+    }
+  ],
+  "count": 43,
+  "bound": 43,
+  "unbound": [],
+  "rule": "每個值須在 docs/*.md 或 data/*.json（除本檔）字面出現 ≥1 次；registry 只作索引不作來源"
+}

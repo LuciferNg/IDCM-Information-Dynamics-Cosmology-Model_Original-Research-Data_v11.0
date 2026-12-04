@@ -1,0 +1,22 @@
+=== scripts/26 — bit 帳精確落盤 ===
+  factorial_9                        = 362880
+  rho_struct                         = 17280
+  rho_factor                         = 21
+  log2_factorial_9                   = 18.4691330198
+  log2_rho_struct                    = 14.0768155971
+  log2_21_struct                     = 4.3923174228
+  identity_check                     = 18.4691330198
+  free_part_after_structure          = 9.6844981743
+  orbit_floor_log2_5                 = 2.3219280949
+  input_ledger_total_precise         = 12.0064262692
+  input_ledger_total_rounded_M19     = 12.0069280949
+  capacity_log2_C44_2                = 9.8856963733
+  capacity_log2_C44_3                = 13.6930512954
+  capacity_log2_C44_4                = 17.0506033
+  capacity_log2_C44_6                = 22.7510430182
+  C44_2                              = 946
+  C44_3                              = 13244
+  C44_4                              = 135751
+  C44_6                              = 7059052
+  恆等核：14.0768156 + 4.3923174 = 18.4691330（應 = 18.4691330）
+data -> /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m35_stage2_pair_extension_audit/data/26_bit_ledger.json

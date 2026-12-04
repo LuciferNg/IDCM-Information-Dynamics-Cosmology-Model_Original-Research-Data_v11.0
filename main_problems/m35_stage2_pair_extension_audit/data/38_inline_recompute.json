@@ -1,0 +1,130 @@
+{
+  "checks": [
+    {
+      "token": "2.22222",
+      "where": "docs/12",
+      "definition": "(90 − 88)/90 × 100",
+      "recomputed": 2.2222222222222223,
+      "match": true,
+      "note": ""
+    },
+    {
+      "token": "3.9956",
+      "where": "docs/19",
+      "definition": "γ_2/γ_1",
+      "recomputed": 3.9949042292205075,
+      "match": true,
+      "note": ""
+    },
+    {
+      "token": "8.9686",
+      "where": "docs/19",
+      "definition": "γ_3/γ_1",
+      "recomputed": 8.969451342202879,
+      "match": true,
+      "note": ""
+    },
+    {
+      "token": "1.3992",
+      "where": "docs/19",
+      "definition": "m_τ/m_c（MS̄ c = 1270.0）",
+      "recomputed": 1.3991023622047243,
+      "match": true,
+      "note": ""
+    },
+    {
+      "token": "1.3534",
+      "where": "docs/19",
+      "definition": "γ_7/γ_6",
+      "recomputed": 1.3535875989805912,
+      "match": true,
+      "note": ""
+    },
+    {
+      "token": "0.6614",
+      "where": "docs/28",
+      "definition": "|Δln|/5 × 100（%）= 5σ 所需 c 相對精度",
+      "recomputed": 0.6614462562381163,
+      "match": true,
+      "note": ""
+    },
+    {
+      "token": "0.5694",
+      "where": "docs/13",
+      "definition": "M17 之『無 excess』z 值（外部自報）",
+      "recomputed": null,
+      "match": null,
+      "note": "外部：M17；本 M 只引用其結論，不重算"
+    },
+    {
+      "token": "66.39996",
+      "where": "docs/15",
+      "definition": "O123（v10）chain 相位 δ（度；外部自報）",
+      "recomputed": null,
+      "match": null,
+      "note": "外部：v10 O123；本 M 已記為扇區級讀數"
+    },
+    {
+      "token": "0.4922",
+      "where": "docs/23",
+      "definition": "v10 O238 LOOCV（外部自報）",
+      "recomputed": null,
+      "match": null,
+      "note": "外部：v10 O238；本 M 只作考古線索"
+    },
+    {
+      "token": "2.64246",
+      "where": "docs/24",
+      "definition": "M4 之 α̂（外部自報）",
+      "recomputed": null,
+      "match": null,
+      "note": "外部：M4 docs/56"
+    },
+    {
+      "token": "9.93772e−6",
+      "where": "docs/10",
+      "definition": "docs/10 表內序列第 7 項（生成式未在本 M 落腳本）",
+      "recomputed": null,
+      "match": null,
+      "note": "表內內文：需 v10 對應腳本或改由本 M 重算（列 RA1 殘項）"
+    },
+    {
+      "token": "9.87583e−11",
+      "where": "docs/10",
+      "definition": "docs/10 表內序列第 8 項（同上）",
+      "recomputed": null,
+      "match": null,
+      "note": "同上"
+    },
+    {
+      "token": "9.3131e−9",
+      "where": "docs/13",
+      "definition": "T_dom(g_* = 30) / MeV（公式在 docs/13 §二）",
+      "recomputed": null,
+      "match": null,
+      "note": "公式已在 docs/13；本 M scripts/20 給區間 0.008064–0.01458 eV（與 0.00931 eV 相容）"
+    },
+    {
+      "token": "6.8925e−9",
+      "where": "docs/13",
+      "definition": "T_dom(g_* = 100) / MeV（同上）",
+      "recomputed": null,
+      "match": null,
+      "note": "同上（0.00689 eV 在區間內）"
+    }
+  ],
+  "recomputed_ok": 6,
+  "external": [
+    "0.5694",
+    "66.39996",
+    "0.4922",
+    "2.64246"
+  ],
+  "table_internal_unresolved": [
+    "9.93772e−6",
+    "9.87583e−11",
+    "9.3131e−9",
+    "6.8925e−9"
+  ],
+  "verdict": "6 個可即時重算（定義式在本 M）；6 個屬外部自報（M4／M17／v10 O123／v10 O238）；2 個屬 docs/10 表內序列，生成式未在本 M 落腳本 ⟹ RA1 收窄至 2 個 token。"
+}

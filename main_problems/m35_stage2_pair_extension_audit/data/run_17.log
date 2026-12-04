@@ -1,0 +1,43 @@
+=== scripts/17 — 質量譜有效維數 ===
+log₁₀ 跨度 = 5.529 dex
+
+[自變量 n]
+  d=0 參數= 1  max|res|=3.02427
+  d=1 參數= 2  max|res|=0.505513
+  d=2 參數= 3  max|res|=0.525924
+  d=3 參數= 4  max|res|=0.450595
+  d=4 參數= 5  max|res|=0.35718
+  d=5 參數= 6  max|res|=0.35932
+  d=6 參數= 7  max|res|=0.357627
+  d=7 參數= 8  max|res|=0.323331
+  d=8 參數= 9  max|res|=1.36989e-30
+
+[自變量 log10_gamma]
+  d=0 參數= 1  max|res|=3.02427
+  d=1 參數= 2  max|res|=1.25107
+  d=2 參數= 3  max|res|=0.595723
+  d=3 參數= 4  max|res|=0.526827
+  d=4 參數= 5  max|res|=0.479537
+  d=5 參數= 6  max|res|=0.415601
+  d=6 參數= 7  max|res|=0.427988
+  d=7 參數= 8  max|res|=0.168336
+  d=8 參數= 9  max|res|=2.07406e-27
+
+[自變量 n_sq]
+  d=0 參數= 1  max|res|=3.02427
+  d=1 參數= 2  max|res|=0.71436
+  d=2 參數= 3  max|res|=0.627978
+  d=3 參數= 4  max|res|=0.34802
+  d=4 參數= 5  max|res|=0.357841
+  d=5 參數= 6  max|res|=0.334264
+  d=6 參數= 7  max|res|=0.348276
+  d=7 參數= 8  max|res|=0.301838
+  d=8 參數= 9  max|res|=1.95864e-30
+
+[達標所需參數數]
+  n            0.30 dex → 9  0.10 dex → 9  0.05 dex → 9  0.02 dex → 9
+  log10_gamma  0.30 dex → 8  0.10 dex → 9  0.05 dex → 9  0.02 dex → 9
+  n_sq         0.30 dex → 9  0.10 dex → 9  0.05 dex → 9  0.02 dex → 9
+
+判：若『12%（0.05 dex）』需 ≥7 個參數，則質量譜之有效維數接近自由係數數（9），與 docs/14 之 bit 需求（14.077 bit）一致：譜本身近乎任意，唔存在低維定律。
+data -> /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m35_stage2_pair_extension_audit/data/17_spectrum_complexity.json

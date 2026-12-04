@@ -1,0 +1,20 @@
+=== scripts/25 — 收尾審計 ===
+docs=29 scripts=42 data=84
+  [PASS] A1    docs 編號連續
+  [PASS] A2    scripts 編號連續
+  [PASS] A3    script 無孤兒（審計器除外，由 docs/27 引用）
+  [PASS] A4    doc 全在 README 索引（且每份恰一行）
+  [PASS] A5    script 皆有 json（審計器除外）
+  [PASS] A6a   script 皆有 run log
+  [PASS] A6b   log 無 Traceback
+  [PASS] A7    四件套含當前 ledger 字串
+  [PASS] A8    canonical registry 可追溯
+  [PASS] A9    舊值所在檔必含撤回標記（檔級）
+  [PASS] A10a  docs 無 U+FFFD
+  [PASS] A10b  md 圍欄偶數
+  [PASS] A11   無字面 chk(...,True)（審計器除外）
+  [PASS] A13   擴充 registry 全部值皆有來源綁定
+  [PASS] A14   trace 孤兒全部歸類（U 未溯源 = 0）
+INFO trace orphans = 48；樣本 = ['0.00437', '0.00455132', '0.00487190', '0.01188', '0.0119', '0.016667', '0.0561464', '0.123145']
+result_line = 15/15 PASS
+data -> /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m35_stage2_pair_extension_audit/data/25_audit_full.json

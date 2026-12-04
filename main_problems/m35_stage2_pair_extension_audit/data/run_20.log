@@ -1,0 +1,8 @@
+=== scripts/20 — 壁張力正典（兩錨唯一）===
+m_h = 78.915705 MeV（= √8 M₀）
+σ = 2518744.9 MeV³ = 115.966 M₀³ = (136.059 MeV)³
+σ / 本M舊值(41√2M₀³) = 2.0
+σ / M28值(0.2404452M₀³) = 482.295
+T_dom：舊 0.006781–0.01226 eV ⟹ 新 0.008064–0.01458 eV（×1.1892）
+判：兩錨（μ²=2、g₄=24λ）同時滿足者唯一：公約 B + v=⟨W⟩。σ = 2.51874e+6 MeV³ = (136.06 MeV)³；m_h = 78.916 MeV。本 M 舊值（公約 A）低 2×；M28 值（v=M₀）低 482.29×。T3 仍屬架構內空集（docs/13 §七），此值僅備檔。
+data -> /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m35_stage2_pair_extension_audit/data/20_wall_tension_canonical.json

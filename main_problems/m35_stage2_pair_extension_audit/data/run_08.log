@@ -1,0 +1,10 @@
+=== M35 scripts/08 — R3 phase-2a：域壁網絡標度 ===
+σ = 57.98275606 M₀³ = 1259372.5 MeV³ = (107.99 MeV)³
+  g_*=   10.0 ⟹ T_dom = 1.2256714e-8 MeV = 0.012256714 eV
+  g_*=   30.0 ⟹ T_dom = 9.3130888e-9 MeV = 0.0093130888 eV
+  g_*=  100.0 ⟹ T_dom = 6.8924569e-9 MeV = 0.0068924569 eV
+  g_*= 106.75 ⟹ T_dom =  6.780818e-9 MeV = 0.006780818 eV
+
+判：R3 phase-2a：σ 精確、晚期標度已算；但 T3 之可測性取決於 SSB／暴脹次序（未註冊）⟹ 在補登此假設之前，T3 不可作零參數預言；只能作【條件性命題】。
+★ ★ 上述【存活與否】完全取決於一項未註冊假設：A₅ SSB 相對暴脹之先後。若 SSB 在暴脹前 ⟹ 壁被稀釋（無訊號，T3 通道自動空）；若在暴脹後 ⟹ 網絡存活（可測）。IDCM 現行記錄【未登錄此假設】⟹ 用 T3 通道作預言，必然多一個 dof。
+data -> /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m35_stage2_pair_extension_audit/data/08_wall_scaling.json

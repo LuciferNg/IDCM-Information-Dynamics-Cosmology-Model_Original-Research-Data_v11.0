@@ -1,0 +1,13 @@
+=== scripts/14 — 容差穩健性（9! 全枚舉）===
+ tol(dex)  T_obs    n_T≥obs            p
+    0.005      0     362880          1.0
+     0.01      0     362880          1.0
+     0.02      2        720   0.00198413
+     0.03      3        264   0.00072751
+     0.05      3        726   0.00200066
+     0.08      3       1584   0.00436508
+     0.12      3       4311   0.01187996
+      0.2      4       1844   0.00508157
+
+判：多容差穩健：p<0.01 之容差數 = 5 / 8。
+data -> /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m35_stage2_pair_extension_audit/data/14_tolerance_scan.json

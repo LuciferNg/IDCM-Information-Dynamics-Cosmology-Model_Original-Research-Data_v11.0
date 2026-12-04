@@ -1,0 +1,7 @@
+=== M35 scripts/01 — 階2有向價對 結構層審計 ===
+A1  946 價對 | 43 類 | 類大小 44−Δ: True | Σ=946
+A2  parity(Σ)≡parity(Δ) 違例 0 —— 恆真，零檢定力
+A3  軌大小必整除 |D88|=176 ⟹ 43 類中 36 個大小不可能係軌道（不整除 176）
+A4  良定義旋轉 [0, 44] / 反射 [0, 44] ⟹ 載體群 V4，軌數 484；ℤ44 標籤重標 22；ℤ22 44；折疊映射拒算 86 個
+A5  276 子群非法普查：3 軌者 1 個 → ['<r^44, r^43s>']；良定義反例 mode42 代表 [42, 46] → [1, 3]
+data -> /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m35_stage2_pair_extension_audit/data/01_pair_structure_audit.json

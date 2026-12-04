@@ -1,0 +1,388 @@
+{
+  "method": "強制參數版：外部理論之自由參數由已註冊 IDCM 量固定，然後正面檢定（零自由 dof）",
+  "AT1_froggatt_nielsen": {
+    "verdict": "全部 ε 候選失敗：冇任何已註冊常數可令 17 個觀測比值同時成整數冪",
+    "best_eps": {
+      "eps": "1/B^2 = 1/16",
+      "eps_value": "0.0625",
+      "max_dev_from_integer_power": "0.45146617",
+      "median_dev": "0.22819694",
+      "n_ratios_within_0.05": 2,
+      "implied_power_range": [
+        -4,
+        0
+      ]
+    },
+    "table": [
+      {
+        "eps": "1/B^2 = 1/16",
+        "eps_value": "0.0625",
+        "max_dev_from_integer_power": "0.45146617",
+        "median_dev": "0.22819694",
+        "n_ratios_within_0.05": 2,
+        "implied_power_range": [
+          -4,
+          0
+        ]
+      },
+      {
+        "eps": "1/B = 1/4",
+        "eps_value": "0.25",
+        "max_dev_from_integer_power": "0.45912796",
+        "median_dev": "0.16096405",
+        "n_ratios_within_0.05": 2,
+        "implied_power_range": [
+          -8,
+          -1
+        ]
+      },
+      {
+        "eps": "1/(B-1) = 1/3",
+        "eps_value": "0.333333333333",
+        "max_dev_from_integer_power": "0.47153307",
+        "median_dev": "0.27582274",
+        "n_ratios_within_0.05": 0,
+        "implied_power_range": [
+          -10,
+          -1
+        ]
+      },
+      {
+        "eps": "1/(N_d+1) = 1/45",
+        "eps_value": "0.0222222222222",
+        "max_dev_from_integer_power": "0.47257949",
+        "median_dev": "0.21447069",
+        "n_ratios_within_0.05": 5,
+        "implied_power_range": [
+          -3,
+          0
+        ]
+      },
+      {
+        "eps": "1/N_d = 1/44",
+        "eps_value": "0.0227272727273",
+        "max_dev_from_integer_power": "0.48132458",
+        "median_dev": "0.20835567",
+        "n_ratios_within_0.05": 5,
+        "implied_power_range": [
+          -3,
+          0
+        ]
+      },
+      {
+        "eps": "1/(2N_d) = 1/88",
+        "eps_value": "0.0113636363636",
+        "max_dev_from_integer_power": "0.48193072",
+        "median_dev": "0.30971879",
+        "n_ratios_within_0.05": 0,
+        "implied_power_range": [
+          -3,
+          0
+        ]
+      },
+      {
+        "eps": "gamma_1(/90) = 4sin^2(pi/90)",
+        "eps_value": "0.00487189948035",
+        "max_dev_from_integer_power": "0.49018554",
+        "median_dev": "0.27658922",
+        "n_ratios_within_0.05": 2,
+        "implied_power_range": [
+          -2,
+          0
+        ]
+      },
+      {
+        "eps": "1/sum_gamma = 1/90",
+        "eps_value": "0.0111111111111",
+        "max_dev_from_integer_power": "0.49119497",
+        "median_dev": "0.31816035",
+        "n_ratios_within_0.05": 0,
+        "implied_power_range": [
+          -3,
+          0
+        ]
+      },
+      {
+        "eps": "gamma_1(/88) = 4sin^2(pi/88)",
+        "eps_value": "0.00509577077949",
+        "max_dev_from_integer_power": "0.494357",
+        "median_dev": "0.27999105",
+        "n_ratios_within_0.05": 2,
+        "implied_power_range": [
+          -2,
+          0
+        ]
+      },
+      {
+        "eps": "1/176",
+        "eps_value": "0.00568181818182",
+        "max_dev_from_integer_power": "0.49523471",
+        "median_dev": "0.26483184",
+        "n_ratios_within_0.05": 3,
+        "implied_power_range": [
+          -2,
+          0
+        ]
+      }
+    ]
+  },
+  "AT2_clockwork": {
+    "verdict": "全部 q 候選失敗：相鄰代比值對任何已註冊 q 皆非整數冪",
+    "best_q": {
+      "q": "phi = 1.618...",
+      "max_dev": "0.25126197",
+      "median_dev": "0.20856289",
+      "rows": [
+        {
+          "pair": "c/u",
+          "ratio": "587.96296",
+          "nearest_power": 13,
+          "dev": "0.251262"
+        },
+        {
+          "pair": "t/c",
+          "ratio": "135.97638",
+          "nearest_power": 10,
+          "dev": "0.208563"
+        },
+        {
+          "pair": "s/d",
+          "ratio": "20.0",
+          "nearest_power": 6,
+          "dev": "0.225392"
+        },
+        {
+          "pair": "b/s",
+          "ratio": "44.753747",
+          "nearest_power": 8,
+          "dev": "0.100828"
+        },
+        {
+          "pair": "mu/e",
+          "ratio": "206.76828",
+          "nearest_power": 11,
+          "dev": "0.0795257"
+        },
+        {
+          "pair": "tau/mu",
+          "ratio": "16.817029",
+          "nearest_power": 6,
+          "dev": "0.134824"
+        }
+      ]
+    },
+    "table": [
+      {
+        "q": "phi = 1.618...",
+        "max_dev": "0.25126197",
+        "median_dev": "0.20856289"
+      },
+      {
+        "q": "B^2 = 16",
+        "max_dev": "0.37098415",
+        "median_dev": "0.22819694"
+      },
+      {
+        "q": "N_d = 44",
+        "max_dev": "0.40891427",
+        "median_dev": "0.29815936"
+      },
+      {
+        "q": "N_d/B = 11",
+        "max_dev": "0.41478682",
+        "median_dev": "0.24931739"
+      },
+      {
+        "q": "2N_d = 88",
+        "max_dev": "0.42420913",
+        "median_dev": "0.33091201"
+      },
+      {
+        "q": "gamma_max/gamma_1 = 784.964...",
+        "max_dev": "0.44942914",
+        "median_dev": "0.42342409"
+      },
+      {
+        "q": "B = 4",
+        "max_dev": "0.45639388",
+        "median_dev": "0.25803171"
+      },
+      {
+        "q": "1/4",
+        "max_dev": "0.45639388",
+        "median_dev": "0.25803171"
+      },
+      {
+        "q": "B-1 = 3",
+        "max_dev": "0.47153307",
+        "median_dev": "0.43094807"
+      },
+      {
+        "q": "1/3",
+        "max_dev": "0.47153307",
+        "median_dev": "0.43094807"
+      }
+    ]
+  },
+  "AT3_modular_tau_i": {
+    "eta_values": {
+      "1": "0.768225422326",
+      "2": "0.592382781332",
+      "4": "0.350919807174",
+      "8": "0.12314471107",
+      "11": "0.0561463690096",
+      "22": "0.00315241475296",
+      "44": "9.93771877469e-6",
+      "88": "9.87582544449e-11"
+    },
+    "n_eta_quotients": 56,
+    "verdict": "零命中（0/17 於 1e−6）",
+    "hits": [],
+    "best_table": [
+      {
+        "ratio": "mu/e",
+        "obs": "206.768283",
+        "nearest_eta_quotient": "eta(2i)/eta(22i)",
+        "value": "187.9139732",
+        "rel_dev": "0.091185696"
+      },
+      {
+        "ratio": "tau/e",
+        "obs": "3477.22828",
+        "nearest_eta_quotient": "eta(11i)/eta(44i)",
+        "value": "5649.824701",
+        "rel_dev": "0.62480696"
+      },
+      {
+        "ratio": "tau/mu",
+        "obs": "16.81702933",
+        "nearest_eta_quotient": "eta(11i)/eta(22i)",
+        "value": "17.81059074",
+        "rel_dev": "0.059080673"
+      },
+      {
+        "ratio": "c/u",
+        "obs": "587.962963",
+        "nearest_eta_quotient": "eta(22i)/eta(44i)",
+        "value": "317.2171425",
+        "rel_dev": "0.46048108"
+      },
+      {
+        "ratio": "t/u",
+        "obs": "79949.07407",
+        "nearest_eta_quotient": "eta(1i)/eta(44i)",
+        "value": "77304.00102",
+        "rel_dev": "0.033084474"
+      },
+      {
+        "ratio": "t/c",
+        "obs": "135.976378",
+        "nearest_eta_quotient": "eta(4i)/eta(22i)",
+        "value": "111.3177785",
+        "rel_dev": "0.18134473"
+      },
+      {
+        "ratio": "s/d",
+        "obs": "20.0",
+        "nearest_eta_quotient": "eta(11i)/eta(22i)",
+        "value": "17.81059074",
+        "rel_dev": "0.10947046"
+      },
+      {
+        "ratio": "b/d",
+        "obs": "895.0749465",
+        "nearest_eta_quotient": "eta(22i)/eta(44i)",
+        "value": "317.2171425",
+        "rel_dev": "0.64559712"
+      },
+      {
+        "ratio": "b/s",
+        "obs": "44.75374732",
+        "nearest_eta_quotient": "eta(8i)/eta(22i)",
+        "value": "39.06361336",
+        "rel_dev": "0.12714318"
+      },
+      {
+        "ratio": "t/s",
+        "obs": "1848.929336",
+        "nearest_eta_quotient": "eta(22i)/eta(44i)",
+        "value": "317.2171425",
+        "rel_dev": "0.82843198"
+      },
+      {
+        "ratio": "t/d",
+        "obs": "36978.58672",
+        "nearest_eta_quotient": "eta(4i)/eta(44i)",
+        "value": "35311.9076",
+        "rel_dev": "0.045071466"
+      },
+      {
+        "ratio": "b/u",
+        "obs": "1935.185185",
+        "nearest_eta_quotient": "eta(22i)/eta(44i)",
+        "value": "317.2171425",
+        "rel_dev": "0.83607918"
+      },
+      {
+        "ratio": "b/c",
+        "obs": "3.291338583",
+        "nearest_eta_quotient": "eta(4i)/eta(8i)",
+        "value": "2.849653908",
+        "rel_dev": "0.13419606"
+      },
+      {
+        "ratio": "c/d",
+        "obs": "271.9486081",
+        "nearest_eta_quotient": "eta(1i)/eta(22i)",
+        "value": "243.6942733",
+        "rel_dev": "0.10389586"
+      },
+      {
+        "ratio": "s/u",
+        "obs": "43.24074074",
+        "nearest_eta_quotient": "eta(8i)/eta(22i)",
+        "value": "39.06361336",
+        "rel_dev": "0.096601661"
+      },
+      {
+        "ratio": "c/s",
+        "obs": "13.59743041",
+        "nearest_eta_quotient": "eta(1i)/eta(11i)",
+        "value": "13.68254859",
+        "rel_dev": "0.0062598729"
+      },
+      {
+        "ratio": "d/u",
+        "obs": "2.162037037",
+        "nearest_eta_quotient": "eta(1i)/eta(4i)",
+        "value": "2.189176577",
+        "rel_dev": "0.012552764"
+      }
+    ]
+  },
+  "AT4_single_free_constant_upper_bound": {
+    "description": "最小化 max_i |ln r_i / ln q − round| 之單一常數 q（1 dof；上界／陷阱診斷用）",
+    "best_q": "1.005604257",
+    "best_max_dev": "0.20670928",
+    "n_within_0.05_at_best": 12,
+    "verdict": "VACUOUS（插值族）：|ln q|→0 時 k→∞，任何比值都落某整數冪之 0.5 內 ⟹ 自由常數版不可證偽、零資訊；best q ≈ 1 正係密度證據，唔可以當擬合成功"
+  },
+  "AT5_commensurability": {
+    "necessary_condition": "r_i = q^{k_i} 對所有 i ⟹ ln r_i/ln r_j ∈ ℚ",
+    "n_pairs_tested": 136,
+    "Q_max": 40,
+    "tol": "0.00000001",
+    "n_rational_relations_found": 0,
+    "min_dev": "9.36648e-6",
+    "min_case": {
+      "pair": [
+        "tau/mu",
+        "t/u"
+      ],
+      "ratio_of_logs": "0.250009366478",
+      "best_rational": "1/4",
+      "dev": "9.36648e-6"
+    },
+    "verdict": "零通約關係（0/136 對，Q≤40，tol 1e−8）⟹ 單一底冪階梯結構不可能，並非「擬合差」；此亦解釋自由常數版（AT4）為何必然 vacuous"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "inputs": {
+    "M0_MeV": "27.900915",
+    "W_sq": "61.5",
+    "lambda": "2/123",
+    "v_MeV": "218.8043762",
+    "m_h_MeV": "10.06296313"
+  },
+  "sigma_canonical_MeV3": "5222.416618",
+  "sigma_canonical_in_M0_3": "0.2404452359",
+  "sigma_one_third_MeV": "17.349641",
+  "sigma_old_MeV3": "1259372.462",
+  "ratio_old_over_new": "241.14745",
+  "sigma_A_MeV3": "19289.54",
+  "sigma_A_over_canonical": "3.6936042",
+  "cross_check_0.2404452_coef": "0.2404452",
+  "T_dom_scaling_note": "T_dom ∝ (σ/t)^{1/4} ⟹ 舊值高估 241.147× ⟹ T_dom 應下修 3.94068×",
+  "verdict": "【SUPERSEDED — 見 scripts/19–20】本腳本重現 M28 之三個數（σ=8M₀³/(3√123)=5222.4166 MeV³、σ^{1/3}=17.3496 MeV、層A比 3.6936），但其前提 v = M₀ 與 M28 自報 ⟨W⟩²=61.5 互斥（σ ∝ v³，漏乘 482.295）。scripts/19 真值表 + scripts/20 兩錨唯一解已改判：正典 = 公約 B + v²=61.5 ⟹ σ = 115.966 M₀³ = 2,518,744.9 MeV³ = (136.059 MeV)³、m_h = √8 M₀ = 78.915705 MeV。本 M 舊值 41√2 M₀³ 亦錯（公約 A，μ²=1≠2，低 2×）。"
+}

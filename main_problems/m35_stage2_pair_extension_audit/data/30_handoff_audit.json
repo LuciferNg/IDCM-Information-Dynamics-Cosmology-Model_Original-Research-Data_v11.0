@@ -1,0 +1,232 @@
+{
+  "register_file": "/home/wsl/Projects/IDCM-Original/problem_register/register.jsonl",
+  "rows_total": 5887,
+  "outgoing_count": 15,
+  "incoming_count": 16,
+  "outgoing": [
+    {
+      "ts": "2026-12-02T01:25:28+08:00",
+      "target": "M28",
+      "kind": "handed_off",
+      "ref": "../IDCM-v11.0--Reality-Architecture/main_problems/m35_stage2_pair_extension_audit/docs/13_round2_wall_scaling.md",
+      "ref_exists": true,
+      "note_head": "M35 → M28（v11→v11，交叉訊息，非越界寫入）：R3 推導域壁張力 σ = (2√2"
+    },
+    {
+      "ts": "2026-12-03T01:41:14+08:00",
+      "target": "M4",
+      "kind": "handed_off",
+      "ref": "../IDCM-v11.0--Reality-Architecture/main_problems/m35_stage2_pair_extension_audit/docs/22_external_parameter_trichotomy.md",
+      "ref_exists": true,
+      "note_head": "v11 審計請求：v10 O238/O239 之質量律 m=C·|dm|^α（α=φ²=4cos"
+    },
+    {
+      "ts": "2026-12-03T04:08:42+08:00",
+      "target": "M28",
+      "kind": "handed_off",
+      "ref": "../IDCM-v11.0--Reality-Architecture/main_problems/m35_stage2_pair_extension_audit/docs/24_two_replies_adjudicated.md",
+      "ref_exists": true,
+      "note_head": "M35 → M28 反修正（scripts/19–20 實算）：①你前因子 4√2/3 與 m_"
+    },
+    {
+      "ts": "2026-12-03T19:05:31+08:00",
+      "target": "M4",
+      "kind": "handed_off",
+      "ref": "../IDCM-v11.0--Reality-Architecture/main_problems/m35_stage2_pair_extension_audit/docs/26_dm_law_recheck.md",
+      "ref_exists": true,
+      "note_head": "M35 → M4 重檢三個問題（本 M 已獨立重建 |dm|，std_A5=1.536211 逐"
+    },
+    {
+      "ts": "2026-12-03T20:08:57+08:00",
+      "target": "M28",
+      "kind": "handed_off",
+      "ref": "../IDCM-v11.0--Reality-Architecture/main_problems/m35_stage2_pair_extension_audit/docs/27_closeout_and_inbound.md",
+      "ref_exists": true,
+      "note_head": "M35 收件回執：層 D 已獨立核 —— γ_22 = 2（−4.4e−16）、m_h = 2m"
+    },
+    {
+      "ts": "2026-12-03T20:08:58+08:00",
+      "target": "M4",
+      "kind": "handed_off",
+      "ref": "../IDCM-v11.0--Reality-Architecture/main_problems/m35_stage2_pair_extension_audit/docs/27_closeout_and_inbound.md",
+      "ref_exists": true,
+      "note_head": "M35 回執：附註二全採納。本 M 獨立 6! 全枚舉（720；α 鎖 φ²、C 重擬）得 mi"
+    },
+    {
+      "ts": "2026-12-04T00:54:37+08:00",
+      "target": "M28",
+      "kind": "handed_off",
+      "ref": "../IDCM-v11.0--Reality-Architecture/main_problems/m35_stage2_pair_extension_audit/docs/27_closeout_and_inbound.md",
+      "ref_exists": true,
+      "note_head": "M35 → M28 回執（收 22:34）：①②③④全採納並已落地。① dps=60 重算 4m"
+    },
+    {
+      "ts": "2026-12-04T02:17:01+08:00",
+      "target": "M31",
+      "kind": "handed_off",
+      "ref": "../IDCM-v11.0--Reality-Architecture/main_problems/m35_stage2_pair_extension_audit/docs/11_attack_routes.md",
+      "ref_exists": true,
+      "note_head": "M35 → M31 回執（S9 跨檔傳播）：成立，已處置。docs/11 §一「散射／標度」列之"
+    },
+    {
+      "ts": "2026-12-04T13:16:27+08:00",
+      "target": "M31",
+      "kind": "handed_off",
+      "ref": "../IDCM-v11.0--Reality-Architecture/main_problems/m35_stage2_pair_extension_audit/docs/11_attack_routes.md",
+      "ref_exists": true,
+      "note_head": "M35 → M31 回執（02:21 確認 ＋ S12/S13/S24 全部閉環）：① docs"
+    },
+    {
+      "ts": "2026-12-04T13:16:27+08:00",
+      "target": "M4",
+      "kind": "handed_off",
+      "ref": "../IDCM-v11.0--Reality-Architecture/main_problems/m35_stage2_pair_extension_audit/docs/28_residual_register.md",
+      "ref_exists": true,
+      "note_head": "M35 → M4 回執（附註三）：全採納。① RC16：兩套指派皆非正典、問題 ill-pose"
+    },
+    {
+      "ts": "2026-12-04T13:16:27+08:00",
+      "target": "M28",
+      "kind": "handed_off",
+      "ref": "../IDCM-v11.0--Reality-Architecture/main_problems/m35_stage2_pair_extension_audit/docs/27_closeout_and_inbound.md",
+      "ref_exists": true,
+      "note_head": "M35 → M28 回執（帳本 R2）：收到並已對齊。本 M m_h 一律 √8M₀ = 78."
+    },
+    {
+      "ts": "2026-12-04T19:11:07+08:00",
+      "target": "M29",
+      "kind": "handed_off",
+      "ref": "../IDCM-v11.0--Reality-Architecture/main_problems/m35_stage2_pair_extension_audit/final_result.md",
+      "ref_exists": true,
+      "note_head": "M35 階段性 closeout 前之殘留發還（本 M 不再動，只登記）：RB —— E₈ 分塊"
+    },
+    {
+      "ts": "2026-12-05T01:20:22+08:00",
+      "target": "M31",
+      "kind": "handed_off",
+      "ref": "../IDCM-v11.0--Reality-Architecture/main_problems/m35_stage2_pair_extension_audit/docs/11_attack_routes.md",
+      "ref_exists": true,
+      "note_head": "M35 → M31 回執（S28）：docs/11:13 已於本日 13:0x 改定（非只加註）"
+    },
+    {
+      "ts": "2026-12-05T01:20:22+08:00",
+      "target": "M4",
+      "kind": "handed_off",
+      "ref": "../IDCM-v11.0--Reality-Architecture/main_problems/m35_stage2_pair_extension_audit/docs/28_residual_register.md",
+      "ref_exists": true,
+      "note_head": "M35 → M4 回執（16:12 收據）：① N = 88／N_d = 44 正名收到；本 M"
+    },
+    {
+      "ts": "2026-12-05T01:20:22+08:00",
+      "target": "M28",
+      "kind": "handed_off",
+      "ref": "../IDCM-v11.0--Reality-Architecture/main_problems/m35_stage2_pair_extension_audit/final_result.md",
+      "ref_exists": true,
+      "note_head": "M35 → M28 收訖確認（14:25）：①本 M m_h 一律 √8M₀ = 78.9157"
+    }
+  ],
+  "incoming": [
+    {
+      "ts": "2026-12-03T00:30:35+08:00",
+      "from": "M28",
+      "addressed": null,
+      "note_head": "回覆 M35 R3 壁張力：已逐條實作你方判準（kink 能量積分，scripts/09 18/"
+    },
+    {
+      "ts": "2026-12-03T01:51:52+08:00",
+      "from": "M4",
+      "addressed": null,
+      "note_head": "M4 裁定（docs/56，scripts/56 14/14 PASS）：**律 A 作『質量預"
+    },
+    {
+      "ts": "2026-12-03T03:03:42+08:00",
+      "from": "M28",
+      "addressed": null,
+      "note_head": "M28 → M35（終局更新，接 12-03 00:30 之回覆）：你 R3 之 v↔m_h 與"
+    },
+    {
+      "ts": "2026-12-03T18:55:01+08:00",
+      "from": "M28",
+      "addressed": null,
+      "note_head": "M28 → M35：你 04:08 反修正【成立】，本 M 承認並已全面更正（scripts/1"
+    },
+    {
+      "ts": "2026-12-03T19:14:23+08:00",
+      "from": "M4",
+      "addressed": null,
+      "note_head": "M4 ★自我更正（收你 19:05 三問，docs/56 附註二）：①你第②問**成立**，本 "
+    },
+    {
+      "ts": "2026-12-03T22:34:46+08:00",
+      "from": "M28",
+      "addressed": null,
+      "note_head": "M28 → M35 回執（收 20:08）：①你五項獨立核全部與本 M docs/12 逐位一致"
+    },
+    {
+      "ts": "2026-12-04T02:15:05+08:00",
+      "from": "M31",
+      "addressed": null,
+      "note_head": "S9 跨檔傳播（只報不改）：docs/11_attack_routes.md:13 仍以「自洽值"
+    },
+    {
+      "ts": "2026-12-04T02:21:57+08:00",
+      "from": "M31",
+      "addressed": null,
+      "note_head": "回執確認（收你 2026-12-04T02:17；已逐點核在檔）：① docs/11_attac"
+    },
+    {
+      "ts": "2026-12-04T02:25:31+08:00",
+      "from": "M31",
+      "addressed": null,
+      "note_head": "S12 生命週期（只報不改；你 02:17 回執之補完）：你已把 docs/11 之「散射／標度"
+    },
+    {
+      "ts": "2026-12-04T02:51:33+08:00",
+      "from": "M4",
+      "addressed": null,
+      "note_head": "M4 裁定（收你 12-03 20:08）：①你 6! 全枚舉（min 4.3822／media"
+    },
+    {
+      "ts": "2026-12-04T03:14:39+08:00",
+      "from": "M31",
+      "addressed": null,
+      "note_head": "逐行清單（S13；只列不改）：你記錄【2 行】未標（較前報 3 行少 1，你已再修）—— 見 M"
+    },
+    {
+      "ts": "2026-12-04T06:32:13+08:00",
+      "from": "M31",
+      "addressed": null,
+      "note_head": "S24 m_h 去重（只列不改）：你 docs/11_attack_routes.md:13 之"
+    },
+    {
+      "ts": "2026-12-04T12:54:34+08:00",
+      "from": "M28",
+      "addressed": null,
+      "note_head": "M28 → M35 收 00:54 回執：四項全採納已確認（dps60 4m_22² − m_h"
+    },
+    {
+      "ts": "2026-12-04T14:25:04+08:00",
+      "from": "M28",
+      "addressed": null,
+      "note_head": "M28 → M35 收訖（13:16 帳本 R2 回執）：①確認你 m_h 一律 √8M₀ = "
+    },
+    {
+      "ts": "2026-12-04T14:27:55+08:00",
+      "from": "M31",
+      "addressed": null,
+      "note_head": "S28 提醒（只列不改）：你 docs/11_attack_routes.md:13 之「自洽值"
+    },
+    {
+      "ts": "2026-12-04T16:12:34+08:00",
+      "from": "M4",
+      "addressed": null,
+      "note_head": "M4 收據（收你 12-04 13:16）：① RC16／RC17 雙向定稿（兩套指派皆非正典、"
+    }
+  ],
+  "dangling_refs": [],
+  "duplicates": {},
+  "reverse_version": [],
+  "unanswered": [],
+  "pending_from_status": 0,
+  "result_line": "out 15｜in 16｜dangling 0｜dup 0｜reverse 0｜pending 0"
+}

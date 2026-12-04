@@ -1,0 +1,373 @@
+{
+  "method": "elimination sweep (調律者 2026-12-01)：逐族以最快可判手段證偽；只留未證偽族",
+  "group_facts": {
+    "D88_order": 176,
+    "element_orders": [
+      1,
+      2,
+      4,
+      8,
+      11,
+      22,
+      44,
+      88
+    ],
+    "has_order_3": false,
+    "has_order_5": false,
+    "A5_order": 60,
+    "A5_divides_176": false,
+    "n_irrep_2d": 43,
+    "sum_dim_squared": 176,
+    "has_3dim_irrep": false,
+    "three_divides_88": false,
+    "three_divides_44": false,
+    "n_pairs": 946,
+    "n_delta_classes": 43,
+    "class_sizes": [
+      1,
+      43
+    ],
+    "n_sizes_not_dividing_176": 36,
+    "resonant_triple_sums": [
+      42,
+      66,
+      78
+    ],
+    "all_sums_even": true,
+    "CAP88": "784.96466444239119",
+    "CAP90": "820.035002083294682"
+  },
+  "ledger": [
+    {
+      "id": "A1",
+      "family": "一體（單模／單站）荷",
+      "method": "σ",
+      "evidence": "z = −13.05（M12 docs/13 D1）",
+      "status": "DEAD(數據)"
+    },
+    {
+      "id": "A2",
+      "family": "對稱二體（相關子）",
+      "method": "σ",
+      "evidence": "z = −4.72（M12 docs/13 O1）",
+      "status": "DEAD(數據)"
+    },
+    {
+      "id": "A3",
+      "family": "三體耦合（χ³）",
+      "method": "宇稱定理",
+      "evidence": "唯一能量共振三元組和 [42, 66, 78] 全偶 ⟹ χ³ ≡ 0（M14 docs/37 定理）⟹ 三體荷無振幅",
+      "status": "DEAD(結構)"
+    },
+    {
+      "id": "A4",
+      "family": "多體／非局域關係型（S5）",
+      "method": "σ",
+      "evidence": "無可算載體 ⟹ M20 Φ=+L(2,4) 判 ρ_d=85/41（47.6σ）",
+      "status": "DEAD(數據)"
+    },
+    {
+      "id": "A5",
+      "family": "加性泛函（味內容或 J）",
+      "method": "χ²",
+      "evidence": "χ²/dof ≫ 1（M12 docs/16 C3）",
+      "status": "DEAD(數據)"
+    },
+    {
+      "id": "B1",
+      "family": "光滑距離核",
+      "method": "形態",
+      "evidence": "dev 44–69%、形態不同構（M12 docs/13 O4）",
+      "status": "DEAD(數據)"
+    },
+    {
+      "id": "B2",
+      "family": "平移不變核（任何 TI）",
+      "method": "族判死",
+      "evidence": "TI ⟹ ρ_u = −ρ_d 恆等；實測偏 15.58×（M12 docs/21 S1）",
+      "status": "DEAD(結構)"
+    },
+    {
+      "id": "B3",
+      "family": "單一 ℤ₂ 定向",
+      "method": "範疇",
+      "evidence": "K/B 同構型反號 ⟹ 非單一 ℤ₂（M12 docs/14 R6-T4）",
+      "status": "DEAD(結構)"
+    },
+    {
+      "id": "B4",
+      "family": "正定核生負 δ_u",
+      "method": "符號閘",
+      "evidence": "正定 ⟹ 恆正；δ_u<0 不可生成（M14 docs/05；§6m 閘1）",
+      "status": "DEAD(結構)"
+    },
+    {
+      "id": "C1",
+      "family": "Δ = b−a 作物味荷",
+      "method": "恆真",
+      "evidence": "類按 Δ 分 ⟹ 每類唯一 Δ 恆真（M14 docs/22 真錯③自認）",
+      "status": "VACUOUS"
+    },
+    {
+      "id": "C2",
+      "family": "Σ = a+b 作類標籤",
+      "method": "座標",
+      "evidence": "Σ 係軌道內座標；parity(Σ)≡parity(Δ) 恆真（A2）",
+      "status": "VACUOUS"
+    },
+    {
+      "id": "C3",
+      "family": "min(Δ,44−Δ) 為群不變量",
+      "method": "群論",
+      "evidence": "ℤ44 標籤作用只得 22 軌（本 M A4）",
+      "status": "VACUOUS"
+    },
+    {
+      "id": "C4",
+      "family": "43 類 = 群軌道",
+      "method": "整除性",
+      "evidence": "36/43 個類大小不整除 |D88|=176（本 M A3）",
+      "status": "DEAD(結構)"
+    },
+    {
+      "id": "C5",
+      "family": "恰 3 類之 canonical 分割",
+      "method": "枚舉",
+      "evidence": "10 不變量 × 1023 子集 ⟹ 5 個 3 類分割全部非 canonical（M14 docs/24）",
+      "status": "DEAD(結構)"
+    },
+    {
+      "id": "C6",
+      "family": "世代 = 價對軌道（任何良定義作用）",
+      "method": "良定義普查",
+      "evidence": "載體作用 V₄ 484 軌；ℤ44 22；ℤ22 44 ⟹ 無 3（本 M A4）",
+      "status": "DEAD(結構)"
+    },
+    {
+      "id": "C7",
+      "family": "唯一 3 軌子群 <r44,r43s>",
+      "method": "良定義反例",
+      "evidence": "模42 代表 {42,46} → s43 → {1,3} 同一類分家（本 M A5）",
+      "status": "DEAD(結構)"
+    },
+    {
+      "id": "D1",
+      "family": "3 = irrep 維度",
+      "method": "群論",
+      "evidence": "D88 irreps：4 個 1 維 ＋ 43 個 2 維，Σdim²=176 ⟹ 無 3 維",
+      "status": "DEAD(結構)"
+    },
+    {
+      "id": "D2",
+      "family": "3 | N 子晶格 / mod-3 扇區",
+      "method": "整除性",
+      "evidence": "3∤88、3∤44、3∤176（n_irrep 2d=43）",
+      "status": "DEAD(結構)"
+    },
+    {
+      "id": "D3",
+      "family": "3 = B−1 計數",
+      "method": "身份",
+      "evidence": "計數事實（B−1=3、9=N_gen²、L6=18），非扇區／非對稱結構（M14 docs/10）",
+      "status": "VACUOUS"
+    },
+    {
+      "id": "D4",
+      "family": "3 = 2-adic 折疊層數",
+      "method": "層數核",
+      "evidence": "88 三層（88→44→22）／90 兩層；層數無標籤身份，且三層屬約定（M14 docs/21）",
+      "status": "VACUOUS"
+    },
+    {
+      "id": "E1",
+      "family": "三體頂點帶荷",
+      "method": "宇稱定理",
+      "evidence": "χ³=0 ⟺ 和偶；能量共振⟺宇稱禁戒互斥（M14 docs/16／37）",
+      "status": "DEAD(結構)"
+    },
+    {
+      "id": "E2",
+      "family": "四腿頂點 W 作荷",
+      "method": "有限域完備",
+      "evidence": "W ∈ {−1,0,1,2,3}，667,920 全枚舉、16 遮罩、|w|≤3 結構證 ⟹ 只到振幅層（M14 §二十三/§二十五）",
+      "status": "BASE"
+    },
+    {
+      "id": "E3",
+      "family": "頂點整數權重 → SM 4-點耦合",
+      "method": "雙鏈 no-go",
+      "evidence": "環 C=88（Σγ=90）vs Dirichlet L=90（Σγ=88）：45k=44n 只 m=0、4∤90 ⟹ 不可譯（M14 §四十九）",
+      "status": "DEAD(結構)"
+    },
+    {
+      "id": "E4",
+      "family": "乘積譜 λ=γ_n·μ_m",
+      "method": "σ",
+      "evidence": "μ/e 1315σ（88）／2085σ（90）；τ/μ 7.3σ 僅 88/90（M26）",
+      "status": "DEAD(數據)"
+    },
+    {
+      "id": "E5",
+      "family": "微擾級數（RS）承載耦合",
+      "method": "收斂半徑",
+      "evidence": "A 路徑 |E_p/E_{p−1}| → 16.4 發散、R_p→0 ⟹ 級數無收斂半徑（M14 §四十九／docs/49）",
+      "status": "DEAD(結構)"
+    },
+    {
+      "id": "F1",
+      "family": "CY₃ 投影層",
+      "method": "σ",
+      "evidence": "|χ|/2=62 偏差 20.67×（M12→M15 判死）",
+      "status": "DEAD(數據)"
+    },
+    {
+      "id": "F2",
+      "family": "A₅ 幾何／破缺源",
+      "method": "範疇錯",
+      "evidence": "|A₅|=60 ∤ 176；D88 階集 [1, 2, 4, 8, 11, 22, 44, 88] 無 3、5 ⟹ Hom(A₅,D88)=1（M34）",
+      "status": "DEAD(結構)"
+    },
+    {
+      "id": "F3",
+      "family": "M45 帶（45 = N_d+1）",
+      "method": "σ",
+      "evidence": "唯一 Φ=+L(2,4) 載體 ρ_d=85/41（47.6σ）（M20）",
+      "status": "DEAD(數據)"
+    },
+    {
+      "id": "F4",
+      "family": "176 環",
+      "method": "σ",
+      "evidence": "μ/e 全組合排除（最弱 375.7σ）；τ/μ 0.3σ 不救 μ/e（M34／M26）",
+      "status": "DEAD(數據)"
+    },
+    {
+      "id": "F5",
+      "family": "90 Dirichlet",
+      "method": "σ",
+      "evidence": "μ/e 2085σ；且 4∤90 無 γ=2 ⟹ λ 無定義（M14 §四十九）",
+      "status": "DEAD(數據)"
+    },
+    {
+      "id": "F6",
+      "family": "/30 子晶格（14 模）",
+      "method": "同譜",
+      "evidence": "14 模 = /30 之 k=1..14 同譜（M14 docs/36 MR2）；無 3 標籤",
+      "status": "DEAD(結構)"
+    },
+    {
+      "id": "F7",
+      "family": "/8 子鏈（ℚ(√2)）",
+      "method": "數域",
+      "evidence": "γ ∈ {2−√2,2,2+√2,4}；AP=21、GP=0 ⟹ 無乘性階梯（M14 docs/28／29）",
+      "status": "DEAD(結構)"
+    },
+    {
+      "id": "F8",
+      "family": "ℚ(√5) 扇區",
+      "method": "數域",
+      "evidence": "cond(√5)=5 ∤ 88 ⟹ √5 ∉ ℚ(ζ88)（M14 docs/28）",
+      "status": "DEAD(結構)"
+    },
+    {
+      "id": "G1",
+      "family": "質量比 ∝ γ^p（天花板 × 單一冪）",
+      "method": "出口終態",
+      "evidence": "M14 docs/57 §13.2 六出口全關（§四十/§四十一/§四十九）",
+      "status": "DEAD(數據)"
+    },
+    {
+      "id": "G2",
+      "family": "質量比落 γ 格點",
+      "method": "出口終態",
+      "evidence": "M14 docs/57 §13.2 六出口全關（§四十/§四十一/§四十九）",
+      "status": "DEAD(數據)"
+    },
+    {
+      "id": "G3",
+      "family": "反射對偶 m²+m²=常數",
+      "method": "出口終態",
+      "evidence": "M14 docs/57 §13.2 六出口全關（§四十/§四十一/§四十九）",
+      "status": "DEAD(數據)"
+    },
+    {
+      "id": "G4",
+      "family": "秩一混合",
+      "method": "出口終態",
+      "evidence": "M14 docs/57 §13.2 六出口全關（§四十/§四十一/§四十九）",
+      "status": "DEAD(數據)"
+    },
+    {
+      "id": "G5",
+      "family": "頂點整數權重作耦合",
+      "method": "出口終態",
+      "evidence": "M14 docs/57 §13.2 六出口全關（§四十/§四十一/§四十九）",
+      "status": "DEAD(數據)"
+    },
+    {
+      "id": "G6",
+      "family": "符號份額",
+      "method": "出口終態",
+      "evidence": "M14 docs/57 §13.2 六出口全關（§四十/§四十一/§四十九）",
+      "status": "DEAD(數據)"
+    },
+    {
+      "id": "H1",
+      "family": "二體帶向（arity=2 + 定向）",
+      "method": "未證偽",
+      "evidence": "必要條件 z=−0.29（零鑑別）；14.86% 不對稱要求存在",
+      "status": "BASE"
+    },
+    {
+      "id": "H2",
+      "family": "beat=物質 / sum=反物質 扇區",
+      "method": "未證偽",
+      "evidence": "γ_n+γ_{N−n}=4 ⟹ on-shell ⟺ a+b=N ；64/946 在殼（M14 docs/12／14）",
+      "status": "BASE"
+    },
+    {
+      "id": "H3",
+      "family": "兩項凍結盲測 T1／T2",
+      "method": "未跑（blocked）",
+      "evidence": "T1 ρ=1.1486±0.05、T2 C(s,s):C(s,c):C(s,b) 符號 —— 須先凍結『扇區→荷』式（M14 final_result 附二.5）",
+      "status": "BASE"
+    },
+    {
+      "id": "H4",
+      "family": "容量窗（比值上界）",
+      "method": "先驗篩",
+      "evidence": "CAP/88=784.964664442391、CAP/90=820.035002083295（本 M docs/03）",
+      "status": "BASE"
+    },
+    {
+      "id": "H5",
+      "family": "43 類作索引（非荷）",
+      "method": "bookkeeping",
+      "evidence": "大小 44−Δ、Σ=946（本 M A1）—— 可用座標，無物理內容",
+      "status": "BASE"
+    },
+    {
+      "id": "H6",
+      "family": "入射規則（味指數）",
+      "method": "缺件",
+      "evidence": "M19 可算≠可判（14.077 bit 全由質量 rank）；M34 元素層橋 ≥ log₂5=2.32 bit",
+      "status": "BASE"
+    }
+  ],
+  "counts": {
+    "DEAD(數據)": 16,
+    "DEAD(結構)": 17,
+    "VACUOUS": 5,
+    "BASE": 7
+  },
+  "base": [
+    "E2 四腿頂點 W 作荷",
+    "H1 二體帶向（arity=2 + 定向）",
+    "H2 beat=物質 / sum=反物質 扇區",
+    "H3 兩項凍結盲測 T1／T2",
+    "H4 容量窗（比值上界）",
+    "H5 43 類作索引（非荷）",
+    "H6 入射規則（味指數）"
+  ],
+  "verdict": "30 族已判死／恆真；底盤只剩 6 項，其中只有 H3（T1/T2）係可證偽檢定，且 blocked 於未凍結之『扇區→荷』式。H1/H2/H4/H5 皆非預言。⟹ 依『只在未被證偽之底盤找結構』原則：底盤已無可再推之結構缺口，唯一有價值動作 = 交 T1/T2 之凍結式（或證明其不可凍結）。"
+}

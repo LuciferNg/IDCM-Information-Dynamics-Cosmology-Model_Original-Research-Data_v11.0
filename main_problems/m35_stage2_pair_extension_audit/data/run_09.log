@@ -1,0 +1,10 @@
+=== M35 scripts/09 — 暴脹可行性核（W-field λ = 2/123） ===
+v = 218.80438 MeV｜M_Pl/v = 5.57992e+19
+[I1] quartic slow-roll（V = (λ/4)φ⁴）
+  N=50: ε=0.02, r=0.32, n_s=0.94
+  N=60: ε=0.0166667, r=0.266667, n_s=0.95
+[I2] r(N=60) = 0.26667 vs 上界 0.036 ⟹ 差 7.407× ⟹ 🔴
+[I2b] 小場閘：M_Pl²λ = 2.4238e+42 ⟹ |η|≫1 ⟹ 小場慢滾不可能
+[I3] W-field 自身既不能作 quartic inflaton（r 被排除），亦不能作小場慢滾（η ≫ 1）⟹ 暴脹必須引入新部門（inflaton + 其位勢）⟹ 新常數 + 新 Λ 型真空能實體
+判：IDCM 現有 W-field 位勢【不能】提供暴脹；接受暴脹 = 新增部門（違零參數）＋ 重新引入獨立真空能（與 Ω_Λ = 41/60 之結構會計重複）
+data -> /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m35_stage2_pair_extension_audit/data/09_inflation_check.json

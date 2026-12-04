@@ -1,0 +1,15 @@
+=== scripts/41 — 176 殼層檢定 ===
+譜層：max|E_176(2k) − E_88(k)| = 0.000e+00 ⟹ 重合
+算子層：dev = |Δln|dm||  min 0.012039｜median 1.373351｜max 2.761313
+Spearman(log|dm|_176 even, log|dm|_88) = +1.000000（n = 88）
+冪律擬合 ln|dm|_176 = a + b·ln|dm|_88  ⟹  a = +0.962956｜b = 1.073899｜rms = 0.243920
+logscore：88 鏈 0.587228 dex｜176 偶模 0.690091 dex
+sanity：std_A5(ddof=1) = 1.536211429（scripts/23 報 1.536211）｜ddof=0 = 1.448354025
+   k= 1  dm88=1.686248e+04  dm176e=7.926704e+04  dev=1.548e+00
+   k= 2  dm88=4.987948e+03  dm176e=2.885547e+04  dev=1.755e+00
+   k= 3  dm88=2.960436e+03  dm176e=1.351351e+04  dev=1.518e+00
+   k= 4  dm88=1.802135e+03  dm176e=7.699389e+03  dev=1.452e+00
+   k= 5  dm88=1.186997e+03  dm176e=4.929282e+03  dev=1.424e+00
+   k= 6  dm88=8.316481e+02  dm176e=3.402616e+03  dev=1.409e+00
+H0（純雙覆蓋）成立？False ⟹ 判 H1
+data -> /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m35_stage2_pair_extension_audit/data/41_shell_176_test.json

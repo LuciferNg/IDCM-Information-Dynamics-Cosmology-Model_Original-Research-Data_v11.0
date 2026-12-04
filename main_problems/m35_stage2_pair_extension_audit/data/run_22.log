@@ -1,0 +1,18 @@
+=== scripts/22 — |dm| 重建 ＋ 模式集 look-elsewhere ===
+[S1] log|dm| std（44 模）= 2.323330   ｜M4 報 1.536211
+[S2] A₅ 集 logscore = 0.587228          ｜M4 報 0.5456
+[S3] 集內 9! 置換 p = 1.000000e+00          ｜M4 報 2.756e−06
+[S4] ★模式集 look-elsewhere：logscore ≤ A₅ 之比例 = 0.014400（N=100000）
+     隨機 9 子集 logscore 中位數 = 1.251826
+[S5] LOO（剔一點後 8 點 logscore）：
+     剔 n= 1 ⟹ 3.29485
+     剔 n= 2 ⟹ 3.260857
+     剔 n= 3 ⟹ 3.230833
+     剔 n= 4 ⟹ 3.192135
+     剔 n= 5 ⟹ 3.194343
+     剔 n= 7 ⟹ 3.176288
+     剔 n= 9 ⟹ 3.213682
+     剔 n=11 ⟹ 3.245801
+     剔 n=13 ⟹ 3.28967
+判：S1/S2 若與 M4 報值吻合 ⟹ 重建正確。S4 = 模式集 look-elsewhere 之真實 p（M4 明示其 p 條件於固定模式集）。
+data -> /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m35_stage2_pair_extension_audit/data/22_dm_modeset_null.json
