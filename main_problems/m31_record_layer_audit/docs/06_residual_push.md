@@ -1103,3 +1103,56 @@ docs/01_conventions_and_layer_ledger.md
 M28 之處置【符合 append-only】（原 R1 與 Layer C 列保留 ＋ 加註 ＋ 新增 R2），且以記錄級條款一次覆蓋
 ⟹ 本 M 接受；餘 m22／m35 各 1 行待其自行處理（已於 12-04 發 handoff）
 ```
+
+---
+
+## §三十四 `N_d = 88` 11 行：逐記錄動態核查（2026-12-04；選項① 執行）
+
+### 34.1 各記錄實况（register ＋ 檔案親核）
+
+| 記錄 | 行數 | register 最近出向 | 檔案實况 | 判 |
+|:--|:--:|:--|:--|:--|
+| **M4** | 6 | 02:51 note（自報「★記號更正：本 O 前寫『87 = N_d − 1』係把 N 誤寫成 N_d（N_d = 44 ⟹ 43 ≠ 87）」） | 6 行原文未動 | 🟡 **已自覺、未回改** —— 佢已知 N_d = 44，只差未改此 6 行 |
+| **M11** | 3 | 12-02 closeout（無回執） | 3 行原文未動（全屬 C3 存貨清單） | 🔴 未動 |
+| M13 | 1 | 12-04 00:31（收 S7 note） | 1 行未動 | 🔴 未動 |
+| M10 | 1 | 12-04 05:11（收 S16 note） | 1 行未動 | 🔴 未動 |
+
+### 34.2 ★ M4 之自覺係最有力槓桿
+
+```
+M4 於 2026-12-04T02:51 note 自寫：「記號更正：本 O 前寫『87 = N_d − 1』係把 N 誤寫成 N_d
+（N_d = 44 ⟹ 43 ≠ 87），正確為 87 = N − 1 = 2N_d − 1 = 3L₇」
+⟹ M4 自己已裁定 N_d = 44、N = 88
+⟹ 其 6 行「N_d = 88」與其自身裁定矛盾 ⟹ 屬同檔自我否定，非學理分歧
+```
+
+### 34.3 11 行原文（供其一次過 patch）
+
+```
+M4  01_problem_record.md:571   「係數只由 B=4、N_q=3、N_d=88、N_gen=3 構成」
+    01_problem_record.md:746   「由原始輸入（FLAG24／PDG／O257 R7／N_d=88／L9=76）重推 33 項」
+    docs/30_prediction_envelope.md:18 「已註冊整數 B=4、N_q=3、N_d=88、N_gen=3」
+    docs/29_operator_structure.md:84 「不得引入未註冊常數；B=4、N_d=88、N_gen=3 之外唔准加」
+    scripts/30_prediction_envelope.py:10 同 md 版文字
+    scripts/l2_independent_verify.py:47   `N_d = 88  # IDCM 鏈長（結構常數）`
+M11 01_problem_record.md:32        R2-Q1 inventory（N_d=88 在存貨集內）
+    docs/01_r1_criteria_and_target.md:32  C3 零參數鐵律存貨集
+    docs/03_r2_inventory_scan.md:14       存貨（C3）列
+M13 01_problem_record.md:46        已註冊常數清單
+M10 docs/04_topology_gate.md:69    「N_d = 88 = 8 × 11」
+```
+
+### 34.4 建議改法（一致）
+
+```
+凡指【鏈長】者：寫 `N = 88`（或 `N = 88 = 2N_d`）
+凡指【半維度】者：寫 `N_d = 44`
+Python：把 `N_d = 88` 改名（如 `N_CHAIN = 88`），計算不動 —— 因該變數實際被用作 γ = 4sin²(πn/88) 之鏈長
+```
+
+### 34.5 判
+
+```
+11 行全部屬【符號正名】問題，非數值錯（S16 已證 N_d=88 從未餵入 Σγ 型公式）
+M4 之 6 行為最可即時解決者（其已自裁 N_d = 44）
+```

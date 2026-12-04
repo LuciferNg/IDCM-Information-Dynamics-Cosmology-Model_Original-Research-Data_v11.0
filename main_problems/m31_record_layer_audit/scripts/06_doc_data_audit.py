@@ -398,6 +398,13 @@ def main():
         str(s28b["per_family"]["m_h"]))
     chk("B30 docs/06 載 blanket 第四態", "blanket" in d06b and "記錄級一律條款" in d06b)
 
+    # B31 N_d 11 行動態核查
+    chk("B31 docs/06 載 M4 自覺實錄（87 = N_d − 1）", "87 = N_d − 1" in d06b)
+    chk("B31 docs/06 載 11 行原文清單（含 l2:47）", "l2_independent_verify.py:47" in d06b)
+    chk("B31 docs/06 載建議改法（N_CHAIN／N = 88）", "N_CHAIN" in d06b and "N = 88" in d06b)
+    chk("B31 儀表板 N_d 仍 11 行", s28b["per_family"]["N_d"].get("open") == 11,
+        str(s28b["per_family"]["N_d"]))
+
     # ---------------- C. docs/03 套用狀態（斷鏈偵測） ----------------
     applied = {
         "D1": (f"{M14}/docs/49_final_push.md", "### 24.5 附註（append-only；M31"),
