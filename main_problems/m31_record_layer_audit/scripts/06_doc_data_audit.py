@@ -468,6 +468,13 @@ def main():
         os.path.exists(os.path.join(HERE, "docs", "16_sigma_gamma_unknown_resolution.md"))
         and "requires_cue" in d06b)
 
+    # B38 skill ↔ 程式碼同步閘（S33）
+    s34 = jload("data/34_skill_code_sync.json")
+    chk("B38 S33 八條斷言全 PASS", s34["all_pass"] and len(s34["checks"]) == 8, str(s34["checks"]))
+    chk("B38 S33 註冊表 20 符號", s34["n_symbols"] == 20, str(s34["n_symbols"]))
+    chk("B38 docs/06 載「先查後寫」與 K7 假 FAIL 教訓",
+        "先查後寫" in d06b and "K7" in d06b)
+
     # ---------------- C. docs/03 套用狀態（斷鏈偵測） ----------------
     applied = {
         "D1": (f"{M14}/docs/49_final_push.md", "### 24.5 附註（append-only；M31"),
@@ -512,7 +519,7 @@ def main():
     chk("D data 產物齊（01,02,02exact,03,05,06,07,99,logs）",
         all(any(f.startswith(p) for f in data) for p in
             ("01_scan", "02_adjudication", "02_exact", "03_diffs", "05_w3", "06_doc",
-             "07_s5", "09_divisor", "10_s8", "11_s9", "12_s10", "13_s11", "14_s12", "15_residue", "16_s14", "17_s15", "18_s16", "19_s17", "20_s18", "21_symbol", "22_s20", "23_nd", "24_watch", "25_e6", "26_mh", "27_tokens", "28_dash", "29_unknown", "30_pattern", "31_chain", "32_family3", "33_family3", "99_")),
+             "07_s5", "09_divisor", "10_s8", "11_s9", "12_s10", "13_s11", "14_s12", "15_residue", "16_s14", "17_s15", "18_s16", "19_s17", "20_s18", "21_symbol", "22_s20", "23_nd", "24_watch", "25_e6", "26_mh", "27_tokens", "28_dash", "29_unknown", "30_pattern", "31_chain", "32_family3", "33_family3", "34_skill_code", "99_")),
         str(data))
 
     ok = sum(1 for c in CHECKS if c["ok"])

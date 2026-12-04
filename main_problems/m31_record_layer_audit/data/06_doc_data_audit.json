@@ -991,6 +991,21 @@
    "detail": ""
   },
   {
+   "name": "B38 S33 八條斷言全 PASS",
+   "ok": true,
+   "detail": "{'K1_21_has_A6': True, 'K2_registry_20_and_pass': True, 'K3_22_gates_requires_cue': True, 'K4_22_negctx_has_beng': True, 'K5_22_guard3_skips_space': True, 'K6_22_collision_branch': True, 'K7_22_guards_7_8_9_10': True, 'K8_skill_has_four_keys': True}"
+  },
+  {
+   "name": "B38 S33 註冊表 20 符號",
+   "ok": true,
+   "detail": "20"
+  },
+  {
+   "name": "B38 docs/06 載「先查後寫」與 K7 假 FAIL 教訓",
+   "ok": true,
+   "detail": ""
+  },
+  {
    "name": "C 套用狀態量測完整（8 份，每份 bool）",
    "ok": true,
    "detail": ""
@@ -1032,8 +1047,8 @@
   }
  ],
  "summary": {
-  "pass": 206,
-  "total": 206
+  "pass": 209,
+  "total": 209
  },
  "applied_status": {
   "D1": {
@@ -1111,7 +1126,8 @@
    "30_s28_pattern_check.py",
    "31_s29_chain_card.py",
    "32_s30_family3_scan.py",
-   "33_s31_family3_verdict.py"
+   "33_s31_family3_verdict.py",
+   "34_s33_skill_code_sync.py"
   ],
   "docs": [
    "01_criteria_frozen.md",
@@ -1183,6 +1199,7 @@
    "32_family3_scan.json",
    "33_family3_verdict.json",
    "33_registry_before.json",
+   "34_skill_code_sync.json",
    "99_reproducibility.txt",
    "run_01_scan.log",
    "run_02_exact.log",
@@ -1219,7 +1236,8 @@
    "run_30_s28.log",
    "run_31_s29.log",
    "run_32_s30.log",
-   "run_33_s31.log"
+   "run_33_s31.log",
+   "run_34_s33.log"
   ]
  }
 }

@@ -406,3 +406,12 @@ scripts/31 6/6 PASS
 新機制 requires_cue（替代值須命中語境方算 alt）＋NEGCTX 套用至 unknown
 Σγ unknown = 0；全域 unknown 44 → 30
 ```
+
+---
+
+## 四十、requires_cue 回寫（2026-12-04）
+
+```
+先 skill_view 後發現已在 §6.6 ⟹ 不重寫，改建同步閘 scripts/34（8/8 PASS）
+教訓：改 skill 前必先讀；同步閘自身亦會假 FAIL（斷言抄正則）
+```
