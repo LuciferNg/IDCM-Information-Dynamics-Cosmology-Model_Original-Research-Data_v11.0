@@ -866,6 +866,21 @@
    "detail": "{'open': 11}"
   },
   {
+   "name": "B32 docs/06 載 M6 相鄰兩句對照",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B32 docs/06 載一句改法",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B32 儀表板 conv 仍 3 行",
+   "ok": true,
+   "detail": "{'open': 3}"
+  },
+  {
    "name": "C 套用狀態量測完整（8 份，每份 bool）",
    "ok": true,
    "detail": ""
@@ -907,8 +922,8 @@
   }
  ],
  "summary": {
-  "pass": 181,
-  "total": 181
+  "pass": 184,
+  "total": 184
  },
  "applied_status": {
   "D1": {

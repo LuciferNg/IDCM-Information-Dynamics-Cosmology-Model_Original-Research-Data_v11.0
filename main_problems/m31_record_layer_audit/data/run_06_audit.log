@@ -171,6 +171,9 @@
 [PASS] B31 docs/06 載 11 行原文清單（含 l2:47）
 [PASS] B31 docs/06 載建議改法（N_CHAIN／N = 88）
 [PASS] B31 儀表板 N_d 仍 11 行  {'open': 11}
+[PASS] B32 docs/06 載 M6 相鄰兩句對照
+[PASS] B32 docs/06 載一句改法
+[PASS] B32 儀表板 conv 仍 3 行  {'open': 3}
     D1: ✅ 已套用  main_problems/m14_uds_assignment/docs/49_final_push.md
     D2: ✅ 已套用  main_problems/m14_uds_assignment/docs/49_final_push.md
     D3: ✅ 已套用  main_problems/m14_uds_assignment/docs/57_residual_and_physics_application.md
@@ -188,5 +191,5 @@
 [PASS] D 文檔落碟（01–06）  ['01_criteria_frozen.md', '02_scan_report.md', '03_annotation_diffs.md', '04_reaudit_report.md', '05_handoff_adjudication.md', '06_residual_push.md', '07_residue_line_lists.md', '08_nd_final_list.md', '09_e6_final_list.md', '10_mh_final_list.md', '11_residual_tokens_list.md', '12_unknown_triage.md']
 [PASS] D data 產物齊（01,02,02exact,03,05,06,07,99,logs）  ['01_scan_layer_tags.json', '02_adjudication.json', '02_exact_identities.json', '03_diffs.json', '05_w3_independent.json', '06_doc_data_audit.json', '07_s5_defect_anchor.json', '07_snapshot.json', '08_handoff_scans.json', '09_divisor_census.json', '09_snapshot.json', '10_s8_supersede.json', '11_s9_p
 
-CHECKS 181/181 PASS
+CHECKS 184/184 PASS
 written: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m31_record_layer_audit/data/06_doc_data_audit.json

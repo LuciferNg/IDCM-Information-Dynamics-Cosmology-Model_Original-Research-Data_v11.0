@@ -405,6 +405,12 @@ def main():
     chk("B31 儀表板 N_d 仍 11 行", s28b["per_family"]["N_d"].get("open") == 11,
         str(s28b["per_family"]["N_d"]))
 
+    # B32 conv 攻堅（M6 相鄰自我否定）
+    chk("B32 docs/06 載 M6 相鄰兩句對照", ":64" in d06b and "兩半倒置" in d06b)
+    chk("B32 docs/06 載一句改法", "除數 **88** ⟹ 環鏈正典" in d06b or "除數 88 ⟹ 環鏈正典" in d06b)
+    chk("B32 儀表板 conv 仍 3 行", sum(s28b["per_family"]["conv"].values()) == 3,
+        str(s28b["per_family"]["conv"]))
+
     # ---------------- C. docs/03 套用狀態（斷鏈偵測） ----------------
     applied = {
         "D1": (f"{M14}/docs/49_final_push.md", "### 24.5 附註（append-only；M31"),
