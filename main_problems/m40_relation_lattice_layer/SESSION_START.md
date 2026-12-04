@@ -5,26 +5,42 @@ pid:     M40
 title:   關係格層：結構可否供質量之乘性關係（sum rule），而唔係數值比
 state:   partial
 verdict: -
-flags:   opened-from-M36-M38; relation-lattice; round1-done
+flags:   opened-from-M36-M38; relation-lattice; round1-done; r2-done; scan-form-closed
 owner:   M40
 created: 2026-12-04
 updated: 2026-12-05
 -->
 
-> **狀態**：🟡 R1 首輪完（2026-12-04）。兩支皆空：M38-R3 已封、M₀ 型關係族無結構性命中。
+> **狀態**：🟡 partial（R1＋R2 兩輪完，2026-12-05）。**掃描式乘性關係族全封**：M₀ 型（R1）＋
+> 非 M₀ 三族（R2）皆無內容；判準層 `E_single = 0.9747 ≫ 0.01` ⟹ 掃描形式結構上不可作證據。
+> 剩餘活路 = 指名關係，阻塞於味指數指派（MQ5，屬 M14／M15 域）。
 
 ## 一、一句話
 
 > 三個「數值」路線（乘積譜／換載體／精確特徵值比）全封之後，**關係**（codimension-1 約束）係唯一唔受
 > 111-bit 成本支配嘅預言形式。問：結構可否供 ≥1 條獨立乘性關係？
 
-## 二、接手三件事（R2 輪，若調律者裁定續做）
+## 二、R2 輪（已執行，2026-12-05）
 
-1. 凍結非 M₀ 型關係族（`m_i m_j = C m_k`，`C ∈ {φ^n, γ_a/γ_b, 整數 n}`），逐族寫死 E 之計法；
-2. 每族先算 `E = Σ min(1, 6σ/ln-range)`；**E ≥ 0.01 之族不得作證據**（跑前寫死）；
-3. 只有 `dev/(3σ) ≤ 0.3` 且 `E ≤ 0.01` 者，才做樣本外第二關係。
+凍結判準見 `docs/01_r2_prereg.md`；結果見 `docs/02_r2_result.md`（17/17 PASS）。
 
-## 三、陷阱
+```
+✅ F1 φ^n（24 員）      ：12,096 combos｜命中 42｜E = 17.3 ｜best z3 = 0.0039
+✅ F2 γ_a/γ_b（1892 員） ：953,568 combos｜命中 3,160｜E = 1,314｜best z3 = 0.0001
+✅ F3 整數 n（12 員）    ：6,048 combos｜命中 28｜E = 10.9 ｜best z3 = 0.0950
+⟹ 三族 b1 全 FAIL（E ≫ 0.01）＝彩票；b2 全 PASS 但零鑑別力（掃描式必有 z3 ≪ 0.3 假候選）
+⟹ 判準層：E_single = 0.974685 > 0.01 ⟹ 掃描形式整體不可作證據（與族無關）
+```
+
+## 三、下一步（唯一活路，須外部輸入）
+
+```
+1. 指名關係（fixed i,j,k 與 fixed C）才可驗：E_ind ∈ [9e−06, 4.05e−03] ≤ 0.01（504/504）
+2. 但「邊三質量 × 邊個常數」須由結構寫死 ⟹ 阻塞於味指數 ↔ 質量指派（MQ5；M14 判 ill-posed、M15 未給指派）
+3. 本 M 內禁自行假定指派（範圍閘）；M14／M15 若立指派，本 M 可照 docs/02 §三 T3 之 E_ind 直接驗
+```
+
+## 四、陷阱
 
 ```
 ① 為命中而加常數 = 擬合（每加一族，E 必升；必須重算）
@@ -32,18 +48,22 @@ updated: 2026-12-05
 ③ M₀ 有兩義：本 M 用錨值 27.9009145112 MeV（M1 §八 T1）；O239 之 0.033331 MeV 不可混用
 ④ 差值／加性關係與 M26 §六（差值讀法）同型 ⟹ 先核該判詞再動
 ⑤ 任何 M38 已封之 𝔽-閉合結論不得重推
+⑥ ★ b2（best z3 ≤ 0.3）在掃描形式下零鑑別力 —— 見到「候選」先算 E，唔算 E 即等於睇彩票
+⑦ E 之 L 必用 i≠j 真界 L0 = ln[(m_max·m_2nd/m_min)/(m_min·m_2nd'/m_max)] = 33.0292；用 m_max³/m_min³ 會低估 E
 ```
 
-## 四、產物
+## 五、產物
 
 ```
 scripts/01_relation_scan.py（8/8 PASS）｜data/01_relation_scan.json｜logs/01.txt
-docs/（未開；首輪結果已寫入 01_problem_record §三）
+scripts/02_relation_scan_r2.py（17/17 PASS）｜data/02_relation_scan_r2.json｜logs/02.txt
+docs/01_r2_prereg.md（跑前凍結）｜docs/02_r2_result.md（R2 結果 ＋ T1–T3）
 ```
 
-## 五、本輪動手前須知
+## 六、本輪動手前須知（M40 scaffold 事故已於 2026-12-05 清理）
 
 ```
 · scaffold 對 M-pid 唔適用（num_of 判 None ⟹ 當 theme pid ⟹ 建 v11-root/M40）；M 系列一律手建 main_problems/m40_*
-· 本目錄 = 正典；v11-root/M40 係 scaffold 殘留（待清）
+· ✅ v11-root/M40 殘留已刪（取證見 01_problem_record §五·附註）；register pid 已正名 M40（舊 row 保留 ＋ alias）
+· 本目錄 = 正典（git 已入庫）
 ```

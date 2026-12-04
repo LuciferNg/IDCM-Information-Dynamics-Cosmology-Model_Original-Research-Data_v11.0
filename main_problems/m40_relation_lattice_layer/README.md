@@ -2,7 +2,7 @@
 
 問：結構可否供質量之**乘性關係**（sum rule），而唔係數值比？
 
-**狀態**：🟡 `partial`（R1 完，2026-12-04）｜R1 ✅（M38-R3 封）｜R2 ✅（M₀ 型關係族空）
+**狀態**：🟡 `partial`（R1 2026-12-04 ＋ R2 2026-12-05）｜R1 ✅（M38-R3 封；M₀ 型族空，E = 0.9747）｜R2 ✅（φ 冪／γ 比／整數三族全部彩票，E ≫ 0.01）＋ **判準層封死掃描式**（`E_single = 0.975 > 0.01`）｜剩：指名關係（MQ5，須味指數指派）
 
 ## 首輪一句
 
@@ -18,8 +18,11 @@ R2 504 ordered triples，m_i m_j = M₀ m_k：3σ 命中 4 個、E = 0.843（彩
 | 類 | 檔 | 內容 |
 |:--|:--|:--|
 | 腳本 | `scripts/01_relation_scan.py` | R1 譜半徑界 ＋ R2 乘性關係掃描（8/8 PASS） |
+| 腳本 | `scripts/02_relation_scan_r2.py` | R2 輪：F1 φ^n／F2 γ_a/γ_b／F3 整數三族全掃 ＋ 判準層 E 地板 ＋ 10⁷ null（17/17 PASS） |
 | 數據 | `data/01_relation_scan.json` | 504 triples、命中、E、best |
-| 日誌 | `logs/01.txt` | canonical stdout |
+| 數據 | `data/02_relation_scan_r2.json` | 三族 combos／命中／E／best、E_single、E_ind、null MC |
+| 日誌 | `logs/01.txt`、`logs/02.txt` | canonical stdout |
+| 文檔 | `docs/01_r2_prereg.md`、`docs/02_r2_result.md` | 跑前凍結判準；R2 結果 ＋ T1–T3 判準層結論 |
 
 ## 為何值得立此 M
 
