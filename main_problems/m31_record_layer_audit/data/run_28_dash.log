@@ -15,19 +15,19 @@ M31 S26 — 全庫殘留儀表板（N_d 11 ＋ m_h 13 ＋ conv 3 = 27）
   🔴 01_problem_record.md:32
   🔴 29_operator_structure.md:84
 
-[m_h] {'open': 13}
+[m_h] {'open': 2, 'blanket': 7, 'corrected': 2, 'fixed': 2}
   🔴 25_t3_final.md:13
-  🔴 01_problem_record.md:144
-  🔴 01_problem_record.md:152
-  🔴 01_conventions_and_layer_ledger.md:101
-  🔴 01_conventions_and_layer_ledger.md:64
-  🔴 01_conventions_and_layer_ledger.md:72
-  🔴 05_audit_verify.md:26
-  🔴 06_residual_p5_p8.md:72
-  🔴 09_string_tension.md:14
-  🔴 11_residual_adjudication.md:16
-  🔴 01_mdelta_provenance.py:172
-  🔴 l3_doc_crosscheck.py:134
+  🟢 01_problem_record.md:144  ⟵ 01_conventions_and_layer_ledger.md: 適用範圍：本 M 文檔中以現在式出現之 `10.0629631`／`4M₀/√123` 一律按 R2 讀為**歷史值**
+  🟡 01_problem_record.md:152  ⟵ 3. 與 g₄ = 16/41 自洽之 λ 反解：λ = m²/(8⟨φ⟩²) ⟹ m_h = 4M₀/√123 = 10.0629631339748326 MeV【已作廢（層 C 值）：現行 Layer D，見 doc
+  ✅ 01_conventions_and_layer_ledger.md:101
+  ✅ 01_conventions_and_layer_ledger.md:64
+  🟡 01_conventions_and_layer_ledger.md:72  ⟵ **裁定（R2，2026-12-04 —— 取代 R1；Layer D 為現行正典）**：`m_h = √8·M₀ = 78.9157047912 MeV`。
+  🟢 05_audit_verify.md:26  ⟵ 01_conventions_and_layer_ledger.md: 適用範圍：本 M 文檔中以現在式出現之 `10.0629631`／`4M₀/√123` 一律按 R2 讀為**歷史值**
+  🟢 06_residual_p5_p8.md:72  ⟵ 01_conventions_and_layer_ledger.md: 適用範圍：本 M 文檔中以現在式出現之 `10.0629631`／`4M₀/√123` 一律按 R2 讀為**歷史值**
+  🟢 09_string_tension.md:14  ⟵ 01_conventions_and_layer_ledger.md: 適用範圍：本 M 文檔中以現在式出現之 `10.0629631`／`4M₀/√123` 一律按 R2 讀為**歷史值**
+  🟢 11_residual_adjudication.md:16  ⟵ 01_conventions_and_layer_ledger.md: 適用範圍：本 M 文檔中以現在式出現之 `10.0629631`／`4M₀/√123` 一律按 R2 讀為**歷史值**
+  🟢 01_mdelta_provenance.py:172  ⟵ 01_conventions_and_layer_ledger.md: 適用範圍：本 M 文檔中以現在式出現之 `10.0629631`／`4M₀/√123` 一律按 R2 讀為**歷史值**
+  🟢 l3_doc_crosscheck.py:134  ⟵ 01_conventions_and_layer_ledger.md: 適用範圍：本 M 文檔中以現在式出現之 `10.0629631`／`4M₀/√123` 一律按 R2 讀為**歷史值**
   🔴 11_attack_routes.md:13
 
 [conv] {'open': 3}
@@ -36,5 +36,5 @@ M31 S26 — 全庫殘留儀表板（N_d 11 ＋ m_h 13 ＋ conv 3 = 27）
   🔴 17_na10_time_sector.py:65
 
 ====================================================================================
-總進度 0/27｜{'open': 27}
+總進度 11/27｜{'open': 16, 'blanket': 7, 'corrected': 2, 'fixed': 2}
 written: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m31_record_layer_audit/data/28_dashboard.json

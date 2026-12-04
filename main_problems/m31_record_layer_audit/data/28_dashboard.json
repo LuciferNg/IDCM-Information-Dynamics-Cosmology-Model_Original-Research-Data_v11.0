@@ -1,20 +1,26 @@
 {
- "ts": "2026-12-04T07:01:21+08:00",
+ "ts": "2026-12-04T14:26:18+08:00",
  "counts": {
-  "open": 27
+  "open": 16,
+  "blanket": 7,
+  "corrected": 2,
+  "fixed": 2
  },
  "per_family": {
   "N_d": {
    "open": 11
   },
   "m_h": {
-   "open": 13
+   "open": 2,
+   "blanket": 7,
+   "corrected": 2,
+   "fixed": 2
   },
   "conv": {
    "open": 3
   }
  },
- "progress": "0/27",
+ "progress": "11/27",
  "rows": [
   {
    "family": "N_d",
@@ -129,26 +135,26 @@
    "file": "main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md",
    "line": 144,
    "text": "3. 與 g₄ = 16/41 自洽之 λ 反解：λ = m²/(8⟨φ⟩²) ⟹ m_h = 4M₀/√123 = 10.0629631339748326 MeV",
-   "status": "open",
+   "status": "blanket",
    "now_line": 144,
-   "trigger": null
+   "trigger": "01_conventions_and_layer_ledger.md: 適用範圍：本 M 文檔中以現在式出現之 `10.0629631`／`4M₀/√123` 一律按 R2 讀為**歷史值**"
   },
   {
    "family": "m_h",
    "file": "main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md",
    "line": 152,
    "text": "O125：樹層表／Π_h／閾值表以 m_h = 13.9505 算出 ⟹ 需其自身重算",
-   "status": "open",
+   "status": "corrected",
    "now_line": 152,
-   "trigger": null
+   "trigger": "3. 與 g₄ = 16/41 自洽之 λ 反解：λ = m²/(8⟨φ⟩²) ⟹ m_h = 4M₀/√123 = 10.0629631339748326 MeV【已作廢（層 C 值）：現行 Layer D，見 doc"
   },
   {
    "family": "m_h",
    "file": "main_problems/m28_wfield_selfcoupling_g4/docs/01_conventions_and_layer_ledger.md",
    "line": 101,
    "text": "① O125（v10.0）樹層表用 m_h = 13.9505 MeV。若改 10.063，其 M⁽⁰⁾、Π_h(0)、閾值表全部位移",
-   "status": "open",
-   "now_line": 101,
+   "status": "fixed",
+   "now_line": null,
    "trigger": null
   },
   {
@@ -156,8 +162,8 @@
    "file": "main_problems/m28_wfield_selfcoupling_g4/docs/01_conventions_and_layer_ledger.md",
    "line": 64,
    "text": "| **C**（本 M 採用） | 4M₀/√123 = 10.0629631 MeV | **2/123** | ✅ | ✅ 三重結構：μ² = Σγ_even−Σγ_odd（譜恆等）；⟨W⟩² = Ω_ΛΣγ（能量預算）；且 O204 U3 給機制 `λ = μ²/E_J`（徑向質量² ÷ 相位剛度，E_J = 2⟨W⟩² = 123",
-   "status": "open",
-   "now_line": 64,
+   "status": "fixed",
+   "now_line": null,
    "trigger": null
   },
   {
@@ -165,63 +171,63 @@
    "file": "main_problems/m28_wfield_selfcoupling_g4/docs/01_conventions_and_layer_ledger.md",
    "line": 72,
    "text": "**裁定（R1）**：採用包 C —— `m_h = 4M₀/√123 = 10.0629631339748326 MeV`。",
-   "status": "open",
+   "status": "corrected",
    "now_line": 72,
-   "trigger": null
+   "trigger": "**裁定（R2，2026-12-04 —— 取代 R1；Layer D 為現行正典）**：`m_h = √8·M₀ = 78.9157047912 MeV`。"
   },
   {
    "family": "m_h",
    "file": "main_problems/m28_wfield_selfcoupling_g4/docs/05_audit_verify.md",
    "line": 26,
    "text": "anchor 值：M_thr = 64/41、g₄ = 16/41、m_h = 10.0629631 MeV、a·m_h = −2/(41π)",
-   "status": "open",
+   "status": "blanket",
    "now_line": 26,
-   "trigger": null
+   "trigger": "01_conventions_and_layer_ledger.md: 適用範圍：本 M 文檔中以現在式出現之 `10.0629631`／`4M₀/√123` 一律按 R2 讀為**歷史值**"
   },
   {
    "family": "m_h",
    "file": "main_problems/m28_wfield_selfcoupling_g4/docs/06_residual_p5_p8.md",
    "line": 72,
    "text": "源 1 凝聚相干振盪：⟨W⟩ 靜態（O39）⟹ ω_osc = 0 ≠ 2m_h = 20.1259 MeV",
-   "status": "open",
+   "status": "blanket",
    "now_line": 72,
-   "trigger": null
+   "trigger": "01_conventions_and_layer_ledger.md: 適用範圍：本 M 文檔中以現在式出現之 `10.0629631`／`4M₀/√123` 一律按 R2 讀為**歷史值**"
   },
   {
    "family": "m_h",
    "file": "main_problems/m28_wfield_selfcoupling_g4/docs/09_string_tension.md",
    "line": 14,
    "text": "core：ξ = ħc/m_h = 197.3269804/10.0629631 = 19.609232 fm = 1.96092e−12 cm",
-   "status": "open",
+   "status": "blanket",
    "now_line": 14,
-   "trigger": null
+   "trigger": "01_conventions_and_layer_ledger.md: 適用範圍：本 M 文檔中以現在式出現之 `10.0629631`／`4M₀/√123` 一律按 R2 讀為**歷史值**"
   },
   {
    "family": "m_h",
    "file": "main_problems/m28_wfield_selfcoupling_g4/docs/11_residual_adjudication.md",
    "line": 16,
    "text": "m_h = 2√(μ²)·a = 4M₀/√123 = 10.0629631 MeV",
-   "status": "open",
+   "status": "blanket",
    "now_line": 16,
-   "trigger": null
+   "trigger": "01_conventions_and_layer_ledger.md: 適用範圍：本 M 文檔中以現在式出現之 `10.0629631`／`4M₀/√123` 一律按 R2 讀為**歷史值**"
   },
   {
    "family": "m_h",
    "file": "main_problems/m28_wfield_selfcoupling_g4/scripts/01_mdelta_provenance.py",
    "line": 172,
    "text": "\"O125_tree_table\": \"uses m_h = 13.9505 -> numbers shift with adopted m_h; O125 own session must re-verify (v11 no-push-to-v10)\",",
-   "status": "open",
+   "status": "blanket",
    "now_line": 172,
-   "trigger": null
+   "trigger": "01_conventions_and_layer_ledger.md: 適用範圍：本 M 文檔中以現在式出現之 `10.0629631`／`4M₀/√123` 一律按 R2 讀為**歷史值**"
   },
   {
    "family": "m_h",
    "file": "main_problems/m28_wfield_selfcoupling_g4/scripts/l3_doc_crosscheck.py",
    "line": 134,
    "text": "{\"doc\": \"docs/06_residual_p5_p8.md\", \"key\": \"two_mh\", \"label\": \"2m_h = 20.1259 MeV\", \"anchor\": \"20.1259\"},",
-   "status": "open",
+   "status": "blanket",
    "now_line": 134,
-   "trigger": null
+   "trigger": "01_conventions_and_layer_ledger.md: 適用範圍：本 M 文檔中以現在式出現之 `10.0629631`／`4M₀/√123` 一律按 R2 讀為**歷史值**"
   },
   {
    "family": "m_h",

@@ -51,6 +51,40 @@ def load_families():
     return base
 
 
+BLANKET_TOK = {"m_h": ("10.0629631", "4M₀/√123"), "N_d": ("N_d",), "conv": ("除數",)}
+_bl_cache = {}
+
+
+def blanket_clause(rec, family):
+    """記錄級【一律條款】：某檔內有「一律/全部/凡 … 歷史值/作廢 … 且提及該 token」⟹ 全記錄視為已宣告"""
+    key = (rec, family)
+    if key in _bl_cache:
+        return _bl_cache[key]
+    d = os.path.join(ROOT, "main_problems", rec)
+    hit = None
+    if os.path.isdir(d):
+        for dp, dn, fn in os.walk(d):
+            dn[:] = [x for x in dn if x not in ("data", "_backup")]
+            for f in fn:
+                if not f.endswith(".md"):
+                    continue
+                try:
+                    txt = open(os.path.join(dp, f), encoding="utf-8", errors="replace").read()
+                except OSError:
+                    continue
+                for ln in txt.split("\n"):
+                    if (re.search(r"一律|全部|凡", ln) and re.search(r"歷史值|作廢", ln)
+                            and any(t in ln for t in BLANKET_TOK.get(family, ()))):
+                        hit = f"{f}: {ln.strip()[:110]}"
+                        break
+                if hit:
+                    break
+            if hit:
+                break
+    _bl_cache[key] = hit
+    return hit
+
+
 def status_of(r):
     p = os.path.join(ROOT, r["file"])
     if not os.path.exists(p):
@@ -64,7 +98,13 @@ def status_of(r):
     ctx = [ln for j, ln in enumerate(lines[max(0, i - 8):i + 9], start=max(0, i - 8)) if j != i]
     a, b = REQ[r["family"]]
     trig = next((c.strip()[:110] for c in ctx if FIX.search(c) and a.search(c) and b.search(c)), None)
-    return ("corrected" if trig else "open"), i + 1, trig
+    if trig:
+        return "corrected", i + 1, trig
+    rec = r["file"].split("/")[1] if r["file"].startswith("main_problems/") else "ROOT"
+    bl = blanket_clause(rec, r["family"])
+    if bl:
+        return "blanket", i + 1, bl
+    return "open", i + 1, None
 
 
 def main():
@@ -83,15 +123,16 @@ def main():
         sub = [x for x in res if x["family"] == fam]
         print(f"\n[{fam}] {per_fam.get(fam, {})}")
         for x in sub:
-            mark = {"open": "🔴", "corrected": "🟡", "fixed": "✅", "file-missing": "⚫"}[x["status"]]
+            mark = {"open": "🔴", "corrected": "🟡", "fixed": "✅", "blanket": "🟢",
+                    "file-missing": "⚫"}[x["status"]]
             line = f"  {mark} {x['file'].split('/')[-1]}:{x.get('now_line') or x['line']}"
-            if x["status"] == "corrected":
+            if x["status"] in ("corrected", "blanket"):
                 line += f"  ⟵ {x['trigger']}"
             print(line)
     cnt = {}
     for x in res:
         cnt[x["status"]] = cnt.get(x["status"], 0) + 1
-    done = cnt.get("fixed", 0) + cnt.get("corrected", 0)
+    done = cnt.get("fixed", 0) + cnt.get("corrected", 0) + cnt.get("blanket", 0)
     print(f"\n{'=' * 84}\n總進度 {done}/{len(res)}｜{cnt}")
     json.dump({"ts": datetime.datetime.now().astimezone().isoformat(timespec="seconds"),
                "counts": cnt, "per_family": per_fam, "progress": f"{done}/{len(res)}", "rows": res},

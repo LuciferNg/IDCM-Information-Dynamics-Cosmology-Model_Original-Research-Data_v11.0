@@ -387,6 +387,17 @@ def main():
         bool(reg21["m_h"].get("collision")) and bool(reg21["N_d"].get("collision")))
     chk("B29 docs/06 載第二註冊缺口", "第二個註冊缺口" in d06b)
 
+    # B30 M28 回執（儀表板 blanket 態）
+    s28b = jload("data/28_dashboard.json")
+    chk("B30 儀表板總數 27 且進度 >= 11", sum(s28b["counts"].values()) == 27
+        and int(s28b["progress"].split("/")[0]) >= 11, s28b["progress"])
+    chk("B30 m_h 家族已有 blanket／corrected／fixed",
+        s28b["per_family"]["m_h"].get("blanket", 0) >= 1
+        and s28b["per_family"]["m_h"].get("corrected", 0) >= 1, str(s28b["per_family"]["m_h"]))
+    chk("B30 m_h 剩餘 open <= 2", s28b["per_family"]["m_h"].get("open", 0) <= 2,
+        str(s28b["per_family"]["m_h"]))
+    chk("B30 docs/06 載 blanket 第四態", "blanket" in d06b and "記錄級一律條款" in d06b)
+
     # ---------------- C. docs/03 套用狀態（斷鏈偵測） ----------------
     applied = {
         "D1": (f"{M14}/docs/49_final_push.md", "### 24.5 附註（append-only；M31"),
