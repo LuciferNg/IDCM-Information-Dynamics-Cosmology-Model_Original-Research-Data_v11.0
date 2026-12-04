@@ -10,7 +10,7 @@
 
 ```
 W = (W₀ + δ)e^{iθ}
-徑向（振幅）δ：44 模，唯一有質量之標量 m_h = 4M₀/√123 = 10.0629631 MeV（層 C）
+徑向（振幅）δ：44 模，唯一有質量之標量 m_h = 4M₀/√123 = 10.0629631 MeV（層 C）【已作廢（層 C 值）：現行 Layer D，見 docs/01 R2／final_result §十七】
 相位 θ：44 模
   均勻模：m_θ = 0（U(1)_W shift symmetry；∂²V/∂θ² = 0 —— sympy 核）
   非均勻：k_n = 2πn/L_ring，gapless ⟹ 離散光子模（c_W = R_world·ω_ring，O73 §10）
