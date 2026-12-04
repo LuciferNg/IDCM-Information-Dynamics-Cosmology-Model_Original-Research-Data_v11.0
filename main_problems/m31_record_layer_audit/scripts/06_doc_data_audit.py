@@ -429,6 +429,14 @@ def main():
         os.path.exists(os.path.join(HERE, "docs", "13_nd_rename_pattern.md"))
         and s30["P4"]["pass"])
 
+    # B35 鏈名正典卡（docs/14 ＋ scripts/31）
+    s31 = jload("data/31_chain_card.json")
+    chk("B35 S29 六項全 PASS", all(v["pass"] for v in s31.values()))
+    chk("B35 S29 Σγ 90/88 在檔", s31["C1"]["s_ring"] == 90 and s31["C1"]["s_diri"] == 88,
+        str(s31["C1"]))
+    chk("B35 docs/06 載卡自身兩錯自查", "機核捉到卡本身兩處錯" in d06b)
+    chk("B35 docs/14 存在", os.path.exists(os.path.join(HERE, "docs", "14_chain_naming_card.md")))
+
     # ---------------- C. docs/03 套用狀態（斷鏈偵測） ----------------
     applied = {
         "D1": (f"{M14}/docs/49_final_push.md", "### 24.5 附註（append-only；M31"),
@@ -473,7 +481,7 @@ def main():
     chk("D data 產物齊（01,02,02exact,03,05,06,07,99,logs）",
         all(any(f.startswith(p) for f in data) for p in
             ("01_scan", "02_adjudication", "02_exact", "03_diffs", "05_w3", "06_doc",
-             "07_s5", "09_divisor", "10_s8", "11_s9", "12_s10", "13_s11", "14_s12", "15_residue", "16_s14", "17_s15", "18_s16", "19_s17", "20_s18", "21_symbol", "22_s20", "23_nd", "24_watch", "25_e6", "26_mh", "27_tokens", "28_dash", "29_unknown", "30_pattern", "99_")),
+             "07_s5", "09_divisor", "10_s8", "11_s9", "12_s10", "13_s11", "14_s12", "15_residue", "16_s14", "17_s15", "18_s16", "19_s17", "20_s18", "21_symbol", "22_s20", "23_nd", "24_watch", "25_e6", "26_mh", "27_tokens", "28_dash", "29_unknown", "30_pattern", "31_chain", "99_")),
         str(data))
 
     ok = sum(1 for c in CHECKS if c["ok"])
