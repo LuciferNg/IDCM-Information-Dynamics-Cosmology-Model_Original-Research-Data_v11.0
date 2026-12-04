@@ -86,12 +86,26 @@ def main():
                     for m in re.finditer(pat, ln):
                         raw = m.group(1)
                         # ④ 複合式誤配：數值後緊接字母／運算子（如 `Σγ = 2N_c + μ²`、`B·N_gen = 12`）
-                        tail = ln[m.end(1):m.end(1) + 2]
-                        if tail and (tail[0].isalpha() or tail[0] in "·×+−-*/^_（("):
+                        UNIT = re.compile(r"(MeV|GeV|TeV|keV|eV|fm|Mpc|Gyr|K\b|%|s\b|Hz)")
+                        tail = ln[m.end(1):m.end(1) + 4].lstrip()
+                        if tail and (tail[0] in "·×+−-*/^_（(√∛∑⟨"):
+                            continue
+                        if tail and tail[0].isalpha() and not UNIT.match(tail):
                             continue
                         # ⑤ 非左端運算元：符號前 3 字內有運算子（如 `Σγ − N_gen = 87`）
                         pre = ln[max(0, m.start() - 3):m.start()]
                         if any(ch in pre for ch in "−-+·×/^"):
+                            continue
+                        # ⑥ 係數前綴：符號前一字為數字（如 `2Σγ = 180` ⟹ Σγ = 90）
+                        j2 = m.start() - 1
+                        if j2 >= 0 and ln[j2].isdigit():
+                            continue
+                        # ⑦ 元組解包：捕獲值後接「, 數」（如 `B, Nd = 4, 44`）
+                        after = ln[m.end():m.end() + 12]
+                        if re.match(r"\s*,\s*-?\d", after):
+                            continue
+                        # ⑧ 範圍：值後接 `..` 或 `–`（如 `N_d=40..49`）
+                        if re.match(r"\s*(?:\.\.|–|~|…|至|到)", after):
                             continue
                         # ③ 除數誤配：符號前一字為 /
                         j = m.start() - 1

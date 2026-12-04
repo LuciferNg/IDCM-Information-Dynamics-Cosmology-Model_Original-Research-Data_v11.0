@@ -2,8 +2,8 @@
 M31 S19 — 符號值域註冊表
 ==============================================================================
   [PASS] N                [not-scanable] canon 88                   alt 1｜禁 1｜鏈長（88 站環鏈）
-  [PASS] N_d              [strict      ] canon 44                   alt 1｜禁 1｜半維度（= N/2；γ_n + γ_{44−n} = 4 之對稱軸）
-  [PASS] Sigma_gamma      [strict      ] canon 90                   alt 1｜禁 0｜環鏈（除數 88）
+  [PASS] N_d              [strict      ] canon 44                   alt 3｜禁 1｜半維度（= N/2；γ_n + γ_{44−n} = 4 之對稱軸）
+  [PASS] Sigma_gamma      [strict      ] canon 90                   alt 4｜禁 0｜環鏈（除數 88）
   [PASS] Sigma_gamma_odd  [strict      ] canon 44                   alt 2｜禁 0｜奇 n 對 × 4（s₂ 扇區）
   [PASS] gamma_max        [strict      ] canon 4                    alt 1｜禁 0｜環鏈 γ₄₄ = 4（最大本徵值）
   [PASS] h11              [strict      ] canon 36                   alt 0｜禁 2｜CY₃ Hodge 數（鏈側推導）

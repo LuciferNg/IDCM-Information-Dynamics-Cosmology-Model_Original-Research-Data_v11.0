@@ -27,6 +27,16 @@
      "value": "45",
      "condition": "分母 61 之替代理論（已否證 8/8 整數身份）",
      "evidence": "m3 docs/10_round10_omega_b_fork.md"
+    },
+    {
+     "value": "60",
+     "condition": "鏈長敏感度測試 N = 120 ⟹ N_d = N/2 = 60（非正典鏈）",
+     "evidence": "m15 scripts/19:55"
+    },
+    {
+     "value": "2",
+     "condition": "族參數義（N_d = 60 − s，inline 定義；建議改名 N_res）",
+     "evidence": "m21 final_result:303；m24 docs/30:4"
     }
    ],
    "forbidden": [
@@ -34,7 +44,8 @@
      "value": "88",
      "why": "鏈長係 N；此誤用見 M31 S15／S16（17 次／7 記錄）"
     }
-   ]
+   ],
+   "collision": "★ m21／m24 之族參數 `N_d = 60 − s`（inline 定義）係另一物件 ⟹ 建議改名 N_res"
   },
   "Sigma_gamma": {
    "scan": "strict",
@@ -45,6 +56,21 @@
      "value": "88",
      "condition": "Dirichlet ℓ²(Z₉₀)（除數 90）",
      "evidence": "M31 D8 §51.2；M26 docs/02 §三"
+    },
+    {
+     "value": "55",
+     "condition": "O5 之 9 模式受保護集 P={1,2,3,4,5,7,9,11,13}（Σγ = 55 = F₁₀）",
+     "evidence": "m36 docs/01:24（引 v10 O137 §五）"
+    },
+    {
+     "value": "8",
+     "condition": "子集恆等 Σγ = 2γ_max = 8（同一子扇區內）",
+     "evidence": "m15 docs/19:74"
+    },
+    {
+     "value": "178",
+     "condition": "全環分區和 = Σγ_odd(88) + Σγ_even(90)",
+     "evidence": "m3 docs/01:18"
     }
    ],
    "forbidden": []
@@ -193,7 +219,8 @@
      "value": "20.1259",
      "why": "層 C／O37 歷史公約，已標歷史"
     }
-   ]
+   ],
+   "collision": "★ m5／m11 之 `m_h` 指【強子質量】（表列 1.27、0.495、4.18 MeV 等），與希格斯 m_h 同符號不同義 ⟹ 掃描時須排除「強子／介子／表列」語境"
   }
  },
  "n": 14,

@@ -628,17 +628,17 @@
   {
    "name": "B22 S20 掃描檔 >= 2000",
    "ok": true,
-   "detail": "2368"
+   "detail": "2379"
   },
   {
    "name": "B22 S20 forbidden <= 60（五重守衛後）",
    "ok": true,
-   "detail": "30"
+   "detail": "23"
   },
   {
    "name": "B22 S20 unknown <= 150",
    "ok": true,
-   "detail": "103"
+   "detail": "44"
   },
   {
    "name": "B22 S20 有 >= 10 個符號被計數",
@@ -801,6 +801,31 @@
    "detail": ""
   },
   {
+   "name": "B29 S27 unknown 條數 <= 60",
+   "ok": true,
+   "detail": "{'A-結構型': {'clusters': 1, 'hits': 1}, 'B-衍生理': {'clusters': 0, 'hits': 0}, 'C-雜訊型': {'clusters': 17, 'hits': 43}}"
+  },
+  {
+   "name": "B29 S27 A-結構型 <= 2 cluster",
+   "ok": true,
+   "detail": "{'clusters': 1, 'hits': 1}"
+  },
+  {
+   "name": "B29 註冊表 Sigma_gamma 已有 55/8/178",
+   "ok": true,
+   "detail": "['88', '55', '8', '178']"
+  },
+  {
+   "name": "B29 註冊表有 collision 欄（m_h／N_d）",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B29 docs/06 載第二註冊缺口",
+   "ok": true,
+   "detail": ""
+  },
+  {
    "name": "C 套用狀態量測完整（8 份，每份 bool）",
    "ok": true,
    "detail": ""
@@ -833,7 +858,7 @@
   {
    "name": "D 文檔落碟（01–06）",
    "ok": true,
-   "detail": "['01_criteria_frozen.md', '02_scan_report.md', '03_annotation_diffs.md', '04_reaudit_report.md', '05_handoff_adjudication.md', '06_residual_push.md', '07_residue_line_lists.md', '08_nd_final_list.md', '09_e6_final_list.md', '10_mh_final_list.md', '11_residual_tokens_list.md']"
+   "detail": "['01_criteria_frozen.md', '02_scan_report.md', '03_annotation_diffs.md', '04_reaudit_report.md', '05_handoff_adjudication.md', '06_residual_push.md', '07_residue_line_lists.md', '08_nd_final_list.md', '09_e6_final_list.md', '10_mh_final_list.md', '11_residual_tokens_list.md', '12_unknown_triage.md']"
   },
   {
    "name": "D data 產物齊（01,02,02exact,03,05,06,07,99,logs）",
@@ -842,8 +867,8 @@
   }
  ],
  "summary": {
-  "pass": 168,
-  "total": 168
+  "pass": 173,
+  "total": 173
  },
  "applied_status": {
   "D1": {
@@ -916,7 +941,8 @@
    "25_s23_e6_watch.py",
    "26_s24_mh_watch.py",
    "27_s25_residual_tokens.py",
-   "28_s26_dashboard.py"
+   "28_s26_dashboard.py",
+   "29_s27_unknown_triage.py"
   ],
   "docs": [
    "01_criteria_frozen.md",
@@ -929,7 +955,8 @@
    "08_nd_final_list.md",
    "09_e6_final_list.md",
    "10_mh_final_list.md",
-   "11_residual_tokens_list.md"
+   "11_residual_tokens_list.md",
+   "12_unknown_triage.md"
   ],
   "data": [
    "01_scan_layer_tags.json",
@@ -977,6 +1004,7 @@
    "28_dashboard.json",
    "28_dashboard_baseline.json",
    "28_dashboard_history.jsonl",
+   "29_unknown_triage.json",
    "99_reproducibility.txt",
    "run_01_scan.log",
    "run_02_exact.log",
@@ -1008,7 +1036,8 @@
    "run_26_s24.log",
    "run_27_s25.log",
    "run_28_dash.log",
-   "run_28_selftest.log"
+   "run_28_selftest.log",
+   "run_29_s27.log"
   ]
  }
 }

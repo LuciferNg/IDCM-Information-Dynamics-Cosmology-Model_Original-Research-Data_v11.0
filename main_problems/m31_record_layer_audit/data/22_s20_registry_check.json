@@ -1,64 +1,64 @@
 {
- "files": 2368,
+ "files": 2379,
  "stat": {
   "N": {
-   "skipped_not_scanable": 359250
+   "skipped_not_scanable": 361124
   },
   "N_gen": {
-   "canon": 131,
-   "unknown": 9,
-   "alt": 7
+   "canon": 99,
+   "alt": 7,
+   "unknown": 6
   },
   "N_d": {
-   "canon": 334,
-   "refuted_mention": 23,
-   "unknown": 31,
+   "canon": 283,
+   "refuted_mention": 22,
    "forbidden": 13,
+   "unknown": 3,
    "alt": 14
   },
   "Sigma_gamma": {
-   "canon": 394,
-   "alt": 112,
+   "canon": 354,
+   "alt": 105,
    "alt_conditional": 3,
-   "unknown": 24,
-   "refuted_mention": 7
+   "refuted_mention": 7,
+   "unknown": 12
   },
   "N_q": {
-   "alt_conditional": 5,
-   "canon": 40,
-   "alt": 7
+   "canon": 37,
+   "alt": 5,
+   "alt_conditional": 2
   },
   "gamma_max": {
-   "canon": 86,
+   "canon": 65,
    "alt": 1
   },
   "h11": {
-   "canon": 154,
-   "unknown": 3,
+   "canon": 107,
+   "unknown": 1,
    "forbidden": 2
   },
   "h21": {
-   "canon": 81,
-   "unknown": 4
+   "canon": 72
   },
   "m_h": {
-   "unknown": 32,
+   "unknown": 22,
    "canon": 11,
-   "forbidden": 11
+   "forbidden": 4,
+   "refuted_mention": 3
   },
   "L9": {
-   "canon": 5
+   "canon": 4
   },
   "L7": {
    "canon": 3
   },
   "Sigma_gamma_odd": {
-   "canon": 25,
+   "canon": 23,
    "alt": 2
   },
   "E_6": {
    "forbidden": 4,
-   "refuted_mention": 5,
+   "refuted_mention": 3,
    "canon": 5
   },
   "E_7": {
@@ -91,18 +91,6 @@
      "line": 109,
      "value": "10.0630",
      "text": "本檔真值表列 `v = 2M₀ ⟹ m_h = 10.0630`、`v = √123/4 M₀ ⟹ m_h = 13.9505`，屬**層 C／O37 之歷史公約**。"
-    },
-    {
-     "file": "main_problems/m35_stage2_pair_extension_audit/scripts/18_wall_tension_recompute.py",
-     "line": 26,
-     "value": "4",
-     "text": "m_h = 4 * M0 / sqrt(123)"
-    },
-    {
-     "file": "main_problems/m22_observational_field_layer/scripts/27_t3_final.py",
-     "line": 98,
-     "value": "4",
-     "text": "m_h = 4 * M0 / msqrt(123)"
     },
     {
      "file": "main_problems/m14_uds_assignment/docs/49_final_push.md",
@@ -195,26 +183,14 @@
      "text": "(\"K（q=1/3, m_h=0.495, m_l=0.30）\", Q_S, M_S, M_L)]"
     },
     {
-     "file": "main_problems/m28_wfield_selfcoupling_g4/final_result.md",
-     "line": 66,
-     "value": "10.063",
-     "text": "- O125 §5.2「h → φφ 通道 = 3 = N_gen 🟡 候選」以 m_h = 10.063 只餘 {1,2} ⟹ 該巧合失載體；"
-    },
-    {
      "file": "main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md",
      "line": 153,
      "value": "10.063",
      "text": "O125 §5.2「h → φφ = 3 = N_gen 🟡」：m_h = 10.063 ⟹ 只餘 k = 1,2 ⟹ 巧合失載體"
     },
     {
-     "file": "main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md",
-     "line": 406,
-     "value": "2",
-     "text": "a = M₀/⟨W⟩ = 3.5577947 MeV；物理 VEV = a⟨W⟩ = M₀；m_h = 2√(μ²)a = 4M₀/√123"
-    },
-    {
      "file": "main_problems/m28_wfield_selfcoupling_g4/docs/01_conventions_and_layer_ledger.md",
-     "line": 103,
+     "line": 119,
      "value": "10.063",
      "text": "② O125 §5.2「h 衰變通道 = 3 = N_gen（🟡 候選）」：以 m_h = 10.063，2m_3 = 11.9299 MeV > m_h"
     },
@@ -223,42 +199,6 @@
      "line": 22,
      "value": "10.063",
      "text": "A1 h → φ_kφ_k 開通通道 = {1,2}（m_h = 10.063 MeV；k=3 需 11.9299 MeV > m_h）"
-    },
-    {
-     "file": "main_problems/m28_wfield_selfcoupling_g4/docs/03_channel_survey.md",
-     "line": 81,
-     "value": "20.126",
-     "text": "| C5 | 對撞機 | 需 √s > 2m_h = 20.126 MeV 且 4 個 Yukawa 插入（y_e⁴ = 1.13e−7、y_u⁴ = 3.59e−5） | 🔴 判死 |"
-    },
-    {
-     "file": "main_problems/m28_wfield_selfcoupling_g4/docs/11_residual_adjudication.md",
-     "line": 16,
-     "value": "2",
-     "text": "m_h = 2√(μ²)·a = 4M₀/√123 = 10.0629631 MeV"
-    },
-    {
-     "file": "main_problems/m28_wfield_selfcoupling_g4/docs/07_wall_tension_handoff.md",
-     "line": 34,
-     "value": "2",
-     "text": "推導：m_h² = 4μ²、v² = μ²/(2λ)、m_h = 2√(μ²) ⟹ v/m_h = 1/(2√(2λ)) = √123/4 = 2.7726341"
-    },
-    {
-     "file": "main_problems/m28_wfield_selfcoupling_g4/scripts/13_residual_adjudication.py",
-     "line": 70,
-     "value": "2",
-     "text": "物理標度 a = M₀/⟨W⟩ ⟹ 物理 VEV = a⟨W⟩ = M₀；m_h = 2√(μ²)·a。"
-    },
-    {
-     "file": "main_problems/m28_wfield_selfcoupling_g4/scripts/03_channels.py",
-     "line": 190,
-     "value": "20.1",
-     "text": "\"collider\": \"dead (2m_h = 20.1 MeV + y^4 suppression)\","
-    },
-    {
-     "file": "main_problems/m28_wfield_selfcoupling_g4/scripts/15_threshold_degeneracy.py",
-     "line": 160,
-     "value": "2",
-     "text": "\"new_prediction\": \"m_h = 2 m_{N_d/2} (zero parameter)\","
     }
    ],
    "forbidden": [
@@ -275,250 +215,44 @@
      "text": "本檔真值表列 `v = 2M₀ ⟹ m_h = 10.0630`、`v = √123/4 M₀ ⟹ m_h = 13.9505`，屬**層 C／O37 之歷史公約**。"
     },
     {
-     "file": "main_problems/m28_wfield_selfcoupling_g4/final_result.md",
-     "line": 48,
-     "value": "10.0629631",
-     "text": "絕對值（採用層 C，m_h = 10.0629631 MeV）："
-    },
-    {
-     "file": "main_problems/m28_wfield_selfcoupling_g4/final_result.md",
-     "line": 65,
-     "value": "13.9505",
-     "text": "- O125 樹層表／Π_h／閾值表以 m_h = 13.9505 算出 ⟹ 需其自身 session 重算；"
-    },
-    {
-     "file": "main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md",
-     "line": 152,
-     "value": "13.9505",
-     "text": "O125：樹層表／Π_h／閾值表以 m_h = 13.9505 算出 ⟹ 需其自身重算"
-    },
-    {
      "file": "main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md",
      "line": 447,
      "value": "10.0629631",
      "text": "→ M35：層 A/B 排除 ＋ 層 C 鎖定（m_h = 10.0629631、σ = 0.2404452 M₀³ 不變）"
     },
     {
-     "file": "main_problems/m28_wfield_selfcoupling_g4/docs/01_conventions_and_layer_ledger.md",
-     "line": 101,
-     "value": "13.9505",
-     "text": "① O125（v10.0）樹層表用 m_h = 13.9505 MeV。若改 10.063，其 M⁽⁰⁾、Π_h(0)、閾值表全部位移"
-    },
-    {
-     "file": "main_problems/m28_wfield_selfcoupling_g4/docs/05_audit_verify.md",
-     "line": 26,
+     "file": "main_problems/m28_wfield_selfcoupling_g4/README.md",
+     "line": 10,
      "value": "10.0629631",
-     "text": "anchor 值：M_thr = 64/41、g₄ = 16/41、m_h = 10.0629631 MeV、a·m_h = −2/(41π)"
+     "text": "> 註：`data/*.json` 內含 27 條層 C 時期之執行紀錄（m_h = 10.0629631），屬歷史輸出不可重寫；"
+    }
+   ]
+  },
+  "h11": {
+   "unknown": [
+    {
+     "file": "main_problems/m24_structural_language_layer/docs/17_audit_report.md",
+     "line": 119,
+     "value": "43",
+     "text": "`h11 = 43` 是否任何已註冊量？（未查；若無，屬新數字，須另案）"
+    }
+   ],
+   "forbidden": [
+    {
+     "file": "main_problems/m24_structural_language_layer/scripts/02_l1_hodge_functor.py",
+     "line": 193,
+     "value": "59",
+     "text": "ck(\"F2-b  除子數 = Σ_非單位元素 1 = |G| − 1 = 59（恆等）⟹ F2 給 h11 = 59 ≠ 36\","
     },
     {
-     "file": "main_problems/m28_wfield_selfcoupling_g4/docs/06_residual_p5_p8.md",
-     "line": 72,
-     "value": "20.1259",
-     "text": "源 1 凝聚相干振盪：⟨W⟩ 靜態（O39）⟹ ω_osc = 0 ≠ 2m_h = 20.1259 MeV"
-    },
-    {
-     "file": "main_problems/m28_wfield_selfcoupling_g4/scripts/l3_doc_crosscheck.py",
-     "line": 134,
-     "value": "20.1259",
-     "text": "{\"doc\": \"docs/06_residual_p5_p8.md\", \"key\": \"two_mh\", \"label\": \"2m_h = 20.1259 MeV\", \"anchor\": \"20.1259\"},"
-    },
-    {
-     "file": "main_problems/m28_wfield_selfcoupling_g4/scripts/01_mdelta_provenance.py",
-     "line": 172,
-     "value": "13.9505",
-     "text": "\"O125_tree_table\": \"uses m_h = 13.9505 -> numbers shift with adopted m_h; O125 own session must re-verify (v11 no-push-to-v10)\","
+     "file": "main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/02_l1_hodge_functor.py",
+     "line": 188,
+     "value": "59",
+     "text": "ck(\"F2-b  除子數 = Σ_非單位元素 1 = |G| − 1 = 59（恆等）⟹ F2 給 h11 = 59 ≠ 36\","
     }
    ]
   },
   "N_d": {
-   "unknown": [
-    {
-     "file": "main_problems/m24_structural_language_layer/docs/30_ab3_l0_s1_verdict.md",
-     "line": 4,
-     "value": "60",
-     "text": "> 「族 𝔇 = {d : Σd² = 60}（|𝔇| = 178）；s = Σd、k = |d|、N_d = 60 − s、L = s − k、B = N_d/L；"
-    },
-    {
-     "file": "main_problems/m24_structural_language_layer/docs/30_ab3_l0_s1_verdict.md",
-     "line": 39,
-     "value": "6",
-     "text": "s = 1+1+2 = 4｜k = 3｜N_d = 6 − 4 = 2｜L = 4 − 3 = 1｜B = 2｜**B² = 4 = s** ✅"
-    },
-    {
-     "file": "main_problems/m24_structural_language_layer/scripts/26_ab3_l0_s1_verdict.py",
-     "line": 7,
-     "value": "60",
-     "text": "請求內容：「族 𝔇 = {正整數多重集 d : Σd² = 60}（|𝔇| = 178）；s = Σd、k = |d|、N_d = 60 − s、"
-    },
-    {
-     "file": "main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/26_ab3_l0_s1_verdict.py",
-     "line": 7,
-     "value": "60",
-     "text": "請求內容：「族 𝔇 = {正整數多重集 d : Σd² = 60}（|𝔇| = 178）；s = Σd、k = |d|、N_d = 60 − s、"
-    },
-    {
-     "file": "main_problems/m4_mass_spectral_readout/docs/15_exponent8.md",
-     "line": 12,
-     "value": "244.2372173",
-     "text": "上游：docs/10 §四（M_EW = M_Pl γ₁⁸ N_d = 244.2372173 GeV vs v_SM 246.2196 ⟹ dev 0.8051%；"
-    },
-    {
-     "file": "main_problems/m4_mass_spectral_readout/docs/15_exponent8.md",
-     "line": 92,
-     "value": "244.2372173",
-     "text": "7. **最終裁定**：`M_EW = M_Pl γ₁⁸ N_d = 244.2372173 GeV`（dev 0.8051%）維持 **🟡 結構實例**，但**指數 8 無事前推導、密度不可辨識** ⟹ 不得作閉合證據、不得升 🟢；Q7 由「🟡 待推導」改為 **🔴 指數反選確認（禁區：不得再以 "
-    },
-    {
-     "file": "main_problems/m4_mass_spectral_readout/scripts/15_exponent8.py",
-     "line": 3,
-     "value": "244.2372173",
-     "text": "上游：docs/10 §四（M_EW = M_Pl γ₁⁸ N_d = 244.2372173 GeV vs v_SM 246.2196 ⟹ dev 0.8051%；"
-    },
-    {
-     "file": "main_problems/m2_sync_desync_exchange/scripts/11_domain_and_literal_reading.py",
-     "line": 21,
-     "value": "4",
-     "text": "B, Nd = 4, 44"
-    },
-    {
-     "file": "main_problems/m2_sync_desync_exchange/scripts/10_p_family_completeness.py",
-     "line": 23,
-     "value": "4",
-     "text": "B, Nd = 4, 44"
-    },
-    {
-     "file": "main_problems/m2_sync_desync_exchange/scripts/09_p3_frozen_split.py",
-     "line": 24,
-     "value": "4",
-     "text": "B, Nd = 4, 44"
-    },
-    {
-     "file": "main_problems/m2_sync_desync_exchange/scripts/13_all_mask_exclusion_theorem.py",
-     "line": 29,
-     "value": "4",
-     "text": "B, Nd = 4, 44"
-    },
-    {
-     "file": "main_problems/m2_sync_desync_exchange/scripts/08_p4_c2_position.py",
-     "line": 23,
-     "value": "4",
-     "text": "B, Nd = 4, 44"
-    },
-    {
-     "file": "main_problems/m2_sync_desync_exchange/scripts/06_rate_bound.py",
-     "line": 22,
-     "value": "4",
-     "text": "B, Nd = 4, 44"
-    },
-    {
-     "file": "main_problems/m2_sync_desync_exchange/scripts/07_phase_slip_link.py",
-     "line": 24,
-     "value": "4",
-     "text": "B, Nd = 4, 44"
-    },
-    {
-     "file": "main_problems/m2_sync_desync_exchange/audit/l2_recompute.py",
-     "line": 17,
-     "value": "4",
-     "text": "B, Nd = 4, 44"
-    },
-    {
-     "file": "main_problems/m5_hadron_bound_state_spectrum/final_result.md",
-     "line": 151,
-     "value": "4",
-     "text": "**Z1 結構發現**：樹 Hausdorff 維度 `d_H = ln3/ln4 = 0.792481250361`（由 `N_d = 4,12,36,108,324` 精確導出，全 39 層零波動），"
-    },
-    {
-     "file": "main_problems/m5_hadron_bound_state_spectrum/docs/30_dimension_attack.md",
-     "line": 34,
-     "value": "4",
-     "text": "層站數 `N_d = 4, 12, 36, 108, 324`（`d = 1..5`）；層距 `r_d = B^{−d}`。"
-    },
-    {
-     "file": "main_problems/m15_cross_carrier_flavour/scripts/14_residual_push.py",
-     "line": 21,
-     "value": "4",
-     "text": "B, N_d = 4, 44"
-    },
-    {
-     "file": "main_problems/m15_cross_carrier_flavour/scripts/19_handoff_m14_ids_and_z3.py",
-     "line": 55,
-     "value": "60",
-     "text": "chk(\"N = 120 ⟹ N_d = 60、預算 76、Ω_b = 3.947%（−8.5σ 排除）\", rows[2][2] == 76 and rows[2][4] < -8)"
-    },
-    {
-     "file": "main_problems/m15_cross_carrier_flavour/scripts/07_h11_minus_M_candidate.py",
-     "line": 118,
-     "value": "36",
-     "text": "h11, M, Nd = 36, 33, 44"
-    },
-    {
-     "file": "main_problems/m3_omega_ratio_lock/SESSION_START.md",
-     "line": 133,
-     "value": "40",
-     "text": "| ★ 新預言 | `Ω_dm/Ω_b = B²/⌈ln B²⌉ = 16/3` **式中無 N_d** ⟹ chain-獨立（N_d=40..49 實測不變）|"
-    },
-    {
-     "file": "main_problems/m3_omega_ratio_lock/01_problem_record.md",
-     "line": 185,
-     "value": "40",
-     "text": "**★ 新預言**：`Ω_dm/Ω_b = B²/⌈ln B²⌉ = 16/3`，式中**無 N_d** ⟹ chain-獨立（N_d=40…49 實測比值不變）。"
-    },
-    {
-     "file": "main_problems/m3_omega_ratio_lock/docs/03_round3_r3_operatorization.md",
-     "line": 53,
-     "value": "40",
-     "text": "實測 N_d = 40…49：比值 **完全不變**（1e-15 內）。"
-    },
-    {
-     "file": "main_problems/m3_omega_ratio_lock/scripts/12_round12_g3a_p4.py",
-     "line": 25,
-     "value": "4",
-     "text": "B, N_d = 4, 44"
-    },
-    {
-     "file": "main_problems/m3_omega_ratio_lock/scripts/13_round13_index_audit.py",
-     "line": 25,
-     "value": "4",
-     "text": "B, Nd = 4, 44"
-    },
-    {
-     "file": "main_problems/m3_omega_ratio_lock/scripts/02_round2_g3_assignment.py",
-     "line": 24,
-     "value": "4",
-     "text": "B, N_d = 4, 44"
-    },
-    {
-     "file": "main_problems/m21_algebra_generator/final_result.md",
-     "line": 303,
-     "value": "2",
-     "text": "真群反例：S₃（度集 {1,1,2}）N_d = 2、L = 1、B = 2、B² = 4 = s ⟹ **亦命中**"
-    },
-    {
-     "file": "main_problems/m21_algebra_generator/01_problem_record.md",
-     "line": 379,
-     "value": "2",
-     "text": "且真群 S₃（度集 {1,1,2}：N_d = 2、L = 1、B = 2、B² = 4 = s）**亦命中**"
-    },
-    {
-     "file": "main_problems/m21_algebra_generator/docs/22_ab3_downgrade.md",
-     "line": 36,
-     "value": "6",
-     "text": "S₃：|G| = 6、度集 {1,1,2}（Σd² = 6 ✓）⟹ s = 4、k = 3、N_d = 6 − 4 = 2、L = 4 − 3 = 1"
-    },
-    {
-     "file": "main_problems/m21_algebra_generator/docs/18_round9_rarity_null_selfcorrect.md",
-     "line": 13,
-     "value": "60",
-     "text": "每個 d：s = Σd、k = |d|、N_d = 60 − s、L = s − k、B = N_d / L"
-    },
-    {
-     "file": "main_problems/m21_algebra_generator/docs/17_preregistration_round9.md",
-     "line": 24,
-     "value": "60",
-     "text": "對每個 d ∈ 𝔇：s = Σd、k = |d|、N_d = 60 − s、L = s − k、B = N_d / L（要求 L > 0、N_d > 0）"
-    }
-   ],
    "forbidden": [
     {
      "file": "main_problems/m4_mass_spectral_readout/01_problem_record.md",
@@ -598,64 +332,30 @@
      "value": "88",
      "text": "- **G4 剛性**：算子不得含可調參數；任何標度須追至已註冊常數（`K_chain γ_n`、`K_tree`、`N_d=88`、`Σγ=90`、`M₀`、`φ`-階梯、A₅）。"
     }
-   ]
-  },
-  "h11": {
+   ],
    "unknown": [
     {
-     "file": "main_problems/m24_structural_language_layer/docs/17_audit_report.md",
-     "line": 119,
-     "value": "43",
-     "text": "`h11 = 43` 是否任何已註冊量？（未查；若無，屬新數字，須另案）"
+     "file": "main_problems/m4_mass_spectral_readout/docs/15_exponent8.md",
+     "line": 12,
+     "value": "244.2372173",
+     "text": "上游：docs/10 §四（M_EW = M_Pl γ₁⁸ N_d = 244.2372173 GeV vs v_SM 246.2196 ⟹ dev 0.8051%；"
     },
     {
-     "file": "main_problems/m15_cross_carrier_flavour/docs/08_ninth_candidate_h11_minus_M.md",
-     "line": 79,
-     "value": "8",
-     "text": "h11 = 36  ✅ 有 k-free 路線：h11 = 8 + 3 + 1 + 24（8 = dim SU(3)、3 = dim SU(2)、1 = dim U(1)、24 = GUT 24）"
+     "file": "main_problems/m4_mass_spectral_readout/docs/15_exponent8.md",
+     "line": 92,
+     "value": "244.2372173",
+     "text": "7. **最終裁定**：`M_EW = M_Pl γ₁⁸ N_d = 244.2372173 GeV`（dev 0.8051%）維持 **🟡 結構實例**，但**指數 8 無事前推導、密度不可辨識** ⟹ 不得作閉合證據、不得升 🟢；Q7 由「🟡 待推導」改為 **🔴 指數反選確認（禁區：不得再以 "
     },
     {
-     "file": "main_problems/m15_cross_carrier_flavour/scripts/07_h11_minus_M_candidate.py",
-     "line": 147,
-     "value": "8",
-     "text": "say(\"  h11 = 36 之 k-free 路線（p10/07 檢查3）：h11 = 8 + 3 + 1 + 24\")"
-    }
-   ],
-   "forbidden": [
-    {
-     "file": "main_problems/m24_structural_language_layer/scripts/02_l1_hodge_functor.py",
-     "line": 193,
-     "value": "59",
-     "text": "ck(\"F2-b  除子數 = Σ_非單位元素 1 = |G| − 1 = 59（恆等）⟹ F2 給 h11 = 59 ≠ 36\","
-    },
-    {
-     "file": "main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/02_l1_hodge_functor.py",
-     "line": 188,
-     "value": "59",
-     "text": "ck(\"F2-b  除子數 = Σ_非單位元素 1 = |G| − 1 = 59（恆等）⟹ F2 給 h11 = 59 ≠ 36\","
+     "file": "main_problems/m4_mass_spectral_readout/scripts/15_exponent8.py",
+     "line": 3,
+     "value": "244.2372173",
+     "text": "上游：docs/10 §四（M_EW = M_Pl γ₁⁸ N_d = 244.2372173 GeV vs v_SM 246.2196 ⟹ dev 0.8051%；"
     }
    ]
   },
   "Sigma_gamma": {
    "unknown": [
-    {
-     "file": "main_problems/m36_alternate_carrier_flavour_source/docs/01_candidate_table_frozen.md",
-     "line": 24,
-     "value": "55",
-     "text": "| **O5** | 9 模式受保護集 | `P = {1,2,3,4,5,7,9,11,13}`，`Σγ = 55 = F₁₀`（`N_gen²=9`） | v10 O137 §五（經 M15 docs/02 §二引用） |"
-    },
-    {
-     "file": "main_problems/m7_hadron_model_basis/data/snapshots/35_residual2_and_completeness.md",
-     "line": 11,
-     "value": "27.900915",
-     "text": "| 能量範圍 | `M₀Σγ = 27.900915 × 90 = 2511.08235 MeV` |"
-    },
-    {
-     "file": "main_problems/m7_hadron_model_basis/docs/35_residual2_and_completeness.md",
-     "line": 11,
-     "value": "27.900915",
-     "text": "| 能量範圍 | `M₀Σγ = 27.900915 × 90 = 2511.08235 MeV` |"
-    },
     {
      "file": "main_problems/m2_sync_desync_exchange/final_result.md",
      "line": 88,
@@ -723,87 +423,43 @@
      "text": "✅ 14 模 /30 = /30 Dirichlet 之**完整半譜**（Σγ = 28 = (2M−4)/2 精確），非截斷；"
     },
     {
-     "file": "main_problems/m15_cross_carrier_flavour/docs/19_handoff_m14_ids_and_z3.md",
-     "line": 74,
-     "value": "8",
-     "text": "Σγ = 8 = 2γ_max（精確）"
-    },
-    {
-     "file": "main_problems/m3_omega_ratio_lock/SESSION_START.md",
-     "line": 247,
-     "value": "86",
-     "text": "| ★ 和律 | `Σ_{k=1..43} γ_k = 86` ⟹ `Σγ = 86 + γ₄₄ = 90` |"
-    },
-    {
-     "file": "main_problems/m3_omega_ratio_lock/01_problem_record.md",
-     "line": 367,
-     "value": "86",
-     "text": "e₁  : Σ_{k=1..43} γ_k = 86          ⟹ Σγ = 86 + γ₄₄ = 90（約定）"
-    },
-    {
      "file": "main_problems/m3_omega_ratio_lock/01_problem_record.md",
      "line": 420,
      "value": "92",
      "text": "90 已佔用作譜重；若兼任鏈長，`Σγ=92` ⟹ `123 = 33+92` 崩。"
+    }
+   ]
+  },
+  "E_6": {
+   "forbidden": [
+    {
+     "file": "main_problems/m14_uds_assignment/01_problem_record.md",
+     "line": 137,
+     "value": "−546.319250994",
+     "text": "| 38 | `docs/51`＋GPU 7 模態 kernel | **E_6 閉合** | 7 模通道 `V^{5→7}`／`V^{7→5}` 建立；kernel 單態 40/40（6e−8）；`E_6 = −546.319250994`、7 模貢獻 `−1.2650777`（0.232%）；比"
     },
     {
-     "file": "main_problems/m3_omega_ratio_lock/docs/09_round9_gamma1_identity.md",
-     "line": 19,
-     "value": "86",
-     "text": "e₁(半譜) = Σ_{k=1..43} γ_k = 86   ⟹ Σγ = 86 + γ₄₄ = 90   （M3 約定）"
+     "file": "main_problems/m14_uds_assignment/README.md",
+     "line": 524,
+     "value": "−546.319250994",
+     "text": "> - **結果（n=1）**：`E_6 = −546.319250994`（5 模截斷為 `−545.054173272`）⟹ **7 模貢獻 = −1.2650777（0.232%）**。"
     },
     {
-     "file": "main_problems/m3_omega_ratio_lock/docs/01_round1_partition_null.md",
-     "line": 18,
-     "value": "178",
-     "text": "Σγ = 178  Σγ_odd = 88    Σγ_even = 90"
+     "file": "main_problems/m14_uds_assignment/docs/52_e7_full_cpu_chain.md",
+     "line": 90,
+     "value": "−546.319250994",
+     "text": "`docs/51` 之 `E_6 = −546.319250994` 來自 GPU `V^{7→5}` 通道。全 CPU 重建後分解："
     },
     {
-     "file": "main_problems/m12_cy3_flavour_operator/final_result.md",
-     "line": 129,
-     "value": "180",
-     "text": "- **B ★ 新結構 X1**：`Ω_b : Ω_DM : Ω_Λ = N_gen² : 2·B·N_gen : 2⟨W⟩²`，共同分母 `2Σγ = 180`；"
-    },
-    {
-     "file": "main_problems/m12_cy3_flavour_operator/docs/34_r21_omega_identity.md",
-     "line": 3,
-     "value": "180",
-     "text": "> 理由：使用者指正 `41/60 = 61.5/90 = 123/180` 為精確有理恆等；真錨 = `Σγ = 90`（`O211`）與 `E_J = 123 = 2⟨W⟩²`（`O81`）。`docs/35` 之 X1 帳本以分母 `2Σγ = 180` 給 `Ω_b:Ω_DM:Ω_Λ = N"
-    },
-    {
-     "file": "main_problems/m12_cy3_flavour_operator/docs/35_r22_omega_ledger.md",
-     "line": 50,
-     "value": "180",
-     "text": "> `Ω_b : Ω_DM : Ω_Λ = N_gen² : 2·B·N_gen : 2⟨W⟩²`，共同分母 `2Σγ = 180`；"
-    },
-    {
-     "file": "main_problems/m28_wfield_selfcoupling_g4/docs/05_audit_verify.md",
-     "line": 91,
-     "value": "61.5",
-     "text": "rational  = 41/60      = 0.6833333…（能量份額，⟨W⟩² = Ω_ΛΣγ = 61.5 之來源）"
+     "file": "main_problems/m14_uds_assignment/scripts/l3_doc_crosscheck.py",
+     "line": 254,
+     "value": "−546.319250994",
+     "text": "{\"doc\": \"docs/51_precise_vertex_e6.md\", \"key\": \"pv_E6\", \"label\": \"E_6 = −546.319250994\","
     }
    ]
   },
   "N_gen": {
    "unknown": [
-    {
-     "file": "main_problems/m4_mass_spectral_readout/docs/16_scale_operator.md",
-     "line": 49,
-     "value": "6",
-     "text": "| 結構輸入 | N_gen=3、B=4、L₅=11、n_f=2N_gen=6、C_F=B/N_gen=4/3、γ₀=6C_F=2B=8、γ₁=12+8n_f/9 |"
-    },
-    {
-     "file": "main_problems/m4_mass_spectral_readout/docs/16_scale_operator.md",
-     "line": 87,
-     "value": "6",
-     "text": "2. **零參數 α_s 跑動 🟢**：只用 α_s(M_Z)=0.117985（O142）＋ n_f=2N_gen=6＋閾值＝夸克質量，跑到三個低標度，全部 ≤1.68%（0.07–0.21σ）⟹ **跑動機械部分零參數成立**。呢個係 M4 首次有「零參數 α_s 低標度預言」通過 PDG 三錨"
-    },
-    {
-     "file": "main_problems/m10_existence_legality/scripts/04_topology_gate.py",
-     "line": 102,
-     "value": "88",
-     "text": "N_d, N_gen = 88, 3"
-    },
     {
      "file": "main_problems/m15_cross_carrier_flavour/docs/10_tenth_candidate_downgrade.md",
      "line": 45,
@@ -841,64 +497,8 @@
      "text": "\"⟹ 反演只係重寫；「N_gen = 2.958 ± 0.185」不含任何獨立信息\")"
     }
    ]
-  },
-  "E_6": {
-   "forbidden": [
-    {
-     "file": "main_problems/m14_uds_assignment/01_problem_record.md",
-     "line": 137,
-     "value": "−546.319250994",
-     "text": "| 38 | `docs/51`＋GPU 7 模態 kernel | **E_6 閉合** | 7 模通道 `V^{5→7}`／`V^{7→5}` 建立；kernel 單態 40/40（6e−8）；`E_6 = −546.319250994`、7 模貢獻 `−1.2650777`（0.232%）；比"
-    },
-    {
-     "file": "main_problems/m14_uds_assignment/README.md",
-     "line": 524,
-     "value": "−546.319250994",
-     "text": "> - **結果（n=1）**：`E_6 = −546.319250994`（5 模截斷為 `−545.054173272`）⟹ **7 模貢獻 = −1.2650777（0.232%）**。"
-    },
-    {
-     "file": "main_problems/m14_uds_assignment/docs/52_e7_full_cpu_chain.md",
-     "line": 90,
-     "value": "−546.319250994",
-     "text": "`docs/51` 之 `E_6 = −546.319250994` 來自 GPU `V^{7→5}` 通道。全 CPU 重建後分解："
-    },
-    {
-     "file": "main_problems/m14_uds_assignment/scripts/l3_doc_crosscheck.py",
-     "line": 254,
-     "value": "−546.319250994",
-     "text": "{\"doc\": \"docs/51_precise_vertex_e6.md\", \"key\": \"pv_E6\", \"label\": \"E_6 = −546.319250994\","
-    }
-   ]
-  },
-  "h21": {
-   "unknown": [
-    {
-     "file": "main_problems/m15_cross_carrier_flavour/scripts/l2_independent_verify.py",
-     "line": 184,
-     "value": "36",
-     "text": "h11, h21 = 36, 98"
-    },
-    {
-     "file": "main_problems/m21_algebra_generator/scripts/00_reproduction_gate.py",
-     "line": 196,
-     "value": "36",
-     "text": "h11, h21 = 36, 98                        # v10 O211 拓撲輸入（唯讀引用）"
-    },
-    {
-     "file": "main_problems/m21_algebra_generator/scripts/04_derivation_graph.py",
-     "line": 62,
-     "value": "36",
-     "text": "h11, h21 = 36, 98"
-    },
-    {
-     "file": "main_problems/m12_cy3_flavour_operator/scripts/54_r31_m14_reply.py",
-     "line": 167,
-     "value": "36",
-     "text": "h11, h21 = 36, 98"
-    }
-   ]
   }
  },
- "total_forbidden": 30,
- "total_unknown": 103
+ "total_forbidden": 23,
+ "total_unknown": 44
 }

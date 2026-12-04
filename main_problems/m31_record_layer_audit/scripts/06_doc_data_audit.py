@@ -372,6 +372,21 @@ def main():
     chk("B28 S26 selftest 判 fixed", "status=fixed" in read(os.path.join(HERE, "data", "run_28_selftest.log"))
         if os.path.exists(os.path.join(HERE, "data", "run_28_selftest.log")) else True)
 
+    # B29 S27 unknown 分流（scripts/29）
+    s29 = jload("data/29_unknown_triage.json")
+    reg21 = jload("data/21_symbol_domain.json")["symbols"]
+    chk("B29 S27 unknown 條數 <= 60", s29["by_class"]["C-雜訊型"]["hits"] +
+        s29["by_class"]["A-結構型"]["hits"] + s29["by_class"].get("B-衍生理", {}).get("hits", 0) <= 60,
+        str(s29["by_class"]))
+    chk("B29 S27 A-結構型 <= 2 cluster", s29["by_class"]["A-結構型"]["clusters"] <= 2,
+        str(s29["by_class"]["A-結構型"]))
+    chk("B29 註冊表 Sigma_gamma 已有 55/8/178",
+        {a["value"] for a in reg21["Sigma_gamma"]["alternates"]} >= {"55", "8", "178"},
+        str([a["value"] for a in reg21["Sigma_gamma"]["alternates"]]))
+    chk("B29 註冊表有 collision 欄（m_h／N_d）",
+        bool(reg21["m_h"].get("collision")) and bool(reg21["N_d"].get("collision")))
+    chk("B29 docs/06 載第二註冊缺口", "第二個註冊缺口" in d06b)
+
     # ---------------- C. docs/03 套用狀態（斷鏈偵測） ----------------
     applied = {
         "D1": (f"{M14}/docs/49_final_push.md", "### 24.5 附註（append-only；M31"),
@@ -416,7 +431,7 @@ def main():
     chk("D data 產物齊（01,02,02exact,03,05,06,07,99,logs）",
         all(any(f.startswith(p) for f in data) for p in
             ("01_scan", "02_adjudication", "02_exact", "03_diffs", "05_w3", "06_doc",
-             "07_s5", "09_divisor", "10_s8", "11_s9", "12_s10", "13_s11", "14_s12", "15_residue", "16_s14", "17_s15", "18_s16", "19_s17", "20_s18", "21_symbol", "22_s20", "23_nd", "24_watch", "25_e6", "26_mh", "27_tokens", "28_dash", "99_")),
+             "07_s5", "09_divisor", "10_s8", "11_s9", "12_s10", "13_s11", "14_s12", "15_residue", "16_s14", "17_s15", "18_s16", "19_s17", "20_s18", "21_symbol", "22_s20", "23_nd", "24_watch", "25_e6", "26_mh", "27_tokens", "28_dash", "29_unknown", "99_")),
         str(data))
 
     ok = sum(1 for c in CHECKS if c["ok"])
