@@ -75,7 +75,16 @@ RC  worker 支（02）無 data json（9.0 GB／跑 runtime 大檔，紀律不入
 
 RD  07_status.py 與 watch_run.sh 之 stdout 含 volatile（進程數、ETA）⟹ 不作 byte-identical 判據
 
-RE  ckpt 內 runA／runA2 共 20 GB（.npy／acc），不入 git；清理屬運維決定，非判據
+RE  ckpt 內 runA acc（9.0 GiB）＋ V97_runA（763 MiB）＋ V97_ref（763 MiB）留存
+    2026-12-04 已刪冗餘 13.55 GiB（runA2／V97_runA2／gate_resume／smoke/run／tail_ck）：
+    sha256 實證其與保留者逐位元相同或秒級可重建 ⟹ 零資訊損失；裁定見 `docs/07_ckpt_retention.md`
+    代價：C5 兩跑模式不可再跑（重跑只得同一份 byte）；要重證須 `run_r2.sh runA2 12`（58 h）
 
 新開放問題：無（本 M 屬工程落地型；四項判準 T1–T4 全成立。RB 屬上游 M14 域）
+
+更正（2026-12-05，append-only）：上列 RE 之「runA acc 留存」已被全店 A 案取代 ——
+  12-05 外部 session 刪 161 檔／13.66 GiB（含 M29 之 12 acc ＋ tail_ck，還原來源 /mnt/e 備份），
+  本輪再刪無讀者之 V97_ref.npy。M29 現只剩 V97_runA.npy（763 MiB，結果本體）。
+  能力損失：03 C1／C5、06 A1–A3 不可再機跑（需重跑 56.8 h）；判詞不變（各閘 12-03 真跑已入庫）。
+  詳 `docs/07_ckpt_retention.md` §7。
 ```

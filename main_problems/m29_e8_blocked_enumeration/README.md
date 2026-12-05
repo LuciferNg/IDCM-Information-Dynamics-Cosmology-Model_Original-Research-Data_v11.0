@@ -28,6 +28,7 @@ docs/03_q3_verdict.md      Q3 No change（＋§8 閘自查）
 docs/04_t3_two_runs.md     T3 兩跑同碼
 docs/05_scripts_manifest.md 腳本清冊（逐支 → 產物 → 文檔節）
 docs/06_audit_report.md    收尾審計報告（A1–A10 ＋ H1–H4）
+docs/07_ckpt_retention.md  ckpt 封存／刪除裁定（sha256 實證 ＋ manifest）
 ```
 
 ## 水位與產物（機械核）
@@ -43,3 +44,13 @@ json：00_reproduction_gate.json｜01_r1_small_case.json｜03_combine_runA.json�
 ```
 
 重跑：`bash scripts/run_r2.sh <tag> 12`（12 工人，CH=50000）；合併比對 `scripts/03_combine_compare.py <tag> [<tag2>]`；審計 `scripts/08_audit_verify.py`。
+
+## ckpt 現況（2026-12-05）
+
+```
+/home/wsl/idcm_ckpt/M29/data/ 只剩 V97_runA.npy（763 MiB）＋ runA/dig_w*.jsonl ＋ run1/
+（原 24 GiB：12-04 去重 13.55 GiB；12-05 全店 A 案刪 acc／tail_ck；本輪刪無讀者之 V97_ref）
+逐塊指紋已提取入庫：data/ckpt_witness/dig_w0..w11.jsonl（220 塊全集）
+能力損失：03 C1／C5、06 A1–A3 需 56.8 h 重跑才可再機核 ⟹ 判詞以 12-03 真跑日誌為準
+裁定全文：docs/07_ckpt_retention.md（§5 刪前 35 檔 sha256 manifest、§7 現況）
+```

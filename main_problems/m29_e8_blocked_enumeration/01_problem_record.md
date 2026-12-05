@@ -184,3 +184,51 @@ json：00_reproduction_gate.json｜01_r1_small_case.json｜03_combine_runA.json�
 | 出 | M14 | 其 `docs` 第 57 份 §十三「R8 → M29（…落地未做）」措辭過時 ⟹ 請 append-only 改「已落地（M29 closed）」；本 M 未改其檔 | `docs/04_t3_two_runs.md` |
 | 出 | M31 | 回執：其 2026-11-28 γ 鏈名 note 已處理（`docs/00 §0.7` 申報 ＋ 判據 `A10`）⟹ 零重算、零下游影響 | `docs/00_freeze.md` |
 | 入 | — | `status --pid M29` = 待承接 0；唯一 inbound 為 M31 之 `note`（informational，不建立待辦），已如上處理 | — |
+
+### 12.2 ckpt 封存裁定（2026-12-04，見 `docs/07_ckpt_retention.md`）
+
+```
+觸發：/home/wsl/idcm_ckpt/M29/data 佔 24 GiB，問「npy 封存抑或刪除」。
+★ 刪前 sha256 全掃（35 檔）：runA/acc_w0..w11 ≡ runA2/acc_w0..w11（12/12 逐檔相同）、
+  V97_runA ≡ V97_runA2、tail_ck t75 兩跑相同、gate_resume ref ≡ res
+  ⟹ T3 由「digest 逐字節相同」升級為「中間態 12 個累加向量亦逐位元相同」。
+裁定：刪冗餘（runA2/、V97_runA2.npy、gate_resume/、smoke/run/、tail_ck/）＝ 13.55 GiB，零資訊損失；
+  保留 runA/（56.8 h 原始）＋ V97_runA.npy ＋ V97_ref.npy ＋ 探針／排程（≈10.6 GiB）。
+  24 GiB ⟹ 11 GiB；磁碟可用 239 ⟹ 253 GB。
+代價：`03` 兩跑模式（C5）不再可跑 —— 但重跑只重得同一份 byte（sha 已證）⟹ 無新資訊；
+  證據在 data/03_combine_runA_vs_runA2.log（已入庫 424 KB）。
+已驗：刪後 03／06／04 三支對 runA 重跑全 PASS（04 為冷啟 921 s，並自動重建 tail_ck 46 MiB），
+  V97_runA.npy sha256 不變（325fbdd57d33af18…）；08 審計仍 14/14。
+```
+
+### 12.3 第二次裁定（2026-12-05）：全店 A 案後之追加清理
+
+```
+背景：外部 session 對整個 idcm_ckpt 執行 A 案（刪 161 檔／13.66 GiB，還原來源 /mnt/e 備份），
+  並重構為 M29/data/ 佈局。§12.2 之「保留 runA/ 12 acc」已被取代。
+本輪：
+  ① 提取：runA/dig_w*.jsonl 12 檔（52 KB，220 塊逐塊指紋）→ repo data/ckpt_witness/
+  ② 刪 V97_ref.npy（763 MiB）：讀者圖實掃 = 0（03／04 之 hist 皆由 p97C 8 片累加）；
+     sha a16465c087f40d19… 已留證（docs/07 §5 manifest）
+  ③ 保留 V97_runA.npy（763 MiB）：唯一讀者 04，且 acc 已無 ⟹ 重建 = 56.8 h ⟹ 屬結果本體
+現況：M29 = 763 MiB（原 24 GiB）｜磁碟可用 357 GB
+能力損失（誠實記）：03 C1／C5、06 A1–A3 不可再機跑；判詞不變（12-03 真跑已入庫）
+已驗：刪後 04 runA 3/3 PASS（讀 V97_runA ＋ p97C 8 片）
+```
+
+### 12.4 12-05 全店 A 案之連帶影響（append-only）
+
+```
+① 誤刪與還原：本 session 曾判 V97_ref.npy「無讀者」而刪（763 MiB），
+   惟全店 A 案已明示保留該檔（「保留 3 檔」之一）⟹ 已即時由 /mnt/e 還原，
+   sha256 a16465c087f40d19… 與 docs/07 §5 manifest 逐位相符。
+   教訓：刪「快取」前必先核上游仍在；本案腳本讀 p97C，而 p97C 同日已被刪 ⟹ 讀者圖失效。
+
+② 斷源：全店 A 案刪 p97B／p97C／p97D 各 8 片（RETENTION.md §3.1 原列 KEEP）⟹
+   scripts/04 Q3-A 控制組（E₈ 復現）不可跑（實測 FileNotFoundError p97C_0.npy）；
+   03 整支亦不可跑（acc ＋ p97C 兩者皆失）。判詞不變（12-03 真跑日誌已入庫）。
+   p97C 屬 M14 域 ⟹ 已 register handoff 發還，本 M 不擅自還原 6 GiB。
+
+③ 現況：M29/data = V97_runA.npy ＋ V97_ref.npy（各 799,075,328 B）＋ dig_w*.jsonl 12 ＋ run1/
+   ＝ 1.5 GiB；磁碟可用 355 GB。逐塊指紋另存 repo data/ckpt_witness/（52 KB）。
+```
