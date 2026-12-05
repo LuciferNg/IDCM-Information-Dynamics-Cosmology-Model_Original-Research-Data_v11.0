@@ -45,12 +45,14 @@ json：00_reproduction_gate.json｜01_r1_small_case.json｜03_combine_runA.json�
 
 重跑：`bash scripts/run_r2.sh <tag> 12`（12 工人，CH=50000）；合併比對 `scripts/03_combine_compare.py <tag> [<tag2>]`；審計 `scripts/08_audit_verify.py`。
 
-## ckpt 現況（2026-12-05）
+## ckpt 現況（2026-12-06）
 
 ```
-/home/wsl/idcm_ckpt/M29/data/ 只剩 V97_runA.npy（763 MiB）＋ runA/dig_w*.jsonl ＋ run1/
-（原 24 GiB：12-04 去重 13.55 GiB；12-05 全店 A 案刪 acc／tail_ck；本輪刪無讀者之 V97_ref）
-逐塊指紋已提取入庫：data/ckpt_witness/dig_w0..w11.jsonl（220 塊全集）
-能力損失：03 C1／C5、06 A1–A3 需 56.8 h 重跑才可再機核 ⟹ 判詞以 12-03 真跑日誌為準
-裁定全文：docs/07_ckpt_retention.md（§5 刪前 35 檔 sha256 manifest、§7 現況）
+/home/wsl/idcm_ckpt/M29/data/ ＝ V97_runA.npy（763 MiB，結果本體）＋ V97_ref.npy（763 MiB）
+                              ＋ runA/dig_w*.jsonl（12，逐塊指紋）＋ runA/w*.out|err ＋ run1/
+M29 現佔 1.5 GiB（原 24 GiB）｜磁碟可用 356 GB
+12-06 還原後只刪中間態：acc 12 檔 8.94 GiB ＋ tail_ck 46.7 MiB（還原時 12/12 sha256 MATCH 才刪）
+逐塊指紋已複本入庫：data/ckpt_witness/dig_w0..w11.jsonl（220 塊全集）
+能力現況：僅 08 可跑（14/14）；03／04／06 缺上游（led json／p97C／p79f）⟹ 判詞以已入庫日誌為準
+裁定全文：docs/07_ckpt_retention.md（§5 刪前 manifest｜§7 全店 A 案｜§8 還原後再清）
 ```

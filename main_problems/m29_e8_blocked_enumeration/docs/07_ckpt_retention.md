@@ -188,3 +188,45 @@ acc 之 sha256：見 §5 manifest（35 檔）與 RETENTION_DELETED_20261205.txt�
 還原路徑：/mnt/e/IDCM Backup/idcm_ckpt/M14/data/e8/p97C_{0..7}.npy（8 × 799,075,328 B）
 裁決歸屬：p97C 屬 M14 域 ⟹ 本 M 不擅自還原，已以 register handoff 發還
 ```
+
+## §8 第三次裁定（2026-12-06）：還原後只刪中間態
+
+> 調律者指示：「已還原資料夾，只刪除 idcm_ckpt m29 的中間態檔案」。
+
+### 8.1 還原完整性（先核後刪）
+
+```
+還原內容：/mnt/e/IDCM Backup → M29/data/runA/acc_w0..w11.npy（12 檔）＋ data/tail_ck/（3 檔）
+逐檔 sha256 對 docs/07 §5 之 12-04 刪前 manifest：**12/12 MATCH**（w0…w11 全中）
+⟹ 還原係位元忠實（非近似），故隨後之刪除屬「刪同一份 byte 的副本」，非刪證據。
+
+還原缺口（實測，須記）：
+  runA/ 只有 12 acc ＋ 12 dig ＋ 24 w.out/err；**無 led_w*.json**
+  ⟹ scripts/03 仍不可跑：FileNotFoundError /home/wsl/idcm_ckpt/M29/data/runA/led_w0.json
+  M14/data/e8 仍只有 mrB；**p79f／p97C 未還原**
+  ⟹ scripts/06 跑至 A2 後斷：FileNotFoundError /home/wsl/idcm_ckpt/M14/data/e8/p79_w0.json
+  ⟹ scripts/04 仍斷：p97C_0.npy（見 §7.5）
+  仍全綠：scripts/08（純讀 repo data 小檔）
+```
+
+### 8.2 刪除清單與理由
+
+```
+刪 runA/acc_w0..w11.npy   12 檔  8.94 GiB  中間態（worker 累加向量；結果已凝結為 V97_runA.npy）
+刪 tail_ck/                3 檔  46.7 MiB  純快取（04 冷啟 921 s 自動重建，見 §6）
+保留 V97_runA.npy                763 MiB   **計算結果本體**（04 讀；重建 = 56.8 h）
+保留 V97_ref.npy                 763 MiB   店主明示保留之物；且與 hist 非同物（§7.2），無替代副本
+保留 runA/dig_w*.jsonl    12 檔  52 KB     220 塊逐塊指紋（另已複本入 repo data/ckpt_witness/）
+保留 runA/w*.out|err      24 檔  <10 KB    執行記錄
+M29：11 GiB ⟹ 1.5 GiB｜磁碟可用 356 GB
+```
+
+### 8.3 能力現況（刪後）
+
+```
+不可跑：03（缺 led json ＋ p97C）｜04（缺 p97C）｜06（缺 p79f json，acc 亦已刪）
+可跑　：08（A1–A10 ＋ H1–H4 全綠，見 data/08_audit_verify.json）
+判詞　：不變 —— 12-03／12-04 以真 acc／真 p97C／真 p79f 跑出之 4/4、3/3、4/4 日誌全部已入庫
+恢復條件：由 /mnt/e 還原 M14/data/e8 之 p79f（12 × 2.28 GB）＋ p97C（8 × 763 MB）約 33 GiB，
+          並補 led_w*.json（若備份有），即可復活 03／04／06
+```

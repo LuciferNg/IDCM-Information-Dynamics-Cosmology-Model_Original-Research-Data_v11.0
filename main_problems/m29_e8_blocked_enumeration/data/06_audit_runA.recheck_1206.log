@@ -1,0 +1,21 @@
+[PASS] A1_unpruned_paths: 220 塊，每塊 paths == 3,696×n；違例 []
+[PASS] A2_coverage: 塊=220｜Σn=3,679,075,400 / 3,679,075,400｜acc 全 799,075,328B
+Traceback (most recent call last):
+  File "/home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m29_e8_blocked_enumeration/scripts/06_audit_independent.py", line 100, in <module>
+    main()
+    ~~~~^^
+  File "/home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m29_e8_blocked_enumeration/scripts/06_audit_independent.py", line 69, in main
+    M9, phi = K.phi9_of(rks)
+              ~~~~~~~~~^^^^^
+  File "/home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m29_e8_blocked_enumeration/scripts/m29_kernel.py", line 96, in phi9_of
+    rv = load_raw(ranks) if raw is None else raw
+         ~~~~~~~~^^^^^^^
+  File "/home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m29_e8_blocked_enumeration/scripts/m29_kernel.py", line 66, in load_raw
+    for k, RLO, RHI in shards():
+                       ~~~~~~^^
+  File "/home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m29_e8_blocked_enumeration/scripts/m29_kernel.py", line 43, in shards
+    with open(f"{SHARD_DIR}/p79_w{k}.json") as fh:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wsl/.local/lib/python3.13/site-packages/usercustomize.py", line 117, in _guarded_open
+    return _orig_open(file, mode, *args, **kwargs)
+FileNotFoundError: [Errno 2] No such file or directory: '/home/wsl/idcm_ckpt/M14/data/e8/p79_w0.json'

@@ -232,3 +232,15 @@ json：00_reproduction_gate.json｜01_r1_small_case.json｜03_combine_runA.json�
 ③ 現況：M29/data = V97_runA.npy ＋ V97_ref.npy（各 799,075,328 B）＋ dig_w*.jsonl 12 ＋ run1/
    ＝ 1.5 GiB；磁碟可用 355 GB。逐塊指紋另存 repo data/ckpt_witness/（52 KB）。
 ```
+
+### 12.5 12-06 還原後再清（調律者指示：只刪中間態）
+
+```
+還原：M29/data/runA/acc_w0..w11 ＋ tail_ck 由 /mnt/e 回。逐檔 sha256 對 §5 manifest：12/12 MATCH
+      ⟹ 位元忠實還原（故其後刪除＝刪副本，非毀證）
+刪：acc_w*.npy 12 檔 8.94 GiB（中間態，結果已凝結為 V97_runA）＋ tail_ck 3 檔 46.7 MiB（純快取）
+留：V97_runA.npy（結果本體，04 讀）＋ V97_ref.npy（店主保留、非 hist 替代）＋ dig_w*.jsonl 12 ＋ w.out/err
+M29：11 GiB ⟹ 1.5 GiB｜磁碟 356 GB 可用
+還原缺口（實測）：runA 無 led_w*.json（03 斷）；M14/data/e8 無 p79f／p97C（04、06 斷）
+能力：僅 08 可跑（14/14）；判詞以已入庫之日誌為準；恢復需還原約 33 GiB（見 docs/07 §8.3）
+```
