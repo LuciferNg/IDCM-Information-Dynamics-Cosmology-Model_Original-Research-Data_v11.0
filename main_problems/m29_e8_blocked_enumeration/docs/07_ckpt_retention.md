@@ -175,7 +175,8 @@ acc 之 sha256：見 §5 manifest（35 檔）與 RETENTION_DELETED_20261205.txt�
 ### 7.5 ★ 全店 A 案之連帶斷源（實測，須上游裁決）
 
 ```
-現象：本輪（12-05）跑 `scripts/04_q3_tail_compare.py runA` 失敗：
+現象：本輪（12-05）跑 `scripts/04_q3_tail_compare.py runA` 失敗（EXIT=1），
+  完整 stderr 已留證：`data/04_q3_tail_runA.blocked_p97c.log`（698 B）
   FileNotFoundError: /home/wsl/idcm_ckpt/M14/data/e8/p97C_0.npy（scripts/04:129）
 成因：全店 A 案把 p97B／p97C／p97D 各 8 片一併刪除，但 RETENTION.md §3.1 原分類為 **KEEP**
       （理由：「M29 docs/00_freeze 引 p97C」、「尾鏈三慣例」）⟹ 執行清單與分類清單不一致

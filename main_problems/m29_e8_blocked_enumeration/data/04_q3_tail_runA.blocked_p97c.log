@@ -1,0 +1,10 @@
+[PASS] Q3-0_engine_hash: 凍結引擎 ≡ 產出下游快取之引擎（同一檔）
+Traceback (most recent call last):
+  File "/home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m29_e8_blocked_enumeration/scripts/04_q3_tail_compare.py", line 171, in <module>
+    main()
+    ~~~~^^
+  File "/home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m29_e8_blocked_enumeration/scripts/04_q3_tail_compare.py", line 129, in main
+    if os.path.getsize(p) != NQ7 * 8 + 128:
+       ~~~~~~~~~~~~~~~^^^
+  File "<frozen genericpath>", line 86, in getsize
+FileNotFoundError: [Errno 2] No such file or directory: '/home/wsl/idcm_ckpt/M14/data/e8/p97C_0.npy'
