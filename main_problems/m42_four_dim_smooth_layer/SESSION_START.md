@@ -31,6 +31,8 @@ source:  調律者 2026-12-08「v11 開 新M … 此理論對 IDCM 不完備是�
 |:--|:--|:--|
 | `scripts/01_constants_exact.py` | **7/7 PASS** | `(8√2π)² = 128π²`；`(8√6π)² = 384π²`；比值 `1/3`；`|Y| = √(界常數)` ⟹ dof 0；池 null `P = 1/8` |
 | `scripts/02_signed_pair_sector.py` | **5/5 PASS（+1 CLAIM 排除）** | `γ_n+γ_{44−n} = 4`；`γ_n−γ_{44−n} = −4cos(πn/44)`；21 值相異（最小間距 `0.030522691`）；對稱 dof 0／反稱 dof 21；`B` rank 1 |
+| `scripts/03_signed_pair_field.py` | **5/5 PASS** | `v_n = −4T_n(gen/2)`；`Q(gen)` 次數 20；族內有理比 `{1}`；**0 新常數** ⟹ M38 定理 F 管轄 |
+| `scripts/04_route_scan.py` | 掃描（無數值門檻） | 預期 **4,881 檔／76 命中／22 在外／10 owner**；若 owner-route > 0，T1 級別須重判 |
 
 ```
 PYTHONDONTWRITEBYTECODE=1 /usr/bin/python3 scripts/01_constants_exact.py

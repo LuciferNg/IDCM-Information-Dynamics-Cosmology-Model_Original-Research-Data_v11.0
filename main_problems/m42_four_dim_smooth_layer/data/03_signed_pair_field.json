@@ -1,0 +1,18 @@
+{
+  "generator": "2*cos(pi/44) = 2cos(2pi/88)",
+  "field": "Q(zeta_88)^+ = Q(gen)",
+  "field_degree": 20,
+  "phi88_over_2": 20,
+  "distinct_eigenvalues": 21,
+  "new_constants": 0,
+  "rational_ratios_in_family": [
+    "1"
+  ],
+  "pool_overlap": [
+    "1"
+  ],
+  "governed_by": "M38 定理 F (𝔽 = Q(zeta_88, zeta_5) exact rational ratios = 7 values)",
+  "blind_test_required": false,
+  "pass": 5,
+  "fail": 0
+}

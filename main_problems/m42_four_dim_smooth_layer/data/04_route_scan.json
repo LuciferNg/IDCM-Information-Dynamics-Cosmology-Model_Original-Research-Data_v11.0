@@ -1,0 +1,137 @@
+{
+  "docs_scanned": 4881,
+  "total_hits": 76,
+  "hits_outside_M42": 22,
+  "by_owner": {
+    "README.md": [
+      {
+        "tag": "smooth_structure",
+        "line": 168,
+        "text": "└── m42_four_dim_smooth_layer/            # M42 四維光滑結構層（2026 OpenAI 反例群 ↔ 不完備）"
+      },
+      {
+        "tag": "smooth_structure",
+        "line": 307,
+        "text": "| M42 | 四維光滑結構層：2026 OpenAI 四維光滑 Poincaré 反例群能否解答 IDCM 不完備 | 判詞 = 不能（diffeo 不變量對標度不變 ⟹ 範疇不相交）；T1 no-go（么半群非有限生成 ＋ diffeo 不可判定）；T2 同形（兩邊 H₁ = 0）；機核 7/7 ＋ 5/5+1 | 部分閉合 |"
+      }
+    ],
+    "m24_structural_language_layer": [
+      {
+        "tag": "smooth_structure",
+        "line": 104,
+        "text": "3. `59 = |G| − 1` 之幾何身份（例外除子數）只用群論恆等機核，**未**驗證解消之實際光滑結構。"
+      }
+    ],
+    "m7_hadron_model_basis": [
+      {
+        "tag": "cobordism",
+        "line": 88,
+        "text": "- **② 唯一性 = 排序恆真（0 bit）**：隨機質量集 20 組，每組全枚舉 `362,880` 個配對（限 `α>0` 可行域）⟹ 單調配對 **20/20** 為唯一最大 `corr`。任何質量集皆得 `N=1` ⟹ O209 之「唯一」係 rearrangement 必然，**唔含「邊個粒子配邊個模」之物理信息**（只有 ordering）。"
+      }
+    ],
+    "m26_product_spectrum_mass_carrier": [
+      {
+        "tag": "cobordism",
+        "line": 76,
+        "text": "⟹ 此即 M14 §四十三（43 軌 vs 44 站）之乘積譜版：**自由度落喺「邊個粒子配邊個層」**，而該層**無結構供給**。"
+      }
+    ],
+    "o166_tcmb_absolute_value": [
+      {
+        "tag": "cobordism",
+        "line": 69,
+        "text": "- 剩餘 🔴: 282 修正嘅第一性推導 (為何 Z₂ 加倍載體正正係 2N_gen 配邊界 N_d+N_gen —"
+      }
+    ],
+    "o221_low_energy_continuum": [
+      {
+        "tag": "diffeo",
+        "line": 34,
+        "text": "⟹ **位移方向就係格點嘅 gauge kernel（數值上精確）**，而且**包絡衰減 14.6×（M=3→8；M=4 一個 bump，唔宣稱單調）** ✓✓。呢個係缺口 1 嘅**主要正面結果**：格點自己帶住微分同胚型規範扇區 ✓。"
+      },
+      {
+        "tag": "diffeo",
+        "line": 52,
+        "text": "| 結構解釋 | **對稱性解釋咗 IDCM 嘅不對稱**：跡型譜矩天然帶規範動能（精確整數係數），但 EH 要求**度量本身帶導數／聯絡（微分同胚結構）**，跡矩提供唔到 ⟹ 規範扇區閉合（O144 171/171）、重力缺口（docs/08）都係結構必然 |"
+      },
+      {
+        "tag": "diffeo",
+        "line": 101,
+        "text": "1. 🔴 **度量嘅導數／聯絡-入-度量結構**（微分同胚不變嘅動力學本體）— 唯一真正缺口；"
+      },
+      {
+        "tag": "diffeo",
+        "line": 5,
+        "text": "**RAG 查證**（version-isolated）：v6 `quantum_gravity/AV2_GRAVITON_WFIELD`（「引力子 = W-field 的無質量自旋-2 模態 ✅ 微分同胚不變性保持」）、v7 `gravitational_phenomena/04-graviton_dispersion_derivation`（ω² = 4sin²(πn/2N_d)，由 chai"
+      },
+      {
+        "tag": "diffeo",
+        "line": 34,
+        "text": "重力子嘅 2 = metric perturbation 嘅 **TT（transverse-traceless）／shear 扇區**。docs/10 已證「**跡矩算子盲 shear、Regge 盲 trace，盲區互補**」⟹ 重力子恰恰住喺「**Regge 有反應、跡矩冇反應**」嘅扇區 ✓。再下一層：**2 個偏振係微分同胚不變性嘅後果**，而微觀格算子天生帶嘅係跡型（volume）結構"
+      },
+      {
+        "tag": "diffeo",
+        "line": 28,
+        "text": "- **其漏項**：未提本 O 自標之更大缺口——聯絡-入-度量（微分同胚動力學本體，**唯一真缺口** 🔴）、簽名 🔴、殘餘 ③④⑤（取樣／投影子 deficit ≈ 一個 M 冪，🟡）。"
+      },
+      {
+        "tag": "diffeo",
+        "line": 92,
+        "text": "| **真正瓶頸** | 🔴 **算子缺少導數（聯絡）結構**：`a₂ = Tr L` 超局部；曲率必須二階導數 ⟹ GR 動力學需**聯絡／link 變數（規範-微分同胚結構）**，唔係改密度或鍵權可以達成 |"
+      }
+    ],
+    "o156_rge_first_principles": [
+      {
+        "tag": "diffeo",
+        "line": 73,
+        "text": "- **R1 ✅**: 流算子 R_top 正確定義 (微分同胚流, 無固定點); null-test 記錄 — 自然端點差 ≠ 殘差"
+      },
+      {
+        "tag": "diffeo",
+        "line": 129,
+        "text": "scripts/02_r1_flow_operator.py # R1: 流算子 + 微分同胚 + 端點 null 表"
+      },
+      {
+        "tag": "diffeo",
+        "line": 19,
+        "text": "## 2. 微分同胚性 (流嘅幾何性質)"
+      },
+      {
+        "tag": "diffeo",
+        "line": 65,
+        "text": "| 微分同胚性 (單調/平滑/無固定點) | 🟢 |"
+      }
+    ],
+    "o209_selection_algebra": [
+      {
+        "tag": "cobordism",
+        "line": 47,
+        "text": "**判級**：多重集 🟢 結構；邊個模式配邊個角色 🟡 未定（見下）。"
+      }
+    ],
+    "o188_lattice_quantum_gravity": [
+      {
+        "tag": "diffeo",
+        "line": 42,
+        "text": "⚠️ LQG 有 Hamiltonian 約束（微分同胚不變性），IDCM 無此概念"
+      },
+      {
+        "tag": "diffeo",
+        "line": 34,
+        "text": "| 背景獨立 | 態對微分同胚不變；物理量全部 relational | 文獻 |"
+      },
+      {
+        "tag": "diffeo",
+        "line": 42,
+        "text": "- **約束結構**：LQG 有 Hamiltonian 約束（微分同胚不變），IDCM 冇此概念（O188 SESSION_START 陷阱清單）。"
+      }
+    ],
+    "o54_antimatter_abundance": [
+      {
+        "tag": "cobordism",
+        "line": 12,
+        "text": "| `OA1` | Σγ=90 頻率對 + 2B=8 複相位對 → **具體粒子種類**一一對應 | 🔴 | 90 = 28.5+61.5；8 = 4×2 | 現時只有「計數對應」，冇點名邊個模式配邊個粒子 | 若 90 個頻率對無法給出 9 個費米子×量子數嘅單射，則「計數對應」降級為巧合 | 1 |"
+      }
+    ]
+  }
+}
