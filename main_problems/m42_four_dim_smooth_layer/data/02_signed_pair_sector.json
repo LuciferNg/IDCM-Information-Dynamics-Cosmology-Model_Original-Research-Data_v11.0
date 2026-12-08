@@ -1,0 +1,11 @@
+{
+  "symmetric_identity": "gamma_n + gamma_{44-n} = 4 (exact, all n)",
+  "antisymmetric_closed_form": "-4 cos(pi n/44)",
+  "antisymmetric_dof": 21,
+  "symmetric_dof": 0,
+  "antisym_min_gap_float": "0.030522691",
+  "beat_rank": 1,
+  "pass": 5,
+  "fail": 0,
+  "claims_excluded": 1
+}

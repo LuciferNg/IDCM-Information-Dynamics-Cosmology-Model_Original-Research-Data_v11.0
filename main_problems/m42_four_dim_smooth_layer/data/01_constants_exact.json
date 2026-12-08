@@ -1,0 +1,24 @@
+{
+  "Y_exotic_sq_over_pi2": "128",
+  "Y_S4_sq_over_pi2": "384",
+  "ratio_exact": "1/3",
+  "ratio_float": "0.333333333333333333333333333333",
+  "Y_exotic_float": "-35.5430635052669299761270479205",
+  "Y_S4_float": "61.5623918477694765861137452642",
+  "bound_float": "1263.30936333943790321081484798",
+  "dof_verdict": "value = sqrt(sharp bound constant) => forced, dof 0",
+  "pool": [
+    "1/3",
+    "1/2",
+    "1",
+    "3/2",
+    "2",
+    "3",
+    "4",
+    "8"
+  ],
+  "pool_hit": true,
+  "pool_p_uniform": "0.125000",
+  "pass": 7,
+  "fail": 0
+}
