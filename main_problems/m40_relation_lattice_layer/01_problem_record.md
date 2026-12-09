@@ -5,7 +5,7 @@ pid:     M40
 title:   關係格層：結構可否供質量之乘性關係（sum rule），而唔係數值比
 state:   closed
 verdict: negative
-flags:   opened-from-M36-M38; relation-lattice; round1-done; r2-done; scan-form-closed; t4-nogo; t5-form-agnostic-nogo; r5-done; bit-lower-bound-8.98
+flags:   opened-from-M36-M38; relation-lattice; round1-done; r2-done; scan-form-closed; t4-nogo; t5-form-agnostic-nogo; r5-done; bit-lower-bound-8.98; handoff-out-5
 owner:   M40
 created: 2026-12-04
 updated: 2026-12-05
@@ -238,3 +238,18 @@ C_f 之內部唯一候選（奇支）已終判；其餘來源全部在味讀出�
 ```
 
 **反駁條件**（`docs/08 §6`）：R-1 格填 9 味全 ≤ 10%；R-2 `X_min ≤ 10`；R-3 `φ^k` 覆蓋 9 味 ≤ 1% 且 k 有結構；R-4 零參數 ≤1 bit 覆蓋 504 條；R-5 找到奇支以外之未花 ℤ₂。
+
+## §十一 交接（R5 之後，全部經 register handoff，本 M 未在他 M 寫入任何檔案）
+
+本 M 自身已無可推（R5 三支終判 ＋ 量化下界）。剩餘需求（≥8.9773 bit 之來源）分屬下列 M 之域，逐條發還：
+
+| → | 發還內容 | 可執行請求 | 事件時戳 |
+|:-:|:--|:--|:--|
+| **M15** | 量化下界 ＋ 跨載體無關性 | 跨載體能否供 ≥8.9773 bit？並核 B1 與載體無關（預期不變） | 2026-12-10T01:02:28 |
+| **M6** | 離散容量 1 bit 併入 dof 帳 | 「連續 dof=1」與「離散 1 bit」是否兩獨立軸？ | 同上 |
+| **M37** | 未花 ℤ₂ 候選（R-5） | 176 奇模扇區能否令 (deg 3, dim 98) 到位（parity 阻塞 2r≡3 mod 4）？ | 同上 |
+| **M36** | 成本會計精化 | 定理 C 之 111 bit 與 8.9773／47.87／57.06 三條下界之對應或矛盾 | 同上 |
+| **M41** | 容量會計核對 | 「三門全封=容量」與「容量=1 bit（取偶 ℤ₂）」是否同一會計，避免重複計／重複花 | 同上 |
+
+`ref` 一律 `docs/08_r5_result.md`；`register check`：HARD DRIFT 23（基線）、REF-MISSING 23、BLOCK-DRIFT 0、STATUS-DRIFT 0、PID-NO-FOLDER 0；`mirror` 574 rows。
+**本 M 不留任何未發還項**：R-1…R-5 之反駁條件仍屬本 M（若他 M 回覆成立，本 M 重開）。

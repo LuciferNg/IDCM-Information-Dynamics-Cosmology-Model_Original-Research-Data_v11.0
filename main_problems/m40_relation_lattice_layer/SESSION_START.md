@@ -5,7 +5,7 @@ pid:     M40
 title:   關係格層：結構可否供質量之乘性關係（sum rule），而唔係數值比
 state:   closed
 verdict: negative
-flags:   opened-from-M36-M38; relation-lattice; round1-done; r2-done; scan-form-closed; t4-nogo; t5-form-agnostic-nogo; r5-done; bit-lower-bound-8.98
+flags:   opened-from-M36-M38; relation-lattice; round1-done; r2-done; scan-form-closed; t4-nogo; t5-form-agnostic-nogo; r5-done; bit-lower-bound-8.98; handoff-out-5
 owner:   M40
 created: 2026-12-04
 updated: 2026-12-05
@@ -95,3 +95,4 @@ P2 下界    🔴 「1 bit」否證：需 8.9773 bit，架構供 1 bit，缺口 
 ```
 
 反駁條件見 `docs/08 §6`（R-1…R-5）。**下一步入口**：奇支以外之未花 ℤ₂（R-5）。
+交接（R5 後）：M15／M6／M37／M36／M41 五條 register handoff（ref=docs/08_r5_result.md）；本 M 無未發還項，R-1…R-5 反駁條件仍屬本 M。
