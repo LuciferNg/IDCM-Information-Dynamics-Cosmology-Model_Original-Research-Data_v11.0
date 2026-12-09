@@ -195,6 +195,10 @@
     "pass": true,
     "detail": "L2 10 ↔ 文檔 10（rel 0.0e+00）"
   },
+  "C.34_b2_age_and_r2_f.年齡 t0 = 13.774279 Gyr（零參數，−0.99σ）": {
+    "pass": true,
+    "detail": "L2 13.7743 ↔ 文檔 13.7743（rel 6.5e-14）"
+  },
   "F.docs/14_scale_axis_theorem.md 全命中（2/2）": {
     "pass": true,
     "detail": ""
@@ -315,8 +319,12 @@
     "pass": true,
     "detail": ""
   },
+  "F.docs/34_b2_age_and_r2_feasibility.md 全命中（1/1）": {
+    "pass": true,
+    "detail": ""
+  },
   "_summary": {
-    "checks": 79,
+    "checks": 81,
     "fail": 0,
     "by_doc": {
       "docs/14_scale_axis_theorem.md": [
@@ -438,9 +446,13 @@
       "docs/33_ledger_rate_conditional.md": [
         1,
         1
+      ],
+      "docs/34_b2_age_and_r2_feasibility.md": [
+        1,
+        1
       ]
     }
   },
-  "pass": 79,
+  "pass": 81,
   "fail": 0
 }

@@ -116,6 +116,8 @@ CLAIMS = [
      "anchor": "1.88e−6", "span": 25},
     {"doc": "docs/33_ledger_rate_conditional.md", "key": "ledger_cascade", "label": "cascade 帳本上界 10（軌道對 27 速率）",
      "anchor": "≤10", "span": 30},
+    {"doc": "docs/34_b2_age_and_r2_feasibility.md", "key": "age_Gyr", "label": "年齡 t0 = 13.774279 Gyr（零參數，−0.99σ）",
+     "anchor": "13.774279", "span": 25},
 ]
 
 TOK = re.compile(r"(\d+(?:\.\d+)?)(?:[eE]([+\u2212-]?\d+))?")

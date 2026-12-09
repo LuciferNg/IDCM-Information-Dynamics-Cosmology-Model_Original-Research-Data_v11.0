@@ -37,11 +37,13 @@
 | `docs/12_economy_and_homogeneity.md` | 參數經濟（速率軸 ≤6）＋ **齊次性 no-go**（dof=0 不可能） | 🟢 4/4 |
 | `scripts/01–07_*.py` | 推導腳本（精確算術） | 🟢 40/40 ＋ 13/13 |
 | `scripts/08`–`11_*.py` | 自審／對稱／強制單一標度／β＋齊次性 | 🟢 25/25 |
-| `scripts/12_audit_chain.py` | 全鏈審計（十項，唯讀；**A2 逆向綁定 41 條／30 支推導腳本**） | 🟢 69/69 |
+| `scripts/12_audit_chain.py` | 全鏈審計（十項，唯讀；**A2 逆向綁定 42 條／31 支推導腳本**） | 🟢 69/69 |
 | `docs/13_h2_verdict.md` | **H2 判定**：核非加性 20/20 ⟹ 強子層加性假；dof_scale 以弱理由存活 | 🟢 9/9 |
 | `scripts/13_h2_layer_scope.py` | H2 判定腳本（核加性 ＋ M₀ 標度身份 ＋ 帳本 ＋ 約定穩健性） | 🟢 9/9 |
 | `docs/14_scale_axis_theorem.md` | **(B) 尺度軸定理**：B1 代數剛性（精確分圓環）＋ B2 適足性 ＋ B3 帳本判準；T2″ | 🟢 4/4 |
 | `scripts/14_scale_axis_theorem.py` | (B) 腳本：`ℚ[x]/(Φ₈₈)` 精確環 12/12 ＋ 超越反例負控制 3/3 ＋ H₀ 0.087σ | 🟢 4/4 |
+| `docs/34_b2_age_and_r2_feasibility.md` | **B2 第13項：年齡 13.774279 Gyr（−0.99σ）**＋ R2 **可行區空集** ⟹ 判「不可判」 | 🟢 5/5 |
+| `scripts/34_b2_age_prediction.py` | 年齡解析≡積分（rel 2.67e−41）；供給曲線；可行區空集 | 🟢 5/5 |
 | `docs/33_ledger_rate_conditional.md` | **帳本『速率 ≤6』之條件性**：軌道 8（含基態）／衰變 7；軌道對模型 27 ⟹ ≤31 | 🟢 5/5 |
 | `scripts/33_ledger_rate_conditional.py` | Galois 軌道精確結構 ＋ cascade／軌道對兩模型槽數 | 🟢 5/5 |
 | `docs/32_r2_real_data.md` | **R2 用真 PDG 2024** 跑：size 0.548 不可判；門檻收正 `1e−10 → 1.88e−6` | 🟢 4/4 |
@@ -80,7 +82,7 @@
 | `docs/15_m_series_handoff_adjudication.md` | **入站 handoff 裁定**（M5/M8/M1/M15/M18，10 條）：κ 不可定值、dof 兩賬分立、`ħc/a₀` no-go、五處自查更正 | 🟢 4/4 |
 | `scripts/15_handoff_adjudication_scan.py` | 裁定機器核：零交叉／支撐 43+1／n_q ≥／算子身份掃描（含隨機期望） | 🟢 4/4 |
 | `scripts/l2_independent_verify.py` | **L2 獨立閘**：由原始輸入重算（Σγ、配對、λ_max、零根、n_q、T_A/T_t、κ/M₀、H₀ z、rank_ℚ=20、7 軌道、Σγ²=272、Δα⁻¹、**時間扇區 4 值**、**錨類=1**、**κ 窗寬**） | 🟢 14/14 |
-| `scripts/l3_doc_crosscheck.py` | **L3 唯讀交叉核**：79 claims／**33 檔**，期望值只取 L2 | 🟢 79/79 |
+| `scripts/l3_doc_crosscheck.py` | **L3 唯讀交叉核**：81 claims／**34 檔**，期望值只取 L2 | 🟢 81/81 |
 | `scripts/16_claim_coverage.py` | **宣稱覆蓋台賬**：逐檔列 04／L3 覆蓋數，零覆蓋須豁免並寫理由 | 🟢 36/36 |
 | `scripts/04_doc_consistency.py` | 文檔↔數據一致性（32 claims） | 🟢 32/32 |
 | `scripts/run_chain.sh` | 全鏈 driver（預設 dry-run，`--run` 才跑） | 🟢 |

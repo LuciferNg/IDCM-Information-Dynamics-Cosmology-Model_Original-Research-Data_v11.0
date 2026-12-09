@@ -1,0 +1,60 @@
+{
+ "pass": 5,
+ "fail": 0,
+ "H0": 67.407087,
+ "Omega_m": 0.31666666666666665,
+ "Omega_L": 0.6833333333333333,
+ "age_analytic": 13.774279165199106,
+ "age_integral": 13.774279165199106,
+ "rel_diff": 2.666869026148817e-41,
+ "planck_age": 13.797,
+ "planck_err": 0.023,
+ "z_age": -0.9878623826475411,
+ "supply_curve": {
+  "1e-7": 2,
+  "3e-7": 2,
+  "1e-6": 2,
+  "1.88e-6": 3,
+  "5e-6": 6,
+  "1e-5": 7,
+  "3e-5": 23,
+  "1e-4": 62
+ },
+ "n_at_threshold": 3,
+ "shortfall": 18,
+ "checks": {
+  "P1_analytic_vs_integral": true,
+  "P2_age_vs_planck": true,
+  "P3_supply_below_21": true,
+  "P4_curve_monotone": true,
+  "P5_no_feasible_region": true
+ },
+ "feasible": [
+  {
+   "delta": "1.88e-6",
+   "n": 3,
+   "size": 1.7402021010021425e-07
+  },
+  {
+   "delta": "5e-6",
+   "n": 6,
+   "size": 0.00017018722222123827
+  },
+  {
+   "delta": "1e-5",
+   "n": 7,
+   "size": 0.00034191072939369313
+  },
+  {
+   "delta": "3e-5",
+   "n": 23,
+   "size": 0.245848197249189
+  },
+  {
+   "delta": "1e-4",
+   "n": 62,
+   "size": 25.502066301767428
+  }
+ ],
+ "verdict": "t0=13.774279 Gyr 零參數（-0.99σ）；R2 門檻供給僅 3/21"
+}
