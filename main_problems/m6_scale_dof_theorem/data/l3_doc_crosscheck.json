@@ -175,6 +175,10 @@
     "pass": true,
     "detail": "L2 147.439 ↔ 文檔 147.439（rel 4.2e-10）"
   },
+  "C.29_discrete_capaci.176 奇模最近距離 1.274e−3": {
+    "pass": true,
+    "detail": "L2 0.00127435 ↔ 文檔 0.001274（rel 2.7e-04）"
+  },
   "F.docs/14_scale_axis_theorem.md 全命中（2/2）": {
     "pass": true,
     "detail": ""
@@ -275,8 +279,12 @@
     "pass": true,
     "detail": ""
   },
+  "F.docs/29_discrete_capacity_identity.md 全命中（1/1）": {
+    "pass": true,
+    "detail": ""
+  },
   "_summary": {
-    "checks": 69,
+    "checks": 71,
     "fail": 0,
     "by_doc": {
       "docs/14_scale_axis_theorem.md": [
@@ -378,9 +386,13 @@
       "docs/28_handoff_round2.md": [
         1,
         1
+      ],
+      "docs/29_discrete_capacity_identity.md": [
+        1,
+        1
       ]
     }
   },
-  "pass": 69,
+  "pass": 71,
   "fail": 0
 }

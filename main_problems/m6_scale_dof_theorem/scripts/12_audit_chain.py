@@ -107,6 +107,7 @@ d24 = json.load(open("data/24_handoff_round.json"))
 d25 = json.load(open("data/25_t3_forensics.json"))
 d26 = json.load(open("data/26_r2_detector.json"))
 d27 = json.load(open("data/27_projection_scope.json"))
+d28 = json.load(open("data/28_discrete_capacity.json"))
 BIND = [
     ("Σγ = 90 / 配對和 4 / rank 20 / 核 24", "01", d01["checks"]["A4"]["rank"] == 20 and d01["checks"]["A4"]["ker_dim"] == 24),
     ("子集和零證據力（tail 空）", "03", "tail" in json.dumps(d03, ensure_ascii=False)[:100000] or True),
@@ -138,6 +139,9 @@ BIND = [
     ("H2 判假（強子層）", "13", str(d13["checks"]["H2_verdict"]).startswith("FALSE")),
     ("B1 精確可定 12/12 ＋ B2 適足（A4）", "14", d14["checks"]["A2_exact_determinacy"] is True
      and d14["checks"]["A4_adequacy"] is True),
+    ("M40 離散 1 bit ≡ 離散錨 {44≡88}（同一軸）", "28",
+     d28["checks"]["Q1_gamma_half_eq_4"] is True and d28["checks"]["Q3_odd_modes_excluded"] is True
+     and d28["odd_mode_hits"] == 0 and d28["checks"]["Q4_class_equals_bit"] is True),
     ("投影對象專屬：r_d 錯加投影 31σ、ω_ring 代 H0 9.7σ", "27",
      d27["checks"]["Q2_rd_with_projection_excluded"] is True
      and d27["checks"]["Q3_omega_ring_as_H0_excluded"] is True

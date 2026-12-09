@@ -153,6 +153,10 @@ DERIVE = {
     "Tt_v2":      lambda I: mp.mpf(I["t_v2_MeV"]) / mp.mpf(I["M0_MeV"]),
     "kappa_lo":   lambda I: mp.mpf(I["kappa_lo_MeV"]) / mp.mpf(I["M0_MeV"]),
     "kappa_hi":   lambda I: mp.mpf(I["kappa_hi_MeV"]) / mp.mpf(I["M0_MeV"]),
+    "odd_mode_min_dist": lambda I: min(
+        min(abs(4 * mp.sin(mp.pi * mp.mpf(2 * k + 1) / (2 * I["N"])) ** 2
+                - 4 * mp.sin(mp.pi * mp.mpf(n) / I["N"]) ** 2) for n in range(I["N"] + 1))
+        for k in range(I["N_d"])),
     "rd_dev_with_proj": lambda I: -mp.pi / mp.mpf(I["N_d"]),
     "tick_from_rounded_T": lambda I: mp.mpf("84.637") / mp.mpf(I["N"]),
     "sparse_candidates": lambda I: mp.mpf(42 + 840 + 10640),

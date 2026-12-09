@@ -1,0 +1,22 @@
+{
+ "pass": 4,
+ "fail": 0,
+ "checks": {
+  "Q1_gamma_half_eq_4": true,
+  "Q2_even_inclusion_identity": true,
+  "Q3_odd_modes_excluded": true,
+  "Q4_class_equals_bit": true
+ },
+ "devs_gamma_half": {
+  "88": 0.0,
+  "176": 0.0,
+  "264": 0.0,
+  "352": 0.0
+ },
+ "odd_N89_dev": 0.0012458754760435395,
+ "max_dev_even_inclusion": 0.0,
+ "odd_mode_hits": 0,
+ "odd_mode_min_dist": 0.0012743486860166174,
+ "verdict": "M40 discrete capacity 1 bit == M6 discrete anchor 1 class {44 == 88}; 同一軸，已在帳內",
+ "two_axes_independent": true
+}

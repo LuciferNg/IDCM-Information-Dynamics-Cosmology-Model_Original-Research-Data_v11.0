@@ -106,6 +106,8 @@ CLAIMS = [
      "anchor": "11 522", "span": 30},
     {"doc": "docs/28_handoff_round2.md", "key": "r_d_Mpc", "label": "r_d（無投影）= 147.438568",
      "anchor": "147.438568", "span": 30},
+    {"doc": "docs/29_discrete_capacity_identity.md", "key": "odd_mode_min_dist", "label": "176 奇模最近距離 1.274e−3",
+     "anchor": "1.274e−3", "span": 20},
 ]
 
 TOK = re.compile(r"(\d+(?:\.\d+)?)(?:[eE]([+\u2212-]?\d+))?")
