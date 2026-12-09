@@ -1,0 +1,40 @@
+{
+ "pass": 5,
+ "fail": 0,
+ "orbits": 8,
+ "decay_orbits": 7,
+ "sizes": [
+  1,
+  20,
+  10,
+  5,
+  5,
+  2,
+  1,
+  1
+ ],
+ "sum_sizes": 45,
+ "rep": [
+  0,
+  1,
+  2,
+  4,
+  8,
+  11,
+  22,
+  44
+ ],
+ "group_order_mod_pm": 20,
+ "rates_cascade": 6,
+ "rates_orbit_pair": 27,
+ "ledger_cascade": 10,
+ "ledger_orbit_pair": 31,
+ "checks": {
+  "Q1_orbits_7": true,
+  "Q2_size_divides": true,
+  "Q3_cascade_6": true,
+  "Q4_pair_27": true,
+  "Q5_ledgers": true
+ },
+ "verdict": "總軌道 8（含基態）、衰變軌道 7 ⟹ cascade 給 6；軌道對模型給 27 ⟹ 帳本上界 10 vs 31；dof_scale=1 不受影響"
+}

@@ -114,6 +114,8 @@ CLAIMS = [
      "anchor": "0.091753263289036", "span": 25},
     {"doc": "docs/32_r2_real_data.md", "key": "r2_threshold", "label": "R2 門檻 rel δ ≤ 1.88e−6",
      "anchor": "1.88e−6", "span": 25},
+    {"doc": "docs/33_ledger_rate_conditional.md", "key": "ledger_cascade", "label": "cascade 帳本上界 10（軌道對 27 速率）",
+     "anchor": "≤10", "span": 30},
 ]
 
 TOK = re.compile(r"(\d+(?:\.\d+)?)(?:[eE]([+\u2212-]?\d+))?")

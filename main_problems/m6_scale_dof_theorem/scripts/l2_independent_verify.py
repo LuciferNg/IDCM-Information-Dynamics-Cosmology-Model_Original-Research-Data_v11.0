@@ -153,6 +153,8 @@ DERIVE = {
     "Tt_v2":      lambda I: mp.mpf(I["t_v2_MeV"]) / mp.mpf(I["M0_MeV"]),
     "kappa_lo":   lambda I: mp.mpf(I["kappa_lo_MeV"]) / mp.mpf(I["M0_MeV"]),
     "kappa_hi":   lambda I: mp.mpf(I["kappa_hi_MeV"]) / mp.mpf(I["M0_MeV"]),
+    "ledger_cascade": lambda I: 1 + 6 + 2 + 1,
+    "rates_orbit_pair": lambda I: (8 * 7) // 2 - 1,
     "r2_size_perm": lambda I: 0.548,        # 真 PDG 21 粒子置換校準（scripts/32）
     "r2_threshold": lambda I: mp.mpf("0.05") / (10 * 2660),
     "x_min_dist": lambda I: min(

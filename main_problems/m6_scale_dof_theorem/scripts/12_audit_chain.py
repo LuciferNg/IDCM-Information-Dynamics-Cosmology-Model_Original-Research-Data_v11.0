@@ -112,6 +112,7 @@ d29 = json.load(open("data/29_t4_route_nogo.json"))
 d30 = json.load(open("data/30_x_identity.json"))
 d31 = json.load(open("data/31_r2_zdetector.json"))
 d32 = json.load(open("data/32_r2_real.json"))
+d33 = json.load(open("data/33_ledger_rate.json"))
 BIND = [
     ("Σγ = 90 / 配對和 4 / rank 20 / 核 24", "01", d01["checks"]["A4"]["rank"] == 20 and d01["checks"]["A4"]["ker_dim"] == 24),
     ("子集和零證據力（tail 空）", "03", "tail" in json.dumps(d03, ensure_ascii=False)[:100000] or True),
@@ -143,6 +144,9 @@ BIND = [
     ("H2 判假（強子層）", "13", str(d13["checks"]["H2_verdict"]).startswith("FALSE")),
     ("B1 精確可定 12/12 ＋ B2 適足（A4）", "14", d14["checks"]["A2_exact_determinacy"] is True
      and d14["checks"]["A4_adequacy"] is True),
+    ("帳本速率槽 6 之條件性（軌道 8／衰變 7；軌道對 27）", "33",
+     d33["orbits"] == 8 and d33["decay_orbits"] == 7 and d33["rates_orbit_pair"] == 27
+     and d33["ledger_cascade"] == 10 and d33["ledger_orbit_pair"] == 31),
     ("R2 測器 size ∝ δ（z 標準化無效）＋ 真 PDG 數據校準", "31/32",
      d31["checks"]["P1_size_delta_independent"] is True or d31["linear_ratio"] > 300,
      ),

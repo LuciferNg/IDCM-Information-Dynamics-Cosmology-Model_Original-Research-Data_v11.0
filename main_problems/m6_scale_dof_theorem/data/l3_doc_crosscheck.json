@@ -191,6 +191,10 @@
     "pass": true,
     "detail": "L2 1.8797e-06 ↔ 文檔 1.88e-06（rel 1.6e-04）"
   },
+  "C.33_ledger_rate_con.cascade 帳本上界 10（軌道對 27 速率）": {
+    "pass": true,
+    "detail": "L2 10 ↔ 文檔 10（rel 0.0e+00）"
+  },
   "F.docs/14_scale_axis_theorem.md 全命中（2/2）": {
     "pass": true,
     "detail": ""
@@ -307,8 +311,12 @@
     "pass": true,
     "detail": ""
   },
+  "F.docs/33_ledger_rate_conditional.md 全命中（1/1）": {
+    "pass": true,
+    "detail": ""
+  },
   "_summary": {
-    "checks": 77,
+    "checks": 79,
     "fail": 0,
     "by_doc": {
       "docs/14_scale_axis_theorem.md": [
@@ -426,9 +434,13 @@
       "docs/32_r2_real_data.md": [
         1,
         1
+      ],
+      "docs/33_ledger_rate_conditional.md": [
+        1,
+        1
       ]
     }
   },
-  "pass": 77,
+  "pass": 79,
   "fail": 0
 }

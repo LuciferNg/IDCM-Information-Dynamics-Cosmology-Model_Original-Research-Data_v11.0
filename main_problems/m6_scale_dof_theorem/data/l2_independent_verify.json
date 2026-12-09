@@ -1,7 +1,7 @@
 {
-  "D 全部 key 可推導（52 個）": {
+  "D 全部 key 可推導（54 個）": {
     "pass": true,
-    "detail": "52/52"
+    "detail": "54/54"
   },
   "I1 Σ_{0..44}γ = N+2（數值 vs 閉式）": {
     "pass": true,
@@ -153,6 +153,14 @@
       "float": 2.529465431510042,
       "str": "2.529465431510041874970767"
     },
+    "ledger_cascade": {
+      "float": 10.0,
+      "str": "10.0"
+    },
+    "rates_orbit_pair": {
+      "float": 27.0,
+      "str": "27.0"
+    },
     "r2_size_perm": {
       "float": 0.548,
       "str": "0.5480000000000000426325641"
@@ -293,7 +301,7 @@
   "_summary": {
     "checks": 14,
     "fail": 0,
-    "n_derived": 52
+    "n_derived": 54
   },
   "pass": 14,
   "fail": 0
