@@ -187,6 +187,10 @@
     "pass": true,
     "detail": "L2 0.0917533 ↔ 文檔 0.0917533（rel 5.4e-15）"
   },
+  "C.32_r2_real_data.md.R2 門檻 rel δ ≤ 1.88e−6": {
+    "pass": true,
+    "detail": "L2 1.8797e-06 ↔ 文檔 1.88e-06（rel 1.6e-04）"
+  },
   "F.docs/14_scale_axis_theorem.md 全命中（2/2）": {
     "pass": true,
     "detail": ""
@@ -299,8 +303,12 @@
     "pass": true,
     "detail": ""
   },
+  "F.docs/32_r2_real_data.md 全命中（1/1）": {
+    "pass": true,
+    "detail": ""
+  },
   "_summary": {
-    "checks": 75,
+    "checks": 77,
     "fail": 0,
     "by_doc": {
       "docs/14_scale_axis_theorem.md": [
@@ -414,9 +422,13 @@
       "docs/31_x_identity_search.md": [
         1,
         1
+      ],
+      "docs/32_r2_real_data.md": [
+        1,
+        1
       ]
     }
   },
-  "pass": 75,
+  "pass": 77,
   "fail": 0
 }

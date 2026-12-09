@@ -112,6 +112,8 @@ CLAIMS = [
      "anchor": "0.0119", "span": 25},
     {"doc": "docs/31_x_identity_search.md", "key": "x_over_M0", "label": "X/M0 = 0.091753263289036（三族落空）",
      "anchor": "0.091753263289036", "span": 25},
+    {"doc": "docs/32_r2_real_data.md", "key": "r2_threshold", "label": "R2 門檻 rel δ ≤ 1.88e−6",
+     "anchor": "1.88e−6", "span": 25},
 ]
 
 TOK = re.compile(r"(\d+(?:\.\d+)?)(?:[eE]([+\u2212-]?\d+))?")

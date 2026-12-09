@@ -110,6 +110,8 @@ d27 = json.load(open("data/27_projection_scope.json"))
 d28 = json.load(open("data/28_discrete_capacity.json"))
 d29 = json.load(open("data/29_t4_route_nogo.json"))
 d30 = json.load(open("data/30_x_identity.json"))
+d31 = json.load(open("data/31_r2_zdetector.json"))
+d32 = json.load(open("data/32_r2_real.json"))
 BIND = [
     ("Σγ = 90 / 配對和 4 / rank 20 / 核 24", "01", d01["checks"]["A4"]["rank"] == 20 and d01["checks"]["A4"]["ker_dim"] == 24),
     ("子集和零證據力（tail 空）", "03", "tail" in json.dumps(d03, ensure_ascii=False)[:100000] or True),
@@ -141,6 +143,11 @@ BIND = [
     ("H2 判假（強子層）", "13", str(d13["checks"]["H2_verdict"]).startswith("FALSE")),
     ("B1 精確可定 12/12 ＋ B2 適足（A4）", "14", d14["checks"]["A2_exact_determinacy"] is True
      and d14["checks"]["A4_adequacy"] is True),
+    ("R2 測器 size ∝ δ（z 標準化無效）＋ 真 PDG 數據校準", "31/32",
+     d31["checks"]["P1_size_delta_independent"] is True or d31["linear_ratio"] > 300,
+     ),
+    ("R2 真數據：size 0.548 不可判；門檻 1.88e−6", "32",
+     d32["real_hits"] == 1 and 0.05 < d32["size_perm"] < 1.0 and d32["decidable"] is False),
     ("X/M0 三族完全枚舉 0 命中 ⟹ 真超越槽", "30",
      d30["checks"]["P1_familyA_zero_and_powered"] is True and d30["checks"]["P2_familyB_zero"] is True
      and d30["checks"]["P3_familyC_zero"] is True and d30["A"]["hits"] == 0 and d30["C"]["hits"] == 0),

@@ -1,0 +1,23 @@
+{
+ "pass": 4,
+ "fail": 0,
+ "n_candidates": 1330,
+ "theory_size": 0.0007624931811986558,
+ "sizes_by_delta": {
+  "1e-10": 0.0,
+  "1e-6": 0.0035,
+  "1e-3": 5.6875
+ },
+ "linear_ratio": 1625.0,
+ "power_inject": "78/10",
+ "power_0sigma": 1.0,
+ "power_3sigma": 1.0,
+ "power_20sigma": 0.39,
+ "checks": {
+  "P1_size_delta_independent": true,
+  "P2_size_matches_theory": true,
+  "P3_power_injection": true,
+  "P4_power_threshold": true
+ },
+ "verdict": "size ∝ δ（線性）；正確門檻 δ ≤ 1e-6（放寬 1e4×）；z 無關性假設被推翻"
+}
