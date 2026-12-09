@@ -1,0 +1,23 @@
+====================================================================================================
+M40 scripts/08 — R7：twist 敏感度分級 ＋ 讀出式約定依賴
+====================================================================================================
+  [PASS] S1: P1：全環 γ_max = 4，落 m = [88]（重數 1）⟹ B = γ_max **T-獨立**（R7-1 不成立）
+  [FAIL] S2: P2：Σγ 週期 176.000000000000／反週期 176.000000000000／全環 352.000000000000 ⟹ 90 係**半環約定**產物（R7-2 不成立）
+  [FAIL] S3: P3：讀出模集候選 = 半環 44 個（單支）或全環 176 個（兩支並集，每支 88 含零模）
+
+  --- S4  C_f≡1 逐味 min dev ---
+  味                 44 模            176 模
+Traceback (most recent call last):
+  File "/home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m40_relation_lattice_layer/scripts/08_r7_twist_sensitivity.py", line 102, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m40_relation_lattice_layer/scripts/08_r7_twist_sensitivity.py", line 64, in main
+    d176[f] = min(abs(x / g - 1) for g in full)
+              ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m40_relation_lattice_layer/scripts/08_r7_twist_sensitivity.py", line 64, in <genexpr>
+    d176[f] = min(abs(x / g - 1) for g in full)
+                      ~~^~~
+  File "<string>", line 7, in __div__
+  File "/home/wsl/.local/lib/python3.13/site-packages/mpmath/libmp/libmpf.py", line 960, in mpf_div
+    raise ZeroDivisionError
+ZeroDivisionError

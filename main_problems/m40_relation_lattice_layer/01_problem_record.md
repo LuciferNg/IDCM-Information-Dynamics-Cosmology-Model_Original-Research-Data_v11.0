@@ -5,7 +5,7 @@ pid:     M40
 title:   關係格層：結構可否供質量之乘性關係（sum rule），而唔係數值比
 state:   closed
 verdict: negative
-flags:   opened-from-M36-M38; relation-lattice; round1-done; r2-done; scan-form-closed; t4-nogo; t5-form-agnostic-nogo; r5-done; bit-lower-bound-8.98; handoff-out-6; reply-round-done; r6-topological-bit
+flags:   opened-from-M36-M38; relation-lattice; round1-done; r2-done; scan-form-closed; t4-nogo; t5-form-agnostic-nogo; r5-done; bit-lower-bound-8.98; handoff-out-6; reply-round-done; r6-topological-bit; r7-twist-sensitivity
 owner:   M40
 created: 2026-12-04
 updated: 2026-12-05
@@ -313,3 +313,44 @@ J4  週期支 γ=0:1 個、γ=4:1 個；反週期支兩者皆 0；γ_max 4.00000
 
 首版 S4 斷言「tr L² 兩支不同」—— 實測皆 528，**錯誤**；改為冪和階數掃描後得首差階 = 88。
 且冪和達 1e53，dps 50 會把 352 誤讀成 −36864（災難性精度損失），必須 dps ≥ 90。首版輸出保留 `logs/07a_preS4fix.txt`。
+
+## §十四 第七輪（R7）：承重數字之 twist 敏感度分級 ＋ 讀出式含約定
+
+**問**：R6 判該 1 bit 為拓撲扇區 —— 邊啲承重數字真正依賴它？讀出式本身有冇含它？
+**預註冊** `docs/11_r7_prereg.md`｜**執行** `scripts/08` **6/6 PASS**｜**結果** `docs/12_r7_result.md`。
+
+### 機核
+
+```
+P1  全環 γ_max = 4，落 m = 88，重數 1 ⟹ B = γ_max **T-獨立**（0 bit）
+P2  Σγ：週期 90.000000000000 ／ 反週期 88.000000000000 ／ 全環 352.000000000000
+    352 = 2B·N_d ｜ 90 = B(N_d+1)/2 ｜ 88 = 2N_d ⟹ 90 與 88 皆係半環約定產物（T-依賴）
+P3  讀出模集 {γ_n, n = 1..44} 本身即揀支 ⟹ 該 1 bit 花喺**讀出式嘅定義域**，唔係某個常數
+P3' 176 模（兩支並集）下 C_f≡1 仍有 5/9 味 dev > 10%（t 1.55e3、b 36.5、c 10.4、tau 14.9、e 0.1003）
+    ⟹ 改模集不能繞開約定，亦不能救讀出
+```
+
+### 分級表
+
+| 數字 | 級 | bit |
+|:--|:-:|:-:|
+| `B = γ_max = 4`（全環 m=88，重數 1） | **T-獨立** | 0 |
+| `γ_max` 唯一性 | **T-獨立** | 0 |
+| `Σγ = 90`（vs 88／352） | T-依賴 | 1 |
+| `N_d = 44 = N/2` | T-依賴 | 1 |
+| `Σγ = B(N_d+1)/2 = 90` | T-依賴 | 1 |
+| 讀出模集 `{γ_n, n=1..44}` | T-依賴（內含） | 1 |
+
+四項 T-依賴**共用同一枚** 1 bit（唔係四個 bit）。
+
+### 判詞
+
+1. **R6 表述收窄**：`4` 唔依賴約定；依賴約定者為 `90`、`N_d` 之半環計數、讀出模集。
+2. 質量讀出之總外部輸入 = **1（約定）＋ 8.9773（結構）= 9.9773 bit**（相加之前提：兩者獨立 —— 約定決定「用邊批模」，結構需求決定「模間關係」）。
+3. T5（不變量論）／R5（尺度算術）皆不引用 90 或半環計數 ⟹ 前輪判詞不變。
+4. **R7-1…R7-3 全不成立** ⟹ 分級表確立。
+
+### 結構含意（本輪新增）
+
+「讀出式含 1 bit 約定」意味：任何 `m_f = M₀ γ_n C_f` 型讀出，其**定義域**已經係一個選擇，
+即使 `C_f` 全等亦不能免。呢點解釋為何「零參數讀出」在質量層從未成功：不是係數問題，是**定義域**問題。
