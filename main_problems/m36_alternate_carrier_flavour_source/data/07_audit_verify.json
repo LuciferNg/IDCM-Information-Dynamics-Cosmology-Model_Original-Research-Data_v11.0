@@ -9,12 +9,12 @@
   {
    "id": "A2",
    "pass": true,
-   "detail": "8 篇 docs；孤兒 = 無"
+   "detail": "9 篇 docs；孤兒 = 無"
   },
   {
    "id": "A3",
    "pass": true,
-   "detail": "掃 86 個數；≥6 位之孤兒 = 0 []｜3–5 位顯示值（唔入判）= 35"
+   "detail": "掃 90 個數；≥6 位之孤兒 = 0 []｜3–5 位顯示值（唔入判）= 36"
   },
   {
    "id": "A4",
@@ -39,7 +39,7 @@
   {
    "id": "A8",
    "pass": true,
-   "detail": "M26 目錄 git status = （clean；本 M 全程唯讀）"
+   "detail": "本 M 所引用之 M26 三檔未改 = True｜（M26 目錄整體：4 項他人改動，只報不判）"
   },
   {
    "id": "A9",
@@ -50,7 +50,7 @@
  "n_pass": 9,
  "n_total": 9,
  "n_orphan_numbers": 0,
- "n_docs": 8,
- "n_scripts": 8,
+ "n_docs": 9,
+ "n_scripts": 9,
  "verdict": "PASS"
 }

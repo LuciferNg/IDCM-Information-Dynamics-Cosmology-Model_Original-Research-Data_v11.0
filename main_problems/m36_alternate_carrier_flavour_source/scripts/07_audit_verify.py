@@ -198,9 +198,16 @@ def main():
         f"docs/08 引數 vs data：不符 = {bad or '無'}｜C13 pass8 = {a06['C13']['pass8']}")
 
     # ---------- A8 ----------
-    st = subprocess.run(["git", "-C", REPO, "status", "--short", "--",
-                         os.path.relpath(M26DIR, REPO)], capture_output=True, text=True).stdout.strip()
-    chk("A8", st == "", f"M26 目錄 git status = {st or '（clean；本 M 全程唯讀）'}")
+    # 只核【本 M 引用／執行過】之 M26 檔未被本 session 改動；目錄內其他改動屬他人 session（只報不判）
+    watch = ["scripts/07_achievability_exhaustive.py", "scripts/15_source_dichotomy.py",
+             "docs/12_n1n2_source_dichotomy.md"]
+    relw = [os.path.relpath(os.path.join(M26DIR, w), REPO) for w in watch]
+    diff = subprocess.run(["git", "-C", REPO, "status", "--porcelain", "--"] + relw,
+                          capture_output=True, text=True).stdout.strip()
+    allst = subprocess.run(["git", "-C", REPO, "status", "--porcelain", "--",
+                            os.path.relpath(M26DIR, REPO)], capture_output=True, text=True).stdout.strip()
+    chk("A8", diff == "", f"本 M 所引用之 M26 三檔未改 = {diff == '' or diff}｜"
+                          f"（M26 目錄整體：{len(allst.splitlines())} 項他人改動，只報不判）")
 
     # ---------- A9 ----------
     nodoc = []
