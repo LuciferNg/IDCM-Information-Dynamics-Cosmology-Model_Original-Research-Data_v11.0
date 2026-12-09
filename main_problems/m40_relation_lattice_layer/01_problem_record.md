@@ -5,7 +5,7 @@ pid:     M40
 title:   關係格層：結構可否供質量之乘性關係（sum rule），而唔係數值比
 state:   closed
 verdict: negative
-flags:   opened-from-M36-M38; relation-lattice; round1-done; r2-done; scan-form-closed; t4-nogo; t5-form-agnostic-nogo; r5-done; bit-lower-bound-8.98; handoff-out-5
+flags:   opened-from-M36-M38; relation-lattice; round1-done; r2-done; scan-form-closed; t4-nogo; t5-form-agnostic-nogo; r5-done; bit-lower-bound-8.98; handoff-out-6
 owner:   M40
 created: 2026-12-04
 updated: 2026-12-05
@@ -239,12 +239,13 @@ C_f 之內部唯一候選（奇支）已終判；其餘來源全部在味讀出�
 
 **反駁條件**（`docs/08 §6`）：R-1 格填 9 味全 ≤ 10%；R-2 `X_min ≤ 10`；R-3 `φ^k` 覆蓋 9 味 ≤ 1% 且 k 有結構；R-4 零參數 ≤1 bit 覆蓋 504 條；R-5 找到奇支以外之未花 ℤ₂。
 
-## §十一 交接（R5 之後，全部經 register handoff，本 M 未在他 M 寫入任何檔案）
+## §十一 交接（R5 之後，六條全部經 register handoff，本 M 未在他 M 寫入任何檔案）
 
 本 M 自身已無可推（R5 三支終判 ＋ 量化下界）。剩餘需求（≥8.9773 bit 之來源）分屬下列 M 之域，逐條發還：
 
 | → | 發還內容 | 可執行請求 | 事件時戳 |
 |:-:|:--|:--|:--|
+| **M14** | 味讀出層之 bit 缺口 | K_tree 分形遞歸（MERA，M14 活路線）能否生成 forced 離散資料 ≥8.9773 bit？「味指數未註冊」是否即此缺口 | 同上 |
 | **M15** | 量化下界 ＋ 跨載體無關性 | 跨載體能否供 ≥8.9773 bit？並核 B1 與載體無關（預期不變） | 2026-12-10T01:02:28 |
 | **M6** | 離散容量 1 bit 併入 dof 帳 | 「連續 dof=1」與「離散 1 bit」是否兩獨立軸？ | 同上 |
 | **M37** | 未花 ℤ₂ 候選（R-5） | 176 奇模扇區能否令 (deg 3, dim 98) 到位（parity 阻塞 2r≡3 mod 4）？ | 同上 |
