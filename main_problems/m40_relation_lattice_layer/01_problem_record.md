@@ -5,7 +5,7 @@ pid:     M40
 title:   關係格層：結構可否供質量之乘性關係（sum rule），而唔係數值比
 state:   closed
 verdict: negative
-flags:   opened-from-M36-M38; relation-lattice; round1-done; r2-done; scan-form-closed; t4-nogo; t5-form-agnostic-nogo; r5-done; bit-lower-bound-8.98; handoff-out-6; reply-round-done; r6-topological-bit; r7-twist-sensitivity
+flags:   opened-from-M36-M38; relation-lattice; round1-done; r2-done; scan-form-closed; t4-nogo; t5-form-agnostic-nogo; r5-done; bit-lower-bound-8.98; handoff-out-6; reply-round-done; r6-topological-bit; r7-twist-sensitivity; r8-convention-robust
 owner:   M40
 created: 2026-12-04
 updated: 2026-12-05
@@ -354,3 +354,41 @@ P3' 176 模（兩支並集）下 C_f≡1 仍有 5/9 味 dev > 10%（t 1.55e3、b
 
 「讀出式含 1 bit 約定」意味：任何 `m_f = M₀ γ_n C_f` 型讀出，其**定義域**已經係一個選擇，
 即使 `C_f` 全等亦不能免。呢點解釋為何「零參數讀出」在質量層從未成功：不是係數問題，是**定義域**問題。
+
+## §十五 第八輪（R8）：並集會計 ＋ no-go 之約定無關性
+
+**問**：R7 留下唯一活路（路 a：兩支求和）之工程結果為何？M40 之判詞會否改變？
+**預註冊** `docs/13_r8_prereg.md`｜**執行** `scripts/09` **7/7 PASS**｜**結果** `docs/14_r8_result.md`。
+
+### 並集會計（路 a）有乾淨閉式
+
+```
+⟨γ^k⟩_union = C(2k,k)    k=1..4 → 2, 6, 20, 70（中心二項式，機核 1e−40）
+⟨γ⟩_half = 90/44 = 45/22 = 2.0454545455 ≠ 2
+```
+
+⟹ 路 (a) 內部自洽，且給出**約定無關**之矩族；半環矩係約定產物。
+
+### 但三項獨立檢定皆顯示判詞不變
+
+| 項 | 半環 | 並集 | 判 |
+|:-:|:--|:--|:-:|
+| `γ_max` | 4（重數 1） | 4（m=88，重數 1） | 相同 ⟹ `B` 約定無關 |
+| 讀出 `C_f≡1` 失敗味 | t/b/c/tau/e | t/b/c/tau/e | 相同 ⟹ 讀出死活與約定無關 |
+| `B2` | 8.7499（跨度 784.96） | 6.7504（跨度 3138.86） | 皆 < `B1` = 8.9773 ⟹ `B_max` 不變 |
+| T5 | — | — | 只用 `(ℝ₊)⁹` 自由作用，不引用 γ ⟹ 約定無關 |
+
+### 判詞
+
+**M40 之 no-go 係 convention-robust**：無論揀邊個繞數扇區、或用兩支並集，缺口 **8.9773 bit** 不變。
+R6／R7 之約定問題已被吸收 —— 佢影響 `90` 之帳（外部 M 之承重數字），唔影響關係層之不可能性。
+
+### 對外部帳之影響（本 M 只記錄，不推）
+
+```
+Σγ = 90 = B(N_d+1)/2   →  ⟨γ^k⟩ = C(2k,k)（無 +1 修正）
+N_d = 44 半環計數       →  176 = 2N_d 模（每站 2 模）
+352 = 2B·N_d           →  = B·N_sites（每站均值 B）
+```
+
+R8-1…R8-4 全不成立。
