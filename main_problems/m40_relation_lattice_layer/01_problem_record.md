@@ -5,7 +5,7 @@ pid:     M40
 title:   關係格層：結構可否供質量之乘性關係（sum rule），而唔係數值比
 state:   closed
 verdict: negative
-flags:   opened-from-M36-M38; relation-lattice; round1-done; r2-done; scan-form-closed; t4-nogo; t5-form-agnostic-nogo; r5-done; bit-lower-bound-8.98; handoff-out-6; reply-round-done; r6-topological-bit; r7-twist-sensitivity; r8-convention-robust; r9-sector-count-capped
+flags:   opened-from-M36-M38; relation-lattice; round1-done; r2-done; scan-form-closed; t4-nogo; t5-form-agnostic-nogo; r5-done; bit-lower-bound-8.98; handoff-out-6; reply-round-done; r6-topological-bit; r7-twist-sensitivity; r8-convention-robust; r9-sector-count-capped; r10-range-index-duality
 owner:   M40
 created: 2026-12-04
 updated: 2026-12-05
@@ -419,3 +419,33 @@ V7  n = 128 時選擇成本 9·log₂128 = 63.00 bit，dev 改善 = 0 ⟹ 淨預
 4. **有效 bit 數不增**：新增自由度落「模集」（domain），需求在「係數關係」（coefficients）—— 範疇錯位。
 5. 瓶頸係**值域**（γ ≤ B = 4），唔係解析度：11,263 個模 vs 175 個模，重味 dev 一位都冇動。
 6. R9-1…R9-3 全不成立。
+
+## §十七 第十輪（R10）：路徑數族 —— 值域可繞，指數成本 32.3 bit
+
+**問**（調律者）：「不增加圈數，就只能增加路徑數了」—— 路徑數能否增有效 bit？
+**判準** `docs/17_r10_criteria.md`（⚠ 後驗標記：判準寫成前有一次 /tmp 探索，未入庫不引用）｜**執行** `scripts/11` **7/7 PASS**｜**結果** `docs/18_r10_result.md`。
+
+### 機核
+
+```
+K1  ⟨γ^k⟩_union = W(k) = C(2k,k)（k=0..6，max 差 1.2e−38）
+    ⟹ 路徑數族 ≡ γ 矩族（換基底，非新結構；0 新 bit、0 新資訊）
+K2  以 W 為基底、C_f≡1：8/9 味 dev > 10%（t 0.519、b 0.406、c 0.350、s 0.442、d 0.833、
+    u 0.923、tau 0.0902（唯一 <10%，彩票級）、mu 0.369、e 0.982）
+K3  覆蓋 R = 337,945.900 需 K_min = 11（W(10)=184,756 < R ≤ W(11)=705,432）
+    指數成本 = 9·log₂12 = 32.265 bit ≫ 需求 8.9773（超 23.287）
+K4  最佳 k（質量升序）[0,0,0,2,2,4,4,5,8]，ρ = 0.9535 —— 係 W 單調之必然，不作證據
+```
+
+### 判詞：值域—指數對偶
+
+```
+有界族（γ ∈ [0,B]）      ⟹ 覆蓋唔到 R = 3.4e5（X_min = 1547.35）
+無界族（W(k)／φ^k／整數） ⟹ 值域夠，但每味一個指數 ⟹ 成本 ≫ 8.98
+⟹ 兩難不可解：值域與指數必付其一
+```
+
+**R2（φ／γ比／整數）＋ R5（有界族天花板）＋ R9（扇區只加解析度）＋ R10（無界族成本）**
+四輪合起來構成完整二分：族有界 ⟹ 值域不足；族無界 ⟹ 指數成本超預算。
+
+R10-1…R10-3 全不成立。
