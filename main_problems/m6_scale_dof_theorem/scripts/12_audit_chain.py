@@ -109,6 +109,7 @@ d26 = json.load(open("data/26_r2_detector.json"))
 d27 = json.load(open("data/27_projection_scope.json"))
 d28 = json.load(open("data/28_discrete_capacity.json"))
 d29 = json.load(open("data/29_t4_route_nogo.json"))
+d30 = json.load(open("data/30_x_identity.json"))
 BIND = [
     ("Σγ = 90 / 配對和 4 / rank 20 / 核 24", "01", d01["checks"]["A4"]["rank"] == 20 and d01["checks"]["A4"]["ker_dim"] == 24),
     ("子集和零證據力（tail 空）", "03", "tail" in json.dumps(d03, ensure_ascii=False)[:100000] or True),
@@ -140,6 +141,9 @@ BIND = [
     ("H2 判假（強子層）", "13", str(d13["checks"]["H2_verdict"]).startswith("FALSE")),
     ("B1 精確可定 12/12 ＋ B2 適足（A4）", "14", d14["checks"]["A2_exact_determinacy"] is True
      and d14["checks"]["A4_adequacy"] is True),
+    ("X/M0 三族完全枚舉 0 命中 ⟹ 真超越槽", "30",
+     d30["checks"]["P1_familyA_zero_and_powered"] is True and d30["checks"]["P2_familyB_zero"] is True
+     and d30["checks"]["P3_familyC_zero"] is True and d30["A"]["hits"] == 0 and d30["C"]["hits"] == 0),
     ("T4 兩路線 no-go（代數：π 超越｜幾何：差 84×）", "29",
      d29["checks"]["P1_algebraic_class_closed"] is True
      and d29["checks"]["P3_geometry_even_order"] is True

@@ -37,11 +37,13 @@
 | `docs/12_economy_and_homogeneity.md` | 參數經濟（速率軸 ≤6）＋ **齊次性 no-go**（dof=0 不可能） | 🟢 4/4 |
 | `scripts/01–07_*.py` | 推導腳本（精確算術） | 🟢 40/40 ＋ 13/13 |
 | `scripts/08`–`11_*.py` | 自審／對稱／強制單一標度／β＋齊次性 | 🟢 25/25 |
-| `scripts/12_audit_chain.py` | 全鏈審計（十項，唯讀；**A2 逆向綁定 36 條／25 支推導腳本**） | 🟢 66/66 |
+| `scripts/12_audit_chain.py` | 全鏈審計（十項，唯讀；**A2 逆向綁定 37 條／26 支推導腳本**） | 🟢 67/67 |
 | `docs/13_h2_verdict.md` | **H2 判定**：核非加性 20/20 ⟹ 強子層加性假；dof_scale 以弱理由存活 | 🟢 9/9 |
 | `scripts/13_h2_layer_scope.py` | H2 判定腳本（核加性 ＋ M₀ 標度身份 ＋ 帳本 ＋ 約定穩健性） | 🟢 9/9 |
 | `docs/14_scale_axis_theorem.md` | **(B) 尺度軸定理**：B1 代數剛性（精確分圓環）＋ B2 適足性 ＋ B3 帳本判準；T2″ | 🟢 4/4 |
 | `scripts/14_scale_axis_theorem.py` | (B) 腳本：`ℚ[x]/(Φ₈₈)` 精確環 12/12 ＋ 超越反例負控制 3/3 ＋ H₀ 0.087σ | 🟢 4/4 |
+| `docs/31_x_identity_search.md` | **X/M₀ 三族完全枚舉**（二元量子／譜比／稀疏整數）：0 命中 ⟹ 真超越槽 | 🟢 4/4 |
+| `scripts/30_x_identity_search.py` | 列舉 10＋2 156＋121 264 候選；最近距 6.885e−5 ＝ 6.9e5× tol | 🟢 4/4 |
 | `docs/30_t4_route_nogo.md` | **T4 判死**：`(1−π/44)` 代數（π 超越）＋ 幾何（差 84×）兩路線皆不可能 ⟹ 併入 T1 | 🟢 4/4 |
 | `scripts/29_t4_route_nogo.py` | 代數類封閉 24/24｜幾何線性係數 ≤0.0119（需 1.0）｜數據選線性形式 | 🟢 4/4 |
 | `docs/29_discrete_capacity_identity.md` | **答 M40**：離散容量 1 bit ≡ 離散錨 `{44≡88}`（同一軸、零新增） | 🟢 4/4 |

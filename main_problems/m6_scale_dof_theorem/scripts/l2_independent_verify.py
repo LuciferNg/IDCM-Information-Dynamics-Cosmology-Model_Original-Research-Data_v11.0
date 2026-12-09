@@ -153,6 +153,10 @@ DERIVE = {
     "Tt_v2":      lambda I: mp.mpf(I["t_v2_MeV"]) / mp.mpf(I["M0_MeV"]),
     "kappa_lo":   lambda I: mp.mpf(I["kappa_lo_MeV"]) / mp.mpf(I["M0_MeV"]),
     "kappa_hi":   lambda I: mp.mpf(I["kappa_hi_MeV"]) / mp.mpf(I["M0_MeV"]),
+    "x_min_dist": lambda I: min(
+        min((abs(mp.mpf("2.56") / mp.mpf("27.900915") - 4 * mp.sin(mp.pi * mp.mpf(a) / I["N"]) ** 2
+                 / (4 * mp.sin(mp.pi * mp.mpf(b) / I["N"]) ** 2)) for b in range(1, I["N_d"] + 1) if b != a))
+        for a in range(1, I["N_d"] + 1)),
     "t4_geo_lin_max": lambda I: max(
         abs(mp.sin((2 * mp.pi / I["N"]) / 2) / ((2 * mp.pi / I["N"]) / 2) - 1) / (2 * mp.pi / I["N"]),
         abs(((2 * mp.pi / I["N"]) / 2) / mp.tan((2 * mp.pi / I["N"]) / 2) - 1) / (2 * mp.pi / I["N"]),

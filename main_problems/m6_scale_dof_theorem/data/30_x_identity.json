@@ -1,0 +1,37 @@
+{
+ "pass": 4,
+ "fail": 0,
+ "checks": {
+  "P1_familyA_zero_and_powered": true,
+  "P2_familyB_zero": true,
+  "P3_familyC_zero": true,
+  "P4_min_dist_far": true
+ },
+ "target": 0.0917532632890355,
+ "A": {
+  "enumerated": 10,
+  "hits": 0,
+  "min_dist": 0.005643439738537364,
+  "nearest_set": [
+   1,
+   4
+  ],
+  "window_count": 0,
+  "expected_false": 0.0
+ },
+ "B": {
+  "candidates": 2156,
+  "hits": 0,
+  "min_dist": 0.0008441723799445938,
+  "nearest": "('over', 44, 44)"
+ },
+ "C": {
+  "enumerated": 121264,
+  "hits": 0,
+  "min_dist": 6.885196425300067e-05,
+  "nearest": "((13, 1), (20, 1), (25, -1))"
+ },
+ "min_dist_all": 6.885196425300067e-05,
+ "tol": 1e-10,
+ "verdict": "X/M0 落空三族（二元量子/譜比/稀疏整數）⟹ 真超越槽；帳本 ≤10 之第10項成立"
+}

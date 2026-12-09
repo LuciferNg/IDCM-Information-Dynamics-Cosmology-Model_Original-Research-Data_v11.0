@@ -110,6 +110,8 @@ CLAIMS = [
      "anchor": "1.274e−3", "span": 20},
     {"doc": "docs/30_t4_route_nogo.md", "key": "t4_geo_lin_max", "label": "幾何最大線性係數 0.0119",
      "anchor": "0.0119", "span": 25},
+    {"doc": "docs/31_x_identity_search.md", "key": "x_over_M0", "label": "X/M0 = 0.091753263289036（三族落空）",
+     "anchor": "0.091753263289036", "span": 25},
 ]
 
 TOK = re.compile(r"(\d+(?:\.\d+)?)(?:[eE]([+\u2212-]?\d+))?")
