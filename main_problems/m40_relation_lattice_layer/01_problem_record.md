@@ -5,7 +5,7 @@ pid:     M40
 title:   關係格層：結構可否供質量之乘性關係（sum rule），而唔係數值比
 state:   closed
 verdict: negative
-flags:   opened-from-M36-M38; relation-lattice; round1-done; r2-done; scan-form-closed; t4-nogo; t5-form-agnostic-nogo; r5-done; bit-lower-bound-8.98; handoff-out-6; reply-round-done; r6-topological-bit; r7-twist-sensitivity; r8-convention-robust; r9-sector-count-capped; r10-range-index-duality; r11-index-not-forceable; r12-sphere-downgrade
+flags:   opened-from-M36-M38; relation-lattice; round1-done; r2-done; scan-form-closed; t4-nogo; t5-form-agnostic-nogo; r5-done; bit-lower-bound-8.98; handoff-out-6; reply-round-done; r6-topological-bit; r7-twist-sensitivity; r8-convention-robust; r9-sector-count-capped; r10-range-index-duality; r11-index-not-forceable; r12-sphere-downgrade; r13-loop-trades-modes
 owner:   M40
 created: 2026-12-04
 updated: 2026-12-05
@@ -506,3 +506,32 @@ S6  成本：球面 9·log₂(801) = 86.8 bit｜k³ 75.7 bit ≫ 需求 8.9773
 4. 真要加位元：`b₁ = 2g ≥ 9` ⟹ `g ≥ 5`（genus 5 曲面）⟹ 換格（站數／譜全變），且位元仍屬 domain 側。
 
 R12-1…R12-3 全不成立。
+
+## §二十 第十三輪（R13）：迴路方面（b₁ = k，固定 88 站）—— 位元換模數，交易必虧
+
+**問**（調律者）：「從迴路方面繼續推」—— 加 `b₁` 能否增有效 bit？
+**判準** `docs/23_r13_criteria.md`｜**執行** `scripts/14` **7/7 PASS**｜**結果** `docs/24_r13_result.md`。
+
+### 機核
+
+```
+S1  等長分解：k=1 L=88 相異模數 44 Σγ 90｜k=2 L=44 22／46｜k=4 L=22 11／24
+    k=8 L=11（奇）5／γ_max 3.918985947｜k=11 L=8 4／10｜k=22 L=4 2／6
+    ⟹ 總模數 Σ⌊L/2⌋ 恆 44，但相異模數 = 44/k；Σγ 由 90 跌至 46 以下
+S2  奇長迴路（L=11）γ_max = 4cos²(π/22) = 3.918985947 < 4 ⟹ B = γ_max = 4 唔成立
+S3  扇區位元 = k，9 味各揀 ⟹ 成本 9k bit（k=2 → 18 > 8.9773）
+S4  讀出 maxdev：k=1 1546.3507（5 失敗）｜k=2 同｜k=4 同（6 失敗）｜k=8 1578.34（7 失敗）
+S5  不均分都守唔回 44：雙迴路上限 43（85+3）、三迴路上限 43（3+8+77）、四迴路上限 42
+    ⟹ **任何 b₁ ≥ 2 之分解，相異模數嚴格 < 44**
+S6  要同時保模數與 b₁ ⟹ 必須加站（88→176）⟹ N_d 44→88、B／90 系列全重算 ⟹ 換格
+```
+
+### 判詞
+
+1. **`b₁` 之增加係「位元換模數」之交易**：位元（domain 側，9k bit）↑，相異模數 ÷k ⟹ 有效資源淨減。
+2. 奇長迴路直接破壞 `γ_max = 4 = B`。
+3. `Σγ = 90` 在 b₁ = 2 已跌至 46 ⟹ 承重數字全滅。
+4. 讀出 k = 1 最佳；k ≥ 4 起失敗味增加。
+5. 要保模數必須加站 ⟹ 換格（新 M）。
+
+V13-1…V13-3 全不成立。
