@@ -1,0 +1,163 @@
+{
+  "N0": 88,
+  "N_d": 44,
+  "B_req_bit": 8.97728,
+  "A": {
+    "gamma_double_maxdev": "0.0",
+    "gamma_quad_maxdev": "0.0",
+    "note": "細化映射為恆等 ⟹ 深度不增新不變量"
+  },
+  "B": [
+    {
+      "ell": 0,
+      "N": 88,
+      "phi": 40,
+      "dim_Q": 20
+    },
+    {
+      "ell": 1,
+      "N": 176,
+      "phi": 80,
+      "dim_Q": 40
+    },
+    {
+      "ell": 2,
+      "N": 352,
+      "phi": 160,
+      "dim_Q": 80
+    },
+    {
+      "ell": 3,
+      "N": 704,
+      "phi": 320,
+      "dim_Q": 160
+    },
+    {
+      "ell": 4,
+      "N": 1408,
+      "phi": 640,
+      "dim_Q": 320
+    },
+    {
+      "ell": 5,
+      "N": 2816,
+      "phi": 1280,
+      "dim_Q": 640
+    }
+  ],
+  "B_note": "φ(N)/2 隨 ℓ 倍增 ⟹ 代數維數成長；但每值皆為 n/N 之確定函數，無自由選擇 ⟹ dof 不變（M6: dof = 1）",
+  "C": {
+    "small_cases": [
+      {
+        "N": 8,
+        "inv_ZN": 1,
+        "inv_ZN_bipartite": 0,
+        "inv_shift2": 5,
+        "inv_shift2_bipartite": 4
+      },
+      {
+        "N": 10,
+        "inv_ZN": 1,
+        "inv_ZN_bipartite": 1,
+        "inv_shift2": 5,
+        "inv_shift2_bipartite": 5
+      },
+      {
+        "N": 12,
+        "inv_ZN": 1,
+        "inv_ZN_bipartite": 0,
+        "inv_shift2": 7,
+        "inv_shift2_bipartite": 6
+      },
+      {
+        "N": 14,
+        "inv_ZN": 1,
+        "inv_ZN_bipartite": 1,
+        "inv_shift2": 7,
+        "inv_shift2_bipartite": 7
+      }
+    ],
+    "N88_d_values": [
+      44
+    ],
+    "N88_inv_ZN": 1,
+    "N88_inv_ZN_bipartite": 0,
+    "N88_reason": "唯一 ℤ_88-不變 matching 為對徑 d=44（2d≡0 mod 88）；44 為偶 ⟹ 同 parity ⟹ 非 bipartite ⟹ 0 條可容許",
+    "N88_inv_shift2_bipartite": 44,
+    "N88_shift2_delta_count": 44,
+    "N88_shift2_orbits": 22,
+    "N88_shift2_orbits_bits": 4.4594,
+    "N88_admissible_classes": 1,
+    "N88_inv_shift2_note": "ℤ_44-不變且 bipartite 者 = N/2 = 44 條（δ = 1,3,…,87；0↔δ 唯一決定），ℤ_88 下 orbit = {δ, N−δ} ⟹ 22 類 = 4.4594 bit／層；惟 δ=±1 方保最近鄰 hop 圖（其餘改變連通 ⟹ 非同一鏈）⟹ 可容許類 = 1 ⟹ 0 bit"
+  },
+  "C_relaxed": {
+    "assume_all_classes": true,
+    "bits_per_layer": 4.4594,
+    "depth": 3,
+    "total_bits": 13.3783,
+    "note": "若強行容許全部 22 類：13.3783 bit ≥ 8.9773 —— 但該模型之 hop 圖已非 IDCM 鏈，屬【換模型】而非【同一結構供 bit】；且每放寬一類即增加一個自由選擇（違 dof = 1）"
+  },
+  "D": {
+    "Catalan43_log2": 76.9975,
+    "Catalan87_log2": 163.4913,
+    "note": "樹形全部自由可選（~77/163 bit），然 CY₃ bipartite 結構固定樹形 ⟹ 0 bit"
+  },
+  "E": {
+    "B_req": 8.9773,
+    "label_capacity": [
+      {
+        "ell": 0,
+        "N": 88,
+        "labels": 44,
+        "bits": 5.4594,
+        "exceeds_req": false
+      },
+      {
+        "ell": 1,
+        "N": 352,
+        "labels": 176,
+        "bits": 7.4594,
+        "exceeds_req": false
+      },
+      {
+        "ell": 2,
+        "N": 1408,
+        "labels": 704,
+        "bits": 9.4594,
+        "exceeds_req": true
+      },
+      {
+        "ell": 3,
+        "N": 5632,
+        "labels": 2816,
+        "bits": 11.4594,
+        "exceeds_req": true
+      }
+    ],
+    "label_note": "位置標籤數於 ℓ=2（N=1408, 704 標籤 = 9.4594 bit）首次超過 8.9773 bit；惟標籤係幾何位置之確定像，非自由選擇 ⟹ 資訊量 0"
+  },
+  "F_verdict": {
+    "forced_discrete_bits": 0,
+    "per_layer_bits": 0,
+    "depth_max": 3,
+    "requirement_bit": 8.9773,
+    "gap_bit": 7.9773,
+    "reason": "ℤ_88 對稱下唯一 matching 非 bipartite（d=44 偶）⟹ 該對稱下 MERA 層不存在；ℤ_44 下 44 條 / 22 類（4.4594 bit／層），惟僅 δ=±1 保 hop 圖 ⟹ 可容許類 1 ⟹ 0 bit；樹形 76.9975 bit 全部自由可選，然 CY₃ bipartite 結構固定樹形 ⟹ 0 bit"
+  },
+  "F_alternative": {
+    "route": "放寬至全部 22 類 × 3 層 = 13.3783 bit ≥ 8.9773",
+    "status": "🔴 不成立",
+    "why": "①δ≥3 改變 hop 連通 ⟹ 非同一條 88 鏈（換模型，非同結構供 bit）；②每放寬一類 = 多一個自由選擇 ⟹ 違 dof = 1（M6）；③M36 定理 C：每自由 bit 成本 ≥1 參數 ⟹ 8.9773 bit 需 8.9773 參數，與零參數要求直接衝突（M40 自身之 111 bit 會計同源）"
+  },
+  "_provenance": {
+    "tool": "/home/wsl/idcm_ckpt/_admin/tools/mera_capacity/probe_mera_capacity.py",
+    "tool_sha256_12": "5265001528de",
+    "json_sha256_12": "59baffe30801",
+    "date": "2026-12-10",
+    "note": "docs/49 §五十四 之落地（M40 R5 質詢：MERA／K_tree 容量審計）"
+  },
+  "mu2_layerC": 0.032520325203252036,
+  "mu2_layerC_exact": "4/123",
+  "m_h_layerD_MeV": 78.9157048,
+  "layerC_mh_MeV_voided": 10.0629631
+}
