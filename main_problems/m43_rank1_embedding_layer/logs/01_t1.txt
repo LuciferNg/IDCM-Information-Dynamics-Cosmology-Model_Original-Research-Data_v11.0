@@ -1,0 +1,25 @@
+[PASS] A1    rank(A2x3 (x) B3x2) = 4 = 2·2
+[PASS] A2    rank(A3x3 (x) B2x4) = 6 = 3·2
+[PASS] A3    rank(A4x2 (x) B2x4) = 4 = 2·2
+[PASS] A4    rank(A2x5 (x) B5x2) = 4 = 2·2
+[PASS] A5    rank(A3x4 (x) B4x3) = 9 = 3·3
+[PASS] A6    rank(A4x4 (x) B4x4) = 16 = 4·4
+[PASS] A7    A1–A6 全為非平凡（兩因子秩 > 0），秩可加非空轉
+[PASS] B1    純量映射像維 = 1（= 1）
+[PASS] B2    一般度量需 10 個獨立方向；1 < 10 ⟹ 秩0 輸入不足
+[PASS] B3    秩0 可達與一般度量之差 = 9 維（逐點計）
+[PASS] C1    Ω²η（非平凡 Ω）之 max|Weyl| = 3.11e-61 ⟹ 共形類 Weyl 恆 0
+[PASS] C2    同一度量 max|Riem| = 1.45562（≠0）⟹ 「Weyl=0」唔等於「平坦」
+[PASS] C3    Ω²η 之 R = -6.944444444（≠0）⟹ 共形修飾可帶純量曲率，但形狀扇區全失
+[PASS] D1    Σ_{a≤1} v_a v_aᵀ 之矩陣秩 = 1 ≤ 1
+[PASS] D2    Σ_{a≤2} v_a v_aᵀ 之矩陣秩 = 2 ≤ 2
+[PASS] D3    Σ_{a≤4} v_a v_aᵀ 之矩陣秩 = 4 ≤ 4
+[PASS] D4    單項 v⊗v 秩 1；兩項和外積秩 ≤ 2 ⟹ 秩1⊗秩1 至多秩2
+[PASS] E1    規範軌道維 = 4（generic k，非光性）
+[PASS] E2    rank[B|η] = 5 = 4 + 1 ⟹ 共形方向 η 不在規範軌道內（mod Diff 餘 1 函數）
+[PASS] E3    一般度量 mod Diff = 10 − 4 = 6 函數（對照組）
+[PASS] E4    共形類 mod Diff = 1 函數 ⟹ 形狀扇區 = 6 − 1 = 5 函數
+
+秩階梯：秩0 輸入只能到【共形類】（Weyl ≡ 0）；秩1⊗秩1 至多秩2；
+        一般度量 6 函數 vs 共形類 1 函數 ⟹ 形狀扇區 5 函數不可由秩0／秩1 供給。
+RESULT 21/21 PASS

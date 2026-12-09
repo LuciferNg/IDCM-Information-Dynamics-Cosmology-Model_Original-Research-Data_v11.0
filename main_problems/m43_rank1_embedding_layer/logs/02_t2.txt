@@ -1,0 +1,21 @@
+[PASS] A_e1  e1：Jacobian 秩 @3 點 = [4, 4, 4] ⟹ 非退化
+[PASS] B1_e1 e1：max|Riem| @3 點 = 3.95e-58
+[PASS] B2_e1 e1：max|R| = 3.03e-59
+[PASS] B3_e1 e1：max|Weyl| = 3.41e-58
+[PASS] A_e2  e2：Jacobian 秩 @3 點 = [4, 4, 4] ⟹ 非退化
+[PASS] B1_e2 e2：max|Riem| @3 點 = 9.57e-59
+[PASS] B2_e2 e2：max|R| = 7.57e-59
+[PASS] B3_e2 e2：max|Weyl| = 1.27e-57
+[PASS] A_e3  e3：Jacobian 秩 @3 點 = [4, 4, 4] ⟹ 非退化
+[PASS] B1_e3 e3：max|Riem| @3 點 = 2.39e-56
+[PASS] B2_e3 e3：max|R| = 6.37e-55
+[PASS] B3_e3 e3：max|Weyl| = 2.75e-54
+[PASS] C1    秩3 之 e ⟹ det g = 0（恆 0）⟹ 退化，唔係度量
+[PASS] C2    該 e 之 Jacobian 秩 = 3 = 3
+[PASS] D1    拉回 dS₄(H=3/5)：R = 108/25 = 12H² = 108/25（3 點全中）
+[PASS] D2    拉回 dS₄：max|Weyl| < 1e-40（dS 共形平坦，拉回保持）
+[PASS] D3    R = 12H² = 4Λ（Λ = 3H²）⟹ 曲率全部由靶（= g 輸入）提供，Z1
+
+M43-T1：4→4 拉回（rank 4）⟹ 局部平坦；曲率只可以經「彎曲靶」入，
+        而靶就係 g 輸入（Z1）⟹ 曲率 ⟺ 餘維（N > 4）⟺ 額外標量。
+RESULT 17/17 PASS

@@ -1,0 +1,56 @@
+{
+  "as_of": "2026-12-10T06:24:46",
+  "routes": {
+    "R1": {
+      "functions": 0,
+      "weyl": "0",
+      "riem": "1.241e-60",
+      "g_input": false,
+      "dof": 0,
+      "passes": false
+    },
+    "R2": {
+      "functions": 1,
+      "weyl": "2.12e-59",
+      "riem": "4.276",
+      "R": "7.52103",
+      "g_input": false,
+      "dof": 0,
+      "passes": false
+    },
+    "R3": {
+      "functions": 0,
+      "weyl": "0",
+      "R": "108/25",
+      "g_input": true,
+      "dof": 0,
+      "passes": false
+    },
+    "R4": {
+      "functions": 6,
+      "weyl": "-",
+      "g_input": false,
+      "dof": 4,
+      "passes": false
+    },
+    "R5": {
+      "functions": 1,
+      "weyl": "1.99e-59",
+      "variables": 1,
+      "g_input": false,
+      "dof": 0,
+      "passes": false
+    },
+    "R6": {
+      "functions": 1,
+      "weyl": "7.65e-57",
+      "weights": 44,
+      "g_input": false,
+      "dof": 0,
+      "passes": false
+    }
+  },
+  "routes_passing": 0,
+  "pass": 18,
+  "fail": 0
+}

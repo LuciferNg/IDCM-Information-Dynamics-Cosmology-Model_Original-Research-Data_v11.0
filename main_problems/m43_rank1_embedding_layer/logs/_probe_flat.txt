@@ -1,0 +1,16 @@
+g =
+⎡-1      -y       0  0⎤
+⎢                     ⎥
+⎢     2    2          ⎥
+⎢-y  t  - y  + 1  t  0⎥
+⎢                     ⎥
+⎢0        t       1  0⎥
+⎢                     ⎥
+⎣0        0       0  1⎦
+engine: max|Riem| = 2.440675235e-58  |R| = 5.968044513e-60  max|Weyl| = 2.062627057e-58
+Traceback (most recent call last):
+  File "/home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m43_rank1_embedding_layer/scripts/_probe_flat.py", line 37, in <module>
+    from sympy.diffgeom import (Manifold, Patch, CoordSystem, TensorProduct,
+                                metric_to_Christoffel_2nd, RiemannTensor,
+                                RicciTensor, RicciScalar, tensorhead)
+ImportError: cannot import name 'RiemannTensor' from 'sympy.diffgeom' (/home/wsl/.local/lib/python3.13/site-packages/sympy/diffgeom/__init__.py)

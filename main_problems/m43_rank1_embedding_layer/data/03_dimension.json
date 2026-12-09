@@ -1,0 +1,36 @@
+{
+  "as_of": "2026-12-10T06:24:29",
+  "cases": {
+    "timelike": {
+      "rank_emb": 4,
+      "rank_gauge": 4,
+      "rank_union": 4,
+      "identical": true
+    },
+    "spacelike": {
+      "rank_emb": 4,
+      "rank_gauge": 4,
+      "rank_union": 4,
+      "identical": true
+    },
+    "generic": {
+      "rank_emb": 4,
+      "rank_gauge": 4,
+      "rank_union": 4,
+      "identical": true
+    },
+    "lightlike": {
+      "rank_emb": 4,
+      "rank_gauge": 4,
+      "rank_union": 4,
+      "identical": true
+    }
+  },
+  "metric_mod_diff": 6,
+  "pullback_mod_diff": 0,
+  "N_needed": 10,
+  "Nash_kuiper_C1": 8,
+  "Gunther_smooth_upper": 19,
+  "pass": 16,
+  "fail": 0
+}

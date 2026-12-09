@@ -1,0 +1,21 @@
+[PASS] A1    Minkowski: max|Riem| = 0.0
+[PASS] A2    Minkowski: max|Weyl| = 0.0
+[PASS] A3    Minkowski: R = 0.0
+[PASS] B1    dS: R = 4.32 vs 12H² = 108/25
+[PASS] B2    dS: max|Weyl| = 1.94e-62
+[PASS] B3    dS: max|Riem| = 0.093711 (須非零)
+[PASS] C1    FLRW(a=t^2/3): R = 0.21333333333333333333 vs 4/(3t²) = 0.21333333333333333333
+[PASS] C2    FLRW: max|Weyl| = 1.17e-61
+[PASS] C3    FLRW: max|Riem| = 0.818674 (須非零)
+[PASS] D1    Schwarzschild: R = 9.6e-62 (=0)
+[PASS] D2    Schwarzschild: max|Ricci| = 5.45e-61 (=0)
+[PASS] D3    Schwarzschild: max|Weyl| = 0.689547 (≠0)
+[PASS] D4    Schwarzschild: max|Riem| = 0.689547 (≠0)
+[PASS] E1    shear diffeo of Minkowski: max|Riem| = 1.21e-59（交叉項 g_tx = y）
+[PASS] E2    該度量確有交叉項 g_tx = 5.0（= y = 5）
+[PASS] F1    FLRW ∘ shear：R = 0.21333333333333333333 vs 0.21333333333333333333（標量曲率坐標不變）
+[PASS] F2    FLRW ∘ shear：max|Weyl| = 4.13e-59（仍共形平坦）
+[PASS] E3    矩陣式 J η Jᵀ 與逐項式 Σ_a η_aa ∂_μe^a ∂_νe^a 逐格相同（拉回公式自核）
+
+engine calibration: R=0 唔等於 Riem=0（Schwarzschild）；Weyl=0 唔等於 Riem=0（FLRW／dS）—— 三態可分
+RESULT 18/18 PASS

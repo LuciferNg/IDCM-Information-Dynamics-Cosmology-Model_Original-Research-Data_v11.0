@@ -1,0 +1,20 @@
+[PASS] A_timelike k = [2, 0, 0, 0]：rank(嵌入像) = 4，rank(規範軌道) = 4，rank(併) = 4，逐格相同 = True
+[PASS] B_timelike    ⟹ 物理自由度 = 4 − 4 = 0（mod Diff 之後冇剩）
+[PASS] A_spacelike k = [0, 3, 0, 0]：rank(嵌入像) = 4，rank(規範軌道) = 4，rank(併) = 4，逐格相同 = True
+[PASS] B_spacelike    ⟹ 物理自由度 = 4 − 4 = 0（mod Diff 之後冇剩）
+[PASS] A_generic k = [3, -2, 5, 1]：rank(嵌入像) = 4，rank(規範軌道) = 4，rank(併) = 4，逐格相同 = True
+[PASS] B_generic    ⟹ 物理自由度 = 4 − 4 = 0（mod Diff 之後冇剩）
+[PASS] A_lightlike k = [1, 1, 0, 0]：rank(嵌入像) = 4，rank(規範軌道) = 4，rank(併) = 4，逐格相同 = True
+[PASS] B_lightlike    ⟹ 物理自由度 = 4 − 4 = 0（mod Diff 之後冇剩）
+[PASS] C1    generic（非光性）k：嵌入像維 = 4
+[PASS] C2    lightlike k：嵌入像維 = 4 ≤ 4（仍全屬規範）
+[PASS] D1    一般度量 mod Diff = 10 − 4 = 6 函數
+[PASS] D2    拉回可達 mod Diff = 4 − 4 = 0 函數
+[PASS] D3    達 6 函數需 N_comp = 6 + 4 = 10 = n(n+1)/2（n=4）
+[PASS] D4    Nash–Kuiper C¹：N = 2n = 8 > 4 ⟹ 需 ≥ 4 個額外標量
+[PASS] D5    維數計數下限 N = 10，額外標量 = 6 > 0 ⟹ dof > 0（F5／K3）
+[PASS] D6    N = 10 落在光滑 Günther 上界 19 之內 ⟹ 存在性靠文獻定理，非 𝒯 內生
+
+拉回度量之物理自由度 = 0（嵌入變形 ≡ 微分同胚，兩路徑逐格相同）；
+要 6 函數需 N = 10（Nash 級餘維）⟹ 額外標量 ≥ 4 ⟹ dof > 0。
+RESULT 16/16 PASS

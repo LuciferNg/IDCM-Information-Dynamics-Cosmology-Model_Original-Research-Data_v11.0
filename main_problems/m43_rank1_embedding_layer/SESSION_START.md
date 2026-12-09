@@ -3,12 +3,12 @@
 <!-- registry
 pid:     M43
 title:   秩1嵌入層：由 𝒯 生座標／嵌入場 e（秩1），使拉回度量達 6 函數×4 變量並重現 L4 之 34/34
-state:   registered
-verdict: -
+state:   closed
+verdict: falsified
 flags:   open-only; rank1-minimal-input; l3-gap-owner-candidate; nashed-embedding-kill-route
 owner:   M43
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-10
 prereq:  M42（closed）、M6／M8（dof 帳）
 source:  調律者 2026-12-08「開新Μ，在新session推，有關於IDCM現時明確缺失的環節」
 -->
