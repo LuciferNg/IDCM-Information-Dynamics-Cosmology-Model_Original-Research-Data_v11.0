@@ -5,7 +5,7 @@ pid:     M40
 title:   關係格層：結構可否供質量之乘性關係（sum rule），而唔係數值比
 state:   closed
 verdict: negative
-flags:   opened-from-M36-M38; relation-lattice; round1-done; r2-done; scan-form-closed; t4-nogo; t5-form-agnostic-nogo; r5-done; bit-lower-bound-8.98; handoff-out-6; reply-round-done; r6-topological-bit; r7-twist-sensitivity; r8-convention-robust
+flags:   opened-from-M36-M38; relation-lattice; round1-done; r2-done; scan-form-closed; t4-nogo; t5-form-agnostic-nogo; r5-done; bit-lower-bound-8.98; handoff-out-6; reply-round-done; r6-topological-bit; r7-twist-sensitivity; r8-convention-robust; r9-sector-count-capped
 owner:   M40
 created: 2026-12-04
 updated: 2026-12-05
@@ -392,3 +392,30 @@ N_d = 44 半環計數       →  176 = 2N_d 模（每站 2 模）
 ```
 
 R8-1…R8-4 全不成立。
+
+## §十六 第九輪（R9）：繞數／半圈互繞 能否增 bit？
+
+**問**：繞環圈數加大（θ = 2πk/n，n↑）或半圈互繞（θ = π），會否增加可動用 bit 數？
+**預註冊** `docs/15_r9_prereg.md`｜**執行** `scripts/10` **8/8 PASS**｜**結果** `docs/16_r9_result.md`。
+
+### 機核
+
+```
+V1  γ_max(x)（x = θ/2π）：連續（步長 1e−6 跳變 5.10e−9）、週期 1、對稱 x↔1−x（差 0）
+    ⟹ θ 係連續模；ℤ_n 扇區只係圓上 n 個樣本，n 本身係輸入
+V2  θ = π ⟹ γ_max = 3.998725651313983 = 4cos²(π/176) ⟹ 半圈 = R6 之同一 ℤ₂
+V3  實 ℤ₂ 捆綁數 = 2^{b₁} = 2^{1} = 2 ⟹ **1 bit 封頂**；要 k bit 需 b₁ ≥ k（多迴路／高 genus）
+V4  n = 2→128（模數 175→11,263）：dev t 恆 1.546e+03、c 1.038e+01、tau 1.492e+01 —— 零變化
+V5  θ 密掃 25,125 個模：γ 值域仍 [0, 4]
+V6  γ ≤ 4 ⟹ C_f(t) ≥ 1547.3507（γ_max=4；奇支 3.99872565 時 1547.8438），與扇區數無關
+V7  n = 128 時選擇成本 9·log₂128 = 63.00 bit，dev 改善 = 0 ⟹ 淨預言力為負
+```
+
+### 判詞
+
+1. **繞多幾圈 = 連續模（U(1) holonomy），唔係 bit**；`H¹(S¹;U(1)) = U(1)`，非 ℤ。
+2. **半圈互繞 = 同一枚 ℤ₂**，即 R6 之 1 bit，無新增。
+3. **bit 數上界 = `2^{b₁}` = 2 ⟹ 1 bit**；增加需 `b₁ ↑`（新格／多迴路），屬新結構。
+4. **有效 bit 數不增**：新增自由度落「模集」（domain），需求在「係數關係」（coefficients）—— 範疇錯位。
+5. 瓶頸係**值域**（γ ≤ B = 4），唔係解析度：11,263 個模 vs 175 個模，重味 dev 一位都冇動。
+6. R9-1…R9-3 全不成立。
