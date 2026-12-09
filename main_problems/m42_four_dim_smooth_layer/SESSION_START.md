@@ -3,9 +3,9 @@
 <!-- registry
 pid:     M42
 title:   四維光滑結構層：2026 OpenAI 四維光滑 Poincaré 反例群（Khovanov／單極子）能否解答 IDCM 不完備
-state:   partial
-verdict: -
-flags:   type-mismatch-verdict; route-1-no-go; homology-blind-isomorphism; h-cobordism-watch
+state:   closed
+verdict: negative
+flags:   type-mismatch-verdict; field-gap-quantified-5x4; no-smooth-topology-slot; h-cobordism-not-triggered
 owner:   M42
 created: 2026-12-08
 updated: 2026-12-08
@@ -22,8 +22,8 @@ source:  調律者 2026-12-08「v11 開 新M … 此理論對 IDCM 不完備是�
 3. `docs/03_transferables.md` — T1（no-go）／T2（同形盲點）／T3（未啟動）。
 4. `docs/04_traps.md` — P1–P8，尤其 **P1（`d₁=d₃` 符號碰撞）** 與 **P4（未驗證外部聲稱）**。
 
-**本 session 已完成**：開 M42；六篇抽取；主判詞；兩支機核腳本；陷阱表；register＋README 同步。
-**未做**：R1（signed-pair 重數盲測）／R2（細化流 ↔ cobordism 審計）／R3（no-go 一般化枚舉）。
+**本 session 已完成**（全部）：開 M42；六篇抽取；主判詞 L1–L3；R1／R2／R3；L4（方向性不對稱）；H4（缺口鏈＋5 函數×4 變量）；五支機核腳本；陷阱表 P1–P10；register 收案（closed/negative）＋README 同步。
+**未做**：無（M42 已收）。後續若有人要用 B3 之量化，屬 O221 域（只可經 register）。
 
 ## §二 重現閘（先跑，數唔對即停）
 
@@ -33,6 +33,7 @@ source:  調律者 2026-12-08「v11 開 新M … 此理論對 IDCM 不完備是�
 | `scripts/02_signed_pair_sector.py` | **5/5 PASS（+1 CLAIM 排除）** | `γ_n+γ_{44−n} = 4`；`γ_n−γ_{44−n} = −4cos(πn/44)`；21 值相異（最小間距 `0.030522691`）；對稱 dof 0／反稱 dof 21；`B` rank 1 |
 | `scripts/03_signed_pair_field.py` | **5/5 PASS** | `v_n = −4T_n(gen/2)`；`Q(gen)` 次數 20；族內有理比 `{1}`；**0 新常數** ⟹ M38 定理 F 管轄 |
 | `scripts/04_route_scan.py` | 掃描（無數值門檻） | 預期 **4,881 檔／76 命中／22 在外／10 owner**；若 owner-route > 0，T1 級別須重判 |
+| `scripts/05_gap_chain_ledger.py` | **7/7 PASS** | `dim Sym²(ℝ⁴)=10`；SO(3)-不變 **2**；`10−4=6`；FLRW `2−1=1`；缺 **5 函數×4 變量**；corpus：v11 **0** 命中／v10 33 命中 9 owner |
 
 ```
 PYTHONDONTWRITEBYTECODE=1 /usr/bin/python3 scripts/01_constants_exact.py

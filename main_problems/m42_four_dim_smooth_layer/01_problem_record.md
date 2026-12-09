@@ -3,9 +3,9 @@
 <!-- registry
 pid:     M42
 title:   四維光滑結構層：2026 OpenAI 四維光滑 Poincaré 反例群（Khovanov／單極子）能否解答 IDCM 不完備
-state:   partial
-verdict: -
-flags:   type-mismatch-verdict; route-1-no-go; homology-blind-isomorphism; h-cobordism-watch
+state:   closed
+verdict: negative
+flags:   type-mismatch-verdict; field-gap-quantified-5x4; no-smooth-topology-slot; h-cobordism-not-triggered
 owner:   M42
 created: 2026-12-08
 updated: 2026-12-08
@@ -175,3 +175,54 @@ H1 由「未證」升為「機核成立但無新自由度」；H2 併入 R1（�
 
 殘餘只剩：**H4**（新增，見 `docs/06` §六）——「IDCM 缺口鏈上冇光滑拓撲位置」之正式化：
 需把 O221 之「場缺口」與 `𝒯` 之算子層缺口對齊成一條鏈（屬 O221／O140 域，本 M 只 register 評註，不寫他 O）。
+
+## §十三 H4 推完 → M42 收案（closed / negative）
+
+### 十三・一 鏈（L−1 … L5；`docs/08` §一）
+
+```
+L−1  M 之 diffeo 類          有限/可數        0 owner-route（docs/07）
+L0   𝒯 譜 {γ_n}              44 值（0 新常數） M6/M8
+L1   標籤／投影 134×946       有限             M12–M15
+L2   質量／耦合數值            有限＝外部輸入     M38/M40/M41（三門全封）
+L3   場 (g, ∇)               無窮維 ★唯一        O221（唯一真缺口）
+L4   作用量 EH+Λ_eff+ζ·W·R    泛函             O86/O213（34/34）
+L5   觀測映射                 投影             M17/M22
+```
+
+### 十三・二 三條 barrier（各自獨立、各自足夠）
+
+| # | 內容 | 級 |
+|:--|:--|:--|
+| B1 類型 | 秩（張量積）= 秩之和 ⟹ 秩 0 輸入只出秩 ≤ 0 ⟹ 純量不變量不能生 `g_{μν}`（「秩0 × g」係偷渡 g 本身） | ✅ |
+| B2 基數 | 不變量 ⊆ ℝ（或可數）；`C^∞(M;Sym²)` 基數 `= |ℝ^{ℝ⁴}|` ⟹ 連滿射都不可能 | ✅ |
+| B3 維數 | 機核：`dim Sym²(ℝ⁴)=10`；SO(3)-不變子空間 **2**；一般 `g mod Diff = 6` 函數×4 變量；FLRW `2−1 = 1` 函數 of `t` ⟹ **缺 5 函數 × 4 變量** | ✅ 7/7 |
+
+### 十三・三 corpus 事實（`scripts/05` C6）
+
+```
+v11（1,296 .md）：度規場／協變導數／聯絡／g_{μν} 命中 = 0  ⟹ v11 冇場層
+v10（3,661 .md）：33 命中／9 owner；唯一明寫場者 = o86「g_{μν} = 投影度規（FLRW 有效）」
+⟹ L3 之實際供給 = 1 函數 of t（唔係「未知」，係已知嘅切片）
+```
+
+### 十三・四 對 O221 之唯一新增信息（只 register 評註，不寫其檔）
+
+```
+O221「唯一真缺口」之【量】= 6 函數×4 變量 − 1 函數×1 變量 = 5 函數×4 變量
+且該缺口【不可能】由任何 diffeo 不變量供給（B1／B2／B3）
+```
+
+### 十三・五 收案依據
+
+```
+H1 ✅ 併入 docs/05（dof 21 = 0 新常數）
+H2 ✅ 併入 R1（𝔽-閉合，死於上游）
+H3 ✅ 未觸發（細化流非 cobordism；L 靠算符無關性）
+H4 ✅ 本節成立（鏈上無拓撲位；缺口可量化）
+R1/R2/R3 ✅ 全部結束
+正向數值預言：無 ⟹ 無需盲測
+⟹ 無殘餘 ⟹ state = closed, verdict = negative
+```
+
+**移交邊界**：B3 之「5 函數 × 4 變量」屬 O221 域，v11→v10 推送被 register 硬拒，故只以 register note 標明供參考；本 M 不再持有任何殘餘。

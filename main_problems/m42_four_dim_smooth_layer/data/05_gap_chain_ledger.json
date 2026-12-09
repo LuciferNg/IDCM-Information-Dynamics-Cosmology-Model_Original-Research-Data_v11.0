@@ -1,0 +1,31 @@
+{
+  "dim_sym2_R4": 10,
+  "so3_invariant_dim": 2,
+  "general_metric_mod_diff": 6,
+  "flrw_physical_functions": 1,
+  "deficit_functions_of_4vars": 5,
+  "scan": {
+    "v11": {
+      "md_files": 1296,
+      "hits": 0,
+      "owners": {}
+    },
+    "v10": {
+      "md_files": 3661,
+      "hits": 33,
+      "owners": {
+        "o99_light_ontology": 1,
+        "o86_sm_gr_coupling": 12,
+        "o163_dm_identity": 1,
+        "o221_low_energy_continuum": 1,
+        "o124_qcd_gluon_scattering": 4,
+        "o121_black_hole_entropy": 9,
+        "o204_wfield_constitution": 3,
+        "o169_da_spectral_first_principles": 1,
+        "o139_finite_qft_to_qed": 1
+      }
+    }
+  },
+  "pass": 7,
+  "fail": 0
+}
