@@ -60,7 +60,9 @@ T4 死 ⟺ 提供 (A)：{C_f} 之非平凡結構關係（非由 9 質量反解�
 scripts/01_relation_scan.py（8/8 PASS）｜data/01_relation_scan.json｜logs/01.txt
 scripts/02_relation_scan_r2.py（17/17 PASS）｜data/02_relation_scan_r2.json｜logs/02.txt
 scripts/03_dof_nogo.py（9/9 PASS）｜data/03_dof_nogo.json｜logs/03.txt
+scripts/05_closeout_audit.py（8/8 PASS）｜logs/05.txt｜final_result.md（結論摘要，四態 🔴 否證）
 docs/01_r2_prereg.md｜docs/02_r2_result.md（R2 ＋ T1–T3）｜docs/03_dof_nogo_prereg.md｜docs/04_dof_nogo_result.md（T4 收案）
+docs/05_t5_prereg.md｜docs/06_t5_result.md（T5 形式無關）
 ```
 
 ## 六、本輪動手前須知（M40 scaffold 事故已於 2026-12-05 清理）

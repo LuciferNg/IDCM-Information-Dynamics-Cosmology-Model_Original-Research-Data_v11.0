@@ -26,6 +26,8 @@ R2 504 ordered triples，m_i m_j = M₀ m_k：3σ 命中 4 個、E = 0.843（彩
 | 數據 | `data/03_dof_nogo.json` | (B) 最佳擬合、44P9 bit、吸收 300/300 |
 | 腳本 | `scripts/04_t5_invariant_nogo.py` | T5：(ℝ₊)⁹ 作用自由、不變量環平凡、三類形式吸收、γ 空間恆等（8/8 PASS） |
 | 數據 | `data/04_t5_invariant_nogo.json` | 不變量檢定、加性 21 條對偶族、乘性重合 0 |
+| 腳本 | `scripts/05_closeout_audit.py` | 收官審計：無歷史殘留、數字對 data、42/42 總計（8/8 PASS） |
+| 摘要 | `final_result.md` | 結論摘要（RESULT_TEMPLATE 格式；🔴 否證 ＋ 9 條不得重推） |
 | 文檔 | `docs/01_r2_prereg.md`、`docs/02_r2_result.md`、`docs/03`–`docs/06` | 兩輪凍結判準；R2 結果；T4 收案；T5 形式無關 no-go ＋ 反駁條件 |
 
 ## 為何值得立此 M

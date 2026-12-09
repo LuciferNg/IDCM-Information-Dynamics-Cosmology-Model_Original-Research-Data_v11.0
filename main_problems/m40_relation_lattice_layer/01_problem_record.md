@@ -188,3 +188,16 @@ S4b 乘性 γ_aγ_b = γ_cγ_d 重合類 = 0 ⟹ γ 空間本身無乘性關係
 | MQ3 三體以上 | T5 已覆蓋（S3 three-form、S5 三體吸收）；E 隨 combo 爆炸（docs/02 §五）| 🔴 封 |
 
 反駁條件同 T4（`docs/06 §五`）：提供 C-無關之非平凡質量關係，或 C_f 之結構式。
+
+## §九 推導時序索引（append-only；禁回溯污染）
+
+| # | 事件 | 產物 |
+|:-:|:--|:--|
+| 1 | R1 首輪（M₀ 型單族 ＋ M38-R3 譜界） | `scripts/01`（8/8）｜`data/01`｜`logs/01` |
+| 2 | pid 正名 ＋ 殘留目錄清理 | `docs/§五·附註`｜register（registered/progress/alias） |
+| 3 | R2 三族預註冊 → 執行（φ^n／γ_a/γ_b／整數） | `docs/01`｜`scripts/02`（17/17）｜`data/02`｜`docs/02` |
+| 4 | T4 二分 no-go（乘性） | `docs/03`｜`scripts/03`（9/9）｜`data/03`｜`docs/04` |
+| 5 | T5 形式無關 no-go（不變量論） | `docs/05`｜`scripts/04`（8/8）｜`data/04`｜`docs/06` |
+| 6 | 收官審計 ＋ 結論摘要 | `scripts/05`（8/8）｜`logs/05`｜`final_result.md` |
+
+四輪腳本重跑 42/42 PASS、四支 stdout 逐位 byte-identical、`data/*.json` 重跑後無變。
