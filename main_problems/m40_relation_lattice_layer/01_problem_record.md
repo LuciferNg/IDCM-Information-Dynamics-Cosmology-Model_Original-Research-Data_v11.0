@@ -5,7 +5,7 @@ pid:     M40
 title:   關係格層：結構可否供質量之乘性關係（sum rule），而唔係數值比
 state:   closed
 verdict: negative
-flags:   opened-from-M36-M38; relation-lattice; round1-done; r2-done; scan-form-closed; t4-nogo; t5-form-agnostic-nogo; r5-done; bit-lower-bound-8.98; handoff-out-6; reply-round-done; r6-topological-bit; r7-twist-sensitivity; r8-convention-robust; r9-sector-count-capped; r10-range-index-duality; r11-index-not-forceable
+flags:   opened-from-M36-M38; relation-lattice; round1-done; r2-done; scan-form-closed; t4-nogo; t5-form-agnostic-nogo; r5-done; bit-lower-bound-8.98; handoff-out-6; reply-round-done; r6-topological-bit; r7-twist-sensitivity; r8-convention-robust; r9-sector-count-capped; r10-range-index-duality; r11-index-not-forceable; r12-sphere-downgrade
 owner:   M40
 created: 2026-12-04
 updated: 2026-12-05
@@ -480,3 +480,29 @@ S3  代數指派 k = g ∈ {1,2,3}：跨度預言 W(3)/W(1) = 10 vs 觀測 m_t/m
 | 關係層本身（T4／T5） | 係數側不變量環平凡 |
 
 R11-1…R11-3 全不成立。
+
+## §十九 第十二輪（R12）：圓升球 —— 拓撲降級；改善非拓撲所致（對照族證）
+
+**問**（調律者）：「繞圈由圓形變成球體」能否增 bit？
+**判準** `docs/21_r12_criteria.md`｜**執行** `scripts/13` **7/7 PASS**｜**結果** `docs/22_r12_result.md`。
+
+### 機核
+
+```
+S1  扇區數 = 2^{b₁}：S¹（b₁=1）→ 2 ⟹ 1 bit；S²（b₁=0）→ 1 ⟹ **0 bit**（降級）
+S2  χ/b₁：g=0 χ=2 b₁=0｜g=1 χ=0 b₁=2｜g=5 χ=−8 b₁=10
+S3  球面譜 λ_l = l(l+1)/R² ⟹ 多 1 個**連續**標度（自由度 +1，非 bit）
+S4  球面讀出（t 錨 l=399）：dev>10% 之味 = 2（e 0.764、d 0.281），maxdev 0.764（環基底 8/9 失敗）
+S5  對照族：k² 失敗 2/maxdev 0.529｜**k³ 失敗 0/maxdev 0.0696**（k_anchor 340）｜k 失敗 5
+    ⟹ 擬合改善來自「1 連續標度 ＋ 9 整數」之參數結構，唔係球體拓撲
+S6  成本：球面 9·log₂(801) = 86.8 bit｜k³ 75.7 bit ≫ 需求 8.9773
+```
+
+### 判詞
+
+1. **升球 = 拓撲降級**（位元 1 → 0）；`π₁(S²) = 0` ⟹ 繞數根本不存在。
+2. 球面譜**真係擬合得更好**（2/9 失敗）—— 但 `k³`（無拓撲意義）**0/9 失敗**，更好 ⟹ 改善非拓撲所致。
+3. 任何「1 連續標度 ＋ 9 整數」族成本 76–87 bit ≫ 8.98 ⟹ 買到擬合，買唔到預言。
+4. 真要加位元：`b₁ = 2g ≥ 9` ⟹ `g ≥ 5`（genus 5 曲面）⟹ 換格（站數／譜全變），且位元仍屬 domain 側。
+
+R12-1…R12-3 全不成立。
