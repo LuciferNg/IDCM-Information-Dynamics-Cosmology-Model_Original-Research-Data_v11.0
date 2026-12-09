@@ -5,7 +5,7 @@ pid:     M40
 title:   關係格層：結構可否供質量之乘性關係（sum rule），而唔係數值比
 state:   closed
 verdict: negative
-flags:   opened-from-M36-M38; relation-lattice; round1-done; r2-done; scan-form-closed; t4-nogo; t5-form-agnostic-nogo; r5-done; bit-lower-bound-8.98; handoff-out-6; reply-round-done; r6-topological-bit; r7-twist-sensitivity; r8-convention-robust; r9-sector-count-capped; r10-range-index-duality
+flags:   opened-from-M36-M38; relation-lattice; round1-done; r2-done; scan-form-closed; t4-nogo; t5-form-agnostic-nogo; r5-done; bit-lower-bound-8.98; handoff-out-6; reply-round-done; r6-topological-bit; r7-twist-sensitivity; r8-convention-robust; r9-sector-count-capped; r10-range-index-duality; r11-index-not-forceable
 owner:   M40
 created: 2026-12-04
 updated: 2026-12-05
@@ -449,3 +449,34 @@ K4  最佳 k（質量升序）[0,0,0,2,2,4,4,5,8]，ρ = 0.9535 —— 係 W 單
 四輪合起來構成完整二分：族有界 ⟹ 值域不足；族無界 ⟹ 指數成本超預算。
 
 R10-1…R10-3 全不成立。
+
+## §十八 第十一輪（R11）：指數不可由格結構強逼 —— R10 逃逸口封閉
+
+**問**：R10 留下唯一逃逸口「若存在 0 參數規則 k_f = g(結構) 使 9 味 dev ≤ 1%」—— 窮舉後成立否？
+**判準** `docs/19_r11_criteria.md`（9 規則 × 4 指派先寫死）｜**執行** `scripts/12` **6/6 PASS**｜**結果** `docs/20_r11_result.md`。
+
+### 機核
+
+```
+S1  36 組合（9 規則 × 4 指派）全掃：最佳 maxdev = 0.9916（g2 k=44−n／A4 n=44..36）
+    逐味 dev：e .98｜mu .89｜u .99｜d .99｜s .95｜c .82｜tau .93｜b .96｜t .52
+    命中（≤10%）≥5 味之組合數 = 0
+S2  digits 展開 m = M₀ Σ b_k(n)W(k)：4 指派 maxdev = 293.7／21.3／21.3／23.0 全敗
+S3  代數指派 k = g ∈ {1,2,3}：跨度預言 W(3)/W(1) = 10 vs 觀測 m_t/m_u = 79,949 ⟹ 差 7.99e+03 倍
+```
+
+### 判詞
+
+**指數 k 不可由格結構強逼**（9 條結構盲規則 × 4 典範指派 × 2 基底全敗）⟹ R10 之值域—指數對偶為終判。
+唯一逃逸需**已註冊之味量子數**，而 M14 已判「味指數未註冊」且 closed ⟹ 屬外部。
+
+### M40 完整二分（六輪合成）
+
+| 族 | 死因 |
+|:--|:--|
+| 有界族（γ 格：R5 X_min 1547.35、R9 扇區） | 值域不足（γ ≤ B = 4） |
+| 無界族（W／φ^k／整數：R2、R10 32.265 bit） | 指數成本 ≫ 8.9773 |
+| 指數強逼（R11） | 格結構零鑑別力 |
+| 關係層本身（T4／T5） | 係數側不變量環平凡 |
+
+R11-1…R11-3 全不成立。

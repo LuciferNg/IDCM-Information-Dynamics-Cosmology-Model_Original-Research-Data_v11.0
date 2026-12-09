@@ -101,7 +101,7 @@ def main():
 
     # A5 logs 完整
     tot = 0
-    expect = {"01.txt": 8, "02.txt": 17, "03.txt": 9, "04.txt": 8, "06.txt": 7, "07.txt": 7, "08.txt": 6, "09.txt": 7, "10.txt": 8, "11.txt": 7}
+    expect = {"01.txt": 8, "02.txt": 17, "03.txt": 9, "04.txt": 8, "06.txt": 7, "07.txt": 7, "08.txt": 6, "09.txt": 7, "10.txt": 8, "11.txt": 7, "12.txt": 6}
     det5 = []
     for fn, n in expect.items():
         txt = rd(D("logs", fn))
@@ -112,7 +112,7 @@ def main():
     chk("A5", all("缺" not in x for x in det5), "四支 logs 完整：%s" % "｜".join(det5))
 
     # A6 總計
-    chk("A6", tot == 84, "全部輪次 PASS 總計 = %d（8+17+9+8+7+7+6+7+8+7 = 84）" % tot)
+    chk("A6", tot == 90, "全部輪次 PASS 總計 = %d（8+17+9+8+7+7+6+7+8+7+6 = 90）" % tot)
 
     # A7 產物齊全
     need = [("docs", 6), ("data", 4), ("logs", 4), ("scripts", 4)]
@@ -124,8 +124,8 @@ def main():
 
     # A8 記錄增量節
     rec = rd(D("01_problem_record.md"))
-    secs = [s for s in ("## §六", "## §七", "## §八", "## §十", "## §十三", "## §十四", "## §十五", "## §十六", "## §十七") if s in rec]
-    chk("A8", len(secs) == 9, "01_problem_record 含增量節：%s" % ("、".join(secs) if secs else "缺"))
+    secs = [s for s in ("## §六", "## §七", "## §八", "## §十", "## §十三", "## §十四", "## §十五", "## §十六", "## §十七", "## §十八") if s in rec]
+    chk("A8", len(secs) == 10, "01_problem_record 含增量節：%s" % ("、".join(secs) if secs else "缺"))
 
     npass = sum(1 for c in res if c["pass"])
     print("\n" + "=" * 96)
