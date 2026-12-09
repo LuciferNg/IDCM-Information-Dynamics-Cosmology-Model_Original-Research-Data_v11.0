@@ -61,6 +61,7 @@ LOGS = {
     "30_phi_grading_sqrt5": "run_30_phi.log",
     "31_norm_class_carrier_scan": "run_31_norms.log",
     "32_a5_invariant_degrees": "run_32_a5.log",
+    "33_bits_and_grading_nogo": "run_33_bits.log",
 }
 EXTRA = [("L2", "l2_independent_verify.py", "run_l2_independent_verify.log"),
          ("L3", "l3_doc_crosscheck.py", "run_l3_doc_crosscheck.log")]
@@ -96,6 +97,7 @@ DOC_PROD = {
     "29_measure_and_eta_circularity.md": ["29"],
     "30_phi_grading_sqrt5.md": ["30"],
     "32_a5_invariant_degrees_and_torsion_split.md": ["32"],
+    "33_bits_and_grading_nogo.md": ["33"],
 }
 EXEMPT_DOCS = set()      # 全部 doc 納入 L3（2026-11-01 全面審計）
 L3_COVERED = {d for d in DOC_PROD if d not in EXEMPT_DOCS}
@@ -256,7 +258,8 @@ chk("⑮ driver ↔ LOGS 宣告一致（漏跑／多跑／log 名不符）",
 import bisect as _bisect
 SUP = str.maketrans("⁰¹²³⁴⁵⁶⁷⁸⁹⁻", "0123456789-")
 ALLOW = {"02_reduction_theorem_status.md": {0.1657},   # O137 (v10) 屏障曲線，跨記錄引用
-         "24_abelian_branch_group.md": {1.0142, 0.0176}}  # M16 之 k=|G:G'| 測量（跨記錄引用，本 O 不重算）
+         "24_abelian_branch_group.md": {1.0142, 0.0176},  # M16 之 k=|G:G'| 測量（跨記錄引用，本 O 不重算）
+         "33_bits_and_grading_nogo.md": {0.0917533}}      # M6 之 X/M₀ 入賬值（跨記錄引用，本 O 不重算）
 _pool = []
 for _f in list(DATA.glob("*.json")) + list(DATA.glob("run_*.log")):
     _t = _f.read_text(errors="ignore")

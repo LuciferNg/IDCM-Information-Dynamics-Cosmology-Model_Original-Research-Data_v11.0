@@ -613,6 +613,15 @@ put("a5_h6", 6)
 put("nine_inv", (15 - 1) // 2 + (6 - 2) // 2)
 put("z44_order3", 1 if 44 % 3 == 0 else 0)
 put("z90_order3", 1 if 90 % 3 == 0 else 0)
+# ── 8ad. 資訊容量與分級 no-go（docs/33）：L2 自算
+import math as _m
+put("B1_bits", _m.log2(504))
+put("supply_bits", _m.log2(3))
+put("deficit_bits", _m.log2(504) - _m.log2(3))
+put("hom_z44_z3", _m.gcd(44, 3))
+put("hom_z90_z3", _m.gcd(90, 3))
+put("n_sylow3", 20 // 2)
+put("normalizer_order", 60 // (20 // 2))
 
 put("gate_inter_gen", 1)
 put("rank_complement", 44 - sum(1 for n in range(1, 45) if mp.e ** (-n) > mp.mpf("0.0625")))

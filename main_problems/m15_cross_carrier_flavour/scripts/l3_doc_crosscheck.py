@@ -403,6 +403,12 @@ check_ctx("32_a5_invariant_degrees_and_torsion_split.md", "(15 − 1)/2 = 7", "d
 check_ctx("32_a5_invariant_degrees_and_torsion_split.md", "h₆    = 6", "h₆ = 6", l2["a5_h6"], 2e-3, 10)
 check_ctx("32_a5_invariant_degrees_and_torsion_split.md", "7 + 2 = 9", "7 + 2 = 9", l2["nine_inv"], 2e-3, 6)
 check_num("32_a5_invariant_degrees_and_torsion_split.md", "step 9 = (B−1)²", 9, 2e-3)
+say("")
+say("§13x  docs/33 — 資訊容量與分級 no-go")
+check_ctx("33_bits_and_grading_nogo.md", "B1 = log2 504 =", "B1", l2["B1_bits"], 2e-3, 8)
+check_ctx("33_bits_and_grading_nogo.md", "log2 3 =", "供給 log2 3", l2["supply_bits"], 2e-3, 6)
+check_ctx("33_bits_and_grading_nogo.md", "缺口 = 7.3923174", "缺口", l2["deficit_bits"], 2e-3, 8)
+check_ctx("33_bits_and_grading_nogo.md", "10 個 ℤ₃", "Sylow-3 = 10", l2["n_sylow3"], 2e-3, 8)
 
 say("§14  豁免：無（全部 12 份 doc 均納入 L3；判準凍結文件 01／判詞文件 07 以錨點上下文核）")
 

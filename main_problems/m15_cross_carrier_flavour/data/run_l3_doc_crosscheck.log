@@ -242,8 +242,14 @@ M15 L3 文檔交叉核（期望值全部來自 L2 獨立重算）
 [PASS] 32_a5_invariant_degrees_and_torsion_split.md :: h₆ = 6 ≈ 6（錨點窗口）
 [PASS] 32_a5_invariant_degrees_and_torsion_split.md :: 7 + 2 = 9 ≈ 9（錨點窗口）
 [PASS] 32_a5_invariant_degrees_and_torsion_split.md :: step 9 = (B−1)² ≈ 9（doc 命中 True）
+
+§13x  docs/33 — 資訊容量與分級 no-go
+[PASS] 33_bits_and_grading_nogo.md :: B1 ≈ 8.977279923499916（錨點窗口）
+[PASS] 33_bits_and_grading_nogo.md :: 供給 log2 3 ≈ 1.584962500721156（錨點窗口）
+[PASS] 33_bits_and_grading_nogo.md :: 缺口 ≈ 7.39231742277876（錨點窗口）
+[PASS] 33_bits_and_grading_nogo.md :: Sylow-3 = 10 ≈ 10（錨點窗口）
 §14  豁免：無（全部 12 份 doc 均納入 L3；判準凍結文件 01／判詞文件 07 以錨點上下文核）
 
 ==============================================================================
-L3 總結：PASS 172、FAIL 0
+L3 總結：PASS 176、FAIL 0
 ==============================================================================

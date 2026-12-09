@@ -257,7 +257,7 @@ L2 78 keys｜L3 90/90（13/13 doc、零豁免）｜audit 13/13 PASS（FAIL 0、W
 
 ## 目錄
 
-檔案數：docs/（30 份）｜scripts/（34 支）｜data/（run logs ＋ JSON）
+檔案數：docs/（31 份）｜scripts/（35 支）｜data/（run logs ＋ JSON）
 
 ```
 m15_cross_carrier_flavour/
@@ -302,6 +302,7 @@ m15_cross_carrier_flavour/
 | `docs/24_abelian_branch_group.md` | ★★★★★ **殘留收束：階 4 群全 abelian（分類定理）⟹ 容量 = B−1；判準 Σdim = |G|−1 ⟺ abelian** | ✅ |
 | `docs/30_phi_grading_sqrt5.md` | ★★★★★ **`ℚ(√5)` 扇區係 φ 之整數分級**（γ₉ = φ⁻²、γ₁₅ = φ⁰、γ₂₇ = φ²、γ₁₈ = √5φ⁻¹、γ₃₆ = √5φ）；8 撞擊 = 6＋2 全解釋 | ✅ |
 | `docs/32_a5_invariant_degrees_and_torsion_split.md` | ★★★★ **A₅ 不變量度數 {2,6,10,15}（Molien 精確）⟹ 9 = 7+2**；9 之雙身份分層（扇區步長 vs 不變量計數）；ℤ₄₄ 無 3 扭結／ℤ₉₀ 有；載體分類標死 | ✅ |
+| `docs/33_bits_and_grading_nogo.md` | ★★★★ **跨載體供給上限 log2 3 = 1.585 bit vs 需求 8.9773 bit（缺口 7.3923）**；T-A12 三腿自核（44-環無分級／90-鏈 torsor／A₅ Sylow-3×10）；ℚ(ζ) 用法屬 conductor 定理 | ✅ |
 | `docs/29_measure_and_eta_circularity.md` | ★★★★★ **N2／N3 閉合：`p = 0` 係 Wedderburn 元素計數（60／16／44）；`η_B = f(Ω_b)` 線性可逆 ⟹ 非獨立檢定** | ✅ |
 | `docs/28_budget_level_structure.md` | ★★★★★ **殘留 R2／R3 閉合：`41 = N_d − (B−1)`（同層）；`(3,16,41)` 唯一性屬角色層 —— 平坦池法根本生成不到（`41 ∉` 池）** | ✅ |
 | `docs/27_ktree_registration.md` | ★★★★★ **殘留 R1 閉合：`33 = Σ(d−1)²`（同一 A₅ 清單，k-free）；`33 = N_d − L₅`，`L₅ = Σ(d−1) = 11`；A₅-特定** | ✅ |
@@ -460,4 +461,11 @@ Q4 `m_ρ(n)` 表之其他用途
 > ```
 >
 > `docs/32`：A₅ 不變量度數 {2,6,10,15} ⟹ `9 = 7 + 2`；ℤ₄₄ 無 3 扭結、ℤ₉₀ 有。
+> ## 🟢 水位（入向第四批後，2026-12-10）
+>
+> ```
+> L1 32/32｜L2 215 keys｜L3 176/176｜audit 18/18（FAIL 0、WARN 0）
+> ```
+>
+> `docs/33`：跨載體供給 1.585 bit vs 需求 8.9773 bit（缺口 7.3923）；T-A12 三腿自核；對稱選出入已封路線。
 
