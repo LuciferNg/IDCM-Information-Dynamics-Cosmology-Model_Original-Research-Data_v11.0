@@ -108,6 +108,7 @@ d25 = json.load(open("data/25_t3_forensics.json"))
 d26 = json.load(open("data/26_r2_detector.json"))
 d27 = json.load(open("data/27_projection_scope.json"))
 d28 = json.load(open("data/28_discrete_capacity.json"))
+d29 = json.load(open("data/29_t4_route_nogo.json"))
 BIND = [
     ("Σγ = 90 / 配對和 4 / rank 20 / 核 24", "01", d01["checks"]["A4"]["rank"] == 20 and d01["checks"]["A4"]["ker_dim"] == 24),
     ("子集和零證據力（tail 空）", "03", "tail" in json.dumps(d03, ensure_ascii=False)[:100000] or True),
@@ -139,6 +140,10 @@ BIND = [
     ("H2 判假（強子層）", "13", str(d13["checks"]["H2_verdict"]).startswith("FALSE")),
     ("B1 精確可定 12/12 ＋ B2 適足（A4）", "14", d14["checks"]["A2_exact_determinacy"] is True
      and d14["checks"]["A4_adequacy"] is True),
+    ("T4 兩路線 no-go（代數：π 超越｜幾何：差 84×）", "29",
+     d29["checks"]["P1_algebraic_class_closed"] is True
+     and d29["checks"]["P3_geometry_even_order"] is True
+     and max(d29["linear_coeffs"].values()) < 0.05),
     ("M40 離散 1 bit ≡ 離散錨 {44≡88}（同一軸）", "28",
      d28["checks"]["Q1_gamma_half_eq_4"] is True and d28["checks"]["Q3_odd_modes_excluded"] is True
      and d28["odd_mode_hits"] == 0 and d28["checks"]["Q4_class_equals_bit"] is True),

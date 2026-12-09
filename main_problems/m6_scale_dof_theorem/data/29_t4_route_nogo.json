@@ -1,0 +1,23 @@
+{
+ "pass": 4,
+ "fail": 0,
+ "checks": {
+  "P1_algebraic_class_closed": true,
+  "P2_transcendental_distance": true,
+  "P3_geometry_even_order": true,
+  "P4_data_selects_linear": true
+ },
+ "n_functionals": 24,
+ "delta_theta": 0.07139983303613166,
+ "target": 0.9286001669638684,
+ "nearest_algebraic_dist": 0.8277984036095448,
+ "linear_coeffs": {
+  "chord/arc": 0.0029748034698672586,
+  "poly-radius": 0.005950491691868234,
+  "poly-area": 0.011896939275917846
+ },
+ "measured_ratio": 0.92862304602,
+ "rel_lin": 2.4638220997169743e-05,
+ "rel_even": 0.0711796721048214,
+ "verdict": "T4 兩路線 no-go：代數（π 超越）＋ 幾何（偶階）；併入 T1，觸發器 3→2"
+}

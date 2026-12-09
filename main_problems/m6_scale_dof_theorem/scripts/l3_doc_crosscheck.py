@@ -108,6 +108,8 @@ CLAIMS = [
      "anchor": "147.438568", "span": 30},
     {"doc": "docs/29_discrete_capacity_identity.md", "key": "odd_mode_min_dist", "label": "176 奇模最近距離 1.274e−3",
      "anchor": "1.274e−3", "span": 20},
+    {"doc": "docs/30_t4_route_nogo.md", "key": "t4_geo_lin_max", "label": "幾何最大線性係數 0.0119",
+     "anchor": "0.0119", "span": 25},
 ]
 
 TOK = re.compile(r"(\d+(?:\.\d+)?)(?:[eE]([+\u2212-]?\d+))?")
