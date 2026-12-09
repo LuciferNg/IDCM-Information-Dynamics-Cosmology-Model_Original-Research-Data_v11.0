@@ -5,13 +5,13 @@ pid:     M40
 title:   關係格層：結構可否供質量之乘性關係（sum rule），而唔係數值比
 state:   closed
 verdict: negative
-flags:   opened-from-M36-M38; relation-lattice; round1-done; r2-done; scan-form-closed; t4-nogo
+flags:   opened-from-M36-M38; relation-lattice; round1-done; r2-done; scan-form-closed; t4-nogo; t5-form-agnostic-nogo
 owner:   M40
 created: 2026-12-04
 updated: 2026-12-05
 -->
 
-> **狀態**：🔴 **closed / negative**（2026-12-05，三輪推完，全部在本 M 內、零交接）。
+> **狀態**：🔴 **closed / negative**（2026-12-05，四輪推完，全部在本 M 內、零交接）。→ **T5**：形式無關 no-go。
 > R1（M₀ 族）＋ R2（非 M₀ 三族）掃描式全封；**T4 二分**（(A) `C_f` 有結構 ∨ (B) `C_f` 全等）兩支皆假
 > ⟹ 任何關係命中 = 對 `C_f` 之額外輸入（1 條 = 1 bit），非結構預言。MQ5（味指數）**dissolved**：結論與指派無關。
 
@@ -69,4 +69,16 @@ docs/01_r2_prereg.md｜docs/02_r2_result.md（R2 ＋ T1–T3）｜docs/03_dof_no
 · scaffold 對 M-pid 唔適用（num_of 判 None ⟹ 當 theme pid ⟹ 建 v11-root/M40）；M 系列一律手建 main_problems/m40_*
 · ✅ v11-root/M40 殘留已刪（取證見 01_problem_record §五·附註）；register pid 已正名 M40（舊 row 保留 ＋ alias）
 · 本目錄 = 正典（git 已入庫）
+```
+
+## 七、T5 追加（形式無關 no-go，2026-12-05）
+
+```
+S1 作用自由 ⟹ 不變量環平凡 ⟹ 任何 C-無關之非平凡質量關係 = 0（乘性／加性／三體／光滑一律）
+S2 乘性：非平凡 C-無關 = 0（5,376 個 C-無關者全部係 a=b 恆等）
+S3 隨機 λ 不變次數 mult 0 / add 0 / three 0（/100）
+S4 γ 空間：加性恰 21 條且全部係對偶恆等 γ_n+γ_{44−n} = 4；乘性重合類 0
+S5 吸收殘差 ≤ 4.44e−16（三類形式）｜S6 每條關係 codim 1、預算 0 bit
+⟹ MQ2（加性）／MQ3（三體）由歸約關閉，零重推（M26 §六／M33 判詞獨立吻合）
+反駁條件：C-無關之非平凡質量關係，或 C_f 之結構式（docs/06 §五）
 ```

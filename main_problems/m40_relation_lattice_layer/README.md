@@ -2,7 +2,7 @@
 
 問：結構可否供質量之**乘性關係**（sum rule），而唔係數值比？
 
-**狀態**：🔴 `closed` / **negative**（三輪，2026-12-05）｜R1 ✅（M38-R3 封）｜R2 ✅（三族彩票，E ≫ 0.01 ＋ 判準層地板 `E_single = 0.975`）｜**T4 ✅ 關係層 no-go**：`C_f` 無結構 ∨ `C_f` 全等 兩支皆假（dev O(1)；44P9 = 47.87 bit）⟹ 關係命中 = 1 bit 輸入，非結構預言
+**狀態**：🔴 `closed` / **negative**（四輪，2026-12-05；T5 形式無關 no-go）｜R1 ✅（M38-R3 封）｜R2 ✅（三族彩票，E ≫ 0.01 ＋ 判準層地板 `E_single = 0.975`）｜**T4 ✅ 關係層 no-go**：`C_f` 無結構 ∨ `C_f` 全等 兩支皆假（dev O(1)；44P9 = 47.87 bit）⟹ 關係命中 = 1 bit 輸入，非結構預言
 
 ## 首輪一句
 
@@ -24,7 +24,9 @@ R2 504 ordered triples，m_i m_j = M₀ m_k：3σ 命中 4 個、E = 0.843（彩
 | 日誌 | `logs/01.txt`、`logs/02.txt` | canonical stdout |
 | 腳本 | `scripts/03_dof_nogo.py` | T4 二分 no-go：rank/dof、吸收性、(B) γ-格全搜、成本閘（9/9 PASS） |
 | 數據 | `data/03_dof_nogo.json` | (B) 最佳擬合、44P9 bit、吸收 300/300 |
-| 文檔 | `docs/01_r2_prereg.md`、`docs/02_r2_result.md`、`docs/03_dof_nogo_prereg.md`、`docs/04_dof_nogo_result.md` | 兩輪凍結判準；R2 結果；T4 收案 ＋ 反駁條件 |
+| 腳本 | `scripts/04_t5_invariant_nogo.py` | T5：(ℝ₊)⁹ 作用自由、不變量環平凡、三類形式吸收、γ 空間恆等（8/8 PASS） |
+| 數據 | `data/04_t5_invariant_nogo.json` | 不變量檢定、加性 21 條對偶族、乘性重合 0 |
+| 文檔 | `docs/01_r2_prereg.md`、`docs/02_r2_result.md`、`docs/03`–`docs/06` | 兩輪凍結判準；R2 結果；T4 收案；T5 形式無關 no-go ＋ 反駁條件 |
 
 ## 為何值得立此 M
 

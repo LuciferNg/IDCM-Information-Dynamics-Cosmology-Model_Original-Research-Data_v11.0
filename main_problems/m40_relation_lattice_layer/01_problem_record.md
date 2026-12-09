@@ -5,7 +5,7 @@ pid:     M40
 title:   關係格層：結構可否供質量之乘性關係（sum rule），而唔係數值比
 state:   closed
 verdict: negative
-flags:   opened-from-M36-M38; relation-lattice; round1-done; r2-done; scan-form-closed; t4-nogo
+flags:   opened-from-M36-M38; relation-lattice; round1-done; r2-done; scan-form-closed; t4-nogo; t5-form-agnostic-nogo
 owner:   M40
 created: 2026-12-04
 updated: 2026-12-05
@@ -151,3 +151,36 @@ S5 R2 地板 E_single = 0.974685 > 0.01（與 T4 獨立）
 | MQ1 | 非 M₀ 型族系統掃描 | ✅ 已做（R2 三族，§六）：無內容 |
 | MQ5 | 味指數指派 | ⚪ **dissolved** —— T4 顯示結論與指派無關；反駁條件見 docs/04 §五（提供 (A) 即重開） |
 | MQ2／MQ3 | 加性／三體以上 | 🔴 不變（前者疑與 M26 §六 同型；後者 E 爆炸） |
+
+## §八 T5：形式無關 no-go（2026-12-05 四輪，本 M 內推）
+
+凍結 `docs/05_t5_prereg.md`；結果 `docs/06_t5_result.md`；`scripts/04_t5_invariant_nogo.py` **8/8 PASS**。
+
+**判：🔴 negative（強化）—— T4 唔係「乘性條款」，係不變量論之特例。**
+
+```
+讀出式 m_f = M₀γ_{n_f}C_f 帶 (ℝ₊)⁹ 逐味標度作用（C_f → λ_f C_f ⟹ m_f → λ_f m_f）
+S1 作用自由（200 隨機 C：保持 m 不變之 λ 唯一 = 全 1，偏差 0.0）⟹ 軌道 0 維 ⟹ 不變量環平凡
+⟹ 結構預言 ⟺ C-無關 ⟹ 【任何形式】皆無非平凡質量關係（乘性／加性／三體／光滑一律）
+S2 乘性 support-3 指數∈{±1,±2}：344,064 組合，非平凡 338,688，C-無關者 5,376 全部係 a=b 恆等 ⟹ 非平凡 C-無關 = 0
+S3 隨機 λ 不變次數：mult 0 / add 0 / three 0（/100）
+S5 吸收性（只改一個 C_k）：mult 4.44e−16、add 4.44e−16、three 3.33e−16
+S6 1 bit／條（C 空間 9 → 8 維）；預算 0 bit
+```
+
+**γ 空間新事實（解釋 R1／R2 為何掃唔到）**
+
+```
+S4a 加性 γ_a+γ_b = γ_c（互異）恰 21 條，且全部係對偶恆等 γ_n+γ_{44−n} = γ_44 = 4 ⟹ 唯一族，無第二類
+S4b 乘性 γ_aγ_b = γ_cγ_d 重合類 = 0 ⟹ γ 空間本身無乘性關係
+⟹ 「關係內容」全部住喺 γ 空間（對偶 21 條同族）；質量空間係 C 之像而 C 自由 ⟹ 質量空間零關係內容
+```
+
+**MQ2／MQ3 歸約關閉（三路獨立，零重推）**
+
+| # | 路徑 | 判 |
+|:-:|:--|:--|
+| MQ2 加性 `m_k = m_i + m_j` | ① T5 吸收（殘差 4.44e−16）② C-無關需 `C_i=C_j=C_k` ⟹ (B)，已被 docs/04 雙閘否證 ③ 語料 M26 §六（容量得、選模失）＋ M33（cap_d = 783.96 < 跨度；18.469 bit vs 0）| 🔴 封 |
+| MQ3 三體以上 | T5 已覆蓋（S3 three-form、S5 三體吸收）；E 隨 combo 爆炸（docs/02 §五）| 🔴 封 |
+
+反駁條件同 T4（`docs/06 §五`）：提供 C-無關之非平凡質量關係，或 C_f 之結構式。
