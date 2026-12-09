@@ -5,7 +5,7 @@ pid:     M40
 title:   關係格層：結構可否供質量之乘性關係（sum rule），而唔係數值比
 state:   closed
 verdict: negative
-flags:   opened-from-M36-M38; relation-lattice; round1-done; r2-done; scan-form-closed; t4-nogo; t5-form-agnostic-nogo
+flags:   opened-from-M36-M38; relation-lattice; round1-done; r2-done; scan-form-closed; t4-nogo; t5-form-agnostic-nogo; r5-done; bit-lower-bound-8.98
 owner:   M40
 created: 2026-12-04
 updated: 2026-12-05
@@ -84,3 +84,14 @@ S5 吸收殘差 ≤ 4.44e−16（三類形式）｜S6 每條關係 codim 1、預
 ⟹ MQ2（加性）／MQ3（三體）由歸約關閉，零重推（M26 §六／M33 判詞獨立吻合）
 反駁條件：C-無關之非平凡質量關係，或 C_f 之結構式（docs/06 §五）
 ```
+## §七 第五輪（R5）：奇支終判 ＋ bit 下界
+
+```
+前件：取偶 Z2 為真（γ_n(88)≡γ̃_2n(176) 殘差 0、奇模 0/44 落偶譜）；偶支已花於 γ_max=B=4
+P1 奇支    🔴 格填 6/9 味出 10%｜有界 X_min=1547.84｜φ^k b,c 出 1%
+P2 下界    🔴 「1 bit」否證：需 8.9773 bit，架構供 1 bit，缺口 7.9773
+尺度算術    質量跨度 337,945.90 / γ 跨度 784.96 ⟹ C_f 跨 430.52（γ 只解釋 1/431）
+腳本        scripts/06 7/7 PASS｜logs/06.txt（首跑 logs/06a_prepolarity.txt 原文保留）
+```
+
+反駁條件見 `docs/08 §6`（R-1…R-5）。**下一步入口**：奇支以外之未花 ℤ₂（R-5）。

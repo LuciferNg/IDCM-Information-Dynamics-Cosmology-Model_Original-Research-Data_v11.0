@@ -5,7 +5,7 @@ pid:     M40
 title:   關係格層：結構可否供質量之乘性關係（sum rule），而唔係數值比
 state:   closed
 verdict: negative
-flags:   opened-from-M36-M38; relation-lattice; round1-done; r2-done; scan-form-closed; t4-nogo; t5-form-agnostic-nogo
+flags:   opened-from-M36-M38; relation-lattice; round1-done; r2-done; scan-form-closed; t4-nogo; t5-form-agnostic-nogo; r5-done; bit-lower-bound-8.98
 owner:   M40
 created: 2026-12-04
 updated: 2026-12-05
@@ -199,5 +199,42 @@ S4b 乘性 γ_aγ_b = γ_cγ_d 重合類 = 0 ⟹ γ 空間本身無乘性關係
 | 4 | T4 二分 no-go（乘性） | `docs/03`｜`scripts/03`（9/9）｜`data/03`｜`docs/04` |
 | 5 | T5 形式無關 no-go（不變量論） | `docs/05`｜`scripts/04`（8/8）｜`data/04`｜`docs/06` |
 | 6 | 收官審計 ＋ 結論摘要 | `scripts/05`（8/8）｜`logs/05`｜`final_result.md` |
+| 7 | R5 奇支終判 ＋ bit 下界 | `docs/07`｜`scripts/06`（7/7）｜`data/06`｜`docs/08` |
 
 四輪腳本重跑 42/42 PASS、四支 stdout 逐位 byte-identical、`data/*.json` 重跑後無變。
+
+## §十 第五輪（R5）：奇支終判 ＋ 關係層 bit 下界
+
+**前件**（第四輪後新事實）：88 ⊂ 176 之取偶 ℤ₂ 係真 bit —— `γ_n(88) ≡ γ̃_{2n}(176)`（44/44 殘差 0）、176 奇模 44 個全不落偶譜。
+偶支已花（令 `γ_max = B = 4` 精確，B 已被 M37-H2／O85／O168 用盡），奇支（44 個模）空置 ⟹ 曾為 1 bit 之唯一候選來源。
+
+**預註冊** `docs/07_r5_prereg.md`（P1 三支、P2 兩下界，判死條件先寫死）｜**執行** `scripts/06` **7/7 PASS**｜`docs/08`。
+
+### P1 奇支可承載性 —— 三支全死
+
+| 支 | 判準 | 實測 | 判 |
+|:-:|:--|:--|:-:|
+| (i) 格填 `C_f≡1` | ≥1 味 `dev > 10%` | **6/9**（t 1.55e3、b 36.5、c 10.4、tau 14.9、e 0.424、u 0.244）；只 s/d/mu 過 | 🔴 |
+| (ii) 有界 `C_f ∈ [1/X,X]` | `X_min > 10` | `X_min = m_t/(M₀γ_max) = **1547.8438**` ⟹ 4 重味無解 | 🔴 |
+| (iii) `C_f = φ^k` | ≥1 味 `dev > 1%` | 7/9 過 1%，**b 1.042e−2、c 1.077e−2 超**；且 9 個獨立 k ⟹ 57.06 bit | 🔴 |
+
+### P2 關係層 bit 下界 —— 「1 bit 足夠」否證
+
+```
+B1 = log₂(504)                    = 8.9773 bit   （組合：9·8·7 條覆蓋）
+B2 = log₂(質量跨度/γ跨度)          = 8.7499 bit   （尺度：337,945.90 / 784.96）
+B_max = 8.9773 bit  ≫  架構容量 1 bit ⟹ 缺口 7.9773 bit
+```
+
+**尺度算術**：質量跨度 337,945.90 對 γ 跨度 784.96（偶）／3,137.86（奇）⟹ 所需 `C_f` 跨度 430.52／107.70。
+即 `γ` 譜最多解釋質量跨度之 1/431，`C_f` 係主載體 —— 故此「γ-格填充」在任何扇區皆無解，非掃描結果而係尺度恆等。
+
+### 地位變化
+
+```
+舊（R2–T5）：條件性 no-go —— 需 C_f 有結構（≥1 bit）
+新（R5）   ：量化 no-go  —— 需 ≥ 8.9773 bit，架構離散容量 = 1 bit
+C_f 之內部唯一候選（奇支）已終判；其餘來源全部在味讀出層（M14/M15）或新扇區
+```
+
+**反駁條件**（`docs/08 §6`）：R-1 格填 9 味全 ≤ 10%；R-2 `X_min ≤ 10`；R-3 `φ^k` 覆蓋 9 味 ≤ 1% 且 k 有結構；R-4 零參數 ≤1 bit 覆蓋 504 條；R-5 找到奇支以外之未花 ℤ₂。

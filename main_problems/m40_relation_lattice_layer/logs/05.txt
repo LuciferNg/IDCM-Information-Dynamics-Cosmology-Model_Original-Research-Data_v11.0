@@ -3,12 +3,12 @@ M40 scripts/05 — 收官審計
 ================================================================================================
   [PASS] A1: final_result 無歷史殘留（檢項：日期／⚠／原先後來／舊值→新值）＝ 乾淨
   [PASS] A2: 狀態標頭屬四態之一（讀到：🔴）
-  [PASS] A3: 🔴 否證段存在且列 9 條（防下個 session 重推）
+  [PASS] A3: 🔴 否證段存在且列 13 條（防下個 session 重推）
   [PASS] A4: final_result 數字與 data/*.json 一致：E_single=0.974685✓, L0=33.029240508130✓, bits=47.870✓, 44P9=2.5726e14✓, additive21=21✓, prod0=0✓, det=2.779e-24✓, mc=41.9 vs 42✓, E_families=17.3/1314/10.9✓
-  [PASS] A5: 四支 logs 完整：01.txt 8/8 PASS｜02.txt 17/17 PASS｜03.txt 9/9 PASS｜04.txt 8/8 PASS
-  [PASS] A6: 四輪 PASS 總計 = 42（8+17+9+8 = 42）
-  [PASS] A7: 產物齊全：docs 6, data 4, logs 5, scripts 5＋final_result.md=True
-  [PASS] A8: 01_problem_record 含增量節：## §六、## §七、## §八
+  [PASS] A5: 四支 logs 完整：01.txt 8/8 PASS｜02.txt 17/17 PASS｜03.txt 9/9 PASS｜04.txt 8/8 PASS｜06.txt 7/7 PASS
+  [PASS] A6: 全部輪次 PASS 總計 = 49（8+17+9+8+7 = 49）
+  [PASS] A7: 產物齊全：docs 8, data 5, logs 7, scripts 6＋final_result.md=True
+  [PASS] A8: 01_problem_record 含增量節：## §六、## §七、## §八、## §十
 
 ================================================================================================
 RESULT 8/8 PASS
