@@ -1,0 +1,19 @@
+     d=1  median=1.01658423  window=1.730 decades  (npts=90)
+     d=2  median=2.03316846  window=1.730 decades  (npts=90)
+     d=3  median=3.04975269  window=1.730 decades  (npts=90)
+[PASS] A1    numpy 直枚舉 + 中位數：d = 1 → 1.01658423（窗 1.730 decades）；scripts/10 = 1.01658
+[PASS] A2    numpy 直枚舉 + 中位數：d = 2 → 2.03316846（窗 1.730 decades）；scripts/10 = 2.03317
+[PASS] A3    numpy 直枚舉 + 中位數：d = 3 → 3.04975269（窗 1.730 decades）；scripts/10 = 3.04975
+[PASS] A4_0.3 t=0.3：K₂ − K₁² = 5.55e-17，K₃ − K₁³ = 5.55e-17（因子化）
+[PASS] A4_2  t=2：K₂ − K₁² = 0.00e+00，K₃ − K₁³ = 1.73e-18（因子化）
+[PASS] A4_40 t=40：K₂ − K₁² = 8.67e-19，K₃ − K₁³ = 4.07e-20（因子化）
+[PASS] B1    W² 在 g→4g（Ω=2）下之比 = 0.0625（預期 1/16 = Ω⁻⁴）
+[PASS] B2    W² 在 g→9g（Ω=3）下之比 = 0.01234567901（預期 1/81）
+[PASS] B3    Weyl 之跡 max|g^{μρ}W_{μνρσ}| = 5.01e-52（= 0）
+[PASS] C1    Cholesky 重建 |g| = LLᵀ：殘差 5.35e-51 ⟹ 與 GS 無關之第二算法確認成 frame 存在
+[PASS] C2    FLRW（解析框架）封閉量非零項 = 6 ⟹ 框架非精確（與 scripts/08 一致）
+[PASS] D1    1,601 點網格之中位數 = 1.016583241（與 801 點之 1.01658 差 3.24e-6）
+[PASS] E1    R2 scripts 之界外路徑字面：0
+
+R2 獨立審計：numpy 直枚舉 / Weyl 共形縮放 / Cholesky 框架 / 網格穩健 / 範圍。
+RESULT 13/13 PASS

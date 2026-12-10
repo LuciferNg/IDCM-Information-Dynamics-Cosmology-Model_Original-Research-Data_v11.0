@@ -27,6 +27,12 @@ run 04_t4.txt              scripts/04_t4_l4_consistency.py
 run 05_t5.txt              scripts/05_t5_variable_barrier.py
 run 06_t6.txt              scripts/06_t6_route_table.py
 run 07_audit.txt           scripts/07_audit_independent.py
+# ---- R2：殘留 AF1／AF2 攻堅（docs/08 預註冊）
+run 08_af1.txt             scripts/08_af1_exact_frame.py
+run 09_af1.txt             scripts/09_af1_equivalence.py
+run 10_af2.txt             scripts/10_af2_spectral_dim.py
+run 11_af2.txt             scripts/11_af2_equivariance.py
+run 12_audit_r2.txt        scripts/12_audit_r2.py
 
 if [ "$EXEC" -eq 1 ]; then
   echo "fail=$fail"

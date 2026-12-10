@@ -1,0 +1,17 @@
+[PASS] A4_flat flat：eᵀηe 與目標度量逐格相同（框架確實正交）
+[PASS] A4_FLRW FLRW：eᵀηe 與目標度量逐格相同（框架確實正交）
+[PASS] A4_Schwarzschild Schwarzschild：eᵀηe 與目標度量逐格相同（框架確實正交）
+[PASS] A1    平坦（φ=二次多項式）：封閉量非零項 = 0／256（符號恆零 ⟹ e = dφ 精確）
+[PASS] A1b   同一平坦案例：max|Riem| = 1.22e-50 ⟹ 「精確」與「平坦」同時成立
+[PASS] A2    FLRW：封閉量非零項 = 6（例：d_t e¹_x = 2/(3*t**(1/3))）⟹ e 唔精確
+[PASS] A2b   FLRW：max|Riem| = 0.81867（≠0）⟹ 由定理，唔可能存在精確框架
+[PASS] A3    Schwarzschild：封閉量非零項 = 8 ⟹ e 唔精確（儘管 R = 0）
+[PASS] A3b   Schwarzschild：R = -4.16e-52（=0）但 max|Riem| = 0.68955（≠0）⟹ 判別量係 Riem，唔係 R
+[PASS] A5a   GS 框架正交歸一：max|g(u_a,u_b) − η_ab| = 2.67e-51
+[PASS] A5b   E_GS = U⁻¹：eᵀηe − g 之最大殘差 = 2.67e-51
+[PASS] A5c   梯度框架 e_grad = Jᵀ 確為 g 之正交餘框架（殘差 2.67e-51）
+[PASS] A5    Λ = e_grad·U 滿足 ΛᵀηΛ = η（殘差 2.67e-51）⟹ 兩框架差一個 Lorentz 變換
+
+M43-T3：e 精確 ⟺ g 平坦。故「非拉回框架」= 「d e ≠ 0」= 非平坦，
+曲率嚟自框架之非完整性，唔係嚟自 𝒯；而框架 = 度量之等價編碼（scripts/09）。
+RESULT 13/13 PASS
