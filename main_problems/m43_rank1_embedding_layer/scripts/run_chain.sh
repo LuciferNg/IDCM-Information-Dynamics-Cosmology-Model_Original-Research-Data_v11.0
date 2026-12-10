@@ -37,6 +37,9 @@ run 12_audit_r2.txt        scripts/12_audit_r2.py
 run 13_af3.txt             scripts/13_af3_conformal_sector.py
 run 14_af3.txt             scripts/14_af3_l4_ledger.py
 run 15_audit_r3.txt        scripts/15_audit_r3.py
+# ---- R4：場層 5 函數之深化（docs/15 預註冊）
+run 16_af4.txt             scripts/16_af4_dichotomy.py
+run 17_audit_r4.txt        scripts/17_audit_r4.py
 
 if [ "$EXEC" -eq 1 ]; then
   echo "fail=$fail"

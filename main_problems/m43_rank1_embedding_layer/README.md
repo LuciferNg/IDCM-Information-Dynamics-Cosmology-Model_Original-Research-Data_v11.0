@@ -24,12 +24,15 @@
 
 ## 狀態
 
-🔴 **已收案（`closed`，`verdict = falsified`）** — 2026-12-10 推導輪完成。
+🔴 **已收案（`closed`，`verdict = falsified`）** — 2026-12-10 推導輪（R1–R4）完成。
 
 ```
 判詞：4→4 拉回 e^*η 必平坦（Riem ≡ 0）⟹ L4 之 R 不可重現（K4）
       ；g mod Diff 物理自由度 = 0（K2）；達 6 需 N = 10 ⟹ dof > 0（K3／F5）
       ；𝒯 連續標籤 ≤ 2 ⟹ 4 變量依賴本身不可達（新屏障 B4）
-機核：scripts/00–07 全鏈 133/133 PASS，run_chain.sh --run fail=0
-入口：final_result.md（判詞＋否證清單＋殘餘台帳）、docs/01（預註冊）、docs/07（獨立審計）
+殘留四輪：AF1 🔴 關閉（框架≡度量）｜AF2 🟡 3 鏈路線｜AF3 🟡 背景可支撐／張量不可
+          ｜AF4 🔴 二分法（甲：剛性 0 函數；乙：輸入）⟹「5 函數」= 盲核
+機核：scripts/00–17 全鏈 232/232 PASS，run_chain.sh --run fail=0
+入口：final_result.md（判詞＋否證清單＋殘餘台帳）、docs/01（R1 預註冊）、
+      docs/08（R2）、docs/12（R3）、docs/15（R4）；審計 docs/07、11、14、17
 ```
