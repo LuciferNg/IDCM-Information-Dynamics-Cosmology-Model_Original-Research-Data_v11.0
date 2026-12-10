@@ -1,0 +1,35 @@
+[PASS] A1    上游 script 之 chk 名解析：23 條（sha 2a566046a906fa62）
+
+逐項分類（23 條）：
+  [background] S1-1  omega_ring = c/R_world = 72.590027 km/s/Mpc
+  [background] S1-2  T_ring = 2piR/c = 84.6348 Gyr
+  [background] S1-3  T_ring*omega_ring = 2pi (T=2pi/omega, dev<0.05%)
+  [background] S1-4  s_max = piR_world = 12974.6 Mpc
+  [background] S1-5  lambda_sync = L_ring/88 = piR/44 = 294.8770 Mpc
+  [background] S1-6  H_CMB = omega_ring(1-pi/44) = 67.4071 (Planck 0.087sigma)
+  [unclassified] S1-7  l_nyq = log4(18) = 2.0849625
+  [background] S1-8  Nyquist D_A(l_nyq)/s_max = 0.963228 (非 0.9990)
+  [vacuum    ] S2-1  exp(-V_L) = rho_L/M_Pl^4 (定義)
+  [vacuum    ] S2-2  Lambda_eff = 8pi*M_Pl^2*exp(-V_L) (V_L 無量綱)
+  [vacuum    ] S2-3  rho_L^(1/4) = 2.246 meV (真空標度)
+  [vacuum    ] S2-4  Omega_L = 41/60 = 61.5/90 = 0.6833333
+  [vacuum    ] S2-5  Omega_L vs Planck 0.6847 (dev < 1.5%)
+  [matter    ] S3-1  m_e = M0*g1*L6/F5 = 0.5118 MeV (obs 0.511, <0.5%)
+  [matter    ] S3-2  m_mu = M0*g7*15.5 = 105.80 MeV (obs 105.66, <0.5%)
+  [matter    ] S3-3  m_tau = M0*g20*37 = 1770.8 MeV (obs 1776.86, <0.5%)
+  [matter    ] S3-4  y_e = sqrt(2)m_e/v = 2.94e-6
+  [matter    ] S3-5  y_mu = sqrt(2)m_mu/v = 6.08e-4
+  [matter    ] S3-6  y_tau = sqrt(2)m_tau/v = 1.02e-2
+  [matter    ] S3-7  kappa^2 = M0 (量綱 M^2; 非 kappa=sqrt(M0) 標籤)
+  [matter    ] S3-8  lambda_WH = mu2/123 = lambda_self = 1/<W>^2 (三讀法一數)
+  [matter    ] S3-9  sum gamma_n (n=1..44) = 90
+  [matter    ] S3-10 <W>^2 = mu2/(2*lambda) = 61.5
+[PASS] A2    張量扇區項 = 0（凍結表全掃）⟹ 帳本對 Weyl／TT／graviton 完全盲
+[NOTE] A3    凍結表覆蓋 22/23；未分類 = 1 項（S1-7  l_nyq = log4(18) =）—— 屬表之覆蓋缺口，按禁區 Z2 **不事後加詞**；缺口不在 tensor 類，唔影響 A2 之判詞
+[PASS] A4    上游兩處計數可解析：canonical log = 23/23、docs/04 宣稱 = 34/34
+[PASS] A5    ★ 兩數不一致（23/23 vs 34/34）—— 屬上游記帳域，本記錄只記錄、不裁決（禁區 Z1）
+[PASS] A6    可解析之 chk 名數（23）與 canonical log 之計數（23）一致 ⟹ 分類覆蓋完整帳本
+
+扇區分佈：background 7／vacuum 5／matter 10／tensor 0 ⟹ 帳本唔測試形狀扇區。
+上游計數差異（23/23 vs 34/34）已記錄，不裁決。
+RESULT 5/5 PASS

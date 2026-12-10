@@ -33,6 +33,10 @@ run 09_af1.txt             scripts/09_af1_equivalence.py
 run 10_af2.txt             scripts/10_af2_spectral_dim.py
 run 11_af2.txt             scripts/11_af2_equivariance.py
 run 12_audit_r2.txt        scripts/12_audit_r2.py
+# ---- R3：殘留 AF3 攻堅（docs/12 預註冊）
+run 13_af3.txt             scripts/13_af3_conformal_sector.py
+run 14_af3.txt             scripts/14_af3_l4_ledger.py
+run 15_audit_r3.txt        scripts/15_audit_r3.py
 
 if [ "$EXEC" -eq 1 ]; then
   echo "fail=$fail"

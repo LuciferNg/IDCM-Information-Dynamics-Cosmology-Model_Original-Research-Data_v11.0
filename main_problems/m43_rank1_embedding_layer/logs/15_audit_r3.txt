@@ -1,0 +1,12 @@
+[PASS] A1    R[Ω(x)²η] 由定義自算 = -6*Derivative(O(x), (x, 2))/O(x)**3；閉式 −6Ω⁻³□Ω 之差 = 0
+[PASS] A2    R[Ω(t)²η] 由定義自算 = 6*Derivative(P(t), (t, 2))/P(t)**3 ⟹ 閉式（t 方向）亦中
+[PASS] B1    有限差分版：√−gR = -14.4 vs 6(∂Ω)² − 6∂·(Ω∂Ω) = -14.4（差 1.2e-9，FD 截斷級）
+[PASS] C1    W(Ω²g) / W(g) = 4.0（Ω = 2 ⟹ 預期 Ω² = 4）⟹ 共形變換律成立
+[PASS] C2    基準（Bianchi I）max|W| = 0.072028 ≠ 0 ⟹ 變換律測試非空轉
+[PASS] D1    TT（k ∥ x，h_yy = −h_zz）：max|W| = 0.0018917 ⟹ 唔係單一座標巧合
+[PASS] E1    行級解析（唔用引號正則）：chk 行數 = 23；canonical log 計數 = 23 ⟹ 一致
+[PASS] E2    該 23 行中張量扇區字面命中 = 0 ⟹ 與 scripts/14 之結論一致（tensor = 0）
+[PASS] F1    R3 scripts 之界外路徑字面：0
+
+R3 獨立審計：定義自算 R（兩方向）／有限差分散度／Weyl 變換律／TT 換方向／帳本另一解析法。
+RESULT 9/9 PASS
