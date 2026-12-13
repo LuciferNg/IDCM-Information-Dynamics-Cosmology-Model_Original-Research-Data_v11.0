@@ -1,0 +1,87 @@
+{
+ "crossrep": {
+  "v5": {
+   "rank": 1,
+   "forced_degen": true
+  },
+  "v3": {
+   "rank": 2,
+   "forced_degen": true
+  },
+  "generic": {
+   "rank": 3,
+   "forced_degen": false
+  }
+ },
+ "homogeneity": {
+  "33_v5": true,
+  "33_generic": true,
+  "3x_v5": true,
+  "3x_generic": true
+ },
+ "v2_rank": [
+  3,
+  6
+ ],
+ "rows": [
+  {
+   "gate": "R0 machinery reproduction (head of 01_r1 silent)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "V1a same-rep (3,3;5;2) dim = 3, invariant under all 60",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "gate": "V1b cross-rep (3,3p;5;2) dim = 3, invariant under all 60",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "gate": "V2 cross-rep: Y^T is NOT in the same operator space (no Sym^2 channel; 3 vs larger span)",
+   "ok": true,
+   "detail": "rank(space)=3 rank(space + transposes)=6"
+  },
+  {
+   "gate": "V3a invariant form on V3: dim 1, symmetric, nondegenerate",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "V3b invariant form on V3': dim 1, symmetric, nondegenerate",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "V5 M = B3p^-1 Y B3^-1 Y^T is congruence-covariant (eigenvalues basis-independent)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "V4 cross-rep: rank = 2 at both axes (same as same-rep), rank 3 generically",
+   "ok": false,
+   "detail": "{'v5': 1, 'v3': 2, 'generic': 3}"
+  },
+  {
+   "gate": "V6 Y(z phi) = z^2 Y(phi) exactly (same-rep AND cross-rep, axes AND generic) -> single flavon gives one common phase only",
+   "ok": true,
+   "detail": "(True, True, True, True)"
+  },
+  {
+   "gate": "W3 consequence: no single-flavon rep assignment can produce CP violation (delta in {0, pi})",
+   "ok": true,
+   "detail": "real coefficients + common z^2 phase"
+  },
+  {
+   "gate": "W4 cross-rep branch is dead either way (forced degeneracy OR no single-flavon CP)",
+   "ok": true,
+   "detail": "degen v5/v3 = True/True ; homogeneity = True/True"
+  }
+ ],
+ "summary": {
+  "pass": 10,
+  "fail": 1
+ }
+}
