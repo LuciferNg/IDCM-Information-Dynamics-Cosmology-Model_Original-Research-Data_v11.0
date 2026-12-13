@@ -1,0 +1,10 @@
+[INFO] |stab(v5)|, |N(<g5>)| | (10, 10)
+[INFO] |stab(v3)|, |N(<g3>)| | (6, 6)
+[PASS] stab(v5) is EXACTLY the normaliser N(<g5>) (same element set)
+[PASS] stab(v3) is EXACTLY the normaliser N(<g3>) (same element set)
+[PASS] index [N(<g>):<g>] = 2 in both cases (the ratio 10/6 vs 5/3 is structural, not a scale slip) | (2.0, 2.0)
+[INFO] |orbit(v5)|, |orbit(-v5)|, -v5 in orbit(v5)? | (6, 6, False)
+[PASS] orbit sizes are 6 (60/10) and -v5 lies in a DIFFERENT orbit of the same size (=> |phi| and -|phi| are not A5-equivalent) | 6
+[PASS] the 5A-axis and 5B-axis vectors are NOT proportional (the two chiralities give distinct VEVs)
+
+SUMMARY: PASS=5 FAIL=0
