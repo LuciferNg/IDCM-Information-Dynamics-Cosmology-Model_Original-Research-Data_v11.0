@@ -1,0 +1,87 @@
+{
+ "stabilisers": {
+  "5fold": 10,
+  "3fold": 6,
+  "2fold": 2
+ },
+ "axis_counts": {
+  "5fold": 6,
+  "3fold": 10,
+  "2fold": 30
+ },
+ "V5B_same_physics": true,
+ "invariants_v5": [
+  2,
+  true
+ ],
+ "invariants_5B": [
+  2,
+  true
+ ],
+ "rows": [
+  {
+   "gate": "R0 machinery reproduction (head of 01_r1 silent)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "C3 V5B IS in the (A5 x scale) orbit of V5AX (so the two 5-fold chiralities are the SAME physical point)",
+   "ok": true,
+   "detail": "hits: +10 / -10"
+  },
+  {
+   "gate": "C4a stabiliser orders are 10 / 6 / 4",
+   "ok": false,
+   "detail": "(10, 6, 2)"
+  },
+  {
+   "gate": "C4b axis counts = 60/|stab| = 6 / 10 / 15 (matches icosahedron 12 vertices / 20 faces / 30 edges)",
+   "ok": false,
+   "detail": "(6, 10, 30)"
+  },
+  {
+   "gate": "POSTHOC-1 a 2A involution has a 3-dimensional fixed space in V5 (so \"2-fold axis\" is not a 1-dim line here)",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "gate": "POSTHOC-2 the orbit of a generic fixed vector of a 2A involution has 30 points (= 60/2, the stabiliser of that vector is just <g>)",
+   "ok": true,
+   "detail": "30"
+  },
+  {
+   "gate": "space built: dim = 3 (m=2 anchor)",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "gate": "C1 Y(-v5) spans the SAME space as Y(v5) (m=2: even degree -> sign invisible)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "C1b same at a generic point",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "C2 -v5 is the SAME physical point as v5 (lambda = -1) => R6b \"discrete label\" claim must be withdrawn",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "C5 the 5B axis gives the same congruence-invariants (rank 2, symmetric) as v5",
+   "ok": true,
+   "detail": "((2, True), (2, True))"
+  },
+  {
+   "gate": "C5b both 5-fold axis types give rank 2 (consistent with R3/R4 no-go, no new branch)",
+   "ok": true,
+   "detail": "(2, 2)"
+  }
+ ],
+ "summary": {
+  "pass": 10,
+  "fail": 2
+ }
+}
