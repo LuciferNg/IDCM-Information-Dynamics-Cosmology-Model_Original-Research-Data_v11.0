@@ -1,0 +1,19 @@
+[PASS] R0 machinery reproduction (head of 01_r1 silent)
+[PASS] T1 dim O = 3 (n_2 anchor; relations do not change it) | 3
+[PASS] T2a invariant-form space on V3 has dimension 1 | 1
+[PASS] T2b B symmetric and nondegenerate | (True, '20/27')
+[PASS] T3 M = B^-1 Y is congruence-covariant (eigenvalues basis-independent)
+[INFO] v5: discriminants =  | ['0', '0', '0', '0', '0', '0', '0']
+[INFO] v3: discriminants =  | ['0', '0', '0', '0', '0', '0', '0']
+[INFO] generic: discriminants =  | ['(155205522408033/262144-3205923245325/32768*sqrt5)', '(4816185056037703927593/4096000000-29726071882979059089/204800000*sqrt5)', '(678403040938345053/64000000+1244817717951591/800000*sqrt5)', '(72050575864267991637/64000000+219233893883884209/1600000*sqrt5)', '(6606563862877508817/4096000000-40776504640574841/204800000*sqrt5)', '(567356880677208879213/4096000000+9258638019675931467/204800000*sqrt5)', '(938686808114807582676033/4096000000+20500822299965806093977/204800000*sqrt5)']
+[PASS] T4 v5: every sampled element has a degenerate eigenvalue pair (disc = 0, incl. 4th/5th samples)
+[PASS] T5 v3: same (disc = 0 for all samples)
+[PASS] T6 generic: discriminants nonzero (no forced degeneracy) | (155205522408033/262144-3205923245325/32768*sqrt5)
+[PASS] T7 degenerate result holds on the whole 2-dim span: disc(c1,c2) vanishes on a 7x7 integer grid (degree <= 6 in each c => identically zero by interpolation) | 49 grid points
+[PASS] T7b same grid check at v3 | 49 grid points
+[INFO] dof/observable account | {'dof_per_sector_generic': 3, 'dof_per_sector_axis': 2, 'observables': 9, 'two_sectors_generic': 6, 'two_sectors_axis': 4, 'pred_no_scale_subtraction_generic': 3, 'pred_no_scale_subtraction_axis': 5, 'pred_with_scale_subtraction_generic': 1, 'pred_with_scale_subtraction_axis': 3}
+[PASS] T8a axis branch: nominal predictions positive (9 - 4 = 5; with scales 7 - 4 = 3)
+[PASS] T8b generic (viable) branch: with scale subtraction the account is NOT favourable (7 - 6 = 1) and without it negative-to-zero (9 - 6 = 3, all eaten by phases/mixing degeneracies)
+[PASS] T8c the axis branch is observationally dead (exact degeneracy from T4/T5) => Q4 must use the generic branch, where the account is not favourable => Q4 infeasible
+
+SUMMARY: PASS=13 FAIL=0

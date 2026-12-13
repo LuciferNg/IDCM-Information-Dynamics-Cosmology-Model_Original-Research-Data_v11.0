@@ -1,0 +1,46 @@
+[PASS] R0 machinery reproduction (head of 01_r1 rerun silently; head stops before G12) | 40 PASS / 2 FAIL
+[PASS] R1 operator space dim = 3 (n_2 anchor) | 3
+[PASS] S1a dim of universal annihilator = 3 | 3
+[PASS] S1b image of the coefficient map is the 6-dim symmetric subspace | 6
+[PASS] S1c U is exactly span{Y12-Y21, Y13-Y31, Y23-Y32} (the three symmetry functionals) | rank(U+3 sym) = 3
+[PASS] V5 anti-false-identity: U has dimension exactly 3, not more (no extra "identity")
+[PASS] S2 v5: rank 2, annihilator 7 | (2, 7)
+[PASS] S2 v3: rank 2, annihilator 7 | (2, 7)
+[PASS] S2 generic: rank 3, annihilator 6 | (3, 6)
+[PASS] S4 J1 part of each direction annihilator = 3 (all symmetry identities present everywhere) | {'v5': 3, 'v3': 3, 'generic': 3}
+[PASS] S3 J2 counts = ann - 3: v5 4, v3 4, generic 3 | {'v5': 4, 'v3': 4, 'generic': 3}
+[PASS] S6 evaluation kernel at each axis = 3 - rank = 1 (effective 2 complex coefficients)
+[PASS] S5 no external input: congruence change of generation basis leaves dim U unchanged (=3) | 3
+[INFO] v5 annihilator (7):
+        Y11*(-3/2+1/2*sqrt5) + Y12*(7/2-3/2*sqrt5) + Y13*1
+        Y12*-1 + Y21*1
+        Y11*-sqrt5 + Y12*(-3+3*sqrt5) + Y22*1
+        Y12*-1 + Y23*1
+        Y11*(-3/2+1/2*sqrt5) + Y12*(7/2-3/2*sqrt5) + Y31*1
+        Y12*-1 + Y32*1
+        Y11*-1 + Y33*1
+[INFO] v3 annihilator (7):
+        Y11*(-3/2-1/2*sqrt5) + Y12*(7/2+3/2*sqrt5) + Y13*1
+        Y12*-1 + Y21*1
+        Y11*(-2-3/5*sqrt5) + Y12*(3+9/5*sqrt5) + Y22*1
+        Y11*(-1-2/5*sqrt5) + Y12*(2+6/5*sqrt5) + Y23*1
+        Y11*(-3/2-1/2*sqrt5) + Y12*(7/2+3/2*sqrt5) + Y31*1
+        Y11*(-1-2/5*sqrt5) + Y12*(2+6/5*sqrt5) + Y32*1
+        Y11*(-2-3/5*sqrt5) + Y12*(3+9/5*sqrt5) + Y33*1
+[INFO] generic annihilator (6):
+        Y12*-1 + Y21*1
+        Y11*(461174/556999-583791/2784995*sqrt5) + Y12*(-994989/556999+2032559/2784995*sqrt5) + Y13*(-2059530/556999-281186/2784995*sqrt5) + Y22*1
+        Y11*(-449588/556999+1101376/2784995*sqrt5) + Y12*(-1034356/556999+2874916/2784995*sqrt5) + Y13*(1826121/556999-6179044/2784995*sqrt5) + Y23*1
+        Y13*-1 + Y31*1
+        Y11*(-449588/556999+1101376/2784995*sqrt5) + Y12*(-1034356/556999+2874916/2784995*sqrt5) + Y13*(1826121/556999-6179044/2784995*sqrt5) + Y32*1
+        Y11*(14432999/2227996-32874309/11139980*sqrt5) + Y12*(13525581/2227996-20091979/11139980*sqrt5) + Y13*(-31754283/1113998+59357453/5569990*sqrt5) + Y33*1
+[INFO] universal annihilator U (3):
+        Y12*-1 + Y21*1
+        Y13*-1 + Y31*1
+        Y23*-1 + Y32*1
+[PASS] V1 verdict: the 3 symmetry relations are J1 identities (machine-enforced, phi-independent)
+[PASS] V2 verdict: the remaining 3-4 relations are J2 direction properties (not ring identities)
+[PASS] V3 no J3: no relation requires external input -> K5 not triggered
+[INFO] K2 literal reading: the J2 relations (4 at each axis, 3 generic) hold only on a direction subspace, hence would be called "fit" under a strict literal reading.
+
+SUMMARY: PASS=16 FAIL=0

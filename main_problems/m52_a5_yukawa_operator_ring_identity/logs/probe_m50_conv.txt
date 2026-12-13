@@ -1,0 +1,6 @@
+generic rank = 3
+equivariance test (generic phi, g=3A): rho^T Y rho matched: 0 | rho Y rho^T matched: 0 | neither: 3 of 3
+R3 homomorphism on a few pairs: True
+A X = X (R^T (x) R^T) for all g and all 3 basis operators ? False
+A X = X (R (x) R) for all g and all basis operators ? True
+R5 orthogonal ? False

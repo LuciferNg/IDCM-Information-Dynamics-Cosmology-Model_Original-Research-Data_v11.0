@@ -1,0 +1,130 @@
+{
+ "dof": {
+  "dof_per_sector_generic": 3,
+  "dof_per_sector_axis": 2,
+  "observables": 9,
+  "two_sectors_generic": 6,
+  "two_sectors_axis": 4,
+  "pred_no_scale_subtraction_generic": 3,
+  "pred_no_scale_subtraction_axis": 5,
+  "pred_with_scale_subtraction_generic": 1,
+  "pred_with_scale_subtraction_axis": 3
+ },
+ "disc": {
+  "v5": [
+   "0",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  "v3": [
+   "0",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  "generic": [
+   "(155205522408033/262144-3205923245325/32768*sqrt5)",
+   "(4816185056037703927593/4096000000-29726071882979059089/204800000*sqrt5)",
+   "(678403040938345053/64000000+1244817717951591/800000*sqrt5)",
+   "(72050575864267991637/64000000+219233893883884209/1600000*sqrt5)",
+   "(6606563862877508817/4096000000-40776504640574841/204800000*sqrt5)",
+   "(567356880677208879213/4096000000+9258638019675931467/204800000*sqrt5)",
+   "(938686808114807582676033/4096000000+20500822299965806093977/204800000*sqrt5)"
+  ]
+ },
+ "B": [
+  [
+   "1",
+   "1/3",
+   "1/3"
+  ],
+  [
+   "1/3",
+   "1",
+   "1/3"
+  ],
+  [
+   "1/3",
+   "1/3",
+   "1"
+  ]
+ ],
+ "rows": [
+  {
+   "gate": "R0 machinery reproduction (head of 01_r1 silent)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "T1 dim O = 3 (n_2 anchor; relations do not change it)",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "gate": "T2a invariant-form space on V3 has dimension 1",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "gate": "T2b B symmetric and nondegenerate",
+   "ok": true,
+   "detail": "(True, '20/27')"
+  },
+  {
+   "gate": "T3 M = B^-1 Y is congruence-covariant (eigenvalues basis-independent)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "T4 v5: every sampled element has a degenerate eigenvalue pair (disc = 0, incl. 4th/5th samples)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "T5 v3: same (disc = 0 for all samples)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "T6 generic: discriminants nonzero (no forced degeneracy)",
+   "ok": true,
+   "detail": "(155205522408033/262144-3205923245325/32768*sqrt5)"
+  },
+  {
+   "gate": "T7 degenerate result holds on the whole 2-dim span: disc(c1,c2) vanishes on a 7x7 integer grid (degree <= 6 in each c => identically zero by interpolation)",
+   "ok": true,
+   "detail": "49 grid points"
+  },
+  {
+   "gate": "T7b same grid check at v3",
+   "ok": true,
+   "detail": "49 grid points"
+  },
+  {
+   "gate": "T8a axis branch: nominal predictions positive (9 - 4 = 5; with scales 7 - 4 = 3)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "T8b generic (viable) branch: with scale subtraction the account is NOT favourable (7 - 6 = 1) and without it negative-to-zero (9 - 6 = 3, all eaten by phases/mixing degeneracies)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "T8c the axis branch is observationally dead (exact degeneracy from T4/T5) => Q4 must use the generic branch, where the account is not favourable => Q4 infeasible",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "summary": {
+  "pass": 13,
+  "fail": 0
+ }
+}

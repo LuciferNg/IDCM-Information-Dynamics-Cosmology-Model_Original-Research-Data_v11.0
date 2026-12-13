@@ -1,0 +1,17 @@
+3A element order = 3 | 5A element order = 5
+dim fix(3A) = 1  dim fix(5A) = 1
+v3 = ['1', '0', '1', '1', '0']
+v5 = ['1', '1', '1', '1', '1']
+3A: R5[g] v == v ? True
+5A: R5[g] v == v ? True
+R3 orthogonal in their basis ? False
+R3[g3] = [['0', '(1/2+1/2r5)', '(-1/2+-1/2r5)'], ['0', '1', '(-1/2+-1/2r5)'], ['-1', '(1/2+1/2r5)', '-1']]
+rank texture(v3) = 3
+rank texture(v5) = 2
+num basis operators = 3
+texture(v3)[0] invariant under rho^T . rho ? False
+texture(v3)[1] invariant under rho^T . rho ? False
+texture(v3)[2] invariant under rho^T . rho ? False
+texture(v5)[0] invariant under rho^T . rho ? True
+texture(v5)[1] invariant under rho^T . rho ? True
+texture(v5)[2] invariant under rho^T . rho ? True

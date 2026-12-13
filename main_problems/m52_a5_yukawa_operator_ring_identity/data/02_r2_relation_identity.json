@@ -1,0 +1,147 @@
+{
+ "S5_note": "U and A(phi) depend only on A5 group data; no observed mass enters.",
+ "universal_annihilator": [
+  "Y12*-1 + Y21*1",
+  "Y13*-1 + Y31*1",
+  "Y23*-1 + Y32*1"
+ ],
+ "relations": {
+  "v5": [
+   "Y11*(-3/2+1/2*sqrt5) + Y12*(7/2-3/2*sqrt5) + Y13*1",
+   "Y12*-1 + Y21*1",
+   "Y11*-sqrt5 + Y12*(-3+3*sqrt5) + Y22*1",
+   "Y12*-1 + Y23*1",
+   "Y11*(-3/2+1/2*sqrt5) + Y12*(7/2-3/2*sqrt5) + Y31*1",
+   "Y12*-1 + Y32*1",
+   "Y11*-1 + Y33*1"
+  ],
+  "v3": [
+   "Y11*(-3/2-1/2*sqrt5) + Y12*(7/2+3/2*sqrt5) + Y13*1",
+   "Y12*-1 + Y21*1",
+   "Y11*(-2-3/5*sqrt5) + Y12*(3+9/5*sqrt5) + Y22*1",
+   "Y11*(-1-2/5*sqrt5) + Y12*(2+6/5*sqrt5) + Y23*1",
+   "Y11*(-3/2-1/2*sqrt5) + Y12*(7/2+3/2*sqrt5) + Y31*1",
+   "Y11*(-1-2/5*sqrt5) + Y12*(2+6/5*sqrt5) + Y32*1",
+   "Y11*(-2-3/5*sqrt5) + Y12*(3+9/5*sqrt5) + Y33*1"
+  ],
+  "generic": [
+   "Y12*-1 + Y21*1",
+   "Y11*(461174/556999-583791/2784995*sqrt5) + Y12*(-994989/556999+2032559/2784995*sqrt5) + Y13*(-2059530/556999-281186/2784995*sqrt5) + Y22*1",
+   "Y11*(-449588/556999+1101376/2784995*sqrt5) + Y12*(-1034356/556999+2874916/2784995*sqrt5) + Y13*(1826121/556999-6179044/2784995*sqrt5) + Y23*1",
+   "Y13*-1 + Y31*1",
+   "Y11*(-449588/556999+1101376/2784995*sqrt5) + Y12*(-1034356/556999+2874916/2784995*sqrt5) + Y13*(1826121/556999-6179044/2784995*sqrt5) + Y32*1",
+   "Y11*(14432999/2227996-32874309/11139980*sqrt5) + Y12*(13525581/2227996-20091979/11139980*sqrt5) + Y13*(-31754283/1113998+59357453/5569990*sqrt5) + Y33*1"
+  ]
+ },
+ "ranks": {
+  "v5": 2,
+  "v3": 2,
+  "generic": 3
+ },
+ "ann_dims": {
+  "v5": 7,
+  "v3": 7,
+  "generic": 6
+ },
+ "J1_J2": {
+  "v5": [
+   3,
+   4
+  ],
+  "v3": [
+   3,
+   4
+  ],
+  "generic": [
+   3,
+   3
+  ]
+ },
+ "k2_literal": "3 J1 (identities) + 4 J2 per axis; under K2-literal the J2 set is called fit",
+ "summary": {
+  "pass": 16,
+  "fail": 0
+ },
+ "rows": [
+  {
+   "gate": "R0 machinery reproduction (head of 01_r1 rerun silently; head stops before G12)",
+   "ok": true,
+   "detail": "40 PASS / 2 FAIL"
+  },
+  {
+   "gate": "R1 operator space dim = 3 (n_2 anchor)",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "gate": "S1a dim of universal annihilator = 3",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "gate": "S1b image of the coefficient map is the 6-dim symmetric subspace",
+   "ok": true,
+   "detail": "6"
+  },
+  {
+   "gate": "S1c U is exactly span{Y12-Y21, Y13-Y31, Y23-Y32} (the three symmetry functionals)",
+   "ok": true,
+   "detail": "rank(U+3 sym) = 3"
+  },
+  {
+   "gate": "V5 anti-false-identity: U has dimension exactly 3, not more (no extra \"identity\")",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "S2 v5: rank 2, annihilator 7",
+   "ok": true,
+   "detail": "(2, 7)"
+  },
+  {
+   "gate": "S2 v3: rank 2, annihilator 7",
+   "ok": true,
+   "detail": "(2, 7)"
+  },
+  {
+   "gate": "S2 generic: rank 3, annihilator 6",
+   "ok": true,
+   "detail": "(3, 6)"
+  },
+  {
+   "gate": "S4 J1 part of each direction annihilator = 3 (all symmetry identities present everywhere)",
+   "ok": true,
+   "detail": "{'v5': 3, 'v3': 3, 'generic': 3}"
+  },
+  {
+   "gate": "S3 J2 counts = ann - 3: v5 4, v3 4, generic 3",
+   "ok": true,
+   "detail": "{'v5': 4, 'v3': 4, 'generic': 3}"
+  },
+  {
+   "gate": "S6 evaluation kernel at each axis = 3 - rank = 1 (effective 2 complex coefficients)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "S5 no external input: congruence change of generation basis leaves dim U unchanged (=3)",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "gate": "V1 verdict: the 3 symmetry relations are J1 identities (machine-enforced, phi-independent)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "V2 verdict: the remaining 3-4 relations are J2 direction properties (not ring identities)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "V3 no J3: no relation requires external input -> K5 not triggered",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}
