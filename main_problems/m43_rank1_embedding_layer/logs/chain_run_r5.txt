@@ -1,0 +1,41 @@
+00_curv_lib.txt        scripts/00_curv_lib.py
+RESULT 18/18 PASS
+01_t1.txt              scripts/01_t1_rank_ladder.py
+RESULT 21/21 PASS
+02_t2.txt              scripts/02_t2_flatness.py
+RESULT 17/17 PASS
+03_t3.txt              scripts/03_t3_dimension_mod_diff.py
+RESULT 16/16 PASS
+04_t4.txt              scripts/04_t4_l4_consistency.py
+RESULT 14/14 PASS
+05_t5.txt              scripts/05_t5_variable_barrier.py
+RESULT 14/14 PASS
+06_t6.txt              scripts/06_t6_route_table.py
+RESULT 18/18 PASS
+07_audit.txt           scripts/07_audit_independent.py
+RESULT 15/15 PASS
+08_af1.txt             scripts/08_af1_exact_frame.py
+RESULT 13/13 PASS
+09_af1.txt             scripts/09_af1_equivalence.py
+RESULT 7/7 PASS
+10_af2.txt             scripts/10_af2_spectral_dim.py
+RESULT 11/11 PASS
+11_af2.txt             scripts/11_af2_equivariance.py
+RESULT 11/11 PASS
+12_audit_r2.txt        scripts/12_audit_r2.py
+RESULT 13/13 PASS
+13_af3.txt             scripts/13_af3_conformal_sector.py
+RESULT 13/13 PASS
+14_af3.txt             scripts/14_af3_l4_ledger.py
+RESULT 5/5 PASS
+15_audit_r3.txt        scripts/15_audit_r3.py
+RESULT 9/9 PASS
+16_af4.txt             scripts/16_af4_dichotomy.py
+RESULT 10/10 PASS
+17_audit_r4.txt        scripts/17_audit_r4.py
+RESULT 7/7 PASS
+18_r5.txt              scripts/18_r5_power_counting.py
+RESULT 13/13 PASS
+19_audit_r5.txt        scripts/19_audit_r5.py
+RESULT 9/9 PASS
+fail=0

@@ -32,7 +32,8 @@
       ；𝒯 連續標籤 ≤ 2 ⟹ 4 變量依賴本身不可達（新屏障 B4）
 殘留四輪：AF1 🔴 關閉（框架≡度量）｜AF2 🟡 3 鏈路線｜AF3 🟡 背景可支撐／張量不可
           ｜AF4 🔴 二分法（甲：剛性 0 函數；乙：輸入）⟹「5 函數」= 盲核
-機核：scripts/00–17 全鏈 232/232 PASS，run_chain.sh --run fail=0
+          ｜AF5 🔴 交叉裁決（R5）：乙 horn 由 M50 Q7 獨立同判 ⟹ O221 DoF=2 降為條件性
+機核：scripts/00–19 全鏈 254/254 PASS，run_chain.sh --run fail=0
 入口：final_result.md（判詞＋否證清單＋殘餘台帳）、docs/01（R1 預註冊）、
-      docs/08（R2）、docs/12（R3）、docs/15（R4）；審計 docs/07、11、14、17
+      docs/08（R2）、docs/12（R3）、docs/15（R4）、docs/18（R5）；審計 docs/07、11、14、17、19
 ```

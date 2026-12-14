@@ -40,6 +40,9 @@ run 15_audit_r3.txt        scripts/15_audit_r3.py
 # ---- R4：場層 5 函數之深化（docs/15 預註冊）
 run 16_af4.txt             scripts/16_af4_dichotomy.py
 run 17_audit_r4.txt        scripts/17_audit_r4.py
+# ---- R5：交叉裁決（M50 Q7 ⟷ M43 二分法；docs/18 預註冊）
+run 18_r5.txt              scripts/18_r5_power_counting.py
+run 19_audit_r5.txt        scripts/19_audit_r5.py
 
 if [ "$EXEC" -eq 1 ]; then
   echo "fail=$fail"
