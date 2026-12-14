@@ -411,3 +411,18 @@ R16  docs 33/34｜scripts 17｜data 17｜logs 17｜6 PASS、1 FAIL（FAIL = 判�
   ③ ⟹ lepton 扇區（單凝聚 m=2）算子層推到底：角度無預言、CP 被排除
   餘下屬動力學（位能鎖相、凝聚時序、see-saw 重扇區）⟹ 按指示另開新 M
 ```
+
+## §二十七 動力學缺口整理與新 M 分配（2026-12-14；依調律者指示，本 session 不處理）
+
+```text
+依指示：cross-rep 與 PMNS 留 M52 推（已於 R15/R16 完成）；
+        其餘 v11 動力學問題【整理＋開多個新 M】，留待新 session 推。
+整理文檔：docs/35_v11_dynamics_gap_inventory.md（D1 演化／D2 生成／D3 速率 三類）
+本 session 開檔（只開不推，零推導）：
+  M57  m57_flavon_condensate_dynamics       ← G1 5-plet 凝聚（M52 §十七 之下游）
+  M58  m58_multicondensate_phase_cosmology  ← G2 相對相位演化與 CP 之【值】
+  M59  m59_discrete_rg_mera_scale_flow      ← G3 d_eff / MERA（M30 殘 ZK1–3）
+  M60  m60_seesaw_heavy_sector              ← G4 see-saw 重扇區（M52 R13/R16 邊界）
+register：四者 state=registered、verdict=-；check STATUS-DRIFT 0、PID-NO-FOLDER 0、BLOCK-DRIFT 0
+閘：本 session 之 write scope 已加入上述四個目錄（scopes.yaml 備份於 ~/backups/scopes.bak-157514-newM-*）
+```
