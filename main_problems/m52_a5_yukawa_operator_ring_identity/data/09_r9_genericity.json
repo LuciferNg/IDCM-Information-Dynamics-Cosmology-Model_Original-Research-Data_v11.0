@@ -1,0 +1,70 @@
+{
+ "single_dim": 3,
+ "mixed_dim": 4,
+ "n_ops": 10,
+ "rank_generic": 7,
+ "rank_single": 3,
+ "rank_symmetric": 6,
+ "kernel_dim": 3,
+ "rows": [
+  {
+   "gate": "R0 machinery reproduction (head of 01_r1 silent)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G1 single-flavon space dim = 3 (R1 anchor)",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "gate": "G2 mixed channel dim = 4 (R8 anchor)",
+   "ok": true,
+   "detail": "4"
+  },
+  {
+   "gate": "H1 rank = 9 => the 10 operators span ALL 3x3 matrices => no texture relation survives",
+   "ok": false,
+   "detail": "7"
+  },
+  {
+   "gate": "H2 control rank = 3 (single-flavon texture, R1)",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "gate": "H3 symmetric image rank = 6 => every symmetric 3x3 matrix is reachable",
+   "ok": true,
+   "detail": "6"
+  },
+  {
+   "gate": "POSTHOC-3 rank = 7 = 6 (symmetric, full) + 1 (antisymmetric, rigid)",
+   "ok": true,
+   "detail": "(7, 6, 1)"
+  },
+  {
+   "gate": "POSTHOC-4 the antisymmetric part spans only ONE direction => Y - Y^T is rigid (3 components, only 1 reachable) => exactly 2 texture relations survive",
+   "ok": true,
+   "detail": "2"
+  },
+  {
+   "gate": "H5 kernel dim = 1 (exactly one unobservable combination of the 10 coefficients)",
+   "ok": false,
+   "detail": "3"
+  },
+  {
+   "gate": "POSTHOC-5 measured kernel dim = 3 (three coefficient combinations are invisible at a fixed (phi, chi); consistent with rank 7 from 10 operators)",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "gate": "POSTHOC-6 the symmetric witness E11 is already inside the image (rank unchanged) => symmetric part is full",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "summary": {
+  "pass": 9,
+  "fail": 2
+ }
+}
