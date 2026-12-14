@@ -1,0 +1,12 @@
+[PASS] R0 machinery reproduction (head of 01_r1 silent)
+[PASS] W0.1 charged-lepton space dim = 3 (cross-rep) | 3
+[PASS] W0.2 Majorana space dim = 3 (Sym^2 3) | 3
+[INFO] MC: samples used | 2000
+[PASS] W2 PMNS is real orthogonal: Jarlskog = 0 in every sample (consistent with the R13 theorem delta_PMNS in {0,pi}) | (2000, 2000)
+[INFO] angle ranges (degrees) | {'theta12': (0.1, 89.4), 'theta13': (0.0, 66.9), 'theta23': (0.1, 86.7)}
+[INFO] covers observed +-10 deg? | {'theta12': True, 'theta13': False, 'theta23': True}
+[FAIL] W3 each angle range covers the observed value by more than +-10 deg => no angular prediction | {'theta12': True, 'theta13': False, 'theta23': True}
+[INFO] fraction fitting all three angles within +-5 deg | 0.0
+[FAIL] W4 fitting fraction >= 1% => the sector imposes no angular constraint | 0.0
+
+SUMMARY: PASS=4 FAIL=2

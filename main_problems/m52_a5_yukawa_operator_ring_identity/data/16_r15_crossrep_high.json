@@ -1,0 +1,68 @@
+{
+ "mult_33p": {
+  "1": "0",
+  "3": "0",
+  "3p": "0",
+  "4": "1",
+  "5": "1"
+ },
+ "dim_crossrep_m3": "6",
+ "dim_crossrep_m4": "12",
+ "ranks_m3": {
+  "generic": 6,
+  "v5": 1,
+  "v3": 2
+ },
+ "relations_m3": {
+  "generic": 3,
+  "v5": 8,
+  "v3": 7
+ },
+ "m4_rank": "UNDETERMINED (products give <=3; upper bound 9)",
+ "rows": [
+  {
+   "gate": "R0 machinery reproduction (head of 01_r1 silent)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "U4a 3 x 3p = 4 (+) 5 and contains NO singlet (structural obstruction to products)",
+   "ok": true,
+   "detail": "{'1': '0', '3': '0', '3p': '0', '4': '1', '5': '1'}"
+  },
+  {
+   "gate": "U1 cross-rep m=3 operator dim = 3*0 + ... = computed from characters; equals mult_4+mult_5 of Sym^3",
+   "ok": true,
+   "detail": "6"
+  },
+  {
+   "gate": "U5 cross-rep m=4 operator dim = 4 + 8 = 12",
+   "ok": true,
+   "detail": "12"
+  },
+  {
+   "gate": "U2 cross-rep m=3 explicit dim matches the character count",
+   "ok": true,
+   "detail": "(6, '6')"
+  },
+  {
+   "gate": "U3 cross-rep m=3 relations = 9 - rank",
+   "ok": true,
+   "detail": "{'generic': 3, 'v5': 8, 'v3': 7}"
+  },
+  {
+   "gate": "G1 cross-rep m=2 dim = 3 (R11/R12-B anchor)",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "gate": "U4b for cross-rep only eta*Y products exist (3 candidates) => the R14 product method CANNOT touch the ceiling of 9; the m=4 cross-rep rank stays UNDETERMINED (upper bound 9)",
+   "ok": true,
+   "detail": "3"
+  }
+ ],
+ "summary": {
+  "pass": 8,
+  "fail": 0
+ }
+}

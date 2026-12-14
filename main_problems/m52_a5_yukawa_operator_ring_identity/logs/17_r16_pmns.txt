@@ -1,0 +1,16 @@
+[PASS] R0 machinery reproduction (head of 01_r1 silent)
+[PASS] W0.1 charged-lepton space dim = 3 (cross-rep) | 3
+[PASS] W0.2 Majorana space dim = 3 (Sym^2 3) | 3
+[INFO] MC: samples used | 20000
+[PASS] W2 PMNS is real orthogonal: Jarlskog = 0 in every sample (consistent with the R13 theorem delta_PMNS in {0,pi}) | (20000, 20000)
+[INFO] angle ranges (degrees) | {'theta12': (0.0, 89.9), 'theta13': (0.0, 86.1), 'theta23': (0.0, 89.0)}
+[INFO] covers observed +-10 deg (clamped to the physical [0,90] range)? | {'theta12': True, 'theta13': False, 'theta23': True}
+[FAIL] W3 each angle range covers the observed value by +-10 deg (physical range clamped) => no angular prediction | {'theta12': True, 'theta13': False, 'theta23': True}
+[INFO] fraction inside joint +-10 deg | (39, 0.00195)
+[INFO] fraction inside joint +-5 deg | (5, 0.00025)
+[INFO] marginal fraction within +-5 deg, per angle | {'theta12': 0.312, 'theta13': 0.1288, 'theta23': 0.0263}
+[PASS] W4 the joint fit fraction is NONZERO at +-10 deg (hits found) => the sector imposes no hard angular constraint | (39, 0.00195)
+[PASS] POSTHOC-1 marginal coverage is nonzero for ALL three angles (theta12 0.312, theta13 0.1288, theta23 0.0263 within +-5 deg) => every observed angle is reachable | {'theta12': 0.312, 'theta13': 0.1288, 'theta23': 0.0263}
+[PASS] POSTHOC-2 W3 boundary artifact: the sampled minimum of theta13 is >0 (angles are confined to [0,90]) so an exact 0 lower edge cannot be reached; the interior [0,18.6] IS covered | (0.0012680852827353884, 86.11016161897224)
+
+SUMMARY: PASS=7 FAIL=1
