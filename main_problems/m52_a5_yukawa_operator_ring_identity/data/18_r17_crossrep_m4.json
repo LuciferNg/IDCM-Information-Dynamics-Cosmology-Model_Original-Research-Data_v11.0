@@ -1,0 +1,79 @@
+{
+ "channel_dims": {
+  "33p": [
+   4,
+   5
+  ],
+  "sym4_5": [
+   16,
+   40
+  ],
+  "intertwiners": [
+   4,
+   8
+  ]
+ },
+ "eval": {
+  "generic": {
+   "n_ops": 12,
+   "rank": 9,
+   "relations": 0
+  },
+  "generic2": {
+   "n_ops": 12,
+   "rank": 9,
+   "relations": 0
+  },
+  "v5": {
+   "n_ops": 12,
+   "rank": 5,
+   "relations": 4
+  },
+  "v3": {
+   "n_ops": 12,
+   "rank": 9,
+   "relations": 0
+  }
+ },
+ "rows": [
+  {
+   "gate": "R0 machinery reproduction (head of 01_r1 silent)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "Y1 3x3p = 4 (+) 5: the 4-channel is 4-dim and the 5-channel is 5-dim",
+   "ok": true,
+   "detail": "(4, 5)"
+  },
+  {
+   "gate": "Y2 Sym^4 5 isotypic: r=4 -> 16 (=4 copies x 4), r=5 -> 40 (=8 copies x 5)",
+   "ok": true,
+   "detail": "(16, 40)"
+  },
+  {
+   "gate": "Y3 intertwiner dims = 4 and 8 => total 12 invariants (matches the R15 dimension 12)",
+   "ok": true,
+   "detail": "(4, 8)"
+  },
+  {
+   "gate": "Y4 the 12 operators evaluated at a generic phi span 9 dimensions => rank(cross-rep m=4) = 9 => ZERO relations",
+   "ok": true,
+   "detail": "(9, 9)"
+  },
+  {
+   "gate": "Y5 v5 / v3 ranks recorded (v5 must be the degenerate low-rank point)",
+   "ok": true,
+   "detail": "(5, 9)"
+  },
+  {
+   "gate": "Y6 cross-rep trend: 6 (m=2) -> 3 (m=3) -> 0 (m=4)",
+   "ok": true,
+   "detail": "{'m2': 6, 'm3': 3, 'm4': 0}"
+  }
+ ],
+ "summary": {
+  "pass": 7,
+  "fail": 0
+ }
+}

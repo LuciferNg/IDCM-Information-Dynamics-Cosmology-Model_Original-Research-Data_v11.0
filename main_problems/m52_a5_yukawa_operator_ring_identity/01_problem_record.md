@@ -426,3 +426,18 @@ R16  docs 33/34｜scripts 17｜data 17｜logs 17｜6 PASS、1 FAIL（FAIL = 判�
 register：四者 state=registered、verdict=-；check STATUS-DRIFT 0、PID-NO-FOLDER 0、BLOCK-DRIFT 0
 閘：本 session 之 write scope 已加入上述四個目錄（scopes.yaml 備份於 ~/backups/scopes.bak-157514-newM-*）
 ```
+
+## §二十八 R17 追加輪（2026-12-15；cross-rep m=4 之秩已定 —— M52 最後一格）
+
+```text
+R17  docs 36/37｜scripts 18｜data 18｜logs 18｜7 PASS、0 FAIL
+方法（取代 630 維直解）：3⊗3′ = 4⊕5（重數各 1）⟹ 不變量 ≅ 交纏子 M = R_A(g)ᵀ M R_C(g)
+  未知數由 ambient 降至 d_A·d_C（64 / 200）
+判詞：
+  ① 通道：A(4,5)、Sym⁴5 isotypic(16,40)、交纏子(4,8) ⟹ 合共 12（對 R15）
+  ② ★ 一般點求值秩 = 9（兩個不同 φ 皆然）⟹ cross-rep m=4 秩 = 9 ⟹ 關係數 0
+  ③ v₅ 秩 5（關係 4）；v₃ 秩 9（m=4 已非簡併點）
+  ④ cross-rep 趨勢：6（m=2）→ 3（m=3）→ 0（m=4）
+⟹ M52 再無「未算」格子（除 m ≥ 5，同一機制）：
+   夸克同 rep 6/4/0、夸克 cross-rep 6/3/0、微中子 3/2/0、凝聚 6/2/0、PMNS 角度零預言＋CP 恆零
+```

@@ -1,0 +1,17 @@
+[PASS] R0 machinery reproduction (head of 01_r1 silent)
+[INFO] 3x3p channel dims (r=4, r=5) | (4, 5)
+[PASS] Y1 3x3p = 4 (+) 5: the 4-channel is 4-dim and the 5-channel is 5-dim | (4, 5)
+[INFO] monomials of degree 4 | 70
+[INFO] Sym^4 5 isotypic dims (r=4, r=5) | (16, 40)
+[PASS] Y2 Sym^4 5 isotypic: r=4 -> 16 (=4 copies x 4), r=5 -> 40 (=8 copies x 5) | (16, 40)
+[INFO] intertwiner space dims (r=4, r=5) | (4, 8)
+[PASS] Y3 intertwiner dims = 4 and 8 => total 12 invariants (matches the R15 dimension 12) | (4, 8)
+[INFO] cross-rep m=4 at generic | (12, 9, 0)
+[INFO] cross-rep m=4 at generic2 | (12, 9, 0)
+[INFO] cross-rep m=4 at v5 | (12, 5, 4)
+[INFO] cross-rep m=4 at v3 | (12, 9, 0)
+[PASS] Y4 the 12 operators evaluated at a generic phi span 9 dimensions => rank(cross-rep m=4) = 9 => ZERO relations | (9, 9)
+[PASS] Y5 v5 / v3 ranks recorded (v5 must be the degenerate low-rank point) | (5, 9)
+[PASS] Y6 cross-rep trend: 6 (m=2) -> 3 (m=3) -> 0 (m=4) | {'m2': 6, 'm3': 3, 'm4': 0}
+
+SUMMARY: PASS=7 FAIL=0
