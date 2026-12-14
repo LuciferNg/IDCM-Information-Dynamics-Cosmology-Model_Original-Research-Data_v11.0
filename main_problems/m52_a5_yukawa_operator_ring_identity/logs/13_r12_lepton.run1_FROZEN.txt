@@ -1,0 +1,14 @@
+[PASS] R0 machinery reproduction (head of 01_r1 silent)
+[INFO] charged lepton (= cross-rep 3x3p, m=2): dim, ranks | (3, {'generic': 3, 'v5': 1, 'v3': 2})
+[PASS] B1 charged lepton is the SAME operator space as cross-rep quarks: dim 3, ranks 3/1/2 => relations 6/8/7 (R11 anchors) | (3, {'generic': 3, 'v5': 1, 'v3': 2})
+[INFO] mult_r(Sym^2 3) | {'1': '1', '3': '0', '3p': '0', '4': '0', '5': '1'}
+[PASS] B2a mult_r(Sym^2 3) = {1:1, 5:1} (Sym^2 3 = 1 + 5)
+[INFO] Majorana operator dimension (Sym^2 3 (x) Sym^m 5)^G by m | {0: '1', 1: '1', 2: '3', 3: '5', 4: '10'}
+[PASS] B2b Majorana dims: m=0 -> 1, m=2 -> 3 (m=1 -> 1) | {0: '1', 1: '1', 2: '3', 3: '5', 4: '10'}
+[INFO] Majorana m=0 space dim (explicit) | 0
+[FAIL] B3a Majorana m=0 operator space dim = 1 | 0
+Traceback (most recent call last):
+  File "/home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m52_a5_yukawa_operator_ring_identity/scripts/13_r12_lepton.py", line 234, in <module>
+    T0 = B0[0]
+         ~~^^^
+IndexError: list index out of range

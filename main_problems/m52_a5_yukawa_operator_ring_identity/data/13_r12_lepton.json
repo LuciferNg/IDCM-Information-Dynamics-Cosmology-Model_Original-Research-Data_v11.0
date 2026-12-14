@@ -1,0 +1,96 @@
+{
+ "charged_lepton": {
+  "space": "cross-rep (3,3p)",
+  "dim": 3,
+  "ranks": {
+   "generic": 3,
+   "v5": 1,
+   "v3": 2
+  },
+  "relations": {
+   "generic": 6,
+   "v5": 8,
+   "v3": 7
+  }
+ },
+ "mult_sym2_3": {
+  "1": "1",
+  "3": "0",
+  "3p": "0",
+  "4": "0",
+  "5": "1"
+ },
+ "majorana_dims": {
+  "0": "1",
+  "1": "1",
+  "2": "3",
+  "3": "5",
+  "4": "10"
+ },
+ "majorana_m2_ranks": {
+  "generic": 3,
+  "v5": 2,
+  "v3": 2
+ },
+ "majorana_m2_relations": {
+  "generic": 3,
+  "v5": 4,
+  "v3": 4
+ },
+ "rows": [
+  {
+   "gate": "R0 machinery reproduction (head of 01_r1 silent)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "B1 charged lepton is the SAME operator space as cross-rep quarks: dim 3, ranks 3/1/2 => relations 6/8/7 (R11 anchors)",
+   "ok": true,
+   "detail": "(3, {'generic': 3, 'v5': 1, 'v3': 2})"
+  },
+  {
+   "gate": "B2a mult_r(Sym^2 3) = {1:1, 5:1} (Sym^2 3 = 1 + 5)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "B2b Majorana dims: m=0 -> 1, m=2 -> 3 (m=1 -> 1)",
+   "ok": true,
+   "detail": "{0: '1', 1: '1', 2: '3', 3: '5', 4: '10'}"
+  },
+  {
+   "gate": "B3a Majorana m=0 operator space dim = 1",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "gate": "B3b the unique m=0 invariant is NONZERO (a symmetric form, stored once per pair)",
+   "ok": true,
+   "detail": "['1', '1/3', '1/3', '1', '1/3', '1']"
+  },
+  {
+   "gate": "B3c B is the invariant symmetric form (rho^T B rho = B); the mass matrix is Y = c*B, so the physical masses are eigenvalues of B^-1 Y = c*1 => three EQUAL masses => Delta m^2 = 0 => excluded by Delta m^2_solar != 0",
+   "ok": true,
+   "detail": "True"
+  },
+  {
+   "gate": "B4a Majorana m=2 space dim = 3 (matches the character count)",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "gate": "B4b generic rank = 3 => the symmetric 6-entry matrix has 6 - 3 = 3 texture relations",
+   "ok": true,
+   "detail": "{'generic': 3, 'v5': 4, 'v3': 4}"
+  },
+  {
+   "gate": "B5 neutrino sector forces m >= 2 (m=0 degenerate, m=1 gives dim 1 => proportional to B again) while its texture content is 3 relations (quarks: 6)",
+   "ok": true,
+   "detail": "('1', '1')"
+  }
+ ],
+ "summary": {
+  "pass": 10,
+  "fail": 0
+ }
+}
