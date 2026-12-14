@@ -1,0 +1,98 @@
+{
+ "table": {
+  "3x3|generic": {
+   "dim": 3,
+   "rank": 3,
+   "relations": 6
+  },
+  "3x3|v5": {
+   "dim": 3,
+   "rank": 2,
+   "relations": 7
+  },
+  "3x3|v3": {
+   "dim": 3,
+   "rank": 2,
+   "relations": 7
+  },
+  "3x3p|generic": {
+   "dim": 3,
+   "rank": 3,
+   "relations": 6
+  },
+  "3x3p|v5": {
+   "dim": 3,
+   "rank": 1,
+   "relations": 8
+  },
+  "3x3p|v3": {
+   "dim": 3,
+   "rank": 2,
+   "relations": 7
+  }
+ },
+ "max": {
+  "case": "3x3p|v5",
+  "relations": 8,
+  "rank": 1
+ },
+ "viability": {
+  "3x3|generic": "rank 3, 6 relations, but Y symmetric real => NO CP (M50 R42 / M52 R8)",
+  "3x3|v5": "rank 2, 7 relations => mass degeneracy (R3 no-go)",
+  "3x3|v3": "rank 2, 7 relations => mass degeneracy (R3 no-go)",
+  "3x3p|generic": "rank 3, 6 relations, but cross-rep axes die (R4)",
+  "3x3p|v5": "rank 1, 8 relations => two massless quarks",
+  "3x3p|v3": "rank 2, 7 relations => mass degeneracy"
+ },
+ "rows": [
+  {
+   "gate": "R0 machinery reproduction (head of 01_r1 silent)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "L-space dim (3x3) = 3",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "gate": "L-space dim (3x3p) = 3",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "gate": "L1 same-rep (3,3;5;2): ranks 3 / 2 / 2 => relations 6 / 7 / 7  (R1/R3 anchors)",
+   "ok": true,
+   "detail": "[6, 7, 7]"
+  },
+  {
+   "gate": "L2 cross-rep (3,3p;5;2): ranks 3 / 1 / 2 => relations 6 / 8 / 7  (R4 anchors)",
+   "ok": true,
+   "detail": "[6, 8, 7]"
+  },
+  {
+   "gate": "L3 maximum relation count = 8, at cross-rep with the 5-fold axis (rank 1)",
+   "ok": true,
+   "detail": "(('3x3p', 'v5'), 8)"
+  },
+  {
+   "gate": "L4 rank 1 => exactly ONE nonzero mass per sector => two quarks massless (observed m_u/m_t ~ 1.3e-5 => excluded by >= 4.9 orders)",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "gate": "L5 the only rank-3 same-rep case (generic direction) has 6 relations but no CP => no \"many relations + viable\" corner exists at n=1",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "gate": "L6 the trade-off holds: relations = 9 - rank, so maximising relations == maximising mass degeneracy; the maximum (8) is the most dead point",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "summary": {
+  "pass": 9,
+  "fail": 0
+ }
+}
