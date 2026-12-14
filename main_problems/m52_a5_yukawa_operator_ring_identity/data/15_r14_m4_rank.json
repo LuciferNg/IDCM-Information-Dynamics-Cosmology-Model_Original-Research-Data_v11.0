@@ -1,0 +1,69 @@
+{
+ "mult_sym4": {
+  "1": "2",
+  "3": "2",
+  "3p": "2",
+  "4": "4",
+  "5": "8"
+ },
+ "ops4": "12",
+ "product_rank_quark": 9,
+ "product_rank_majorana": 6,
+ "n_candidates": 10,
+ "rows": [
+  {
+   "gate": "R0 machinery reproduction (head of 01_r1 silent)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "S1a mult_r(Sym^2 5) = {1:1, 4:1, 5:2}; sum 15",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "S1b mult_r(Sym^4 5) weighted sum = 70 = dim Sym^4 5",
+   "ok": true,
+   "detail": "{'1': '2', '3': '2', '3p': '2', '4': '4', '5': '8'}"
+  },
+  {
+   "gate": "S2 operator dim at m=4 = 12 (matches the R1 table n_4 = 12)",
+   "ok": true,
+   "detail": "12"
+  },
+  {
+   "gate": "G1 degree-2 operator space dim = 3 (R1 anchor)",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "gate": "S3a product family has 10 candidates",
+   "ok": true,
+   "detail": "10"
+  },
+  {
+   "gate": "S3b product-family rank = 9 at a generic phi => rank(m=4) = 9 exactly (upper bound is 9) => ZERO relations at m=4",
+   "ok": true,
+   "detail": "9"
+  },
+  {
+   "gate": "G2 Majorana m=2 space dim = 3 (R12-B anchor)",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "gate": "S4 Majorana m=4 product-family rank = 6 at a generic phi => rank = 6 exactly => ZERO relations at m=4",
+   "ok": true,
+   "detail": "6"
+  },
+  {
+   "gate": "S5 trend: quark relations 6 (m=2) -> 4 (m=3) -> 0 (m=4); neutrino 3 -> 2 -> 0",
+   "ok": true,
+   "detail": "(9, 6)"
+  }
+ ],
+ "summary": {
+  "pass": 10,
+  "fail": 0
+ }
+}
