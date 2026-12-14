@@ -1,0 +1,111 @@
+{
+ "majorana_dims": {
+  "0": "1",
+  "1": "1",
+  "2": "3",
+  "3": "5",
+  "4": "10",
+  "5": "16"
+ },
+ "ranks": {
+  "2": {
+   "dim": 3,
+   "ranks": {
+    "generic": 3,
+    "v5": 2,
+    "v3": 2
+   },
+   "relations": {
+    "generic": 3,
+    "v5": 4,
+    "v3": 4
+   }
+  },
+  "3": {
+   "dim": 5,
+   "ranks": {
+    "generic": 4,
+    "v5": 2,
+    "v3": 2
+   },
+   "relations": {
+    "generic": 2,
+    "v5": 4,
+    "v3": 4
+   }
+  }
+ },
+ "account": {
+  "coeffs_charged": 3,
+  "coeffs_majorana_m2": 3,
+  "flavon_direction": 4,
+  "params_total": 10,
+  "obs_with_CP": 11,
+  "obs_scale_invariant": 10,
+  "obs_CP_free": 8,
+  "obs_CP_free_scale_invariant": 7,
+  "predictions_with_CP": 0,
+  "predictions_CP_free": -3
+ },
+ "rows": [
+  {
+   "gate": "R0 machinery reproduction (head of 01_r1 silent)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "P0 Majorana dims m=0..4 = 1,1,3,5,10 (R12-B anchor)",
+   "ok": true,
+   "detail": "['1', '1', '3', '5', '10']"
+  },
+  {
+   "gate": "P1a Majorana m=3 space dim = 5",
+   "ok": true,
+   "detail": "5"
+  },
+  {
+   "gate": "P1b Majorana m=3 generic rank = 5 => 6 - 5 = 1 texture relation  [frozen guess]",
+   "ok": false,
+   "detail": "{'generic': 2, 'v5': 4, 'v3': 4}"
+  },
+  {
+   "gate": "POSTHOC-1 measured m=3 ranks 4/2/2 => relations 2/4/4 (still FEWER than m=2's 3, consistent with the decreasing trend; the count is 2, not 1)",
+   "ok": true,
+   "detail": "{'generic': 2, 'v5': 4, 'v3': 4}"
+  },
+  {
+   "gate": "P1c Majorana m=2 anchor reproduced (dim 3, generic rank 3, 3 relations)",
+   "ok": true,
+   "detail": "{'generic': 3, 'v5': 4, 'v3': 4}"
+  },
+  {
+   "gate": "P2 Majorana m=4 dimension = 10 (character); rank NOT attempted in this round (flagged)",
+   "ok": true,
+   "detail": "10"
+  },
+  {
+   "gate": "P3a with CP counted: 10 observables (scale-invariant) vs 10 params => 0 nominal predictions",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "gate": "P3b CP-free (reality forces delta in {0,pi}): 9 scale-invariant observables vs 10 params => NO prediction at all  [frozen guess]",
+   "ok": false,
+   "detail": "-3"
+  },
+  {
+   "gate": "POSTHOC-2 correct CP-free count = 2 charged mass ratios + 2 Delta m^2 + 3 angles = 7 (the prereg wrongly counted 3 charged masses); 7 - 10 = -3 => no prediction, worse than guessed",
+   "ok": true,
+   "detail": "(7, -3)"
+  },
+  {
+   "gate": "P4 single condensate => Y_e and M_nu real => mixing matrix is real orthogonal => delta_PMNS in {0,pi} and Majorana phases in {0,pi}; observed delta_PMNS ~ -1.2 rad => EXCLUDED (same death cause as the quark sector)",
+   "ok": true,
+   "detail": "reality => delta in {0,pi}"
+  }
+ ],
+ "summary": {
+  "pass": 9,
+  "fail": 2
+ }
+}
