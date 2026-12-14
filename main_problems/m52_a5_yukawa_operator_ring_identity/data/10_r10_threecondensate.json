@@ -1,0 +1,72 @@
+{
+ "mult_sym3": {
+  "1": "6",
+  "3": "3",
+  "3p": "3",
+  "4": "9",
+  "5": "12"
+ },
+ "weighted_sum": "120",
+ "op_dim": "21",
+ "rank_generic": 9,
+ "relations": 0,
+ "sym_rank": 6,
+ "anti_rank": 3,
+ "charge_rank": 3,
+ "rows": [
+  {
+   "gate": "R0 machinery reproduction (head of 01_r1 silent)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "J1 mult_r(Sym^2(5+5+5)) = {1:6, 3:3, 3p:3, 4:9, 5:12}; weighted sum = 120 EXACT",
+   "ok": true,
+   "detail": "{'1': '6', '3': '3', '3p': '3', '4': '9', '5': '12'}"
+  },
+  {
+   "gate": "J2 operator dim = 21 = 9 (three (2,0)-type, 3 each) + 12 (three (1,1)-type pairs, 4 each)",
+   "ok": true,
+   "detail": "21"
+  },
+  {
+   "gate": "G1 single-type space dim = 3 (R1 anchor)",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "gate": "G2 mixed pair space dim = 4 (R8 anchor)",
+   "ok": true,
+   "detail": "4"
+  },
+  {
+   "gate": "J2b explicit construction gives 21 operators",
+   "ok": true,
+   "detail": "21"
+  },
+  {
+   "gate": "J3 rank = 9 => the reachable set is ALL 3x3 matrices => relation count = 0",
+   "ok": true,
+   "detail": "9"
+  },
+  {
+   "gate": "J4 antisymmetric image rank = 3 (the whole of Lambda^2 3) => even asymmetry is unconstrained",
+   "ok": true,
+   "detail": "(6, 3)"
+  },
+  {
+   "gate": "J5 charge rank = 3 => two independent physical phases",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "gate": "J6 relation-count law machine-checked: n=1 -> 6, n=2 -> 2, n=3 -> 0",
+   "ok": true,
+   "detail": "{1: 6, 2: 2, 3: 0}"
+  }
+ ],
+ "summary": {
+  "pass": 10,
+  "fail": 0
+ }
+}
