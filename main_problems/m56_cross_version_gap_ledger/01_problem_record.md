@@ -1,0 +1,193 @@
+# M56 — 跨版本缺口整合與求解編排（v10 P/O ↔ v11 M 單一帳）
+
+<!-- registry
+pid:     M56
+title:   跨版本缺口整合與求解編排（v10 P/O ↔ v11 M 單一帳）
+state:   registered
+verdict: -
+flags:   integration; ledger; four-state-gap; stale-bound; resistance-index; read-only-cross-version
+owner:   M56
+created: 2026-12-14
+updated: 2026-12-14
+prereq:  v10 register（520 rows：closed 220／open 87／partial 139／registered 69／retracted 4）｜v11 register（48 rows：closed 23／partial 24／merged 1）｜M54｜M55｜P1–P15／O-collection 全部唯讀
+source:  調律者 2026-12-14「另開一個新M用來整合求解」
+-->
+
+> **狀態**：📄 已註冊、**只開不推**（`state = registered`，`verdict = -`）。
+> 本檔零推導；§三 只收**可核事實**（附實查方式與日期）。對賬與編排由承接 session 執行。
+
+---
+
+## §〇 圍欄（fence）
+
+```text
+本 M 只做三件事：① 對賬（邊個缺口擁有權屬邊個）② 分類（四態）③ 編排（求解次序 DAG）。
+
+❌ 禁在本 M 推任何他 M／他 O 之內容 —— 所有內容推導留在原記錄。
+❌ 禁改任何他記錄任何檔；跨記錄只可經 problem_register（handoff／note）。
+❌ 禁把「等數據」寫成「結構缺口」，亦禁把「結構 no-go」寫成「等數據」——
+   呢個混淆正係本 M 要消除嘅對象。
+
+版本方向（硬閘）：v11 可引 v10（用過去）；v10 禁引 v11（未來函數）。
+本 M 屬 v11 ⟹ v11 → v10 之引用合法；但引用時必須核歸一化（同一符號跨版本可能不同義）。
+```
+
+---
+
+## §一 問題一句
+
+```text
+v10（520 rows）與 v11（48 rows）各自維護自己嘅未閉合項，但冇任何一份文件講得出：
+  ① 邊啲 v10 缺口已由 v11 某 M 承接／解決／否證？
+  ② 邊啲 v11 缺口其實係 v10 某 P／O 之殘留被重複開題？
+  ③ 剩落嘅缺口，各自屬【結構缺口】／【邊界條件 BC】／【等數據】／【已死】邊一態？
+  ④ 若只能做三件事，應該做邊三件？
+
+⟹ 冇呢份帳，「缺口變少抑或變多」無法回答，資源分配只能靠印象。
+```
+
+## §二 為何開（機核）
+
+```text
+① v10 register 現況（本輪實查）：total 520，closed 220、open 87、partial 139、registered 69。
+   v11：44 pid，closed 23（其中 falsified 11、negative 6）、partial 24、registered 1（M53）。
+   ⟹ v11 之結案模式係「否證機器」（23 個結案中 17 個負面，73.9%）；
+      v10 之結案模式係「閉合機器」（closed|closed 193）。兩者質地相反，從未對賬。
+② 本 session 實查已證：三條「數據閘」根本唔係閘（見 §三 G2／G3／G4），
+   而兩條「等數據」路線已經死亡或延到 2036（G5／G6）。
+   ⟹ 現行「等數據」清單有結構性錯誤，唔清就係永久黑洞。
+③ M54／M55（本輪新開）之結論必須入本 ledger，否則「抗性判宇宙 vs 惰性宇宙」之判詞
+   會同實際缺口狀態脫節。
+④ 抗性指標 R = 外部可殺預言 ÷ 內生 no-go 從未計算。冇 R，「IDCM 係抗性抑或惰性」
+   只能靠敘事。
+```
+
+## §三 已固定事實（附出處／實查方式；禁重推）
+
+### G1 制度現況
+
+```text
+· v10 register：total 520｜closed 220｜open 87｜partial 139｜registered 69｜retracted 4
+  （2026-12-14 `register.py status --version v10.0`）
+· v11 register：44 pid｜closed 23（falsified 11＋negative 6＋closed 6）｜partial 24｜merged 1｜registered 1（M53）
+  （2026-12-14 `register.py status --version v11.0`）
+· v11 負面結案率 = 17/23 = 73.9%
+```
+
+### G2 已開未消化（數據已到，corpus 未用）
+
+```text
+· P3 高ℓ尾：SPT-3G D1 high-ℓ TT 帶功率（1700 < ℓ < 11 000）＋ likelihood code 已於 LAMBDA 公開
+  （Chaubal+2026, arXiv:2601.20551；實查 lambda.gsfc.nasa.gov 產品頁 2026-12-14）。
+  P3 corpus 自述上限 = PR4 ℓ ≲ 2000 ⟹ lever arm 可擴 5.5×。
+· P6 #4 Σm：corpus `docs/13 §4` 仍用 DESI「ΛCDM < 0.072 eV」；DESI DR2 權威值 = **< 0.064 eV**
+  （w0wa 模型 < 0.16 eV）。超界由 35.2% → **52.0%**（0.0973116 / 0.064 = 1.520）。
+· M1 OB8（n_q 獨立量度）：M11 指定之「lattice isovector scalar 矩陣元（Σ⁰−Σ⁺、Ξ）」
+  已於 PRD 108, 034512（2023）算出（nucleon／Σ／Ξ 之 axial/scalar/tensor isovector charges）
+  ⟹ **通道早已存在，缺嘅係讀數與判非零，唔係等實驗**。
+```
+
+### G3 已開未消化（文獻層）
+
+```text
+· TDCOSMO 2026（arXiv:2610.14881, 2026-10-10）：H₀ = 71.1⁺²·⁴₋₂·₃，獨立於距離階梯。
+  對 IDCM 兩支 H₀（67.4071 徑向／71.157 橫向）：vs 71.157 = −0.02σ；vs 73.04 = +0.75σ；
+  vs 67.4 = +1.54σ ⟹ **唔判生死**，只可記為「第三個獨立探針落喺 71.16 支」。
+· Gaia DR4（2026-12-02 開放）已由 O186 於 12-05 消化（Δϖ 偏移 −18…−58 µas；R6 觸發未滿足）。
+· PDG 2026：m_u = 2.16 ± 0.07（90% CL）、m_d = 4.70 ± 0.07、m_u/m_d = 0.462 ± 0.020
+  ⟹ M4 之 Q1（m_u = 2.1498）−0.24σ，但**與 2024/2025 同值** ⟹ 零新預言力。
+```
+
+### G4 閘已開（可直接執行）
+
+```text
+· SPT-3G D1 高ℓ TT（見 G2）｜ACT DR6.02 全量＋SZ 目錄＋curl-mode 宇宙弦（LAMBDA）
+· SPT-3G D1 Compton-y maps + 功率譜（LAMBDA 2026-12-02）
+· Euclid DR1-Foundation（2026-11-12，1 900 deg² ≈ 4.6% 天）—— 只有影像／光譜／星表
+· SPHEREx DR1（2026-11-12，全 Survey 1+2 光譜）
+· Auger Phase I 公開 event list（Zenodo 18024023）＋ Xmax／lnA 矩（arXiv:2605.12598）
+· JUNO 207.2 live days／8 294 IBD：質量序偏好 normal；加大氣聯合 3.3σ 排除 IO
+· 0νββ：LEGEND-200 首批 61 kg·yr（PRL 136, 022701, 2026-01-16）＋ KamLAND-Zen 2.1 ton·yr
+  ⟹ m_ββ 靈敏度比 IDCM 帶 [5.94, 22.88] meV 高 1–2 個量級 ⟹ **本輪不可判**
+```
+
+### G5 閘已死（corpus 仍當活路，需更正）
+
+```text
+· CMB-S4：2025-07-09 起 DOE／NSF 不再支持、項目終止
+  ⟹ P4／P12 之「CMB-S4 偏振宇稱」「CMB-S4 5σ 之路」兩條路線**永久無對象**。
+· LiteBIRD：JAXA 延至 **FY2036**（2026-01 公告）
+  ⟹ P4 之「2030s 衛星」再延十年。
+· LHC：Run 3 於 2026-06-29 結束；LS3 → Run 4 要 **2028**
+  ⟹ O234／O236 之「HL-LHC／FCC-ee 新粒子」觸發器至少 18 個月無數據，屬**長期凍結**而唔係「等數據」。
+```
+
+### G6 結構性死結（by-construction，唔係效率問題）
+
+```text
+· P4 之 A₅ 60 節點凍結判準（`docs/58 §七`）要求 SO coadd 覆蓋 ≥ 50% 天
+  ⟹ SO LAT 只覆 **~40% 天**（SO 2019 科學書）⟹ 60 × 0.40 ≈ 24 有效節點 < 40 ⟹ 判準**必然 VOID**。
+  ⟹ **凍結判準對 SO 數據 by-construction 不可滿足**，唔係「等多陣」。
+· 本輪實查（2026-12-14，直接下載 SODACAN `mapcat.db` 281 MB）：
+  `atomic_maps = 0`、`atomic_map_coadds = 0`、`depth_one_coadds = 0`、`depth_one_maps = 31 261`
+  ⟹ 與 2026-11-05 記錄**完全一致，零進展**；SO 自有數據仍未公開（Hippo 需 API key）。
+```
+
+## §四 待證（🔴 全未證）
+
+```text
+GL1  逐項歸屬：v10 之 87 open ＋ 139 partial，逐項判「已由 v11 某 M 承接／已解決／已否證／無主」
+GL2  四態分類：每項標【結構缺口】／【BC】／【等數據】／【已死】之一，並附判據
+GL3  外部閘現況表：每個「等數據」項 → 對應儀器 → 目前狀態（已到／未到／已死／不可滿足）→ 日期
+GL4  陳舊界線清查：corpus 內所有引用之觀測限制，逐條對當前權威值（如 G2 之 0.072 → 0.064）
+GL5  求解 DAG：以依賴關係排次序，指出關鍵路徑與可並行分支
+GL6  抗性指標 R = 外部可殺預言 ÷ 內生 no-go；並列「已死預言」清單與死亡率
+```
+
+## §五 攻擊路線（GA1–GA6，全部未執行）
+
+```text
+GA1  由 register.jsonl 直接生成 v10／v11 全量 pid × state × verdict 表（唔靠 README、唔靠 SESSION_START）
+GA2  對每個 v10 未閉合項 grep v11 corpus（README 行 + M 記錄 §一／§八），得歸屬候選；
+     無命中 ⟹ 標「無主」，並列為待分配
+GA3  逐項打四態標籤；每項必須有【判據欄】（引哪一行／哪個 no-go／哪個儀器），禁憑印象
+GA4  外部閘現況：每項至少兩個獨立來源核實日期；儀器類以官方 release note／LAMBDA 產品頁為準
+GA5  畫 DAG：節點 = 缺口，邊 = 「需先解決」。判關鍵路徑 = 最長鏈；標可並行集
+GA6  計 R 與死亡率：外部可殺預言須逐條列「死線數據 + 死線日期」；內生 no-go 由 v11 register negative 計
+```
+
+## §六 禁區
+
+```text
+· 禁在本 M 推任何他 M／他 O 之內容（本 M 只對賬、分類、編排）
+· 禁改任何他記錄任何檔；跨記錄只可 register handoff／note
+· 禁把「等數據」與「結構缺口」混寫（四態必須互斥且各附判據）
+· 禁在 v10 任何檔引用本 M 或 v11 內容（未來函數硬閘）
+· 禁跨版本數字直接比較而未核歸一化（同一符號跨版本可能不同義）
+· 禁把 G2／G4 之「數據已到」直接寫成「已解決」—— 到咗只係閘開，未有人入閘
+· 禁 φ 冪、禁反解、禁以密度巧合當身份；m46–m49 保留禁佔用
+```
+
+## §七 驗證標準
+
+```text
+· 每項四態標籤必須有可回查判據（檔案 + 行號／儀器 + 日期 + 來源 URL）
+· GL1 歸屬表之總數必須等於 register 之 open + partial 數（差一即漏項，要歸因）
+· GL3 每個「已到」項必須附本次或本輪實查輸出（唔可以只寫「應該出咗」）
+· 收口三態：(a) ledger 完成且四態互斥可核 (b) 完成但列明 N 項無法分類及原因 (c) 條件化解
+· 禁 partial 而唔列缺項
+```
+
+## §八 狀態
+
+🔴 **已註冊（只開不推）** — 2026-12-14。
+
+## §九 相關文件
+
+```text
+· v10 register：IDCM-Original/problem_register/register.jsonl（權威）
+· v10 未閉合主體：main_problems/p1..p15、open_problems_fresh/o*
+· v11：main_problems/m1..m53（本輪新增 M54／M55）
+· 本輪實查證據：SODACAN mapcat.db（2026-12-14 下載，281 MB；coadd 三表皆 0 行）
+· 姊妹新記錄：M54（抗性判別）、M55（tick 成本率層）
+```
