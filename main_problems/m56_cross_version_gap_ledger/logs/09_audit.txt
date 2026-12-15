@@ -10,7 +10,7 @@ M56 收口審計
   PASS B2 分類帳行數 = 226                                 226
   PASS B3 態取值合法                                       
   PASS B4 主 pid 態總和 = 132                             {'X': 16, 'S': 53, 'A2': 45, 'B': 3, 'D': 9, 'A': 5, 'U': 1}
-  PASS B5 四態＋帳務＋U = 226                               {'X': 17, 'S': 131, 'A2': 45, 'B': 4, 'D': 11, 'A': 17, 'U': 1}
+  PASS B5 四態＋帳務＋U = 226                               {'X': 17, 'S': 131, 'A2': 46, 'B': 3, 'D': 11, 'A': 17, 'U': 1}
   PASS B6 每主 pid 有判據                                  
   PASS B7 每子項有來源說明                                    
   PASS B8 D 項全有儀器欄                                    
@@ -26,8 +26,8 @@ M56 收口審計
   PASS C5 GL3 等數據 11（含子項）                             ['O12', 'O140', 'O140/k-n-dual-index', 'O154', 'O183', 'O9', 'P1/he3', 'P11', 'P12', 'P5', 'P7']
   PASS C6 GL4 陳舊表 10 條                                
   PASS C7 GL4 受影響檔 716                                716
-  PASS C8 GL5 活節點 = 146（S+D+B）                        146
-  PASS C9 GL5 非平凡環 = 5                                
+  PASS C8 GL5 活節點 = 145（S+D+B）                        145
+  PASS C9 GL5 非平凡環 = 4（零錨環已解）                         [3, 11, 5, 2]
   PASS C10 GL5 關鍵路徑 ≥18 節點                            20 節點
   PASS C11 GL6 R_v10 = 16/11                          
   PASS C12 GL6 R_v11 = 0/19                           
@@ -43,10 +43,11 @@ M56 收口審計
   PASS D:09_resistance.md                             GL6
   PASS D:10_verify.md                                 GN1+GN2 覆核
   PASS D:11_accounting_worklist.md                    三件優先① 交付
+  PASS D:12_sector_map.md                             第三輪 扇區對賬
 §E 版本方向與檔案紀律
   PASS E1 v10 零寫入（無檔 mtime > session 起點）              0 檔；樣本 []
-  PASS E2 git 變更全在本 M 目錄內                             6 項
+  PASS E2 git 變更全在本 M 目錄內                             19 項
   PASS E3 無「本 M 推導」越界語句                               []
 
 ================================================================
-PASS 43｜FAIL 0
+PASS 44｜FAIL 0

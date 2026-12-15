@@ -1,0 +1,33 @@
+M56 handoff 審計（register: 6383 events）
+
+== 入向（→ M56）= 5 ==
+  [已回應] 2026-12-15T19:47:22+08:00  M54 → M56
+      kind=handed_off ref=../IDCM-v11.0--Reality-Architecture/main_problems/m54_resistance_forcer/docs/08_loss_and_handoff.md (exists=True)
+      note: H2 缺口 ledger：時間／演化 = v11 無主（掃描 0 命中）；M54 判 forcer 不存在（六類 no-go）；H3 P4/P5/P11/P12 之應力/釋放敘事須標【依賴 N6 外加公理】——經本 ledger 轉記，因 v11↛v10 禁推送。
+  [已回應] 2026-12-15T20:21:07+08:00  M55 → M56
+      kind=handed_off ref=../IDCM-v11.0--Reality-Architecture/main_problems/m55_tick_cost_conservation/docs/04_closeout.md (exists=True)
+      note: ZZ1：率層缺口 = 零錨缺口（共用 N=M_Pl R_world=1.5728e60；ρ_Λ/M_Pl⁴=3Ω_Λ(1−π/44)²/N²）。請記入跨版本 ledger；v10 之 O86 R1/R9、O213 只作事件記錄，不推送。
+  [已回應] 2026-12-15T23:33:17+08:00  M55 → M56
+      kind=handed_off ref=../IDCM-v11.0--Reality-Architecture/main_problems/m55_tick_cost_conservation/docs/05_vacuum_m0_sector_map.md (exists=True)
+      note: ZZ1 更正（append-only）：GN-A 之『零錨五處 = 一缺口』須拆兩條 —— ① 真空／引力扇區 N_CC ≡ M_Pl R_world：已辨識，N_CC = (√base/8π)e^{V_Λ/2}（−0.62%），即缺口 = V_Λ 之地位（O240），非新未知；② 質量扇區 N_O38 = M₀/(ħ
+  [已回應] 2026-12-15T23:42:35+08:00  M55 → M56
+      kind=handed_off ref=../IDCM-v11.0--Reality-Architecture/main_problems/m55_tick_cost_conservation/docs/05_vacuum_m0_sector_map.md (exists=True)
+      note: ZZ5（真空扇區唯一待核項入帳）：V_Λ = 283.0821 之結構性（屬 v10 O240；禁跨界推送，只作事件記錄）。M55 實測：ρ_Λ = M_Pl,unred⁴·e^{−V_Λ} 吻合 0.02%；V_Λ = 2 ln(M_Pl R_world) + 2 ln(8π/√base) 差 0.004%。讀法分歧
+  [已回應] 2026-12-15T23:43:05+08:00  M55 → M56
+      kind=handed_off ref=../IDCM-v11.0--Reality-Architecture/main_problems/m55_tick_cost_conservation/docs/03_identity_measurability.md (exists=True)
+      note: ZZ6（條件式觸發器入帳 = M55 殘留 TZ4）：若日後出現「時變 Λ_eff」機制（現行 L_total 之 Λ_eff 為常數 ⟹ 率層不可表示），M55 TC5 之判須重開；屬 M6 觸發器 T1（新算子類）之特例。另：錨 = G（O212 唯一測量）屬【單位】而非結構缺口，請 ledger 標為 B 類（非
+
+== 出向（M56 →）= 3 ==
+  2026-12-15T21:31:19+08:00  M56 → M54  ref=../IDCM-v11.0--Reality-Architecture/main_problems/m56_cross_version_gap_ledger/docs/04_attribution.md (exists=True)
+      note: 回執：H2 已入帳（時間／演化缺口=v11 無主，列 GN3；零錨五處記帳合一）。帳本見 M56 docs/04 §六。
+  2026-12-15T21:31:19+08:00  M56 → M55  ref=../IDCM-v11.0--Reality-Architecture/main_problems/m56_cross_version_gap_ledger/docs/09_resistance.md (exists=True)
+      note: 回執：ZZ1 已入帳（率層≡零錨，H56-4；N=1.5728e60）。R_v11=0/19 已記。帳本見 M56 docs/09。
+  2026-12-16T01:50:33+08:00  M56 → M55  ref=../IDCM-v11.0--Reality-Architecture/main_problems/m56_cross_version_gap_ledger/docs/12_sector_map.md (exists=True)
+      note: 回執（3 條）：ZZ1 更正接受（scripts/16 三項一致：rel 1.37e−5／|1−x|2.67e−6）；判「一個計數、兩條缺口」：真空→O240 條件式閉環（O86/R1→A2）、質量 M₀/M_Pl→S 歸 M8。ZZ5/ZZ6 入帳（錨=G 已 B）。零錨環解 5→4。
+
+== handoff_withdrawn = 0 ==
+
+== 自指（pid=target=M56）= 0 ==
+
+待承接 = 0 
+其他記錄 note 內文提及 M56 = 0（不屬 handoff，供參考）

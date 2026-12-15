@@ -92,8 +92,9 @@ def main():
     ck("C6 GL4 陳舊表 10 條", len(stale["table"]) == 10)
     ck("C7 GL4 受影響檔 716", stale["affected_files"] == 716,
        "%d" % stale["affected_files"])
-    ck("C8 GL5 活節點 = 146（S+D+B）", len(dag["live"]) == 146, "%d" % len(dag["live"]))
-    ck("C9 GL5 非平凡環 = 5", len(dag["scc_multi"]) == 5)
+    ck("C8 GL5 活節點 = 145（S+D+B）", len(dag["live"]) == 145, "%d" % len(dag["live"]))
+    ck("C9 GL5 非平凡環 = 4（零錨環已解）", len(dag["scc_multi"]) == 4,
+       str([len(c) for c in dag["scc_multi"]]))
     ck("C10 GL5 關鍵路徑 ≥18 節點", len(dag["critical_path"]) >= 18,
        "%d 節點" % len(dag["critical_path"]))
     ck("C11 GL6 R_v10 = 16/11", res["v10"]["A"] == 16 and res["v10"]["B"] == 11)
@@ -106,7 +107,8 @@ def main():
                    ("06_gate_status.md", "GL3"), ("07_stale_limits.md", "GL4"),
                    ("08_dag.md", "GL5"), ("09_resistance.md", "GL6"),
                    ("10_verify.md", "GN1+GN2 覆核"),
-                   ("11_accounting_worklist.md", "三件優先① 交付")):
+                   ("11_accounting_worklist.md", "三件優先① 交付"),
+                   ("12_sector_map.md", "第三輪 扇區對賬")):
         ck("D:%s" % f, os.path.exists(DOC(f)), tag)
 
     print("§E 版本方向與檔案紀律")

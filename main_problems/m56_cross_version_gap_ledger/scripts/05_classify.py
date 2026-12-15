@@ -242,6 +242,9 @@ V = {
  "O183": ("D", "高", "『🟡 data-gated — 移交專屬 session』", [], "A₅ 鏈投影數據｜未到", ""),
  "O187": ("S", "高", "『🔴 開放研討 — 核心開放問題』", [], "", "原 U 撤回：有狀態句"),
  "O57":  ("S", "高", "『🔴 未開始 — 機制探索階段（25 份探索文檔）』", [], "", "原 U 撤回"),
+ # --- 第三輪：M55 ZZ1 更正／ZZ5／ZZ6（2026-12-15 23:33–23:43），經 scripts/16 同一性測試 ---
+ "O38/m0-scale": ("S", "高", "質量扇區真缺口：M₀/M_Pl = 1.145679649e−20（M55 V6.1a，唯一未推無量綱）。scripts/16：T1/P1 恆等 rel=1.37e−5、V6.4 |1−x|=2.67e−6 ⟹ N_O38 = N_CC·(M₀/M_Pl) 非第三未知", ["M8"], "", "歸屬 M8（partial 唯一活記錄）"),
+ "O86/R1": ("A2", "高", "真空扇區：N ≡ M_Pl R_world = (√base/8π)e^{V_Λ/2}（M55 V3.1 −0.62%、V3.2 0.004%）⟹ N 之值 = V_Λ 之值；V_Λ = 283.0821 屬 O240（v10 closed/closed）⟹ 本項原記『缺 R_world 絕對值』屬重複記帳", ["O240"], "", "真空側條件式閉環（接受 O240 判詞）"),
 }
 
 RANK = {"X": 0, "S": 1, "D": 2, "B": 3, "A": 4, "A2": 5, "U": 6}
@@ -286,7 +289,10 @@ def main():
     for r in sorted(subs, key=lambda r: r["pid"]):
         pid = r["pid"]
         p = pid.split("/")[0]
-        if pid in SUB:
+        if pid in V:
+            st, conf_s, judge, dep, inst, acct = V[pid]
+            note = "V 覆核（%s）：%s" % (conf_s, judge)
+        elif pid in SUB:
             st, conf_s, judge, dep, inst, acct = SUB[pid]
             note = "例外表（%s）：%s" % (conf_s, judge)
         elif r["verdict"] == "closed":
