@@ -1,0 +1,22 @@
+== M59/12 R2 六族 ==
+T = 4.3758067726811109958e+20（20.641058 dex）｜tol=0.001（帶寬 8.686e-04 dex）
+  PASS S1 F1 sup = P_44 = 2N = 176；容量判死（sup·10 < T）  sup=176.0（2.246 dex）
+  PASS S2 F2 sup = S_44 = N+2 = 90；容量判死  sup=90.0（1.954 dex）
+  PASS S3 F3 值域跨越 T（需掃描）  範圍 -6.90..40.56 dex
+  PASS S4 F3 0 命中 @1e−3  最近 k=33 dev=53.3643%（20.309777 dex）
+  PASS S5 F4 全正且嚴格遞增（單調 ⟹ 單次跨越）  p_1=176 … p_120 dex=72.903
+  PASS S6 F4 0 命中 @1e−3  最近 k=33 dev=45.1869%
+  PASS S7 F5 非零個數（e_88 = 0）  非零=87，e_88=0（det L=0）
+  PASS S8 F5 0 命中 @1e−3  最近 k=15 dev=23.4168%（|e_k| 20.732432 dex）
+  PASS S9 F6a（粗粒化 D≤3）sup ≪ T/10；容量判死  sup=124.3642（2.095 dex）
+  PASS S10 F6b（細化 D≤8）sup ≪ T/10；容量判死  sup=390492.26（5.592 dex）
+  PASS S11 C4：T ∉ ℤ（故 p_k／e_k 之精確命中不可能）  T − ⌊T⌋ = 0.2180025279
+  λ(F3) = 8.053e-04（n=44，span=47.46 dex）
+  λ(F4) = 1.475e-03（n=120，span=70.66 dex）
+  λ(F5) = 2.253e-03（n=87，span=33.54 dex）
+  PASS S12 總 λ（三掃描族）≤ 0.3 ⟹ 0 命中可作證據  λ_tot=0.0045、p(≥1)=0.0045
+  PASS S13 六族合計命中 = 0  F1/F2/F6 容量判死；F3/F4/F5 掃描 0 命中
+  PASS S14 C5 判詞條件成立（0 命中 且 λ ≤ 0.3）⟹ R3 在 ℱ 內亦死
+
+RESULT 14/14 PASS
+[data] /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m59_discrete_rg_mera_scale_flow/data/12_r2_scan.json

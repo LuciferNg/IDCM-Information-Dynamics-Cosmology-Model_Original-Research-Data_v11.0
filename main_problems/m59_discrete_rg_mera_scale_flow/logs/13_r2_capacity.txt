@@ -1,0 +1,11 @@
+== M59/13 R2 容量總表 ==
+  PASS G1 F6b 每層因子 1+r → 5（r → 4）  最末因子 1+r = 4.99999998055
+  PASS G2 F6b 無界深度：L* = log₅T = 29.53067801 ∉ ℤ  frac=0.530678
+  PASS G3 F6b 整數深度最優 dev = 57.433%（L=29）
+  PASS G4 精確結構常數之 sup = 7744（3.889 dex）≪ T  T/7744 = 5.65058e+16（16.75 dex 差）
+  PASS G5 三掃描族之最近 dev 重算一致（F3 53.3643%）  F3 0.533643｜F4 0.451869｜F5 0.234168
+  PASS G6 六族最接近者 = F5 之 23.4%（tol 0.1% 之 234 倍）  min dev = 23.4168%
+  PASS G7 分類自洽：F1/F2/F6a/F6b(D≤8) sup·10 < T；F6b 無界走整數深度法  四族容量死 ＋ 一族整數深度死；F3/F4/F5 走掃描（0 命中）
+
+RESULT 7/7 PASS
+[data] /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m59_discrete_rg_mera_scale_flow/data/13_r2_capacity.json

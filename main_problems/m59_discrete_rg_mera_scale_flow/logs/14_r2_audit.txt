@@ -1,0 +1,24 @@
+== M59/14 R2 L3 文檔交叉核 ==
+  PASS L3 docs/06 176 ← 12_r2_scan.json:summary.F1_sup  in_doc=True dev=0.00e+00
+  PASS L3 docs/06 90 ← 12_r2_scan.json:summary.F2_sup  in_doc=True dev=0.00e+00
+  PASS L3 docs/06 124.3642 ← 12_r2_scan.json:summary.F6a_sup  in_doc=True dev=2.81e-08
+  PASS L3 docs/06 390492.26 ← 12_r2_scan.json:summary.F6b_sup  in_doc=True dev=9.22e-09
+  PASS L3 docs/06 0.0045 ← 12_r2_scan.json:summary.lambda_total  in_doc=True dev=7.44e-03
+  PASS L3 docs/06 29.53067801 ← 13_r2_capacity.json:summary.G.L5  in_doc=True dev=2.71e-11
+  PASS L3 docs/06 57.43 ← 13_r2_capacity.json:summary.G.best_int.dev  in_doc=True dev=5.40e-05
+  PASS L3 docs/06 23.42 ← 12_r2_scan.json:summary.F5.nearest_dev  in_doc=True dev=1.36e-04
+  PASS L3 docs/06 53.36 ← 12_r2_scan.json:summary.F3.nearest_dev  in_doc=True dev=8.04e-05
+  PASS L3 docs/06 45.19 ← 12_r2_scan.json:summary.F4.nearest_dev  in_doc=True dev=6.92e-05
+  PASS L3 11_r2_family_exact.json result=17/17  17/17
+  PASS L3 12_r2_scan.json result=14/14  14/14
+  PASS L3 13_r2_capacity.json result=7/7  7/7
+  PASS L3 R2 三支合計 = 38  sum=38
+  PASS L3 prereg 含 F1–F6
+  PASS L3 prereg 含 C1–C8
+  PASS L3 prereg 明寫禁自訂子集／禁組合
+  PASS L3 docs/06 有後驗標記（§四）
+  PASS L3 docs/06 有 Scope 段（§六）
+  PASS L3 docs/06 殘留 CD1–CD3
+  PASS L3 文檔引用腳本存在  refs=['11', '12', '13']
+
+RESULT 21/21 PASS

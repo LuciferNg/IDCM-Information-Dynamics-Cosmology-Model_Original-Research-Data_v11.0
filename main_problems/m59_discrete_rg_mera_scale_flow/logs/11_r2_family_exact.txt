@@ -1,0 +1,21 @@
+== M59/11 R2 族精確閉式 ==
+  PASS E1 Π_{1..N−1}γ_n = N²（N=4,6,8,10,12,176）  N=176: 30976.0｜worst dev 3.22e-59
+  PASS E1b Π_{1..87}γ_n = 88² = 7744  7744.0
+  PASS E2 Π_{1..N/2}γ_n = 2N（含 N=88 ⟹ 176）  worst dev 2.489e-60
+  PASS E3 Σ_{1..N/2}γ_n = N+2（N=88 ⟹ 90）  90.0
+  PASS E3 Σ_{1..N/2}γ_n = N+2（N=176 ⟹ 178）  178.0
+  PASS E4 Σ_{1..87}γ_n = 2N = 176  176.0
+  PASS E5 Σγ_n² = Tr L² = 528（整數）  528.0
+  PASS E6 charpoly A(C_4) = 2(T_4(x/2)−1)
+  PASS E6 charpoly A(C_6) = 2(T_6(x/2)−1)
+  PASS E6 charpoly A(C_8) = 2(T_8(x/2)−1)
+  PASS E6b deg 88、首一  LC=1
+  PASS E7 P_L 整係數、首一  deg=88
+  PASS E8 e_0 = 1、e_1 = Tr L = 176  e1=176
+  PASS E9 e_88 = det L = 0（零模）  e88=0
+  PASS E10 p_k（Newton）≡ Tr L^k（直接整數幂）k=1..12  [176, 528, 1760, 6160, 22176, 81312, 302016, 1132560, 4278560, 16258528, 62078016, 237965728]
+  PASS E10b p_1=176、p_2=528
+  PASS E11 p_k 全為正整數（k=1..120）  p_120 dex=72.903
+
+RESULT 17/17 PASS
+[data] /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m59_discrete_rg_mera_scale_flow/data/11_r2_family_exact.json

@@ -1,0 +1,8 @@
+[state] open
+$ register.py close --pid M59 --verdict falsified --ref ../IDCM-v11.0--Reality-Architecture/main_problems/m59_discrete_rg_mera_scale_flow/final_result.md --note R2 收口：6 族全 0 命中（F1/F2/F6 容量判死；F3/F4/F5 掃描）；R3 在 ℱ 內亦死。見 docs/06_r2_results.md。
+M59 closed  verdict=falsified  state=closed
+$ register.py rebuild
+imported 6361 events from /home/wsl/Projects/IDCM-Original/problem_register/register.jsonl
+rebuild done - run: register.py status
+M59 in check: （無 —— 零 drift）
+HARD DRIFT: ['HARD DRIFT: 23']
