@@ -1,0 +1,27 @@
+[main 1c40e45] M62 R3：容量上界自我撤回 → 改判「量化步距牆」
+ 28 files changed, 2438 insertions(+), 2 deletions(-)
+ create mode 100644 main_problems/m62_nonhermitian_spectral_span/data/15_theoremH.json
+ create mode 100644 main_problems/m62_nonhermitian_spectral_span/data/15b_theoremH.json
+ create mode 100644 main_problems/m62_nonhermitian_spectral_span/data/15c_theoremH.json
+ create mode 100644 main_problems/m62_nonhermitian_spectral_span/data/16_theoremHp.json
+ create mode 100644 main_problems/m62_nonhermitian_spectral_span/data/16b_theoremHp.json
+ create mode 100644 main_problems/m62_nonhermitian_spectral_span/data/16c_theoremHp.json
+ create mode 100644 main_problems/m62_nonhermitian_spectral_span/docs/09_prereg_r3.md
+ create mode 100644 main_problems/m62_nonhermitian_spectral_span/docs/10_r3_capacity_withdrawal.md
+ create mode 100644 main_problems/m62_nonhermitian_spectral_span/logs/15_theoremH.txt
+ create mode 100644 main_problems/m62_nonhermitian_spectral_span/logs/15b_theoremH.txt
+ create mode 100644 main_problems/m62_nonhermitian_spectral_span/logs/15c_theoremH.txt
+ create mode 100644 main_problems/m62_nonhermitian_spectral_span/logs/15c_theoremH_r2.txt
+ create mode 100644 main_problems/m62_nonhermitian_spectral_span/logs/15c_theoremH_r3.txt
+ create mode 100644 main_problems/m62_nonhermitian_spectral_span/logs/16_theoremHp.txt
+ create mode 100644 main_problems/m62_nonhermitian_spectral_span/logs/16b_theoremHp.txt
+ create mode 100644 main_problems/m62_nonhermitian_spectral_span/logs/16c_theoremHp.txt
+ create mode 100644 main_problems/m62_nonhermitian_spectral_span/logs/17_register_r3.txt
+ create mode 100644 main_problems/m62_nonhermitian_spectral_span/logs/commit_msg_r3.txt
+ create mode 100644 main_problems/m62_nonhermitian_spectral_span/scripts/15_theoremH_toeplitz.py
+ create mode 100644 main_problems/m62_nonhermitian_spectral_span/scripts/15b_theoremH_revised.py
+ create mode 100644 main_problems/m62_nonhermitian_spectral_span/scripts/15c_theoremH_final.py
+ create mode 100644 main_problems/m62_nonhermitian_spectral_span/scripts/16_theoremHp_geometric.py
+ create mode 100644 main_problems/m62_nonhermitian_spectral_span/scripts/16b_theoremHp_revised.py
+ create mode 100644 main_problems/m62_nonhermitian_spectral_span/scripts/16c_theoremHp_final.py
+ create mode 100644 main_problems/m62_nonhermitian_spectral_span/scripts/17_register_r3.py
