@@ -1,0 +1,22 @@
+{
+ "r1_hcA0_over_t": "663.152269695",
+ "r2_hcA0_over_Lambda": "11.5453253507",
+ "r3_Lambda_over_t": "57.4390283122",
+ "inputs": {
+  "hcA0_over_M0": "18.73876",
+  "t_over_M0": "0.0282571",
+  "Lambda_over_M0": "1.6230603669218"
+ },
+ "rel_uncertainty": {
+  "r1": "1.79e-6",
+  "r2": "2.67e-7",
+  "r3": "1.77e-6"
+ },
+ "identity": "r1 ≡ r2·r3（只兩獨立，0 bit）",
+ "recompute_trigger": "任何上游校準值（M5 之 18.73876／M6 之 0.0282571）改動 ≥1e−4 相對 ⟹ 三比值必重算",
+ "falsification": "外部獨立測定任一比值，相對差 > 1e−3（或 3σ）⟹ rank-1（全量 = c_i·M₀）判死",
+ "residual": "三比值不含 M₀ ⟹ 不繼承 defect anchor；但係數 18.73876／0.0282571 之結構性繼承 M5／M6，非本記錄所證",
+ "pass": 8,
+ "fail": 0,
+ "failed": []
+}

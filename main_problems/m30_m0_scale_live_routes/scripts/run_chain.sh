@@ -18,10 +18,27 @@ SCRIPTS=(
   09_L3_doc_crosscheck.py
   10_cross_record_absorption.py
   11_defect_anchor_record.py
+  12_defect_count_family.py
+  14_residual_attack.py
+  15_v10_anchor_alignment.py
+  16_anchor_number_hardening.py
+  17_audit_mutation.py
+  18_zero_param_gate.py
+  19_cross_closure_absorption.py
+  20_handoff_ledger_audit.py
+  21_defect_localization.py
+  22_density_floor_check.py
+  23_density_floor_v2.py
+  24_zk4_prereg.py
+  25_doc_number_provenance.py
+  26_short_number_gate.py
+  27_a3_null_robustness.py
+  28_inbound_handoff_adjudication.py
+  13_audit_verify.py
 )
 
 if [ "${1:-}" != "--run" ]; then
-  echo "DRY-RUN：將依序執行 ${#SCRIPTS[@]} 支腳本（次序：00→05→07→08→06→09）"
+  echo "DRY-RUN：將依序執行 ${#SCRIPTS[@]} 支腳本（次序：00→05→07→08→06→09→10→11→12→14→15→16→17→18→19→20→21→22→23→24→25→26→27→28→13）"
   for s in "${SCRIPTS[@]}"; do echo "  $PY scripts/$s > logs/${s%%_*}.log"; done
   echo "加 --run 才真正執行。"
   exit 0

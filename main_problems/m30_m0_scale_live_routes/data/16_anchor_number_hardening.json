@@ -1,0 +1,178 @@
+{
+ "N": "7.88468892072302661e+60",
+ "dev": "0.000571798",
+ "tol": "5.0e-5",
+ "dev_over_tol": "11.436",
+ "p_base137": "0.000464745",
+ "ladder": [
+  {
+   "n_candidates": 1,
+   "p": "0.0004647",
+   "sigma": "3.5"
+  },
+  {
+   "n_candidates": 5,
+   "p": "0.002324",
+   "sigma": "3.045"
+  },
+  {
+   "n_candidates": 20,
+   "p": "0.009295",
+   "sigma": "2.601"
+  },
+  {
+   "n_candidates": 50,
+   "p": "0.02324",
+   "sigma": "2.27"
+  },
+  {
+   "n_candidates": 120,
+   "p": "0.05577",
+   "sigma": "1.913"
+  },
+  {
+   "n_candidates": 400,
+   "p": "0.1859",
+   "sigma": "1.323"
+  }
+ ],
+ "verdict": "137^{28.5}：非算子身份（dev = 11.4× 凍結 tol）；條件顯著性 3.5σ，預註冊候選 20 條 ⟹ 0.8%（2.6σ）、120 條 ⟹ 4.8%（2σ）⟹ 只可作【弱結構候選】",
+ "laundering": {
+  "total": 88,
+  "by_record": {
+   "m40_relation_lattice_layer": {
+    "tagged": 1,
+    "untagged": 0
+   },
+   "m33_mass_channel_reestablishment": {
+    "tagged": 5,
+    "untagged": 1
+   },
+   "m4_mass_spectral_readout": {
+    "tagged": 2,
+    "untagged": 1
+   },
+   "m7_hadron_model_basis": {
+    "tagged": 4,
+    "untagged": 0
+   },
+   "m9_lepton_sector_audit": {
+    "tagged": 1,
+    "untagged": 0
+   },
+   "m2_sync_desync_exchange": {
+    "tagged": 3,
+    "untagged": 1
+   },
+   "m59_discrete_rg_mera_scale_flow": {
+    "tagged": 1,
+    "untagged": 1
+   },
+   "m26_product_spectrum_mass_carrier": {
+    "tagged": 1,
+    "untagged": 0
+   },
+   "m21_algebra_generator": {
+    "tagged": 1,
+    "untagged": 0
+   },
+   "m11_em_channel_operator_layer": {
+    "tagged": 5,
+    "untagged": 3
+   },
+   "m31_record_layer_audit": {
+    "tagged": 10,
+    "untagged": 11
+   },
+   "m25_m0_hadamard_zero_reconstruction": {
+    "tagged": 7,
+    "untagged": 5
+   },
+   "m28_wfield_selfcoupling_g4": {
+    "tagged": 4,
+    "untagged": 2
+   },
+   "m8_m0_fan_rederivation": {
+    "tagged": 16,
+    "untagged": 2
+   }
+  },
+  "untagged_examples": [
+   {
+    "record": "m33_mass_channel_reestablishment",
+    "file": "README.md",
+    "tagged": false,
+    "line": "- **第二輪八步（2026-12-04）**：`A14` 活句措辭守衛（「43 軌」／「零參數」只准更正語境）；修 9 處舊措辭 ＋ `M₀` anchor 措辭；回 M26 P8（差值讀法無通道）／M30（限定已套用"
+   },
+   {
+    "record": "m4_mass_spectral_readout",
+    "file": "SESSION_START.md",
+    "tagged": false,
+    "line": "**重開條件（任一成立即恢復推導）**：T1 FLAG 獨立 `m_u` <0.5%；T2 M8 結構錨定 `M₀`；T3 M5 交付 `⟨1/r_ij⟩` 零參數期望；T4 M11 完成 `em` 算子層；T5 M19"
+   },
+   {
+    "record": "m2_sync_desync_exchange",
+    "file": "01_exchange_law.md",
+    "tagged": false,
+    "line": "逐模:   Δm_n = M₀·γ_n                      (交換量子, 零參數)"
+   },
+   {
+    "record": "m59_discrete_rg_mera_scale_flow",
+    "file": "01_problem_record.md",
+    "tagged": false,
+    "line": "成功判準：d_eff 是否【零參數】給出 M_Pl/M₀ 之數量級；若否，明示 MERA 路線死"
+   },
+   {
+    "record": "m11_em_channel_operator_layer",
+    "file": "02_m4_handoff_adjudication.md",
+    "tagged": false,
+    "line": "1. `B4` 之對象係絕對質量譜之身份（`A = M₀p(γ₁)` 類），與 M11 之 `⟨O⟩_ch`（通道讀數、無量綱）**無共用結構**；承接會令 M11 之 inventory 由 6 類存貨擴至質量譜全譜，"
+   },
+   {
+    "record": "m11_em_channel_operator_layer",
+    "file": "01_r1_criteria_and_target.md",
+    "tagged": false,
+    "line": "| C3 | 零參數鐵律：`Ô` 只准由既有存貨 `{K_chain γ_n, K_tree, M₀/ħω_ring, N_d=88, A₅ 節點, q 標籤}` 組成；dof 逐項列 |"
+   },
+   {
+    "record": "m11_em_channel_operator_layer",
+    "file": "01_r1_criteria_and_target.md",
+    "tagged": false,
+    "line": "**問題**：§二 C3 之存貨清單含 `M₀/ħω_ring` ⟹ 「以 `M₀` 為因子之式可自稱零參數」，屬**制度漏洞**（源：M30 `docs/11_anchor_number_hardening` §2①）"
+   },
+   {
+    "record": "m31_record_layer_audit",
+    "file": "08_nd_final_list.md",
+    "tagged": false,
+    "line": "- `main_problems/m11_em_channel_operator_layer/docs/01_r1_criteria_and_target.md:32` 〔both〕 — | C3 | 零參數鐵律：`Ô`"
+   },
+   {
+    "record": "m31_record_layer_audit",
+    "file": "01_criteria_frozen.md",
+    "tagged": false,
+    "line": "strict（零參數宣稱與 M₀ 在**同一行**）／weak（在 ±1 行窗內）"
+   },
+   {
+    "record": "m31_record_layer_audit",
+    "file": "05_handoff_adjudication.md",
+    "tagged": false,
+    "line": "| m2 `docs/01_exchange_law.md:79` | 🔴 違規 | `Δm_n = M₀·γ_n（交換量子，零參數）` —— **M30 已於 11-30 03:59 通報** |"
+   },
+   {
+    "record": "m31_record_layer_audit",
+    "file": "05_handoff_adjudication.md",
+    "tagged": false,
+    "line": "| m11 `docs/01_r1_criteria_and_target.md:32`（C3） | 🔴 違規 | 零參數鐵律之准許存貨含 `M₀/ħω_ring` —— M30 已通報；m11 `:228` 已自認「制"
+   },
+   {
+    "record": "m31_record_layer_audit",
+    "file": "05_handoff_adjudication.md",
+    "tagged": false,
+    "line": "| m28 `01_problem_record.md:17` | 🟡 違規-lite | 「截面零參數算盡」∧ `m_h = 4M₀/√123` —— M31 11-30 已通報 |"
+   }
+  ]
+ },
+ "pass": 4,
+ "fail": 0,
+ "failed": []
+}

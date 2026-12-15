@@ -1,0 +1,201 @@
+{
+ "pool_size": 1044,
+ "per_file": {
+  "README.md": {
+   "n_tokens": 3,
+   "n_unattributed": 0,
+   "unattributed": [],
+   "external_cited": []
+  },
+  "SESSION_START.md": {
+   "n_tokens": 47,
+   "n_unattributed": 0,
+   "unattributed": [],
+   "external_cited": [
+    "11100.9",
+    "13.9505"
+   ]
+  },
+  "01_problem_record.md": {
+   "n_tokens": 34,
+   "n_unattributed": 0,
+   "unattributed": [],
+   "external_cited": [
+    "11100.9",
+    "13.9505",
+    "2.285310850464476e−21"
+   ]
+  },
+  "final_result.md": {
+   "n_tokens": 30,
+   "n_unattributed": 0,
+   "unattributed": [],
+   "external_cited": []
+  },
+  "00_judgement_freeze.md": {
+   "n_tokens": 3,
+   "n_unattributed": 0,
+   "unattributed": [],
+   "external_cited": []
+  },
+  "01_route_transcription.md": {
+   "n_tokens": 0,
+   "n_unattributed": 0,
+   "unattributed": [],
+   "external_cited": []
+  },
+  "02_route_A_operator_identity.md": {
+   "n_tokens": 5,
+   "n_unattributed": 0,
+   "unattributed": [],
+   "external_cited": []
+  },
+  "03_route_D_time_anchor.md": {
+   "n_tokens": 9,
+   "n_unattributed": 0,
+   "unattributed": [],
+   "external_cited": []
+  },
+  "04_route_C_vacuum_bridge.md": {
+   "n_tokens": 3,
+   "n_unattributed": 0,
+   "unattributed": [],
+   "external_cited": []
+  },
+  "05_verdict_and_residuals.md": {
+   "n_tokens": 1,
+   "n_unattributed": 0,
+   "unattributed": [],
+   "external_cited": []
+  },
+  "06_cross_record_absorption.md": {
+   "n_tokens": 12,
+   "n_unattributed": 0,
+   "unattributed": [],
+   "external_cited": []
+  },
+  "07_defect_anchor_status.md": {
+   "n_tokens": 4,
+   "n_unattributed": 0,
+   "unattributed": [],
+   "external_cited": []
+  },
+  "08_scripts_manifest.md": {
+   "n_tokens": 4,
+   "n_unattributed": 0,
+   "unattributed": [],
+   "external_cited": []
+  },
+  "09_residual_attack.md": {
+   "n_tokens": 9,
+   "n_unattributed": 0,
+   "unattributed": [],
+   "external_cited": []
+  },
+  "10_v10_anchor_alignment.md": {
+   "n_tokens": 8,
+   "n_unattributed": 0,
+   "unattributed": [],
+   "external_cited": []
+  },
+  "11_anchor_number_hardening.md": {
+   "n_tokens": 3,
+   "n_unattributed": 0,
+   "unattributed": [],
+   "external_cited": []
+  },
+  "12_audit_mutation.md": {
+   "n_tokens": 5,
+   "n_unattributed": 0,
+   "unattributed": [],
+   "external_cited": []
+  },
+  "13_zero_param_gate.md": {
+   "n_tokens": 13,
+   "n_unattributed": 0,
+   "unattributed": [],
+   "external_cited": []
+  },
+  "14_cross_closure_absorption.md": {
+   "n_tokens": 14,
+   "n_unattributed": 0,
+   "unattributed": [],
+   "external_cited": [
+    "85.9151079"
+   ]
+  },
+  "15_handoff_ledger_audit.md": {
+   "n_tokens": 10,
+   "n_unattributed": 0,
+   "unattributed": [],
+   "external_cited": [
+    "13.9505",
+    "85.9151079"
+   ]
+  },
+  "16_defect_localization.md": {
+   "n_tokens": 10,
+   "n_unattributed": 0,
+   "unattributed": [],
+   "external_cited": [
+    "0.120330",
+    "2.285310850464476e−21",
+    "2.722166"
+   ]
+  },
+  "17_density_floor_consistency.md": {
+   "n_tokens": 0,
+   "n_unattributed": 0,
+   "unattributed": [],
+   "external_cited": []
+  },
+  "18_doc_number_provenance.md": {
+   "n_tokens": 4,
+   "n_unattributed": 0,
+   "unattributed": [],
+   "external_cited": [
+    "11100.9"
+   ]
+  },
+  "19_zk4_preregistration.md": {
+   "n_tokens": 12,
+   "n_unattributed": 0,
+   "unattributed": [],
+   "external_cited": []
+  },
+  "20_short_number_gate.md": {
+   "n_tokens": 1,
+   "n_unattributed": 0,
+   "unattributed": [],
+   "external_cited": []
+  },
+  "21_a3_null_robustness.md": {
+   "n_tokens": 0,
+   "n_unattributed": 0,
+   "unattributed": [],
+   "external_cited": []
+  },
+  "22_handoff_adjudication_1215.md": {
+   "n_tokens": 22,
+   "n_unattributed": 0,
+   "unattributed": [],
+   "external_cited": []
+  }
+ },
+ "total_unattributed": 0,
+ "external_sources": {
+  "98.7669": "M26（若全靠樹之步數）",
+  "85.9151079": "M26（K_layers）",
+  "98.7668846": "M26（K_steps_tree_only）",
+  "2511.08235": "M14／90M₀（本支亦派生）",
+  "13.9505": "M14（已作廢，僅歷史引述）",
+  "2.285310850464476e−21": "M8（其 μ）",
+  "2.722166": "M8（docs/23 §D2 最近偏離 %）",
+  "0.120330": "M8（其 λ_D2）",
+  "11100.9": "本 M 早期值（已更正為 11100.646，data/03）"
+ },
+ "hard_docs_clean": true,
+ "pass": 3,
+ "fail": 0,
+ "failed": []
+}

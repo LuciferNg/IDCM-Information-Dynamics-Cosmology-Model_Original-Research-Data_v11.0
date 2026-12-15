@@ -1,0 +1,506 @@
+{
+ "pool_size": 823,
+ "per_file": {
+  "README.md": {
+   "n_tokens": 6,
+   "near_miss": [],
+   "n_near": 0,
+   "n_orphan": 2,
+   "orphans": [
+    "0.292",
+    "7.26"
+   ]
+  },
+  "SESSION_START.md": {
+   "n_tokens": 49,
+   "near_miss": [
+    {
+     "tok": "0.0503",
+     "nearest": "0.0502480679138",
+     "rel": "0.00103",
+     "allowed": true
+    },
+    {
+     "tok": "13.92",
+     "nearest": "13.91",
+     "rel": "0.000718",
+     "allowed": true
+    },
+    {
+     "tok": "2.9838",
+     "nearest": "2.98374",
+     "rel": "2.01e-5",
+     "allowed": true
+    },
+    {
+     "tok": "5.719e−4",
+     "nearest": "0.0005718",
+     "rel": "0.000175",
+     "allowed": true
+    },
+    {
+     "tok": "84.637",
+     "nearest": "84.634932066",
+     "rel": "2.44e-5",
+     "allowed": true
+    }
+   ],
+   "n_near": 5,
+   "n_orphan": 22,
+   "orphans": [
+    "0.0999",
+    "0.2302",
+    "0.2919",
+    "0.5256",
+    "1.2730",
+    "1.5075",
+    "1.73",
+    "12.7",
+    "19.901",
+    "2.23e−10",
+    "2.59",
+    "2.9362",
+    "291.5",
+    "4.1498",
+    "4.4889",
+    "5.7057",
+    "6.87e9",
+    "7.26",
+    "9.1921",
+    "–10.11",
+    "−32.55",
+    "−33.28"
+   ]
+  },
+  "01_problem_record.md": {
+   "n_tokens": 46,
+   "near_miss": [
+    {
+     "tok": "0.0503",
+     "nearest": "0.0502480679138",
+     "rel": "0.00103",
+     "allowed": true
+    },
+    {
+     "tok": "84.637",
+     "nearest": "84.634932066",
+     "rel": "2.44e-5",
+     "allowed": true
+    }
+   ],
+   "n_near": 2,
+   "n_orphan": 12,
+   "orphans": [
+    "0.0849",
+    "0.0999",
+    "0.545",
+    "1.60e60",
+    "19.901",
+    "2.23e−10",
+    "2.59",
+    "23.529",
+    "3.97e8",
+    "67.42",
+    "7.78e−6",
+    "72.59"
+   ]
+  },
+  "final_result.md": {
+   "n_tokens": 46,
+   "near_miss": [
+    {
+     "tok": "0.0503",
+     "nearest": "0.0502480679138",
+     "rel": "0.00103",
+     "allowed": true
+    }
+   ],
+   "n_near": 1,
+   "n_orphan": 15,
+   "orphans": [
+    "0.065688",
+    "0.0999",
+    "12.7",
+    "15.22",
+    "19.901",
+    "2.59",
+    "21.19",
+    "21.2",
+    "3.97e8",
+    "6.358",
+    "6.36",
+    "67.42",
+    "7.26",
+    "72.59",
+    "93.8"
+   ]
+  },
+  "00_judgement_freeze.md": {
+   "n_tokens": 2,
+   "near_miss": [],
+   "n_near": 0,
+   "n_orphan": 2,
+   "orphans": [
+    "1.73",
+    "7.26"
+   ]
+  },
+  "01_route_transcription.md": {
+   "n_tokens": 0,
+   "near_miss": [],
+   "n_near": 0,
+   "n_orphan": 0,
+   "orphans": []
+  },
+  "02_route_A_operator_identity.md": {
+   "n_tokens": 21,
+   "near_miss": [],
+   "n_near": 0,
+   "n_orphan": 6,
+   "orphans": [
+    "1.73",
+    "21.19",
+    "53.6",
+    "7.26",
+    "7.262",
+    "7.85"
+   ]
+  },
+  "03_route_D_time_anchor.md": {
+   "n_tokens": 4,
+   "near_miss": [],
+   "n_near": 0,
+   "n_orphan": 1,
+   "orphans": [
+    "1.37"
+   ]
+  },
+  "04_route_C_vacuum_bridge.md": {
+   "n_tokens": 11,
+   "near_miss": [],
+   "n_near": 0,
+   "n_orphan": 5,
+   "orphans": [
+    "1.24",
+    "1.37",
+    "12.7",
+    "12.72",
+    "93.8"
+   ]
+  },
+  "05_verdict_and_residuals.md": {
+   "n_tokens": 5,
+   "near_miss": [],
+   "n_near": 0,
+   "n_orphan": 3,
+   "orphans": [
+    "0.2919",
+    "21.2",
+    "7.26"
+   ]
+  },
+  "06_cross_record_absorption.md": {
+   "n_tokens": 24,
+   "near_miss": [],
+   "n_near": 0,
+   "n_orphan": 18,
+   "orphans": [
+    "0.2919",
+    "1.325e−5",
+    "10.1",
+    "10.11",
+    "10.12",
+    "10.3",
+    "10.4",
+    "10.7",
+    "2.3219",
+    "6.22e−61",
+    "–10.10",
+    "–10.11",
+    "–10.15",
+    "–10.2",
+    "−32.55",
+    "−33.28",
+    "−83.14",
+    "−83.31"
+   ]
+  },
+  "07_defect_anchor_status.md": {
+   "n_tokens": 8,
+   "near_miss": [],
+   "n_near": 0,
+   "n_orphan": 5,
+   "orphans": [
+    "11.1",
+    "11.2",
+    "2.3219",
+    "21.19",
+    "7.26"
+   ]
+  },
+  "08_scripts_manifest.md": {
+   "n_tokens": 20,
+   "near_miss": [
+    {
+     "tok": "0.0503",
+     "nearest": "0.0502480679138",
+     "rel": "0.00103",
+     "allowed": true
+    }
+   ],
+   "n_near": 1,
+   "n_orphan": 6,
+   "orphans": [
+    "0.00256",
+    "0.065688",
+    "0.545",
+    "15.22",
+    "2.59",
+    "6.358"
+   ]
+  },
+  "09_residual_attack.md": {
+   "n_tokens": 3,
+   "near_miss": [],
+   "n_near": 0,
+   "n_orphan": 1,
+   "orphans": [
+    "0.00256"
+   ]
+  },
+  "10_v10_anchor_alignment.md": {
+   "n_tokens": 30,
+   "near_miss": [
+    {
+     "tok": "0.0503",
+     "nearest": "0.0502480679138",
+     "rel": "0.00103",
+     "allowed": true
+    }
+   ],
+   "n_near": 1,
+   "n_orphan": 24,
+   "orphans": [
+    "0.00193",
+    "0.00203",
+    "0.00222",
+    "0.00223",
+    "0.00250",
+    "0.00263",
+    "0.00264",
+    "0.00324",
+    "0.00417",
+    "0.00514",
+    "0.00621",
+    "0.00721",
+    "0.00910",
+    "0.01443",
+    "0.065688",
+    "15.22",
+    "19.9",
+    "19.901",
+    "2.23e−10",
+    "3.95e−26",
+    "6.358",
+    "6.36",
+    "67.42",
+    "72.59"
+   ]
+  },
+  "11_anchor_number_hardening.md": {
+   "n_tokens": 12,
+   "near_miss": [],
+   "n_near": 0,
+   "n_orphan": 2,
+   "orphans": [
+    "2.46",
+    "2.4600"
+   ]
+  },
+  "12_audit_mutation.md": {
+   "n_tokens": 17,
+   "near_miss": [
+    {
+     "tok": "0.0503",
+     "nearest": "0.0502480679138",
+     "rel": "0.00103",
+     "allowed": true
+    },
+    {
+     "tok": "13.92",
+     "nearest": "13.91",
+     "rel": "0.000718",
+     "allowed": true
+    },
+    {
+     "tok": "2.9838",
+     "nearest": "2.98374",
+     "rel": "2.01e-5",
+     "allowed": true
+    },
+    {
+     "tok": "5.719e−4",
+     "nearest": "0.0005718",
+     "rel": "0.000175",
+     "allowed": true
+    }
+   ],
+   "n_near": 4,
+   "n_orphan": 4,
+   "orphans": [
+    "0.065688",
+    "15.22",
+    "19.9",
+    "6.358"
+   ]
+  },
+  "13_zero_param_gate.md": {
+   "n_tokens": 1,
+   "near_miss": [],
+   "n_near": 0,
+   "n_orphan": 0,
+   "orphans": []
+  },
+  "14_cross_closure_absorption.md": {
+   "n_tokens": 7,
+   "near_miss": [],
+   "n_near": 0,
+   "n_orphan": 2,
+   "orphans": [
+    "0.0849",
+    "0.0999"
+   ]
+  },
+  "15_handoff_ledger_audit.md": {
+   "n_tokens": 5,
+   "near_miss": [],
+   "n_near": 0,
+   "n_orphan": 2,
+   "orphans": [
+    "0.0849",
+    "0.0999"
+   ]
+  },
+  "16_defect_localization.md": {
+   "n_tokens": 22,
+   "near_miss": [],
+   "n_near": 0,
+   "n_orphan": 8,
+   "orphans": [
+    "0.001870",
+    "0.974",
+    "15.2",
+    "2.59",
+    "23.529",
+    "3.97e8",
+    "7.78e−6",
+    "−0.1545"
+   ]
+  },
+  "17_density_floor_consistency.md": {
+   "n_tokens": 24,
+   "near_miss": [],
+   "n_near": 0,
+   "n_orphan": 2,
+   "orphans": [
+    "0.545",
+    "3.35"
+   ]
+  },
+  "18_doc_number_provenance.md": {
+   "n_tokens": 6,
+   "near_miss": [
+    {
+     "tok": "0.0503",
+     "nearest": "0.0502480679138",
+     "rel": "0.00103",
+     "allowed": true
+    },
+    {
+     "tok": "5.719e−4",
+     "nearest": "0.0005718",
+     "rel": "0.000175",
+     "allowed": true
+    },
+    {
+     "tok": "84.637",
+     "nearest": "84.634932066",
+     "rel": "2.44e-5",
+     "allowed": true
+    }
+   ],
+   "n_near": 3,
+   "n_orphan": 1,
+   "orphans": [
+    "1.37"
+   ]
+  },
+  "19_zk4_preregistration.md": {
+   "n_tokens": 3,
+   "near_miss": [],
+   "n_near": 0,
+   "n_orphan": 0,
+   "orphans": []
+  },
+  "20_short_number_gate.md": {
+   "n_tokens": 9,
+   "near_miss": [
+    {
+     "tok": "0.0503",
+     "nearest": "0.0502480679138",
+     "rel": "0.00103",
+     "allowed": true
+    },
+    {
+     "tok": "5.719e−4",
+     "nearest": "0.0005718",
+     "rel": "0.000175",
+     "allowed": true
+    },
+    {
+     "tok": "84.637",
+     "nearest": "84.634932066",
+     "rel": "2.44e-5",
+     "allowed": true
+    }
+   ],
+   "n_near": 3,
+   "n_orphan": 1,
+   "orphans": [
+    "19.901"
+   ]
+  },
+  "21_a3_null_robustness.md": {
+   "n_tokens": 15,
+   "near_miss": [],
+   "n_near": 0,
+   "n_orphan": 1,
+   "orphans": [
+    "1.60e60"
+   ]
+  },
+  "22_handoff_adjudication_1215.md": {
+   "n_tokens": 4,
+   "near_miss": [],
+   "n_near": 0,
+   "n_orphan": 2,
+   "orphans": [
+    "27.901",
+    "9.79"
+   ]
+  }
+ },
+ "n_untagged_near_miss": 0,
+ "allowlist": {
+  "84.637": "已更正歷史值（data/03 = 84.6349320）；原文保留",
+  "11100.9": "已更正歷史值（data/03 = 11100.6462）；原文保留",
+  "13.92": "docs/12 §8 mutation 示例字串（非宣稱值）",
+  "2.9838": "docs/12 §11 mutation 示例字串（非宣稱值）",
+  "13.95": "賬目延遲分佈中之獨立值（非 data/20 中位 13.91）",
+  "5.719e−4": "docs/12 mutation 示例字串（原值 5.718e−4）",
+  "0.0503": "E = 0.050248 之 3–4 位捨入寫法（docs/10 §7 已撤回前判）；原文保留"
+ },
+ "pass": 3,
+ "fail": 0,
+ "failed": []
+}

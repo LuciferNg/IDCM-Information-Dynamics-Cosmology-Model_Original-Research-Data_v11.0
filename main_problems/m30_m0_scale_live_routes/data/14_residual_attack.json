@@ -1,0 +1,84 @@
+{
+ "R1_rows": [
+  {
+   "lambda": "0.5",
+   "tr_m_over_tr_L": "0.0139504575",
+   "dev_vs_lambdaM0": "2.3e-41"
+  },
+  {
+   "lambda": "1",
+   "tr_m_over_tr_L": "0.027900915",
+   "dev_vs_lambdaM0": "2.3e-41"
+  },
+  {
+   "lambda": "2",
+   "tr_m_over_tr_L": "0.05580183",
+   "dev_vs_lambdaM0": "2.3e-41"
+  },
+  {
+   "lambda": "137",
+   "tr_m_over_tr_L": "3.822425355",
+   "dev_vs_lambdaM0": "1.15e-41"
+  }
+ ],
+ "X_over_M0": "0.091753263289",
+ "ledger_upper": 10,
+ "R2_ledger": [
+  {
+   "axis": "尺度",
+   "dof": "**1**（被迫）",
+   "source": "`docs/10` 上界（**只覆蓋加性 sector**）＋ `docs/12 §2` 下界"
+  },
+  {
+   "axis": "速率",
+   "dof": "**≤6**",
+   "source": "附註一（7 個 Galois 軌道速率 − 1 正規化）"
+  },
+  {
+   "axis": "強子層形狀",
+   "dof": "**2**（`a₀`、`t`）",
+   "source": "M5 docs/13 校準值；M5 docs/12–13 之 5 標度律 × 3 模式 = **0 命中** ⟹ 未結構"
+  },
+  {
+   "axis": "合計上界",
+   "dof": "**≤9**",
+   "source": "1 尺度 ＋ 8 個無量綱（6 速率 ＋ 2 形狀）"
+  }
+ ],
+ "R2_n": 4,
+ "R3": {
+  "n": 4,
+  "rank": 1,
+  "ratios": 3,
+  "quantities": [
+   {
+    "id": "m_n（任一基本 mode）",
+    "exp_M0": 1
+   },
+   {
+    "id": "ħc/a₀",
+    "exp_M0": 1
+   },
+   {
+    "id": "t（強子形狀標度）",
+    "exp_M0": 1
+   },
+   {
+    "id": "Λ = ρ√λ_max·M₀",
+    "exp_M0": 1
+   }
+  ]
+ },
+ "ZK3_new": "defect anchor（rank-1 扇區）：無結構值（R1 恆等式 0 bit）；恰需 1 個外部量測；n−1 = 3 條可證偽比值。仍 open，非 axiom。",
+ "new_residual": [
+  {
+   "code": "N6",
+   "item": "M₀ 校準通道之命名與精度（哪一個實測量、δ 幾何）",
+   "route": "M25（register handoff）",
+   "status": "新登記／未解"
+  }
+ ],
+ "pass": 11,
+ "fail": 0,
+ "failed": []
+}

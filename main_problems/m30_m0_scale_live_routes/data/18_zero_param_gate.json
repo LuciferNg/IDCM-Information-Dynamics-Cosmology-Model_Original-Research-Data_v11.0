@@ -1,0 +1,32 @@
+{
+ "gate_cases": 5,
+ "corpus_rows": 88,
+ "nonzeroparam": 88,
+ "silent_untagged": 27,
+ "silent_by_record": {
+  "m33_mass_channel_reestablishment": 1,
+  "m4_mass_spectral_readout": 1,
+  "m2_sync_desync_exchange": 1,
+  "m59_discrete_rg_mera_scale_flow": 1,
+  "m11_em_channel_operator_layer": 3,
+  "m31_record_layer_audit": 11,
+  "m25_m0_hadamard_zero_reconstruction": 5,
+  "m28_wfield_selfcoupling_g4": 2,
+  "m8_m0_fan_rederivation": 2
+ },
+ "ratios": {
+  "r_a0": "18.73876",
+  "r_t": "0.0282571",
+  "r_L": "1.6230604",
+  "Lambda_MeV": "45.284869",
+  "pairs": {
+   "(ħc/a₀)/t": "663.1522697",
+   "(ħc/a₀)/Λ": "11.54532535",
+   "Λ/t": "57.43902831"
+  }
+ },
+ "volatile_scan": true,
+ "pass": 10,
+ "fail": 0,
+ "failed": []
+}

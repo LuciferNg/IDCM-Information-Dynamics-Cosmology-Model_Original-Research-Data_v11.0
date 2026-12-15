@@ -1,0 +1,28 @@
+  池大小：823
+
+  近似命中（陳舊值特徵）逐條：
+    OK SESSION_START.md                             0.0503 ≈ 0.0502480679138  rel 0.00103
+    OK SESSION_START.md                              13.92 ≈ 13.91            rel 0.000718
+    OK SESSION_START.md                             2.9838 ≈ 2.98374          rel 2.01e-5
+    OK SESSION_START.md                           5.719e−4 ≈ 0.0005718        rel 0.000175
+    OK SESSION_START.md                             84.637 ≈ 84.634932066     rel 2.44e-5
+    OK 01_problem_record.md                         0.0503 ≈ 0.0502480679138  rel 0.00103
+    OK 01_problem_record.md                         84.637 ≈ 84.634932066     rel 2.44e-5
+    OK final_result.md                              0.0503 ≈ 0.0502480679138  rel 0.00103
+    OK 08_scripts_manifest.md                       0.0503 ≈ 0.0502480679138  rel 0.00103
+    OK 10_v10_anchor_alignment.md                   0.0503 ≈ 0.0502480679138  rel 0.00103
+    OK 12_audit_mutation.md                         0.0503 ≈ 0.0502480679138  rel 0.00103
+    OK 12_audit_mutation.md                          13.92 ≈ 13.91            rel 0.000718
+    OK 12_audit_mutation.md                         2.9838 ≈ 2.98374          rel 2.01e-5
+    OK 12_audit_mutation.md                       5.719e−4 ≈ 0.0005718        rel 0.000175
+    OK 18_doc_number_provenance.md                  0.0503 ≈ 0.0502480679138  rel 0.00103
+    OK 18_doc_number_provenance.md                5.719e−4 ≈ 0.0005718        rel 0.000175
+    OK 18_doc_number_provenance.md                  84.637 ≈ 84.634932066     rel 2.44e-5
+    OK 20_short_number_gate.md                      0.0503 ≈ 0.0502480679138  rel 0.00103
+    OK 20_short_number_gate.md                    5.719e−4 ≈ 0.0005718        rel 0.000175
+    OK 20_short_number_gate.md                      84.637 ≈ 84.634932066     rel 2.44e-5
+PASS  A1 核心文檔之近似命中全部已在白名單（未標 = 0）  02_route_A_operator_identity.md:0；03_route_D_time_anchor.md:0；04_route_C_vacuum_bridge.md:0；13_zero_param_gate.md:0；16_defect_localization.md:0；17_density_floor_consistency.md:0
+PASS  A2 全 corpus 未標近似命中 = 0（0 即無陳舊值殘留）  tot=0
+PASS  A3 白名單每條皆有原因  7 條
+
+=== M30/26 短數字閘：3 PASS / 0 FAIL ===

@@ -54,8 +54,11 @@ def lam_eff(M0v):
 b0, b1 = lam_eff(M0), lam_eff(M0 * mp.mpf("1.37"))
 chk("4.3 ★ Λ_eff 對 M₀ 盲（M₀×1.37 ⟹ 相對變化 ≡ 0）", abs(b1 / b0 - 1) < mp.mpf("1e-45"),
     f"rel={mp.nstr(abs(b1/b0-1),3)}")
-chk("4.4 Λ_eff 生成元 = {M_Pl, V_Λ}，不含 M₀", True,
-    "式：8π·M_Pl²·e^{−V_Λ}（O86 §1.2）")
+import ast, inspect
+_names = {n.id for n in ast.walk(ast.parse(inspect.getsource(lam_eff))) if isinstance(n, ast.Name)}
+chk("4.4 Λ_eff 求值式之自由名 ∈ {M_Pl, V_Lam}，不含 M₀（AST 掃描）",
+    {"M_Pl", "V_Lam"} <= _names and "M0" not in _names,
+    "names=" + ",".join(sorted(_names)))
 
 # ── (b) 唯一候選接駁比 ─────────────────────────────────────────
 bridge = rho14 / M0

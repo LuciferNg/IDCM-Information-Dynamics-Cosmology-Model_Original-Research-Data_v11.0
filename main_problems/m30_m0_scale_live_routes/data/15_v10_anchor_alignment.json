@@ -1,0 +1,31 @@
+{
+ "R_world_m": "1.27436680871e+26",
+ "l_P_m": "1.61625502443e-35",
+ "N_ratio": "7.88468892072303e+60",
+ "dev_hit": "0.000571798",
+ "hits_05": [
+  {
+   "base": 137,
+   "exp": "28.5",
+   "dev": "0.0005718"
+  }
+ ],
+ "hits_01": [
+  {
+   "base": 137,
+   "exp": "28.5",
+   "dev": "0.0005718"
+  }
+ ],
+ "E05": "0.050248",
+ "p05": "0.049007",
+ "exponent_struct": "28.5",
+ "class": {
+  "path_A": "-1 defect anchor (uses M₀)",
+  "path_B": "0-anchor (ω_ring lock)"
+ },
+ "v10_untouched": true,
+ "pass": 11,
+ "fail": 0,
+ "failed": []
+}

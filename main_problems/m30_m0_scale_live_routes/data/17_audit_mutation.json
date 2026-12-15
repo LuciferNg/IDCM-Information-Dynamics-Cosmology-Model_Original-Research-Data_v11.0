@@ -1,0 +1,268 @@
+{
+ "control_pass": true,
+ "mutations": [
+  {
+   "mutation": "M1 data/00 N_O38 ×(1+1e−3)",
+   "expect": [
+    "A8a"
+   ],
+   "got": [
+    "A8a"
+   ],
+   "ok": true
+  },
+  {
+   "mutation": "M2 docs/07 «3,509×» → «4,509×»",
+   "expect": [
+    "A8g"
+   ],
+   "got": [
+    "A8g"
+   ],
+   "ok": true
+  },
+  {
+   "mutation": "M3 logs/06 總結行 9 → 8 PASS（json 唔動）",
+   "expect": [
+    "A4"
+   ],
+   "got": [
+    "A4"
+   ],
+   "ok": true
+  },
+  {
+   "mutation": "M3b logs/06 «合計 89» → «合計 88»（只改合計行）",
+   "expect": [
+    "A4b"
+   ],
+   "got": [
+    "A4b"
+   ],
+   "ok": true
+  },
+  {
+   "mutation": "M4 docs/08 刪清冊行 15（清冊缺一支）",
+   "expect": [
+    "A8h"
+   ],
+   "got": [
+    "A1",
+    "A8h"
+   ],
+   "ok": true
+  },
+  {
+   "mutation": "M5 刪 data/12（產物缺失）",
+   "expect": [
+    "A3",
+    "A3b",
+    "A4",
+    "A8c"
+   ],
+   "got": [
+    "A3b",
+    "A4"
+   ],
+   "ok": true
+  },
+  {
+   "mutation": "M6 docs/10 «5.718e−4» → «5.719e−4»",
+   "expect": [
+    "A8j"
+   ],
+   "got": [
+    "A8j"
+   ],
+   "ok": true
+  },
+  {
+   "mutation": "M7 README 移除 falsified（全改）",
+   "expect": [
+    "A6b"
+   ],
+   "got": [
+    "A6b"
+   ],
+   "ok": true
+  },
+  {
+   "mutation": "M8 final_result 注入漂白句（M₀ 併入零參數）",
+   "expect": [
+    "A9b"
+   ],
+   "got": [
+    "A9b"
+   ],
+   "ok": true
+  },
+  {
+   "mutation": "M9 docs/12 標記 COVERAGE=N/N → (N−1)/N",
+   "expect": [
+    "A8l"
+   ],
+   "got": [
+    "A8l"
+   ],
+   "ok": true
+  },
+  {
+   "mutation": "M10 docs/13 Λ «45.284869» → «45.284870»",
+   "expect": [
+    "A8m"
+   ],
+   "got": [
+    "A8m"
+   ],
+   "ok": true
+  },
+  {
+   "mutation": "M11 docs/14 μ 尾位 8 → 9",
+   "expect": [
+    "A8n"
+   ],
+   "got": [
+    "A8n"
+   ],
+   "ok": true
+  },
+  {
+   "mutation": "M12 docs/15 «13.91 h» → «13.92 h»",
+   "expect": [
+    "A8o"
+   ],
+   "got": [
+    "A8o"
+   ],
+   "ok": true
+  },
+  {
+   "mutation": "M13 docs/16 «0/5,600» → «1/5,600»",
+   "expect": [
+    "A8p"
+   ],
+   "got": [
+    "A8p"
+   ],
+   "ok": true
+  },
+  {
+   "mutation": "M14 docs/17 «2.9837» → «2.9838»",
+   "expect": [
+    "A8q"
+   ],
+   "got": [
+    "A8q"
+   ],
+   "ok": true
+  },
+  {
+   "mutation": "M15 docs/09 X/M₀ «0.0917532» → «0.0917533»",
+   "expect": [
+    "A8r"
+   ],
+   "got": [
+    "A8r"
+   ],
+   "ok": true
+  },
+  {
+   "mutation": "M16 docs/02 «788» → «787»",
+   "expect": [
+    "A8t"
+   ],
+   "got": [
+    "A8t"
+   ],
+   "ok": true
+  },
+  {
+   "mutation": "M17 docs/03 T_ring «84.6349» → «84.6350»",
+   "expect": [
+    "A8u"
+   ],
+   "got": [
+    "A8u"
+   ],
+   "ok": true
+  },
+  {
+   "mutation": "M18 docs/04 V_Lambda «283.0821» → «283.0822»",
+   "expect": [
+    "A8v"
+   ],
+   "got": [
+    "A8v"
+   ],
+   "ok": true
+  },
+  {
+   "mutation": "M19 docs/18 «未溯源 **0 條**» → «1 條»",
+   "expect": [
+    "A8w"
+   ],
+   "got": [
+    "A8w"
+   ],
+   "ok": true
+  },
+  {
+   "mutation": "M20 docs/19 r₃ 尾位改動",
+   "expect": [
+    "A8x"
+   ],
+   "got": [
+    "A8x"
+   ],
+   "ok": true
+  },
+  {
+   "mutation": "M21 docs/20 «近似命中（未標）**0 條**» → «1 條»",
+   "expect": [
+    "A8y"
+   ],
+   "got": [
+    "A8y"
+   ],
+   "ok": true
+  },
+  {
+   "mutation": "M23 docs/10 «4.90%» → «6.36%»（全改，撤回後仍須一致）",
+   "expect": [
+    "A8aa"
+   ],
+   "got": [
+    "A8j",
+    "A8aa"
+   ],
+   "ok": true
+  },
+  {
+   "mutation": "M24 docs/21 «4.5–6.9%» → «4.5–6.8%»",
+   "expect": [
+    "A8ab"
+   ],
+   "got": [
+    "A8ab"
+   ],
+   "ok": true
+  },
+  {
+   "mutation": "M25 docs/22 容量差 17.7462 → 17.7472（全改）",
+   "expect": [
+    "A8ac"
+   ],
+   "got": [
+    "A4",
+    "A8w",
+    "A8ac"
+   ],
+   "ok": true
+  }
+ ],
+ "caught": 25,
+ "total": 25,
+ "pass": 26,
+ "fail": 0,
+ "failed": []
+}

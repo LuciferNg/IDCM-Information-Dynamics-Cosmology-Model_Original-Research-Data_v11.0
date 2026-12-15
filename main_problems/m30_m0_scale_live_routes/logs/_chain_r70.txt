@@ -1,0 +1,55 @@
+── scripts/00_reproduction_gate.py
+=== M30/00 重現閘：25 PASS / 0 FAIL ===
+── scripts/01_route_transcription.py
+=== M30/01 路線抄實：21 PASS / 0 FAIL ===
+── scripts/02_route_A_operator_identity.py
+=== M30/02 路線 A：14 PASS / 0 FAIL ===
+── scripts/03_route_D_time_anchor.py
+=== M30/03 路線 D：12 PASS / 0 FAIL ===
+── scripts/04_route_C_vacuum_bridge.py
+=== M30/04 路線 C：8 PASS / 0 FAIL ===
+── scripts/05_dof_purity_audit.py
+=== M30/05 dof．純度審計：9 PASS / 0 FAIL ===
+── scripts/07_robustness_multiplier.py
+=== M30/07 乘子穩健性：3 PASS / 0 FAIL ===
+── scripts/08_L2_independent_verifier.py
+=== M30/08 L2 獨立重推：15 PASS / 0 FAIL ===
+── scripts/06_verdict_assembly.py
+=== M30/06 判詞裝配：9 PASS / 0 FAIL ===
+── scripts/09_L3_doc_crosscheck.py
+=== M30/09 L3 文檔交叉核：43 PASS / 0 FAIL ===
+── scripts/10_cross_record_absorption.py
+=== M30/10 跨記錄吸收：16 PASS / 0 FAIL ===
+── scripts/11_defect_anchor_record.py
+=== M30/11 定性落檔：6 PASS / 0 FAIL ===
+── scripts/12_defect_count_family.py
+=== M30/12 類數族：4 PASS / 0 FAIL ===
+── scripts/14_residual_attack.py
+=== M30/14 殘留攻堅：11 PASS / 0 FAIL ===
+── scripts/15_v10_anchor_alignment.py
+=== M30/15 v10 錨對齊：11 PASS / 0 FAIL ===
+── scripts/16_anchor_number_hardening.py
+=== M30/16 錨數硬化：4 PASS / 0 FAIL ===
+── scripts/17_audit_mutation.py
+=== M30/17 審計器 mutation：20/21 注入缺陷被抓｜20 PASS / 2 FAIL ===
+  ⟹ EXIT=1
+── scripts/18_zero_param_gate.py
+=== M30/18 零參數閘＋比值：10 PASS / 0 FAIL ===
+── scripts/19_cross_closure_absorption.py
+=== M30/19 跨記錄封口吸收：10 PASS / 0 FAIL ===
+── scripts/20_handoff_ledger_audit.py
+=== M30/20 Handoff 賬目：10 PASS / 0 FAIL ===
+── scripts/21_defect_localization.py
+=== M30/21 缺陷局部化：9 PASS / 0 FAIL ===
+── scripts/22_density_floor_check.py
+=== M30/22 密度地板一致性：6 PASS / 0 FAIL ===
+── scripts/23_density_floor_v2.py
+=== M30/23 密度地板 v2：8 PASS / 0 FAIL ===
+── scripts/24_zk4_prereg.py
+=== M30/24 ZK4 預註冊：8 PASS / 0 FAIL ===
+── scripts/25_doc_number_provenance.py
+=== M30/25 文檔數字溯源：3 PASS / 0 FAIL ===
+── scripts/13_audit_verify.py
+結果：40/42 PASS ｜ 2 FAIL
+  ⟹ EXIT=1
+== M30 全鏈：有 FAIL ==

@@ -87,6 +87,7 @@ overall = {
     "dof_note": "扇區各 1（引力/真空：M_Pl≡ω_ring；質量：M₀）；跨扇區比 N_O38 無結構通道。",
     "residuals": residuals,
     "evidence": ev,
+    "own_checks": len(P),
     "totals": {"pass": tot_pass, "fail": tot_fail},
 }
 json.dump(overall, open(os.path.join(DATA, "06_verdict.json"), "w"), ensure_ascii=False, indent=1)
