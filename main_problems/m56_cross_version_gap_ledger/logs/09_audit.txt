@@ -1,0 +1,47 @@
+M56 收口審計
+§A 基準（新基準 2026-12-15）
+  PASS A1 v10 rows = 533                              
+  PASS A2 v10 closed=220 open=87 partial=139          
+  PASS A3 v11 pid = 56                                
+  PASS A4 v11 closed=25 partial=25 registered=5       
+  PASS A5 事件 closed|closed = 150                      193 之舊說法已標待核
+§B 覆蓋
+  PASS B1 226 = 主 132 + 子 94                          
+  PASS B2 分類帳行數 = 226                                 226
+  PASS B3 態取值合法                                       
+  PASS B4 主 pid 態總和 = 132                             {'U': 11, 'S': 51, 'B': 3, 'D': 7, 'A': 6, 'A2': 37, 'X': 17}
+  PASS B5 四態＋帳務＋U = 226                               {'U': 11, 'S': 129, 'B': 4, 'D': 9, 'A': 18, 'A2': 37, 'X': 18}
+  PASS B6 每主 pid 有判據                                  
+  PASS B7 每子項有來源說明                                    
+  PASS B8 D 項全有儀器欄                                    
+  PASS B9 X 項全有判死來源                                   []
+  PASS B10 U 項全標 stub                                 
+§C GL 逐項
+  PASS C1 GL1 attribution 目標 = 226                    
+  PASS C2 GL1 無主 = 149                                149
+  PASS C3 GL2 四態：S51 D7 B3 X17                        
+  PASS C4 GL2 帳務：A6 A2=37 U=11                        
+  PASS C5 GL3 等數據 9（含子項）                              ['O12', 'O140', 'O140/k-n-dual-index', 'O154', 'P1/he3', 'P11', 'P12', 'P5', 'P7']
+  PASS C6 GL4 陳舊表 10 條                                
+  PASS C7 GL4 受影響檔 716                                716
+  PASS C8 GL5 活節點 = 142                               
+  PASS C9 GL5 非平凡環 = 5                                
+  PASS C10 GL5 關鍵路徑 18 節點                             O188 → O222 → O225 …
+  PASS C11 GL6 R_v10 = 15/11                          
+  PASS C12 GL6 R_v11 = 0/19                           
+§D 文件齊備（六個 GL 各有一份 docs）
+  PASS D:02_baseline.md                               GA1/基準
+  PASS D:03_method.md                                 判準
+  PASS D:04_attribution.md                            GL1
+  PASS D:05_ledger_mains.md                           GL2
+  PASS D:06_gate_status.md                            GL3
+  PASS D:07_stale_limits.md                           GL4
+  PASS D:08_dag.md                                    GL5
+  PASS D:09_resistance.md                             GL6
+§E 版本方向與檔案紀律
+  PASS E1 v10 零寫入（無檔 mtime > session 起點）              0 檔；樣本 []
+  PASS E2 git 變更全在本 M 目錄內                             7 項
+  PASS E3 無「本 M 推導」越界語句                               []
+
+================================================================
+PASS 38｜FAIL 0

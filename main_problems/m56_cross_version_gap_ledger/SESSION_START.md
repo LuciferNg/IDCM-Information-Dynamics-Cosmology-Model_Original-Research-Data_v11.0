@@ -3,12 +3,12 @@
 <!-- registry
 pid:     M56
 title:   跨版本缺口整合與求解編排（v10 P/O ↔ v11 M 單一帳）
-state:   registered
-verdict: -
+state:   partial
+verdict: partial
 flags:   integration; ledger; four-state-gap; stale-bound; resistance-index; read-only-cross-version
 owner:   M56
 created: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-15
 prereq:  v10 register（520）｜v11 register（48）｜M54｜M55｜P1–P15／O-collection 唯讀
 source:  調律者 2026-12-14「另開一個新M用來整合求解」
 -->
@@ -102,4 +102,21 @@ scripts/01_register_snapshot.py —— 期望（2026-12-14 基準）：
 同輪新開   ：M54（抗性判別）、M55（tick 成本率層）—— 兩者結論必須喺 ledger 反映
 下游       ：本 ledger 係「資源分配」之唯一依據；三件優先事項由本 M 出，唔由各 M 自薦
 邊界       ：本 M 判「唔可做」唔等於「已否證」；否證權永遠在原記錄
+```
+
+---
+
+## §六 承接 session 記錄（2026-12-15；append-only）
+
+```text
+§二 重現閘：🔴 對唔上 7 項（v10 total 520→533、registered 69→82；
+            v11 pid 44→56、closed 23→25、partial 24→25、registered 1→5、negative 6→8）
+⟹ 按閘令停手、重取基準（docs/02_baseline.md）。新基準：
+   v10 533（closed 220／open 87／partial 139／registered 82／retracted 4／merged 1）
+   v11 56（closed 25＝falsified 11＋negative 8＋closed 6／partial 25／registered 5／merged 1）
+
+已交付：GL1–GL6 全部執行（docs/04–09）｜scripts 01,02,03,05,06,07,08,09,10
+       收口審計 38/38 PASS｜docs/05_ledger_mains.md 為生成表（主 132 ＋ 子 94）
+判：partial —— 主 pid 132 之四態已定（S51/D7/B3/X17＋帳務 A6/A2-37＋U11），
+   11 項無法由登記面判態（GN1）、53 項置信中／低須原文覆核（GN2）。
 ```

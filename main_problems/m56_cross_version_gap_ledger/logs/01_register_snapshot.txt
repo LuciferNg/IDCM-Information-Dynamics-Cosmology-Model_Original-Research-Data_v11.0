@@ -1,0 +1,32 @@
+M56/GA1 — register 全量快照（jsonl replay，獨立於 sqlite）
+來源：/home/wsl/Projects/IDCM-Original/problem_register/register.jsonl
+事件數 = 6339｜問題 row 數 = 600｜status 列出 = 600（排除 alias 目標之 merged 0）
+
+== v10.0 ==  rows=533  pid=533
+  state  : closed=220  merged=1  open=87  partial=139  registered=82  retracted=4
+  verdict: -=154  closed=229  falsified=1  negative=19  partial=130
+  closed 中之負面 = 20/220 = 9.1%
+
+== v11.0 ==  rows=56  pid=56
+  state  : closed=25  merged=1  partial=25  registered=5
+  verdict: -=6  closed=6  falsified=11  negative=8  partial=25
+  closed 中之負面 = 19/25 = 76.0%
+
+== None ==  rows=11  pid=11
+  state  : registered=11
+  verdict: -=11
+
+== 事件級（唔可與 pid 級混用；陷阱②）==
+  closed 事件 = 333｜其中 verdict=closed 150｜verdict∈(negative,falsified) 79
+
+== 對閘（SESSION_START §二，2026-12-14 基準）==
+  🔴 對唔上 7 項 ⟹ 停手，register 已變，先重取基準：
+    · v10 total: 實 533 ≠ 期 520
+    · v10 registered: 實 82 ≠ 期 69
+    · v11 pid: 實 56 ≠ 期 44
+    · v11 state closed: 實 25 ≠ 期 23
+    · v11 state partial: 實 25 ≠ 期 24
+    · v11 state registered: 實 5 ≠ 期 1
+    · v11 negative: 實 8 ≠ 期 6
+
+data → /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m56_cross_version_gap_ledger/data/01_register_snapshot.json

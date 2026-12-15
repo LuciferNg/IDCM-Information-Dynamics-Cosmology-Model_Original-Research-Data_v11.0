@@ -1,0 +1,34 @@
+M56/GA3-prep — 逐項證據
+v10 未閉合 226 = 主 pid 132 ＋ 子項 94
+
+主 pid 清單（132）：
+  O102 O105 O108 O109 O110 O111 O115 O117 O119 O12 O121 O123 O124 O129 O13 O130 O131 O132 O136 O137 O14 O140 O141 O142 O144 O149 O15 O150 O152 O153 O154 O155 O156 O158 O16 O168 O17 O173 O179 O18 O180 O181 O183 O187 O188 O189 O19 O199 O2 O20 O200 O202 O206 O209 O21 O218 O219 O22 O220 O221 O222 O224 O225 O226 O227 O228 O23 O230 O231 O233 O235 O236 O237 O238 O239 O24 O241 O247 O25 O250 O252 O253 O255 O256 O257 O26 O27 O28 O29 O3 O30 O32 O35 O36 O4 O40 O41 O42 O44 O45 O46 O47 O48 O49 O50 O57 O58 O59 O64 O67 O75 O76 O77 O78 O81 O83 O86 O9 P1 P10 P11 P12 P13 P14 P15 P2 P4 P5 P6 P7 P8 P9
+
+子項歸戶：
+  O222     30 子項  (state/verdict = partial/partial)
+  O225     25 子項  (state/verdict = partial/partial)
+  O228     8 子項  (state/verdict = partial/partial)
+  O226     5 子項  (state/verdict = partial/partial)
+  O231     4 子項  (state/verdict = partial/partial)
+  O237     4 子項  (state/verdict = partial/partial)
+  O238     2 子項  (state/verdict = partial/partial)
+  O86      2 子項  (state/verdict = partial/partial)
+  O1       1 子項  (state/verdict = merged/None)
+  O10      1 子項  (state/verdict = closed/closed)
+  O105     1 子項  (state/verdict = open/None)
+  O11      1 子項  (state/verdict = closed/closed)
+  O121     1 子項  (state/verdict = open/closed)
+  O140     1 子項  (state/verdict = partial/partial)
+  O199     1 子項  (state/verdict = open/None)
+  O221     1 子項  (state/verdict = partial/partial)
+  O38      1 子項  (state/verdict = closed/closed)
+  O7       1 子項  (state/verdict = closed/closed)
+  O85      1 子項  (state/verdict = closed/closed)
+  O88      1 子項  (state/verdict = closed/closed)
+  O99      1 子項  (state/verdict = closed/closed)
+  P1       1 子項  (state/verdict = partial/partial)
+
+帳務異常 A：verdict=closed 但 state≠closed（17）O1/MR7 O121 O137 O173 O179 O222/B3 O222/C2 O222/G1G8 O222/G4 O222/G5 O222/K1 O222/K1b O222/K5 O222/N2d O222/QV O222/U1 O59
+帳務異常 B：verdict 空（80）O10/high-l-tail-transfer O102 O105 O105/pi-144-derivation O108 O109 O11/rms-smoothing-angle O111 O117 O121/return-rate O13 O130 O131 O132 O14 O15 O17 O18 O180 O181 O187 O19 O199 O199/eddington-2pct-forcing O20 O218 O219 O22 O220 O221/L-Lor O222/B2 O222/B4 O222/B5 O23 O237/U1 O237/U3 O237/U5 O237/U7 O24 O25 O26 O27 O28 O29 O30 O32 O35 O36 O38/m0-scale O40 O41 O42 O44 O45 O46 O47 O48 O49 O50 O57 O58 O67 O7/natural-write-closure O75 O76 O77 O78 O81 O88/composite-dB1-channel O9 O99/phase-amplitude-sector P1/he3 P10 P11 P12 P15 P5 P7 P8 P9
+
+data → /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m56_cross_version_gap_ledger/data/03_evidence.json

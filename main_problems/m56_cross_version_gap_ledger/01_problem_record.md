@@ -3,13 +3,14 @@
 <!-- registry
 pid:     M56
 title:   跨版本缺口整合與求解編排（v10 P/O ↔ v11 M 單一帳）
-state:   registered
-verdict: -
+state:   partial
+verdict: partial
 flags:   integration; ledger; four-state-gap; stale-bound; resistance-index; read-only-cross-version
 owner:   M56
 created: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-15
 prereq:  v10 register（520 rows：closed 220／open 87／partial 139／registered 69／retracted 4）｜v11 register（48 rows：closed 23／partial 24／merged 1）｜M54｜M55｜P1–P15／O-collection 全部唯讀
+         ⚠ 2026-12-15 重取基準：v10 533／v11 56（原數字係 12-14 基準，已失效；見 §十.0）
 source:  調律者 2026-12-14「另開一個新M用來整合求解」
 -->
 
@@ -191,3 +192,66 @@ GA6  計 R 與死亡率：外部可殺預言須逐條列「死線數據 + 死線
 · 本輪實查證據：SODACAN mapcat.db（2026-12-14 下載，281 MB；coadd 三表皆 0 行）
 · 姊妹新記錄：M54（抗性判別）、M55（tick 成本率層）
 ```
+
+---
+
+# §十 承接 session 執行記錄（2026-12-15；append-only，原文不動）
+
+## 十.0 附註更正（不改上文）
+
+```text
+· §三 G1 之 v10/v11 數字係 2026-12-14 基準。12-15 實測已變：
+  v10 533（registered 82）／v11 56（closed 25、partial 25、registered 5）。
+  ⟹ §二 重現閘**對唔上 7 項**，已按閘令停手重取基準（docs/02_baseline.md）。
+  上文 G1 原文保留，不作改寫（記錄紀律）。
+```
+
+## 十.1 推導時序索引（禁回溯污染）
+
+```text
+序  時刻(2026-12-15)  動作                                     產物
+①  21:10           接手；讀六份必讀（register 全量 jsonl）      —
+②  21:2x           §二 重現閘：7 項對唔上 ⟹ 停手重取基準       scripts/01｜logs/01｜data/01
+③  21:3x           GA2 歸屬索引（226 × v11 3192 檔）           scripts/02｜logs/02｜data/02
+④  21:4x           GA3 逐項證據（226 項 last-3 事件）          scripts/03｜logs/03｜data/03
+⑤  21:5x           GL1+GL2 四態分類（主 132＋子 94）           scripts/05｜logs/05｜docs/05
+⑥  22:0x           GL5 DAG（SCC＋凝縮＋關鍵路徑）              scripts/06｜logs/06｜data/06
+⑦  22:1x           GL6 抗性指標（分版本）                      scripts/07｜logs/07｜data/07
+⑧  22:2x           GL4 陳舊界線（v10 8798 檔／50.1 MB）        scripts/08｜logs/08｜data/08
+⑨  22:3x           收口審計 38/38 PASS                         scripts/09｜logs/09
+```
+
+## 十.2 六項 GL 之落點（全部已執行，無一延後）
+
+```text
+GL1 → docs/04_attribution.md   GL2 → docs/05_ledger_mains.md（生成表）
+GL3 → docs/06_gate_status.md   GL4 → docs/07_stale_limits.md
+GL5 → docs/08_dag.md           GL6 → docs/09_resistance.md
+```
+
+## 十.3 四態判詞（本輪定案，附判據規則）
+
+```text
+主 pid 132：S 51｜D 7｜B 3｜X 17｜帳務 A 6／A2 37｜未分類 U 11
+子項 94：繼承父態（例外 15 項另判）
+226 之真缺口 = 142（S 129／D 9／B 4）⟹ 高估率 59.2%
+```
+
+## 十.4 本輪新發現（原記錄零改動，只在此存查）
+
+```text
+GN-A  零錨缺口五處記帳 = 一缺口（M55 ZZ1；N = M_Pl R_world ≈ 1.5728e60）
+GN-B  質量通道係 10 節點互鎖環 ⟹ 逐個擊破 = 假進度
+GN-C  v11 之外部可殺預言 = 0（R_v11 = 0/19）⟹ v10 與 v11 係相反機器
+GN-D  v10 716 檔（8.1%）引用陳舊觀測限界（CMB-S4 146、Σm 0.072 30、LiteBIRD 28）
+GN-E  O14 之 Ω_b = 19/450 ⟺ Ω_b/Ω_m = 2/15，已由 O168 正典 3/19 排除（−14.47σ）
+GN-F  「193 個 closed|closed」現測為 150 ⟹ 標待核，非推翻任何結論
+```
+
+## 十.5 殘留（雙字母碼）
+
+```text
+GN1 11 項待核｜GN2 53 項須原文覆核｜GN3 時間/演化缺口無主（M54 H2）
+GN4 質量簇環 10 裁決未做（決策）｜GN5 193 定義待核｜GN6 GL4 之逐條判 4 類
+```
+

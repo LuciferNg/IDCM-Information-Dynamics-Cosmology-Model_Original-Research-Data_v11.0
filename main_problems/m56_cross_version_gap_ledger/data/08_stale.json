@@ -1,0 +1,168 @@
+{
+ "scanned": {
+  "files": 8798,
+  "bytes": 50074351,
+  "root": "/home/wsl/Projects/IDCM-Original/IDCM-v10.0--It-From-Beat"
+ },
+ "table": [
+  {
+   "code": "SL1",
+   "pattern": "0\\.072\\s*eV|Σm\\s*[<＜]\\s*0\\.072|< 0\\.072",
+   "old": "DESI Σmν < 0.072 eV",
+   "authoritative": "DESI DR2 < 0.064 eV（w0wa < 0.16 eV）",
+   "source": "G2（2026-12-14 實查）",
+   "date": "2026-12-14",
+   "state": "陳舊",
+   "files": 30,
+   "occurrences": 52,
+   "sample": [
+    "open_problems_fresh/o66_mcomp_first_principles/scripts/08_gamma6_unified.py",
+    "open_problems_fresh/o206_per_mode_frequency/scripts/26_sumnu_reanalysis.py",
+    "open_problems_fresh/o66_mcomp_first_principles/scripts/07_neutrino_predictions.py"
+   ]
+  },
+  {
+   "code": "SL2",
+   "pattern": "CMB[\\-\\s]?S4",
+   "old": "CMB-S4 為活路",
+   "authoritative": "CMB-S4 2025-07-09 起 DOE/NSF 不再支持、項目終止",
+   "source": "G5（官方公告）",
+   "date": "2025-07-09",
+   "state": "已死路線",
+   "files": 146,
+   "occurrences": 322,
+   "sample": [
+    "open_problems_fresh/o171_a5_partition_theory/01_problem_record.md",
+    "open_problems_fresh/o171_a5_partition_theory/final_result.md",
+    "open_problems_fresh/o163_dm_identity/docs/34_two_located.md"
+   ]
+  },
+  {
+   "code": "SL3",
+   "pattern": "LiteBIRD",
+   "old": "LiteBIRD 2030s 發射",
+   "authoritative": "JAXA 延至 FY2036",
+   "source": "G5（JAXA 2026-01 公告）",
+   "date": "2026-01",
+   "state": "延期",
+   "files": 28,
+   "occurrences": 53,
+   "sample": [
+    "open_problems_fresh/o43_holographic_untested/04_o43c_beta_anisotropy.md",
+    "main_problems/p4_cmb_cold_spot/01_problem_record.md",
+    "open_problems_fresh/o26_node57_region/12_bmode_verdict.md"
+   ]
+  },
+  {
+   "code": "SL4",
+   "pattern": "73\\.04|72\\.4\\s*±|H0\\s*=\\s*72|H₀\\s*=\\s*72",
+   "old": "H₀ ≈ 72–73（SH0ES 支）",
+   "authoritative": "TDCOSMO 2026 H₀=71.1⁺²·⁴₋₂·₃（獨立於階梯）；IDCM 71.157 支 −0.02σ",
+   "source": "G3（arXiv:2610.14881）",
+   "date": "2026-10-10",
+   "state": "須更新",
+   "files": 235,
+   "occurrences": 471,
+   "sample": [
+    "main_problems/p8_h0_tension/scripts/02_h0_projection.py",
+    "open_problems_fresh/o186_trgb_miras_calibration/docs/04_calibration_family_map.md",
+    "main_problems/p8_h0_tension/03_first_results.md"
+   ]
+  },
+  {
+   "code": "SL5",
+   "pattern": "HL[\\-\\s]?LHC|FCC[\\-\\s]?ee",
+   "old": "HL-LHC／FCC-ee 觸發器",
+   "authoritative": "LHC Run 3 於 2026-06-29 結束；Run 4 要 2028",
+   "source": "G5（CERN）",
+   "date": "2026-06-29",
+   "state": "凍結≥18月",
+   "files": 19,
+   "occurrences": 33,
+   "sample": [
+    "open_problems_fresh/o190_rs1_lattice_transport/docs/07_attack3_falsifiability.md",
+    "open_problems_fresh/o234_mass_ratio_reverse_validation/docs/04_p1_p2_verification.md",
+    "open_problems_fresh/o234_mass_ratio_reverse_validation/scripts/06_p1_p2_verification.py"
+   ]
+  },
+  {
+   "code": "SL6",
+   "pattern": "m_\\{?ββ\\}?|0νββ|neutrinoless",
+   "old": "0νββ 靈敏度當可判",
+   "authoritative": "LEGEND-200 61 kg·yr＋KamLAND-Zen 2.1 ton·yr ⟹ 比 IDCM 帶 [5.94,22.88] meV 仍差 1–2 量級",
+   "source": "G4（PRL 136,022701）",
+   "date": "2026-01-16",
+   "state": "未達精度",
+   "files": 78,
+   "occurrences": 305,
+   "sample": [
+    "open_problems_fresh/o57_cy3_projection_gen/scripts/91_mbb_experiments.py",
+    "open_problems_fresh/o63_mbb_prediction/01_problem_record.md",
+    "open_problems_fresh/o57_cy3_projection_gen/docs/19_mbb_experiments.md"
+   ]
+  },
+  {
+   "code": "SL7",
+   "pattern": "Gaia\\s*DR3|Gaia\\s*EDR3",
+   "old": "Gaia DR3/EDR3 為最新",
+   "authoritative": "Gaia DR4 於 2026-12-02 開放（O186 已於 12-05 消化）",
+   "source": "G3（ESA）",
+   "date": "2026-12-02",
+   "state": "陳舊",
+   "files": 1,
+   "occurrences": 1,
+   "sample": [
+    "open_problems_fresh/o60_galaxy_mergers/scripts/14_vpos_geometry.py"
+   ]
+  },
+  {
+   "code": "SL8",
+   "pattern": "SPT[\\-\\s]?3G|ACT\\s*DR6",
+   "old": "高ℓ 尾部上限 ℓ≲2000",
+   "authoritative": "SPT-3G D1 high-ℓ TT 到 ℓ=11000 已公開；ACT DR6.02 全量已公開",
+   "source": "G2／G4（arXiv:2601.20551）",
+   "date": "2026-12-14",
+   "state": "已到·未消化",
+   "files": 246,
+   "occurrences": 774,
+   "sample": [
+    "open_problems_fresh/o214_energy_budget_definition/docs/06_multi_experiment_crosscheck.md",
+    "open_problems_fresh/o214_energy_budget_definition/scripts/09_spt3g_fit.py",
+    "open_problems_fresh/o20_eb_polarization/scripts/01_polarization_peaks.py"
+   ]
+  },
+  {
+   "code": "SL9",
+   "pattern": "PR4|Planck\\s*PR4",
+   "old": "Planck PR4 為下一代",
+   "authoritative": "PR4 仍未發佈；LK 內核/NC 重算未落地 ⟹ 2025 後不得當已到",
+   "source": "G2（corpus 自述上限）",
+   "date": "2026-12-14",
+   "state": "未到",
+   "files": 65,
+   "occurrences": 409,
+   "sample": [
+    "main_problems/p3_cmb_cl/docs/12_r15_pr4_calibration.md",
+    "open_problems_fresh/o48_prime_peak/scripts/55_q1_pr4_remeasure.py",
+    "main_problems/p3_cmb_cl/scripts/25_r16_highl_origin.py"
+   ]
+  },
+  {
+   "code": "SL10",
+   "pattern": "m_u\\s*=\\s*2\\.14|m_u\\s*=\\s*2\\.15",
+   "old": "m_u 用舊 PDG 值",
+   "authoritative": "PDG 2026：m_u = 2.16 ± 0.07 (90% CL)；IDCM Q1 預言 2.1498 −0.24σ",
+   "source": "G3（PDG 2026）",
+   "date": "2026",
+   "state": "同值·零新預言力",
+   "files": 6,
+   "occurrences": 7,
+   "sample": [
+    "open_problems_fresh/o120_light_quark_masses/docs/06_u_d_rederivation.md",
+    "open_problems_fresh/README.md",
+    "open_problems_fresh/o136_quark_mass_spectrum/docs/41_scheme_corrected_cs.md"
+   ]
+  }
+ ],
+ "affected_files": 716
+}

@@ -1,0 +1,6 @@
+$ register.py close --pid M56 --verdict partial --ref ../IDCM-v11.0--Reality-Architecture/main_problems/m56_cross_version_gap_ledger/final_result.md --note 帳已立：226=真缺口142(S129/D9/B4)+帳務55+已死18+待核11；R_v10=1.36／R_v11=0；環5個；三件優先已出。38/38 審計。
+M56 closed  verdict=partial  state=partial
+$ register.py handoff --pid M56 --target-pid M54 --ref ../IDCM-v11.0--Reality-Architecture/main_problems/m56_cross_version_gap_ledger/docs/04_attribution.md --note 回執：H2 已入帳（時間／演化缺口=v11 無主，列 GN3；零錨五處記帳合一）。帳本見 M56 docs/04 §六。
+M56 handed off to M54
+$ register.py handoff --pid M56 --target-pid M55 --ref ../IDCM-v11.0--Reality-Architecture/main_problems/m56_cross_version_gap_ledger/docs/09_resistance.md --note 回執：ZZ1 已入帳（率層≡零錨，H56-4；N=1.5728e60）。R_v11=0/19 已記。帳本見 M56 docs/09。
+M56 handed off to M55

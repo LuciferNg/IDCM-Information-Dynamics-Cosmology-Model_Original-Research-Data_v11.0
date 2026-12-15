@@ -1,0 +1,4682 @@
+{
+ "scanned": {
+  "files": 3192,
+  "bytes": 17614918,
+  "root": "/home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems"
+ },
+ "targets": 226,
+ "orphan": [
+  "O1/MR7",
+  "O10/high-l-tail-transfer",
+  "O105",
+  "O105/pi-144-derivation",
+  "O108",
+  "O11/rms-smoothing-angle",
+  "O110",
+  "O117",
+  "O119",
+  "O12",
+  "O121/return-rate",
+  "O129",
+  "O13",
+  "O130",
+  "O131",
+  "O14",
+  "O140/k-n-dual-index",
+  "O141",
+  "O149",
+  "O15",
+  "O150",
+  "O152",
+  "O154",
+  "O16",
+  "O17",
+  "O173",
+  "O18",
+  "O181",
+  "O183",
+  "O187",
+  "O188",
+  "O189",
+  "O19",
+  "O199/eddington-2pct-forcing",
+  "O21",
+  "O219",
+  "O22",
+  "O221/L-Lor",
+  "O222/B1",
+  "O222/B3",
+  "O222/B3R2",
+  "O222/B4",
+  "O222/B5",
+  "O222/C2",
+  "O222/C2G7",
+  "O222/D6",
+  "O222/G1G8",
+  "O222/G2c",
+  "O222/G4",
+  "O222/G5",
+  "O222/K1",
+  "O222/K1b",
+  "O222/K3",
+  "O222/K5",
+  "O222/K6",
+  "O222/N2a",
+  "O222/N2b",
+  "O222/N2d",
+  "O222/N2e",
+  "O222/Q1",
+  "O222/Q2",
+  "O222/Q3",
+  "O222/Q4",
+  "O222/Q5",
+  "O222/Q5c",
+  "O222/QV",
+  "O222/U1",
+  "O224",
+  "O225",
+  "O225/CLOSEOUT-2",
+  "O225/R1",
+  "O225/R10",
+  "O225/R11",
+  "O225/R12",
+  "O225/R13",
+  "O225/R14",
+  "O225/R15",
+  "O225/R16",
+  "O225/R17",
+  "O225/R18",
+  "O225/R19",
+  "O225/R2",
+  "O225/R20",
+  "O225/R21",
+  "O225/R22",
+  "O225/R23",
+  "O225/R24",
+  "O225/R3",
+  "O225/R4",
+  "O225/R5",
+  "O225/R6",
+  "O225/R7",
+  "O225/R8",
+  "O225/R9",
+  "O226",
+  "O226/R1",
+  "O226/R2",
+  "O226/R3",
+  "O226/R4",
+  "O226/R5",
+  "O227",
+  "O228",
+  "O228/R10",
+  "O228/R11",
+  "O228/R13",
+  "O228/R14",
+  "O228/R3",
+  "O228/R5",
+  "O228/R7",
+  "O228/R9",
+  "O23",
+  "O231",
+  "O231/D2",
+  "O231/D3",
+  "O231/Q2",
+  "O231/Q3",
+  "O237/U1",
+  "O237/U3",
+  "O237/U5",
+  "O237/U7",
+  "O238/LO1",
+  "O238/LO2",
+  "O24",
+  "O241",
+  "O25",
+  "O252",
+  "O255",
+  "O26",
+  "O27",
+  "O28",
+  "O29",
+  "O30",
+  "O32",
+  "O36",
+  "O42",
+  "O44",
+  "O45",
+  "O46",
+  "O47",
+  "O58",
+  "O7/natural-write-closure",
+  "O75",
+  "O76",
+  "O77",
+  "O85/Lam",
+  "O86/N9",
+  "O88/composite-dB1-channel",
+  "O99/phase-amplitude-sector",
+  "P1/he3"
+ ],
+ "buckets": {
+  "0（無主）": 149,
+  "1–4": 25,
+  "5–19": 10,
+  "20+": 42
+ },
+ "rows": [
+  {
+   "pid": "P1",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "大爆炸核合成 BBN — 三比值 + η_B 閉合",
+   "mentions": 1652,
+   "by_m": {
+    "M1": 34,
+    "M10": 78,
+    "M11": 55,
+    "M12": 309,
+    "M13": 13,
+    "M14": 83,
+    "M15": 55,
+    "M16": 5,
+    "M18": 39,
+    "M19": 10,
+    "M2": 16,
+    "M20": 1,
+    "M21": 15,
+    "M22": 12,
+    "M23": 55,
+    "M24": 41,
+    "M25": 22,
+    "M26": 1,
+    "M27": 8,
+    "M28": 10,
+    "M29": 1,
+    "M3": 19,
+    "M30": 20,
+    "M31": 18,
+    "M32": 281,
+    "M33": 5,
+    "M34": 17,
+    "M35": 1,
+    "M36": 2,
+    "M37": 1,
+    "M38": 15,
+    "M39": 13,
+    "M4": 89,
+    "M40": 26,
+    "M42": 12,
+    "M43": 8,
+    "M45": 18,
+    "M5": 50,
+    "M50": 28,
+    "M51": 11,
+    "M52": 18,
+    "M54": 1,
+    "M56": 2,
+    "M6": 56,
+    "M7": 5,
+    "M8": 51,
+    "M9": 22
+   },
+   "dead_m": [
+    "M25",
+    "M26",
+    "M27",
+    "M30",
+    "M33",
+    "M34",
+    "M36",
+    "M37",
+    "M38",
+    "M40",
+    "M42",
+    "M43",
+    "M45",
+    "M51",
+    "M54",
+    "M9"
+   ],
+   "live_m": [
+    "M1",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M16",
+    "M18",
+    "M19",
+    "M2",
+    "M20",
+    "M21",
+    "M22",
+    "M23",
+    "M24",
+    "M28",
+    "M29",
+    "M3",
+    "M31",
+    "M32",
+    "M35",
+    "M39",
+    "M4",
+    "M5",
+    "M50",
+    "M52",
+    "M56",
+    "M6",
+    "M7",
+    "M8"
+   ],
+   "top_files": [
+    "main_problems/m10_existence_legality/01_problem_record.md",
+    "main_problems/m10_existence_legality/README.md",
+    "main_problems/m10_existence_legality/SESSION_START.md",
+    "main_problems/m10_existence_legality/docs/04_topology_gate.md",
+    "main_problems/m10_existence_legality/docs/05_preregistration.md",
+    "main_problems/m10_existence_legality/docs/06_environment_completeness.md"
+   ]
+  },
+  {
+   "pid": "P2",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "CKM 夸克混合矩陣重建",
+   "mentions": 1194,
+   "by_m": {
+    "M1": 30,
+    "M10": 66,
+    "M11": 42,
+    "M12": 225,
+    "M13": 13,
+    "M14": 46,
+    "M15": 44,
+    "M16": 2,
+    "M18": 7,
+    "M19": 5,
+    "M2": 11,
+    "M20": 2,
+    "M21": 9,
+    "M22": 8,
+    "M23": 14,
+    "M24": 43,
+    "M25": 36,
+    "M26": 1,
+    "M27": 1,
+    "M28": 8,
+    "M29": 1,
+    "M3": 10,
+    "M30": 15,
+    "M31": 11,
+    "M32": 244,
+    "M34": 10,
+    "M35": 1,
+    "M36": 1,
+    "M37": 1,
+    "M38": 9,
+    "M39": 6,
+    "M4": 49,
+    "M40": 20,
+    "M42": 5,
+    "M43": 9,
+    "M45": 12,
+    "M5": 26,
+    "M50": 27,
+    "M52": 10,
+    "M6": 54,
+    "M7": 13,
+    "M8": 30,
+    "M9": 17
+   },
+   "dead_m": [
+    "M25",
+    "M26",
+    "M27",
+    "M30",
+    "M34",
+    "M36",
+    "M37",
+    "M38",
+    "M40",
+    "M42",
+    "M43",
+    "M45",
+    "M9"
+   ],
+   "live_m": [
+    "M1",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M16",
+    "M18",
+    "M19",
+    "M2",
+    "M20",
+    "M21",
+    "M22",
+    "M23",
+    "M24",
+    "M28",
+    "M29",
+    "M3",
+    "M31",
+    "M32",
+    "M35",
+    "M39",
+    "M4",
+    "M5",
+    "M50",
+    "M52",
+    "M6",
+    "M7",
+    "M8"
+   ],
+   "top_files": [
+    "main_problems/m10_existence_legality/01_problem_record.md",
+    "main_problems/m10_existence_legality/README.md",
+    "main_problems/m10_existence_legality/SESSION_START.md",
+    "main_problems/m10_existence_legality/docs/05_preregistration.md",
+    "main_problems/m10_existence_legality/docs/06_environment_completeness.md",
+    "main_problems/m10_existence_legality/docs/07_nuclide_chart.md"
+   ]
+  },
+  {
+   "pid": "P4",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "CMB 冷斑 + A5 拓撲",
+   "mentions": 880,
+   "by_m": {
+    "M1": 17,
+    "M10": 14,
+    "M11": 24,
+    "M12": 167,
+    "M13": 12,
+    "M14": 19,
+    "M15": 11,
+    "M16": 3,
+    "M17": 60,
+    "M18": 3,
+    "M19": 10,
+    "M2": 22,
+    "M20": 1,
+    "M21": 5,
+    "M22": 45,
+    "M23": 14,
+    "M24": 32,
+    "M25": 8,
+    "M26": 1,
+    "M27": 5,
+    "M28": 68,
+    "M3": 33,
+    "M31": 14,
+    "M32": 42,
+    "M34": 9,
+    "M35": 1,
+    "M36": 1,
+    "M38": 9,
+    "M39": 11,
+    "M4": 45,
+    "M40": 1,
+    "M42": 6,
+    "M43": 5,
+    "M45": 11,
+    "M5": 22,
+    "M50": 34,
+    "M52": 4,
+    "M54": 6,
+    "M56": 6,
+    "M6": 58,
+    "M7": 5,
+    "M8": 12,
+    "M9": 4
+   },
+   "dead_m": [
+    "M17",
+    "M25",
+    "M26",
+    "M27",
+    "M34",
+    "M36",
+    "M38",
+    "M40",
+    "M42",
+    "M43",
+    "M45",
+    "M54",
+    "M9"
+   ],
+   "live_m": [
+    "M1",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M16",
+    "M18",
+    "M19",
+    "M2",
+    "M20",
+    "M21",
+    "M22",
+    "M23",
+    "M24",
+    "M28",
+    "M3",
+    "M31",
+    "M32",
+    "M35",
+    "M39",
+    "M4",
+    "M5",
+    "M50",
+    "M52",
+    "M56",
+    "M6",
+    "M7",
+    "M8"
+   ],
+   "top_files": [
+    "main_problems/m10_existence_legality/01_problem_record.md",
+    "main_problems/m10_existence_legality/SESSION_START.md",
+    "main_problems/m10_existence_legality/docs/05_preregistration.md",
+    "main_problems/m10_existence_legality/docs/20_status_audit.md",
+    "main_problems/m10_existence_legality/scripts/05_blind_prediction.py",
+    "main_problems/m11_em_channel_operator_layer/01_problem_record.md"
+   ]
+  },
+  {
+   "pid": "P5",
+   "state": "open",
+   "verdict": null,
+   "title": "晶格應力 + UHECR 各向異性",
+   "mentions": 634,
+   "by_m": {
+    "M1": 16,
+    "M10": 7,
+    "M11": 34,
+    "M12": 139,
+    "M14": 18,
+    "M15": 16,
+    "M16": 2,
+    "M18": 5,
+    "M19": 3,
+    "M21": 20,
+    "M22": 5,
+    "M23": 12,
+    "M24": 36,
+    "M25": 13,
+    "M26": 21,
+    "M28": 76,
+    "M3": 9,
+    "M30": 2,
+    "M31": 14,
+    "M32": 18,
+    "M34": 7,
+    "M35": 1,
+    "M36": 2,
+    "M38": 8,
+    "M39": 4,
+    "M4": 25,
+    "M42": 1,
+    "M43": 5,
+    "M45": 12,
+    "M5": 21,
+    "M50": 21,
+    "M51": 3,
+    "M52": 4,
+    "M54": 6,
+    "M55": 1,
+    "M6": 8,
+    "M8": 27,
+    "M9": 12
+   },
+   "dead_m": [
+    "M25",
+    "M26",
+    "M30",
+    "M34",
+    "M36",
+    "M38",
+    "M42",
+    "M43",
+    "M45",
+    "M51",
+    "M54",
+    "M55",
+    "M9"
+   ],
+   "live_m": [
+    "M1",
+    "M10",
+    "M11",
+    "M12",
+    "M14",
+    "M15",
+    "M16",
+    "M18",
+    "M19",
+    "M21",
+    "M22",
+    "M23",
+    "M24",
+    "M28",
+    "M3",
+    "M31",
+    "M32",
+    "M35",
+    "M39",
+    "M4",
+    "M5",
+    "M50",
+    "M52",
+    "M6",
+    "M8"
+   ],
+   "top_files": [
+    "main_problems/m10_existence_legality/01_problem_record.md",
+    "main_problems/m10_existence_legality/SESSION_START.md",
+    "main_problems/m10_existence_legality/docs/20_status_audit.md",
+    "main_problems/m11_em_channel_operator_layer/01_problem_record.md",
+    "main_problems/m11_em_channel_operator_layer/README.md",
+    "main_problems/m11_em_channel_operator_layer/docs/06_r5_k0_identity_and_sensitivity.md"
+   ]
+  },
+  {
+   "pid": "P6",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "中微子質量 — W-field p6 模式",
+   "mentions": 500,
+   "by_m": {
+    "M1": 13,
+    "M10": 9,
+    "M11": 13,
+    "M12": 151,
+    "M14": 8,
+    "M16": 2,
+    "M19": 8,
+    "M21": 1,
+    "M23": 4,
+    "M24": 9,
+    "M25": 10,
+    "M26": 14,
+    "M28": 44,
+    "M3": 7,
+    "M32": 15,
+    "M33": 5,
+    "M34": 7,
+    "M38": 14,
+    "M39": 3,
+    "M4": 111,
+    "M41": 7,
+    "M42": 1,
+    "M45": 12,
+    "M5": 19,
+    "M50": 3,
+    "M56": 2,
+    "M7": 2,
+    "M8": 5,
+    "M9": 1
+   },
+   "dead_m": [
+    "M25",
+    "M26",
+    "M33",
+    "M34",
+    "M38",
+    "M41",
+    "M42",
+    "M45",
+    "M9"
+   ],
+   "live_m": [
+    "M1",
+    "M10",
+    "M11",
+    "M12",
+    "M14",
+    "M16",
+    "M19",
+    "M21",
+    "M23",
+    "M24",
+    "M28",
+    "M3",
+    "M32",
+    "M39",
+    "M4",
+    "M5",
+    "M50",
+    "M56",
+    "M7",
+    "M8"
+   ],
+   "top_files": [
+    "main_problems/m10_existence_legality/01_problem_record.md",
+    "main_problems/m10_existence_legality/README.md",
+    "main_problems/m10_existence_legality/SESSION_START.md",
+    "main_problems/m10_existence_legality/docs/20_status_audit.md",
+    "main_problems/m11_em_channel_operator_layer/01_problem_record.md",
+    "main_problems/m11_em_channel_operator_layer/docs/14_v2_adoption_and_scale_correction.md"
+   ]
+  },
+  {
+   "pid": "P9",
+   "state": "open",
+   "verdict": null,
+   "title": "K_Chain 數域 — 946 拍頻無理數結構",
+   "mentions": 300,
+   "by_m": {
+    "M10": 33,
+    "M12": 11,
+    "M14": 5,
+    "M15": 2,
+    "M16": 2,
+    "M21": 82,
+    "M23": 24,
+    "M24": 20,
+    "M25": 8,
+    "M26": 17,
+    "M28": 42,
+    "M32": 1,
+    "M33": 4,
+    "M36": 5,
+    "M37": 11,
+    "M38": 3,
+    "M4": 7,
+    "M42": 4,
+    "M5": 9,
+    "M50": 8,
+    "M51": 2
+   },
+   "dead_m": [
+    "M25",
+    "M26",
+    "M33",
+    "M36",
+    "M37",
+    "M38",
+    "M42",
+    "M51"
+   ],
+   "live_m": [
+    "M10",
+    "M12",
+    "M14",
+    "M15",
+    "M16",
+    "M21",
+    "M23",
+    "M24",
+    "M28",
+    "M32",
+    "M4",
+    "M5",
+    "M50"
+   ],
+   "top_files": [
+    "main_problems/m10_existence_legality/01_problem_record.md",
+    "main_problems/m10_existence_legality/README.md",
+    "main_problems/m10_existence_legality/SESSION_START.md",
+    "main_problems/m10_existence_legality/docs/20_status_audit.md",
+    "main_problems/m10_existence_legality/docs/21_r21_own_residuals.md",
+    "main_problems/m10_existence_legality/final_result.md"
+   ]
+  },
+  {
+   "pid": "O140",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "從第一性原理(有限譜+離散波動方程+相對論原理)建立自足相對論體系，IDCM 是 N=44 特例；不引用任何 IDCM 痕跡。SR 全部方程在離散階梯上精確成立(16/16)，GR 由譜作用量導出；有",
+   "mentions": 250,
+   "by_m": {
+    "M1": 8,
+    "M10": 1,
+    "M11": 23,
+    "M12": 31,
+    "M14": 1,
+    "M17": 1,
+    "M18": 2,
+    "M19": 7,
+    "M2": 1,
+    "M20": 1,
+    "M21": 2,
+    "M23": 1,
+    "M25": 2,
+    "M32": 6,
+    "M35": 2,
+    "M4": 105,
+    "M40": 1,
+    "M42": 2,
+    "M5": 40,
+    "M6": 1,
+    "M7": 3,
+    "M8": 7,
+    "M9": 2
+   },
+   "dead_m": [
+    "M17",
+    "M25",
+    "M40",
+    "M42",
+    "M9"
+   ],
+   "live_m": [
+    "M1",
+    "M10",
+    "M11",
+    "M12",
+    "M14",
+    "M18",
+    "M19",
+    "M2",
+    "M20",
+    "M21",
+    "M23",
+    "M32",
+    "M35",
+    "M4",
+    "M5",
+    "M6",
+    "M7",
+    "M8"
+   ],
+   "top_files": [
+    "main_problems/m10_existence_legality/docs/22_handoff_ledger.md",
+    "main_problems/m11_em_channel_operator_layer/01_problem_record.md",
+    "main_problems/m11_em_channel_operator_layer/README.md",
+    "main_problems/m11_em_channel_operator_layer/SESSION_START.md",
+    "main_problems/m11_em_channel_operator_layer/docs/03_r2_inventory_scan.md",
+    "main_problems/m11_em_channel_operator_layer/docs/05_r4_necessity_and_saturation.md"
+   ]
+  },
+  {
+   "pid": "O209",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "選擇代數 𝒮 = (M, V, Λ, ΣA5, ρ) 由兩個質量無關生成元（反週期 G1 + A₅ 動差等向 G2） 唯一選出 9 個模式 {1,2,3,4,5,7,9,11,13} = 3 輕子 +",
+   "mentions": 236,
+   "by_m": {
+    "M1": 4,
+    "M10": 34,
+    "M11": 6,
+    "M12": 11,
+    "M19": 4,
+    "M33": 2,
+    "M4": 42,
+    "M50": 5,
+    "M7": 92,
+    "M9": 36
+   },
+   "dead_m": [
+    "M33",
+    "M9"
+   ],
+   "live_m": [
+    "M1",
+    "M10",
+    "M11",
+    "M12",
+    "M19",
+    "M4",
+    "M50",
+    "M7"
+   ],
+   "top_files": [
+    "main_problems/m10_existence_legality/01_problem_record.md",
+    "main_problems/m10_existence_legality/README.md",
+    "main_problems/m10_existence_legality/docs/02_three_layer_classification.md",
+    "main_problems/m10_existence_legality/docs/04_topology_gate.md",
+    "main_problems/m10_existence_legality/docs/17_surviving_results.md",
+    "main_problems/m10_existence_legality/final_result.md"
+   ]
+  },
+  {
+   "pid": "P7",
+   "state": "open",
+   "verdict": null,
+   "title": "再電離 + 光學深度",
+   "mentions": 227,
+   "by_m": {
+    "M10": 40,
+    "M12": 55,
+    "M14": 5,
+    "M15": 4,
+    "M16": 2,
+    "M21": 1,
+    "M23": 5,
+    "M24": 4,
+    "M25": 13,
+    "M26": 22,
+    "M27": 3,
+    "M28": 37,
+    "M3": 5,
+    "M30": 2,
+    "M32": 4,
+    "M34": 3,
+    "M38": 8,
+    "M4": 4,
+    "M42": 1,
+    "M5": 8,
+    "M50": 1
+   },
+   "dead_m": [
+    "M25",
+    "M26",
+    "M27",
+    "M30",
+    "M34",
+    "M38",
+    "M42"
+   ],
+   "live_m": [
+    "M10",
+    "M12",
+    "M14",
+    "M15",
+    "M16",
+    "M21",
+    "M23",
+    "M24",
+    "M28",
+    "M3",
+    "M32",
+    "M4",
+    "M5",
+    "M50"
+   ],
+   "top_files": [
+    "main_problems/m10_existence_legality/01_problem_record.md",
+    "main_problems/m10_existence_legality/README.md",
+    "main_problems/m10_existence_legality/SESSION_START.md",
+    "main_problems/m10_existence_legality/docs/18_incoming_triage.md",
+    "main_problems/m10_existence_legality/docs/19_em_sign_downstream.md",
+    "main_problems/m10_existence_legality/docs/20_status_audit.md"
+   ]
+  },
+  {
+   "pid": "P10",
+   "state": "open",
+   "verdict": null,
+   "title": "K_Tree 結構 — 33 層",
+   "mentions": 205,
+   "by_m": {
+    "M10": 10,
+    "M11": 1,
+    "M14": 10,
+    "M16": 2,
+    "M25": 10,
+    "M26": 14,
+    "M28": 41,
+    "M34": 35,
+    "M36": 1,
+    "M4": 5,
+    "M42": 4,
+    "M5": 62,
+    "M50": 1,
+    "M7": 7,
+    "M8": 1,
+    "M9": 1
+   },
+   "dead_m": [
+    "M25",
+    "M26",
+    "M34",
+    "M36",
+    "M42",
+    "M9"
+   ],
+   "live_m": [
+    "M10",
+    "M11",
+    "M14",
+    "M16",
+    "M28",
+    "M4",
+    "M5",
+    "M50",
+    "M7",
+    "M8"
+   ],
+   "top_files": [
+    "main_problems/m10_existence_legality/01_problem_record.md",
+    "main_problems/m10_existence_legality/README.md",
+    "main_problems/m10_existence_legality/SESSION_START.md",
+    "main_problems/m10_existence_legality/docs/20_status_audit.md",
+    "main_problems/m10_existence_legality/final_result.md",
+    "main_problems/m11_em_channel_operator_layer/docs/10_g0_x_operator_verdict.md"
+   ]
+  },
+  {
+   "pid": "O86",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "統一 Lagrangian Ltotal = LGR + LW + LSM + Lcoupling 之算子/係數結構成立 （伸長律換新唔動任何耦合常數）；投影層數值多處曾引用已撤銷/已證偽之上游式（已",
+   "mentions": 183,
+   "by_m": {
+    "M1": 2,
+    "M14": 1,
+    "M30": 11,
+    "M4": 74,
+    "M42": 2,
+    "M43": 16,
+    "M50": 6,
+    "M52": 1,
+    "M55": 50,
+    "M59": 6,
+    "M6": 5,
+    "M7": 1,
+    "M8": 7,
+    "M9": 1
+   },
+   "dead_m": [
+    "M30",
+    "M42",
+    "M43",
+    "M55",
+    "M9"
+   ],
+   "live_m": [
+    "M1",
+    "M14",
+    "M4",
+    "M50",
+    "M52",
+    "M59",
+    "M6",
+    "M7",
+    "M8"
+   ],
+   "top_files": [
+    "main_problems/m14_uds_assignment/docs/57_residual_and_physics_application.md",
+    "main_problems/m1_mass_file_schema/docs/04_three_chain_presets.md",
+    "main_problems/m1_mass_file_schema/scripts/04_three_chain_presets.py",
+    "main_problems/m30_m0_scale_live_routes/01_problem_record.md",
+    "main_problems/m30_m0_scale_live_routes/SESSION_START.md",
+    "main_problems/m30_m0_scale_live_routes/docs/01_route_transcription.md"
+   ]
+  },
+  {
+   "pid": "O124",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "v9.0 推導在 v10.0 中失效（存活率 5/13，驗證空洞：15/15 PASS 全屬自指或恆真）。重建為 有限譜離散 QCD：膠子 = 88-site 環嘅連結相位（唔係連續規範場），其譜同 ",
+   "mentions": 180,
+   "by_m": {
+    "M10": 25,
+    "M11": 1,
+    "M12": 1,
+    "M14": 1,
+    "M17": 1,
+    "M20": 1,
+    "M21": 2,
+    "M28": 1,
+    "M32": 6,
+    "M38": 3,
+    "M4": 93,
+    "M41": 5,
+    "M5": 4,
+    "M50": 1,
+    "M6": 22,
+    "M7": 3,
+    "M8": 8,
+    "M9": 2
+   },
+   "dead_m": [
+    "M17",
+    "M38",
+    "M41",
+    "M9"
+   ],
+   "live_m": [
+    "M10",
+    "M11",
+    "M12",
+    "M14",
+    "M20",
+    "M21",
+    "M28",
+    "M32",
+    "M4",
+    "M5",
+    "M50",
+    "M6",
+    "M7",
+    "M8"
+   ],
+   "top_files": [
+    "main_problems/m10_existence_legality/01_problem_record.md",
+    "main_problems/m10_existence_legality/README.md",
+    "main_problems/m10_existence_legality/SESSION_START.md",
+    "main_problems/m10_existence_legality/docs/04_topology_gate.md",
+    "main_problems/m10_existence_legality/docs/08_sphaleron_relaxation.md",
+    "main_problems/m10_existence_legality/docs/14_m10_consolidation.md"
+   ]
+  },
+  {
+   "pid": "O137",
+   "state": "open",
+   "verdict": "closed",
+   "title": "CY₃(36,98) 鏡像 polytope 之 GKZ φ 結構剛性鎖定 KChain 44-site 鏈 (44 = Nd)； 模式【選擇】由 A₅ 幾何唯一決定 (閉式定律 |M| = (e+o",
+   "mentions": 179,
+   "by_m": {
+    "M10": 6,
+    "M12": 33,
+    "M14": 16,
+    "M15": 36,
+    "M19": 37,
+    "M20": 1,
+    "M22": 1,
+    "M23": 2,
+    "M24": 6,
+    "M27": 4,
+    "M3": 1,
+    "M31": 3,
+    "M33": 2,
+    "M35": 2,
+    "M36": 7,
+    "M38": 1,
+    "M4": 14,
+    "M8": 2,
+    "M9": 5
+   },
+   "dead_m": [
+    "M27",
+    "M33",
+    "M36",
+    "M38",
+    "M9"
+   ],
+   "live_m": [
+    "M10",
+    "M12",
+    "M14",
+    "M15",
+    "M19",
+    "M20",
+    "M22",
+    "M23",
+    "M24",
+    "M3",
+    "M31",
+    "M35",
+    "M4",
+    "M8"
+   ],
+   "top_files": [
+    "main_problems/m10_existence_legality/01_problem_record.md",
+    "main_problems/m10_existence_legality/SESSION_START.md",
+    "main_problems/m10_existence_legality/final_result.md",
+    "main_problems/m12_cy3_flavour_operator/01_problem_record.md",
+    "main_problems/m12_cy3_flavour_operator/README.md",
+    "main_problems/m12_cy3_flavour_operator/SESSION_START.md"
+   ]
+  },
+  {
+   "pid": "P8",
+   "state": "open",
+   "verdict": null,
+   "title": "H0 張力 (Hubble)",
+   "mentions": 162,
+   "by_m": {
+    "M10": 6,
+    "M12": 18,
+    "M14": 10,
+    "M16": 2,
+    "M23": 35,
+    "M25": 8,
+    "M26": 15,
+    "M28": 26,
+    "M32": 6,
+    "M33": 9,
+    "M34": 1,
+    "M4": 7,
+    "M42": 4,
+    "M5": 9,
+    "M50": 6
+   },
+   "dead_m": [
+    "M25",
+    "M26",
+    "M33",
+    "M34",
+    "M42"
+   ],
+   "live_m": [
+    "M10",
+    "M12",
+    "M14",
+    "M16",
+    "M23",
+    "M28",
+    "M32",
+    "M4",
+    "M5",
+    "M50"
+   ],
+   "top_files": [
+    "main_problems/m10_existence_legality/01_problem_record.md",
+    "main_problems/m10_existence_legality/README.md",
+    "main_problems/m10_existence_legality/SESSION_START.md",
+    "main_problems/m10_existence_legality/docs/20_status_audit.md",
+    "main_problems/m12_cy3_flavour_operator/01_problem_record.md",
+    "main_problems/m12_cy3_flavour_operator/README.md"
+   ]
+  },
+  {
+   "pid": "O142",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "玻色子係拍頻直接激發態（非 CY₃ 投射）。質量比值來自 O34 KChain 譜， g₂ 來自譜作用量（玻色子/費米子統一於拍頻嘅兩個投影層次）， 樹級玻色子質量閉合 Δ<0.8%。3/13 已撤回",
+   "mentions": 134,
+   "by_m": {
+    "M10": 2,
+    "M12": 1,
+    "M14": 1,
+    "M17": 1,
+    "M19": 2,
+    "M20": 1,
+    "M21": 2,
+    "M30": 7,
+    "M32": 6,
+    "M4": 68,
+    "M41": 2,
+    "M43": 4,
+    "M5": 6,
+    "M50": 23,
+    "M6": 1,
+    "M7": 2,
+    "M8": 4,
+    "M9": 1
+   },
+   "dead_m": [
+    "M17",
+    "M30",
+    "M41",
+    "M43",
+    "M9"
+   ],
+   "live_m": [
+    "M10",
+    "M12",
+    "M14",
+    "M19",
+    "M20",
+    "M21",
+    "M32",
+    "M4",
+    "M5",
+    "M50",
+    "M6",
+    "M7",
+    "M8"
+   ],
+   "top_files": [
+    "main_problems/m10_existence_legality/docs/14_m10_consolidation.md",
+    "main_problems/m10_existence_legality/docs/22_handoff_ledger.md",
+    "main_problems/m12_cy3_flavour_operator/docs/50_r34_handoff_processing.md",
+    "main_problems/m14_uds_assignment/docs/22_audit_report.md",
+    "main_problems/m17_cmb_large_scale_anomalies/docs/06_residuals_and_new_open.md",
+    "main_problems/m19_mode_index_registry/01_problem_record.md"
+   ]
+  },
+  {
+   "pid": "O136",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "A₅ 投影動差準則給出質量無關的模式選擇律（9 模式 = 3 輕子 + 6 夸克 = L₄+L₀）， 並以結構障礙定理證明純冪律 m ∝ γ^α 不可能；但夸克質量標度 C 與粒子↔模式分配 仍未推導",
+   "mentions": 84,
+   "by_m": {
+    "M1": 2,
+    "M14": 1,
+    "M19": 13,
+    "M2": 7,
+    "M21": 2,
+    "M24": 9,
+    "M25": 13,
+    "M26": 2,
+    "M28": 7,
+    "M30": 7,
+    "M35": 7,
+    "M4": 4,
+    "M6": 2,
+    "M7": 4,
+    "M8": 3,
+    "M9": 1
+   },
+   "dead_m": [
+    "M25",
+    "M26",
+    "M30",
+    "M9"
+   ],
+   "live_m": [
+    "M1",
+    "M14",
+    "M19",
+    "M2",
+    "M21",
+    "M24",
+    "M28",
+    "M35",
+    "M4",
+    "M6",
+    "M7",
+    "M8"
+   ],
+   "top_files": [
+    "main_problems/m14_uds_assignment/docs/55_m0_scale_attack.md",
+    "main_problems/m19_mode_index_registry/01_problem_record.md",
+    "main_problems/m19_mode_index_registry/docs/01_reproduction_gate_and_spectrum.md",
+    "main_problems/m19_mode_index_registry/docs/03_bit_decomposition.md",
+    "main_problems/m19_mode_index_registry/docs/08_open_problems_inventory.md",
+    "main_problems/m19_mode_index_registry/docs/11_oa3_mode_set_law.md"
+   ]
+  },
+  {
+   "pid": "P11",
+   "state": "open",
+   "verdict": null,
+   "title": "Little Red Dots (JWST)",
+   "mentions": 84,
+   "by_m": {
+    "M10": 10,
+    "M16": 3,
+    "M24": 6,
+    "M25": 10,
+    "M28": 42,
+    "M4": 2,
+    "M50": 4,
+    "M54": 6,
+    "M55": 1
+   },
+   "dead_m": [
+    "M25",
+    "M54",
+    "M55"
+   ],
+   "live_m": [
+    "M10",
+    "M16",
+    "M24",
+    "M28",
+    "M4",
+    "M50"
+   ],
+   "top_files": [
+    "main_problems/m10_existence_legality/01_problem_record.md",
+    "main_problems/m10_existence_legality/README.md",
+    "main_problems/m10_existence_legality/SESSION_START.md",
+    "main_problems/m10_existence_legality/docs/20_status_audit.md",
+    "main_problems/m10_existence_legality/final_result.md",
+    "main_problems/m16_group_selection_principle/scripts/05_candidate_principles.py"
+   ]
+  },
+  {
+   "pid": "O222",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "Part A scripts/02lazysemantics.py — 8/8 PASS（D1 可執行鎖） - T = (gen, σ, ctx) 不可變三元組；force 純函數 + memo；換 ",
+   "mentions": 82,
+   "by_m": {
+    "M54": 76,
+    "M55": 3,
+    "M56": 3
+   },
+   "dead_m": [
+    "M54",
+    "M55"
+   ],
+   "live_m": [
+    "M56"
+   ],
+   "top_files": [
+    "main_problems/m54_resistance_forcer/01_problem_record.md",
+    "main_problems/m54_resistance_forcer/README.md",
+    "main_problems/m54_resistance_forcer/SESSION_START.md",
+    "main_problems/m54_resistance_forcer/docs/01_r1_repro_gate.md",
+    "main_problems/m54_resistance_forcer/docs/02_r2_gauge_theorem.md",
+    "main_problems/m54_resistance_forcer/docs/03_r3_generator_nogo.md"
+   ]
+  },
+  {
+   "pid": "O233",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "Cf = m/(M₀γn)（無量綱）嘅關係結構已閉合：鋸齒 even/odd 兩流 = 輕子/夸克分離、輕子槽 n≡1 (mod 4) 由 T3（B−L 整數性）× O210 群層 iso 結構強制（",
+   "mentions": 78,
+   "by_m": {
+    "M10": 2,
+    "M12": 13,
+    "M19": 26,
+    "M20": 1,
+    "M23": 2,
+    "M35": 10,
+    "M4": 10,
+    "M50": 8,
+    "M9": 6
+   },
+   "dead_m": [
+    "M9"
+   ],
+   "live_m": [
+    "M10",
+    "M12",
+    "M19",
+    "M20",
+    "M23",
+    "M35",
+    "M4",
+    "M50"
+   ],
+   "top_files": [
+    "main_problems/m10_existence_legality/01_problem_record.md",
+    "main_problems/m10_existence_legality/final_result.md",
+    "main_problems/m12_cy3_flavour_operator/SESSION_START.md",
+    "main_problems/m12_cy3_flavour_operator/docs/02_r1_domain_additivity.md",
+    "main_problems/m12_cy3_flavour_operator/docs/03_r2_method_gate.md",
+    "main_problems/m12_cy3_flavour_operator/docs/17_r8_sign_gate.md"
+   ]
+  },
+  {
+   "pid": "P12",
+   "state": "open",
+   "verdict": null,
+   "title": "UHECR 超高能宇宙射線",
+   "mentions": 78,
+   "by_m": {
+    "M10": 7,
+    "M14": 5,
+    "M16": 6,
+    "M25": 10,
+    "M28": 38,
+    "M4": 4,
+    "M54": 6,
+    "M55": 1,
+    "M56": 1
+   },
+   "dead_m": [
+    "M25",
+    "M54",
+    "M55"
+   ],
+   "live_m": [
+    "M10",
+    "M14",
+    "M16",
+    "M28",
+    "M4",
+    "M56"
+   ],
+   "top_files": [
+    "main_problems/m10_existence_legality/01_problem_record.md",
+    "main_problems/m10_existence_legality/README.md",
+    "main_problems/m10_existence_legality/SESSION_START.md",
+    "main_problems/m10_existence_legality/docs/20_status_audit.md",
+    "main_problems/m14_uds_assignment/README.md",
+    "main_problems/m14_uds_assignment/docs/18_four_wave_mod3_reduction.md"
+   ]
+  },
+  {
+   "pid": "O168",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "G = 6.67430e-11 係框架唯一絕對尺度輸入 (MP = √(ħc/G) 喺尺度鏈頂端), 純譜推導 🔴 唔存在 (沙漠), 但被兩條獨立路徑雙重釘住 (🟢 投影閉合) — TCMB 維持 ",
+   "mentions": 74,
+   "by_m": {
+    "M10": 31,
+    "M15": 1,
+    "M3": 10,
+    "M30": 7,
+    "M35": 2,
+    "M4": 1,
+    "M40": 3,
+    "M41": 2,
+    "M50": 7,
+    "M52": 1,
+    "M55": 1,
+    "M6": 5,
+    "M7": 2,
+    "M9": 1
+   },
+   "dead_m": [
+    "M30",
+    "M40",
+    "M41",
+    "M55",
+    "M9"
+   ],
+   "live_m": [
+    "M10",
+    "M15",
+    "M3",
+    "M35",
+    "M4",
+    "M50",
+    "M52",
+    "M6",
+    "M7"
+   ],
+   "top_files": [
+    "main_problems/m10_existence_legality/01_problem_record.md",
+    "main_problems/m10_existence_legality/README.md",
+    "main_problems/m10_existence_legality/SESSION_START.md",
+    "main_problems/m10_existence_legality/docs/06_environment_completeness.md",
+    "main_problems/m10_existence_legality/docs/08_sphaleron_relaxation.md",
+    "main_problems/m10_existence_legality/docs/14_m10_consolidation.md"
+   ]
+  },
+  {
+   "pid": "O238",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "「質量 = 代價^{φ²}」係數量級律（斜率 α≈φ² 全域穩健：LOOCV 剔任何一點 0.42σ 內、三套 scheme 1σ 內），非質量譜閉合（每點 ±55% 散佈，比空間預言 5/5 全滅）",
+   "mentions": 67,
+   "by_m": {
+    "M12": 7,
+    "M26": 1,
+    "M35": 28,
+    "M4": 27,
+    "M8": 4
+   },
+   "dead_m": [
+    "M26"
+   ],
+   "live_m": [
+    "M12",
+    "M35",
+    "M4",
+    "M8"
+   ],
+   "top_files": [
+    "main_problems/m12_cy3_flavour_operator/01_problem_record.md",
+    "main_problems/m12_cy3_flavour_operator/SESSION_START.md",
+    "main_problems/m12_cy3_flavour_operator/docs/12_full_chain_audit.md",
+    "main_problems/m12_cy3_flavour_operator/docs/17_r8_sign_gate.md",
+    "main_problems/m12_cy3_flavour_operator/docs/18_r9_cc_double_charm.md",
+    "main_problems/m12_cy3_flavour_operator/final_result.md"
+   ]
+  },
+  {
+   "pid": "O121",
+   "state": "open",
+   "verdict": "closed",
+   "title": "IDCM 中黑洞 = 局部 Tpipe† 反投影區域 (投影截斷邊界), 唔係時空奇點; 微觀自由度 = sync sector 佔據組態 (ker(Tpipe) = {n=28..44}, 17 模",
+   "mentions": 64,
+   "by_m": {
+    "M14": 4,
+    "M2": 40,
+    "M3": 6,
+    "M50": 8,
+    "M6": 5,
+    "M7": 1
+   },
+   "dead_m": [],
+   "live_m": [
+    "M14",
+    "M2",
+    "M3",
+    "M50",
+    "M6",
+    "M7"
+   ],
+   "top_files": [
+    "main_problems/m14_uds_assignment/docs/10_classification_first_step.md",
+    "main_problems/m14_uds_assignment/scripts/08_classification_partitions.py",
+    "main_problems/m2_sync_desync_exchange/01_problem_record.md",
+    "main_problems/m2_sync_desync_exchange/README.md",
+    "main_problems/m2_sync_desync_exchange/SESSION_START.md",
+    "main_problems/m2_sync_desync_exchange/docs/01_exchange_law.md"
+   ]
+  },
+  {
+   "pid": "O221",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "IDCM 的低能過渡可由單一極限程序 L（細化流 ∘ 共動重標定，唯一控制變量 x = πn/M = ka/2）形式化；QM 骨架（正則結構、路徑積分測度）在細化下 ℓ-不變 ⟹ IDCM 係 QM ",
+   "mentions": 61,
+   "by_m": {
+    "M14": 2,
+    "M3": 4,
+    "M42": 30,
+    "M43": 25
+   },
+   "dead_m": [
+    "M42",
+    "M43"
+   ],
+   "live_m": [
+    "M14",
+    "M3"
+   ],
+   "top_files": [
+    "main_problems/m14_uds_assignment/01_problem_record.md",
+    "main_problems/m14_uds_assignment/docs/22_audit_report.md",
+    "main_problems/m3_omega_ratio_lock/SESSION_START.md",
+    "main_problems/m3_omega_ratio_lock/docs/06_round6_f2_onedim.md",
+    "main_problems/m3_omega_ratio_lock/scripts/06_round6_f2_onedim.py",
+    "main_problems/m42_four_dim_smooth_layer/01_problem_record.md"
+   ]
+  },
+  {
+   "pid": "O239",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "質量閉合式主鏈閉合:γ = −19/4, β = −19/(4φ²), α = γ/β = φ²——質量 = 88-譜 |Δm| 冪投影 m = M₀|Δm|^α,結構層 α=φ² 鎖定(零任意常數生",
+   "mentions": 60,
+   "by_m": {
+    "M1": 39,
+    "M35": 4,
+    "M4": 15,
+    "M40": 2
+   },
+   "dead_m": [
+    "M40"
+   ],
+   "live_m": [
+    "M1",
+    "M35",
+    "M4"
+   ],
+   "top_files": [
+    "main_problems/m1_mass_file_schema/01_problem_record.md",
+    "main_problems/m1_mass_file_schema/README.md",
+    "main_problems/m1_mass_file_schema/SESSION_START.md",
+    "main_problems/m1_mass_file_schema/docs/04_three_chain_presets.md",
+    "main_problems/m1_mass_file_schema/docs/08_downstream_impact.md",
+    "main_problems/m1_mass_file_schema/docs/10_canonical_values.md"
+   ]
+  },
+  {
+   "pid": "O237",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "質量路線圖:由K-Chain駐波到質量測量/感知(全鏈步驟+未知數盤點)",
+   "mentions": 56,
+   "by_m": {
+    "M1": 4,
+    "M12": 3,
+    "M2": 31,
+    "M7": 18
+   },
+   "dead_m": [],
+   "live_m": [
+    "M1",
+    "M12",
+    "M2",
+    "M7"
+   ],
+   "top_files": [
+    "main_problems/m12_cy3_flavour_operator/docs/02_r1_domain_additivity.md",
+    "main_problems/m1_mass_file_schema/01_problem_record.md",
+    "main_problems/m1_mass_file_schema/README.md",
+    "main_problems/m1_mass_file_schema/SESSION_START.md",
+    "main_problems/m2_sync_desync_exchange/01_problem_record.md",
+    "main_problems/m2_sync_desync_exchange/README.md"
+   ]
+  },
+  {
+   "pid": "O235",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "「Cf 鋸齒嘅 Z₂ = tick 宇稱（時間處理）」假説：值層嚴格形式 ⚰️ 假咗；pattern/機制層 支持成立。 88 環 tick 結構完整確立（T2：tick 算子譜半徑 = 2 = μ²",
+   "mentions": 55,
+   "by_m": {
+    "M17": 1,
+    "M2": 3,
+    "M50": 22,
+    "M6": 29
+   },
+   "dead_m": [
+    "M17"
+   ],
+   "live_m": [
+    "M2",
+    "M50",
+    "M6"
+   ],
+   "top_files": [
+    "main_problems/m17_cmb_large_scale_anomalies/scripts/23_lring_derivation.py",
+    "main_problems/m2_sync_desync_exchange/docs/01_exchange_law.md",
+    "main_problems/m2_sync_desync_exchange/scripts/06_rate_bound.py",
+    "main_problems/m50_field_theory_restart/01_problem_record.md",
+    "main_problems/m50_field_theory_restart/docs/107_r54_prereg.md",
+    "main_problems/m50_field_theory_restart/docs/108_r54_result.md"
+   ]
+  },
+  {
+   "pid": "O35",
+   "state": "open",
+   "verdict": null,
+   "title": "質量比必然係 sin 比值：KChain 模態係正弦波（ωn = 2sin(πn/88)），拍頻係正弦模態相減嘅和差化積必然結果（ωn−ωm = 4cos·sin），質量比 = 模態振幅比 = sin",
+   "mentions": 54,
+   "by_m": {
+    "M7": 1,
+    "M9": 53
+   },
+   "dead_m": [
+    "M9"
+   ],
+   "live_m": [
+    "M7"
+   ],
+   "top_files": [
+    "main_problems/m7_hadron_model_basis/docs/26_reverse_push_ban.md",
+    "main_problems/m9_lepton_sector_audit/01_problem_record.md",
+    "main_problems/m9_lepton_sector_audit/README.md",
+    "main_problems/m9_lepton_sector_audit/SESSION_START.md",
+    "main_problems/m9_lepton_sector_audit/docs/02_phi_lock_gate.md",
+    "main_problems/m9_lepton_sector_audit/docs/03_language_consistency.md"
+   ]
+  },
+  {
+   "pid": "O2",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "Planck 三地圖 (SMICA/NILC/Commander) 確認 F₆=277.7μK 熱斑 @ (157.8°,-70.3°), 1.0° 平滑, 三方法 0.3% 一致; F₇=353.1",
+   "mentions": 51,
+   "by_m": {
+    "M12": 8,
+    "M17": 3,
+    "M21": 1,
+    "M24": 10,
+    "M25": 14,
+    "M32": 4,
+    "M36": 4,
+    "M4": 2,
+    "M43": 1,
+    "M5": 1,
+    "M8": 3
+   },
+   "dead_m": [
+    "M17",
+    "M25",
+    "M36",
+    "M43"
+   ],
+   "live_m": [
+    "M12",
+    "M21",
+    "M24",
+    "M32",
+    "M4",
+    "M5",
+    "M8"
+   ],
+   "top_files": [
+    "main_problems/m12_cy3_flavour_operator/SESSION_START.md",
+    "main_problems/m12_cy3_flavour_operator/docs/13_r4_charge_order_and_orientation.md",
+    "main_problems/m12_cy3_flavour_operator/scripts/17_r4p2_orientation.py",
+    "main_problems/m17_cmb_large_scale_anomalies/01_problem_record.md",
+    "main_problems/m21_algebra_generator/scripts/16_df5_selector.py",
+    "main_problems/m24_structural_language_layer/docs/03_l3_measure_transport_result.md"
+   ]
+  },
+  {
+   "pid": "O155",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "T27-T31 tree sector 聲稱全部升級為算子級陳述, 用戶身份鏈 (176 = 134+42 → =0 同調 → 360 階梯 → 三公理) 全部閉合, 三項算子化 (PCY₃, Π₄₄",
+   "mentions": 47,
+   "by_m": {
+    "M18": 8,
+    "M50": 39
+   },
+   "dead_m": [],
+   "live_m": [
+    "M18",
+    "M50"
+   ],
+   "top_files": [
+    "main_problems/m18_hadron_bound_state_layer/docs/01_reproduction_gate.md",
+    "main_problems/m18_hadron_bound_state_layer/docs/05_radial_ladder.md",
+    "main_problems/m18_hadron_bound_state_layer/scripts/01_reproduction_gate.py",
+    "main_problems/m18_hadron_bound_state_layer/scripts/05_radial_ladder.py",
+    "main_problems/m50_field_theory_restart/01_problem_record.md",
+    "main_problems/m50_field_theory_restart/docs/103_r53_result.md"
+   ]
+  },
+  {
+   "pid": "P13",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "拍頻周期表 — 946 無理數可分離三角表",
+   "mentions": 42,
+   "by_m": {
+    "M10": 5,
+    "M16": 3,
+    "M28": 31,
+    "M31": 3
+   },
+   "dead_m": [],
+   "live_m": [
+    "M10",
+    "M16",
+    "M28",
+    "M31"
+   ],
+   "top_files": [
+    "main_problems/m10_existence_legality/01_problem_record.md",
+    "main_problems/m10_existence_legality/SESSION_START.md",
+    "main_problems/m10_existence_legality/docs/20_status_audit.md",
+    "main_problems/m16_group_selection_principle/scripts/05_candidate_principles.py",
+    "main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md",
+    "main_problems/m28_wfield_selfcoupling_g4/README.md"
+   ]
+  },
+  {
+   "pid": "O4",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "O4 原結果經完全獨立重算（A01→D04 + F01-F03 審計）確認冇嚴重 AI 幻覺：A₅ 60 節點 Rhombicosidodecahedron 幾何 ✅、λ₂ = φ⁻² 圖譜閉合 ✅、",
+   "mentions": 39,
+   "by_m": {
+    "M12": 12,
+    "M14": 2,
+    "M15": 1,
+    "M19": 1,
+    "M24": 15,
+    "M35": 5,
+    "M36": 2,
+    "M5": 1
+   },
+   "dead_m": [
+    "M36"
+   ],
+   "live_m": [
+    "M12",
+    "M14",
+    "M15",
+    "M19",
+    "M24",
+    "M35",
+    "M5"
+   ],
+   "top_files": [
+    "main_problems/m12_cy3_flavour_operator/SESSION_START.md",
+    "main_problems/m12_cy3_flavour_operator/docs/13_r4_charge_order_and_orientation.md",
+    "main_problems/m12_cy3_flavour_operator/docs/17_r8_sign_gate.md",
+    "main_problems/m12_cy3_flavour_operator/scripts/17_r4p2_orientation.py",
+    "main_problems/m12_cy3_flavour_operator/scripts/21_r8_sign_gate.py",
+    "main_problems/m14_uds_assignment/docs/09_correction_object_type.md"
+   ]
+  },
+  {
+   "pid": "O206",
+   "state": "open",
+   "verdict": "partial",
+   "title": "逐模式頻率 f(n) 假說已證偽（驗證標準或然分支 2 達成——缺口唔喺頻率層）； m = M₀·|Δm|^α（0.5872 = 1.80×）係最佳連續 2-參數近似但非零參數公式，且正交於形狀因素 ",
+   "mentions": 38,
+   "by_m": {
+    "M1": 1,
+    "M10": 8,
+    "M19": 15,
+    "M2": 6,
+    "M28": 6,
+    "M3": 2
+   },
+   "dead_m": [],
+   "live_m": [
+    "M1",
+    "M10",
+    "M19",
+    "M2",
+    "M28",
+    "M3"
+   ],
+   "top_files": [
+    "main_problems/m10_existence_legality/docs/02_three_layer_classification.md",
+    "main_problems/m10_existence_legality/scripts/02_sign_pattern.py",
+    "main_problems/m19_mode_index_registry/01_problem_record.md",
+    "main_problems/m19_mode_index_registry/docs/01_reproduction_gate_and_spectrum.md",
+    "main_problems/m19_mode_index_registry/docs/02_object_layer_and_frames.md",
+    "main_problems/m19_mode_index_registry/docs/08_open_problems_inventory.md"
+   ]
+  },
+  {
+   "pid": "O3",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "A₅ 60 節點網絡喺 Planck SMICA 4.17° 平滑圖嘅溫度統計完成：冷斑（節點 0, -134.19 μK）係唯一真正極端節點（98.2% 百分位）；「冷/熱」著色係 BFS pari",
+   "mentions": 37,
+   "by_m": {
+    "M12": 8,
+    "M14": 6,
+    "M24": 10,
+    "M25": 7,
+    "M32": 4,
+    "M36": 2
+   },
+   "dead_m": [
+    "M25",
+    "M36"
+   ],
+   "live_m": [
+    "M12",
+    "M14",
+    "M24",
+    "M32"
+   ],
+   "top_files": [
+    "main_problems/m12_cy3_flavour_operator/SESSION_START.md",
+    "main_problems/m12_cy3_flavour_operator/docs/13_r4_charge_order_and_orientation.md",
+    "main_problems/m12_cy3_flavour_operator/docs/16_r7_zeroparam_and_labels.md",
+    "main_problems/m12_cy3_flavour_operator/scripts/17_r4p2_orientation.py",
+    "main_problems/m14_uds_assignment/docs/09_correction_object_type.md",
+    "main_problems/m14_uds_assignment/docs/10_classification_first_step.md"
+   ]
+  },
+  {
+   "pid": "O144",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "玻色子身份問題 (γ/g/W/Z/H = 世界弦上的連結結構) 方向成立, 但質量譜推導未閉合: 以用戶判準 (盲測 + 預測能力, 禁純算子後驗) 審計現有全部結構語言 — φ-group 相交、 ",
+   "mentions": 34,
+   "by_m": {
+    "M1": 5,
+    "M12": 7,
+    "M18": 6,
+    "M4": 2,
+    "M5": 11,
+    "M7": 2,
+    "M9": 1
+   },
+   "dead_m": [
+    "M9"
+   ],
+   "live_m": [
+    "M1",
+    "M12",
+    "M18",
+    "M4",
+    "M5",
+    "M7"
+   ],
+   "top_files": [
+    "main_problems/m12_cy3_flavour_operator/SESSION_START.md",
+    "main_problems/m12_cy3_flavour_operator/docs/13_r4_charge_order_and_orientation.md",
+    "main_problems/m12_cy3_flavour_operator/docs/16_r7_zeroparam_and_labels.md",
+    "main_problems/m12_cy3_flavour_operator/final_result.md",
+    "main_problems/m18_hadron_bound_state_layer/docs/10_residual_register.md",
+    "main_problems/m18_hadron_bound_state_layer/final_result.md"
+   ]
+  },
+  {
+   "pid": "P14",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "A5 晶網全域路由 + W-field 通信",
+   "mentions": 33,
+   "by_m": {
+    "M10": 5,
+    "M28": 26,
+    "M35": 2
+   },
+   "dead_m": [],
+   "live_m": [
+    "M10",
+    "M28",
+    "M35"
+   ],
+   "top_files": [
+    "main_problems/m10_existence_legality/01_problem_record.md",
+    "main_problems/m10_existence_legality/SESSION_START.md",
+    "main_problems/m10_existence_legality/docs/20_status_audit.md",
+    "main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md",
+    "main_problems/m28_wfield_selfcoupling_g4/README.md",
+    "main_problems/m28_wfield_selfcoupling_g4/SESSION_START.md"
+   ]
+  },
+  {
+   "pid": "O257",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "「−1/76 log10 修正機制」= 唔存在（後驗揀值）: 獨立校準 target 最優修正係 1/75 唔係 1/76；hop 補數族 87/84/80/77/76 全近命中；O66 0.051%",
+   "mentions": 28,
+   "by_m": {
+    "M31": 3,
+    "M4": 25
+   },
+   "dead_m": [],
+   "live_m": [
+    "M31",
+    "M4"
+   ],
+   "top_files": [
+    "main_problems/m31_record_layer_audit/docs/06_residual_push.md",
+    "main_problems/m31_record_layer_audit/docs/08_nd_final_list.md",
+    "main_problems/m31_record_layer_audit/docs/13_nd_rename_pattern.md",
+    "main_problems/m4_mass_spectral_readout/01_problem_record.md",
+    "main_problems/m4_mass_spectral_readout/README.md",
+    "main_problems/m4_mass_spectral_readout/SESSION_START.md"
+   ]
+  },
+  {
+   "pid": "O123",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "SESSIONSTART.md 指定路線（CY₃ 投影 / Z₅ twisted sector）經兩個獨立 no-go 否證； 上游 4 個互相矛盾候選（222.5°/72°/144°/230°）全部",
+   "mentions": 26,
+   "by_m": {
+    "M35": 12,
+    "M50": 14
+   },
+   "dead_m": [],
+   "live_m": [
+    "M35",
+    "M50"
+   ],
+   "top_files": [
+    "main_problems/m35_stage2_pair_extension_audit/docs/11_attack_routes.md",
+    "main_problems/m35_stage2_pair_extension_audit/docs/14_information_ledger.md",
+    "main_problems/m35_stage2_pair_extension_audit/docs/15_r4_readout_nogo.md",
+    "main_problems/m35_stage2_pair_extension_audit/docs/16_concept_epitaph.md",
+    "main_problems/m35_stage2_pair_extension_audit/docs/28_residual_register.md",
+    "main_problems/m35_stage2_pair_extension_audit/scripts/10_input_ledger.py"
+   ]
+  },
+  {
+   "pid": "O218",
+   "state": "open",
+   "verdict": null,
+   "title": "IDCM 有咗單一可執行嘅目錄身份判準 —— 一個純函數 criterion(候選式, 目標, 容差; class, 池) 輸出 (class, 12 gates, dev, 密度, 判級🔴/🟡/🟢,",
+   "mentions": 26,
+   "by_m": {
+    "M12": 5,
+    "M14": 6,
+    "M15": 10,
+    "M21": 4,
+    "M50": 1
+   },
+   "dead_m": [],
+   "live_m": [
+    "M12",
+    "M14",
+    "M15",
+    "M21",
+    "M50"
+   ],
+   "top_files": [
+    "main_problems/m12_cy3_flavour_operator/SESSION_START.md",
+    "main_problems/m12_cy3_flavour_operator/docs/21_r12_dual_chain_and_structure.md",
+    "main_problems/m12_cy3_flavour_operator/scripts/26_r12_dual_chain_diff.py",
+    "main_problems/m14_uds_assignment/docs/10_classification_first_step.md",
+    "main_problems/m14_uds_assignment/docs/14_universal_resonance_law.md",
+    "main_problems/m14_uds_assignment/docs/15_convention_gate_three_triples.md"
+   ]
+  },
+  {
+   "pid": "O153",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "IDM v1.0–v4.0 嘅降級數字重新研究完成（scripts 01–10, 共 215 checks 全 PASS）: ε/α/44/42 四個有譜幾何/T̂ 結構身份（ε 唔係 CLT 而係投",
+   "mentions": 24,
+   "by_m": {
+    "M50": 24
+   },
+   "dead_m": [],
+   "live_m": [
+    "M50"
+   ],
+   "top_files": [
+    "main_problems/m50_field_theory_restart/01_problem_record.md",
+    "main_problems/m50_field_theory_restart/README.md",
+    "main_problems/m50_field_theory_restart/docs/105_r50_result.md",
+    "main_problems/m50_field_theory_restart/docs/108_r54_result.md",
+    "main_problems/m50_field_theory_restart/docs/61_synthesis_ledger.md",
+    "main_problems/m50_field_theory_restart/docs/91_r46_result.md"
+   ]
+  },
+  {
+   "pid": "O81",
+   "state": "open",
+   "verdict": null,
+   "title": "free lattice scalar (KChain 88-site) 同 sine-Gordon 調律者 (A5 60-node) 唔係競爭框架, 而係同一四層次 Lagrangian 嘅 UV ",
+   "mentions": 23,
+   "by_m": {
+    "M12": 1,
+    "M15": 4,
+    "M22": 1,
+    "M24": 1,
+    "M28": 5,
+    "M50": 3,
+    "M8": 8
+   },
+   "dead_m": [],
+   "live_m": [
+    "M12",
+    "M15",
+    "M22",
+    "M24",
+    "M28",
+    "M50",
+    "M8"
+   ],
+   "top_files": [
+    "main_problems/m12_cy3_flavour_operator/docs/34_r21_omega_identity.md",
+    "main_problems/m15_cross_carrier_flavour/docs/11_gate_candidate_and_provenance_scan.md",
+    "main_problems/m15_cross_carrier_flavour/scripts/11_gate_count_candidate.py",
+    "main_problems/m22_observational_field_layer/docs/25_t3_final.md",
+    "main_problems/m24_structural_language_layer/docs/52_m39_launch_package.md",
+    "main_problems/m28_wfield_selfcoupling_g4/docs/01_conventions_and_layer_ledger.md"
+   ]
+  },
+  {
+   "pid": "O220",
+   "state": "open",
+   "verdict": null,
+   "title": "自旋唔係額外自由度，而係鏈 transport 之 holonomy 類：由譜由零導出 W = Π{k=1..n} Uk = i^{n+1}，ord(W) = 4 ⟺ n 偶 —— 宇宙鏈 n = 8",
+   "mentions": 21,
+   "by_m": {
+    "M2": 6,
+    "M3": 15
+   },
+   "dead_m": [],
+   "live_m": [
+    "M2",
+    "M3"
+   ],
+   "top_files": [
+    "main_problems/m2_sync_desync_exchange/docs/01_exchange_law.md",
+    "main_problems/m2_sync_desync_exchange/final_result.md",
+    "main_problems/m2_sync_desync_exchange/scripts/09_p3_frozen_split.py",
+    "main_problems/m2_sync_desync_exchange/scripts/17_ob1_p_single_count_nogo.py",
+    "main_problems/m3_omega_ratio_lock/01_problem_record.md",
+    "main_problems/m3_omega_ratio_lock/SESSION_START.md"
+   ]
+  },
+  {
+   "pid": "O230",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "⚠️ O208 規則: 冇分位數 = 未閉合（docs/01densitybaselinespec.md）。",
+   "mentions": 15,
+   "by_m": {
+    "M50": 15
+   },
+   "dead_m": [],
+   "live_m": [
+    "M50"
+   ],
+   "top_files": [
+    "main_problems/m50_field_theory_restart/01_problem_record.md",
+    "main_problems/m50_field_theory_restart/docs/103_r53_result.md",
+    "main_problems/m50_field_theory_restart/docs/105_r50_result.md",
+    "main_problems/m50_field_theory_restart/docs/108_r54_result.md",
+    "main_problems/m50_field_theory_restart/docs/109_v10_operator_audit_verdict.md",
+    "main_problems/m50_field_theory_restart/docs/61_synthesis_ledger.md"
+   ]
+  },
+  {
+   "pid": "O50",
+   "state": "open",
+   "verdict": null,
+   "title": "真實 CY₃(36,98) 嘅幾何相交數 κijk（CYTools，36×36×36，整數）同 IDCM dtensorfinal（12×12×12，float）冇直接幾何對應關係 — 概念解耦。dt",
+   "mentions": 10,
+   "by_m": {
+    "M12": 8,
+    "M21": 2
+   },
+   "dead_m": [],
+   "live_m": [
+    "M12",
+    "M21"
+   ],
+   "top_files": [
+    "main_problems/m12_cy3_flavour_operator/docs/02_r1_domain_additivity.md",
+    "main_problems/m12_cy3_flavour_operator/docs/51_r35_upstream_reconciliation.md",
+    "main_problems/m12_cy3_flavour_operator/scripts/57_r35_upstream_reconciliation.py",
+    "main_problems/m21_algebra_generator/01_problem_record.md",
+    "main_problems/m21_algebra_generator/docs/13_br3_adjudication.md"
+   ]
+  },
+  {
+   "pid": "O83",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "propagator → Cℓ 橋接形式成立（mode expansion + Gn(0) + 熱態）；但峰位與振幅係 P3/O9 後驗值，O83 只做代數重讀 ⟹ 非結構推導。",
+   "mentions": 10,
+   "by_m": {
+    "M21": 7,
+    "M4": 1,
+    "M50": 2
+   },
+   "dead_m": [],
+   "live_m": [
+    "M21",
+    "M4",
+    "M50"
+   ],
+   "top_files": [
+    "main_problems/m21_algebra_generator/README.md",
+    "main_problems/m21_algebra_generator/docs/01_a5_census_identity.md",
+    "main_problems/m21_algebra_generator/docs/05_registry_and_dedup.md",
+    "main_problems/m21_algebra_generator/final_result.md",
+    "main_problems/m4_mass_spectral_readout/docs/33_handoff_intake_20261026.md",
+    "main_problems/m50_field_theory_restart/docs/108_r54_result.md"
+   ]
+  },
+  {
+   "pid": "O180",
+   "state": "open",
+   "verdict": null,
+   "title": "O175 相位繞數 (θk = kπ/176, Wilson = i, winding 22.25 = F₁₁/4, Noether Q = 44) 到星系盤空間投影嘅嚴格場論翻譯完成 — 投影核 K",
+   "mentions": 9,
+   "by_m": {
+    "M2": 5,
+    "M24": 1,
+    "M35": 2,
+    "M5": 1
+   },
+   "dead_m": [],
+   "live_m": [
+    "M2",
+    "M24",
+    "M35",
+    "M5"
+   ],
+   "top_files": [
+    "main_problems/m24_structural_language_layer/docs/26_n9_joint_automorphism.md",
+    "main_problems/m2_sync_desync_exchange/01_problem_record.md",
+    "main_problems/m2_sync_desync_exchange/docs/01_exchange_law.md",
+    "main_problems/m2_sync_desync_exchange/scripts/08_p4_c2_position.py",
+    "main_problems/m35_stage2_pair_extension_audit/docs/14_information_ledger.md",
+    "main_problems/m35_stage2_pair_extension_audit/scripts/10_input_ledger.py"
+   ]
+  },
+  {
+   "pid": "P15",
+   "state": "open",
+   "verdict": null,
+   "title": "早期推導三件套 (2026-08 atlas)",
+   "mentions": 9,
+   "by_m": {
+    "M10": 7,
+    "M56": 2
+   },
+   "dead_m": [],
+   "live_m": [
+    "M10",
+    "M56"
+   ],
+   "top_files": [
+    "main_problems/m10_existence_legality/01_problem_record.md",
+    "main_problems/m10_existence_legality/SESSION_START.md",
+    "main_problems/m10_existence_legality/docs/20_status_audit.md",
+    "main_problems/m56_cross_version_gap_ledger/01_problem_record.md",
+    "main_problems/m56_cross_version_gap_ledger/SESSION_START.md"
+   ]
+  },
+  {
+   "pid": "O41",
+   "state": "open",
+   "verdict": null,
+   "title": "真空能 ⟨W⟩² = 61.5 係觀察者嘅營運預算：均勻分配到 44 模態，讀數時按頻率消耗，回流時 V''0 回復力保證無損耗永續循環（宇宙 = 自相干無損耗永久循環系統）。μK→能量換算閉合冷斑 ",
+   "mentions": 7,
+   "by_m": {
+    "M2": 7
+   },
+   "dead_m": [],
+   "live_m": [
+    "M2"
+   ],
+   "top_files": [
+    "main_problems/m2_sync_desync_exchange/docs/01_exchange_law.md",
+    "main_problems/m2_sync_desync_exchange/scripts/07_phase_slip_link.py"
+   ]
+  },
+  {
+   "pid": "O179",
+   "state": "open",
+   "verdict": "closed",
+   "title": "凝聚揀位置 = 晶格幾何 + 譜量唯一決定, 冇隨機自由度: hop 階梯對稱 ⇒ <hop = B = 4 = 干涉相消圈 (重心定理), 位置權重 W(i) = (frust+1)·1+(B/L₅",
+   "mentions": 6,
+   "by_m": {
+    "M4": 6
+   },
+   "dead_m": [],
+   "live_m": [
+    "M4"
+   ],
+   "top_files": [
+    "main_problems/m4_mass_spectral_readout/docs/06_hop_probe.md",
+    "main_problems/m4_mass_spectral_readout/docs/08_span_12_judge.md",
+    "main_problems/m4_mass_spectral_readout/scripts/06_hop_probe.py",
+    "main_problems/m4_mass_spectral_readout/scripts/08_span_12_judge.py"
+   ]
+  },
+  {
+   "pid": "O199",
+   "state": "open",
+   "verdict": null,
+   "title": "觀測錨: TDE 延遲噴流喺 Lcrit ≈ 0.02 LEdd 發射（Goodwin & Mummery 2026, Nature Astronomy, arXiv:2602.14838; 20 T",
+   "mentions": 6,
+   "by_m": {
+    "M10": 6
+   },
+   "dead_m": [],
+   "live_m": [
+    "M10"
+   ],
+   "top_files": [
+    "main_problems/m10_existence_legality/01_problem_record.md",
+    "main_problems/m10_existence_legality/SESSION_START.md",
+    "main_problems/m10_existence_legality/final_result.md"
+   ]
+  },
+  {
+   "pid": "O57",
+   "state": "open",
+   "verdict": null,
+   "title": "O57 — CY₃ 投影生成機制",
+   "mentions": 6,
+   "by_m": {
+    "M4": 6
+   },
+   "dead_m": [],
+   "live_m": [
+    "M4"
+   ],
+   "top_files": [
+    "main_problems/m4_mass_spectral_readout/01_problem_record.md",
+    "main_problems/m4_mass_spectral_readout/README.md",
+    "main_problems/m4_mass_spectral_readout/SESSION_START.md"
+   ]
+  },
+  {
+   "pid": "O38/m0-scale",
+   "state": "open",
+   "verdict": null,
+   "title": "M₀ 標度未推導 (外部欠定; M₀=√(E_P ħH₀)φ^(47+37/528))",
+   "mentions": 5,
+   "by_m": {
+    "M28": 3,
+    "M34": 2
+   },
+   "dead_m": [
+    "M34"
+   ],
+   "live_m": [
+    "M28"
+   ],
+   "top_files": [
+    "main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md",
+    "main_problems/m28_wfield_selfcoupling_g4/docs/10_p11_internal_and_m0_status.md",
+    "main_problems/m28_wfield_selfcoupling_g4/final_result.md",
+    "main_problems/m34_a5_breaking_label_source/01_problem_record.md",
+    "main_problems/m34_a5_breaking_label_source/docs/07_sector_pinning_cgb.md"
+   ]
+  },
+  {
+   "pid": "O102",
+   "state": "open",
+   "verdict": null,
+   "title": "(no title)",
+   "mentions": 3,
+   "by_m": {
+    "M16": 3
+   },
+   "dead_m": [],
+   "live_m": [
+    "M16"
+   ],
+   "top_files": [
+    "main_problems/m16_group_selection_principle/01_problem_record.md",
+    "main_problems/m16_group_selection_principle/SESSION_START.md",
+    "main_problems/m16_group_selection_principle/final_result.md"
+   ]
+  },
+  {
+   "pid": "O115",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "O115 — SM/QM/ΛCDM 完整框架替代的完備性檢查入口",
+   "mentions": 3,
+   "by_m": {
+    "M1": 3
+   },
+   "dead_m": [],
+   "live_m": [
+    "M1"
+   ],
+   "top_files": [
+    "main_problems/m1_mass_file_schema/01_problem_record.md",
+    "main_problems/m1_mass_file_schema/README.md",
+    "main_problems/m1_mass_file_schema/SESSION_START.md"
+   ]
+  },
+  {
+   "pid": "O158",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "×41 聚類五成員 {17, 19, 38, 41, 47} 全部 = Nd ± k·Ngen, 全 T̂ 算子形式 零新常數。質量比 = 176 域觀察者/世界混合投影 (45-家族), 45 = ",
+   "mentions": 3,
+   "by_m": {
+    "M50": 3
+   },
+   "dead_m": [],
+   "live_m": [
+    "M50"
+   ],
+   "top_files": [
+    "main_problems/m50_field_theory_restart/docs/108_r54_result.md",
+    "main_problems/m50_field_theory_restart/docs/97_r49_result.md",
+    "main_problems/m50_field_theory_restart/scripts/57_r54_residual_adjudication.py"
+   ]
+  },
+  {
+   "pid": "O40",
+   "state": "open",
+   "verdict": null,
+   "title": "O36-O39 誠實標記剩餘嘅 5 個 🔴 項目全部攻堅閉合 (veff↔vSM dev=0, ρΛ 維里分解, RH=c/H₀ 機制, κ̃²=88 同一性, 44-tone 環同步定理)。",
+   "mentions": 3,
+   "by_m": {
+    "M6": 3
+   },
+   "dead_m": [],
+   "live_m": [
+    "M6"
+   ],
+   "top_files": [
+    "main_problems/m6_scale_dof_theorem/docs/01_t1_composite_additivity.md",
+    "main_problems/m6_scale_dof_theorem/scripts/01_t1_composite_additivity.py",
+    "main_problems/m6_scale_dof_theorem/scripts/02_t2_scale_dof_theorem.py"
+   ]
+  },
+  {
+   "pid": "O59",
+   "state": "open",
+   "verdict": "closed",
+   "title": "12 維不變子空間 = IDCM 結構數 L₅+1 = B×Ngen = 36/3；clean 數據下 49/50 驗證通過（唯一 FAIL 係瞬子容差 0.0403% vs 0.01%）。",
+   "mentions": 3,
+   "by_m": {
+    "M4": 3
+   },
+   "dead_m": [],
+   "live_m": [
+    "M4"
+   ],
+   "top_files": [
+    "main_problems/m4_mass_spectral_readout/01_problem_record.md",
+    "main_problems/m4_mass_spectral_readout/docs/10_gamma1_gamma6_bridge.md"
+   ]
+  },
+  {
+   "pid": "O67",
+   "state": "open",
+   "verdict": null,
+   "title": "O67 — 66 態 → SM 粒子標籤（O57 移交）",
+   "mentions": 3,
+   "by_m": {
+    "M4": 3
+   },
+   "dead_m": [],
+   "live_m": [
+    "M4"
+   ],
+   "top_files": [
+    "main_problems/m4_mass_spectral_readout/01_problem_record.md",
+    "main_problems/m4_mass_spectral_readout/docs/34_u_d_sector_verdict_citation.md"
+   ]
+  },
+  {
+   "pid": "O156",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "1. 殘差唔係流 — 係散焦: θ(N) = atan(sin(7π/N)/sin(6π/N)) 嘅 N 係焦距參數 (sine 度量投影), 框架尺度塔 = 量子化焦距 detent。θ₂₃ 用錯 ",
+   "mentions": 2,
+   "by_m": {
+    "M50": 2
+   },
+   "dead_m": [],
+   "live_m": [
+    "M50"
+   ],
+   "top_files": [
+    "main_problems/m50_field_theory_restart/docs/108_r54_result.md",
+    "main_problems/m50_field_theory_restart/scripts/57_r54_residual_adjudication.py"
+   ]
+  },
+  {
+   "pid": "O20",
+   "state": "open",
+   "verdict": null,
+   "title": "EE 極化峰由 KChain 速度模式投影直接生成：整數部分為純等差數列（公差 L₄=7），相位為半節點基線 22 加上手性代數躍遷，CAMB raw 譜 7 峰零殘差閉合。EE 比 TT 更純粹（冇",
+   "mentions": 2,
+   "by_m": {
+    "M21": 2
+   },
+   "dead_m": [],
+   "live_m": [
+    "M21"
+   ],
+   "top_files": [
+    "main_problems/m21_algebra_generator/scripts/16_df5_selector.py"
+   ]
+  },
+  {
+   "pid": "O202",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "IDCM 嘅譜測度存在但住喺譜軸 (γ) 而唔係多極矩軸 (ℓ): 44 個奇模態係 44×arcsine(0,4) 嘅精確求積法則, 且由兩條獨立路徑導出 (矩問題反推 + 176-Laplacia",
+   "mentions": 2,
+   "by_m": {
+    "M50": 2
+   },
+   "dead_m": [],
+   "live_m": [
+    "M50"
+   ],
+   "top_files": [
+    "main_problems/m50_field_theory_restart/docs/108_r54_result.md",
+    "main_problems/m50_field_theory_restart/scripts/57_r54_residual_adjudication.py"
+   ]
+  },
+  {
+   "pid": "O222/B2",
+   "state": "open",
+   "verdict": null,
+   "title": "相關函數 C(θ) 由晶格導出 (零參數; 禁假設 C=-cosθ; 注意 A5/I_h cos 值集離散)",
+   "mentions": 2,
+   "by_m": {
+    "M56": 2
+   },
+   "dead_m": [],
+   "live_m": [
+    "M56"
+   ],
+   "top_files": [
+    "main_problems/m56_cross_version_gap_ledger/scripts/02_attribution.py"
+   ]
+  },
+  {
+   "pid": "O253",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "HI→H2 相變瓶頸與宇宙恆星形成率衰減 — 轉換效率算子身份及宇宙時間演化",
+   "mentions": 2,
+   "by_m": {
+    "M50": 2
+   },
+   "dead_m": [],
+   "live_m": [
+    "M50"
+   ],
+   "top_files": [
+    "main_problems/m50_field_theory_restart/docs/108_r54_result.md",
+    "main_problems/m50_field_theory_restart/scripts/57_r54_residual_adjudication.py"
+   ]
+  },
+  {
+   "pid": "O48",
+   "state": "open",
+   "verdict": null,
+   "title": "CMB 真峰 m ∈ {1,2,3,5,7} 的質數性由雙重篩選定理決定（零自由參數）：相位 s = ℓ mod 44 ∈ {±1, ±21} = (Z/44Z)^× 對合元，且 N = ⌊ℓ/44⌋",
+   "mentions": 2,
+   "by_m": {
+    "M50": 2
+   },
+   "dead_m": [],
+   "live_m": [
+    "M50"
+   ],
+   "top_files": [
+    "main_problems/m50_field_theory_restart/docs/108_r54_result.md",
+    "main_problems/m50_field_theory_restart/scripts/57_r54_residual_adjudication.py"
+   ]
+  },
+  {
+   "pid": "O9",
+   "state": "open",
+   "verdict": null,
+   "title": "CAMB 高ℓ峰 (1129/1427) 係殘餘假峰；真實觀測 (Planck/SPT-3G/ACT DR4/ACT DR6) 確認 IDCM 峰位，m=5 需結構修正 ℓ₅=1121。峰位閉合 RM",
+   "mentions": 2,
+   "by_m": {
+    "M4": 1,
+    "M5": 1
+   },
+   "dead_m": [],
+   "live_m": [
+    "M4",
+    "M5"
+   ],
+   "top_files": [
+    "main_problems/m4_mass_spectral_readout/scripts/23_full_audit.py",
+    "main_problems/m5_hadron_bound_state_spectrum/scripts/12_full_audit.py"
+   ]
+  },
+  {
+   "pid": "O109",
+   "state": "open",
+   "verdict": null,
+   "title": "O109 — SESSION START",
+   "mentions": 1,
+   "by_m": {
+    "M24": 1
+   },
+   "dead_m": [],
+   "live_m": [
+    "M24"
+   ],
+   "top_files": [
+    "main_problems/m24_structural_language_layer/docs/52_m39_launch_package.md"
+   ]
+  },
+  {
+   "pid": "O111",
+   "state": "open",
+   "verdict": null,
+   "title": "O111 — V_Λ 殘留閉合 (Δ, 19 機制, γ VEV 穩定性)",
+   "mentions": 1,
+   "by_m": {
+    "M24": 1
+   },
+   "dead_m": [],
+   "live_m": [
+    "M24"
+   ],
+   "top_files": [
+    "main_problems/m24_structural_language_layer/docs/52_m39_launch_package.md"
+   ]
+  },
+  {
+   "pid": "O132",
+   "state": "open",
+   "verdict": null,
+   "title": "v9.0 redshiftevolution/01deriveevolution.py（180 行，唯一檔案）之前置驗證完成： 骨架層遷移（λsync 幾何、諧波階梯 sn = λsync/n、h⁻¹",
+   "mentions": 1,
+   "by_m": {
+    "M42": 1
+   },
+   "dead_m": [
+    "M42"
+   ],
+   "live_m": [],
+   "top_files": [
+    "main_problems/m42_four_dim_smooth_layer/docs/06_r2_refinement_and_directionality.md"
+   ]
+  },
+  {
+   "pid": "O200",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "維度收束成立 — 22 個有量綱量全部寫成「無量綱數 × 幀^k」；幀 = τ = 1/ωring（IDCM 幾何幀，非普朗克時間）；收束後只剩 1 個自由度（階層數 N = τ/tPl = 7.87",
+   "mentions": 1,
+   "by_m": {
+    "M6": 1
+   },
+   "dead_m": [],
+   "live_m": [
+    "M6"
+   ],
+   "top_files": [
+    "main_problems/m6_scale_dof_theorem/docs/03_r4_counterexample_hunt.md"
+   ]
+  },
+  {
+   "pid": "O236",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "質量來源整合路線 (Mass Origin Integration: n槽位 × γ階梯 × C_f代際塊)",
+   "mentions": 1,
+   "by_m": {
+    "M56": 1
+   },
+   "dead_m": [],
+   "live_m": [
+    "M56"
+   ],
+   "top_files": [
+    "main_problems/m56_cross_version_gap_ledger/01_problem_record.md"
+   ]
+  },
+  {
+   "pid": "O247",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "核子/原子質量唔喺 Kchain/KTree 譜域（三層獨立 no-go：單量快閘 → KTree 過渡 → 投影算符層）； 但原子存在性由 α⁻¹(O124) + me(O54) 零新常數閉合（a₀",
+   "mentions": 1,
+   "by_m": {
+    "M1": 1
+   },
+   "dead_m": [],
+   "live_m": [
+    "M1"
+   ],
+   "top_files": [
+    "main_problems/m1_mass_file_schema/SESSION_START.md"
+   ]
+  },
+  {
+   "pid": "O250",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "重整化次數與 K-Tree 關聯性：IDCM-native running 階數對應探針",
+   "mentions": 1,
+   "by_m": {
+    "M14": 1
+   },
+   "dead_m": [],
+   "live_m": [
+    "M14"
+   ],
+   "top_files": [
+    "main_problems/m14_uds_assignment/docs/55_m0_scale_attack.md"
+   ]
+  },
+  {
+   "pid": "O256",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "R1 攻堅確立 4 項新結構（44 模態權重 43.8% 未兌現／峰位公式 m≥8 飽和微帶 1452,1476／λ₁=半週期/lnφ=308.60 盲測 +0.2%／Fibonacci 階梯連續化）",
+   "mentions": 1,
+   "by_m": {
+    "M14": 1
+   },
+   "dead_m": [],
+   "live_m": [
+    "M14"
+   ],
+   "top_files": [
+    "main_problems/m14_uds_assignment/docs/38_code_namespace.md"
+   ]
+  },
+  {
+   "pid": "O49",
+   "state": "open",
+   "verdict": null,
+   "title": "中微子絕對質量標度全部結構閉合：Mcomp 經 O66 KChain propagator 機制， 質量差源頭經 KChain 譜內插生成鏈（docs/04, script 08, 13/13 PAS",
+   "mentions": 1,
+   "by_m": {
+    "M4": 1
+   },
+   "dead_m": [],
+   "live_m": [
+    "M4"
+   ],
+   "top_files": [
+    "main_problems/m4_mass_spectral_readout/docs/12_A_spectral_identity.md"
+   ]
+  },
+  {
+   "pid": "O64",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "結構框架成立（A₅ γ升序指派 + γn 譜 + 質量比恆等），但 Cf 生成器 5 線負閉合（O233）、鋸齒形證偽、斜率 5/7 盲測否證——質量生成機制交接 O209，9/9「閉合」降級為數值後",
+   "mentions": 1,
+   "by_m": {
+    "M50": 1
+   },
+   "dead_m": [],
+   "live_m": [
+    "M50"
+   ],
+   "top_files": [
+    "main_problems/m50_field_theory_restart/docs/97_r49_result.md"
+   ]
+  },
+  {
+   "pid": "O78",
+   "state": "open",
+   "verdict": null,
+   "title": "O78 — 觀察者 re-framing (90/88 形而上學?)",
+   "mentions": 1,
+   "by_m": {
+    "M2": 1
+   },
+   "dead_m": [],
+   "live_m": [
+    "M2"
+   ],
+   "top_files": [
+    "main_problems/m2_sync_desync_exchange/01_problem_record.md"
+   ]
+  },
+  {
+   "pid": "O86/R1",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "R_world 標度載體與絕對值",
+   "mentions": 1,
+   "by_m": {
+    "M30": 1
+   },
+   "dead_m": [
+    "M30"
+   ],
+   "live_m": [],
+   "top_files": [
+    "main_problems/m30_m0_scale_live_routes/01_problem_record.md"
+   ]
+  },
+  {
+   "pid": "O1/MR7",
+   "state": "partial",
+   "verdict": "closed",
+   "title": "MR7: cmb_cold_spot/scripts/09 之 5-fold 軸修正（跨 O 規格與驗收）",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O10/high-l-tail-transfer",
+   "state": "open",
+   "verdict": null,
+   "title": "IDCM C_ℓ 譜高ℓ尾傳輸函數模型 (ℓ>1409)",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O105",
+   "state": "open",
+   "verdict": null,
+   "title": "o105_pi144_structure — SESSION START",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O105/pi-144-derivation",
+   "state": "open",
+   "verdict": null,
+   "title": "π/144 未推導 (I*=(2N/L₄)(B−π/L₅) 之 π/144 項)",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O108",
+   "state": "open",
+   "verdict": null,
+   "title": "O108 — SESSION START: VL 質量譜 72→48",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O11/rms-smoothing-angle",
+   "state": "open",
+   "verdict": null,
+   "title": "P4 殘項: 14.5669° 平滑角結構來源 (RMS=ε⁵/8 復活條件)",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O110",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "O110 — SESSION START: 宇宙資訊出納運作流程",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O117",
+   "state": "open",
+   "verdict": null,
+   "title": "O117 — SESSION END (2026-09-01)",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O119",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "W-field 運動學窗口（mδW ∈ (2me, 2mμ)，整條 44 模式塔 44/44）係唯一保留嘅結構結果； 「結構化正電子分數 fW = (1/25)·E^(8/31) 零參數閉合」🔴 降級",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O12",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "2026 年止 ³He/H primordial 觀測分辨唔到 IDCM (9.76×10⁻⁶) vs ΛCDM (1.04×10⁻⁵) — 模型差距 6.16%, 觀測誤差 16.5-25.5% (",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O121/return-rate",
+   "state": "open",
+   "verdict": null,
+   "title": "O121/G8 — T_pipe† 返池時標 τ_rec 結構推導（通道+效率已定，率未推導）",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O129",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "O129 之 σsync 係 v9.0 諧波尺度變異數算子 σsync²(Rn) = ∫ ξ(s)·W(s;Rn) ds at Rn = λsync/(2n) （寬度／振幅量, 取代 σ₈），唔係 s",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O13",
+   "state": "open",
+   "verdict": null,
+   "title": "n/p = γ₇/γ₂₀ = 0.142618 (0.17%) 係結構常數比，唔係 freeze-out/freeze-in 動力學產物：u quark 投影到 KChain 模式 n=20 (B×F",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O130",
+   "state": "open",
+   "verdict": null,
+   "title": "v9.0 wavelettoolbox/ 只有方法層 + 純結構骨架遷移 (P: γn=4sin²(πn/88) 88 環精確譜 / λsync=2πRH/88≡πRworld/44 / vg=cos",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O131",
+   "state": "open",
+   "verdict": null,
+   "title": "v9.0 stackingtoolbox/01stackedwaveform.py（唯一檔案，239 行）之前置驗證完成： 骨架層遷移（λsync 幾何、γn=4sin²(πn/88)、vg=cos(",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O14",
+   "state": "open",
+   "verdict": null,
+   "title": "Ωb 直接由 KChain 結構推導: Ωb = 2φ⁻¹/(5(φ⁴-1)) = 2φ⁻¹/(5(3φ+1)) = 0.042229。 純 φ 代數公式, 唔經 ΩΛ; ΩΛ = 1 − 15Ωb/",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O140/k-n-dual-index",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "雙指標 |k,n⟩: 質量譜與速度階梯統一算符結構",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O141",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "O141 — 數據源偏好分析 (Data Source Preference Map)",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O149",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "CKM/PMNS 混合角可以由 KChain 色散結構先驗鎖定：兩個受抑制 CKM 元素（sinθ₁₃、Vub）由 k-ladder 規則以 0 自由參數鎖定（pjoint = 9.64e-10），取",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O15",
+   "state": "open",
+   "verdict": null,
+   "title": "IDCM ⁷Li/H = ηB × 2ε(1-ε) 閉合觀測 0.25%（零自由參數，ΛCDM 40 年 3.1× 張力）；由無熱寂推導出元素豐度幾何鎖定定理 — 所有豐度係 K=Kchain⊗Ktr",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O150",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "正確算子 = I-covariant 局部取樣算子 𝒫₆₀fi = (Kσ f)(n̂i)，形式零自由參數，確認圖拓撲封死、破缺必為 sky-side。 破缺量 T₉/T₂₀ = 3.02 唔由低 ℓ",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O152",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "IDCM 全部數字（49 整數 / 11 分數 / 半整數縫）都係生成算子嘅譜數據；最小數字生成集 = {T̂, Kchain}，Lie/CY₃/P 係結構選擇器；域定理 Q(√5)∩Q(ζ₈₈)⁺=",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O154",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "能。 IDCM 拓撲結構預言常溫超導類 = Fm-3m X₄H₄₀ clathrate (44-cell 規則): 常規胞 44 原子 = Nd (世界扇區模數), 氫亞晶格 {8, 32, 40} ",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O16",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "Cepheid 週光關係 (PL) 由 KChain 44-tone 振盪器基本模式 (n=1) 嘅投影決定 — 斜率、零點、波段依賴全部結構閉合，無自由參數。",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O17",
+   "state": "open",
+   "verdict": null,
+   "title": "SN Ia 峰值光度與 Maser 幾何偏移皆為 KChain 全鏈/譜投影的結構量：MB 零點閉合 0.10%，Maser 偏移 φ⁻¹/F₉ 閉合 0.01%，四大校準偏移統一至 φ⁻¹/δ 家族",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O173",
+   "state": "open",
+   "verdict": "closed",
+   "title": "創造-吸收鏈閉合: 池再生被觀測強逼, 機制由已閉合結構組成, 零新常數。 有限池分支三路被證偽 (觀測凝聚 47.3× 一次性預算; 應變消耗 13–47× 成個池; 耗盡時標 0.232 Gyr ",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O18",
+   "state": "open",
+   "verdict": null,
+   "title": "IDCM 預測 H(z) ∝ (1+z)^1.0 由 Dapp(ℓ) 零參數拓撲映射在 47 個 H(z) 數據點驗證（χ²/dof=0.65），ΛCDM (1+z)^1.5 排除於 13.5σ。",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O181",
+   "state": "open",
+   "verdict": null,
+   "title": "O177 預言嘅分辨路徑 (M ≥ 5-sf + t ≥ 4-sf) 天文上不可達 — 採樣 floor 6.1% (n=434, 0.428 dex) + λEdd common-mode ≥0.5",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O183",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "W(i) 位置權重框架已應用到 A₅ 溫度統計: 無加權 A5 命中背景 11/45 (O182 巧合確認), 但 O179 W(i) 加權後 M1 = 0.218 ≈ 12/55 = (B·Ngen",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O187",
+   "state": "open",
+   "verdict": null,
+   "title": "Deterministic Selection Rule & LOOCV（原 O143 duplicate 搬移）",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O188",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "IDCM（離散晶格 𝒯 = Kchain ⊗ Ktree）與 LQG（spin network：3D 圖 + SU(2) 標籤 + intertwiner）之間存在三層結構對應、一層弱對應，全部以「對",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O189",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "IDCM 88-site 鏈同 CA 家族同格但不同 module：生成元係 radius-1 線性局部規則（CHL 類、平移等變、Fourier 可對角化），但任何單一 ECA 都複製唔到其軌跡（2",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O19",
+   "state": "open",
+   "verdict": null,
+   "title": "Planck 低 ℓ CMB 異常 (60° 尺度、奇偶缺失、四極-八極對齊、功率低) 全部由 A₅ 60 節點 Rhombicosidodecahedron 拓撲結構解釋：60° 異常係 20 個三",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O199/eddington-2pct-forcing",
+   "state": "open",
+   "verdict": null,
+   "title": "愛丁頓 2% 非幾何強逼 (p=0.37) 未結構化 — 強逼值應為 1/45",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O21",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "Node 9（l=214.92°, b=-31.16°, hop=1, color=0）位於 A₅ 晶格透明區域（4 條 normal bichromatic edge）— 其 -106.99 μK（",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O219",
+   "state": "open",
+   "verdict": null,
+   "title": "輸入：O137 docs/36 §十二 審計項 A3 — 「docs/19 §發現 2 之 pt↔mode 前提有疑；φ=9 點索引 ∩ 9 模式集 = ∅」 方法（次序不可倒，依 SESSIONST",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O22",
+   "state": "open",
+   "verdict": null,
+   "title": "30 對近對徑 (174.66°, 同色, hop 和=8) 溫度無顯著相關 — H1 (無相關) 接受。A₅ 幾何強制對徑配對但唔決定溫度。弱反相關趨勢 (ρ=-0.30) 邊際顯著, 三地圖 (S",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O221/L-Lor",
+   "state": "open",
+   "verdict": null,
+   "title": "L-Lor: 低能洛倫茲不變性之湧現 (emergent Lorentz; demote O140's axiom A2 to a theorem)",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O222/B1",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "Bell 前提判別: 反事實確定性在延遲求值語言中類型級不成立 (未強制項=未存在, 非未知)",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O222/B3",
+   "state": "open",
+   "verdict": "closed",
+   "title": "CHSH 上界盲測: S_max = 2 (失敗但硬) / 2√2 (Tsirelson, 須證結構強制) / 第三結構值 (真預言)",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O222/B3R2",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "B3 第二輪（資源界限內之公平讀取分配）：Bell 型統計量在 44 讀預算下可否構成、其精確值、判定力與前提完整性",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O222/B4",
+   "state": "open",
+   "verdict": null,
+   "title": "無信號定理: 強制係局部事件 + memo 一致 ⟹ 邊際與對手 setting 無關 (不得循環/禁假設 QM no-signalling)",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O222/B5",
+   "state": "open",
+   "verdict": null,
+   "title": "Bell 與回滾機制接: 貝爾測試兩翼強制次序 ↔ tick / τ_deco (可觀測後果?)",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O222/C2",
+   "state": "open",
+   "verdict": "closed",
+   "title": "判準獨立性: 廣延-內涵 (C2) 須獨立於 C1, 否則報冗餘 FAIL",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O222/C2G7",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "O222 C2+G7 概率結構對照",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O222/D6",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "D6 對映表（操作化）：thunk↔態 / force↔測量 / memo↔記錄 / sharing↔糾纏 ＋ 無信號 —— 以「可證偽謂詞表」驗證，禁止名詞對應代替結構檢查",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O222/G1G8",
+   "state": "partial",
+   "verdict": "closed",
+   "title": "O222 G1+G8 缺口可否由凍結記錄推導（ctx→s 映射 ＋ 記錄冗餘分層）",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O222/G2c",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "非均勻歷階之讀數界（read↦mode 未定義 ⟹ 只報界）",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O222/G4",
+   "state": "partial",
+   "verdict": "closed",
+   "title": "G4 = 讀取次序之結構導出與唯一性（memo 有向圖之 Eulerian 問題）：由 D6 命中律把次序問題化為圖論問題——點 = 62 settings、邊 = 有序對 (a,b)（a≠b，378",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O222/G5",
+   "state": "partial",
+   "verdict": "closed",
+   "title": "G5 = 矩形判據之充要刻畫（可構成性之精確判準 + 必要／充分條件階梯）",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O222/K1",
+   "state": "partial",
+   "verdict": "closed",
+   "title": "R19 格 K1 — sign_rank(K) 精確值",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O222/K1b",
+   "state": "partial",
+   "verdict": "closed",
+   "title": "R19 格 K1b — amplitude 尖銳化（推論格）",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O222/K3",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "R19 格 K3 — G1 語義修訂形式化",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O222/K5",
+   "state": "partial",
+   "verdict": "closed",
+   "title": "R19 格 K5 — Q5c 成因",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O222/K6",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "R19 格 K6 — G4 類內代表原則",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O222/N2a",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "秩 3 唯一構型之結構辨識（K 相關號差）",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O222/N2b",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "秩 3 構型 V 側辨識（凍結 62 軸自身內積）",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O222/N2d",
+   "state": "partial",
+   "verdict": "closed",
+   "title": "V 側：最大邊界／最小二乘法向",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O222/N2e",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "秩 3 構型兩半邊之精確認證（零浮點）",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O222/Q1",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "粒子態/波動態結構判準: Aut-分辨 C1 (ℓ_read<=2 受120保護⟹波動態 / ℓ_read>=3 首破缺⟹粒子態)",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O222/Q2",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "量子態身份: 表示定理 RT1–RT3 (唯一性 / 回收 γ_n 譜 / Born 最小性)",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O222/Q3",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "自洽性回滾機制: 觸發條件 / 預算邊界 <= 61.5 / 窗口 τ_deco",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O222/Q4",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "lazy ↔ QM 連接通道: 對映表 thunk↔態 / force↔測量 / memo↔記錄 / sharing↔糾纏 + 無信號",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O222/Q5",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "惰性邊界身份: F_proj = 17 = dim ker T_pipe (O121 同數字, 身份待統一)",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O222/Q5c",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "能量側三數與 8/13 檢定（E_bottleneck 偏差 7.848e-5）",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O222/QV",
+   "state": "partial",
+   "verdict": "closed",
+   "title": "完整 QM 數學驗證（群論／旋量／不可約性／Bell）",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O222/U1",
+   "state": "partial",
+   "verdict": "closed",
+   "title": "V 側辨識之更正 + vsign 不變量之來源",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O224",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "凍結協定（2I 左正則 120 態、±1 讀出 K、pair-local 因式表 ＋ memo、資源窗 all4）內零新物件零新參數下： 相位層 🔴 不可能（2I 完全群、全實特徵標、忠實 2 維表 ",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O225",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "凍結協定之量子統計障礙其代數來源 = tie 規則之 u-宇稱（R1/R4），最小移除 = 該 1 bit 之宇稱選擇（R4）；動力側四量逐項閉合（R2/R3）；機制層自 R9 之 protocol ",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O225/CLOSEOUT-2",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "O225 close-out 第二輪（R1–R23）：T0 水位＋T1 全鏈重跑＋文檔層審計＋餘下 🔴 清冊",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O225/R1",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "R1 機制層 Born 障礙定理 + 最小修改族（r1-barrier-v1）",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O225/R10",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "R10：逐鍵局部消失之普遍性（7440 對）＋ g_a 選擇律 ＋ S_TT=±8 來源 ＋ Z10 階律 ＋ 跨族充要",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O225/R11",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "R11：判準最終形式（任意層）＋ S_TF=0 之機制（中心均勻律／τ-反號對合）＋ Z10 定義律 ＋ S_TT 四類結構",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O225/R12",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "R12：四項律之閉合（τ 刻畫／Z10 選擇律／補集 20／orbit 分類與承載列）",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O225/R13",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "R13：選擇律（τ 額外對／Z10／承載列／orbit 混合）",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O225/R14",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "R14：根因追擊（h/非承載共同根因、{45,48} 例外、Z10 結構）",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O225/R15",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "R15：機制定案（S_TT vacuity、A8 歸約、Z10 抵消）",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O225/R16",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "R16：值歸約（承載 ⟺ dind 於 V(a) 非恆定；Z10 之 Λ 非值局部）",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O225/R17",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "R17：符號閉式之攻擊（ε-律否證；2-bit 判準；Λ 重組；S 空轉）",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O225/R18",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "R18：座標框層否證（判準不可約）＋Λ 支撐交會；Z10 非子群陪集",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O225/R19",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "R19：判準算術形式（B10 ∧ 非座標軸）＋Z10 判準（abs(Λ_a)=2 ∧ 正負平衡）；Λ 非類函數",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O225/R2",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "R2 G1 完整語義表 + 動態側 17 全枚舉（r2-g1-dyn-v1）",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O225/R20",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "R20：B10 機制（U_0 鄰域五邊形之 5 邊；v+w=2U_a ⟹ ⟨U_a,U_0⟩=±φ⁻¹ 推導）＋奇偶機制（Λ_a=2N_a；Z10={每欄 abs(N_a)≤1 ∧ ΣN_a=0}）",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O225/R21",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "R21：最後一步確立（B10 4 非座標線之二赤道對 dind 位相同；座標軸線 {0,1}；交換 v,w 鏡射）；α=⟨x,U_0⟩ 僅對 39/40；Z10 非「單鍵」",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O225/R22",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "R22：dind 化為兩座標乘積（機制定位座標 0–1）；Z10 之界 Λ_a ∈ {−2,0,2} 獨立確證",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O225/R23",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "R23：判準之代數導出（單項族 sgn(A_0)sgn(x_j) 閉式）＋ 凍結路線 f_tf+f_ft 回歸",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O225/R24",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "R24：雙項族分群導出（MECH-1）＋ head 定向溯源（MECH-2）",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O225/R3",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "R3 中心不變定理：G1 語義之機制（r3-centre-v1）",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O225/R4",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "R4 tie 宇稱：障礙之代數來源（r4-tie-parity-v1）",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O225/R5",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "R5 tie 結構之全域圖像 + 動力效應（r5-tie-global-v1）",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O225/R6",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "R6 機制層（tie 宇稱動力效應之來源）＋ tie 表三型別完整刻畫（r6-mechanism-v1）",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O225/R7",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "R7：Δ 化為 tie 宇稱分歧之帶號計數（#1+#2 合流）＋ edge 之 vertex tie 幾何身份",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O225/R8",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "R8：Z10 群論身份（5-陪集）＋ Σf_tf 配對 ＋ Σ_a d ≡ 5 推導 ＋ 零態機制",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O225/R9",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "R9：Σf 之 protocol 層配對機制（軌跡引理＋事件歸約＋逐事件 x-和）＋ Z10 階律",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O226",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "回滾與退相干之時間結構（Rollback & Decoherence Time Structure）",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O226/R1",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "O226 R1: 時間對映 / 預算守恆 / 多輪帳本 / 陳舊度對偶 (contract o226-r1-contract-v1)",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O226/R2",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "O226 R2: 核類結構之來源 (12/C10/值集/三層塌縮/k 選定) — contract o226-r2-contract-v1",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O226/R3",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "O226 R3: 值集閉式 + 矛盾解決(H1/H2/H3/H4) + 參考軸型選擇 + B5 5-細分 — contract o226-r3-contract-v1",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O226/R4",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "O226 R4: geo/W 之因數式 + 慣例定理 + 類數穩健性 (contract o226-r4-contract-v1, sha 59b325b3…)",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O226/R5",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "O226 R5: F/E 軌道因數式 + 值盲定理 + 慣例影響矩陣 (contract o226-r5-contract-v1, sha 84c9b2ec…)",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O227",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "喺凍結協定內：① 對映表 13 格機械可判（與上游 9✅／1🟡／3🔴 逐格一致）；② 關聯承認顯式 LHV（λ = 初始態 s0）、熵量空缺（無複本 ⟹ 無張量因子化：顯式可分分解存在、無 G-不變二",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O228",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "狀態: 🟡 部分閉合（§三 判決項 ① ② ④ 已答；③ 部分）｜輪次: R1–R4（2026-10-02） 本檔只寫最終結論、公式與依賴，不寫推導過程（推導見 docs/00–04、scripts/",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O228/R10",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "R10 第⑦類憑證（非凸B&B）：顯式7-列覆蓋（可人手核對）＋B&B類下界失敗量測",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O228/R11",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "R11 最小覆蓋集完整普查（8584 幀、三重交叉驗證）＋資源剖面/交集譜/型譜",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O228/R13",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "R13 憑證補完＋普查資訊型分離判別（M=9/5判死；極小覆蓋族遠大於8584）",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O228/R14",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "R14 覆蓋族無條件判死（M_all=1）＋極小覆蓋族定量（F_8≈3.07e6）",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O228/R3",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "R3 §五硬測試：null 10^7 樣本帶 + 擾動剛性",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O228/R5",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "R5 k_min 一般律：中心排列下界定理 + M_edge k=6 破例憑證 + 第三路線重算",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O228/R7",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "R7 三線攻堅：pat(k=6) 精確點值 26 + lambda 幾何（互補律/tie 引理）+ 缺口律動物園",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O228/R9",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "R9 動物園精確IP（首個整數間隙）＋憑證成本量化（31.48% 節點）＋計數界銳利度審計",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O23",
+   "state": "open",
+   "verdict": null,
+   "title": "ΔE=0 節點符號匹配率 75% vs 非 ΔE=0 58% 無統計顯著差異 (Fisher p=0.34)，差異係隨機波動 + 低 |T| 集中假象。Coloring 係 BFS parity 完美",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O231",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "超楊-米爾斯 IDCM 解 vs QFT",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O231/D2",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "SUSY = 譜簡併形式化（假說→定理）",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O231/D3",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "因果張量 bootstrap 對應（𝒯 = K_chain⊗K_tree 的 bootstrap 翻譯）",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O231/Q2",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "N=4 SYM 在 IDCM 中的譜簡併詮釋（SUSY = B=4 扇區簡併）",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O231/Q3",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "Bootstrap 約束的 IDCM 譜對應（extended-Steinmann/antipodal/OPE）",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O237/U1",
+   "state": "open",
+   "verdict": null,
+   "title": "H₀ 兩路徑收斂 (M₀ 標定) — 投影結構攻堅",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O237/U3",
+   "state": "open",
+   "verdict": null,
+   "title": "Assignment 唯一性 — label sieve 檢查",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O237/U5",
+   "state": "open",
+   "verdict": null,
+   "title": "感知耦合 — 質量 = Object−Frame 脫相位度量",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O237/U7",
+   "state": "open",
+   "verdict": null,
+   "title": "兩層裸比 gap 0.73% — κ 機制核實",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O238/LO1",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "剩餘開放①: C 數值身份 — 投影讀數標度等 freeze v2 新量度落地",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O238/LO2",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "剩餘開放②: c/s 機制源頭 — 沿軌跡位置誤差, C_f 生成層維持 🔴",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O24",
+   "state": "open",
+   "verdict": null,
+   "title": "冷端 8/10 vs 熱端 6/10 匹配率不對稱無統計意義 (Fisher p=0.17)。冷端 8/10 係冷斑 (節點 0) selection artifact — 剔除後 7/9 (p=0.",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O241",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "量子漲落實證現象之 IDCM 推導: Casimir/零點譜差 + 量子-經典動力學",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O25",
+   "state": "open",
+   "verdict": null,
+   "title": "CMB 節點溫度信號嘅完整尺度譜 (0.3°-30°) 已表徵: 冷熱差 = 雙指數衰減, 主導權由冷斑 (細尺度) 轉移至 node9 (大尺度), 後者經判別檢驗 + 模式分解確認為 l=3 oc",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O252",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "τ(v) = τ₀·ℓband(θ(v)) + τw·exp(−(v∓vabs)²/2σ²) 第一版由世界環幾何零新常數推出: 窗存在（含冇-dip 反例）＋窗寬統計閉合, 深度上限/中位雙命中; 窗",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O255",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "v≤c 唔係 SR 公設 — 係 sin² 譜族嘅代數定理（c = Goldstone 無質量模譜速度）； no-signaling 係結構定義：即時關聯（全域相干）∩ 信息載體（有色散, n0） =",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O26",
+   "state": "open",
+   "verdict": null,
+   "title": "節點 57 係普通區域局部值 (H1+H3)；衍生閉合咗 A₅ 對徑右乘定理、k 值不變量、三角形完美匹配；全息「軸對齊」預測 (G2 溫度 + G3 偏振) 被數據否決，但框架收窄非死亡。",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O27",
+   "state": "open",
+   "verdict": null,
+   "title": "節點 47 (l=313.47°, b=-8.58°) 嘅 -135.7 μK (3.0° SMICA) 係銀河面塵埃前景污染假象 🔴, 唔係真實 CMB 冷結構 — 多頻譜測試決定性否決 (143 ",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O28",
+   "state": "open",
+   "verdict": null,
+   "title": "Planck 2013 第二冷斑 gp10 (l=32°, b=-8°) 喺 SMICA 中尺度 (4.17-7.0°) 唔存在任何冷結構 — 「gp10 冷斑」好可能係 Cruz 2011 Nsid",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O29",
+   "state": "open",
+   "verdict": null,
+   "title": "O29: mean-nearest p=0.072 剩餘信號分解 — 有冇第二結構貢獻?",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O30",
+   "state": "open",
+   "verdict": null,
+   "title": "「全部 60 節點有溫度異常」假說被否定 — 60 節點 mean −1.25 μK vs 隨機 z=−0.21σ（強 null）。 溫度效應係離散而非連續: 跨尺度穩定異常 5 節點 vs 隨機 0",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O32",
+   "state": "open",
+   "verdict": null,
+   "title": "星系旋轉曲線唔需要暗物質 — 佢係 KChain 44-site 拓撲結構嘅幾何投影， a₀ = c²/(2πRH) 係零自由參數結構常數，七重閉合全部命中觀測。",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O36",
+   "state": "open",
+   "verdict": null,
+   "title": "質量 = W-field 對 KChain 模態嘅二階微擾自能 ∝ 模態頻率：mn ∝ ωn = 2sin(nπ/88)。「共振響應 ∝ 模態正弦」嘅動力學機制已閉合 — 質量生成係線性耦合諧振子嘅二",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O42",
+   "state": "open",
+   "verdict": null,
+   "title": "O41 結構公式 A = 88×61/40 = 134.2 μK 由 4 種獨立組份分離方法 × 6 個產品一致量度確認 (mean −133.80, std 0.99 μK, spread 3.02",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O44",
+   "state": "open",
+   "verdict": null,
+   "title": "減大冷斑後嘅 mean-nearest p=0.072 殘餘信號 冇第二結構 — 佢係大冷斑家族（6 斑：lit#1 + SMICA-c2 + 4 Cruz sub-spots，全部最近 node 0",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O45",
+   "state": "open",
+   "verdict": null,
+   "title": "SMHW 小波獨立驗證冷斑係全天空最極端 wavelet 結構 (rank 1-2/60 @ R=3-5°), SMHW 譜峰值 R=4-5° 與內稟 FWHM=8.66° 一致。2026-09-12",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O46",
+   "state": "open",
+   "verdict": null,
+   "title": "冷斑 A = 134.2 μK 係 CMB 原生訊號: 6 種組份分離方法一致 (mean −133.64 ± 0.98 μK)，raw 頻段差異由前景污染 (同步輻射/塵埃) 完全解釋；ISW 文獻",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O47",
+   "state": "open",
+   "verdict": null,
+   "title": "RH 與 ΩΛ 是同一 88-site 雙鏈的「空間 vs 能量雙重投影」：RH = 44·a（環幾何）與 ΩΛ = 4/(φ⁴−1)（能量配分）為獨立結構量，無直接比例 RH ∝ 1/ΩΛ；連接橋樑",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O58",
+   "state": "open",
+   "verdict": null,
+   "title": "O58 — (36,98) 真實 Toric 構造 (PALP)",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O7/natural-write-closure",
+   "state": "open",
+   "verdict": null,
+   "title": "O7 位元「天然寫入」閉合未推導 (阻挫邊 Ising 位元之相位滑移寫入機制)",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O75",
+   "state": "open",
+   "verdict": null,
+   "title": "O75 — 命名規範統一",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O76",
+   "state": "open",
+   "verdict": null,
+   "title": "IDCM 冇膨脹但紅移完全閉合：1+z = 4^ℓ 係 KTree 尺度階；距離律 DA(ℓ) = R(1−4^{−ℓ})(ℓ + 1.11911398) (O169 修正後) 零參數 fit DES",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O77",
+   "state": "open",
+   "verdict": null,
+   "title": "O77 — Occam 對照深化",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O85/Lam",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "O85 攻関 ②: Λ 整體標度身份（VL 絕對質量剩餘項）",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O86/N9",
+   "state": "partial",
+   "verdict": "partial",
+   "title": "flavour 自由度缺口 5 (12 費米子 vs 7 模式, O85 docs/22 交接)",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O88/composite-dB1-channel",
+   "state": "open",
+   "verdict": null,
+   "title": "複合算子通道：≥2 fundamentals 於 dim ≥ 5 之 ΔB=1 承載（PD #4 封閉性撤回）",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "O99/phase-amplitude-sector",
+   "state": "open",
+   "verdict": null,
+   "title": "O99 相位 vs 振幅扇區未推導 (v_g=c cos(πn/88); λ_sync=πa; 仍需 1 錨)",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  },
+  {
+   "pid": "P1/he3",
+   "state": "partial",
+   "verdict": null,
+   "title": "³He/H 結構預測",
+   "mentions": 0,
+   "by_m": {},
+   "dead_m": [],
+   "live_m": [],
+   "top_files": []
+  }
+ ],
+ "m_verdicts": {
+  "M1": {
+   "state": "partial",
+   "verdict": "partial",
+   "title": "質量檔案 schema：譜點/標度/算子/拓撲/標籤五層格式規範 (v11 Reality-Architecture, 由 v10 O251 遷移)"
+  },
+  "M10": {
+   "state": "partial",
+   "verdict": "partial",
+   "title": "存在性 vs 合法性：threshold functional（合法 = 全通道 x<0 ∧ 面型守恆）"
+  },
+  "M11": {
+   "state": "partial",
+   "verdict": "partial",
+   "title": "em 通道算子層（U5 攻堅）：通道級電荷讀數算子之結構存在性"
+  },
+  "M12": {
+   "state": "partial",
+   "verdict": "partial",
+   "title": "CY₃ 投影層之 flavour index：⟨O⟩_ch 之算子身份（route A）"
+  },
+  "M13": {
+   "state": "partial",
+   "verdict": "partial",
+   "title": "味讀數之近正交性：零參數算子之建構與註冊（M12 殘餘類）"
+  },
+  "M14": {
+   "state": "closed",
+   "verdict": "closed",
+   "title": "u,d,s 之味標籤與站指派：結構來源與可固定性（M13 殘餘）"
+  },
+  "M15": {
+   "state": "partial",
+   "verdict": "partial",
+   "title": "跨載體味結構：「3」之身份（A₅ 幾何／CY₃／M45 帶；M14 發還）"
+  },
+  "M16": {
+   "state": "partial",
+   "verdict": "partial",
+   "title": "群選擇原理（公理層缺口）：為何係 A₅ 而非其他群"
+  },
+  "M17": {
+   "state": "closed",
+   "verdict": "falsified",
+   "title": "v11 M17 — CMB 大尺度異常：由觀測清單出發的零參數預言檢驗"
+  },
+  "M18": {
+   "state": "partial",
+   "verdict": "partial",
+   "title": "MD18 典範耦合維數：子節點關聯 F₀→F₁（每點 4 子，總 20）與 F₁→F₂（每點 3 子，總 60）取 A₄-平均 T（norm 1.527525/3.628590，A₄-等變 True、"
+  },
+  "M19": {
+   "state": "closed",
+   "verdict": "closed",
+   "title": "模式指數註冊：夸克模式指數 k_q 之結構來源、三讀裁決與登記制度"
+  },
+  "M2": {
+   "state": "partial",
+   "verdict": "partial",
+   "title": "同步態 ↔ 脫同步態互換公式（質能公式；只開不推）"
+  },
+  "M20": {
+   "state": "partial",
+   "verdict": "partial",
+   "title": "第三因子載體：非二部、帶 ±1 阻挫、帶味之新結構因子（味讀數殘餘之範疇外物件）"
+  },
+  "M21": {
+   "state": "partial",
+   "verdict": "partial",
+   "title": "代數產生器層：N_d = 44 之生成機制，及 10^38 = f_M0·f_R/N_d 之兩因子缺口"
+  },
+  "M22": {
+   "state": "partial",
+   "verdict": "partial",
+   "title": "觀測場層：結構常數 → 天空場投影（原初譜 IR 端、宇稱／手性、低方差通道）"
+  },
+  "M23": {
+   "state": "partial",
+   "verdict": "partial",
+   "title": "讀數來源結構：單核 ansatz 之替代（同一 G 供三個 δ 之解除）"
+  },
+  "M24": {
+   "state": "partial",
+   "verdict": "partial",
+   "title": "結構語言層：分次標籤代數（L2）／上同調-Hodge 函子（L1）／測度傳輸層（L3）＋ count-identity 元語言（L0）—— 建構或否證"
+  },
+  "M25": {
+   "state": "closed",
+   "verdict": "falsified",
+   "title": "M₀ 由零點重構（逆泰勒／Hadamard 因子分解）推導 —— 非階梯路線"
+  },
+  "M26": {
+   "state": "closed",
+   "verdict": "falsified",
+   "title": "乘積譜質量載體：λ_{n,m}=γ_n·μ_m 能否承載質量比（選模律為真缺口）"
+  },
+  "M27": {
+   "state": "closed",
+   "verdict": "falsified",
+   "title": "Δ 結構之三-代分解（43 軌含唯一單元軌 Δ=43；餘 42=3×14）"
+  },
+  "M28": {
+   "state": "partial",
+   "verdict": "partial",
+   "title": "W-field 自耦合 g₄ = 24λ = 16/41（環側零參數）之 2→2 散射預言"
+  },
+  "M29": {
+   "state": "closed",
+   "verdict": "closed",
+   "title": "E₈（V^{9→7}）3,679,075,400 態分塊全枚舉（未剪枝）"
+  },
+  "M3": {
+   "state": "partial",
+   "verdict": "partial",
+   "title": "Ω 比例硬性鎖定：Ω_b=3/60、Ω_dm=16/60、Ω_Λ=41/60（只開不推）"
+  },
+  "M30": {
+   "state": "closed",
+   "verdict": "falsified",
+   "title": "M₀ 標度兩活路線（R9）之判生判死"
+  },
+  "M31": {
+   "state": "closed",
+   "verdict": "closed",
+   "title": "記錄層級審計（三層量標註／§二十四 措辭／三層 λ 搬字全庫掃描）"
+  },
+  "M32": {
+   "state": "closed",
+   "verdict": "closed",
+   "title": "R14 溯源：m=88 之 dim 40 vs φ(88)/2 = 20 上界"
+  },
+  "M33": {
+   "state": "closed",
+   "verdict": "falsified",
+   "title": "質量通道重立：C_f 三通道非結構 ⟹ 單一 scheme 結構通道存在性"
+  },
+  "M34": {
+   "state": "closed",
+   "verdict": "negative",
+   "title": "非等變標籤層：「SM 標籤 → (n,ℓ)」canonical map 之 A₅ 破缺源（M26 P6 殘餘）"
+  },
+  "M35": {
+   "state": "closed",
+   "verdict": "closed",
+   "title": "階2有向價對之跨粒子延展審判：概念層瓶頸 vs 否證（橫向）"
+  },
+  "M36": {
+   "state": "closed",
+   "verdict": "falsified",
+   "title": "替代載體之味源：非乘積譜載體上，零參數味源可否令 ≥8/9 質量比落 3σ"
+  },
+  "M37": {
+   "state": "closed",
+   "verdict": "falsified",
+   "title": "分次層：𝒯 上是否存在 canonical (p,q) 分次令 (deg 2, 36) 與 (deg 3, 98) 同時 canonical 非空（承 M21 docs/32；Hodge 指派屬 O2"
+  },
+  "M38": {
+   "state": "closed",
+   "verdict": "negative",
+   "title": "代數恆等型載體層：質量比可否成為某算子之精確特徵值比（可達集脫離 γ×φ^k）"
+  },
+  "M39": {
+   "state": "partial",
+   "verdict": "partial",
+   "title": "表示層 → Hodge 跨層算子（命題 Π）"
+  },
+  "M4": {
+   "state": "partial",
+   "verdict": "partial",
+   "title": "質量 = 譜讀數差值：全費米子譜差閉合（差值閉合力學 v2, R7 定案承接；只開不推）"
+  },
+  "M40": {
+   "state": "closed",
+   "verdict": "negative",
+   "title": "關係格層：結構可否供質量之乘性關係（sum rule），而唔係數值比"
+  },
+  "M41": {
+   "state": "closed",
+   "verdict": "falsified",
+   "title": "非交換算子層：非交換算子之【無理】譜比可否命中質量比（𝔽-閉合與有理譜界之外）"
+  },
+  "M42": {
+   "state": "closed",
+   "verdict": "negative",
+   "title": "四維光滑結構層：2026 OpenAI 四維光滑 Poincaré 反例群（Khovanov／單極子）能否解答 IDCM 不完備"
+  },
+  "M43": {
+   "state": "closed",
+   "verdict": "falsified",
+   "title": "秩1嵌入層：由 𝒯 生座標／嵌入場 e（秩1），使拉回度量達 6 函數×4 變量並重現 L4 之 34/34"
+  },
+  "M44": {
+   "state": "merged",
+   "verdict": null,
+   "title": "樹側離散索引層：K_tree 分支資料能否供 9 味之 0 參數索引（質量讀出）"
+  },
+  "M45": {
+   "state": "closed",
+   "verdict": "falsified",
+   "title": "自洽讀出層：零自由係數隱式方程能否恰給出 9 個質量解（M40 未封形態）"
+  },
+  "M5": {
+   "state": "partial",
+   "verdict": "partial",
+   "title": "M5 K 族 σ 傳播總審（docs/37/scripts/39）：K 側五項『否證／短缺』主張全部 z < 3σ（c_K 2.63、4|c| 2.49、A_K 0.32、r_K 0.17、天花板R "
+  },
+  "M50": {
+   "state": "partial",
+   "verdict": "partial",
+   "title": "場論重推層：棄全部扇區假設、由連續場論公設集從零重推（與舊 M 平行，互不取代）"
+  },
+  "M51": {
+   "state": "closed",
+   "verdict": "negative",
+   "title": "Yukawa 1-loop 反常維度第一性導出與 quasi-IRFP 判準（F7 解封；判層三可否由輸入翻為預言）"
+  },
+  "M52": {
+   "state": "partial",
+   "verdict": "partial",
+   "title": "A₅ 不變量環 → Yukawa 算子全集：紋理 6 條關係之身份（恆等式 vs 擬合）與 v₅ 盲測預言"
+  },
+  "M53": {
+   "state": "partial",
+   "verdict": "partial",
+   "title": "IR／跨標度外推層（M50 殘留 E：M50 全結論皆 matching scale；M51 判跑動→固定點路線死；兩者之跨標度橋空白）"
+  },
+  "M54": {
+   "state": "closed",
+   "verdict": "negative",
+   "title": "抗性判別層：真空「恆在計算」抑或「有 demand 才計算」（forcer 存在性）"
+  },
+  "M55": {
+   "state": "closed",
+   "verdict": "negative",
+   "title": "tick 成本守恆：Λ_eff 之率層（每 tick 最小 bit 成本 × tick 數）"
+  },
+  "M56": {
+   "state": "registered",
+   "verdict": null,
+   "title": "跨版本缺口整合與求解編排（v10 P/O ↔ v11 M 單一帳）"
+  },
+  "M57": {
+   "state": "registered",
+   "verdict": null,
+   "title": "flavon 凝聚動力學：既有 44-集 5-plet（重數 20）可否凝聚、何時凝聚、凝聚後殘餘對稱"
+  },
+  "M58": {
+   "state": "registered",
+   "verdict": null,
+   "title": "多凝聚相對相位之宇宙學演化與 CP 之源：θ 之 EOM、缺陷譜、δ_CKM/δ_PMNS 可否由同一 θ 給出"
+  },
+  "M59": {
+   "state": "registered",
+   "verdict": null,
+   "title": "離散 RG／MERA 標度流：以遞歸深度定義 d_eff，可否供 O86 之 M_Pl/M₀ 階層缺口"
+  },
+  "M6": {
+   "state": "partial",
+   "verdict": "partial",
+   "title": "M6 T2″：尺度軸 dof=1 為定理 —— B1 代數剛性（晶格譜之 ℚ-多項式結構常數 ∈ ℚ(ζ₈₈) ⟹ 零連續自由度；精確分圓環 ℚ[x]/(Φ₈₈) 核 12/12、γ_n+γ_(44−"
+  },
+  "M60": {
+   "state": "registered",
+   "verdict": null,
+   "title": "see-saw 重微中子扇區：M_ν=-m_D M_N^-1 m_Dᵀ 之結構、重扇區 CP、leptogenesis 之 CP 源存在性"
+  },
+  "M7": {
+   "state": "partial",
+   "verdict": "partial",
+   "title": "強子模基展開：多夸克態 w_k(h) ⟹ ⟨O⟩ = w_1 − w_4"
+  },
+  "M8": {
+   "state": "partial",
+   "verdict": "partial",
+   "title": "M₀ 重新推導（脫 O38 框架）：標度 = 江恩角度線反向交疊（fan／tan 譜）"
+  },
+  "M9": {
+   "state": "closed",
+   "verdict": "negative",
+   "title": "輕子扇區獨立攻：比值算子身份唯一化（譜讀數 vs φ-冪）"
+  }
+ }
+}

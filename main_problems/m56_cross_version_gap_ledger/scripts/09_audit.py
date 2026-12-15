@@ -1,0 +1,157 @@
+#!/usr/bin/env /usr/bin/python3
+# -*- coding: utf-8 -*-
+"""M56 / 收口審計 —— 跨檔一致性、覆蓋、禁區自核
+
+唔重跑推導；只核「帳本自己講嘅數字」與 data/docs 是否逐位一致，以及八條禁區是否守住。
+任何 FAIL 都唔可以收口。
+"""
+import json
+import os
+import subprocess
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+D = lambda n: os.path.join(ROOT, "data", n)
+DOC = lambda n: os.path.join(ROOT, "docs", n)
+
+PASS = []
+FAIL = []
+
+
+def ck(name, cond, detail=""):
+    if cond:
+        PASS.append((name, detail))
+        print("  PASS %-46s %s" % (name, detail))
+    else:
+        FAIL.append((name, detail))
+        print("  FAIL %-46s %s" % (name, detail))
+
+
+def load(p):
+    return json.load(open(p, encoding="utf-8"))
+
+
+def main():
+    snap = load(D("01_register_snapshot.json"))
+    attr = load(D("02_attribution.json"))
+    evid = load(D("03_evidence.json"))
+    st = load(D("05_states.json"))
+    dag = load(D("06_dag.json"))
+    res = load(D("07_resistance.json"))
+    stale = load(D("08_stale.json"))
+
+    print("M56 收口審計")
+    print("§A 基準（新基準 2026-12-15）")
+    ck("A1 v10 rows = 533", snap["per_version"]["v10.0"]["rows"] == 533)
+    ck("A2 v10 closed=220 open=87 partial=139", (
+        snap["per_version"]["v10.0"]["state"].get("closed") == 220 and
+        snap["per_version"]["v10.0"]["state"].get("open") == 87 and
+        snap["per_version"]["v10.0"]["state"].get("partial") == 139))
+    ck("A3 v11 pid = 56", snap["per_version"]["v11.0"]["pid"] == 56)
+    ck("A4 v11 closed=25 partial=25 registered=5", (
+        snap["per_version"]["v11.0"]["state"].get("closed") == 25 and
+        snap["per_version"]["v11.0"]["state"].get("partial") == 25 and
+        snap["per_version"]["v11.0"]["state"].get("registered") == 5))
+    ck("A5 事件 closed|closed = 150", snap["event_level"]["closed_closed"] == 150,
+       "193 之舊說法已標待核")
+
+    print("§B 覆蓋")
+    ck("B1 226 = 主 132 + 子 94", (st["counts"] and evid["main_count"] == 132
+                                  and evid["sub_count"] == 94
+                                  and evid["main_count"] + evid["sub_count"] == 226))
+    rows = st["mains"] + st["subs"]
+    ck("B2 分類帳行數 = 226", len(rows) == 226, "%d" % len(rows))
+    ck("B3 態取值合法", all(r["態"] in ("S", "D", "B", "X", "A", "A2", "U") for r in rows))
+    tot = {}
+    for r in rows:
+        tot[r["態"]] = tot.get(r["態"], 0) + 1
+    ck("B4 主 pid 態總和 = 132", sum(st["counts"].values()) == 132, str(st["counts"]))
+    ck("B5 四態＋帳務＋U = 226", sum(tot.values()) == 226, str(tot))
+    ck("B6 每主 pid 有判據", all(r["判據"].strip() for r in st["mains"]))
+    ck("B7 每子項有來源說明", all(r["note"].strip() for r in st["subs"]))
+    ck("B8 D 項全有儀器欄", all(r["儀器/狀態"].strip()
+                              for r in st["mains"] if r["態"] == "D"))
+    ck("B9 X 項全有判死來源", not res["missing_src"], str(res["missing_src"]))
+    ck("B10 U 項全標 stub", all(r["帳務"] == "stub"
+                               for r in st["mains"] if r["態"] == "U"))
+
+    print("§C GL 逐項")
+    ck("C1 GL1 attribution 目標 = 226", attr["targets"] == 226)
+    ck("C2 GL1 無主 = 149", len(attr["orphan"]) == 149, "%d" % len(attr["orphan"]))
+    ck("C3 GL2 四態：S51 D7 B3 X17", (
+        st["counts"].get("S") == 51 and st["counts"].get("D") == 7 and
+        st["counts"].get("B") == 3 and st["counts"].get("X") == 17))
+    ck("C4 GL2 帳務：A6 A2=37 U=11", (
+        st["counts"].get("A") == 6 and st["counts"].get("A2") == 37 and
+        st["counts"].get("U") == 11))
+    ck("C5 GL3 等數據 9（含子項）", len(res["v10"]["D"]) == 9, str(res["v10"]["D"]))
+    ck("C6 GL4 陳舊表 10 條", len(stale["table"]) == 10)
+    ck("C7 GL4 受影響檔 716", stale["affected_files"] == 716,
+       "%d" % stale["affected_files"])
+    ck("C8 GL5 活節點 = 142", len(dag["live"]) == 142)
+    ck("C9 GL5 非平凡環 = 5", len(dag["scc_multi"]) == 5)
+    ck("C10 GL5 關鍵路徑 18 節點", len(dag["critical_path"]) == 18,
+       " → ".join(dag["critical_path"][:3]) + " …")
+    ck("C11 GL6 R_v10 = 15/11", res["v10"]["A"] == 15 and res["v10"]["B"] == 11)
+    ck("C12 GL6 R_v11 = 0/19", res["v11"]["A"] == 0 and res["v11"]["B"] == 19)
+
+    print("§D 文件齊備（六個 GL 各有一份 docs）")
+    for f, tag in (("02_baseline.md", "GA1/基準"), ("03_method.md", "判準"),
+                   ("04_attribution.md", "GL1"), ("05_ledger_mains.md", "GL2"),
+                   ("06_gate_status.md", "GL3"), ("07_stale_limits.md", "GL4"),
+                   ("08_dag.md", "GL5"), ("09_resistance.md", "GL6")):
+        ck("D:%s" % f, os.path.exists(DOC(f)), tag)
+
+    print("§E 版本方向與檔案紀律")
+    # v10 零寫入：v10 樹內不得有 mtime 晚於本次 session 起點（2026-12-15 21:10 本地）
+    v10 = "/home/wsl/Projects/IDCM-Original/IDCM-v10.0--It-From-Beat"
+    cutoff = 1797340200.0  # 2026-12-15 21:10 HKT（本 session 起點；date -d 實算）
+    newer = []
+    for dp, dns, fns in os.walk(v10):
+        dns[:] = [d for d in dns if d not in (".git", "__pycache__")]
+        for fn in fns:
+            p = os.path.join(dp, fn)
+            try:
+                if os.path.getmtime(p) > cutoff:
+                    newer.append(p)
+            except OSError:
+                pass
+    ck("E1 v10 零寫入（無檔 mtime > session 起點）", not newer,
+       "%d 檔；樣本 %s" % (len(newer), newer[:2]))
+    # 本 M 目錄只寫自己範圍：git 只看本目錄
+    try:
+        out = subprocess.run(["git", "status", "--porcelain", "--", "."],
+                             cwd=ROOT, capture_output=True, text=True, timeout=60).stdout
+        lines = [l for l in out.splitlines() if l.strip()]
+        ck("E2 git 變更全在本 M 目錄內", all("main_problems/m56_" in l or l[3:].startswith("docs/")
+                                       or l[3:].startswith("data/") or l[3:].startswith("scripts/")
+                                       or l[3:].startswith("logs/") or "m56_" in l for l in lines),
+           "%d 項" % len(lines))
+    except Exception as e:
+        ck("E2 git 變更檢查", False, repr(e))
+    # 禁區：本 M 檔案內不得出現「已推導出」型越界語句
+    banned = []
+    for dp, dns, fns in os.walk(ROOT):
+        dns[:] = [d for d in dns if d not in (".git", "__pycache__")]
+        for fn in fns:
+            if not fn.endswith(".md"):
+                continue
+            txt = open(os.path.join(dp, fn), encoding="utf-8", errors="replace").read()
+            for bad in ("本 M 推出", "本帳推出", "我們在此導出"):
+                if bad in txt:
+                    banned.append((fn, bad))
+    ck("E3 無「本 M 推導」越界語句", not banned, str(banned[:3]))
+
+    print()
+    print("=" * 64)
+    print("PASS %d｜FAIL %d" % (len(PASS), len(FAIL)))
+    if FAIL:
+        for n, d in FAIL:
+            print("  ✗ %s %s" % (n, d))
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
