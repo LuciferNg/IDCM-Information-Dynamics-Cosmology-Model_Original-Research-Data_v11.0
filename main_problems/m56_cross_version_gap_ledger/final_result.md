@@ -107,7 +107,8 @@ docs/07_stale_limits.md    GL4 陳舊界線（10 條、716 檔）
 docs/08_dag.md             GL5 DAG、5 個環、關鍵路徑、三件優先
 docs/09_resistance.md      GL6 R_v10/v11、已死預言清單
 docs/10_verify.md          GN1+GN2 原文覆核（52 項，逐項附原文狀態句；生成表）
-scripts/01–09,12           快照、歸屬、證據、分類、DAG、R、陳舊掃描、審計、原文覆核
+docs/11_accounting_worklist.md  三件優先① 交付：v10 帳務清理工作單（62 項，生成表）
+scripts/01–09,12,14        快照、歸屬、證據、分類、DAG、R、陳舊掃描、審計、覆核、工作單
 scripts/10–11              register 同步、pre-patch 備份
 data/01–08,12*.json｜logs/01–12*.txt
 ```

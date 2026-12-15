@@ -42,10 +42,11 @@ M56 收口審計
   PASS D:08_dag.md                                    GL5
   PASS D:09_resistance.md                             GL6
   PASS D:10_verify.md                                 GN1+GN2 覆核
+  PASS D:11_accounting_worklist.md                    三件優先① 交付
 §E 版本方向與檔案紀律
   PASS E1 v10 零寫入（無檔 mtime > session 起點）              0 檔；樣本 []
-  PASS E2 git 變更全在本 M 目錄內                             23 項
+  PASS E2 git 變更全在本 M 目錄內                             6 項
   PASS E3 無「本 M 推導」越界語句                               []
 
 ================================================================
-PASS 42｜FAIL 0
+PASS 43｜FAIL 0

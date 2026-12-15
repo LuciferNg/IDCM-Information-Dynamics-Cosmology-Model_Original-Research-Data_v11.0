@@ -105,7 +105,8 @@ def main():
                    ("04_attribution.md", "GL1"), ("05_ledger_mains.md", "GL2"),
                    ("06_gate_status.md", "GL3"), ("07_stale_limits.md", "GL4"),
                    ("08_dag.md", "GL5"), ("09_resistance.md", "GL6"),
-                   ("10_verify.md", "GN1+GN2 覆核")):
+                   ("10_verify.md", "GN1+GN2 覆核"),
+                   ("11_accounting_worklist.md", "三件優先① 交付")):
         ck("D:%s" % f, os.path.exists(DOC(f)), tag)
 
     print("§E 版本方向與檔案紀律")
