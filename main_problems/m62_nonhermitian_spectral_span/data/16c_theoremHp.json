@@ -1,0 +1,64 @@
+{
+ "pass_": 9,
+ "fail": 0,
+ "total": 9,
+ "rows": [
+  [
+   "PASS",
+   "D1 \u659c\u7387 = \u2212ln r\uff08\u22645%\uff09",
+   "range=[1.000000,1.000656]"
+  ],
+  [
+   "PASS",
+   "D2a \u6b65\u8ddd\u516c\u5f0f\u8207 span(88) \u9010\u4f4d\u4e00\u81f4\uff08\u22641e\u221213\uff09",
+   "784.9646644424"
+  ],
+  [
+   "PASS",
+   "D2b \u6b65\u8ddd/\u7a97 \u2265 1e5",
+   "3.925e+05"
+  ],
+  [
+   "PASS",
+   "D3 \u5168\u90e8 k* \u2209 \u2124\uff08>1e\u22123\uff09",
+   "\u898b\u4e0a\u8868"
+  ],
+  [
+   "PASS",
+   "D4 r=0.5 \u975e\u4e92\u6613\u4e4b slope \u226a ln(1/r)\uff08ratio < 0.2\uff09",
+   "ratio=0.1184"
+  ],
+  [
+   "PASS",
+   "D4 r=0.25 \u975e\u4e92\u6613\u4e4b slope \u226a ln(1/r)\uff08ratio < 0.2\uff09",
+   "ratio=0.0592"
+  ],
+  [
+   "PASS",
+   "D5 \u03b5=0.500 \u5f31\u6bb5\u4e4b slope \u226a ln(1/\u03b5)\uff08ratio < 0.2\uff09",
+   "ratio=0.1123"
+  ],
+  [
+   "PASS",
+   "D5 \u03b5=0.250 \u5f31\u6bb5\u4e4b slope \u226a ln(1/\u03b5)\uff08ratio < 0.2\uff09",
+   "ratio=0.0688"
+  ],
+  [
+   "PASS",
+   "D5 \u03b5=0.011 \u5f31\u6bb5\u4e4b slope \u226a ln(1/\u03b5)\uff08ratio < 0.2\uff09",
+   "ratio=0.0231"
+  ]
+ ],
+ "geom_ratios": [
+  1.0006561819507018,
+  1.0000040819352307,
+  1.0000000000001235
+ ],
+ "kstar": {
+  "0.5": 68.56811093061044,
+  "0.25": 34.28405546530522,
+  "0.011363636363636364": 10.615192632858275
+ },
+ "step": 784.9646644423912,
+ "step_over_window": 392482.33222119557
+}

@@ -1,0 +1,13 @@
+[current] M62 kinds = ['registered', 'progress', 'handed_off', 'closed', 'reopened', 'progress', 'closed', 'handed_off', 'reopened']
+$ register.py progress
+M62 progress  verdict=falsified
+$ register.py close
+M62 closed  verdict=falsified  state=closed
+
+$ register.py status
+version/pid        state     verdict    flags    owner    created    title
+v11.0/M62          closed    falsified  -        -        2026-12-16 非厄米／開放譜能否零參數承載 M_Pl/M₀ 之標度缺口（M59 R9 殘留 EL2）
+
+total=1  closed=1
+
+incoming (0 addressed to M62, **待承接 0**):

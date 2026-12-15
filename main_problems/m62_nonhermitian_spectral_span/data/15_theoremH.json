@@ -1,0 +1,48 @@
+{
+ "pass_": 4,
+ "fail": 4,
+ "total": 8,
+ "rows": [
+  [
+   "PASS",
+   "1.1 \u6709\u96f6\u9ede\u4e4b\u8c61\u5fb5\u5b58\u5728\u4e14\u53ef\u8fa8\uff08\u22652 \u500b\uff09",
+   "15 \u500b"
+  ],
+  [
+   "FAIL",
+   "H1 \u7121\u96f6\u9ede\u8c61\u5fb5\u4e4b R \u8207 N \u7121\u95dc\uff08\u22641e\u221210\uff09",
+   "worst=9.98e-01"
+  ],
+  [
+   "PASS",
+   "H2a \u6709\u96f6\u9ede\u8c61\u5fb5\u4e4b\u659c\u7387 > 0\uff08R \u96a8 N \u589e\u9577\uff09",
+   "n=15"
+  ],
+  [
+   "PASS",
+   "H2b \u5916\u63a8 R(8100) \u2264 1e5\uff085 dex\uff09",
+   "n/a"
+  ],
+  [
+   "PASS",
+   "H3 S4 \u65bc\u7db2\u683c\u4e0a\u6046\u6709\u7cbe\u78ba\u96f6\u6a21 \u27f9 R \u672a\u5b9a\u7fa9\uff08\u4f9d docs/01 \u00a70\uff09",
+   "dimker=1"
+  ],
+  [
+   "FAIL",
+   "H4 sup \u2264 1e5\uff085 dex\uff09\u27f9 \u5bb9\u91cf\u6b7b\u5347\u7d1a\u70ba\u5b9a\u7406\uff08\u6574\u985e\u5e73\u79fb\u4e0d\u8b8a\u7b97\u5b50\uff09",
+   "sup=2.465e+06"
+  ],
+  [
+   "FAIL",
+   "H4b sup \u4ecd\u4f4e\u65bc\u5384\u7c73\u4e0a\u754c\uff08\u975e\u5384\u7c73\u96f6\u589e\u76ca\uff09",
+   "2464676.1 vs 17269.2"
+  ],
+  [
+   "FAIL",
+   "H4c \u7f3a\u53e3 \u226515 dex",
+   "14.2493 dex"
+  ]
+ ],
+ "n_symbols": 105,
+ "n_zero_symbols": 

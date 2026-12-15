@@ -1,0 +1,50 @@
+{
+ "pass_": 7,
+ "fail": 0,
+ "total": 7,
+ "rows": [
+  [
+   "PASS",
+   "0.1 \u5169\u985e\u7686\u975e\u7a7a",
+   "26/79"
+  ],
+  [
+   "PASS",
+   "C2a \u826f\u5206\u96e2\u4e4b R \u6536\u6582\uff08\u76f8\u5c0d\u5dee \u22642%\uff09",
+   "worst=1.344e-02"
+  ],
+  [
+   "PASS",
+   "C1 \u96f6\u6a21\u5b58\u5728 \u27f9 R \u672a\u5b9a\u7fa9\uff08docs/01 \u00a70\uff09",
+   "dimker=1"
+  ],
+  [
+   "PASS",
+   "C3 \u8fd1\u96f6\u9ede\u8c61\u5fb5 R \u2264 3e6\uff08\u8de8\u5168\u90e8 N\uff09",
+   "2.465e+06"
+  ],
+  [
+   "PASS",
+   "C4a sup \u2264 1e7\uff087 dex\uff09",
+   "2.465e+06"
+  ],
+  [
+   "PASS",
+   "C4b \u7f3a\u53e3 \u2265 13 dex",
+   "14.2493 dex"
+  ],
+  [
+   "PASS",
+   "C4c \u96f6\u547d\u4e2d\uff08sup/T \u226a 1e\u22123\uff09",
+   "sup/T=5.63e-15"
+  ]
+ ],
+ "n_well": 26,
+ "n_near": 79,
+ "convergence_worst": 0.013442306799752349,
+ "monotone": "21/26",
+ "sup_near": 2464676.09801152,
+ "sup_all": 2464676.09801152,
+ "gap_dex": 14.249298282734479,
+ "exceeds_1e5_by_dex": 1.3917598533945652
+}
