@@ -1,0 +1,18 @@
+CASE cu=1,cd=3：奇=True 只經sin=False｜deg_s=5｜奇次=True
+          J = 16*(-76837329*sin(theta)**4*cos(theta) + 2762424*sin(theta)**4 + 9177105*sin(theta)**2*cos(theta) + 64696548*sin(theta)**2 + 76837329*cos(theta)**5 - 153674658*cos(theta)**3 + 68901581*cos(theta) + 10052228)*sin(theta)
+CASE cu=2,cd=1：奇=True 只經sin=False｜deg_s=5｜奇次=True
+          J = 8*(-31314688*sin(theta)**4*cos(theta) - 160832192*sin(theta)**4 + 92680496*sin(theta)**2*cos(theta) + 630991856*sin(theta)**2 + 31314688*cos(theta)**5 - 62629376*cos(theta)**3 - 50926889*cos(theta) - 505426287)*sin(theta)
+CASE cu=1,cd=1：奇=True 只經sin=False｜deg_s=5｜奇次=True
+          J = 4*(-2985174*sin(theta)**4*cos(theta) - 14288896*sin(theta)**4 + 11140288*sin(theta)**2*cos(theta) + 57592788*sin(theta)**2 + 2985174*cos(theta)**5 - 5771628*cos(theta)**3 - 30856559*cos(theta) - 60921832)*sin(theta)
+C1  FAIL  J 係 θ 之奇函數且對 θ→π−θ 不變 ⟹ 只經 sinθ（3 組有理樣本，精確）
+C2  FAIL  sinθ 之最高次 = 5（預期 ≤ 3 ⟹ J = sinθ(a+b sin²θ)）
+C3  PASS  J(0)=[0, 0, 0]｜J(π)=[0, 0, 0] ⟹ 兩扇區同時歸零
+C4  PASS  J(π/2)=[1240179200, -282132984, -70471760] ≠ 0（一般 S）
+C5  PASS  參數 22 對可觀測 17 ⟹ 盈餘 5 ⟹ 一 θ 足以容納兩 δ
+C6  FAIL  固定 S 之 (δ_q,δ_l) 曲線（unwrap 後）奇異值比 = 1.08e-01（判據 <0.05）
+DIAG 單一 S 之曲線佔箱 = 10/64（1 維曲線之上限 ~16；2 維區域會填滿）
+C7  PASS  隨機 S（200 抽）在 (δ_q,δ_l) 之 8×8 箱覆蓋 = 34/64 箱 ⟹ 無參數無關之關係
+DIAG θ→0：δ_q=-3.142e+00、δ_l=-3.142e+00（兩者同趨 0/π ⟹ 同生同滅）
+DIAG [A,S]=0：comm=Matrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]])｜奇=True｜只經 sin=True｜J=0
+
+RESULT 4/7 PASS

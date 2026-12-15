@@ -32,3 +32,34 @@
 ```text
 只做 θ 之演化與缺陷；唔做味譜數值；跨 M 更正走 register handoff
 ```
+
+---
+
+## §五 Session 1（2026-12-15）— 三輪完結，判 🔴 negative
+
+```text
+R1（Q1）docs/01→02｜scripts/01｜14/17 PASS
+  ① R45 判準不完備：自發 CP 破 ⟺ B₂>0 ∧ |B₁|<2|B₂|（26/72 false positive 全在 B₂<0）
+  ② 相圖四 regime 完備（72/72）
+  ③ ★ B₁ 兩源：(1,1) 純 θ ＋ (3,1)/(1,3) 含 2α+θ；ℤ₂^rel 全殺 ⟹ θ₀=π/2 精確（唯一零參數）
+     R45 之 Z₂ = ℤ₂^diag，不殺 B₁ ⟹ R45 框架內 θ₀ = 輸入
+  ④ EOM：包絡 a^{−3/2}（−1.5224 vs −1.50±0.10）；12/12 落極小；殘差 ≈ 0.82/(m_θ/H₀)
+  FAIL：A11（手算錯，實 diag=19 ⟹ 撤回 C-M58-2）｜A13（門檻過緊）｜A16（凍結非嚴格）
+R2（Q2）docs/03→04｜scripts/03｜7/9 PASS
+  ① 穩定 Z₂ 疇壁必然（實耦合 ⟹ V 對 θ 偶 ⟹ ±θ₀ 精確退化）；無弦
+  ② σ(r) = 2√2f√B₂[sinθ₀−r(π−θ₀)] 精確閉式（quad 差 6.7e−29）；等幅 σ = 2√c v³
+  ③ ★ 判死：v=27.900 MeV、c=1 ⟹ σ^(1/3)=35.152 MeV ≫ 界 0.81 MeV（43.4×）
+     合界需 c ≤ 1.497e−10 或 |sinθ₀| ≤ 0.0332 ⟹ CP 非零 與 壁界 互斥
+  FAIL：B6（估 u<1e−3，實 0.0332）｜B7（估 z_dom>10³，實 t_dom=8.5 Gyr）
+R3（Q3）docs/05→06｜scripts/05｜4/7 PASS
+  ① 參數 22 對可觀測 17 ⟹ 盈餘 5 ⟹ 一 θ 足以容納兩 δ ⟹ K4 之「≥3 凝聚」不觸發
+  ② 唯一簽名 J(θ) 奇 ⟹ J(0)=J(π)=0（兩扇區同生同滅）；J(π/2)≠0
+  ③ 無參數無關關係（固定 S 之像 1 維 10/64；隨機 S 覆蓋 34/64）
+  FAIL：C1/C2（我猜 J=sinθ(a+b sin²θ) 錯 ⟹ 實次數 5；[A,S]=0 則 J≡0）｜C6（PCA 判據失效）
+
+閘（本 thread 147849）：roots = m58 ＋ v11 根 README ＋ problem_register ＋ ~/backups；mode enforce
+活體證據：對 m57 路徑 → `❌ session-write-gate BLOCKED WRITE … out_of_write_scope`
+交接：C-M58-1 → M50（R45 判準補 B₂>0）；Q3 答覆 → M52（承接 R8 §四 incoming）
+殘留：AA1 二維 (α,θ)｜AA2 不等幅｜AA3 bias 定量｜AA4 A_DW ±20%｜AA5 熱涨落
+```
+
