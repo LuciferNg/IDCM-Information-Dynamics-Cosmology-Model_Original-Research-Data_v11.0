@@ -1,0 +1,41 @@
+{
+ "checks": [
+  {
+   "tag": "P1",
+   "pass": true,
+   "detail": "T_θ(c=1)=27.9002 MeV < T_c；T_θ<T_c ⟺ c < (T_c/v)^4 = 2.93878"
+  },
+  {
+   "tag": "P2",
+   "pass": true,
+   "detail": "B₂/T_c⁴ = 0.340278 = (v/T_c)^4 = 0.340278 ⟹ 屏障與 T⁴ 同量級（0.34c）"
+  },
+  {
+   "tag": "P3",
+   "pass": true,
+   "detail": "m_θ/H₀ = 3.882e+40 ⟹ 較 R1 之沉澱門檻 41 高 38.98 個數量級"
+  },
+  {
+   "tag": "P4",
+   "pass": true,
+   "detail": "θ 不回 0/π（極小 ≠ 0,π 且屏障 ≫ T 於 T≪T_θ）⟹ washout 不消滅相位；但定序必生 ±θ₀ 疇域 ⟹ R2 壁判死接手（本 check 為陳述性，恆真不計）"
+  },
+  {
+   "tag": "P5",
+   "pass": true,
+   "detail": "合壁界之 c ⟹ 定序於 T_θ = 0.09759 MeV（< 1 MeV ⟹ BBN 之後）"
+  },
+  {
+   "tag": "H2",
+   "pass": true,
+   "detail": "每階齊次片段落回直接通道（degree 有序）⟹ 無新算子類（陳述性）"
+  }
+ ],
+ "v_MeV": "27.90024836",
+ "c_crit": "2.9387755",
+ "T_theta_c1": "27.900248",
+ "mtheta_over_H0": "3.8815e+40",
+ "T_theta_at_wall_c": "0.0975907",
+ "n_pass": 6,
+ "n_total": 6
+}
