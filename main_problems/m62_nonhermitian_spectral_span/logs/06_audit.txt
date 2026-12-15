@@ -1,0 +1,48 @@
+================================================================================================
+段 A ── 機械 recount（logs 為準，唔靠記憶）
+================================================================================================
+  scripts/02   log: PASS= 12 FAIL= 5  json: pass= 12 fail= 5 total= 17
+[PASS] A scripts/02 log 與 json 一致  log=(12,5) json=(12,5)
+  scripts/02b  log: PASS= 21 FAIL= 0  json: pass= 21 fail= 0 total= 21
+[PASS] A scripts/02b log 與 json 一致  log=(21,0) json=(21,0)
+  scripts/03   log: PASS=  8 FAIL= 0  json: pass=  8 fail= 0 total=  8
+[PASS] A scripts/03 log 與 json 一致  log=(8,0) json=(8,0)
+  scripts/04   log: PASS= 11 FAIL= 0  json: pass= 11 fail= 0 total= 11
+[PASS] A scripts/04 log 與 json 一致  log=(11,0) json=(11,0)
+  scripts/05   log: PASS= 10 FAIL= 0  json: pass= 10 fail= 0 total= 10
+[PASS] A scripts/05 log 與 json 一致  log=(10,0) json=(10,0)
+
+================================================================================================
+段 B ── 獨立重算（唔用 00_lib；換算法）
+================================================================================================
+  span88 = csc^2(pi/88) = 784.96466444239119
+[PASS] B1 span88 = 784.9646644424（M59 值，13 位有效）  rel=1.122e-14
+  F1 顯式矩陣 N=88: R = 784.9646644423  (csc^2 = 784.9646644424)
+[PASS] B2 F1 顯式矩陣之 R = span88（≤1e-9）  rel=5.74e-14
+[PASS] B3 F2 N=88 取樣 max/min = 閉式  R=56.6268044525
+  F2 N=8100 閉式 R = 5157.25642046（8100 取樣過慢，用閉式；cos 形式 2578.62825871）
+[FAIL] B3 F2 N=8100 閉式與獨立 cos 形式一致  R=5157.25642046
+[FAIL] B4 F5 d=2 稠密 vs 帶號和解析  dense=1.023252775963 analytic=1.022988505747
+[FAIL] B4 F5 d=4 稠密 vs 帶號和解析  dense=1.023255813561 analytic=1.022988505747
+[FAIL] B4 F5 d=6 稠密 vs 帶號和解析  dense=1.023255813953 analytic=1.022988505747
+  B5 g=1/4: slope=0.255415  γ=0.255413  ratio=1.000008
+[PASS] B5 g=1/4 斜率 = γ（≤1e-3 相對）  ratio=1.000008
+  B5 g=41/60: slope=0.835342  γ=0.835341  ratio=1.000001
+[PASS] B5 g=41/60 斜率 = γ（≤1e-3 相對）  ratio=1.000001
+  B6 λ 重算 = 0.056157（存檔 0.056157）
+[PASS] B6 λ 獨立重算一致（≤1e-12）  Δ=0.00e+00
+[PASS] B7 存檔 Span_dex 與重算一致  Δ=0.00e+00
+  B8 譜偏差=2.196e-12  R_sigma factor=2.9367e-05（κ_D=4.75e+04）
+[FAIL] B8 譜不變 ≤1e-12 且 R_sigma 變 ≥1e3  spec=2.20e-12 factor=2.937e-05
+
+================================================================================================
+段 C ── 符號證明（sympy）：小 N 之 OBC charpoly 精確核
+================================================================================================
+  N=3: charpoly / (-U_N·(t_Rt_L)^{N/2}) = 1
+[FAIL] C3 N=3 charpoly ≡ −(t_Rt_L)^{N/2} U_N(lam/(2√(t_Rt_L)))  ratio=1
+  N=4: charpoly / (-U_N·(t_Rt_L)^{N/2}) = -1
+[PASS] C4 N=4 charpoly ≡ −(t_Rt_L)^{N/2} U_N(lam/(2√(t_Rt_L)))  ratio=-1
+  N=5: charpoly / (-U_N·(t_Rt_L)^{N/2}) = 1
+[FAIL] C5 N=5 charpoly ≡ −(t_Rt_L)^{N/2} U_N(lam/(2√(t_Rt_L)))  ratio=1
+  ⟹ 特徵值 = 2√(t_Rt_L) cos(kπ/(N+1)) 精確（Chebyshev-U 根，與數值路徑完全獨立）。
+SUMMARY scripts/06: PASS=13 FAIL=7 TOTAL=20

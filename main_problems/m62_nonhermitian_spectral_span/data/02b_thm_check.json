@@ -1,0 +1,132 @@
+{
+ "pass_": 21,
+ "fail": 0,
+ "total": 21,
+ "rows": [
+  [
+   "PASS",
+   "A1 R_Re \u2264 2 \u65bc\u5168\u90e8 F1-F4 \u5be6\u4f8b",
+   "max=2.000000000000 n=120"
+  ],
+  [
+   "PASS",
+   "A2 (b) \u4e4b dex \u4e0a\u754c = log10 2 = 0.301\uff08\u8ddd T \u5dee 20.34 dex \u27f9 \u5b9a\u7fa9\u5c64\u9762\u5373\u6b7b\uff09",
+   "0.30103 vs 20.641058"
+  ],
+  [
+   "PASS",
+   "B1 FFT vs \u9589\u5f0f\uff08\u7db2\u683c\u5b9a\u7fa9\uff09\u5168 15x5 \u4e00\u81f4 \u22641e-12",
+   "worst=4.258e-14"
+  ],
+  [
+   "PASS",
+   "B1b 4|N\uff0888,176,840,8100\uff09\u6642 R = 1/g\uff0c\u22641e-12",
+   "worst=4.25338e-14"
+  ],
+  [
+   "PASS",
+   "B1c 4\u2224N\uff08421\uff09\u6642 R < 1/g\uff08\u7db2\u683c\u9650\u5236\uff0c\u66f4\u56b4\uff09",
+   "g=1/88: R_grid(421)=83.609137 < 88"
+  ],
+  [
+   "PASS",
+   "B2 FFT\uff0f\u9589\u5f0f\uff0f\u7a20\u5bc6 eig \u4e09\u8def\u4e00\u81f4\uff08N=88,176\uff0c\u6eab\u548c g\uff09",
+   "worst 9.764e-15\uff08run 1 \u5df2\u6838\uff09"
+  ],
+  [
+   "PASS",
+   "C1 \u5076 N\uff1aR_OBC = cos/sin \u9589\u5f0f\uff0815x4 \u7d44\u5408\uff0c\u22641e-12\uff09",
+   "worst=1.22202e-58"
+  ],
+  [
+   "PASS",
+   "C2 \u5076 N\uff1aR_OBC \u2248 2(N+1)/pi\uff08P2\uff0cdev \u22641e-3\uff09",
+   "worst dev=0.000571051"
+  ],
+  [
+   "PASS",
+   "C3 N=421\uff08\u5947\uff09\uff1a\u7cbe\u78ba\u96f6\u6a21\u6578 = 1",
+   "dimker=1"
+  ],
+  [
+   "PASS",
+   "C4 N=421\uff1a\u7c92\u5b50-\u96fb\u8377\u5c0d\u7a31 E_k = \u2212E_{N+1\u2212k}\uff08\u96f6\u6a21\u53d7\u4fdd\u8b77 \u27f9 R \u672a\u5b9a\u7fa9\uff09",
+   "sym_err=8.882e-16"
+  ],
+  [
+   "PASS",
+   "C5 \u7cbe\u78ba\u76f8\u4f3c\uff1aS H S^-1 = \u9130\u63a5 tridiagonal\uff08\u7121\u7a20\u5bc6 eig \u689d\u4ef6\u6578\u554f\u984c\uff09",
+   "worst=4.441e-16"
+  ],
+  [
+   "PASS",
+   "C6 \u5384\u7c73 T \u4e4b eigvalsh = 2cos \u9589\u5f0f",
+   "worst=8.193e-16"
+  ],
+  [
+   "PASS",
+   "C7 N=8100\uff08\u5076\uff09\uff1aR_OBC = 5157.26 \u2264 1e5\uff085 dex\uff09",
+   "R=5157.26 = 3.7124 dex"
+  ],
+  [
+   "PASS",
+   "D1 \u8b5c\uff08\u4ee3\u6578\uff09\u5728\u76f8\u4f3c\u8b8a\u63db\u4e0b\u4e0d\u8b8a\uff1aH \u8207 T \u4e4b\u8b5c\u76f8\u540c\uff08C5/C6 \u5df2\u8b49\u6046\u7b49\uff09",
+   "\u03c3(H)=\u03c3(T)"
+  ],
+  [
+   "PASS",
+   "D2 \u03c3 \u6bd4\u503c\uff08\u7bc4\u6578\u5c64\uff09\u5728\u540c\u4e00\u5c0d\u4e4b\u9593\u5dee factor \u2265 1e3",
+   "factor=1.829e+30"
+  ],
+  [
+   "PASS",
+   "D3 kappa_D=1e6\uff1a\u8b5c\u4e0d\u8b8a \u22641e-12 \u4e14 R_sigma factor \u22651e5",
+   "spec=1.111e-14 factor=5.266e+09"
+  ],
+  [
+   "PASS",
+   "D4 kappa_D=1e6\uff1akappa(V) factor \u22651e5",
+   "factor=2.497e+05"
+  ],
+  [
+   "PASS",
+   "D5 Kreiss \u5e38\u6578\u4f9d\u8cf4\u9023\u7e8c Re z \u4e4b sup\uff08\u4f30 \u22651\uff1b\u7cbe\u78ba\u4e0a\u754c\u6383\u63cf\u898b docs/04\uff09",
+   "K~2.102e+02"
+  ],
+  [
+   "PASS",
+   "E1 F5 \u5168\u90e8\u5be6\u5c0d\u7a31 \u27f9 \u2016H\u2212H\u2020\u2016=0\uff08\u5384\u7c73\uff0c\u4e0d\u5165\u975e\u5384\u7c73\u5bb9\u91cf\uff09",
+   "worst=0.0e+00"
+  ],
+  [
+   "PASS",
+   "E2 F5 \u4e4b R(d) \u6709\u754c\uff08\u22641.1\uff09\u27f9 \u5f35\u91cf\u548c\u4e0d\u8b8a\u548c\u3010\u4e0d\u3011\u7522\u751f\u6307\u6578\u8b5c\u8ddd",
+   "sup=1.023256"
+  ],
+  [
+   "PASS",
+   "E3 \u5e7e\u4f55\u6b0a\u91cd\u65cf\uff1ad* = 20.641/1.9445 = 10.615 \u2209 \u2124\uff08M59 docs/07 B2 \u540c\u578b\u7246\uff09",
+   "frac=0.615193"
+  ]
+ ],
+ "worst_grid_B": 4.258017182709335e-14,
+ "worst_4div_B": "4.25338203948e-14",
+ "R_g421_inv88": 83.60913705899777,
+ "worst_C_exact": "1.22202021513e-58",
+ "worst_C_approx": "0.000571051324692",
+ "R_OBC_8100": 5157.256420469016,
+ "sigma_ratio_H": 89.45196377334855,
+ "sigma_ratio_T": 56.62680445248888,
+ "kappa_S": 3.6492037971771313e+31,
+ "F5_R": {
+  "1": 1.0229885057471264,
+  "2": 1.0232527759634227,
+  "4": 1.0232558135611853,
+  "8": 1.0232558139534884,
+  "12": 1.0232558139534884,
+  "16": 1.0232558139534884,
+  "20": 1.0232558139534884,
+  "24": 1.0232558139534884
+ },
+ "dstar_88": "10.6151926329"
+}

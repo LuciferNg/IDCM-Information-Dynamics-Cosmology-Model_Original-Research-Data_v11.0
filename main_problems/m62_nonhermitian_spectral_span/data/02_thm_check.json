@@ -1,0 +1,99 @@
+{
+ "pass_": 12,
+ "fail": 5,
+ "total": 17,
+ "rows": [
+  [
+   "PASS",
+   "A1 R_Re \u2264 2 \u65bc\u5168\u90e8 F1-F4 \u5be6\u4f8b",
+   "max R_Re=2.000000000000 n=120"
+  ],
+  [
+   "PASS",
+   "A2 R_Re \u4e4b dex \u4e0a\u754c \u2264 log10(2)",
+   "0.30103 dex vs T=20.641058 dex"
+  ],
+  [
+   "FAIL",
+   "B1 \u5168\u90e8 15x5 \u7d44\u5408 |R_PBC/(1/g)-1| \u2264 1e-12",
+   "worst rel=0.676877"
+  ],
+  [
+   "PASS",
+   "B2 FFT\uff0f\u9589\u5f0f\uff0f\u7a20\u5bc6 eig \u4e09\u8def\u4e00\u81f4\uff08N=88,176\uff09",
+   "worst=9.764e-15"
+  ],
+  [
+   "PASS",
+   "B3 HN-PBC \u70ba normal \u27f9 sigma_max/sigma_min = |lam|max/|lam|min\uff08\u5b9a\u7406 D \u4e4b\u5c0d\u7167\u7d44\uff09",
+   "\uff08\u7531 F1 \u70ba circulant \u4e4b\u4e48\u6b63\u591a\u9805\u5f0f\uff1bscripts/04 \u6578\u503c\u6838\uff09"
+  ],
+  [
+   "FAIL",
+   "C1 R_OBC = \u9589\u5f0f\uff0815x5\uff0c\u22641e-12\uff09",
+   "worst=6.07891e+13"
+  ],
+  [
+   "FAIL",
+   "C2 R_OBC \u2248 2(N+1)/pi\uff08P2 \u9810\u6e2c dev \u2264 1e-3\uff09",
+   "worst dev=6.07875e+13"
+  ],
+  [
+   "FAIL",
+   "C3 OBC \u9589\u5f0f vs \u7a20\u5bc6 eig\uff08N\u2264840\uff09",
+   "worst=1.917e+00"
+  ],
+  [
+   "PASS",
+   "C4 N=8100 \u4e4b R_OBC \u2264 1e5\uff085 dex\uff09",
+   "R=5157.3 = 3.712 dex"
+  ],
+  [
+   "PASS",
+   "D0 \u57fa\u6e96 H \u4e4b eig \u6b98\u5dee\u53ef\u63a5\u53d7",
+   "res=1.431e-14"
+  ],
+  [
+   "PASS",
+   "D1 \u76f8\u4f3c\u8b8a\u63db\u5f8c\u8b5c\u9010\u9ede\u4e0d\u8b8a\uff08\u6700\u8fd1\u9130 \u22641e-12 \u76f8\u5c0d\uff09",
+   "worst rel=1.122e-14  kappa_D=9.270e+03"
+  ],
+  [
+   "PASS",
+   "D2 R_sigma \u5728\u8b5c\u5b8c\u5168\u4e0d\u8b8a\u4e0b\u8b8a\u52d5 \u22651e5\uff08E2 \u4e4b\u898b\u8b49\uff09",
+   "factor=7.673e+05"
+  ],
+  [
+   "FAIL",
+   "D3 kappa(V) \u5728\u8b5c\u5b8c\u5168\u4e0d\u8b8a\u4e0b\u8b8a\u52d5 \u22651e5",
+   "factor=4.227e+03"
+  ],
+  [
+   "PASS",
+   "D4 Kreiss \u5e38\u6578\u4ea6\u975e\u8b5c\u4e0d\u8b8a\uff08\u540c\u6642\u542b\u9023\u7e8c Re z \u4e4b sup \u27f9 K2 dof\u22651\uff09",
+   "factor=1.022e+01"
+  ],
+  [
+   "PASS",
+   "E1 F5 \u5168\u90e8\u5be6\u5c0d\u7a31 \u27f9 \u2016H\u2212H\u2020\u2016=0\uff08\u5384\u7c73\uff0c\u4e0d\u5165\u975e\u5384\u7c73\u5bb9\u91cf\uff09",
+   "worst=0.0e+00"
+  ],
+  [
+   "PASS",
+   "E2 F5 \u89e3\u6790\u8b5c\uff08\u5e36\u865f\u548c\uff09\u8207\u7a20\u5bc6\u4e00\u81f4",
+   "worst=1.07727e-14"
+  ],
+  [
+   "PASS",
+   "E3 F5 \u5448 r^{-d} \u6307\u6578\uff08\u5384\u7c73\u6a39\u6df1\u8def\u7dda\u4e4b\u91cd\u5beb\uff09",
+   "\u898b\u4e0a\u8868\uff1b\u5224\u8a5e\u898b \u00a7E4"
+  ]
+ ],
+ "theorem_B_worst_rel": "0.676876608618",
+ "theorem_C_worst_rel_exact": "6.07890795018e+13",
+ "theorem_C_worst_dev_approx": "6.0787535383e+13",
+ "R_OBC_8100": 5157.256420469016,
+ "similarity_factor_sigma": 767285.3246827151,
+ "similarity_factor_kappaV": 4226.6407134700075,
+ "kreiss_factor": 10.222328437397803
+}

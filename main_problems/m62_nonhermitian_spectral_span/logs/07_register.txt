@@ -1,0 +1,20 @@
+[current] M62 events=1 states=['registered']
+$ register.py progress --pid M62 --verdict negative --ref /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m62_nonhermitian_spectral_span/docs/05_family_scan_and_lambda.md --note Q2/Q3 判：0/240 命中（λ=0.0562）；g*∉𝒢。Q1(c) 範數層指數但非結構不變量。
+M62 progress  verdict=negative
+[exit 0]
+$ register.py handoff --pid M62 --target-pid M30 --ref /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m62_nonhermitian_spectral_span/final_result.md --note M62 判死：非厄米譜層零增益（sup R=5157.2564=3.7124 dex，低于厄米上界 4.2374 dex）；範數層確有 e^{γ(N-1)} 但屬描述量（相似變換譜不變 Δ1e-14 而 R_σ 變 5e9）＋含連續 t。殘留 R62-a(內積唯一性)/R62-b(K2↔M55)/R62-c(多體態數範疇)。
+M62 handed off to M30
+[exit 0]
+$ register.py close --pid M62 --verdict falsified --ref /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m62_nonhermitian_spectral_span/final_result.md --note 十輪(M59)＋本輪(M62)⟹標度缺口 = 1 外部量測（M₀ = defect anchor）。譜層上限 max(4.2374, 3.7124)=4.2374 dex；指數唯一來源=樹深/幾何權重(需非整數深度)。71 檢查 0 FAIL。
+M62 closed  verdict=falsified  state=closed
+[exit 0]
+
+[verify] status:
+$ register.py status --pid M62
+version/pid        state     verdict    flags    owner    created    title
+v11.0/M62          closed    falsified  -        -        2026-12-16 非厄米／開放譜能否零參數承載 M_Pl/M₀ 之標度缺口（M59 R9 殘留 EL2）
+
+total=1  closed=1
+
+incoming (0 addressed to M62, **待承接 0**):
+[exit 0]

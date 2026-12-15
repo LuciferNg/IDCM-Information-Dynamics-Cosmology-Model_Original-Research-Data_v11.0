@@ -1,0 +1,11 @@
+====================================================================================================
+§1 全掃 240 組合（F1/F2 用閉式；F3/F4 稠密 eig）
+====================================================================================================
+/home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m62_nonhermitian_spectral_span/scripts/00_lib.py:163: RuntimeWarning: divide by zero encountered in scalar divide
+  return float(sv[0] / sv[-1]), float(sv[0]), float(sv[-1])
+  n_records = 240（應 = 240）
+Traceback (most recent call last):
+  File "/home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m62_nonhermitian_spectral_span/scripts/05_family_scan.py", line 57, in <module>
+    f"R_sigma∈[{min(Rs):.4e},{max(Rs):.4e}]  max dimker={max(r['dimker'] for r in sub)}")
+                ~~~^^^^
+ValueError: min() iterable argument is empty
