@@ -1,0 +1,17 @@
+== M59/28 R7：A_m 閉式（EH2）==
+  PASS M1 P5：f(x*) = (2m−1)^{(2m−1)/2}/(2m)^m（m=2..20）  worst 1.40e-60
+  PASS M2 P5：A_m 閉式 vs R6 實測（m=2,3,4）dev ≤ 1e−3  m2:1.93e-06 m3:2.69e-06 m4:2.64e-06
+  PASS M3 P5：A_1 = 2f(x*_{m=1}) = 1.0（帶頂制；R6 實測 0.9999997269）  dev vs 實測 2.73e-07
+  PASS M4′ P6′：m=1 恆帶頂（δ_min = 帶頂）；m≥2 於 N ≥ 12 恆帶底  N*（m=2,3,4）= 8.60361/6.72519/6.27909 ⟹ 帶頂制對 m≥2 僅 N<9（空集）
+  PASS M5 收斂階 p ≈ 2（1/N² 修正）  m2:p=2.000 m3:p=1.885 m4:p=1.842
+  PASS M6 P7：A_m 嚴格遞減（m=2..100）；A_100/A_99 → 1/4  A_100/A_99 = 0.25125627；A_2 = 0.08660254，A_10 = 2.6199304e-6
+  PASS M7 P8：支配 A_m < N/π（m=1..100、N=8..10⁶）—— 等價於 A_m ≤ 1  max A_m = 0.08660254（m=2）< 8/π = 2.5464791
+    cycle Δ^1：N_need = 1.375e+21（21.14 dex）｜最近 N=68719476736  dev=100.000％
+    cycle Δ^2：N_need = 5.391e+07（ 7.73 dex）｜最近 N=62078016     dev=52.699％
+    cycle Δ^3：N_need = 8.851e+04（ 4.95 dex）｜最近 N=8100         dev=99.999％
+    cycle Δ^4：N_need = 5.677e+03（ 3.75 dex）｜最近 N=2025         dev=99.927％
+  PASS M8 閉式重算 4 律：0 命中 @1e−3  最小 dev = 52.699％
+  PASS N1 EH2 閉合：P5–P8 全成立 ⟹ 支配定理升級為【純解析】  A_m = 2m(2m−1)^{(2m−1)/2}/[(2m)^m(2^{2m}−1)]（m≥2）；A_1 = 1
+
+RESULT 9/9 PASS
+[data] /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m59_discrete_rg_mera_scale_flow/data/28_r7_A_closed.json

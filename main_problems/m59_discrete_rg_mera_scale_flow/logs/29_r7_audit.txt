@@ -1,0 +1,13 @@
+== M59/29 R7 L3 文檔交叉核 ==
+  PASS L3 data/28 = 9/9  9/9
+  PASS L3 A_m 閉式四值在 docs/16
+  PASS L3 A_1 = 1 且標明帶頂制
+  PASS L3 N* 三值在 docs/16
+  PASS L3 支配條件 A_m < N/π 明寫
+  PASS L3 A_100/A_99 = 0.2513 → 1/4
+  PASS L3 docs/15 §5 勘誤 E1–E2
+  PASS L3 docs/16 殘留 EI1–EI3
+  PASS L3 data 之 A_closed 與 docs/16 一致  0.0866025403784
+  PASS L3 文檔引用腳本存在  refs=[]
+
+RESULT 10/10 PASS
