@@ -1,0 +1,32 @@
+== M59/23 R5：一般譜律窗 ==
+T = 4.375806772681111e+20（20.641058 dex）
+  PASS C1 C_N 閉式 ≡ 枚舉（N=4..2000 偶）  worst 2.26e-58
+  PASS C2 P_N 閉式 ≡ 枚舉（N=3..2000）  worst 0.00e+00
+  PASS C3 T^d 閉式 ≡ 定義（d=2,3）  worst 0.00e+00
+  PASS C4 律族 = 16 條  ['C_N Δ^1', 'P_N Δ^1', 'T^2 Δ^1', 'T^3 Δ^1'] ...
+  PASS C5 候選 𝒩 = 31 個
+    C_N Δ^1    N_need=6.572e+10（ 10.82 dex）｜最近 N=68719476736  dev=9.346％
+    P_N Δ^1    N_need=3.286e+10（ 10.52 dex）｜最近 N=8589934592   dev=93.166％
+    T^2 Δ^1    N_need=2.159e+21（ 21.33 dex）｜最近 N=68719476736  dev=100.000％
+    T^3 Δ^1    N_need=5.462e+31（ 31.74 dex）｜最近 N=68719476736  dev=100.000％
+    C_N Δ^2    N_need=4.544e+05（  5.66 dex）｜最近 N=8100         dev=100.000％
+    P_N Δ^2    N_need=2.272e+05（  5.36 dex）｜最近 N=8100         dev=100.000％
+    T^2 Δ^2    N_need=1.032e+11（ 11.01 dex）｜最近 N=68719476736  dev=55.684％
+    T^3 Δ^2    N_need=1.805e+16（ 16.26 dex）｜最近 N=68719476736  dev=100.000％
+    C_N Δ^3    N_need=8.656e+03（  3.94 dex）｜最近 N=8100         dev=32.864％
+    P_N Δ^3    N_need=4.328e+03（  3.64 dex）｜最近 N=2025         dev=98.951％
+    T^2 Δ^3    N_need=3.746e+07（  7.57 dex）｜最近 N=4278560      dev=99.851％
+    T^3 Δ^3    N_need=1.248e+11（ 11.10 dex）｜最近 N=68719476736  dev=69.691％
+    C_N Δ^4    N_need=1.195e+03（  3.08 dex）｜最近 N=528          dev=99.855％
+    P_N Δ^4    N_need=5.974e+02（  2.78 dex）｜最近 N=528          dev=62.757％
+    T^2 Δ^4    N_need=7.137e+05（  5.85 dex）｜最近 N=8100         dev=100.000％
+    T^3 Δ^4    N_need=3.282e+08（  8.52 dex）｜最近 N=62078016     dev=98.821％
+  PASS C6 16 律之 N_need 已解（單調、橫跨 1e2..1e32）  範圍 2.78..31.74 dex
+  PASS C7 16×31 = 496 組合，命中 0 @1e−3  hits=0
+  PASS C8 全族最近者 = C_N Δ^1 之 N=68719476736、dev=9.346％  = tol 之 93 倍
+  PASS C9 λ = 16×31×band/30dex = 0.0144 ≤ 0.1  band=8.686e-04 dex
+  PASS C10 H4：0 命中 且 λ ≤ 0.1 ⟹ EF1 判死
+  PASS C11 𝒩 內無「N_need 之近似」混入（全部有 R1–R4 前之來源）  凍結於 prereg §2；N_need 由 C6 現場解，未回寫 𝒩
+
+RESULT 11/11 PASS
+[data] /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m59_discrete_rg_mera_scale_flow/data/23_r5_general_window.json
