@@ -118,6 +118,8 @@ CLAIMS = [
      "anchor": "≤10", "span": 30},
     {"doc": "docs/34_b2_age_and_r2_feasibility.md", "key": "age_Gyr", "label": "年齡 t0 = 13.774279 Gyr（零參數，−0.99σ）",
      "anchor": "13.774279", "span": 25},
+    {"doc": "docs/35_m40_union_accounting.md", "key": "omega_L_half", "label": "Ω_Λ = 61.5/90 = 41/60 = 0.6833333",
+     "anchor": "0.6833333", "span": 25},
 ]
 
 TOK = re.compile(r"(\d+(?:\.\d+)?)(?:[eE]([+\u2212-]?\d+))?")

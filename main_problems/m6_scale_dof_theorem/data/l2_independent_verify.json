@@ -1,7 +1,7 @@
 {
-  "D 全部 key 可推導（55 個）": {
+  "D 全部 key 可推導（58 個）": {
     "pass": true,
-    "detail": "55/55"
+    "detail": "58/58"
   },
   "I1 Σ_{0..44}γ = N+2（數值 vs 閉式）": {
     "pass": true,
@@ -152,6 +152,18 @@
     "kappa_hi": {
       "float": 2.529465431510042,
       "str": "2.529465431510041874970767"
+    },
+    "omega_L_half": {
+      "float": 0.6833333333333333,
+      "str": "0.6833333333333333333333333"
+    },
+    "union_sum_gamma": {
+      "float": 176.0,
+      "str": "176.0"
+    },
+    "union_mean_gamma2": {
+      "float": 6.0,
+      "str": "6.0"
     },
     "age_Gyr": {
       "float": 13.774279165199106,
@@ -305,7 +317,7 @@
   "_summary": {
     "checks": 14,
     "fail": 0,
-    "n_derived": 55
+    "n_derived": 58
   },
   "pass": 14,
   "fail": 0

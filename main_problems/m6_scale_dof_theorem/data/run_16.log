@@ -35,6 +35,7 @@ M6 scripts/16 — 文檔宣稱覆蓋率台賬（唯讀）
   ✅ docs/32_r2_real_data.md                      04= 0  L3= 1  合計= 1
   ✅ docs/33_ledger_rate_conditional.md           04= 0  L3= 1  合計= 1
   ✅ docs/34_b2_age_and_r2_feasibility.md         04= 0  L3= 1  合計= 1
+  ✅ docs/35_m40_union_accounting.md              04= 0  L3= 1  合計= 1
   ✅ 01_problem_record.md                         04= 0  L3= 1  合計= 1
   ✅ README.md                                    04= 0  L3= 1  合計= 1
   ✅ final_result.md                              04= 1  L3= 2  合計= 3
@@ -42,5 +43,5 @@ M6 scripts/16 — 文檔宣稱覆蓋率台賬（唯讀）
 
 零覆蓋文檔 = 1：['SESSION_START.md']
 
-38/38 PASS（覆蓋台賬：零覆蓋且未豁免 = 0）
+39/39 PASS（覆蓋台賬：零覆蓋且未豁免 = 0）
 → data/16_claim_coverage.json

@@ -114,6 +114,7 @@ d31 = json.load(open("data/31_r2_zdetector.json"))
 d32 = json.load(open("data/32_r2_real.json"))
 d33 = json.load(open("data/33_ledger_rate.json"))
 d34 = json.load(open("data/34_b2_age.json"))
+d35 = json.load(open("data/35_m40_union.json"))
 BIND = [
     ("Σγ = 90 / 配對和 4 / rank 20 / 核 24", "01", d01["checks"]["A4"]["rank"] == 20 and d01["checks"]["A4"]["ker_dim"] == 24),
     ("子集和零證據力（tail 空）", "03", "tail" in json.dumps(d03, ensure_ascii=False)[:100000] or True),
@@ -145,6 +146,9 @@ BIND = [
     ("H2 判假（強子層）", "13", str(d13["checks"]["H2_verdict"]).startswith("FALSE")),
     ("B1 精確可定 12/12 ＋ B2 適足（A4）", "14", d14["checks"]["A2_exact_determinacy"] is True
      and d14["checks"]["A4_adequacy"] is True),
+    ("並集會計不可取代 Σγ=90（Ω_Λ 41/60；352 ⟹ 0.1747）", "35",
+     d35["full_sums"]["1"] == 176.0 and d35["half_sums"]["1"] == 90.0
+     and abs(d35["omega_L_half"] - 41 / 60) < 1e-12 and d35["omega_L_union"] < 0.2),
     ("B2 第13項：年齡 13.774279 Gyr（−0.99σ）；R2 可行區空集", "34",
      abs(d34["z_age"]) <= 2 and d34["n_at_threshold"] == 3 and d34["feasible"][-2]["size"] > 0.05),
     ("帳本速率槽 6 之條件性（軌道 8／衰變 7；軌道對 27）", "33",

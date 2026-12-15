@@ -153,6 +153,9 @@ DERIVE = {
     "Tt_v2":      lambda I: mp.mpf(I["t_v2_MeV"]) / mp.mpf(I["M0_MeV"]),
     "kappa_lo":   lambda I: mp.mpf(I["kappa_lo_MeV"]) / mp.mpf(I["M0_MeV"]),
     "kappa_hi":   lambda I: mp.mpf(I["kappa_hi_MeV"]) / mp.mpf(I["M0_MeV"]),
+    "omega_L_half": lambda I: mp.mpf("61.5") / 90,
+    "union_sum_gamma": lambda I: 2 * I["N"],
+    "union_mean_gamma2": lambda I: 6,
     "age_Gyr": lambda I: (2 / (3 * (mp.mpf("67.407087") / mp.mpf("977.7922214"))
                                   * mp.sqrt(mp.mpf(41) / 60)))
     * mp.asinh(mp.sqrt((mp.mpf(41) / 60) / (mp.mpf(19) / 60))),
