@@ -1,0 +1,150 @@
+{
+  "group_order": 60,
+  "classes": [
+    20,
+    12,
+    12,
+    15,
+    1
+  ],
+  "isotypic_dims": [
+    1,
+    9,
+    9,
+    16,
+    25
+  ],
+  "irrep_degrees": [
+    1,
+    3,
+    3,
+    4,
+    5
+  ],
+  "v4_count": 5,
+  "m_table": [
+    [
+      1,
+      1
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      5,
+      2
+    ]
+  ],
+  "sum_m_d": 15,
+  "LambdaA": 42,
+  "LambdaB": 41,
+  "invariant_degrees": [
+    1,
+    4,
+    5
+  ],
+  "nontrivial_invariant_degrees": [
+    4,
+    5
+  ],
+  "equivalence_d_ge_B": true,
+  "OmegaL_energy": "41/60",
+  "OmegaL_A": "7/10",
+  "OmegaL_B": "41/60",
+  "z_planck_A": 1.982142857142857,
+  "z_planck_B": -0.9940476190476087,
+  "verdict": "UX1 條件閉合",
+  "checks": [
+    {
+      "tag": "K1",
+      "pass": true,
+      "detail": "A₅ 置換群 = 60 個（應 60）"
+    },
+    {
+      "tag": "K2",
+      "pass": true,
+      "detail": "共軛類 = 5 個，size = [1, 12, 12, 15, 20]"
+    },
+    {
+      "tag": "K3",
+      "pass": true,
+      "detail": "中心元之 eigenspace 維度 = [1, 9, 9, 16, 25]（應 = isotypic 維度 {1,9,9,16,25}）"
+    },
+    {
+      "tag": "K3b",
+      "pass": true,
+      "detail": "對應 irrep 度數 = [1, 3, 3, 4, 5]（應 {1,3,3,4,5}）"
+    },
+    {
+      "tag": "K4a",
+      "pass": true,
+      "detail": "對合 = 15 個（應 15）"
+    },
+    {
+      "tag": "K4b",
+      "pass": true,
+      "detail": "V₄ 子群 = 5 個（應 5，全部共軛）"
+    },
+    {
+      "tag": "K4c",
+      "pass": true,
+      "detail": "取定 V₄ = {id, a, b, ab}，階 4，全部對合 ✓"
+    },
+    {
+      "tag": "K5",
+      "pass": true,
+      "detail": "Σ m_ρ·d_ρ = 15（應 = |A₅|/|V₄| = 15，獨立一致性核）"
+    },
+    {
+      "tag": "K6",
+      "pass": true,
+      "detail": "m 表（按 d = 1,3,3′,4,5）= [1, 0, 0, 1, 2]（預註冊預測 [1,0,0,1,2]）"
+    },
+    {
+      "tag": "K7a",
+      "pass": true,
+      "detail": "判準 A：含 V₄-不變向量之 irrep = [1, 4, 5] ⟹ Λ 維度 = 1+16+25 = 42"
+    },
+    {
+      "tag": "K7b",
+      "pass": true,
+      "detail": "判準 B（M15 減一：扣平凡單態）：Λ 維度 = 42 − 1 = 41 ⟹ Ω_Λ = 41/60 = 41/60"
+    },
+    {
+      "tag": "K8",
+      "pass": true,
+      "detail": "★ 等價性：「d ≥ B」= [4, 5]  ⟺  「m_ρ ≥ 1 且非平凡」= [4, 5]  ⟹ 切點非跨域任意比較，而係 V₄-不變性 ＋ 減一"
+    },
+    {
+      "tag": "K9a",
+      "pass": true,
+      "detail": "主裁（內部）：Ω_Λ = ⟨W⟩²/Σγ = 41/60 = 41/60"
+    },
+    {
+      "tag": "K9",
+      "pass": true,
+      "detail": "主裁：判準 B 重現 41/60；判準 A 得 42/60（差 1/60 = 平凡單態）⟹ UX1 裁決支持 B"
+    }
+  ],
+  "info": [
+    {
+      "tag": "K9b 次裁（只報告）",
+      "detail": "Planck 2018 Ω_Λ = 0.6889 ± 0.0056 ⟹ z(A) = +1.98σ、z(B) = -0.99σ（與主裁同向；若相反以主裁為準）"
+    },
+    {
+      "tag": "K10 回聲",
+      "detail": "M3 docs/13 之算子秩三分 (2,16,42) 之 42 與本輪判準 A 之 42 同值；兩者皆係「未扣平凡／零模」之版本（該輪已判 42 含 γ₀ 索引 artifact）。本輪不主張同構，只記錄同源之 off-by-one 行為。"
+    }
+  ],
+  "n_pass": 14,
+  "n_total": 14
+}
