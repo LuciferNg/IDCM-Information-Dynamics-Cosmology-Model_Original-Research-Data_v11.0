@@ -1,0 +1,15 @@
+== M59/21 R4 L3 文檔交叉核 ==
+  PASS L3 data/20 result = 15/15  15/15
+  PASS L3 docs/10 35.93555159 ← data/20:summary.h_star  in_doc=True dev=1.3e-10
+  PASS L3 docs/10 9.3457 ← data/20:summary.F1b.h36_dev  in_doc=True dev=2.6e-06
+  PASS L3 docs/10 0.04368911987 ← data/20:summary.F3.q_star  in_doc=True dev=2.3e-11
+  PASS L3 docs/10 含 68.56811093（log₂T）
+  PASS L3 docs/10 2,867 ← data/20:summary.F3.hits  in_doc=True dev=0.0e+00
+  PASS L3 docs/09 含 F1–F6 與 G1
+  PASS L3 docs/09 §6 勘誤 E1′–E3′
+  PASS L3 docs/10 明寫 F5 為無判別力（λ=0.71）
+  PASS L3 docs/10 四條判死理由齊
+  PASS L3 docs/10 殘留 EF1–EF3
+  PASS L3 文檔引用腳本存在  refs=['07', '20']
+
+RESULT 12/12 PASS
