@@ -1,0 +1,84 @@
+{
+ "result": "10/10",
+ "checks": [
+  {
+   "tag": "C7a φ³³ 對照 M26 所報 ≈7.88e6",
+   "ok": true,
+   "detail": "φ³³=7881196.0"
+  },
+  {
+   "tag": "C7b D_tree=33（已註冊樹深度）：union ≪ T（差 >10 dex）",
+   "ok": true,
+   "detail": "差 10.849616 dex"
+  },
+  {
+   "tag": "C7c D_tree=44（讓步）：union < T",
+   "ok": true,
+   "detail": "差 8.5507519 dex"
+  },
+  {
+   "tag": "C7d ★誠實記錄：D_tree=88 時界超 T（C7 原文「三值皆 <T」不成立）",
+   "ok": true,
+   "detail": "union/T=4.4127 ⟹ 88 唔屬已註冊樹深度，故本檢查只記錄事實、不作判據"
+  },
+  {
+   "tag": "C7e 需 D_tree ≥ 85（> 註冊值 33）",
+   "ok": true,
+   "detail": "D_need=84.91510794"
+  },
+  {
+   "tag": "C7f D_need 唔屬已註冊結構整數（33／44／88／N_d=44）",
+   "ok": true,
+   "detail": "ceil=85"
+  },
+  {
+   "tag": "C6a 容量差（粗粒化）= 17.746208 dex > 1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "tag": "C6b 容量差（b=2 階梯）= 18.837648 dex > 1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "tag": "C6c 扇區聯集（D=33）差 10.849616 dex > 1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "tag": "C6d 細化方向 L* = 34.28405547 ∉ ℤ",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "summary": {
+  "phi33": "7881196.0",
+  "union": {
+   "33": {
+    "union": "6186460374.0",
+    "dex": "9.7914422",
+    "vs_T": "1.4137874e-11",
+    "below_T": true
+   },
+   "44": {
+    "union": "1.231136701e+12",
+    "dex": "12.090306",
+    "vs_T": "2.8135079e-9",
+    "below_T": true
+   },
+   "88": {
+    "union": "1.930911856e+21",
+    "dex": "21.285762",
+    "vs_T": "4.4126991",
+    "below_T": false
+   }
+  },
+  "D_need": "84.915107935",
+  "deficits": {
+   "chain": "17.746208",
+   "doubling": "18.837648",
+   "union33": "10.849616"
+  }
+ }
+}

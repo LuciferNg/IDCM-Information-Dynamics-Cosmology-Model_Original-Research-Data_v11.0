@@ -1,0 +1,61 @@
+{
+ "result": "9/9",
+ "checks": [
+  {
+   "tag": "Q3a N_need 回代 span(N) = T（自洽）",
+   "ok": true,
+   "detail": "N_need=6.571718328e+10（log₁₀=10.8177）"
+  },
+  {
+   "tag": "Q3b N_need / 88 = 7.46786e+8（需多 7.5e8 倍站數）",
+   "ok": true,
+   "detail": "N_need/88=7.4678617e+8"
+  },
+  {
+   "tag": "Q3c N_need 唔屬已註冊結構整數（88/176/421/7744…）",
+   "ok": true,
+   "detail": "int(N_need)=65717183279"
+  },
+  {
+   "tag": "Q3d D_need = 84.91510794（> 33）",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "tag": "Q3e D_need 對照 M26/M30 K_steps_composed 84.9151079",
+   "ok": true,
+   "detail": "D_need=84.915107935"
+  },
+  {
+   "tag": "Q3f log₂T = 68.568 bit；可得 = 32.526 bit（缺 36.042 bit）",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "tag": "Q3g 三種寫法等價（dex 差 <1e−12）",
+   "ok": true,
+   "detail": "log₁₀T=20.6410581361｜(a) 20.6410581361｜(b) 20.6410581361"
+  },
+  {
+   "tag": "Q3h 容量界內無連續自由度（reach 上界只含 N 與常數）",
+   "ok": true,
+   "detail": "reach ≤ span(N)/span(2) = 1/sin²(π/N) ⟹ 只依 N"
+  },
+  {
+   "tag": "Q3i 跨扇區比無通道（沿用 M30 扇區定理；本輪不重推）",
+   "ok": true,
+   "detail": "有量綱輸入 = 2（M_Pl≡ω_ring ｜ M₀）；M₀ 側 = defect anchor（rank-1）"
+  }
+ ],
+ "summary": {
+  "N_need": "65717183279.5",
+  "log10_N_need": 10.817678940758656,
+  "D_need": "84.915107935",
+  "bits": {
+   "T": 68.56811093061044,
+   "avail": 32.5264670514478,
+   "deficit": 36.04164387916264
+  },
+  "verdict": "缺口性質 = 範疇（capacity）非標度（scale）：固定離散結構無標度生成容量；要 T 需 N≈6.6e10 站或樹深 85 層"
+ }
+}

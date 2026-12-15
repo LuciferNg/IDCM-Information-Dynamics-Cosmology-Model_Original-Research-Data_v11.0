@@ -1,0 +1,16 @@
+== M59/05 Q2：χ 唯一性 ==
+  PASS C8a Tr(L^k) 之整數值 ≡ Σγ_n^k（k=1..8）  k1:176 k2:528 k3:1760 k4:6160 k5:22176 k6:81312 k7:302016 k8:1132560
+  PASS C8a2 Tr(L)=2N=176 且 Tr(L²)=528（整數）  TrL=176 TrL²=528
+  PASS C8b eig(L(C₈₈)) ≡ γ_n(88)（逐值）  max dev=1.556e-60
+  PASS C8c 相異譜值數 = N/2+1 = 45  distinct=45
+  PASS C8d 簡併度：n=0,44 單重；其餘 43 個雙重  mult set=[1, 2]
+  PASS C8e 弧切 cut-rank：k≥2 為 2；k=1（單站）為 1  k=1→1；k=44→2
+  PASS C8f 交錯切（偶站|奇站）cut-rank = 43（= 44 − 1；非 2）  rank=43 ⟹ χ_min 依切法而異
+  PASS C8g 「cut-rank」非譜函數（同譜不同切法 → 不同 rank）  ⟹ χ=cut-rank 之讀法帶切法自由度（非零參數）
+  PASS C8h ≥2 個結構讀法給出不同 χ（互不相容）  {'cut-rank（弧切）': 2, 'cut-rank（交錯切）': 43, '相異譜值數': 45, '站數 N': 88, 'N/2': 44}
+  PASS C8i 無單一 χ 被譜唯一逼出（候選 [2, 43, 44, 45, 88]）
+  PASS C8j χ^D 族（χ∈{2,44,45,88,176}, D≤120）0 命中 @1e−3  最近 χ=2 D=68 dev=32.5501%
+  PASS C8k χ=2 之全階梯資訊上限（3 層）= 3 bit = 0.90309 dex ≪ 20.641
+
+RESULT 12/12 PASS
+[data] /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m59_discrete_rg_mera_scale_flow/data/05_bond_dimension.json

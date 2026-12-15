@@ -1,0 +1,26 @@
+== M59/09 L2 獨立重推 (dps=80) ==
+  PASS L2-1 span(88) 直接 max/min vs data/01  784.96466444239119
+  PASS L2-2 R 三式一致（max/min｜cos²｜4−4sin²）  3.99872565131398338
+  PASS L2-3 R vs data/01
+  PASS L2-4 d_eff 兩寫法一致  0.999770151318424985
+  PASS L2-5 d_eff vs data/01
+  PASS L2-6 T vs data/01  4.3758067726811109958e+20
+  PASS L2-7 容量 sup = span88/span2  784.9646644423912
+  PASS L2-8 sup vs data/02
+  PASS L2-9 b=2 階梯終止於 11  [88, 44, 22, 11]
+  PASS L2-10 階梯 reach vs data/02  63.5931687485
+  PASS L2-11 log₄T vs data/04  34.28405546530522
+  PASS L2-12 B=4 最優整數深度 dev 32.55%  L=34 dev=0.32550
+  PASS L2-13 φ³³ 獨立展開  7881196.0
+  PASS L2-14 D_need vs data/07  84.915107935
+  PASS L2-15 N_need vs data/07  65717183279.5
+  PASS L2-16 01_inputs.json result=15/15  15/15
+  PASS L2-16 02_ladder_capacity.json result=12/12  12/12
+  PASS L2-16 03_depth_scan.json result=5/5  5/5
+  PASS L2-16 04_finegraining.json result=11/11  11/11
+  PASS L2-16 05_bond_dimension.json result=12/12  12/12
+  PASS L2-16 06_sector_union.json result=10/10  10/10
+  PASS L2-16 07_q3_capacity_forms.json result=9/9  9/9
+  PASS L2-17 七支腳本合計 74 檢查  sum=74
+
+RESULT 23/23 PASS

@@ -1,0 +1,17 @@
+== M59/04 細化深度判 ==
+  PASS C3a R_L ≡ Π 逐層比（L=1..8）  worst=1.556e-61
+  PASS C3b 逐層比 R(N) = 4cos²(π/2N) 恆等  R(88)=3.99872565131398338
+  PASS C3c L*(R 基) 非整數  L*=34.2919374219（frac 0.291937）
+  PASS C3d log₄T 非整數  log₄T=34.2840554653（frac 0.284055）
+  PASS C3e 整數深度最優偏差 ≥30%（R 基）  L=34 dev=33.2768%
+  PASS C3f 整數深度最優偏差 ≥30%（B=4 基）  L=34 dev=32.5501%
+  PASS C3g 0 命中 @tol=1e−3（細化族）
+    R^33 = 7.3015167e+19（dev -83.314%）｜4^33 = 7.3786976e+19（dev -83.138%）
+    R^34 = 2.9196762e+20（dev -33.277%）｜4^34 = 2.9514791e+20（dev -32.550%）
+  PASS C3h frac(log₄T)=0.284055 之 ≤1% 有理近似存在（look-elsewhere 已列）  n=25；例如 2/7(dev 0.584%); 4/14(dev 0.584%); 6/21(dev 0.584%); 8/28(dev 0.584%)
+  PASS C3i 無 p/q（q≤88）精確等於 frac（≤1e−6）
+  PASS C3j 細化後環站數 88·2^L 全為整數（L∈ℤ）
+  PASS C3k 非整數 L 之環站數非整數 ⟹ 非結構（L=0.284 → 88·2^0.284=107.146）
+
+RESULT 11/11 PASS
+[data] /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m59_discrete_rg_mera_scale_flow/data/04_finegraining.json

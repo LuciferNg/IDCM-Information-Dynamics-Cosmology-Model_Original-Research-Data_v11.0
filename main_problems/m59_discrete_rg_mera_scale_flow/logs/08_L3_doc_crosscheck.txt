@@ -1,0 +1,28 @@
+== M59/08 L3 文檔交叉核 ==
+  PASS L3 docs/02 784.96466444239119 ← 01_inputs.json:values.span88  in_doc=True dev=3.57e-19
+  PASS L3 docs/02 3.9987256513139833826 ← 01_inputs.json:values.R  in_doc=True dev=2.75e-21
+  PASS L3 docs/02 0.999770151318424985 ← 01_inputs.json:values.d_eff  in_doc=True dev=1.50e-19
+  PASS L3 docs/02 4.3758067726811109958e20 ← 01_inputs.json:values.T  in_doc=True dev=5.07e-21
+  PASS L3 docs/02 20.641058136129 ← 01_inputs.json:values.log10T  in_doc=True dev=0.00e+00
+  PASS L3 docs/02 34.2840554653052237 ← 01_inputs.json:values.log4T  in_doc=True dev=8.46e-19
+  PASS L3 docs/02 98.7668845460881 ← 01_inputs.json:values.logphiT  in_doc=True dev=2.73e-17
+  PASS L3 docs/02 2.894850107 ← 02_ladder_capacity.json:summary.sup_reach_dex  in_doc=True dev=0.00e+00
+  PASS L3 docs/02 17.74620803 ← 02_ladder_capacity.json:summary.deficit_dex_chain  in_doc=True dev=0.00e+00
+  PASS L3 docs/02 63.59316875 ← 02_ladder_capacity.json:summary.doubling_ladder.reach  in_doc=True dev=2.36e-11
+  PASS L3 docs/02 34.2919374219 ← 04_finegraining.json:summary.L_R  in_doc=True dev=2.92e-13
+  PASS L3 docs/02 6.1864604e9 ← 06_sector_union.json:summary.union.33.union  in_doc=True dev=4.20e-09
+  PASS L3 docs/02 9.791442235 ← 06_sector_union.json:summary.union.33.dex  in_doc=True dev=3.57e-09
+  PASS L3 docs/03 6.571718328e10 ← 07_q3_capacity_forms.json:summary.N_need  in_doc=True dev=7.61e-12
+  PASS L3 docs/03 84.91510794 ← 07_q3_capacity_forms.json:summary.D_need  in_doc=True dev=5.89e-11
+  PASS L3 文檔引用之腳本全存在  refs=['01', '02', '03', '04', '05', '06', '07'] missing=[]
+  PASS L3 七支腳本合計 = 74（docs/02 宣稱）  sum=74
+  PASS L3 docs/02 之 53（01–04,06）一致
+  PASS L3 每個 data 有同名 log（08/09 屬核對層，無 data）  data=['01', '02', '03', '04', '05', '06', '07']｜logs 多出 ['08', '09']
+  PASS L3 預註冊含 C1–C8
+  PASS L3 預註冊含 D1–D7
+  PASS L3 預註冊含更正註（D7 容差）
+  PASS L3 docs/02 含自我更正段（S1/S2）
+  PASS L3 docs/02 記錄 C7 之限（D=88 越界）
+  PASS L3 docs/02 記錄 registry 1e−7 不一致
+
+RESULT 25/25 PASS

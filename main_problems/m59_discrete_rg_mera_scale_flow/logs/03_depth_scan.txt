@@ -1,0 +1,25 @@
+== M59/03 整數深度數值判 ==
+T = 4.3758067726811109958e+20
+  PASS C4a 候選數 = |𝒮|×120（唯一值另計）  N_cand=2520（唯一值 2160）
+  最近 6 個候選：
+    phi3     D= 33  dev=1.1871e-01  (1.11871×T)
+    phi      D= 99  dev=1.1871e-01  (1.11871×T)
+    phi      D= 98  dev=3.0860e-01  (0.691402×T)
+    phi2     D= 49  dev=3.0860e-01  (0.691402×T)
+    2        D= 68  dev=3.2550e-01  (0.674499×T)
+    4        D= 34  dev=3.2550e-01  (0.674499×T)
+  PASS C4b 0 命中 @tol=1e−3  hits=0
+    [2] 最近 D=68 dev=3.2550e-01  log_b T frac=0.568111
+    [4] 最近 D=34 dev=3.2550e-01  log_b T frac=0.284055
+    [88] 最近 D=10 dev=9.3635e-01  log_b T frac=0.615193
+    [176] 最近 D=9 dev=6.2970e-01  log_b T frac=0.192136
+    [7744] 最近 D=5 dev=9.3635e-01  log_b T frac=0.307596
+    [phi] 最近 D=99 dev=1.1871e-01  log_b T frac=0.766885
+    [R] 最近 D=34 dev=3.3277e-01  log_b T frac=0.291937
+  PASS C4c 點名底（4／R／φ／7744／88／176／2）皆無命中
+  PASS C5a null λ(tol) 已量出  λ = 0.0211（每目標期望命中數；MC 200000）
+  PASS C5b 判別力閘：λ ≤ 0.1 ⟺ 0 命中可作證據  λ=0.0211 ⟹ 有判別力
+  λ = 0.0211；p(≥1 hit) = 0.0209；帶寬 = 8.686e-04 dex
+
+RESULT 5/5 PASS
+[data] /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m59_discrete_rg_mera_scale_flow/data/03_depth_scan.json

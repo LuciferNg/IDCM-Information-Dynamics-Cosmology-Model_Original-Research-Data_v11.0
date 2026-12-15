@@ -1,0 +1,13 @@
+== M59/07 Q3 容量之等價寫法 ==
+  PASS Q3a N_need 回代 span(N) = T（自洽）  N_need=6.571718328e+10（log₁₀=10.8177）
+  PASS Q3b N_need / 88 = 7.46786e+8（需多 7.5e8 倍站數）  N_need/88=7.4678617e+8
+  PASS Q3c N_need 唔屬已註冊結構整數（88/176/421/7744…）  int(N_need)=65717183279
+  PASS Q3d D_need = 84.91510794（> 33）
+  PASS Q3e D_need 對照 M26/M30 K_steps_composed 84.9151079  D_need=84.915107935
+  PASS Q3f log₂T = 68.568 bit；可得 = 32.526 bit（缺 36.042 bit）
+  PASS Q3g 三種寫法等價（dex 差 <1e−12）  log₁₀T=20.6410581361｜(a) 20.6410581361｜(b) 20.6410581361
+  PASS Q3h 容量界內無連續自由度（reach 上界只含 N 與常數）  reach ≤ span(N)/span(2) = 1/sin²(π/N) ⟹ 只依 N
+  PASS Q3i 跨扇區比無通道（沿用 M30 扇區定理；本輪不重推）  有量綱輸入 = 2（M_Pl≡ω_ring ｜ M₀）；M₀ 側 = defect anchor（rank-1）
+
+RESULT 9/9 PASS
+[data] /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m59_discrete_rg_mera_scale_flow/data/07_q3_capacity_forms.json

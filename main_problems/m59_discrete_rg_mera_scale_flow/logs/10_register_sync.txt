@@ -1,0 +1,17 @@
+$ register.py progress --pid M59 --verdict partial --ref ../IDCM-v11.0--Reality-Architecture/main_problems/m59_discrete_rg_mera_scale_flow/docs/04_closeout.md --note R1 完成：Q1 判否（容量 2.895 dex／細化 L*=34.284∉Z／族 0-2520）＋Q2 判否（χ 未唯一）＋Q3 定性（容量）。122 檢查 0 FAIL。
+M59 progress  verdict=partial
+$ register.py handoff --pid M59 --target-pid M30 --ref ../IDCM-v11.0--Reality-Architecture/main_problems/m59_discrete_rg_mera_scale_flow/docs/04_closeout.md --note ZK1 獨立重建 6-6 全復現；新增容量定理 sup=784.9647、扇區聯集 9.79 dex(D=33)、樹深門檻 84.915；重開條件①維持關閉。
+M59 handed off to M30
+$ register.py note --pid M8 --ref ../IDCM-v11.0--Reality-Architecture/main_problems/m59_discrete_rg_mera_scale_flow/docs/04_closeout.md --note AB1：N_O38(1.8018823340071709e40) vs μ·N_IDCM(1.8018821500329860517e40) dev -1.021e-7（1e-7 級 registry 不一致；起源域 M8/M30）。
+M8 noted (state unchanged)
+$ register.py note --pid M59 --ref ../IDCM-v11.0--Reality-Architecture/main_problems/m59_discrete_rg_mera_scale_flow/docs/04_closeout.md --note AB3 重開監聽：已註冊結構須 N>=6.571718328e10 站 或 樹深>=85 φ-步（現無）。O86 屬 v10.0 ⟹ 不跨版本推送，經 M30 承接。
+M59 noted (state unchanged)
+$ register.py close --pid M59 --verdict falsified --ref ../IDCM-v11.0--Reality-Architecture/main_problems/m59_discrete_rg_mera_scale_flow/final_result.md --note 判 negative：d_eff-by-depth 供不出 20.641 dex（容量／細化兩機制級封死）；χ 未唯一；缺口＝容量型。122/122 PASS。
+M59 closed  verdict=falsified  state=closed
+
+[rebuild/check]
+$ register.py rebuild
+imported 6349 events from /home/wsl/Projects/IDCM-Original/problem_register/register.jsonl
+rebuild done - run: register.py status
+M59 in check output: （無 —— 零 drift）
+HARD DRIFT 行: ['HARD DRIFT: 23']

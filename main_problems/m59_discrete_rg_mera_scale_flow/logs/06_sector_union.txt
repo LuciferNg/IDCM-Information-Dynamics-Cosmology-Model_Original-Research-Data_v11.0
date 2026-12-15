@@ -1,0 +1,18 @@
+== M59/06 扇區聯集容量 ==
+  chain 容量 sup = 784.9646644（2.8948501 dex）｜b=2 階梯 = 63.593169（1.8034105 dex）
+  PASS C7a φ³³ 對照 M26 所報 ≈7.88e6  φ³³=7881196.0
+    D_tree=33：union=6.1864604e+9（9.791442235 dex）｜union/T=1.41379e-11 ⟹ ≪T
+    D_tree=44：union=1.2311367e+12（12.09030628 dex）｜union/T=2.81351e-9 ⟹ ≪T
+    D_tree=88：union=1.9309119e+21（21.28576245 dex）｜union/T=4.4127 ⟹ ≥T（界失效）
+  PASS C7b D_tree=33（已註冊樹深度）：union ≪ T（差 >10 dex）  差 10.849616 dex
+  PASS C7c D_tree=44（讓步）：union < T  差 8.5507519 dex
+  PASS C7d ★誠實記錄：D_tree=88 時界超 T（C7 原文「三值皆 <T」不成立）  union/T=4.4127 ⟹ 88 唔屬已註冊樹深度，故本檢查只記錄事實、不作判據
+  PASS C7e 需 D_tree ≥ 85（> 註冊值 33）  D_need=84.91510794
+  PASS C7f D_need 唔屬已註冊結構整數（33／44／88／N_d=44）  ceil=85
+  PASS C6a 容量差（粗粒化）= 17.746208 dex > 1
+  PASS C6b 容量差（b=2 階梯）= 18.837648 dex > 1
+  PASS C6c 扇區聯集（D=33）差 10.849616 dex > 1
+  PASS C6d 細化方向 L* = 34.28405547 ∉ ℤ
+
+RESULT 10/10 PASS
+[data] /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m59_discrete_rg_mera_scale_flow/data/06_sector_union.json

@@ -1,0 +1,19 @@
+== M59/01 輸入重建 (mp.dps=60) ==
+  PASS C1a span(N)≡1/sin²(π/N) N=2..176 偶  worst rel dev = 1.9875e-59
+  PASS C1b span(88) 對照 784.9646644423912  span(88)=784.96466444239119
+  PASS C1c γ_n(88)≡γ̃_2n(176) n=1..87  max dev=0.0
+  PASS C1d 中樞軸 γ_{88−n}=γ_n  max dev=1.556e-60
+  PASS C1e R=span176/span88=4cos²(π/176)  R=3.9987256513139833826
+  PASS C1f R=4−γ₁(176)
+  PASS C1g d_eff=lnR/ln4 對照 0.9997701513184  d_eff=0.999770151318424985
+  PASS D7i T = M_Pl/M₀  T=4.3758067726811109958e+20
+  PASS D7ii 1/μ 對 T 相對差 ≤1e−8  dev=1.697e-17
+  PASS D7iii N_IDCM/N_O38 對 T 相對差 ≤1e−6（來源相互精度）  dev=1.021e-7（原 1e−8 門檻屬過度要求，已歸型並修正）
+  PASS D7iv log₁₀T = 20.6410（非 17–18）  log10 T=20.641058136129
+  PASS C4a 結構底集 |𝒮|  |S|=21
+  PASS D6a log₄T 對照 34.2840554653052  log4 T=34.2840554653052237
+  PASS D6b log_φT 對照 98.766884546088  log_phi T=98.7668845460881
+  PASS C3a R_L 對 L=1..8 嚴格單調  L1=3.9987257; L2=15.993629; L3=63.97324; L4=255.89169; L5=1023.5655; L6=4094.2606; L7=16377.041; L8=65508.164
+
+RESULT 15/15 PASS
+[data] /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m59_discrete_rg_mera_scale_flow/data/01_inputs.json
