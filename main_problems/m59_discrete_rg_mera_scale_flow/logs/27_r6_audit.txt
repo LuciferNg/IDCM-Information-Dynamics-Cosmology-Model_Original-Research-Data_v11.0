@@ -1,0 +1,12 @@
+== M59/27 R6 L3 文檔交叉核 ==
+  PASS L3 data/26 = 12/12  12/12
+  PASS L3 指數 2m−1 四例在 docs/14
+  PASS L3 A_m 四常數在 docs/14
+  PASS L3 支配比值 0.3535 在 docs/14
+  PASS L3 命中 0 與 λ=0.0144  λ=0.0143606756551606885009443989110501729181842269673749045423778
+  PASS L3 docs/13 §6 勘誤 E1–E5
+  PASS L3 docs/14 明示 P4 部分否證（m=1/r=2 落 −2、r=3 部分失效）
+  PASS L3 docs/14 殘留 EH1–EH3
+  PASS L3 文檔引用腳本存在  refs=['26']
+
+RESULT 9/9 PASS

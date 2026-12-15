@@ -1,0 +1,36 @@
+== M59/26 R6：gap-ratio 族 ==
+  PASS K1′ P1′：reach_gap(C_N, m=1) = cot(π/N)（N/2 偶）｜csc(π/N)（N/2 奇）  mismatch=0；N=88 = 27.9993690008 = cot(π/88)
+  PASS K2 P2：指數 = 2m−1（m=1..4，容差 0.02）  m1:1.00046 m2:2.99676 m3:4.99598 m4:6.99534
+  PASS K3 P3：gap 族嚴格被 span 族支配（N=8..1024稀疏核、m=1..4；m=1 另有解析證）  最大比值 0.3535533906（N=8, m=1）
+  PASS K3b m=1 之比值 ≡ cos(π/N)·span^{−1/2}（非 span^{−1/2}；勘誤 E2）  N=8：0.3535533906 vs 0.3535533906
+    m=1：A_m = 0.9999997269（N=2000..16000 之散差 8.10e-07）
+    m=2：A_m = 0.08660270751（N=2000..16000 之散差 5.72e-06）
+    m=3：A_m = 0.02464808181（N=2000..16000 之散差 7.91e-06）
+    m=4：A_m = 0.00695078962（N=2000..16000 之散差 7.44e-06）
+  PASS K4′ 常數 A_m 於 N=2000..16000 穩定（散差 < 1e-2）  m1:1.0 m2:0.0866027 m3:0.0246481 m4:0.00695079
+    cycle gap Δ^1    N_need=1.375e+21（ 21.14 dex）｜最近 N=12           dev=100.000％
+    cycle gap Δ^2    N_need=5.391e+07（  7.73 dex）｜最近 N=12           dev=100.000％
+    cycle gap Δ^3    N_need=8.851e+04（  4.95 dex）｜最近 N=12           dev=100.000％
+    cycle gap Δ^4    N_need=5.677e+03（  3.75 dex）｜最近 N=12           dev=100.000％
+    path gap Δ^1     N_need=6.874e+20（ 20.84 dex）｜最近 N=12           dev=100.000％
+    path gap Δ^2     N_need=2.695e+07（  7.43 dex）｜最近 N=12           dev=100.000％
+    path gap Δ^3     N_need=4.426e+04（  4.65 dex）｜最近 N=12           dev=100.000％
+    path gap Δ^4     N_need=2.839e+03（  3.45 dex）｜最近 N=12           dev=100.000％
+    torus2 gap Δ^1   N_need=1.890e+42（ 42.28 dex）｜最近 N=12           dev=100.000％
+    torus2 gap Δ^2   N_need=2.906e+15（ 15.46 dex）｜最近 N=12           dev=100.000％
+    torus2 gap Δ^3   N_need=7.834e+09（  9.89 dex）｜最近 N=12           dev=100.000％
+    torus2 gap Δ^4   N_need=3.223e+07（  7.51 dex）｜最近 N=12           dev=100.000％
+    torus3 gap Δ^1   N_need=2.598e+63（ 63.41 dex）｜最近 N=12           dev=100.000％
+    torus3 gap Δ^2   N_need=1.567e+23（ 23.19 dex）｜最近 N=12           dev=100.000％
+    torus3 gap Δ^3   N_need=6.934e+14（ 14.84 dex）｜最近 N=12           dev=100.000％
+    torus3 gap Δ^4   N_need=1.830e+11（ 11.26 dex）｜最近 N=12           dev=100.000％
+  PASS K5 16 條 gap 律 × 31 候選：命中 0 @1e−3（近者精確枚舉 0 次，遠者以單調界）  hits=0
+  PASS K6 λ = %.4f ≤ 0.1  λ=0.0144
+  PASS K7 P4 在 m ≥ 2、r = 2 成立（3/3 中；|實測−2(m−r/2)| ≤ 0.05）  1/2:-2.00(預0.0); 2/2:2.00(預2.0); 3/2:4.00(預4.0); 4/2:6.00(預6.0)
+  PASS K7c ★ r = 3 再次失效（|實測−預測| 至少一例 > 0.5）⟹ P4 只在 r = 2, m ≥ 2 成立  1/3:1.00(預-1.0); 2/3:1.28(預1.0); 3/3:2.99(預3.0); 4/3:4.99(預5.0)
+  PASS K7b ★ P4 邊界失效（m=1, r=2）：實測 -2.00 ≠ 預 0（仍 < 2 ⟹ 支配不受影響）
+  PASS L1 P1′＋P2＋P3 成立 ⟹ gap 族被 span 族支配 ⟹ R5 之死自動繼承（EG2 死）
+  PASS L3 差分層級（r ≥ 1）全層指數 < 2m ⟹ 全層弱於 r=0 ⟹ 全層被 R5 支配（EG2 及差分族皆死）  最大實測指數 = 7.00（m=4,r=1）
+
+RESULT 12/12 PASS
+[data] /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m59_discrete_rg_mera_scale_flow/data/26_r6_gap_law.json
