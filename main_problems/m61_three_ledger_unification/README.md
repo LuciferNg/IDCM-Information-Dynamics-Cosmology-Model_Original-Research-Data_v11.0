@@ -75,10 +75,13 @@
 | `docs/05_verdict.md` | 三態判詞 (b)、Tier-1／Tier-2、方向建議、殘留 `UX1`–`UX4` |
 | `docs/06_r2_prereg.md` | **R2 預註冊**：判準 A（純 V₄-不變性）vs B（減一）、主裁、收口判據（跑前凍結） |
 | `docs/07_r2_result.md` | **R2 結果**：`m_ρ = [1,0,0,1,2]`、`Σ m_ρ d_ρ = 15`、判準 A 42/60 vs B 41/60 ⟹ `UX1` 條件閉合 |
+| `docs/08_r3_prereg.md` | **R3 預註冊**：三路剛性測試形式定義、預註冊預測（含假配對 B=11）、上游引用紀律自審 |
+| `docs/09_r3_result.md` | **R3 結果**：三路只交於 `{4}`、無恆等 ⟹ `UX2` 判 (ii) 非同構；**上游更正**（`41 = N_d−(B−1)` 屬 M15／M3） |
 | `final_result.md` | 收口摘要＋禁區（已判死路線） |
 
 ```text
-腳本鏈：01（15/15）→ 02（16/16）→ 03（8/8）→ 04（6/6）→ 05（14/14）＝ 59/59 PASS，exit 0
-canonical log：logs/01_reproduce.txt、logs/02_structure.txt、logs/03_scan.txt、logs/04_label.txt、logs/05_branch.txt
-data：data/01_reproduce.json、data/02_structure.json、data/03_scan.json、data/04_label_audit.json、data/05_branch.json
+腳本鏈：01（15/15）→ 02（16/16）→ 03（8/8）→ 04（6/6）→ 05（14/14）→ 06（7/7）＝ 66/66 PASS，exit 0
+canonical log：logs/01_reproduce.txt、02_structure.txt、03_scan.txt、04_label.txt、05_branch.txt、06_rigidity.txt
+              （另 logs/06_rigidity_run1_withfail.txt = 首跑 6/7 留檔）
+data：data/01_reproduce.json … data/05_branch.json、data/06_rigidity.json
 ```

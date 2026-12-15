@@ -170,3 +170,21 @@ scripts/05_branch_invariance.py → logs/05_branch.txt
 ```
 
 新增殘留 `UX5`；`UX1` 閉合。判詞不變：`verdict = negative`。
+
+---
+
+## §八 R3 Session 記錄（2026-12-16）—— `UX2` 判 (ii) 非同構（7/7 PASS）
+
+```text
+★ 開輪先掃上游 ⟹ 揭發本 M 之引用缺陷：41 = N_d − (B−1) 早由 M15 docs/25／docs/28 與 M3 R6 立
+  （M15 更已列 41 之 5 條讀法、並判「25+16」❌）⟹ 已 append 更正（docs/03 §8、docs/04 §6），
+  原創性下修：本 M 對 41 之新增只有 E（能量）與 M（V₄-不變性）。
+scripts/06_r3_rigidity.py：
+  首跑 6/7（U7 引用紀律 FAIL）⟹ 更正後 7/7 ALL PASS（首跑日誌留檔 logs/06_rigidity_run1_withfail.txt）
+  恆等式：Σd=16、Σd²=60、Σd(d−1)=44=N_d、Σ(d−1)=11=L₅、Σ(d−1)²=33=K_tree
+  三路 B=4 皆 = 41；剛性掃 B=1..30 ⟹ 唯一交點 {4}；兩兩相異 28–29 ⟹ 無恆等 ⟹ 非同構
+  E = H 之第二根 B = 11 = L₅（恆等，非巧合），該點 M=0 ⟹ 假配對
+⟹ UX2 判 (ii)：Tier-1 不得因同構升 ✅；新增 UX6（三路同值可否反推 B=4）。
+```
+
+判詞不變：`verdict = negative`；累計 66/66。
