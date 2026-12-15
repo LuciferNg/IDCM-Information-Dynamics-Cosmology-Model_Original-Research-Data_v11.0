@@ -79,10 +79,12 @@
 | `docs/09_r3_result.md` | **R3 結果**：三路只交於 `{4}`、無恆等 ⟹ `UX2` 判 (ii) 非同構；**上游更正**（`41 = N_d−(B−1)` 屬 M15／M3） |
 | `docs/10_r4_prereg.md` | **R4 預註冊**：`B` 之來源測試（V1–V8）、候選集 `D`（A₅ 子群階）、三態判詞 |
 | `docs/11_r4_result.md` | **R4 結果**：`UX6` 判 (ii) 一致性、非獨立來源（循環／範疇／刀鋒）；密度自我更正 1/30 ⟹ 1/8 |
+| `docs/12_r5_prereg.md` | **R5 預註冊**：標籤指派測試（W1–W4）、三態判詞 |
+| `docs/13_r5_result.md` | **R5 結果**：`UX5` 判 (ii) **只導出兩分**；三分標籤屬拼裝；Tier-1 收窄 |
 | `final_result.md` | 收口摘要＋禁區（已判死路線） |
 
 ```text
-腳本鏈：01（15/15）→ 02（16/16）→ 03（8/8）→ 04（6/6）→ 05（14/14）→ 06（7/7）→ 07（7/7）＝ 73/73 PASS，exit 0
-canonical log：logs/01…07（另 logs/06_rigidity_run1_withfail.txt = 首跑 6/7 留檔）
-data：data/01_reproduce.json … data/06_rigidity.json、data/07_b_source.json
+腳本鏈：01（15/15）→ 02（16/16）→ 03（8/8）→ 04（6/6）→ 05（14/14）→ 06（7/7）→ 07（7/7）→ 08（5/5）＝ 78/78 PASS，exit 0
+canonical log：logs/01…08（另 logs/06_rigidity_run1_withfail.txt = 首跑 6/7 留檔）
+data：data/01_reproduce.json … 07_b_source.json、08_label.json
 ```
