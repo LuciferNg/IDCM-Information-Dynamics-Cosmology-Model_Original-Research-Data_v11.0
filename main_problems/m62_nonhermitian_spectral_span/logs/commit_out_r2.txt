@@ -1,0 +1,28 @@
+[main c5e8720] M62 R2 殘留攻堅：R62-a 判閉（定理 G）＋ R62-c 判死（整數牆）
+ 31 files changed, 1853 insertions(+), 5 deletions(-)
+ create mode 100644 main_problems/m62_nonhermitian_spectral_span/data/10_r62a_metric.json
+ create mode 100644 main_problems/m62_nonhermitian_spectral_span/data/11_r62c_counts.json
+ create mode 100644 main_problems/m62_nonhermitian_spectral_span/data/11b_probe.json
+ create mode 100644 main_problems/m62_nonhermitian_spectral_span/data/12_audit_r2.json
+ create mode 100644 main_problems/m62_nonhermitian_spectral_span/docs/06_prereg_r2.md
+ create mode 100644 main_problems/m62_nonhermitian_spectral_span/docs/07_r62a_metric_no_go.md
+ create mode 100644 main_problems/m62_nonhermitian_spectral_span/docs/08_r62c_state_count.md
+ create mode 100644 main_problems/m62_nonhermitian_spectral_span/logs/09_doc_data_r2.txt
+ create mode 100644 main_problems/m62_nonhermitian_spectral_span/logs/10_r62a.txt
+ create mode 100644 main_problems/m62_nonhermitian_spectral_span/logs/10_r62a_r2.txt
+ create mode 100644 main_problems/m62_nonhermitian_spectral_span/logs/11_r62c.txt
+ create mode 100644 main_problems/m62_nonhermitian_spectral_span/logs/11_r62c_r2.txt
+ create mode 100644 main_problems/m62_nonhermitian_spectral_span/logs/11_r62c_r3.txt
+ create mode 100644 main_problems/m62_nonhermitian_spectral_span/logs/11b_probe.txt
+ create mode 100644 main_problems/m62_nonhermitian_spectral_span/logs/12_audit_r2.txt
+ create mode 100644 main_problems/m62_nonhermitian_spectral_span/logs/12_audit_r2b.txt
+ create mode 100644 main_problems/m62_nonhermitian_spectral_span/logs/12_audit_r2c.txt
+ create mode 100644 main_problems/m62_nonhermitian_spectral_span/logs/13_register_r2.txt
+ create mode 100644 main_problems/m62_nonhermitian_spectral_span/logs/14_handoff_r2.txt
+ create mode 100644 main_problems/m62_nonhermitian_spectral_span/logs/commit_msg_r2.txt
+ create mode 100644 main_problems/m62_nonhermitian_spectral_span/scripts/10_r62a_metric.py
+ create mode 100644 main_problems/m62_nonhermitian_spectral_span/scripts/11_r62c_count_scan.py
+ create mode 100644 main_problems/m62_nonhermitian_spectral_span/scripts/11b_probe_free_family.py
+ create mode 100644 main_problems/m62_nonhermitian_spectral_span/scripts/12_audit_r2.py
+ create mode 100644 main_problems/m62_nonhermitian_spectral_span/scripts/13_register_r2.py
+ create mode 100644 main_problems/m62_nonhermitian_spectral_span/scripts/14_handoff_m30_r2.py
