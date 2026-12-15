@@ -3,7 +3,12 @@
 ## 狀態
 
 🔴 **已收口（2026-12-15）** — `state = closed`，`verdict = negative`（判 (b) ＋ (c) 發還）。
-4 支腳本 **150/150 PASS**（30＋44＋25＋51）；判詞見 `final_result.md`、`docs/04_closeout.md`。
+4＋1 支腳本 **175/175 PASS**（30＋44＋25＋51＋25）；判詞見 `final_result.md`、`docs/04_closeout.md`。
+
+> **追加（2026-12-15 晚）**：`N = M_Pl R_world` 並非未知 —— `V_Λ = 2 ln N + 2 ln(8π/√base)`（差 0.004%）、
+> `ρ_Λ = M_Pl,unred⁴ e^{−V_Λ}`（差 0.02%）⟹ 率層數值障礙 = 「V_Λ 之地位」；判詞 (b) 只由腿 2／腿 3 承擔。
+> 並判：**真空能缺口 ≠ M₀ 標度缺口**（差 `M_Pl/M₀ = 4.376e20`）；唯一未推之無量綱數 = `M₀/M_Pl = 1.146e−20`。
+> 詳 `docs/05_vacuum_m0_sector_map.md`、`scripts/06`（25/25）。
 
 > 開檔（2026-12-14）時狀態為「🟡 只開不推，零推導」。本節已取代之（原文見 git 歷史）。
 
@@ -69,8 +74,10 @@ H55-3  Jacobian rank = 1（u=ln N 下 (ln mono, ln ρ_Λ) 影像係曲線）⟹ 
 | `docs/01_dim_gate.md` | 維度閘：錨基底唯一／+ℏ,c 不唯一／負控制 |
 | `docs/02_conservation_law.md` | 守恆式候選、tick 計數、dof 帳 |
 | `docs/03_identity_measurability.md` | TC4 同一性（Jacobian rank）＋ TC5 可測性 |
-| `docs/04_closeout.md` | 判詞、保留成果 `TR1–TR6`、交接 `ZZ1–ZZ3`、殘留 `TZ1–TZ4`、覆蓋表、禁區自核 |
+| `docs/04_closeout.md` | 判詞、保留成果 `TR1–TR6`、交接 `ZZ1–ZZ3`、殘留 `TZ1–TZ4`、覆蓋表、禁區自核｜§8 追加更正 |
+| `docs/05_vacuum_m0_sector_map.md` | 扇區對賬：真空能（CC）vs M₀ 標度是否同一條（追加輪） |
 | `scripts/01–04` | 30/30、44/44、25/25、51/51（審計） |
+| `scripts/06` | 25/25（扇區對賬：`V_Λ ↔ N` 恆等、`N_CC/N_O38 = M_Pl/M₀`） |
 | `data/`、`logs/` | 四對 JSON ＋ txt（`script`↔`data`↔`log` 逐項對齊） |
 
 ## 依賴

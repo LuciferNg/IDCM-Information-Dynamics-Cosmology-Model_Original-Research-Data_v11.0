@@ -84,6 +84,26 @@ if "150/150" not in log2:
     run("note", "--pid", PID, "--ref", REF_BASE + "/docs/01_dim_gate.md",
         "--note", "更正（append-only）：總檢查數 147→150（scripts/01 30/30，加入 D5.8 殘差歸因："
         "證 1.2% 殘差非捨入，屬上游 Λ_eff/O62 1.07%＋Ω_Λ/O39 0.20% 族）。判詞不變。")
+# --- append-only 追加：扇區對賬（docs/05、scripts/06）---
+log3 = log_now()
+if "扇區對賬" not in log3:
+    run("note", "--pid", PID, "--ref", REF_BASE + "/docs/05_vacuum_m0_sector_map.md",
+        "--note", "追加（扇區對賬 25/25）：V_Λ = 2 ln N + 2 ln(8π/√base)（差 0.004%）、"
+        "ρ_Λ = M_Pl⁴e^{−V_Λ}（0.02%）⟹ N=M_Pl R_world 非未知，docs/04 §1 腿1 歸組過寬已更正，"
+        "判 (b) 改由腿2/腿3 承擔。真空能缺口 ≠ M₀ 標度缺口（差 M_Pl/M₀=4.376e20）；"
+        "唯一未推無量綱數 = M₀/M_Pl=1.146e−20。總計 175/175。")
 else:
-    print("[skip] 150/150 更正 note 已存在")
+    print("[skip] 扇區對賬 note 已存在")
+print(log_now())
+
+# --- ZZ1 之更正（扇區拆分）→ 再交 M56（append-only；唔改 M56 任何檔）---
+log4 = log_now()
+if "ZZ1 更正" not in log4:
+    run("handoff", "--pid", PID, "--target-pid", "M56", "--ref", REF_BASE + "/docs/05_vacuum_m0_sector_map.md",
+        "--note", "ZZ1 更正（append-only）：GN-A 之『零錨五處 = 一缺口』須拆兩條 —— "
+        "① 真空／引力扇區 N_CC ≡ M_Pl R_world：已辨識，N_CC = (√base/8π)e^{V_Λ/2}（−0.62%），"
+        "即缺口 = V_Λ 之地位（O240），非新未知；② 質量扇區 N_O38 = M₀/(ħω) = 1.8019e40（M30）："
+        "真缺口。兩者差 M_Pl/M₀ = 4.376e20（代數恆等）⟹ 不可併成一項。")
+else:
+    print("[skip] ZZ1 更正 handoff 已存在")
 print(log_now())

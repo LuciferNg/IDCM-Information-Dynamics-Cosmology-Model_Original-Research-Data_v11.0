@@ -1,0 +1,156 @@
+{
+  "script": "06_vacuum_m0_sector_map",
+  "mp_dps": 40,
+  "inputs": {
+    "V_Lambda": 283.0821,
+    "N_O38": 1.8018823340071709e+40,
+    "omega_kmsmpc": 72.590027,
+    "M_Pl_red": 2.435323e+18,
+    "M_Pl_unred": 1.22089e+19
+  },
+  "N_red": 1.5727670083838172e+60,
+  "N_unred": 7.884685164414407e+60,
+  "N_pred_from_V": 1.5630137769198284e+60,
+  "N_pred_rel_dev": -0.006201319974286084,
+  "rho_GeV4": 2.5447141674256e-47,
+  "rho_from_V": 2.54514301313041e-47,
+  "M0_GeV": 0.027900925368405525,
+  "M0_over_MPl": 2.2852939550987824e-21,
+  "ratio_N_unred_over_NO38": 4.375804688023002e+20,
+  "ratio_MPl_over_M0": 4.375804687046375e+20,
+  "verdict": {
+    "CC_vs_M0_same": false,
+    "relation": "N_CC/N_O38 = M_Pl/M₀ = 4.376e20（代數恆等）",
+    "unknowns": "有量綱輸入 2（M_Pl≡ω_ring, M₀）；無量綱未知 1（M₀/M_Pl）",
+    "conditional": "V_Λ 之地位決定真空扇區是否閉環；不影響「兩者不同一條」"
+  },
+  "checks": [
+    {
+      "tag": "V1.1 N_red = 1.5728e60",
+      "pass": true,
+      "detail": "N_red=1.572767e+60"
+    },
+    {
+      "tag": "V1.2 N_unred = R_world/l_Pl,unred = 7.886e60（O38 族 N_IDCM）",
+      "pass": true,
+      "detail": "N_unred=7.884685e+60"
+    },
+    {
+      "tag": "V1.3 √(8π) = N_unred/N_red（純約定因子；常數 7 位 ⟹ tol 1e−5）",
+      "pass": true,
+      "detail": "ratio=5.013257 vs √(8π)=5.013257"
+    },
+    {
+      "tag": "V2.1 ρ_Λ = M_Pl,unred⁴·e^{−V_Λ}（rel < 2%）",
+      "pass": true,
+      "detail": "2.545143e-47 vs 2.544714e-47（0.02%）"
+    },
+    {
+      "tag": "V2.2 V_Λ = 283.0821 = B⟨W⟩²+L₆+19+Δ 之結構組成（數值核）",
+      "pass": true,
+      "detail": "246+18+19+0.0821 = 283.0821"
+    },
+    {
+      "tag": "V3.1 N_pred / N_meas = 1 ± 1%",
+      "pass": true,
+      "detail": "N_pred=1.563014e+60 vs N_meas=1.572767e+60（-0.620%）"
+    },
+    {
+      "tag": "V3.2 等價寫法：V_Λ = 2 ln N_red + 2 ln(8π/√base)（誤差 <0.5，即 <0.18%）",
+      "pass": true,
+      "detail": "右邊 = 283.0945 vs V_Λ = 283.0821"
+    },
+    {
+      "tag": "V3.3 ⟹ 若 O240 成立，N 唔係未知數（係 V_Λ 之另一寫法）",
+      "pass": true,
+      "detail": "殘差 -0.620% 全部落在 ρ_Λ 之 1% 級殘差內"
+    },
+    {
+      "tag": "V4.1 M₀ = N_O38·ħω_ring = 0.02790 GeV（27.90 MeV）",
+      "pass": true,
+      "detail": "M₀=0.027901 GeV"
+    },
+    {
+      "tag": "V4.2 N_O38 = 1.8018823340071709e40（M30 README 逐位）",
+      "pass": true,
+      "detail": "1.8018823340071709e+40"
+    },
+    {
+      "tag": "V5.1 N_unred/N_O38 = M_Pl,unred/M₀（rel<1e−6；常數 7 位）",
+      "pass": true,
+      "detail": "4.375804688e+20 vs 4.375804687e+20"
+    },
+    {
+      "tag": "V5.2 該比值 = 4.376e20（N_CC 比 N_O38 大 20 個數量級）",
+      "pass": true,
+      "detail": "4.375805e+20"
+    },
+    {
+      "tag": "V5.3 恆等之來源：R·ω = c = 1 ⟹ M_Pl R ħω = M_Pl ħ ⟹ 兩數只差 M_Pl/M₀",
+      "pass": true,
+      "detail": "代數，非數值巧合"
+    },
+    {
+      "tag": "V6.1a M₀/M_Pl(約化) = 1.146e−20（唯一未推之無量綱數）",
+      "pass": true,
+      "detail": "1.145677e-20"
+    },
+    {
+      "tag": "V6.1b M₀/M_Pl(未約化) = 2.285e−21（同一數，另一約定）",
+      "pass": true,
+      "detail": "2.285294e-21"
+    },
+    {
+      "tag": "V6.2 真空扇區無量綱內容 = {V_Λ, base, Ω 家族} ⟹ 0 個未知（若 O240）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "V6.3 有量綱輸入 = 2（M_Pl≡ω_ring｜M₀），無量綱未知 = 1（M₀/M_Pl）",
+      "pass": true,
+      "detail": "與 M30 README「有量綱輸入總數 = 2」一致"
+    },
+    {
+      "tag": "V6.4 N_O38 唔係第三個獨立未知：N_O38 = N_CC·(M₀/M_Pl)",
+      "pass": true,
+      "detail": "1.000000e+00"
+    },
+    {
+      "tag": "V7.1 N_CC 與 N_O38 同量級？ 否（差 4.376e20）",
+      "pass": true,
+      "detail": "ratio=4.3758e+20"
+    },
+    {
+      "tag": "V7.2 ⟹ 「CC 缺口 = M₀ 缺口」在同一條之講法【否證】",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "V8.1 N_O38 應 = N_CC？ 否",
+      "pass": true,
+      "detail": "N_O38/N_CC = 2.2853e-21"
+    },
+    {
+      "tag": "V8.2 ⟹ 兩扇區唔可以合併成一條（質量扇區確有一個額外輸入）",
+      "pass": true,
+      "detail": "M₀/M_Pl = 2.2853e-21"
+    },
+    {
+      "tag": "V9.1 若 O240 之 V_Λ 成立 ⟹ 真空扇區閉環、M₀ 扇區未閉環（1 條缺口）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "V9.2 若 V_Λ 非結構 ⟹ N 回歸未知 ⟹ 兩扇區各有 1 未知（2 條）",
+      "pass": true,
+      "detail": "條件式；本 M 不裁 O240 之地位（屬 v10 O240 原記錄）"
+    },
+    {
+      "tag": "V9.3 無論哪一讀法，「CC 與 M₀ 同一條」都唔成立",
+      "pass": true,
+      "detail": "只因兩者相差 M_Pl/M₀ 呢個數"
+    }
+  ],
+  "pass": 25,
+  "total": 25
+}
