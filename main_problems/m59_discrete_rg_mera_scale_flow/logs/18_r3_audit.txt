@@ -1,0 +1,25 @@
+== M59/18 R3 L3 文檔交叉核 ==
+  PASS L3 data/17 result = 14/14  14/14
+  PASS L3 docs/08 8100 ← data/17:summary.A.sup_A  in_doc=True dev=0.0e+00
+  PASS L3 docs/08 含 6.909（純文檔值：dex 差）
+  PASS L3 docs/08 6.4169538e9 ← data/17:summary.A.X0  in_doc=True dev=4.4e-09
+  PASS L3 docs/08 10.241181 ← data/17:summary.A.ratio  in_doc=True dev=2.7e-08
+  PASS L3 docs/08 84.91510794 ← data/17:summary.B.D_need  in_doc=True dev=5.9e-11
+  PASS L3 docs/08 4.1697 ← data/17:summary.B.best_dev  in_doc=True dev=1.2e-06
+  PASS L3 docs/08 41.7 ← data/17:summary.B.dev_over_tol  in_doc=True dev=7.3e-05
+  PASS L3 docs/08 8,832 ← data/17:summary.C.N  in_doc=True dev=0.0e+00
+  PASS L3 docs/08 0.038 ← data/17:summary.C.lambda  in_doc=True dev=2.1e-03
+  PASS L3 docs/08 5.11 ← data/17:summary.C.near_noncirc_dev  in_doc=True dev=3.2e-05
+  PASS L3 docs/08 0.084892 ← data/17:summary.B.dist_int  in_doc=True dev=1.2e-06
+  PASS L3 docs/07 含 A1–A4／B1–B2／C／E1–E3 判據
+  PASS L3 docs/07 §5 勘誤（E1–E5b 六條）
+  PASS L3 docs/07 方向性聲明（修正單向）
+  PASS L3 docs/08 有 Scope 段（§六）
+  PASS L3 docs/08 殘留 DE1–DE3
+  PASS L3 docs/08 明示循環判為【符號證】
+  PASS L3 循環判一致（A3 非循環=0、C 非循環=0）  A3=0｜C=0
+  PASS L3 A3 之 4 個命中皆標循環  ['symbolic:c**2', 'symbolic:c**2', 'symbolic:1', 'symbolic:1']
+  PASS L3 C 之命中皆帶符號理由（c／c²／1）  ['symbolic:c', 'symbolic:c', 'symbolic:c**2', 'symbolic:c**2']
+  PASS L3 文檔引用腳本存在  refs=['17']
+
+RESULT 22/22 PASS

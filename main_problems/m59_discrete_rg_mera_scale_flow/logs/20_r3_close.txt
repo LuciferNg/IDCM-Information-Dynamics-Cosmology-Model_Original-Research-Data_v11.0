@@ -1,0 +1,8 @@
+[state] open ｜[round] R3
+$ register.py close --pid ('M59',) …
+M59 closed  verdict=falsified  state=closed
+$ register.py rebuild () …
+imported 6366 events from /home/wsl/Projects/IDCM-Original/problem_register/register.jsonl
+rebuild done - run: register.py status
+M59 in check: （無 —— 零 drift）
+HARD DRIFT: ['HARD DRIFT: 23']

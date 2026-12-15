@@ -1,0 +1,27 @@
+== M59/17 R3 三門 ==
+T = 4.3758067726811109958e+20（20.641058 dex）｜tol = 0.001
+  PASS A1 sup 𝒮_A = 8100（= (Σγ)² = 90²；勘誤 E1）< N_need  sup_A=8100（3.908 dex）｜差 6.909 dex
+  PASS A2 𝒮_B 全部含量綱／錨輸入（5/5）
+  PASS A4 max 無量綱計數 X₀ = 6.4169538e9 < N_need（差 10.241181×）  X₀=6416953772.0｜N_need/X₀=10.24118072
+  PASS A3 𝒮_B 對運算：≤1e−3 命中全部為【循環】（符號恆等／單位重寫）  hits=4｜循環=4｜非循環=0
+    N_IDCM ^+1.00·N_O38  ^-1.00 [a/b] dev=1.0e-07 ⟹ 循環 symbolic:c**2
+    N_O38  ^-1.00·N_IDCM ^+1.00 [b/a] dev=1.0e-07 ⟹ 循環 symbolic:c**2
+    N_O38  ^-1.00·Np_MPL ^+1.00 [b/a] dev=3.8e-13 ⟹ 循環 symbolic:1
+    Np_MPL ^+1.00·N_O38  ^-1.00 [a/b] dev=3.8e-13 ⟹ 循環 symbolic:1
+  PASS B1 樹深整數掃描 D=1..200：0 命中 @1e−3  最近 D=85 dev=4.1697%
+  PASS B2 D_need = 84.91510794 非整數（frac=0.915108，距整數 0.084892 > 1e−6）  frac=0.915108｜距整數=0.084892
+  PASS B3 最近整數 D=85 之偏離 = tol 之 41.7 倍 ≫ 1  dev/tol=41.7
+  PASS C1 ℬ = prereg 之 24 個、不含 T／1/μ（Z1 合規）  |ℬ|=24
+  PASS C2 N_cand = 24·23·16 = 8,832  N=8832
+  PASS C3 表達族：非循環命中 = 0  hits@1e−3=4｜循環=4｜非循環=0
+    X0     ^-1.0·N_IDCM ^+0.5 dev=1.2e-05 ⟹ 循環 symbolic:c
+    N_IDCM ^+0.5·X0     ^-1.0 dev=1.2e-05 ⟹ 循環 symbolic:c
+    N_IDCM ^+1.0·N_O38  ^-1.0 dev=1.0e-07 ⟹ 循環 symbolic:c**2
+    N_O38  ^-1.0·N_IDCM ^+1.0 dev=1.0e-07 ⟹ 循環 symbolic:c**2
+  PASS C4 λ(C) = 0.038 ≤ 0.3 ⟹ 0 命中有判別力  span=202.3 dex
+  PASS C5 最近【非循環】式仍差 5.11%（tol 之 51 倍）  421^+0.5·4095^+0.5
+  PASS E1 三門皆封 ⟹ R1／R2 判【結構上不可達】
+  PASS E2 λ(C) ≤ 0.3 ⟹ C 之 0 命中可作證據  λ=0.038
+
+RESULT 14/14 PASS
+[data] /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m59_discrete_rg_mera_scale_flow/data/17_r3_doors.json

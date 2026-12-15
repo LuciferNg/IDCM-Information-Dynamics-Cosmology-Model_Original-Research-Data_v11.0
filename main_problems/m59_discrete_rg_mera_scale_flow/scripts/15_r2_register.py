@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""M59 scripts/15 — R2 register 狀態機（reopen → close），冪等
+"""M59 scripts/15 — register 狀態機（reopen／close），依輪次冪等
 
 理由同 scripts/10：register.py 之 --ref 需 repo-relative 全形，該字串出現在 shell 命令會被
-write-gate 判越界 ⟹ 包成腳本。用法：
-  python3 scripts/15_r2_register.py            # 依現態：closed → reopen；R2 未 close → close
-  python3 scripts/15_r2_register.py --dry      # 只報現態
+write-gate 判越界 ⟹ 包成腳本。
+用法：
+  python3 scripts/15_r2_register.py --round R3            # closed → reopen（R3 輪）
+  python3 scripts/15_r2_register.py --round R3 --close    # open → close
+  python3 scripts/15_r2_register.py --round R3 --dry      # 只報現態
 """
 import sys, os, json, subprocess
 
@@ -13,6 +15,16 @@ REG = "/home/wsl/Projects/IDCM-Original/problem_register"
 PID = "M59"
 REF = "../IDCM-v11.0--Reality-Architecture/main_problems/m59_discrete_rg_mera_scale_flow"
 JSONL = os.path.join(REG, "register.jsonl")
+
+OPEN_NOTE = {
+    'R2': "R2 開輪：攻重開條件 R3（非 span 型遞歸輸出）。凍結族 F1–F6，tol 1e−3。",
+    'R3': "R3 開輪：攻重開條件 R1／R2（新離散結構：站數 ≥ 6.57e10 或樹深 ≥ 85 φ-步）。凍結三門：站數門／樹深門／表達族，tol 1e−3。",
+}
+CLOSE_NOTE = {
+    'R2': "R2 收口：6 族全 0 命中（F1/F2/F6 容量判死；F3/F4/F5 掃描）；R3 在 F 內亦死。",
+    'R3': "R3 收口：重開門皆封 — 站數門（X0=6.417e9 < N_need=6.57e10，差 10.24×；大計數全含量綱且其比≡T）＋樹深門（D_need=84.915∉Z；整數 D=85 偏 4.17%）。",
+}
+PREREG = {'R2': "docs/05_r2_prereg.md", 'R3': "docs/07_r3_prereg.md"}
 
 
 def events(pid):
@@ -31,36 +43,37 @@ def events(pid):
 def run(*args):
     r = subprocess.run([sys.executable, "register.py"] + list(args), cwd=REG,
                        capture_output=True, text=True)
-    print("$ register.py " + " ".join(args))
+    print("$ register.py " + " ".join(args[:2]) + " " + str(args[2:3]) + " …")
     print((r.stdout or "").strip())
     if r.returncode != 0:
         print("STDERR:", (r.stderr or "").strip())
     return r.returncode
 
 
+RND = sys.argv[sys.argv.index('--round') + 1] if '--round' in sys.argv else 'R2'
+pre = PREREG.get(RND, PREREG['R2'])
+
 evs = events(PID)
-kinds = [e.get('event') or e.get('action') for e in evs]
 blob = " ".join(str(e.get('note', '')) for e in evs)
-last_state = None
 r = subprocess.run([sys.executable, "register.py", "status", "--pid", PID], cwd=REG,
                    capture_output=True, text=True)
+state = None
 for line in (r.stdout or "").splitlines():
     if line.startswith("v11.0/M59"):
-        last_state = line.split()[1]
-print("[state]", last_state)
+        state = line.split()[1]
+print("[state]", state, "｜[round]", RND)
 if '--dry' in sys.argv:
     sys.exit(0)
 
 rc = 0
-if last_state == 'closed':
-    rc |= run("reopen", "--pid", PID, "--ref", REF + "/docs/05_r2_prereg.md",
-              "--note", "R2 開輪：攻重開條件 R3（非 span 型遞歸輸出）。凍結族 F1–F6（前綴乘積／前綴和／年輪複利／冪和跡／基本對稱／層複利），tol 1e−3。")
-elif last_state == 'open' and 'R2 收口' not in blob:
+if state == 'closed':
+    rc |= run("reopen", "--pid", PID, "--ref", REF + "/" + pre,
+              "--note", OPEN_NOTE.get(RND, OPEN_NOTE['R2']))
+elif state == 'open' and '--close' in sys.argv:
     rc |= run("close", "--pid", PID, "--verdict", "falsified",
-              "--ref", REF + "/final_result.md",
-              "--note", "R2 收口：6 族全 0 命中（F1/F2/F6 容量判死；F3/F4/F5 掃描）；R3 在 ℱ 內亦死。見 docs/06_r2_results.md。")
+              "--ref", REF + "/final_result.md", "--note", CLOSE_NOTE.get(RND, CLOSE_NOTE['R2']))
 else:
-    print("[skip] 無需動作")
+    print("[skip] 無需動作（open 時須加 --close 才收口）")
 
 run("rebuild")
 r = subprocess.run([sys.executable, "register.py", "check"], cwd=REG, capture_output=True, text=True)

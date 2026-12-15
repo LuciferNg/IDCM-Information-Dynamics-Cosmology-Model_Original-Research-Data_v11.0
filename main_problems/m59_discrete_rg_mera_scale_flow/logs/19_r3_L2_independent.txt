@@ -1,0 +1,14 @@
+== M59/19 R3 L2 獨立重推 (dps=80) ==
+  PASS L2-1 N_need = 6.571718328e10  65717183279.5
+  PASS L2-2 D_need = 84.91510794  84.915107935
+  PASS L2-3 X₀ = 6.4169538e9、N_need/X₀ = 10.241181  ratio=10.24118072
+  PASS L2-4 sup 𝒮_A = 8100 < N_need（6.909 dex 差）  6.9092
+  PASS L2-5 N1/N_O38 / T ≡ c**2（free ⊆ {c}）  c**2
+  PASS L2-5 NP/N_O38 / T ≡ 1（free ⊆ {c}）  1
+  PASS L2-5 X0^-1·N1^0.5 / T ≡ c（free ⊆ {c}）  c
+  PASS L2-6 N1/NO 之 |v/T−1| ≤ 0.00001（自然單位下即 T）  1.02e-07
+  PASS L2-6 NP/NO 之 |v/T−1| ≤ 0.00001（自然單位下即 T）  3.84e-13
+  PASS L2-6 X0^-1·N1^0.5 之 |v/T−1| ≤ 0.0001（自然單位下即 T）  1.20e-05
+  PASS L2-7 data/17 = 14/14 且非循環命中 = 0  14/14
+
+RESULT 11/11 PASS
