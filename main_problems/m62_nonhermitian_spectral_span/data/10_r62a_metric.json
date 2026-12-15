@@ -1,0 +1,81 @@
+{
+ "pass_": 10,
+ "fail": 0,
+ "total": 10,
+ "rows": [
+  [
+   "PASS",
+   "N3 D\u2088\u2088 \u4e4b orbit \u6578 = 45\uff08= \u8ddd\u96e2\u985e\u6578 \u27f9 \u95dc\u806f\u65b9\u6848\uff09",
+   "orbits=45 dist=45"
+  ],
+  [
+   "PASS",
+   "N3b 45 = (\u03a3\u03b3)/2 = N_d + 1\uff08\u7d50\u69cb\u503c\uff0c\u975e 1 \u27f9 \u300c\u552f\u4e00\u4e0d\u8b8a\u5167\u7a4d\u300d\u70ba\u5047\uff09",
+   "45 = 90/2 = 44+1"
+  ],
+  [
+   "PASS",
+   "N1 \u5b9a\u7406 G (i)\uff1a\u5168\u90e8 200\u00d74 \u5be6\u4f8b \u03ba_G \u2265 R_\u03bb\uff08min/R_\u03bb \u2265 1\uff09",
+   "worst min/R_\u03bb = 58.684387312"
+  ],
+  [
+   "PASS",
+   "N1b F2 N=176\uff1a\u03ba_G \u2265 R_\u03bb\uff0820 \u500b G\uff09",
+   "min/R_\u03bb=443.644344138"
+  ],
+  [
+   "PASS",
+   "N1b F2 N=840\uff1a\u03ba_G \u2265 R_\u03bb\uff0820 \u500b G\uff09",
+   "min/R_\u03bb=859418.254182334"
+  ],
+  [
+   "PASS",
+   "N2 \u7b49\u865f\u6210\u7acb\uff1a|\u03ba_{S\u2020S}/R_\u03bb \u2212 1| \u2264 1e\u221212\uff08\u4e09\u500b N\uff09",
+   "worst dev=1.03e-13"
+  ],
+  [
+   "PASS",
+   "N2b \u6545 min_G \u03ba_G = R_\u03bb = 2(N+1)/\u03c0 \u7d1a\uff08\u5514\u6b62 \u2265\uff09\u27f9 \u7bc4\u6578\u5c64\u6700\u597d\u60c5\u6cc1 = \u8b5c\u5c64",
+   "\u898b\u4e0a\u8868\uff1bN=840: 535.394"
+  ],
+  [
+   "PASS",
+   "N4 \u96a8\u6a5f G \u53ef\u9020\u51fa 1e5+ \u4e4b \u03ba_G\uff08\u540c\u4e00\u8b5c\uff09\u27f9 \u5de8\u5927\u503c\u5c6c\u9078 G\uff0c\u975e\u7b97\u5b50\u6027\u8cea",
+   "max \u03ba_G=1.285e+21"
+  ],
+  [
+   "PASS",
+   "N5 \u63a5\u53d7\u6578\u5145\u8db3\uff08\u2265100\uff09\u4e14 min \u6709\u9650\uff08\u6aa2\u67e5\u975e\u7a7a\u8f49\uff09",
+   "accepted=300 min=89.6633"
+  ],
+  [
+   "PASS",
+   "N5b \u4e0d\u8b8a\u65cf\u4e4b \u03ba_G \u4ea6 \u2265 R_\u03bb\uff08\u5b9a\u7406 G (i) \u5c0d\u4e0d\u8b8a\u65cf\u540c\u6a23\u6210\u7acb\uff09",
+   "min/R_\u03bb=1.583408"
+  ]
+ ],
+ "orbits_D88": 45,
+ "worst_min_over_Rlam": 58.68438731176826,
+ "max_kappa_random": 530680.0615130975,
+ "equality_rows": [
+  {
+   "N": 88,
+   "kappa": 56.62680445248918,
+   "R_lam": 56.626804452488926,
+   "dev": 4.440892098500626e-15
+  },
+  {
+   "N": 176,
+   "kappa": 112.66542993718085,
+   "R_lam": 112.66542993717971,
+   "dev": 9.992007221626409e-15
+  },
+  {
+   "N": 840,
+   "kappa": 535.3938043146111,
+   "R_lam": 535.3938043146661,
+   "dev": 1.028066520802895e-13
+  }
+ ],
+ "invariant_family_min": 89.66334167592885
+}

@@ -1,0 +1,17 @@
+[current] M62 kinds = ['registered', 'progress', 'handed_off', 'closed', 'reopened']
+$ register.py progress --pid M62 --verdict falsified --ref ~… --note R2：R62-a 判閉 —— 定理 G：∀ 正定內積 G，κ_G(H) ≥ R_λ(H)，min_G κ_G = R_λ（G=S†S 已達 1e−13）；不變內積維數 45（三路）= dof 44 ⟹ 「唯一內積」假。R62-c 判死於整數牆（2^88 容量够，log2T=68.568∉ℤ）；自由指數近命中 4·3^42 dev 0.0218% 但 λ_loc=1.98 ⟹ 噪音。31 檢查 0 FAIL。
+M62 progress  verdict=falsified
+[stderr] [register gate] WARN: note 205 字 > 200（保留全文，上限 2000）
+[exit 0]
+$ register.py close --pid M62 --verdict falsified --ref ~… --note R2 收口：Q4 由定性「描述量」升級為【無條件下界】——任何內積下 reach ≥ 譜層（3.7124 dex），min 恰等於譜層 ⟹ non-Hermitian 永不能供更小標度比。R62-c 死於整數／丟番圖牆（非容量）。全記錄 134 檢查 0 FAIL（R1 103 ＋ R2 31）。總述不變：缺口 = 1 外部量測（M₀ = defect anchor）。
+M62 closed  verdict=falsified  state=closed
+[exit 0]
+
+$ register.py status --pid M62
+version/pid        state     verdict    flags    owner    created    title
+v11.0/M62          closed    falsified  -        -        2026-12-16 非厄米／開放譜能否零參數承載 M_Pl/M₀ 之標度缺口（M59 R9 殘留 EL2）
+
+total=1  closed=1
+
+incoming (0 addressed to M62, **待承接 0**):
+[exit 0]

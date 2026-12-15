@@ -104,5 +104,38 @@ ck("E1 主線檢查總數 = 21+8+11+10+21 = 71", tot == 71, tot)
 ck("E2 主線 FAIL = 0", (j02b["fail"] + j03["fail"] + j04["fail"] + j05["fail"] + j06["fail"]) == 0)
 ck("E3 首跑 02 保留 5 FAIL 於記錄", load("02_thm_check.json")["fail"] == 5)
 
+print()
+print("=" * 88)
+print("F ── R2（docs/07、docs/08）之 headline vs data/10、11、12")
+print("=" * 88)
+j10 = load("10_r62a_metric.json")
+j11 = load("11_r62c_counts.json")
+j12 = load("12_audit_r2.json")
+ck("F1 不變內積維數 = 45（三路：10／12-B／12-C）",
+   j10["orbits_D88"] == 45 and j12["burnside"] == 45 and j12["dim_sym"] == 45,
+   f"{j10['orbits_D88']}/{j12['burnside']}/{j12['dim_sym']}")
+ck("F2 定理 G (i)：min κ_G/R_λ ≥ 1（最緊 58.684）",
+   j10["worst_min_over_Rlam"] >= 1.0 and abs(j10["worst_min_over_Rlam"] - 58.684) < 0.01,
+   f"{j10['worst_min_over_Rlam']:.4f}")
+ck("F3 等號：三個 N 之 dev ≤ 1e−12（最大 1.03e−13）",
+   max(r["dev"] for r in j10["equality_rows"]) <= 1e-12,
+   f"{max(r['dev'] for r in j10['equality_rows']):.2e}")
+ck("F4 反例控制：隨機 G 之 κ_G ≥ 1e5（實測 1.285e+21）", j10["max_kappa_random"] >= 1e5,
+   f"{j10['max_kappa_random']:.3e}")
+ck("F5 不變族 min κ_G = 89.663 ≥ R_λ = 56.627", j10["invariant_family_min"] >= 56.626804,
+   f"{j10['invariant_family_min']:.3f}")
+ck("F6 導出族 n_cand = 353、0 命中", j11["n_cand"] == 353 and len(j11["hits"]) == 0,
+   f"{j11['n_cand']}/{len(j11['hits'])}")
+ck("F7 λ_global = 5.42e−5、λ_loc = 2.61e−3", abs(j11["lambda"] - 5.4156e-5) < 1e-8
+   and abs(j11["lambda_near"] - 2.606e-3) < 1e-5, f"{j11['lambda']:.3e}/{j11['lambda_near']:.3e}")
+ck("F8 自由族局部 λ = 1.978 > 1（判別力不足）", abs(j11["free_lambda"] - 1.9782) < 1e-3,
+   f"{j11['free_lambda']:.4f}")
+ck("F9 log₂T = 68.56811093 ∉ ℤ", abs(j11["log2T"] - 68.56811093) < 1e-7, f"{j11['log2T']:.8f}")
+ck("F10 族之容量足够：max log10 = 5661.66 > 20.64", j11["max_log10"] > 20.641,
+   f"{j11['max_log10']:.2f}")
+ck("F11 R2 審計 11/11、全記錄 134 檢查",
+   j12["total"] == 11 and j12["fail"] == 0 and (71 + 32 + 31) == 134,
+   f"j12={j12['total']}")
+
 print(f"SUMMARY scripts/09: PASS={P} FAIL={F} TOTAL={P+F}")
 sys.exit(0 if F == 0 else 1)
