@@ -1,0 +1,62 @@
+{
+ "result": "9/9",
+ "checks": [
+  {
+   "tag": "Q0 基準 span(C_88) = 1/sin²(π/88)",
+   "ok": true,
+   "detail": "784.9646644424"
+  },
+  {
+   "tag": "Q1 A1：整數通量扭邊界（m=1..87）⟹ span 不變",
+   "ok": true,
+   "detail": "worst 4.57e-13"
+  },
+  {
+   "tag": "Q2 A2：全鍵均勻 ×c ⟹ span 不變（c=0.5/2/7.3）",
+   "ok": true,
+   "detail": "worst 2.89e-15"
+  },
+  {
+   "tag": "Q3′ A3：span(P₈₇)/span(C₈₈) = 4（非 <1；環→徑增益 4×，理論 4N²/π² ÷ N²/π²）",
+   "ok": true,
+   "detail": "P₈₇ = 3066.9335｜C₈₈ = 784.9647｜比值 3.9071"
+  },
+  {
+   "tag": "Q4 A4：bounded 隨機鍵（200 seeds，w∈[1,2]）之最大增益 ≤ 10",
+   "ok": true,
+   "detail": "max = 1.3294（seed 190）；中位 1.2228"
+  },
+  {
+   "tag": "Q5′ B1：弱鍵使環斷成徑 ⟹ span(ε) 飽和至 span(P₈₈) = 4N²/π²（ε ≤ 1e−8 時 dev < 1e−2）",
+   "ok": true,
+   "detail": "ε=1e−10：3137.8583 vs P₈₈(理論) 3138.5250（dev 2.12e-04）；全 9 點皆 ≤ 上界"
+  },
+  {
+   "tag": "Q6′ B1：defect 族之 span 上確界 = span(P₈₈) = 3137.9 ≪ T = 4.376e+20（差 17.1 dex）⟹ 無 ε*",
+   "ok": true,
+   "detail": "T/上確界 = 1.395e+17"
+  },
+  {
+   "tag": "Q7′ B2：weak-link 之 ε 對 span 只作有界調制 ⟹ 無「調 ε 命中 T」之路 ⟹ dof = 0",
+   "ok": true,
+   "detail": "ε 之全值域掃 9 點，span ∈ [948.6, 3137.9]"
+  },
+  {
+   "tag": "Q8 總判：defect 之最大增益 = 0.592 dex（碰 P₈₇）≪ 17.75 dex ⟹ EG1 判死",
+   "ok": true,
+   "detail": "需 10^17.75 ≈ 5.6e17×；實得 ≤ 3.91×"
+  }
+ ],
+ "summary": {
+  "span_clean": 784.9646644424429,
+  "span_path87": 3066.9335110226875,
+  "A4_max_ratio": 1.3294075561474101,
+  "A4_median_ratio": 1.2228062249309986,
+  "eps_star": null,
+  "sup_defect_span": 3137.8583167028028,
+  "span_eps_star": null,
+  "weak_link_saturation": 3137.8583167028028,
+  "gain_dex": 0.5918542536706901,
+  "T": "4.37580677268e+20"
+ }
+}

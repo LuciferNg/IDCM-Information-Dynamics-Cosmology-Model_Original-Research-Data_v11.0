@@ -1,0 +1,13 @@
+== M59/31 R8 L3 文檔交叉核 ==
+  PASS L3 data/30 = 9/9  9/9
+  PASS L3 span(C₈₈) = 784.964664 在 docs/18
+  PASS L3 A4 最大增益 1.3294 在 docs/18
+  PASS L3 P₈₇ = 3066.93（比值 3.907）在 docs/18
+  PASS L3 飽和值 3138.525（4N²/π²）在 docs/18
+  PASS L3 上確界資料一致：sup = 3137.86 ± 2  3137.8583167028028
+  PASS L3 差 17.14 dex 之陳述與 data 一致  17.144 dex
+  PASS L3 docs/17 §6 勘誤 E1–E4
+  PASS L3 docs/18 殘留 EJ1–EJ4
+  PASS L3 文檔引用腳本存在  refs=['30']
+
+RESULT 10/10 PASS

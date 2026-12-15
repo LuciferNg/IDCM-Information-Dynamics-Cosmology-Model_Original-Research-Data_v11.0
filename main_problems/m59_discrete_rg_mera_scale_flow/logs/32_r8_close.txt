@@ -1,0 +1,6 @@
+[state] open ｜[round] R8
+$ register.py close --pid ('M59',) …
+M59 closed  verdict=falsified  state=closed
+$ register.py rebuild () …
+imported 6401 events from /home/wsl/Projects/IDCM-Original/problem_register/register.jsonl
+rebuild done - run: register.py status
