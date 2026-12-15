@@ -38,7 +38,7 @@ print("段 A ── 機械 recount（logs 為準，唔靠記憶）")
 print("=" * 96)
 logmap = {
     "scripts/02": ("logs/02_thm_check.txt", "data/02_thm_check.json"),
-    "scripts/02b": ("logs/02b_thm_check_r4.txt", "data/02b_thm_check.json"),
+    "scripts/02b": ("logs/02b_thm_check_r5.txt", "data/02b_thm_check.json"),
     "scripts/03": ("logs/03_hn_exact_r2.txt", "data/03_hn_exact.json"),
     "scripts/04": ("logs/04_nonnorm_r3.txt", "data/04_nonnorm.json"),
     "scripts/05": ("logs/05_family_scan_r2.txt", "data/05_family_scan.json"),

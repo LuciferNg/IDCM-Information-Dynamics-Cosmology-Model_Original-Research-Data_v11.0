@@ -1,0 +1,8 @@
+M62 補收：文檔-數據一致審計 ＋ data 記錄鍵更正
+
+· 新增 scripts/09_doc_data_crosscheck.py：把 docs/02–05 與 final_result 之 headline 數逐個由
+  data/*.json 重算比對（32 檢查）⟹ 全記錄 103 檢查 0 FAIL（主線 71 ＋ 一致 32）。
+· 修 data 記錄鍵錯（docs/01 §9 D14）：02b 首版 sigma_ratio_T（g=41/60）與 sigma_ratio_H（g=1/88）
+  存成同一對 ⟹ 交叉核比值假 FAIL 1.58；改鍵 sigma_ratio_H_strong／T_strong／H_g188，重跑 r5 21/21。
+· 06 審計 logmap 指向最終跑（02b r5）；06 重跑 21/21、09 32/32。
+· 文件同步：final_result／01_problem_record §九／本記錄 README／repo README（條目＋表格行 103 檢查）。

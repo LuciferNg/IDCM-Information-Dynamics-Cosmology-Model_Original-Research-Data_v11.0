@@ -216,4 +216,9 @@ D13 【相似像 T 之構造錯】02b／04 首版用 `T = np.eye(N) + off-diag 1
     正確像 =【純鄰接】tridiagonal（對角 0，off-diag 1），R_σ(T) = 2(N+1)/π 級（56.627／112.665／224.719／448.813）。
     ⟹ 02b 之 D2 factor 由 7.06e+29 更正為 1.829e+30；04 §1 之 bound/actual 欄重算（全部 ≥1，上界成立）。
     方向：中性（換正確算子；結論方向不變）。
+
+D14 【data 記錄鍵錯】02b 首版把 `sigma_ratio_T`（強耦合 g=41/60 之 T）與 `sigma_ratio_H`（g=1/88 之 H）存成
+    同一對，令 `data/09` 交叉核比值 = 1.58（假 FAIL）。改鍵名 `sigma_ratio_H_strong`／`sigma_ratio_T_strong`／
+    `sigma_ratio_H_g188`，重跑（`logs/02b_thm_check_r5.txt` 21/21）。方向：中性（記錄層；判據不動）。
+    ★ 同時新增 `scripts/09_doc_data_crosscheck.py`（32 檢查）把 docs/02–05 之 headline 數逐個由 data JSON 重算比對。
 ```

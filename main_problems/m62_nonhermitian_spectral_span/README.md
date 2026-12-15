@@ -31,7 +31,7 @@ M59 十輪（385 檢查）之結果：五類厄米載體（Δ^m／Hodge／Dirac�
 5. 判詞 ＋ register（`close --verdict falsified`；handoff → M30）⟹ `final_result.md`
 
 **判**：🔴 falsified（三層獨立）—— 定義層 `R_Re ≤ 2`；容量層 `sup R_λ = 3.7124 dex`（低於厄米 4.2374 dex）；
-層次層範數指數屬描述量（相似不變性 no-go）。**71 檢查 0 FAIL**（含獨立審計 21/21）。
+層次層範數指數屬描述量（相似不變性 no-go）。**103 檢查 0 FAIL**（主線 71 ＋ 文檔-數據一致 32；含獨立審計 21/21）。
 
 ## 硬結果一覽
 
