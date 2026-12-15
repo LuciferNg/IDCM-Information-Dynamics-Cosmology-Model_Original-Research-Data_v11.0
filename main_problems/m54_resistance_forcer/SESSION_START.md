@@ -3,17 +3,20 @@
 <!-- registry
 pid:     M54
 title:   抗性判別層：真空「恆在計算」抑或「有 demand 才計算」（forcer 存在性）
-state:   registered
-verdict: -
+state:   closed
+verdict: negative
 flags:   first-of-kind; ontology; lazy-vs-eager; forcer; no-phi; no-qbism-default
 owner:   M54
 created: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-15
 prereq:  O222（v10 求值語義，唯讀）｜M16｜M2｜M6｜O73 §10｜M50-R13
 source:  調律者 2026-12-14「適當地開v11新M，如有需要可開多個新M把v10/v11的缺口填補，另開一個新M用來整合求解」
 -->
 
 > **狀態**：🟡 已註冊、**只開不推**。零推導、零 scripts、零 docs/數據。由承接 session 執行。
+>
+> **附註（2026-12-15，承接 session）**：本檔所述之「只開不推」狀態已於 2026-12-15 由承接 session
+> 執行完畢並收口（`state = closed`、`verdict = negative`）。原文不動，執行記錄見檔尾 §六。
 
 ---
 
@@ -105,3 +108,67 @@ scripts/01_force_invariants.py  —— 期望：
 下游影響   ：P4／P5／P11／P12 之「應力／釋放」敘事，全部預設真空在動；
             若本 M 判惰性，該批敘事需一併降級（只可 register handoff，禁直接改）
 ```
+
+---
+
+## §六 承接 session 執行記錄（2026-12-15）
+
+```text
+本 session 一次過執行 R1–R5 ＋ audit，六輪 64/64 PASS、0 FAIL、2 claims（已排除於分母）。
+閘：本 thread（147845）roots = m54 目錄 ＋ README.md ＋ problem_register ＋ ~/backups；
+    read_roots = v11 ∪ v10；mode = enforce。活體 BLOCK 實錄：對 m53/__gate_probe.txt → out_of_write_scope。
+```
+
+### 6.1 閘之履行（§二）
+
+```text
+scripts/01_force_invariants.py —— 零 import O222，由 docs 記載獨立重建
+  [A1] 同一三元組 1000 次 → 同值；memo 寫入 = 1                      PASS
+  [A4] 10 000 次交錯前後向 → 值集 = 44；memo 條目 = 44                PASS
+  [A8] 人為多值 force → 同一三元組 5 值 ⟹ A1/A4 必拒                  PASS
+  ＋ Σγ = 90 精確（2·44 − 2·Σcos = 88 + 2）；4sin²(πn/88) ≡ 2 − 2cos(πn/44)
+⟹ 閘開（9/9），入 RA 路線。
+```
+
+### 6.2 五條路線之執行結果（§五 RA1–RA5）
+
+| RA | 內容 | 結果 |
+|:--|:--|:--|
+| RA1 | 凍結 forcer 之可執行形式定義（須與 A1/A4/A8 相容） | ✅ 完成：Φ: 狀態→狀態、純函數、無外部輸入；與 A1/A4/A8 相容（R2 H1/H4） |
+| RA2 | 清點 O222 force 觸發點，分類 demand／自發／未定義 | ✅ 完成：全部觸發點均為 demand 型（O222 機器只有 read／rollback／pop 三種轉移；無自發轉移）。**自發類 = ∅**、**未定義類 = ∅** |
+| RA3 | 由互換律寫「自發交換項」候選（交換率可否為結構常數） | 🔴 **判死**：互換律係互補分解之恆等式（rank 1／核維 1）＋ 交換可逆 ⟹ 無切向量、無箭頭 ⟹ 無速率常數 |
+| RA4 | SSB 時間語義判定（O39 勢能） | ✅ 一次性：λ = 2/123、⟨W⟩² = 123/2 ⟹ μ² = 2 EXACT；V 無 ∂_t ⟹ 參數層極值 |
+| RA5 | 抗性 vs LHV-class 相容性或否證 | ✅ 相容：顯式 LHV（λ = 2I）⟹ \|S\| = 2 EXACT（4/4 n̂）；forcer 之下 C 不變 ⟹ 零簽名 |
+
+### 6.3 判詞（§七 三態之 (b)）
+
+```text
+(b) forcer 不存在 —— 附主定理 T-M54 ＋ 六類被排除算子（N1/N1′/N2/N2′/N3/N5），
+    餘 N4（零判別力）／N6（外加公理，不可導出）。
+★ 附帶：抗性／惰性二分法係假二分（次序只由讀取 ledger 生）。
+```
+
+### 6.4 六條禁區與七項陷阱之逐條履行
+
+```text
+禁① 未重推 O222 規格（只重建 A1/A4/A8 作閘，不改其判詞）；禁② 未寫任何 M50/M51/M53 檔案；
+禁③ 無 φ 冪擬合、無反解、無「深度 2 巧合」；禁④ 未以哲學層結案（§4 之陳述全屬機器語義實測：
+     A4 次序無關 vs A2 Δ_order = 160/120）；禁⑤/⑥ 已於 docs/05 §5 明確區分 LHV-class 與抗性，
+     且 k ≥ 1 未被當抗性已活；禁⑦ 未佔用 m46–m49。
+陷阱① 已分清（LHV-class 只殺非局域關聯資源，唔殺局域持續計算 —— 而後者被本 M 另途判死：
+     有限性 ＋ Der = 0，非由 Bell 推論）；陷阱② A4 之 44 已分清為 memo 上限（並給出飽和定理）；
+陷阱③ k ≥ 1 未被偷渡時間語義（明寫為一次性）；陷阱④ 塌縮數值收斂 ≠ 因果歸屬（已分開處理）；
+陷阱⑤ SSB 一次性 vs 每 tick 已判；陷阱⑥ ω_ring ≠ 生成元（譜非等差，獨立證）；
+陷阱⑦ 已明寫 IDCM 作為宇宙論之損失（docs/08）並 register handoff，未以「實現細節」了事。
+```
+
+### 6.5 產物
+
+```text
+scripts：01_force_invariants / 02_gauge_theorem / 03_generator_nogo / 04_constraint_ssb /
+         05_lhv_compat / 06_audit ＋ m54lib.py
+docs   ：01–09（見 README）
+data   ：01–06 之 JSON（含 pass/fail/checks）
+logs   ：01–06 之完整 stdout
+```
+

@@ -1,0 +1,95 @@
+{
+ "pass": 9,
+ "fail": 0,
+ "claims": 0,
+ "checks": [
+  {
+   "tag": "[L2]",
+   "name": "n̂ = y   ：max|S|·120 = 240 ⟹ |S| = 2.0（≤ 2）；distinct ⟹ 240 ⟹ |S| = 2.0",
+   "ok": true,
+   "detail": "C ∈ [-104/120, 120/120]"
+  },
+  {
+   "tag": "[L2]",
+   "name": "n̂ = x   ：max|S|·120 = 240 ⟹ |S| = 2.0（≤ 2）；distinct ⟹ 240 ⟹ |S| = 2.0",
+   "ok": true,
+   "detail": "C ∈ [-104/120, 120/120]"
+  },
+  {
+   "tag": "[L2]",
+   "name": "n̂ = z   ：max|S|·120 = 240 ⟹ |S| = 2.0（≤ 2）；distinct ⟹ 240 ⟹ |S| = 2.0",
+   "ok": true,
+   "detail": "C ∈ [-104/120, 120/120]"
+  },
+  {
+   "tag": "[L2]",
+   "name": "n̂ = skew：max|S|·120 = 240 ⟹ |S| = 2.0（≤ 2）；distinct ⟹ 240 ⟹ |S| = 2.0",
+   "ok": true,
+   "detail": "C ∈ [-120/120, 120/120]"
+  },
+  {
+   "tag": "[L2]",
+   "name": "全部 4 個 n̂ 皆 max|S| ≤ 2 EXACT（古典上界；無量子超額）",
+   "ok": true,
+   "detail": "unrestricted = [240, 240, 240, 240] ; distinct = [240, 240, 240, 240]"
+  },
+  {
+   "tag": "[L3]",
+   "name": "顯式 LHV 模型：λ ∈ 2I（120 值）、A(a,λ) = B(a,λ) = K(λ,a) ∈ {±1}（確定性、局部）",
+   "ok": true,
+   "detail": "deterministic = True ; local = True ; |λ| = 120"
+  },
+  {
+   "tag": "[L3]",
+   "name": "貝爾定理 ⟹ 任何此型模型必 |S| ≤ 2 ⟹ 抗性（只移動 λ）不可能產生量子超額",
+   "ok": true,
+   "detail": "observed max|S| = 2.0"
+  },
+  {
+   "tag": "[L5]",
+   "name": "marginal：每個 a 之 Σ_g K(g,a) = 0 ⟹ P(+1) = P(−1) = 1/2 EXACT（零信號）",
+   "ok": true,
+   "detail": "non-zero rows = 0 / 62"
+  },
+  {
+   "tag": "[L6]",
+   "name": "forcer（左乘 h）之下 C 不變 ⟹ CHSH 不變 ⟹ 抗性在貝爾層零簽名",
+   "ok": true,
+   "detail": "5 個 h × 64 對全等 = True"
+  }
+ ],
+ "runs": {
+  "y": {
+   "max_unrestricted_x120": 240,
+   "max_distinct_x120": 240,
+   "C_range": [
+    -104,
+    120
+   ]
+  },
+  "x": {
+   "max_unrestricted_x120": 240,
+   "max_distinct_x120": 240,
+   "C_range": [
+    -104,
+    120
+   ]
+  },
+  "z": {
+   "max_unrestricted_x120": 240,
+   "max_distinct_x120": 240,
+   "C_range": [
+    -104,
+    120
+   ]
+  },
+  "skew": {
+   "max_unrestricted_x120": 240,
+   "max_distinct_x120": 240,
+   "C_range": [
+    -120,
+    120
+   ]
+  }
+ }
+}

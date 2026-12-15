@@ -1,0 +1,71 @@
+{
+ "pass": 9,
+ "fail": 0,
+ "claims": 1,
+ "checks": [
+  {
+   "tag": "[J1]",
+   "name": "Σγ = 90（精確）",
+   "ok": true,
+   "detail": "Σγ = 90"
+  },
+  {
+   "tag": "[J1]",
+   "name": "E_sync = 44 × 123/88 = 123/2 = 61.5 = ⟨W⟩²（O222 B5 I1 重現，精確有理）",
+   "ok": true,
+   "detail": "E_sync = 123/2"
+  },
+  {
+   "tag": "[J1]",
+   "name": "兩者之比例 E_sync/Σγ = 123/180 = 41/60（O39 真空能比，精確）",
+   "ok": true,
+   "detail": "ratio = 41/60"
+  },
+  {
+   "tag": "[J2]",
+   "name": "200 組隨機 σ：m/M₀ + E_sync = Σγ 恆等（互補分解之恆等式，對任意權重成立）",
+   "ok": true,
+   "detail": "identity on ALL configurations = True"
+  },
+  {
+   "tag": "[J3]",
+   "name": "交換序列 ＋ 逆序列完全復原（可逆 ⟹ 冇箭頭、冇單調熵量）",
+   "ok": true,
+   "detail": "invertible = True"
+  },
+  {
+   "tag": "[J2b]",
+   "name": "σ = t·1（t ∈ {0,¼,½,¾,1}）⟹ m/M₀/Σγ = t 取遍 [0,1] ⟹ 任意分配皆可行 ⟹ 律唔選值",
+   "ok": true,
+   "detail": "splits = ['0', '1/4', '1/2', '3/4', '1']"
+  },
+  {
+   "tag": "[J4]",
+   "name": "互換律 = 1 條方程 × 2 變數 ⟹ rank = 1、核維 = 1 ⟹ 流方向未決定 ⟹ 無速率常數（RA3 判死）",
+   "ok": true,
+   "detail": "rank = 1 ; kernel dim = 1 ⟹ 解集 1 維、方向自由"
+  },
+  {
+   "tag": "[J5]",
+   "name": "λ = 2/123、⟨W⟩² = 123/2 ⟹ μ² = 2λ⟨W⟩² = 2 EXACT（V = −μ²|W|² + λ|W|⁴ 之極小條件）",
+   "ok": true,
+   "detail": "μ² = 2"
+  },
+  {
+   "tag": "[J5]",
+   "name": "V(⟨W⟩²) 為極小（7 個鄰近點全部更高）⟹ SSB 條件係參數層極值，唔係軌跡",
+   "ok": true,
+   "detail": "V(123/2) = -123/2 ; 鄰近 8 點全部 > 極小 = True"
+  },
+  {
+   "tag": "[J5]",
+   "name": "V 只含 |W|² 之代數項（無 ∂_t／動能項）⟹ 一次性事件，唔係每 tick（陷阱 ⑤ 封）",
+   "ok": null,
+   "detail": "形式判定：V = −μ²|W|² + λ|W|⁴ 無時間導數；corpus 掃描另見 docs/07 §3"
+  }
+ ],
+ "sigma_gamma": "90",
+ "e_sync": "123/2",
+ "mu2": "2",
+ "ratio": "41/60"
+}

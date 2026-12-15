@@ -1,0 +1,63 @@
+{
+ "pass": 9,
+ "fail": 0,
+ "claims": 0,
+ "checks": [
+  {
+   "tag": "[A1]",
+   "name": "同一三元組 force 1000 次 → 同值；memo 寫入 = 1",
+   "ok": true,
+   "detail": "value mode = 7 ; memo writes = 1"
+  },
+  {
+   "tag": "[A2]",
+   "name": "冷算 == memo 命中（兩張獨立 memo 表逐位相同）",
+   "ok": true,
+   "detail": "mode = 7"
+  },
+  {
+   "tag": "[A3]",
+   "name": "換 ctx = 另一 thunk（key 相異）；舊 memo 條目不動",
+   "ok": true,
+   "detail": "|memo| = 2"
+  },
+  {
+   "tag": "[A4]",
+   "name": "10 000 次交錯前後向 → 值集 = 44；memo 條目 = 44",
+   "ok": true,
+   "detail": "|forward set| = 44 ; |memo| = 44 (expect 44)"
+  },
+  {
+   "tag": "[A8]",
+   "name": "人為多值 force → 單一三元組 5 值 ⟹ A1/A4 必拒",
+   "ok": true,
+   "detail": "|values| = 5 ; A1(broken) = False ; A4(broken) = False"
+  },
+  {
+   "tag": "[Σγ]",
+   "name": "Σγ = 90 精確（2·44 − 2·Σcos(πn/44) = 2·44 + 2）",
+   "ok": true,
+   "detail": "exact = 90 ; 50dps = 90.0"
+  },
+  {
+   "tag": "[Σγ]",
+   "name": "50 dps 數值與精確值一致（independent numeric check）",
+   "ok": true,
+   "detail": "|Σγ − 90| = 1.7106e-49"
+  },
+  {
+   "tag": "[44]",
+   "name": "γ_n = 4sin²(πn/88) 於 n = 1..44 兩兩相異（A4 之「值集 = 44」必要條件）",
+   "ok": true,
+   "detail": "distinct = 44"
+  },
+  {
+   "tag": "[恆等]",
+   "name": "4sin²(πn/88) ≡ 2 − 2cos(πn/44)（M2 譜形與 O222 譜形同一）",
+   "ok": true,
+   "detail": "max dev = 5.3455e-51"
+  }
+ ],
+ "seed": "M54/R1/2026-12-15",
+ "sigma_sha256": "86ed8e35d35cccbf806d55a8813e399576c182288d5e71d320b81d3c1ff6e5b7"
+}

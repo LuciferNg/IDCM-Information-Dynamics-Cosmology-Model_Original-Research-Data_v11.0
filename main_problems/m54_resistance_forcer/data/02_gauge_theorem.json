@@ -1,0 +1,169 @@
+{
+ "pass": 17,
+ "fail": 0,
+ "claims": 0,
+ "checks": [
+  {
+   "tag": "[H1]",
+   "name": "|2T| = 24、|2I| = 120、全部 unit",
+   "ok": true,
+   "detail": "|2T| = 24 ; |2I| = 120"
+  },
+  {
+   "tag": "[H1]",
+   "name": "元素階普查；max ord = 10",
+   "ok": true,
+   "detail": "census = {1: 1, 2: 1, 3: 20, 4: 30, 5: 24, 6: 20, 10: 24} ; max ord = 10"
+  },
+  {
+   "tag": "[H1]",
+   "name": "晶格原生定向軸 = 12 V + 20 F + 30 E = 62（獨立重建 O222 L-SET）",
+   "ok": true,
+   "detail": "V = 12 ; F = 20 ; E = 30 ; total = 62"
+  },
+  {
+   "tag": "[H1]",
+   "name": "群作用封閉於 62 軸集（PERM 全 defined，並且每行係 62 之排列）",
+   "ok": true,
+   "detail": "bijective on axes for all 120 elements = True"
+  },
+  {
+   "tag": "[H2]",
+   "name": "固定 ctx 自治流 g↦h·g 之週期 = ord(h) ≤ 10 < 44（不能覆蓋 44 值集）",
+   "ok": true,
+   "detail": "max orbit = 10 < 44 ⟹ 需 ≥ 44 個相異 ctx"
+  },
+  {
+   "tag": "[H2]",
+   "name": "44、88 ∉ 階集（無元素可生成 44／88 階循環）",
+   "ok": true,
+   "detail": "orders = [1, 2, 3, 4, 5, 6, 10]"
+  },
+  {
+   "tag": "[H3]",
+   "name": "V：|Stab| = 10、|orbit| = 12、等變自映射 2 個、週期 [[1], [2]]",
+   "ok": true,
+   "detail": "fix = 2 ; ×|Stab| = 120"
+  },
+  {
+   "tag": "[H3]",
+   "name": "F：|Stab| = 6、|orbit| = 20、等變自映射 2 個、週期 [[1], [2]]",
+   "ok": true,
+   "detail": "fix = 2 ; ×|Stab| = 120"
+  },
+  {
+   "tag": "[H3]",
+   "name": "E：|Stab| = 4、|orbit| = 30、等變自映射 2 個、週期 [[1], [2]]",
+   "ok": true,
+   "detail": "fix = 2 ; ×|Stab| = 120"
+  },
+  {
+   "tag": "[H3]",
+   "name": "G-等變自治排程之最大週期 ≤ 2 ⟹ 等變排程零新內容（≤ 2 步後純循環）",
+   "ok": true,
+   "detail": "max equivariant period = 2"
+  },
+  {
+   "tag": "[H4]",
+   "name": "memo append-only ＋ 飽和：額外 10⁶ 次 force 之新寫入 = 0（總內容 44 值封頂）",
+   "ok": true,
+   "detail": "|memo| = 44 ; writes = 44 ; extra = 0"
+  },
+  {
+   "tag": "[H5]",
+   "name": "Σ_{q∈2I} R(q) = 0（3×3）⟹ 唯一 G-不變向量 = 0 ⟹ 唯一 G-不變 ctx = rank-0 標量",
+   "ok": true,
+   "detail": "ΣR = 0 = True"
+  },
+  {
+   "tag": "[H5]",
+   "name": "rank-0 ctx 之值 = 45/22 常數 ⟹ res = 1 ⟹ 零判別力",
+   "ok": true,
+   "detail": "value = 2.0454545454545454545 = 45/22"
+  },
+  {
+   "tag": "[H6a]",
+   "name": "左乘 h 為 120 態之雙射（120 × 120 全部 perm）",
+   "ok": true,
+   "detail": "120 bijections = True"
+  },
+  {
+   "tag": "[H6b]",
+   "name": "微觀態真係移動：K(hg,a) ≠ K(g,a) 之配對數 > 0（forcer 非恒等）",
+   "ok": true,
+   "detail": "moved pairs for h = G[0] : 3720 / 7440"
+  },
+  {
+   "tag": "[H6c-1]",
+   "name": "C 對全部 120 個平移不變（每 h 抽 200 對）",
+   "ok": true,
+   "detail": "invariant for 120/120 translations"
+  },
+  {
+   "tag": "[H6c-2]",
+   "name": "C 對 h ∈ {0,1,7,41,113} 之全部 62² = 3844 對逐點不變",
+   "ok": true,
+   "detail": "full-check h = [0, 1, 7, 41, 113] ⟹ 5/5"
+  }
+ ],
+ "order_census": {
+  "1": 1,
+  "2": 1,
+  "3": 20,
+  "4": 30,
+  "5": 24,
+  "6": 20,
+  "10": 24
+ },
+ "axis_counts": {
+  "V": 12,
+  "F": 20,
+  "E": 30
+ },
+ "equivariant": {
+  "V": {
+   "stab": 10,
+   "orbit": 12,
+   "n_fixed": 2,
+   "n_maps": 2,
+   "periods": [
+    [
+     1
+    ],
+    [
+     2
+    ]
+   ]
+  },
+  "F": {
+   "stab": 6,
+   "orbit": 20,
+   "n_fixed": 2,
+   "n_maps": 2,
+   "periods": [
+    [
+     1
+    ],
+    [
+     2
+    ]
+   ]
+  },
+  "E": {
+   "stab": 4,
+   "orbit": 30,
+   "n_fixed": 2,
+   "n_maps": 2,
+   "periods": [
+    [
+     1
+    ],
+    [
+     2
+    ]
+   ]
+  }
+ },
+ "nhat": "y",
+ "C_denominator": 120
+}
