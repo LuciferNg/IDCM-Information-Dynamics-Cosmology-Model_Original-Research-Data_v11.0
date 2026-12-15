@@ -3,44 +3,94 @@ M56/GL1+GL2 — 四態分類帳（主 pid）
   子項 = 94（例外表 15，其餘繼承）
 
 == 四態（互斥；帳務類不計）==
-  S          結構缺口   51
-  D          等數據    7
+  S          結構缺口   53
+  D          等數據    9
   B          BC/外部  3
-  X          已死     17
-  小計（真缺口＋已死） = 78
+  X          已死     16
+  小計（真缺口＋已死） = 81
 == 帳務（非缺口）==
-  A          帳務·state滯後 6
-  A2         帳務·閉合未登記 37
+  A          帳務·state滯後 5
+  A2         帳務·閉合未登記 45
 == 未分類 ==
-  U 待核 11
+  U 待核 1
 
 置信分佈：
-  X    中  3
-  X    高  14
-  S    中  18
-  S    高  33
-  D    中  4
-  D    高  3
-  B    中  1
-  B    高  2
-  A    中  1
+  X    高  16
+  S    高  53
+  D    中  1
+  D    高  8
+  B    高  3
   A    高  5
-  A2   中  15
-  A2   高  22
-  U    低  11
+  A2   中  3
+  A2   高  42
+  U    低  1
 
-待核（置信 中／低）= 53：O102 O108 O109 O111 O115 O117 O119 O129 O13 O140 O141 O149 O15 O152 O153 O154 O156 O158 O17 O18 O183 O187 O188 O189 O199 O20 O202 O21 O22 O227 O23 O24 O25 O250 O29 O41 O47 O48 O49 O57 O58 O67 O77 O78 O81 O9 P13 P14 P15 P5 P6 P7 P9
+待核（置信 中／低）= 5：O129 O141 O17 P15 P7
+原文覆核 = 52 項，其中態／置信變更 50 項：
+   O102     U/低 → X/高
+   O108     U/低 → A2/高
+   O109     U/低 → A2/高
+   O111     S/中 → A2/高
+   O115     S/中 → S/高
+   O117     U/低 → A2/高
+   O119     B/中 → B/高
+   O129     A/中 → A2/中
+   O13      A2/中 → A2/高
+   O140     D/中 → D/高
+   O141     U/低 → A2/中
+   O149     S/中 → S/高
+   O15      A2/中 → A2/高
+   O152     S/中 → S/高
+   O153     A2/中 → S/高
+   O154     D/中 → D/高
+   O156     S/中 → S/高
+   O158     A2/中 → S/高
+   O18      A2/中 → A2/高
+   O183     S/中 → D/高
+   O187     U/低 → S/高
+   O188     S/中 → S/高
+   O189     S/中 → S/高
+   O199     S/中 → S/高
+   O20      A2/中 → S/高
+   O202     S/中 → S/高
+   O21      A2/中 → A2/高
+   O22      A2/中 → A2/高
+   O227     A2/中 → S/高
+   O23      A2/中 → A2/高
+   O24      A2/中 → A2/高
+   O25      A2/中 → A2/高
+   O250     S/中 → S/高
+   O29      S/中 → A2/高
+   O41      S/中 → A2/高
+   O47      A2/中 → A2/高
+   O48      A2/中 → S/高
+   O49      X/中 → S/高
+   O57      U/低 → S/高
+   O58      S/中 → S/高
+   O67      U/低 → A2/高
+   O77      U/低 → A2/高
+   O78      U/低 → A2/高
+   O81      S/中 → S/高
+   O9       S/中 → D/高
+   P13      S/中 → A2/高
+   P14      S/中 → S/高
+   P5       D/中 → D/高
+   P6       X/中 → X/高
+   P9       X/中 → A2/高
 
 == 等數據（D）逐項：儀器／狀態 ==
   O12      ³He/H 原始豐度光譜｜未到精度            ³He/H：模型差 6.16%，觀測誤差 16.5–25.5%（Cooke 2022 最強）⟹ 未達可分辨精度
-  O140     JWST 高z｜已到未消化                FSR 260/261🟢；剩 high-z／JWST 樣本外檢驗
-  O154     高壓合成｜未到                      X₄H₄₀ clathrate（44-cell）預言需高壓合成／常溫超導實驗
+  O140     JWST 高z｜已到·未消化               『🟡 部分閉合 keep open — 4 closed/1 partial/1 registered；高紅移 z>0.8 張力待 JWST
+  O154     高壓合成｜未到                      『🟡 部分閉合 — 結構規則 ✅(16/16)、定量 Tc 🟡(+16%)、盲測 🔮 待驗』
+  O183     A₅ 鏈投影數據｜未到                  『🟡 data-gated — 移交專屬 session』
+  O9       ACT 低ℓ｜未到                    『🟡 部分閉合（O9-A/C/D ✅；O9-B 數據精度不足）』；ACT 最低 ℓ=598 覆蓋唔到 537
   P11      JWST LRD｜已到·未消化              JWST Little Red Dots 光譜已公開（G4 類）；corpus 未消化
   P12      Auger｜已到·未消化                 UHECR：Auger Phase I event list（Zenodo 18024023）＋Xmax/lnA 矩已公開；未消化
-  P5       Auger｜已到·未消化                 晶格應力→UHECR 各向異性；Auger 公開 event list 已到未消化
-  P7       SKA-21cm｜未到                  再電離／τ：Planck τ 已定但無獨立判別力；需 21cm（SKA）
+  P5       JWST LRD｜已到·未消化              『🟢 已閉合(核心)/🟡部分/🔴 等數據』；殘留＝LRD（超流體渦旋）＋創造-吸收鏈 → O173
+  P7       SKA-21cm｜未到                  01_problem_record 只有『狀態追蹤』無結論句；需 21cm
 
 == 已死（X）逐項 ==
+  O102     docs/03_session_closure：『DEFINITIVE — 4 impossible proofs — 12⬠↔su(12) structura
   O130     v9 wavelettoolbox 定量偵測聲稱全失效（φ-ratio 證偽、17/19 諧波=斜坡偽影）；骨架恆等遷移已完成
   O131     v9 stackingtoolbox：公式恆等 dev=0，物理層全失效（H₀=72.59 係 ω_ring 角頻率誤標）
   O132     v9 redshiftevolution：α_evol=15.530 係巡天振幅偽影，頭條結果失效
@@ -54,10 +104,9 @@ M56/GL1+GL2 — 四態分類帳（主 pid）
   O26      全息「軸對齊」預言（G2 溫度＋G3 偏振）被數據否決；框架收窄非死亡
   O35      sin 比值框架已證偽（O136 列 15+ 已死方向，含 O34/O35 sin 框架）
   O36      m∝ω_n 二階自能機制已證偽（同上清單）
-  O49      Σm 數值預言 vs DESI DR2 <0.064 eV 超界 1.52×（G2）⟹ 數值預言已死；標度結構部分（13/13）不救預言
   P4       G6：A₅ 60 節點凍結判準要求 SO coadd ≥50% 天，SO LAT 只 ~40% 天 ⟹ by-construction VOID；另 CMB-S
-  P6       Σm 預言超 DESI DR2 <0.064 eV 1.52×（G2）；但 sin²θ₂₃=0.57298（0.004%）與 JUNO NO 3.3σ 仍活 ⟹
-  P9       946 拍頻無理數：φ 冪族全死（M9 域分離 φ^x∉ℚ(ζ₈₈)，μ/e 428σ）
+  P6       『🟡 探索中未閉合；12D 法全線超 PDG 上限（τ 1.8e4、μ 9e3、e 0.8 eV）⟹ 路線本身失效』；Σm 超 DESI DR2 1.52×
 
 data → /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m56_cross_version_gap_ledger/data/05_states.json
 docs → /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m56_cross_version_gap_ledger/docs/05_ledger_mains.md
+docs → /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m56_cross_version_gap_ledger/docs/10_verify.md

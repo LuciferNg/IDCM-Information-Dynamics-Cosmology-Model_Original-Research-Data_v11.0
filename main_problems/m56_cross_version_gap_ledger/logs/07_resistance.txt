@@ -1,13 +1,13 @@
 M56/GL6 — 抗性指標（分版本；禁合併）
 
 == v10（P/O 系列）==
-  A_v10 外部可殺預言 = 15（待數據 9 ＋ 已觀測判死 6）
-    待數據：O12 O140 O140/k-n-dual-index O154 P1/he3 P11 P12 P5 P7
-    觀測判死：O14 O181 O19 O26 O49 P6
-  B_v10 內生 no-go = 11：O130 O131 O132 O224 O239 O247 O257 O35 O36 O88/composite-dB1-channel P9
+  A_v10 外部可殺預言 = 16（待數據 11 ＋ 已觀測判死 5）
+    待數據：O12 O140 O140/k-n-dual-index O154 O183 O9 P1/he3 P11 P12 P5 P7
+    觀測判死：O14 O181 O19 O26 P6
+  B_v10 內生 no-go = 11：O102 O130 O131 O132 O224 O239 O247 O257 O35 O36 O88/composite-dB1-channel
   C_v10 結構死結 = 1：P4
-  R_v10 = A/B = 15/11 = 1.36
-  外部死亡率 = 6/15 = 40.0%
+  R_v10 = A/B = 16/11 = 1.45
+  外部死亡率 = 5/16 = 31.2%
 
 == v11（M 系列）==
   A_v11 外部可殺預言 = 0（M17 已判零預言；本輪未新增天空預言）
@@ -15,7 +15,7 @@ M56/GL6 — 抗性指標（分版本；禁合併）
     M17 M25 M26 M27 M30 M33 M34 M36 M37 M38 M40 M41 M42 M43 M45 M51 M54 M55 M9
   R_v11 = 0/19 = 0.00
 
-★ 判讀：v10 = 外部可殺為主（R=1.36，外部死亡率 40%）；
+★ 判讀：v10 = 外部可殺為主（R=1.45，外部死亡率 31%）；
         v11 = 純內生（R=0，B=19）⟹ 兩者係相反機器，合併比值無意義（陷阱⑧）。
 
 data → /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m56_cross_version_gap_ledger/data/07_resistance.json

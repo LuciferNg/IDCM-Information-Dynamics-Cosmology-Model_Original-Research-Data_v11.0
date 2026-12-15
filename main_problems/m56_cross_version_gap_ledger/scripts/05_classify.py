@@ -25,6 +25,8 @@ ROOT = os.path.dirname(HERE)
 EVID = os.path.join(ROOT, "data", "03_evidence.json")
 OUT_J = os.path.join(ROOT, "data", "05_states.json")
 OUT_MD = os.path.join(ROOT, "docs", "05_ledger_mains.md")
+VER_J = os.path.join(ROOT, "data", "12_verify.json")
+OUT_VER = os.path.join(ROOT, "docs", "10_verify.md")
 
 # pid: (態, 置信, 判據, 依賴, 儀器/狀態, 帳務附註)
 # 依賴只寫「本項剩餘部分需先有」之 pid（同版本或 v11 M 皆可，v11→v10 方向合法）
@@ -182,6 +184,66 @@ SUB = {
  "O221/L-Lor": ("S", "中", "低能洛倫茲不變性之湧現（將 O140 公理 A2 降為定理）", ["O140", "O221"], "", ""),
 }
 
+# 覆核表（GN1+GN2：53 個置信中／低項之原文覆核結果；判據一律引該記錄原文，只讀不改）
+# 來源：scripts/12_verify.py 之提取（logs/12_verify.txt）＋必要時直讀 docs
+V = {
+ "O102": ("X", "高", "docs/03_session_closure：『DEFINITIVE — 4 impossible proofs — 12⬠↔su(12) structurally impossible』（29/29 PASS）；2 主張已撤回", [], "", "原 U 撤回：有閉合報告"),
+ "O108": ("A2", "高", "SESSION_START：『✅ O108 完全閉合 — 23/23 驗證通過』", [], "", "閉合未登記"),
+ "O109": ("A2", "高", "『🟢 已閉合 — 全部 5 個剩餘問題已解決』（66=Λ²(12)）", [], "", "閉合未登記"),
+ "O111": ("A2", "高", "01_problem_record：『🟢 全面攻堅完成 — 12 scripts, Δ 幾何閉合定理確立』", [], "", "閉合未登記"),
+ "O115": ("S", "高", "『🔴 未開始 — 完備性檢查入口，非單一問題』", [], "", ""),
+ "O117": ("A2", "高", "RESULT.md：『🟢 已閉合（診斷性）— 2026-09-26』", [], "", "閉合未登記"),
+ "O119": ("B", "高", "final_result：『🟡 部分閉合：in-frame 全閉；核心保留=運動學窗口 ✅；全譜 🔴（χ²/dof≈6781）』⟹ 殘留屬框架外", [], "", ""),
+ "O129": ("A2", "中", "『🟡 交回重驗完成（σ_sync=算子；dip 🔴 撤回；算子歸屬 O100/O133/O128）』", [], "", "閉合未登記"),
+ "O13":  ("A2", "高", "『🟢 已閉合 (2026-08-20) — 3/3 子問題全部推導，零自由參數』", [], "", "閉合未登記"),
+ "O140": ("D", "高", "『🟡 部分閉合 keep open — 4 closed/1 partial/1 registered；高紅移 z>0.8 張力待 JWST』", [], "JWST 高z｜已到·未消化", ""),
+ "O141": ("A2", "中", "『🟡 分析完成 — 偏好矩陣已建立，系統性 pattern 已辨識』", [], "", "閉合未登記"),
+ "O15":  ("A2", "高", "『🟢 已閉合』", [], "", "閉合未登記"),
+ "O153": ("S", "高", "『🟡 部分閉合』（原判 A2 撤回：非全閉）", [], "", ""),
+ "O158": ("S", "高", "『🟡 部分閉合（聚類/結構/機制讀法閉合；H/W spin 證據、O35 交接 Q3 開放）』", [], "", ""),
+ "O17":  ("A2", "中", "『🟢 已閉合（M_B 0.10%、Maser 0.01%）；🟡 Phillips α』", [], "", "閉合未登記"),
+ "O18":  ("A2", "高", "『🟢 已閉合』", [], "", "閉合未登記"),
+ "O183": ("D", "中", "『🟡 data-gated — 移交專屬 session』", [], "A₅ 鏈投影數據｜未到", ""),
+ "O187": ("S", "中", "『🔴 開放研討 — 核心開放問題』", [], "", "原 U 撤回：有狀態句"),
+ "O188": ("S", "高", "『🟡 partial（R1 L1–L4 全線落地 21/21 PASS）；誠實殘留：elementwise spin-label 未閉合』", [], "", ""),
+ "O189": ("S", "高", "『🟡 部分閉合（R1；四路線 59/59 PASS）』", [], "", ""),
+ "O199": ("S", "高", "『🔴 未閉合：機制缺口（吸積率閾值 ↔ 譜模條件）；模式分數/滲流/半功率全部已排除』", [], "", ""),
+ "O20":  ("S", "高", "『🟢 已閉合（EE 7/7 零殘差）』但殘留『B lensing ℓ≈887/1145 🔴 未閉合』", [], "", ""),
+ "O202": ("S", "高", "『🟡 部分閉合（B ✅撤銷＋C 條件性；C1 部分／C2·C3·C4 🔴）』", [], "", ""),
+ "O21":  ("A2", "高", "『🟢 已閉合』", [], "", "閉合未登記"),
+ "O22":  ("A2", "高", "『🟢 已閉合』", [], "", "閉合未登記"),
+ "O227": ("S", "高", "『🟡 部分閉合（26 條 tag：✅19／🟡1／🔴6）』", [], "", ""),
+ "O23":  ("A2", "高", "『🟢 已閉合』", [], "", "閉合未登記"),
+ "O24":  ("A2", "高", "『🟢 已閉合』", [], "", "閉合未登記"),
+ "O25":  ("A2", "高", "『🟢 已閉合』", [], "", "閉合未登記"),
+ "O250": ("S", "高", "『📄 已註冊 — 未開始（只註冊、禁推導）』", [], "", ""),
+ "O29":  ("A2", "高", "『✅ 已完成 (2026-08-21)』＋結論『🔴 冇第二結構（移除冷斑族 → p=0.385）』", [], "", "閉合未登記"),
+ "O41":  ("A2", "高", "『🟢 已閉合』", [], "", "閉合未登記"),
+ "O47":  ("A2", "高", "『🟢 已閉合 (2026-08-31)』", [], "", "閉合未登記"),
+ "O48":  ("S", "高", "『🟢 已閉合（主體）— 谷距身份 k=[10,11,9,7] 仍開放』", [], "", ""),
+ "O49":  ("S", "高", "『🟢 結構閉合（M_comp／m₃／Majorana／NO／盲測／機制鏈）；Σm_ν 🟡 生成鏈後果』；DESI DR2 <0.064 ⟹ 數值支超界 1.52×（G2）", [], "", "數值支已死"),
+ "O57":  ("S", "中", "『🔴 未開始 — 機制探索階段（25 份探索文檔）』", [], "", "原 U 撤回"),
+ "O58":  ("S", "高", "『🔴 未開始 — 探索階段（29 份探索文檔）』", [], "", ""),
+ "O67":  ("A2", "高", "『✅ 全部解決 — 5 個開放問題全部閉合』", [], "", "閉合未登記"),
+ "O77":  ("A2", "高", "『🟢 已閉合』", [], "", "閉合未登記"),
+ "O78":  ("A2", "高", "『🟢 已閉合』", [], "", "閉合未登記"),
+ "O81":  ("S", "高", "『🟡 部分閉合；殘餘＝κ 之最終結構值待上游 O37/O38 裁定』", ["O37", "O38"], "", ""),
+ "O9":   ("D", "高", "『🟡 部分閉合（O9-A/C/D ✅；O9-B 數據精度不足）』；ACT 最低 ℓ=598 覆蓋唔到 537", [], "ACT 低ℓ｜未到", ""),
+ "P13":  ("A2", "高", "『🟢 結構閉合（8 scripts PASS）＋🟢 Master Atlas 44×44 全矩陣』", [], "", "閉合未登記"),
+ "P14":  ("S", "高", "『🟡 階段性 closeout；🔴 L0 winding 21 身份未閉合』", [], "", ""),
+ "P5":   ("D", "高", "『🟢 已閉合(核心)/🟡部分/🔴 等數據』；殘留＝LRD（超流體渦旋）＋創造-吸收鏈 → O173", ["O173"], "JWST LRD｜已到·未消化", ""),
+ "P6":   ("X", "高", "『🟡 探索中未閉合；12D 法全線超 PDG 上限（τ 1.8e4、μ 9e3、e 0.8 eV）⟹ 路線本身失效』；Σm 超 DESI DR2 1.52×", [], "", "路線失效"),
+ "P7":   ("D", "中", "01_problem_record 只有『狀態追蹤』無結論句；需 21cm", [], "SKA-21cm｜未到", ""),
+ "P9":   ("A2", "高", "『🟢 已閉合（67/67＋53/53＋21/21＋46/46, 2026-10-17）』（原 X 撤回：φ 冪族屬 M9 另一命題）", [], "", "閉合未登記"),
+ "O149": ("S", "高", "『🟡 部分閉合（θ₁₃ sector 先驗鎖定；中等/大角扇區開放）』；剩餘 δ_CP／A 已發還 O137", ["O137"], "", ""),
+ "O152": ("S", "高", "『🟡 部分閉合 (2026-09-06) — 212/212 全綠（146 驗證＋66 獨立審計）；剩餘 🔴 一節未閉』", [], "", ""),
+ "O154": ("D", "高", "『🟡 部分閉合 — 結構規則 ✅(16/16)、定量 Tc 🟡(+16%)、盲測 🔮 待驗』", [], "高壓合成｜未到", ""),
+ "O156": ("S", "高", "『🟡 部分閉合 — RGE 流解釋已死；殘差＝尺度家修正（θ₂₃ 住 55）；算子機制開放』", [], "", ""),
+ "O183": ("D", "高", "『🟡 data-gated — 移交專屬 session』", [], "A₅ 鏈投影數據｜未到", ""),
+ "O187": ("S", "高", "『🔴 開放研討 — 核心開放問題』", [], "", "原 U 撤回：有狀態句"),
+ "O57":  ("S", "高", "『🔴 未開始 — 機制探索階段（25 份探索文檔）』", [], "", "原 U 撤回"),
+}
+
 RANK = {"X": 0, "S": 1, "D": 2, "B": 3, "A": 4, "A2": 5, "U": 6}
 LABEL = {"S": "結構缺口", "D": "等數據", "B": "BC/外部", "X": "已死",
          "A": "帳務·state滯後", "A2": "帳務·閉合未登記", "U": "未分類"}
@@ -195,15 +257,26 @@ def main():
 
     missing = [r["pid"] for r in mains if r["pid"] not in T]
     rows = []
+    changed = []
     for r in sorted(mains, key=lambda r: r["pid"]):
         pid = r["pid"]
         if pid in T:
             st, conf, judge, dep, inst, acct = T[pid]
+            st0, conf0 = st, conf
+            src = "T:title/register"
         else:
             st, conf, judge, dep, inst, acct = ("U", "低", "未列表 ⟹ 未分類", [], "", "stub")
+            st0, conf0 = st, conf
+            src = "缺漏"
+        if pid in V:
+            st, conf, judge, dep, inst, acct = V[pid]
+            src = "V:原文覆核"
+            if (st0, conf0) != (st, conf):
+                changed.append((pid, st0, conf0, st, conf))
         rows.append({"pid": pid, "態": st, "置信": conf, "判據": judge,
                      "依賴": dep, "儀器/狀態": inst, "帳務": acct,
                      "state": r["state"], "verdict": r["verdict"],
+                     "來源": src, "初判": "%s/%s" % (st0, conf0),
                      "v11n": (r["v11_footprint"] or {}).get("mentions", 0)})
 
     # 子項：例外表優先；否則繼承父態；父已閉合 ⟹ 帳務 A2（子項未同步）
@@ -270,7 +343,11 @@ def main():
     print()
     # 待核清單（置信 中/低）
     lowconf = [r["pid"] for r in rows if r["置信"] != "高"]
+    nV = len([r for r in rows if r["來源"] == "V:原文覆核"])
     print("待核（置信 中／低）= %d：%s" % (len(lowconf), " ".join(lowconf)))
+    print("原文覆核 = %d 項，其中態／置信變更 %d 項：" % (nV, len(changed)))
+    for pid, a, b, c, d in changed:
+        print("   %-8s %s/%s → %s/%s" % (pid, a, b, c, d))
     print()
     # 等數據清單（GL3 原料）
     print("== 等數據（D）逐項：儀器／狀態 ==")
@@ -285,7 +362,10 @@ def main():
 
     json.dump({"mains": rows, "subs": subrows, "counts": cnt,
                "conf": {"%s/%s" % k: v for k, v in conf.items()},
-               "missing": missing, "lowconf": lowconf},
+               "missing": missing, "lowconf": lowconf,
+               "verified": nV,
+               "changes": [{"pid": p, "from": "%s/%s" % (a, b),
+                            "to": "%s/%s" % (c, d)} for p, a, b, c, d in changed]},
               open(OUT_J, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
     # markdown 表
@@ -310,6 +390,37 @@ def main():
     print()
     print("data → %s" % OUT_J)
     print("docs → %s" % OUT_MD)
+
+    # ---- docs/10_verify.md：53 項原文覆核表（原文狀態行 vs 覆核判）----
+    ver = {}
+    if os.path.exists(VER_J):
+        for r in json.load(open(VER_J, encoding="utf-8"))["rows"]:
+            ver[r["pid"]] = r
+    with open(OUT_VER, "w", encoding="utf-8") as fh:
+        fh.write("# M56 · GN1+GN2 原文覆核（53 項置信中／低 → 逐項引原文）\n\n")
+        fh.write("> 由 `scripts/12_verify.py`（提取原文）＋`scripts/05_classify.py`（套用覆核表 V）生成。\n")
+        fh.write("> **判據一律係該記錄自己嘅狀態／結論句**，本 M 只轉記，唔改原檔。\n\n")
+        fh.write("覆核 %d 項；態或置信變更 %d 項；仍待核 %d 項（%s）。\n\n"
+                 % (nV, len(changed), len(lowconf), " ".join(lowconf) or "無"))
+        fh.write("## 變更清單\n\n| pid | 初判 | 覆核後 | 原文狀態句 |\n|:--|:--|:--|:--|\n")
+        rowby = {r["pid"]: r for r in rows}
+        for pid, a, b, c, d in changed:
+            sl = (ver.get(pid, {}) or {}).get("state_line") or "—"
+            fh.write("| `%s` | %s/%s | **%s/%s** | %s |\n"
+                     % (pid, a, b, c, d, sl.replace("|", "/")[:150]))
+        fh.write("\n## 全表（53 項）\n\n| pid | 原文狀態句 | 覆核態 | 置信 |\n|:--|:--|:--|:--|\n")
+        for pid in sorted(ver):
+            r = rowby.get(pid)
+            if r is None:
+                continue
+            sl = (ver[pid].get("state_line") or ver[pid].get("note") or "—")
+            fh.write("| `%s` | %s | %s | %s |\n"
+                     % (pid, sl.replace("|", "/")[:150], r["態"], r["置信"]))
+        fh.write("\n## 仍待核\n\n")
+        for pid in lowconf:
+            r = rowby[pid]
+            fh.write("- `%s`（%s）：%s\n" % (pid, r["態"], r["判據"]))
+    print("docs → %s" % OUT_VER)
     return 0
 
 

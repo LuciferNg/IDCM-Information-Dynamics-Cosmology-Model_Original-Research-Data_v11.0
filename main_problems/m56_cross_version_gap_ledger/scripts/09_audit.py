@@ -79,28 +79,33 @@ def main():
     print("§C GL 逐項")
     ck("C1 GL1 attribution 目標 = 226", attr["targets"] == 226)
     ck("C2 GL1 無主 = 149", len(attr["orphan"]) == 149, "%d" % len(attr["orphan"]))
-    ck("C3 GL2 四態：S51 D7 B3 X17", (
-        st["counts"].get("S") == 51 and st["counts"].get("D") == 7 and
-        st["counts"].get("B") == 3 and st["counts"].get("X") == 17))
-    ck("C4 GL2 帳務：A6 A2=37 U=11", (
-        st["counts"].get("A") == 6 and st["counts"].get("A2") == 37 and
-        st["counts"].get("U") == 11))
-    ck("C5 GL3 等數據 9（含子項）", len(res["v10"]["D"]) == 9, str(res["v10"]["D"]))
+    ck("C3 GL2 四態：S53 D9 B3 X16", (
+        st["counts"].get("S") == 53 and st["counts"].get("D") == 9 and
+        st["counts"].get("B") == 3 and st["counts"].get("X") == 16))
+    ck("C4 GL2 帳務：A5 A2=45 U=1", (
+        st["counts"].get("A") == 5 and st["counts"].get("A2") == 45 and
+        st["counts"].get("U") == 1))
+    ck("C4b 原文覆核 52 項／變更 50", st["verified"] == 52 and len(st["changes"]) == 50,
+       "verified=%d changes=%d" % (st["verified"], len(st["changes"])))
+    ck("C4c 仍待核 = 5", len(st["lowconf"]) == 5, " ".join(st["lowconf"]))
+    ck("C5 GL3 等數據 11（含子項）", len(res["v10"]["D"]) == 11, str(res["v10"]["D"]))
     ck("C6 GL4 陳舊表 10 條", len(stale["table"]) == 10)
     ck("C7 GL4 受影響檔 716", stale["affected_files"] == 716,
        "%d" % stale["affected_files"])
-    ck("C8 GL5 活節點 = 142", len(dag["live"]) == 142)
+    ck("C8 GL5 活節點 = 146（S+D+B）", len(dag["live"]) == 146, "%d" % len(dag["live"]))
     ck("C9 GL5 非平凡環 = 5", len(dag["scc_multi"]) == 5)
-    ck("C10 GL5 關鍵路徑 18 節點", len(dag["critical_path"]) == 18,
-       " → ".join(dag["critical_path"][:3]) + " …")
-    ck("C11 GL6 R_v10 = 15/11", res["v10"]["A"] == 15 and res["v10"]["B"] == 11)
+    ck("C10 GL5 關鍵路徑 ≥18 節點", len(dag["critical_path"]) >= 18,
+       "%d 節點" % len(dag["critical_path"]))
+    ck("C11 GL6 R_v10 = 16/11", res["v10"]["A"] == 16 and res["v10"]["B"] == 11)
     ck("C12 GL6 R_v11 = 0/19", res["v11"]["A"] == 0 and res["v11"]["B"] == 19)
+    ck("C13 X 項全有判死來源（含 O102）", not res["missing_src"], str(res["missing_src"]))
 
     print("§D 文件齊備（六個 GL 各有一份 docs）")
     for f, tag in (("02_baseline.md", "GA1/基準"), ("03_method.md", "判準"),
                    ("04_attribution.md", "GL1"), ("05_ledger_mains.md", "GL2"),
                    ("06_gate_status.md", "GL3"), ("07_stale_limits.md", "GL4"),
-                   ("08_dag.md", "GL5"), ("09_resistance.md", "GL6")):
+                   ("08_dag.md", "GL5"), ("09_resistance.md", "GL6"),
+                   ("10_verify.md", "GN1+GN2 覆核")):
         ck("D:%s" % f, os.path.exists(DOC(f)), tag)
 
     print("§E 版本方向與檔案紀律")

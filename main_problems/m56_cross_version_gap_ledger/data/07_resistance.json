@@ -1,6 +1,6 @@
 {
  "v10": {
-  "A": 15,
+  "A": 16,
   "B": 11,
   "C": 1,
   "D": [
@@ -8,6 +8,8 @@
    "O140",
    "O140/k-n-dual-index",
    "O154",
+   "O183",
+   "O9",
    "P1/he3",
    "P11",
    "P12",
@@ -19,10 +21,10 @@
    "O181",
    "O19",
    "O26",
-   "O49",
    "P6"
   ],
   "endo": [
+   "O102",
    "O130",
    "O131",
    "O132",
@@ -32,13 +34,12 @@
    "O257",
    "O35",
    "O36",
-   "O88/composite-dB1-channel",
-   "P9"
+   "O88/composite-dB1-channel"
   ],
   "struct": [
    "P4"
   ],
-  "R": 1.3636363636363635
+  "R": 1.4545454545454546
  },
  "v11": {
   "A": 0,
@@ -84,7 +85,8 @@
   "O35": "endo:sin 框架已否證(O136)",
   "O36": "endo:m∝ω_n 已否證(O136)",
   "P9": "endo:φ 冪族全死(M9 域分離)",
-  "O88/composite-dB1-channel": "endo:繞數 no-go（3∤88）"
+  "O88/composite-dB1-channel": "endo:繞數 no-go（3∤88）",
+  "O102": "endo:4 impossible proofs（12⬠↔su(12) 結構不可能；29/29 PASS）"
  },
  "missing_src": []
 }

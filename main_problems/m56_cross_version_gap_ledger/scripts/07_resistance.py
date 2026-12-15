@@ -49,6 +49,7 @@ X_SRC = {
  "O36":  "endo:m∝ω_n 已否證(O136)",
  "P9":   "endo:φ 冪族全死(M9 域分離)",
  "O88/composite-dB1-channel": "endo:繞數 no-go（3∤88）",
+ "O102": "endo:4 impossible proofs（12⬠↔su(12) 結構不可能；29/29 PASS）",
 }
 
 

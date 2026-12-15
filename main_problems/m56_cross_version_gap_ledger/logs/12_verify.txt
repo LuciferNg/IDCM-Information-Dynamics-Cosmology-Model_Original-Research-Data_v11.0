@@ -1,0 +1,231 @@
+M56/GN1+GN2 — 待核 53 項原文覆核（只讀）
+
+### O102  [U/低]
+  F: open_problems_fresh/o102_12_pentagons_su12/docs/03_session_closure.md  (key lines 4)
+  S: | 項目 | 狀態 | 備註 |
+  R: - 剩餘 2 pentagons → 0 ΔE=0
+### O108  [U/低]
+  F: open_problems_fresh/o108_vl_mass_spectrum/docs/05_audit_report.md  (key lines 2)
+  S: > **狀態**: ✅ **23/23 全部通過 — 0 錯誤, 0 警告**
+### O109  [U/低]
+  F: open_problems_fresh/o109_lambda2_fermion/docs/02_full_closure.md  (key lines 5)
+  S: > **狀態**: 🟢 **全部 5 個剩餘問題已閉合**
+  C: ## 核心結論
+  R: > **狀態**: 🟢 **全部 5 個剩餘問題已閉合**
+  R: > **來源**: O96 剩餘開放問題 #6
+  R: *🚀 O109 完整閉合 — 66 = Λ²(12) 全部 5 個剩餘問題已解決 — 2026-08-29*
+### O111  [S/中]
+  F: open_problems_fresh/o111_vlambda_residuals/01_problem_record.md  (key lines 9)
+  S: > **狀態**: 🟢 **全面攻堅完成 — 12 scripts, Delta 幾何閉合定理確立**
+  R: # O111 — V_Λ 殘留閉合 (Δ, 19 機制, γ VEV 穩定性)
+  R: > **定位**: O84 剩餘開放問題 — 3 子問題全部攻堅完成, 外加 Delta 模形式閉合
+### O115  [S/中]
+  F: open_problems_fresh/o115_framework_completeness/docs/04_unstarted_inventory.md  (key lines 14)
+  S: > **方法**: 214 個 oNNN 目錄 + 14 個主題目錄全掃描；判準 = ① SESSION_START 狀態行 ② `final_result.md` / `docs/*closure*` 存在性 ③ docs/scripts/data 體量
+  C: ## 結論
+### O117  [U/低]
+  F: open_problems_fresh/o117_dh_line_of_sight/RESULT.md  (key lines 4)
+  S: ## 狀態: 🟢 已閉合（診斷性）— 2026-09-26
+  C: ## 結論
+### O119  [B/中]
+  F: open_problems_fresh/o119_positron_excess/final_result.md  (key lines 7)
+  S: ## 狀態: 🟡 部分閉合（in-frame 全部可攻項已閉合）— 核心保留 = 運動學窗口 ✅；全譜數值閉合 🔴
+  C: ## 結論
+  R: （q_obs = 0.678）且真實 AMS-02 74 點下 χ²/dof ≈ 6781。剩餘開放項（p_CR、次級背景、
+  R: - docs/03_session3_real_data_closure.md（真實數據 + 剩餘開放攻堅，scripts 13-16）
+### O129  [A/中]
+  F: open_problems_fresh/o129_sigma_sync_transition/final_result.md  (key lines 2)
+  S: ## 狀態: 🟡 交回重驗完成 (σ_sync = 算子, 非 dip 位置; dip 🔴 撤回; 算子歸屬 O100/O133/O128)
+  C: ## 結論
+### O13  [A2/中]
+  F: open_problems_fresh/o13_np_ratio_mechanism/final_result.md  (key lines 2)
+  S: ## 狀態: 🟢 已閉合 (2026-08-20) — 3/3 子問題全部推導，零自由參數
+  C: ## 結論
+### O140  [D/中]
+  F: open_problems_fresh/o140_finite_spectral_relativity/final_result.md  (key lines 8)
+  S: ## 狀態: 🟡 部分閉合 (keep open — 6 子項: 4 closed / 1 partial / 1 registered; 高紅移 z>0.8 張力待 JWST)｜最後更新 2026-10-25
+  C: ## 結論
+### O141  [U/低]
+  F: open_problems_fresh/o141_data_source_preference/01_problem_record.md  (key lines 18)
+  S: > **狀態**: 🟡 **分析完成 — 偏好矩陣已建立，系統性 pattern 已辨識**
+  C: **結論：** DESI DR2 BAO 強烈偏好 IDCM (χ²=10.11 vs 23.05, Δχ²=−12.94)。FSR 嘅零參數 D_M/rd 預測 (唔計 DH) 表現良好，但 DH/rd 數值微分係主要限制。
+### O149  [S/中]
+  F: open_problems_fresh/o149_vg_locking/final_result.md  (key lines 5)
+  S: ## 狀態: 🟡 部分閉合（θ₁₃ sector 先驗鎖定；中等/大角扇區開放）
+  C: ## 結論
+  R: - 交叉：O65（γ-ratio 先驗）、O123（δ_PMNS / J 符號）、O137（CKM/PMNS 剩餘項 handoff）
+### O15  [A2/中]
+  F: open_problems_fresh/o15_li7_linearity/final_result.md  (key lines 2)
+  S: ## 狀態: 🟢 已閉合
+  C: ## 結論
+### O152  [S/中]
+  F: open_problems_fresh/o152_numbers_as_operators/final_result.md  (key lines 5)
+  S: ## 狀態: 🟡 部分閉合 (2026-09-06) — 212/212 全綠 (146 驗證 + 66 獨立審計) PASS
+  C: ## 結論
+  R: ## 剩餘 🔴
+### O153  [A2/中]
+  F: open_problems_fresh/o153_legacy_numbers_redig/final_result.md  (key lines 2)
+  S: ## 狀態: 🟡 部分閉合
+  C: ## 結論
+### O154  [D/中]
+  F: open_problems_fresh/o154_rt_superconductor/final_result.md  (key lines 4)
+  S: ## 狀態: 🟡 部分閉合 — 結構規則 ✅ (16/16), 定量 Tc 🟡 (+16% 高估), 盲測 🔮 待驗
+  C: > **範本**: RESULT_TEMPLATE.md (結論先行, 只列最終公式)
+  R: - 耦合強度: λ = C_obs/M = Σγ_odd/K_tree = **88/33 = 8/3** (🟡 頂點未閉合) — 量度 2.58±0.11 (0.79σ) / 理論 2.67 (0.12%)
+### O156  [S/中]
+  F: open_problems_fresh/o156_rge_first_principles/final_result.md  (key lines 3)
+  S: ## 狀態: 🟡 部分閉合 — RGE 流解釋已死; 殘差 = 尺度家修正 (θ₂₃ 住 55); 調焦定律 + CY₃ 鏡頭結構閉合; 算子機制開放 (→O155)
+  C: ## 結論
+### O158  [A2/中]
+  F: open_problems_fresh/o158_nd_pm_ngen_cluster/final_result.md  (key lines 17)
+  S: ## 狀態: 🟡 部分閉合 (聚類/結構/機制讀法閉合; H/W spin 證據、O35 交接 Q3 開放)
+  C: ## 結論
+### O17  [A2/中]
+  F: open_problems_fresh/o17_snia_phillips/final_result.md  (key lines 2)
+  S: ## 狀態: 🟢 已閉合（M_B 0.10%、Maser 0.01%、四大校準平均 0.01%）；🟡 Phillips α
+  C: ## 結論
+### O18  [A2/中]
+  F: open_problems_fresh/o18_heff_highz/final_result.md  (key lines 2)
+  S: ## 狀態: 🟢 已閉合
+  C: ## 結論
+### O183  [S/中]
+  F: open_problems_fresh/o183_a5_chain_projection/final_result.md  (key lines 2)
+  S: ## 狀態: 🟡 data-gated — 移交專屬 session (2026-09-13)
+  C: ## 結論
+### O187  [U/低]
+  F: open_problems_fresh/o187_deterministic_selection_loocv/01_problem_record.md  (key lines 2)
+  S: > **狀態**: 🔴 **開放研討** — 核心開放問題
+### O188  [S/中]
+  F: open_problems_fresh/o188_lattice_quantum_gravity/final_result.md  (key lines 28)
+  S: ## 狀態: 🟡 partial（R1 — L1–L4 全線落地；21/21 PASS）
+  C: ## 結論
+  R: - **誠實殘留**：elementwise spin-label 未閉合（R12 結構性否定自然候選；rep-theoretic map 需新輸入）；2I→SU(2) 連續升格未 claim（需 limit 論證，O221 先例）；dim-sum=90 / 22 對共軛 / integer-4 只係 coincidence candidates
+### O189  [S/中]
+  F: open_problems_fresh/o189_cellular_automata_correspondence/final_result.md  (key lines 2)
+  S: ## 狀態: 🟡 部分閉合（R1，2026-10-10；四路線 59/59 PASS）
+  C: ## 結論
+### O199  [S/中]
+  F: open_problems_fresh/o199_eddington_critical_rate_forcing/final_result.md  (key lines 3)
+  S: ## 狀態
+  C: ## 結論
+  R: - 🔴 未閉合: 機制缺口（吸積率閾值 ↔ 譜模條件）—— 模式分數、滲流、半功率/凝聚/K 窗、慣例與 N 泛化全部已排除。
+### O20  [A2/中]
+  F: open_problems_fresh/o20_eb_polarization/final_result.md  (key lines 3)
+  S: ## 狀態: 🟢 已閉合（EE 7/7 零殘差, 零自由參數）
+  C: ## 結論
+  R: - B lensing: ℓ≈887 (44×20+7), 1145 (44×26+1) — 🔴 未閉合
+### O202  [S/中]
+  F: open_problems_fresh/o202_spectral_representation/final_result.md  (key lines 12)
+  S: ## 狀態: 🟡 部分閉合 (交付 B ✅ 撤銷 + 交付 C ✅ 條件性(收緊); C1 部分 / C2·C3·C4 🔴)
+  C: ## 結論
+### O21  [A2/中]
+  F: open_problems_fresh/o21_node9_anomaly/final_result.md  (key lines 2)
+  S: ## 狀態: 🟢 已閉合
+  C: ## 結論
+### O22  [A2/中]
+  F: open_problems_fresh/o22_antipodal_temp/final_result.md  (key lines 3)
+  S: ## 狀態: 🟢 已閉合
+  C: ## 結論
+### O227  [A2/中]
+  F: open_problems_fresh/o227_mapping_channel_no_signalling/final_result.md  (key lines 2)
+  S: ## 狀態: 🟡 部分閉合（R1 一輪；26 條 tag：✅ 19／🟡 1／🔴 6）
+  C: ## 結論
+### O23  [A2/中]
+  F: open_problems_fresh/o23_zeroE_sign_match/final_result.md  (key lines 2)
+  S: ## 狀態: 🟢 已閉合
+  C: ## 結論
+### O24  [A2/中]
+  F: open_problems_fresh/o24_extreme_side_asym/final_result.md  (key lines 2)
+  S: ## 狀態: 🟢 已閉合
+  C: ## 結論
+### O25  [A2/中]
+  F: open_problems_fresh/o25_scale_spectrum/final_result.md  (key lines 2)
+  S: ## 狀態: 🟢 已閉合
+  C: ## 結論
+### O250  [S/中]
+  F: open_problems_fresh/o250_k_tree_idcm_native_running/01_problem_record.md  (key lines 13)
+  S: > **狀態**: 📄 **已註冊 — 未開始（只註冊、禁推導）**
+  C: | 1 | 2026-10-14 | 註冊 O250：上游 No-Go 掃描完成（O139/O231-Q4/O124/O84/O156/O140/O221），結論 = 「loop 階數」喺 IDCM 冇 QFT 意義；K_Tree 階數對應屬未開發缺口。只註冊、禁推導 | 本檔 §二 |
+  R: **誠實殘餘**：O168 docs/23 剩項「點解跑動每單位要穿越成個 B 模（α-跑動模幾何）」上游 🟡 **保留** —— 唯一性保證值被迫，但 runnning 掛模幾何嘅最底層機制未閉合；O157 ΣA=μ² 係引用層（O157 職責）；P10 g_sync 推導缺口已由本 O 補證（P10 docs 可考慮加註，本 O 唔代改）。
+### O29  [S/中]
+  F: open_problems_fresh/o29_p072_decompose/01_problem_record.md  (key lines 6)
+  S: > **狀態**: ✅ 已完成 (2026-08-21)
+  C: > **結論**: 🔴 冇第二結構 — p=0.072 殘餘 = 大冷斑家族 (6 斑) 尾巴。移除冷斑族 → p=0.385 (純噪聲)。node9/node47 排除。
+  R: # O29: mean-nearest p=0.072 剩餘信號分解 — 有冇第二結構貢獻?
+  R: **問題**: 剩餘 p=0.072 嘅弱信號係咪有第二結構 (node9/node47) 貢獻? 定係純粹噪聲?
+  R: 4. **方向檢驗**: 剩餘斑嘅最近節點距離係咪偏向近 (單尾)?
+### O41  [S/中]
+  F: open_problems_fresh/o41_observer_budget/final_result.md  (key lines 2)
+  S: ## 狀態: 🟢 已閉合
+  C: ## 結論
+### O47  [A2/中]
+  F: open_problems_fresh/o47_rh_omegalink/final_result.md  (key lines 2)
+  S: ## 狀態: 🟢 已閉合 (2026-08-31)
+  C: ## 結論
+### O48  [A2/中]
+  F: open_problems_fresh/o48_prime_peak/final_result.md  (key lines 2)
+  S: ## 狀態: 🟢 已閉合（主體）— 谷距身份 k=[10,11,9,7] 仍開放（另行攻堅）
+  C: ## 結論
+### O49  [X/中]
+  F: open_problems_fresh/o49_neutrino_mass/final_result.md  (key lines 12)
+  S: ## 狀態: 🟢 結構閉合（M_comp ✅ / m₃ ✅ / Majorana ✅ / NO ✅ / ★盲測 ✅ / ★機制鏈 ✅ / ★3×3 質量矩陣 ✅；Σm_ν 🟡 生成鏈後果）
+  C: ## 結論
+### O57  [U/低]
+  F: open_problems_fresh/o57_cy3_projection_gen/01_problem_record.md  (key lines 1)
+  S: > **狀態**: 🔴 **未開始** — 機制探索階段 (25 份探索文檔)
+### O58  [S/中]
+  F: open_problems_fresh/o58_cy3_toric_palp/01_problem_record.md  (key lines 1)
+  S: > **狀態**: 🔴 **未開始** — 探索階段 (29 份探索文檔)
+### O67  [U/低]
+  F: open_problems_fresh/o67_sm_labels/01_problem_record.md  (key lines 6)
+  S: > **狀態**: ✅ **全部解決 — 5 個開放問題全部閉合**
+  C: ## 十、核心結論
+### O77  [U/低]
+  F: open_problems_fresh/o77_occam_deep/01_problem_record.md  (key lines 1)
+  S: > **狀態**: 🟢 **已閉合**
+### O78  [U/低]
+  F: open_problems_fresh/o78_observer_reframing/01_problem_record.md  (key lines 1)
+  S: > **狀態**: 🟢 **已閉合**
+### O81  [S/中]
+  F: open_problems_fresh/o81_eom_unification/final_result.md  (key lines 12)
+  S: ## 狀態: 🟡 部分閉合 (核心 🟢 已閉合; 殘餘 = κ 之最終結構值待上游 O37/O38 裁定)
+  C: ## 結論
+  R: 2. 🟡 **κ 之最終結構值未定 — 唯一未閉合核心項**。★★ `κ = 1/B⁴ = 1/256` 係**唯一亞臨界純 B-power 候選** (`κ/κ_crit = 0.858267`; B-power 指數 `−3.889750`, 臨界介於 B⁻³/B⁻⁴) ⟹ `max a_n = 0.85826746 < 1` ⟹ 理論有界 + `V_eff` 全 θ 域有定義 (100%) + 1-loop 全域有效 + 真空可定
+### O9  [S/中]
+  F: open_problems_fresh/o9_high_ell_peaks/final_result.md  (key lines 3)
+  S: ## 狀態: 🟡 部分閉合（O9-A/C/D ✅ 已閉合；O9-B 數據精度不足待確認）
+  C: ## 結論
+  R: CAMB 高ℓ峰 (1129/1427) 係殘餘假峰；真實觀測 (Planck/SPT-3G/ACT DR4/ACT DR6) 確認 IDCM 峰位，m=5 需結構修正 ℓ₅=1121。峰位閉合 RMS 0.83%，振幅母函數獲 ACT DR4 獨立驗證。剩餘 O9-B (m=2, 1.86%) 係數據精度不足（ACT 最低 ℓ=598 覆蓋唔到 537），並非理論錯誤。
+### P13  [S/中]
+  F: main_problems/p13_beat_periodic_table/01_problem_record.md  (key lines 4)
+  S: > **狀態**: 🟢 **結構閉合 (2026-08-24, 8 scripts 全部 PASS)** + 🟢 **Master Atlas 44×44 全矩陣 (2026-08-25, scripts 10-12)**
+### P14  [S/中]
+  F: main_problems/p14_global_routing_table/final_result.md  (key lines 3)
+  S: ## 狀態: 🟡 階段性 closeout（2026-10-22；register 權威: P14, verdict=partial）— 定址層+寫入理論+L0 winding 全部推盡；開放項已登記
+  C: ## 結論
+  R: - 🔴 L0 winding 21 身份（穩定 sector 數 21 三候選 C(7,2)/N_gen×L₄/N_d/2−1 未閉合）
+### P15  [U/低]
+  F: main_problems/p15_early_derivations/README.md  (key lines 2)
+  S: ## 狀態: 開放
+### P5  [D/中]
+  F: main_problems/p5_crystal_stress/final_result.md  (key lines 4)
+  S: ## 狀態: 🟢 已閉合（核心）/ 🟡 部分閉合（環境/微觀）/ 🔴 等數據
+  C: ## 結論
+  R: **LRD 係真實物理天體**（真正質量/輻射/塵埃，本體地位 = 超流體渦旋：數學結構但真實對象），觀測上充當星系核（AGN-like）；IDCM 支持宇宙連續製造星系核（無演化 N(z) + 99.8% 應變能池未用），但創造-吸收鏈未閉合（→ O173）。
+### P6  [X/中]
+  F: main_problems/p6_neutrino/01_problem_record.md  (key lines 27)
+  S: | **狀態** | 🟡 探索中 — 未閉合；唯一「閉合」屬校準＋後驗，未過盲測四硬測 |
+  C: - 結論：A 無法由現有譜常數族零參數表達；需 **σ 橋算子化（O142）** 或 **Λ_eff 通道（O86）** 才能推導。A 身份維持開放（🔴）。
+  R: | **狀態** | 🟡 探索中 — 未閉合；唯一「閉合」屬校準＋後驗，未過盲測四硬測 |
+  R: §5 用 λ_9/10/11 正確（ν_τ 1.77×10⁷ eV）；§8 總結用殘留 λ=evals[11]=0.00231 印 m_ν_τ = 1.99×10⁵ eV — 錯（實際應 1.77×10⁷）。且 12D 法全線超出 PDG 上限（τ 1.8e4、μ 9e3、e 0.8 eV）→ 路線本身失效。
+  R: - **Δm²₃₁ ratio 1.0000 係恆等，非預言**：m_nu = √(Δ31_PDG/(1−φ⁻⁴)) 直接由 PDG 反推，再反推 M_comp = 3.6909×10¹³ GeV（vs 結構值 3.9325×10¹³ = **−6.14% 未解釋**；prompt 自報 6.57%，數字唔一致）。
+### P7  [D/中]
+  F: main_problems/p7_reionization/01_problem_record.md  (key lines 2)
+  S: ## 狀態追蹤
+### P9  [X/中]
+  F: main_problems/p9_kchain_number_field/final_result.md  (key lines 3)
+  S: ## 狀態: 🟢 已閉合（67/67 腳本重跑 + 53/53 獨立審計 + 21/21 數字審計Ⅱ + 46/46 數字審計Ⅲ, 2026-10-17）
+  C: ## 結論
+
+目錄未找到：無
+data → /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m56_cross_version_gap_ledger/data/12_verify.json
