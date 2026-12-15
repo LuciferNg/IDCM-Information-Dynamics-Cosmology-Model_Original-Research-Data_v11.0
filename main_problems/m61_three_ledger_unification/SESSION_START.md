@@ -3,12 +3,12 @@
 <!-- registry
 pid:     M61
 title:   統一計算：三分帳分野算子（60 份 → 3／16／41 之分解，同時給出本體身份）
-state:   registered
-verdict: -
-flags:   first-of-kind; unification; partition-operator; ontology-label; 4-15-isomorphism
+state:   closed
+verdict: negative
+flags:   first-of-kind; unification; partition-operator; ontology-label; 4-15-isomorphism; closed-round-1
 owner:   M61
 created: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-16
 prereq:  M3｜M15 docs/17｜M4｜M57｜M41｜M40
 source:  調律者 2026-12-14「開M61統一計算，在新session處理」
 -->
@@ -102,3 +102,51 @@ scripts/01_reproduce_fractions.py —— 純 Fraction，期望：
             若 𝒰 不存在 ⟹ M3 之三分帳降為三巧合；物質語言須改（只可 register，禁直接改他記錄）
 邊界       ：本 M 判「不存在」唔等於否證 IDCM；只否證「三分本體論」呢個讀法
 ```
+
+---
+
+## §六 Session 記錄（R1，2026-12-16）—— 判 (b) `negative`
+
+### 6.1 重現閘（§二）—— 15/15 PASS
+
+```text
+scripts/01_reproduce_fractions.py → logs/01_reproduce.txt
+[R1] 3/60+16/60+41/60 = 1                       ✓ Fraction
+[R2] 32/120 = 16/60 = 4/15                      ✓ Fraction
+[R3] 615/900 = 41/60                            ✓ Fraction
+[R4] 60 節點、Σfrust = 64、分佈 {0:8,1:40,2:12}   ✓
+[R5] 由 a5_nodes.txt 高精度（mp) 重建 k=4 圖：度數全 4、|E| = 120  ✓（獨立於上游 JSON）
+[R6] 32 條阻挫邊 ⊆ E；逐點 frust_count 與 JSON 全等（0 不一致）  ✓
+[R7] rank-4/5 最小相對間隙 0.454 ⟹ 無平手歧義  ✓
+```
+
+### 6.2 `𝒰` 凍結（UB1）
+
+`docs/01_ub1_freeze.md`：三層定義（L0 平凡／L1 候選／L2 嚴格）＋ T1–T7 協議 ＋ 六源封閉集 ＋ 三態判詞。
+**跑前凍結，跑後未改判準**（只 append 記錄）。
+
+### 6.3 結果（45/45 PASS）
+
+```text
+scripts/02  16/16   A₅ 自由傳遞（|Sym|=60、orbit=60、零固定點）⟹ ℂ[60] ≅ ℂ[A₅]
+                    irrep 度數 {1,3,3,4,5} 唯一化；isotypic 原子 {1,9,9,16,25}
+                    4-NN 圖 = rhombicosidodecahedron（20△+30□+12⬠、F=62、Euler=2）
+★ Tier-1           Ω_m : Ω_Λ = 19 : 41 = Σ_{d<B}d² : Σ_{d≥B}d² ⟹ 預言 ⟨W⟩² = 123/2（精確）
+scripts/03   8/8    六源能力矩陣（無單源覆蓋 3/16/41）；T4：41 = 16+25、16 = 16 ⟹ 原子雙重佔用
+scripts/04   6/6    身份多重數 {3:3, 16:5, 41:3}；給 3 與給 16 之源交集 = ∅ ⟹ 19 內分唔開
+```
+
+### 6.4 判
+
+**(b) `𝒰` 不存在**：三分本體論不成立。三個數**並非巧合**（各有多源導出），
+失效點係「單一生成器」與「標籤唯一」——正確描述為「多源過定 ＋ 標籤不唯一」。
+方向建議見 `docs/05 §4`：改講「份額 = 模維度比（Tier-1）＋ 計數／特徵標／容量之比（Tier-2）」。
+
+### 6.5 本 session 自身之預測錯（原樣保留）
+
+① 首輪假設「60 點 = RH 頂點集」→ 實測非中心對稱（對徑殘差 9.3e-2）⟹ 已撤回，改為「同圖、另嵌法」。
+② 對稱搜索容差 1e-6 過緊（來源只 4 位小數）→ 只捉到 4 個對稱；改用 1e-5（實測 maxerr 2.77e-6）後得 60。
+
+### 6.6 殘留
+
+`UX1`–`UX4`（見 `docs/05 §5`）；未開新輪。

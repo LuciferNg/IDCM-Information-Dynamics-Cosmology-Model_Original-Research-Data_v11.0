@@ -1,0 +1,157 @@
+{
+  "n_nodes_json": 60,
+  "n_nodes_txt": 60,
+  "sum_frust_count": 64,
+  "frust_count_dist": {
+    "0": 8,
+    "1": 40,
+    "2": 12
+  },
+  "frust_edges": 32,
+  "undirected_edges": 120,
+  "degrees": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "frust_edges_outside_graph": 0,
+  "frac_frust_over_E": "4/15",
+  "min_rank45_gap": "0.023254947278052037111",
+  "min_rank45_gap_node": 53,
+  "checks": [
+    {
+      "tag": "R1",
+      "pass": true,
+      "detail": "3/60+16/60+41/60 = 1 == 1"
+    },
+    {
+      "tag": "R2",
+      "pass": true,
+      "detail": "32/120 = 4/15 ; 16/60 = 4/15 ; 4/15 = 4/15"
+    },
+    {
+      "tag": "R3",
+      "pass": true,
+      "detail": "615/900 = 41/60 ; 41/60 = 41/60"
+    },
+    {
+      "tag": "R4a",
+      "pass": true,
+      "detail": "n_nodes = 60 ; len(nodes) = 60"
+    },
+    {
+      "tag": "R4b",
+      "pass": true,
+      "detail": "Σ frust_count = 64 (期望 64)"
+    },
+    {
+      "tag": "R4c",
+      "pass": true,
+      "detail": "分佈 = [(0, 8), (1, 40), (2, 12)] (期望 {0:8, 1:40, 2:12})"
+    },
+    {
+      "tag": "R4d",
+      "pass": true,
+      "detail": "Σ/2 = 32 阻挫邊 ⟹ 32/120 = 4/15"
+    },
+    {
+      "tag": "R5a",
+      "pass": true,
+      "detail": "a5_nodes.txt 節點數 = 60"
+    },
+    {
+      "tag": "R5b",
+      "pass": true,
+      "detail": "無向度數：min=4 max=4 全 4=True"
+    },
+    {
+      "tag": "R5c",
+      "pass": true,
+      "detail": "|E| = 120 (4-regular, 60 點 ⟹ 120)"
+    },
+    {
+      "tag": "R7",
+      "pass": true,
+      "detail": "rank-4/5 最小間隙 = 0.0232549472781 (node 53, 相對 h4 = 0.45383126) ⟹ 無平手歧義"
+    },
+    {
+      "tag": "R6a",
+      "pass": true,
+      "detail": "frustration_edges.txt 條數 = 32 (期望 32, 已去重)"
+    },
+    {
+      "tag": "R6b",
+      "pass": true,
+      "detail": "32 條阻挫邊 ⊆ k=4 圖邊集? 越界數 = 0 "
+    },
+    {
+      "tag": "R6c",
+      "pass": true,
+      "detail": "逐節點 frust_count：txt 直算 vs JSON，不一致數 = 0 "
+    },
+    {
+      "tag": "R6d",
+      "pass": true,
+      "detail": "兩路 Σ = 64 對 64"
+    }
+  ],
+  "n_pass": 15,
+  "n_total": 15
+}

@@ -3,12 +3,12 @@
 <!-- registry
 pid:     M61
 title:   統一計算：三分帳分野算子（60 份 → 3／16／41 之分解，同時給出本體身份）
-state:   registered
-verdict: -
-flags:   first-of-kind; unification; partition-operator; ontology-label; 4-15-isomorphism; no-phi; no-definitional-exit
+state:   closed
+verdict: negative
+flags:   first-of-kind; unification; partition-operator; ontology-label; 4-15-isomorphism; no-phi; no-definitional-exit; closed-round-1
 owner:   M61
 created: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-16
 prereq:  M3（兩錨 ⟹ 三分量，dof=0；R2/R7/R4 殘留）｜M15 docs/17（物質 = B−1，判為框架定義層）｜M4（質量 = 譜讀數差值）｜M57（flavon 凝聚，只開不推）｜M41（三門全封＝容量）
 source:  調律者 2026-12-14「開M61統一計算，在新session處理」
 -->
@@ -150,3 +150,54 @@ UB5  標籤穩定性審計：把 M3 docs/13 之兩次改身份逐步重演，判
 · M41 容量定理｜M40 關係格 no-go
 · 實查數據：v10 p11_little_red_dots/data/a5_routing_weighted.json（frust 分佈）
 ```
+
+---
+
+## §十 執行記錄（R1，2026-12-16）—— 判 (b)
+
+> 本節為 append（§一–§九 原文未動）。判準見 `docs/01_ub1_freeze.md`（跑前凍結）。
+
+### 10.1 時序
+
+| # | 時間 (HKT) | 事件 | 產物 |
+|:-:|:--|:--|:--|
+| 1 | 03:0x | SESSION_START §二 重現閘（F1–F3 前提） | `scripts/01`、`logs/01_reproduce.txt`（15/15） |
+| 2 | 03:1x | UB1 凍結 `𝒰` 三層定義 ＋ T1–T7 協議 | `docs/01_ub1_freeze.md` |
+| 3 | 03:2x | A₅ 模結構 ＋ 圖鑑定（v1 兩處預測錯 → v2） | `scripts/02`、`docs/02`（16/16） |
+| 4 | 03:3x | 單源能力矩陣 ＋ T4 殺手 ＋ T5 閉合 | `scripts/03`、`docs/03`（8/8） |
+| 5 | 03:4x | 身份多重數 ＋ T7 ＋ UB5 | `scripts/04`、`docs/04`（6/6） |
+| 6 | 03:5x | 判詞 ＋ 方向建議 ＋ 殘留 | `docs/05`、`final_result.md` |
+
+### 10.2 對應 §四／§五 之逐項
+
+| 原碼 | 問 | 判 | 依據 |
+|:--|:--|:--|:--|
+| `UC1` | 分解唯一性 | 由兩錨給定時**唯一但空洞**（3 = 60−41−16 係減法）；放寬到模層則**非典範**（30 例） | `docs/02 §4` |
+| `UC2` | ★4/15 同構（殺手） | 係**算術約分**（|E| = 2·60 由 4-regular 給出），非結構同構；實質恆等式係 `Ω_dm = (60 − N_d)/60` | `docs/02 §5–§6`、`docs/03 §2` |
+| `UC3` | 41/60 恆等式抑或本例 | 非恆等式（依 ⟨W⟩²）；但模讀法獨立給 41 ⟹ 精確閉合 ⟨W⟩² = 123/2 | `docs/03 §5` |
+| `UC4` | 標籤穩定性 | 兩次改身份皆結構強迫（非調參）⟹ 穩定；但**不唯一**（多重數 3:3:5） | `docs/04 §3` |
+| `UC5` | `𝒰` 存在性 | **不存在**（T2/T3/T4/T7 四刀全落）；已寫方向建議 | `docs/03 §2`、`docs/05 §3–§4` |
+| `UB1` | 凍結定義 | 已完成（三層 L0/L1/L2 ＋ T1–T7） | `docs/01` |
+| `UB2` | 分解唯一性掃描 | 完成 | `docs/02 §4` |
+| `UB3` | 4/15 同構檢定 | 完成（φ 不存在：無需 φ，係約分；且 32/120 之「32」有 4 個獨立身份） | `docs/04 §1` |
+| `UB4` | 恆等式／比例二分 | 完成（41 非恆等式；3、16 各有多源） | `docs/03` |
+| `UB5` | 標籤穩定性審計 | 完成 | `docs/04 §3` |
+
+### 10.3 新增正面結果（本輪）
+
+```text
+★ Tier-1：Ω_m : Ω_Λ = 19 : 41 = Σ_{d<B} d² : Σ_{d≥B} d²（A₅ 模 isotypic 原子，切點 d = B = 4）
+   ⟹ Ω_m 由「1 − Ω_Λ 之殘餘」升為獨立導出；並預言 ⟨W⟩² = 123/2（與上游精確相等）
+★ 圖鑑定：4-NN 圖 = rhombicosidodecahedron（面 20△+30□+12⬠、F=62、Euler=2）——獨立於多面體名稱
+※ 對 M3 docs/05 路線(b) 之補強，以及對「60 點 = RH 頂點集」之否證（非中心對稱）
+```
+
+### 10.4 殘留
+
+`UX1`（切點 = B 之必然性）｜`UX2`（41 兩讀法同構抑或同值）｜`UX3`（#frust = 2B²）｜`UX4`（譜分塊歸屬）
+—— 見 `docs/05 §5`、`final_result.md`。
+
+### 10.5 邊界
+
+本判只否證「三分本體論」讀法，唔否證 IDCM；M3 之數值推導不受影響。
+上游 M3／M15 之一切建議只經 `problem_register`，未改任何上游檔。

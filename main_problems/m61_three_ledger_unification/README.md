@@ -2,7 +2,9 @@
 
 ## 狀態
 
-🟡 **已註冊（只開不推）** — 2026-12-14 開檔。零推導、零 scripts、零 docs/數據。
+🔴 **已收口 `verdict = negative`** — 2026-12-16｜R1 完成（**45/45 PASS**）。
+**判**：`𝒰`（單一生成器同時分解 ＋ 定身份）**不存在**；三分本體論不成立。
+**附局部正面**：`Ω_m : Ω_Λ = 19 : 41` = A₅ 模之 isotypic 原子按 `d = B = 4` 切分之比（單源、零參數，預言 ⟨W⟩² = 123/2）。
 
 ## 一句話
 
@@ -58,6 +60,23 @@
 
 ## 註冊
 
-- register：`v11.0/M61`，`state = registered`，`verdict = -`
+- register：`v11.0/M61`，`state = closed`，`verdict = negative`（2026-12-16）
 - 內部碼：`UC*`（待證）／`UB*`（路線）／`UX*`（殘留）—— 雙字母，符合命名鐵律
 - ⚠️ 本 M 判「不存在」只否證「三分本體論」讀法，唔等於否證 IDCM
+
+## 結果（R1，2026-12-16）
+
+| 檔 | 內容 |
+|:--|:--|
+| `docs/01_ub1_freeze.md` | `𝒰` 三層定義（L0/L1/L2）＋ T1–T7 協議 ＋ 六源封閉集（跑前凍結） |
+| `docs/02_structure_result.md` | A₅ 自由傳遞 ⟹ ℂ[60] ≅ ℂ[A₅]；irrep {1,3,3,4,5} 唯一化；4-NN 圖 = RH；含 v1 兩處預測錯之更正 |
+| `docs/03_single_source_result.md` | 六源能力矩陣（無單源覆蓋）；T4 原子雙重佔用；T5 閉合 ⟨W⟩² = 123/2；密度 1/4–1/9 |
+| `docs/04_label_audit_result.md` | 身份多重數 {3:3, 16:5, 41:3}；給 3 與給 16 之源交集 = ∅ |
+| `docs/05_verdict.md` | 三態判詞 (b)、Tier-1／Tier-2、方向建議、殘留 `UX1`–`UX4` |
+| `final_result.md` | 收口摘要＋禁區（已判死路線） |
+
+```text
+腳本鏈：01（15/15）→ 02（16/16）→ 03（8/8）→ 04（6/6）＝ 45/45 PASS，exit 0
+canonical log：logs/01_reproduce.txt、logs/02_structure.txt、logs/03_scan.txt、logs/04_label.txt
+data：data/01_reproduce.json、data/02_structure.json、data/03_scan.json、data/04_label_audit.json
+```
