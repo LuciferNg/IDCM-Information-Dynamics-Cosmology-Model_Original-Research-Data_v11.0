@@ -1,0 +1,263 @@
+{
+  "script": "04_closeout_audit",
+  "checks": [
+    {
+      "tag": "A1.01 JSON 存在且 pass==total",
+      "pass": true,
+      "detail": "30/30"
+    },
+    {
+      "tag": "A1.02 JSON 存在且 pass==total",
+      "pass": true,
+      "detail": "44/44"
+    },
+    {
+      "tag": "A1.03 JSON 存在且 pass==total",
+      "pass": true,
+      "detail": "25/25"
+    },
+    {
+      "tag": "A1.4 三支腳本總檢查數 = 99",
+      "pass": true,
+      "detail": "total=99"
+    },
+    {
+      "tag": "A2.1 mono 一致（rel<1e−9）",
+      "pass": true,
+      "detail": "9.0413464363e-108 vs 9.0413464363e-108"
+    },
+    {
+      "tag": "A2.2 rho_L 一致（rel<1e−9）",
+      "pass": true,
+      "detail": "2.5447141674e-47 vs 2.5447141674e-47"
+    },
+    {
+      "tag": "A2.3 N 一致（rel<1e−9）",
+      "pass": true,
+      "detail": "1.5727670084e+60 vs 1.5727670084e+60"
+    },
+    {
+      "tag": "A2.4 base 一致（rel<1e−9）",
+      "pass": true,
+      "detail": "1.7677114537e+00 vs 1.7677114537e+00"
+    },
+    {
+      "tag": "A3.doc 01_dim_gate.md 存在且非空",
+      "pass": true,
+      "detail": "5177 bytes"
+    },
+    {
+      "tag": "A3.doc 02_conservation_law.md 存在且非空",
+      "pass": true,
+      "detail": "5270 bytes"
+    },
+    {
+      "tag": "A3.doc 03_identity_measurability.md 存在且非空",
+      "pass": true,
+      "detail": "4312 bytes"
+    },
+    {
+      "tag": "A3.doc 04_closeout.md 存在且非空",
+      "pass": true,
+      "detail": "6273 bytes"
+    },
+    {
+      "tag": "A3.q01 docs 含 mono 9.0413e-108",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "A3.q02 docs 含 ρ_Λ 2.5447e-47",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "A3.q03 docs 含 N 1.5728e60",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "A3.q04 docs 含 base 1.767711",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "A3.q05 docs 含 ρ/M_Pl⁴ 7.2346e-121",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "A3.q06 docs 含 ratio/N 1.789540",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "A3.q07 docs 含 透支 33",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "A3.q08 docs 含 11/30",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "A3.q09 docs 含 60/41",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "A3.q10 docs 含 1.4634",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "A3.q11 docs 含 tick 0.96176",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "A3.q12 docs 含 90 ticks 86.558",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "A3.q13 docs 含 E_sync 123/2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "A3.q14 docs 含 41/60",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "A3.q15 docs 含 Σγ 90",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "A3.q16 docs 含 H_CMB 67.4071",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "A3.q17 docs 含 τ_deco 2 pass",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "A3.q18 docs 含 22/41",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "A4.TC1 全部 tag 出現於 logs/01",
+      "pass": true,
+      "detail": "缺: []"
+    },
+    {
+      "tag": "A4.TC2 全部 tag 出現於 logs/02",
+      "pass": true,
+      "detail": "缺: []"
+    },
+    {
+      "tag": "A4.TC3 全部 tag 出現於 logs/02",
+      "pass": true,
+      "detail": "缺: []"
+    },
+    {
+      "tag": "A4.TC4 全部 tag 出現於 logs/03",
+      "pass": true,
+      "detail": "缺: []"
+    },
+    {
+      "tag": "A4.TC5 全部 tag 出現於 logs/03",
+      "pass": true,
+      "detail": "缺: []"
+    },
+    {
+      "tag": "A5 無 φ 冪擬合 (phi**)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "A5 無 curve_fit/polyfit/leastsq",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "A5 無 隨機／MC 冒充",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "A5.4 浮點只用於顯示／外部常數（精確判定用 Fraction／整數）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "A6.1 docs/01_dim_gate.md 引用 01_dim_gate.py 與 01_dim_gate.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "A6.2 docs/02_conservation_law.md 引用 02_conservation_law.py 與 02_conservation_law.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "A6.3 docs/03_identity_measurability.md 引用 03_identity_measurability.py 與 03_identity_measurability.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "A7.01 RESULT RESULT: 30/30 PASS 對齊 JSON",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "A7.02 RESULT RESULT: 44/44 PASS 對齊 JSON",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "A7.03 RESULT RESULT: 25/25 PASS 對齊 JSON",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "A8.1 判詞明示三態中之 (b)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "A8.2 判詞明示 (c) 發還",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "A8.3 含禁區遵守自核段（七條）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "A8.4 殘留段用雙字母碼 TZ1–TZ4",
+      "pass": true,
+      "detail": "len(resid)=357"
+    },
+    {
+      "tag": "A8.5 殘留表首欄全為雙字母碼 (^TZ\\d$)",
+      "pass": true,
+      "detail": "codes=['TZ1', 'TZ2', 'TZ3', 'TZ4'] ；段內其他單字母+數字（外部引用）=['N6', 'H2', 'M6', 'T1']"
+    },
+    {
+      "tag": "A8.6 明寫「無 MC null 對象」（唔扮做過）",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "pass": 51,
+  "total": 51,
+  "script_total_checks": 99
+}

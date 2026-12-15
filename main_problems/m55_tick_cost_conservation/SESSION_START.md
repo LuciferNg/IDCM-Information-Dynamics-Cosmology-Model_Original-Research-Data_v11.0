@@ -3,17 +3,19 @@
 <!-- registry
 pid:     M55
 title:   tick 成本守恆：Λ_eff 之率層（每 tick 最小 bit 成本 × tick 數）
-state:   registered
-verdict: -
+state:   closed
+verdict: negative
 flags:   first-of-kind; rate-layer; dimensional-gate; cc-problem; no-phi; no-back-solve
 owner:   M55
 created: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-15
 prereq:  M16｜M3／O39｜O86｜O73 §10｜M6｜O201 §九
 source:  調律者 2026-12-14「適當地開v11新M，如有需要可開多個新M把v10/v11的缺口填補，另開一個新M用來整合求解」
 -->
 
-> **狀態**：🟡 已註冊、**只開不推**。零推導、零 scripts、零 docs/數據。
+> **狀態**：🔴 **已收口（2026-12-15）** — `state = closed`，`verdict = negative`（判 (b) ＋ (c) 發還）。
+> 開檔時之「只開不推」狀態已由 §六 取代（append-only，原文未動）：
+> 4 支腳本 150/150 PASS（30＋44＋25＋51），判詞見 `final_result.md`、`docs/04_closeout.md`。
 
 ---
 
@@ -98,4 +100,46 @@ scripts/01_dim_gate.py —— 純符號，期望：
 整合        ：M56（本 M 之結論要入 ledger；若判「結構不可得」，M56 須記為抗性之邊界）
 下游        ：P5／P11／P12 之「應力／釋放」定量化，全部依賴 P₀ > 0 且可算；
              若本 M 判不可得，該批不得聲稱定量（只可 register handoff）
+```
+
+---
+
+## §六 Session 記錄（2026-12-15 收口輪）
+
+### 6.1 與 §二 之關係（明寫，避免兩段矛盾）
+
+```text
+§二 之「只開檔、唔准出數值」係【開檔 session（2026-12-14）】之交付範圍，已完成。
+本輪 = 接手 session：§二 之重現閘（[D1]–[D3]）為起手第一件事，已執行並擴展至 D1–D7。
+本輪交付：4 支腳本（150/150 PASS）＋ 4 份 docs ＋ final_result ＋ 判詞。
+```
+
+### 6.2 重現閘之實際結果（§二 之「期望」對照）
+
+```text
+[D1] bit 無量綱 = (0,0,0)                        ✅ 成立
+[D2] ρ_Λ 量綱 = (1,−1,−2)（GeV⁴ 只於 ℏ=c=1）      ✅ 成立（並證 M_Pl⁴ = (4,0,0) ≠ ρ）
+[D3] 錨集 {M_Pl, ω_ring, R_world} 窮舉判有無解    ✅ 【有解且唯一】= M_Pl ω²/R
+     ⚠️ 但本輪發現 §二 之預設（「有解／無解二分」）唔夠：
+        加上 ℏ、c 後解集變 2 維族 ⟹ 維度論證既不封死、亦不唯一
+        ⟹ 本 M 之判詞唔建立喺「維度封閉」之上（見 docs/01 §2、docs/04 §1 腿 1）
+```
+
+### 6.3 五條路線（TB1–TB5）執行狀態
+
+```text
+TB1 維度閘          ✅ 執行（scripts/01，30/30）
+TB2 N_tick 三定義    ✅ 執行（scripts/02；三個定義收斂為「A/B 兩成本模型」二義，tick 係單位）
+TB3 dof 衝突判定     ✅ 執行 ⟹ 判【無衝突】（誠實負；陷阱④ 預期落空）
+TB4 與 O86 同一性    ✅ 執行 ⟹ 判【同一】（Jacobian rank = 1，共用 N = M_Pl R_world）
+TB5 可測性判定       ✅ 執行 ⟹ 存在 ✅／可測 🔴（率在現行 L_total 不可表示）
+```
+
+### 6.4 收口
+
+```text
+state = closed ｜ verdict = negative（判 (b) 率層結構上不可得 ＋ (c) 發還）
+發還：ZZ1 → M56｜ZZ2 → M16｜ZZ3 → M6（註記）
+殘留：TZ1（M16）｜TZ2（M56）｜TZ3（M54 N6，已判）｜TZ4（條件式）
+本 M 範圍內可解而未解者 = 0
 ```

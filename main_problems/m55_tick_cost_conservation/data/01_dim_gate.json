@@ -1,0 +1,240 @@
+{
+  "script": "01_dim_gate",
+  "mp_dps": 40,
+  "dim_vectors": {
+    "bit": [
+      0,
+      0,
+      0
+    ],
+    "M_Pl": [
+      1,
+      0,
+      0
+    ],
+    "omega_ring": [
+      0,
+      0,
+      -1
+    ],
+    "R_world": [
+      0,
+      1,
+      0
+    ],
+    "hbar": [
+      1,
+      2,
+      -1
+    ],
+    "c": [
+      0,
+      1,
+      -1
+    ],
+    "rho_Lambda": [
+      1,
+      -1,
+      -2
+    ]
+  },
+  "A": {
+    "rank": 3,
+    "unique": true,
+    "exps": [
+      "1",
+      "2",
+      "-1"
+    ],
+    "monomial": "M_Pl^1 * omega_ring^2 * R_world^-1"
+  },
+  "B": {
+    "rank": 3,
+    "nullity": 2,
+    "kernel_basis": [
+      [
+        -1,
+        -1,
+        -2,
+        1,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1,
+        0,
+        1
+      ]
+    ]
+  },
+  "numeric": {
+    "omega_ring_si": 2.3524825612180727e-18,
+    "R_world_m": 1.274366335131398e+26,
+    "R_world_Mpc": 4129.940026058952,
+    "omega_ring_GeV": 1.5484321501924714e-42,
+    "mono_GeV4": 9.041346436293099e-108,
+    "rho_Lambda_GeV4": 2.5447141674256004e-47,
+    "N_hierarchy": 1.5727670083838172e+60,
+    "ratio_rho_over_mono": 2.8145300983167713e+60,
+    "ratio_over_N": 1.7895403981095686,
+    "base_3Om(1-pi/44)^2": 1.7677114536749143,
+    "pred_3Om(1-pi/44)^2*N": 2.7801982546821036e+60,
+    "rho_over_MPl4": 7.234570049337642e-121,
+    "pred_3Om(1-pi/44)^2/N^2": 7.14632223247306e-121
+  },
+  "checks": [
+    {
+      "tag": "D1.1 bit 無量綱 (0,0,0)",
+      "pass": true,
+      "detail": "(0, 0, 0)"
+    },
+    {
+      "tag": "D1.2 ρ_Λ 量綱 = 能量密度 (1,-1,-2)",
+      "pass": true,
+      "detail": "(1, -1, -2)"
+    },
+    {
+      "tag": "D1.3 GeV⁴ 只在 ℏ=c=1 下等於 (1,-1,-2)",
+      "pass": true,
+      "detail": "M_Pl⁴=(4,0,0) ≠ ρ=(1,-1,-2) ⟹ 混用約定 = 量綱錯"
+    },
+    {
+      "tag": "D1.4 R_world·ω_ring = c（O73 恆等）之指數",
+      "pass": true,
+      "detail": "R+ω = c 指數"
+    },
+    {
+      "tag": "D2.1 有解（維度唔封死）",
+      "pass": true,
+      "detail": "解 = [Fraction(1, 1), Fraction(2, 1), Fraction(-1, 1)]"
+    },
+    {
+      "tag": "D2.2 秩 = 3（三錨獨立）",
+      "pass": true,
+      "detail": "rank=3"
+    },
+    {
+      "tag": "D3.1 解唯一（零自由度）",
+      "pass": true,
+      "detail": "nullity=0"
+    },
+    {
+      "tag": "D3.2 解 = (M_Pl¹ ω² R⁻¹)",
+      "pass": true,
+      "detail": "exps=[Fraction(1, 1), Fraction(2, 1), Fraction(-1, 1)]"
+    },
+    {
+      "tag": "D3.3 代回得 (1,-1,-2)",
+      "pass": true,
+      "detail": "(1, -1, -2)"
+    },
+    {
+      "tag": "D4.1 rank(B) = 3",
+      "pass": true,
+      "detail": "rank=3"
+    },
+    {
+      "tag": "D4.2 nullity(B) = 2 ⟹ 解不唯一",
+      "pass": true,
+      "detail": "kernel 基 = [[-1, -1, -2, 1, 0], [0, -1, -1, 0, 1]]"
+    },
+    {
+      "tag": "D4.3 每個 kernel 向量確為 0 映射",
+      "pass": true,
+      "detail": "[(0, 0, 0), (0, 0, 0)]"
+    },
+    {
+      "tag": "D4.4 兩 kernel 向量非平凡（容許 2 參數族）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "D4.5 ⟹ 「維度論證封死率層」不可宣稱（誠實更正）",
+      "pass": true,
+      "detail": "B 下 2 參數族：mono·M_Pl^a ω^b …"
+    },
+    {
+      "tag": "D5.1 mono = M_Pl ω²/R 為 GeV⁴ 量級 1e-108",
+      "pass": true,
+      "detail": "mono=9.041346e-108 GeV⁴"
+    },
+    {
+      "tag": "D5.2 R_world 與 r_d 之結構關係一致（R=4129.9 Mpc）",
+      "pass": true,
+      "detail": "R_world=4129.940 Mpc"
+    },
+    {
+      "tag": "D5.3 c = R_world·ω_ring 恆等（rel<1e-12）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "D5.4 mono ≡ (M_Plω)²/N（代數恆等）",
+      "pass": true,
+      "detail": "(M_Plω)²=1.421993e-47 / N=1.572767e+60"
+    },
+    {
+      "tag": "D5.5 ρ_Λ/mono = 3Ω_Λ(1-π/44)²·N（rel<2%）",
+      "pass": true,
+      "detail": "實測 2.814530e+60 vs 恆等式 2.780198e+60"
+    },
+    {
+      "tag": "D5.6 ρ_Λ/M_Pl⁴ = 3Ω_Λ(1-π/44)²/N²（rel<2%）",
+      "pass": true,
+      "detail": "7.235e-121 vs 7.146e-121"
+    },
+    {
+      "tag": "D5.7 缺口因子係 N（階層數）之 O(1) 倍 ⟹ 缺口 = 階層/零錨",
+      "pass": true,
+      "detail": "ratio/N = 1.789540"
+    },
+    {
+      "tag": "D5.8a Friedmann 路由 ρ_Λ^{1/4} = 2.2391 meV（Ω_Λ=41/60, H=ω(1−π/44)）",
+      "pass": true,
+      "detail": "q=2.2391 meV ; ρ=2.513674e-47"
+    },
+    {
+      "tag": "D5.8b 與 O86 報值 2.246 meV 之差 -0.306%（ρ 差 -1.220%）",
+      "pass": true,
+      "detail": "0.3%% in ρ^{1/4}"
+    },
+    {
+      "tag": "D5.8c 該差【唔可以】歸因於四位有效數字（上界 0.0890%）",
+      "pass": true,
+      "detail": "殘差比捨入大 13.7 倍 ⟹ 來源為上游 Λ_eff/Ω_Λ 殘差族（O62/O39），本 M 不分解"
+    },
+    {
+      "tag": "D6.1 dim((M_Plω)²) = (2,0,-2) ≠ (1,-1,-2)",
+      "pass": true,
+      "detail": "(2, 0, -2)"
+    },
+    {
+      "tag": "D6.2 故「(M_Plω)² 同量級命中 ρ_Λ」量綱無效",
+      "pass": true,
+      "detail": "(M_Plω)²/ρ_Λ = 0.558803 = 1/(3Ω_Λ(1−π/44)²)"
+    },
+    {
+      "tag": "D6.3 該比值 = 3Ω_Λ(1-π/44)² 之倒數（Friedmann 恆等）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "D7.1 {M_Pl,ω,c} 下亦有唯一解 (1,3,-1)",
+      "pass": true,
+      "detail": "exps=[Fraction(1, 1), Fraction(3, 1), Fraction(-1, 1)] rank=3"
+    },
+    {
+      "tag": "D7.2 mono = M_Pl ω³/c 同一數值（c=1 約定，rel<1e-9）",
+      "pass": true,
+      "detail": "M_Plω³=9.041346e-108 vs mono=9.041346e-108"
+    },
+    {
+      "tag": "D7.3 mono 不含任何擬合係數（指數全為整數）",
+      "pass": true,
+      "detail": "exps=[Fraction(1, 1), Fraction(2, 1), Fraction(-1, 1)]"
+    }
+  ],
+  "pass": 30,
+  "total": 30
+}

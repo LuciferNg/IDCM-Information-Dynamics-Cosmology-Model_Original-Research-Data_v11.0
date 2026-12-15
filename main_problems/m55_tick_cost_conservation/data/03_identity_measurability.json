@@ -1,0 +1,145 @@
+{
+  "script": "03_identity_measurability",
+  "mp_dps": 40,
+  "N_hierarchy": 1.5727670083838172e+60,
+  "base": 1.7677114536749146,
+  "mono": 9.041346436293099e-108,
+  "rho_Lambda": 2.5447141674256e-47,
+  "rho_over_MPl4": 7.23457004933764e-121,
+  "base_over_N2": 7.146322232473061e-121,
+  "log_slope": 2.0,
+  "H_CMB": 67.40711119211171,
+  "verdicts": {
+    "TC4_identity": "同一（共用 N = M_Pl R_world）",
+    "TC5_measurability": "存在性 ✅ / 可測性 🔴（不可表示）"
+  },
+  "checks": [
+    {
+      "tag": "I1.1 ω 擾動 +1% ⟹ R_world 恰 −0.990% (1/1.01)",
+      "pass": true,
+      "detail": "Δ R/R = -0.009901 vs -0.009901"
+    },
+    {
+      "tag": "I1.2 乘積 R·ω 恆等於 c ⟹ 兩者只攜 1 個獨立數",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "I1.3 速率 v = βc：β 無量綱 ⟹ 唔可能獨立生成 ω_ring（量綱定理）",
+      "pass": true,
+      "detail": "v 只係 c 之分數，同 R·ω=c 一致，零新信息"
+    },
+    {
+      "tag": "I1.4 ⟹ 與 O203「速率維度惰性」同結論（本 M 獨立重建，非引用 script）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "I2.1 base ≡ 3Ω_Λ(1−π/44)² 為純結構數 = 1.767711",
+      "pass": true,
+      "detail": "base=1.767711"
+    },
+    {
+      "tag": "I2.2 mono = (M_Plω)²/N（rel<1e-14）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "I2.3 ρ_Λ/M_Pl⁴ = base/N²（rel<2%）",
+      "pass": true,
+      "detail": "7.2346e-121 vs 7.1463e-121"
+    },
+    {
+      "tag": "I2.4 ρ_Λ/mono = base·N（rel<2%）",
+      "pass": true,
+      "detail": "2.814530e+60 vs 2.780198e+60"
+    },
+    {
+      "tag": "I2.5 ⟹ 兩者皆為 N 之函數（同一未知數）",
+      "pass": true,
+      "detail": "mono∝1/N ; ρ_Λ∝1/N² ; 比∝N"
+    },
+    {
+      "tag": "I3.1 41 點網格上嚴格遞減（無極值、無平坦段）",
+      "pass": true,
+      "detail": "N∈[1e50,1e60]"
+    },
+    {
+      "tag": "I3.2 對數斜率 = +2（即 d ln ρ/d ln N = −2；數列遞減）",
+      "pass": true,
+      "detail": "slope(y_first/y_last) = 2.00000000000000000000 ⟹ 指數 = −2"
+    },
+    {
+      "tag": "I4.1 Jacobian 秩 = 1（影像係曲線，非開集）",
+      "pass": true,
+      "detail": "rank(J)=1"
+    },
+    {
+      "tag": "I4.2 ⟹ 兩觀測量唔可以獨立命中 ⟹ 只有 1 個未知數",
+      "pass": true,
+      "detail": "d ln mono : d ln ρ = 1 : 2"
+    },
+    {
+      "tag": "I4.3 實測對落曲線上（log(ρ/mono) = log(base)+ln N，rel<2%）",
+      "pass": true,
+      "detail": "139.189901 vs 139.177628"
+    },
+    {
+      "tag": "I4.4 ⟹ 率層缺口與 CC 缺口非獨立 ⟹ 同一條（TC4 = 同一）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "I4.5 同一性之判別式：兩者共用同一未知 N = M_Pl R_world",
+      "pass": true,
+      "detail": "N 出現於 mono 分母與 ρ_Λ 分母平方"
+    },
+    {
+      "tag": "I5.1 L_total 之 Λ_eff 為常數項（無 t 依賴）⟹ 無 ∂_t Λ 項",
+      "pass": true,
+      "detail": "O86 L_total: [M_Pl²R/2 − Λ_eff]，Λ_eff 無場依賴"
+    },
+    {
+      "tag": "I5.2 若真空按 tick 累積 ⟹ ∇_μT^μν ≠ 0 ⟹ 與 GR 極限（∇T=0）矛盾",
+      "pass": true,
+      "detail": "率層需非守恆，框架無此結構"
+    },
+    {
+      "tag": "I5.3 故「率」唔止未被測，係【不可表示】（非「量度不足」）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "I5.4 H_CMB = ω(1−π/44) = 67.4071（O86 恆等，0.087σ vs Planck）",
+      "pass": true,
+      "detail": "67.4071"
+    },
+    {
+      "tag": "I5.5 H₀ 之預言來自靜態投影恆等，與「率」無關（唔可以借用作率層證據）",
+      "pass": true,
+      "detail": "投影 ∘ 定義，非動力學"
+    },
+    {
+      "tag": "I6.1 P₀ = Ω_Λ·ρ_crit = 41/60·ρ_crit ≠ 0 ⟹ 存在性 ✅",
+      "pass": true,
+      "detail": "Ω_Λ = 0.683333333"
+    },
+    {
+      "tag": "I6.2 ρ_Λ > 0 且可測（Λ ≠ 0 係觀測事實）",
+      "pass": true,
+      "detail": "ρ_Λ=2.5447e-47 GeV⁴"
+    },
+    {
+      "tag": "I6.3 「每 tick 成本」不可測：無獨立簽名（I5）⟹ 可測性 🔴",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "I6.4 ⟹ 「恆在計算」屬形上學表述，須明文標記（禁含糊過關）",
+      "pass": true,
+      "detail": "本 M 判：宣稱 ≠ 結構"
+    }
+  ],
+  "pass": 25,
+  "total": 25
+}

@@ -3,12 +3,12 @@
 <!-- registry
 pid:     M55
 title:   tick 成本守恆：Λ_eff 之率層（每 tick 最小 bit 成本 × tick 數）
-state:   registered
-verdict: -
+state:   closed
+verdict: negative
 flags:   first-of-kind; rate-layer; dimensional-gate; cc-problem; no-phi; no-back-solve
 owner:   M55
 created: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-15
 prereq:  M16（k = Σlog₂(1/ε)）｜M3／O39（Λ_eff = 41/60 = ⟨W⟩²/Σγ）｜O86（Λ_eff 形式；R_world 絕對值 = Friedmann 恆等非預言）｜O73 §10（c = R_world·ω_ring）｜M6（dof = 1）｜O201 §九（維度論證）
 source:  調律者 2026-12-14「適當地開v11新M，如有需要可開多個新M把v10/v11的缺口填補，另開一個新M用來整合求解」
 -->
@@ -118,6 +118,9 @@ TB5  可測性判定：P₀ 之任何可觀測簽名（若冇 ⟹ 明寫「本�
 
 🔴 **已註冊（只開不推）** — 2026-12-14。
 
+> ★ 2026-12-15 更新：本節為開檔時狀態，**已被 §十／§十一 取代**（append-only，原文不動）。
+> 現況：`state = closed`，`verdict = negative`。見 `final_result.md`。
+
 ## §九 相關文件
 
 ```text
@@ -125,4 +128,59 @@ TB5  可測性判定：P₀ 之任何可觀測簽名（若冇 ⟹ 明寫「本�
 · O39（λ = 2/123、⟨W⟩² = 61.5）｜O86（Λ_eff partial；真空能載體 → O213）
 · O73 §10（c = R_world·ω_ring）｜O201 §九（維度論證，references 十一條）
 · 姊妹新記錄：M54（有／無 forcer）、M56（跨版本缺口整合）
+```
+
+---
+
+## §十 執行記錄（2026-12-15，append-only）
+
+### 10.1 推導時序索引
+
+|#|時刻|事件|產物|
+|:-:|:--|:--|:--|
+|1|2026-12-15 20:06|本 session 啟動；登記讀寫閘（roots = m55 ＋ problem_register ＋ ~/backups；read_roots = v11 ∪ v10），活體 BLOCK 已驗（對 m54 路徑）|—|
+|2|20:10|讀入 M54 交接 H1（一 pass = 44×123/88 = 123/2；τ_deco = 2 pass；tick 生成元 ∅）|—|
+|3|20:12|上游掃描：O203（速率維度惰性，🟢 已閉合）、O240（真空能全閉合＝無量綱閉合）、O86 R1（R_world 絕對值＝Friedmann 恆等）、M6 docs/24 §2 #5（tick ≡ 2π/(88ω_ring)）|前提集|
+|4|20:13|TB1 維度閘（`scripts/01`，30/30）|docs/01|
+|5|20:13|TB2／TB3／TC2／TC3（`scripts/02`，44/44）|docs/02|
+|6|20:15|TB4／TB5／TC4／TC5（`scripts/03`，25/25）|docs/03|
+|7|20:16|收口判詞、保留成果、發還、殘留（`TZ1–TZ4`）|docs/04|
+|8|20:18|收口審計（`scripts/04`，51/51）：跨檔數字一致、TC 覆蓋、禁區掃描、RESULT↔JSON 對齊|data/04、logs/04|
+
+### 10.2 結果摘要（詳見 final_result.md）
+
+```text
+· 維度閘：錨基底 {M_Pl, ω_ring, R_world} 下 bit → GeV⁴ 之橋【存在且唯一】= M_Pl ω²/R
+          = 9.0413e−108 GeV⁴；加 ℏ、c 後 nullity = 2 ⟹ 既不封死、亦不唯一
+          ⟹ SESSION_START §二 [D3] 之「期望有解／無解二分」答案 = 【有解且唯一（錨基底）】
+· 缺口：ρ_Λ/mono = 2.8145e60 = base·N（base = 3Ω_Λ(1−π/44)² = 1.767711；N = M_Pl R_world = 1.572767e60）
+        恆等式 H55-1：ρ_Λ/M_Pl⁴ = base/N²（實測 7.2346e−121 vs 7.1463e−121，差 1.2%）
+· 預算：Σγ = 88 + 2；模型 B 全掃 123 > 90 ⟹ 透支 33 = 11/30；60/41 = 1.4634 pass < τ_deco = 2
+· dof ：率層 0 新標度 ⟹ 與 dof = 1 【無】衝突（誠實負，陷阱④ 預期落空）
+· 判 ：(b) 率層結構上不可得 ＋ (c) 發還（TC4 = 同一 ⟹ 本 M 不在 O86 範圍就地推）
+```
+
+### 10.3 驗證統計
+
+```text
+scripts/01  30/30 ｜ scripts/02  44/44 ｜ scripts/03  25/25 ｜ scripts/04（審計）51/51
+合計 150/150 PASS，0 FAIL；四支腳本 exit 0；data/*.json ↔ logs/*.txt 逐項對齊
+精確算術：維度指數用 Fraction 整數線代；Σγ／E_sync／Ω_Λ／預算全 Fraction 或 dps=40
+浮點僅用於外部常數與顯示。無 MC null 對象（本 M 無「命中」可測，全部係恆等式／二義性判定）
+```
+
+## §十一 判詞與發還（2026-12-15）
+
+```text
+🔴 verdict = negative（判 (b) ＋ (c)）
+   (b) 率層結構上不可得：維度（值缺 N）／守恆式（二義）／語義（tick 係單位非生成元）三腿
+   (c) 條件化：缺 N = M_Pl R_world 之結構值 ⟹ 與 CC 細小度同一條 ⟹ 發還
+
+發還（只經 register，版本隔離）：
+  ZZ1 → M56（跨版本缺口 ledger）：率層缺口 = 零錨缺口；N ≈ 1.5728e60
+  ZZ2 → M16：k 之語義（下限 vs 實付）—— 模型 A/B 二義性之源
+  ZZ3 → M6（註記）：tick 係單位，不可冒充生成元；不影響 M6 docs/24 §2 #5 之收口
+
+殘留：TZ1（M16）｜TZ2（M56 轉記）｜TZ3（M54 N6，已判）｜TZ4（條件式，新算子類觸發器）
+本 M 範圍內可解而未解者 = 0。
 ```
