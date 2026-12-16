@@ -1,0 +1,88 @@
+{
+ "schema": "m50/06_r4_h4_index",
+ "prereg": "docs/07_r4_r5_prereg.md",
+ "A1_spectral_flow": {
+  "family": "H(theta) = -i d/dx + theta on circle 2pi",
+  "zero_crossings": [
+   "1",
+   "2"
+  ],
+  "flow_per_unit": 1,
+  "locally_constant": true
+ },
+ "A2": {
+  "reachable_ratios": "countable (Q)",
+  "mass_ratios": "continuous image, 9 independent masses"
+ },
+ "A3_joint": {
+  "common_denominator": "none covers all 10 ratios at <1 sigma",
+  "hits_under_1sigma": 8,
+  "expected_hits_random": 91.367,
+  "rows": [
+   {
+    "pair": "mu/e",
+    "z": 2087.271,
+    "pq": "1861/9",
+    "sigma_rel": "2.20e-08"
+   },
+   {
+    "pair": "tau/e",
+    "z": 0.026,
+    "pq": "31295/9",
+    "sigma_rel": "6.80e-05"
+   },
+   {
+    "pair": "tau/mu",
+    "z": 1.008,
+    "pq": "185/11",
+    "sigma_rel": "6.80e-05"
+   },
+   {
+    "pair": "s/d",
+    "z": 0.0,
+    "pq": "20/1",
+    "sigma_rel": "1.03e-01"
+   },
+   {
+    "pair": "c/u",
+    "z": 0.001,
+    "pq": "588/1",
+    "sigma_rel": "1.11e-01"
+   },
+   {
+    "pair": "b/s",
+    "z": 0.001,
+    "pq": "179/4",
+    "sigma_rel": "9.03e-02"
+   },
+   {
+    "pair": "t/b",
+    "z": 0.044,
+    "pq": "413/10",
+    "sigma_rel": "7.40e-03"
+   },
+   {
+    "pair": "t/c",
+    "z": 0.011,
+    "pq": "136/1",
+    "sigma_rel": "1.61e-02"
+   },
+   {
+    "pair": "b/c",
+    "z": 0.097,
+    "pq": "23/7",
+    "sigma_rel": "1.75e-02"
+   },
+   {
+    "pair": "c/s",
+    "z": 0.002,
+    "pq": "68/5",
+    "sigma_rel": "9.14e-02"
+   }
+  ]
+ },
+ "A3_methodology_note": "dev/基准=1/(2q^2) applies only to a PRE-SPECIFIED q and O(1) quantities; best-fit over q<=Q is vacuous (Dirichlet). Mass ratios span 3 decades => absolute/relative tolerance not interchangeable; use z vs measurement sigma + look-elsewhere.",
+ "A4_verdict_H4": "dead",
+ "blocked": "quasi-IRFP numerical m_t test (1-loop Yukawa anomalous dimension not derived; F7)",
+ "total": "PASS"
+}

@@ -1,0 +1,22 @@
+{
+ "schema": "m50/34_r33_z2_discrimination",
+ "prereg": "docs/62_r33_prereg.md",
+ "A5xZ2": {
+  "n_irr": 10,
+  "sum_d": 32,
+  "sum_d2": 120,
+  "sum_ddm1": 88
+ },
+ "S5": {
+  "n_irr": 7,
+  "sum_d": 26,
+  "sum_d2": 120,
+  "sum_ddm1": 94
+ },
+ "discriminator": {
+  "direct_gives": 88,
+  "semidirect_gives": 94
+ },
+ "verdict": "88 requires the DIRECT product A5 x Z2 (commuting), since the semidirect product S5 = A5 rtimes Z2 gives sum d(d-1) = 94, not 88. But Out(A5) acts non-commutatively. Hence the doubling Z2 is NOT Out(A5): R29's 'one Z2 does three jobs' is refuted. Structurally the doubling is a tensor factor M (x) C^2, not a group extension, and the cost for {3/3', 88} rises to at least 2 bits.",
+ "total": "PASS"
+}

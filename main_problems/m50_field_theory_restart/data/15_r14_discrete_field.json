@@ -1,0 +1,48 @@
+{
+ "schema": "m50/15_r14_discrete_field",
+ "prereg": "docs/23_r14_prereg.md",
+ "spectral_dimension": {
+  "1": 1.0046897916381705,
+  "2": 2.0150755497077153,
+  "3": 3.0471980758199413,
+  "4": 4.035324768477443
+ },
+ "nn_doubling": {
+  "8": [
+   0,
+   4
+  ],
+  "16": [
+   0,
+   8
+  ],
+  "32": [
+   0,
+   16
+  ]
+ },
+ "ssh_nullity": {
+  "t1=t2": 0,
+  "t1!=t2": 1
+ },
+ "carrier_bits": {
+  "12": {
+   "labelled": 39.482258198612286,
+   "unlabelled": 10.646802964536878
+  },
+  "24": {
+   "labelled": 131.87837934356142,
+   "unlabelled": 52.840721924460965
+  },
+  "88": {
+   "labelled": 826.5584896704333,
+   "unlabelled": 380.5288407719198
+  }
+ },
+ "symmetric_carrier_bits": {
+  "full_scan": 4.584962500721156,
+  "with_minG": 0.0
+ },
+ "verdict": "discrete field passes dimension/chirality/integer gates; cost moves from numbers to structure; asymmetric carrier ~1e2 bit => symmetry is mandatory",
+ "total": "PASS"
+}

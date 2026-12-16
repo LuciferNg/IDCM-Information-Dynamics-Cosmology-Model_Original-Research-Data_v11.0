@@ -1,0 +1,9 @@
+{
+ "schema": "m50/45_r44_commutator_cp",
+ "prereg": "docs/86_r44_prereg.md",
+ "single_flavon_det_zero": true,
+ "real_antisym_det_zero": true,
+ "two_flavon_det_nonzero": true,
+ "verdict": "Second, independent proof of the CP theorem: with a single flavon both Yukawas are a common z^2 times a REAL symmetric matrix, so the commutator of the Hermitian H_s = Y_s Y_s^dagger is a real antisymmetric 3x3 matrix, whose determinant vanishes identically in odd dimension; hence J = 0. With two flavons and a relative phase, det[H_u,H_d] != 0, so CP can be violated. Sharpened statement: CP violation requires two flavons whose relative VEV phase differs from 0 and pi (a real relative factor still conserves CP).",
+ "total": "PASS"
+}

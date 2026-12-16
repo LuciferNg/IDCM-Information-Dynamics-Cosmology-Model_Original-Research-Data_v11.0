@@ -1,0 +1,12 @@
+{
+ "schema": "m50/42_r41_z1_adjudication",
+ "prereg": "docs/80_r41_prereg.md",
+ "J1_axioms_contain_minimality_simplicity": false,
+ "J2_content_count_independent_of_A5": true,
+ "J3_order_bound": 226,
+ "J4_unique_with_sumd16": "A5 (conditional on the standard small-order classification list)",
+ "J5_cyclic_excluded": true,
+ "J6_principles": 3,
+ "verdict": "ADJUDICATION. (1) AX1-AX3 verbatim contain neither minimality nor simplicity, so A5 is NOT derived from the axiom set: the two selection principles were mis-labelled as framework-given. (2) The content count 15/16 IS independent of A5 (the two counting scripts contain zero group tokens), so there is no circular argument. (3) Z1 is violated literally (947 hits) AND substantively (selection principles are external inputs). R19-R40 are therefore re-labelled as a CONDITIONAL derivation: AX1-AX3 + 3 selection principles, not an axiomatic one. Results are not withdrawn - they remain true theorems under those principles - but the claim 'derived from the axioms' is withdrawn, and the principle ledger is corrected from 1 to 3. (4) A5's uniqueness for Sigma d = 16 is now closed by a bound: Sigma d = 16 forces |G| <= 256, which excludes A6(360), PSL(2,8)(504) and PSL(2,11)(660); within the bound only A5(60) and PSL(2,7)(168) are non-abelian simple, and PSL(2,7) has Sigma d = 28. Cyclic groups give Sigma d = p, and 16 is not prime.",
+ "total": "PASS"
+}

@@ -1,0 +1,80 @@
+{
+ "schema": "m50/36_r35_yukawa_param_count",
+ "prereg": "docs/66_r35_prereg.md",
+ "eta": {
+  "1": {
+   "1A": "1A",
+   "2A": "2A",
+   "3A": "3A",
+   "5A": "5A",
+   "5B": "5B"
+  },
+  "2": {
+   "1A": "1A",
+   "2A": "1A",
+   "3A": "3A",
+   "5A": "5B",
+   "5B": "5A"
+  },
+  "3": {
+   "1A": "1A",
+   "2A": "2A",
+   "3A": "1A",
+   "5A": "5B",
+   "5B": "5A"
+  },
+  "4": {
+   "1A": "1A",
+   "2A": "1A",
+   "3A": "3A",
+   "5A": "5A",
+   "5B": "5B"
+  }
+ },
+ "sym_decomposition": {
+  "0": {
+   "1": 1,
+   "3": 0,
+   "3'": 0,
+   "4": 0,
+   "5": 0
+  },
+  "1": {
+   "1": 0,
+   "3": 0,
+   "3'": 0,
+   "4": 0,
+   "5": 1
+  },
+  "2": {
+   "1": 1,
+   "3": 0,
+   "3'": 0,
+   "4": 1,
+   "5": 2
+  },
+  "3": {
+   "1": 2,
+   "3": 1,
+   "3'": 1,
+   "4": 3,
+   "5": 3
+  },
+  "4": {
+   "1": 2,
+   "3": 2,
+   "3'": 2,
+   "4": 4,
+   "5": 8
+  }
+ },
+ "n_m": {
+  "0": 1,
+  "1": 1,
+  "2": 3,
+  "3": 6,
+  "4": 12
+ },
+ "verdict": "Using symmetric powers (identical spurions) instead of tensor powers, the number of independent A5-invariant Yukawa operators with the generation in the 3 and a 5-flavon inserted m times is n_0 = 1, n_1 = 1, n_2 = 3 (not 4 as R28's tensor-power count gave). Rank 3 requires m >= 2, so the minimal texture has exactly 3 complex parameters per fermion sector (6 relations among the 9 entries), i.e. 9 complex parameters for three sectors versus 27 in the SM.",
+ "total": "PASS"
+}

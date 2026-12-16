@@ -1,0 +1,57 @@
+{
+ "schema": "m50/35_r34_h21_bridge_test",
+ "prereg": "docs/64_r34_prereg.md",
+ "battery": {
+  "|G|": 60,
+  "|G|/2": 30,
+  "r（irrep 數）": 5,
+  "Σd": 16,
+  "Σd²": 60,
+  "Σd³": 244,
+  "Σd(d−1)": 44,
+  "Σ(d−1)": 11,
+  "Σ(d−1)²": 33,
+  "Σ_{i<j} d_i d_j": 98,
+  "Σ_{i<j}(d_i+d_j)": 64,
+  "Σ_{i≠j} d_i d_j": 196,
+  "(max d)²": 25,
+  "(max d)·Σd": 80,
+  "Π d_i": 180,
+  "r·Σd": 80,
+  "(Σd)²": 256,
+  "#5-cycles": 24,
+  "#3-cycles": 20,
+  "#double-transpositions": 15,
+  "Σ|C|²": 914,
+  "Σ_i d_i·d_i(d_i−1)": 184,
+  "Σd²/r": 12
+ },
+ "targets": {
+  "h11": 36,
+  "h21": 98,
+  "h11+h21": 134
+ },
+ "h21_hits": [
+  "Σ_{i<j} d_i d_j"
+ ],
+ "h11_hits": [],
+ "window": {
+  "range": [
+   30,
+   140
+  ],
+  "in": [
+   30,
+   33,
+   44,
+   60,
+   64,
+   80,
+   98
+  ],
+  "n_distinct": 21,
+  "prior_sq": 0.1111111111111111
+ },
+ "verdict": "h21 = 98 has a single-quantity hit (sum of unordered pair products), but that quantity is an identity function of (Sum d, Sum d^2) = (16, 60), so '98' is merely a restatement of Sigma d = 16. h11 = 36 has NO single-quantity hit (only the composite |G| - #5cycles). If the h11/h21 correspondence were systematic, 36 should also have a natural origin. Prior density for the target window is about 0.11, so the single-point match is weak evidence: the bridge is downgraded to coincidence, and its structural source belongs to O211 (register handoff only, no derivation here).",
+ "total": "PASS"
+}

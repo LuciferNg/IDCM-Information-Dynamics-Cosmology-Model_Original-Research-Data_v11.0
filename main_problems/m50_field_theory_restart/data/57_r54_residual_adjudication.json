@@ -1,0 +1,269 @@
+{
+ "schema": "m50/57_r54_residual_adjudication",
+ "residual_total": 34,
+ "partition": {
+  "M": 15,
+  "N": 11,
+  "R": 7,
+  "A": 1
+ },
+ "table": [
+  {
+   "idx": 1,
+   "record": "—",
+   "loc": "README.md:527",
+   "class": "M",
+   "reason": "O253 註冊表行（部分閉合），非宣稱"
+  },
+  {
+   "idx": 2,
+   "record": "P2",
+   "loc": "docs/10:16",
+   "class": "M",
+   "reason": "攻堅目標陳述（意圖）；其 §2 之 A 宣稱另計"
+  },
+  {
+   "idx": 3,
+   "record": "O233",
+   "loc": "01:73",
+   "class": "N",
+   "reason": "待辦清單（「→ 預期」）"
+  },
+  {
+   "idx": 4,
+   "record": "O233",
+   "loc": "docs/08:4",
+   "class": "M",
+   "reason": "承接列表（第二輪殘項回顧）"
+  },
+  {
+   "idx": 5,
+   "record": "O203",
+   "loc": "docs/14:126",
+   "class": "R",
+   "reason": "指向 docs/17–20 之裁定摘要"
+  },
+  {
+   "idx": 6,
+   "record": "O203",
+   "loc": "docs/08:27",
+   "class": "M",
+   "reason": "文檔索引表行"
+  },
+  {
+   "idx": 7,
+   "record": "O171",
+   "loc": "docs/14:6",
+   "class": "R",
+   "reason": "狀態行（指向本文 §2 之閉合）"
+  },
+  {
+   "idx": 8,
+   "record": "O171",
+   "loc": "docs/10:77",
+   "class": "N",
+   "reason": "自認殘留（「仍未證明…待 R1b」）"
+  },
+  {
+   "idx": 9,
+   "record": "O171",
+   "loc": "docs/03:333",
+   "class": "M",
+   "reason": "狀態行"
+  },
+  {
+   "idx": 10,
+   "record": "O171",
+   "loc": "docs/03:414",
+   "class": "M",
+   "reason": "狀態行（第九輪後）"
+  },
+  {
+   "idx": 11,
+   "record": "O171",
+   "loc": "docs/03:506",
+   "class": "M",
+   "reason": "狀態行（第十輪後）"
+  },
+  {
+   "idx": 12,
+   "record": "O171",
+   "loc": "docs/03:560",
+   "class": "M",
+   "reason": "狀態行（第十輪附錄後）"
+  },
+  {
+   "idx": 13,
+   "record": "O171",
+   "loc": "docs/03:914",
+   "class": "M",
+   "reason": "狀態行（第十一輪後）"
+  },
+  {
+   "idx": 14,
+   "record": "O166",
+   "loc": "01:5",
+   "class": "R",
+   "reason": "★ 即 R52 判死之宣稱（φ^{−53}(1+1/282)）⟹ 已撤 🟢"
+  },
+  {
+   "idx": 15,
+   "record": "O202",
+   "loc": "docs/01:45",
+   "class": "R",
+   "reason": "指向 O171 之閉合（範圍說明）"
+  },
+  {
+   "idx": 16,
+   "record": "O176",
+   "loc": "final_result:9",
+   "class": "R",
+   "reason": "r_LRD = 3/40（R51 判 R：組件分解）"
+  },
+  {
+   "idx": 17,
+   "record": "O156",
+   "loc": "01:84",
+   "class": "N",
+   "reason": "否定（67 唔係算子身份；1/469 過適示範）"
+  },
+  {
+   "idx": 18,
+   "record": "O243",
+   "loc": "docs/08:22",
+   "class": "R",
+   "reason": "指向 O230（A 類：SM 頂點）"
+  },
+  {
+   "idx": 19,
+   "record": "O153",
+   "loc": "SESSION_START:30",
+   "class": "M",
+   "reason": "判準條文（MCMC 值 vs 整數身份要分開）"
+  },
+  {
+   "idx": 20,
+   "record": "O209",
+   "loc": "docs/19:22",
+   "class": "N",
+   "reason": "測試計劃（P3 若 slope=1 則…）"
+  },
+  {
+   "idx": 21,
+   "record": "O235",
+   "loc": "docs/03:14",
+   "class": "A",
+   "reason": "★ 唯一 A：Ŝ 相位本徵空間（本文 §A 機核）"
+  },
+  {
+   "idx": 22,
+   "record": "O48",
+   "loc": "docs/19:41",
+   "class": "R",
+   "reason": "摘要句（其餘各項皆另有來源）"
+  },
+  {
+   "idx": 23,
+   "record": "O142",
+   "loc": "docs/11:168",
+   "class": "N",
+   "reason": "否定（φ+γ₁ 近命中被拒，屬 φ-power fitting 禁區）"
+  },
+  {
+   "idx": 24,
+   "record": "O158",
+   "loc": "docs/19:35",
+   "class": "N",
+   "reason": "否定（算子化唔係充分條件）"
+  },
+  {
+   "idx": 25,
+   "record": "O120",
+   "loc": "final_result:93",
+   "class": "M",
+   "reason": "報告口徑（密度區間 18.8–49.4%）"
+  },
+  {
+   "idx": 26,
+   "record": "O120",
+   "loc": "docs/06:181",
+   "class": "N",
+   "reason": "界線聲明（唔可以做算子身份 hunt）"
+  },
+  {
+   "idx": 27,
+   "record": "O120",
+   "loc": "docs/05:228",
+   "class": "N",
+   "reason": "開放項（比值算子身份；禁反解）"
+  },
+  {
+   "idx": 28,
+   "record": "O233",
+   "loc": "scripts/08:6",
+   "class": "M",
+   "reason": "docstring 標籤"
+  },
+  {
+   "idx": 29,
+   "record": "O233",
+   "loc": "scripts/09:5",
+   "class": "M",
+   "reason": "docstring 標籤"
+  },
+  {
+   "idx": 30,
+   "record": "O163",
+   "loc": "scripts/26:4",
+   "class": "M",
+   "reason": "標題（「推『3』」）"
+  },
+  {
+   "idx": 31,
+   "record": "O163",
+   "loc": "scripts/26:14",
+   "class": "N",
+   "reason": "測試計劃（S6 其他算子身份候選）"
+  },
+  {
+   "idx": 32,
+   "record": "O177",
+   "loc": "scripts/01:3",
+   "class": "M",
+   "reason": "標題（364；R51 判 R）"
+  },
+  {
+   "idx": 33,
+   "record": "O209",
+   "loc": "scripts/19:8",
+   "class": "N",
+   "reason": "測試計劃（P3）"
+  },
+  {
+   "idx": 34,
+   "record": "O83",
+   "loc": "scripts/09:16",
+   "class": "N",
+   "reason": "測試計劃（γ_n/ω_n exact 測試）"
+  }
+ ],
+ "o235_check": {
+  "shift": "S|k>=|k+1> on C88; Shat = S^22",
+  "order": 4,
+  "traces": {
+   "S^22": 0,
+   "S^44": 0,
+   "S^66": 0,
+   "S^88": 88
+  },
+  "multiplicities": {
+   "1": 22,
+   "i": 22,
+   "-1": 22,
+   "-i": 22
+  },
+  "note": "Traces of Shat are fixed-point counts, so Tr(Shat)=Tr(Shat^2)=Tr(Shat^3)=0 and Tr(Shat^4)=88. Solving a-c=0, b-d=0, a+c-b-d=0, a+b+c+d=88 gives a=b=c=d=22: the four phase eigenspaces each have dimension 22 exactly. Phase assignment is i^m with m the MODE index, so the doc's 'k = r mod 4' must be read as mode label; on the site side S^22 maps k -> k+22 (22 = 2 mod 4), so site classes are NOT eigenspaces."
+ },
+ "verdict": "All 34 residual P? lines adjudicated: 1 genuine operator claim (O235 tick-phase eigenspace, machine-verified exactly: order 4, four eigenspaces of dimension 22 each), 7 pointers/already-judged (incl. O166, killed by R52), 15 labels/status lines, 11 negatives or test plans. The v10 operator-identity audit is thereby closed: its genuine claims are the 86 A-lines (two strong assets, O155 and O171) plus O235, and no unadjudicated residue remains. Secondary correction: O235's 'k = r mod 4' is a mode label, not a site label.",
+ "total": "PASS"
+}

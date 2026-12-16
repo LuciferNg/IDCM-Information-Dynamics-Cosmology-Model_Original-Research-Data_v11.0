@@ -1,0 +1,30 @@
+{
+ "schema": "m50/11_r10_pin_integers",
+ "prereg": "docs/15_r10_prereg.md",
+ "nH_min": 1,
+ "Ngen_min_for_CP": 3,
+ "phase_count_formula": "(N-1)(N-2)/2 == N^2-(2N-1)-N(N-1)/2",
+ "jarlskog": {
+  "N2": "0 (exact)",
+  "N3": "c12 c23 c13^2 s12 s23 s13 sin(delta)"
+ },
+ "AF_at_3_1": {
+  "b0_su3": "7",
+  "b0_su2": "19/6"
+ },
+ "ledger": {
+  "規範群 SU(3)×SU(2)×U(1)": "1 項（輸入；本記錄未推導）",
+  "費米子表示多重集": "0 bit（R9 canonical：最小性＋三通道＋異常＋AF 唯一）",
+  "hypercharge 數值": "0 dof（異常消除輸出，docs/02）",
+  "N_gen": "0 bit（本輪：最小性 ＋ CP 存在 ⟹ 3，唯一）",
+  "n_H": "0 bit（本輪：最小性 ＋ 有質量 ⟹ 1，唯一）",
+  "Yukawa 數值": "18 連續（未被任何結構釘死，Z16）"
+ },
+ "derived_from": [
+  "minimality (I1)",
+  "fermions have mass (I2a)",
+  "CP violated in Yukawa sector (I2b)"
+ ],
+ "not_a_prediction": "Z18: derived from observational targets, so H6/DO2 verdicts unchanged",
+ "total": "PASS"
+}

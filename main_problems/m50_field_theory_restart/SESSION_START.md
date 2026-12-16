@@ -1,11 +1,11 @@
-# M50 SESSION_START — 場論重推層（只開不推）
+# M50 SESSION_START — 場論重推層（已推至 R40）
 
 <!-- registry
 pid:     M50
 title:   場論重推層：以「放棄所有原有扇區假設」為前提，由連續場論公設集從零重推全部可觀測量（與舊 M 平行發展，互不取代）
-state:   registered
-verdict: -
-flags:   open-only; parallel-paradigm; sector-assumption-ban; field-first; reserve-46-49
+state:   partial
+verdict: partial
+flags:   parallel-paradigm; sector-assumption-ban; field-first; reserve-46-49; active
 owner:   M50
 created: 2026-12-10
 updated: 2026-12-10
@@ -13,26 +13,60 @@ prereq:  -
 source:  調律者 2026-12-10「開新M…從M50開始，保留M46-M49號碼作為扇區理論備用」
 -->
 
-## §一 狀態：**只開不推**
+## §一 狀態：**已推至 R56（partial）—— 殘留 A／B 雙閉：檔名規則單一化 ＋ v10 資產量化 1 bit**
 
-本 session **冇**執行任何推導：`scripts/`、`docs/`、`data/` 全空（只有 `.gitkeep`）。
-三件套已寫定：問題（Q1–Q8）、命題（H1–H6 ＋ kill conditions）、約束（F1–F6）、
-預註冊測試（T1–T8）、路線（R1–R6 全標「未執行」）、完成定義（DO1–DO4）、禁區（Z1–Z8）。
+```
+腳本 65（canon 63＋lib 1＋audit 1）｜docs 118｜data 63 json（＋2 txt）｜logs 63（canon 63；審計輪另計 11）
+621 checks ＝ 620 PASS ＋ 1 FAIL
+★ run10（base11）：mismatch vs backup = []
+register：M50 = partial / partial（六十一次收案）
+★ v10 算子身份審計定稿：docs/109；資產內容 = 1 bit（R55／docs/113）
+★ 檔名規則：data ≡ scripts/<stem>.py（R56／docs/114；閘 58-L1.2 強制）
+★ D ✅ 由 M51 R18／R19 閉（docs/116；F7 係數已導出）｜E → M53 已開（只開不推）
+★ 本輪：承接 M51（docs/110）｜數字／斷鏈機具 scripts/58（docs/111）｜正會計 scripts/59（docs/113）
+路線：R1–R40 全部已執行；§十二 逐輪記錄（第三十九輪 = R40）
+★ 那 1 FAIL = `03_r2_operator_inventory.py` 之 Z1 自我掃描（947 命中／42 支，R19 後結構上不可再滿足）
+  ⟹ 八步審計記錄：`docs/78_audit_8step.md`（§八 R-a 為 Z1 裁決殘留）
+
+★★ R41 裁決（`docs/81`）：Z1【實質破】—— A₅ 非公設導出，其引入依賴 3 條選擇原則
+  （最小性／簡單性／無冗餘副本），而前兩者原被錯標為「框架既有」（AX1–AX3 逐字不含）。
+  ⟹ 全鏈標籤 =【條件性推導：AX1–AX3 ＋ 3 條選擇原則】；「成本 0」＝【邊際】0。
+  ⟹ 不改 Z1（Z2）；「A₅ 唯一」已由界封死（Σd=16 ⟹ |G| ≤ 256 ⟹ A₆/PSL(2,8)/PSL(2,11) 排除）。
+```
+
+三件套（問題 Q1–Q8／命題 H1–H6＋kill／約束 F1–F6／預註冊 T1–T8／禁區 Z1–Z8）**未改**，
+R1 起全部依此執行；任何放寬皆已記為成本（Z2）。
+
 **本 M 之範圍 = 範式重推，唔係缺口攻堅。**
+
+## §一b 現況判詞（接手者先讀）
+
+```
+✅ 0 成本結構層：A₅（最小非阿簡單群）⟹ 16／15／3／44／33／12／32+12／D=4／KO-dim 6
+🟡 形狀層：Y 對稱、首行決定其餘、每扇區 3 參數（R37）
+🟡 位能層：3 參數（μ², λ₁, λ₂）（R38）
+🟡 方向層：五重軸 ⟺ λ₁/λ₂ > 6/25；三重軸 ⟺ <（R39）
+🟡 兩軸紋理：五重軸秩 2＋殘餘 ℤ₂(2↔3)＋精確本徵態 (g₂−g₃)/√2；三重軸秩 3（R40）
+   ★ R58 更正（docs/117）—— ★★ R59【撤銷】（docs/118）：VEV 軸 = fix(R5) ⟹ v₃ p = 3、
+     6 條、v₅ 多 1 個預言【恢復】；fix(R5ᵀ) 係 MF 對偶點（秩 2 屬該點）
+🔴 數值層：質量譜／CKM 未算（quasi-IRFP 被 F7 阻塞：禁抄 β 表）
+```
 
 ## §二 接手起點（新 session 由此開始）
 
-1. `01_problem_record.md` **§一（前提，逐字原話）→ §二（禁／允兩張表）→ §四（H1–H6 kill conditions）→ §五（F1–F6）**。
-2. 第二步只讀**外部**觀測靶（Planck／DESI／FLAG／PDG），**唔准**先讀舊 M 之推導（避免污染）。
-3. 如需對照：只讀舊 M 之 `final_result.md`（一句判詞＋數字），**唔讀** docs 推導鏈；對照只用於 T8 並列。
-4. **禁**重推清單：唔存在「要重推邊條」——全部由自己起手；舊路線不可作起手依據（Z1）。
+1. `docs/61_synthesis_ledger.md`（R1–R40 總帳：量×來源×成本×狀態）→ 再讀最近三輪
+   `docs/75`（R39）、`docs/77`（R40）、`docs/71`（R37）。
+2. 機具：`scripts/m50lib.py`（ℚ(√5)、A₅、12 維投影、R3／R5、Sym²、等變解 X、texture／annihilator／fixed_space）。
+   **任何新腳本須先過 A0 回歸閘**（φ=(1,2,3,4,5) 必須重現 R37：秩 3、6 條、首行秩 3）。
+3. 只讀**外部**觀測靶（Planck／DESI／FLAG／PDG），**唔准**先讀舊 M 之推導（避免污染）。
+4. 禁重推清單：舊路線不可作起手依據（Z1）。
 
-## §三 第一個動作（建議，非強制）
+## §三 下一個動作（已由 R40 收窄）
 
 ```
-R1 + R2（場內容枚舉 ⊕ 作用量原則）先行，因為兩者決定 dof 帳（T2）：
-  若最小場內容已帶連續自由參數 ⟹ H1 直接死，唔需要碰任何觀測量。
-T3（唯一性）與 T5（null 對照）應同時設計，避免「先揀公設、後看結果」。
+路線甲（補完二分）：三重軸分支之顯式 3 參數紋理 + 譜形（令 λ₁/λ₂ 兩側皆封閉）
+路線乙（破缺機制）：若取五重軸，計 1↔2／1↔3 spurion 如何破 ℤ₂ 並生成質量劈裂
+路線丙（位能全局）：V₅ 軌道空間之全域極小（R39 只比較三點，Z30 已標）
 ```
 
 ## §四 禁區（同 `01_problem_record.md` §九，接手者必讀）
@@ -67,7 +101,7 @@ P7 本 M 與舊 M 平行：舊 M 之 closed／falsified 狀態唔因本 M 改變
 | `01_problem_record.md` | 推導鏈（本輪＝凍結之前提、命題、判據） |
 | `SESSION_START.md` | 起手式（本檔） |
 | `README.md` | 對外導引（唔係賬本） |
-| `final_result.md` | **未建立**（推導後才有） |
+| `final_result.md` | **已建立**（R1–R40；對外判詞，三十項正面結果） |
 | `problem_register/` | 只記編號 + 生命週期（`M50` ＝ `registered / -`） |
 
 ## §七 編號保留
@@ -75,4 +109,13 @@ P7 本 M 與舊 M 平行：舊 M 之 closed／falsified 狀態唔因本 M 改變
 ```
 M46–M49 ∉ M50 範圍；已由調律者明示保留作【扇區理論備用】。
 任何 session 不得佔用 46–49 開檔（要開須另行明示）。
+```
+## §末 階段性收尾（2026-12-17）
+
+```
+verdict partial｜621 checks（620 PASS ＋ 1 FAIL = 03 Z1）｜run17（base16）mismatch vs backup = []
+已交付：R59 九條入向裁決（docs/118）｜R58 撤銷｜R42 恢復｜R38／R39／R45 限定與更正
+重開條件：① 可判 O-R59-1／O-R59-2 之新結構 ② M53 回送 E ③ 新扇區／新公設之 handoff
+         ④ 可證偽 v₅ vs v₃ 之新數據
+★ 接手者先讀：docs/118（R59 正本）→ docs/117 §九（撤銷）→ docs/83 §九（恢復）→ §十六 水位
 ```

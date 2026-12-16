@@ -1,0 +1,51 @@
+{
+ "schema": "m50/28_r27_ngen_dmin",
+ "prereg": "docs/49_r27_prereg.md",
+ "faithful_irreps": {
+  "1": false,
+  "3": true,
+  "3'": true,
+  "4": true,
+  "5": true
+ },
+ "d_min_A5": 3,
+ "N_gen_derived": 3,
+ "d_min_table": {
+  "Z_2": null,
+  "S_3": 2,
+  "D_4": 2,
+  "Q_8": 2,
+  "D_5": 2,
+  "A_4": 3,
+  "D_6": 2,
+  "D_7": 2,
+  "D_8": 2,
+  "F_20": 4,
+  "D_10": 2,
+  "S_4": 2,
+  "SL(2,3)": 2,
+  "D_12": 2,
+  "A_5": 3,
+  "A_5xZ_2": 3,
+  "S_5": 4,
+  "SL(2,5)": 2,
+  "PSL(2,7)": 3,
+  "A_5xZ_3": 3,
+  "A_6": 5
+ },
+ "groups_with_dmin3": [
+  "A_4",
+  "A_5",
+  "A_5xZ_2",
+  "PSL(2,7)",
+  "A_5xZ_3"
+ ],
+ "content": {
+  "sum_d": 16,
+  "unique_full_set": true,
+  "sum15_unique": 1,
+  "block_ways": 72
+ },
+ "verdict": "N_gen = 3 = d_min(A5), the dimension of the smallest faithful A5-module. For a simple group every non-trivial irrep is faithful (theorem, machine-checked from the character table), and A5's smallest non-trivial irrep has dimension 3. Among simple groups d_min = 3 holds for A5 and PSL(2,7), so minimality selects A5 -> N_gen = 3 at 0 bits. The content's 16 states = one copy of each A5 irrep (unique with multiplicities <= 1). However the block structure (6,3,3,2,1) is ill-posed against A5 (many decompositions) so A5 fixes only the total, not the blocks.",
+ "total": "PASS"
+}

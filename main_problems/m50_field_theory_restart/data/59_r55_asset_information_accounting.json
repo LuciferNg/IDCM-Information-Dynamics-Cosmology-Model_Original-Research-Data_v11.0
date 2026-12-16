@@ -1,0 +1,48 @@
+{
+ "schema": "m50/59_asset_information_accounting",
+ "distinct_values": [
+  1,
+  3,
+  4,
+  7,
+  11,
+  18,
+  29,
+  45,
+  47,
+  76,
+  123,
+  420,
+  421,
+  9350
+ ],
+ "family1": [
+  1,
+  3,
+  4,
+  7,
+  11,
+  18,
+  29,
+  47,
+  76,
+  123
+ ],
+ "family2": [
+  420,
+  421
+ ],
+ "non_family": [
+  45,
+  9350
+ ],
+ "families": 2,
+ "content_bits": 1.0,
+ "raw_sum": 27,
+ "inflation": 27.0,
+ "targets_covered_by_family": [
+  123
+ ],
+ "verdict": "R50's raw 27-bit sum counts VALUES, not information: 13 distinct values come from just two one-line definitions (the Fibonacci matrix T-hat and the Gaussian integer z = 14+15i), so the information content is log2(2) = 1 bit and the raw sum overstates by 27x. O155's k = 10 is a value count, not content: once the family is fixed the index 1..10 carries no choice (R51's k - p is an upper bound). Family coverage does not rescue v10's seven targets either - only 123 of 7 lies in the family - which is exactly why R46 graded only 123 as class A.",
+ "total": "PASS"
+}

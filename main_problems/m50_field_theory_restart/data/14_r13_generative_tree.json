@@ -1,0 +1,163 @@
+{
+ "schema": "m50/14_r13_generative_tree",
+ "prereg": "docs/21_r13_prereg.md",
+ "dimension_node": {
+  "2": {
+   "gdim": "1",
+   "weyl": true,
+   "gauge_dof": 0,
+   "survives": false
+  },
+  "3": {
+   "gdim": "1/2",
+   "weyl": false,
+   "gauge_dof": 1,
+   "survives": false
+  },
+  "4": {
+   "gdim": "0",
+   "weyl": true,
+   "gauge_dof": 2,
+   "survives": true
+  },
+  "5": {
+   "gdim": "-1/2",
+   "weyl": false,
+   "gauge_dof": 3,
+   "survives": false
+  },
+  "6": {
+   "gdim": "-1",
+   "weyl": true,
+   "gauge_dof": 4,
+   "survives": false
+  },
+  "7": {
+   "gdim": "-3/2",
+   "weyl": false,
+   "gauge_dof": 5,
+   "survives": false
+  },
+  "8": {
+   "gdim": "-2",
+   "weyl": true,
+   "gauge_dof": 6,
+   "survives": false
+  },
+  "9": {
+   "gdim": "-5/2",
+   "weyl": false,
+   "gauge_dof": 7,
+   "survives": false
+  },
+  "10": {
+   "gdim": "-3",
+   "weyl": true,
+   "gauge_dof": 8,
+   "survives": false
+  },
+  "11": {
+   "gdim": "-7/2",
+   "weyl": false,
+   "gauge_dof": 9,
+   "survives": false
+  }
+ },
+ "nodes": [
+  {
+   "id": "N1",
+   "question": "時空維度 D",
+   "options": 10,
+   "rule": "[g]=(4−D)/2 ≠ 0 ⟹ AX2 排除",
+   "class": "NO-GO(AX2)",
+   "survivors": 1,
+   "ref": "§N1"
+  },
+  {
+   "id": "N2",
+   "question": "規範代數",
+   "options": 19,
+   "rule": "忠實 2 維 irrep（dim G ≤ 4）／無中性費米／狀態數／AF／U(1) 異常唯一",
+   "class": "NO-GO×5",
+   "survivors": 1,
+   "ref": "R12"
+  },
+  {
+   "id": "N3",
+   "question": "費米表示多重集",
+   "options": 8,
+   "rule": "五異常＋三通道齊備＋最小 k＋AF",
+   "class": "NO-GO+MIN+DATA",
+   "survivors": 1,
+   "ref": "R9"
+  },
+  {
+   "id": "N4",
+   "question": "N_gen",
+   "options": 5,
+   "rule": "CP 相位 f(N) ≥ 1（DATA）＋最小",
+   "class": "DATA+MIN",
+   "survivors": 1,
+   "ref": "R10"
+  },
+  {
+   "id": "N5",
+   "question": "n_H",
+   "options": 19,
+   "rule": "有質量（DATA）＋最小",
+   "class": "DATA+MIN",
+   "survivors": 1,
+   "ref": "R10"
+  },
+  {
+   "id": "N6",
+   "question": "Yukawa 結構（味對稱）",
+   "options": 5,
+   "rule": "四類忠實分解全被排除 ⟹ 【無分支】",
+   "class": "NO-GO",
+   "survivors": 0,
+   "ref": "R11"
+  },
+  {
+   "id": "N7",
+   "question": "規範耦合 g₃,g₂,g₁",
+   "options": null,
+   "rule": "AX1–AX3 全無約束",
+   "class": "（連續）",
+   "survivors": null,
+   "ref": "R1"
+  }
+ ],
+ "discrete_cost_bits": 0.0,
+ "strict_nogo_only_cost_bits": 6.569855608330947,
+ "continuous": {
+  "規範耦合": 3,
+  "標量（μ², λ）": 2,
+  "Yukawa 物理量（6 質量 + 3 角 + 1 相位 + 3 輕子質量）": 13
+ },
+ "continuous_total": 18,
+ "integer_vocabulary": [
+  1,
+  2,
+  3,
+  4,
+  6,
+  12
+ ],
+ "idcm_integers_outside": {
+  "11": "N_d=44 之因數/2N_d 之半",
+  "44": "N_d",
+  "88": "2N_d",
+  "176": "4N_d",
+  "90": "Σγ"
+ },
+ "verdict": "tree discrete capacity = 0 bit => discreteness cannot be a branch; must be the root",
+ "root_spec": [
+  "R1: 有限結構（零連續參數）",
+  "R2: 粗粒化極限之維度 = 4",
+  "R3: 產生手性費米子（需複結構／Z₂ 分級）",
+  "R4: 產生 SU(3)×SU(2)×U(1)（12 個規範生成元）",
+  "R5: 零自由整數"
+ ],
+ "total": "PASS"
+}

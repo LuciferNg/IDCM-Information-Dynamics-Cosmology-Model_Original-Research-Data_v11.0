@@ -1,0 +1,24 @@
+{
+ "schema": "m50/39_r38_invariant_ring",
+ "prereg": "docs/72_r38_prereg.md",
+ "n_m": {
+  "0": 1,
+  "1": 0,
+  "2": 1,
+  "3": 2,
+  "4": 2,
+  "5": 4,
+  "6": 7,
+  "7": 7,
+  "8": 12,
+  "9": 17,
+  "10": 21,
+  "11": 28,
+  "12": 39
+ },
+ "quartic_invariants": 2,
+ "potential_parameters": 3,
+ "classic_2_3_ring_match": false,
+ "verdict": "The A5-invariant ring on the 5-flavon: n_m (numbers of invariants in degree m) are computed exactly. There is exactly 1 quadratic invariant (the norm) and exactly 2 quartic invariants, so the most general renormalisable flavon potential has 3 parameters (mu^2, lambda1, lambda2). The ring does NOT match the classical SO(3) j=2 generators of degrees 2 and 3, so A5's discreteness changes the ring structure. The orbit analysis of V5 (which would fix the phi direction) is not done in this round.",
+ "total": "PASS"
+}

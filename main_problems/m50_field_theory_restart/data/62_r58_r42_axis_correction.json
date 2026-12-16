@@ -1,0 +1,172 @@
+{
+ "schema": "m50/62_r58_r42_axis_correction",
+ "n_pass": 16,
+ "n_fail": 0,
+ "n_total": 16,
+ "axis_fixR5": [
+  "1",
+  "0",
+  "1",
+  "1",
+  "0"
+ ],
+ "axis_fixR5T": [
+  "-1",
+  "1",
+  "-1",
+  "-1",
+  "1"
+ ],
+ "rank_fixR5": 3,
+ "rank_fixR5T": 2,
+ "ann_fixR5": 6,
+ "ann_fixR5T": 7,
+ "invariance_fixR5": [
+  false,
+  false,
+  false
+ ],
+ "invariance_fixR5T": [
+  true,
+  true,
+  true
+ ],
+ "single_term": {
+  "Y33=Y11": {
+   "fix(R5)": true,
+   "fix(R5ᵀ)": true
+  },
+  "Y22=Y33": {
+   "fix(R5)": false,
+   "fix(R5ᵀ)": false
+  }
+ },
+ "params": {
+  "fixR5": 3,
+  "fixR5T": 2
+ },
+ "predictions": {
+  "fixR5": 3,
+  "fixR5T": 4,
+  "v5": 4
+ },
+ "rels_fixR5T": [
+  "(1/4+1/4r5)·Y11 + (1/4+1/4r5)·Y12 + 1·Y13",
+  "-1·Y12 + 1·Y21",
+  "(-3/2+1/2r5)·Y11 + (5/2+-1/2r5)·Y12 + 1·Y22",
+  "(-1/4+1/4r5)·Y11 + (1/4+-1/4r5)·Y12 + 1·Y23",
+  "(1/4+1/4r5)·Y11 + (1/4+1/4r5)·Y12 + 1·Y31",
+  "(-1/4+1/4r5)·Y11 + (1/4+-1/4r5)·Y12 + 1·Y32",
+  "-1·Y11 + 1·Y33"
+ ],
+ "downstream_docs": {
+  "02_r1_r2_result.md": [
+   "秩 3"
+  ],
+  "110_m51_handoff_absorption.md": [
+   "秩 3"
+  ],
+  "111_audit_8step_round2.md": [
+   "6 條"
+  ],
+  "117_r58_r42_axis_correction.md": [
+   "秩 3",
+   "6 條",
+   "p = 3",
+   "多 1 個",
+   "Y22 = Y33"
+  ],
+  "118_r59_handoff_round.md": [
+   "秩 3",
+   "6 條",
+   "p = 3",
+   "多 1 個"
+  ],
+  "34_r19_result.md": [
+   "6 條"
+  ],
+  "51_r28_prereg.md": [
+   "秩 3"
+  ],
+  "52_r28_result.md": [
+   "秩 3"
+  ],
+  "61_synthesis_ledger.md": [
+   "秩 3",
+   "6 條",
+   "多 1 個"
+  ],
+  "67_r35_result.md": [
+   "秩 3",
+   "6 條"
+  ],
+  "68_r36_prereg.md": [
+   "6 條"
+  ],
+  "69_r36_result.md": [
+   "6 條"
+  ],
+  "70_r37_prereg.md": [
+   "秩 3",
+   "6 條"
+  ],
+  "71_r37_result.md": [
+   "6 條"
+  ],
+  "72_r38_prereg.md": [
+   "6 條"
+  ],
+  "73_r38_result.md": [
+   "6 條"
+  ],
+  "75_r39_result.md": [
+   "6 條"
+  ],
+  "76_r40_prereg.md": [
+   "秩 3",
+   "6 條"
+  ],
+  "77_r40_result.md": [
+   "秩 3",
+   "6 條"
+  ],
+  "82_r42_prereg.md": [
+   "6 條"
+  ],
+  "83_r42_result.md": [
+   "6 條",
+   "p = 3",
+   "多 1 個",
+   "Y22 = Y33"
+  ],
+  "89_r45_result.md": [
+   "6 條"
+  ],
+  "README.md": [
+   "秩 3",
+   "6 條",
+   "p = 3",
+   "多 1 個"
+  ],
+  "SESSION_START.md": [
+   "秩 3",
+   "6 條",
+   "p = 3",
+   "多 1 個"
+  ],
+  "01_problem_record.md": [
+   "秩 3",
+   "6 條",
+   "多 1 個",
+   "Y22 = Y33"
+  ],
+  "final_result.md": [
+   "秩 3",
+   "6 條",
+   "p = 3",
+   "多 1 個",
+   "Y22 = Y33"
+  ]
+ },
+ "total": "PASS"
+}

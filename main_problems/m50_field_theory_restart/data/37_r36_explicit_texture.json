@@ -1,0 +1,68 @@
+{
+ "schema": "m50/37_r36_explicit_texture_seg1",
+ "prereg": "docs/68_r36_prereg.md",
+ "status": "segment-1-complete",
+ "vertex_rep_size": 12,
+ "B3_invariant_form": [
+  [
+   "(5/2+1/2√5)",
+   "(-1/2+-1/2√5)",
+   "(-1/2+-1/2√5)"
+  ],
+  [
+   "(-1/2+-1/2√5)",
+   "(5/2+1/2√5)",
+   "(-1/2+-1/2√5)"
+  ],
+  [
+   "(-1/2+-1/2√5)",
+   "(-1/2+-1/2√5)",
+   "(5/2+1/2√5)"
+  ]
+ ],
+ "B5_invariant_form": [
+  [
+   "5/3",
+   "-1/3",
+   "-1/3",
+   "-1/3",
+   "-1/3"
+  ],
+  [
+   "-1/3",
+   "5/3",
+   "-1/3",
+   "-1/3",
+   "-1/3"
+  ],
+  [
+   "-1/3",
+   "-1/3",
+   "5/3",
+   "-1/3",
+   "-1/3"
+  ],
+  [
+   "-1/3",
+   "-1/3",
+   "-1/3",
+   "5/3",
+   "-1/3"
+  ],
+  [
+   "-1/3",
+   "-1/3",
+   "-1/3",
+   "-1/3",
+   "5/3"
+  ]
+ ],
+ "n0_dimension": 1,
+ "n0_is_identity": true,
+ "not_done": [
+  "n2 = 3 explicit basis (225-unknown exact elimination; Sym^2 normalisation)",
+  "6 linear relations among the 9 entries"
+ ],
+ "verdict": "Segment 1 complete: the 12-dim vertex permutation representation yields exact 3- and 5-dimensional irreps (verified against the character table for all 60 elements); the invariant bilinear forms on both are proportional to the identity (real type), and the space of invariant 3x3 matrices has dimension 1 and is proportional to the identity - the explicit form of R11's no-go (Y proportional to 1 implies CKM = 1). The n2 = 3 explicit basis and the 6 relations are NOT done: they need the 225-unknown exact elimination with careful Sym^2 normalisation, planned as block-decomposed next round.",
+ "total": "PASS"
+}

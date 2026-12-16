@@ -1,0 +1,19 @@
+{
+ "schema": "m50/60_r56_alias_stem_closure",
+ "data_files": 65,
+ "stem_misaligned": [],
+ "docs_scanned": 122,
+ "residual_old_refs": 0,
+ "map": {
+  "01_content_dof.json": "01_r1_content_dof.json",
+  "02_anomaly_lattice.json": "02_r2_anomaly_lattice.json",
+  "03_operator_inventory.json": "03_r2_operator_inventory.json",
+  "53_question_lines.json": "53_r53_dump_question_lines.json",
+  "53_question_lines.txt": "53_r53_dump_question_lines.txt",
+  "54_question_refined.json": "54_r53_question_refined.json",
+  "55_a_lines.json": "55_r50_dump_a_lines.json",
+  "55_a_lines.txt": "55_r50_dump_a_lines.txt",
+  "58_drift_audit.json": "58_drift_and_link_audit.json"
+ },
+ "total": "PASS"
+}

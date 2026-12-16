@@ -1,0 +1,55 @@
+{
+ "schema": "m50/17_r16_residuals",
+ "prereg": "docs/27_r16_prereg.md",
+ "kodim": {
+  "product_required": "2 mod 8",
+  "M4": 4,
+  "solution_F": [
+   6
+  ]
+ },
+ "conjugate_pairing": {
+  "colour": [
+   1,
+   3
+  ],
+  "weak": [
+   1,
+   2
+  ]
+ },
+ "graphs": [
+  {
+   "name": "2D 環面 20²（4-正則）",
+   "n": 400,
+   "degree": 4,
+   "d_power": 2.181301072217143,
+   "r2_power": 0.9988720822630398,
+   "slope_exp": -0.41206033926876817,
+   "r2_exp": 0.7953714031536543,
+   "window_decades": 1.7416317260414091
+  },
+  {
+   "name": "4D 環面 16⁴（8-正則）",
+   "n": 65536,
+   "degree": 8,
+   "d_power": 4.117062441107344,
+   "r2_power": 0.9935027895387308,
+   "slope_exp": -0.8569375713893163,
+   "r2_exp": 0.7661767196135187,
+   "window_decades": 2.1107192441428997
+  },
+  {
+   "name": "隨機 4-正則 n=4000",
+   "n": 4000,
+   "degree": 4,
+   "d_power": 3.556830794447786,
+   "r2_power": 0.9554756728593634,
+   "slope_exp": -1.082361754227309,
+   "r2_exp": 0.95882173341326,
+   "window_decades": 1.5224860121686492
+  }
+ ],
+ "key_finding": "degree != dimension: an undirected 4-regular graph has spectral dimension 2, so a deg-4 carrier gives D=4 only if it is directed/bipartite (4 forward neighbours)",
+ "total": "PASS"
+}

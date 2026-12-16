@@ -1,0 +1,25 @@
+{
+ "schema": "m50/31_r30_44_orbits",
+ "prereg": "docs/55_r30_prereg.md",
+ "per_irrep_pairs": {
+  "1": 0,
+  "3": 6,
+  "3'": 6,
+  "4": 12,
+  "5": 20
+ },
+ "total": "PASS",
+ "out_fixed": 32,
+ "out_moved": 12,
+ "doubling": {
+  "blind": 64,
+  "chiral": 24,
+  "sum": 88
+ },
+ "five_cycles": 24,
+ "five_class_sizes": [
+  12,
+  12
+ ],
+ "verdict": "On the 44-element ordered-pair set, Out(A5) fixes 32 elements (pairs inside 1, 4, 5) and moves 12 (6 two-element orbits from 3 and 3'). Hence 44 = 32 (chirality-blind) + 12 (chirality-carrying), and the doubling gives 88 = 64 + 24 where 24 equals the number of 5-cycles of A5 (itself 12 + 12 by chirality). Any quantity depending only on the totals 44 or 88 is chirality-blind."
+}

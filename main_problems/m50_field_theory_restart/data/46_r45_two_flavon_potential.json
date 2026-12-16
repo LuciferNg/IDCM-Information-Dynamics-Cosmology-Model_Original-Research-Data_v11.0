@@ -1,0 +1,21 @@
+{
+ "schema": "m50/46_r45_two_flavon_potential",
+ "prereg": "docs/88_r45_prereg.md",
+ "mult1_sym_m_5p5": {
+  "0": 1,
+  "1": 0,
+  "2": 3,
+  "3": 8,
+  "4": 16
+ },
+ "quartic_decomposition": {
+  "pure": 4,
+  "linear_in_cos": 6,
+  "quadratic_in_cos": 6
+ },
+ "params_single": 3,
+ "params_two": 19,
+ "spv_criterion": "|B1| < 2|B2|",
+ "verdict": "The two-flavon potential: mult_1 Sym^m(5+5) = [1,0,3,6,16], so there are 16 quartic invariants decomposing as 4 pure + 6 linear in cos(theta) + 6 quadratic. Hence V(theta) = B0 + B1 cos + B2 cos^2, and spontaneous CP violation occurs iff |B1| < 2*|B2|, with cos(theta_0) = -B1/(2 B2). So the SOURCE of CP violation can be spontaneous (two flavons), the criterion is structural, but the VALUE of the phase depends on 12 couplings and is therefore an INPUT, not a prediction. Cost of the CP source: 19 parameters versus 3.",
+ "total": "PASS"
+}

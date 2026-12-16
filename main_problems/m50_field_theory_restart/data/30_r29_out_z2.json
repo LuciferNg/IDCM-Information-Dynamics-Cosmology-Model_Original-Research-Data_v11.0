@@ -1,0 +1,34 @@
+{
+ "schema": "m50/30_r29_out_z2",
+ "prereg": "docs/53_r29_prereg.md",
+ "class_sizes": [
+  1,
+  12,
+  12,
+  15,
+  20
+ ],
+ "five_cycle_orbits": [
+  12,
+  12
+ ],
+ "aut_order": 120,
+ "inn_order": 60,
+ "out_order": 2,
+ "fs_indicators": {
+  "1": "1",
+  "3": "1",
+  "3'": "1",
+  "4": "1",
+  "5": "1"
+ },
+ "class_squaring": {
+  "1A": "1A",
+  "2A": "1A",
+  "3A": "3A",
+  "5A": "5B",
+  "5B": "5A"
+ },
+ "verdict": "The 3 vs 3' distinction is exactly Out(A5) = Z2 (machine-verified: |Aut| = 120, |Inn| = 60). An odd permutation swaps the two 5-cycle classes, hence swaps chi_3 and chi_3'. CP/conjugation cannot distinguish them: all irreps are real type (FS indicator +1), refuting the R28 assumption that CP fixes the choice. The bit is 0 additional cost if this Z2 is the same Z2 that produces the 88 = 2x44 doubling in R22; otherwise 1 bit.",
+ "total": "PASS"
+}

@@ -1,0 +1,161 @@
+{
+ "schema": "m50/56_r50_a_asset_table",
+ "trace_equals_lucas": {
+  "1": 1,
+  "2": 3,
+  "3": 4,
+  "4": 7,
+  "5": 11,
+  "6": 18,
+  "7": 29,
+  "8": 47,
+  "9": 76,
+  "10": 123
+ },
+ "B_equals_L3": true,
+ "gaussian": {
+  "z": [
+   14,
+   15
+  ],
+  "z2": [
+   -29,
+   420
+  ],
+  "N": 421,
+  "pythagoras": true
+ },
+ "assets": [
+  {
+   "name": "O171 高斯整數範數 z=14+15i",
+   "k": 3,
+   "p": 0,
+   "content": 3,
+   "note": "421｜420｜29 三數同源＋畢氏 29²+420²=421²",
+   "judge": "A 資產"
+  },
+  {
+   "name": "O155 T̂ 譜 {φ,−1/φ} → T̂^k = Fib/Lucas 族",
+   "k": 10,
+   "p": 0,
+   "content": 10,
+   "note": "Tr(T̂^k)=L_k（k=1..10 全部命中）",
+   "judge": "A 資產"
+  },
+  {
+   "name": "O203 OA4 g/c = Tr(JL)/Tr(L) = 1/45",
+   "k": 1,
+   "p": 0,
+   "content": 1,
+   "note": "單值；但【枚舉唯一 k=1】＋ random-involution null p=0.824",
+   "judge": "A 弱（1 bit）"
+  },
+  {
+   "name": "O125 ĥ² = 1 ⟹ λ = ±1",
+   "k": 1,
+   "p": 0,
+   "content": 1,
+   "note": "算子平方 = 1 ⟹ 譜被強迫（結構定理，非數值身份）",
+   "judge": "A 定理"
+  },
+  {
+   "name": "O192 9350 = Tr(Ĥ_tree) = μ²F₅F₁₀F_proj",
+   "k": 1,
+   "p": 0,
+   "content": 1,
+   "note": "迹身份，但同值亦有純積形式 ⟹ 與 B 重疊",
+   "judge": "A/B 混合"
+  },
+  {
+   "name": "O142 28 = B·L₄ = Tr(T̂³)Tr(T̂⁴)",
+   "k": 1,
+   "p": 0,
+   "content": 1,
+   "note": "★ B = L₃ ⟹ 三寫法一數 ⟹ 零新內容",
+   "judge": "R（偽身份）"
+  },
+  {
+   "name": "O142 36 = 2Tr(T̂⁶) = N_d−2B",
+   "k": 1,
+   "p": 0,
+   "content": 1,
+   "note": "同上（2L₆ vs 44−8）",
+   "judge": "R（偽身份）"
+  },
+  {
+   "name": "O142 10 = 2F₅ = 2(T̂⁵)₁₂",
+   "k": 1,
+   "p": 0,
+   "content": 1,
+   "note": "同上（2×5）",
+   "judge": "R（偽身份）"
+  },
+  {
+   "name": "O169 a = Tr(L_odd)/N_d = ⟨γ⟩_odd/μ² = 1",
+   "k": 1,
+   "p": 0,
+   "content": 1,
+   "note": "分子分母同量 ⟹ 恆等 1",
+   "judge": "R（恆等）"
+  },
+  {
+   "name": "O230 β 衰變 = 規範頂點 −i(g₂/√2)T^±γ^μP_L",
+   "k": 1,
+   "p": 0,
+   "content": 1,
+   "note": "SM 頂點（物理對象，非數值身份）",
+   "judge": "A 頂點"
+  },
+  {
+   "name": "O213 Δ = ℚ(ζ₈₈)⁺ 度 20 域元素",
+   "k": 1,
+   "p": 0,
+   "content": 1,
+   "note": "代數身份（域元素之最小多項式）",
+   "judge": "A 代數"
+  },
+  {
+   "name": "O123 π 分支 = F-matrix 元 −φ⁻¹",
+   "k": 1,
+   "p": 0,
+   "content": 1,
+   "note": "融合範疇固有符號",
+   "judge": "A 符號"
+  },
+  {
+   "name": "O153 42 = 2·3·7",
+   "k": 1,
+   "p": 0,
+   "content": 1,
+   "note": "素因數分解（池可達）",
+   "judge": "R"
+  },
+  {
+   "name": "O176 3/40 = N_gen/(N_d−B)",
+   "k": 1,
+   "p": 0,
+   "content": 1,
+   "note": "B 類組合；且 23/306 等價變體",
+   "judge": "R"
+  },
+  {
+   "name": "O160 12 = Λ²(12) 分支；45 = 10×9/2",
+   "k": 1,
+   "p": 0,
+   "content": 1,
+   "note": "組合／分支對應",
+   "judge": "R"
+  },
+  {
+   "name": "O148 124 = 2⟨W⟩²+1",
+   "k": 1,
+   "p": 0,
+   "content": 1,
+   "note": "= 123＋1（R48 已定 123 = 2⟨W⟩²）",
+   "judge": "R"
+  }
+ ],
+ "total_content": 27,
+ "verdict": "Machine result: Tr(T^k) = L_k for k = 1..10, and B = 4 = L_3, so O142's 'new operator identities' (28 = B L4 = Tr(T^3)Tr(T^4), 36 = 2Tr(T^6) = N_d - 2B, 10 = 2F5 = 2(T^5)_12) are renamings of Lucas identities with zero new content -> class R. Only two claims reach content >= 2 bits: O171's Gaussian-norm operator (three numbers 421/420/29 from one z, with an independent Pythagorean relation) and O155's T-hat spectrum (Tr(T^k) = L_k over ten values). O203's 1/45 is single-valued but carries an enumeration-uniqueness plus null test; O125's h^2 = 1 is a structural theorem. The remaining twelve are class R, consistent with R51.",
+ "total": "PASS"
+}

@@ -1,0 +1,93 @@
+{
+ "schema": "m50/47_r46_number_provenance_audit",
+ "targets": [
+  88,
+  90,
+  123,
+  36,
+  98,
+  134,
+  176
+ ],
+ "invariants": {
+  "Σd": 16,
+  "Σd²": 60,
+  "Σd(d−1)": 44,
+  "Σ(d−1)²": 33,
+  "Σ(d−1)": 11,
+  "Πd": 180,
+  "Σ_{i<j} d_i d_j": 98,
+  "|G|": 60,
+  "#5-cycle": 24,
+  "B (=√Σd)": 4,
+  "N_d (=Σd(d−1))": 44,
+  "N_d": 44,
+  "B": 4
+ },
+ "occurrence_lines": {
+  "88": 411,
+  "90": 64,
+  "123": 132,
+  "36": 81,
+  "98": 77,
+  "134": 34,
+  "176": 77
+ },
+ "literal_hits": {
+  "88": [],
+  "90": [],
+  "123": [],
+  "36": [],
+  "98": [
+   "Σ_{i<j} d_i d_j"
+  ],
+  "134": [],
+  "176": []
+ },
+ "rewrites": {
+  "98": {
+   "expr": "Σ_{i<j} d_i d_j",
+   "value": 98
+  },
+  "36": {
+   "expr": "|G| − #5-cycle",
+   "value": 36
+  },
+  "88": {
+   "expr": "2·N_d",
+   "value": 88
+  },
+  "90": {
+   "expr": "B(N_d+1)/2",
+   "value": 90
+  },
+  "176": {
+   "expr": "4·N_d",
+   "value": 176
+  },
+  "134": {
+   "expr": "N_d + 90",
+   "value": 134
+  }
+ },
+ "class": {
+  "88": "C",
+  "90": "R",
+  "123": "A",
+  "36": "R",
+  "98": "R",
+  "134": "A",
+  "176": "I"
+ },
+ "why": {
+  "88": "2·N_d；需 ℤ₂ 為【同一】ℤ₂（未證）；且 88 ∉ 任何候選群 irrep 維數（README:106）",
+  "90": "B(N_d+1)/2 公式成立，但【無對象】；R6 之 trace(A₈₈) 路 = 進口（docs/06:80-81 循環）",
+  "123": "零命中；清單＋兩兩和積亦無 ⟹ 完全未識別",
+  "36": "|G| − #5cycle = 60 − 24（複合）；R34 判「無單量命中、非系統性」",
+  "98": "Σ_{i<j} d_i d_j = (Σd²−Σd²… ) ⟹ 恆等重述；R34 判「只係重述」",
+  "134": "= N_d + 90，而 90 無對象 ⟹ 傳遞缺席；R34 記【無命中】",
+  "176": "trace(A₈₈) = 2M（進口 88 ⟹ 循環）；4·N_d 已被 O153 否"
+ },
+ "verdict": "None of the seven targets is derived in M50. They are not one class: 88 conditional (needs the ZM2 identity), 90/36/98 identity-restatements without an independent object, 123/134 absent, 176 imported (circular via A_88) and already refuted by O153. Hence 'close the provenance of these numbers' is four distinct problems with four different requirements, not one.",
+ "total": "PASS"
+}

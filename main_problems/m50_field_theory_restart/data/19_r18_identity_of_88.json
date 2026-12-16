@@ -1,0 +1,43 @@
+{
+ "schema": "m50/19_r18_identity_of_88",
+ "prereg": "docs/31_r18_prereg.md",
+ "identities_d4": {
+  "E": "2n",
+  "b1": "n+1",
+  "oriented_edges": "4n"
+ },
+ "readings": {
+  "88 = n（站數）": 88,
+  "88 = E（邊數）⟹ n = 2·88/4": 44,
+  "88 = b₁（圈秩）⟹ n = 88 − 1": 87,
+  "88 = 有向邊 ⟹ n = 88/4": 22
+ },
+ "divisors_of_88": [
+  1,
+  2,
+  4,
+  8,
+  11,
+  22,
+  44,
+  88
+ ],
+ "threshold_n_for_D4": 4096,
+ "irrep_scans": {
+  "su3_has_88": false,
+  "su4_has_88": false,
+  "su5_has_88": false,
+  "su3_has_44": false,
+  "su4_has_44": false,
+  "su5_has_44": false,
+  "a5": [
+   1,
+   3,
+   4,
+   5
+  ],
+  "su2_j": "87/2"
+ },
+ "verdict": "every graph-invariant reading of 88 forces n<=88, incompatible with D=4 (n>~4096); single-irrep readings fail for SU(3)/SU(4)/SU(5)/A5 and only SU(2) j=87/2 works but is excluded by the content; habitat = fibre-level composite, identity NOT identified",
+ "total": "PASS"
+}

@@ -1,0 +1,87 @@
+{
+ "schema": "m50/04_r3_fixedpoint",
+ "prereg": "docs/03_r3_prereg.md",
+ "anchors": {
+  "b0_su3_n3": "7",
+  "b1_su3_n3": "26",
+  "b1_pure_ym": "102",
+  "b0_mssm_su3": "3",
+  "b0_su2_n3": "19/6"
+ },
+ "analytic": {
+  "b0_su3": "11-4N/3",
+  "b1_su3": "102-76N/3",
+  "b0_su2": "(43-8N)/6",
+  "b1_su2": "136/3-49N/3-13/6"
+ },
+ "scan": {
+  "1": {
+   "SU(3)": [
+    "29/3",
+    "230/3"
+   ],
+   "SU(2)": [
+    "35/6",
+    "161/6"
+   ]
+  },
+  "2": {
+   "SU(3)": [
+    "25/3",
+    "154/3"
+   ],
+   "SU(2)": [
+    "9/2",
+    "21/2"
+   ]
+  },
+  "3": {
+   "SU(3)": [
+    "7",
+    "26"
+   ],
+   "SU(2)": [
+    "19/6",
+    "-35/6"
+   ]
+  },
+  "4": {
+   "SU(3)": [
+    "17/3",
+    "2/3"
+   ],
+   "SU(2)": [
+    "11/6",
+    "-133/6"
+   ]
+  },
+  "5": {
+   "SU(3)": [
+    "13/3",
+    "-74/3"
+   ],
+   "SU(2)": [
+    "1/2",
+    "-77/2"
+   ]
+  }
+ },
+ "n3": {
+  "su3": [
+   "7",
+   "26"
+  ],
+  "su2": [
+   "19/6",
+   "-35/6"
+  ],
+  "su2_alpha_star_over_pi": "76/35",
+  "zero_set": "g3 = 0 forced => free theory"
+ },
+ "yukawa_threshold_y2": "13",
+ "all_ngen_scan_no_perturbative_fp": true,
+ "verdict_H1b": "dead",
+ "verdict_H2": "dead (scale needs UV coupling value => dof>=1)",
+ "not_run": "R4 Yukawa fixed ray (1-loop Yukawa anomalous dimensions not derived here, F7)",
+ "total": "PASS"
+}

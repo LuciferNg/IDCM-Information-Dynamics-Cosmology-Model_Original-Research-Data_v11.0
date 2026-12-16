@@ -1,0 +1,88 @@
+{
+ "schema": "m50/51_r51_pool_enumeration",
+ "pool": [
+  2,
+  3,
+  4,
+  5,
+  7,
+  8,
+  11,
+  13,
+  29,
+  33,
+  44,
+  47,
+  55,
+  89
+ ],
+ "T1_exprs": 469,
+ "T1_distinct": 386,
+ "coverage": {
+  "T1": 0.2625,
+  "T1_T2": 0.5775,
+  "T1_T2_T3": 0.58,
+  "window": 400
+ },
+ "median_exprs": 1,
+ "targets": [
+  {
+   "value": 364,
+   "T1": 1,
+   "T2": 1,
+   "T3": 0,
+   "total": 2,
+   "note": "O177 池/圈"
+  },
+  {
+   "value": 24,
+   "T1": 2,
+   "T2": 0,
+   "T3": 1,
+   "total": 3,
+   "note": "P9 缺類"
+  },
+  {
+   "value": 123,
+   "T1": 0,
+   "T2": 0,
+   "T3": 0,
+   "total": 0,
+   "note": "R48 之 123"
+  },
+  {
+   "value": 88,
+   "T1": 3,
+   "T2": 2,
+   "T3": 4,
+   "total": 9,
+   "note": "R47 之 88"
+  },
+  {
+   "value": 176,
+   "T1": 2,
+   "T2": 0,
+   "T3": 1,
+   "total": 3,
+   "note": "已撤之 176"
+  },
+  {
+   "value": 45,
+   "T1": 0,
+   "T2": 2,
+   "T3": 0,
+   "total": 2,
+   "note": "N_d+1（派生，對照）"
+  },
+  {
+   "value": 134,
+   "T1": 0,
+   "T2": 0,
+   "T3": 0,
+   "total": 0,
+   "note": "R46 之 134"
+  }
+ ],
+ "verdict": "With the frozen 14-constant independent pool, pure triple products alone cover 26.2% of [1,400]; adding +-1 and one division reaches 58.0%. Hence 'N = product of registered constants' is the norm, not an identification. 364 has 2 equivalent forms (median 1), so it is an identity restatement (class R) carrying no information. The same criterion applies mechanically to every B-class claim.",
+ "total": "PASS"
+}

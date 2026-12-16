@@ -1,0 +1,38 @@
+{
+ "schema": "m50/48_r47_zm2_identity",
+ "baseline": {
+  "Sigma_d": 16,
+  "Sigma_d2": 60,
+  "off_diag": 44
+ },
+ "achievable_pairs": [
+  [
+   16,
+   44
+  ],
+  [
+   32,
+   88
+  ]
+ ],
+ "forbidden_pair": [
+  16,
+  88
+ ],
+ "frobenius_schur": {
+  "1": "+1",
+  "3": "+1",
+  "3'": "+1",
+  "4": "+1",
+  "5": "+1"
+ },
+ "candidates": {
+  "direct_product_zm2": "doubles content to 32 -> contradicts 16",
+  "module_tensor_C2": "same doubling -> same contradiction",
+  "sign_zm2": "trivialised by nu=+1 -> cannot double",
+  "Out_A5": "splits 44 = 12 + 12 + 20 -> no doubling (R33 already refuted)",
+  "swap_i_j": "halves 44 -> 22, not doubles"
+ },
+ "verdict": "All four candidate ZM2 actions fail. Any uniform ZM2 makes (content, off-diagonal) go from (16,44) to (32,88); the pair (16,88) is unreachable. Since the content 16 is fixed by the SM content match (R23/R27), 88 = 2x44 cannot coexist with it. Hence the '2' is not any ZM2 factor: 88 drops from C (conditional) to A (unidentified), and the D-class count for the seven targets remains 0.",
+ "total": "PASS"
+}

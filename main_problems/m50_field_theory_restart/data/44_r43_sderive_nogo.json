@@ -1,0 +1,13 @@
+{
+ "schema": "m50/44_r43_sderive_nogo",
+ "prereg": "docs/84_r43_prereg.md",
+ "axioms_mention_flavour": false,
+ "axiom_G_is_gauge": true,
+ "counter_models": {
+  "A": "SM, trivial flavour",
+  "B": "SM + A5 flavour, same gauge sector"
+ },
+ "b0_su3": "7",
+ "verdict": "S-DERIVE IS A NO-GO. AX1-AX3 mention neither global nor flavour symmetries: AX1 speaks of the GAUGE group G, and b0 depends only on (gauge group, reps, counting), with no slot for a global charge. Hence two models with identical gauge sectors but different flavour groups (trivial vs A5) are both valid, so the axioms do not determine the carrier, and minimality/simplicity cannot be derived from them. The conditional status established in R41 is therefore PERMANENT, not provisional. Consistent with R11 (an exact flavour symmetry is excluded by data), A5's epistemic status is a BROKEN structural hypothesis, cost 3 selection principles.",
+ "total": "PASS"
+}

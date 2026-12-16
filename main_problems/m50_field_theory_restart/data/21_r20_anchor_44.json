@@ -1,0 +1,62 @@
+{
+ "schema": "m50/21_r20_anchor_44",
+ "prereg": "docs/35_r20_prereg.md",
+ "pair": {
+  "V": 44,
+  "E": 88,
+  "degree": "4",
+  "law": "E = dV/2 = 2V at d=4"
+ },
+ "readings_44": {
+  "44 = V（站數）": 44,
+  "44 = E（邊數）⟹ V = 2·44/4": 22,
+  "44 = b₁（圈秩）⟹ V = 44 − 1": 43,
+  "44 = 有向邊 ⟹ V = 44/4": 11
+ },
+ "divisors_of_44": [
+  1,
+  2,
+  4,
+  11,
+  22,
+  44
+ ],
+ "threshold": 4096,
+ "composite": {
+  "expressions": 1207217,
+  "hits_44": 4775,
+  "mean_zone": 5222.25,
+  "rank": 9,
+  "coverage_1_200": 200,
+  "zone": [
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52
+  ]
+ },
+ "group_order_44": {
+  "count": 4,
+  "cost_bits": 2.0,
+  "abelian": [
+   "Z_44",
+   "Z_2 x Z_2 x Z_11"
+  ],
+  "nonabelian": 2
+ },
+ "verdict": "the doubling 88=2*N_d is the degree-4 edge law E=2V; the primitive unknown is N_d=44 alone, and it is closed in all four habitats => {44 = 88} is a single irreducible anchor",
+ "total": "PASS"
+}

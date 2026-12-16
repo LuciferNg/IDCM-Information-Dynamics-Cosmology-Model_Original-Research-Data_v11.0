@@ -1,0 +1,49 @@
+{
+ "schema": "m50/02_anomaly_lattice",
+ "anchors": {
+  "five_anomalies_sm_generation": [
+   "1",
+   "1",
+   "1",
+   "1",
+   "1"
+  ]
+ },
+ "kernel": {
+  "rank": 4,
+  "nullity": 1,
+  "basis": [
+   [
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+   ]
+  ],
+  "verdict_Q8": "N_gen free (non-necessity)"
+ },
+ "witten": "even for all a in 1..5",
+ "extension": {
+  "rank": 5,
+  "nullity": 4,
+  "verdict": "anomaly cancellation blind to neutral content => discrete dof >= 1"
+ },
+ "hypercharge": {
+  "YQ_norm": "1/6",
+  "solution": {
+   "YQ": "1/6",
+   "Yu": "-2/3",
+   "Yd": "1/3",
+   "YL": "-1/2",
+   "Ye": "1"
+  },
+  "polynomial": "9t^2+3t-2",
+  "roots": [
+   "-2/3",
+   "1/3"
+  ],
+  "physical_dof": 0
+ },
+ "total": "PASS"
+}

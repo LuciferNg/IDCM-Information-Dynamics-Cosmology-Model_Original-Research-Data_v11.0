@@ -1,0 +1,72 @@
+{
+ "schema": "m50/32_r31_geometry",
+ "prereg": "docs/57_r31_prereg.md",
+ "icosahedron": {
+  "V": 12,
+  "E": 30,
+  "F": 20,
+  "euler": 2,
+  "V_plus_F": 32
+ },
+ "permutation_reps": {
+  "vertices": {
+   "chi": [
+    12,
+    0,
+    0,
+    2,
+    2
+   ],
+   "mult": {
+    "1": 1,
+    "3": 1,
+    "3'": 1,
+    "4": 0,
+    "5": 1
+   },
+   "dim": 12,
+   "rank": 4,
+   "pair_sum": 32
+  },
+  "faces": {
+   "chi": [
+    20,
+    0,
+    2,
+    0,
+    0
+   ],
+   "mult": {
+    "1": 1,
+    "3": 1,
+    "3'": 1,
+    "4": 2,
+    "5": 1
+   },
+   "dim": 20,
+   "rank": 8,
+   "pair_sum": 56
+  },
+  "edges": {
+   "chi": [
+    30,
+    2,
+    0,
+    0,
+    0
+   ],
+   "mult": {
+    "1": 1,
+    "3": 1,
+    "3'": 1,
+    "4": 2,
+    "5": 3
+   },
+   "dim": 30,
+   "rank": 16,
+   "pair_sum": 96
+  }
+ },
+ "verdict": "The three natural A5-sets of the icosahedron decompose as: vertices(12) = 1+3+3'+5, faces(20) and edges(30) include the 4-dim irrep. Crucially the vertex representation contains exactly the irreps {1,3,3',5} whose sum-of-pairs is 32 = the chirality-blind part of 44, while the remaining 12 comes from the 4-dim irrep, which has NO icosahedral vertex realisation. Since R30 identified the 12-part as the chirality carrier, the chiral part of 44 sits on the non-geometric 4-dim irrep.",
+ "total": "PASS"
+}

@@ -1,0 +1,23 @@
+{
+ "schema": "m50/43_r42_trifold_branch",
+ "prereg": "docs/82_r42_prereg.md",
+ "v3_relations": [
+  "-1·Y12 + 1·Y21 = 0",
+  "(-1+-1/20r5)·Y11 + (3/4+-3/20r5)·Y12 + (-1+3/20r5)·Y13 + 1·Y22 = 0",
+  "(1/2+1/2r5)·Y11 + 1·Y12 + (1/2+1/2r5)·Y13 + 1·Y23 = 0",
+  "-1·Y13 + 1·Y31 = 0",
+  "(1/2+1/2r5)·Y11 + 1·Y12 + (1/2+1/2r5)·Y13 + 1·Y32 = 0",
+  "-1·Y11 + 1·Y33 = 0"
+ ],
+ "v3_Y33_eq_Y11": true,
+ "v3_form": "[[a,b,c],[b,d,e],[c,e,a]] with Y33=Y11",
+ "rank_v5": 2,
+ "rank_v3": 3,
+ "observables": 6,
+ "relations_v5": 4,
+ "relations_v3": 3,
+ "union_rank": 4,
+ "cp_theorem": "Y is homogeneous of degree 2 in phi, so a single flavon phi = z*v gives Y = z^2 Y(v): the overall phase is removable by field redefinition and there is NO CP violation, for any axis and any phase. CP violation therefore requires at least two flavons with different directions (their texture spaces are not proportional, so the relative phase survives).",
+ "verdict": "The 3-fold branch is completed: 3 parameters, the explicit form [[a,b,c],[b,d,e],[c,e,a]] with the sharp relation Y33 = Y11, and the 6 relations written out. Prediction counting: with a symmetric real texture there are 6 observables (3 masses + 3 angles), so the 5-fold branch (2 parameters) yields 4 relations and the 3-fold branch (3 parameters) yields 3. The CP theorem is the main result: a single flavon conserves CP regardless of axis or phase, so CP violation requires two or more flavons.",
+ "total": "PASS"
+}

@@ -1,0 +1,136 @@
+
+########## O125 ##########
+  O125 | open_problems_fresh/o125_scattering_amplitudes/docs/06_helicity_operatorization.md:7 | > **核心**: docs/05 §6 只做到「極化 = Z₂」嘅**結構對應**; 本檔補上**算子身份** — 推導出 ĥ 並證明 ĥ² = 1 **強迫** λ = ±1。
+
+########## O142 ##########
+  O142 | open_problems_fresh/o142_boson_mass_derivation/01_problem_record.md:47 | | 13 | v13 | `scripts/10_alpha_s_principle_first.py` + `data/10_alpha_s_principle_first.json` + `docs/11_alpha_s_principle_first.md` | **原理優先重推三開放問題** → **14/14 PASS**；**v13b/c 深化** (docs/11 §3.6-3.7): Λ_IDCM/M
+  O142 | open_problems_fresh/o142_boson_mass_derivation/01_problem_record.md:63 | | 29 | R4 生成閉合＋R1 排除 v22 | `scripts/16_v22_r4_generation_closure.py` + `docs/28_v22_r4_generation_closure.md` | **只攻 O142 範圍**（2026-10-14）: **R4 生成機制 🟡→🟢 框架內閉合**——core=√λ_max·M₀ 展開為 v16（λ_max 算子身份）＋v19（M₀=κ²/ω_
+  O142 | open_problems_fresh/o142_boson_mass_derivation/01_problem_record.md:114 | 新算子身份: 10 = 2F₅ = 2(T̂⁵)₁₂ ; 28 = B·L₄ = Tr(T̂³)Tr(T̂⁴)
+  O142 | open_problems_fresh/o142_boson_mass_derivation/docs/11_alpha_s_principle_first.md:77 | | **B·L₄** | **28** | ★ **Tr(T̂³) × Tr(T̂⁴) = 4×7**（v13 新算子身份） |
+  O142 | open_problems_fresh/o142_boson_mass_derivation/docs/11_alpha_s_principle_first.md:157 | = √(2L₆ − 1/γ₂₀) · M₀ · B·N_gen/N_d ← 36 = 2Tr(T̂⁶) = N_d−2B 算子身份
+  O142 | open_problems_fresh/o142_boson_mass_derivation/docs/28_v22_r4_generation_closure.md:16 | = √(B·N_gen² − 1/γ₂₀) · κ²/ω_scale [v16 λ_max 算子身份；v19 M₀ 商身份]
+  O142 | open_problems_fresh/o142_boson_mass_derivation/final_result.md:20 | （10=2F₅=2(T̂⁵)₁₂, 28=B·L₄=Tr(T̂³)Tr(T̂⁴) 新算子身份）
+  O142 | open_problems_fresh/o142_boson_mass_derivation/final_result.md:37 | - **v13b 結構深化**: 3/11 = B·N_gen/N_d = 12/44 EXACT (dev 4.9e-49%); λ_max = 2L₆−1/γ₂₀ = 2Tr(T̂⁶)−1/γ₂₀ 算子身份
+
+########## O148 ##########
+  O148 | open_problems_fresh/o148_dual_scale_vacuum_budget/final_result.md:160 | - 剩餘開放: 🟡 χ↔μ² 橋樑定理 (兩側機制已閉合); 🟡 o33/o39/o77 字眼 in-place 修正待確認 (附註已加); 🟡 ε 6 域改字眼後複核; 🟡 Σφ 嘅 F₅ 身份 (商數 vs 結構); 🟡 47 = N_d+N_gen 候選; 🟡 (13,19) 候選 (dev 0.0013 但分母唔係份額); 🟡 123/176 vs TE+lowE (0.011σ, σ 大待確認); 🟡 12
+
+########## O153 ##########
+  O153 | open_problems_fresh/o153_legacy_numbers_redig/docs/02_nh_42_identity.md:5 | > **結論**: 42 嘅「N_horizon」身份係 α=1 artifact；整數 42 有乾淨算子身份 (2·3·7)。N_EW = 2.5×10³³ 保持 tautology，冇精確譜身份。
+
+########## O155 ##########
+  O155 | open_problems_fresh/o155_ktree_eigen_operator/01_problem_record.md:41 | - **R1**: T̂ 譜 {φ, −1/φ} ↔ 33-level tree 嘅算子身份。T̂³³ = ? (Fibonacci at depth 33: T̂³³ = [[F₃₄, F₃₃],[F₃₃, F₃₂]])。Lucas/Fibonacci 階梯 (O142) 喺 T̂ 表示嘅封閉形式?
+  O155 | open_problems_fresh/o155_ktree_eigen_operator/docs/01_r1_t_operator.md:4 | > **問題**: T̂ 譜 {φ, −1/φ} ↔ 33-level tree 嘅算子身份; T̂³³ = ?; Lucas/Fibonacci 階梯 (O142) 喺 T̂ 表示嘅閉合形式
+  O155 | open_problems_fresh/o155_ktree_eigen_operator/docs/09_delta_audit.md:15 | 核心算子常數集 (O152 算子字典命名常數, 每個都有算子身份) 內:
+  O155 | open_problems_fresh/o155_ktree_eigen_operator/docs/09_delta_audit.md:22 | 23 = 23.5 縫嘅整數部分 (非算子) ⇒ 核心集判準 = **算子身份**, 原則性, 唔係 ad hoc。
+  O155 | open_problems_fresh/o155_ktree_eigen_operator/scripts/03_t_operator_algebra.py:6 | 問題 (O155 R1): T̂ 譜 {phi, -1/phi} <-> 33-level tree 嘅算子身份。
+  O155 | open_problems_fresh/o155_ktree_eigen_operator/scripts/12_delta_audit.py:20 | # 核心常數集: 算子字典命名常數 (O152, 每個都有算子身份)
+  O155 | open_problems_fresh/o155_ktree_eigen_operator/scripts/12_delta_audit.py:72 | check("核心集判準 = 算子身份 (O152 字典) — 原則性, 唔係 ad hoc",
+
+########## O158 ##########
+  O158 | open_problems_fresh/o158_nd_pm_ngen_cluster/01_problem_record.md:367 | 零新常數 (O54 原標「投影能量」, 而家有算子身份)。
+  O158 | open_problems_fresh/o158_nd_pm_ngen_cluster/01_problem_record.md:638 | | T16 | 09-08 | scripts/18 (14/16) | 🟡 Gemini Spin 假說驗證: H/W>1 ⇒ 45-家族自動排除 (結構必然性) 🟢; ω₂₅ 唯一有算子身份解 (25=N_d/2+N_gen) 🟢; 176 域反轉 (86,39) dev 0.0011% p=0.015 罕見但冇算子身份 🟡 唔升級; spin 決定投影域冇直接證據 🟡 | docs/14 |
+
+########## O160 ##########
+  O160 | open_problems_fresh/o160_spectral_number_scan/01_problem_record.md:90 | | T12 | ★★★ 12 算子身份: Λ²(12) 分支對應 | 09-08 | 12 | docs/11 | 13/13 PASS — 12=B·N_gen=L₅+1=dim G_SM=su(12) fundamental (O59/O152 引用); ★★ Λ²(12)=(6,6)⊕(10,3̄)=36+30 分支塊維度=(2N_gen)²=h¹¹ 同 (L₅−1)·N_gen=Tr(χ); Σλ=h¹¹+T
+
+########## O163 ##########
+  O163 | open_problems_fresh/o163_dm_identity/scripts/05_gemini_corrected_derivation.py:70 | check("tanh θ_n = v_g/c = cos(πn/88) — 雙曲 boost 角譜", True, "n=1: 0.99936c (結構數), Gemini 0.99878 無算子身份")
+
+########## O169 ##########
+  O169 | open_problems_fresh/o169_da_spectral_first_principles/docs/04_open_ledger.md:42 | T3 ★ 算子身份: a = Tr(L_odd)/N_d = ⟨γ⟩_odd/μ² = 1 (L_odd = Z₂-奇扇區 Laplacian)
+  O169 | open_problems_fresh/o169_da_spectral_first_principles/docs/12_z2_sector_operator.md:82 | | a = 1 | 🟢 譜恆等式 | 🟢 **算子身份** | T3 |
+  O169 | open_problems_fresh/o169_da_spectral_first_principles/scripts/18_z2_sector_operator.py:12 | T3 算子身份: a = Tr(L_odd)/N_d = ⟨γ⟩_odd/μ² = 1
+  O169 | open_problems_fresh/o169_da_spectral_first_principles/scripts/18_z2_sector_operator.py:99 | T3 ★ 算子身份: **a = Tr(L_odd)/N_d = ⟨γ⟩_odd/μ² = 1** (L_odd = Z₂-奇扇區 Laplacian)。
+
+########## O171 ##########
+  O171 | open_problems_fresh/o171_a5_partition_theory/01_problem_record.md:118 | | 26 | 09-15 | **R8-算子** 深層 sector 算子身份 = **高斯整數範數算子**: z = 14+15i ⇒ z² = −L₇ + 420i | `scripts/18_gaussian_norm_operator.py` | **37/37** ★★ 421 = N(z) · 420 = Im(z²) · 29 = \|Re(z²)\|; 29²+420² = 421²; 421 質數 
+  O171 | open_problems_fresh/o171_a5_partition_theory/01_problem_record.md:128 | - ★★ **深層 sector 算子身份 = 高斯整數範數算子**: z = 2L₄ + (N_gen F₅)i = 14 + 15i ⇒ z² = −L₇ + 420i
+  O171 | open_problems_fresh/o171_a5_partition_theory/01_problem_record.md:481 | - 🟢 **O171-R8-算子** 深層 sector 算子身份 = **高斯整數範數算子** z = 14+15i ⇒ z² = −L₇ + 420i；三數同源 (421 = N(z), 420 = Im(z²), 29 = \|Re(z²)\|)；亦 420 = L₇² mod 421 (docs/14)
+  O171 | open_problems_fresh/o171_a5_partition_theory/docs/03_verification_and_open_items.md:6 | > **狀態**: 機制層 🟢 / sector 選擇律 🟢 / rung 指數 🟢 / 算子身份 🟢 / 階層律分派 🟢 / R7-A_s 🟡 / 文檔全面核對 🟢 (見 §9–§12)
+  O171 | open_problems_fresh/o171_a5_partition_theory/docs/03_verification_and_open_items.md:168 | | **R8-算子** 深層 `(L₇²−1)/2` 嘅算子身份 | 🟢 **高斯整數範數算子**：`z = 2L₄ + (N_gen F₅)i = 14 + 15i` ⇒ `z² = −L₇ + 420i` ⇒ **三數同源**（421 = N(z)、420 = Im(z²)、29 = \|Re(z²)\|）；`29² + 420² = 421²`；亦 `420 = L₇² mod 421` | `docs/14_
+  O171 | open_problems_fresh/o171_a5_partition_theory/docs/03_verification_and_open_items.md:287 | > **狀態**: 機制層 🟢 / sector 選擇律 🟢 / rung 指數 🟢 / 算子身份 🟢 / 階層律分派 🟢 / R7-ε 🟢 / 表層型別 🟢 / R6 🟢（不可識別）/ R7 三分解 🟢 / Q3 歸一化 🔴（結構不相容）/ Q1 偵測 🟡（差 1.93×）/ 文檔全面核對 🟢 (見 §9–§13)
+  O171 | open_problems_fresh/o171_a5_partition_theory/docs/14_r8_operator_gaussian_norm.md:1 | # O171 docs/14 — R8-算子：深層 sector 嘅算子身份 = **高斯整數範數算子**
+  O171 | open_problems_fresh/o171_a5_partition_theory/docs/14_r8_operator_gaussian_norm.md:141 | | 深層 sector 算子身份 = 高斯整數範數算子（乘 z²） | 🟢 |
+  O171 | open_problems_fresh/o171_a5_partition_theory/final_result.md:7 | ## 狀態: 🟢 機制層閉合 + 算子身份閉合 + 階層律導出 + 表層型別導出 + A₅ 導出 + 通道分裂定理 + **對消律（導出）** + **分派律（導出：虧缺恰為 1/d）** + 文檔全面核對 + 困難重點審計 + 通道分派律審計 + **Planck 參考值/σ/代碼 三軸系統差量化** + **★★ R_world 第一性原理鎖定 (第十一輪)** (形式定理 + 真空唯一性 + 面型生成 + se
+  O171 | open_problems_fresh/o171_a5_partition_theory/final_result.md:20 | ★★ **深層 sector 算子身份 = 高斯整數範數算子** —— z = 14+15i ⇒ z² = −L₇ + 420i
+  O171 | open_problems_fresh/o171_a5_partition_theory/scripts/18_gaussian_norm_operator.py:4 | O171 scripts/18 — R8-算子: 深層 sector 嘅算子身份 = **高斯整數範數算子**
+  O171 | open_problems_fresh/o171_a5_partition_theory/scripts/18_gaussian_norm_operator.py:165 | print(" 🟢 深層 sector 算子身份 = 高斯整數範數算子 (乘 z², z = 2L₄ + (N_gen F₅)i)")
+
+########## O174 ##########
+  O174 | open_problems_fresh/o174_condensation_rate_lagrangian/docs/13_d6_s_structural.md:9 | D6 剩餘核心: logN δ_env 候選嘅參數 (μ, s) 係觀測匹配, 無算子身份 🔴。
+  O174 | open_problems_fresh/o174_condensation_rate_lagrangian/scripts/16_d6_s_identity.py:6 | D6 剩餘核心: logN 候選 s* ≈ 1.2 係觀測匹配, 無算子身份 🔴。
+
+########## O176 ##########
+  O176 | open_problems_fresh/o176_adjudication_followup/01_problem_record.md:87 | | 12 | 09-13 夜 | **攻堅 D8+D10**: r_LRD/f_bar 算子身份 (f_bar = B/(N_d−B) = λ_Edd; r_LRD = 3/40 vs 23/306) | docs/09 (兩版: rlrd_fbar + d8_d9_identities), scripts/06 | 6/6 + sibling 14/14 ✓ |
+
+########## O192 ##########
+  O192 | open_problems_fresh/o192_lucas_dual_family/01_problem_record.md:75 | 6. 🟢 **9350 算子身份閉合**: 9350 = Σ(291.5−m) = Tr(Ĥ_tree) = (M+1)·F₅·F₁₀ =
+  O192 | open_problems_fresh/o192_lucas_dual_family/SESSION_START.md:16 | > 6. 🟡 tree 譜乘積 9350 = 2F₅²L₅F_proj 嘅算子身份 (純組合 vs 結構)
+  O192 | open_problems_fresh/o192_lucas_dual_family/docs/01_lucas_dual_and_budget_quantum.md:108 | 4. 🟡 tree 譜乘積 9350 嘅物理/幾何意義 (2F₅²L₅F_proj 係「純組合」定有算子身份?)
+  O192 | open_problems_fresh/o192_lucas_dual_family/docs/03_session_push_closure.md:13 | 131 = O51 solver 常數 — 單常數形式消失); **9350 算子身份閉合** (Tr(Ĥ_tree) = (M+1)·F₅·F₁₀ =
+  O192 | open_problems_fresh/o192_lucas_dual_family/docs/03_session_push_closure.md:127 | - **F03 算子身份 = trace**: Ĥ_tree = (291.5 − m̂) (指數算子, 特徵值 = μ_m 嘅指數);
+  O192 | open_problems_fresh/o192_lucas_dual_family/docs/03_session_push_closure.md:137 | **判決**: 🟢 **算子身份閉合**: 9350 = Tr(Ĥ_tree) = 層數 × 幾何平均指數 = μ²·F₅·F₁₀·F_proj —
+  O192 | open_problems_fresh/o192_lucas_dual_family/docs/03_session_push_closure.md:152 | | 6 | 9350 算子身份 | 🟢 **閉合** | Tr(Ĥ_tree) = (M+1)·F₅·F₁₀ = μ²·F₅·F₁₀·F_proj; trap ⑥ V₁₀ φ-收斂 |
+
+########## O203 ##########
+  O203 | open_problems_fresh/o203_sync_rate_rworld/01_problem_record.md:154 | | 09-19 | **OA4 算子身份**: `g/c = Tr(JL)/Tr(L) = ⟨J⟩_L = 1/45`; ρ_k 只有 k=1; 枚舉唯一; 隨機對合 null p=0.824 (無調參) | 18 | 12/12 | docs/19 |
+  O203 | open_problems_fresh/o203_sync_rate_rworld/01_problem_record.md:192 | | **OA4** | 🟢 **算子身份 (零自由參數)** | `g/c = Tr(JL)/Tr(L) = ⟨J⟩_L = 1/45`; ρ_k 只有 k=1; 枚舉唯一; 隨機對合 null p=0.824 | 18 | docs/19 |
+  O203 | open_problems_fresh/o203_sync_rate_rworld/final_result.md:17 | - ★ **算子身份 (OA4)**: `g/c = Tr(JL)/Tr(L) = ⟨J⟩_L = 1/45`; `Tr(JL^k)/Tr(L^k)` 只有 k=1 給 1/45; 零自由參數
+
+########## O209 ##########
+  O209 | open_problems_fresh/o209_selection_algebra/docs/19_inverse_cost.md:6 | > **verdict**: **「質量 = 代價」方向正確但「代價」唔係中心性——係 |dm| 本身（幾何連結代價，位置算子二階自能）。freeze scheme 下質量譜最優斜率 = 2.61698 ≈ φ² = 4cos²(π/5)（二十面體角，dev 0.04%、0.01σ），比 79/30 更貼近 OLS（0.11σ）——φ² 取代 79/30 成為 freeze 下首選候選。但 C_f ∝ |dm|^{φ
+  O209 | open_problems_fresh/o209_selection_algebra/docs/19_inverse_cost.md:73 | **一句話**：**「幾何連結代價」= |dm| = 位置算子二階自能（O136 docs/25 定理）係質量譜唯一最佳結構量；freeze scheme 令斜率自然歸位 φ²（二十面體角，4cos²(π/5)）——「質量 = 代價^{φ²}」就係 IDCM 質量譜嘅現行最佳形式；但標度 + c/s 離群仍然未閉合，C_f 算子身份維持無。**
+
+########## O217 ##########
+  O217 | open_problems_fresh/o217_four_regular_necessity/docs/01_problem_record.md:17 | 核心質疑：4-正則係幾何強逼（有算子身份），抑或係同「9 模式數」一樣之觀測/結構輸入？
+
+########## O230 ##########
+  O230 | open_problems_fresh/o230_nuclear_decay_channels/01_problem_record.md:1 | # O230 — 核衰變通道算子身份 (Nuclear Decay Channel Operator Identity)
+  O230 | open_problems_fresh/o230_nuclear_decay_channels/01_problem_record.md:5 | title: 核衰變通道算子身份 (Nuclear Decay Channel Operator Identity)
+  O230 | open_problems_fresh/o230_nuclear_decay_channels/01_problem_record.md:25 | > 本題各部分散落多個 O，但「**核衰變通道之算子身份 + 率之結構推導**」整體**無主**。
+  O230 | open_problems_fresh/o230_nuclear_decay_channels/01_problem_record.md:36 | | 7 | **核衰變通道（β⁻／β⁺／EC／α／中子／雙β）算子身份 + 率** | **無** | — | ✅ **新問題（本 O）** |
+  O230 | open_problems_fresh/o230_nuclear_decay_channels/01_problem_record.md:51 | 問：IDCM 有冇為**核衰變通道**（β⁻、β⁺／EC、α、自由中子 β 衰變、雙 β）給出**結構算子身份**同**率**？
+  O230 | open_problems_fresh/o230_nuclear_decay_channels/01_problem_record.md:91 | 2. 算子身份 → 由 88 鏈譜 + W-field 耦合導 T̂ 候選（對照 O122 Feynman 規則、O80 L_W）；至少一條結構式
+  O230 | open_problems_fresh/o230_nuclear_decay_channels/SESSION_START.md:1 | # O230 SESSION_START — 核衰變通道算子身份 (Nuclear Decay Channel Operator Identity)
+  O230 | open_problems_fresh/o230_nuclear_decay_channels/SESSION_START.md:5 | title: 核衰變通道算子身份 (Nuclear Decay Channel Operator Identity)
+  O230 | open_problems_fresh/o230_nuclear_decay_channels/final_result.md:1 | # O230 — 核衰變通道算子身份 (Nuclear Decay Channel Operator Identity)
+  O230 | open_problems_fresh/o230_nuclear_decay_channels/final_result.md:6 | IDCM 未為核衰變通道（β⁻／β⁺／EC／α／中子／雙β）給出結構算子身份同率。
+  O230 | open_problems_fresh/o230_nuclear_decay_channels/scripts/01_concept_freeze_audit.py:57 | claim("本 O 之概念詞 (核衰變通道算子身份) 在 v10 corpus 0 命中 -> 定義自建並凍結於 data/01_concept_freeze.json")
+
+########## O231 ##########
+  O231 | open_problems_fresh/o231_super_ym_idcm_qft/scripts/03_kchain_scattering_operator.py:3 | scripts/03 — IDCM 散射算子身份：88-cycle 譜上的模式耦合張量（Q1 核心）
+  O231 | open_problems_fresh/o231_super_ym_idcm_qft/scripts/04_mirror_subset_theorem.py:3 | scripts/04 — IDCM 散射算子身份：子集鏡像定理（O231 Q1 核心定理）
+
+########## O233 ##########
+  O233 | open_problems_fresh/o233_c_f_identity/01_problem_record.md:84 | ✅ 兩流算子身份: even/odd 流各對應一個算子投影（d→odd 由結構推出, 唔係指派）
+  O233 | open_problems_fresh/o233_c_f_identity/docs/16_round20_block_parameter_blind.md:94 | 3. ⟹ **C_f 必須有結構生成器**（算子身份），唔可以用「獨立錨／投影殘餘」收檔。docs/16 §六 路線 2 仍然唯一合法：**κ 張量非對角組合**（docs/04 §六 原文：「唯一未封死嘅算子族」）。
+  O233 | open_problems_fresh/o233_c_f_identity/docs/19_round23_o152_pool_expansion.md:48 | **結論**：喺「IDCM 已註冊常數 × 有理組合 × γ比 × Φ目錄 × κ 譜/元素」呢個 pre-registered 生成框架內，**C_f 8 值無算子身份**。呢個係結構性負結果——唔係池揀得唔好，而係 C_f 本身唔係「結構常數嘅有理組合」型生成量。
+
+########## O237 ##########
+  O237 | open_problems_fresh/o237_mass_roadmap_kchain_to_perception/docs/05_beat_operator_align.md:49 | 1. **「質量 ∝ 脫相位量」由代數身份變算子身份**：m̂ = M₀|I−Û| 唔再係「數值巧合」而是 K_chain 譜嘅正平方根算子——譜層 S2→S4 嘅橋而家有 operator identity 承載。
+
+########## O238 ##########
+  O238 | open_problems_fresh/o238_mass_as_cost/01_problem_record.md:26 | 質量譜最優形式係 **m_n = C·|dm|_n^α**（|dm| = 幾何連結代價 = 位置算子二階自能，O136 docs/25 定理），freeze scheme 下 **α ≈ φ² = 4cos²(π/5)**。**但標度 C = 1.47e−6 MeV ≠ M₀ 未接入框架；且 C_f ∝ |dm|^{φ²}/γ 反推 FAIL（slope 0.374）——C_f 仍然無算子身份（O233 維持）；c/
+
+########## O243 ##########
+  O243 | open_problems_fresh/o243_phase_transition_no_go/scripts/08_qft_statmech_phenomena_audit.py:82 | # G10 實測穿隧通道 (O230 核衰變通道算子身份)
+
+########## O246 ##########
+  O246 | open_problems_fresh/o246_tan_sin_cos_tan_n_88/docs/03_open_scan_table.md:53 | | B | O230 | partial | 核衰變通道算子身份 (Nuclear Decay Channel Operator Identity) |
+  O246 | open_problems_fresh/o246_tan_sin_cos_tan_n_88/docs/03_open_scan_table.md:225 | | B | O231/Q1 | open | IDCM 散射振幅算子身份（由 K_chain 譜構造散射 amplitude 的結構泛函） |
+  O246 | open_problems_fresh/o246_tan_sin_cos_tan_n_88/scripts/02_open_scan_classify.py:9 | B = 需進一步測試 (含譜和/閉式/質量公式/算子身份)
+
+########## O251 ##########
+  O251 | open_problems_fresh/o251_mass_file_schema/01_problem_record.md:58 | 3. Modifier 鏈統一（成本 medium）: O54 投影鏈 vs O239 |Δm|^{φ²} 兩鏈逐項對照, 尋同源算子身份（或 no-go: 唔同 export）
+  O251 | open_problems_fresh/o251_mass_file_schema/SESSION_START.md:45 | 4. modifier 鏈統一: O54 投影鏈 vs O239 |Δm|^{φ²} 鏈——逐項對照輸入/輸出, 尋同源算子身份
+
+########## — ##########
+     — | README.md:60 | v10.0 期間發現部分結果以結構標籤命名而無算子推導（分支閉合、轉移矩陣不變量等）。此問題由 v11.0 接手：逐條追源至 `𝒯 = K_Chain ⊗ K_Tree` 譜結構，只保留能回答「算子身份」者。
+     — | README.md:504 | | O230 | 核衰變通道算子身份 (Nuclear Decay Channel Operator Identity) | ️ O208 規則: 冇分位數 = 未閉合（docs/01densitybaselinespec.md）。 | 部分閉合 |
+     — | open_problems_fresh/README.md:106 | | **O152** | **數字即算子 (Numbers as Operators)** | 🟡 **部分閉合 — 算子字典 74/74 PASS 09-06** | **假定: 數字即算子 — 每個 IDCM 數字 = 生成算子 × 譜函數 嘅譜數據, 數字之間運算 = 算子複合。★分類法: 10 生成算子 (G1 T̂ / G2 K_chain / G3 Ω / G4 v_g / G5 Beat / G6 K_
+     — | open_problems_fresh/README.md:114 | | **O160** | **全數字譜掃描 (Full-Spectrum Number Scan)** | 🟢 **閉合 + 中心模定理 (09-08)** | **工具註冊: 4 套譜幾何工具 (CSG K_Chain 版 / KTreeSpectralGeometry K_Tree 版 / CSG-v2 v2core / O140 FSR) → agent skill `idcm-spectral-scan-to
+     — | open_problems_fresh/README.md:144 | | **O203** | **W 場同步速率: R_world 嘅缺失維度 (Sync Rate & the R_world Structure Gap)** | 🟢 **已閉合 (audit-verify 全鏈審計): 速率維度正式排除 + C_energy 地位更正為 ∀N 譜恆等 + c/45 動力學提升條件性閉合** | **調律者問題**: 「K_Chain 是否有頻率而無速率? O73 推 R_world
+     — | open_problems_fresh/README.md:145 | | **O202** | **譜表徵重構 (Spectral Representation: Measure & Absolute Normalisation)** | 🟡 **部分閉合 (交付 B ✅ 撤銷 + C ✅ 條件性收緊; C1 部分 / C2·C3·C4 🔴)** | **O171 第七/八輪 Q3「兩難結構」拆出獨立 O (o171 docs/21 + docs/24 §1)**: O171 已完全閉
+     — | open_problems_fresh/README.md:151 | | **O210** | **代數層：因果張量代數 (Causal Tensor Algebra)** | 🟢 **已閉合 (2026-10-03; scripts 01–09 = 129/129 + 90 條目 + 18/18 + 27/27 + 23/23 + 12/12 + 13/13 + 23/23 + 19/19；★**R8 全鏈收尾**：`scripts/10` 獨立審計（段 A–G＋§4.9 K）／`s
+     — | open_problems_fresh/README.md:179 | | **O230** | **核衰變通道算子身份 (Nuclear Decay Channel Operator Identity)** | 🟡 **R1 完成 (partial, 2026-10-08)** | **GUT 殘餘：核衰變通道無主 → 開新 O。問題：核衰變通道（β⁻／β⁺／EC／α／中子／雙β）之結構算子身份 + 率。承 O122 離散 Feynman 規則 / O144 玻色子身份；S0 corp

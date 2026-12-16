@@ -1,0 +1,38 @@
+{
+ "schema": "m50/08_r7_questions",
+ "prereg": "docs/09_r7_prereg.md",
+ "G1_dimensions": {
+  "kinetic_coef": "0 (dimensionless, AX2 ok)",
+  "kappa": "-1 (dimensionful => AX2 forbids interactions)",
+  "G": "-2",
+  "EH_coefficient_1_over_16piG": "+2 (AX2 forbids)"
+ },
+ "G2_dof": {
+  "massless_spin2_D4": 2,
+  "formula": "D(D-3)/2",
+  "tt_check": "n=3 => 2"
+ },
+ "G3": "Weinberg/Deser uniqueness: only consistent spin-2 self-interaction is GR with dimensionful kappa",
+ "G4_escapes": {
+  "composite": "Weinberg-Witten forbids",
+  "asymptotic_safety": "external open problem"
+ },
+ "Q6": {
+  "n_s": "1-6eps+2eta",
+  "r": "16eps",
+  "dof": 2
+ },
+ "Q123_inputs": {
+  "Q1 Ω_Λ": 1,
+  "Q2 Ω_dm/Ω_b": 1,
+  "Q3 M_Pl/v": 2
+ },
+ "verdicts": {
+  "Q1": "🔴 死（需標度／連續輸入 ≥1）",
+  "Q2": "🔴 死（連續輸入 ≥1）",
+  "Q3": "🔴 死（連續輸入 ≥2）",
+  "Q6": "🔴 死（dof = 2）",
+  "Q7": "🔴 死（結構 no-go：AX2 ⟹ 只可自由 spin-2；DoF=2 ≠ GR）"
+ },
+ "total": "PASS"
+}

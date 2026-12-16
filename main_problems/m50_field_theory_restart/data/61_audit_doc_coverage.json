@@ -1,0 +1,24 @@
+{
+ "schema": "m50/61_audit_doc_coverage",
+ "n_pass": 7,
+ "n_fail": 0,
+ "n_total": 7,
+ "canon": 63,
+ "docs": 118,
+ "data_json": 63,
+ "logs": 63,
+ "watermark": {
+  "checks": 621,
+  "docs": 118,
+  "data": 63,
+  "logs": 63
+ },
+ "c1_missing": [],
+ "c2_missing": [],
+ "c3_orphan_json": [],
+ "c4_unmatched_log": [],
+ "c5_gaps": [],
+ "c6_not_synced": [],
+ "c7_missing_stem": [],
+ "total": "PASS"
+}

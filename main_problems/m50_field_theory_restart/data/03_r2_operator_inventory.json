@@ -1,0 +1,29 @@
+{
+ "schema": "m50/03_operator_inventory",
+ "yukawa_mult_per_generation_pair": {
+  "up": 1,
+  "down": 1,
+  "lepton": 1
+ },
+ "negative_controls": {
+  "up_with_H": 0,
+  "ubar_as_3": 0
+ },
+ "yukawa_complex_total_ngen3": 27,
+ "yukawa_real_total_ngen3": 54,
+ "quartic": {
+  "tensor_multiplicity": 2,
+  "independent_after_fierz": 1
+ },
+ "gauge": 3,
+ "theta": 3,
+ "raw_total_ngen3": 61,
+ "physical_total_ngen3": 18,
+ "orbit": {
+  "quark": "3N^2-1",
+  "lepton": "2N^2-N"
+ },
+ "z1_token_hits": 1453,
+ "scanned_scripts": 64,
+ "total": "FAIL"
+}

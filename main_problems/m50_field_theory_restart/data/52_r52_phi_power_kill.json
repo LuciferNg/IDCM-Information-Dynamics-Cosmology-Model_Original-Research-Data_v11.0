@@ -1,0 +1,20 @@
+{
+ "schema": "m50/52_r52_phi_power_kill",
+ "claim": "kT/M0 = phi^(-53) * (1 + 1/282)",
+ "single_power_dev_pct": "0.354517231",
+ "corrected_dev_pct": "0.00116445547",
+ "param_identity": {
+  "53": "2L7 - F5 (class B construct)",
+  "282": "2*N_gen*(N_d+N_gen) (class B, depth 2)"
+ },
+ "search_space_hits": 2,
+ "hits_sample": [
+  "phi^-53*(1+1/281)",
+  "phi^-53*(1+1/282)"
+ ],
+ "k": 1,
+ "p": 2,
+ "content_bits": -1,
+ "verdict": "The arithmetic of phi^(-53)*(1+1/282) reproduces the target to 0.00116% (machine-checked at 50 dps), but within that same tolerance 2 distinct (k, m) candidates hit the target, so the precision is the norm of the search space, not an identification. Both parameters are themselves class-B constructs (53 = 2 L7 - F5, 282 = 2 N_gen (N_d + N_gen)), so neither is forced. With k = 1 value covered and p = 2 adjustable structures the content is -1 bit: the claim is a fit, not an identity. The R49 contradiction resolves as a criterion that was silently relaxed while the green label was kept: the 'no identity' statement holds under a zero-parameter standard, the 'closed' statement is a two-parameter fit, so the label must be withdrawn (green -> yellow at best).",
+ "total": "PASS"
+}

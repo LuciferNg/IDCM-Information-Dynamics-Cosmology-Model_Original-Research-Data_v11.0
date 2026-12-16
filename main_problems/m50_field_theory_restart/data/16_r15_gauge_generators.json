@@ -1,0 +1,112 @@
+{
+ "schema": "m50/16_r15_gauge_generators",
+ "prereg": "docs/25_r15_prereg.md",
+ "module_dims": [
+  1,
+  2,
+  3
+ ],
+ "algebra_table": [
+  {
+   "alg": "M₁(ℝ)",
+   "K": "ℝ",
+   "n": 1,
+   "module_cdim": "1",
+   "type": "real",
+   "dimU": 0
+  },
+  {
+   "alg": "M₁(ℂ)",
+   "K": "ℂ",
+   "n": 1,
+   "module_cdim": "1",
+   "type": "complex",
+   "dimU": 1
+  },
+  {
+   "alg": "M₁(ℍ)",
+   "K": "ℍ",
+   "n": 1,
+   "module_cdim": "2",
+   "type": "quaternionic",
+   "dimU": 3
+  },
+  {
+   "alg": "M₂(ℝ)",
+   "K": "ℝ",
+   "n": 2,
+   "module_cdim": "2",
+   "type": "real",
+   "dimU": 1
+  },
+  {
+   "alg": "M₂(ℂ)",
+   "K": "ℂ",
+   "n": 2,
+   "module_cdim": "2",
+   "type": "complex",
+   "dimU": 4
+  },
+  {
+   "alg": "M₂(ℍ)",
+   "K": "ℍ",
+   "n": 2,
+   "module_cdim": "4",
+   "type": "quaternionic",
+   "dimU": 10
+  },
+  {
+   "alg": "M₃(ℝ)",
+   "K": "ℝ",
+   "n": 3,
+   "module_cdim": "3",
+   "type": "real",
+   "dimU": 3
+  },
+  {
+   "alg": "M₃(ℂ)",
+   "K": "ℂ",
+   "n": 3,
+   "module_cdim": "3",
+   "type": "complex",
+   "dimU": 9
+  },
+  {
+   "alg": "M₃(ℍ)",
+   "K": "ℍ",
+   "n": 3,
+   "module_cdim": "6",
+   "type": "quaternionic",
+   "dimU": 21
+  }
+ ],
+ "candidates_by_dim": {
+  "1": [
+   "M₁(ℂ)"
+  ],
+  "2": [
+   "M₁(ℍ)",
+   "M₂(ℂ)"
+  ],
+  "3": [
+   "M₃(ℂ)"
+  ]
+ },
+ "dimU_AF": 13,
+ "dim_gauge_after_unimodular": 12,
+ "split": {
+  "U1": 1,
+  "SU2": 3,
+  "SU3": 8
+ },
+ "alternative_M2C_dim": 12,
+ "R_spec_status": {
+  "R1 有限結構": "✅ 譜三元組（有限代數 ⊕ 有限 Hilbert 空間）",
+  "R2 粗粒化維度 4": "✅ 譜維度可量（R14 D1：d̂ = 4.035）",
+  "R3 手性費米子": "✅ GW/overlap 唯一支（R14 D2）；複 module 要求已用於 E2",
+  "R4 12 生成元": "✅ 本輪：dim U(A_F)=1+3+9=13，么模 −1 ⟹ 12 = 1+3+8（0 bit）",
+  "R5 零自由整數": "⚠️ 非自動；對稱載體 ≤ 4.58 bit，最小|G| ⟹ 0（R14 D4）"
+ },
+ "verdict": "R4 closed at 0 bit: 12 = 1+4+9-2 = 1+3+8, algebra forced by module dims (1,2,3) up to <=1 bit that does not affect the count",
+ "total": "PASS"
+}

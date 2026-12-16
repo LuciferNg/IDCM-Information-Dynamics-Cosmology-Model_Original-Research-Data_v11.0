@@ -1,0 +1,50 @@
+{
+ "schema": "m50/23_r22_fork_resolution",
+ "prereg": "docs/39_r22_prereg.md",
+ "readings": {
+  "a_edge_law": {
+   "form": "88 = 2V",
+   "implies_V": 44,
+   "status": "dead (threshold 4096)"
+  },
+  "b_irrep_stat": {
+   "form": "88 = 2*Sum_d(d-1)",
+   "value": 88,
+   "status": "alive (internal statistic)"
+  },
+  "c_internal_dim": {
+   "values_checked": {
+    "每代 state count（無 ν_R）": 15,
+    "每代（含 ν_R）": 16,
+    "三代（無 ν_R）": 45,
+    "三代（含 ν_R）": 48,
+    "dim A_F(real)": 24,
+    "dim U(A_F)": 13,
+    "dim gauge": 12,
+    "A₅ 之 |G|": 60,
+    "A₅×Z₂ 之 |G|": 120
+   },
+   "status": "dead (88 not in set)"
+  }
+ },
+ "combinatorial": {
+  "44": "ordered distinct basis-vector pairs",
+  "equivalently": "directed edges of disjoint union of K_d",
+  "16": "total dim Sum d",
+  "11": "non-trivial directions Sum(d-1)",
+  "weighted_mean": 4
+ },
+ "global_scan": {
+  "verified": [
+   "A5",
+   "PSL(2,7)",
+   "A6"
+  ],
+  "unverified": [
+   "PSL(2,8)",
+   "PSL(2,11)"
+  ]
+ },
+ "verdict": "the doubling comes from a Z2 factor (88 = Sum d(d-1) over A5 x Z2), not from the degree-4 edge law; 88 is an internal group statistic, neither a site count nor a dimension",
+ "total": "PASS"
+}

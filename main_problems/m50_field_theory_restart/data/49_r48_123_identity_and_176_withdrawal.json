@@ -1,0 +1,25 @@
+{
+ "schema": "m50/49_r48_123_identity_and_176_withdrawal",
+ "W2": "123/2 = 61.5 = (41/60)*90",
+ "identity_123": "2*<W>^2 = 2*(41/60)*Sigma_gamma",
+ "lambda_WH": "1/<W>^2 = 2/123",
+ "dependencies": {
+  "Sigma_gamma": "M50 banned class B (spectrum)",
+  "41/60": "M50 banned class E (scale/ratios)"
+ },
+ "occurrence_123_in_m50": 65,
+ "h176": {
+  "4*N_d": 176,
+  "status": "withdrawn: 4N_d refuted by v10 O153; trace(A_88)=2M requires 88 (imported)"
+ },
+ "final_classes": {
+  "D": 0,
+  "C": 0,
+  "R": 3,
+  "A": 3,
+  "I": 0,
+  "X": 1
+ },
+ "verdict": "123's identity is now identified: 123 = 2<W>^2 = 2*(41/60)*Sigma_gamma, so both of its dependencies (the spectrum sum Sigma_gamma and the ratio 41/60) are on M50's banned-input list; the number is therefore not identifiable in M50 for structural reasons, not for lack of search. 176 is withdrawn: 4*N_d was refuted by v10 O153 and trace(A_88)=2M requires 88, which is itself imported and (per R47) unidentifiable. All seven audited numbers are non-derivable in M50, each with a stated reason.",
+ "total": "PASS"
+}

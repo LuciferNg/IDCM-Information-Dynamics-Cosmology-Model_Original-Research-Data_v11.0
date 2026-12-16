@@ -1,0 +1,30 @@
+{
+ "schema": "m50/05_r6_derivability",
+ "prereg": "docs/05_r6_prereg.md",
+ "T2_identity": "circulant(A=2I-T-T^-1) eigenvalues = 2-2cos(2pik/M) = 4sin^2(pi k/M)",
+ "target_half_sum": "90",
+ "multiset": "1 at 0 and 44, 2 for each of the other 43 values (45 distinct, 88 modes)",
+ "T1_4d_continuum": {
+  "S1": "(2pi n/L)^2 unbounded",
+  "T3": "(2pi/L)^2 (n1^2+n2^2+n3^2) rational ratios",
+  "S3": "n(n+2)/R^2 rational ratios",
+  "target": "bounded by 4, zone edge at n=44"
+ },
+ "ratio_degree": "20",
+ "T4": {
+  "M_forced_by_target": 88,
+  "derivable_from_axioms": false
+ },
+ "T5": {
+  "continuum_ratio_zone_edge": "4/pi^2 ~ 0.405"
+ },
+ "T6_cost": {
+  "compact_topology": 1,
+  "M": 1,
+  "dimensional_reduction": 1,
+  "continuous": 0
+ },
+ "verdict_H3": "half-alive",
+ "DO4": "not derivable (form reproducible only via lattice regularisation; label/topology/dimension are inputs)",
+ "total": "PASS"
+}

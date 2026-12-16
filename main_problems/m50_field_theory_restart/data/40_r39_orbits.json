@@ -1,0 +1,41 @@
+{
+ "schema": "m50/40_r39_orbits",
+ "prereg": "docs/74_r39_prereg.md",
+ "fixed_space_dims": {
+  "2A": 3,
+  "3A": 1,
+  "5A": 1,
+  "5B": 1
+ },
+ "v5_axis": [
+  "1",
+  "1",
+  "1",
+  "1",
+  "1"
+ ],
+ "v3_axis": [
+  "1",
+  "0",
+  "1",
+  "1",
+  "0"
+ ],
+ "quartic_rank": 1,
+ "ratios": {
+  "v₅（五重軸）": [
+   "0",
+   "1/25"
+  ],
+  "v₃（三重軸）": [
+   "1/6",
+   "0"
+  ],
+  "一般點 (1,2,3,4,5)": [
+   "63/1210",
+   "504/15125"
+  ]
+ },
+ "verdict": "Fixed subspaces on V5: an involution fixes a 3-plane, a 3-cycle a line (the 3-fold axis), a 5-cycle a line (the 5-fold axis). The two quartic invariants are obtained explicitly by averaging (rank 2 = n_4), and the scale-invariant ratios r_i = I4/eta^2 are computed on the 5-fold axis, the 3-fold axis and a generic point, so the potential can distinguish directions. Which axis is the minimum is a single inequality in lambda1:lambda2. NOT done: the global minimisation over the full orbit space.",
+ "total": "PASS"
+}

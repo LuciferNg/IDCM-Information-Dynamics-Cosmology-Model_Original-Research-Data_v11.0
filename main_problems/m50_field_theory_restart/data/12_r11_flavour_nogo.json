@@ -1,0 +1,35 @@
+{
+ "schema": "m50/12_r11_flavour_nogo",
+ "prereg": "docs/17_r11_prereg.md",
+ "commutant_dims": {
+  "3 = 3（A₄ 3 維不可約）": 1,
+  "3 = 2⊕1（S₃ 置換表示）": 2,
+  "3 = 1⊕1⊕1（Z₃ diag(1,ω,ω²)）": 3,
+  "3 = 2·1⊕1′（Z₂ diag(1,1,−1)）": 5,
+  "3 = 1⊕1⊕1（全同特徵標＝非忠實）": 9
+ },
+ "generic_commutant_elements": {
+  "3 = 3（A₄ 3 維不可約）": "Matrix([[1 + 2*I, 0, 0], [0, 1 + 2*I, 0], [0, 0, 1 + 2*I]])",
+  "3 = 2⊕1（S₃ 置換表示）": "Matrix([[2 + 4*I, 1 + 3*I, 1 + 3*I], [1 + 3*I, 2 + 4*I, 1 + 3*I], [1 + 3*I, 1 + 3*I, 2 + 4*I]])",
+  "3 = 1⊕1⊕1（Z₃ diag(1,ω,ω²)）": "Matrix([[1 + 4*I, 0, 0], [0, 2 + 5*I, 0], [0, 0, 3 + 6*I]])",
+  "3 = 2·1⊕1′（Z₂ diag(1,1,−1)）": "Matrix([[1 + 6*I, 2 + 7*I, 0], [3 + 8*I, 4 + 9*I, 0], [0, 0, 5 + 10*I]])",
+  "3 = 1⊕1⊕1（全同特徵標＝非忠實）": null
+ },
+ "predictions": {
+  "3=3": "all three masses equal",
+  "3=2+1": "two masses equal (charpoly discriminant 0)",
+  "3=1+1+1": "Y_u, Y_d simultaneously diagonal => CKM = 1",
+  "3=2*1+1'": "mixing confined to two generations => V_ub = V_cb = 0",
+  "3=1+1+1 trivial": "Comm = M_3 => no constraint (= no flavour symmetry)"
+ },
+ "data_exclusions": {
+  "min_mass_ratio_dev_from_1": 15.817029332426184,
+  "V_us_sigma": 448.6,
+  "V_cb_sigma": 29.142857142857142,
+  "V_ub_sigma": 33.54545454545455
+ },
+ "verdict": "no exact flavour symmetry is consistent => Yukawa 18 values are irreducibly input under the canonical content",
+ "scope": "spontaneous flavour breaking needs flavons => content k>=6 => cost >= log2 5 = 2.32 bit (R9)",
+ "gate_fix": "first version F3.1 was vacuous (all(... or True)) — replaced by explicit commutant-basis + charpoly checks",
+ "total": "PASS"
+}
