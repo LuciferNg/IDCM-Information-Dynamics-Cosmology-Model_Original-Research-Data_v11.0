@@ -1,0 +1,98 @@
+{
+ "script": "14_residuals.py",
+ "field_map": {
+  "F1a": "Z[phi]",
+  "F1b": "Z[phi]",
+  "F1c": "Z[phi]",
+  "F2a": "Z[phi]",
+  "F2b": "Z[phi]",
+  "F2c": "Z[phi]",
+  "F3a": "iZ",
+  "F3b": "iZ",
+  "F3c": "iZ",
+  "F4a": "Z",
+  "F4b": "Z",
+  "F4c": "Z",
+  "F5a": "Z",
+  "F5b": "Z"
+ },
+ "phi_exp_max": 174,
+ "algebraic_deg_bound": 176,
+ "r3_targets": [
+  "t/u",
+  "tau/e",
+  "b/u",
+  "c/u",
+  "mu/e",
+  "b/s",
+  "tau/mu",
+  "t/c",
+  "s/d"
+ ],
+ "r3_obs_over_exp": [
+  0.988172,
+  0.666667,
+  0.957873,
+  0.940501,
+  0.971593,
+  0.689655,
+  0.942605,
+  0.993508
+ ],
+ "d88_orders": {
+  "1": 1,
+  "2": 89,
+  "4": 2,
+  "8": 4,
+  "11": 10,
+  "22": 10,
+  "44": 20,
+  "88": 40
+ },
+ "identification_bits": 438.5702172798762,
+ "checks": [
+  {
+   "id": "R4a",
+   "pass": true,
+   "detail": "φ^m = F_{m−1} + F_m·φ（m ≤ 14）精確遞推 ＋ 數值雙核 ⟹ 加權 entry ∈ ℤ[φ]"
+  },
+  {
+   "id": "R4b",
+   "pass": true,
+   "detail": "14 候選 entry 域：grad／gradA → ℤ[φ]（6 個）｜mat → ℤ（5）｜comm → iℤ（3）"
+  },
+  {
+   "id": "R4c",
+   "pass": true,
+   "detail": "逐候選實核：加權指數 a_i+a_j ≤ 174（lin 控制組至 174，其餘 ≤14）⟹ 所有 entry ∈ ℤ[φ]（φ^174 仍為 F₁₇₄φ + F₁₇₃）；comm 型為 i·整數 ⟹ χ ∈ ℤ[x]"
+  },
+  {
+   "id": "R4d",
+   "pass": true,
+   "detail": "係數域次數 [ℚ(φ):ℚ] = 2 ⟹ 每個特徵值 deg_ℚ ≤ 2·88 = 176 ⟹ 譜比亦代數（代數對代數封閉） ⟹ 超越（log／entropy）型算子需超越 entry ⟹ 出族 ⟹ ≥1 自由實參數 ⟹ T2 死；R4 收為邊界聲明"
+  },
+  {
+   "id": "R3a",
+   "pass": true,
+   "detail": "全部 9 個質量比均已參與選取 ⟹ 無『未參與選取』之樣本外目標可用 ⟹ 盲測【結構上不可執行】"
+  },
+  {
+   "id": "R3b",
+   "pass": true,
+   "detail": "替代判據（look-elsewhere）：obs/exp ∈ [0.667, 0.994] ≤ 1 ⟹ 無任何超額命中 ⟹ 命中數 = 隨機期望 ⟹ 全部屬彩票，密度判定成立 ⟹ R3 收（觸發條件：日後出現未參與選取之新質量比時，若某 E ≤ 1 命中須對其盲測）"
+  },
+  {
+   "id": "R2a",
+   "pass": true,
+   "detail": "D₈₈ 無階 3、無階 5 元素 ⟹ Hom(A₅, D₈₈) = 1（A₅ 單群且含階 3、5 元素）⟹ 無等變認同"
+  },
+  {
+   "id": "R2b",
+   "pass": true,
+   "detail": "認同成本 log₂(88!/176) = 438.6 bit ≫ 8.8295 bit（3σ 判準；舊 39.2 係 artefact） ⟹ dof > 0 ⟹ F3c 依 T2 死；R2 收：阻塞係【認同 dof】而非 a5_nodes 資料格式"
+  }
+ ],
+ "n_pass": 8,
+ "n_total": 8,
+ "verdict": "PASS"
+}

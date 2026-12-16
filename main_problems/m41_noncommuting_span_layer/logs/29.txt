@@ -1,0 +1,59 @@
+====================================================================================================
+M41 scripts/29 — H1′ 零參數算子族窮舉預言檢定
+====================================================================================================
+
+[X1] 族大小 = 44（凍結；後續不得增刪）
+     G0:K                       正譜  87｜最近 s/d    dev 3.773e-03
+     G0:L_dbl                   正譜  86｜最近 s/d    dev 2.371e-03
+     G0:A_dbl                   正譜  66｜最近 tau/mu dev 2.944e-01
+     G0:A_tpl                   正譜  86｜最近 tau/mu dev 8.076e-01
+     G7:BᵀB[A_dbl]              正譜  66｜最近 b/s    dev 3.209e-02
+     G3:[K,B][A_dbl]            正譜  68｜最近 tau/mu dev 2.331e-04
+     G4:KB+BK[A_dbl]            正譜  68｜最近 mu/e   dev 5.485e-04
+     G6:(KB)ᵀKB[A_dbl]          正譜  65｜最近 t/c    dev 1.957e-03
+     G1:D B D[A_dbl,v2]         正譜  66｜最近 b/s    dev 1.152e-02
+     G2:D B[A_dbl,v2]           正譜  66｜最近 tau/mu dev 2.503e-02
+     G5:D[K,B]D[A_dbl,v2]       正譜  70｜最近 s/d    dev 2.627e-03
+     G1:D B D[A_dbl,orb]        正譜  66｜最近 b/s    dev 2.903e-02
+     G2:D B[A_dbl,orb]          正譜  66｜最近 s/d    dev 1.127e-03
+     G5:D[K,B]D[A_dbl,orb]      正譜  70｜最近 s/d    dev 1.790e-03
+     G7:BᵀB[A_tpl]              正譜  86｜最近 tau/mu dev 3.773e-01
+     G3:[K,B][A_tpl]            正譜  84｜最近 b/s    dev 3.861e-06
+     G4:KB+BK[A_tpl]            正譜  88｜最近 b/s    dev 2.771e-04
+     G6:(KB)ᵀKB[A_tpl]          正譜  86｜最近 t/c    dev 1.283e-04
+     G1:D B D[A_tpl,v2]         正譜  86｜最近 b/s    dev 4.972e-02
+     G2:D B[A_tpl,v2]           正譜  86｜最近 tau/mu dev 1.849e-01
+     G5:D[K,B]D[A_tpl,v2]       正譜  88｜最近 mu/e   dev 3.783e-04
+     G1:D B D[A_tpl,orb]        正譜  86｜最近 mu/e   dev 3.755e-02
+     G2:D B[A_tpl,orb]          正譜  86｜最近 b/s    dev 4.972e-02
+     G5:D[K,B]D[A_tpl,orb]      正譜  88｜最近 mu/e   dev 6.990e-04
+     G7:BᵀB[L_dbl]              正譜  86｜最近 tau/e  dev 1.373e-03
+     G3:[K,B][L_dbl]            正譜  86｜最近 b/s    dev 3.131e-03
+     G4:KB+BK[L_dbl]            正譜  87｜最近 s/d    dev 9.011e-05
+     G6:(KB)ᵀKB[L_dbl]          正譜  86｜最近 b/u    dev 2.212e-04
+     G1:D B D[L_dbl,v2]         正譜  86｜最近 t/c    dev 2.115e-04
+     G2:D B[L_dbl,v2]           正譜  86｜最近 tau/mu dev 1.427e-03
+     G5:D[K,B]D[L_dbl,v2]       正譜  88｜最近 b/u    dev 4.145e-03
+     G1:D B D[L_dbl,orb]        正譜  86｜最近 s/d    dev 1.791e-03
+     G2:D B[L_dbl,orb]          正譜  86｜最近 mu/e   dev 1.288e-03
+     G5:D[K,B]D[L_dbl,orb]      正譜  88｜最近 mu/e   dev 8.602e-04
+     G7:BᵀB[L_union]            正譜  86｜最近 s/d    dev 4.976e-03
+     G3:[K,B][L_union]          正譜  86｜最近 tau/mu dev 2.345e-03
+     G4:KB+BK[L_union]          正譜  87｜最近 b/s    dev 6.226e-04
+     G6:(KB)ᵀKB[L_union]        正譜  86｜最近 b/s    dev 6.378e-04
+     G1:D B D[L_union,v2]       正譜  86｜最近 b/s    dev 6.896e-04
+     G2:D B[L_union,v2]         正譜  86｜最近 tau/mu dev 1.114e-02
+     G5:D[K,B]D[L_union,v2]     正譜  88｜最近 b/s    dev 2.081e-03
+     G1:D B D[L_union,orb]      正譜  86｜最近 t/c    dev 4.014e-03
+     G2:D B[L_union,orb]        正譜  86｜最近 tau/mu dev 4.123e-03
+     G5:D[K,B]D[L_union,orb]    正譜  88｜最近 tau/mu dev 5.671e-03
+  [PASS] X1: 族 44 個算子、44 個有效譜（正譜 ≥ 2）全部算出
+
+[最佳] G3:[K,B][A_tpl]｜目標 b/s｜dev = 3.860778e-06
+  [PASS] X2: 全族最佳 dev = 3.861e-06（G3:[K,B][A_tpl] / b/s）> 1e−12 ⟹ 無精確命中（D2 未達）
+
+[X3] Σpairs = 146251、looks = 9、d = 3.861e-06 ⟹ E = 10.1636、p ≈ 1.000
+  [PASS] X3: E_total = 10.1636 ⟹ 於 146251 對 × 9 目標之搜索中，出現 3.9e-06 級近距之期望數 ≥ 1（p ≈ 1.00）⟹ 最佳命中亦屬彩票區
+  [PASS] X4: H1′ 之【搜索】形式判死：無精確命中，且最佳命中在 look-elsewhere 下屬預期；H1′ 只剩「先推導算子、後讀譜」一途（不可由譜反推）
+
+RESULT 4/4 PASS

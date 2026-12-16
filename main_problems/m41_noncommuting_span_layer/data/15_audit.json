@@ -1,0 +1,163 @@
+{
+ "kind": "audit",
+ "checks": [
+  {
+   "id": "A1",
+   "pass": true,
+   "detail": "編號腳本 29 支（01–29）連續無缺號；lib ['lib_cands.py', 'lib_x88.py']；總 .py = 31",
+   "extra": {
+    "n_scripts": 29,
+    "libs": [
+     "lib_cands.py",
+     "lib_x88.py"
+    ],
+    "gaps": []
+   }
+  },
+  {
+   "id": "A2",
+   "pass": true,
+   "detail": "10 個 headline 值逐個對 data（相對容差 5e−4）；不符 0",
+   "extra": {
+    "mismatch": []
+   }
+  },
+  {
+   "id": "A2b",
+   "pass": true,
+   "detail": "R7 最小近隙 2.673e-18（data/11）；F1b gcd 次數 [0, 0, 0]",
+   "extra": null
+  },
+  {
+   "id": "A2c",
+   "pass": true,
+   "detail": "凍結 sha256 與 docs/00 一致（8ca27f27…）",
+   "extra": null
+  },
+  {
+   "id": "A3",
+   "pass": true,
+   "detail": "scripts/*.py（豁免審計器自身 1 支）之 tmp／cache／scratch 命中 = 0；零絕對資料路徑（全部相對 repo 解析）",
+   "extra": {
+    "hits": []
+   }
+  },
+  {
+   "id": "A4",
+   "pass": true,
+   "detail": "data JSON 28 個全部有 producer；宣告輸檔缺失 0；孤兒 []",
+   "extra": {
+    "orphan": [],
+    "missing": []
+   }
+  },
+  {
+   "id": "A4b",
+   "pass": true,
+   "detail": "data JSON 28 == logs 28 == 計算腳本 28（審計器自身之 15_audit.json／15.txt 另計）",
+   "extra": null
+  },
+  {
+   "id": "A5",
+   "pass": true,
+   "detail": "driver run 集 28 ⊇ 計算腳本 28；缺 []；OMP 鎖線 = True；審計器掛尾閘 = True",
+   "extra": {
+    "missing": [],
+    "threads": true,
+    "audit": true
+   }
+  },
+  {
+   "id": "A6",
+   "pass": true,
+   "detail": "掃 30 份活文檔，4+ 位小數 token 287 個；UNTRACEABLE 0；ALLOW（跨記錄／顯示精度）13",
+   "extra": {
+    "untraceable": [],
+    "allowed": [
+     "docs/12_handoff_adjudication.md:78:8.9773",
+     "docs/12_handoff_adjudication.md:78:7.9773",
+     "docs/12_handoff_adjudication.md:79:1.2263e-4",
+     "docs/12_handoff_adjudication.md:111:8.9773",
+     "docs/12_handoff_adjudication.md:114:8.9773",
+     "docs/12_handoff_adjudication.md:125:8.9773",
+     "docs/12_handoff_adjudication.md:152:8.9773",
+     "docs/12_handoff_adjudication.md:154:1.2263e-4",
+     "docs/12_handoff_adjudication.md:163:8.9773",
+     "docs/12_handoff_adjudication.md:166:8.9773",
+     "docs/12_handoff_adjudication.md:167:8.9773",
+     "docs/15_channel_dichotomy.md:21:1.2263e-4",
+     "final_result.md:103:1.2263e-4"
+    ]
+   }
+  },
+  {
+   "id": "A7a",
+   "pass": true,
+   "detail": "README 行數 60 ≤ 60（§0 內容上限）",
+   "extra": null
+  },
+  {
+   "id": "A7b",
+   "pass": true,
+   "detail": "final_result 零歷史（A13 五類 regex）命中 = 0",
+   "extra": {
+    "hits": []
+   }
+  },
+  {
+   "id": "A7c",
+   "pass": true,
+   "detail": "state 行一致：{'record': 'open', 'readme': 'open', 'final': 'open'}；SESSION_START（快照，不載 state）= None",
+   "extra": {
+    "states": {
+     "record": "open",
+     "readme": "open",
+     "final": "open"
+    },
+    "session": null
+   }
+  },
+  {
+   "id": "A8",
+   "pass": true,
+   "detail": "data 合計 176/176；四件套宣稱（≥100 者）[(101, 101), (109, 109), (112, 112), (140, 140), (176, 176)]",
+   "extra": {
+    "n_pass": 176,
+    "n_total": 176,
+    "claims": [
+     [
+      101,
+      101
+     ],
+     [
+      109,
+      109
+     ],
+     [
+      112,
+      112
+     ],
+     [
+      140,
+      140
+     ],
+     [
+      176,
+      176
+     ]
+    ]
+   }
+  },
+  {
+   "id": "A9",
+   "pass": true,
+   "detail": "入站待承接 = 0（M38／M40 已回執）",
+   "extra": null
+  }
+ ],
+ "n_pass": 14,
+ "n_total": 14,
+ "pool_size": 11354,
+ "n_docs_scanned": 30,
+ "verdict": "PASS"
+}

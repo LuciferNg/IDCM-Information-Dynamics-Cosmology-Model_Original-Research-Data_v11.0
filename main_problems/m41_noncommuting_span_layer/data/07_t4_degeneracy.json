@@ -1,0 +1,142 @@
+{
+ "script": "07_t4_degeneracy.py",
+ "rows": [
+  {
+   "id": "F1a",
+   "M": 87,
+   "distinct_1e-8": 42,
+   "distinct_1e-12": 47,
+   "degeneracy": 40,
+   "T4_all_distinct": false,
+   "pass_T1": true
+  },
+  {
+   "id": "F1b",
+   "M": 87,
+   "distinct_1e-8": 73,
+   "distinct_1e-12": 82,
+   "degeneracy": 5,
+   "T4_all_distinct": false,
+   "pass_T1": true
+  },
+  {
+   "id": "F1c",
+   "M": 48,
+   "distinct_1e-8": 20,
+   "distinct_1e-12": 29,
+   "degeneracy": 19,
+   "T4_all_distinct": false,
+   "pass_T1": false
+  },
+  {
+   "id": "F2a",
+   "M": 66,
+   "distinct_1e-8": 30,
+   "distinct_1e-12": 30,
+   "degeneracy": 36,
+   "T4_all_distinct": false,
+   "pass_T1": false
+  },
+  {
+   "id": "F2b",
+   "M": 66,
+   "distinct_1e-8": 28,
+   "distinct_1e-12": 32,
+   "degeneracy": 34,
+   "T4_all_distinct": false,
+   "pass_T1": false
+  },
+  {
+   "id": "F2c",
+   "M": 42,
+   "distinct_1e-8": 19,
+   "distinct_1e-12": 29,
+   "degeneracy": 13,
+   "T4_all_distinct": false,
+   "pass_T1": false
+  },
+  {
+   "id": "F3a",
+   "M": 68,
+   "distinct_1e-8": 34,
+   "distinct_1e-12": 34,
+   "degeneracy": 34,
+   "T4_all_distinct": false,
+   "pass_T1": false
+  },
+  {
+   "id": "F3b",
+   "M": 84,
+   "distinct_1e-8": 40,
+   "distinct_1e-12": 40,
+   "degeneracy": 44,
+   "T4_all_distinct": false,
+   "pass_T1": false
+  },
+  {
+   "id": "F4a",
+   "M": 66,
+   "distinct_1e-8": 30,
+   "distinct_1e-12": 30,
+   "degeneracy": 36,
+   "T4_all_distinct": false,
+   "pass_T1": false
+  },
+  {
+   "id": "F4b",
+   "M": 86,
+   "distinct_1e-8": 26,
+   "distinct_1e-12": 26,
+   "degeneracy": 60,
+   "T4_all_distinct": false,
+   "pass_T1": false
+  },
+  {
+   "id": "F4c",
+   "M": 86,
+   "distinct_1e-8": 38,
+   "distinct_1e-12": 38,
+   "degeneracy": 48,
+   "T4_all_distinct": false,
+   "pass_T1": false
+  },
+  {
+   "id": "F5a",
+   "M": 87,
+   "distinct_1e-8": 44,
+   "distinct_1e-12": 44,
+   "degeneracy": 43,
+   "T4_all_distinct": false,
+   "pass_T1": false
+  },
+  {
+   "id": "F5b",
+   "M": 87,
+   "distinct_1e-8": 86,
+   "distinct_1e-12": 86,
+   "degeneracy": 1,
+   "T4_all_distinct": false,
+   "pass_T1": false
+  }
+ ],
+ "checks": [
+  {
+   "id": "T4-a",
+   "pass": true,
+   "detail": "全部 13 個候選 T4 🔴（譜非全異，退化度 1–45）"
+  },
+  {
+   "id": "T4-b",
+   "pass": true,
+   "detail": "T1 通過者（F1a/F1b）亦有退化（42／73 相異 vs 87 正譜）⟹ T4 獨立判死"
+  },
+  {
+   "id": "T4-c",
+   "pass": true,
+   "detail": "1e−8 與 1e−12 兩檔相異數相近 ⟹ 退化非容差偽影（差 ≤ 4）"
+  }
+ ],
+ "n_pass": 3,
+ "n_total": 3,
+ "verdict": "PASS"
+}

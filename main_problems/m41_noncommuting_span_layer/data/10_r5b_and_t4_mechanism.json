@@ -1,0 +1,91 @@
+{
+ "script": "10_r5b_and_t4_mechanism.py",
+ "ranks": {
+  "S": 88,
+  "K": 87,
+  "A_dbl": 66,
+  "A_tpl": 86
+ },
+ "fullrank_words": [
+  "S",
+  "SS",
+  "SSS",
+  "SSSS",
+  "SSSSS",
+  "SSSSSS",
+  "SSSSSSS"
+ ],
+ "n_words_le7": 14487,
+ "graded": {
+  "v2": {
+   "n_trans": 11,
+   "n_refl": 11,
+   "stab_size": 22,
+   "abelian": false,
+   "n_pos": 87,
+   "exact_degeneracies": 40,
+   "min_gap_rel": "0.0",
+   "near_pairs_1e-3": 62
+  },
+  "orb": {
+   "n_trans": 1,
+   "n_refl": 1,
+   "stab_size": 2,
+   "abelian": true,
+   "n_pos": 88,
+   "exact_degeneracies": 0,
+   "min_gap_rel": "2.67256e-18",
+   "near_pairs_1e-3": 69
+  },
+  "lin": {
+   "n_trans": 1,
+   "n_refl": 0,
+   "stab_size": 1,
+   "abelian": true,
+   "n_pos": 88,
+   "exact_degeneracies": 0,
+   "min_gap_rel": "4.06795e-37",
+   "near_pairs_1e-3": 80
+  }
+ },
+ "checks": [
+  {
+   "id": "A-1",
+   "pass": true,
+   "detail": "秩 = {'S': 88, 'K': 87, 'A_dbl': 66, 'A_tpl': 86} ⟹ 除 S 外全部 < 88 ⟹ 任何含之之詞 rank ≤ 86 ⟹ 奇異"
+  },
+  {
+   "id": "A-2",
+   "pass": true,
+   "detail": "⟹ 滿秩詞只可能由 S 組成 ⟹ W = S^k ⟹ 置換 ⟹ span = 1（任意長度，無枚舉邊界）"
+  },
+  {
+   "id": "A-3",
+   "pass": true,
+   "detail": "滿秩詞恰為 S^1..S^7 ⟹ 定理 R5′ 機器核對（無一含 A_dbl／A_tpl／K）"
+  },
+  {
+   "id": "B-1",
+   "pass": true,
+   "detail": "v2：Stab ≅ D₁₁ 非阿貝爾（|Stab| = 22）⟹ 有 2 維 irrep ⟹ 強迫退化；實測精確零隙 40 個 ✔"
+  },
+  {
+   "id": "B-2",
+   "pass": true,
+   "detail": "orb：Stab = ℤ₂ 阿貝爾（|Stab| = 2）⟹ 無強迫退化；實測精確零隙 = 0，最近隙 2.7e−18·scale（真實非零）✔"
+  },
+  {
+   "id": "B-3",
+   "pass": true,
+   "detail": "v2 之精確退化數 ≥ 40 = 5 個 2 維 irrep × 8 重數 × 2 維 / 2（Schur 計數）✔"
+  },
+  {
+   "id": "B-4",
+   "pass": true,
+   "detail": "⟹ T4 之判準升為群論：非阿貝爾 Stab ⟹ T4 必死；阿貝爾 Stab ⟹ T4 可過（F1b 字面過 T4，但最近對 2.7e−18 物理上等質量 ⟹ 須分開記）"
+  }
+ ],
+ "n_pass": 7,
+ "n_total": 7,
+ "verdict": "PASS"
+}

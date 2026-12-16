@@ -1,0 +1,56 @@
+{
+ "script": "08_word_theorem.py",
+ "rank_K": 87,
+ "n_words_le7": 14487,
+ "n_has_K": 11392,
+ "n_no_K": 3095,
+ "max_rank_has_K": 87,
+ "perm_no_K": 7,
+ "sing_no_K": 3088,
+ "affine_no_K": 7,
+ "checks": [
+  {
+   "id": "T-1",
+   "pass": true,
+   "detail": "rank K = 87 < 88 ⟹ 任何以 K 為因子之乘積 rank ≤ 87 ⟹ 必奇異"
+  },
+  {
+   "id": "T-2",
+   "pass": true,
+   "detail": "rank S = 88（置換，可逆）"
+  },
+  {
+   "id": "T-3",
+   "pass": true,
+   "detail": "rank A_dbl = 66、rank A_tpl = 86（皆奇異，額外一層保險）"
+  },
+  {
+   "id": "C-1",
+   "pass": true,
+   "detail": "全部 11392 個含 K 之詞 rank ≤ 87 < 88（無一滿秩；0 個疑似滿秩已精確覆核）⟹ 全奇異 ⟹ 定理 T-1 機器核對通過"
+  },
+  {
+   "id": "C-2",
+   "pass": true,
+   "detail": "不含 K 者：滿秩（置換）7 個、奇異 3088 個（滿秩候選 7 個已精確覆核）；滿秩者皆為 0/1 行和 1 ⟹ 置換 ⟹ span = 1"
+  },
+  {
+   "id": "C-3",
+   "pass": true,
+   "detail": "A_dbl 之行和 ∈ [1, 3]（含 2）⟹ A_dbl 非函數矩陣 ⟹ 對稱詞類 ⟨S,A_dbl,A_tpl⟩ ≠ 仿射半群 ⟨+1,×2,×3⟩（後者為 3080 個映射；見 scripts/05）"
+  },
+  {
+   "id": "C-4",
+   "pass": true,
+   "detail": "K-free 詞中仿射者 = 7 個，恰等於置換數 7 ⟹ 兩類之交集僅在置換（皆 span = 1，判詞相同）；非置換之 K-free 詞（3088 個）全奇異"
+  },
+  {
+   "id": "C-5",
+   "pass": true,
+   "detail": "K-free 詞（≤7）全數分類：7 個置換（span = 1）＋ 3088 個奇異（0 模）⟹ 全死（枚舉級）"
+  }
+ ],
+ "n_pass": 8,
+ "n_total": 8,
+ "verdict": "PASS"
+}
