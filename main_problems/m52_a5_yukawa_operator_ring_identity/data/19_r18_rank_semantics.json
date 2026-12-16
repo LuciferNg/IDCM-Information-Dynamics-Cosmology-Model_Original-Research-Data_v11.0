@@ -1,0 +1,139 @@
+{
+ "table": {
+  "3x3/generic": {
+   "dim": 3,
+   "eval_rank": 3,
+   "relations": 6,
+   "matrix_rank": 3,
+   "forced_degenerate": false
+  },
+  "3x3/generic2": {
+   "dim": 3,
+   "eval_rank": 3,
+   "relations": 6,
+   "matrix_rank": 3,
+   "forced_degenerate": false
+  },
+  "3x3/fix5cycle": {
+   "dim": 3,
+   "eval_rank": 2,
+   "relations": 7,
+   "matrix_rank": 3,
+   "forced_degenerate": false
+  },
+  "3x3/fix3cycle": {
+   "dim": 3,
+   "eval_rank": 2,
+   "relations": 7,
+   "matrix_rank": 3,
+   "forced_degenerate": false
+  },
+  "3x3p/generic": {
+   "dim": 3,
+   "eval_rank": 3,
+   "relations": 6,
+   "matrix_rank": 3,
+   "forced_degenerate": false
+  },
+  "3x3p/generic2": {
+   "dim": 3,
+   "eval_rank": 3,
+   "relations": 6,
+   "matrix_rank": 3,
+   "forced_degenerate": false
+  },
+  "3x3p/fix5cycle": {
+   "dim": 3,
+   "eval_rank": 1,
+   "relations": 8,
+   "matrix_rank": 1,
+   "forced_degenerate": true
+  },
+  "3x3p/fix3cycle": {
+   "dim": 3,
+   "eval_rank": 2,
+   "relations": 7,
+   "matrix_rank": 3,
+   "forced_degenerate": false
+  },
+  "majorana/generic": {
+   "dim": 3,
+   "eval_rank": 3,
+   "relations": 6,
+   "matrix_rank": 3,
+   "forced_degenerate": false
+  },
+  "majorana/generic2": {
+   "dim": 3,
+   "eval_rank": 3,
+   "relations": 6,
+   "matrix_rank": 3,
+   "forced_degenerate": false
+  },
+  "majorana/fix5cycle": {
+   "dim": 3,
+   "eval_rank": 2,
+   "relations": 7,
+   "matrix_rank": 3,
+   "forced_degenerate": false
+  },
+  "majorana/fix3cycle": {
+   "dim": 3,
+   "eval_rank": 2,
+   "relations": 7,
+   "matrix_rank": 3,
+   "forced_degenerate": false
+  }
+ },
+ "rows": [
+  {
+   "gate": "R0 machinery reproduction (head of 01_r1 silent)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "C1 the 5-dim irrep has NO fully A5-invariant vector (dim = 0) => the \"democratic VEV (1,1,1,1,1)\" does NOT live in the 5-dim irrep",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "gate": "C1b in the 5-dim irrep both a 5-cycle and a 3-cycle fix exactly a LINE (dim 1 each)",
+   "ok": true,
+   "detail": "(1, 1)"
+  },
+  {
+   "gate": "C2 ★ Hom_A5(perm5, 5-irrep) = 0 => M50 vectors written in the PERMUTATION basis ((1,0,1,1,0), (-1,1,-1,-1,1), (1,1,1,1,1)) CANNOT be transported into the 5-dim irrep. The \"axis dispute\" is a cross-representation label clash, not a duality issue.",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "gate": "C3 evaluation ranks reproduce R11 (same points, same machinery): same-rep 3/2/2, cross-rep 3/1/2",
+   "ok": true,
+   "detail": "{'generic': 3, 'generic2': 3, 'fix5cycle': 2, 'fix3cycle': 2}"
+  },
+  {
+   "gate": "C4 ★ same-rep at the 5-cycle fixed line: evaluation rank 2 BUT a generic element of the span has matrix rank 3 => NO forced mass degeneracy. My R11 reading \"rank 2 => degeneracy\" is WRONG (M57 C6/R9 is right: the identity operator sits in the space)",
+   "ok": true,
+   "detail": "(2, 3)"
+  },
+  {
+   "gate": "C5 ★ cross-rep at the 5-cycle fixed line: span dim 1 and matrix rank 1 => exactly ONE nonzero mass => two quarks massless (R11 (3) STANDS; independently reproduced by M57 R14)",
+   "ok": true,
+   "detail": "(1, 1)"
+  },
+  {
+   "gate": "C6 the correct \"forced degeneracy\" criterion is max matrix rank over the span < 3; the forced cells are a proper SUBSET of the low-evaluation-rank cells",
+   "ok": true,
+   "detail": "['3x3p/fix5cycle']"
+  },
+  {
+   "gate": "C7 Majorana m=2 at a generic point: matrix rank 3 (three distinct neutrino masses achievable)",
+   "ok": true,
+   "detail": "{'generic': (3, 3), 'generic2': (3, 3), 'fix5cycle': (2, 3), 'fix3cycle': (2, 3)}"
+  }
+ ],
+ "summary": {
+  "pass": 9,
+  "fail": 0
+ }
+}

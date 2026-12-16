@@ -1,0 +1,22 @@
+[PASS] R0 machinery reproduction (head of 01_r1 silent)
+[INFO] dim of the A5-fixed space in V5 | 0
+[FAIL] C1 the fully A5-invariant direction in V5 is UNIQUE (dim = 1) => every quantity evaluated at v5 is convention-free | 0
+[INFO] stabiliser orders of v3A / v3B | (1, 1)
+[PASS] C2 v3A=(1,0,1,1,0) and v3B=(-1,1,-1,-1,1) have the SAME stabiliser H (same element set) | (1, 1)
+[INFO] dim of V5^H (H = the common order-1 stabiliser) | 5
+[FAIL] C2b both axes lie in the SAME H-fixed space of dim 2 => they are two POINTS of one fixed space, not a space vs its dual | 5
+[INFO] space dim (3x3) | 3
+[INFO] 3x3: eval_rank / matrix_rank | {'generic': (3, 1), 'generic2': (3, 1), 'v5': (2, 1), 'v3A': (3, 1), 'v3B': (3, 1)}
+[INFO] space dim (3x3p) | 3
+[INFO] 3x3p: eval_rank / matrix_rank | {'generic': (3, 1), 'generic2': (3, 1), 'v5': (1, 1), 'v3A': (3, 1), 'v3B': (3, 1)}
+[INFO] space dim (majorana) | 3
+[INFO] majorana: eval_rank / matrix_rank | {'generic': (3, 1), 'generic2': (3, 1), 'v5': (2, 1), 'v3A': (3, 1), 'v3B': (3, 1)}
+[FAIL] C3 evaluation ranks reproduce R11: same-rep 3/2/2, cross-rep 3/1/2 | {'generic': 3, 'generic2': 3, 'v5': 2, 'v3A': 3, 'v3B': 3}
+[FAIL] C4 ★ same-rep at v5: evaluation rank 2 BUT a generic element of the span has matrix rank 3 => NO forced mass degeneracy. My R11 reading "rank 2 => degeneracy" was WRONG (M57 C6/R9 right) | (2, 1)
+[PASS] C5 ★ cross-rep at v5: span dim 1 and matrix rank 1 => exactly ONE nonzero mass => two quarks massless (R11 (3) stands, independently reproduced by M57 R14) | (1, 1)
+[INFO] cells with FORCED degeneracy (max matrix rank < 3) | [('3x3', 'generic'), ('3x3', 'generic2'), ('3x3', 'v3A'), ('3x3', 'v3B'), ('3x3', 'v5'), ('3x3p', 'generic'), ('3x3p', 'generic2'), ('3x3p', 'v3A'), ('3x3p', 'v3B'), ('3x3p', 'v5'), ('majorana', 'generic'), ('majorana', 'generic2'), ('majorana', 'v3A'), ('majorana', 'v3B'), ('majorana', 'v5')]
+[FAIL] C6 the correct "forced degeneracy" criterion is max matrix rank over the span < 3; by that criterion the forced cells are a SUBSET of the low-evaluation-rank cells | ['3x3/generic', '3x3/generic2', '3x3/v3A', '3x3/v3B', '3x3/v5', '3x3p/generic', '3x3p/generic2', '3x3p/v3A', '3x3p/v3B', '3x3p/v5', 'majorana/generic', 'majorana/generic2', 'majorana/v3A', 'majorana/v3B', 'majorana/v5']
+[FAIL] C7 Majorana m=2: generic matrix rank 3 (three distinct neutrino masses achievable); v5 recorded | {'generic': (3, 1), 'generic2': (3, 1), 'v5': (2, 1), 'v3A': (3, 1), 'v3B': (3, 1)}
+[PASS] C8 v3A and v3B give the SAME evaluation rank and matrix rank in both sectors (=> "rank 2 vs 3" is not a dual-space effect but a point effect: both live in the same 2-dim V5^H) | {'3x3': (1, 1), '3x3p': (1, 1), 'majorana': (1, 1)}
+
+SUMMARY: PASS=4 FAIL=6

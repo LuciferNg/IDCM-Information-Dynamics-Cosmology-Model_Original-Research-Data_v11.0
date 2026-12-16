@@ -1,0 +1,20 @@
+[PASS] R0 machinery reproduction (head of 01_r1 silent)
+[INFO] dim of the fully A5-invariant subspace of the 5-dim irrep | 0
+[PASS] C1 the 5-dim irrep has NO fully A5-invariant vector (dim = 0) => the "democratic VEV (1,1,1,1,1)" does NOT live in the 5-dim irrep | 0
+[FAIL] C1b in the 5-dim irrep both a 5-cycle and a 3-cycle fix exactly a LINE (dim 1 each) | (5, 5)
+[INFO] <chi_perm5, chi_irrep5> = dim Hom_A5(perm5, irrep5) | 0
+[PASS] C2 ★ Hom_A5(perm5, 5-irrep) = 0 => M50 vectors written in the PERMUTATION basis ((1,0,1,1,0), (-1,1,-1,-1,1), (1,1,1,1,1)) CANNOT be transported into the 5-dim irrep. The "axis dispute" is a cross-representation label clash, not a duality issue. | 0
+[INFO] space dim (3x3) | 3
+[INFO] 3x3: eval_rank / matrix_rank | {'generic': (3, 3), 'generic2': (3, 3), 'fix5cycle': (2, 3), 'fix3cycle': (2, 3)}
+[INFO] space dim (3x3p) | 3
+[INFO] 3x3p: eval_rank / matrix_rank | {'generic': (3, 3), 'generic2': (3, 3), 'fix5cycle': (1, 1), 'fix3cycle': (2, 3)}
+[INFO] space dim (majorana) | 3
+[INFO] majorana: eval_rank / matrix_rank | {'generic': (3, 3), 'generic2': (3, 3), 'fix5cycle': (2, 3), 'fix3cycle': (2, 3)}
+[PASS] C3 evaluation ranks reproduce R11 (same points, same machinery): same-rep 3/2/2, cross-rep 3/1/2 | {'generic': 3, 'generic2': 3, 'fix5cycle': 2, 'fix3cycle': 2}
+[PASS] C4 ★ same-rep at the 5-cycle fixed line: evaluation rank 2 BUT a generic element of the span has matrix rank 3 => NO forced mass degeneracy. My R11 reading "rank 2 => degeneracy" is WRONG (M57 C6/R9 is right: the identity operator sits in the space) | (2, 3)
+[PASS] C5 ★ cross-rep at the 5-cycle fixed line: span dim 1 and matrix rank 1 => exactly ONE nonzero mass => two quarks massless (R11 (3) STANDS; independently reproduced by M57 R14) | (1, 1)
+[INFO] cells with FORCED degeneracy (max matrix rank < 3) | ['3x3p/fix5cycle']
+[PASS] C6 the correct "forced degeneracy" criterion is max matrix rank over the span < 3; the forced cells are a proper SUBSET of the low-evaluation-rank cells | ['3x3p/fix5cycle']
+[PASS] C7 Majorana m=2 at a generic point: matrix rank 3 (three distinct neutrino masses achievable) | {'generic': (3, 3), 'generic2': (3, 3), 'fix5cycle': (2, 3), 'fix3cycle': (2, 3)}
+
+SUMMARY: PASS=8 FAIL=1
