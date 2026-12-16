@@ -1,0 +1,41 @@
+{
+ "pass_": 9,
+ "fail": 0,
+ "total": 9,
+ "rows": [
+  "A1 清單 I1–I5 全 PASS",
+  "A4a 三份活文檔（含 SESSION_START 補正塊前）皆提 falsified",
+  "A4b 全部提 161（總檢查數）",
+  "A5 活文檔無 stale 總數",
+  "A6 全部可跑 L1 決定性一致",
+  "A2b 全部 data ↔ 新鮮 stdout 一致",
+  "A7a L2 全 PASS",
+  "A7b L3 全 PASS",
+  "A3 全部 ≥6 位數值可追溯（或列白名單）"
+ ],
+ "l1_deterministic": true,
+ "cumulative_pass": 152,
+ "untraceable": [],
+ "stale": [],
+ "skip": {
+  "07_register_sync.py": "register 寫入器",
+  "08_git_status_check.py": "git（用戶禁）",
+  "13_register_r2.py": "register 寫入器",
+  "14_handoff_m30_r2.py": "handoff 寫入器",
+  "17_register_r3.py": "register 寫入器",
+  "l2_independent_verify.py": "L2 自身（另以連跑比對）",
+  "l3_doc_crosscheck.py": "L3 自身",
+  "19_audit_full.py": "審計自身"
+ },
+ "info": [
+  "SKIP 07_register_sync.py：register 寫入器",
+  "SKIP 08_git_status_check.py：git（用戶禁）",
+  "SKIP 13_register_r2.py：register 寫入器",
+  "SKIP 14_handoff_m30_r2.py：handoff 寫入器",
+  "SKIP 17_register_r3.py：register 寫入器",
+  "SKIP l2_independent_verify.py：L2 自身（另以連跑比對）",
+  "SKIP l3_doc_crosscheck.py：L3 自身",
+  "SKIP 19_audit_full.py：審計自身"
+ ],
+ "runtime_excluded": []
+}

@@ -1,0 +1,42 @@
+================================================================================================
+L3 ── 文檔 claim × L2 期望值（唯讀；禁抄 doc 數字）
+================================================================================================
+
+── docs/ ──
+[PASS] 01_prereg.md｜log10(T) = 20.641058136129｜L2←log10T=20.64105814｜hit=20.641058136129 rel=1.41e-12
+[PASS] 01_prereg.md｜span(88) = 784.9646644424｜L2←span88_csc2=784.9646644｜hit=784.9646644424 rel=1.13e-14
+[PASS] 02_theorems_and_bounds.md｜厄米上限 17269.2226｜L2←herm_22span=17269.22262｜hit=17269.2226 rel=1.02e-09
+[PASS] 02_theorems_and_bounds.md｜R_Re ≤ 2 之實測 1.99997｜L2←max_RRe=1.999972158｜hit=2.000000000000 rel=1.39e-05
+[PASS] 02_theorems_and_bounds.md｜cot(π/422) = 134.324290｜L2←ROBC_421_cot=134.3242905｜hit=134.324290 rel=3.35e-09
+[PASS] 03_hn_results.md｜HN 表 421 列｜L2←ROBC_421_cot=134.3242905｜hit=134.324290 rel=3.35e-09
+[PASS] 03_hn_results.md｜HN-OBC N=8100 之 R｜L2←ROBC_8100=5157.25642｜hit=5157.256420 rel=9.09e-11
+[PASS] 04_norm_layer_no_go.md｜κ(S) = e^{γ·87} = 3.6492e+31｜L2←kappaS_41_60_87=3.649203797e+31｜hit=3.649204e+31 rel=5.56e-08
+[PASS] 05_family_scan_and_lambda.md｜Q2 sup R_λ = 5157.26（＝R_OBC(8100)）｜L2←ROBC_8100=5157.25642｜hit=5157.256 rel=8.15e-08
+[PASS] 06_prereg_r2.md｜log₂T = 68.56811093｜L2←log2T=68.56811093｜hit=68.56811093 rel=8.75e-12
+[PASS] 06_prereg_r2.md｜2^88 = 26.5 dex｜L2←pow2_88_dex=26.49063962｜hit=26.5 rel=3.53e-04
+[PASS] 07_r62a_metric_no_go.md｜不變內積維數 45｜L2←inv_inner_dim_N88=45｜hit=45 rel=0.00e+00
+[PASS] 08_r62c_state_count.md｜4·3^42 dev 0.0218%｜L2←free_4x3_42_dev_pct=0.021774101｜hit=0.021774 rel=4.64e-06
+[PASS] 09_prereg_r3.md｜F3 勘誤：實測 sup = 2.4647e6｜L2←sup105_exact=2464676.098｜hit=2.4647e6 rel=9.70e-06
+[PASS] 10_r3_capacity_withdrawal.md｜sup = 2.464676e+06｜L2←sup105_exact=2464676.098｜hit=2.464676e+06 rel=3.96e-08
+[PASS] 10_r3_capacity_withdrawal.md｜缺口 14.2493 dex｜L2←gap_dex_r3=14.24929828｜hit=14.25 rel=4.92e-05
+[PASS] 10_r3_capacity_withdrawal.md｜步距/窗 = 3.925e5｜L2←step_over_window=392482.33｜hit=3.925e+05 rel=4.50e-05
+[PASS] 10_r3_capacity_withdrawal.md｜k* = 68.568111｜L2←kstar_r0.5=68.56811093｜hit=68.568111 rel=1.01e-09
+[PASS] 10_r3_capacity_withdrawal.md｜k* = 34.284055｜L2←kstar_r0.25=34.28405547｜hit=34.284055 rel=1.36e-08
+[PASS] 10_r3_capacity_withdrawal.md｜步距 = 784.9646644424｜L2←step_min=784.9646644｜hit=784.9646644424 rel=1.13e-14
+
+── 根目錄／四件套 ──
+[PASS] final_result.md｜R3 段 sup｜L2←sup105_exact=2464676.098｜hit=2.464676e+06 rel=3.96e-08
+[PASS] final_result.md｜R3 段缺口｜L2←gap_dex_r3=14.24929828｜hit=14.2493 rel=1.21e-07
+[PASS] final_result.md｜整數牆｜L2←log2T=68.56811093｜hit=68.56811093 rel=8.75e-12
+[PASS] README.md｜M62 README R3 條目｜L2←sup105_exact=2464676.098｜hit=2.464676e+06 rel=3.96e-08
+[PASS] README.md｜M62 README 缺口｜L2←gap_dex_r3=14.24929828｜hit=14.2493 rel=1.21e-07
+[PASS] 01_problem_record.md｜§十一 sup｜L2←sup105_exact=2464676.098｜hit=2.464676e+06 rel=3.96e-08
+[PASS] 01_problem_record.md｜§十一 缺口｜L2←gap_dex_r3=14.24929828｜hit=14.2493 rel=1.21e-07
+[PASS] SESSION_START.md｜§1 核心數值 span｜L2←span88_csc2=784.9646644｜hit=784.9646644424 rel=1.13e-14
+[PASS] SESSION_START.md｜§1 T dex｜L2←log10T=20.64105814｜hit=20.641058136129 rel=1.41e-12
+[PASS] README.md｜repo 主 README M62 行｜L2←sup105_exact=2464676.098｜hit=2.464676e+06 rel=3.96e-08
+[PASS] README.md｜repo 主 README 缺口｜L2←gap_dex_r3=14.24929828｜hit=14.2493 rel=1.21e-07
+
+================================================================================================
+[PASS] 每份 doc 至少一條 claim：覆蓋 10/10｜缺=[]
+SUMMARY scripts/l3: PASS=32 FAIL=0 TOTAL=32

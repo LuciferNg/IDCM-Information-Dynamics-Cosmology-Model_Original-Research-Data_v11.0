@@ -1,0 +1,44 @@
+{
+ "pass_": 5,
+ "fail": 0,
+ "total": 5,
+ "rows": [
+  [
+   "PASS",
+   "I1 全部計算 script 有 log",
+   "缺=0"
+  ],
+  [
+   "PASS",
+   "I2 data 齊全且計數自洽",
+   "問題=0"
+  ],
+  [
+   "PASS",
+   "I3 全部 doc 被引用（全名或 docs/NN）",
+   "孤立=0"
+  ],
+  [
+   "PASS",
+   "I4 本記錄引用無斷鏈",
+   "斷=0"
+  ],
+  [
+   "PASS",
+   "I5 取代鏈完整（4 條）",
+   ""
+  ]
+ ],
+ "n_scripts": 29,
+ "n_docs": 11,
+ "n_logs": 94,
+ "n_data": 20,
+ "cumulative_pass": 147,
+ "exempt": {
+  "00_lib.py": "共用庫，非計算輪（零 log 正常）",
+  "08_git_status_check.py": "內含 git 命令；本 session 用戶明禁 git ⟹ 不執行、不入 L1 集"
+ },
+ "orphan_docs": [],
+ "dangling": [],
+ "missing_logs": []
+}

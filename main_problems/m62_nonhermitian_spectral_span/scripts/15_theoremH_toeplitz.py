@@ -187,12 +187,12 @@ ck("H4c 缺口 ≥15 dex", float(L.LOG10T) - np.log10(sup) >= 15,
 
 out = ck.summary()
 out["n_symbols"] = len(cls)
-out["n_zero_symbols"] = n_zero
+out["n_zero_symbols"] = int(n_zero)
 out["worst_H1_spread"] = worst_H1
 out["zero_fit"] = fit_rows
 out["sup_R"] = sup
 out["sup_who"] = sup_who
 out["gap_dex"] = float(L.LOG10T) - np.log10(sup)
 with open(os.path.join(HERE, "..", "data", "15_theoremH.json"), "w") as fh:
-    json.dump(out, fh, indent=1)
+    json.dump(out, fh, indent=1, default=str)
 sys.exit(0 if out["fail"] == 0 else 1)

@@ -1,0 +1,35 @@
+M62 R4：全鏈審計 —— L2 獨立重算、L3 文檔核、sup 閉式、7 缺陷修復
+
+★ 新結果（L2 查出，非掃描上限）
+  sup = coth²(γ/2) = (coshγ+1)/(coshγ−1)，tanhγ = sin²(π/88) = 4·span(88)² − 2
+      = 2464676.09769222（6.39175985334 dex）
+  兩行證：a(0) = 2+2coshγ（max）、|a(π)| = 2coshγ − 2（min）⟹ R = coth²(γ/2)
+  ⟹ 非厄米天花板 = 厄米 span 之平方（O(span²)）；仍無普遍常數上界（近零點型隨 N 多項式）
+  零模計數 105 = S4（2cosθ−2，θ=0 恆落網格）15×5 ＋ S3（2cosθ−1，θ=π/3，6|N）15×2
+
+新增閘（首次有 L2／L3）
+  scripts/18_chain_inventory.py     5/5   清單：script↔log、data 自洽、無孤立 doc、無斷鏈、取代鏈
+  scripts/l2_independent_verify.py  28/28 獨立重算（唔 import 00_lib、唔讀 docs、直接多項式求值 vs FFT）
+  scripts/l3_doc_crosscheck.py      36/36 文檔核（期望值只取 L2；11 份 docs ＋ 四件套 ＋ repo README）
+  scripts/19_audit_full.py          A1–A7 ＋ L1 決定性（快：兩跑；慢 02/02b：新鮮 vs 存檔）＋ data↔stdout
+
+缺陷修復（7 項；最實質 D1）
+  D1 data/15_theoremH.json 曾截斷（numpy.int64 不可序列化，json.dump 中途 TypeError）
+     ⟹ int() ＋ default=str，重跑 4/8（否證結果不變），JSON 有效
+  D2 m62/README 停在 R2（145 檢查）⟹ 補 R3＋161＋文檔索引
+  D3 docs/09 引用不存在檔 10_r3_capacity_theorem.md ⟹ 改 withdrawal
+  D4 docs/09 交付段宣稱 scripts/17_audit_r3.py ⟹ append 更正（審計改由 18/19/L2/L3 承擔）
+  D5 「145 檢查」缺歷史標記 ⟹ 補「當時值」
+  D6 L3 跨記錄路徑層數錯 ⟹ 修
+  D7 18-I4 誤判兄弟記錄 doc 為斷鏈 ⟹ 加跨記錄分類（並排除審計報告自我命中）
+
+四件套同步
+  01_problem_record ＋§十二（R4）§十三（Q1–Q5 逐項判）§十四（水位）§十五（時序表）§十六（殘留＋新開放）
+  SESSION_START     §0–§5 快照不動；＋§6 狀態快照補正
+  README            R3 條目 ＋ 161 ＋ 文檔索引（11 份）
+  final_result      ＋R4「現行有效 vs 已撤回」兩欄
+
+register
+  handoff → M30（R4：缺口 16.9286 → 14.2493 dex；閉式；非普遍上界之警示）
+  note    殘留登記（R62-f 步距牆普遍性／R62-g 不定內積／R62-h 他族閉式）
+  state    closed 不變（verdict falsified）

@@ -1,0 +1,34 @@
+========================================================================================
+§1 I1 ── 每支計算 script 有 log
+========================================================================================
+  [SKIP] 00_lib.py｜共用庫，非計算輪（零 log 正常）
+  [SKIP] 08_git_status_check.py｜內含 git 命令；本 session 用戶明禁 git ⟹ 不執行、不入 L1 集
+  scripts=27｜log 檔=56｜缺 log=[]
+[PASS] I1 全部計算 script 有 log  缺=0
+
+========================================================================================
+§2 I2 ── data 檔存在且 pass/fail 自洽
+========================================================================================
+  [INFO] 11b_probe.json：無 pass/fail/total 鍵（['dev', 'in_S_A', 'local_lambda', 'struct_family_best_dev', 'struct_family_local_lambda', 'struct_family_n']…）
+  data 檔=16｜累計 pass=147｜問題=[]
+[PASS] I2 data 齊全且計數自洽  問題=0
+
+========================================================================================
+§3 I3 ── 無孤立 doc；I4 ── 無斷鏈引用
+========================================================================================
+  docs=10｜未被引用=[]｜本記錄引用 21 份｜跨記錄 2 份｜斷鏈=['02_r1_results.md', '06_cross_record_absorption.md', '07_r3_prereg.md', '10_r3_capacity_theorem.md', '11_audit_r4.md', '12_r5_results.md', '14_r6_results.md', '16_r7_results.md', '18_r8_results.md', '20_r9_results.md', '22_r10_results.md']
+[PASS] I3 全部 doc 被引用（全名或 docs/NN）  孤立=0
+[FAIL] I4 本記錄引用無斷鏈  斷=['02_r1_results.md', '06_cross_record_absorption.md', '07_r3_prereg.md', '10_r3_capacity_theorem.md', '11_audit_r4.md', '12_r5_results.md', '14_r6_results.md', '16_r7_results.md', '18_r8_results.md', '20_r9_results.md', '22_r10_results.md']
+  [INFO] 跨記錄引用（指向 ../ 上游／兄弟記錄，非本記錄斷鏈）：['07_r3_prereg.md', '20_r9_results.md']
+
+========================================================================================
+§4 I5 ── 取代鏈完整（舊版保留，終版在跑集）
+========================================================================================
+  15_theoremH_toeplitz.py 存在=True → 15c_theoremH_final.py 存在=True 有log=True
+  15b_theoremH_revised.py 存在=True → 15c_theoremH_final.py 存在=True 有log=True
+  16_theoremHp_geometric.py 存在=True → 16c_theoremHp_final.py 存在=True 有log=True
+  16b_theoremHp_revised.py 存在=True → 16c_theoremHp_final.py 存在=True 有log=True
+[PASS] I5 取代鏈完整（4 條）
+
+========================================================================================
+SUMMARY scripts/18: PASS=4 FAIL=1 TOTAL=5

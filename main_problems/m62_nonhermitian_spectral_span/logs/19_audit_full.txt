@@ -1,0 +1,90 @@
+================================================================================================
+§A1 清單閘（18_inventory）
+================================================================================================
+  scripts=29 docs=11 logs=94 data=20
+[PASS] A1 清單 I1–I5 全 PASS  18: 5/5
+
+================================================================================================
+§A2 log PASS 計數 ↔ data JSON —— 延後至 A6 之後（用新鮮 stdout）
+================================================================================================
+  [defer] A6 會把每支 script 之新鮮 stdout 落 logs/l1fresh_<stem>.txt；A2b 再用它對 data。
+
+================================================================================================
+§A4 四件套狀態一致
+================================================================================================
+  01_problem_record.md: 提 falsified=True｜提 161=True
+  SESSION_START.md: 提 falsified=True｜提 161=True
+  README.md: 提 falsified=True｜提 161=True
+  final_result.md: 提 falsified=True｜提 161=True
+[PASS] A4a 三份活文檔（含 SESSION_START 補正塊前）皆提 falsified  4
+[PASS] A4b 全部提 161（總檢查數）
+
+================================================================================================
+§A5 stale 總數只可出現於歷史段
+================================================================================================
+  活文檔內 stale 總數：無
+[PASS] A5 活文檔無 stale 總數
+
+================================================================================================
+§A6 L1 決定性（純計算 script 各跑兩次，stdout 正規化後比 sha256）
+================================================================================================
+  [ok] 02_thm_check.py: 前台兩跑（logs/slow_02_thm_check_a|b） sha=61f341dd617a/61f341dd617a
+  [ok] 02b_thm_check.py: 前台兩跑（logs/slow_02b_thm_check_a|b） sha=74891f9e6a96/74891f9e6a96
+  [ok] 03_hn_exact.py: rc=[0, 0] sha=dffc7df060d8/dffc7df060d8（兩跑一致）
+  [ok] 04_nonnorm.py: rc=[0, 0] sha=92234cf6a893/92234cf6a893（兩跑一致）
+  [ok] 05_family_scan.py: 前台兩跑（logs/slow_05_family_scan_a|b） sha=ef0ce3aabe82/ef0ce3aabe82
+  [ok] 06_audit.py: rc=[0, 0] sha=f6606ab21385/f6606ab21385（兩跑一致）
+  [ok] 09_doc_data_crosscheck.py: rc=[0, 0] sha=7bd46f7025ea/7bd46f7025ea（兩跑一致）
+  [ok] 10_r62a_metric.py: rc=[0, 0] sha=04e420328dd1/04e420328dd1（兩跑一致）
+  [ok] 11_r62c_count_scan.py: rc=[0, 0] sha=1a27ab51cf28/1a27ab51cf28（兩跑一致）
+  [ok] 11b_probe_free_family.py: rc=[0, 0] sha=ed3a41ffa8a5/ed3a41ffa8a5（兩跑一致）
+  [ok] 12_audit_r2.py: rc=[0, 0] sha=89e410b131ac/89e410b131ac（兩跑一致）
+  [ok] 15_theoremH_toeplitz.py: rc=[1, 1] sha=e723d5e67b5b/e723d5e67b5b（兩跑一致）
+  [ok] 15b_theoremH_revised.py: rc=[1, 1] sha=9e48d7f12893/9e48d7f12893（兩跑一致）
+  [ok] 15c_theoremH_final.py: rc=[0, 0] sha=a4a654fa6dc6/a4a654fa6dc6（兩跑一致）
+  [ok] 16_theoremHp_geometric.py: rc=[1, 1] sha=a5f17aa3a3df/a5f17aa3a3df（兩跑一致）
+  [ok] 16b_theoremHp_revised.py: rc=[1, 1] sha=f0889fe6928d/f0889fe6928d（兩跑一致）
+  [ok] 16c_theoremHp_final.py: rc=[0, 0] sha=3256d2960837/3256d2960837（兩跑一致）
+  [ok] 18_chain_inventory.py: rc=[0, 0] sha=07dcd9b5e1e3/07dcd9b5e1e3（兩跑一致）
+
+  ── 慢腳本專段：已併入上表之 ARCH 退路（不另跑）──
+[PASS] A6 全部可跑 L1 決定性一致  18/18 真比對｜runtime-excluded=[]
+
+================================================================================================
+§A2b data JSON ↔ 新鮮 stdout（用戶鐵律：data 與 stdout 必須一致）
+================================================================================================
+  [ok] 02_thm_check.py: stdout 12/17 ｜ data 12/17
+  [ok] 02b_thm_check.py: stdout 21/21 ｜ data 21/21
+  [ok] 03_hn_exact.py: stdout 8/8 ｜ data 8/8
+  [ok] 04_nonnorm.py: stdout 11/11 ｜ data 11/11
+  [ok] 05_family_scan.py: stdout 10/10 ｜ data 10/10
+  [ok] 06_audit.py: stdout 21/21 ｜ data 21/21
+  [ok] 10_r62a_metric.py: stdout 10/10 ｜ data 10/10
+  [ok] 11_r62c_count_scan.py: stdout 10/10 ｜ data 10/10
+  [ok*] 11b_probe_free_family.py: probe 無 SUMMARY（例外）｜data 存在
+  [ok] 12_audit_r2.py: stdout 11/11 ｜ data 11/11
+  [ok] 15_theoremH_toeplitz.py: stdout 4/8 ｜ data 4/8
+  [ok] 15b_theoremH_revised.py: stdout 6/8 ｜ data 6/8
+  [ok] 15c_theoremH_final.py: stdout 7/7 ｜ data 7/7
+  [ok] 16_theoremHp_geometric.py: stdout 2/4 ｜ data 2/4
+  [ok] 16b_theoremHp_revised.py: stdout 5/8 ｜ data 5/8
+  [ok] 16c_theoremHp_final.py: stdout 9/9 ｜ data 9/9
+  [ok] 18_chain_inventory.py: stdout 5/5 ｜ data 5/5
+[PASS] A2b 全部 data ↔ 新鮮 stdout 一致  累計 pass=152
+  具名例外：SKIP 07_register_sync.py：register 寫入器；SKIP 08_git_status_check.py：git（用戶禁）；SKIP 13_register_r2.py：register 寫入器；SKIP 14_handoff_m30_r2.py：handoff 寫入器；SKIP 17_register_r3.py：register 寫入器；SKIP l2_independent_verify.py：L2 自身（另以連跑比對）；SKIP l3_doc_crosscheck.py：L3 自身；SKIP 19_audit_full.py：審計自身
+
+================================================================================================
+§A7 L2／L3 已跑且全 PASS
+================================================================================================
+  L2 28/28｜L3 36/36
+[PASS] A7a L2 全 PASS  28/28
+[PASS] A7b L3 全 PASS  36/36
+
+================================================================================================
+§A3 文檔數值反向追溯（終態池：含 A6 全部新鮮產物）
+================================================================================================
+  掃到 372 個 ≥6 位數值；未追溯 0 個
+[PASS] A3 全部 ≥6 位數值可追溯（或列白名單）  0 個未追溯
+
+================================================================================================
+SUMMARY scripts/19: PASS=9 FAIL=0 TOTAL=9

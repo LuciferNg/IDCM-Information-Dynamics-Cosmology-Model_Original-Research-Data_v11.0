@@ -82,7 +82,7 @@ Z17 禁改 docs/01–08（只可 append）；禁重開 M55。
 scripts/15_theoremH_toeplitz.py → data/15.json（H1–H4）
 scripts/16_theoremHp_geometric.py → data/16.json（H5–H6）
 scripts/17_audit_r3.py → data/17.json（獨立重算：mpmath 高精度極值、sympy 小 N charpoly、recount）
-docs/10_r3_capacity_theorem.md｜final_result 追加 R3 段｜register reopen→progress→close
+docs/10_r3_capacity_withdrawal.md｜final_result 追加 R3 段｜register reopen→progress→close
 ```
 
 ---

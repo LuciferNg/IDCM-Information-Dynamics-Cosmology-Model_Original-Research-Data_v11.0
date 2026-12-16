@@ -100,7 +100,7 @@ M8 ：01_problem_record.md（連續錨禁區）
 ## §九 ✅ 推導結果（2026-12-16 收案；verdict = falsified）
 
 > 六支腳本 **71 檢查 0 FAIL**（`02b` 21／`03` 8／`04` 11／`05` 10／`06` 審計 21；`02` 首跑 12/17 保留，
-> 5 FAIL 全屬判據層 → `docs/01 §9`）。另加 `09` 文檔-數據一致（R1 段 32；R2 段追加後 **43/43**）⟹ 全記錄 **145 檢查 0 FAIL**（71＋43＋31）。
+> 5 FAIL 全屬判據層 → `docs/01 §9`）。另加 `09` 文檔-數據一致（R1 段 32；R2 段追加後 **43/43**）⟹ 全記錄 **145 檢查 0 FAIL**（71＋43＋31）—— **R1／R2 當時值**。
 > 凍結與勘誤：`docs/01_prereg.md`（§8 前置 C1–C6、§9 後置 D6–D14）。
 
 ```text
@@ -134,7 +134,7 @@ Q5 0.1% 窗   n/a（Q2 無候選）。
 ## §十 ✅ R2 殘留攻堅（2026-12-16 同日；R62-a 判閉、R62-c 判死）
 
 > 預註冊 `docs/06_prereg_r2.md`（§7 勘誤 4 條）｜`scripts/10` 10/10、`11` 10/10、`12` 審計 11/11
-> ⟹ R2 31 檢查 0 FAIL；**全記錄 145 檢查 0 FAIL**（主線 71 ＋ 文檔-數據 43 ＋ R2 31）。`R62-b` 不動（屬 M55，Z2）。
+> ⟹ R2 31 檢查 0 FAIL；**全記錄 145 檢查 0 FAIL**（主線 71 ＋ 文檔-數據 43 ＋ R2 31）—— **R2 當時值**。`R62-b` 不動（屬 M55，Z2）。
 
 ```text
 R62-a  🔴 閉 —— 定理 G：∀ 正定內積 G，κ_G(H) ≥ R_λ(H)（σ_max ≥ ρ、σ_min ≤ min|λ|，兩行證）；
@@ -180,4 +180,124 @@ R62-b  —  不動（M55 已判率層不可得）
 ```
 
 **殘留**：`R62-d` 部分撤回（上界錯、死因改述）；`R62-e` 閉；無新殘留。
+
+---
+
+## §十二 ✅ R4：全鏈審計輪（2026-12-16；清單／L1 決定性／L2 獨立重算／L3 文檔核／數值追溯）
+
+> 交付：`scripts/18_chain_inventory.py`（5 檢查）、`scripts/l2_independent_verify.py`（28 檢查）、
+> `scripts/l3_doc_crosscheck.py`（32 檢查）、`scripts/19_audit_full.py`（A1–A7 ＋ L1 兩跑）；
+> 報告 `docs/11_audit_r4.md`；數據 `data/18_*`、`data/l2_*`、`data/l3_*`、`data/19_*`。
+> **規矩**：L2 唔 import `00_lib`、唔讀 docs、換算術路線（直接多項式求值 vs L1 之 FFT(第一列)）；
+> L3 期望值只取 L2；`08_git_status_check.py` 依本 session 用戶明禁 git ⟹ 不入 L1 集（具名例外，附理由）。
+
+```text
+★ 新結果 N1（L2 查出，非掃描上限）：sup 有精確閉式
+    sup = coth²(γ/2) = (cosh γ + 1)/(cosh γ − 1)，tanh γ = sin²(π/88)
+        = 2464676.09769222（6.39175985334 dex）= 4·span(88)² − 2.0000004
+    兩行證：a(0) = 2 + 2cosh γ（max）、|a(π)| = 2cosh γ − 2（min）⟹ R = coth²(γ/2) ∎
+    ⟹ C3／C4 由「掃描上界」升為【結構恆等式】；非厄米天花板 = 厄米 span 之平方（O(span²)）。
+★ 新結果 N2：零模計數 105 之結構解 = S4（2cosθ−2，θ=0 恆落網格）15×5
+    ＋ S3（2cosθ−1，θ=π/3）15×2（只當 6|N ⟹ N∈{840,8100}）。
+
+缺陷（R4 查出並修；全部屬「腳本對、鏈管線錯」類）：
+  D1 `data/15_theoremH.json` 截斷（1,172 bytes，`"n_zero_symbols": ` 後斷）
+     ← `numpy.int64` 不可 JSON 序列化，`json.dump` 寫檔中途 TypeError。
+     修：`int(n_zero)` ＋ `default=str`；重跑（`logs/15_theoremH_r3.txt`）⟹ 4/8（首跑否證結果不變）、JSON 有效。
+  D2 M62 `README.md` 停在 R2（仍寫 145 檢查）⟹ 補 R3 條目、161、文檔索引。
+  D3 `docs/09` 交付段引用不存在檔 `docs/10_r3_capacity_theorem.md` ⟹ 改正為 `docs/10_r3_capacity_withdrawal.md`。
+  D4 `docs/09` 交付段宣稱 `scripts/17_audit_r3.py`／`data/17.json`（實際 17 = register 同步）
+     ⟹ append 註記：審計改由 18／19／L2／L3 承擔。
+  D5 `final_result.md`／`01_problem_record.md` 之「145 檢查」缺歷史標記 ⟹ 補「當時值」。
+  D6 L3 首版跨記錄路徑判錯（`../../README.md`）⟹ 修相對層數。
+
+L2 重現 L1 之全部頭條值：span 784.9646644424、R_Re ≤ 2（1.9999722）、R_OBC(421) 非零譜 134.324290、
+R_OBC(8100) = 5157.256420、log₂T = 68.5681109306、κ(S)=e^{γ·87}=3.64920379718e+31、
+不變內積 45（= N/2+1）、步距/窗 3.9248e5、k* 三個、4·3^42 dev 0.0217741%。
+```
+
+---
+
+## §十三 開放子問題（每項附判 ＋ 依據；「見 SESSION_START」式指針不算）
+
+```text
+Q1 定義凍結（三種 reach）              ✅ 已解：docs/01 §0（(a) 譜半徑比為準；(b) 有界；(c) 屬範數層 ⟹ K6 分離）
+Q2 零參數非厄米族存在？                🔴 判死：docs/05（240 組合 0 命中）＋ docs/10 §1（整類 105 象徵 0 命中）
+Q3 若需 g 或 t：結構值抑或自由參數？    🔴 判死：docs/05（g* = 0.48944 ∉ 𝒢）＋ docs/10 §2（量化步距 ≥ span(88)）
+Q4 範數放大可否作標度載體？            🔴 判死：docs/04（相似不變性）＋ docs/07（定理 G：∀ 正定內積 κ_G ≥ R_λ）
+Q5 命中是否落 0.1% 窗？                🔴 零命中：docs/05、docs/08、docs/10
+R62-a 內積唯一性                       ✅ 閉：docs/07（不變內積 45 維 ⟹ dof 44；non-Hermitian 永不能低於譜層）
+R62-b K2 ↔ M55 tick 率層                ↗ 外派：屬 M55（Z2 禁區），本記錄不推
+R62-c 多體態數範疇                     🔴 判死：docs/08（log₂T = 68.56811093 ∉ ℤ；2^88 容量够 ⟹ 死在整數牆）
+R62-d 容量上界（≤1e5）                 🟡 部分撤回：docs/10 §0（上界錯；改判量化步距牆；判詞不變）
+R62-e 指數逃生口（ε^k／幾何剖面）       ✅ 閉：docs/10 §2（唯一機制＝全程幾何對稱剖面；兩條負控制）
+```
+
+---
+
+## §十四 檔案閉合水位（2026-12-16 05:05 HKT 量測）
+
+```text
+scripts 28｜docs 10｜data 19｜logs 58
+R1 71 檢查 ＋ 文檔-數據 43 ＋ R2 31 ＋ R3 16 = 161（全部 0 FAIL）
+R4 追加閘（另計，不入 161）：清單 18=5、L2=28、L3=32、審計 19=A1–A7（見 docs/11）
+```
+
+---
+
+## §十五 執行時序索引（產物 → 依據）
+
+```text
+00_lib.py            共用庫（Ck／G_pool／HN 閉式／reaches）           ← docs/01 §2、§8
+02_thm_check.py      定理 A–D 數值核（首跑 12/17，5 FAIL 全屬判據層）  ← docs/01 §9 勘誤 D6–D12
+02b_thm_check.py     定理 A–D 修訂（21/21）                            ← docs/02
+03_hn_exact.py       HN 精確譜 × 三 reach（8/8）                       ← docs/03
+04_nonnorm.py        非正規指標 N 標度（11/11；指數律 e^{γ(N−1)}）      ← docs/04
+05_family_scan.py    240 組合 ＋ λ（10/10，0 命中）                     ← docs/05
+06_audit.py          獨立審計（21/21；唔 import 00_lib）                ← docs/02 §附錄
+07_register_sync.py  R1 register（progress→handoff→close）              ← register
+08_git_status_check.py  git 狀態核【本 session 禁 git ⟹ 不執行】        ← SESSION_START §2
+09_doc_data_crosscheck.py  文檔-數據一致（32/32）                       ← docs/05 §附錄
+10_r62a_metric.py    定理 G 數值（10/10）                               ← docs/07
+11_r62c_count_scan.py 態數族三層掃描（10/10）                           ← docs/08
+11b_probe_free_family.py  自由族最近者探針（無 PASS 計數，probe）       ← docs/08 §3
+12_audit_r2.py       R2 獨立審計（11/11；Burnside ×3）                  ← docs/07
+13_register_r2.py    R2 register                                        ← register
+14_handoff_m30_r2.py R2 → M30 通報                                      ← register
+15_theoremH_toeplitz.py   定理 H 首版（4/8；F1–F3 否證）               ← docs/09 §7
+15b_theoremH_revised.py   定理 H 二版（8/10；F2／F5 再否證）            ← docs/09 §7
+15c_theoremH_final.py     定理 H 終版（7/7）                            ← docs/10 §1
+16_theoremHp_geometric.py 定理 H′ 首版（4/8）                           ← docs/09 §7
+16b_theoremHp_revised.py  定理 H′ 二版（8/11）                          ← docs/09 §7
+16c_theoremHp_final.py    定理 H′ 終版（9/9）                           ← docs/10 §2
+17_register_r3.py    R3 register（reopen→progress→close）               ← register
+18_chain_inventory.py 清單審計（5 檢查）                                ← docs/11
+l2_independent_verify.py  L2 獨立重算（28/28；零 import 00_lib）        ← docs/11
+l3_doc_crosscheck.py      L3 文檔核（32/32；期望值只取 L2）             ← docs/11
+19_audit_full.py     A1–A7 ＋ L1 兩跑決定性                             ← docs/11
+20_handoff_m30_r4.py R4 → M30 通報（缺口 16.9286 → 14.2493）            ← register
+```
+
+---
+
+## §十六 殘留與新開放問題（R4 整理；2026-12-16）
+
+```text
+已閉殘留：R62-a（定理 G）｜R62-c（整數牆）｜R62-e（指數機制）｜R62-d（部分撤回，死因改述）
+外派殘留：R62-b → M55（Z2 禁區）
+★ 新開放（本輪發現，未推）
+  R62-f 量化步距牆之【普遍性】：R3 之 D2 只證【幾何族】步距 ≥ csc²(π/88)。
+        非幾何（任意分層／非對稱剖面）之候選譜是否同樣跳動 ≥ span(88)？未證。
+        —— 若存在步距 < 窗寬之非幾何族，則「量化步距牆」需收窄為「幾何族牆」。
+  R62-g 定理 G 只覆蓋【正定】內積。PT-對稱系統之自然內積（C-對稱）係【不定】，
+        其「奇異值比」非 Hilbert 範數量；此路線未判（預期仍死：不定內積下 σ ratio 屬描述量，
+        但屬未證而非已死）。
+  R62-h sup 閉式之族推廣：coth²(γ/2) 係 S6 勝者之閉式；其餘 6 族之閉式（若有）未逐一導出。
+        目前只有數值上界 2.4647e6（105 象徵掃描）。
+★ 上游／下游狀態（本輪查核）
+  M59：R2 已 close（falsified），無新事件影響 M62（其 sup = 2.895 dex 屬 span 遞歸量，與本記錄 6.3918 dex 不同量）。
+  M30：已於 2026-12-16 01:28 裁定「M₀ 須新算子類」；R4 已 register handoff 通報 14.2493 dex 與閉式，待其吸納。
+  v10 系列：register 內 v10.0 事件數 = 0（無跨版本內容需吸收；亦不得反向推送）。
+  兄弟記錄提及 M62 之事件 = 0 ⟹ 無入站 handoff。
+```
 
