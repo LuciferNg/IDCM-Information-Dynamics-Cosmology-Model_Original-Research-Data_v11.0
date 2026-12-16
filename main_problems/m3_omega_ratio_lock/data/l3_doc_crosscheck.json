@@ -217,6 +217,24 @@
    "pass": true
   },
   {
+   "doc": "25_round25_handoff_projection.md",
+   "label": "0.6740711119",
+   "key": "h_proj_from_omega_ring",
+   "expected": "0.6740711119211171049762680177991748947931",
+   "nearest": 0.6740711119,
+   "dev": 3.1327715561049696e-11,
+   "pass": true
+  },
+  {
+   "doc": "26_round26_m16_m61_handoff.md",
+   "label": "19/60",
+   "key": "omega_m",
+   "expected": "19/60",
+   "nearest": 0.31666666666666665,
+   "dev": 0.0,
+   "pass": true
+  },
+  {
    "doc": "final_result.md",
    "label": "E_sync = 61.5",
    "key": "E_sync",
@@ -475,6 +493,14 @@
    2,
    2
   ],
+  "25_round25_handoff_projection.md": [
+   1,
+   1
+  ],
+  "26_round26_m16_m61_handoff.md": [
+   1,
+   1
+  ],
   "final_result.md": [
    2,
    2
@@ -509,7 +535,7 @@
   ]
  },
  "pass": true,
- "docs_on_disk": 24,
- "docs_with_claim": 25,
+ "docs_on_disk": 26,
+ "docs_with_claim": 27,
  "docs_missing_claim": []
 }

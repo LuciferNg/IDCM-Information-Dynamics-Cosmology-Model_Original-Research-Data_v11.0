@@ -1,9 +1,9 @@
 §A1 canonical log 對稱
-  [PASS] 每支 L1 有 canonical log  23 支 / 缺 []
+  [PASS] 每支 L1 有 canonical log  25 支 / 缺 []
   [PASS] A10 產物時序（log mtime ≥ script mtime）  違例 []
 
 §A2 L1 兩跑 determinism ＋ == canonical
-  [PASS] L1 23/23 兩跑 identical 且 == canonical  []
+  [PASS] L1 25/25 兩跑 identical 且 == canonical  []
   [PASS] A5 無 nan/inf 數值  []
 
 §A3 路徑衛生
@@ -14,10 +14,10 @@
 
 §A6 L3 覆蓋
   [PASS] 每份 doc 有 ≥1 claim  缺 []、額外 ['final_result.md']
-  [PASS] L3 claims 45/45 PASS  
+  [PASS] L3 claims 47/47 PASS  
 
 §A16 四件套四數 vs 實測
-  [PASS] 四件套四數 == 實測（final_result／README／SESSION_START 末節）  final=True readme=True session=True｜期望 ('L1\\s+23/23', 'L2\\s+87\\s+keys', 'L3\\s+45/45')
+  [PASS] 四件套四數 == 實測（final_result／README／SESSION_START 末節）  final=True readme=True session=True｜期望 ('L1\\s+25/25', 'L2\\s+87\\s+keys', 'L3\\s+47/47')
 
 §A7 撤回前向指針
   [PASS] 被推翻 doc 含撤回指針  缺 []
@@ -46,7 +46,7 @@
   [PASS] 每支 L1 腳本在文檔／記錄有引用  []
 
 §A15 文檔互引斷鏈
-  [PASS] docs 互引全部可解析（本錄或已標來源之跨記錄）  斷鏈 []；跨記錄 5 條已標來源
+  [PASS] docs 互引全部可解析（本錄或已標來源之跨記錄）  斷鏈 []；跨記錄 6 條已標來源
 
 audit 20/20 PASS ｜ FAIL 0 ｜ WARN 0
 SUMMARY PASS=20 FAIL=0

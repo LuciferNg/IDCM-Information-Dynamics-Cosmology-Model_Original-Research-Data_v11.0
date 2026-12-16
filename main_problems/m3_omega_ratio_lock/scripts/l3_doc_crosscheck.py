@@ -73,6 +73,8 @@ CLAIMS = [
     ("16_round16_a3_dimension_capacity.md","1452",         "dims_total", None, 1e-9, "num"),
     ("17_round17_pythagoras_audit.md","462 ≠ 780",         "pyth_lhs_5_12_13", None, 1e-9, "num"),
     ("17_round17_pythagoras_audit.md","780",               "pyth_rhs_5_12_13", "780", 5e-3, "num"),
+    ("25_round25_handoff_projection.md", "0.6740711119", "h_proj_from_omega_ring", None, 5e-3, "num"),
+    ("26_round26_m16_m61_handoff.md", "19/60", "omega_m", None, 5e-3, "num"),
     ("final_result.md",              "E_sync = 61.5",      "E_sync",    None, 5e-3, "num"),
     ("final_result.md",              "統計上限 3.25σ",      "z_p1",      "3.25", 5e-3, "num"),
     ("18_round18_audit_verify.md",   "整數三分 1711",       "n_triples", None, 1e-9, "num"),
