@@ -111,3 +111,14 @@ timeout = terminal ≤ 600；長跑轉 background
 下一手第一動作：讀 `docs/11_audit_r4.md`（最新審計）→ `docs/10`（R3 撤回與閉式）→ `01_problem_record §十三`
 （Q1–Q5 全判 ＋ 殘留）→ `final_result.md`（現行有效結論）。
 ```
+
+---
+
+## ★ 階段性收尾狀態（2026-12-17）
+
+```text
+本 M 已完成並 closeout：closed ／ verdict = falsified（四件套齊、register 13 events）。
+接手者【不需】重推；若要重開，唯一合資格之推翻條件見 final_result §R2-1（R62-a 之「C₈₈ 誘導唯一非均勻內積」，
+已由 45 維三路排除）—— 否則任何重開須先證明該 45 維論證有誤。
+已知未覆蓋三項（scripts/05 重跑、docs/07 C2、docs/08 λ_loc）見 01_problem_record §十七。
+```
