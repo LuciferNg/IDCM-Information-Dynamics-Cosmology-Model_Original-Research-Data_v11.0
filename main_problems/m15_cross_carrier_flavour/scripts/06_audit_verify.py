@@ -63,6 +63,8 @@ LOGS = {
     "32_a5_invariant_degrees": "run_32_a5.log",
     "33_bits_and_grading_nogo": "run_33_bits.log",
     "34_a5_orbital_adjacency_family": "run_34_a5orb.log",
+    "35_kfree_reconstruction_scan": "run_35_kfree.log",
+    "36_r4_alias_closure": "run_36_r4.log",
 }
 EXTRA = [("L2", "l2_independent_verify.py", "run_l2_independent_verify.log"),
          ("L3", "l3_doc_crosscheck.py", "run_l3_doc_crosscheck.log")]
@@ -100,6 +102,8 @@ DOC_PROD = {
     "32_a5_invariant_degrees_and_torsion_split.md": ["32"],
     "33_bits_and_grading_nogo.md": ["33"],
     "34_a5_orbital_family_and_25_identity.md": ["34"],
+    "35_kfree_residuals_in_house.md": ["35"],
+    "36_r4_alias_closure.md": ["36"],
 }
 EXEMPT_DOCS = set()      # 全部 doc 納入 L3（2026-11-01 全面審計）
 L3_COVERED = {d for d in DOC_PROD if d not in EXEMPT_DOCS}

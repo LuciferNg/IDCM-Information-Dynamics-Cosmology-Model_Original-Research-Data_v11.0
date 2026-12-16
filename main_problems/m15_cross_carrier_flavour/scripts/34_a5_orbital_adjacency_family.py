@@ -208,6 +208,9 @@ payload = {
     "four_phi_prime": -2.472135955,
     "four_phi_prime_abs": 2.472135955,
     "not_produced_examples": ["2.618033989", "4.854101966"],
+    "ratio_1541_reciprocal": 0.5393446622,
+    "ratio_1541_reciprocal_4dp": "0.5394",
+    "ratio_1541_reciprocal_7dp": "0.5393447",
     "checks_pass": sum(1 for _, ok, _ in CHK if ok), "checks_fail": sum(1 for _, ok, _ in CHK if not ok),
 }
 json.dump(payload, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)

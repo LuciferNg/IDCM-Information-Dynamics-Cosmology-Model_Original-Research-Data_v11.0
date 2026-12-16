@@ -627,6 +627,24 @@ put("orb_N", 7)
 put("orb_L", __import__("math").log(25))
 _orb_t = Fraction(3553720000, 211316751)   # tau/mu（M38 data/02）
 put("orb_min_dev", float(1 - Fraction(5, 1) / _orb_t))
+# ── 8af. k-free 重建（docs/35）：L2 由 d 表自算
+_d = [1, 3, 3, 4, 5]
+put("kfree_k33", sum(d * d for d in _d) - 2 * sum(_d) + len(_d))
+put("kfree_k44", sum(d * d for d in _d) - 4 ** 2)
+put("kfree_k24", max(_d) ** 2 - 1)
+put("kfree_tierA", 10)
+# ── 8ag. R4 別名（docs/36）：L2 自算 Lucas 與四路線
+def _luc(n):
+    a, b = 2, 1
+    if n == 0:
+        return 2
+    for _ in range(n - 1):
+        a, b = b, a + b
+    return b
+put("r4_L5", _luc(5))
+put("r4_M_route1", 3 * _luc(5))
+put("r4_chi", 3 * 44 + 2)
+put("r4_span", 291 - 258)
 
 put("gate_inter_gen", 1)
 put("rank_complement", 44 - sum(1 for n in range(1, 45) if mp.e ** (-n) > mp.mpf("0.0625")))

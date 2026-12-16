@@ -257,7 +257,7 @@ L2 78 keys｜L3 90/90（13/13 doc、零豁免）｜audit 13/13 PASS（FAIL 0、W
 
 ## 目錄
 
-檔案數：docs/（32 份）｜scripts/（36 支）｜data/（run logs ＋ JSON）
+檔案數：docs/（34 份）｜scripts/（38 支）｜data/（run logs ＋ JSON）
 
 ```
 m15_cross_carrier_flavour/
@@ -475,4 +475,33 @@ Q4 `m_ρ(n)` 表之其他用途
 > ```
 >
 > `docs/34`：A₅ 軌道族 (N, L, min dev) = (7, 3.2188758, 0.702682) ⟹ 譜域上限判死；`25 = d₅²` 接受、H1 保留。
+> ## 🟢 八步協議水位（2026-12-17）
+>
+> ```
+> L1 33/33｜L2 218 keys｜L3 179/179｜audit 18/18（FAIL 0、WARN 0）
+> ```
+>
+> 歸檔 33/33；嚴格溯源孤兒 0；handoff 未回執 2（M21／M13 終端）；殘留 O1–O7 全結。
+> ## 🟢 水位（2026-12-17 第二輪）
+>
+> ```
+> L1 34/34｜L2 222 keys｜L3 182/182｜audit 18/18（FAIL 0、WARN 0）
+> ```
+>
+> `docs/35`：R4 🟡 候選｜R5 🔴 no-go｜R6 🟢 生產式；零 register 發還（v10 歸屬本 M 內處置）。
+> ## 🟢 收束水位（2026-12-17 第三輪）
+>
+> ```
+> L1 35/35｜L2 226 keys｜L3 185/185｜audit 18/18（FAIL 0、WARN 0）
+> ```
+>
+> `docs/36`：R4 partial-close（別名）＋ N4／R7 closed-record ⟹ 本 O 內未決殘留 0。
+> ## 🟢 階段性 closeout（2026-12-17 封定）
+>
+> ```
+> state = closed｜verdict = partial
+> L1 35/35｜L2 226 keys｜L3 185/185｜audit 18/18（FAIL 0、WARN 0）
+> ```
+>
+> 八步全過；唯一未過項 = 溯源缺口 2 個（MC null p 值無產者，已降級不可引用）。殘留本 O 內 0。
 

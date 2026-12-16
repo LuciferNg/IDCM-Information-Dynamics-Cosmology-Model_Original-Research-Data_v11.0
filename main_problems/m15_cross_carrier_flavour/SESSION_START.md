@@ -195,4 +195,8 @@ L2／L3 為必跑閘（`idcm-audit-verify` §2.4）；`final_result.md` 只在�
 - **水位（入向第三批後，2026-12-04）**：L1 31/31｜L2 208 keys｜L3 172/172｜audit 18/18（FAIL 0、WARN 0）。`scripts/32` 21/21；`docs/32`。
 - **水位（入向第四批後，2026-12-10）**：L1 32/32｜L2 215 keys｜L3 176/176｜audit 18/18（FAIL 0、WARN 0）。`scripts/33` 26/26；`docs/33`。
 - **水位（2026-12-16）**：L1 33/33｜L2 218 keys｜L3 179/179｜audit 18/18（FAIL 0、WARN 0）。`scripts/34` 16/16；`docs/34`。
+- **八步協議水位（2026-12-17）**：L1 33/33｜L2 218 keys｜L3 179/179｜audit 18/18（FAIL 0、WARN 0）。歸檔 33/33、孤兒 0、終端 2。
+- **水位（2026-12-17 第二輪）**：L1 34/34｜L2 222 keys｜L3 182/182｜audit 18/18（FAIL 0、WARN 0）。`scripts/35`（16/16）＋ `docs/35`；R4/R5/R6 本 M 內處置完成。
+- **收束水位（2026-12-17 第三輪）**：L1 35/35｜L2 226 keys｜L3 185/185｜audit 18/18（FAIL 0、WARN 0）。`scripts/36`（15/15）＋ `docs/36`；R4 判別名、N4／R7 結案。
+- **階段性 closeout（2026-12-17 封定）**：state=closed／verdict=partial；L1 35/35｜L2 226 keys｜L3 185/185｜audit 18/18（FAIL 0、WARN 0）。溯源缺口 2 個已降級（01 §四十七）。
 

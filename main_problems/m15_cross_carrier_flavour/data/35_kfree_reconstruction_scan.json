@@ -1,0 +1,84 @@
+{
+ "family_tierA": {
+  "Σd": {
+   "value": 16,
+   "meaning": "每塊取一向量之維（semisimple 部分）"
+  },
+  "Σd²": {
+   "value": 60,
+   "meaning": "A₅ 正則模之維"
+  },
+  "Σd(d−1)": {
+   "value": 44,
+   "meaning": "各塊內有序相異基向量對數"
+  },
+  "Σ(d−1)²": {
+   "value": 33,
+   "meaning": "各塊內避開參考向量之有序對數"
+  },
+  "Σ(d−1)": {
+   "value": 11,
+   "meaning": "各塊內非參考向量數"
+  },
+  "|Irr|": {
+   "value": 5,
+   "meaning": "不可約個數"
+  },
+  "d_max": {
+   "value": 5,
+   "meaning": "最大不可約度數"
+  },
+  "|A₅|": {
+   "value": 60,
+   "meaning": "群階"
+  },
+  "|A₅|/|Irr|": {
+   "value": 12,
+   "meaning": "平均塊大小"
+  },
+  "Σ_{ρ≠triv} d": {
+   "value": 15,
+   "meaning": "非平凡塊之度和"
+  }
+ },
+ "tierB_distinct_values": 155,
+ "hits": {
+  "R4 M = 33（K_tree 層數）": {
+   "hA": [
+    "Σ(d−1)²"
+   ],
+   "hB_count": 2,
+   "hB_examples": [
+    "Σd(d−1) − Σ(d−1)",
+    "Σ(d−1)² × 1"
+   ]
+  },
+  "R5 24（GUT rep 維）": {
+   "hA": [],
+   "hB_count": 1,
+   "hB_examples": [
+    "|A₅|/|Irr| × 2"
+   ]
+  },
+  "R6 N_d = 44（鏈站數）": {
+   "hA": [
+    "Σd(d−1)"
+   ],
+   "hB_count": 5,
+   "hB_examples": [
+    "Σd² − Σd",
+    "Σ(d−1)² + Σ(d−1)",
+    "Σ(d−1) + Σ(d−1)²",
+    "|A₅| − Σd",
+    "Σd(d−1) × 1"
+   ]
+  }
+ },
+ "verdict": {
+  "R4_33": "candidate_single_tierA",
+  "R5_24": "tierB_only",
+  "R6_44": "candidate_single_tierA"
+ },
+ "checks_pass": 16,
+ "checks_fail": 0
+}

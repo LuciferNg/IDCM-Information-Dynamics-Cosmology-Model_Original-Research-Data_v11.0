@@ -46,6 +46,8 @@ run 31_norm_class_carrier_scan.py run_31_norms.log
 run 32_a5_invariant_degrees.py  run_32_a5.log
 run 33_bits_and_grading_nogo.py run_33_bits.log
 run 34_a5_orbital_adjacency_family.py run_34_a5orb.log
+run 35_kfree_reconstruction_scan.py run_35_kfree.log
+run 36_r4_alias_closure.py run_36_r4.log
 run l2_independent_verify.py        run_l2_independent_verify.log
 run l3_doc_crosscheck.py            run_l3_doc_crosscheck.log
 

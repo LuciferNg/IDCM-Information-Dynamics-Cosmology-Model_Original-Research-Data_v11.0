@@ -1,0 +1,29 @@
+{
+ "routes": {
+  "M_3L5": 33,
+  "h11_minus_3": 33,
+  "chi_quarter": "33",
+  "exponent_span": "33"
+ },
+ "lucas": {
+  "L3": 4,
+  "L4": 7,
+  "L5": 11,
+  "L7": 29
+ },
+ "kfree_representations": {
+  "Σ(d−1)²": 33,
+  "2Σd + 1": 33,
+  "L₇ + L₃": 33,
+  "Σd(d−1) − Σ(d−1)": 33
+ },
+ "kfree_hits": [
+  "Σ(d−1)²",
+  "2Σd + 1",
+  "L₇ + L₃",
+  "Σd(d−1) − Σ(d−1)"
+ ],
+ "verdict": "R4 partial-close: alias of N_gen (all four routes carry 3 or external anchors); k-free numerics non-unique (>=3) => 0 bit",
+ "checks_pass": 15,
+ "checks_fail": 0
+}

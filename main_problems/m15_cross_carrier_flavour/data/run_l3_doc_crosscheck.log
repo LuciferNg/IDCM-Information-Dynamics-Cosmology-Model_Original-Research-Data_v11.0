@@ -253,8 +253,18 @@ M15 L3 文檔交叉核（期望值全部來自 L2 獨立重算）
 [PASS] 34_a5_orbital_family_and_25_identity.md :: N = 7 ≈ 7（錨點窗口）
 [PASS] 34_a5_orbital_family_and_25_identity.md :: L = ln 25 ≈ 3.2188758248682006（錨點窗口）
 [PASS] 34_a5_orbital_family_and_25_identity.md :: min dev ≈ 0.70268232865842（錨點窗口）
+
+§13z  docs/35 — R4/R5/R6 本 M 內處置
+[PASS] 35_kfree_residuals_in_house.md :: 33 = Σd²−2Σd+|Irr| ≈ 33（錨點窗口）
+[PASS] 35_kfree_residuals_in_house.md :: N_d = Σd² − B² ≈ 44（錨點窗口）
+[PASS] 35_kfree_residuals_in_house.md :: 24 = d_max²−1 ≈ 24（錨點窗口）
+
+§13w  docs/36 — R4 別名收束
+[PASS] 36_r4_alias_closure.md :: M = 3L5 ≈ 33（錨點窗口）
+[PASS] 36_r4_alias_closure.md :: chi = 134 ≈ 134（錨點窗口）
+[PASS] 36_r4_alias_closure.md :: span = 33 ≈ 33（錨點窗口）
 §14  豁免：無（全部 12 份 doc 均納入 L3；判準凍結文件 01／判詞文件 07 以錨點上下文核）
 
 ==============================================================================
-L3 總結：PASS 179、FAIL 0
+L3 總結：PASS 185、FAIL 0
 ==============================================================================
