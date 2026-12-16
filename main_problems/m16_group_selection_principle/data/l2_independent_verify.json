@@ -1,7 +1,7 @@
 {
-  "D 全部 key 可推導（76 個）": {
+  "D 全部 key 可推導（104 個）": {
     "pass": true,
-    "detail": "76/76"
+    "detail": "104/104"
   },
   "I1 3·4·5 = 60 = N_d + B²": {
     "pass": true,
@@ -397,11 +397,123 @@
     "K_tree": {
       "float": 33.0,
       "str": "33.0"
+    },
+    "ob_n_subsets7": {
+      "float": 127.0,
+      "str": "127.0"
+    },
+    "ob_n_subsets8": {
+      "float": 255.0,
+      "str": "255.0"
+    },
+    "ob_cap_lo": {
+      "float": 60.0,
+      "str": "60.0"
+    },
+    "ob_cap_hi": {
+      "float": 71.0,
+      "str": "71.0"
+    },
+    "ob_nsurv60": {
+      "float": 1.0,
+      "str": "1.0"
+    },
+    "ob_comp_prod": {
+      "float": 72.0,
+      "str": "72.0"
+    },
+    "ob_minprod4": {
+      "float": 120.0,
+      "str": "120.0"
+    },
+    "ob_k4_first": {
+      "float": 120.0,
+      "str": "120.0"
+    },
+    "ob_D_lo": {
+      "float": 420.0,
+      "str": "420.0"
+    },
+    "ob_D_hi": {
+      "float": 497.0,
+      "str": "497.0"
+    },
+    "ob_D_crit": {
+      "float": 504.0,
+      "str": "504.0"
+    },
+    "ob_D_exist_hi": {
+      "float": 840.0,
+      "str": "840.0"
+    },
+    "ob_win_len": {
+      "float": 78.0,
+      "str": "78.0"
+    },
+    "ob_le_counting": {
+      "float": 0.09285714285714286,
+      "str": "0.09285714285714285714285714"
+    },
+    "ob_npairs": {
+      "float": 21.0,
+      "str": "21.0"
+    },
+    "ob_rung8_sq": {
+      "float": 64.0,
+      "str": "64.0"
+    },
+    "ob_k_hi": {
+      "float": 119.0,
+      "str": "119.0"
+    },
+    "ob_phantom_36": {
+      "float": 36.0,
+      "str": "36.0"
+    },
+    "lam1_16": {
+      "float": 0.1522409349774265,
+      "str": "0.1522409349774264877436336"
+    },
+    "lam1_44": {
+      "float": 0.020357116238134534,
+      "str": "0.02035711623813453524781592"
+    },
+    "lam1_88": {
+      "float": 0.005095770779492918,
+      "str": "0.005095770779492917275388486"
+    },
+    "ob_sites": {
+      "float": 88.0,
+      "str": "88.0"
+    },
+    "ob_R": {
+      "float": 11.0,
+      "str": "11.0"
+    },
+    "ob_ngt1": {
+      "float": 5.0,
+      "str": "5.0"
+    },
+    "ob_mean_surv": {
+      "float": 4.0,
+      "str": "4.0"
+    },
+    "sum_gamma_val": {
+      "float": 90.0,
+      "str": "90.0"
+    },
+    "W2_val": {
+      "float": 61.5,
+      "str": "61.5"
+    },
+    "ob_A5xC2_order": {
+      "float": 120.0,
+      "str": "120.0"
     }
   },
   "_summary": {
     "checks": 18,
     "fail": 0,
-    "n_derived": 76
+    "n_derived": 104
   }
 }

@@ -1,0 +1,85 @@
+{
+  "A1 族最小階 = 60（= A₅）": {
+    "pass": true,
+    "detail": "60"
+  },
+  "A2 D_min = 60·L₄ = 420": {
+    "pass": true,
+    "detail": "420"
+  },
+  "A3 次小階 = 120 ⟹ D_crit = 120·L₄ = 840": {
+    "pass": true,
+    "detail": "120 → 840"
+  },
+  "A4 L₄ = 7（Lucas 第 4 項；亦 = 2B − 1 = 7）": {
+    "pass": true,
+    "detail": "7"
+  },
+  "B1 解數單調不減（掃描無逆序）": {
+    "pass": true,
+    "detail": "逆序 0 處"
+  },
+  "B2 唯一解之窗 = D ∈ [420, 839]": {
+    "pass": true,
+    "detail": "[420, 839]"
+  },
+  "B3 D ≤ 419 ⟹ 無解（59 階以下無 DNT={3,4,5} 之群）": {
+    "pass": true,
+    "detail": ""
+  },
+  "B4 D ≥ 840 ⟹ 解 ≥ 2（首個競者 = A₅×C₂，階 120）": {
+    "pass": true,
+    "detail": "840 → [60, 120]；1200 → [60, 120]"
+  },
+  "C1 觀測 420 = D_min（下緣）": {
+    "pass": true,
+    "detail": "420 vs 420"
+  },
+  "C2 向下餘裕 = 0（少一個家族成員即無解）": {
+    "pass": true,
+    "detail": "0"
+  },
+  "C3 向上餘裕 = 840 − 420 = 420（倍數 2）": {
+    "pass": true,
+    "detail": "上緣 839，D_crit = 840"
+  },
+  "C4 ⟹ 觀測值等於**最小可能值** ⟹ 計數律之數值無額外資訊（只證一致性）": {
+    "pass": true,
+    "detail": ""
+  },
+  "D1 D ∈ {420, 500, 700, 839} 全給同一結論（1 解 = A₅）": {
+    "pass": true,
+    "detail": "{420: 1, 500: 1, 700: 1, 839: 1}"
+  },
+  "D2 ⟹ 判據對 D 之敏感度 = 0（窗內任值同結論）⟹ D 係**輸入**，非判據推論": {
+    "pass": true,
+    "detail": "窗內不同結論數 = 1"
+  },
+  "D3 判據只給不等式 |G| ≤ D/L₄（無等式）⟹ 不能反推 D": {
+    "pass": true,
+    "detail": ""
+  },
+  "E1 窗之下緣 = 420（非 419）": {
+    "pass": true,
+    "detail": "420"
+  },
+  "E2 修正項已可機核（B2 ∧ C2 ∧ C3）": {
+    "pass": true,
+    "detail": ""
+  },
+  "F1 上游問題已形式化（可判真偽，非開放式）": {
+    "pass": true,
+    "detail": "深層帶數 = 7 = 2B−1 = L₄"
+  },
+  "_summary": {
+    "pass": 18,
+    "fail": 0
+  },
+  "_verdict": {
+    "window": "[420, 839] for unique solution",
+    "observed": 420,
+    "position": "lower edge (zero downward margin)",
+    "D_sensitivity_in_window": 0,
+    "OB9": "input, not derivable from criterion; upstream question formalized as deep band count = L4 = 7"
+  }
+}

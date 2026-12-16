@@ -110,6 +110,45 @@ CLAIMS = [
     {"doc": "docs/08_mf1prime_dissolution.md", "key": "le_8", "label": "1/8 = 12.5%", "anchor": "12.5", "scale": 100},
     {"doc": "docs/08_mf1prime_dissolution.md", "key": "le_56", "label": "1/56 = 1.79%", "anchor": "1.79", "scale": 100},
     {"doc": "docs/08_mf1prime_dissolution.md", "key": "gamma_3_plus_5", "label": "γ_3+γ_5 = 4", "anchor": "γ_3"},
+    # ── docs/16 OB8（λ 表：4sin²(π/N)）
+    # ── docs/11：無獨立可導數字（GAP 事實），不設 L3 claim（由 audit ⑤⑦ 追蹤）
+    # ── docs/15 NA-5 勢能對稱
+    {"doc": "docs/15_na5_potential_symmetry_verdict.md", "key": "W2_val", "label": "⟨W⟩² = 61.5", "anchor": "61.5"},
+    {"doc": "docs/15_na5_potential_symmetry_verdict.md", "key": "sum_deg", "label": "真空流形 12 點", "anchor": "12 點"},
+    {"doc": "docs/16_ob8_w_representation_verdict.md", "key": "lam1_16", "label": "λ₁(16) = 0.152240934977", "anchor": "0.152240934977", "tol": 1e-11},
+    {"doc": "docs/16_ob8_w_representation_verdict.md", "key": "lam1_44", "label": "λ₁(44) = 0.0203571162381", "anchor": "0.0203571162381", "tol": 1e-11},
+    {"doc": "docs/16_ob8_w_representation_verdict.md", "key": "lam1_88", "label": "λ₁(88) = 0.00509577077949", "anchor": "0.00509577077949", "tol": 1e-11},
+    # ── docs/17 OB2
+    {"doc": "docs/17_ob2_premise_weakening.md", "key": "n_groups", "label": "92,570 群全掃", "anchor": "92,570"},
+    {"doc": "docs/17_ob2_premise_weakening.md", "key": "deep_sector", "label": "D_min = 420", "anchor": "420"},
+    {"doc": "docs/17_ob2_premise_weakening.md", "key": "ob_D_exist_hi", "label": "D_crit = 840", "anchor": "840"},
+    # ── docs/18 OB1
+    {"doc": "docs/18_ob1_identification_scope.md", "key": "n_sets_sum12", "label": "Σ=12 候選恰 8", "anchor": "恰 8"},
+    {"doc": "docs/18_ob1_identification_scope.md", "key": "ob_phantom_36", "label": "phantom dof 36", "anchor": "36"},
+    # ── docs/19 OB10
+    {"doc": "docs/19_ob10_mean_and_balance.md", "key": "ob_mean_surv", "label": "平均 = γ_max = 4", "anchor": "平均 = γ_max = 4"},
+    # ── docs/20 OB9
+    {"doc": "docs/20_ob9_deep_count_window.md", "key": "ob_D_exist_hi", "label": "臨界 840", "anchor": "840"},
+    {"doc": "docs/20_ob9_deep_count_window.md", "key": "ob_A5xC2_order", "label": "競者階 120", "anchor": "120"},
+    # ── docs/21 帶結構
+    {"doc": "docs/21_band_structure_derivation.md", "key": "sum_deg", "label": "Σ = kB = 12", "anchor": "S = kB = 12"},
+    {"doc": "docs/21_band_structure_derivation.md", "key": "gamma_max", "label": "γ_max = 4", "anchor": "γ_max = 4"},
+    {"doc": "docs/21_band_structure_derivation.md", "key": "sum_gamma_val", "label": "Σγ = 90 > 60", "anchor": "90"},
+    # ── docs/22 OB11
+    {"doc": "docs/22_ob11_anchor_dissolution.md", "key": "ob_n_subsets7", "label": "127 子集", "anchor": "127"},
+    {"doc": "docs/22_ob11_anchor_dissolution.md", "key": "ob_nsurv60", "label": "存活恰 1", "anchor": "恰 1"},
+    # ── docs/23 OB4
+    {"doc": "docs/23_ob4_spectrum_load_bearing.md", "key": "ob_n_subsets8", "label": "255 子集", "anchor": "255"},
+    {"doc": "docs/23_ob4_spectrum_load_bearing.md", "key": "ob_rung8_sq", "label": "8² = 64 > 60", "anchor": "64"},
+    # ── docs/24 OB3 窗口
+    {"doc": "docs/24_ob3_family_count_window.md", "key": "ob_cap_hi", "label": "窗口上緣 71", "anchor": "C = 71 < 72"},
+    {"doc": "docs/24_ob3_family_count_window.md", "key": "ob_D_hi", "label": "D 上緣 497", "anchor": "497"},
+    {"doc": "docs/24_ob3_family_count_window.md", "key": "ob_D_crit", "label": "證偽器 504", "anchor": "504"},
+    {"doc": "docs/24_ob3_family_count_window.md", "key": "ob_le_counting", "label": "look-elsewhere 9.29%", "anchor": "9.29", "scale": 100, "tol": 1e-3},
+    # ── docs/25 k=3 推論
+    {"doc": "docs/25_ob3_member_count_derivation.md", "key": "ob_minprod4", "label": "四度最小積 120", "anchor": "120"},
+    {"doc": "docs/25_ob3_member_count_derivation.md", "key": "ob_npairs", "label": "21 對", "anchor": "21 對"},
+    {"doc": "docs/25_ob3_member_count_derivation.md", "key": "ob_k_hi", "label": "k=3 之 C 上界 119", "anchor": "119"},
 ]
 
 TOK = re.compile(r"(\d+(?:\.\d+)?)(?:[eE]([+\u2212-]?\d+))?")
@@ -195,6 +234,7 @@ def main():
     hdr("§4 匯總")
     nchk = len([k for k in RES if not k.startswith("_")])
     print(f"檢查項 = {nchk}，FAIL = {NFAIL}")
+    LOG.append(f"檢查項 = {nchk}，FAIL = {NFAIL}")
     RES["_summary"] = {"checks": nchk, "fail": NFAIL,
                        "docs": {d: {"claims": n, "hit": k} for d, (n, k) in per_doc.items()}}
     (DATA / "l3_doc_crosscheck.json").write_text(json.dumps(RES, ensure_ascii=False, indent=2),

@@ -37,6 +37,15 @@ run data/run_04_gap_alt.log bash scripts/gap_run.sh scripts/04_gap_alternative_p
 run data/run_14.log /usr/bin/python3 scripts/14_m3_non_enumerative_uniqueness.py
 run data/run_15.log /usr/bin/python3 scripts/15_na5_potential_symmetry.py
 run data/run_16.log /usr/bin/python3 scripts/16_ob8_w_representation.py
+run data/run_17.log /usr/bin/python3 scripts/17_premise_weakening.py
+run data/run_18.log /usr/bin/python3 scripts/18_ob1_identification_scope.py
+run data/run_19.log /usr/bin/python3 scripts/19_ob10_mean_and_balance.py
+run data/run_20.log /usr/bin/python3 scripts/20_ob9_deep_count_window.py
+run data/run_21.log /usr/bin/python3 scripts/21_band_structure_derivation.py
+run data/run_22.log /usr/bin/python3 scripts/22_ob11_anchor_dissolution.py
+run data/run_23.log /usr/bin/python3 scripts/23_ob4_spectrum_load_bearing.py
+run data/run_24.log /usr/bin/python3 scripts/24_ob3_family_count_window.py
+run data/run_25.log /usr/bin/python3 scripts/25_ob3_member_count_derivation.py
 run data/run_l1_boot.log /usr/bin/python3 scripts/11_l1_reproducibility.py
 
 # L2 獨立重推導

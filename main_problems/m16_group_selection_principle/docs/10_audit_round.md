@@ -125,3 +125,75 @@ L1 16/16（GAP 側加 12_gap、14_gap 兩支入雙跑範圍）｜ L2 18/18 ｜ L
 新增：scripts/14_m3_non_enumerative_uniqueness.py ＋ 14_gap_m3_uniqueness.g（docs/14）
 修：audit ①b 曾報 14_gap 未宣告（宣告清單漏加）→ 已補；L1 GAP 清單同補
 ```
+
+### 附註（append-only，2026-12-03 第四輪）：八步收尾 ＋ D4 數值缺陷
+
+```
+L1 19/19 ｜ L2 18/18 ｜ L3 68/68 ｜ audit 33/33（FAIL 0）
+D4（新真缺陷）：docs/16 之 λ₁(N = 16) 抄成 sin²(π/16) = 0.038060（漏 4 因數）
+   由 M22 捕獲；正解 0.152240934977 = 2−2cos(π/8)。scripts/16 之 log 一直正確（B1 用 4sin²）
+   ⟹ 屬「文檔抄寫」而非計算錯；修法 = append-only 更正 ＋ scripts/16 加 λ 表（含 sin2_only_RETIRED 登記）
+本輪無 git（用戶指令）：A12 之 no-git 四閘（檔案完整／無 NUL／docs 被索引／零 git 依賴）全綠
+```
+
+### 附註更正（append-only，2026-12-03）：D5 內部碼重複
+
+`docs/09` 之 OC 表出現**重複碼**：`OC10` 兩行（原「置換 vs 線性忠實度」＋新「階 60 非枚舉」）、
+`OC11` 兩行（NA-5 行被插兩次）。根因 = 我用 `str.replace` 插新行時未設 `count=1`，而 `| `OC10` |` 在檔內出現兩次 ⟹ 插入兩份。
+
+```
+修法：新行改碼 OC12（避開已用之 OC10）；重複之 OC11 行刪一份（內容逐字相同，非刪結論）
+驗收：OC1–OC12 各 1 行（機核）；L3 68/68、audit 33/33 重跑全綠
+教訓：內部碼插入一律 assert 命中次數 == 1，或以 count=1 定位；插入後即掃重複碼
+```
+
+### 附註（append-only，2026-12-03 OB2 輪）
+
+```
+L1 20/20（加 scripts/17）｜ L2 18/18 ｜ L3 68/68 ｜ audit 33/33（FAIL 0）
+新增真缺陷：A12c 報 docs/17 未被 README／01 以**全檔名**提及（我原先只在 01 寫「docs/17」短式）
+   修：README 樹＋01 時序補全檔名 ⟹ 重跑 FAIL 0
+注意：docs/16–17 之數值由各自腳本（12/12、17/17）承載，L3 之 L2-key 體系未覆蓋（L3 只覆蓋 docs/01–12 之鏈譜 claim）
+```
+
+---
+
+## 附註（append-only，2026-12-03 第五輪）：**D6 日誌雙寫截斷**（系統性缺陷，17 支已修）
+
+```
+症狀：scripts/12–25 之 data/run_NN.log 尾行停在「§X 匯總」，缺 PASS/FAIL 摘要行
+根因：腳本自身 write_text(DATA/"run_NN.log") 與 chain 之 stdout 重導向**同時寫同一檔**；
+      腳本之寫入較後 ⟹ 覆蓋 shell 之內容，而摘要行只 print 到 stdout（未入 OUT/LOG）
+影響：日誌不完整（data 與 stdout 不一致 —— 違反「data 須對應完整執行輸出」）；
+      判定數值本身無誤（JSON 之 _summary 一直正確）
+修法（逐支按其自身變數名）：
+      scripts/12–16、17–25：OUT.append(f"PASS={NPASS/NP} FAIL={NFAIL/NF}") 置於 write_text 之前
+      scripts/10（LOG/NFAIL）、11（LOG/NPASS）、l2（LOG/nchk）同理
+機核：17 支全部 py_compile OK；逐支重跑 exit=0；14 支推導 log 尾行皆 PASS=… FAIL=0
+      L1 PASS=28 FAIL=0｜L2 檢查項 18 FAIL=0｜audit 檢查項 34 FAIL=0
+教訓：凡「腳本自寫 log ＋ shell 重導向」並存者，摘要行必須**先入緩衝**再寫檔。
+```
+
+## 附註（append-only，2026-12-03 第五輪）：**D7 審計器自身計數膨脹**
+
+```
+症狀：scripts/10 之 stdout 印 33，而 run_audit.log 印 34（同一次執行）
+根因：RES["_summary"] = {"checks": len(RES), …} 先插入 _summary ⟹ 其後 len(RES) 多算自身 1
+修法：先 _n = len(RES) 再插入 _summary；三處（stdout／LOG／json）皆用 _n
+機核：audit=0；run_audit.log 33｜run_audit_boot.log 33｜audit_verify.json checks=33 ⟹ 三處一致
+備註：檢查項內容未變（仍為 33 項），僅計數語義修正
+```
+
+## 附註（append-only，2026-12-04 收尾輪）：**D8 docs/09 重複段 ＋ 圍欄黏行**（入向 M31 捕獲）
+
+```
+症狀（M31 S10 圍欄掃描回報）：docs/09 第 128 行以「```| `OB11` | …」開頭 —— 表格行黏在 fence 之後
+根因（自查）：早前以「字串切片插入」更新 docs/09 之 OB 表，切片邊界落在 §7 code block 之收尾 fence 上
+     ⟹ ① 表格行黏上 fence；② 整段 §3–§7 被複製一份（40–132 與 133–222 逐行相同，僅差「版本閘」一行）
+影響：文檔結構破損（渲染時表格吞入 code block）；數值與判詞無誤
+修法：① 128 行還原為純 fence；② 刪除重複尾段（133–222），OB11 行改插入 §2 表（第 36 行）；③ 全文 222 → 132 行
+常設閘（新增，防同類再犯）：audit A13a「``` 圍欄成對」／A13b「無 ```| 黏行」／A13c「無整行重複表列（≥80 字元）」
+機核：audit 36/36（FAIL 0）；A13c 於修復前 FAIL（報 docs/09 27 條重複列）、修復後 PASS
+教訓：改表格一律用「行級插入」並即時核 fence 計數與重複行，唔可以用切片 offset 拼接。
+```
+

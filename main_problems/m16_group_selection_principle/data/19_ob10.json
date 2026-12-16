@@ -1,0 +1,103 @@
+{
+  "A1 max_n γ_n = 4（n = 2B = 8；γ_n = 2(1−cos(nπ/2B))）": {
+    "pass": true,
+    "detail": "max = 4.0"
+  },
+  "A2 在 n = 2B 處 γ = 2(1−cos π) = 4（精確）": {
+    "pass": true,
+    "detail": "4.0"
+  },
+  "A3 k = B − 1 = 3": {
+    "pass": true,
+    "detail": "3"
+  },
+  "A4 S = γ_max·k = 12": {
+    "pass": true,
+    "detail": "12"
+  },
+  "A5 ★ 平均度 S/k = γ_max = 4（Fraction 精確）": {
+    "pass": true,
+    "detail": "4"
+  },
+  "B1 平均 = 4 之三元集恰 3 個": {
+    "pass": true,
+    "detail": "3"
+  },
+  "B2 Σd² 最小者 = {3,4,5}（50，最小方差）": {
+    "pass": true,
+    "detail": "(3, 4, 5) Σd²=50"
+  },
+  "B3 Burnside 存活者 = {3,4,5}，且恰為 Σd² 最小者": {
+    "pass": true,
+    "detail": "[(3, 4, 5)]"
+  },
+  "B4 ⟹ 機制：均值固定 ⟹ Burnside 揀**最平衡**（最小 Σd²）之集": {
+    "pass": true,
+    "detail": ""
+  },
+  "C1 掃描覆蓋 (k,S) 組合 ≥ 120": {
+    "pass": true,
+    "detail": "130"
+  },
+  "C2 唯一存活 ⟹ 恆為最小方差集（命中率 100%）": {
+    "pass": true,
+    "detail": "8/8"
+  },
+  "C3 例外數 = 0": {
+    "pass": true,
+    "detail": "0"
+  },
+  "_sweep": {
+    "cases": 130,
+    "unique": 8,
+    "multi": 83,
+    "none": 39,
+    "agree": 8,
+    "disagree": 0
+  },
+  "D1 γ_n = 2(1−cos(nπ/8)) 在 n = 0..2B 嚴格遞增（cos 遞減）": {
+    "pass": true,
+    "detail": "γ = [0.0, 0.1522, 0.5858, 1.2346, 2.0, 2.7654, 3.4142, 3.8478, 4.0]"
+  },
+  "D2 {n : γ_n > 1} = {3,4,5,6,7} ≠ {3,4,5} ⟹ 門檻讀法**被否證**": {
+    "pass": true,
+    "detail": "[3, 4, 5, 6, 7]"
+  },
+  "D3 任何 τ：{n : γ_n > τ} 恆為末端區間 ⟹ 永不可能是 {3,4,5}（6,7 之 γ 更大）": {
+    "pass": true,
+    "detail": "掃 τ ∈ {0, 0.02, …, 7.98}"
+  },
+  "D4 λ⟨W⟩² = 1（Fraction 精確）—— 惟因 D2/D3，此恆等式**無解釋力**": {
+    "pass": true,
+    "detail": "1"
+  },
+  "E1 均值 = γ_max（A5）": {
+    "pass": true,
+    "detail": ""
+  },
+  "E2 Burnside ⟹ 最小方差（B4 ∧ C2）": {
+    "pass": true,
+    "detail": ""
+  },
+  "E3 {3,4,5} 唯一性有機制（B3）": {
+    "pass": true,
+    "detail": ""
+  },
+  "E4 門檻路線已否證（D2 ∧ D3）": {
+    "pass": true,
+    "detail": ""
+  },
+  "_summary": {
+    "pass": 20,
+    "fail": 0
+  },
+  "_verdict": {
+    "identity": "k=B-1=3, S=gamma_max*(B-1)=12  <=>  mean degree = gamma_max",
+    "mechanism": "Burnside selects min sum(d^2) (most balanced) given mean",
+    "residual": [
+      "why k=B-1",
+      "why S=gamma_max*(B-1)"
+    ],
+    "threshold_route": "REFUTED (level sets are terminal intervals)"
+  }
+}

@@ -1,0 +1,25 @@
+START 18:21:26 final8
+── bash scripts/gap_setup.sh → data/run_gap_setup.log ──
+── bash scripts/gap_run.sh scripts/00_gap_named_degrees.g → data/run_00_named_degrees.log ──
+── bash scripts/gap_run.sh scripts/02c_order_counts.g → data/order_counts.txt ──
+── bash scripts/gap_run.sh scripts/04_gap_alternative_principles.g → data/run_04_gap_alt.log ──
+── /usr/bin/python3 scripts/14_m3_non_enumerative_uniqueness.py → data/run_14.log ──
+── /usr/bin/python3 scripts/15_na5_potential_symmetry.py → data/run_15.log ──
+── /usr/bin/python3 scripts/16_ob8_w_representation.py → data/run_16.log ──
+── /usr/bin/python3 scripts/17_premise_weakening.py → data/run_17.log ──
+── /usr/bin/python3 scripts/18_ob1_identification_scope.py → data/run_18.log ──
+── /usr/bin/python3 scripts/19_ob10_mean_and_balance.py → data/run_19.log ──
+── /usr/bin/python3 scripts/20_ob9_deep_count_window.py → data/run_20.log ──
+── /usr/bin/python3 scripts/21_band_structure_derivation.py → data/run_21.log ──
+── /usr/bin/python3 scripts/22_ob11_anchor_dissolution.py → data/run_22.log ──
+── /usr/bin/python3 scripts/23_ob4_spectrum_load_bearing.py → data/run_23.log ──
+── /usr/bin/python3 scripts/24_ob3_family_count_window.py → data/run_24.log ──
+── /usr/bin/python3 scripts/25_ob3_member_count_derivation.py → data/run_25.log ──
+── /usr/bin/python3 scripts/11_l1_reproducibility.py → data/run_l1_boot.log ──
+── /usr/bin/python3 scripts/l2_independent_verify.py → data/run_l2_boot.log ──
+── /usr/bin/python3 scripts/l3_doc_crosscheck.py → data/run_l3_boot.log ──
+── /usr/bin/python3 scripts/10_audit_verify.py → data/run_audit_boot.log ──
+── 摘要 ──
+L1 28/28 ｜ L2 18/18 ｜ L3 106/106 ｜ audit 36/36
+done (dry=0)
+CHAIN_EXIT=0

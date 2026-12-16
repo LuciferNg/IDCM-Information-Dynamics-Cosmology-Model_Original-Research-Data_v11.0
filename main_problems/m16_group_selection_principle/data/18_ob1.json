@@ -1,0 +1,79 @@
+{
+  "A1 候選集數 = 8（核 docs/01「Σ=12 之集合恰 8 個」）": {
+    "pass": true,
+    "detail": "8"
+  },
+  "A2 其中三元集（三扇區）= 3 個": {
+    "pass": true,
+    "detail": "{2,3,7}、{2,4,6}、{3,4,5}"
+  },
+  "A3 三元集恰為 {2,4,6}、{2,3,7}、{3,4,5}": {
+    "pass": true,
+    "detail": "[(2, 3, 7), (2, 4, 6), (3, 4, 5)]"
+  },
+  "B1 通過 Burnside 者恰 1 集": {
+    "pass": true,
+    "detail": "1"
+  },
+  "B2 該集 = {3,4,5}（∏=60 ≥ Σd²=50）": {
+    "pass": true,
+    "detail": "((3, 4, 5), 12, 60, 50)"
+  },
+  "B3 其餘 7 集全部違反 Burnside（∏ < Σd²）": {
+    "pass": true,
+    "detail": ""
+  },
+  "C1 3! = 6 個指派全給同一 (Σ, ∏) = (12, 60)": {
+    "pass": true,
+    "detail": "{(12, 60)}"
+  },
+  "C2 docs/03 §1 之 C(G) 定義塊只含 ∏ 與 Σ、無逐扇區等式": {
+    "pass": true,
+    "detail": "∏=True Σ=True 無逐扇區=True"
+  },
+  "C3 點對點版本只有 1/6 指派通過（但其餘 5 個在物理上等價）⟹ 點對點係冗餘約束": {
+    "pass": true,
+    "detail": "pointwise pass = 1/6"
+  },
+  "D1 γ_max = 4（n = 2B = 8 處，精確）": {
+    "pass": true,
+    "detail": "γ_max = 4.0"
+  },
+  "D2 12 = γ_max·(B−1) = 4·3（Fraction 精確）": {
+    "pass": true,
+    "detail": "12"
+  },
+  "D3 12 = N_gen·B = 3·4（第二獨立寫法）": {
+    "pass": true,
+    "detail": "N_gen = 3, B = 4"
+  },
+  "D4 12 = Σ_表面 d 之三個來源一致（4·3 = 3·4 = 12）": {
+    "pass": true,
+    "detail": ""
+  },
+  "E1 判據只含 Σ、∏（B2 ∧ C1）": {
+    "pass": true,
+    "detail": ""
+  },
+  "E2 點對點對應不可觀測（C3）": {
+    "pass": true,
+    "detail": ""
+  },
+  "E3 和規則有獨立鏈源（D2 ∧ D3）": {
+    "pass": true,
+    "detail": ""
+  },
+  "_summary": {
+    "pass": 16,
+    "fail": 0
+  },
+  "_verdict": {
+    "criterion_consumes": [
+      "sum_d = 12",
+      "prod_d = |G|"
+    ],
+    "pointwise_map": "unobservable under relabelling",
+    "OB1": "downgraded: pointwise identification -> sum rule",
+    "residue": "why exactly three surface sectors with sum 12 (OB3/O171)"
+  }
+}

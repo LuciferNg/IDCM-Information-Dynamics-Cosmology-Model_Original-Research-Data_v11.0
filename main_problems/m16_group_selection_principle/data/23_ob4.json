@@ -1,0 +1,86 @@
+{
+  "A1 γ 在 0..2B 嚴格遞增": {
+    "pass": true,
+    "detail": "γ_1=0.152241 … γ_8=4.0"
+  },
+  "A2 逐 m 機核：count(m) = m（m = 1..8）": {
+    "pass": true,
+    "detail": "{1: 1, 2: 2, 3: 3, 4: 4, 5: 5, 6: 6, 7: 7, 8: 8}"
+  },
+  "A3 「n³」譜同樣 count(m) = m": {
+    "pass": true,
+    "detail": "[1, 2, 3, 4, 5, 6, 7, 8]"
+  },
+  "A3 「2^n」譜同樣 count(m) = m": {
+    "pass": true,
+    "detail": "[1, 2, 3, 4, 5, 6, 7, 8]"
+  },
+  "A3 「n+0.1n²」譜同樣 count(m) = m": {
+    "pass": true,
+    "detail": "[1, 2, 3, 4, 5, 6, 7, 8]"
+  },
+  "B1 含 rung 8 時仍恰 1 解 = {3,4,5}": {
+    "pass": true,
+    "detail": "[(3, 4, 5)]"
+  },
+  "B2 因任何含 8 之集合 Σd² ≥ 64 > 60 ⟹ 自動出局（毋須另設理由）": {
+    "pass": true,
+    "detail": "8² = 64 > 60"
+  },
+  "C1 篩函數 survivors() 不引用 γ（co_names 無 gam／無函數呼叫）": {
+    "pass": true,
+    "detail": "co_names = ['CAP', 'append', 'combinations', 'itertools', 'len', 'math', 'prod', 'range', 'sum']"
+  },
+  "C2 隨機嚴格遞增譜：count(m) = m 仍成立，且篩結果同為 {3,4,5}": {
+    "pass": true,
+    "detail": "[1, 2, 3, 4, 5, 6, 7, 8]"
+  },
+  "C3 ⟹ 譜函數 γ_n = 2(1−cos(nπ/8)) 對 A₅ 之導出**零承重**": {
+    "pass": true,
+    "detail": ""
+  },
+  "D1 N_d = 44、B = 4 ⟹ R = N_d/B = 11 = L₅": {
+    "pass": true,
+    "detail": "{'N_d': 44, 'B': 4, 'rungs': 8, 'R': 11, 'sites': 88}"
+  },
+  "D2 sites = 2N_d = 88 = (2B)·R = 8·11": {
+    "pass": true,
+    "detail": "88 = 8 × 11"
+  },
+  "D3 帶數 = 2B = 8（rung 階梯 1..8）": {
+    "pass": true,
+    "detail": ""
+  },
+  "D4 故承重輸入 = {N_d = 44, B = 4, 深層下界 420} ＋ 判據 ＋ Burnside（**無譜函數**）": {
+    "pass": true,
+    "detail": ""
+  },
+  "E1 譜函數零承重（C3）": {
+    "pass": true,
+    "detail": ""
+  },
+  "E2 恆等式平凡（A2 ∧ A3）": {
+    "pass": true,
+    "detail": ""
+  },
+  "E3 承重輸入清單（D1 ∧ D2 ∧ D4）": {
+    "pass": true,
+    "detail": ""
+  },
+  "_summary": {
+    "pass": 17,
+    "fail": 0
+  },
+  "_verdict": {
+    "counting_identity": "vacuous for any strictly increasing spectrum",
+    "spectrum_function": "zero load-bearing for A5",
+    "load_bearing_inputs": [
+      "N_d=44",
+      "B=4",
+      "deep count >= 420",
+      "criterion",
+      "Burnside"
+    ],
+    "OB4": "downgraded to non-blocking for M16"
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "A1 掃描檔 md5 ≡ 入庫": {
+    "pass": true,
+    "detail": "3dfd5d214f279707fba4390eb42b00e8"
+  },
+  "A2 群數 = 92,570": {
+    "pass": true,
+    "detail": "92570"
+  },
+  "A3 群族 = 11 群": {
+    "pass": true,
+    "detail": "11"
+  },
+  "A4 11 群之 ∏ 全 = 60": {
+    "pass": true,
+    "detail": "[60]"
+  },
+  "A5 唯一 |G| = 60 者 = A₅": {
+    "pass": true,
+    "detail": "階序 [60, 120, 180, 240, 240, 300, 360, 420, 480, 480, 480]"
+  },
+  "_family": [
+    {
+      "order": 60,
+      "id": 5,
+      "prod": 60
+    },
+    {
+      "order": 120,
+      "id": 35,
+      "prod": 60
+    },
+    {
+      "order": 180,
+      "id": 19,
+      "prod": 60
+    },
+    {
+      "order": 240,
+      "id": 92,
+      "prod": 60
+    },
+    {
+      "order": 240,
+      "id": 190,
+      "prod": 60
+    },
+    {
+      "order": 300,
+      "id": 22,
+      "prod": 60
+    },
+    {
+      "order": 360,
+      "id": 122,
+      "prod": 60
+    },
+    {
+      "order": 420,
+      "id": 13,
+      "prod": 60
+    },
+    {
+      "order": 480,
+      "id": 220,
+      "prod": 60
+    },
+    {
+      "order": 480,
+      "id": 954,
+      "prod": 60
+    },
+    {
+      "order": 480,
+      "id": 1187,
+      "prod": 60
+    }
+  ],
+  "B1 {3,4,5} ⊆ DNT ∧ |G| ≤ 60 ⟹ 仍恰 1 群": {
+    "pass": true,
+    "detail": "1"
+  },
+  "B2 該群 = (60,5)（A₅）": {
+    "pass": true,
+    "detail": "(60, 5)"
+  },
+  "C1 Burnside 下界 = 50": {
+    "pass": true,
+    "detail": "50"
+  },
+  "C2 族中階 > 60 之最小者 = 120": {
+    "pass": true,
+    "detail": "120"
+  },
+  "C3 ⟹ |G| < 120 即充分（唔需 |G| = 60）": {
+    "pass": true,
+    "detail": "階序 [120, 180, 240, 240, 300, 360, 420, 480, 480, 480]"
+  },
+  "C4 反證：放寬至 ≤ 120 ⟹ 解退化為 2 群（A₅ 與 A₅×C₂）": {
+    "pass": true,
+    "detail": "階 [60, 120]"
+  },
+  "_bound": {
+    "lower": 50,
+    "U_min_strict": 120,
+    "U_min_inclusive_two": 2
+  },
+  "D1 L₄ = 7 ⟹ 420 = L₄·60": {
+    "pass": true,
+    "detail": "420/7 = 60"
+  },
+  "D2 上界 |G| < 120 ⟺ 深層態數 < L₄·120 = 840": {
+    "pass": true,
+    "detail": "420 只需作上界"
+  },
+  "D3 上界所排除者 = 10 群（全為 A₅×阿貝爾 膨脹，階 ≥ 120）": {
+    "pass": true,
+    "detail": "階 [120, 180, 240, 240, 300, 360, 420, 480, 480, 480]"
+  },
+  "E1 定理成立（A3 ∧ B1 ∧ C3）": {
+    "pass": true,
+    "detail": ""
+  },
+  "E2 承重前提降級（唔再需 ∏ = |G| 之識別）": {
+    "pass": true,
+    "detail": ""
+  },
+  "E3 上界穩健（420 → < 840，容忍 2 倍）": {
+    "pass": true,
+    "detail": ""
+  },
+  "_summary": {
+    "pass": 17,
+    "fail": 0
+  },
+  "_verdict": {
+    "theorem": "DNT={3,4,5} ∧ |G|<120 ⟹ G≅A5",
+    "premise_1": "∏=|G| (identify 60) → |G|<120 (monotone bound)",
+    "OB2": "circularity no longer load-bearing",
+    "residual": "deep count < 840 (observed 420, robust to 2x)"
+  }
+}

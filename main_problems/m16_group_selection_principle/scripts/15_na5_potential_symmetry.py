@@ -163,6 +163,7 @@ def main():
     RES["_summary"] = {"pass": NPASS, "fail": NFAIL}
     RES["_verdict"] = {"symmetry_group": "U(1)", "pi0": 0, "pi1": "Z",
                        "n_wall_types_if_12pt": int(norb.group(1)) if norb else None}
+    OUT.append(f"PASS={NPASS} FAIL={NFAIL}")
     (DATA / "run_15.log").write_text("\n".join(OUT) + "\n", encoding="utf-8")
     (DATA / "15_na5.json").write_text(json.dumps(RES, ensure_ascii=False, indent=2),
                                       encoding="utf-8")

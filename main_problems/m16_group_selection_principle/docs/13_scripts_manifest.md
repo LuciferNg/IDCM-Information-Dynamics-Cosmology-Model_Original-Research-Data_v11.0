@@ -1,7 +1,7 @@
 # docs/13 — 腳本清冊（scripts manifest）
 
 **用途**: 每一支腳本 ↔ 其資料產物 ↔ 對應文檔節。任何人要核／重跑，由此表入手。
-**日期**: 2026-11-30 ｜ **腳本數**: 28（正典推導 12 ＋ GAP 8 ＋ 審計基建 8）
+**日期**: 2026-11-30 ｜ **腳本數**: 37（正典推導 21 ＋ GAP 8 ＋ 審計基建 8）
 
 ---
 
@@ -21,6 +21,15 @@
 | `14_m3_non_enumerative_uniqueness.py` | `run_14.log`、`14_m3_uniqueness.json`、`14_gap_raw.txt` | `docs/14`（M16-2 升格） |
 | `15_na5_potential_symmetry.py` | `run_15.log`、`15_na5.json`、`15_gap_raw.txt` | `docs/15`（NA-5 裁決） |
 | `16_ob8_w_representation.py` | `run_16.log`、`16_ob8.json` | `docs/16`（OB8 判結） |
+| `17_premise_weakening.py` | `run_17.log`、`17_premise.json` | `docs/17`（OB2 前提降級） |
+| `18_ob1_identification_scope.py` | `run_18.log`、`18_ob1.json` | `docs/18`（OB1 降級） |
+| `19_ob10_mean_and_balance.py` | `run_19.log`、`19_ob10.json` | `docs/19`（OB10 機制 ＋ 門檻反證） |
+| `20_ob9_deep_count_window.py` | `run_20.log`、`20_ob9.json` | `docs/20`（OB9 窗定位） |
+| `21_band_structure_derivation.py` | `run_21.log`、`21_band.json` | `docs/21`（帶結構推導；OB10 閉合） |
+| `22_ob11_anchor_dissolution.py` | `run_22.log`、`22_ob11.json` | `docs/22`（OB11 消解） |
+| `23_ob4_spectrum_load_bearing.py` | `run_23.log`、`23_ob4.json` | `docs/23`（OB4 承重判定） |
+| `24_ob3_family_count_window.py` | `run_24.log`、`24_ob3.json` | `docs/24`（OB3 窗口預測） |
+| `25_ob3_member_count_derivation.py` | `run_25.log`、`25_ob3k.json` | `docs/25`（k=3 推論） |
 
 ## §2 GAP 掃描腳本（`data/gap/root`，版本釘見 `scripts/gap_setup.sh`）
 
@@ -53,12 +62,30 @@
 ① `data/gap/`（GAP 二進位，~500 MB）不入庫，由 gap_setup.sh 冪等重建（版本釘 gap 4.14.0-3 / smallgrp 1.5.4-2）。
 ② `data/chunks/`、`data/chunk_*.txt`、`data/backup/` 為中間物，git 忽略；合併檔 `run_02_scan_all_500.txt` 入庫作證據。
 ③ GAP 側 canonical log（run_00／order_counts／run_04）由 run_chain.sh 重生成；L1 另以 stdout byte-identical 雙跑核。
-④ 本清冊之腳本數（28）每新增一支即需 append-only 更新節（勿改原行）。
+④ 本清冊之腳本數（37）每新增一支即需 append-only 更新節（勿改原行）。
 ```
 
 ## §5 更新節
 
 ```
-2026-11-30  首版：23 支；同日追加 14×2 ⟹ 25 支（M16-2 升格）；12-03 追加 15×2 ⟹ 27 支（NA-5）；同日 16 ⟹ 28 支（OB8）（正典 9 ＋ GAP 6 ＋ 基建 7 之去重計法見 §1–§3）；
+2026-11-30  首版：23 支；同日追加 14×2 ⟹ 25 支（M16-2 升格）；12-03 追加 15×2 ⟹ 27 支（NA-5）；同日 16 ⟹ 28 支（OB8）；17 ⟹ 29 支（OB2）；18 ⟹ 30 支（OB1）；19 ⟹ 31 支（OB10）；20 ⟹ 32 支（OB9）；21 ⟹ 33 支（帶結構）；22 ⟹ 34 支（OB11 消解）；23 ⟹ 35 支（OB4 承重）；24 ⟹ 36 支（OB3 窗口）；25 ⟹ 37 支（k=3 推論）（正典 9 ＋ GAP 6 ＋ 基建 7 之去重計法見 §1–§3）；
             新增 scripts/12（M18 裁決）、13（M3 σ 慣例）與 docs/11、12、13。
 ```
+
+```
+2026-12-04 收尾輪（八步協議）：
+  ① 計數更正（append-only，原 §1–§3 行不改）：
+     §3 表之「L2 18 檢查、69 derived keys」→ 實為 18 檢查、**102 derived keys**（新增 docs/16–25 之 OB 鍵集，見 scripts/l2 §3′）
+     §3 表之「L3 64 claims」→ 實為 **103 檢查／22 份 docs**（CLAIMS 已由 10 份擴至 22 份：加 docs/11、15–25）
+     §3 表之「L1 雙跑（13 支）」→ 實為 **28 支**
+     §3 表之「audit 33 檢查」→ 實為 **36 檢查**（新增 A13a/b/c：fence 成對／無「```|」黏行／無整行重複表列）
+  ② 探針 → 落成支對照（本記錄無 oneoff／probes 目錄；全部探針已升為正典支）：
+     `python3 -c` 掃 C=1..300 求唯一窗（B=4）        → `scripts/24_ob3_family_count_window.py`（§A）
+     `python3 -c` 掃 B=2..8 求窗是否 B-無關           → `scripts/24`（§B）
+     `python3 -c` 逐 k 掃 k=1..8（C=60）              → `scripts/25_ob3_member_count_derivation.py`（§B）
+     `python3 -c` 求 k=4 首現 C                        → `scripts/25`（§C）
+     `python3 -c` 檢查 survivors() co_names 是否含 γ   → `scripts/23`（§C）
+  ③ 新增/改動支：無新增支（仍 37）；`l2_independent_verify.py` 加 §3′ OB 鍵集；
+     `l3_doc_crosscheck.py` 加 docs/11,15–25 claims；`10_audit_verify.py` 加 A13。
+```
+

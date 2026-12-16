@@ -156,6 +156,7 @@ def main():
     hdr("§G 匯總")
     print(f"PASS={NPASS} FAIL={NFAIL}")
     RES["_summary"] = {"pass": NPASS, "fail": NFAIL}
+    OUT.append(f"PASS={NPASS} FAIL={NFAIL}")
     (DATA / "run_14.log").write_text("\n".join(OUT) + "\n", encoding="utf-8")
     (DATA / "14_m3_uniqueness.json").write_text(json.dumps(RES, ensure_ascii=False, indent=2),
                                                 encoding="utf-8")

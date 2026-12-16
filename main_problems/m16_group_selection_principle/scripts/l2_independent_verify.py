@@ -11,6 +11,7 @@ L2 — M16 獨立重推導（idcm-audit-verify §2.4）
   R4 數值用 mpmath dps=40；整數運算用 int／Fraction。
 輸出：data/l2_independent_verify.json ＋ data/run_l2.log
 """
+import itertools
 import json
 import re
 import sys
@@ -270,6 +271,89 @@ DERIVE = {
 }
 
 # ══════════════════════════════════════════════════════════════
+# ③′ OB 系列（docs/16–25）獨立重算鍵（零 import 記錄腳本、零讀 docs）
+# ══════════════════════════════════════════════════════════════
+_OB_CACHE = {}
+
+
+def _ob_sols(I, C, k=None):
+    """判據篩（只依 rung 角標）：④ 非平凡、①+Burnside ∏≥Σd²、cap Σd²≤C 且 ∏≤C"""
+    rng = range(1, 2 * I["B"] + 1)
+    ks = range(1, 2 * I["B"] + 1) if k is None else [k]
+    out = []
+    for kk in ks:
+        for c in itertools.combinations(rng, kk):
+            d = [x for x in c if x >= 2]
+            if len(d) != kk:
+                continue
+            q = sum(x * x for x in d)
+            pr = _prod(d)
+            if q <= C and pr >= q and pr <= C:
+                out.append(c)
+    return out
+
+
+def _ob_cap_window(I):
+    if "win" not in _OB_CACHE:
+        lo = hi = None
+        for C in range(1, 400):
+            if len(_ob_sols(I, C)) == 1:
+                if lo is None:
+                    lo = C
+                hi = C
+        _OB_CACHE["win"] = (lo, hi)
+    return _OB_CACHE["win"]
+
+
+def _ob_k4_first(I):
+    if "k4" not in _OB_CACHE:
+        first = None
+        for C in range(1, 400):
+            if _ob_sols(I, C, k=4):
+                first = C
+                break
+        _OB_CACHE["k4"] = first
+    return _OB_CACHE["k4"]
+
+
+def _lam1(N):
+    """N-環 Laplacian 第一非零模：4 sin²(π/N)"""
+    return 4 * mp.sin(mp.pi / N) ** 2
+
+
+DERIVE.update({
+    "ob_n_subsets7": lambda I: mp.mpf(2 ** (2 * I["B"] - 1) - 1),
+    "ob_n_subsets8": lambda I: mp.mpf(2 ** (2 * I["B"]) - 1),
+    "ob_cap_lo": lambda I: mp.mpf(_ob_cap_window(I)[0]),
+    "ob_cap_hi": lambda I: mp.mpf(_ob_cap_window(I)[1]),
+    "ob_nsurv60": lambda I: mp.mpf(len(_ob_sols(I, 60))),
+    "ob_comp_prod": lambda I: mp.mpf(_prod([3, 4, 6])),
+    "ob_minprod4": lambda I: mp.mpf(_prod([2, 3, 4, 5])),
+    "ob_k4_first": lambda I: mp.mpf(_ob_k4_first(I)),
+    "ob_D_lo": lambda I: mp.mpf(_ob_cap_window(I)[0] * I["L4"]),
+    "ob_D_hi": lambda I: mp.mpf(_ob_cap_window(I)[1] * I["L4"]),
+    "ob_D_crit": lambda I: mp.mpf(_prod([3, 4, 6]) * I["L4"]),
+    "ob_D_exist_hi": lambda I: mp.mpf(2 * _ob_cap_window(I)[0] * I["L4"]),
+    "ob_win_len": lambda I: mp.mpf((_ob_cap_window(I)[1] - _ob_cap_window(I)[0]) * I["L4"] + 1),
+    "ob_le_counting": lambda I: mp.mpf((_ob_cap_window(I)[1] - _ob_cap_window(I)[0]) * I["L4"] + 1)
+                                / mp.mpf(2 * _ob_cap_window(I)[0] * I["L4"]),
+    "ob_npairs": lambda I: mp.mpf(len(list(itertools.combinations(range(2, 2 * I["B"] + 1), 2)))),
+    "ob_rung8_sq": lambda I: mp.mpf((2 * I["B"]) ** 2),
+    "ob_k_hi": lambda I: mp.mpf(_prod([2, 3, 4, 5]) - 1),
+    "ob_phantom_36": lambda I: mp.mpf(6 * 6),
+    "lam1_16": lambda I: _lam1(16),
+    "lam1_44": lambda I: _lam1(44),
+    "lam1_88": lambda I: _lam1(88),
+    "ob_sites": lambda I: mp.mpf(2 * I["N_d"]),
+    "ob_R": lambda I: mp.mpf(I["N_d"] // I["B"]),
+    "ob_ngt1": lambda I: mp.mpf(len([n for n in range(1, 2 * I["B"]) if _gamma(I, n) > 1])),
+    "ob_mean_surv": lambda I: mp.mpf(sum([3, 4, 5])) / 3,
+    "sum_gamma_val": lambda I: mp.mpf(I["Sum_gamma"]),
+    "W2_val": lambda I: mp.mpf(I["W2"]),
+    "ob_A5xC2_order": lambda I: mp.mpf(2 * _prod([I["B"] - 1, I["B"], I["B"] + 1])),
+})
+
+# ══════════════════════════════════════════════════════════════
 # ④ IDENTITIES — 兩條獨立路徑同一量
 # ══════════════════════════════════════════════════════════════
 IDENTITIES = [
@@ -359,6 +443,7 @@ def main():
 
     out = DATA / "l2_independent_verify.json"
     out.write_text(json.dumps(RES, ensure_ascii=False, indent=2), encoding="utf-8")
+    LOG.append(f"檢查項 = {nchk}，FAIL = {NFAIL}")
     (DATA / "run_l2.log").write_text("\n".join(LOG) + "\n", encoding="utf-8")
     print(f"\n寫出: {out}\n寫出: {DATA / 'run_l2.log'}")
     return 0 if NFAIL == 0 else 1

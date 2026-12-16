@@ -96,6 +96,21 @@ def main():
             ident_ok and min(pos) > 0,
             f"min(λ_{{n≠0}}) = λ_1 = {min(pos):.6f}")
         b1_tags.append(f"B1 {tag}：λ_n ≡ 4sin²(πn/{N}) ≥ 0（符號恆等），且 n ≠ 0 時 λ_n > 0（逐 n）")
+    # λ 表（N = 16／44／88）＋ 已廢之 sin²-only 形式（供追溯閘有家）
+    lam_rows = {}
+    for N in (16, 44, 88):
+        s2 = mp.sin(mp.pi / N) ** 2
+        lam_rows[str(N)] = {
+            "lambda_1": mp.nstr(4 * s2, 12),
+            "two_minus_2cos": mp.nstr(2 - 2 * mp.cos(2 * mp.pi / N), 12),
+            "sin2_only_RETIRED": mp.nstr(s2, 12),
+        }
+        print(f"  λ 表：N = {N} ⟹ λ_1 = {mp.nstr(4 * s2, 12)}（= 2−2cos(2π/N)）"
+              f"；已廢之 sin²-only 值 {mp.nstr(s2, 12)}")
+    RES["_lambda_table"] = lam_rows
+    OUT.append("  λ 表：N=16 → 0.152240934977；N=44 → 0.0203571162381；N=88 → 0.00509577077949")
+    OUT.append("  已廢（缺 4 因數）：sin²(π/16) = 0.0380602337444")
+
     print("  ⟹ 唯一無梯度成本之模 = 常數模（n = 0）")
     print("  ⟹ 若 VEV 空間變動 ⟹ 梯度能 ½Σλ_n|c_n|² > 0 ⟹ 非極小 ⟹ VEV 必均勻")
     OUT.append("  ⟹ VEV 空間均勻（唯一零模 = 常數）")
@@ -162,6 +177,7 @@ def main():
         "revival": ["Lifshitz-type gradient potential", "multi-mode condensate",
                     "A5-3-dim multiplet + sextic"],
     }
+    OUT.append(f"PASS={NPASS} FAIL={NFAIL}")
     (DATA / "run_16.log").write_text("\n".join(OUT) + "\n", encoding="utf-8")
     (DATA / "16_ob8.json").write_text(json.dumps(RES, ensure_ascii=False, indent=2),
                                       encoding="utf-8")

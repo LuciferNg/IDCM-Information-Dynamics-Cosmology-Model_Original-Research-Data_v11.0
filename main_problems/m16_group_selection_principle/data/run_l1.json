@@ -1,7 +1,7 @@
 {
-  "pass": 19,
+  "pass": 28,
   "fail": 0,
-  "total": 19,
+  "total": 28,
   "detail": {
     "L1 py 01_arithmetic_reduction.py": {
       "pass": true,
@@ -49,7 +49,43 @@
     },
     "L1 py 16_ob8_w_representation.py": {
       "pass": true,
-      "detail": "rc=0/0 bytes=2382 identical=True"
+      "detail": "rc=0/0 bytes=2639 identical=True"
+    },
+    "L1 py 17_premise_weakening.py": {
+      "pass": true,
+      "detail": "rc=0/0 bytes=2919 identical=True"
+    },
+    "L1 py 18_ob1_identification_scope.py": {
+      "pass": true,
+      "detail": "rc=0/0 bytes=2812 identical=True"
+    },
+    "L1 py 19_ob10_mean_and_balance.py": {
+      "pass": true,
+      "detail": "rc=0/0 bytes=2890 identical=True"
+    },
+    "L1 py 20_ob9_deep_count_window.py": {
+      "pass": true,
+      "detail": "rc=0/0 bytes=2582 identical=True"
+    },
+    "L1 py 21_band_structure_derivation.py": {
+      "pass": true,
+      "detail": "rc=0/0 bytes=5395 identical=True"
+    },
+    "L1 py 22_ob11_anchor_dissolution.py": {
+      "pass": true,
+      "detail": "rc=0/0 bytes=2270 identical=True"
+    },
+    "L1 py 23_ob4_spectrum_load_bearing.py": {
+      "pass": true,
+      "detail": "rc=0/0 bytes=2606 identical=True"
+    },
+    "L1 py 24_ob3_family_count_window.py": {
+      "pass": true,
+      "detail": "rc=0/0 bytes=3080 identical=True"
+    },
+    "L1 py 25_ob3_member_count_derivation.py": {
+      "pass": true,
+      "detail": "rc=0/0 bytes=2214 identical=True"
     },
     "L1 gap 00_gap_named_degrees.g": {
       "pass": true,

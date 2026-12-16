@@ -147,6 +147,7 @@ def main():
         "z2_B": mp.nstr((kc - 2) / (kc * rel_om), 12),
         "z1_B_idcm_h": mp.nstr(zB_i, 12),
     }
+    OUT.append(f"PASS={NPASS} FAIL={NFAIL}")
     (DATA / "run_13.log").write_text("\n".join(OUT) + "\n", encoding="utf-8")
     (DATA / "13_m3_sigma.json").write_text(json.dumps(RES, ensure_ascii=False, indent=2),
                                            encoding="utf-8")

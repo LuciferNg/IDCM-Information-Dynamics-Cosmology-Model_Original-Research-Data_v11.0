@@ -200,3 +200,145 @@ README.md              定位
 | 28 | 判：標量性 = 推導（V irrep-盲 ＋ 梯度正定 ＋ 唯一零模 ⟹ 均勻 VEV ⟹ 平凡表示），零參數 | scripts/16（12/12）、docs/16 |
 | 29 | T3 域壁永久判死（相對 L_W）；復活需新結構三路 | docs/16 §5 |
 ```
+
+### 附註（append-only，2026-12-03 收尾輪）：λ 數值更正 ＋ 兩條回執
+
+```
+| 序 | 事件 | 位置 |
+|:-:|:--|:--|
+| 30 | M22 回執（12-03 03:43）：接受 OB8 判詞，但指出 docs/16 之 λ₁(N=16) 漏 4 因數 | register |
+| 31 | 接受更正：λ₁(16) = 0.152240934977（= 2−2cos(π/8)）；0.0380602337 = sin²(π/16) 為已廢中間量 | docs/16 附註更正1；scripts/16 λ 表 |
+| 32 | M17 回執（12-03 04:38）：接受 NA-5、T3 域壁作廢、NA-5 封閉 | register；docs/09 §7 |
+```
+
+判詞不受影響（λ 判據只依「λ_n > 0（n ≠ 0）」）。本輪四閘：L1 19/19｜L2 18/18｜L3 68/68｜audit 33/33。
+
+### 附註（append-only，2026-12-03）：OB2 攻堅
+
+```
+| 序 | 事件 | 位置 |
+|:-:|:--|:--|
+| 33 | OB2 攻堅：① 由「∏ = |G|（識別 60）」降為「|G| < 120（深層 < 840）」 | scripts/17（17/17）、docs/17_ob2_premise_weakening.md |
+| 34 | 定理：DNT = {3,4,5} ∧ |G| < 120 ⟹ G ≅ A₅（92,570 群機核）；循環唔再承重 | docs/03 附註、docs/09 OB2 🟢 |
+| 35 | 新殘留 OB9：深層計數律 = |G|·L₄（只承不等式） | docs/17_ob2_premise_weakening.md §3 |
+```
+
+### 附註（append-only，2026-12-03）：OB1 攻堅
+
+```
+| 序 | 事件 | 位置 |
+|:-:|:--|:--|
+| 36 | OB1 攻堅：判據只消費 (Σ,∏) ⟹ 點對點對應不可觀測；36 候選 = phantom dof | scripts/18（16/16）、docs/18_ob1_identification_scope.md |
+| 37 | 8 候選集經 Burnside 篩 ⟹ 唯一 {3,4,5}；12 有兩鏈源 | docs/18 §2 |
+| 38 | OB1 🟡 → 🟢-；新殘留 OB10（恰好三扇區 + 和 = 12） | docs/03 附註、docs/09 |
+```
+
+### 附註（append-only，2026-12-03）：OB9 攻堅
+
+```
+| 序 | 事件 | 位置 |
+|:-:|:--|:--|
+| 42 | 全窗掃描：可行窗 = [420, 839]；觀測 420 = 下緣（向下 0 餘裕、向上 2 倍） | scripts/20（18/18）、docs/20_ob9_deep_count_window.md |
+| 43 | 判據對 D 敏感度 0 ⟹ D 係輸入、不可反推 | docs/20 §4 |
+| 44 | 更正 docs/17「餘裕 2 倍」單邊措辭；上游命題形式化為「深層帶數 = L₄ = 7」 | docs/17 附註更正2 |
+```
+
+### 附註（append-only，2026-12-03）：帶結構直接推導（OB10 閉合）
+
+```
+| 序 | 事件 | 位置 |
+|:-:|:--|:--|
+| 45 | 拍譜反射恆等式 γ_{2B−n}+γ_n = γ_max（∀n，偏差 0）| scripts/21（29/29）、docs/21_band_structure_derivation.md |
+| 46 | 自共軛 ⟹ Σ = kB ⟹「S=γ_max(B−1)」⟺「k=B−1」（兩數字同一句）| docs/21 §3 |
+| 47 | 篩鏈逼出 {3,4,5} 唯一、k=3、S=12（唔需最小性）| docs/21 §4 |
+| 48 | 自共軛降為推論：錨於質量殼 γ_4 = μ² ＋ 相鄰共軛對 | docs/21 §10 |
+| 49 | OB10 🟢 閉合；新殘留 OB11（質量殼錨定）；OB9 降 🟢- | docs/09 |
+```
+
+### 附註（append-only，2026-12-03）：OB11 消解
+
+```
+| 序 | 事件 | 位置 |
+|:-:|:--|:--|
+| 50 | 127 個角標子集掃描：只用 ④／①+Burnside／cap，唯一存活 {3,4,5} | scripts/22（17/17）、docs/22_ob11_anchor_dissolution.md |
+| 51 | 錨定與自共軛降為**推論**（OB11 消解）；ablation 定三條承重 | docs/22 §4–§5 |
+| 52 | M16 缺口收斂至：OB4（鏈譜帶結構）＋ 深層下界 420（觀測界） | docs/22 §9 |
+```
+
+### 附註（append-only，2026-12-03）：OB4 承重判定
+
+```
+| 序 | 事件 | 位置 |
+|:-:|:--|:--|
+| 53 | 負結果：計數恆等式對任何嚴格遞增譜皆真 ⟹ 平凡（非譜之結構證據） | scripts/23（17/17）、docs/23_ob4_spectrum_load_bearing.md |
+| 54 | 篩函數不引用 γ；隨機單調譜同結論 ⟹ 譜函數對 A₅ 零承重 | docs/23 §4 |
+| 55 | OB4 🔴 → 🟡 非阻塞；M16 承重清單收斂至三輸入 | docs/09、docs/23 §9 |
+```
+
+### 附註（append-only，2026-12-03）：OB3 轉形
+
+```
+| 序 | 事件 | 位置 |
+|:-:|:--|:--|
+| 56 | 唯一解 ⟺ C = D/L₄ ∈ [60,71]，對 B ≥ 3 全然 B-無關 | scripts/24（16/16）、docs/24_ob3_family_count_window.md |
+| 57 | 翻譯：D ∈ [420, 497]；觀測 420 貼下緣；競者 {3,4,6} ⟹ D ≥ 504 破 | docs/24 §4 |
+| 58 | look-elsewhere 由 1.79%（組合、錯零假設）改 9.29%（計數軸、更保守） | docs/24 §5 |
+```
+
+### 當前水位（append-only，2026-12-03 OB3 輪）
+
+```
+四數：L1 28/28 ｜ L2 18/18（104 keys）｜ L3 106/106（21 docs）｜ audit 36/36（FAIL 0）
+腳本 37 支 ｜ docs 25 份 ｜ 零 git ｜ register 待承接 0
+（2026-12-04 八步收尾輪：L2 擴至 104 keys、L3 由 68→106 檢查（覆蓋 21 份 docs）、audit 33→36（+A13a/b/c 文檔圍欄閘））
+（上方 136 行之「L1 13/13」係 2026-11-30 之歷史記錄，保留不改）
+```
+
+### 附註（append-only，2026-12-03）：OB3 消解（k=3 推論）
+
+```
+| 序 | 事件 | 位置 |
+|:-:|:--|:--|
+| 59 | T1：ab < a²+b² 恆真 ⟹ k=2 永不滿足 Burnside（任何 cap） | scripts/25（15/15）、docs/25_ob3_member_count_derivation.md |
+| 60 | T2 k≠1；T3 四度最小積 120 > cap 60 ⟹ k≠4；機核只 k=3 有解 | docs/25 §2–§3 |
+| 61 | ⟹ 撤「k = B−1」前提；OB3 🟢 消解（成員數＋成員值皆推論） | docs/09、docs/19,21 附註 |
+```
+
+### 附註（append-only，2026-12-04）：八步收尾輪
+
+```
+| 序 | 事件 | 位置 |
+|:-:|:--|:--|
+| 62 | ① 腳本歸檔：37 支全在 scripts/；無 oneoff／probes 目錄（本輪 5 個 python3 -c 探針已升為 scripts/24、25 正典支，映射見 docs/13 §5） | docs/13 |
+| 63 | ② 審計擴充：L2 加 §3′ OB 鍵集（76→104 keys）；L3 claims 由 10 份擴至 21 份（68→106 檢查）；audit 加 A13a/b/c 並擴至四件套 | scripts/l2、l3、10 |
+| 64 | ③ 數字無漂移：L3 106/106、audit 36/36 全綠；L2 首批 4 鍵與文檔不符（win_len／le_counting／npairs／ngt1），已按文檔語義修正為 78、78/840、21、5 | data/l2、run_l3.log |
+| 65 | ④⑤ Handoff：入向 17 全結清（待承接 0）；本輪回覆 M31（D8 修復）、M22／M15／M3（收據＋OB3/OB4/OB11 通報） | register |
+| 66 | ⑥ 交付後審計：audit 36/36、L3 106/106、L1 28/28；下游影響 = 0（三收據對象零動作） | data/*.log |
+| 67 | ⑦ 四件套同步至 2026-12-04 水位；SESSION_START §四 殘項表重寫為 OB1–OB12 | 四件套 |
+| 68 | ⑧ 殘留：OB1 🟢-／OB2 🟢／OB3 🟢／OB4 🟡／OB5 🔴／OB6,7 🟡／OB8–OB11 🟢／OB12 🔴 新增（D 之結構來源） | docs/09 |
+```
+
+### 附註（append-only，2026-12-04）：階段性 closeout
+
+```
+| 序 | 事件 | 位置 |
+|:-:|:--|:--|
+| 69 | 階段性 closeout（partial 凍結）：結論、唯一硬判據、殘留總表、重開條件 R1–R4、接手者必讀三條 | final_result.md 末段 |
+| 70 | 四閘：L1 28/28、L2 18/18（104 keys）、L3 106/106（21 docs）、audit 36/36（FAIL 0）；scripts 37、docs 25 | data/*.log、data/*.json |
+| 71 | commit 範圍：僅本 O 目錄；未 push（本地 main ahead 15／behind 120，與遠端分叉，不 force-push） | 本輪 commit |
+```
+
+### 附註（append-only，2026-12-16）：修正本 O 之 register REF-MISSING（5 條）
+
+```
+| 序 | 事件 | 位置 |
+|:-:|:--|:--|
+| 72 | 症狀：register check 報 M16 REF-MISSING ×5（12-04 收尾輪之 handoff／note，ref 寫成 'M16/docs/10_audit_round.md'、'M16/final_result.md' 等自帶 pid 前綴之假路徑） | problem_register/register.jsonl |
+| 73 | 根因：`check_ref_path` 已備 oNNN／slug 前綴剝除兩類（2026-10-08/09），但無「本 pid 自身前綴」類 ⟹ 剝無可剝 | register.py §check_ref_path |
+| 74 | 修法（翻譯層，非改歷史）：新增類① 延伸 —— ref 以本 pid 開頭者，剝走前綴後只對**本 pid 自己目錄**（theme_dir）求解；唔做全庫猜測 | register.py（+comment 2026-12-16） |
+| 75 | 附修：`audit-refs` 之 external 分類原先把任何 'M\d+' 開頭 ref 當外部引用 ⟹ 同批 5 條誤計；改為先過 check_ref_path，能解析者不計 external | register.py §cmd_audit_refs |
+| 76 | 機核：check 之 M16 REF-MISSING 5→0；全域 HARD DRIFT 23→18（餘 18 全屬他記錄）；audit-refs --pid M16 = stale 0／format 0／history 0／external 0 | register.py check／audit-refs |
+| 77 | 負面控制（仍須 MISSING）：'M16/docs/99_nonexistent.md' ✓、'docs/some_missing.md' ✓、他 pid 引用本 O 路徑（M22→'M16/docs/…'）✓、路徑穿越 'M16/../docs/…' ✓ | check_ref_path 單元探針 |
+| 78 | 備份：register.py 改前已備 ~/.hermes/cache/scratch/pre_patch/register.py.20261216_151743.bak（sha256 86b5c5e2…） | pre_patch |
+```
+

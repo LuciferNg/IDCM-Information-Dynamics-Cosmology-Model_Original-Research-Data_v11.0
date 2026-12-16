@@ -59,6 +59,33 @@
 [PASS] 08_mf1prime_dissolution.md :: 1/8 = 12.5%  |  exp=12.5 best=12.5 rel=0.000e+00 tol=5e-03
 [PASS] 08_mf1prime_dissolution.md :: 1/56 = 1.79%  |  exp=1.785714286 best=1.79 rel=2.400e-03 tol=5e-03
 [PASS] 08_mf1prime_dissolution.md :: γ_3+γ_5 = 4  |  exp=4 best=4.0 rel=0.000e+00 tol=5e-03
+[PASS] 15_na5_potential_symmetry_verdict.md :: ⟨W⟩² = 61.5  |  exp=61.5 best=61.5 rel=0.000e+00 tol=5e-03
+[PASS] 15_na5_potential_symmetry_verdict.md :: 真空流形 12 點  |  exp=12 best=12.0 rel=0.000e+00 tol=5e-03
+[PASS] 16_ob8_w_representation_verdict.md :: λ₁(16) = 0.152240934977  |  exp=0.152240935 best=0.152240934977 rel=2.801e-12 tol=1e-11
+[PASS] 16_ob8_w_representation_verdict.md :: λ₁(44) = 0.0203571162381  |  exp=0.02035711624 best=0.0203571162381 rel=1.696e-12 tol=1e-11
+[PASS] 16_ob8_w_representation_verdict.md :: λ₁(88) = 0.00509577077949  |  exp=0.005095770779 best=0.00509577077949 rel=5.726e-13 tol=1e-11
+[PASS] 17_ob2_premise_weakening.md :: 92,570 群全掃  |  exp=92570 best=92570.0 rel=0.000e+00 tol=5e-04
+[PASS] 17_ob2_premise_weakening.md :: D_min = 420  |  exp=420 best=420.0 rel=0.000e+00 tol=5e-03
+[PASS] 17_ob2_premise_weakening.md :: D_crit = 840  |  exp=840 best=840.0 rel=0.000e+00 tol=5e-03
+[PASS] 18_ob1_identification_scope.md :: Σ=12 候選恰 8  |  exp=8 best=8.0 rel=0.000e+00 tol=5e-03
+[PASS] 18_ob1_identification_scope.md :: phantom dof 36  |  exp=36 best=36.0 rel=0.000e+00 tol=5e-03
+[PASS] 19_ob10_mean_and_balance.md :: 平均 = γ_max = 4  |  exp=4 best=4.0 rel=0.000e+00 tol=5e-03
+[PASS] 20_ob9_deep_count_window.md :: 臨界 840  |  exp=840 best=840.0 rel=0.000e+00 tol=5e-03
+[PASS] 20_ob9_deep_count_window.md :: 競者階 120  |  exp=120 best=120.0 rel=0.000e+00 tol=5e-03
+[PASS] 21_band_structure_derivation.md :: Σ = kB = 12  |  exp=12 best=12.0 rel=0.000e+00 tol=5e-03
+[PASS] 21_band_structure_derivation.md :: γ_max = 4  |  exp=4 best=4.0 rel=0.000e+00 tol=5e-03
+[PASS] 21_band_structure_derivation.md :: Σγ = 90 > 60  |  exp=90 best=90.0 rel=0.000e+00 tol=5e-03
+[PASS] 22_ob11_anchor_dissolution.md :: 127 子集  |  exp=127 best=127.0 rel=0.000e+00 tol=5e-03
+[PASS] 22_ob11_anchor_dissolution.md :: 存活恰 1  |  exp=1 best=1.0 rel=0.000e+00 tol=5e-03
+[PASS] 23_ob4_spectrum_load_bearing.md :: 255 子集  |  exp=255 best=255.0 rel=0.000e+00 tol=5e-03
+[PASS] 23_ob4_spectrum_load_bearing.md :: 8² = 64 > 60  |  exp=64 best=64.0 rel=0.000e+00 tol=5e-03
+[PASS] 24_ob3_family_count_window.md :: 窗口上緣 71  |  exp=71 best=71.0 rel=0.000e+00 tol=5e-03
+[PASS] 24_ob3_family_count_window.md :: D 上緣 497  |  exp=497 best=497.0 rel=0.000e+00 tol=5e-03
+[PASS] 24_ob3_family_count_window.md :: 證偽器 504  |  exp=504 best=504.0 rel=0.000e+00 tol=5e-03
+[PASS] 24_ob3_family_count_window.md :: look-elsewhere 9.29%  |  exp=9.285714286 best=9.29 rel=4.615e-04 tol=1e-03
+[PASS] 25_ob3_member_count_derivation.md :: 四度最小積 120  |  exp=120 best=120.0 rel=0.000e+00 tol=5e-03
+[PASS] 25_ob3_member_count_derivation.md :: 21 對  |  exp=21 best=21.0 rel=0.000e+00 tol=5e-03
+[PASS] 25_ob3_member_count_derivation.md :: k=3 之 C 上界 119  |  exp=119 best=119.0 rel=0.000e+00 tol=5e-03
 
 ==============================================================================
 §2 逐檔命中率（須 100%）
@@ -73,6 +100,17 @@
 [PASS] 08_mf1prime_dissolution.md 命中 5/5  |  100.0%
 [PASS] 12_m3_sigma_convention_adjudication.md 命中 7/7  |  100.0%
 [PASS] 14_m3_round22_absorption.md 命中 3/3  |  100.0%
+[PASS] 15_na5_potential_symmetry_verdict.md 命中 2/2  |  100.0%
+[PASS] 16_ob8_w_representation_verdict.md 命中 3/3  |  100.0%
+[PASS] 17_ob2_premise_weakening.md 命中 3/3  |  100.0%
+[PASS] 18_ob1_identification_scope.md 命中 2/2  |  100.0%
+[PASS] 19_ob10_mean_and_balance.md 命中 1/1  |  100.0%
+[PASS] 20_ob9_deep_count_window.md 命中 2/2  |  100.0%
+[PASS] 21_band_structure_derivation.md 命中 3/3  |  100.0%
+[PASS] 22_ob11_anchor_dissolution.md 命中 2/2  |  100.0%
+[PASS] 23_ob4_spectrum_load_bearing.md 命中 2/2  |  100.0%
+[PASS] 24_ob3_family_count_window.md 命中 4/4  |  100.0%
+[PASS] 25_ob3_member_count_derivation.md 命中 3/3  |  100.0%
 
 ==============================================================================
 §3 負控制（期望值 +1 必須 FAIL）
@@ -82,7 +120,7 @@
 ==============================================================================
 §4 匯總
 ==============================================================================
-檢查項 = 68，FAIL = 0
+檢查項 = 106，FAIL = 0
 
 寫出: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m16_group_selection_principle/data/l3_doc_crosscheck.json
 寫出: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m16_group_selection_principle/data/run_l3.log

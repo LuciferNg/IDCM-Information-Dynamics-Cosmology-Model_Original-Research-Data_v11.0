@@ -58,7 +58,7 @@ CORE_PY = ["01_arithmetic_reduction.py", "03_variants_and_lookelsewhere.py",
            "07_variational_axiom_attack.py", "08_mf1prime_mf2_attack.py",
            "09_mf1prime_dissolution.py", "12_m18_faithfulness_adjudication.py",
            "13_m3_sigma_convention.py", "14_m3_non_enumerative_uniqueness.py",
-           "15_na5_potential_symmetry.py", "16_ob8_w_representation.py"]
+           "15_na5_potential_symmetry.py", "16_ob8_w_representation.py", "17_premise_weakening.py", "18_ob1_identification_scope.py", "19_ob10_mean_and_balance.py", "20_ob9_deep_count_window.py", "21_band_structure_derivation.py", "22_ob11_anchor_dissolution.py", "23_ob4_spectrum_load_bearing.py", "24_ob3_family_count_window.py", "25_ob3_member_count_derivation.py"]
 CORE_G = ["00_gap_named_degrees.g", "02_gap_full_scan.g", "02c_order_counts.g",
           "04_gap_alternative_principles.g", "12_gap_m18_facts.g",
           "14_gap_m3_uniqueness.g", "15_gap_a5_12points.g"]
@@ -161,6 +161,15 @@ def main():
                 "run_14.log": "14_m3_non_enumerative_uniqueness.py",
                 "run_15.log": "15_na5_potential_symmetry.py",
                 "run_16.log": "16_ob8_w_representation.py",
+                "run_17.log": "17_premise_weakening.py",
+                "run_18.log": "18_ob1_identification_scope.py",
+                "run_19.log": "19_ob10_mean_and_balance.py",
+                "run_20.log": "20_ob9_deep_count_window.py",
+                "run_21.log": "21_band_structure_derivation.py",
+                "run_22.log": "22_ob11_anchor_dissolution.py",
+                "run_23.log": "23_ob4_spectrum_load_bearing.py",
+                "run_24.log": "24_ob3_family_count_window.py",
+                "run_25.log": "25_ob3_member_count_derivation.py",
                 "l2_independent_verify.json": "l2_independent_verify.py",
                 "l3_doc_crosscheck.json": "l3_doc_crosscheck.py"}
     orphan = [k for k in PRODUCER if not (DATA / k).exists()]
@@ -208,7 +217,8 @@ def main():
         return any(abs(abs(pv) - abs(v)) / abs(v) <= 1e-3 for pv in pool_vals if pv != 0)
 
     orphan_tokens = {}
-    for f in sorted(DOCS.glob("*.md")):
+    for f in sorted(list(DOCS.glob("*.md")) + [ROOT / x for x in
+                   ("README.md", "SESSION_START.md", "01_problem_record.md", "final_result.md")]):
         txt = f.read_text(encoding="utf-8").replace("\u2212", "-")
         bad = []
         for m in TOK.finditer(txt):
@@ -306,6 +316,25 @@ def main():
                 if re.search(r"\bgit\s+(status|add|commit|push|ls-files|log|diff|check-ignore)", ln):
                     git_hits.append(f"{f.name}:{i}")
     chk("A12d 全鏈零 git 依賴（用戶 2026-11-30 禁 git）", not git_hits, f"{git_hits}")
+    # A13 文檔 fence 完整性（D8／M31 S10 圍欄掃描）：``` 成對、無「```|」黏行、無重複表頭
+    fence_bad, glued, dup_hdr = [], [], []
+    for f in sorted(DOCS.glob("*.md")):
+        t = f.read_text(encoding="utf-8").splitlines()
+        n = sum(1 for ln in t if ln.startswith("```"))
+        if n % 2:
+            fence_bad.append(f"{f.name}:{n}")
+        if any(ln.startswith("```|") for ln in t):
+            glued.append(f.name)
+        cnt = {}
+        for ln in t:
+            if ln.startswith("| ") and len(ln) > 80:
+                cnt[ln] = cnt.get(ln, 0) + 1
+        dup = [k[:32] for k, v in cnt.items() if v > 1]
+        if dup:
+            dup_hdr.append(f"{f.name}:{dup}")
+    chk("A13a 全部 docs 之 ``` 圍欄成對", not fence_bad, f"{fence_bad}")
+    chk("A13b 無「```|」黏行（表格黏在 fence 後）", not glued, f"{glued}")
+    chk("A13c 無整行重複之表列（≥80 字元，防整表複製）", not dup_hdr, f"{dup_hdr}")
 
     # ───────── G1 GAP 部署 ─────────
     sec("G1 GAP 部署")
@@ -328,8 +357,10 @@ def main():
     chk("L3 FAIL=0", l3["_summary"]["fail"] == 0, f"{l3['_summary']['fail']}")
 
     hdr("匯總")
-    print(f"audit 檢查項 = {len(RES)}，FAIL = {NFAIL}")
-    RES["_summary"] = {"checks": len(RES), "fail": NFAIL}
+    _n = len(RES)                      # ★ 先取數：_summary 自身會令 len(RES) +1（D7）
+    print(f"audit 檢查項 = {_n}，FAIL = {NFAIL}")
+    LOG.append(f"audit 檢查項 = {_n}，FAIL = {NFAIL}")
+    RES["_summary"] = {"checks": _n, "fail": NFAIL}
     (DATA / "run_audit.log").write_text("\n".join(LOG) + "\n", encoding="utf-8")
     (DATA / "audit_verify.json").write_text(json.dumps(RES, ensure_ascii=False, indent=2),
                                             encoding="utf-8")

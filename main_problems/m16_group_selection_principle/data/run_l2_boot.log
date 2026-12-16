@@ -96,7 +96,35 @@
   deep_sector            = 420.0
   surface_total          = 132.0
   K_tree                 = 33.0
-[PASS] D 全部 key 可推導（76 個）  |  76/76
+  ob_n_subsets7          = 127.0
+  ob_n_subsets8          = 255.0
+  ob_cap_lo              = 60.0
+  ob_cap_hi              = 71.0
+  ob_nsurv60             = 1.0
+  ob_comp_prod           = 72.0
+  ob_minprod4            = 120.0
+  ob_k4_first            = 120.0
+  ob_D_lo                = 420.0
+  ob_D_hi                = 497.0
+  ob_D_crit              = 504.0
+  ob_D_exist_hi          = 840.0
+  ob_win_len             = 78.0
+  ob_le_counting         = 0.0928571428571428571
+  ob_npairs              = 21.0
+  ob_rung8_sq            = 64.0
+  ob_k_hi                = 119.0
+  ob_phantom_36          = 36.0
+  lam1_16                = 0.152240934977426488
+  lam1_44                = 0.0203571162381345352
+  lam1_88                = 0.00509577077949291728
+  ob_sites               = 88.0
+  ob_R                   = 11.0
+  ob_ngt1                = 5.0
+  ob_mean_surv           = 4.0
+  sum_gamma_val          = 90.0
+  W2_val                 = 61.5
+  ob_A5xC2_order         = 120.0
+[PASS] D 全部 key 可推導（104 個）  |  104/104
 
 ==============================================================================
 §2 IDENTITIES（差 < 1e−30）

@@ -122,6 +122,7 @@ def main():
     print(f"PASS={NPASS} FAIL={NFAIL}")
     RES["_summary"] = {"pass": NPASS, "fail": NFAIL}
     RES["_gap"] = {"hom": hom, "irr": irr, "min_faithful_linear": 3}
+    OUT.append(f"PASS={NPASS} FAIL={NFAIL}")
     (DATA / "run_12.log").write_text("\n".join(OUT) + "\n", encoding="utf-8")
     (DATA / "12_m18_adjudication.json").write_text(
         json.dumps(RES, ensure_ascii=False, indent=2), encoding="utf-8")

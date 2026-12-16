@@ -1,0 +1,86 @@
+{
+  "A1 B=3..8 之窗口皆 = [60, 71]": {
+    "pass": true,
+    "detail": "{3: (60, 71), 4: (60, 71), 5: (60, 71), 6: (60, 71), 7: (60, 71), 8: (60, 71)}"
+  },
+  "A2 窗口內之唯一解恆為 {3,4,5}": {
+    "pass": true,
+    "detail": "{3: (3, 4, 5), 4: (3, 4, 5), 5: (3, 4, 5), 6: (3, 4, 5), 7: (3, 4, 5), 8: (3, 4, 5)}"
+  },
+  "A3 窗口長度 = 12（71 − 60 + 1）": {
+    "pass": true,
+    "detail": "12"
+  },
+  "B1 對所有 B ≥ 3，窗口與解完全相同 ⟹ 結果與 B 無關": {
+    "pass": true,
+    "detail": "唯一值 = [60, 71] / {3,4,5}"
+  },
+  "C1 B=2（4 個 rung）無唯一解窗口": {
+    "pass": true,
+    "detail": "(None, None, None)"
+  },
+  "D1 D 之唯一解窗 = [60·L₄, 71·L₄] = [420, 497]": {
+    "pass": true,
+    "detail": "[420, 497]"
+  },
+  "D2 觀測 D = 420 = 窗之下緣（向下 0 餘裕）": {
+    "pass": true,
+    "detail": ""
+  },
+  "D3 與 docs/20 之 [420, 839] 分別：docs/20 已**假定**度集 = {3,4,5}（存在性）；本輪讓判據自揀度集（唯一性）⟹ 更嚴": {
+    "pass": true,
+    "detail": "497 < 839"
+  },
+  "D4 競者 = {3,4,6}（∏ = 72）⟹ 於 C ≥ 72（即 D ≥ 504）進入 ⟹ 唯一性破壞": {
+    "pass": true,
+    "detail": "72·7 = 504"
+  },
+  "E1 舊零假設係組合數（1/56）": {
+    "pass": true,
+    "detail": "1.79%"
+  },
+  "E2 新零假設係計數軸（D 均勻於 [1,840]）⟹ P = 78/840 = 9.29%": {
+    "pass": true,
+    "detail": "9.29%"
+  },
+  "E3 新值較舊值**更保守**（更大）⟹ 方向誠實（唔係修細）": {
+    "pass": true,
+    "detail": "9.29% > 1.786%"
+  },
+  "F1 窗口機核（A1）": {
+    "pass": true,
+    "detail": ""
+  },
+  "F2 觀測貼下緣（D2）": {
+    "pass": true,
+    "detail": ""
+  },
+  "F3 可證偽預測（D4）": {
+    "pass": true,
+    "detail": ""
+  },
+  "F4 look-elsewhere 重估（E2 ∧ E3）": {
+    "pass": true,
+    "detail": ""
+  },
+  "_summary": {
+    "pass": 16,
+    "fail": 0
+  },
+  "_verdict": {
+    "unique_window_C": [
+      60,
+      71
+    ],
+    "unique_window_D": [
+      420,
+      497
+    ],
+    "B_independence": "holds for all B >= 3",
+    "competitor": "{3,4,6} at C >= 72 (D >= 504)",
+    "look_elsewhere": {
+      "old": "1/56 = 1.79% (combinatorial, wrong null)",
+      "new": "78/840 = 9.29% (counting axis, uniform assumed)"
+    }
+  }
+}
