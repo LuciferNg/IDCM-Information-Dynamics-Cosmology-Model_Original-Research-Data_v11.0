@@ -16,7 +16,7 @@ source:  調律者 2026-12-10「開新M…從M50開始，保留M46-M49號碼作�
 ## §一 狀態：**已推至 R56（partial）—— 殘留 A／B 雙閉：檔名規則單一化 ＋ v10 資產量化 1 bit**
 
 ```
-腳本 65（canon 63＋lib 1＋audit 1）｜docs 118｜data 63 json（＋2 txt）｜logs 63（canon 63；審計輪另計 11）
+腳本 65（canon 63＋lib 1＋audit 1）｜docs 119｜data 63 json（＋2 txt）｜logs 63（canon 63；審計輪另計 11）
 621 checks ＝ 620 PASS ＋ 1 FAIL
 ★ run10（base11）：mismatch vs backup = []
 register：M50 = partial / partial（六十一次收案）

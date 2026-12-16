@@ -1910,7 +1910,7 @@ D3 🟡 skill idcm-audit-verify 已達 100,000 字上限 ⟹ 新通則只能落 
 
 ```
 判    🟡 partial（結構完結；數字來源封閉；v10 資產 1 bit；R42 恢復；R58 撤銷）
-交付  scripts 65 支（canon 63＋lib 1＋audit 1）｜docs 118 份｜data 63 json（＋2 txt）｜logs 63（canon）
+交付  scripts 65 支（canon 63＋lib 1＋audit 1）｜docs 119 份｜data 63 json（＋2 txt）｜logs 63（canon）
       checks 621（含 R59 之 13；唯一 FAIL = 03 Z1）
 ★ 殘留：🔴 03 Z1 永久 FAIL｜🟡 E 已答 partial（M53）｜🟡 O-R59-1（軸秩之 invariant 表述）
      ｜🟡 R38／R39 之限定（Z₂ 條件／座標值）｜🟡 R45 CP 判準已更正
@@ -1943,7 +1943,7 @@ C1 → 🔴 M52 之 B⁻¹Y 判別式 no-go：未重算；惟其「R42 取錯方
 ## 十六 · 現行水位（live；本節為四件套之唯一水位來源，禁在歷史收案區塊改數）
 
 ```
-canon 63｜docs 118｜data 63 json（＋2 txt）｜logs 63（canon；審計輪另計）｜scripts 65（含 lib／audit）
+canon 63｜docs 119｜data 63 json（＋2 txt）｜logs 63（canon；審計輪另計）｜scripts 65（含 lib／audit）
 621 checks ＝ 620 PASS ＋ 1 FAIL（唯一 FAIL = 03 之 Z1 自掃）
 最新審計：run16（base15）mismatch vs backup = []
 ★ 規則：水位只改本節（定點），歷史區塊之數字凍結於其時代
