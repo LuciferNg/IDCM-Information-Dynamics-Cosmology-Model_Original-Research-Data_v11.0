@@ -3,7 +3,7 @@
   {
    "tag": "§1-a 掃描完成",
    "status": "PASS",
-   "detail": "167 處"
+   "detail": "175 處"
   },
   {
    "tag": "§3 安裝點唯一（字面列表 ＋ if/elif 硬編碼；全 corpus 僅此一類）",
@@ -12,12 +12,12 @@
   }
  ],
  "counts": {
-  "L": 119,
+  "L": 127,
   "W": 11,
   "P": 24,
   "E": 13
  },
- "total": 167,
+ "total": 175,
  "install_points": [
   "IDCM-v9.0--W-Field-Lattice/04_extended_verify.py:259",
   "IDCM-v9.0--W-Field-Lattice/12_dirac_lattice_verify.py:213",

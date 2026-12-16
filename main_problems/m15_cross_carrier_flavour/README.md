@@ -257,7 +257,7 @@ L2 78 keys｜L3 90/90（13/13 doc、零豁免）｜audit 13/13 PASS（FAIL 0、W
 
 ## 目錄
 
-檔案數：docs/（31 份）｜scripts/（35 支）｜data/（run logs ＋ JSON）
+檔案數：docs/（32 份）｜scripts/（36 支）｜data/（run logs ＋ JSON）
 
 ```
 m15_cross_carrier_flavour/
@@ -468,4 +468,11 @@ Q4 `m_ρ(n)` 表之其他用途
 > ```
 >
 > `docs/33`：跨載體供給 1.585 bit vs 需求 8.9773 bit（缺口 7.3923）；T-A12 三腿自核；對稱選出入已封路線。
+> ## 🟢 水位（2026-12-16）
+>
+> ```
+> L1 33/33｜L2 218 keys｜L3 179/179｜audit 18/18（FAIL 0、WARN 0）
+> ```
+>
+> `docs/34`：A₅ 軌道族 (N, L, min dev) = (7, 3.2188758, 0.702682) ⟹ 譜域上限判死；`25 = d₅²` 接受、H1 保留。
 

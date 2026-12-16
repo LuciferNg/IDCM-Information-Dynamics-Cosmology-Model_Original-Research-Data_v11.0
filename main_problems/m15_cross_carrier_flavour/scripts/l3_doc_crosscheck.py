@@ -409,6 +409,11 @@ check_ctx("33_bits_and_grading_nogo.md", "B1 = log2 504 =", "B1", l2["B1_bits"],
 check_ctx("33_bits_and_grading_nogo.md", "log2 3 =", "供給 log2 3", l2["supply_bits"], 2e-3, 6)
 check_ctx("33_bits_and_grading_nogo.md", "缺口 = 7.3923174", "缺口", l2["deficit_bits"], 2e-3, 8)
 check_ctx("33_bits_and_grading_nogo.md", "10 個 ℤ₃", "Sylow-3 = 10", l2["n_sylow3"], 2e-3, 8)
+say("")
+say("§13y  docs/34 — A5 軌道族與 25 身份")
+check_ctx("34_a5_orbital_family_and_25_identity.md", "N（相異比值數，含倒數）= **7**", "N = 7", l2["orb_N"], 2e-3, 8)
+check_ctx("34_a5_orbital_family_and_25_identity.md", "ln 25 = **3.2188758**", "L = ln 25", l2["orb_L"], 2e-3, 8)
+check_ctx("34_a5_orbital_family_and_25_identity.md", "**0.702682**", "min dev", l2["orb_min_dev"], 2e-3, 12)
 
 say("§14  豁免：無（全部 12 份 doc 均納入 L3；判準凍結文件 01／判詞文件 07 以錨點上下文核）")
 

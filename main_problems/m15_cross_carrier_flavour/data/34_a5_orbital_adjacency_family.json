@@ -1,0 +1,28 @@
+{
+ "family": "A5 regular action orbital adjacency matrices (5 classes)",
+ "N_ratios": 7,
+ "N_ratios_ge1": 4,
+ "ratio_values_ge1": [
+  1.0,
+  1.854102,
+  4.0,
+  5.0
+ ],
+ "L_log_span": 3.2188758248682006,
+ "min_dev": 0.7026823286584198,
+ "min_dev_target": "tau/mu",
+ "max_ratio": 5.0,
+ "min_target": 16.817029332426184,
+ "criterion_n": 42,
+ "criterion_rhs": 66536.6171550879,
+ "spectra_max_diff": 1.1546319456101628e-14,
+ "four_phi": 6.472135955,
+ "four_phi_prime": -2.472135955,
+ "four_phi_prime_abs": 2.472135955,
+ "not_produced_examples": [
+  "2.618033989",
+  "4.854101966"
+ ],
+ "checks_pass": 16,
+ "checks_fail": 0
+}

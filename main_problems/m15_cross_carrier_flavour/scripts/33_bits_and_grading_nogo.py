@@ -43,9 +43,13 @@ chk("E1 B1 不含任何載體參數（無 44、88、90、N_d）",
     all(str(x) not in str(N_REL) for x in (44, 88, 90)), "504 之定義只用 9")
 ratio = mp.mpf("337945.90") / mp.mpf("784.96")
 B2 = mp.log(ratio) / mp.log(2)
-chk("E1 B2 = log2(337945.90/784.96)，真值 8.749958；M40 報 8.7499 屬**截斷**（四捨五入應為 8.7500）",
-    abs(B2 - mp.mpf("8.7499")) < mp.mpf("1e-4") and abs(B2 - mp.mpf("8.7500")) < mp.mpf("1e-4"),
-    f"B2 = {mp.nstr(B2, 8)}, 比值 = {mp.nstr(ratio, 8)}, 4dp 捨入 = {mp.nstr(B2, 5)}")
+B2_precise = mp.log(mp.mpf("337945.899889") / mp.mpf("784.964664")) / mp.log(2)
+chk("E1 B2（對方全精度輸入）= 8.74994888459 ⟹ 4dp = 8.7499（第 5 位 = 4），M40 原本正確",
+    abs(B2_precise - mp.mpf("8.74994888")) < mp.mpf("1e-8") and int(float(B2_precise) * 100000) % 10 == 4,
+    f"B2 = {mp.nstr(B2_precise, 12)}, 5th digit = {int(float(B2_precise)*100000)%10}")
+chk("E1 本 O 早前用四捨五入輸入（784.964664→784.96）得 8.74995746，偏高 8.57e−6 ⟹ 該『應為 8.7500』之說法**錯**（已更正）",
+    abs(B2 - B2_precise - mp.mpf("8.57e-6")) < mp.mpf("1e-7"),
+    f"差 = {mp.nstr(B2 - B2_precise, 6)}")
 chk("E1 B1 > B2（較強下界）", B1 > B2, f"{mp.nstr(B1,6)} > {mp.nstr(B2,6)}")
 
 # ── E2 本 O 之供給量
@@ -109,6 +113,10 @@ payload = {
     "factored_504": f"{N_FLAV}*{N_FLAV-1}*{N_FLAV-2}",
     "B1_bits": float(B1),
     "B2_bits": float(B2),
+    "B2_precise": float(B2_precise),
+    "B2_input_num": "337945.899889",
+    "B2_input_den": "784.964664",
+    "B2_ratio_precise": 430.52627,
     "supply_bits_log2_3": float(SUPPLY),
     "deficit_bits": float(GAP),
     "hom_z44_z3": n_hom(44),

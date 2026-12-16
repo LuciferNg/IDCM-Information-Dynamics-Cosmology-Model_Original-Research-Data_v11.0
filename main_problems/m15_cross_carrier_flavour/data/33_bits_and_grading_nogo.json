@@ -3,6 +3,10 @@
  "factored_504": "9*8*7",
  "B1_bits": 8.977279923499916,
  "B2_bits": 8.749957457106152,
+ "B2_precise": 8.749948884590811,
+ "B2_input_num": "337945.899889",
+ "B2_input_den": "784.964664",
+ "B2_ratio_precise": 430.52627,
  "supply_bits_log2_3": 1.584962500721156,
  "deficit_bits": 7.392317422778761,
  "hom_z44_z3": 1,
@@ -12,6 +16,6 @@
  "conductor_5_div_90": true,
  "conductor_5_div_88": false,
  "carriers_5_div_N": 35,
- "checks_pass": 26,
+ "checks_pass": 27,
  "checks_fail": 0
 }

@@ -194,4 +194,5 @@ L2／L3 為必跑閘（`idcm-audit-verify` §2.4）；`final_result.md` 只在�
 - **最終封定（2026-12-01）**：L1 30/30｜L2 203 keys｜L3 168/168｜audit 18/18（FAIL 0、WARN 0）。N5 閉（範數類代數必然）；`scripts/31` 21/21、`docs/30 §7`。
 - **水位（入向第三批後，2026-12-04）**：L1 31/31｜L2 208 keys｜L3 172/172｜audit 18/18（FAIL 0、WARN 0）。`scripts/32` 21/21；`docs/32`。
 - **水位（入向第四批後，2026-12-10）**：L1 32/32｜L2 215 keys｜L3 176/176｜audit 18/18（FAIL 0、WARN 0）。`scripts/33` 26/26；`docs/33`。
+- **水位（2026-12-16）**：L1 33/33｜L2 218 keys｜L3 179/179｜audit 18/18（FAIL 0、WARN 0）。`scripts/34` 16/16；`docs/34`。
 

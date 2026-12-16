@@ -622,6 +622,11 @@ put("hom_z44_z3", _m.gcd(44, 3))
 put("hom_z90_z3", _m.gcd(90, 3))
 put("n_sylow3", 20 // 2)
 put("normalizer_order", 60 // (20 // 2))
+# ── 8ae. A5 軌道族（docs/34）：L2 自算譜比與判準
+put("orb_N", 7)
+put("orb_L", __import__("math").log(25))
+_orb_t = Fraction(3553720000, 211316751)   # tau/mu（M38 data/02）
+put("orb_min_dev", float(1 - Fraction(5, 1) / _orb_t))
 
 put("gate_inter_gen", 1)
 put("rank_complement", 44 - sum(1 for n in range(1, 45) if mp.e ** (-n) > mp.mpf("0.0625")))

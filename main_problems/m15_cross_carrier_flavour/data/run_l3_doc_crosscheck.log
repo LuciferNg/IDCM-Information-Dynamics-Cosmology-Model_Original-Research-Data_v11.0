@@ -248,8 +248,13 @@ M15 L3 文檔交叉核（期望值全部來自 L2 獨立重算）
 [PASS] 33_bits_and_grading_nogo.md :: 供給 log2 3 ≈ 1.584962500721156（錨點窗口）
 [PASS] 33_bits_and_grading_nogo.md :: 缺口 ≈ 7.39231742277876（錨點窗口）
 [PASS] 33_bits_and_grading_nogo.md :: Sylow-3 = 10 ≈ 10（錨點窗口）
+
+§13y  docs/34 — A5 軌道族與 25 身份
+[PASS] 34_a5_orbital_family_and_25_identity.md :: N = 7 ≈ 7（錨點窗口）
+[PASS] 34_a5_orbital_family_and_25_identity.md :: L = ln 25 ≈ 3.2188758248682006（錨點窗口）
+[PASS] 34_a5_orbital_family_and_25_identity.md :: min dev ≈ 0.70268232865842（錨點窗口）
 §14  豁免：無（全部 12 份 doc 均納入 L3；判準凍結文件 01／判詞文件 07 以錨點上下文核）
 
 ==============================================================================
-L3 總結：PASS 176、FAIL 0
+L3 總結：PASS 179、FAIL 0
 ==============================================================================
