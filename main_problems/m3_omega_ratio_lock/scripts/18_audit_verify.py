@@ -134,6 +134,16 @@ _def_strs = [nd.value for nd in _ast.walk(_ast.parse((SCRIPTS/"l2_independent_ve
              if isinstance(nd, _ast.Constant) and isinstance(nd.value, str) and "docs/" in nd.value]
 chk("L2 不以程式方式讀 docs（注釋／docstring 不計）", not _def_strs, f"{_def_strs[:3]}")
 
+print("\n§A18 殘留清單同步（README 開放項 vs final_result 殘留表）")
+_rd_txt = (ROOT/"README.md").read_text(encoding="utf-8")
+_fr_txt = (ROOT/"final_result.md").read_text(encoding="utf-8")
+_line = [l for l in _rd_txt.splitlines() if l.startswith("開放項")]
+_rd_codes = set(re.findall(r"R\d+", _line[0])) if _line else set()
+_fr_codes = set(re.findall(r"\*\*(R\d+)\*\*", _fr_txt))
+chk("README 開放項集 == final_result 殘留表集",
+    bool(_rd_codes) and _rd_codes == _fr_codes,
+    f"README {sorted(_rd_codes)} vs final_result {sorted(_fr_codes)}")
+
 print("\n§A9 四件套")
 four = ["01_problem_record.md", "SESSION_START.md", "README.md", "final_result.md"]
 exist = [f for f in four if (ROOT/f).exists()]

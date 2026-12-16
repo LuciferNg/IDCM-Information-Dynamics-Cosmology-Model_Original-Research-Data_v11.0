@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# M3 全鏈 driver：L1（25 支）→ L2 → L3 → audit 20（A1–A17）
+# M3 全鏈 driver：L1（26 支）→ L2 → L3 → audit 20（A1–A17）
 # 用法：bash scripts/run_chain.sh [--run]   （預設 dry-run）
 set -u
 cd "$(dirname "$0")/.."
@@ -41,6 +41,7 @@ run 23_round23.out 23_round23_residual_final.py
 run 24_round24.out 24_round24_joint_likelihood.py
 run 25_round25.out 25_round25_handoff_projection.py
 run 26_round26.out 26_round26_m16_m61_handoff.py
+run 27_round27.out 27_round27_r9_three_layer.py
 
 if [ "$DO" = "--run" ]; then
   echo "== L2"; $PY scripts/l2_independent_verify.py > data/run_l2_independent_verify.log 2>&1 || exit 1

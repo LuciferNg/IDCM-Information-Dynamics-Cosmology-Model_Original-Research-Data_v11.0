@@ -235,6 +235,15 @@
    "pass": true
   },
   {
+   "doc": "27_round27_r9_three_layer.md",
+   "label": "Σ = 60",
+   "key": "sixty_from_sig",
+   "expected": "60",
+   "nearest": 60.0,
+   "dev": 0.0,
+   "pass": true
+  },
+  {
    "doc": "final_result.md",
    "label": "E_sync = 61.5",
    "key": "E_sync",
@@ -501,6 +510,10 @@
    1,
    1
   ],
+  "27_round27_r9_three_layer.md": [
+   1,
+   1
+  ],
   "final_result.md": [
    2,
    2
@@ -535,7 +548,7 @@
   ]
  },
  "pass": true,
- "docs_on_disk": 26,
- "docs_with_claim": 27,
+ "docs_on_disk": 27,
+ "docs_with_claim": 28,
  "docs_missing_claim": []
 }
