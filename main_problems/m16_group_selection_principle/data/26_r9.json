@@ -1,0 +1,207 @@
+{
+ "B0": 4,
+ "secA": [
+  {
+   "B": 3,
+   "modes": 7,
+   "distinct": 7,
+   "reflection": true,
+   "nonzero": 6,
+   "orbits": 4,
+   "interior": 5,
+   "L_candidates": {
+    "interior": 5,
+    "nonzero": 6,
+    "orbits": 4
+   }
+  },
+  {
+   "B": 4,
+   "modes": 9,
+   "distinct": 9,
+   "reflection": true,
+   "nonzero": 8,
+   "orbits": 5,
+   "interior": 7,
+   "L_candidates": {
+    "interior": 7,
+    "nonzero": 8,
+    "orbits": 5
+   }
+  },
+  {
+   "B": 5,
+   "modes": 11,
+   "distinct": 11,
+   "reflection": true,
+   "nonzero": 10,
+   "orbits": 6,
+   "interior": 9,
+   "L_candidates": {
+    "interior": 9,
+    "nonzero": 10,
+    "orbits": 6
+   }
+  },
+  {
+   "B": 6,
+   "modes": 13,
+   "distinct": 13,
+   "reflection": true,
+   "nonzero": 12,
+   "orbits": 7,
+   "interior": 11,
+   "L_candidates": {
+    "interior": 11,
+    "nonzero": 12,
+    "orbits": 7
+   }
+  },
+  {
+   "B": 7,
+   "modes": 15,
+   "distinct": 15,
+   "reflection": true,
+   "nonzero": 14,
+   "orbits": 8,
+   "interior": 13,
+   "L_candidates": {
+    "interior": 13,
+    "nonzero": 14,
+    "orbits": 8
+   }
+  },
+  {
+   "B": 8,
+   "modes": 17,
+   "distinct": 17,
+   "reflection": true,
+   "nonzero": 16,
+   "orbits": 9,
+   "interior": 15,
+   "L_candidates": {
+    "interior": 15,
+    "nonzero": 16,
+    "orbits": 9
+   }
+  }
+ ],
+ "compat": {
+  "interior": {
+   "L": 7,
+   "G": 60,
+   "integral": true,
+   "tuples": [
+    [
+     3,
+     4,
+     5
+    ]
+   ],
+   "unique": true,
+   "hit": [
+    [
+     3,
+     4,
+     5
+    ]
+   ]
+  },
+  "nonzero": {
+   "L": 8,
+   "G": null,
+   "integral": false,
+   "tuples": null,
+   "unique": null
+  },
+  "orbits": {
+   "L": 5,
+   "G": 84,
+   "integral": true,
+   "tuples": [
+    [
+     3,
+     4,
+     5
+    ],
+    [
+     3,
+     4,
+     6
+    ],
+    [
+     3,
+     4,
+     7
+    ]
+   ],
+   "unique": false,
+   "hit": [
+    [
+     3,
+     4,
+     7
+    ]
+   ]
+  }
+ },
+ "win": [
+  60,
+  71
+ ],
+ "priors": {
+  "71": [
+   12,
+   71
+  ],
+  "120": [
+   1,
+   10
+  ],
+  "420": [
+   1,
+   35
+  ],
+  "840": [
+   1,
+   70
+  ]
+ },
+ "minprod": {
+  "2": null,
+  "3": 60,
+  "4": 120,
+  "5": 720,
+  "6": 5040,
+  "7": 40320,
+  "8": null
+ },
+ "win_k": {
+  "2": null,
+  "3": [
+   60,
+   71
+  ],
+  "4": [
+   120,
+   143
+  ],
+  "5": null,
+  "6": null,
+  "7": null,
+  "8": null
+ },
+ "kmax": {
+  "60": 3,
+  "120": 4,
+  "200": 4
+ },
+ "verdict": [
+  "D1 「7」= 內部模 n=1..2B−1（2B−1）；非零模 8、反射軌道 5 於 D=420 之整數性／唯一性下被逐出。",
+  "D2 ⟹ L₄ = 2B−1 由 (D=420 整除 ∧ C=60 唯一) 反逼；docs/20 E4 之上游命題由「假設」升為「判據必要條件」。",
+  "D3 注意：此為對 P4（預測三讀皆相容）失敗之後驗分析，標記 後驗（預註冊容許，見 USER 規範）。",
+  "D4 look-elsewhere：結構量 = 窗 [60,71] 與端點（60 = ∏{3,4,5}、72 = ∏{3,4,6}）；概率 = prior 函數（1.4%–16.9%）。",
+  "D5 ⟹ docs/24 之 9.29% 降為「prior-粗穩特例」；報告須改寫為窗＋prior 表，禁止單引 9.29% 作顯著性。",
+  "D6 k 窗 = [min∏_k, 次小∏ − 1]；k_max 隨 C 單調 ⟹ cap 判據對任意 C 有通式，非 [60,71] 特例。"
+ ]
+}

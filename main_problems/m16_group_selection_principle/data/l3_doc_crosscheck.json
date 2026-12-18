@@ -335,6 +335,46 @@
     "pass": true,
     "detail": "exp=119 best=119.0 rel=0.000e+00 tol=5e-03"
   },
+  "27_r9_results.md :: 內部模 = 2B−1 = 7": {
+    "pass": true,
+    "detail": "exp=7 best=7.0 rel=0.000e+00 tol=5e-03"
+  },
+  "27_r9_results.md :: 非零模 = 2B = 8": {
+    "pass": true,
+    "detail": "exp=8 best=8.0 rel=0.000e+00 tol=5e-03"
+  },
+  "27_r9_results.md :: 反射軌道 = B+1 = 5": {
+    "pass": true,
+    "detail": "exp=5 best=5.0 rel=0.000e+00 tol=5e-03"
+  },
+  "27_r9_results.md :: C 窗下端 60": {
+    "pass": true,
+    "detail": "exp=60 best=60.0 rel=0.000e+00 tol=5e-03"
+  },
+  "27_r9_results.md :: C 窗上端 71": {
+    "pass": true,
+    "detail": "exp=71 best=71.0 rel=0.000e+00 tol=5e-03"
+  },
+  "27_r9_results.md :: 次小 ∏ = 72": {
+    "pass": true,
+    "detail": "exp=72 best=72.0 rel=0.000e+00 tol=5e-03"
+  },
+  "27_r9_results.md :: k_max(60) = 3": {
+    "pass": true,
+    "detail": "exp=3 best=3.0 rel=0.000e+00 tol=5e-03"
+  },
+  "27_r9_results.md :: k_max(120) = 4": {
+    "pass": true,
+    "detail": "exp=4 best=4.0 rel=0.000e+00 tol=5e-03"
+  },
+  "27_r9_results.md :: P(C~U[1,120]) = 10.00%": {
+    "pass": true,
+    "detail": "exp=10 best=10.0 rel=0.000e+00 tol=1e-04"
+  },
+  "27_r9_results.md :: P(C~U[1,840]) = 1.4286%": {
+    "pass": true,
+    "detail": "exp=1.428571429 best=1.4286 rel=2.000e-05 tol=5e-04"
+  },
   "01_r5_and_arithmetic_reduction.md 命中 5/5": {
     "pass": true,
     "detail": "100.0%"
@@ -419,12 +459,16 @@
     "pass": true,
     "detail": "100.0%"
   },
+  "27_r9_results.md 命中 10/10": {
+    "pass": true,
+    "detail": "100.0%"
+  },
   "N1 期望值+1 在文中無匹配（負控制）": {
     "pass": true,
     "detail": "命中 0"
   },
   "_summary": {
-    "checks": 106,
+    "checks": 117,
     "fail": 0,
     "docs": {
       "docs/01_r5_and_arithmetic_reduction.md": {
@@ -510,6 +554,10 @@
       "docs/25_ob3_member_count_derivation.md": {
         "claims": 3,
         "hit": 3
+      },
+      "docs/27_r9_results.md": {
+        "claims": 10,
+        "hit": 10
       }
     }
   }

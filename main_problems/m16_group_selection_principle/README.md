@@ -191,3 +191,12 @@ bash scripts/gap_setup.sh && bash scripts/run_chain.sh
 期望：L1 28/28 ｜ L2 18/18 ｜ L3 106/106 ｜ audit 36/36 ｜ CHAIN_EXIT=0
 ```
 
+## R9 加固輪（2026-12-16）
+
+```
+docs/26_prereg_round9.md     預註冊（13 條預測，計算前凍結）
+docs/27_r9_results.md        結果：11/13 命中、2 條失敗照實記
+scripts/26_r9_rung_and_caxis.py   22/22 PASS
+L₂ = 2B−1 由判據反逼；look-elsewhere 9.29% 降為 prior 特例；k 窗通式 [min∏_k, 次小∏−1]
+```
+

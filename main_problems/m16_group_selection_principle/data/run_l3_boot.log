@@ -86,6 +86,16 @@
 [PASS] 25_ob3_member_count_derivation.md :: 四度最小積 120  |  exp=120 best=120.0 rel=0.000e+00 tol=5e-03
 [PASS] 25_ob3_member_count_derivation.md :: 21 對  |  exp=21 best=21.0 rel=0.000e+00 tol=5e-03
 [PASS] 25_ob3_member_count_derivation.md :: k=3 之 C 上界 119  |  exp=119 best=119.0 rel=0.000e+00 tol=5e-03
+[PASS] 27_r9_results.md :: 內部模 = 2B−1 = 7  |  exp=7 best=7.0 rel=0.000e+00 tol=5e-03
+[PASS] 27_r9_results.md :: 非零模 = 2B = 8  |  exp=8 best=8.0 rel=0.000e+00 tol=5e-03
+[PASS] 27_r9_results.md :: 反射軌道 = B+1 = 5  |  exp=5 best=5.0 rel=0.000e+00 tol=5e-03
+[PASS] 27_r9_results.md :: C 窗下端 60  |  exp=60 best=60.0 rel=0.000e+00 tol=5e-03
+[PASS] 27_r9_results.md :: C 窗上端 71  |  exp=71 best=71.0 rel=0.000e+00 tol=5e-03
+[PASS] 27_r9_results.md :: 次小 ∏ = 72  |  exp=72 best=72.0 rel=0.000e+00 tol=5e-03
+[PASS] 27_r9_results.md :: k_max(60) = 3  |  exp=3 best=3.0 rel=0.000e+00 tol=5e-03
+[PASS] 27_r9_results.md :: k_max(120) = 4  |  exp=4 best=4.0 rel=0.000e+00 tol=5e-03
+[PASS] 27_r9_results.md :: P(C~U[1,120]) = 10.00%  |  exp=10 best=10.0 rel=0.000e+00 tol=1e-04
+[PASS] 27_r9_results.md :: P(C~U[1,840]) = 1.4286%  |  exp=1.428571429 best=1.4286 rel=2.000e-05 tol=5e-04
 
 ==============================================================================
 §2 逐檔命中率（須 100%）
@@ -111,6 +121,7 @@
 [PASS] 23_ob4_spectrum_load_bearing.md 命中 2/2  |  100.0%
 [PASS] 24_ob3_family_count_window.md 命中 4/4  |  100.0%
 [PASS] 25_ob3_member_count_derivation.md 命中 3/3  |  100.0%
+[PASS] 27_r9_results.md 命中 10/10  |  100.0%
 
 ==============================================================================
 §3 負控制（期望值 +1 必須 FAIL）
@@ -120,7 +131,7 @@
 ==============================================================================
 §4 匯總
 ==============================================================================
-檢查項 = 106，FAIL = 0
+檢查項 = 117，FAIL = 0
 
 寫出: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m16_group_selection_principle/data/l3_doc_crosscheck.json
 寫出: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m16_group_selection_principle/data/run_l3.log

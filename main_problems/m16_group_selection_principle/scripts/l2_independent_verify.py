@@ -397,6 +397,45 @@ IDENTITIES = [
 ]
 
 
+# ══════════════════════════════════════════════════════════════
+# ③″ DERIVE（R9 加固輪；docs/26 預註冊 → docs/27 結果）
+#   自建枚舉（唔 import scripts/26、唔讀 docs）：rung 三讀計數、C 軸唯一窗、
+#   tie 臨界、prior 機率、k_max。判據同 docs/25 族：Σd² ≤ C ∧ ∏ ≥ Σd² ∧ ∏ ≤ C。
+# ══════════════════════════════════════════════════════════════
+def _adm9(t, C):
+    q = sum(x * x for x in t)
+    p = _prod(t)
+    return q <= C and p >= q and p <= C
+
+
+def _sols9(C, B):
+    out = []
+    for k in range(1, 2 * B + 1):
+        for c in itertools.combinations(range(2, 2 * B + 1), k):
+            if _adm9(c, C):
+                out.append((k, c))
+    return out
+
+
+def _prods9(B):
+    return sorted({_prod(c) for k in range(2, 2 * B + 1)
+                   for c in itertools.combinations(range(2, 2 * B + 1), k) if _adm9(c, 10 ** 9)})
+
+
+DERIVE.update({
+    "rung_interior": lambda I: mp.mpf(2 * int(I["B"]) - 1),
+    "rung_nonzero": lambda I: mp.mpf(2 * int(I["B"])),
+    "rung_orbits": lambda I: mp.mpf(int(I["B"]) + 1),
+    "c_win_lo": lambda I: mp.mpf(_prods9(int(I["B"]))[0]),
+    "c_tie_next": lambda I: mp.mpf(_prods9(int(I["B"]))[1]),
+    "c_win_hi": lambda I: mp.mpf(_prods9(int(I["B"]))[1] - 1),
+    "kmax_c60": lambda I: mp.mpf(max(k for k, _ in _sols9(60, int(I["B"])))),
+    "kmax_c120": lambda I: mp.mpf(max(k for k, _ in _sols9(120, int(I["B"])))),
+    "p_c120": lambda I: mp.mpf(12) / mp.mpf(120),
+    "p_c840": lambda I: mp.mpf(12) / mp.mpf(840),
+})
+
+
 def main():
     hdr("§0 輸入（原始量）")
     for k, v in INPUTS.items():

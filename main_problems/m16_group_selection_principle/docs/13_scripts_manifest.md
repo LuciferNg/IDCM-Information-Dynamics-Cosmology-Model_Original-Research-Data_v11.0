@@ -30,6 +30,7 @@
 | `23_ob4_spectrum_load_bearing.py` | `run_23.log`、`23_ob4.json` | `docs/23`（OB4 承重判定） |
 | `24_ob3_family_count_window.py` | `run_24.log`、`24_ob3.json` | `docs/24`（OB3 窗口預測） |
 | `25_ob3_member_count_derivation.py` | `run_25.log`、`25_ob3k.json` | `docs/25`（k=3 推論） |
+| `26_r9_rung_and_caxis.py` | `run_26.log`、`26_r9.json` | `docs/27`（R9：rung 三讀／C 窗／k 窗） |
 
 ## §2 GAP 掃描腳本（`data/gap/root`，版本釘見 `scripts/gap_setup.sh`）
 
@@ -89,3 +90,13 @@
      `l3_doc_crosscheck.py` 加 docs/11,15–25 claims；`10_audit_verify.py` 加 A13。
 ```
 
+```
+2026-12-16 R9 加固輪（預註冊 docs/26 → 結果 docs/27）：
+  新增支：scripts/26_r9_rung_and_caxis.py（22/22 PASS；CORE_PY 38 支、L1 雙跑 29 支）
+  新增 docs：26_prereg_round9.md（凍結於計算前）、27_r9_results.md
+  L2：新增 §3″ 十鍵（rung_interior/nonzero/orbits、c_win_lo/hi、c_tie_next、kmax_c60/c120、p_c120/c840）
+      ⟹ derived keys 104 → 114；檢查仍 18，FAIL 0
+  L3：CLAIMS 加 docs/27 十條（含 scale=100 之兩個機率）⟹ 檢查 106 → 117／docs 21 → 22
+  audit：CORE_PY／PRODUCER 加 26；run_chain 加第 26 步；檢查仍 36
+  狀態：本輪零新輸入；OB12 仍 🔴（唯一缺口 = D=420 之絕對值）
+```

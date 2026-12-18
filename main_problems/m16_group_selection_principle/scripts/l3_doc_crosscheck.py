@@ -149,6 +149,17 @@ CLAIMS = [
     {"doc": "docs/25_ob3_member_count_derivation.md", "key": "ob_minprod4", "label": "四度最小積 120", "anchor": "120"},
     {"doc": "docs/25_ob3_member_count_derivation.md", "key": "ob_npairs", "label": "21 對", "anchor": "21 對"},
     {"doc": "docs/25_ob3_member_count_derivation.md", "key": "ob_k_hi", "label": "k=3 之 C 上界 119", "anchor": "119"},
+    # ── docs/27 R9 加固輪（預註冊 docs/26）
+    {"doc": "docs/27_r9_results.md", "key": "rung_interior", "label": "內部模 = 2B−1 = 7", "anchor": "內部模 n = 1"},
+    {"doc": "docs/27_r9_results.md", "key": "rung_nonzero", "label": "非零模 = 2B = 8", "anchor": "非零模"},
+    {"doc": "docs/27_r9_results.md", "key": "rung_orbits", "label": "反射軌道 = B+1 = 5", "anchor": "反射軌道（B+1）"},
+    {"doc": "docs/27_r9_results.md", "key": "c_win_lo", "label": "C 窗下端 60", "anchor": "窗下端"},
+    {"doc": "docs/27_r9_results.md", "key": "c_win_hi", "label": "C 窗上端 71", "anchor": "窗上端"},
+    {"doc": "docs/27_r9_results.md", "key": "c_tie_next", "label": "次小 ∏ = 72", "anchor": "次小 ∏"},
+    {"doc": "docs/27_r9_results.md", "key": "kmax_c60", "label": "k_max(60) = 3", "anchor": "k_max(60)"},
+    {"doc": "docs/27_r9_results.md", "key": "kmax_c120", "label": "k_max(120) = 4", "anchor": "k_max(120)"},
+    {"doc": "docs/27_r9_results.md", "key": "p_c120", "label": "P(C~U[1,120]) = 10.00%", "anchor": "12/120", "scale": 100},
+    {"doc": "docs/27_r9_results.md", "key": "p_c840", "label": "P(C~U[1,840]) = 1.4286%", "anchor": "12/840", "scale": 100},
 ]
 
 TOK = re.compile(r"(\d+(?:\.\d+)?)(?:[eE]([+\u2212-]?\d+))?")

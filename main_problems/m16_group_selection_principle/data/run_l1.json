@@ -1,7 +1,7 @@
 {
-  "pass": 28,
+  "pass": 29,
   "fail": 0,
-  "total": 28,
+  "total": 29,
   "detail": {
     "L1 py 01_arithmetic_reduction.py": {
       "pass": true,
@@ -86,6 +86,10 @@
     "L1 py 25_ob3_member_count_derivation.py": {
       "pass": true,
       "detail": "rc=0/0 bytes=2214 identical=True"
+    },
+    "L1 py 26_r9_rung_and_caxis.py": {
+      "pass": true,
+      "detail": "rc=0/0 bytes=3958 identical=True"
     },
     "L1 gap 00_gap_named_degrees.g": {
       "pass": true,

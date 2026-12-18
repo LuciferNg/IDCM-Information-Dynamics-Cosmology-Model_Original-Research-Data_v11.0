@@ -46,6 +46,7 @@ run data/run_22.log /usr/bin/python3 scripts/22_ob11_anchor_dissolution.py
 run data/run_23.log /usr/bin/python3 scripts/23_ob4_spectrum_load_bearing.py
 run data/run_24.log /usr/bin/python3 scripts/24_ob3_family_count_window.py
 run data/run_25.log /usr/bin/python3 scripts/25_ob3_member_count_derivation.py
+run data/run_26.log /usr/bin/python3 scripts/26_r9_rung_and_caxis.py
 run data/run_l1_boot.log /usr/bin/python3 scripts/11_l1_reproducibility.py
 
 # L2 獨立重推導

@@ -342,3 +342,17 @@ README.md              定位
 | 78 | 備份：register.py 改前已備 ~/.hermes/cache/scratch/pre_patch/register.py.20261216_151743.bak（sha256 86b5c5e2…） | pre_patch |
 ```
 
+### 附註（append-only，2026-12-16）：R9 加固輪（預註冊 → 結果）
+
+```
+| 序 | 事件 | 位置 |
+|:-:|:--|:--|
+| 79 | 預註冊 docs/26（13 條預測，計算前凍結；明示禁推 OB12） | docs/26_prereg_round9.md |
+| 80 | scripts/26 三節：rung 三讀、C 軸窗＋prior、k 窗通式；22/22 PASS | data/run_26.log、data/26_r9.json |
+| 81 | 結果：11/13 命中；P4「三讀皆相容」FAIL（實測只有內部模相容）、P8 落差範圍 FAIL（3.5×／7.0× vs 預寫 2.9–6.5×） | docs/27 §1 |
+| 82 | P4 失敗之副產物（標後驗）：L₄ = 2B−1 由「D=420 整除 ∧ C=60 唯一」反逼 ⟹ OB9 收窄 | docs/27 §2 |
+| 83 | look-elsewhere 改寫：結構量 = 窗 [60,71]＋端點；9.29% 降為 prior 特例（禁單引作顯著性） | docs/27 §3 |
+| 84 | k 窗通式 [min∏_k, 同 k 次小∏−1]；k_max(60)=3、k_max(120)=4；k=4 窗 [120,143] | docs/27 §4 |
+| 85 | L2 +§3″ 十鍵（104→114 keys）；L3 +docs/27 十條（106→117／22 docs）；audit CORE_PY/PRODUCER/run_chain 加 26 | scripts/l2、scripts/l3、scripts/10、scripts/run_chain.sh |
+```
+

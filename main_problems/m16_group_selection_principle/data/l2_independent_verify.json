@@ -1,7 +1,7 @@
 {
-  "D 全部 key 可推導（104 個）": {
+  "D 全部 key 可推導（114 個）": {
     "pass": true,
-    "detail": "104/104"
+    "detail": "114/114"
   },
   "I1 3·4·5 = 60 = N_d + B²": {
     "pass": true,
@@ -509,11 +509,51 @@
     "ob_A5xC2_order": {
       "float": 120.0,
       "str": "120.0"
+    },
+    "rung_interior": {
+      "float": 7.0,
+      "str": "7.0"
+    },
+    "rung_nonzero": {
+      "float": 8.0,
+      "str": "8.0"
+    },
+    "rung_orbits": {
+      "float": 5.0,
+      "str": "5.0"
+    },
+    "c_win_lo": {
+      "float": 60.0,
+      "str": "60.0"
+    },
+    "c_tie_next": {
+      "float": 72.0,
+      "str": "72.0"
+    },
+    "c_win_hi": {
+      "float": 71.0,
+      "str": "71.0"
+    },
+    "kmax_c60": {
+      "float": 3.0,
+      "str": "3.0"
+    },
+    "kmax_c120": {
+      "float": 4.0,
+      "str": "4.0"
+    },
+    "p_c120": {
+      "float": 0.1,
+      "str": "0.1"
+    },
+    "p_c840": {
+      "float": 0.014285714285714285,
+      "str": "0.01428571428571428571428571"
     }
   },
   "_summary": {
     "checks": 18,
     "fail": 0,
-    "n_derived": 104
+    "n_derived": 114
   }
 }
