@@ -160,6 +160,10 @@ CLAIMS = [
     {"doc": "docs/27_r9_results.md", "key": "kmax_c120", "label": "k_max(120) = 4", "anchor": "k_max(120)"},
     {"doc": "docs/27_r9_results.md", "key": "p_c120", "label": "P(C~U[1,120]) = 10.00%", "anchor": "12/120", "scale": 100},
     {"doc": "docs/27_r9_results.md", "key": "p_c840", "label": "P(C~U[1,840]) = 1.4286%", "anchor": "12/840", "scale": 100},
+    # ── docs/29 R10 OB12 可解性（預註冊 docs/28）
+    {"doc": "docs/29_r10_results.md", "key": "rep420_mul", "label": "420 乘法表示恰 1 種", "anchor": "恰 1 種"},
+    {"doc": "docs/29_r10_results.md", "key": "cov_mult_400_440", "label": "乘法族覆蓋 14.6%", "anchor": "14.6%", "scale": 100},
+    {"doc": "docs/29_r10_results.md", "key": "cov_add_400_440", "label": "加法族覆蓋 100%", "anchor": "100%", "scale": 100},
 ]
 
 TOK = re.compile(r"(\d+(?:\.\d+)?)(?:[eE]([+\u2212-]?\d+))?")

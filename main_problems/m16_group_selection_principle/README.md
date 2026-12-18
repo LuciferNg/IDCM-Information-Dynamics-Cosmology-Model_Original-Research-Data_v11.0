@@ -200,3 +200,14 @@ scripts/26_r9_rung_and_caxis.py   22/22 PASS
 L₂ = 2B−1 由判據反逼；look-elsewhere 9.29% 降為 prior 特例；k 窗通式 [min∏_k, 次小∏−1]
 ```
 
+## R10 OB12 可解性判定（2026-12-16）
+
+```
+docs/28_prereg_round10.md    預註冊（P1–P6，計算前凍結）
+docs/29_r10_results.md       結果：事實 6/6；預測 3 HIT／2 MISS（P2 覆蓋 14.6% ≪ 60%）
+scripts/27_ob12_representability.py
+
+判：OB12 = 🟡 arithmetic-only —— 420 = N_gen·B·F₅·L₄ 唯一（選擇性 ~7:1）但無扇區對應
+禁區：禁以 3·4·5·7 作導出來源；禁加法湊數（覆蓋 100%，零鑑別力）
+```
+

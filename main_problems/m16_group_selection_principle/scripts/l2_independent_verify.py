@@ -435,6 +435,45 @@ DERIVE.update({
     "p_c840": lambda I: mp.mpf(12) / mp.mpf(840),
 })
 
+# ══════════════════════════════════════════════════════════════
+# ③‴ DERIVE（R10：OB12 可解性；docs/28 預註冊 → docs/29 結果）
+#   S = 結構常數集（docs/28 §2）；乘法族／加法族覆蓋率、420 之表示數
+# ══════════════════════════════════════════════════════════════
+S10 = [2, 3, 4, 5, 7, 8, 9, 11, 16, 22, 34, 44, 88, 90, 123, 1496]
+
+
+def _mprod(vals, kmax=4):
+    out = {}
+    for k in range(1, kmax + 1):
+        for c in itertools.combinations_with_replacement(sorted(vals), k):
+            p = _prod(c)
+            out.setdefault(p, []).append(c)
+    return out
+
+
+def _cov_set(prods, lo=400, hi=440):
+    return sum(1 for n in range(lo, hi + 1) if n in prods), hi - lo + 1
+
+
+def _add_cov(lo=400, hi=440):
+    P = _mprod(S10, 4)
+    base = {x for x in list(S10) + list(P.keys()) if x <= hi}
+    hits = set()
+    for k in (1, 2, 3):
+        for c in itertools.combinations_with_replacement(sorted(base), k):
+            s = sum(c)
+            if lo <= s <= hi:
+                hits.add(s)
+    return len(hits), hi - lo + 1
+
+
+DERIVE.update({
+    "rep420_mul": lambda I: mp.mpf(len(_mprod(S10, 4).get(420, []))),
+    "rep420_no5": lambda I: mp.mpf(len(_mprod([x for x in S10 if x != 5], 4).get(420, []))),
+    "cov_mult_400_440": lambda I: mp.mpf(_cov_set(_mprod(S10, 4))[0]) / mp.mpf(41),
+    "cov_add_400_440": lambda I: mp.mpf(_add_cov()[0]) / mp.mpf(41),
+})
+
 
 def main():
     hdr("§0 輸入（原始量）")

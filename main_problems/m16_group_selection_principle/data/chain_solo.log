@@ -1,4 +1,4 @@
-START 05:26:03 r9
+START 05:44:23 r10
 ── bash scripts/gap_setup.sh → data/run_gap_setup.log ──
 ── bash scripts/gap_run.sh scripts/00_gap_named_degrees.g → data/run_00_named_degrees.log ──
 ── bash scripts/gap_run.sh scripts/02c_order_counts.g → data/order_counts.txt ──
@@ -16,11 +16,12 @@ START 05:26:03 r9
 ── /usr/bin/python3 scripts/24_ob3_family_count_window.py → data/run_24.log ──
 ── /usr/bin/python3 scripts/25_ob3_member_count_derivation.py → data/run_25.log ──
 ── /usr/bin/python3 scripts/26_r9_rung_and_caxis.py → data/run_26.log ──
+── /usr/bin/python3 scripts/27_ob12_representability.py → data/run_27.log ──
 ── /usr/bin/python3 scripts/11_l1_reproducibility.py → data/run_l1_boot.log ──
 ── /usr/bin/python3 scripts/l2_independent_verify.py → data/run_l2_boot.log ──
 ── /usr/bin/python3 scripts/l3_doc_crosscheck.py → data/run_l3_boot.log ──
 ── /usr/bin/python3 scripts/10_audit_verify.py → data/run_audit_boot.log ──
 ── 摘要 ──
-L1 29/29 ｜ L2 18/18 ｜ L3 117/117 ｜ audit 36/36
+L1 30/30 ｜ L2 18/18 ｜ L3 121/121 ｜ audit 36/36
 done (dry=0)
 CHAIN_EXIT=0

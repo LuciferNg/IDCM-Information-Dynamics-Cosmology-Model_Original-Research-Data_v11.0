@@ -58,7 +58,7 @@ CORE_PY = ["01_arithmetic_reduction.py", "03_variants_and_lookelsewhere.py",
            "07_variational_axiom_attack.py", "08_mf1prime_mf2_attack.py",
            "09_mf1prime_dissolution.py", "12_m18_faithfulness_adjudication.py",
            "13_m3_sigma_convention.py", "14_m3_non_enumerative_uniqueness.py",
-           "15_na5_potential_symmetry.py", "16_ob8_w_representation.py", "17_premise_weakening.py", "18_ob1_identification_scope.py", "19_ob10_mean_and_balance.py", "20_ob9_deep_count_window.py", "21_band_structure_derivation.py", "22_ob11_anchor_dissolution.py", "23_ob4_spectrum_load_bearing.py", "24_ob3_family_count_window.py", "25_ob3_member_count_derivation.py", "26_r9_rung_and_caxis.py"]
+           "15_na5_potential_symmetry.py", "16_ob8_w_representation.py", "17_premise_weakening.py", "18_ob1_identification_scope.py", "19_ob10_mean_and_balance.py", "20_ob9_deep_count_window.py", "21_band_structure_derivation.py", "22_ob11_anchor_dissolution.py", "23_ob4_spectrum_load_bearing.py", "24_ob3_family_count_window.py", "25_ob3_member_count_derivation.py", "26_r9_rung_and_caxis.py", "27_ob12_representability.py"]
 CORE_G = ["00_gap_named_degrees.g", "02_gap_full_scan.g", "02c_order_counts.g",
           "04_gap_alternative_principles.g", "12_gap_m18_facts.g",
           "14_gap_m3_uniqueness.g", "15_gap_a5_12points.g"]
@@ -172,6 +172,8 @@ def main():
                 "run_25.log": "25_ob3_member_count_derivation.py",
                 "run_26.log": "26_r9_rung_and_caxis.py",
                 "26_r9.json": "26_r9_rung_and_caxis.py",
+                "run_27.log": "27_ob12_representability.py",
+                "27_ob12.json": "27_ob12_representability.py",
                 "l2_independent_verify.json": "l2_independent_verify.py",
                 "l3_doc_crosscheck.json": "l3_doc_crosscheck.py"}
     orphan = [k for k in PRODUCER if not (DATA / k).exists()]

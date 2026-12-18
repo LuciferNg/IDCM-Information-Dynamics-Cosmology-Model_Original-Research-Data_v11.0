@@ -31,6 +31,7 @@
 | `24_ob3_family_count_window.py` | `run_24.log`、`24_ob3.json` | `docs/24`（OB3 窗口預測） |
 | `25_ob3_member_count_derivation.py` | `run_25.log`、`25_ob3k.json` | `docs/25`（k=3 推論） |
 | `26_r9_rung_and_caxis.py` | `run_26.log`、`26_r9.json` | `docs/27`（R9：rung 三讀／C 窗／k 窗） |
+| `27_ob12_representability.py` | `run_27.log`、`27_ob12.json` | `docs/29`（R10：OB12 可解性） |
 
 ## §2 GAP 掃描腳本（`data/gap/root`，版本釘見 `scripts/gap_setup.sh`）
 
@@ -99,4 +100,12 @@
   L3：CLAIMS 加 docs/27 十條（含 scale=100 之兩個機率）⟹ 檢查 106 → 117／docs 21 → 22
   audit：CORE_PY／PRODUCER 加 26；run_chain 加第 26 步；檢查仍 36
   狀態：本輪零新輸入；OB12 仍 🔴（唯一缺口 = D=420 之絕對值）
+```
+
+```
+2026-12-16 R10（OB12 可解性；預註冊 docs/28 → 結果 docs/29）：
+  scripts/27（事實 6/6；預測 3 HIT／2 MISS）⟹ CORE_PY 39 支、L1 雙跑 30 支
+  L2 §3‴ 四鍵（rep420_mul／rep420_no5／cov_mult_400_440／cov_add_400_440）⟹ keys 114 → 118
+  L3 +docs/29 三條 ⟹ 檢查 117 → 121／docs 22 → 23
+  判：OB12 🟡 arithmetic-only；禁區新增兩條（禁 3·4·5·7 作導出、禁加法湊數）
 ```

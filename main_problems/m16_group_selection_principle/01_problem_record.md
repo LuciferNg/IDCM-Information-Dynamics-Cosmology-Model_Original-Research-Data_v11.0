@@ -356,3 +356,15 @@ README.md              定位
 | 85 | L2 +§3″ 十鍵（104→114 keys）；L3 +docs/27 十條（106→117／22 docs）；audit CORE_PY/PRODUCER/run_chain 加 26 | scripts/l2、scripts/l3、scripts/10、scripts/run_chain.sh |
 ```
 
+### 附註（append-only，2026-12-16）：R10 OB12 可解性判定
+
+```
+| 序 | 事件 | 位置 |
+|:-:|:--|:--|
+| 86 | 預註冊 docs/28：S 集凍結（16 常數，禁 60／12／41／420）、P1–P6 | docs/28 |
+| 87 | scripts/27：乘法族／加法族覆蓋、420 表示數；事實 6/6 PASS、預測 3 HIT／2 MISS | data/run_27.log、data/27_ob12.json |
+| 88 | P2 MISS（覆蓋 14.6% vs 預寫 ≥60%）⟹ 方向相反：唯一分解具選擇性（~7:1），no-go 失效 | docs/29 §1 |
+| 89 | 判：OB12 🟡 arithmetic-only（420 = 3·4·5·7，4 扇區無一識別；F₅ 無算子身份） | docs/29 §4 |
+| 90 | 禁區新增：禁 3·4·5·7 作導出來源；禁加法湊數（41/41 = 100% 覆蓋） | docs/29 §4、docs/09 §9 |
+```
+

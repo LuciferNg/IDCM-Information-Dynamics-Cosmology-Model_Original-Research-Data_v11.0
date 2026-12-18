@@ -375,6 +375,18 @@
     "pass": true,
     "detail": "exp=1.428571429 best=1.4286 rel=2.000e-05 tol=5e-04"
   },
+  "29_r10_results.md :: 420 乘法表示恰 1 種": {
+    "pass": true,
+    "detail": "exp=1 best=1.0 rel=0.000e+00 tol=5e-03"
+  },
+  "29_r10_results.md :: 乘法族覆蓋 14.6%": {
+    "pass": true,
+    "detail": "exp=14.63414634 best=14.6 rel=2.333e-03 tol=5e-03"
+  },
+  "29_r10_results.md :: 加法族覆蓋 100%": {
+    "pass": true,
+    "detail": "exp=100 best=100.0 rel=0.000e+00 tol=5e-03"
+  },
   "01_r5_and_arithmetic_reduction.md 命中 5/5": {
     "pass": true,
     "detail": "100.0%"
@@ -463,12 +475,16 @@
     "pass": true,
     "detail": "100.0%"
   },
+  "29_r10_results.md 命中 3/3": {
+    "pass": true,
+    "detail": "100.0%"
+  },
   "N1 期望值+1 在文中無匹配（負控制）": {
     "pass": true,
     "detail": "命中 0"
   },
   "_summary": {
-    "checks": 117,
+    "checks": 121,
     "fail": 0,
     "docs": {
       "docs/01_r5_and_arithmetic_reduction.md": {
@@ -558,6 +574,10 @@
       "docs/27_r9_results.md": {
         "claims": 10,
         "hit": 10
+      },
+      "docs/29_r10_results.md": {
+        "claims": 3,
+        "hit": 3
       }
     }
   }
