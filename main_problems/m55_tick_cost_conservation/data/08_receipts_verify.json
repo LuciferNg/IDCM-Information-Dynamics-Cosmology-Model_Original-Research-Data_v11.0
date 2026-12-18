@@ -1,0 +1,148 @@
+{
+  "script": "08_receipts_verify",
+  "mp_dps": 40,
+  "M30": {
+    "log10_MPl_over_M0": 20.641056767448255,
+    "log10_sup_reach": 2.894850107189208,
+    "gap_dex": 17.74620666025905
+  },
+  "M56": {
+    "my_rel_residual_V": 4.394928562621234e-05,
+    "their_rel_residual": 1.37e-05
+  },
+  "M16": {
+    "k_sigma_log2_1_over_eps_hits": 0,
+    "verdict": "誤引 —— M16 之 k = 度集基數（k=3），非預算成本"
+  },
+  "TZ1": {
+    "ruling": "模型 A 撤回（非結構）；模型 B 唯一 ⟹ 透支 33 = 11/30 為定論",
+    "n_pass": 1.4634146341463414,
+    "tau_deco": 2,
+    "deficit_pass": 0.5365853658536586,
+    "measurable_consequence": "∅"
+  },
+  "checks": [
+    {
+      "tag": "R1.1 log10(M_Pl/M₀) = 20.6411",
+      "pass": true,
+      "detail": "20.641057"
+    },
+    {
+      "tag": "R1.2 log10(sup reach 784.9646644) = 2.8949",
+      "pass": true,
+      "detail": "2.894850"
+    },
+    {
+      "tag": "R1.3 gap = 20.6411 − 2.8949 = 17.7462",
+      "pass": true,
+      "detail": "17.746207"
+    },
+    {
+      "tag": "R1.4 M30 之『二錨比 μ ≡ M₀/M_Pl 非第三輸入』與我方 V6.3 一致",
+      "pass": true,
+      "detail": "我方：有量綱輸入 2（M_Pl≡ω_ring｜M₀）；無量綱未知 1（μ）"
+    },
+    {
+      "tag": "R1.5 (b)『須新算子類』與 M59 容量定理相容（可達 2.895 dex ≪ 需 20.641 dex）",
+      "pass": true,
+      "detail": "差 17.75 dex"
+    },
+    {
+      "tag": "R2.1 我方 V3.2 相對殘差 = 4.38e−5",
+      "pass": true,
+      "detail": "4.395e-05"
+    },
+    {
+      "tag": "R2.2 與 M56 之 1.37e−5 同量級（比值 < 10）",
+      "pass": true,
+      "detail": "ratio = 3.21"
+    },
+    {
+      "tag": "R2.3 判詞一致：『一個計數（V_Λ）、兩條缺口（N_CC｜N_O38）』",
+      "pass": true,
+      "detail": "M56 docs/12_sector_map；我方 docs/05 §3"
+    },
+    {
+      "tag": "R2.4 類別判定一致：真空→條件式閉環／質量→S；錨=G→B（單位）",
+      "pass": true,
+      "detail": "M56 記 A2／S／B；我方 ZZ5／ZZ6"
+    },
+    {
+      "tag": "R3.1 tick 係單位非生成元 —— 雙方一致",
+      "pass": true,
+      "detail": "M6 docs/26：T3 真因 = 記賬 3 位小數；docs/24 §2 #5 不變"
+    },
+    {
+      "tag": "R3.2 我方 T9 之結論不受影響",
+      "pass": true,
+      "detail": "T9.3/T9.4 仍立"
+    },
+    {
+      "tag": "R4.1 M16 樹內無 `k = Σlog₂(1/ε)` 之定義（正則掃描）",
+      "pass": true,
+      "detail": "hits=0 []"
+    },
+    {
+      "tag": "R4.2 M16 之 k 屬【度集基數／家族成員數】（docs/25、docs/27 存在）",
+      "pass": true,
+      "detail": "matched files = 2"
+    },
+    {
+      "tag": "R4.3 ⟹ M55 記錄中『M16 k = Σlog₂(1/ε)』係誤引，須 append 更正",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "R5.1 模型 A（1 bit/讀）之來源已撤回 ⟹ 唔可再作『結構模型 A/B 二義』",
+      "pass": true,
+      "detail": "一般信息下限（非 IDCM 結構）"
+    },
+    {
+      "tag": "R5.2 模型 B 為唯一有結構來源之成本模型",
+      "pass": true,
+      "detail": "E_sync/88 = 123/88（M54／O222，結構給出）"
+    },
+    {
+      "tag": "R5.3 全掃成本 = 123 bit > Σγ = 90 ⟹ 透支 33",
+      "pass": true,
+      "detail": "sweep = 123"
+    },
+    {
+      "tag": "R5.4 透支比 = 33/90 = 11/30 = 36.67%",
+      "pass": true,
+      "detail": "36.6667%"
+    },
+    {
+      "tag": "R5.5 可資助 pass = 60/41 = 1.4634 < τ_deco = 2 ⟹ 缺 22/41 pass",
+      "pass": true,
+      "detail": "1.463415"
+    },
+    {
+      "tag": "R5.6 ⟹ 二義性【解除】：判詞由『兩模型相反』升為『唯一結構模型 ⟹ 透支為定論』",
+      "pass": true,
+      "detail": "判 (b) 不變，腿 2 由二義改為定論"
+    },
+    {
+      "tag": "R5.7 可測後果：∅（與 TC5 一致 —— 率層不可表示）",
+      "pass": true,
+      "detail": "M16 要求之『可測後果』我方如實報：無"
+    },
+    {
+      "tag": "R6.1 E_sync = 44×123/88 = 123/2 已用作模型 B 之單位",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "R6.2 τ_deco = 2 pass 已用作預算充分性判據",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "R6.3 一 pass = ⟨W⟩² 係形式恆等（非獨立交叉驗證）—— 已在 docs/02 §2 標明",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "pass": 24,
+  "total": 24
+}
