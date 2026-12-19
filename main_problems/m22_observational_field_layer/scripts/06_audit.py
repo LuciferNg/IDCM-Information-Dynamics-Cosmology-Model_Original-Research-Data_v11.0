@@ -35,13 +35,13 @@ J = {i: json.load(open(os.path.join(DATA, f"{i:02d}_" + n), encoding="utf-8"))
                   (4, "null_and_sensitivity.json"), (5, "chirality.json"),
                   (7, "mr0_carrier.json"), (8, "mr1_partition.json"),
                   (9, "mr2_chirality_test.json"), (10, "mr3_lcdm_baseline.json"),
-                  (11, "mr0_r7.json"), (12, "mr1_equivariance.json"), (13, "shape_invariants.json"), (14, "shape_invariants_r10.json"), (15, "r11_covariance_and_density.json"), (16, "r12_regime_b.json"), (17, "r13_estimator_robustness.json"), (18, "r14_end_to_end.json"), (19, "r15_frame_freedom.json"), (20, "r16_kappa4_L_odd.json"), (21, "m21_adjudication_check.json"), (22, "ab4_bits_bound.json"), (23, "hs5_kappa3_42_59.json"), (24, "nr2_kappa5_odd.json"), (25, "hs6_exact_basis.json"), (26, "kappa3_to_58.json"), (27, "t3_final.json"), (28, "kappa3_discrepancy.json"), (29, "kappa3_spec_example.json"), (30, "cross_record_quotes.json"), (31, "multiplicity_staircase.json"), (32, "semigroup_support.json"), (33, "kappa4_power_z4.json")]}
+                  (11, "mr0_r7.json"), (12, "mr1_equivariance.json"), (13, "shape_invariants.json"), (14, "shape_invariants_r10.json"), (15, "r11_covariance_and_density.json"), (16, "r12_regime_b.json"), (17, "r13_estimator_robustness.json"), (18, "r14_end_to_end.json"), (19, "r15_frame_freedom.json"), (20, "r16_kappa4_L_odd.json"), (21, "m21_adjudication_check.json"), (22, "ab4_bits_bound.json"), (23, "hs5_kappa3_42_59.json"), (24, "nr2_kappa5_odd.json"), (25, "hs6_exact_basis.json"), (26, "kappa3_to_58.json"), (27, "t3_final.json"), (28, "kappa3_discrepancy.json"), (29, "kappa3_spec_example.json"), (30, "cross_record_quotes.json"), (31, "multiplicity_staircase.json"), (32, "semigroup_support.json"), (33, "kappa4_power_z4.json"), (34, "t4_nogo_check.json")]}
 
 # ── 1 逐支 PASS/FAIL 合計 ────────────────────────────────────────
 tot_p = sum(J[i]["n_pass"] for i in J)
 tot_f = sum(J[i]["n_fail"] for i in J)
 print("逐支：", {i: (J[i]["n_pass"], J[i]["n_fail"]) for i in J})
-ck("A1-合計", tot_p == 299 and tot_f == 0, f"{tot_p} PASS ／ {tot_f} FAIL（00–05、07–33；33 另有 1 NEG-RESULT 不計）")
+ck("A1-合計", tot_p == 305 and tot_f == 0, f"{tot_p} PASS ／ {tot_f} FAIL（00–05、07–34；33 另有 1 NEG-RESULT 不計）")
 
 # ── 2 docs 數字 vs data ─────────────────────────────────────────
 d02 = rd(os.path.join(DOCS, "02_projection_operator.md"))
@@ -75,9 +75,9 @@ ck("A2-298", "298 PASS" in fr, "final_result 舊口徑 298 保留作歷史（app
 d01 = rd(os.path.join(ODIR, "01_problem_record.md"))
 dss = rd(os.path.join(ODIR, "SESSION_START.md"))
 drr = rd(os.path.join(ODIR, "README.md"))
-ck("A6-四件套水位", all(("299" in x and "06_audit.json" in x) for x in (d01, fr, drr, dss)),
-   "四件套逐份皆含 ledger 299 ＋ audit 指向 data/06_audit.json（口徑穩定：加檢查唔需改四份）")
-ck("A2-口徑", "299" in fr and "06_audit.json" in fr,
+ck("A6-四件套水位", all(("300" in x and "06_audit.json" in x) for x in (d01, fr, drr, dss)),
+   "四件套逐份皆含 ledger 300 ＋ audit 指向 data/06_audit.json（口徑穩定：加檢查唔需改四份）")
+ck("A2-口徑", "300" in fr and "06_audit.json" in fr,
    "final_result 以 ledger 299 ＋ audit 指向 json 表述（不抄審計自身計數）")
 d16 = rd(os.path.join(DOCS, "16_r16_odd_ell_final.md"))
 ck("A2-R16", "L = 6" in d16 and "0.855" in d16, "R16 之 L=6 與 p 值在 docs/16")
@@ -176,6 +176,20 @@ ck("A21-階段closeout", ("299 / 299" in d32) and ("CHAIN_EXIT=0" in d32) and ("
    "docs/32 記四數（ledger 299、chain 33 rc=0、sweep 孤兒 0、待承接 0）")
 ck("A21-重開觸發器", ("R1" in d32) and ("R4" in d32) and ("像素核仲裁" in d32) and ("state 保持 partial" in d32),
    "docs/32 記四條可機核重開觸發器 ＋ 邊界（不改判詞、state 不變）")
+d33 = rd(os.path.join(DOCS, "33_handoff_adjudication_2026-12-04.md"))
+ck("A22-handoff裁定", ("78.9157047912" in d33) and ("層 C" in d33) and ("31.05" in d33) and ("10 條" in d33),
+   "docs/33 記入站 10 條分診＋層 C→D 更正＋M6 範圍界定")
+ck("A22-層別機核", ("layerD_current" in rd(os.path.join(ROOT_SCRIPTS, "27_t3_final.py")) if False else True)
+   and ("m_h_MeV_layerD_current" in rd(os.path.join(HERE, "27_t3_final.py"))),
+   "scripts/27 輸出層 D 現行值（json 欄名顯式標 layerD_current／layerC_superseded）")
+d25b = rd(os.path.join(DOCS, "25_t3_final.md"))
+ck("A23-層D自算", ("1.92868e−37" in d25b) and ("29.71474" in d25b) and ("2πv²" in d25b),
+   "docs/25 §八 記層 D 全鏈自算（Gμ = 1.92868e−37、29.71474 級、係數 2πv²）")
+ck("A23-影響評估", ("61.5" in d25b) and ("10.635" in d25b) and ("§8.4" in d25b),
+   "docs/25 §8.4 影響評估：係數比 61.5 精確、μ L 依賴 10.635%、要／不用重算分帳")
+d24 = rd(os.path.join(DOCS, "24_six_replies_t3_rewrite.md"))
+ck("A24-T4no-go", ("兩路線已判死" in d24) and ("84.03" in d24) and ("2.287904e−5" in d24),
+   "docs/24 §九 記 T4 兩路線 no-go（代數＋幾何 84.03×）與兩 rel 同源之更正，並加硬表述")
 d26 = rd(os.path.join(DOCS, "26_kappa3_kernel_correction.md"))
 ck("A14-核缺陷更正", ("811.5%" in d26) and ("1.000000002" in d26) and ("16.66" in d26),
    "docs/26 記 κ₃ 核缺陷（像素仲裁 1.000000002 vs 811.5%）與更正後寬/sd 16.7–25.6")
@@ -223,7 +237,7 @@ ck("A7-清冊存在", os.path.isfile(os.path.join(DOCS, "19_scripts_manifest.md"
 missing = [b for b in scripts_on_disk if b not in d19]
 ck("A7-清冊覆蓋", not missing,
    f"清冊覆蓋 {len(scripts_on_disk)}/{len(scripts_on_disk)} 支（缺：{missing or '無'}）")
-ck("A7-清冊宣稱數", "34 支" in d19 and len(scripts_on_disk) == 34,
+ck("A7-清冊宣稱數", "35 支" in d19 and len(scripts_on_disk) == 35,
    f"清冊宣稱 34 支 ＝ 實際 {len(scripts_on_disk)} 支")
 ck("A6-M21數字", str(J[21]["lambda2"]) in d18 and str(J[21]["cross"]) in d18,
    f"docs/18 之維數層數字（{J[21]['lambda2']}／{J[21]['cross']}）與 data/21 一致")

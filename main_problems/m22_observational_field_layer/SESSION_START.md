@@ -147,7 +147,9 @@ audit（scripts/06）= 見 data/06_audit.json 之 own_checks／result_line（不
 交付：M17（三項新結果）、M21（收訖 ×2）、M28（認我方錯 ＋ 採納其層級更正）｜incoming 29／待承接 0
 殘留：域內 0｜域外 4（B1 ⚫／B2 ⚫／σ²_16 🔴／T3b 🔴）｜新開放 0
 詳 docs/31_eight_step_closeout.md
-```2026-12-03  八步收尾（第二輪）：全鏈 33 支 rc=0、CHAIN_EXIT=0；三項判據／確定性缺陷定位修正
+```
+
+2026-12-03  八步收尾（第二輪）：全鏈 33 支 rc=0、CHAIN_EXIT=0；三項判據／確定性缺陷定位修正
             （M6 字面斷言／1 Mpc 米-fm／01 耗時欄）；交付 M17 三項新結果、M21 收訖 ×2、M28 認錯＋採納層級更正；
             incoming 29／待承接 0；ledger 299（見 §本輪水位節）；trace_sweep 孤兒 0；docs/31 立
 
@@ -173,4 +175,44 @@ audit（scripts/06）= 見 data/06_audit.json 之 own_checks／result_line（不
   ✗ 把結構項改寫成物理標籤（Higgs／W 一類）
   ✗ 由觀測反推 v11 常數
 commit c135ba6（內容主體）｜詳 docs/32_stage_closeout.md
+```
+
+
+---
+
+## §水位（2026-12-04 handoff 裁定輪；append-only）
+
+```
+ledger = **300 PASS / 0 FAIL**（scripts/27 新增 V13-LayerD現行）｜audit（scripts/06）判詞見 data/06_audit.json
+trace_sweep 孤兒 0（576 tokens／37 檔）｜data/30 引述 43 條
+handoff：入站待承接 10 → **1**（餘 1 = M21 之終端回執，其明寫「無需再回」，register 無 terminal 旗標）
+判詞淨變動 0；機核 ＋1（V13）；文檔更正 3 處（docs/25 §一標記＋§七、docs/24 §八、docs/21 §十）＋圍欄修復 1
+詳 docs/33_handoff_adjudication_2026-12-04.md
+```
+
+2026-12-04  handoff 裁定：待承接 10 → 1（餘 = M21 終端回執）；M31 層 C→D 更正（docs/25 §七 ＋ scripts/27 V13）、
+            M6 投影範圍（docs/24 §八）、SESSION_START 圍欄修復；ledger 300／audit 見 json／孤兒 0；判詞淨變動 0
+
+
+---
+
+## §水位（2026-12-04 層 D 全鏈自算；append-only）
+
+```
+ledger = 301 PASS / 0 FAIL（scripts/27 加 V14-層D全鏈自算）｜audit 判詞見 data/06_audit.json
+層 D 自算：ξ = 2.50047796 fm｜Gμ = 1.92868e−37｜低 29.71474 級｜係數 2πv²/2πM₀² = ⟨W⟩² = 61.5 精確
+判詞淨變動 0；live 位置修正 2（docs/27 T3b 行、README docs/25 行）
+詳 docs/25 §八 ＋ docs/33 §九
+```
+
+
+---
+
+## §水位（2026-12-20 T4 no-go 機核；append-only）
+
+```
+ledger = 305 PASS / 0 FAIL（scripts/34 新增 4 檢）｜audit 判詞見 data/06_audit.json
+T4：`(1−π/44)` 兩路線判死（代數＋幾何 84.03×）⟹ 表述加硬為「兩路線已判死，需新原理」；範圍語不變
+判詞淨變動 0；支數 34 → 35
+詳 docs/24 §九 ＋ docs/33 §十
 ```

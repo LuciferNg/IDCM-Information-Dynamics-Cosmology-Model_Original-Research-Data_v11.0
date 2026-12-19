@@ -268,3 +268,40 @@ commit = c135ba6
 重開條件：R1 ℓ>58 基底需求｜R2 M28 層級再更正｜R3 新三線性統計量（須附像素核）｜R4 M17 新似然
 水位：ledger 299／0｜audit 見 data/06_audit.json｜孤兒 0｜待承接 0
 ```
+
+
+---
+
+## §水位（2026-12-04 handoff 裁定輪；append-only）
+
+```
+ledger = **300 PASS / 0 FAIL**（scripts/27 新增 V13-LayerD現行）｜audit（scripts/06）判詞見 data/06_audit.json
+trace_sweep 孤兒 0（576 tokens／37 檔）｜data/30 引述 43 條
+handoff：入站待承接 10 → **1**（餘 1 = M21 之終端回執，其明寫「無需再回」，register 無 terminal 旗標）
+判詞淨變動 0；機核 ＋1（V13）；文檔更正 3 處（docs/25 §一標記＋§七、docs/24 §八、docs/21 §十）＋圍欄修復 1
+詳 docs/33_handoff_adjudication_2026-12-04.md
+```
+
+
+---
+
+## §水位（2026-12-04 層 D 全鏈自算；append-only）
+
+```
+ledger = 301 PASS / 0 FAIL（scripts/27 加 V14-層D全鏈自算）｜audit 判詞見 data/06_audit.json
+層 D 自算：ξ = 2.50047796 fm｜Gμ = 1.92868e−37｜低 29.71474 級｜係數 2πv²/2πM₀² = ⟨W⟩² = 61.5 精確
+判詞淨變動 0；live 位置修正 2（docs/27 T3b 行、README docs/25 行）
+詳 docs/25 §八 ＋ docs/33 §九
+```
+
+
+---
+
+## §水位（2026-12-20 T4 no-go 機核；append-only）
+
+```
+ledger = 305 PASS / 0 FAIL（scripts/34 新增 4 檢）｜audit 判詞見 data/06_audit.json
+T4：`(1−π/44)` 兩路線判死（代數＋幾何 84.03×）⟹ 表述加硬為「兩路線已判死，需新原理」；範圍語不變
+判詞淨變動 0；支數 34 → 35
+詳 docs/24 §九 ＋ docs/33 §十
+```

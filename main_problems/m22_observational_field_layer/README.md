@@ -63,7 +63,7 @@ v11 七層全部止於「結構常數」；M17 `§3` 三項輸入門（CQ2／CQ3
 | `docs/21_residuals_hs5_nr2.md` | 殘留清剿（一）：NR2 判死（宇稱禁區）／HS5 部分清（scripts/23 6/6、24 3/3）|
 | `docs/23_outbound_delivery.md` | 外部交付賬目（6 件：M21／M17×2／M6／M16／M28，逐件讀回）|
 | `docs/24_six_replies_t3_rewrite.md` | 六件回覆消化：T3 重寫（U(1) 弦）／B1·B2 永久封閉／κ₃ 至 ℓ=58 收官 |
-| `docs/25_t3_final.md` | T3 終局：域壁永久判死（相對 L_W）／環模已檢／弦不可測（31.51 量級）／g₄ ≡ Ω 恆等 |
+| `docs/25_t3_final.md` | T3 終局：域壁永久判死（相對 L_W）／環模已檢／弦不可測（**層 D：29.71 量級**）／g₄ ≡ Ω 恆等；§八 層 D 全鏈自算（係數比 = ⟨W⟩² = 61.5 精確）|
 | `docs/26_kappa3_kernel_correction.md` | κ₃ 核缺陷更正（像素仲裁 811.5%）：高 ℓ 區間無判別力、撤回 9.454σ；點預言 9/9 保留 |
 | `docs/27_residuals_final.md` | 殘留終局：域內 0／域外 4（皆已處置）；觀測通道全否證、結構層保留 |
 | `docs/28_multiplicity_staircase_theorem.md` | 多重度階梯定理 m_{ℓ+30}=m_ℓ+1（三界線 29／59／60 升為定理）|
@@ -71,6 +71,7 @@ v11 七層全部止於「結構常數」；M17 `§3` 三項輸入門（CQ2／CQ3
 | `docs/30_kappa4_z4_D_sealed.md` | κ₄^(6) 普查（ℓ≤58 全無力，max \|z\| 2.702）／ℤ₄ 不適用／𝒟 已封 |
 | `docs/31_eight_step_closeout.md` | 八步收尾（第二輪）：三缺陷定位（M6 字面／1 Mpc 單位／01 耗時欄）＋交付與殘留終局 |
 | `docs/32_stage_closeout.md` | **階段性 closeout**（state 保持 partial）：四數、逐項判詞表、域外四項、四條重開觸發器 |
+| `docs/33_handoff_adjudication_2026-12-04.md` | handoff 裁定：M31 層 C→D 更正（6 封同議題合一）、M6 投影範圍、S10 圍欄修復、M21 尊重不回 |
 | `docs/22_m17_inbound_na7_na8_na9_t3.md` | 入站 M17 三件：NA-7（基底/no-go）／NA-8·NA-9／T3 去偏 8.11% |
 | `scripts/00–05,07–20` | 重現閘／A₅＋𝒟／振幅 no-go／comb 統計／null／手性／MR0–MR3／R7–R16 |
 | `run_chain.sh` | 全鏈重跑（任一支非 0 即停）|
@@ -118,4 +119,41 @@ audit（scripts/06）= 見 data/06_audit.json 之 own_checks／result_line（不
 ```
 階段狀態（2026-12-03）：🟡 **推盡（state partial）**｜commit c135ba6｜內部殘留 0、域外 4 項皆有終局
 重開條件與禁令見 SESSION_START 末節「階段性 closeout」＋ docs/32_stage_closeout.md
+```
+
+
+---
+
+## §水位（2026-12-04 handoff 裁定輪；append-only）
+
+```
+ledger = **300 PASS / 0 FAIL**（scripts/27 新增 V13-LayerD現行）｜audit（scripts/06）判詞見 data/06_audit.json
+trace_sweep 孤兒 0（576 tokens／37 檔）｜data/30 引述 43 條
+handoff：入站待承接 10 → **1**（餘 1 = M21 之終端回執，其明寫「無需再回」，register 無 terminal 旗標）
+判詞淨變動 0；機核 ＋1（V13）；文檔更正 3 處（docs/25 §一標記＋§七、docs/24 §八、docs/21 §十）＋圍欄修復 1
+詳 docs/33_handoff_adjudication_2026-12-04.md
+```
+
+
+---
+
+## §水位（2026-12-04 層 D 全鏈自算；append-only）
+
+```
+ledger = 301 PASS / 0 FAIL（scripts/27 加 V14-層D全鏈自算）｜audit 判詞見 data/06_audit.json
+層 D 自算：ξ = 2.50047796 fm｜Gμ = 1.92868e−37｜低 29.71474 級｜係數 2πv²/2πM₀² = ⟨W⟩² = 61.5 精確
+判詞淨變動 0；live 位置修正 2（docs/27 T3b 行、README docs/25 行）
+詳 docs/25 §八 ＋ docs/33 §九
+```
+
+
+---
+
+## §水位（2026-12-20 T4 no-go 機核；append-only）
+
+```
+ledger = 305 PASS / 0 FAIL（scripts/34 新增 4 檢）｜audit 判詞見 data/06_audit.json
+T4：`(1−π/44)` 兩路線判死（代數＋幾何 84.03×）⟹ 表述加硬為「兩路線已判死，需新原理」；範圍語不變
+判詞淨變動 0；支數 34 → 35
+詳 docs/24 §九 ＋ docs/33 §十
 ```

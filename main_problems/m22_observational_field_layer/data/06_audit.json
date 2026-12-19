@@ -1,15 +1,15 @@
 {
  "script": "06_audit.py",
  "own_checks": {
-  "n_pass": 149,
-  "n_total": 149,
+  "n_pass": 156,
+  "n_total": 156,
   "n_fail": 0
  },
  "checks": [
   {
    "tag": "A1-合計",
    "pass": true,
-   "detail": "299 PASS ／ 0 FAIL（00–05、07–33；33 另有 1 NEG-RESULT 不計）"
+   "detail": "305 PASS ／ 0 FAIL（00–05、07–34；33 另有 1 NEG-RESULT 不計）"
   },
   {
    "tag": "A2-𝒟",
@@ -79,7 +79,7 @@
   {
    "tag": "A6-四件套水位",
    "pass": true,
-   "detail": "四件套逐份皆含 ledger 299 ＋ audit 指向 data/06_audit.json（口徑穩定：加檢查唔需改四份）"
+   "detail": "四件套逐份皆含 ledger 300 ＋ audit 指向 data/06_audit.json（口徑穩定：加檢查唔需改四份）"
   },
   {
    "tag": "A2-口徑",
@@ -284,7 +284,7 @@
   {
    "tag": "A3-圍欄 17_numeric_provenance.md",
    "pass": true,
-   "detail": "14 個 ```"
+   "detail": "16 個 ```"
   },
   {
    "tag": "A3-U+FFFD 17_numeric_provenance.md",
@@ -304,7 +304,7 @@
   {
    "tag": "A3-圍欄 19_scripts_manifest.md",
    "pass": true,
-   "detail": "10 個 ```"
+   "detail": "12 個 ```"
   },
   {
    "tag": "A3-U+FFFD 19_scripts_manifest.md",
@@ -324,7 +324,7 @@
   {
    "tag": "A3-圍欄 21_residuals_hs5_nr2.md",
    "pass": true,
-   "detail": "18 個 ```"
+   "detail": "22 個 ```"
   },
   {
    "tag": "A3-U+FFFD 21_residuals_hs5_nr2.md",
@@ -354,7 +354,7 @@
   {
    "tag": "A3-圍欄 24_six_replies_t3_rewrite.md",
    "pass": true,
-   "detail": "20 個 ```"
+   "detail": "30 個 ```"
   },
   {
    "tag": "A3-U+FFFD 24_six_replies_t3_rewrite.md",
@@ -364,7 +364,7 @@
   {
    "tag": "A3-圍欄 25_t3_final.md",
    "pass": true,
-   "detail": "22 個 ```"
+   "detail": "32 個 ```"
   },
   {
    "tag": "A3-U+FFFD 25_t3_final.md",
@@ -442,9 +442,19 @@
    "detail": "無替換字元"
   },
   {
+   "tag": "A3-圍欄 33_handoff_adjudication_2026-12-04.md",
+   "pass": true,
+   "detail": "18 個 ```"
+  },
+  {
+   "tag": "A3-U+FFFD 33_handoff_adjudication_2026-12-04.md",
+   "pass": true,
+   "detail": "無替換字元"
+  },
+  {
    "tag": "A3-圍欄 final_result.md",
    "pass": true,
-   "detail": "30 個 ```"
+   "detail": "36 個 ```"
   },
   {
    "tag": "A3-U+FFFD final_result.md",
@@ -454,7 +464,7 @@
   {
    "tag": "A3-圍欄 README.md",
    "pass": true,
-   "detail": "6 個 ```"
+   "detail": "12 個 ```"
   },
   {
    "tag": "A3-U+FFFD README.md",
@@ -464,7 +474,7 @@
   {
    "tag": "A3-圍欄 01_problem_record.md",
    "pass": true,
-   "detail": "58 個 ```"
+   "detail": "68 個 ```"
   },
   {
    "tag": "A3-U+FFFD 01_problem_record.md",
@@ -474,7 +484,7 @@
   {
    "tag": "A3-圍欄 SESSION_START.md",
    "pass": true,
-   "detail": "12 個 ```"
+   "detail": "18 個 ```"
   },
   {
    "tag": "A3-U+FFFD SESSION_START.md",
@@ -574,7 +584,7 @@
   {
    "tag": "A15-引述登記",
    "pass": true,
-   "detail": "data/30 登記 40 條跨記錄引述值（全部 rederived=False）⟹ trace_sweep 孤兒歸零"
+   "detail": "data/30 登記 47 條跨記錄引述值（全部 rederived=False）⟹ trace_sweep 孤兒歸零"
   },
   {
    "tag": "A15-溯源歸零",
@@ -645,6 +655,31 @@
    "tag": "A21-重開觸發器",
    "pass": true,
    "detail": "docs/32 記四條可機核重開觸發器 ＋ 邊界（不改判詞、state 不變）"
+  },
+  {
+   "tag": "A22-handoff裁定",
+   "pass": true,
+   "detail": "docs/33 記入站 10 條分診＋層 C→D 更正＋M6 範圍界定"
+  },
+  {
+   "tag": "A22-層別機核",
+   "pass": true,
+   "detail": "scripts/27 輸出層 D 現行值（json 欄名顯式標 layerD_current／layerC_superseded）"
+  },
+  {
+   "tag": "A23-層D自算",
+   "pass": true,
+   "detail": "docs/25 §八 記層 D 全鏈自算（Gμ = 1.92868e−37、29.71474 級、係數 2πv²）"
+  },
+  {
+   "tag": "A23-影響評估",
+   "pass": true,
+   "detail": "docs/25 §8.4 影響評估：係數比 61.5 精確、μ L 依賴 10.635%、要／不用重算分帳"
+  },
+  {
+   "tag": "A24-T4no-go",
+   "pass": true,
+   "detail": "docs/24 §九 記 T4 兩路線 no-go（代數＋幾何 84.03×）與兩 rel 同源之更正，並加硬表述"
   },
   {
    "tag": "A14-核缺陷更正",
@@ -734,17 +769,17 @@
   {
    "tag": "A7-清冊存在",
    "pass": true,
-   "detail": "docs/19 清冊存在；磁碟上正典腳本 34 支"
+   "detail": "docs/19 清冊存在；磁碟上正典腳本 35 支"
   },
   {
    "tag": "A7-清冊覆蓋",
    "pass": true,
-   "detail": "清冊覆蓋 34/34 支（缺：無）"
+   "detail": "清冊覆蓋 35/35 支（缺：無）"
   },
   {
    "tag": "A7-清冊宣稱數",
    "pass": true,
-   "detail": "清冊宣稱 34 支 ＝ 實際 34 支"
+   "detail": "清冊宣稱 34 支 ＝ 實際 35 支"
   },
   {
    "tag": "A6-M21數字",

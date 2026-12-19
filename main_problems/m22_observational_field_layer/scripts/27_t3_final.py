@@ -95,8 +95,11 @@ ck("V7-Ω_Λ兩值", abs(diff) < mpf("1e-4"),
 # ---------- V8～V10：弦張力 ----------
 M0 = mpf("27.900915")                # MeV（已註冊；M28 用 2πM₀² = 4891.2151 MeV² 可反核）
 hbar_c = mpf("197.3269804")          # MeV·fm
-m_h = 4 * M0 / msqrt(123)
+m_h = 4 * M0 / msqrt(123)          # 層 C（歷史）：2026-12-03T03:03 M28 之判詞
 xi = hbar_c / m_h
+# 層 D（M28 裁定 R2，2026-12-03T18:55 起為現行）：m_h = √8·M₀；因層 C 令 μ² = γ_(N_d/2) = 2 失效而作廢
+m_h_D = msqrt(8) * M0
+xi_D = hbar_c / m_h_D
 coef = 2 * MP_PI * M0 ** 2
 L_ring_fm = mpf("8.0071e41")         # fm（M28 交付值）
 MPC_M = mpf("3.0856775814913673e22")       # 1 Mpc in **米**（權威值）
@@ -110,12 +113,20 @@ Gmu_ring = mu_ring / M_Pl_MeV ** 2
 Gmu_mpc = mu_mpc / M_Pl_MeV ** 2
 orders = log(mpf("1e-7") / Gmu_ring) / log(10)
 print(f"   m_h = {mp.nstr(m_h,10)} MeV｜ξ = {mp.nstr(xi,10)} fm｜2πM₀² = {mp.nstr(coef,10)} MeV²", flush=True)
+print(f"   【層】C（歷史，作廢）m_h = {mp.nstr(m_h,10)} MeV／ξ = {mp.nstr(xi,10)} fm"
+      f"｜D（現行，M28 R2）m_h = {mp.nstr(m_h_D,11)} MeV／ξ = {mp.nstr(xi_D,9)} fm", flush=True)
 print(f"   ln(L_ring/ξ) = {mp.nstr(ln_ring,9)}｜ln(1Mpc/ξ) = {mp.nstr(ln_mpc,9)}"
       f"｜μ 變 {mp.nstr(abs(mu_mpc/mu_ring-1)*100,6)}%", flush=True)
 print(f"   Gμ = {mp.nstr(Gmu_ring,6)}｜上限 1e−7 ⟹ 低 {mp.nstr(orders,6)} 個數量級", flush=True)
 ck("V8-係數結構", abs(coef - mpf("4891.2151")) < mpf("0.01") and abs(xi - mpf("19.609232")) < mpf("0.01"),
    f"2πM₀² = {mp.nstr(coef,9)} MeV²（交付 4891.2151）｜ξ = ħc/m_h = {mp.nstr(xi,9)} fm（交付 19.609232）"
    " ⟹ 兩者皆零新常數")
+ck("V13-LayerD現行",
+   abs(m_h_D - mpf("78.9157047912")) < mpf("1e-9") and abs(xi_D - mpf("2.500478")) < mpf("1e-6")
+   and abs(m_h - mpf("10.0629631")) < mpf("1e-7"),
+   f"層 D（M28 裁定 R2，現行）m_h = √8·M₀ = {mp.nstr(m_h_D,11)} MeV、ξ = {mp.nstr(xi_D,9)} fm"
+   f"｜層 C m_h = {mp.nstr(m_h,9)} MeV 只作歷史（μ² = 2 失效 ⟹ 作廢）"
+   " ⟹ 本記錄 T3b 之 ξ／Gμ／ln 一律以層 D 為現行值")
 _m28_ln_mpc = mpf("85.6490")
 _pct = (ln_ring - ln_mpc) / ln_ring * 100
 _d_quote = _m28_ln_mpc - ln_mpc
@@ -142,6 +153,38 @@ _orders_6 = log(mpf("1e-6") / _gmu_n) / log(10)
 ck("V12-新層不可測", _orders_n > 20,
    f"新層 Gμ = {mp.nstr(_gmu_n,5)}：對 1e−7 之參考低 {mp.nstr(_orders_n,6)} 個數量級"
    f"（M28 報 30.71 係對 1e−6 之參考 = {mp.nstr(_orders_6,6)}）⟹ T3b 判詞不變、更強")
+# ---------- V14：層 D 全鏈自算（不引用 M28 之 Gμ，只作對照）----------
+ln_ring_D = log(L_ring_fm / xi_D)
+ln_mpc_D = log(L_mpc_fm / xi_D)
+# ★ 層 D 之係數唔係 2πM₀² 而係 2πv²（v = ⟨W⟩M₀）：弦屬 W-field 之 U(1)，其標度係 v 而非 M₀
+#   本記錄 V6 已精確得 ⟨W⟩² = 123/2 = 61.5 ⟹ 2πv² = 61.5 × 2πM₀²（比值精確，非擬合）
+W2_frac = Fraction(123, 2)
+coef_D = coef * float(W2_frac)
+mu_ring_D = coef_D * ln_ring_D
+mu_mpc_D = coef_D * ln_mpc_D
+Gmu_D = mu_ring_D / M_Pl_MeV ** 2
+orders_D = log(mpf("1e-7") / Gmu_D) / log(10)
+pct_D = (ln_ring_D - ln_mpc_D) / ln_ring_D * 100
+# 反事實（教訓用）：若誤用 2πM₀² 而非 2πv²，會得咩值（差 61.5 倍）
+Gmu_wrong = coef * ln_ring_D / M_Pl_MeV ** 2
+orders_wrong = log(mpf("1e-7") / Gmu_wrong) / log(10)
+print(f"   【層D自算】ξ = {mp.nstr(xi_D,9)} fm｜ln(L_ring/ξ) = {mp.nstr(ln_ring_D,9)}"
+      f"｜ln(1Mpc/ξ) = {mp.nstr(ln_mpc_D,9)}", flush=True)
+print(f"   【層D自算】Gμ = {mp.nstr(Gmu_D,6)}｜低 {mp.nstr(orders_D,7)} 級｜μ 隨 L 變 {mp.nstr(pct_D,6)}%", flush=True)
+_ok14 = (abs(xi_D - mpf("2.500478")) < mpf("1e-6")
+         and abs(ln_ring_D - mpf("95.569832")) < mpf("1e-5")
+         and abs(ln_mpc_D - mpf("85.405938")) < mpf("1e-5")
+         and abs(Gmu_D / mpf("1.9287e-37") - 1) < mpf("1e-4")
+         and abs(orders_D - mpf("29.7147")) < mpf("1e-3"))
+_ratio_coef = mpf(coef_D) / coef
+print(f"   【層D係數】2πv² = {mp.nstr(mpf(coef_D),10)} MeV²（其報 300809.7275）"
+      f"｜與 2πM₀² 之比值 = {mp.nstr(_ratio_coef,10)} = ⟨W⟩² = 61.5（V6 精確值）", flush=True)
+ck("V14-層D全鏈自算", _ok14 and abs(_ratio_coef - mpf("61.5")) < mpf("1e-12"),
+   f"層 D 由 m_h = √8·M₀ 起全鏈自算（不採其 Gμ）：ξ = {mp.nstr(xi_D,9)} fm、"
+   f"ln(L_ring/ξ) = {mp.nstr(ln_ring_D,9)}、ln(1Mpc/ξ) = {mp.nstr(ln_mpc_D,9)}、"
+   f"Gμ = {mp.nstr(Gmu_D,6)}（其報 1.9287e−37）、低 1e−7 共 {mp.nstr(orders_D,7)} 級（其報 29.71）；"
+   f"μ 隨 L 變 {mp.nstr(pct_D,6)}%（層 C 時期為 10.869%）｜係數比 2πv²/2πM₀² = {mp.nstr(_ratio_coef,10)} = ⟨W⟩² = 61.5 精確")
+
 ck("V10-不可測", orders > 20,
    f"Gμ = {mp.nstr(Gmu_ring,6)}，較 local-string CMB 上限 1e−7 低 {mp.nstr(orders,6)} 個數量級"
    " ⟹ T3b 封為🔴（不可測；非否證）")
@@ -160,7 +203,16 @@ res = {"inputs": {"M0_MeV": "27.900915", "hbar_c_MeV_fm": "197.3269804",
        "g4": {"from_lambda": str(g4_from_lam), "from_mu": str(g4_from_mu), "W2": str(W2)},
        "omega_lambda": {"budget": mp.nstr(om_bud, 15), "algebraic": mp.nstr(om_alg, 15),
                         "diff": mp.nstr(diff, 8)},
-       "string": {"m_h_MeV": mp.nstr(m_h, 12), "xi_fm": mp.nstr(xi, 12),
+       "layer_D_computed": {"m_h_MeV": mp.nstr(m_h_D, 12), "xi_fm": mp.nstr(xi_D, 12),
+                            "ln_ring": mp.nstr(ln_ring_D, 12), "ln_mpc": mp.nstr(ln_mpc_D, 12),
+                            "Gmu": mp.nstr(Gmu_D, 8), "orders_below_1e-7": mp.nstr(orders_D, 8),
+                            "mu_L_dependence_pct": mp.nstr(pct_D, 8),
+                            "counterfactual_2piM02_Gmu": mp.nstr(Gmu_wrong, 8),
+                            "counterfactual_orders": mp.nstr(orders_wrong, 8),
+                            "m28_quoted_Gmu": "1.9287e-37", "m28_quoted_orders": "29.71"},
+       "string": {"m_h_MeV_layerC_superseded": mp.nstr(m_h, 12), "xi_fm_layerC_superseded": mp.nstr(xi, 12),
+                  "m_h_MeV_layerD_current": mp.nstr(m_h_D, 12), "xi_fm_layerD_current": mp.nstr(xi_D, 12),
+                  "layer_note": "層 C 由 M28 裁定 R2（2026-12-03T18:55）取代；層 D = √8·M₀ 為現行，T3b 之 ξ／Gμ／ln 以層 D 計",
                   "coef_MeV2": mp.nstr(coef, 12), "ln_ring": mp.nstr(ln_ring, 12),
                   "ln_mpc": mp.nstr(ln_mpc, 12), "Gmu": mp.nstr(Gmu_ring, 8),
                   "orders_below": mp.nstr(orders, 8)},

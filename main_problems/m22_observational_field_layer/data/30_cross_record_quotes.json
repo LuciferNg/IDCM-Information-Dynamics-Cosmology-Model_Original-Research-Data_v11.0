@@ -2,7 +2,7 @@
  "_kind": "cross-record-quotes",
  "rederived": false,
  "note": "本檔只登記引述值，供 trace_sweep 溯源；禁作本 M 判據。本 M 判據一律用 scripts/13／26／27／28／29 之產物。",
- "count": 40,
+ "count": 47,
  "quotes": [
   {
    "value": "-1.1949",
@@ -269,6 +269,62 @@
    "rederived": false
   },
   {
+   "value": "78.9157047912",
+   "source_pid": "M28",
+   "source_ref": "docs/14（裁定 R2：Layer D = √8·M₀）",
+   "register_ts": "2026-12-04T02:53:09",
+   "semantics": "層 D 現行值；本 M scripts/27 V13 逐位核（容差 1e−9）",
+   "rederived": false
+  },
+  {
+   "value": "147.438568",
+   "source_pid": "M6",
+   "source_ref": "docs/28_handoff_round2（Q1：r_d = πR_world/88）",
+   "register_ts": "2026-12-04T02:53:09",
+   "semantics": "其 r_d（不含投影）＝ −0.231% vs eBOSS；本 M 只記錄不依賴",
+   "rederived": false
+  },
+  {
+   "value": "0.928623046",
+   "source_pid": "M6",
+   "source_ref": "docs/28_handoff_round2（其 Q① 觀測比值）",
+   "register_ts": "2026-12-04T02:53:09",
+   "semantics": "其反解值 vs 1−π/44 = 0.928600167（rel 2.29e−5）⟹ 其自判『非一般公式』之依據",
+   "rederived": false
+  },
+  {
+   "value": "0.9997876",
+   "source_pid": "M6",
+   "source_ref": "docs/30_t4_route_nogo（偶階候選）",
+   "register_ts": "2026-12-10T02:34:47",
+   "semantics": "其 rel 7.12e−2 vs 觀測值；本 M scripts/34 T4 核同",
+   "rederived": false
+  },
+  {
+   "value": "0.0119",
+   "source_pid": "M6",
+   "source_ref": "docs/30_t4_route_nogo（面積比幾何偏離）",
+   "register_ts": "2026-12-10T02:34:47",
+   "semantics": "1.0/0.0119 = 84.03×（本 M scripts/34 T3 核同）",
+   "rederived": false
+  },
+  {
+   "value": "0.002975",
+   "source_pid": "M6",
+   "source_ref": "docs/30_t4_route_nogo（弦/弧 |r−1|/Δθ）",
+   "register_ts": "2026-12-10T02:34:47",
+   "semantics": "所需係數比 336.13×",
+   "rederived": false
+  },
+  {
+   "value": "0.00595",
+   "source_pid": "M6",
+   "source_ref": "docs/30_t4_route_nogo（內接多邊形）",
+   "register_ts": "2026-12-10T02:34:47",
+   "semantics": "所需係數比 168.07×",
+   "rederived": false
+  },
+  {
    "value": "3.0857e38",
    "source_pid": "M28",
    "source_ref": "docs/12（其自述錯誤之 FM_PER_MPC）",
@@ -332,7 +388,7 @@
   {
    "tag": "Q-非空",
    "pass": true,
-   "detail": "登記 40 條引述值"
+   "detail": "登記 47 條引述值"
   },
   {
    "tag": "Q-欄齊",
