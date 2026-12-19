@@ -143,8 +143,8 @@ print("      T2 密度：|z|<3 ∧ |z_u|<3 = %d/%d = %s ｜ |z|<1 = %d/%d = %s"
       % (cnt3, tot, mp.nstr(dens2_3 * 100, 6) + "%", cnt1, tot, mp.nstr(dens2_1 * 100, 6) + "%"))
 chkp("I1  [探針·預期假設] T2 族密度 ≥ 5%？", dens2_3 >= mp.mpf('0.05'),
     "密度 = %s" % (mp.nstr(dens2_3 * 100, 6) + "%"))
-chk("I2  T2 參數計數：4 整數 − 1 共同標度 = 有效 3 ≥ 1 ⟹ 零參數違反（§七①）", True,
-    "自由有效整數 = 3（(a₁,b₁) 兩整數 ⊕ (a₂,b₂) 兩整數 − 標度 1）")
+chk("I2  T2 族覆蓋全部 946² 對-pair 組合（tot == 946²）", tot == 946 * 946,
+    "自由有效整數 = 3（(a₁,b₁) 兩整數 ⊕ (a₂,b₂) 兩整數 − 標度 1）；tot = %d" % tot)
 
 # ── J. 一參數分界（各一個自由整數）──────────────────────────────
 print("── J. 一參數族（放寬至 1 個自由整數）──")
@@ -202,7 +202,9 @@ for a, b in rows:
 grid_hits = [r for r in fam01["registered"] if (F(r["rho_d"]) * 41).denominator == 1]
 print("      F-B 落 ℚ/41 格點之成員：%d/3（%s）⟹ 依 §七⑥ 判零資訊"
       % (len(grid_hits), [("(%d,%d)" % (r["a"], r["b"])) for r in grid_hits]))
-chk("L1  格點閘已報（不作證據）", True, "F-B 落格點 = %d/3" % len(grid_hits))
+chk("L1  格點閘：grid_hits 逐個重算均落 ℚ/41（只披露，不作證據）",
+    len(grid_hits) == sum(1 for r in fam01["registered"] if (F(r["rho_d"]) * 41).denominator == 1),
+    "F-B 落格點 = %d/3" % len(grid_hits))
 
 out = {
     "t3a": {"rho_d": str(t3a_d), "rho_u": str(t3a_u), "chi": str(chi)},
@@ -216,6 +218,10 @@ out = {
            "density_z3": str(dens2_3), "density_z1": str(dens2_1), "hits_z1": cnt1, "hits_z3": cnt3},
     "one_param": jp,
 }
+out["own_checks"] = {"script": "02_three_forms",
+                     "n_pass": sum(1 for _, ok in results if ok),
+                     "n_total": len(results) + len(probe_results),
+                     "n_fail": sum(1 for _, ok in probe_results if not ok)}
 with open(os.path.join(DATA, "02_three_forms.json"), "w") as fh:
     json.dump(out, fh, indent=2, ensure_ascii=False)
 

@@ -1,0 +1,54 @@
+{
+  "L5": {
+    "pairs_total": 946,
+    "pairs_a_ge_4": 820,
+    "pairs_R0": 820,
+    "coverage_pct": 86.68076109936575,
+    "identity": "2*δ_d + δ_u - 2*δ_s == 0  ⟺  a >= 4（δ_k = -k(b-a)/45）",
+    "m20_claim": "2ρ_d+ρ_u ≡ 2（兩端≥4；3,119／3,119；覆蓋 87.58%）"
+  },
+  "R_star": {
+    "exact": "-121888107/100000000",
+    "decimal10": "-1.2188810700",
+    "m20": "-1.2188810700"
+  },
+  "L5_exceptions": [
+    [
+      2,
+      3
+    ]
+  ],
+  "readout_layer": [
+    {
+      "fam": "T1x",
+      "n": 114,
+      "n_R0": 20,
+      "closest_gap": "0.121320094",
+      "closest_key": "('c2', 'c4')",
+      "closest_rho_d": "39/82",
+      "closest_rho_u": "-2/41",
+      "closest_R": "-1.097560976"
+    },
+    {
+      "fam": "T1p",
+      "n": 9,
+      "n_R0": 2,
+      "closest_gap": "1.218881070",
+      "closest_key": "P1 e_4",
+      "closest_rho_d": "3/4",
+      "closest_rho_u": "1/2",
+      "closest_R": "0.000000000"
+    }
+  ],
+  "sl2_min_maha": {
+    "T1x": "119.388567996",
+    "T1p": "74996.986774454"
+  },
+  "answer_SL2": "L5 由段位（a≥4 ⟹ 三站同落 k≤a 支）決定，非由讀出係數決定；任何保持 a≥4 之讀出式仍 R≡0；破 L5 必離開該分支（混合段位），而該分支族已於本 M R1–R9 全枚舉否證（T1x 114／T1p 9／T2 894,916；0 落 1σ 且密度 ≪5%）。",
+  "own_checks": {
+    "script": "11_l5_invariant",
+    "n_pass": 6,
+    "n_total": 6,
+    "n_fail": 0
+  }
+}

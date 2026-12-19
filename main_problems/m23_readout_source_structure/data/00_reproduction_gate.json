@@ -1,0 +1,26 @@
+{
+  "own_checks": {
+    "script": "00_reproduction_gate",
+    "n_pass": 30,
+    "n_total": 30,
+    "n_fail": 0
+  },
+  "det_K": "45",
+  "G01_max_dev": "0",
+  "G02_max_dev_closed": "0",
+  "comm24_nonzero": 8,
+  "comm24_support": [
+    1,
+    2,
+    4,
+    5
+  ],
+  "delta_u_F1": "-2/131",
+  "delta_d_F1": "85/131",
+  "delta_s_F1": "41/131",
+  "rho_d_F1": "85/41",
+  "rho_u_F1": "-2/41",
+  "sigma_rd_over_grid41": "1.4391",
+  "half_grid": "0.0121951219512",
+  "sigma_ru": "0.03292"
+}

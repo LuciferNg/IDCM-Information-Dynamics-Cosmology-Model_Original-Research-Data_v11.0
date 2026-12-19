@@ -1,0 +1,74 @@
+{
+  "target": {
+    "rho_d": 0.40350365,
+    "rho_u": -0.02588837
+  },
+  "sigma": {
+    "sd": 0.04478518,
+    "su": 0.0335839,
+    "rho": -0.99635
+  },
+  "canonical_check": {
+    "pair": [
+      2,
+      3
+    ],
+    "assign": [
+      2,
+      3,
+      4
+    ],
+    "rho_d": "42/41",
+    "rho_u": "-2/41"
+  },
+  "enumeration": {
+    "total_cells": 74992344,
+    "hits_maha2_lt1": 3580,
+    "hits_maha2_lt9": 36356,
+    "hits_absz1": 48322,
+    "dens_pct_lt1": "0.00477382",
+    "dens_pct_lt9": "0.04847962",
+    "best_maha2": "0.00101185",
+    "best_sqrt": "0.03180964",
+    "best_pair": [
+      6,
+      22
+    ],
+    "best_assign_uds": [
+      9,
+      14,
+      24
+    ]
+  },
+  "fixed_pair_subfamily": {
+    "pair": [
+      2,
+      3
+    ],
+    "cells": 79464,
+    "hits_maha2_lt1": 4,
+    "dens_pct_lt1": "0.00503373",
+    "note": "後驗披露；隔離『指派』單一自由度之成本"
+  },
+  "cost": {
+    "space": 74992344,
+    "bits": "26.160240",
+    "free_integers_min": 4
+  },
+  "rigidity": {
+    "hits": {
+      "-0.99": 3520,
+      "-0.999": 1034
+    },
+    "dens_pct": {
+      "-0.99": "0.00469381",
+      "-0.999": "0.00137881"
+    }
+  },
+  "own_checks": {
+    "script": "12_station_assignment",
+    "n_pass": 6,
+    "n_total": 6,
+    "n_fail": 0
+  }
+}

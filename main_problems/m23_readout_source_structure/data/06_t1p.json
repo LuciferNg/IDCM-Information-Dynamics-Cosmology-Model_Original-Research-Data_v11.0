@@ -136,5 +136,11 @@
     "p_distinct": 11,
     "t1_distinct": 107,
     "cap": 4
+  },
+  "own_checks": {
+    "script": "06_t1p",
+    "n_pass": 7,
+    "n_total": 7,
+    "n_fail": 0
   }
 }

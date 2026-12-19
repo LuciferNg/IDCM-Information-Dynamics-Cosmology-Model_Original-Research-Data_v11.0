@@ -1,0 +1,21 @@
+=== M23 scripts/08 — 自寫審計器（A1–A10 ＋ H1–H4）===
+[PASS] A1 腳本覆蓋：scripts/*.py 全部列於 docs/10 清冊  n = 16 ｜ 未列 = []
+[PASS] A2 doc→script 引用全部可解析（本地 ∪ 跨記錄）  斷鏈 = [] ｜ 跨記錄 = 7 處
+[PASS] A3 data→doc：每份 data json 至少被一份文檔引用  n = 16 ｜ 未被引用 = []
+[PASS] A4 log==json（own_checks ↔ run_<tag>.log 之 [PASS]/[REC!]；排除審計自身）  核 15 支 ｜ 不符 = []
+[PASS] A4s 自身 json 自洽（上一輪 result_line ↔ own_checks）  result_line = '結果：16/16 PASS ｜ 0 FAIL' ｜ own_checks = {'script': '08_audit_verify', 'n_pass': 16, 'n_total': 16, 'n_fail': 0}
+[PASS] A5 docs/NN 引用全部可解析（本地 ∪ 跨記錄）  斷鏈 = [] ｜ 跨記錄 = 22 處
+[PASS] A6 四件套水位一致（ledger 00–07 之和）  期望字串 = 「117 檢查（113 PASS ＋ 4 記錄 FAIL）」｜ 缺 = []
+[PASS] A7 文檔可達性：每份 docs/NN 至少被 README／01／SESSION_START 提及  未提及 = []
+[PASS] A8 關鍵常數：doc 數值 ↔ data json（容差比對；有理值容許 p/q 形）  核 29 條 ｜ 不中 = []
+[PASS] A9 宣稱 vs 機核（15 條）  不成立 = []
+[PASS] A10 跨記錄字面依賴：兄弟 M 對本記錄之引用逐條核檔存在  引用 0 處 ｜ 斷 = []
+[PASS] A10b 下游字面數字依賴仍可追溯（兄弟 M 硬編碼之 M23 值）  核 5 值 ｜ 失去 = []
+[PASS] H1 scripts/ 無 tmp 目錄字串（排除審計器自身）  違例 = []
+[PASS] H2 chk()/chkp() 無字面 True（永久 PASS 洞）  違例 = 0 ｜ []
+[PASS] H3 文檔無 U+FFFD 亂碼  違例 = []
+[PASS] H4 每份 md 圍欄（```）數為偶數  違例 = []
+
+──────────────────────────────────────────
+結果：16/16 PASS ｜ 0 FAIL
+──────────────────────────────────────────

@@ -31,10 +31,11 @@ N = 44 站；det(K) = 45
 [PASS] G5.1  σ_ρd ÷ (1/41) = 1.4391  = 1.4391
 [PASS] G5.2  σ_ρu = 1.34972/41 = 0.03292  = 0.03292
 [PASS] G5.3  半格 0.0122 < σ_ρd ∧ < σ_ρu（落格點 = 零資訊）  半格 = 0.012195122
-[PASS] G6.1  本目錄 scripts/ 全部屬 M23 自身（零他 M 腳本、零 subprocess、零 import 模組）  pyfiles = ['00_reproduction_gate.py', '01_family_enum.py', '02_three_forms.py', '03_nogo_rigidity.py', '04_completeness.py']
-[PASS] G6.2  本檔零 import 專案模組（只有 stdlib ＋ mpmath）  imports = ['from fractions import Fraction as F', 'import os', 'import sys', 'import mpmath as mp']
+[PASS] G6.1  本目錄 scripts/ 全部屬 M23 自身（零他 M 腳本、零 subprocess、零 import 模組）  pyfiles = ['00_reproduction_gate.py', '01_family_enum.py', '02_three_forms.py', '03_nogo_rigidity.py', '04_completeness.py', '05_t1x.py', '06_t1p.py', '07_sc1_closure.py', '08_audit_verify.py', '09_doc_anchor_table.py', '10_sigma27_rescoring.py', '11_l5_invariant.py', '12_station_assignment.py', '13_mc_null_assignment.py', '14_cross_record_citations.py']（計 15 支）
+[PASS] G6.2  本檔零 import 專案模組（只有 stdlib ＋ mpmath）  imports = ['from fractions import Fraction as F', 'import json', 'import os', 'import re', 'import sys', 'import mpmath as mp']
+[PASS] G6.3  除數約定：γ_n = 4sin²(πn/90)、n = 1..44 ⟹ Σγ = 88（標「除數90」）  Σγ = 88.0（正典 88 站鏈之 Σγ = 90，勿混）｜N = 44、M(＝除數/2) = 45
 
 ──────────────────────────────────────────
-結果: 29/29 PASS
+結果: 30/30 PASS
 閘結論：EXIT=0 ⟹ 可開始 R1（讀出式語法凍結，零數值）
 ──────────────────────────────────────────

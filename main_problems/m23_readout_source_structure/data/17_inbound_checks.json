@@ -1,0 +1,28 @@
+{
+  "sigma": {
+    "sigma_u": "0.0335839",
+    "sigma_d": "0.04478518",
+    "corr": "-0.99635"
+  },
+  "sigma_t_corr": "0.011681109493",
+  "sigma_t_trace": "0.01168105894627",
+  "rel_diff_pct": "0.00043272355",
+  "corr_backsolved": "-0.9963503926",
+  "R_star_8dp": "-1.21888107",
+  "R_star_12dp": "-1.218881068613",
+  "R_gap": "1.387e-9",
+  "chain_edge": {
+    "pair": [
+      2,
+      3
+    ],
+    "abs_diff": 1,
+    "m20_class_min": 2
+  },
+  "own_checks": {
+    "script": "15_inbound_checks",
+    "n_pass": 4,
+    "n_total": 4,
+    "n_fail": 0
+  }
+}

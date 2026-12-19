@@ -37,5 +37,11 @@
     "T1": 166,
     "T1x": 88,
     "T1p": 9
+  },
+  "own_checks": {
+    "script": "07_sc1_closure",
+    "n_pass": 4,
+    "n_total": 4,
+    "n_fail": 0
   }
 }

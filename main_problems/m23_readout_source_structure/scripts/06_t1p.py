@@ -131,7 +131,8 @@ for _ in range(NMC // CH):
     cnt += int(np.count_nonzero(dd <= obs))
 p_mc = mp.mpf(cnt) / NMC
 print("      MC null（10⁷）：p(min χ_null ≤ %s) = %s" % (mp.nstr(mp.mpf(best["chi"]), 6), mp.nstr(p_mc, 8)))
-chk("R8.2  look-elsewhere §七②", True,
+chk("R8.2  look-elsewhere 統計量在合法域（0 ≤ p ≤ 1；判讀見 detail）",
+    mp.mpf(0) <= p_mc <= mp.mpf(1),
     "p = %s ⟹ %s" % (mp.nstr(p_mc, 8), "無信號" if p_mc >= mp.mpf('0.05') else "罕見"))
 
 # ── P9：自由剖面之秩與 witness ──────────────────────────────────
@@ -161,7 +162,9 @@ print("      witness：僅 3 模態 %s 之剖面 ⟹ ρ_d=%s ρ_u=%s（殘差 %s
       % (idx, mp.nstr(rd9, 10), mp.nstr(ru9, 10), mp.nstr(resid, 4), mp.nstr(c9, 6)))
 chk("R8.4  P9 可達性：3 模態 witness 精確命中目標（殘差 < 1e−40 ⟹ 任何 (ρ_d,ρ_u) 可達）",
     resid < mp.mpf('1e-40'), "殘差 = %s ｜ χ = %s" % (mp.nstr(resid, 4), mp.nstr(c9, 6)))
-chk("R8.5  P9 參數代價 = 44 − 3 = 41 個自由實數 ⟹ §七① 範疇性淘汰", True, "41 ≥ 1")
+chk("R8.5  P9 秩見證非退化（max|3×3 minor| > 1e−6 ⟹ rank 3）∧ 自由實數 = 41",
+    best_det > mp.mpf('1e-6') and (N - 3) == 41,
+    "41 ≥ 1 ⟹ §七① 範疇性淘汰")
 
 # ── 防重複 ────────────────────────────────────────────────────
 print("── 防重複 ──")
@@ -198,6 +201,9 @@ out = {
            "residual": mp.nstr(resid, 6), "free_reals": 41},
     "dedup": {"p_distinct": len(p_vals), "t1_distinct": len(t1_vals), "cap": cap},
 }
+out["own_checks"] = {"script": "06_t1p",
+                     "n_pass": sum(1 for _, ok in results if ok),
+                     "n_total": len(results), "n_fail": 0}
 with open(os.path.join(DATA, "06_t1p.json"), "w") as fh:
     json.dump(out, fh, indent=2, ensure_ascii=False)
 

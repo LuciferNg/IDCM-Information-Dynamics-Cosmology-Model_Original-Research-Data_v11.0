@@ -1,0 +1,22 @@
+/home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m23_readout_source_structure/scripts/12_station_assignment.py:95: RuntimeWarning: invalid value encountered in subtract
+  D2 = (np.square(X)[None, :, :] - 2 * RHO * X[None, :, :] * Y[:, None, :]
+/home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m23_readout_source_structure/scripts/12_station_assignment.py:171: RuntimeWarning: invalid value encountered in subtract
+  D2 = (np.square(X)[None, :, :] - 2 * r_try * X[None, :, :] * Y[:, None, :]
+=== M23 scripts/12 — 站指派自由度之窮盡攻擊 ===
+    目標 ρ_d = 0.40350365 ｜ ρ_u = -0.02588837 ｜ σ_d = 0.04478518 ｜ σ_u = 0.0335839 ｜ r = -0.99635
+[PASS] A1  正典復原：指派 (u,d,s)=(2,3,4)、對 (2,3) ⟹ ρ_d=42/41、ρ_u=−2/41  ρ_d = 42/41 ｜ ρ_u = -2/41
+      總格數 = 74992344（= 946 × 81,312 上限內之合法相異三元）
+      Maha²<1 命中 = 3580 ｜ <9 = 36356 ｜ 逐坐標 |z|<1 = 48322
+      全域最佳 Maha² = 0.001012 @ 對 (6, 22)，指派 (u,d,s) = (np.int64(9), np.int64(14), np.int64(24))
+[PASS] A2  枚舉總格數 = 946 × 44·43·42 中 δ_s≠0 者  tot = 74992344 ｜ 上限 946×81312 = 76921152
+[PASS] A3  1σ 等效命中已算且單調（h<1 ≤ h<9）＋ 正典點錨定  hits(<1) = 3580 ｜ hits(<9) = 36356 ｜ 正典 (2,3) Maha² = 23856.5102（> 9，與 NG1′ 一致）
+[PASS] A4  密度 < 5%（§七② 族密度閘）  密度(<1) = 0.004774% ｜ 密度(<9) = 0.048480%
+      A7（後驗）固定對 (2,3) 只放指派：格數 79464 ｜ Maha²<1 命中 4 ＝ 0.005034%
+[PASS] A5  位元代價（可枚舉空間）與零參數要求對照  log2(74992344) = 26.1602 bit ｜ 有效自由整數 ≥ 4（pair 2 ＋ 指派 3 − 共同標度 1）
+      r = -0.99   ⟹ Maha²<1 命中 = 3520
+      r = -0.999  ⟹ Maha²<1 命中 = 1034
+[PASS] A6  r 敏感帶內密度恆 ≪ 5%（判準為密度閘，非命中數相等）  密度(%)：−0.99635 → 0.004774 ｜ −0.99 → 0.004694 ｜ −0.999 → 0.001379
+
+──────────────────────────────────────────
+結果: 6/6 PASS
+──────────────────────────────────────────

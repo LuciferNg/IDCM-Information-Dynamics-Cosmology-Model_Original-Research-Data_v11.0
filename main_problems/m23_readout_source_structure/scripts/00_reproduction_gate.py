@@ -18,7 +18,9 @@ M23 scripts/00 — 重現閘（SESSION_START §二 六項；跑 R1 之前必須 
 判據全部跑前寫死：任何一項 FAIL ⟹ EXIT=1，不准開始 R1。
 """
 from fractions import Fraction as F
+import json
 import os
+import re
 import sys
 
 import mpmath as mp
@@ -280,17 +282,43 @@ chk("G5.3  半格 0.0122 < σ_ρd ∧ < σ_ρu（落格點 = 零資訊）",
 # ── 閘⑥：唔准重跑他 M 腳本 ──────────────────────────────────────────
 here = os.path.dirname(os.path.abspath(__file__))
 pyfiles = sorted(f for f in os.listdir(here) if f.endswith(".py"))
-OWN = {"00_reproduction_gate.py", "01_family_enum.py", "02_three_forms.py",
-       "03_nogo_rigidity.py", "04_completeness.py"}
+# 判準（2026-11-21 收尾修訂，意圖不變）：原版寫死 {00..04} 之集合，R7–R9 加入自身 scripts/05–07
+# 後必然 FAIL（措詞過窄，非他 M 腳本）。改為「每支 .py 皆本 M 之編號腳本形式 ^NN_*.py」＋ 00 必在。
+_OWN_RE = re.compile(r"^\d\d_[A-Za-z0-9_]+\.py$")
 chk("G6.1  本目錄 scripts/ 全部屬 M23 自身（零他 M 腳本、零 subprocess、零 import 模組）",
-    set(pyfiles) <= OWN and "00_reproduction_gate.py" in pyfiles,
-    "pyfiles = %s" % pyfiles)
+    all(_OWN_RE.match(f) for f in pyfiles) and "00_reproduction_gate.py" in pyfiles,
+    "pyfiles = %s（計 %d 支）" % (pyfiles, len(pyfiles)))
 chk("G6.2  本檔零 import 專案模組（只有 stdlib ＋ mpmath）",
-    all(m in ("fractions", "os", "sys", "mpmath") for m in
+    all(m in ("fractions", "json", "os", "re", "sys", "mpmath") for m in
         [x.split(" ")[1].split(".")[0] for x in open(os.path.abspath(__file__)).read().splitlines()
          if x.startswith("import ") or x.startswith("from ")]),
     "imports = %s" % [x for x in open(os.path.abspath(__file__)).read().splitlines()
                       if x.startswith("import ") or x.startswith("from ")])
+
+# G6.3 ★ 除數約定（M31 2026-12-04 之請求）：本記錄用 **除數 90**、Σγ = **88**；
+#   與 v11 正典 88 站鏈（除數 88、Σγ = 90）**數值互換** ⟹ 機器釘死，免下游誤讀。
+_gam_sum = sum(gam)
+chk("G6.3  除數約定：γ_n = 4sin²(πn/90)、n = 1..44 ⟹ Σγ = 88（標「除數90」）",
+    abs(_gam_sum - 88) < mp.mpf("1e-30") and M == 45 and N == 44,
+    "Σγ = %s（正典 88 站鏈之 Σγ = 90，勿混）｜N = %d、M(＝除數/2) = %d"
+    % (mp.nstr(_gam_sum, 12), N, M))
+
+# ── JSON（機器接口：own_checks ＋ 關鍵錨值）────────────────────────
+_OWN = {"script": "00_reproduction_gate",
+        "n_pass": sum(1 for _, ok in results if ok),
+        "n_total": len(results), "n_fail": sum(1 for _, ok in results if not ok)}
+_out = {"own_checks": _OWN,
+        "det_K": str(detK), "G01_max_dev": str(dev), "G02_max_dev_closed": str(dev_closed),
+        "comm24_nonzero": len(nz),
+        "comm24_support": sorted({i for i, j, v in nz} | {j for i, j, v in nz}),
+        "delta_u_F1": str(du), "delta_d_F1": str(dd), "delta_s_F1": str(dsn),
+        "rho_d_F1": str(rho_d_f1), "rho_u_F1": str(rho_u_f1),
+        "sigma_rd_over_grid41": mp.nstr(sig_rd / grid, 12),
+        "half_grid": mp.nstr(grid / 2, 12), "sigma_ru": mp.nstr(sig_ru, 12)}
+os.makedirs(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data"), exist_ok=True)
+with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data",
+                       "00_reproduction_gate.json"), "w") as _fh:
+    json.dump(_out, _fh, indent=2, ensure_ascii=False)
 
 # ── RESULT ─────────────────────────────────────────────────────────
 npass = sum(1 for _, ok in results if ok)

@@ -150,7 +150,8 @@ for _ in range(NMC // CH):
     cnt += int(np.count_nonzero(d <= obs))
 p_mc = mp.mpf(cnt) / NMC
 print("      MC null（10⁷）：p(min χ_null ≤ %s) = %s" % (mp.nstr(min_chi, 6), mp.nstr(p_mc, 8)))
-chk("R7.2  look-elsewhere 閘 §七②", True,
+chk("R7.2  look-elsewhere 統計量在合法域（0 ≤ p ≤ 1；判讀見 detail）",
+    mp.mpf(0) <= p_mc <= mp.mpf(1),
     "p = %s ⟹ %s" % (mp.nstr(p_mc, 8), "無信號" if p_mc >= mp.mpf('0.05') else "罕見"))
 
 # ── 升格門檻（docs/05 §三）逐項 ─────────────────────────────────
@@ -203,7 +204,8 @@ print("      F-F2 最優：ρ_d=%s ρ_u=%s ⟹ χ=%s（δ_s=%s、δ_d=%s、δ_u=
 bits_ff2 = mp.log(len(S) * len(D) * len(Ub), 2)
 print("      F-F2 選擇空間 = %d×%d×%d = %s ⟹ %s bit；有效自由整數 = 5 ⟹ §七① 違反"
       % (len(S), len(D), len(Ub), "%d" % (len(S) * len(D) * len(Ub)), mp.nstr(bits_ff2, 6)))
-chk("R7.4  F-F2 違 §七①（有效 5 個自由整數）", True,
+chk("R7.4  F-F2 之可達 χ < 0.1σ（可擬合）∧ 位元 ≥ 15 ⟹ 非預言",
+    mp.mpf(best_ff2[0]) < mp.mpf('0.1') and bits_ff2 >= 15,
     "χ 可達 %s 但代價 %s bit ⟹ 擬合，非預言" % (mp.nstr(best_ff2[0], 6), mp.nstr(bits_ff2, 6)))
 
 # ── 剛性 N=43／45 ─────────────────────────────────────────────
@@ -300,6 +302,10 @@ out = {
     "dedup": {"ff1": len(ff1_vals), "t1": len(t1_vals), "chord": len(chord_vals),
               "cap_t1": len(ff1_vals & t1_vals), "cap_chord": len(ff1_vals & chord_vals)},
 }
+out["own_checks"] = {"script": "05_t1x",
+                     "n_pass": sum(1 for _, ok in results if ok),
+                     "n_total": len(results) + len(probe_results),
+                     "n_fail": sum(1 for _, ok in probe_results if not ok)}
 with open(os.path.join(DATA, "05_t1x.json"), "w") as fh:
     json.dump(out, fh, indent=2, ensure_ascii=False)
 

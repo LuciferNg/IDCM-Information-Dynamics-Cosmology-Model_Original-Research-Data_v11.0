@@ -87,5 +87,11 @@
     "obs_chi": "2.16880871525"
   },
   "sl1_points": 41624,
-  "sl1_bad": 0
+  "sl1_bad": 0,
+  "own_checks": {
+    "script": "01_family_enum",
+    "n_pass": 9,
+    "n_total": 10,
+    "n_fail": 1
+  }
 }

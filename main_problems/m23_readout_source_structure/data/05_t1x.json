@@ -171,5 +171,11 @@
     "chord": 1324,
     "cap_t1": 9,
     "cap_chord": 1
+  },
+  "own_checks": {
+    "script": "05_t1x",
+    "n_pass": 7,
+    "n_total": 7,
+    "n_fail": 0
   }
 }

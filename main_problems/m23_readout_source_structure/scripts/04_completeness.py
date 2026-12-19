@@ -148,7 +148,10 @@ chk("C4  T2 最小版之比值固定（ρ_d/|ρ_u| = 21）⟹ 1 參數族之形�
 # ── C5：形式邊界聲明（無 check，只記錄）─────────────────────────
 print("      C5 形式邊界：δ = D_{a,b}[G](k_x) 之一階差形式由 M12 docs/15／docs/38 定義；")
 print("         改 δ 之**形狀**（例如二階差、非線性 k 依賴）= 改讀寫語義，超 M23 章程 ⟹ 發還。")
-chk("C5  已聲明形式邊界（不越界改 δ 之形狀）", True)
+chk("C5  形式邊界之定義書存在且載明一階源差語法（docs/01 機器核）",
+    os.path.isfile(os.path.join(HERE, "..", "docs", "01_r1_readout_syntax_freeze.md")) and
+    "D_{a,b}[f](k)" in open(os.path.join(HERE, "..", "docs", "01_r1_readout_syntax_freeze.md")).read(),
+    "不越界改 δ 之形狀（本檔只聲明邊界）")
 
 out = {
     "c1_g_ratio": {"rho_d": str(c1_d), "rho_u": str(c1_u), "fa_members": len(members),
@@ -159,6 +162,10 @@ out = {
            "max_nn_z": str(max(nn))},
     "c4": {"fixed_ratio": str(ratio_fixed), "measured_ratio": mp.nstr(req_ratio, 12)},
 }
+out["own_checks"] = {"script": "04_completeness",
+                     "n_pass": sum(1 for _, ok in results if ok),
+                     "n_total": len(results) + len(probe_results),
+                     "n_fail": sum(1 for _, ok in probe_results if not ok)}
 with open(os.path.join(DATA, "04_completeness.json"), "w") as fh:
     json.dump(out, fh, indent=2, ensure_ascii=False)
 

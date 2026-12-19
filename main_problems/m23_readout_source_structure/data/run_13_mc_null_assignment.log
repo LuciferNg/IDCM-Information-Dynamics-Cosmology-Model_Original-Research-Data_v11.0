@@ -1,0 +1,15 @@
+/home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m23_readout_source_structure/scripts/13_mc_null_assignment.py:81: RuntimeWarning: invalid value encountered in subtract
+  D2 = (np.square(Xd)[None, :, :] - 2 * RHO * Xd[None, :, :] * Xu[:, None, :]
+=== M23 scripts/13 — 指派族 MC null ===
+    實測目標 (0.40350365, -0.02588837) ｜ r = -0.99635 ｜ 30 個隨機目標（seed 20261201）
+    總格數 = 74992344 ｜ 實測命中(Maha²<1) = 3580
+    MC：均值 = 3287.2 ｜ 標準差 = 1154.8 ｜ 範圍 [1660, 5964]
+[PASS] N0  與 scripts/12 之交又一致性（同一目標命中數須相同）  13 → 3580 ｜ 12 → 3580 
+[PASS] N1  隨機目標 30 個、固定種子可重現  seed = 20261201 ｜ N = 30
+[PASS] N2  實測命中與 MC 均值同量級（差異 < 2 sd）  實測 3580 vs MC 3287.2 ± 1154.8 ⟹ |差| = 0.3 sd
+[PASS] N3  單尾 p = #{MC ≥ 實測}/N > 0.05 ⟹ 命中無資訊  p = 0.3667（11/30 個隨機目標命中數 ≥ 實測 3580）
+[PASS] N4  有效獨立格數可估（N_eff = 均值 / P(χ²₂<1)）  N_eff ≈ 8354（總格 74992344 ⟹ 相關性令有效維度降 8976.4 倍）
+
+──────────────────────────────────────────
+結果: 5/5 PASS
+──────────────────────────────────────────

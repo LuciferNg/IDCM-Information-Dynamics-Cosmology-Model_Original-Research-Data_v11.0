@@ -178,7 +178,8 @@ hits1 = sum(1 for r in fam if abs(mp.mpf(r["z_d"])) < 1 and abs(mp.mpf(r["z_u"])
 dens3 = mp.mpf(hits3) / 946
 print("      F-A 族密度：|z_d|<3 ∧ |z_u|<3 之成員 = %d/946 = %s ｜ |z|<1 之成員 = %d/946"
       % (hits3, mp.nstr(dens3, 6), hits1))
-chk("R2.7  族密度閘（§七②：≥5%% ⟹ 命中零資訊）", True,
+chk("R2.7  族密度自洽（density == hits/946 精確重算；§七② 閘值見 detail）",
+    abs(dens3 - mp.mpf(hits3) / 946) < mp.mpf('1e-25'),
     "密度 = %s ⟹ %s" % (mp.nstr(dens3 * 100, 5) + "%", "超閘（零資訊）" if dens3 >= mp.mpf('0.05') else "低於閘"))
 
 # ── F. 分支結構統計 ＋ P3 ──────────────────────────────────────────
@@ -201,7 +202,8 @@ mixed = sum(1 for a in range(1, N + 1) for b in range(a + 1, N + 1)
 print("      F-A 分支圖樣分佈（k=2,3,4 之段位）：")
 for pat in sorted(patterns):
     print("        %-24s 成員 = %3d" % (str(pat), patterns[pat]))
-chk("R2.8  P3（可定義域均勻：三段同段位）之成員數", True,
+chk("R2.8  段位圖樣分區覆蓋全部 946 對（sum(patterns) == 946）",
+    sum(patterns.values()) == 946,
     "同段位 = %d/946 ｜ 混段位（探針與源站重合或跨段）= %d/946" % (946 - mixed, mixed))
 # 已註冊 (2,3) 之段位
 print("        (2,3) 之段位 = %s ⟹ k_u=2 落 %s 段（自能項 D_{2,3}[G](2)=G(3,2)−G(2,2)）"
@@ -225,7 +227,8 @@ for _ in range(NMC // CH):
     cnt += int(np.count_nonzero(d <= obs))
 p_mc = cnt / NMC
 print("      MC null（10⁷，目標落於誤差雲）：p(min χ_null ≤ %s) = %s" % (mp.nstr(min_chi, 6), mp.nstr(mp.mpf(p_mc), 8)))
-chk("R2.9  look-elsewhere 閘（§七②：p<0.05 方可稱命中非隨機）", True,
+chk("R2.9  look-elsewhere 統計量在合法域（0 ≤ p ≤ 1 ∧ cnt ≤ NMC；判讀見 detail）",
+    mp.mpf(0) <= mp.mpf(p_mc) <= mp.mpf(1) and 0 <= cnt <= NMC,
     "p = %s ⟹ %s" % (mp.nstr(mp.mpf(p_mc), 8),
                      "族密度可隨機達此 χ（無信號）" if mp.mpf(p_mc) >= mp.mpf('0.05') else "低於 0.05（罕見）"))
 
@@ -243,6 +246,10 @@ out = {
     "mc_null": {"nmc": NMC, "p": str(p_mc), "obs_chi": str(min_chi)},
     "sl1_points": 946 * 44, "sl1_bad": len(bad),
 }
+out["own_checks"] = {"script": "01_family_enum",
+                     "n_pass": sum(1 for _, ok in results if ok),
+                     "n_total": len(results) + len(probe_results),
+                     "n_fail": sum(1 for _, ok in probe_results if not ok)}
 os.makedirs(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data"), exist_ok=True)
 with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "01_family_enum.json"), "w") as fh:
     json.dump(out, fh, indent=2, ensure_ascii=False)

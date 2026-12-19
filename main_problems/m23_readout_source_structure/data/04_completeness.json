@@ -58,5 +58,11 @@
   "c4": {
     "fixed_ratio": "21",
     "measured_ratio": "15.5862902917"
+  },
+  "own_checks": {
+    "script": "04_completeness",
+    "n_pass": 5,
+    "n_total": 6,
+    "n_fail": 1
   }
 }

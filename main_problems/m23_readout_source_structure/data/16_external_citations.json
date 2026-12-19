@@ -1,0 +1,50 @@
+{
+  "note": "跨記錄引用登記；本檔不製造數值，只登記『字串 ↔ 來源 ↔ 行號』，並於執行時在來源檔核到",
+  "citations": {
+    "0.010990675": {
+      "source": "m12_cy3_flavour_operator/docs/53_r37_residual_push.md",
+      "lines": [
+        28,
+        39,
+        58
+      ],
+      "use": "σ_ρd 地板 2σ_Σ/Ξ"
+    },
+    "0.010991": {
+      "source": "m12_cy3_flavour_operator/docs/53_r37_residual_push.md",
+      "lines": [
+        46,
+        107
+      ],
+      "use": "地板對定稿觸發器 0.005 之倍數"
+    },
+    "2.189642": {
+      "source": "m12_cy3_flavour_operator/docs/60_stage_closeout.md",
+      "lines": [
+        34
+      ],
+      "use": "85/41 所需整數縮放 k ∉ ℤ"
+    },
+    "87.58": {
+      "source": "m20_third_factor_carrier/docs/11_sl3_closure.md",
+      "lines": [
+        29
+      ],
+      "use": "M20 類內 R=0 比例"
+    },
+    "−0.99635": {
+      "source": "m20_third_factor_carrier/docs/08_sigma_r27_recompute.md",
+      "lines": [
+        13,
+        28
+      ],
+      "use": "corr(ρ_u,ρ_d)（M13 自報）"
+    }
+  },
+  "own_checks": {
+    "script": "14_cross_record_citations",
+    "n_pass": 3,
+    "n_total": 3,
+    "n_fail": 0
+  }
+}

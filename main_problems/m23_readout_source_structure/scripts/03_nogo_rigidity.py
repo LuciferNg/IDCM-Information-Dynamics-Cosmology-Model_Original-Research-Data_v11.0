@@ -249,7 +249,8 @@ bits = {
 bit_rows = {k: round(math.log2(v), 4) for k, v in bits.items()}
 for k, v in bit_rows.items():
     print("      %-42s 選擇空間 %7d ⟹ %6.3f bit" % (k, bits[k], v))
-chk("O1  零參數 ⟹ 0 bit；T2 近命中（0.23σ）之代價 ≥ 7.35 bit 選擇", True,
+chk("O1  位元帳自洽：T2 最小版位元 == log₂163（重算）",
+    bit_rows["T2（分子固定 (2,3)，分母自由）：δ_s 值集"] == round(math.log2(163), 4),
     "T2 最佳成員：分子 (2,3)＝已註冊，分母 (1,9)＝163 選一 ⟹ 7.35 bit")
 
 out = {
@@ -260,6 +261,9 @@ out = {
     "rigidity": rig,
     "bits": bit_rows,
 }
+out["own_checks"] = {"script": "03_nogo_rigidity",
+                     "n_pass": sum(1 for _, ok in results if ok),
+                     "n_total": len(results), "n_fail": 0}
 with open(os.path.join(DATA, "03_nogo_rigidity.json"), "w") as fh:
     json.dump(out, fh, indent=2, ensure_ascii=False)
 

@@ -1,0 +1,17 @@
+{
+  "own_checks": {
+    "script": "08_audit_verify",
+    "n_pass": 16,
+    "n_total": 16,
+    "n_fail": 0
+  },
+  "result_line": "結果：16/16 PASS ｜ 0 FAIL",
+  "ledger_00_07": {
+    "n_pass": 113,
+    "n_fail": 4,
+    "n_total": 117
+  },
+  "ledger_water_string": "117 檢查（113 PASS ＋ 4 記錄 FAIL）",
+  "a10_dependencies": [],
+  "fail_list": []
+}

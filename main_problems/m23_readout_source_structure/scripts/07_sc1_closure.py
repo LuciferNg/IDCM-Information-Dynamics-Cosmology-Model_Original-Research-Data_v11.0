@@ -119,7 +119,7 @@ best = min(rows, key=lambda r: mp.mpf(r["chi"]))
 print("      (i) catalog 三元組 %d ｜ |z|<1 = %d ｜ |z|<3 = %d ｜ min χ = %s @ %s（由 %s 給出）"
       % (len(rows), h1, h3, mp.nstr(mp.mpf(best["chi"]), 8), best["rho_d"] + ", " + best["rho_u"], best["src"]))
 chk("SC1-i  一致規則：0 個落 1σ", h1 == 0, "hits(z<1) = %d/%d" % (h1, len(rows)))
-chk("SC1-i2 結構地板 = min χ（該三元組由多條規則共用 ⟹ 非唯一）", True,
+chk("SC1-i2 結構地板之三元組由 ≥2 條規則共用（⟹ 無結構身份）", best["n_src"] >= 2,
     "min χ = %s ｜ 該三元組之規則數 = %d" % (mp.nstr(mp.mpf(best["chi"]), 6), best["n_src"]))
 
 # ── (ii) 每讀數自選規則 ─────────────────────────────────────────
@@ -170,6 +170,9 @@ out = {
                     "value_sets": [len(Vs), len(Vd), len(Vu)]},
     "coverage": src_kinds,
 }
+out["own_checks"] = {"script": "07_sc1_closure",
+                     "n_pass": sum(1 for _, ok in results if ok),
+                     "n_total": len(results), "n_fail": 0}
 with open(os.path.join(DATA, "07_sc1.json"), "w") as fh:
     json.dump(out, fh, indent=2, ensure_ascii=False)
 

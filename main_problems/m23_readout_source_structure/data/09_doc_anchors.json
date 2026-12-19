@@ -1,0 +1,187 @@
+{
+  "own_checks": {
+    "script": "09_doc_anchor_table",
+    "n_pass": 4,
+    "n_total": 4,
+    "n_fail": 0
+  },
+  "anchors": {
+    "rho_d_target": {
+      "exact": "0.40350365",
+      "rounded": "0.40350365",
+      "decimals": 8,
+      "source": "M12 R5（跨記錄純引用）",
+      "source_key": "-"
+    },
+    "rho_u_target": {
+      "exact": "-0.02588837",
+      "rounded": "-0.02588837",
+      "decimals": 8,
+      "source": "M12 R5（跨記錄純引用）",
+      "source_key": "-"
+    },
+    "sigma_rho_d": {
+      "exact": "0.0351",
+      "rounded": "0.0351",
+      "decimals": 4,
+      "source": "M12 R27（跨記錄純引用）",
+      "source_key": "-"
+    },
+    "sigma_rho_u": {
+      "exact": "0.03292",
+      "rounded": "0.03292",
+      "decimals": 5,
+      "source": "M12 R27（跨記錄純引用）",
+      "source_key": "-"
+    },
+    "p_null_T1": {
+      "exact": "0.4972864",
+      "rounded": "0.4973",
+      "decimals": 4,
+      "source": "01_family_enum",
+      "source_key": "mc_null.p"
+    },
+    "min_chi_family": {
+      "exact": "2.16880871525",
+      "rounded": "2.1688",
+      "decimals": 4,
+      "source": "01_family_enum",
+      "source_key": "min_chi"
+    },
+    "chi_T2_best": {
+      "exact": "0.23106423034912864016",
+      "rounded": "0.2311",
+      "decimals": 4,
+      "source": "02_three_forms",
+      "source_key": "t2.best.chi"
+    },
+    "chi_M20_min": {
+      "exact": "3.0969575086606645876",
+      "rounded": "3.0970",
+      "decimals": 4,
+      "source": "03_nogo_rigidity",
+      "source_key": "m20_class.min_chi"
+    },
+    "p_null_T1x": {
+      "exact": "0.41177",
+      "rounded": "0.4118",
+      "decimals": 4,
+      "source": "05_t1x",
+      "source_key": "mc_null.p"
+    },
+    "chi_T1x_FF2": {
+      "exact": "0.020999164708018734048",
+      "rounded": "0.0210",
+      "decimals": 4,
+      "source": "05_t1x",
+      "source_key": "ff2.best_chi"
+    },
+    "p_null_T1p": {
+      "exact": "0.4892702",
+      "rounded": "0.4893",
+      "decimals": 4,
+      "source": "06_t1p",
+      "source_key": "mc_null.p"
+    },
+    "min_chi_T1p": {
+      "exact": "18.7787787209",
+      "rounded": "18.77878",
+      "decimals": 5,
+      "source": "06_t1p",
+      "source_key": "min_chi"
+    },
+    "bits_SC1_per_readout": {
+      "exact": "20.3713",
+      "rounded": "20.3713",
+      "decimals": 4,
+      "source": "07_sc1",
+      "source_key": "per_readout.bits"
+    },
+    "rho_d_pair24": {
+      "exact": "0.47560975609756097561",
+      "rounded": "0.4756",
+      "decimals": 4,
+      "source": "01_family_enum",
+      "source_key": "registered[1].rho_d"
+    },
+    "ratio_target_over_4241": {
+      "exact": "0.3938964202380952381",
+      "rounded": "0.39390",
+      "decimals": 5,
+      "source": "衍生（TGT_D ÷ 42/41）",
+      "source_key": "-"
+    },
+    "factor_4241_over_target": {
+      "exact": "2.5387384820495155977",
+      "rounded": "2.5387",
+      "decimals": 4,
+      "source": "衍生（42/41 ÷ TGT_D）",
+      "source_key": "-"
+    },
+    "ratio_abs_rho_u_over_rho_d": {
+      "exact": "0.064158948748047260539",
+      "rounded": "0.064158949",
+      "decimals": 9,
+      "source": "衍生（|TGT_U| ÷ TGT_D）",
+      "source_key": "-"
+    },
+    "P5_rho_u": {
+      "exact": "0.64687218739747866885",
+      "rounded": "0.646872",
+      "decimals": 6,
+      "source": "06_t1p",
+      "source_key": "members[9].rho_u"
+    },
+    "P8_rho_u": {
+      "exact": "0.63878496915126389154",
+      "rounded": "0.638785",
+      "decimals": 6,
+      "source": "06_t1p",
+      "source_key": "members[12].rho_u"
+    },
+    "P5_rho_d": {
+      "exact": "0.86006447881996313787",
+      "rounded": "0.860064",
+      "decimals": 6,
+      "source": "06_t1p",
+      "source_key": "members[9].rho_d"
+    },
+    "P7_rho_u": {
+      "exact": "0.50491378625930905452",
+      "rounded": "0.504914",
+      "decimals": 6,
+      "source": "06_t1p",
+      "source_key": "members[11].rho_u"
+    },
+    "P8_rho_d": {
+      "exact": "0.85514597645181262927",
+      "rounded": "0.855146",
+      "decimals": 6,
+      "source": "06_t1p",
+      "source_key": "members[12].rho_d"
+    },
+    "ratio_delta_u_over_delta_d_M12": {
+      "exact": "0.064182344428364688857",
+      "rounded": "0.064182344",
+      "decimals": 9,
+      "source": "M12 R5（跨記錄純引用，δ 顯示值）",
+      "source_key": "-"
+    },
+    "chi_M20_min_trunc_display": {
+      "exact": "3.0969575086606645876",
+      "rounded": "3.09696",
+      "decimals": 5,
+      "source": "03_nogo_rigidity",
+      "source_key": "-",
+      "form": "truncation",
+      "note": "原文 5 位截斷（非四捨五入）；精確值見 chi_M20_min，更正附註見 01_problem_record §十七"
+    }
+  },
+  "note": "本表把文檔四捨五入引用之值與其 data 精確值並存；rounded 由 exact 即場計算，禁手寫。",
+  "input_provenance": {
+    "rho_d_target": "M12 R5",
+    "rho_u_target": "M12 R5",
+    "sigma_rho_d": "M12 R27",
+    "sigma_rho_u": "M12 R27"
+  }
+}

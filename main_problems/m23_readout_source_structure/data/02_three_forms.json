@@ -73,5 +73,11 @@
       "rho_d": "39/82",
       "rho_u": "-2/41"
     }
+  },
+  "own_checks": {
+    "script": "02_three_forms",
+    "n_pass": 6,
+    "n_total": 8,
+    "n_fail": 2
   }
 }
