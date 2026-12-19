@@ -1943,7 +1943,7 @@ C1 → 🔴 M52 之 B⁻¹Y 判別式 no-go：未重算；惟其「R42 取錯方
 ## 十六 · 現行水位（live；本節為四件套之唯一水位來源，禁在歷史收案區塊改數）
 
 ```
-canon 64｜docs 120｜data 64 json（＋2 txt）｜logs 64（canon；審計輪另計）｜scripts 66（含 lib／audit）
+canon 64｜docs 121｜data 64 json（＋2 txt）｜logs 64（canon；審計輪另計）｜scripts 66（含 lib／audit）
 628 checks ＝ 627 PASS ＋ 1 FAIL（唯一 FAIL = 03 之 Z1 自掃）
 最新審計：run16（base15）mismatch vs backup = []
 ★ 規則：水位只改本節（定點），歷史區塊之數字凍結於其時代
@@ -1969,4 +1969,22 @@ canon 64｜docs 120｜data 64 json（＋2 txt）｜logs 64（canon；審計輪�
 
 閘改造（本輪副產）：61 之 C6 由「讀 audit_report」改為「Σ 其餘 canon logs ＋ 自身 data json」，
   消除【審計同輪次序】造成之自我參照偽 FAIL（run19 曾因此假 FAIL 1）；audit_report 只作交叉核。
+```
+
+### 第六十五輪 — 2026-12-19（R61：M51 回執 ＋ M63 Z4）
+
+```
+來源：M51 23:25（回執＋方法債 A7）、M63 23:43（殘留 Z4）
+文檔：docs/121_r61_handoff_receipts.md（無新腳本：證據為 grep 原文 ＋ 文獻三方）
+
+結果：
+ ① M51 ①–③ 收訖；三方獨立收斂 ⟹ 錨值 5 死（我方 (3,·)⟹≥9｜M52 實 5-plet n_s=5⟹≥11｜M51 R28 撤回）
+ ② ★我方更正：SM 單圈頂夸克 β_y 之 y³ 總係數 = 9/2（非 3/2）；3/2 只係 (3/2)Y_UY_U†Y_U 自耦合項，
+    單代 trace 項另加 3y_t³ ⟹ 3/2+3 = 9/2。文獻：JHEP06(2012)033／arXiv:2003.08401 eq.3／hep-ph/9501394。
+    ⟹ 測試更嚴：27 差 6×、15 差 10/3×、9 差 2×，三者皆不過；M51 結論不變。docs/120 §附註 已 append 更正。
+ ③ M63 Z4：ζ·W·R 於 M50 命中 0（AX2 無重力扇區）⟹ 非本 O 物件；屬 M43（v10 L4／O86）。
+    M43 docs/20 已答（z = 2 − w；dof = 1 下 ζ 必純，A/B 兩支；若偵測到混合 ⟹ 應改判 dof=1 帳失效）。
+ ④ 措辭義務：引用 M51 β₁ 必須寫「情境依賴 (N, n_s)」。
+
+閘：58 引用 475 斷鏈 0｜61 7/7（C5 docs 121、C6 水位相符）
 ```
