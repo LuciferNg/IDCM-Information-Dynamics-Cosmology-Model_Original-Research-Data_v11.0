@@ -99,6 +99,12 @@ M60 接受 negative 範圍擴至多凝聚（條件式）⟹ 本 M 之判詞獲�
 出向 +3：M50（6/6 復算 ACK＋D2 26 點）、M52（甲/乙/丙 三項裁定）、M60（獨立重建 ACK＋建議裁定）
 register：M58 之 state 不變（closed / negative）；note 1 條記本輪回執結清
 入向待承接：0
+★ register 健康（本輪實測，僅記錄不處理）：
+  STATUS-DRIFT = 1，屬【v10 O 系列】—— O77（12-17 closed/partial）與 O78（12-17 closed）
+  於 v10 README 仍標「開放」；非 M58、非本輪所造成（STATUS-DRIFT 只覆蓋 v10 README 之
+  O-series，本輪只寫 M58 與 v11 根 README 之 M 系列列）。
+  REF-MISSING 23→18、HARD DRIFT 23→19 —— 係他 session 修妥 5 條，非本輪。
+⟹ 交 v10 session 處置（本 M 屬 v11，且版本隔離禁 v11↛v10 推送）。
 ```
 
 ## §七 邊界
