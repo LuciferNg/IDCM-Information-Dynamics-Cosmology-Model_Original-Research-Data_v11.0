@@ -121,3 +121,4 @@ oneoff／probes          無 —— 本記錄全部探針為 `python3 -c`／here
 | 68 | `68_r62_k2b_axis_stab_rank.py` | `68_r62_k2b_axis_stab_rank.json` | 126_r63_texture_equivariance_root_cause.md §二 |
 | 69 | `69_r63_texture_equivariance_fix.py` | `69_r63_texture_equivariance_fix.json` | 126_r63_texture_equivariance_root_cause.md §二 |
 | 70 | `70_r63_ak7_correct_basis.py` | `70_r63_ak7_correct_basis.json` | 127_r63_ak7_correct_basis.md §二 |
+| 71 | `71_r63_zt1_branch_discriminator.py` | `71_r63_zt1_branch_discriminator.json` | 128_r63_zt1_branch_discriminator.md §一 |
