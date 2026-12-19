@@ -1,4 +1,4 @@
-scripts=69 pass=656 fail=1 checks=657
+scripts=70 pass=664 fail=1 checks=665
 nonzero_or_fail=['03_r2_operator_inventory.py']
 mismatch_vs_backup=[]
 01_r1_content_dof.py exit=0 P=15 F=0 gate=True json=True out=True
@@ -70,3 +70,4 @@ mismatch_vs_backup=[]
 67_r62_k2_invariant_count.py exit=0 P=5 F=0 gate=True json=None out=True
 68_r62_k2b_axis_stab_rank.py exit=0 P=8 F=0 gate=True json=None out=True
 69_r63_texture_equivariance_fix.py exit=0 P=5 F=0 gate=True json=None out=True
+70_r63_ak7_correct_basis.py exit=0 P=8 F=0 gate=True json=None out=True
