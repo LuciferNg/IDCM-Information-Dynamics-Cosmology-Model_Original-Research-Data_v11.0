@@ -1,0 +1,201 @@
+{
+ "counts": {
+  "MB": 11,
+  "MC": 6,
+  "MD": 2,
+  "ME": 4
+ },
+ "total": 23,
+ "items": [
+  {
+   "code": "MB1",
+   "class": "MB",
+   "title": "元素層橋（A₅ 味 ↔ 鏈模式）",
+   "owner": "M26",
+   "evidence": "docs/05_rigidity_and_verdict.md",
+   "note": "已發還（14:32）；本 M 只證 dof=0 不可能，橋之構造屬對方"
+  },
+  {
+   "code": "MB2",
+   "class": "MB",
+   "title": "τ/μ 排除之 N 專屬性",
+   "owner": "M26",
+   "evidence": "docs/05_rigidity_and_verdict.md",
+   "note": "176 環 0.3σ ⟹ (88,34) 特定；對方已加環限定"
+  },
+  {
+   "code": "MB3",
+   "class": "MB",
+   "title": "ℓ-分量天花板判死",
+   "owner": "M26",
+   "evidence": "docs/07_sector_pinning_cgb.md",
+   "note": "Δℓ=0 ⟹ t/u、τ/e 不可達；釘層 4/8 < 自由 2/8"
+  },
+  {
+   "code": "MB4",
+   "class": "MB",
+   "title": "m26 docs/07 L22 措辭過時",
+   "owner": "M26",
+   "evidence": "docs/09_audit_report.md",
+   "note": "「M34 未開推」已由對方改；只曾 handoff 未改其檔"
+  },
+  {
+   "code": "MB5",
+   "class": "MB",
+   "title": "P10 釘層二讀矛盾（v10）",
+   "owner": "v10/P10",
+   "evidence": "docs/07_sector_pinning_cgb.md",
+   "note": "0/11/33 vs 0/7/14；跨版本閘 ⟹ 只有 register note"
+  },
+  {
+   "code": "MB6",
+   "class": "MB",
+   "title": "M24 N9 結構宣告窮盡性",
+   "owner": "M24",
+   "evidence": "docs/11_handoff_replies.md",
+   "note": "對方自認判準問題；本 M 只收訖不接管"
+  },
+  {
+   "code": "MB7",
+   "class": "MB",
+   "title": "M18 MD15／MD16（鏈 sector 盲、束上 dof 11）",
+   "owner": "M18",
+   "evidence": "docs/11_handoff_replies.md",
+   "note": "只作資訊收；不引用（屬其範圍）"
+  },
+  {
+   "code": "MB8",
+   "class": "MB",
+   "title": "M26 T-DICH 兩下界（2.3219 vs 52.2524 bit）",
+   "owner": "M26",
+   "evidence": "docs/11_handoff_replies.md",
+   "note": "存在性 vs 可指派性；本 M 記不矛盾，不接管其推導"
+  },
+  {
+   "code": "MB9",
+   "class": "MB",
+   "title": "M21 registry 對 m34 清單為快照",
+   "owner": "M21",
+   "evidence": "docs/09_audit_report.md",
+   "note": "對方已認並加 snapshot 元資料；主題歸 MB11"
+  },
+  {
+   "code": "MB10",
+   "class": "MB",
+   "title": "M21 external_updates 硬編碼清單仍滯後",
+   "owner": "M21",
+   "evidence": "docs/08_scripts_manifest.md",
+   "note": "其清單止於 docs 06–11／scripts 06–10；建議改引 docs/08＋docs/13"
+  },
+  {
+   "code": "MC1",
+   "class": "MC",
+   "title": "RZ 非-A₅ 味源",
+   "owner": "M36",
+   "evidence": "docs/09_audit_report.md",
+   "note": "M36 closed/falsified：12 候選最佳 6/8、成本守恆 ≈111 bit"
+  },
+  {
+   "code": "MC2",
+   "class": "MC",
+   "title": "A₆ 地板（曾為 RCC）",
+   "owner": "M34",
+   "evidence": "docs/10_lemma_coset_bound.md",
+   "note": "min #conj = 6（引理下界 6 ∧ A₅ 取等）⟹ log₂6"
+  },
+  {
+   "code": "MC3",
+   "class": "MC",
+   "title": "計數橋 44 = N_d 只 N=88",
+   "owner": "M34",
+   "evidence": "docs/05_rigidity_and_verdict.md",
+   "note": "C6 已標【N 特定】；非結構恆等"
+  },
+  {
+   "code": "MC4",
+   "class": "MC",
+   "title": "CGB 8 比全中集 = ∅",
+   "owner": "M34",
+   "evidence": "docs/04_density_gate_cgb.md",
+   "note": "即使 dof 無限亦空集；MC 10⁷ max 3/8"
+  },
+  {
+   "code": "MB11",
+   "class": "MB",
+   "title": "M21 registry 快照語義（重跑≠刷新）",
+   "owner": "M21",
+   "evidence": "docs/11_handoff_replies.md",
+   "note": "M21 認錯並加 metadata＋NDR1-h；其記錄仍 open ⟹ 屬外部活項"
+  },
+  {
+   "code": "MC6",
+   "class": "MC",
+   "title": "M26 撤回兩例錯＋5/8 過計",
+   "owner": "M26",
+   "evidence": "docs/11_handoff_replies.md",
+   "note": "M26 scripts/16 獨立重算 A₆=6、PSL=7、4/8，與我方逐項合"
+  },
+  {
+   "code": "MC7",
+   "class": "MC",
+   "title": "L4（≥log₂5）旁證地位卸除",
+   "owner": "M34",
+   "evidence": "docs/10_lemma_coset_bound.md",
+   "note": "M24 返還所有權；本 M 已定理化（引理 v3），closed"
+  },
+  {
+   "code": "MD1",
+   "class": "MD",
+   "title": "register.py 無 --terminal（終端回執永久待承接）",
+   "owner": "tool",
+   "evidence": "docs/12_handoff_ledger_audit.md",
+   "note": "M30 明示「請勿再回」⟹ 依指示不回；只建議加旗標"
+  },
+  {
+   "code": "MD2",
+   "class": "MD",
+   "title": "A6 轉換輪 log 分支差異",
+   "owner": "M34",
+   "evidence": "docs/09_audit_report.md",
+   "note": "上輪有 FAIL → 清綠之轉換輪打印另一分支；fixpoint 後 md5 相同"
+  },
+  {
+   "code": "ME1",
+   "class": "ME",
+   "title": "3 處歷史引文（舊表示／錯值）",
+   "owner": "M34",
+   "evidence": "docs/09_audit_report.md",
+   "note": "2.0975e57／4.4305e61／6.665600；正字皆在 data"
+  },
+  {
+   "code": "ME2",
+   "class": "ME",
+   "title": "scripts/04 兩條 FAIL 保留",
+   "owner": "M34",
+   "evidence": "docs/05_rigidity_and_verdict.md",
+   "note": "T4.2／T4.2b 係事前凍結判據失敗＝真發現"
+  },
+  {
+   "code": "ME3",
+   "class": "ME",
+   "title": "scripts/11 H1 FAIL 保留",
+   "owner": "M34",
+   "evidence": "docs/12_handoff_ledger_audit.md",
+   "note": "預註冊計數錯（入向 12 vs 實 11）；另立 H1b"
+  },
+  {
+   "code": "ME4",
+   "class": "ME",
+   "title": "N_d 雙義正名（1 處）",
+   "owner": "M34",
+   "evidence": "docs/09_audit_report.md",
+   "note": "scripts/04 docstring N_d=88/45 → N/2；N_d ≡ 44 固定；log md5 不變"
+  }
+ ],
+ "assertion": "MA = ∅（本 M 內部可推而未推者 = 0）",
+ "checks": {
+  "n_pass": 10,
+  "n_total": 10,
+  "n_fail": 0
+ }
+}

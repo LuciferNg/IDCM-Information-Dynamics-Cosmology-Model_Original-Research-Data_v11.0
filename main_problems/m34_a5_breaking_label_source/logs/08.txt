@@ -1,0 +1,127 @@
+====================================================================================================
+M34 scripts/08 — audit-verify（九項判據 A1–A9）
+====================================================================================================
+
+[A1] 每支 script（00–07）至少被一篇文檔引用
+PASS A1 00_r1_candidate_inventory.py 6 篇：['01_r1_candidate_inventory.md', '08_scripts_manifest.md', '09_audit_report.md']
+PASS A1 01_a5_chain_disjoint.py 7 篇：['01_r1_candidate_inventory.md', '02_a5_chain_disjointness.md', '06_theorem_closure.md']
+PASS A1 02_breaking_cost_ledger.py 5 篇：['01_r1_candidate_inventory.md', '02_a5_chain_disjointness.md', '03_breaking_cost_ledger.md']
+PASS A1 03_density_gate.py 3 篇：['04_density_gate_cgb.md', '08_scripts_manifest.md', '01_problem_record.md']
+PASS A1 04_rigidity.py 8 篇：['02_a5_chain_disjointness.md', '05_rigidity_and_verdict.md', '08_scripts_manifest.md']
+PASS A1 05_verdict_summary.py 3 篇：['05_rigidity_and_verdict.md', '08_scripts_manifest.md', '01_problem_record.md']
+PASS A1 06_theorem_closure.py 6 篇：['02_a5_chain_disjointness.md', '06_theorem_closure.md', '08_scripts_manifest.md']
+PASS A1 07_sector_pinning_cgb.py 7 篇：['04_density_gate_cgb.md', '07_sector_pinning_cgb.md', '08_scripts_manifest.md']
+PASS A1 08_audit_verify.py 5 篇：['08_scripts_manifest.md', '09_audit_report.md', '01_problem_record.md']
+PASS A1 09_coset_lemma.py 8 篇：['02_a5_chain_disjointness.md', '06_theorem_closure.md', '08_scripts_manifest.md']
+PASS A1 10_handoff_reply_verify.py 8 篇：['07_sector_pinning_cgb.md', '08_scripts_manifest.md', '09_audit_report.md']
+PASS A1 11_handoff_ledger_audit.py 7 篇：['08_scripts_manifest.md', '09_audit_report.md', '12_handoff_ledger_audit.md']
+PASS A1 12_residual_register.py 5 篇：['08_scripts_manifest.md', '13_residual_register.md', '01_problem_record.md']
+PASS A1 13_number_trace_scan.py 6 篇：['08_scripts_manifest.md', '09_audit_report.md', '13_residual_register.md']
+PASS A1.summary 全部 script 有引用 缺：∅
+
+[A2] 每篇 docs/*.md 至少引用一支存在 script
+PASS A2 01_r1_candidate_inventory.md 引用 ['00', '01', '02']
+PASS A2 02_a5_chain_disjointness.md 引用 ['01', '02', '04', '06', '09']
+PASS A2 03_breaking_cost_ledger.md 引用 ['02']
+PASS A2 04_density_gate_cgb.md 引用 ['03', '07']
+PASS A2 05_rigidity_and_verdict.md 引用 ['04', '05']
+PASS A2 06_theorem_closure.md 引用 ['01', '06', '09']
+PASS A2 07_sector_pinning_cgb.md 引用 ['07', '10']
+PASS A2 08_scripts_manifest.md 引用 ['04', '07', '09']
+PASS A2 09_audit_report.md 引用 ['00', '01', '04', '07', '08', '09', '10', '11', '13']
+PASS A2 10_lemma_coset_bound.md 引用 ['09', '10']
+PASS A2 11_handoff_replies.md 引用 ['10']
+PASS A2 12_handoff_ledger_audit.md 引用 ['11']
+PASS A2 13_residual_register.md 引用 ['04', '11', '12', '13']
+
+[A3] data json 之 P/T 出現於引用其 script 之文檔
+PASS A3 00_inventory.json.has_checks {'n_pass': 57, 'n_total': 57, 'n_fail': 0}
+PASS A3 00 P/T=57/57 ['01_r1_candidate_inventory.md', '09_audit_report.md', '01_problem_record.md']
+PASS A3 01_a5_chain.json.has_checks {'n_pass': 20, 'n_total': 20, 'n_fail': 0}
+PASS A3 01 P/T=20/20 ['02_a5_chain_disjointness.md', '09_audit_report.md', '01_problem_record.md']
+PASS A3 02_ledger.json.has_checks {'n_pass': 13, 'n_total': 13, 'n_fail': 0}
+PASS A3 02 P/T=13/13 ['03_breaking_cost_ledger.md', '01_problem_record.md']
+PASS A3 03_density_gate.json.has_checks {'n_pass': 14, 'n_total': 14, 'n_fail': 0}
+PASS A3 03 P/T=14/14 ['04_density_gate_cgb.md', '01_problem_record.md']
+PASS A3 04_rigidity.json.has_checks {'n_pass': 9, 'n_total': 11, 'n_fail': 2}
+PASS A3 04 P/T=9/11 ['05_rigidity_and_verdict.md', '08_scripts_manifest.md', '09_audit_report.md']
+PASS A3 05_verdict.json.has_checks {'n_pass': 7, 'n_total': 7, 'n_fail': 0}
+PASS A3 05 P/T=7/7 ['05_rigidity_and_verdict.md', '01_problem_record.md']
+PASS A3 06_theorem_closure.json.has_checks {'n_pass': 18, 'n_total': 18, 'n_fail': 0}
+PASS A3 06 P/T=18/18 ['06_theorem_closure.md', '01_problem_record.md', 'SESSION_START.md']
+PASS A3 07_sector_pinning.json.has_checks {'n_pass': 11, 'n_total': 11, 'n_fail': 0}
+PASS A3 07 P/T=11/11 ['08_scripts_manifest.md', '09_audit_report.md', '01_problem_record.md']
+PASS A3 09_coset_lemma.json.has_checks {'n_pass': 21, 'n_total': 21, 'n_fail': 0}
+PASS A3 09 P/T=21/21 ['02_a5_chain_disjointness.md', '06_theorem_closure.md', '08_scripts_manifest.md']
+PASS A3 10_handoff_reply_verify.json.has_checks {'n_pass': 28, 'n_total': 28, 'n_fail': 0}
+PASS A3 10 P/T=28/28 ['09_audit_report.md', '10_lemma_coset_bound.md', '11_handoff_replies.md']
+PASS A3 11_handoff_ledger.json.has_checks {'n_pass': 13, 'n_total': 14, 'n_fail': 1}
+PASS A3 11 P/T=13/14 ['12_handoff_ledger_audit.md']
+PASS A3 12_residual_register.json.has_checks {'n_pass': 10, 'n_total': 10, 'n_fail': 0}
+PASS A3 12 P/T=10/10 ['13_residual_register.md', '01_problem_record.md', 'SESSION_START.md']
+
+[A4] logs/NN.txt ↔ data/NN_*.json（逐對）
+PASS A4 00 log==json log 57/57 F0｜json 57/57 F0
+PASS A4 01 log==json log 20/20 F0｜json 20/20 F0
+PASS A4 02 log==json log 13/13 F0｜json 13/13 F0
+PASS A4 03 log==json log 14/14 F0｜json 14/14 F0
+PASS A4 04 log==json log 9/11 F2｜json 9/11 F2
+PASS A4 05 log==json log 7/7 F0｜json 7/7 F0
+PASS A4 06 log==json log 18/18 F0｜json 18/18 F0
+PASS A4 07 log==json log 11/11 F0｜json 11/11 F0
+PASS A4 09 log==json log 21/21 F0｜json 21/21 F0
+PASS A4 10 log==json log 28/28 F0｜json 28/28 F0
+PASS A4 11 log==json log 13/14 F1｜json 13/14 F1
+PASS A4 12 log==json log 10/10 F0｜json 10/10 F0
+PASS A4 13 log==json log 10/10 F0｜json 10/10 F0
+
+[A5] 文檔引用解析（本地 or 跨記錄唯一命中）
+PASS A5 引用可解析 跨記錄命中 33 處｜問題 0
+
+[A6] 四件套水位（scripts 水位 ＋ audit 08 水位）
+    scripts 00–07 合計 = 221/224 PASS F3
+PASS A6 01_problem_record.md scripts 水位 含 221 與 224
+PASS A6 01_problem_record.md audit 水位 audit 08 = 101/101 PASS（應為 audit 08 = 101/101 PASS）
+PASS A6 SESSION_START.md scripts 水位 含 221 與 224
+PASS A6 SESSION_START.md audit 水位 audit 08 = 101/101 PASS（應為 audit 08 = 101/101 PASS）
+PASS A6 README.md scripts 水位 含 221 與 224
+PASS A6 README.md audit 水位 audit 08 = 101/101 PASS（應為 audit 08 = 101/101 PASS）
+PASS A6 final_result.md scripts 水位 含 221 與 224
+PASS A6 final_result.md audit 水位 audit 08 = 101/101 PASS（應為 audit 08 = 101/101 PASS）
+
+[A7] 非當前水位之 n/m PASS 只可出現於歷史節
+PASS A7 歷史標記齊 未標史節者 0
+
+[A8] 關鍵常數全鏈出現（≥2 檔）
+PASS A8 126831 10 檔：['04_density_gate_cgb.md', '05_rigidity_and_verdict.md', '07_sector_pinning_cgb.md', '09_audit_report.md']
+PASS A8 482625 13 檔：['02_a5_chain_disjointness.md', '03_breaking_cost_ledger.md', '05_rigidity_and_verdict.md', '06_theorem_closure.md']
+PASS A8 79464 13 檔：['01_r1_candidate_inventory.md', '03_breaking_cost_ledger.md', '05_rigidity_and_verdict.md', '06_theorem_closure.md']
+PASS A8 2.3219 19 檔：['02_a5_chain_disjointness.md', '03_breaking_cost_ledger.md', '05_rigidity_and_verdict.md', '06_theorem_closure.md']
+PASS A8 18.8805 8 檔：['02_a5_chain_disjointness.md', '06_theorem_closure.md', '01_problem_record.md', 'final_result.md']
+PASS A8 4.6235 6 檔：['07_sector_pinning_cgb.md', '01_problem_record.md', 'SESSION_START.md', 'final_result.md']
+PASS A8 784.964664 8 檔：['07_sector_pinning_cgb.md', '08_scripts_manifest.md', '09_audit_report.md', '11_handoff_replies.md']
+PASS A8 48.8340 6 檔：['07_sector_pinning_cgb.md', '01_problem_record.md', 'SESSION_START.md', 'final_result.md']
+PASS A8 94.8873 5 檔：['07_sector_pinning_cgb.md', '01_problem_record.md', 'SESSION_START.md', 'final_result.md']
+PASS A8 2236520 7 檔：['04_density_gate_cgb.md', '11_handoff_replies.md', '01_problem_record.md', 'final_result.md']
+PASS A8 6.665639 8 檔：['07_sector_pinning_cgb.md', '09_audit_report.md', '11_handoff_replies.md', '01_problem_record.md']
+
+[A9] 文檔宣稱 vs data 機核（8 組）
+PASS A9.1 可達集 126,831 data 126831
+PASS A9.2 最小 log 間距 1.264262e−3 1.264262e-03
+PASS A9.3 MC max 3/8 ∧ P(8/8)=0 max 3
+PASS A9.4 44 點 A₅-集 249／482,625 decomps/sets 對上
+PASS A9.5 C1 dof log₂30 = 4.907 4.906891
+PASS A9.6 N=176：μ/e 375.7σ ∧ τ/μ 0.3σ μ/e 375.7｜τ/μ 0.3
+PASS A9.7 釘層 CGB 排除 4/8（兩讀法相同） [4, 4]
+PASS A9.8 自由度 48.8340／94.8873 bit 48.834041／94.887267
+
+[A10] 跨記錄字面依賴（兄弟腳本讀本 M 檔之固定字串）
+PASS A10.1 m30/10.12 M₀ 範圍句 final_result
+PASS A10.2 m30/10.13a τ/μ 排除 N 特定 01_problem_record
+PASS A10.3 m30/10.13b 1.325e−5 final_result
+PASS A10.4 m30/10.13c 0.3σ 01_problem_record
+PASS A10.5 m30/10.14 Σγ = N + 2 final_result
+PASS A10.6 m30/10.15 可達集 126,831 final_result
+PASS A10.7 m30/11 reopen 引 M34 ≥2.32 bit log₂5 值在檔
+
+結果：101/101 PASS ｜ 0 FAIL

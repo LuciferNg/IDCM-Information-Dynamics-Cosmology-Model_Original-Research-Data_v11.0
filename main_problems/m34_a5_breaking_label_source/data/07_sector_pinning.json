@@ -161,5 +161,10 @@
   "b/s": "intra",
   "tau/mu": "intra",
   "t/c": "intra"
+ },
+ "checks": {
+  "n_pass": 11,
+  "n_total": 11,
+  "n_fail": 0
  }
 }

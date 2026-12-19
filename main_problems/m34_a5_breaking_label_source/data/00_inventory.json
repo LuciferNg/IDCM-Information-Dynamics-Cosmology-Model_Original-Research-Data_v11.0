@@ -49,7 +49,7 @@
     },
     {
      "path": "m12_cy3_flavour_operator/docs/10_r3p2_frustration_gauge.md",
-     "sha256": "233f7a0064757e88103f857107eac4be978bb98505e479598b4315a24c3fccb1",
+     "sha256": "e8b1ad5c0c5c717a311e0f6a406d2bc50bda2e8d6849c6d0d9b29c07a51062f5",
      "quotes": [
       {
        "substr": "此路作廢",
@@ -67,7 +67,7 @@
    "sources": [
     {
      "path": "m15_cross_carrier_flavour/docs/25_a5_sixty_uniqueness.md",
-     "sha256": "7dae0ae29f72a2d7aa7a7c14d9e73b8bd83fb81ec83b76099edc11ebe0893cec",
+     "sha256": "0956faa124bd06811a9bafa5829ef15d41042ef98ff6ebb6e4105f0b7313a8ed",
      "quotes": [
       {
        "substr": "Σd(d−1)= 0 + 6 + 6 + 12 + 20 = 44",
@@ -148,7 +148,7 @@
     },
     {
      "path": "m20_third_factor_carrier/docs/02_r1r3_results.md",
-     "sha256": "ebf4ddf931b846531d7fb6f23927aa366f60f1bce11e8c600d9c416cdf2abd94",
+     "sha256": "82bad3ac7213d6f8a17a260ab30b722004cead54eb4c942585bafc43c9f88c89",
      "quotes": [
       {
        "substr": "Φ = +L_(2,4)",
@@ -169,7 +169,7 @@
     },
     {
      "path": "m20_third_factor_carrier/docs/03_residual_register.md",
-     "sha256": "0e9d858caf005c9fd2acd2086c5afbb6a90600313c6eaf76d693f67ee56bebce",
+     "sha256": "737eaeb386b8cb76c4eb2e21adf1a1e5e4d575b0100a941a0a98311110d6aa7b",
      "quotes": [
       {
        "substr": "f(K) = Comm(K)",
@@ -197,31 +197,31 @@
    "sources": [
     {
      "path": "m14_uds_assignment/docs/49_final_push.md",
-     "sha256": "f3fb185d330b6f4b56a1d5960e4b018be46e94d2ad9ea57ec70d9027acb1b939",
+     "sha256": "477160c25455eab732b889bff172b4ec5dafed1f5ffe7c437aee72a6246f8eb3",
      "quotes": [
       {
        "substr": "946 價對 = C(44,2)",
-       "line": 2021,
+       "line": 2034,
        "hit": true
       },
       {
        "substr": "軌道數 43",
-       "line": 2022,
+       "line": 2035,
        "hit": true
       },
       {
        "substr": "基數不同 43 vs 44",
-       "line": 2025,
+       "line": 2038,
        "hit": true
       },
       {
        "substr": "dof = 79,464",
-       "line": 2048,
+       "line": 2061,
        "hit": true
       },
       {
        "substr": "1.4548",
-       "line": 2039,
+       "line": 2052,
        "hit": true
       }
      ]
@@ -256,7 +256,7 @@
     },
     {
      "path": "m24_structural_language_layer/docs/09_t3_dof_result.md",
-     "sha256": "0f89d7df336d76b0dbb564178a870812f59367bb4a54ba0ad7401cbf215076a8",
+     "sha256": "86b0f54ac8b73efa273c5f9e3f9742627601e72bc2601d1e8f38637f7527e179",
      "quotes": [
       {
        "substr": "175 bits",
@@ -306,5 +306,10 @@
    ],
    "n_verbatim": 4
   }
+ },
+ "checks": {
+  "n_pass": 57,
+  "n_total": 57,
+  "n_fail": 0
  }
 }

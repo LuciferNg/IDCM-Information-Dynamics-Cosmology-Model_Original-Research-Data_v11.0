@@ -387,5 +387,10 @@
   "mu_e_robust": true,
   "tau_mu_robust": false,
   "note": "原 T4.2 判據（六組合全 2/8）FAIL；診斷見 docs/05"
+ },
+ "checks": {
+  "n_pass": 9,
+  "n_total": 11,
+  "n_fail": 2
  }
 }

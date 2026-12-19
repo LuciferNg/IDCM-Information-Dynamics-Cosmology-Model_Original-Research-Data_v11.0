@@ -228,6 +228,7 @@ def main():
                   "hist_passes": [int(x) for x in hist], "P_ge6": p6, "P_ge7": p7,
                   "P_eight": p8, "max_passes": best_seen},
            "holdout": {"ratios": ["c/u", "b/s"], "stats": ho_stats, "verdict": ho_verdict}}
+    out["checks"] = {"n_pass": PASS, "n_total": PASS + FAIL, "n_fail": FAIL}
     json.dump(out, open(os.path.join(DATA, "03_density_gate.json"), "w"),
               ensure_ascii=False, indent=1)
 

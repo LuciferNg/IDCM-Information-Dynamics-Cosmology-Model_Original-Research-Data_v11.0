@@ -290,6 +290,7 @@ def main():
     r3 = g3()
 
     out = {"G1_dichotomy": r1, "G2_action_selection": r2, "G3_group_rigidity": r3}
+    out["checks"] = {"n_pass": PASS, "n_total": PASS + FAIL, "n_fail": FAIL}
     json.dump(out, open(os.path.join(DATA, "06_theorem_closure.json"), "w"),
               ensure_ascii=False, indent=1)
     print(f"\nRESULT 06 收口  {PASS}/{PASS+FAIL} PASS  {FAIL} FAIL")

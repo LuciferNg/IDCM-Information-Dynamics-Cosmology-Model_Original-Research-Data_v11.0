@@ -187,6 +187,7 @@ def main():
 
     out = os.path.join(M34, "data", "00_inventory.json")
     os.makedirs(os.path.dirname(out), exist_ok=True)
+    inv["checks"] = {"n_pass": PASS, "n_total": PASS + FAIL, "n_fail": FAIL}
     json.dump(inv, open(out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"wrote {out}")
 

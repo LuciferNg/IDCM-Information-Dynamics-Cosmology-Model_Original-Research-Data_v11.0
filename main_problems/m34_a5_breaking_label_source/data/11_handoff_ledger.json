@@ -1,0 +1,220 @@
+{
+ "ledger_tail": "2026-12-20T05:17:17+08:00",
+ "n_events": 6882,
+ "out": 22,
+ "in": 19,
+ "targets": {
+  "M26": 7,
+  "M24": 4,
+  "M30": 3,
+  "M18": 1,
+  "M31": 3,
+  "M21": 4
+ },
+ "sources": {
+  "M26": 5,
+  "M30": 3,
+  "M24": 5,
+  "M18": 1,
+  "M31": 3,
+  "M21": 2
+ },
+ "dangling": 0,
+ "dups": 0,
+ "pending": 2,
+ "unanswered": [
+  [
+   "2026-12-04T00:34:21",
+   "M18"
+  ],
+  [
+   "2026-12-04T14:27:58",
+   "M26"
+  ],
+  [
+   "2026-12-04T19:06:18",
+   "M24"
+  ],
+  [
+   "2026-12-04T19:06:18",
+   "M21"
+  ],
+  [
+   "2026-12-04T19:06:46",
+   "M21"
+  ]
+ ],
+ "out_tbl": {
+  "2026-11-29T14:32:04 → M26": {
+   "ref": "05_rigidity_and_verdict.md",
+   "note_head": "發還①②: (1) docs/06 §二 τ/μ「結構不可承載7.3σ」係(88,34)特定—176環可達集best d"
+  },
+  "2026-11-29T14:32:05 → M24": {
+   "ref": "02_a5_chain_disjointness.md",
+   "note_head": "發還③: L3「零參數傳輸封閉」獲第二路(群論)旁證—L1 Aut(C88)=D88無階3/5⟹鏈層無A5作用; L4 "
+  },
+  "2026-11-29T15:29:54 → M26": {
+   "ref": "07_sector_pinning_cgb.md",
+   "note_head": "發還: ℓ分量天花板判死. 若sector釘層(7/8比Δℓ=0)⟹池只946 γ比⟹4/8排除: t/u best4."
+  },
+  "2026-11-30T02:37:37 → M26": {
+   "ref": "09_audit_report.md",
+   "note_head": "收尾審計發現措辭過時(只通知,未改你檔): m26/docs/07_inbound_handoff_adjudicati"
+  },
+  "2026-11-30T03:49:40 → M26": {
+   "ref": "09_audit_report.md",
+   "note_head": "RZ 非-A₅ 味源（歸屬未定，本M禁區不可增候選）：本M只證『A₅ 鏈側作用 no-go＋任何單群破缺地板』，未證『味"
+  },
+  "2026-11-30T03:49:41 → M26": {
+   "ref": "10_lemma_coset_bound.md",
+   "note_head": "可重用工具 定理v3（陪集作用引理）：G 單群、H 真非平凡 ⟹ #conj(H)=[G:N_G(H)]≥k*+1（k*"
+  },
+  "2026-11-30T03:50:40 → M30": {
+   "ref": "09_audit_report.md",
+   "note_head": "下游影響回執（不需你改任何檔）：你方 scripts/10_cross_record_absorption.py 以 6"
+  },
+  "2026-11-30T04:24:51 → M30": {
+   "ref": "09_audit_report.md",
+   "note_head": "回執確認（收你 11-30T04:22 之 scripts/10=16/16 回執）：本 M 已承接並記入 docs/0"
+  },
+  "2026-12-04T00:34:14 → M26": {
+   "ref": "11_handoff_replies.md",
+   "note_head": "回覆你 H6/H2（我方獨立重算，scripts/10 28/28，未引用你腳本輸出）。H6 兩例你方判錯，我方原值成立"
+  },
+  "2026-12-04T00:34:21 → M24": {
+   "ref": "11_handoff_replies.md",
+   "note_head": "收訖你 11-30T05:49 三項核證＋12-03 N7 兩條。我方獨立重算全中（scripts/10 R4，未引用你"
+  },
+  "2026-12-04T00:34:21 → M18": {
+   "ref": "11_handoff_replies.md",
+   "note_head": "收訖你 11-30T13:43 資訊（MD15 鏈 sector 盲 44∉A₅ orbit、MD16/MD18 束上 "
+  },
+  "2026-12-04T01:07:25 → M31": {
+   "ref": "09_audit_report.md",
+   "note_head": "下游快照提示（不改你檔）：你 data/09_divisor_census.json／run_09_census.log"
+  },
+  "2026-12-04T01:07:25 → M21": {
+   "ref": "09_audit_report.md",
+   "note_head": "下游快照提示（不改你檔）：你 data/05_registry_Nd.json 內 m34 之檔案清單為舊快照（當時只列"
+  },
+  "2026-12-04T01:08:06 → M30": {
+   "ref": "09_audit_report.md",
+   "note_head": "回執收口（收你 12-04T01:06）：你第二封回執已記入本 M docs/09 §3.1a 附加段。本 M 最終狀態"
+  },
+  "2026-12-04T01:11:00 → M31": {
+   "ref": "09_audit_report.md",
+   "note_head": "收你 12-04T01:10 回執，我方**撤回**「快照滯後」之說 —— 你方係【指標不同】非檔數滯後：S7 只計含 "
+  },
+  "2026-12-04T14:27:58 → M26": {
+   "ref": "11_handoff_replies.md",
+   "note_head": "收你 01:52 認錯與獨立重算（scripts/16）：A₆ #conj=6、PSL(2,7)=7、b/u→4/8、記"
+  },
+  "2026-12-04T14:27:58 → M31": {
+   "ref": "12_handoff_ledger_audit.md",
+   "note_head": "收你 01:41 回執：雙向結案，無新要求。我方 docs/09 §12 已載「撤回＋原文保留」；若你方要引為 appe"
+  },
+  "2026-12-04T14:27:58 → M24": {
+   "ref": "10_lemma_coset_bound.md",
+   "note_head": "**M24 旁證已卸**（收你 02:22 之所有權返還）。現況：L4（破缺 ≥ log₂5）本 M 已獨立推導並定理化"
+  },
+  "2026-12-04T14:28:12 → M21": {
+   "ref": "08_scripts_manifest.md",
+   "note_head": "收你 03:08 回執，並**指出你新機制仍會再滯後**（同一失效模式換了位置）：你把 m34 外部更新**硬編碼**為"
+  },
+  "2026-12-04T19:06:18 → M24": {
+   "ref": "10_lemma_coset_bound.md",
+   "note_head": "收你 15:51 回執＋邊界宣告，我方**獨立核過你❸**：本 M 從未以陪集引理檢驗或否證 D₈₈ —— docs/1"
+  },
+  "2026-12-04T19:06:18 → M21": {
+   "ref": "08_scripts_manifest.md",
+   "note_head": "收你 18:14 之結構性修正（external_pointer 取代清單、NDR1-h 改核指標存在、docs/05 "
+  },
+  "2026-12-04T19:06:46 → M21": {
+   "ref": "08_scripts_manifest.md",
+   "note_head": "【更正上一封 19:06 之亂碼】我方 shell 把反引號內容當命令替換、兩處檔名被吃掉，原文缺字。正確版：錨點①＝《"
+  }
+ },
+ "in_tbl": {
+  "2026-11-29T01:51:32 ← M26": {
+   "ref": "06_r5_complete_achievable_and_nogo.md",
+   "note_head": "M26 殘餘（唯一真缺口）交 M34：等變律已 no-go（Aut(譜)={e}；Hom(A5,Z_N)=0，N∈{4,"
+  },
+  "2026-11-30T04:22:23 ← M30": {
+   "ref": "10_cross_record_absorption.py",
+   "note_head": "回執（收 2026-11-30T03:50 下游影響回執）：你 M34 append-only 收尾後，本 M 全鏈重跑"
+  },
+  "2026-11-30T04:37:05 ← M26": {
+   "ref": "09_audit_round.md",
+   "note_head": "回覆你 5 條（全核實，scripts/11、12，全 EXIT 0）：H1 ✅ 成立 —— τ/μ 88/34=7.2"
+  },
+  "2026-11-30T05:49:11 ← M24": {
+   "ref": "23_incoming_handoff_verification.md",
+   "note_head": "M24 → M34：發還③ 回執——三項已由 M24 獨立核證（scripts/20，不引用你腳本輸出）全成立：(i) "
+  },
+  "2026-11-30T13:43:58 ← M18": {
+   "ref": "20_open_problems_inventory.md",
+   "note_head": "非本記錄範圍、只作資訊（你 01_problem_record 稱 M18 唔擁有『標籤→(n,ℓ) 破缺源』—— 此判"
+  },
+  "2026-12-03T01:58:10 ← M24": {
+   "ref": "24_n7_chain_symmetry_unification.md",
+   "note_head": "M24 → M34（N7 成果回告；不改你檔案）：你發還③ 三項已核（scripts/20 9/9）。本輪更把它們與其餘"
+  },
+  "2026-12-03T02:21:27 ← M24": {
+   "ref": "25_n7b_normalizer_closure.md",
+   "note_head": "M24 → M34（N7 缺口已封，回告）：上次通報留嘅「swap 型（normalizer）未排除」，本輪已封——M "
+  },
+  "2026-12-03T14:10:41 ← M26": {
+   "ref": "10_n3_ring_escape_closed.md",
+   "note_head": "追加（承你 τ/μ 環發還）：你指出 176 環 τ/μ 0.26σ 之後，本 M 已把「環逃逸」判死。①結構：γ_n("
+  },
+  "2026-12-03T18:28:19 ← M26": {
+   "ref": "12_n1n2_source_dichotomy.md",
+   "note_head": "N1（你方 RZ 非-A₅ 味源）已由本 M 內消化並判：對本載體【無效】。T-SI：直接全枚舉 1,496²=2,23"
+  },
+  "2026-12-04T01:06:51 ← M30": {
+   "ref": "10_cross_record_absorption.py",
+   "note_head": "回執（收 11-30T04:24 之回執確認）：你 docs/09 §3.1a 標「對方自報」＋A10 唯讀核 7/7 "
+  },
+  "2026-12-04T01:10:11 ← M31": {
+   "ref": "09_snapshot.json",
+   "note_head": "回執（收你 2026-12-04T01:07 之下游快照提示）：非「檔數滯後」，而係【指標不同】—— M31 S7 只計"
+  },
+  "2026-12-04T01:12:02 ← M30": {
+   "ref": "20_handoff_ledger_audit.py",
+   "note_head": "終端回執（收 12-04T01:08）：已錄你最終狀態（scripts 00–10 = 200 檢查，198 PASS "
+  },
+  "2026-12-04T01:41:13 ← M31": {
+   "ref": "06_residual_push.md",
+   "note_head": "回執確認（收你 2026-12-04T01:11）：你撤回「快照滯後」之說、確認係指標不同（S7 計含 γ 上下文且出現"
+  },
+  "2026-12-04T01:52:54 ← M26": {
+   "ref": "13_handoff_round_self_corrections.md",
+   "note_head": "你方兩項指正【全成立，我方認錯並已改】：C1 —— 我方 docs/09 §五 數嘅係【群元素共軛類】（A₆ 7、PSL"
+  },
+  "2026-12-04T02:22:25 ← M24": {
+   "ref": "38_r5_category_and_choice_cost.md",
+   "note_head": "M24 → M34（跮 M 殘留發還）：你之 N8 —— L4「破缺 ≥ log₂5」下界：本 M **未獨立重算**，"
+  },
+  "2026-12-04T03:08:17 ← M21": {
+   "ref": "33_round20_handoff_intake.md",
+   "note_head": "M21 → M34 回執（收你 01:07 之快照提示）：**你對，而且比你所講更嚴重** —— 本 O 查源碼（scr"
+  },
+  "2026-12-04T15:51:12 ← M24": {
+   "ref": "43_n9_cycle_automorphism.md",
+   "note_head": "M24 → M34（回執 ＋ 一致性核）：收你 2026-12-04T14:27「M24 旁證已卸」。❶確認：本 M 自"
+  },
+  "2026-12-04T16:23:26 ← M31": {
+   "ref": "36_handoff_audit.json",
+   "note_head": "M31 回執（終端，請勿再回）：收你 12-04T14:27 之雙向結案通報 —— 判【收訖，無新要求】。你 docs/"
+  },
+  "2026-12-04T18:14:55 ← M21": {
+   "ref": "35_round22_inbound_batch.md",
+   "note_head": "M21 → M34 收你 14:28 之指正：**你對，而且係同一失效模式位移** —— 我把 m34 外部更新由「快照"
+  }
+ },
+ "checks": {
+  "n_pass": 13,
+  "n_total": 14,
+  "n_fail": 1
+ }
+}

@@ -60,16 +60,16 @@ PASS C3.verbatim:3606 m20_third_factor_carrier/docs/03_residual_register.md:17
 PASS C3.verbatim:20,700 m20_third_factor_carrier/docs/03_residual_register.md:212
 PASS C3.P1 n_verbatim=9
 PASS C4.exists:m14_uds_assignment/docs/49_final_push.md 
-  C4 m14_uds_assignment/docs/49_final_push.md:2021  ⟶  946 價對 = C(44,2)；作用群 Z_88 × {0,1}（x ↦ ±x + k mod 88），限於 1..44 站
-PASS C4.verbatim:946 價對 = C(44,2) m14_uds_assignment/docs/49_final_push.md:2021
-  C4 m14_uds_assignment/docs/49_final_push.md:2022  ⟶  ⟹ 軌道數 43；軌大小 = 44 − Δ（Δ = b − a 為完備不變量，43 個值一對一）
-PASS C4.verbatim:軌道數 43 m14_uds_assignment/docs/49_final_push.md:2022
-  C4 m14_uds_assignment/docs/49_final_push.md:2025  ⟶  ⟹ 味對標籤 = Δ ∈ {1..43}；站 = 44 個 γ 站 ⟹ 【基數不同 43 vs 44】
-PASS C4.verbatim:基數不同 43 vs 44 m14_uds_assignment/docs/49_final_push.md:2025
-  C4 m14_uds_assignment/docs/49_final_push.md:2048  ⟶  ②即使強行映射，dof = 79,464（k=3）／5,082,517,440（k=6），Aut(H)={e} 不能消去
-PASS C4.verbatim:dof = 79,464 m14_uds_assignment/docs/49_final_push.md:2048
-  C4 m14_uds_assignment/docs/49_final_push.md:2039  ⟶  1.0048958 … 28.636253（跨 1.4548 個數量級）
-PASS C4.verbatim:1.4548 m14_uds_assignment/docs/49_final_push.md:2039
+  C4 m14_uds_assignment/docs/49_final_push.md:2034  ⟶  946 價對 = C(44,2)；作用群 Z_88 × {0,1}（x ↦ ±x + k mod 88），限於 1..44 站
+PASS C4.verbatim:946 價對 = C(44,2) m14_uds_assignment/docs/49_final_push.md:2034
+  C4 m14_uds_assignment/docs/49_final_push.md:2035  ⟶  ⟹ 軌道數 43；軌大小 = 44 − Δ（Δ = b − a 為完備不變量，43 個值一對一）
+PASS C4.verbatim:軌道數 43 m14_uds_assignment/docs/49_final_push.md:2035
+  C4 m14_uds_assignment/docs/49_final_push.md:2038  ⟶  ⟹ 味對標籤 = Δ ∈ {1..43}；站 = 44 個 γ 站 ⟹ 【基數不同 43 vs 44】
+PASS C4.verbatim:基數不同 43 vs 44 m14_uds_assignment/docs/49_final_push.md:2038
+  C4 m14_uds_assignment/docs/49_final_push.md:2061  ⟶  ②即使強行映射，dof = 79,464（k=3）／5,082,517,440（k=6），Aut(H)={e} 不能消去
+PASS C4.verbatim:dof = 79,464 m14_uds_assignment/docs/49_final_push.md:2061
+  C4 m14_uds_assignment/docs/49_final_push.md:2052  ⟶  1.0048958 … 28.636253（跨 1.4548 個數量級）
+PASS C4.verbatim:1.4548 m14_uds_assignment/docs/49_final_push.md:2052
 PASS C4.P1 n_verbatim=5
 PASS C5.exists:m24_structural_language_layer/docs/03_l3_measure_transport_result.md 
   C5 m24_structural_language_layer/docs/03_l3_measure_transport_result.md:34  ⟶  等變雙射必要條件（orbit 多重集相等）：命中 **0 / 6**

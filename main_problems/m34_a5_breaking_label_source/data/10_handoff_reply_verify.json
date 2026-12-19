@@ -1,0 +1,37 @@
+{
+ "R1_A6": {
+  "min_conj": 6,
+  "n_conj_A5": 6,
+  "verdict": "min = 6（M26 之 7 不成立）"
+ },
+ "R2_PSL": {
+  "min_conj": 7,
+  "normalizer_C7": 21,
+  "verdict": "min = 7（M26 之 6 不成立；無 index-6）"
+ },
+ "R3_bu": {
+  "ln_ratio": 7.567958303822729,
+  "ceiling_intra": 6.66563870332009,
+  "excess_dex": 0.902319600502639,
+  "delta_ell_min": 1.875098560578549,
+  "verdict": "b/u 可達（Δℓ≥1.875）⟹ 4/8 成立；對方 5/8 係把 intra 天花板套落 cross 對"
+ },
+ "R4_M24": {
+  "units": 40,
+  "dih": 176,
+  "intersection": [
+   1,
+   87
+  ],
+  "autM": 672
+ },
+ "R5_M26": {
+  "pairs": 2238016,
+  "bits_P60_9": 52.2523669647127
+ },
+ "checks": {
+  "n_pass": 28,
+  "n_total": 28,
+  "n_fail": 0
+ }
+}

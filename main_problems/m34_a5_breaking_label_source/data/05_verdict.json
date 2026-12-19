@@ -73,5 +73,10 @@
   "count_bridge_N_specific": true,
   "mu_e_robust": true,
   "tau_mu_robust": false
+ },
+ "checks": {
+  "n_pass": 7,
+  "n_total": 7,
+  "n_fail": 0
  }
 }

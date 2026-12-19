@@ -399,6 +399,7 @@ def main():
            "ca1": {"solutions": [list(s) for s in sols],
                    "sum_dd1": sum(d * (d - 1) for d in degs)}}
     os.makedirs(os.path.join(M34, "data"), exist_ok=True)
+    out["checks"] = {"n_pass": PASS, "n_total": PASS + FAIL, "n_fail": FAIL}
     json.dump(out, open(os.path.join(M34, "data", "01_a5_chain.json"), "w"),
               ensure_ascii=False, indent=1)
     print(f"\nRESULT 01 A₅/鏈  {PASS}/{PASS+FAIL} PASS  {FAIL} FAIL")

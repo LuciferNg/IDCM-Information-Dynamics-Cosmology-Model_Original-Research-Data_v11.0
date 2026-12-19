@@ -12,7 +12,9 @@ T4.2 **死因穩健性判據**：若某死因（硬排除 2/8、dof 下界）在
      N／K-穩健（可宣稱非 (88,34) 特定）；若只在 (88,34) 成立 ⟹ 必須標「N 特定」，
      且不得宣稱普適（`01_problem_record §二 T4` 之原文要求）。
 T4.3 計數橋專屬性判據：`44 = Σd(d−1) = N_d`（C6／M21）只在 N_d = 44 即 N = 88 成立；
-     N = 90（N_d = 45）、N = 176（N_d = 88）皆不成立 ⟹ 該橋標 **N 特定**。
+     N = 90（N/2 = 45）、N = 176（N/2 = 88）皆不成立 ⟹ 該橋標 **N 特定**。
+     〔S16 正名 2026-12-04（M31 note 05:11）：`N_d ≡ 44` 固定（= 對極恆等式 γ_n+γ_{44−n} = 4
+       之對稱軸）；其他環長之半維一律寫 `N/2`，不得寫 `N_d`。本行僅改標籤，計算未動。〕
 T4.4 味對軌道計數（C4）：M 站之 Z_M × {0,1} 軌道數 = M − 1 ⟹ 「43 vs 44」係 M = 44
      之實例；M − 1 ≠ M 對任何 M ≥ 2 成立 ⟹ 基數不符死因 **M-穩健**，但數字 M 特定。
 T4.5 群論下界（log₂5、log₂30、log₂6）與 N／K 無關 ⟹ **N-穩健**（此為定理層，不隨晶格改）。
@@ -121,7 +123,9 @@ def main():
     names = {(c["N"], c["K"]): sorted(r["ratio"] for r in c["rows"] if r["excluded"])
              for c in res}
     same = all(v == ["mu/e", "tau/mu"] for v in names.values())
-    chk("T4.2b 排除者集合不隨 N/K 變", same, f"{set(map(tuple, names.values()))}")
+    # 確定性（2026-11-29 收尾輪修正）：set 之迭代序受 PYTHONHASHSEED 影響 ⟹ 打印前排序
+    chk("T4.2b 排除者集合不隨 N/K 變", same,
+        f"{sorted(set(tuple(v) for v in names.values()))}")
 
     # T4.3 計數橋專屬性
     N_d = {c["N"]: c["M"] for c in res}
@@ -177,6 +181,7 @@ def main():
            "post_hoc_t4_2p": {"mu_e_robust": mu_e_robust,
                               "tau_mu_robust": tau_mu_robust,
                               "note": "原 T4.2 判據（六組合全 2/8）FAIL；診斷見 docs/05"}}
+    out["checks"] = {"n_pass": PASS, "n_total": PASS + FAIL, "n_fail": FAIL}
     json.dump(out, open(os.path.join(DATA, "04_rigidity.json"), "w"),
               ensure_ascii=False, indent=1)
     print(f"\nRESULT 04 T4  {PASS}/{PASS+FAIL} PASS  {FAIL} FAIL")

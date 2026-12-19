@@ -1,0 +1,49 @@
+{
+ "groups": {
+  "A₅": {
+   "order": 60,
+   "simple": true,
+   "k_star": 4,
+   "floor_from_lemma": 2.321928,
+   "k_star_plus_1": 5
+  },
+  "A₆": {
+   "order": 360,
+   "simple": true,
+   "k_star": 5,
+   "floor_from_lemma": 2.584963,
+   "k_star_plus_1": 6
+  },
+  "S₅": {
+   "order": 120,
+   "simple": false,
+   "k_star": 4,
+   "floor_from_lemma": 2.321928,
+   "k_star_plus_1": 5
+  },
+  "PSL(2,7)": {
+   "order": 168,
+   "simple": true,
+   "k_star": 5,
+   "floor_from_lemma": 2.584963,
+   "k_star_plus_1": 6
+  }
+ },
+ "a6_floor": {
+  "value": 2.584962500721156,
+  "n_conj": 6,
+  "maximality_checked": 300,
+  "note": "A₅ 極大 ⟹ N=A₅ ⟹ #conj=6；不需全子群格枚舉"
+ },
+ "lemma": {
+  "statement": "#conj(H) >= k*+1 for simple G, k*=max{k: k!<|G|}",
+  "cor_L3": "|G|>6 ⟹ 無 index-3 子群",
+  "cor_L4": "|G|>24 ⟹ 地板 ≥ log₂5（A₅ 取等）",
+  "necessity_simplicity": "S₅ ⊳ A₅：index 2 ⟹ #conj=1"
+ },
+ "checks": {
+  "n_pass": 21,
+  "n_total": 21,
+  "n_fail": 0
+ }
+}

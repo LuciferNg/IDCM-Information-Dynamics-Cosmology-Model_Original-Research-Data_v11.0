@@ -151,6 +151,7 @@ def main():
            "rigidity": {"count_bridge_N_specific": True,
                         "mu_e_robust": d4["mu_e_robust_all_combos"],
                         "tau_mu_robust": d4["tau_mu_robust_all_combos"]}}
+    out["checks"] = {"n_pass": PASS, "n_total": PASS + FAIL, "n_fail": FAIL}
     json.dump(out, open(os.path.join(DATA, "05_verdict.json"), "w"),
               ensure_ascii=False, indent=1)
 

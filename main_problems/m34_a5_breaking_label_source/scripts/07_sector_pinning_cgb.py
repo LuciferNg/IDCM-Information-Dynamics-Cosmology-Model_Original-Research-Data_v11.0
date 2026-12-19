@@ -179,6 +179,7 @@ def main():
                        "bits_pinned": round(b_pinned, 6),
                        "perm_1496_9": str(perm9), "bits_unpinned": round(b_free, 6)},
            "sector_kind": kinds}
+    out["checks"] = {"n_pass": PASS, "n_total": PASS + FAIL, "n_fail": FAIL}
     json.dump(out, open(os.path.join(DATA, "07_sector_pinning.json"), "w"),
               ensure_ascii=False, indent=1)
     print(f"\nRESULT 07 ℓ分量  {PASS}/{PASS+FAIL} PASS  {FAIL} FAIL")

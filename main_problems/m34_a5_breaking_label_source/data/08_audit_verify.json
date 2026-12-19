@@ -1,0 +1,521 @@
+{
+ "script": "08_audit_verify.py",
+ "checks": {
+  "n_pass": 101,
+  "n_total": 101,
+  "n_fail": 0
+ },
+ "checks_detail": [
+  {
+   "tag": "A1 00_r1_candidate_inventory.py",
+   "ok": true,
+   "detail": "6 篇：['01_r1_candidate_inventory.md', '08_scripts_manifest.md', '09_audit_report.md']"
+  },
+  {
+   "tag": "A1 01_a5_chain_disjoint.py",
+   "ok": true,
+   "detail": "7 篇：['01_r1_candidate_inventory.md', '02_a5_chain_disjointness.md', '06_theorem_closure.md']"
+  },
+  {
+   "tag": "A1 02_breaking_cost_ledger.py",
+   "ok": true,
+   "detail": "5 篇：['01_r1_candidate_inventory.md', '02_a5_chain_disjointness.md', '03_breaking_cost_ledger.md']"
+  },
+  {
+   "tag": "A1 03_density_gate.py",
+   "ok": true,
+   "detail": "3 篇：['04_density_gate_cgb.md', '08_scripts_manifest.md', '01_problem_record.md']"
+  },
+  {
+   "tag": "A1 04_rigidity.py",
+   "ok": true,
+   "detail": "8 篇：['02_a5_chain_disjointness.md', '05_rigidity_and_verdict.md', '08_scripts_manifest.md']"
+  },
+  {
+   "tag": "A1 05_verdict_summary.py",
+   "ok": true,
+   "detail": "3 篇：['05_rigidity_and_verdict.md', '08_scripts_manifest.md', '01_problem_record.md']"
+  },
+  {
+   "tag": "A1 06_theorem_closure.py",
+   "ok": true,
+   "detail": "6 篇：['02_a5_chain_disjointness.md', '06_theorem_closure.md', '08_scripts_manifest.md']"
+  },
+  {
+   "tag": "A1 07_sector_pinning_cgb.py",
+   "ok": true,
+   "detail": "7 篇：['04_density_gate_cgb.md', '07_sector_pinning_cgb.md', '08_scripts_manifest.md']"
+  },
+  {
+   "tag": "A1 08_audit_verify.py",
+   "ok": true,
+   "detail": "5 篇：['08_scripts_manifest.md', '09_audit_report.md', '01_problem_record.md']"
+  },
+  {
+   "tag": "A1 09_coset_lemma.py",
+   "ok": true,
+   "detail": "8 篇：['02_a5_chain_disjointness.md', '06_theorem_closure.md', '08_scripts_manifest.md']"
+  },
+  {
+   "tag": "A1 10_handoff_reply_verify.py",
+   "ok": true,
+   "detail": "8 篇：['07_sector_pinning_cgb.md', '08_scripts_manifest.md', '09_audit_report.md']"
+  },
+  {
+   "tag": "A1 11_handoff_ledger_audit.py",
+   "ok": true,
+   "detail": "7 篇：['08_scripts_manifest.md', '09_audit_report.md', '12_handoff_ledger_audit.md']"
+  },
+  {
+   "tag": "A1 12_residual_register.py",
+   "ok": true,
+   "detail": "5 篇：['08_scripts_manifest.md', '13_residual_register.md', '01_problem_record.md']"
+  },
+  {
+   "tag": "A1 13_number_trace_scan.py",
+   "ok": true,
+   "detail": "6 篇：['08_scripts_manifest.md', '09_audit_report.md', '13_residual_register.md']"
+  },
+  {
+   "tag": "A1.summary 全部 script 有引用",
+   "ok": true,
+   "detail": "缺：∅"
+  },
+  {
+   "tag": "A2 01_r1_candidate_inventory.md",
+   "ok": true,
+   "detail": "引用 ['00', '01', '02']"
+  },
+  {
+   "tag": "A2 02_a5_chain_disjointness.md",
+   "ok": true,
+   "detail": "引用 ['01', '02', '04', '06', '09']"
+  },
+  {
+   "tag": "A2 03_breaking_cost_ledger.md",
+   "ok": true,
+   "detail": "引用 ['02']"
+  },
+  {
+   "tag": "A2 04_density_gate_cgb.md",
+   "ok": true,
+   "detail": "引用 ['03', '07']"
+  },
+  {
+   "tag": "A2 05_rigidity_and_verdict.md",
+   "ok": true,
+   "detail": "引用 ['04', '05']"
+  },
+  {
+   "tag": "A2 06_theorem_closure.md",
+   "ok": true,
+   "detail": "引用 ['01', '06', '09']"
+  },
+  {
+   "tag": "A2 07_sector_pinning_cgb.md",
+   "ok": true,
+   "detail": "引用 ['07', '10']"
+  },
+  {
+   "tag": "A2 08_scripts_manifest.md",
+   "ok": true,
+   "detail": "引用 ['04', '07', '09']"
+  },
+  {
+   "tag": "A2 09_audit_report.md",
+   "ok": true,
+   "detail": "引用 ['00', '01', '04', '07', '08', '09', '10', '11', '13']"
+  },
+  {
+   "tag": "A2 10_lemma_coset_bound.md",
+   "ok": true,
+   "detail": "引用 ['09', '10']"
+  },
+  {
+   "tag": "A2 11_handoff_replies.md",
+   "ok": true,
+   "detail": "引用 ['10']"
+  },
+  {
+   "tag": "A2 12_handoff_ledger_audit.md",
+   "ok": true,
+   "detail": "引用 ['11']"
+  },
+  {
+   "tag": "A2 13_residual_register.md",
+   "ok": true,
+   "detail": "引用 ['04', '11', '12', '13']"
+  },
+  {
+   "tag": "A3 00_inventory.json.has_checks",
+   "ok": true,
+   "detail": "{'n_pass': 57, 'n_total': 57, 'n_fail': 0}"
+  },
+  {
+   "tag": "A3 00 P/T=57/57",
+   "ok": true,
+   "detail": "['01_r1_candidate_inventory.md', '09_audit_report.md', '01_problem_record.md']"
+  },
+  {
+   "tag": "A3 01_a5_chain.json.has_checks",
+   "ok": true,
+   "detail": "{'n_pass': 20, 'n_total': 20, 'n_fail': 0}"
+  },
+  {
+   "tag": "A3 01 P/T=20/20",
+   "ok": true,
+   "detail": "['02_a5_chain_disjointness.md', '09_audit_report.md', '01_problem_record.md']"
+  },
+  {
+   "tag": "A3 02_ledger.json.has_checks",
+   "ok": true,
+   "detail": "{'n_pass': 13, 'n_total': 13, 'n_fail': 0}"
+  },
+  {
+   "tag": "A3 02 P/T=13/13",
+   "ok": true,
+   "detail": "['03_breaking_cost_ledger.md', '01_problem_record.md']"
+  },
+  {
+   "tag": "A3 03_density_gate.json.has_checks",
+   "ok": true,
+   "detail": "{'n_pass': 14, 'n_total': 14, 'n_fail': 0}"
+  },
+  {
+   "tag": "A3 03 P/T=14/14",
+   "ok": true,
+   "detail": "['04_density_gate_cgb.md', '01_problem_record.md']"
+  },
+  {
+   "tag": "A3 04_rigidity.json.has_checks",
+   "ok": true,
+   "detail": "{'n_pass': 9, 'n_total': 11, 'n_fail': 2}"
+  },
+  {
+   "tag": "A3 04 P/T=9/11",
+   "ok": true,
+   "detail": "['05_rigidity_and_verdict.md', '08_scripts_manifest.md', '09_audit_report.md']"
+  },
+  {
+   "tag": "A3 05_verdict.json.has_checks",
+   "ok": true,
+   "detail": "{'n_pass': 7, 'n_total': 7, 'n_fail': 0}"
+  },
+  {
+   "tag": "A3 05 P/T=7/7",
+   "ok": true,
+   "detail": "['05_rigidity_and_verdict.md', '01_problem_record.md']"
+  },
+  {
+   "tag": "A3 06_theorem_closure.json.has_checks",
+   "ok": true,
+   "detail": "{'n_pass': 18, 'n_total': 18, 'n_fail': 0}"
+  },
+  {
+   "tag": "A3 06 P/T=18/18",
+   "ok": true,
+   "detail": "['06_theorem_closure.md', '01_problem_record.md', 'SESSION_START.md']"
+  },
+  {
+   "tag": "A3 07_sector_pinning.json.has_checks",
+   "ok": true,
+   "detail": "{'n_pass': 11, 'n_total': 11, 'n_fail': 0}"
+  },
+  {
+   "tag": "A3 07 P/T=11/11",
+   "ok": true,
+   "detail": "['08_scripts_manifest.md', '09_audit_report.md', '01_problem_record.md']"
+  },
+  {
+   "tag": "A3 09_coset_lemma.json.has_checks",
+   "ok": true,
+   "detail": "{'n_pass': 21, 'n_total': 21, 'n_fail': 0}"
+  },
+  {
+   "tag": "A3 09 P/T=21/21",
+   "ok": true,
+   "detail": "['02_a5_chain_disjointness.md', '06_theorem_closure.md', '08_scripts_manifest.md']"
+  },
+  {
+   "tag": "A3 10_handoff_reply_verify.json.has_checks",
+   "ok": true,
+   "detail": "{'n_pass': 28, 'n_total': 28, 'n_fail': 0}"
+  },
+  {
+   "tag": "A3 10 P/T=28/28",
+   "ok": true,
+   "detail": "['09_audit_report.md', '10_lemma_coset_bound.md', '11_handoff_replies.md']"
+  },
+  {
+   "tag": "A3 11_handoff_ledger.json.has_checks",
+   "ok": true,
+   "detail": "{'n_pass': 13, 'n_total': 14, 'n_fail': 1}"
+  },
+  {
+   "tag": "A3 11 P/T=13/14",
+   "ok": true,
+   "detail": "['12_handoff_ledger_audit.md']"
+  },
+  {
+   "tag": "A3 12_residual_register.json.has_checks",
+   "ok": true,
+   "detail": "{'n_pass': 10, 'n_total': 10, 'n_fail': 0}"
+  },
+  {
+   "tag": "A3 12 P/T=10/10",
+   "ok": true,
+   "detail": "['13_residual_register.md', '01_problem_record.md', 'SESSION_START.md']"
+  },
+  {
+   "tag": "A4 00 log==json",
+   "ok": true,
+   "detail": "log 57/57 F0｜json 57/57 F0"
+  },
+  {
+   "tag": "A4 01 log==json",
+   "ok": true,
+   "detail": "log 20/20 F0｜json 20/20 F0"
+  },
+  {
+   "tag": "A4 02 log==json",
+   "ok": true,
+   "detail": "log 13/13 F0｜json 13/13 F0"
+  },
+  {
+   "tag": "A4 03 log==json",
+   "ok": true,
+   "detail": "log 14/14 F0｜json 14/14 F0"
+  },
+  {
+   "tag": "A4 04 log==json",
+   "ok": true,
+   "detail": "log 9/11 F2｜json 9/11 F2"
+  },
+  {
+   "tag": "A4 05 log==json",
+   "ok": true,
+   "detail": "log 7/7 F0｜json 7/7 F0"
+  },
+  {
+   "tag": "A4 06 log==json",
+   "ok": true,
+   "detail": "log 18/18 F0｜json 18/18 F0"
+  },
+  {
+   "tag": "A4 07 log==json",
+   "ok": true,
+   "detail": "log 11/11 F0｜json 11/11 F0"
+  },
+  {
+   "tag": "A4 09 log==json",
+   "ok": true,
+   "detail": "log 21/21 F0｜json 21/21 F0"
+  },
+  {
+   "tag": "A4 10 log==json",
+   "ok": true,
+   "detail": "log 28/28 F0｜json 28/28 F0"
+  },
+  {
+   "tag": "A4 11 log==json",
+   "ok": true,
+   "detail": "log 13/14 F1｜json 13/14 F1"
+  },
+  {
+   "tag": "A4 12 log==json",
+   "ok": true,
+   "detail": "log 10/10 F0｜json 10/10 F0"
+  },
+  {
+   "tag": "A4 13 log==json",
+   "ok": true,
+   "detail": "log 10/10 F0｜json 10/10 F0"
+  },
+  {
+   "tag": "A5 引用可解析",
+   "ok": true,
+   "detail": "跨記錄命中 33 處｜問題 0"
+  },
+  {
+   "tag": "A6 01_problem_record.md scripts 水位",
+   "ok": true,
+   "detail": "含 221 與 224"
+  },
+  {
+   "tag": "A6 01_problem_record.md audit 水位",
+   "ok": true,
+   "detail": "audit 08 = 101/101 PASS（應為 audit 08 = 101/101 PASS）"
+  },
+  {
+   "tag": "A6 SESSION_START.md scripts 水位",
+   "ok": true,
+   "detail": "含 221 與 224"
+  },
+  {
+   "tag": "A6 SESSION_START.md audit 水位",
+   "ok": true,
+   "detail": "audit 08 = 101/101 PASS（應為 audit 08 = 101/101 PASS）"
+  },
+  {
+   "tag": "A6 README.md scripts 水位",
+   "ok": true,
+   "detail": "含 221 與 224"
+  },
+  {
+   "tag": "A6 README.md audit 水位",
+   "ok": true,
+   "detail": "audit 08 = 101/101 PASS（應為 audit 08 = 101/101 PASS）"
+  },
+  {
+   "tag": "A6 final_result.md scripts 水位",
+   "ok": true,
+   "detail": "含 221 與 224"
+  },
+  {
+   "tag": "A6 final_result.md audit 水位",
+   "ok": true,
+   "detail": "audit 08 = 101/101 PASS（應為 audit 08 = 101/101 PASS）"
+  },
+  {
+   "tag": "A7 歷史標記齊",
+   "ok": true,
+   "detail": "未標史節者 0"
+  },
+  {
+   "tag": "A8 126831",
+   "ok": true,
+   "detail": "10 檔：['04_density_gate_cgb.md', '05_rigidity_and_verdict.md', '07_sector_pinning_cgb.md', '09_audit_report.md']"
+  },
+  {
+   "tag": "A8 482625",
+   "ok": true,
+   "detail": "13 檔：['02_a5_chain_disjointness.md', '03_breaking_cost_ledger.md', '05_rigidity_and_verdict.md', '06_theorem_closure.md']"
+  },
+  {
+   "tag": "A8 79464",
+   "ok": true,
+   "detail": "13 檔：['01_r1_candidate_inventory.md', '03_breaking_cost_ledger.md', '05_rigidity_and_verdict.md', '06_theorem_closure.md']"
+  },
+  {
+   "tag": "A8 2.3219",
+   "ok": true,
+   "detail": "19 檔：['02_a5_chain_disjointness.md', '03_breaking_cost_ledger.md', '05_rigidity_and_verdict.md', '06_theorem_closure.md']"
+  },
+  {
+   "tag": "A8 18.8805",
+   "ok": true,
+   "detail": "8 檔：['02_a5_chain_disjointness.md', '06_theorem_closure.md', '01_problem_record.md', 'final_result.md']"
+  },
+  {
+   "tag": "A8 4.6235",
+   "ok": true,
+   "detail": "6 檔：['07_sector_pinning_cgb.md', '01_problem_record.md', 'SESSION_START.md', 'final_result.md']"
+  },
+  {
+   "tag": "A8 784.964664",
+   "ok": true,
+   "detail": "8 檔：['07_sector_pinning_cgb.md', '08_scripts_manifest.md', '09_audit_report.md', '11_handoff_replies.md']"
+  },
+  {
+   "tag": "A8 48.8340",
+   "ok": true,
+   "detail": "6 檔：['07_sector_pinning_cgb.md', '01_problem_record.md', 'SESSION_START.md', 'final_result.md']"
+  },
+  {
+   "tag": "A8 94.8873",
+   "ok": true,
+   "detail": "5 檔：['07_sector_pinning_cgb.md', '01_problem_record.md', 'SESSION_START.md', 'final_result.md']"
+  },
+  {
+   "tag": "A8 2236520",
+   "ok": true,
+   "detail": "7 檔：['04_density_gate_cgb.md', '11_handoff_replies.md', '01_problem_record.md', 'final_result.md']"
+  },
+  {
+   "tag": "A8 6.665639",
+   "ok": true,
+   "detail": "8 檔：['07_sector_pinning_cgb.md', '09_audit_report.md', '11_handoff_replies.md', '01_problem_record.md']"
+  },
+  {
+   "tag": "A9.1 可達集 126,831",
+   "ok": true,
+   "detail": "data 126831"
+  },
+  {
+   "tag": "A9.2 最小 log 間距 1.264262e−3",
+   "ok": true,
+   "detail": "1.264262e-03"
+  },
+  {
+   "tag": "A9.3 MC max 3/8 ∧ P(8/8)=0",
+   "ok": true,
+   "detail": "max 3"
+  },
+  {
+   "tag": "A9.4 44 點 A₅-集 249／482,625",
+   "ok": true,
+   "detail": "decomps/sets 對上"
+  },
+  {
+   "tag": "A9.5 C1 dof log₂30 = 4.907",
+   "ok": true,
+   "detail": "4.906891"
+  },
+  {
+   "tag": "A9.6 N=176：μ/e 375.7σ ∧ τ/μ 0.3σ",
+   "ok": true,
+   "detail": "μ/e 375.7｜τ/μ 0.3"
+  },
+  {
+   "tag": "A9.7 釘層 CGB 排除 4/8（兩讀法相同）",
+   "ok": true,
+   "detail": "[4, 4]"
+  },
+  {
+   "tag": "A9.8 自由度 48.8340／94.8873 bit",
+   "ok": true,
+   "detail": "48.834041／94.887267"
+  },
+  {
+   "tag": "A10.1 m30/10.12 M₀ 範圍句",
+   "ok": true,
+   "detail": "final_result"
+  },
+  {
+   "tag": "A10.2 m30/10.13a τ/μ 排除 N 特定",
+   "ok": true,
+   "detail": "01_problem_record"
+  },
+  {
+   "tag": "A10.3 m30/10.13b 1.325e−5",
+   "ok": true,
+   "detail": "final_result"
+  },
+  {
+   "tag": "A10.4 m30/10.13c 0.3σ",
+   "ok": true,
+   "detail": "01_problem_record"
+  },
+  {
+   "tag": "A10.5 m30/10.14 Σγ = N + 2",
+   "ok": true,
+   "detail": "final_result"
+  },
+  {
+   "tag": "A10.6 m30/10.15 可達集 126,831",
+   "ok": true,
+   "detail": "final_result"
+  },
+  {
+   "tag": "A10.7 m30/11 reopen 引 M34 ≥2.32 bit",
+   "ok": true,
+   "detail": "log₂5 值在檔"
+  }
+ ],
+ "scripts_watermark": {
+  "n_pass": 221,
+  "n_total": 224,
+  "n_fail": 3
+ },
+ "fail_list": []
+}

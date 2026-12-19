@@ -193,6 +193,7 @@ def main():
            "floor_bits_rep": round(bits(floor_rep), 6),
            "candidate_bits": {k: round(v, 6) for k, v in cand_bits.items()},
            "alive": alive}
+    out["checks"] = {"n_pass": PASS, "n_total": PASS + FAIL, "n_fail": FAIL}
     json.dump(out, open(os.path.join(DATA, "02_ledger.json"), "w"), ensure_ascii=False, indent=1)
 
     print(f"\nRESULT 02 R2  {PASS}/{PASS+FAIL} PASS  {FAIL} FAIL")
