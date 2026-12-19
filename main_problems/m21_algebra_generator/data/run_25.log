@@ -1,0 +1,52 @@
+==============================================================================
+M21 scripts/25 — 𝒯 之 canonical 對象 vs Hodge 次數（k ≤ 6）
+==============================================================================
+  Λ^1: 單塊 max = 5｜群層 = {1: 16}
+[LOG] Λ^1 :: 36: elem=False, grp=False｜98: elem=False, grp=False
+  Λ^2: 單塊 max = 20｜群層 = {1: 22, 2: 98}
+[LOG] Λ^2 :: 36: elem=False, grp=False｜98: elem=False, grp=True
+  Λ^3: 單塊 max = 60｜群層 = {1: 16, 2: 260, 3: 284}
+[LOG] Λ^3 :: 36: elem=True, grp=False｜98: elem=False, grp=False
+  Λ^4: 單塊 max = 180｜群層 = {1: 6, 2: 349, 3: 1084, 4: 381}
+[LOG] Λ^4 :: 36: elem=True, grp=False｜98: elem=False, grp=False
+  Λ^5: 單塊 max = 360｜群層 = {1: 1, 2: 289, 3: 2062, 4: 1836, 5: 180}
+[LOG] Λ^5 :: 36: elem=True, grp=False｜98: elem=False, grp=False
+  Λ^6: 單塊 max = 540｜群層 = {2: 156, 3: 2493, 4: 4369, 5: 990}
+[LOG] Λ^6 :: 36: elem=True, grp=False｜98: elem=False, grp=False
+  Sym^1: 單塊 max = 5｜群層 = {1: 16}
+[LOG] Sym^1 :: 36: elem=False, grp=False｜98: elem=False, grp=False
+  Sym^2: 單塊 max = 20｜群層 = {1: 38, 2: 98}
+[LOG] Sym^2 :: 36: elem=False, grp=False｜98: elem=False, grp=True
+  Sym^3: 單塊 max = 60｜群層 = {1: 76, 2: 456, 3: 284}
+[LOG] Sym^3 :: 36: elem=True, grp=False｜98: elem=False, grp=False
+  Sym^4: 單塊 max = 180｜群層 = {1: 136, 2: 1423, 3: 1936, 4: 381}
+[LOG] Sym^4 :: 36: elem=True, grp=False｜98: elem=False, grp=False
+  Sym^5: 單塊 max = 540｜群層 = {1: 225, 2: 3637, 3: 8102, 4: 3360, 5: 180}
+[LOG] Sym^5 :: 36: elem=True, grp=False｜98: elem=False, grp=False
+  Sym^6: 單塊 max = 1350｜群層 = {1: 351, 2: 8181, 3: 26483, 4: 17359, 5: 1890}
+[LOG] Sym^6 :: 36: elem=True, grp=False｜98: elem=False, grp=False
+
+  36 出現之 k（任一層）=[3, 4, 5, 6]
+  98 出現之 k（任一層）=[2]
+[PASS] E17.1  (k = 2, 36) 不存在於 canonical 層（單塊或群層） :: K₃₆ = [3, 4, 5, 6]
+[PASS] E17.2  (k = 3, 98) 不存在於 canonical 層（單塊或群層） :: K₉₈ = [2]
+
+── Hodge 需求對照 ──
+  h11 = 36 需 deg 2｜h21 = 98 需 deg 3
+  k = 1：36 無｜98 無
+  k = 2：36 無｜98 有   ← h11 之需求次數
+  k = 3：36 有｜98 無   ← h21 之需求次數
+  k = 4：36 有｜98 無
+  k = 5：36 有｜98 無
+  k = 6：36 有｜98 無
+[PASS] E17.3  統一判：𝒯 之 canonical 對象與 Hodge 次數不對位（(2,36) 與 (3,98) 皆缺） :: K₃₆ = [3, 4, 5, 6]｜K₉₈ = [2]
+[LOG] E17.4 判詞（非閘） :: N7 = no-go：𝒯 之 canonical 層在 deg 3 無 98 ⟹ 任何 deg-3 之 98 必為非 canonical 之和（塊層 133,402 種）；範圍限定：外部 (p,q) 分次則不適用
+[PASS] E17.5  98 之 canonical k 集合恰為 [2]（唯一） :: K₉₈ = [2]
+[PASS] E17.6  36 之 canonical k 集合非空且不含 2 :: K₃₆ = [3, 4, 5, 6]
+
+  36 之 canonical k 集合 = [3, 4, 5, 6]（Hodge 需 2）
+  98 之 canonical k 集合 = [2]（Hodge 需 3）
+
+==============================================================================
+scripts/25 結果：5/5 PASS ｜ 0 FAIL
+==============================================================================

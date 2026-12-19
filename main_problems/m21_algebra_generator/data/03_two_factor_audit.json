@@ -34,16 +34,11 @@
       "tag": "TF1-d  乘積固定 ⟹ (f_M0, f_R) 一維族（乘積全等）",
       "pass": true,
       "detail": "5/5 乘積相同"
-    },
-    {
-      "tag": "TF1-e  f_R 只能由除法反解（f_R = N_d·T₁/f_M0）",
-      "pass": true,
-      "detail": "f_R 無獨立結構式；定義式即反解式"
     }
   ],
-  "n_pass": 8,
+  "n_pass": 7,
   "n_fail": 0,
-  "n_total": 8,
+  "n_total": 7,
   "identity": {
     "N_d_times_T1": "1.801881664e+40",
     "N_O38": "1.801868e+40",

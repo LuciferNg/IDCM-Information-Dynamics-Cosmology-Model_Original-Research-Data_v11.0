@@ -16,19 +16,19 @@
       "detail": "4/2"
     },
     {
-      "tag": "A03  log(8P/0F) ≡ JSON(n_pass=8,n_fail=0)",
+      "tag": "A03  log(7P/0F) ≡ JSON(n_pass=7,n_fail=0)",
       "pass": true,
-      "detail": "8/0"
+      "detail": "7/0"
     },
     {
-      "tag": "A04  log(9P/2F) ≡ JSON(n_pass=9,n_fail=2)",
+      "tag": "A04  log(8P/2F) ≡ JSON(n_pass=8,n_fail=2)",
       "pass": true,
-      "detail": "9/2"
+      "detail": "8/2"
     },
     {
-      "tag": "A05  log 已解析（18P/0F）",
+      "tag": "A05  log 已解析（19P/0F）",
       "pass": true,
-      "detail": "18/0"
+      "detail": "19/0"
     },
     {
       "tag": "A07  log(22P/0F) ≡ JSON(n_pass=22,n_fail=0)",
@@ -36,14 +36,14 @@
       "detail": "22/0"
     },
     {
-      "tag": "A08  log(22P/0F) ≡ JSON(n_pass=22,n_fail=0)",
+      "tag": "A08  log(15P/0F) ≡ JSON(n_pass=15,n_fail=0)",
       "pass": true,
-      "detail": "22/0"
+      "detail": "15/0"
     },
     {
-      "tag": "A10  log(8P/0F) ≡ JSON(n_pass=8,n_fail=0)",
+      "tag": "A10  log(7P/0F) ≡ JSON(n_pass=7,n_fail=0)",
       "pass": true,
-      "detail": "8/0"
+      "detail": "7/0"
     },
     {
       "tag": "A11  log(3P/1F) ≡ JSON(n_pass=3,n_fail=1)",
@@ -51,14 +51,104 @@
       "detail": "3/1"
     },
     {
-      "tag": "A12  log(4P/1F) ≡ JSON(n_pass=4,n_fail=1)",
+      "tag": "A12  log(2P/1F) ≡ JSON(n_pass=2,n_fail=1)",
       "pass": true,
-      "detail": "4/1"
+      "detail": "2/1"
     },
     {
-      "tag": "TOT  合計水位（146 PASS / 6 FAIL，scripts 00–05 ＋ 07–08 ＋ 10–12）",
+      "tag": "A13  log(13P/0F) ≡ JSON(n_pass=13,n_fail=0)",
       "pass": true,
-      "detail": "146/6"
+      "detail": "13/0"
+    },
+    {
+      "tag": "A14  log(9P/0F) ≡ JSON(n_pass=9,n_fail=0)",
+      "pass": true,
+      "detail": "9/0"
+    },
+    {
+      "tag": "A15  log(5P/0F) ≡ JSON(n_pass=5,n_fail=0)",
+      "pass": true,
+      "detail": "5/0"
+    },
+    {
+      "tag": "A16  log(6P/0F) ≡ JSON(n_pass=6,n_fail=0)",
+      "pass": true,
+      "detail": "6/0"
+    },
+    {
+      "tag": "A17  log(11P/0F) ≡ JSON(n_pass=11,n_fail=0)",
+      "pass": true,
+      "detail": "11/0"
+    },
+    {
+      "tag": "A18  log(8P/0F) ≡ JSON(n_pass=8,n_fail=0)",
+      "pass": true,
+      "detail": "8/0"
+    },
+    {
+      "tag": "A19  log(7P/0F) ≡ JSON(n_pass=7,n_fail=0)",
+      "pass": true,
+      "detail": "7/0"
+    },
+    {
+      "tag": "A20  log(9P/1F) ≡ JSON(n_pass=9,n_fail=1)",
+      "pass": true,
+      "detail": "9/1"
+    },
+    {
+      "tag": "A21  log(8P/0F) ≡ JSON(n_pass=8,n_fail=0)",
+      "pass": true,
+      "detail": "8/0"
+    },
+    {
+      "tag": "A22  log(9P/0F) ≡ JSON(n_pass=9,n_fail=0)",
+      "pass": true,
+      "detail": "9/0"
+    },
+    {
+      "tag": "A23  log(16P/0F) ≡ JSON(n_pass=16,n_fail=0)",
+      "pass": true,
+      "detail": "16/0"
+    },
+    {
+      "tag": "A24  log(9P/0F) ≡ JSON(n_pass=9,n_fail=0)",
+      "pass": true,
+      "detail": "9/0"
+    },
+    {
+      "tag": "A25  log(5P/0F) ≡ JSON(n_pass=5,n_fail=0)",
+      "pass": true,
+      "detail": "5/0"
+    },
+    {
+      "tag": "A26  log(4P/0F) ≡ JSON(n_pass=4,n_fail=0)",
+      "pass": true,
+      "detail": "4/0"
+    },
+    {
+      "tag": "A27  log(11P/0F) ≡ JSON(n_pass=11,n_fail=0)",
+      "pass": true,
+      "detail": "11/0"
+    },
+    {
+      "tag": "A28  log(11P/0F) ≡ JSON(n_pass=11,n_fail=0)",
+      "pass": true,
+      "detail": "11/0"
+    },
+    {
+      "tag": "A29  log(10P/0F) ≡ JSON(n_pass=10,n_fail=0)",
+      "pass": true,
+      "detail": "10/0"
+    },
+    {
+      "tag": "A30  log(17P/0F) ≡ JSON(n_pass=17,n_fail=0)",
+      "pass": true,
+      "detail": "17/0"
+    },
+    {
+      "tag": "TOT  合計水位（303 PASS / 7 FAIL，scripts 00–05 ＋ 07–08 ＋ 10–30；恆真行已轉 [LOG]）",
+      "pass": true,
+      "detail": "303/7"
     },
     {
       "tag": "B00  重跑 stdout byte-identical",
@@ -88,7 +178,7 @@
     {
       "tag": "B05  非決定性 script：PASS/FAIL 模式穩定（快照已刷新）",
       "pass": true,
-      "detail": "rc=0, pattern (18, 0) → (18, 0)"
+      "detail": "rc=0, pattern (19, 0) → (19, 0)"
     },
     {
       "tag": "B07  重跑 stdout byte-identical",
@@ -114,13 +204,98 @@
       "tag": "B12  重跑 stdout byte-identical",
       "pass": true,
       "detail": "rc=1, diff=0"
+    },
+    {
+      "tag": "B13  重跑 stdout byte-identical",
+      "pass": true,
+      "detail": "rc=0, diff=0"
+    },
+    {
+      "tag": "B14  重跑 stdout byte-identical",
+      "pass": true,
+      "detail": "rc=0, diff=0"
+    },
+    {
+      "tag": "B15  重跑 stdout byte-identical",
+      "pass": true,
+      "detail": "rc=0, diff=0"
+    },
+    {
+      "tag": "B16  重跑 stdout byte-identical",
+      "pass": true,
+      "detail": "rc=0, diff=0"
+    },
+    {
+      "tag": "B17  重跑 stdout byte-identical",
+      "pass": true,
+      "detail": "rc=0, diff=0"
+    },
+    {
+      "tag": "B18  重跑 stdout byte-identical",
+      "pass": true,
+      "detail": "rc=0, diff=0"
+    },
+    {
+      "tag": "B19  重跑 stdout byte-identical",
+      "pass": true,
+      "detail": "rc=0, diff=0"
+    },
+    {
+      "tag": "B20  重跑 stdout byte-identical",
+      "pass": true,
+      "detail": "rc=1, diff=0"
+    },
+    {
+      "tag": "B21  重跑 stdout byte-identical",
+      "pass": true,
+      "detail": "rc=0, diff=0"
+    },
+    {
+      "tag": "B22  重跑 stdout byte-identical",
+      "pass": true,
+      "detail": "rc=0, diff=0"
+    },
+    {
+      "tag": "B23  重跑 stdout byte-identical",
+      "pass": true,
+      "detail": "rc=0, diff=0"
+    },
+    {
+      "tag": "B24  重跑 stdout byte-identical",
+      "pass": true,
+      "detail": "rc=0, diff=0"
+    },
+    {
+      "tag": "B25  重跑 stdout byte-identical",
+      "pass": true,
+      "detail": "rc=0, diff=0"
+    },
+    {
+      "tag": "B26  重跑 stdout byte-identical",
+      "pass": true,
+      "detail": "rc=0, diff=0"
+    },
+    {
+      "tag": "B27  重跑 stdout byte-identical",
+      "pass": true,
+      "detail": "rc=0, diff=0"
+    },
+    {
+      "tag": "B28  重跑 stdout byte-identical",
+      "pass": true,
+      "detail": "rc=0, diff=0"
+    },
+    {
+      "tag": "B29  重跑 stdout byte-identical",
+      "pass": true,
+      "detail": "rc=0, diff=0"
     }
   ],
-  "n_pass": 23,
+  "n_pass": 58,
   "n_fail": 0,
-  "n_total": 23,
+  "n_total": 58,
   "watermark": {
-    "pass": 146,
-    "fail": 6
+    "pass": 303,
+    "fail": 7
   }
 }

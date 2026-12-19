@@ -36,6 +36,7 @@ ODIR = os.path.dirname(HERE)
 DATA = os.path.join(ODIR, "data")
 
 CHECKS = []
+LOGS = []
 
 
 def ck(tag, cond, detail=""):
@@ -43,6 +44,12 @@ def ck(tag, cond, detail=""):
     print(f"{status} {tag} :: {detail}")
     CHECKS.append((tag, bool(cond), detail))
     return bool(cond)
+
+
+def lg(tag, detail=""):
+    """敘述行（非閘）：列印 [LOG]，唔計入 PASS/FAIL —— 防「恆真 ck」虛增水位。"""
+    print(f"[LOG] {tag} :: {detail}")
+    LOGS.append((tag, detail))
 
 
 mp.mp.dps = 50
@@ -119,8 +126,7 @@ for f_M0, f_R, pr in samples:
     print(f"  {mp.nstr(f_M0, 6):>10}  {mp.nstr(f_R, 8):>16}   {mp.nstr(pr, 10)}")
 all_same = all(abs(pr - prod_ledger) / prod_ledger < mp.mpf("1e-25") for _, _, pr in samples)
 ck("TF1-d  乘積固定 ⟹ (f_M0, f_R) 一維族（乘積全等）", all_same, "5/5 乘積相同")
-ck("TF1-e  f_R 只能由除法反解（f_R = N_d·T₁/f_M0）", True,
-   "f_R 無獨立結構式；定義式即反解式")
+lg("TF1-e  f_R 只能由除法反解（f_R = N_d·T₁/f_M0）", "f_R 無獨立結構式；定義式即反解式")
 # 宣告式行（不計入 check 數）：T3 判決由 TF1-a..e 之內容直接決定
 print("[DECL] TF1-f  T3 = 🔴 :: f_M0 之「身份」= 代數恆等（X₀/√N_IDCM ≡ μ），f_R 無非反解定義 ⟹ 兩條獨立結構式不存在")
 

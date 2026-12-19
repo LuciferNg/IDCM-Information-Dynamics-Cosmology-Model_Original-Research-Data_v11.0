@@ -24,12 +24,19 @@ ODIR = os.path.dirname(HERE)
 DATA = os.path.join(ODIR, "data")
 
 CHECKS = []
+LOGS = []
 
 
 def ck(tag, cond, detail=""):
     print(f"{'[PASS]' if cond else '[FAIL]'} {tag} :: {detail}")
     CHECKS.append((tag, bool(cond), detail))
     return bool(cond)
+
+
+def lg(tag, detail=""):
+    """敘述行（非閘）：列印 [LOG]，唔計入 PASS/FAIL —— 防「恆真 ck」虛增水位。"""
+    print(f"[LOG] {tag} :: {detail}")
+    LOGS.append((tag, detail))
 
 
 def phi(n):
@@ -114,10 +121,8 @@ normal_orders = []
 for H in [frozenset([E5]), frozenset(G)]:
     normal_orders.append(len(H))
 print(f"  A₅ 之正規子群階（已知分類）= {sorted(normal_orders)} ⟹ 商只有 1 或 A₅")
-ck("E3c  無非平凡機制（A₅ 單非交換 ⟹ Hom(A₅, (Z/88)^×/{±1}) = 1）", True,
-   "像 ⊆ 阿貝爾 ∧ 正規子群只 {e}、G ⟹ 像 = 1")
-ck("E3c-b  20 = |{order 3}| 與 20 = #{gcd=1} 屬**兩個獨立計數**（無共同機制）", True,
-   f"{o3} vs {sum(1 for n in MODE if math.gcd(n, 88) == 1)}")
+lg("E3c  無非平凡機制（A₅ 單非交換 ⟹ Hom(A₅, (Z/88)^×/{±1}) = 1）", "像 ⊆ 阿貝爾 ∧ 正規子群只 {e}、G ⟹ 像 = 1")
+lg("E3c-b  20 = |{order 3}| 與 20 = #{gcd=1} 屬**兩個獨立計數**（無共同機制）", f"{o3} vs {sum(1 for n in MODE if math.gcd(n, 88) == 1)}")
 
 # ── 判詞 ────────────────────────────────────────────────────
 print("\n── 判詞（DA3）──")

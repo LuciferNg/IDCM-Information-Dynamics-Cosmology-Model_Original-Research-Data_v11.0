@@ -1,0 +1,71 @@
+{
+  "checks": [
+    {
+      "tag": "E21.1  仿射自映射 = 88·φ(88) = 3520；保鄰接者恰 176（a ≡ ±1 mod 88）",
+      "pass": true,
+      "detail": "φ(88)=40, total=3520, adj=176, units±1=[1, 87]"
+    },
+    {
+      "tag": "E21.2  |D₈₈| = 176 = 2⁴·11；60 ∤ 176（DF4）",
+      "pass": true,
+      "detail": "|D₈₈|=176, 176 mod 60=56"
+    },
+    {
+      "tag": "E21.6  Σdim = chiV(e) = 16（A₅ 模維數自檢）",
+      "pass": true,
+      "detail": "16"
+    },
+    {
+      "tag": "E21.6  2B = 8 = m(Λ²V) 均勻重數 = Σdim/2 = 16/2",
+      "pass": true,
+      "detail": "m(Λ²V)={'1': 0, '4': 8, '5': 8}, Σdim/2=8"
+    },
+    {
+      "tag": "E21.7  36 = m₄(Sym²V)·dim V₄ = 9·4（deg 2 零選擇等型分量）",
+      "pass": true,
+      "detail": "m4(Sym²V)=9"
+    },
+    {
+      "tag": "E21.3  跡不變：h11 + h21 = 134 = N_d + Σγ = 44 + 90",
+      "pass": true,
+      "detail": "134 vs 134"
+    },
+    {
+      "tag": "E21.4  缺陷對稱：N_d − h11 = 8 = h21 − Σγ ⟹ h11 = N_d − 2B、h21 = Σγ + 2B",
+      "pass": true,
+      "detail": "8 / 8；h11=N_d−2B=36；h21=Σγ+2B=98"
+    },
+    {
+      "tag": "E21.5  dof：未知 2（h11,h21）− 約束 1（跡）= 1",
+      "pass": true,
+      "detail": "dof=1"
+    },
+    {
+      "tag": "E21.8  98 = ½(Σdim² − Σd²) = (256 − 60)/2",
+      "pass": true,
+      "detail": "98"
+    },
+    {
+      "tag": "E21.9  36 於 deg 2 之塊層讀法數 = 0（群層和 22／98，單塊全 ≠ 36）",
+      "pass": true,
+      "detail": "Λ² 單塊維數集 = [3, 4, 5, 6, 9, 10, 12, 15, 20]"
+    }
+  ],
+  "n_pass": 10,
+  "n_fail": 0,
+  "n_total": 10,
+  "facts": {
+    "affine_total": 3520,
+    "aut_C88": 176,
+    "phi88": 40,
+    "m_Lam2V": {
+      "1": 0,
+      "4": 8,
+      "5": 8
+    },
+    "m4_Sym2V": 9,
+    "trace": 134,
+    "defect": 8,
+    "dof": 1
+  }
+}

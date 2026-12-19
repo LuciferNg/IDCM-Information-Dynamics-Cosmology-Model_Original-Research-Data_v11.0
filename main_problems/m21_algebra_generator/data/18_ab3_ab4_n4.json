@@ -1,0 +1,91 @@
+{
+  "checks": [
+    {
+      "tag": "E10.1a  |𝔇| = 生 data",
+      "pass": true,
+      "detail": "178"
+    },
+    {
+      "tag": "E10.1d  A₅ 之度集 ∈ 命中集（自檢）",
+      "pass": true,
+      "detail": "(5,4,3,3,1)"
+    },
+    {
+      "tag": "E10.2a  T_obs = 1（a = 20）",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "tag": "E10.2c  p > 0.05 ⟹ 該對應無統計意義",
+      "pass": true,
+      "detail": "p = 0.5190"
+    },
+    {
+      "tag": "E10.3a0  Bell(7) = 877",
+      "pass": true,
+      "detail": "877"
+    },
+    {
+      "tag": "E10.3a1  反例：非平凡粗化亦 Galois-不變且由 gcd 實現",
+      "pass": true,
+      "detail": "invariant = True"
+    },
+    {
+      "tag": "E10.3b  原命題『唯一』過強 ⟹ 更正為『最細』",
+      "pass": true,
+      "detail": "非平凡粗化 876 個"
+    },
+    {
+      "tag": "E10.3c  最細者 = orbit 分層（7 塊，≡ gcd 纖維）",
+      "pass": true,
+      "detail": "7"
+    }
+  ],
+  "n_pass": 8,
+  "n_fail": 0,
+  "n_total": 8,
+  "ab3": {
+    "family_size": 178,
+    "n_B": 1,
+    "hits": [
+      {
+        "d": [
+          5,
+          4,
+          3,
+          3,
+          1
+        ],
+        "s": 16,
+        "L": 11,
+        "Nd": 44
+      }
+    ]
+  },
+  "ab4": {
+    "C": [
+      1,
+      15,
+      16,
+      20,
+      24,
+      44,
+      59,
+      60
+    ],
+    "T_obs": 1,
+    "E_T": 0.621828,
+    "p": 0.518985,
+    "MCN": 1000000
+  },
+  "n4": {
+    "bell7": 877,
+    "gcd_realizable": 877,
+    "nontrivial": 876
+  },
+  "verdict": {
+    "AB3": "n_B = 1",
+    "AB4": "p = 0.5190（無統計意義）",
+    "N4": "『唯一』→『最細』"
+  }
+}

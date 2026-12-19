@@ -3,12 +3,14 @@ M21 scripts/09 — 全鏈 audit-verify
 ==============================================================================
 
 ── A 檔案與編號完整性 ──
-  scripts（13）：['00_reproduction_gate.py', '01_a5_census_identity.py', '02_cy3_pool_gate.py', '03_two_factor_audit.py', '04_derivation_graph.py', '05_registry_and_dedup.py', '06_audit_counts.py', '07_m22_intake.py', '08_br1_mechanism_verdict.py', '09_full_audit.py', '10_da1_22_identity.py', '11_da2_h11_canonical.py', '12_da3_coarse_label.py']
-  docs（10）：['00_preregistration.md', '01_a5_census_identity.md', '02_cy3_route_and_pool_gate.md', '03_two_factor_audit.md', '04_derivation_graph.md', '05_registry_and_dedup.md', '06_handoff_m22_adjudication.md', '07_audit_verify_round.md', '08_preregistration_round4.md', '09_round4_DA_results.md']
-[PASS] A1  scripts 編號由 00 連續無缺 :: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
-[PASS] A2  docs 編號由 00 連續無缺 :: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
-[PASS] A3  每支 script 有 data/run_NN.log（除審計自身 09） :: logs = 13 / scripts = 13
+  scripts（31）：['00_reproduction_gate.py', '01_a5_census_identity.py', '02_cy3_pool_gate.py', '03_two_factor_audit.py', '04_derivation_graph.py', '05_registry_and_dedup.py', '06_audit_counts.py', '07_m22_intake.py', '08_br1_mechanism_verdict.py', '09_full_audit.py', '10_da1_22_identity.py', '11_da2_h11_canonical.py', '12_da3_coarse_label.py', '13_m24_receipt_verify.py', '14_sector_and_df4.py', '15_br3_carrier_audit.py', '16_df5_selector.py', '17_ab2_prediction_gauge.py', '18_ab3_ab4_n4.py', '19_numeric_registry.py', '20_p91_discrimination.py', '21_ab3_refutation.py', '22_ab2_single_functor_nogo.py', '23_degree_audit.py', '24_degree_spectrum.py', '25_degree_closure.py', '26_ab1_wording_audit.py', '27_m27_quotient_audit.py', '28_character_decomposition.py', '29_inbound_verify.py', '30_m37_grading_audit.py']
+  docs（37）：['00_preregistration.md', '01_a5_census_identity.md', '02_cy3_route_and_pool_gate.md', '03_two_factor_audit.md', '04_derivation_graph.md', '05_registry_and_dedup.md', '06_handoff_m22_adjudication.md', '07_audit_verify_round.md', '08_preregistration_round4.md', '09_round4_DA_results.md', '10_m24_receipt_adjudication.md', '11_preregistration_round6.md', '12_round6_sector_df4.md', '13_br3_adjudication.md', '14_df5_selector.md', '15_preregistration_round8.md', '16_round8_ab2_prediction.md', '17_preregistration_round9.md', '18_round9_rarity_null_selfcorrect.md', '19_eight_step_closeout.md', '20_preregistration_round11.md', '21_round11_p91_discrimination.md', '22_ab3_downgrade.md', '23_preregistration_round13.md', '24_round13_ab2_nogo.md', '25_round14_crossaudit.md', '26_round15_vacuous_gate_audit.md', '27_preregistration_round16.md', '28_round16_degree_audit.md', '29_eight_step_closeout_round2.md', '30_round17_degree_spectrum.md', '31_round18_zero_block_trap.md', '32_round19_degree_exclusion.md', '33_round20_handoff_intake.md', '34_scripts_manifest.md', '35_round22_inbound_batch.md', '36_m37_grading_intake.md']
+[PASS] A1  scripts 編號由 00 連續無缺 :: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]
+[PASS] A2  docs 編號由 00 連續無缺 :: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36]
+[PASS] A3  每支 script 有 data/run_NN.log（除審計自身 09） :: logs = 31 / scripts = 31
 [PASS] A3b  缺 log 者 ⊆ {09}（審計自身；首跑前後皆合法） :: []
+[PASS] F0  五檔齊備（problem_start／01_problem_record／SESSION_START／README／final_result） :: 缺 []
+[PASS] A4  四件套存在：problem_start.md :: 
 [PASS] A4  四件套存在：01_problem_record.md :: 
 [PASS] A4  四件套存在：SESSION_START.md :: 
 [PASS] A4  四件套存在：README.md :: 
@@ -23,13 +25,31 @@ M21 scripts/09 — 全鏈 audit-verify
 [PASS] B02  byte-identical ＋ rc=1 :: rc=1, diff=0
 [PASS] B03  byte-identical ＋ rc=0 :: rc=0, diff=0
 [PASS] B04  byte-identical ＋ rc=1 :: rc=1, diff=0
-[PASS] B05  非決定性（corpus）：rc=0 ＋ PASS/FAIL 模式穩定 :: rc=0, pattern (18, 0) → (18, 0)
-[PASS] B06  byte-identical ＋ rc=0 :: rc=0, diff=0
+[PASS] B05  非決定性 ／ 重跑由 scripts/06 覆核（06 之 B05 PASS 存在） :: 見 data/run_06.log
+[PASS] B06  重跑由既定次序（先 06 後 09）覆核：06 log 無 FAIL 且水位 FAIL = Σ 各支 n_fail :: 水位 = 合計：PASS = 303 ｜ FAIL = 7｜Σ n_fail = 7
 [PASS] B07  byte-identical ＋ rc=0 :: rc=0, diff=0
 [PASS] B08  byte-identical ＋ rc=0 :: rc=0, diff=0
 [PASS] B10  byte-identical ＋ rc=0 :: rc=0, diff=0
 [PASS] B11  byte-identical ＋ rc=1 :: rc=1, diff=0
 [PASS] B12  byte-identical ＋ rc=1 :: rc=1, diff=0
+[PASS] B13  byte-identical ＋ rc=0 :: rc=0, diff=0
+[PASS] B14  byte-identical ＋ rc=0 :: rc=0, diff=0
+[PASS] B15  byte-identical ＋ rc=0 :: rc=0, diff=0
+[PASS] B16  byte-identical ＋ rc=0 :: rc=0, diff=0
+[PASS] B17  byte-identical ＋ rc=0 :: rc=0, diff=0
+[PASS] B18  byte-identical ＋ rc=0 :: rc=0, diff=0
+[PASS] B19  byte-identical ＋ rc=0 :: rc=0, diff=0
+[PASS] B20  byte-identical ＋ rc=1 :: rc=1, diff=0
+[PASS] B21  byte-identical ＋ rc=0 :: rc=0, diff=0
+[PASS] B22  byte-identical ＋ rc=0 :: rc=0, diff=0
+[PASS] B23  byte-identical ＋ rc=0 :: rc=0, diff=0
+[PASS] B24  byte-identical ＋ rc=0 :: rc=0, diff=0
+[PASS] B25  byte-identical ＋ rc=0 :: rc=0, diff=0
+[PASS] B26  byte-identical ＋ rc=0 :: rc=0, diff=0
+[PASS] B27  byte-identical ＋ rc=0 :: rc=0, diff=0
+[PASS] B28  byte-identical ＋ rc=0 :: rc=0, diff=0
+[PASS] B29  byte-identical ＋ rc=0 :: rc=0, diff=0
+[PASS] B30  byte-identical ＋ rc=0 :: rc=0, diff=0
 
 ── C 獨立重算 headline ──
 [PASS] C1  γ_n + γ_{44−n} = 4（n=1..43，dec prec 60）違例 0 :: violations = 0
@@ -53,6 +73,7 @@ M21 scripts/09 — 全鏈 audit-verify
 [PASS] C19 98 命中池內唯一（Σ_(i<j)） :: ['Σ_(i<j)']
 
 ── D 文檔逐 claim 交叉核 ──
+[PASS] D0  claim needle 無「純數值」型（防短數字撞型號，如「211」撞 O211；標籤類如 BR3 不在此列） :: 弱 needle = []
 [PASS] D  00_preregistration.md claim 命中率 3/3 :: 3/3
 [PASS] D  01_a5_census_identity.md claim 命中率 5/5 :: 5/5
 [PASS] D  02_cy3_route_and_pool_gate.md claim 命中率 3/3 :: 3/3
@@ -63,10 +84,37 @@ M21 scripts/09 — 全鏈 audit-verify
 [PASS] D  07_audit_verify_round.md claim 命中率 4/4 :: 4/4
 [PASS] D  08_preregistration_round4.md claim 命中率 5/5 :: 5/5
 [PASS] D  09_round4_DA_results.md claim 命中率 4/4 :: 4/4
-[PASS] D-global1 38.612274 出現且無 38.61227 變體漂移 :: count = 5
-[PASS] D-global2 缺口 35.717977 出現 :: count = 9
-[PASS] D-global3 舊值 5.222686 只存於原文三處或更正語境；更正後值 ≥ 2 次 :: 5.223686 = 8, 未標語境 = []
-[PASS] D-global4 Σγ = 90 一致 :: ok
+[PASS] D  10_m24_receipt_adjudication.md claim 命中率 5/5 :: 5/5
+[PASS] D  11_preregistration_round6.md claim 命中率 3/3 :: 3/3
+[PASS] D  12_round6_sector_df4.md claim 命中率 5/5 :: 5/5
+[PASS] D  13_br3_adjudication.md claim 命中率 5/5 :: 5/5
+[PASS] D  14_df5_selector.md claim 命中率 5/5 :: 5/5
+[PASS] D  15_preregistration_round8.md claim 命中率 3/3 :: 3/3
+[PASS] D  16_round8_ab2_prediction.md claim 命中率 4/4 :: 4/4
+[PASS] D  17_preregistration_round9.md claim 命中率 3/3 :: 3/3
+[PASS] D  18_round9_rarity_null_selfcorrect.md claim 命中率 5/5 :: 5/5
+[PASS] D  19_eight_step_closeout.md claim 命中率 5/5 :: 5/5
+[PASS] D  20_preregistration_round11.md claim 命中率 3/3 :: 3/3
+[PASS] D  21_round11_p91_discrimination.md claim 命中率 4/4 :: 4/4
+[PASS] D  22_ab3_downgrade.md claim 命中率 5/5 :: 5/5
+[PASS] D  23_preregistration_round13.md claim 命中率 3/3 :: 3/3
+[PASS] D  24_round13_ab2_nogo.md claim 命中率 4/4 :: 4/4
+[PASS] D  25_round14_crossaudit.md claim 命中率 5/5 :: 5/5
+[PASS] D  26_round15_vacuous_gate_audit.md claim 命中率 4/4 :: 4/4
+[PASS] D  27_preregistration_round16.md claim 命中率 3/3 :: 3/3
+[PASS] D  28_round16_degree_audit.md claim 命中率 5/5 :: 5/5
+[PASS] D  29_eight_step_closeout_round2.md claim 命中率 4/4 :: 4/4
+[PASS] D  30_round17_degree_spectrum.md claim 命中率 4/4 :: 4/4
+[PASS] D  31_round18_zero_block_trap.md claim 命中率 4/4 :: 4/4
+[PASS] D  32_round19_degree_exclusion.md claim 命中率 4/4 :: 4/4
+[PASS] D  33_round20_handoff_intake.md claim 命中率 5/5 :: 5/5
+[PASS] D  34_scripts_manifest.md claim 命中率 2/2 :: 2/2
+[PASS] D  35_round22_inbound_batch.md claim 命中率 6/6 :: 6/6
+[PASS] D  36_m37_grading_intake.md claim 命中率 6/6 :: 6/6
+[PASS] D-global1 38.612274 出現且無 38.61227 變體漂移 :: count = 7
+[PASS] D-global2 缺口 35.717977 出現 :: count = 13
+[PASS] D-global3 舊值 5.222686 只存於原文三處或更正語境；更正後值 ≥ 2 次 :: 5.223686 = 11, 未標語境 = []
+[PASS] D-global4 「Σγ = 90」短語級一致 :: count = 20
 [PASS] D-global5 docs/05 已標「快照」；活 JSON 各關鍵詞族 ≥1 命中 :: 空族 = []
 
 ── E 斷鏈檢查 ──
@@ -81,10 +129,10 @@ M21 scripts/09 — 全鏈 audit-verify
 [PASS] F1  未登記之表格缺陷 = 0 :: []
 
 ── G 自查水位 ──
-  本檔 checks = 62（PASS 62 / FAIL 0）
-[PASS] G1  本檔 check 數 ≥ 40（覆蓋 A–F 六段） :: 62
-[PASS] G2  段別覆蓋齊全（A/B/C/D/E/F） :: 見段標題
+  本檔 checks = 110（PASS 110 / FAIL 0）
+[PASS] G1  本檔 check 數 ≥ 40（覆蓋 A–F 六段） :: 110
+[LOG] G2  段別覆蓋齊全（A/B/C/D/E/F） :: 見段標題
 
 ==============================================================================
-scripts/09 結果：64/64 PASS ｜ 0 FAIL
+scripts/09 結果：111/111 PASS ｜ 0 FAIL
 ==============================================================================

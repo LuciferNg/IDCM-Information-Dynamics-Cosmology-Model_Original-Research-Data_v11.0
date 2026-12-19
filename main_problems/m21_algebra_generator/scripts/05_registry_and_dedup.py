@@ -30,6 +30,7 @@ ROOTS = [
 SELF = os.path.abspath(ODIR)
 
 CHECKS = []
+LOGS = []
 
 
 def ck(tag, cond, detail=""):
@@ -37,6 +38,12 @@ def ck(tag, cond, detail=""):
     print(f"{status} {tag} :: {detail}")
     CHECKS.append((tag, bool(cond), detail))
     return bool(cond)
+
+
+def lg(tag, detail=""):
+    """敘述行（非閘）：列印 [LOG]，唔計入 PASS/FAIL —— 防「恆真 ck」虛增水位。"""
+    print(f"[LOG] {tag} :: {detail}")
+    LOGS.append((tag, detail))
 
 
 # ── 產物查重 ───────────────────────────────────────────────────────
@@ -180,6 +187,14 @@ registry = {
 os.makedirs(DATA, exist_ok=True)
 with open(os.path.join(DATA, "05_registry_Nd.json"), "w", encoding="utf-8") as f:
     json.dump({"registry": registry, "dedup": {k: v for k, v in results.items()},
+               "snapshot": {"hardcoded": True, "date": "2026-11-20",
+                            "note": "registry 係硬編碼快照（scripts/05 第 126 行起），重跑唔會反映上游新增檔",
+                            "external_pointer": {
+                                "note": "上游更新以**指標**處理，禁列清單（清單必再滯後）",
+                                "m34_manifest": "m34_a5_breaking_label_source/docs/08_scripts_manifest.md §更新節",
+                                "m34_residual": "m34_a5_breaking_label_source/docs/13_*.md（殘留權威）",
+                                "asof": "2026-12-04",
+                                "reason": "M34 2026-12-04T14:28 指出：硬編碼清單 = 快照失效模式之位移"}},
                "n_files_scanned": len(files)}, f, ensure_ascii=False, indent=2)
 print(json.dumps(registry, ensure_ascii=False, indent=2)[:1500])
 
@@ -188,6 +203,12 @@ ck("NDR1-e  登記狀態 = 雙態（群側導出／晶格側橋判死＋識別�
    and "bridge-closed-negative" in registry["formal_state"],
    registry["formal_state"])
 ck("NDR1-f  dof 連續新增 = 0", registry["dof_continuous_added"] == 0, "0")
+_snap_path = os.path.join(DATA, "05_registry_Nd.json")
+_snap = json.load(open(_snap_path, encoding="utf-8")).get("snapshot", {})
+ck("NDR1-h  ★快照元資料存在（硬編碼標記 ＋ 日期 ＋ **外部更新指標**）—— 防「重跑即更新」之誤解",
+   bool(_snap.get("hardcoded")) and bool(_snap.get("date"))
+   and bool((_snap.get("external_pointer") or {}).get("m34_manifest")),
+   f"{_snap.get('date')}／pointer={bool((_snap.get('external_pointer') or {}).get('m34_manifest'))}")
 ck("NDR1-g  N_d 非第二錨 ⟹ O212 dof = 1", registry["dof_ledger"]["N_d_is_second_anchor"] is False,
    registry["dof_ledger"]["O212_branch"])
 ck("NDR1-h  登記含 producer／T／M／refuted／bridge 五欄",

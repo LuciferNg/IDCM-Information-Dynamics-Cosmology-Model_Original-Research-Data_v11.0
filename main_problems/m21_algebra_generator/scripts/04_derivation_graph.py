@@ -34,6 +34,7 @@ ODIR = os.path.dirname(HERE)
 DATA = os.path.join(ODIR, "data")
 
 CHECKS = []
+LOGS = []
 
 
 def ck(tag, cond, detail=""):
@@ -41,6 +42,12 @@ def ck(tag, cond, detail=""):
     print(f"{status} {tag} :: {detail}")
     CHECKS.append((tag, bool(cond), detail))
     return bool(cond)
+
+
+def lg(tag, detail=""):
+    """敘述行（非閘）：列印 [LOG]，唔計入 PASS/FAIL —— 防「恆真 ck」虛增水位。"""
+    print(f"[LOG] {tag} :: {detail}")
+    LOGS.append((tag, detail))
 
 
 mp.mp.dps = 60
@@ -187,8 +194,7 @@ print(f"  N_d 之 producer = E4（F 類，零參數）⟹ N_d 非錨")
 print(f"  七量內錨數 = {n_anchor} ｜ N_d 錨化 = {1 - n_forced_Nd}")
 ck("dof-a  N_d 由零參數群不變量確定 ⟹ 非第二錨",
    n_forced_Nd == 1 and n_anchor == 0, "分支 (a)：O212 dof = 1 成立")
-ck("dof-b  連續 dof 不增（無新增可調參數）", True,
-   "E4/E10/E11 全部係整數恆等，無自由係數")
+lg("dof-b  連續 dof 不增（無新增可調參數）", "E4/E10/E11 全部係整數恆等，無自由係數")
 
 # ══════════════════════════════════════════════════════════════════
 npass = sum(1 for _, ok, _ in CHECKS if ok)

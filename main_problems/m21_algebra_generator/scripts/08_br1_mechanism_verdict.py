@@ -28,12 +28,19 @@ ODIR = os.path.dirname(HERE)
 DATA = os.path.join(ODIR, "data")
 
 CHECKS = []
+LOGS = []
 
 
 def ck(tag, cond, detail=""):
     print(f"{'[PASS]' if cond else '[FAIL]'} {tag} :: {detail}")
     CHECKS.append((tag, bool(cond), detail))
     return bool(cond)
+
+
+def lg(tag, detail=""):
+    """敘述行（非閘）：列印 [LOG]，唔計入 PASS/FAIL —— 防「恆真 ck」虛增水位。"""
+    print(f"[LOG] {tag} :: {detail}")
+    LOGS.append((tag, detail))
 
 
 # ── ℚ(√5) ────────────────────────────────────────────────────────
@@ -211,8 +218,8 @@ ck("A2  群側 orbit = {[20,12,12]（共軛／⟨共軛,逆⟩）, [2×22]（純
 ck("A3  模式側 Galois orbit = {20,10,5,5,2,1,1}（7 型）",
    m_orbs["Galois (Z/88)^×/{±1}"] == [20, 10, 5, 5, 2, 1, 1],
    str(m_orbs["Galois (Z/88)^×/{±1}"]))
-ck("A4  A₅ 單非交換 + Galois ≅ (Z/88)^×/{±1} 阿貝爾（order 20）⟹ 無非平凡同態 A₅ → Gal",
-   True, "A₅ simple non-abelian；|Gal| = 20")
+lg("A4  A₅ 單非交換 + Galois ≅ (Z/88)^×/{±1} 阿貝爾（order 20）⟹ 無非平凡同態 A₅ → Gal",
+   "A₅ simple non-abelian；|Gal| = 20")
 # 驗證 Galois 群階
 gal = [a for a in range(1, 88) if gcd(a, 88) == 1]
 ck("A5  |(Z/88)^×| = 40、/±1 = 20", len(gal) == 40, f"{len(gal)} → 20")
@@ -380,7 +387,7 @@ for k, v in pool.items():
 for target, label in [(22, "N_d/2"), (44, "N_d"), (98, "h21"), (36, "h11"), (55, "F₁₀")]:
     hits = [k for k, v in pool.items() if v == target]
     print(f"  命中 {target:<3}（{label}）：{hits}  ⟹ {len(hits)}/{len(pool)} = {len(hits)/len(pool):.3f}")
-    ck(f"C6  {target}（{label}）在維數池命中數記錄", True, f"{hits}")
+    lg(f"C6  {target}（{label}）在維數池命中數記錄", f"{hits}")
 
 hits36 = [k for k, v in pool.items() if v == 36]
 ck("C7  h11 = 36 於維數池 **零** canonical 命中 ⟹ h11 仍屬 M 型",
@@ -390,8 +397,8 @@ ck("C7  h11 = 36 於維數池 **零** canonical 命中 ⟹ h11 仍屬 M 型",
 # D  判詞
 # ══════════════════════════════════════════════════════════════════
 print("\n── D 判詞 ──")
-ck("D1  環作用機制：v10 O171 已判『88-site 嵌入唔係群作用（穩定子階 2）』⟹ 上游已否",
-   True, "只引用，不重做")
+lg("D1  環作用機制：v10 O171 已判『88-site 嵌入唔係群作用（穩定子階 2）』⟹ 上游已否",
+   "已否引用，不重做")
 ck("D2  譜測度 transport：型別多重集 7 vs 2 ⟹ 無 measure-preserving 典範映射",
    sorted(Counter(gcd(n, 88) for n in MODE).values(), reverse=True)
    != sorted(Counter(ORDER[g] for g in NONINV).values(), reverse=True), "P1 ≠ G1")

@@ -72,6 +72,24 @@ v11 M6    殘餘措辭「2（f_M0·f_R）」→ 應讀作「乘積 1 object ＋ 
 v10 O171  residual「為何乘 2 ＋ 為何環」= 本輪 BR1 所定之橋 ⟹ **v11 讀 v10 結論，不反向推送**
 ```
 
+## §6 快照語義與外部更新（2026-12-04 增；append-only）
+
+```
+★ 本檔所引之 `data/05_registry_Nd.json` 之 `registry` 係**硬編碼快照**（`scripts/05` 第 126 行起），
+  重跑腳本**不會**反映上游新增檔案 ⟹ 「重跑即刷新」係錯覺（2026-12-04 由 M34 handoff 揭出，本 O 自查確認）
+外部更新（未列入 registry，核心引用不變）：
+  m34_a5_breaking_label_source：docs 06–11（theorem_closure／sector_pinning／…／handoff_reply）
+                                scripts 06–10；data 00–10
+  其核心引用（N_d = 44、249 分解、44 ∤ 60）已由該 M scripts/01、06 逐位重現，無漂移
+防護：`scripts/05` 自此寫入 `snapshot` 元資料（hardcoded／date／external_updates）並以 NDR1-h 檢查其存在
+
+★ **同日再更正（第二十二輪；M34 2026-12-04T14:28 指正）**：上方「external_updates 清單」**已作廢** ——
+  清單本身即第二個快照，必再滯後（其現況已係 docs 01–13／scripts 00–12）。
+  改為**指標**：`snapshot.external_pointer = {m34_manifest: m34 docs/08 §更新節, m34_residual: m34 docs/13, asof}`
+  ⟹ 只記「見彼檔」，永不列清單。`NDR1-h` 改核「指標欄存在且非空」。
+  上方原清單行保留（append-only），僅作歷史。
+```
+
 ## §5 交付清單
 
 ```

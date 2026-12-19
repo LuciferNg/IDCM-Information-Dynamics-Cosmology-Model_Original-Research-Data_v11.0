@@ -29,12 +29,19 @@ ODIR = os.path.dirname(HERE)
 DATA = os.path.join(ODIR, "data")
 
 CHECKS = []
+LOGS = []
 
 
 def ck(tag, cond, detail=""):
     print(f"{'[PASS]' if cond else '[FAIL]'} {tag} :: {detail}")
     CHECKS.append((tag, bool(cond), detail))
     return bool(cond)
+
+
+def lg(tag, detail=""):
+    """敘述行（非閘）：列印 [LOG]，唔計入 PASS/FAIL —— 防「恆真 ck」虛增水位。"""
+    print(f"[LOG] {tag} :: {detail}")
+    LOGS.append((tag, detail))
 
 
 # ══════════════════════════════════════════════════════════════════

@@ -23,12 +23,19 @@ ODIR = os.path.dirname(HERE)
 DATA = os.path.join(ODIR, "data")
 
 CHECKS = []
+LOGS = []
 
 
 def ck(tag, cond, detail=""):
     print(f"{'[PASS]' if cond else '[FAIL]'} {tag} :: {detail}")
     CHECKS.append((tag, bool(cond), detail))
     return bool(cond)
+
+
+def lg(tag, detail=""):
+    """敘述行（非閘）：列印 [LOG]，唔計入 PASS/FAIL —— 防「恆真 ck」虛增水位。"""
+    print(f"[LOG] {tag} :: {detail}")
+    LOGS.append((tag, detail))
 
 
 print("=" * 78)
@@ -72,8 +79,8 @@ cands["#{n : γ_n < 2} + 1"] = sum(
 for k, v in cands.items():
     print(f"  {k:<32} = {v}")
 ck("E1b-a  所有候選值皆 = 22", set(cands.values()) == {22}, str(sorted(set(cands.values()))))
-ck("E1b-b  每項皆係 N_d（=44）或 N_site（=88）之函數 ⟹ 非獨立",
-   True, "N_site/4 = 22；N_d/2 = 22；前後皆由 44／88 決定")
+lg("E1b-b  每項皆係 N_d（=44）或 N_site（=88）之函數 ⟹ 非獨立",
+   "N_site/4 = 22；N_d/2 = 22；前後皆由 44／88 決定")
 
 # ── E1c：群側 22 ────────────────────────────────────────────
 print("\n── E1c  群側 22 ──")

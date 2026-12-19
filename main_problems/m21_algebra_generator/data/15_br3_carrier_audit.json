@@ -1,0 +1,74 @@
+{
+  "checks": [
+    {
+      "tag": "E7.1a  B2 之自由度 = 13（連續）⟹ 載體須提供 ≥ 13 連續 moduli",
+      "pass": true,
+      "detail": "M22 scripts/22"
+    },
+    {
+      "tag": "E7.1b  三歧覆蓋全部情形（無第四路）⟹ 條件自毀",
+      "pass": true,
+      "detail": "exhaustive"
+    },
+    {
+      "tag": "E7.2a  只有 CY₃ moduli 達 dim ≥ 13",
+      "pass": true,
+      "detail": "2 項"
+    },
+    {
+      "tag": "E7.2b  二者皆係 𝒯 之投影（emergent）⟹ 非「非 𝒯 載體」",
+      "pass": true,
+      "detail": "origin = 投影"
+    },
+    {
+      "tag": "E7.2c  且 A₅ 作用**未註冊**（moduli 上無 A₅ 協變結構）",
+      "pass": true,
+      "detail": "no A₅ action on moduli"
+    }
+  ],
+  "n_pass": 5,
+  "n_fail": 0,
+  "n_total": 5,
+  "need_moduli": 13,
+  "trichotomy": {
+    "p 自由": "⟹ 引入 ≥13 連續自由參數（違零參數標準）",
+    "p 由結構固定": "⟹ 振幅本已可導出；載體只係重新安置（非新來源）",
+    "p 部分固定": "⟹ 剩餘自由度仍 ≥1，且「哪部分固定」本身係新假設"
+  },
+  "registered_carriers": {
+    "M6 尺度軸（dof = 1，定理）": {
+      "dim": 1,
+      "a5_action": "無",
+      "origin": "𝒯 內（K_chain）"
+    },
+    "M8 M₀ 標度（fan 否證後 dof = 1）": {
+      "dim": 1,
+      "a5_action": "無",
+      "origin": "𝒯 內"
+    },
+    "CY₃ 複結構 moduli（h21 = 98，v10 O211 零輸入）": {
+      "dim": 98,
+      "a5_action": "未註冊（無 moduli 上之 A₅ 作用）",
+      "origin": "𝒯 之投影（emergent）"
+    },
+    "CY₃ Kähler moduli（h11 = 36）": {
+      "dim": 36,
+      "a5_action": "未註冊",
+      "origin": "𝒯 之投影（emergent）"
+    },
+    "R(A₅) 表示環（rank 5）": {
+      "dim": 0,
+      "a5_action": "—（離散）",
+      "origin": "群側"
+    },
+    "K₀(A₅)": {
+      "dim": 0,
+      "a5_action": "—（離散）",
+      "origin": "群側"
+    }
+  },
+  "verdict": {
+    "BR3": "🔴 no-go（載體自毀 ＋ 語料 0 命中）",
+    "B2": "永久 bridge axiom"
+  }
+}

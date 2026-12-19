@@ -4,17 +4,35 @@ M21 scripts/06 — check 水位自查
 [PASS] A00  log(22P/0F) ≡ JSON(n_pass=22,n_fail=0) :: 22/0
 [PASS] A01  log(26P/0F) ≡ JSON(n_pass=26,n_fail=0) :: 26/0
 [PASS] A02  log(4P/2F) ≡ JSON(n_pass=4,n_fail=2) :: 4/2
-[PASS] A03  log(8P/0F) ≡ JSON(n_pass=8,n_fail=0) :: 8/0
-[PASS] A04  log(9P/2F) ≡ JSON(n_pass=9,n_fail=2) :: 9/2
-[PASS] A05  log 已解析（18P/0F） :: 18/0
+[PASS] A03  log(7P/0F) ≡ JSON(n_pass=7,n_fail=0) :: 7/0
+[PASS] A04  log(8P/2F) ≡ JSON(n_pass=8,n_fail=2) :: 8/2
+[PASS] A05  log 已解析（19P/0F） :: 19/0
 [PASS] A07  log(22P/0F) ≡ JSON(n_pass=22,n_fail=0) :: 22/0
-[PASS] A08  log(22P/0F) ≡ JSON(n_pass=22,n_fail=0) :: 22/0
-[PASS] A10  log(8P/0F) ≡ JSON(n_pass=8,n_fail=0) :: 8/0
+[PASS] A08  log(15P/0F) ≡ JSON(n_pass=15,n_fail=0) :: 15/0
+[PASS] A10  log(7P/0F) ≡ JSON(n_pass=7,n_fail=0) :: 7/0
 [PASS] A11  log(3P/1F) ≡ JSON(n_pass=3,n_fail=1) :: 3/1
-[PASS] A12  log(4P/1F) ≡ JSON(n_pass=4,n_fail=1) :: 4/1
+[PASS] A12  log(2P/1F) ≡ JSON(n_pass=2,n_fail=1) :: 2/1
+[PASS] A13  log(13P/0F) ≡ JSON(n_pass=13,n_fail=0) :: 13/0
+[PASS] A14  log(9P/0F) ≡ JSON(n_pass=9,n_fail=0) :: 9/0
+[PASS] A15  log(5P/0F) ≡ JSON(n_pass=5,n_fail=0) :: 5/0
+[PASS] A16  log(6P/0F) ≡ JSON(n_pass=6,n_fail=0) :: 6/0
+[PASS] A17  log(11P/0F) ≡ JSON(n_pass=11,n_fail=0) :: 11/0
+[PASS] A18  log(8P/0F) ≡ JSON(n_pass=8,n_fail=0) :: 8/0
+[PASS] A19  log(7P/0F) ≡ JSON(n_pass=7,n_fail=0) :: 7/0
+[PASS] A20  log(9P/1F) ≡ JSON(n_pass=9,n_fail=1) :: 9/1
+[PASS] A21  log(8P/0F) ≡ JSON(n_pass=8,n_fail=0) :: 8/0
+[PASS] A22  log(9P/0F) ≡ JSON(n_pass=9,n_fail=0) :: 9/0
+[PASS] A23  log(16P/0F) ≡ JSON(n_pass=16,n_fail=0) :: 16/0
+[PASS] A24  log(9P/0F) ≡ JSON(n_pass=9,n_fail=0) :: 9/0
+[PASS] A25  log(5P/0F) ≡ JSON(n_pass=5,n_fail=0) :: 5/0
+[PASS] A26  log(4P/0F) ≡ JSON(n_pass=4,n_fail=0) :: 4/0
+[PASS] A27  log(11P/0F) ≡ JSON(n_pass=11,n_fail=0) :: 11/0
+[PASS] A28  log(11P/0F) ≡ JSON(n_pass=11,n_fail=0) :: 11/0
+[PASS] A29  log(10P/0F) ≡ JSON(n_pass=10,n_fail=0) :: 10/0
+[PASS] A30  log(17P/0F) ≡ JSON(n_pass=17,n_fail=0) :: 17/0
 
-  合計：PASS = 146 ｜ FAIL = 6
-[PASS] TOT  合計水位（146 PASS / 6 FAIL，scripts 00–05 ＋ 07–08 ＋ 10–12） :: 146/6
+  合計：PASS = 303 ｜ FAIL = 7
+[PASS] TOT  合計水位（303 PASS / 7 FAIL，scripts 00–05 ＋ 07–08 ＋ 10–30；恆真行已轉 [LOG]） :: 303/7
 
 ── 決定性重跑（00–05，比對 stdout） ──
 [PASS] B00  重跑 stdout byte-identical :: rc=0, diff=0
@@ -22,13 +40,30 @@ M21 scripts/06 — check 水位自查
 [PASS] B02  重跑 stdout byte-identical :: rc=1, diff=0
 [PASS] B03  重跑 stdout byte-identical :: rc=0, diff=0
 [PASS] B04  重跑 stdout byte-identical :: rc=1, diff=0
-[PASS] B05  非決定性 script：PASS/FAIL 模式穩定（快照已刷新） :: rc=0, pattern (18, 0) → (18, 0)
+[PASS] B05  非決定性 script：PASS/FAIL 模式穩定（快照已刷新） :: rc=0, pattern (19, 0) → (19, 0)
 [PASS] B07  重跑 stdout byte-identical :: rc=0, diff=0
 [PASS] B08  重跑 stdout byte-identical :: rc=0, diff=0
 [PASS] B10  重跑 stdout byte-identical :: rc=0, diff=0
 [PASS] B11  重跑 stdout byte-identical :: rc=1, diff=0
 [PASS] B12  重跑 stdout byte-identical :: rc=1, diff=0
+[PASS] B13  重跑 stdout byte-identical :: rc=0, diff=0
+[PASS] B14  重跑 stdout byte-identical :: rc=0, diff=0
+[PASS] B15  重跑 stdout byte-identical :: rc=0, diff=0
+[PASS] B16  重跑 stdout byte-identical :: rc=0, diff=0
+[PASS] B17  重跑 stdout byte-identical :: rc=0, diff=0
+[PASS] B18  重跑 stdout byte-identical :: rc=0, diff=0
+[PASS] B19  重跑 stdout byte-identical :: rc=0, diff=0
+[PASS] B20  重跑 stdout byte-identical :: rc=1, diff=0
+[PASS] B21  重跑 stdout byte-identical :: rc=0, diff=0
+[PASS] B22  重跑 stdout byte-identical :: rc=0, diff=0
+[PASS] B23  重跑 stdout byte-identical :: rc=0, diff=0
+[PASS] B24  重跑 stdout byte-identical :: rc=0, diff=0
+[PASS] B25  重跑 stdout byte-identical :: rc=0, diff=0
+[PASS] B26  重跑 stdout byte-identical :: rc=0, diff=0
+[PASS] B27  重跑 stdout byte-identical :: rc=0, diff=0
+[PASS] B28  重跑 stdout byte-identical :: rc=0, diff=0
+[PASS] B29  重跑 stdout byte-identical :: rc=0, diff=0
 
 ==============================================================================
-scripts/06 結果：23/23 PASS ｜ 0 FAIL
+scripts/06 結果：58/58 PASS ｜ 0 FAIL
 ==============================================================================

@@ -31,12 +31,19 @@ DATA = os.path.join(ODIR, "data")
 DOCS = os.path.join(ODIR, "docs")
 
 CHECKS = []
+LOGS = []
 
 
 def ck(tag, cond, detail=""):
     print(f"{'[PASS]' if cond else '[FAIL]'} {tag} :: {detail}")
     CHECKS.append((tag, bool(cond), detail))
     return bool(cond)
+
+
+def lg(tag, detail=""):
+    """敘述行（非閘）：列印 [LOG]，唔計入 PASS/FAIL —— 防「恆真 ck」虛增水位。"""
+    print(f"[LOG] {tag} :: {detail}")
+    LOGS.append((tag, detail))
 
 
 def sec(name):
@@ -66,7 +73,10 @@ ck("A3  每支 script 有 data/run_NN.log（除審計自身 09）",
 # 09 係審計自身，其 log 於跑完後才寫
 _miss = [f[:2] for f in scripts if f"run_{f[:2]}.log" not in logs]
 ck("A3b  缺 log 者 ⊆ {09}（審計自身；首跑前後皆合法）", set(_miss) <= {"09"}, str(_miss))
-four = ["01_problem_record.md", "SESSION_START.md", "README.md", "final_result.md"]
+four = ["problem_start.md", "01_problem_record.md", "SESSION_START.md", "README.md", "final_result.md"]
+_missing5 = [f for f in four if not os.path.exists(os.path.join(ODIR, f))]
+ck("F0  五檔齊備（problem_start／01_problem_record／SESSION_START／README／final_result）",
+   not _missing5, f"缺 {_missing5}")
 for f in four:
     ck(f"A4  四件套存在：{f}", os.path.exists(os.path.join(ODIR, f)), "")
 reg_block = open(os.path.join(ODIR, "01_problem_record.md"), encoding="utf-8").read()
@@ -91,11 +101,39 @@ ck("A7  每支 script 有 shebang ＋ docstring", not nodoc, str(nodoc))
 # ══════════════════════════════════════════════════════════════════
 sec("B 全鏈重跑（vs 入庫 log）")
 env = dict(os.environ, PYTHONDONTWRITEBYTECODE="1")
-RC_EXPECT = {"02": 1, "04": 1, "11": 1, "12": 1}   # 預期 FAIL（被證偽假設本身：E2a / E3a）
+RC_EXPECT = {"02": 1, "04": 1, "11": 1, "12": 1, "20": 1}   # 預期 FAIL（被證偽假設本身：E2a / E3a / E11.4b）
 NONDET = {"05"}    # 05 之輸出含 corpus 掃描總檔數（隨他人新增檔案變動）⟹ 非 byte-identical
+# 05（corpus 掃描）與 06（水位自查，內部再跑全套）成本高 ⟹ 由「先跑 06 再跑 09」之既定次序覆核
+SKIP_RERUN = {"05", "06"}
 for f in scripts:
     num = f[:2]
     if num == "09":
+        continue
+    if num in SKIP_RERUN:
+        _l06 = os.path.join(DATA, "run_06.log")
+        _t06 = open(_l06, encoding="utf-8").read() if os.path.exists(_l06) else ""
+        if num == "06":
+            import re as _re
+            _m = _re.search(r"合計：PASS = (\d+) ｜ FAIL = (\d+)", _t06)
+            # 結構化期望值（非寫死水位）：鏈 FAIL 總數必 = 各支 JSON 之 n_fail 之和
+            _exp_fail = 0
+            for f2 in sorted(os.listdir(DATA)):
+                if not (_re.fullmatch(r"\d\d_.*\.json", f2) or False):
+                    continue
+                if f2.startswith(("06_", "09_")):
+                    continue
+                try:
+                    _j = json.load(open(os.path.join(DATA, f2), encoding="utf-8"))
+                except Exception:
+                    continue
+                if isinstance(_j, dict) and isinstance(_j.get("n_fail"), int):
+                    _exp_fail += _j["n_fail"]
+            ok = ("[FAIL]" not in _t06) and bool(_m) and int(_m.group(2)) == _exp_fail
+            ck("B06  重跑由既定次序（先 06 後 09）覆核：06 log 無 FAIL 且水位 FAIL = Σ 各支 n_fail",
+               ok, f"水位 = {_m.group(0) if _m else '未找到'}｜Σ n_fail = {_exp_fail}")
+        else:
+            ck(f"B{num}  非決定性 ／ 重跑由 scripts/06 覆核（06 之 B{num} PASS 存在）",
+               f"[PASS] B{num}" in _t06, "見 data/run_06.log")
         continue
     r = subprocess.run([sys.executable, os.path.join(HERE, f)], capture_output=True, env=env)
     old_p = os.path.join(DATA, f"run_{num}.log")
@@ -284,24 +322,75 @@ CLAIMS = {
     "docs/00_preregistration.md": [("CA5", "CA5"), ("q_obs ≤ 5%", "5%"),
                                    ("{1,3,3,4,5}", "{1,3,3,4,5}")],
     "docs/01_a5_census_identity.md": [("|A₅| = 60", "60"), ("16 = 1 + 15", "16"),
-                                      ("44 ∤ 60", "60 % 44 = 16"), ("249", "249"),
+                                      ("44 ∤ 60", "60 % 44 = 16"), ("249 種分解", "249"),
                                       ("q_obs = 1/30 = 3.33%", "3.33%")],
     "docs/02_cy3_route_and_pool_gate.md": [("命中 6 ≥ 5", "6"), ("53.53%", "53.53%"),
                                            ("4.808e−03", "4.808e-03")],
     "docs/03_two_factor_audit.md": [("7.583e−6", "7.583e-6"), ("40.25571591", "40.25571591"),
                                     ("1.643452676", "1.643452676")],
     "docs/04_derivation_graph.md": [("F = 7", "F = 7"), ("M = 3", "M = 3"),
-                                    ("119", "119"), ("13 邊", "13")],
-    "docs/05_registry_and_dedup.md": [("9,576", "9,576"), ("K1  Σ_χ d(d−1)", "23")],
+                                    ("119 值", "119"), ("13 邊", "13")],
+    "docs/05_registry_and_dedup.md": [("9,576 檔", "9,576"), ("K1  Σ_χ d(d−1)", "23")],
     "docs/06_handoff_m22_adjudication.md": [("21 對", "21"), ("22 對", "22"),
                                             ("2/43", "2/43"), ("23 ＋ ∅", "23"),
                                             ("131 PASS", "131")],
-    "docs/07_audit_verify_round.md": [("59", "59"), ("19/19", "19"),
+    "docs/07_audit_verify_round.md": [("59 checks", "59"), ("19/19", "19"),
                                       ("0 條斷鏈", "0"), ("NONDET", "05")],
     "docs/08_preregistration_round4.md": [("DA1", "DA1"), ("DA2", "DA2"), ("DA3", "DA3"),
                                           ("E1a", "E1a"), ("q ≤ 5%", "5%")],
     "docs/09_round4_DA_results.md": [("vacuous", "22"), ("n₃₆ = 4", "4"),
                                      ("解數 6", "6"), ("DA1", "DA1")],
+    "docs/10_m24_receipt_adjudication.md": [("15/15", "15"), ("m = 43", "43"),
+                                            ("0/306", "306"), ("3 bits", "3"), ("ADOPT-1", "L0")],
+    "docs/11_preregistration_round6.md": [("E6.1", "36"), ("E6.3", "S4"), ("E6.4", "98")],
+    "docs/12_round6_sector_df4.md": [("12/12", "12"), ("n₃₆^inv = 4", "4"), ("共 **51** 種", "51"),
+                                     ("120 = 22 + 98", "120"), ("{1, 43}", "43")],
+    "docs/13_br3_adjudication.md": [("9/9", "9"), ("BR3", "BR3"), ("13 個", "13"),
+                                    ("|Aut 𝒯| = 352", "352"), ("bridge axiom", "bridge")],
+    "docs/14_df5_selector.md": [("7/7", "7"), ("DF5", "DF5"), ("2 : 2", "2"),
+                                ("1 : 1", "1"), ("n = 4", "4")],
+    "docs/15_preregistration_round8.md": [("E9.1", "E9.1"), ("E9.2", "E9.2"), ("P9.1", "P9.1")],
+    "docs/16_round8_ab2_prediction.md": [("11/11", "11"), ("(0, 5, 5, 7, 8)", "0, 5, 5, 7, 8"),
+                                         ("POSTHOC", "POSTHOC"), ("200 PASS", "200")],
+    "docs/17_preregistration_round9.md": [("E10.1", "E10.1"), ("E10.2", "E10.2"), ("E10.3", "E10.3")],
+    "docs/18_round9_rarity_null_selfcorrect.md": [("11/11", "11"), ("1/178", "178"),
+                                                  ("p = 0.519", "0.519"), ("非平凡 876 個", "876"),
+                                                  ("最細", "最細")],
+    "docs/19_eight_step_closeout.md": [("6/6", "6"), ("217 PASS", "217"),
+                                        ("孤兒 0", "0"), ("1/178", "178"), ("p = 0.519", "0.519")],
+    "docs/20_preregistration_round11.md": [("E11.1", "E11.1"), ("E11.2", "E11.2"), ("E11.4", "E11.4")],
+    "docs/21_round11_p91_discrimination.md": [("9/10", "9"), ("227 PASS", "227"),
+                                              ("n₃₆^thr = 2", "2"), ("C(9,2) = 36", "36")],
+    "docs/22_ab3_downgrade.md": [("9/9", "9"), ("236 PASS", "236"), ("59,049", "59,049"),
+                                 ("52 件", "52"), ("target-fitted", "target")],
+    "docs/23_preregistration_round13.md": [("E13.1", "E13.1"), ("E13.2", "E13.2"), ("E13.4", "E13.4")],
+    "docs/24_round13_ab2_nogo.md": [("7/7", "7"), ("243 PASS", "243"), ("13 條讀法", "13"),
+                                    ("248 件", "248")],
+    "docs/25_round14_crossaudit.md": [("9/9", "9"), ("245 PASS", "245"), ("91/91", "91"),
+                                      ("D0 守衛", "D0"), ("16 之 5 個實現", "5")],
+    "docs/26_round15_vacuous_gate_audit.md": [("23 站點", "23"), ("26 行", "26"),
+                                              ("219 PASS / 7 FAIL", "219"), ("F0 五檔齊備", "F0")],
+    "docs/27_preregistration_round16.md": [("E14.1", "E14.1"), ("E14.2", "E14.2"), ("E14.5", "E14.5")],
+    "docs/28_round16_degree_audit.md": [("12/12", "12"), ("231 PASS", "231"), ("97,419", "97,419"),
+                                        ("133,402", "133,402"), ("16 × 133,402", "16")],
+    "docs/29_eight_step_closeout_round2.md": [("45/45", "45"), ("97/97", "97"),
+                                              ("231 PASS / 7 FAIL", "231"), ("孤兒 0", "0")],
+    "docs/30_round17_degree_spectrum.md": [("9/9", "9"), ("240 PASS", "240"),
+                                           ("群層", "群層"), ("單塊", "單塊")],
+    "docs/31_round18_zero_block_trap.md": [("16/16", "16"), ("244 PASS", "244"),
+                                           ("2,134,432", "2,134,432"), ("36 = 790", "790")],
+    "docs/32_round19_degree_exclusion.md": [("5/5", "5"), ("249 PASS", "249"),
+                                            ("K₃₆ = {3, 4, 5, 6}", "K₃₆"), ("K₉₈ = {2}", "K₉₈")],
+    "docs/33_round20_handoff_intake.md": [("4/4", "4"), ("254 PASS", "254"),
+                                          ("3·3·4", "3·3·4"), ("44/11", "44/11"),
+                                          ("249 種", "249")],
+    "docs/34_scripts_manifest.md": [("30 支", "30"), ("28 正典支", "28")],
+    "docs/35_round22_inbound_batch.md": [("10/10", "10"), ("286 PASS", "286"),
+                                         ("9·4", "9·4"), ("h11 + h21 = 134", "h11 + h21"),
+                                         ("dof=1", "dof"), ("286 PASS", "286")],
+    "docs/36_m37_grading_intake.md": [("17/17 PASS", "17"), ("0/59,049", "59049"),
+                                      ("10,804 個", "10804"), ("4,206 條", "4206"),
+                                      ("303 PASS", "303"), ("20+6+10 = 36", "36")],
 }
 # 每 claim = (doc 內字串, 重算／應存在之值字串)；檢查文檔含該字串且該值與重算一致
 recalc = {"30": len(pool) + 12, "60": 60, "16": 16, "0": 0, "3.33%": 3.33,
@@ -309,6 +398,14 @@ recalc = {"30": len(pool) + 12, "60": 60, "16": 16, "0": 0, "3.33%": 3.33,
           "38.612274": 38.612274, "35.717977": 35.717977}
 tot_claims = 0
 hit_claims = 0
+weak_needles = []
+for doc, items in CLAIMS.items():
+    for needle, _v in items:
+        # 純數值且短（< 6 字）易撞型號；長數值（≥ 6 字，如 40.25571591）不可能撞
+        if re.fullmatch(r"[\d,\.\-]+", needle) and len(needle) < 6:
+            weak_needles.append((os.path.basename(doc), needle))
+ck("D0  claim needle 無「純數值」型（防短數字撞型號，如「211」撞 O211；標籤類如 BR3 不在此列）",
+   not weak_needles, f"弱 needle = {weak_needles}")
 for doc, items in CLAIMS.items():
     p = os.path.join(DOCS, os.path.basename(doc))
     txt = open(p, encoding="utf-8").read()
@@ -343,7 +440,8 @@ for f in ["README.md", "SESSION_START.md", "final_result.md"] + [os.path.join("d
             _bad_ctx.append(f"{f}:{i}")
 ck("D-global3 舊值 5.222686 只存於原文三處或更正語境；更正後值 ≥ 2 次",
    _n_ok >= 2 and not _bad_ctx, f"5.223686 = {_n_ok}, 未標語境 = {_bad_ctx}")
-ck("D-global4 Σγ = 90 一致", allmd.count("90") > 20, "ok")
+_n_sg = allmd.count("Σγ = 90")
+ck("D-global4 「Σγ = 90」短語級一致", _n_sg >= 8, f"count = {_n_sg}")
 # docs/05 之查重數字須標「快照」，且活 JSON 各關鍵詞族仍 ≥1 命中（corpus 增長只增命中）
 _d05 = open(os.path.join(DOCS, "05_registry_and_dedup.md"), encoding="utf-8").read()
 _j05 = json.load(open(os.path.join(DATA, "05_registry_Nd.json"), encoding="utf-8"))
@@ -444,7 +542,7 @@ npass = sum(1 for _, ok, _ in CHECKS if ok)
 nfail = len(CHECKS) - npass
 print(f"  本檔 checks = {len(CHECKS)}（PASS {npass} / FAIL {nfail}）")
 ck("G1  本檔 check 數 ≥ 40（覆蓋 A–F 六段）", len(CHECKS) >= 40, str(len(CHECKS)))
-ck("G2  段別覆蓋齊全（A/B/C/D/E/F）", True, "見段標題")
+lg("G2  段別覆蓋齊全（A/B/C/D/E/F）", "見段標題")
 
 npass = sum(1 for _, ok, _ in CHECKS if ok)
 nfail = len(CHECKS) - npass

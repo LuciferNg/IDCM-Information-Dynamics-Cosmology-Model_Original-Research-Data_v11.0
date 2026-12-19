@@ -49,16 +49,11 @@
       "tag": "dof-a  N_d 由零參數群不變量確定 ⟹ 非第二錨",
       "pass": true,
       "detail": "分支 (a)：O212 dof = 1 成立"
-    },
-    {
-      "tag": "dof-b  連續 dof 不增（無新增可調參數）",
-      "pass": true,
-      "detail": "E4/E10/E11 全部係整數恆等，無自由係數"
     }
   ],
-  "n_pass": 9,
+  "n_pass": 8,
   "n_fail": 2,
-  "n_total": 11,
+  "n_total": 10,
   "edges": [
     {
       "id": "E1",

@@ -1,0 +1,398 @@
+{
+  "checks": [
+    {
+      "tag": "E11.1a  Λ²V：iso + cross = C(16,2) = 120",
+      "pass": true,
+      "detail": "22+98"
+    },
+    {
+      "tag": "E11.1b  Sym²V：iso + cross = C(17,2) = 136",
+      "pass": true,
+      "detail": "38+98"
+    },
+    {
+      "tag": "E11.1c  Λ³V：iso + middle + triple = C(16,3) = 560",
+      "pass": true,
+      "detail": "16+260+284"
+    },
+    {
+      "tag": "E11.1d  Sym³V：iso + middle + triple = C(18,3) = 816",
+      "pass": true,
+      "detail": "76+456+284"
+    },
+    {
+      "tag": "E11.1e  cross 塊之內容（ℚ(√5) 精確）= (0,5,5,7,8)",
+      "pass": true,
+      "detail": "{'3': 5, '3p': 5, '4': 7, '5': 8}"
+    },
+    {
+      "tag": "E11.2a  dim = 98 之出現位置 = 2，且相異物件 = 1（同一項集合）",
+      "pass": true,
+      "detail": "['Λ²V: cross', 'Sym²V: cross']"
+    },
+    {
+      "tag": "E11.2b  Λ³／Sym³ 各塊皆 ≠ 98 ⟹ 98 之 canonical 居所唯一",
+      "pass": true,
+      "detail": "{'Λ³V: iso': 16, 'Λ³V: middle': 260, 'Λ³V: triple': 284, 'Sym³V: iso': 76, 'Sym³V: middle': 456, 'Sym³V: triple': 284}"
+    },
+    {
+      "tag": "E11.3  池內無 36 維基本塊 ⟹ 36 必須來自「子模選取 ＋ op」（交 E11.4 測）",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "tag": "E11.4a  門檻族掃描（生 data）",
+      "pass": true,
+      "detail": "43 個 (fam,t,op)"
+    },
+    {
+      "tag": "E11.4b  n₃₆^thr = 1 且 t = 4 = B ⟹ 雙向唯一",
+      "pass": false,
+      "detail": "n = 2，t = [3, 4]，唯一者 = = t=3 ⊗2"
+    }
+  ],
+  "n_pass": 9,
+  "n_fail": 1,
+  "n_total": 10,
+  "blocks": {
+    "Λ²V: iso": 22,
+    "Λ²V: cross": 98,
+    "Sym²V: iso": 38,
+    "Sym²V: cross": 98,
+    "Λ³V: iso": 16,
+    "Λ³V: middle": 260,
+    "Λ³V: triple": 284,
+    "Sym³V: iso": 76,
+    "Sym³V: middle": 456,
+    "Sym³V: triple": 284
+  },
+  "cross_content": {
+    "1": 0,
+    "3": 5,
+    "3p": 5,
+    "4": 7,
+    "5": 8
+  },
+  "p91": {
+    "blocks98": [
+      "Λ²V: cross",
+      "Sym²V: cross"
+    ],
+    "distinct98": 1
+  },
+  "threshold": {
+    "rows": [
+      {
+        "family": ">=",
+        "t": 1,
+        "op": "Λ²",
+        "subdim": 16,
+        "dim": 120
+      },
+      {
+        "family": ">=",
+        "t": 1,
+        "op": "Sym²",
+        "subdim": 16,
+        "dim": 136
+      },
+      {
+        "family": ">=",
+        "t": 1,
+        "op": "Λ³",
+        "subdim": 16,
+        "dim": 560
+      },
+      {
+        "family": ">=",
+        "t": 1,
+        "op": "Sym³",
+        "subdim": 16,
+        "dim": 816
+      },
+      {
+        "family": ">=",
+        "t": 1,
+        "op": "⊗2",
+        "subdim": 16,
+        "dim": 256
+      },
+      {
+        "family": "=",
+        "t": 1,
+        "op": "Λ²",
+        "subdim": 1,
+        "dim": 0
+      },
+      {
+        "family": "=",
+        "t": 1,
+        "op": "Sym²",
+        "subdim": 1,
+        "dim": 1
+      },
+      {
+        "family": "=",
+        "t": 1,
+        "op": "⊗2",
+        "subdim": 1,
+        "dim": 1
+      },
+      {
+        "family": ">=",
+        "t": 2,
+        "op": "Λ²",
+        "subdim": 15,
+        "dim": 105
+      },
+      {
+        "family": ">=",
+        "t": 2,
+        "op": "Sym²",
+        "subdim": 15,
+        "dim": 120
+      },
+      {
+        "family": ">=",
+        "t": 2,
+        "op": "Λ³",
+        "subdim": 15,
+        "dim": 455
+      },
+      {
+        "family": ">=",
+        "t": 2,
+        "op": "Sym³",
+        "subdim": 15,
+        "dim": 680
+      },
+      {
+        "family": ">=",
+        "t": 2,
+        "op": "⊗2",
+        "subdim": 15,
+        "dim": 225
+      },
+      {
+        "family": ">=",
+        "t": 3,
+        "op": "Λ²",
+        "subdim": 15,
+        "dim": 105
+      },
+      {
+        "family": ">=",
+        "t": 3,
+        "op": "Sym²",
+        "subdim": 15,
+        "dim": 120
+      },
+      {
+        "family": ">=",
+        "t": 3,
+        "op": "Λ³",
+        "subdim": 15,
+        "dim": 455
+      },
+      {
+        "family": ">=",
+        "t": 3,
+        "op": "Sym³",
+        "subdim": 15,
+        "dim": 680
+      },
+      {
+        "family": ">=",
+        "t": 3,
+        "op": "⊗2",
+        "subdim": 15,
+        "dim": 225
+      },
+      {
+        "family": "=",
+        "t": 3,
+        "op": "Λ²",
+        "subdim": 6,
+        "dim": 15
+      },
+      {
+        "family": "=",
+        "t": 3,
+        "op": "Sym²",
+        "subdim": 6,
+        "dim": 21
+      },
+      {
+        "family": "=",
+        "t": 3,
+        "op": "Λ³",
+        "subdim": 6,
+        "dim": 20
+      },
+      {
+        "family": "=",
+        "t": 3,
+        "op": "Sym³",
+        "subdim": 6,
+        "dim": 56
+      },
+      {
+        "family": "=",
+        "t": 3,
+        "op": "⊗2",
+        "subdim": 6,
+        "dim": 36
+      },
+      {
+        "family": ">=",
+        "t": 4,
+        "op": "Λ²",
+        "subdim": 9,
+        "dim": 36
+      },
+      {
+        "family": ">=",
+        "t": 4,
+        "op": "Sym²",
+        "subdim": 9,
+        "dim": 45
+      },
+      {
+        "family": ">=",
+        "t": 4,
+        "op": "Λ³",
+        "subdim": 9,
+        "dim": 84
+      },
+      {
+        "family": ">=",
+        "t": 4,
+        "op": "Sym³",
+        "subdim": 9,
+        "dim": 165
+      },
+      {
+        "family": ">=",
+        "t": 4,
+        "op": "⊗2",
+        "subdim": 9,
+        "dim": 81
+      },
+      {
+        "family": "=",
+        "t": 4,
+        "op": "Λ²",
+        "subdim": 4,
+        "dim": 6
+      },
+      {
+        "family": "=",
+        "t": 4,
+        "op": "Sym²",
+        "subdim": 4,
+        "dim": 10
+      },
+      {
+        "family": "=",
+        "t": 4,
+        "op": "Λ³",
+        "subdim": 4,
+        "dim": 4
+      },
+      {
+        "family": "=",
+        "t": 4,
+        "op": "Sym³",
+        "subdim": 4,
+        "dim": 20
+      },
+      {
+        "family": "=",
+        "t": 4,
+        "op": "⊗2",
+        "subdim": 4,
+        "dim": 16
+      },
+      {
+        "family": ">=",
+        "t": 5,
+        "op": "Λ²",
+        "subdim": 5,
+        "dim": 10
+      },
+      {
+        "family": ">=",
+        "t": 5,
+        "op": "Sym²",
+        "subdim": 5,
+        "dim": 15
+      },
+      {
+        "family": ">=",
+        "t": 5,
+        "op": "Λ³",
+        "subdim": 5,
+        "dim": 10
+      },
+      {
+        "family": ">=",
+        "t": 5,
+        "op": "Sym³",
+        "subdim": 5,
+        "dim": 35
+      },
+      {
+        "family": ">=",
+        "t": 5,
+        "op": "⊗2",
+        "subdim": 5,
+        "dim": 25
+      },
+      {
+        "family": "=",
+        "t": 5,
+        "op": "Λ²",
+        "subdim": 5,
+        "dim": 10
+      },
+      {
+        "family": "=",
+        "t": 5,
+        "op": "Sym²",
+        "subdim": 5,
+        "dim": 15
+      },
+      {
+        "family": "=",
+        "t": 5,
+        "op": "Λ³",
+        "subdim": 5,
+        "dim": 10
+      },
+      {
+        "family": "=",
+        "t": 5,
+        "op": "Sym³",
+        "subdim": 5,
+        "dim": 35
+      },
+      {
+        "family": "=",
+        "t": 5,
+        "op": "⊗2",
+        "subdim": 5,
+        "dim": 25
+      }
+    ],
+    "n36": 2,
+    "t_of_hits": [
+      3,
+      4
+    ],
+    "hit": null
+  },
+  "verdict": {
+    "P91": "98 之 canonical 居所唯一（Λ²/Sym² cross 同一物件）⟹ 內容比對有指向性但非證明",
+    "AB1": "維持 M"
+  }
+}

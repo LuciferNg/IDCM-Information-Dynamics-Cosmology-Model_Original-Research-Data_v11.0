@@ -1,0 +1,109 @@
+{
+  "checks": [
+    {
+      "tag": "V1-a  非平凡保守 sector 唯一 = m = 43（m=44 為平凡全集）",
+      "pass": true,
+      "detail": "[43, 44]（非平凡 = [43]）"
+    },
+    {
+      "tag": "V1-b  m = 36 非保守，反例 a = 3：13 → 39",
+      "pass": true,
+      "detail": "3·13 = 39 ∈ img ∖ {1..36}"
+    },
+    {
+      "tag": "V1-c  lifted {37..44} 亦非保守",
+      "pass": true,
+      "detail": "違例 a = [3, 5, 7]"
+    },
+    {
+      "tag": "V2  16 = #{g²=e} = Σd（FS）",
+      "pass": true,
+      "detail": "16 = 16"
+    },
+    {
+      "tag": "V2-b  16 = B²（B = γ_max = 4）數值成立，但無算子（M 型）",
+      "pass": true,
+      "detail": "4² = 16（B = γ_max；Σd = 16 為 FS 側）"
+    },
+    {
+      "tag": "V3-a  log₂(44!) = 180.79…（非等變雙射之自由度）",
+      "pass": true,
+      "detail": "180.7946"
+    },
+    {
+      "tag": "V3-b  逆不變類 = 2²²（22 bits 之計數空間）",
+      "pass": true,
+      "detail": "2^22 = 4194304"
+    },
+    {
+      "tag": "V3-c  共軛不變類 = 2³ = 8（3 bits，唯一命中 {20,24}）",
+      "pass": true,
+      "detail": "8"
+    },
+    {
+      "tag": "V4-a  16 兩側皆有（repr FS ＋ chain B²）⟹ 唯一跨側值",
+      "pass": true,
+      "detail": "16"
+    },
+    {
+      "tag": "V4-b  98 只在 repr（誘導模族 0/306：M24 報，本 O 只引）",
+      "pass": true,
+      "detail": "Σ_(i<j) = 98"
+    },
+    {
+      "tag": "V4-c  36 只在 chain（N_d − 2B）",
+      "pass": true,
+      "detail": "44 − 8 = 36"
+    },
+    {
+      "tag": "ADJ-a  AB1 維持 🔴 ＋ Galois 障礙採用",
+      "pass": true,
+      "detail": "非平凡保守 m = [43]；36 ∉"
+    },
+    {
+      "tag": "ADJ-c  AB4 維持 🟡 ＋ 定量 3 bits",
+      "pass": true,
+      "detail": "3 bits"
+    }
+  ],
+  "n_pass": 13,
+  "n_fail": 0,
+  "n_total": 13,
+  "galois": {
+    "group_order": 20,
+    "invariant_m": [
+      43,
+      44
+    ],
+    "m36_violations": 19
+  },
+  "fs": {
+    "sqrt_e": 16,
+    "sum_d": 16
+  },
+  "l3_bits": {
+    "log2_44fact": 180.79460562491477,
+    "inverse_inv": 22,
+    "conj_inv": 3
+  },
+  "split": {
+    "repr": {
+      "Σd = #{g²=e} (FS)": 16,
+      "Σ_χ d(d−1) = |G| − Σd": 44,
+      "Σ_(i<j) d_i d_j": 98,
+      "ΣΛ²": 22
+    },
+    "chain": {
+      "N_d = 44": 44,
+      "N_d − 2B": 36,
+      "N_site/4": 22,
+      "N_d/2": 22
+    }
+  },
+  "verdict": {
+    "AB1": "🔴 + Galois obstruction (m=43)",
+    "AB2": "🔴",
+    "AB3": "🟡 (2B non-forced)",
+    "AB4": "🟡 + 3 bits + K0 candidate"
+  }
+}

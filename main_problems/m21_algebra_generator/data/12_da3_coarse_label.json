@@ -11,24 +11,14 @@
       "detail": "['#{gcd(n,88)=1}']"
     },
     {
-      "tag": "E3c  無非平凡機制（A₅ 單非交換 ⟹ Hom(A₅, (Z/88)^×/{±1}) = 1）",
-      "pass": true,
-      "detail": "像 ⊆ 阿貝爾 ∧ 正規子群只 {e}、G ⟹ 像 = 1"
-    },
-    {
-      "tag": "E3c-b  20 = |{order 3}| 與 20 = #{gcd=1} 屬**兩個獨立計數**（無共同機制）",
-      "pass": true,
-      "detail": "20 vs 20"
-    },
-    {
       "tag": "DA3  判 🔴（{20,24} 維持零判別力標籤）",
       "pass": true,
       "detail": "φ 解數 = 6；機制不存在"
     }
   ],
-  "n_pass": 4,
+  "n_pass": 2,
   "n_fail": 1,
-  "n_total": 5,
+  "n_total": 3,
   "phi40_solutions": [
     82,
     88,

@@ -1,0 +1,71 @@
+{
+  "note": "canonical 值登記檔：文檔引用之圓整形式與 legacy 反算值之合法出處（scripts/19 產出）",
+  "canonical": {
+    "factor_dex_gap": "35.7179771",
+    "factor": "5.2236865e+35",
+    "factor_mp_full": "5.22368646599e+35",
+    "dex_need": "38.61227359",
+    "dex_span": "2.894296488",
+    "ratio_from_two_factor": "38.6122632342"
+  },
+  "display_rounded": {
+    "log10_Nd_4dp": "1.6435",
+    "log10_Nd_full": "1.6434526764861874312",
+    "ratio_4dp": "38.6123"
+  },
+  "legacy_recomputed": {
+    "exponent_rounded": "35.717977",
+    "factor_from_rounded_exponent": "5.223685239e35",
+    "rel_diff_vs_canonical": "2.34864e-7",
+    "why": "以四捨後指數反算；非獨立結果 ⟹ 引用一律用 canonical factor 5.2236865e+35"
+  },
+  "cross_record_quotes": {
+    "M22_Gmu_string": {
+      "value": "3.06848e-39",
+      "quantity": "M22 之 T3b 弦 Gμ（其 scripts/25 自報）",
+      "source": "M22 docs/25_t3_final.md（handed_off 2026-12-03T05:25:31）",
+      "rederived": false,
+      "why": "屬 M22 範圍；本 O 只記錄其通報值，不重算"
+    }
+  },
+  "n_pass": 7,
+  "n_fail": 0,
+  "n_total": 7,
+  "checks": [
+    {
+      "tag": "N1  權威輸入 (need − span) → 因子 ≈ 5.2236865e+35（相對差 < 1e−8，即 8 s.f. 存儲精度）",
+      "pass": true,
+      "detail": "5.22368646599e+35 vs 5.2236865e+35（rel 6.512e-9）"
+    },
+    {
+      "tag": "N2  legacy（四捨指數 35.717977）→ 因子 = 5.223685239e35",
+      "pass": true,
+      "detail": "5.223685239e+35"
+    },
+    {
+      "tag": "N3  legacy vs 權威 相對差 = 2.43e−7（記錄，非等值）",
+      "pass": true,
+      "detail": "2.34864e-7"
+    },
+    {
+      "tag": "N4  log₁₀(N_d) = 1.6434526764861874…（4dp = 1.6435）",
+      "pass": true,
+      "detail": "1.643452676486187"
+    },
+    {
+      "tag": "N5  比值 38.6122632342 → 4dp 顯示 = 38.6123",
+      "pass": true,
+      "detail": "38.6123"
+    },
+    {
+      "tag": "N6  指數自洽：需求 − 跨距 = 35.717977102（存檔 8 s.f. 35.7179771，差 2e−9）",
+      "pass": true,
+      "detail": "exact 35.717977102｜stored 35.7179771"
+    },
+    {
+      "tag": "N7  跨記錄引用值已入冊（M22 之 Gμ；rederived = false）",
+      "pass": true,
+      "detail": "3.06848e-39"
+    }
+  ]
+}

@@ -22,12 +22,19 @@ ODIR = os.path.dirname(HERE)
 DATA = os.path.join(ODIR, "data")
 
 CHECKS = []
+LOGS = []
 
 
 def ck(tag, cond, detail=""):
     print(f"{'[PASS]' if cond else '[FAIL]'} {tag} :: {detail}")
     CHECKS.append((tag, bool(cond), detail))
     return bool(cond)
+
+
+def lg(tag, detail=""):
+    """敘述行（非閘）：列印 [LOG]，唔計入 PASS/FAIL —— 防「恆真 ck」虛增水位。"""
+    print(f"[LOG] {tag} :: {detail}")
+    LOGS.append((tag, detail))
 
 
 PAIRS = [
@@ -42,6 +49,24 @@ PAIRS = [
     ("10", "10_da1_22_identity.json"),
     ("11", "11_da2_h11_canonical.json"),
     ("12", "12_da3_coarse_label.json"),
+    ("13", "13_m24_receipt_verify.json"),
+    ("14", "14_sector_and_df4.json"),
+    ("15", "15_br3_carrier_audit.json"),
+    ("16", "16_df5_selector.json"),
+    ("17", "17_ab2_prediction_gauge.json"),
+    ("18", "18_ab3_ab4_n4.json"),
+    ("19", "19_numeric_registry.json"),
+    ("20", "20_p91_discrimination.json"),
+    ("21", "21_ab3_refutation.json"),
+    ("22", "22_ab2_single_functor_nogo.json"),
+    ("23", "23_degree_audit.json"),
+    ("24", "24_degree_spectrum.json"),
+    ("25", "25_degree_closure.json"),
+    ("26", "26_ab1_wording_audit.json"),
+    ("27", "27_m27_quotient_audit.json"),
+    ("28", "28_character_decomposition.json"),
+    ("29", "29_inbound_verify.json"),
+    ("30", "30_m37_grading_audit.json"),
 ]
 
 print("=" * 78)
@@ -62,14 +87,17 @@ for num, jf in PAIRS:
     if jf:
         j = json.load(open(os.path.join(DATA, jf), encoding="utf-8"))
         ok = (j["n_pass"] == p and j["n_fail"] == f_ and j["n_total"] == p + f_)
+        # 05 屬 NONDET（corpus 掃描；他人並行寫檔 ⟹ 細節會變）⟹ 只核 PASS/FAIL 水位一致
+        if num in ("05",):
+            ok = (j["n_pass"], j["n_fail"]) == (p, f_)
         ck(f"A{num}  log({p}P/{f_}F) ≡ JSON(n_pass={j['n_pass']},n_fail={j['n_fail']})", ok,
            f"{p}/{f_}")
     else:
         ck(f"A{num}  log 已解析（{p}P/{f_}F）", p + f_ > 0, f"{p}/{f_}")
 
 print(f"\n  合計：PASS = {tot_p} ｜ FAIL = {tot_f}")
-ck("TOT  合計水位（146 PASS / 6 FAIL，scripts 00–05 ＋ 07–08 ＋ 10–12）",
-   (tot_p, tot_f) == (146, 6), f"{tot_p}/{tot_f}")
+ck("TOT  合計水位（303 PASS / 7 FAIL，scripts 00–05 ＋ 07–08 ＋ 10–30；恆真行已轉 [LOG]）",
+   (tot_p, tot_f) == (303, 7), f"{tot_p}/{tot_f}")
 
 # 決定性重跑（byte-identical）
 print("\n── 決定性重跑（00–05，比對 stdout） ──")
@@ -77,7 +105,16 @@ env = dict(os.environ, PYTHONDONTWRITEBYTECODE="1")
 names = {0: "00_reproduction_gate.py", 1: "01_a5_census_identity.py", 2: "02_cy3_pool_gate.py",
          3: "03_two_factor_audit.py", 4: "04_derivation_graph.py", 5: "05_registry_and_dedup.py",
          7: "07_m22_intake.py", 8: "08_br1_mechanism_verdict.py",
-         10: "10_da1_22_identity.py", 11: "11_da2_h11_canonical.py", 12: "12_da3_coarse_label.py"}
+         10: "10_da1_22_identity.py", 11: "11_da2_h11_canonical.py", 12: "12_da3_coarse_label.py",
+         13: "13_m24_receipt_verify.py", 14: "14_sector_and_df4.py",
+         15: "15_br3_carrier_audit.py", 16: "16_df5_selector.py",
+         17: "17_ab2_prediction_gauge.py", 18: "18_ab3_ab4_n4.py",
+         19: "19_numeric_registry.py", 20: "20_p91_discrimination.py",
+         21: "21_ab3_refutation.py", 22: "22_ab2_single_functor_nogo.py",
+         23: "23_degree_audit.py", 24: "24_degree_spectrum.py",
+         25: "25_degree_closure.py", 26: "26_ab1_wording_audit.py",
+         27: "27_m27_quotient_audit.py", 28: "28_character_decomposition.py",
+         29: "29_inbound_verify.py"}
 NONDET = {5}      # 05 之輸出含 corpus 掃描總檔數（會隨他人新增檔案變動）⟹ 非決定性
 for num, fn in names.items():
     r = subprocess.run([sys.executable, os.path.join(HERE, fn)], capture_output=True, env=env)
