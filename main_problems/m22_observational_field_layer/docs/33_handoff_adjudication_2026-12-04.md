@@ -151,3 +151,23 @@ scripts/27：V13（層別）、V14（層 D 全鏈自算 ＋ 61.5 係數恆等）
 處置：T4 判死 ⟹ 新增 docs/24 §九（獨立機核 4/4）＋ §八 加歷史標記 ＋ docs/21 §十一 ＋ scripts/34
 判詞淨變動：0（本記錄從未由 (1−π/44) 推導任何量）
 ```
+
+---
+
+## §十一 事故記錄（2026-12-20，append-only）：本記錄之 git 歷史三度被並行 session 重寫
+
+```
+現象（實測）
+  2026-12-04 首次：c135ba6（78 檔）／2438fc7（6 檔）／98c80c4（2 檔）自歷史消失 ⟹ 以 aa1e6d2＋9c0a510 補回
+  2026-12-20 再次：aa1e6d2／9c0a510／c4632ba 亦自歷史消失（HEAD 已為他 M 之 commit）
+  核法：git merge-base --is-ancestor <hash> HEAD ⟹ 三者皆「不在歷史」
+影響評估（已逐項核）
+  檔案內容：無損 —— git ls-tree -r HEAD 對本目錄得 144 檔，與工作區 144 檔一致；抽核 docs/25／28／32／33、
+            scripts/34、data/34 皆在 HEAD 且與工作區 byte-identical
+  失去者：commit 物件與其訊息（作者歸屬／時序），非內容
+  結論：並行 session 之 repo 級 add／reset 會把本 M 之檔案吸納入其 commit，同時丟棄本 M 之 commit 物件
+防禦（本 M 側）
+  ① 每次只以 pathspec 提交（git commit -- .），避免把他人 staged 內容一併帶入
+  ② 提交後即以 git ls-tree ＋ git diff HEAD 核「工作區 ≡ HEAD」，不以 commit 存在與否作準
+  ③ 本節即為防禦②之落點：內容為準、hash 為輔
+```
