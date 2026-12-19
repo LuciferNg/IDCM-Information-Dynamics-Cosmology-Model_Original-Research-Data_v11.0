@@ -8,7 +8,7 @@
 
 | 碼 | 類 | 內容 | owner | 可核 evidence | 下一步 |
 |:--|:--|:--|:--|:--|:--|
-| **AK6** | 🟡 雙支並存 | texture 映射之三項約定未對齊（目標空間／Sym² pushforward／MF vs ev_φ） | M50（A）＋ M57（B） | `data/66_r62_axis_labeling.json`（v_r = 3 重軸、\|Stab\|=6、orbit 10；MF·v_r = −60v_l）；兩支軸表同值 2／3 | 按 K1–K3 判死（docs/124 §四） |
+| **AK6** | 🟡 雙支並存 | texture 映射之三項約定未對齊（目標空間／Sym² pushforward／MF vs ev_φ） | M50（A）＋ M57（B） | `data/66_r62_axis_labeling.json`（v_r = 3 重軸、\|Stab\|=6、orbit 10；MF·v_r = −60v_l）；兩支軸表同值 2／3 | K2 已跑（docs/125）：軸層 p ≤ 2（D₃／D₅ 固定子 = 2）；dim Inv = 3 屬一般 φ；我方 v₃ = 3 暫下修 2 待重核 |
 | ~~AK1~~ | ✅ 結 | 「軸上秩」basis-free 表述 —— 兩方獨立答【有】（M57 r(φ)=dim im ev_φ；M52 rank 為線性映射之秩），且互補對齊條件 (i)–(iv) | — | M57 docs/36；M52 docs/63 | 已結（餘下分歧轉 AK6） |
 | **BK2** | 🟡 內部可推 | R38 若容 2 個三次項（無 ℤ₂）：R39 之方向／CP 判準是否仍成立 | M50（凍結中） | `docs/73 §附註`（3 參數＝ℤ₂ 條件）、`docs/89 §附註`（CP 判準 B₂>0） | 重開條件②觸發時處理；暫不推 |
 | **CK3** | 🟡 內部可推 | R45（19 參數）與紋理 p = 2 之逐條接口未給 | M50（凍結中） | `docs/89`（R45 判準）、`docs/77`（p = 2） | 同上 |
