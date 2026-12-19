@@ -1,0 +1,18 @@
+====================================================================================================
+M25 scripts/12 — Chebyshev square factorisation M25-T7   (dps = 60)
+  [OK] G1   P(x) = 4(T_44(x/2-1)^2 - 1) = 2(T_88(x/2-1) - 1) — 24 points       val=1.55575381946529e-61 dev=1.5558e-61
+  [OK] G2   band: -4 <= P <= 0 on [0,4] (4001-point scan); min within 1e-12 of -4 val=1.0 dev=0.0
+  [OK] G3   P = -4 exactly at the 44 zeros of T_44 (lower bound attained)      val=0.0 dev=0.0
+  [OK] G4a  P = 0 exactly at the 45 solutions of |T_44| = 1                    val=0.0 dev=0.0
+  [OK] G4b  distinct zeros in the band = 45                                    val=45.0 dev=0.0
+  [OK] G5a  interior zeros are double (P'=0, P''!=0) and endpoints simple      val=1.0 dev=0.0
+  [OK] G5b  multiplicity sum = 2*43 + 2*1 = 88 = deg P                         val=88.0 dev=0.0
+  [OK] G6   Lucas doubling: L_88m - 2 = L_44m^2 - 4 (m = 1..8, exact integers) val=0.0 dev=0.0
+  [OK] G7   P(2+u+1/u) = u^88 + u^-88 - 2 for u = phi^m (m = 1..6)             val=5.68751920841439e-60 dev=5.6875e-60
+  [OK] G8   A-class forced points agree: P(1)=P(3)=-3, P(2)=P(4)=0             val=0.0 dev=0.0
+  [OK] G9   outside the band P grows monotonically (cosh behaviour, x = 4.1..6.0) val=1.0 dev=0.0
+  [OK] G10  consistent with docs/01: 45 distinct zeros, x=2 double, x=4 simple val=1.0 dev=0.0
+
+====================================================================================================
+RESULT: 12/12 PASS  (FAIL=0)
+json -> data/12_chebyshev_square_factorisation.json

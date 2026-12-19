@@ -1,0 +1,140 @@
+{
+  "script": "scripts/14_o38_anchor_alignment.py",
+  "pass": 13,
+  "fail": 0,
+  "total": 13,
+  "checks": [
+    {
+      "tag": "P1a",
+      "name": "N_O38 = M0 / (hbar*omega_ring) recomputed from raw values",
+      "ok": true,
+      "value": "1.801881574872958596444e+40",
+      "target": "1.801881574872958596444e+40",
+      "note": "M0 = 27.9009145112 MeV ; hbar*omega = 1.5484322e-39 MeV"
+    },
+    {
+      "tag": "P1b",
+      "name": "agreement with O38's reported N_O38 at input precision (<=1e-6)",
+      "ok": true,
+      "value": "4.216352126943928232997e-7",
+      "target": "0.0",
+      "note": "O38 value = 1.80188233461e40 ; residual is the 8-digit hbar*omega input, same order as O38's own 3.8e-7"
+    },
+    {
+      "tag": "P1c",
+      "name": "hbar*omega_ring from hbar x omega_ring agrees with docs/19 (<=1e-4)",
+      "ok": true,
+      "value": "0.000001120896276892201027594",
+      "target": "0.0",
+      "note": "recomputed = 1.5484305e-39 MeV vs quoted 1.5484322e-39 MeV (omega_ring given to 6 digits)"
+    },
+    {
+      "tag": "P2e",
+      "name": "M0/M_Pl agrees with M30's independently computed mu at input precision (<=1e-6)",
+      "ok": true,
+      "value": "8.749441511881527694229e-8",
+      "target": "0.0",
+      "note": "mine = 2.2852930658126448738e-21 ; M30 = 2.2852928658622822e-21 (M_Pl quoted to 7 digits)"
+    },
+    {
+      "tag": "P2a",
+      "name": "F_e = M0/m_e reproduced from mu",
+      "ok": true,
+      "value": "1.482838849434749332639e-80",
+      "target": "0.0",
+      "note": "F_e = 54.600728"
+    },
+    {
+      "tag": "P2b",
+      "name": "f_p^-1 = m_p/M0 reproduced from mu",
+      "ok": true,
+      "value": "1.404426005265552399072e-80",
+      "target": "0.0",
+      "note": "f_p^-1 = 33.628719"
+    },
+    {
+      "tag": "P2c",
+      "name": "M_Pl/M0 reproduced from mu",
+      "ok": true,
+      "value": "1.422141366294221664159e-80",
+      "target": "0.0",
+      "note": "M_Pl/M0 = 4.37580638982e+20"
+    },
+    {
+      "tag": "P2d",
+      "name": "d(ln gap)/d(mu) = (+1, -1, -1) => rank of the gap system is 1",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": "slopes = 1.0, -1.0, -1.0"
+    },
+    {
+      "tag": "P3a",
+      "name": "5 spectral invariants unchanged under M0 -> lambda*M0",
+      "ok": true,
+      "value": "1.410070378402500408293e-80",
+      "target": "0.0",
+      "note": "same conclusion as scripts/10 E1/E2"
+    },
+    {
+      "tag": "P3b",
+      "name": "yet mu shifts by exactly ln(lambda): identical spectrum invariants, different mu",
+      "ok": true,
+      "value": "9.487978148907470901914e-81",
+      "target": "0.0",
+      "note": "=> no functional of the spectrum can carry mu"
+    },
+    {
+      "tag": "P3c",
+      "name": "conclusion: mu's only possible source is the single dimensionful anchor (O212 dof = 1)",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": "spectral/number-theoretic scans are categorically excluded; home = dynamical/frequency ladder (O213)"
+    },
+    {
+      "tag": "P3d",
+      "name": "every rational/integer combination of gamma is 0-homogeneous => layer 2 is NOT independent",
+      "ok": true,
+      "value": "5.886383502309322480507e-81",
+      "target": "0.0",
+      "note": "6 degree-0 functionals identical under M0 -> 3.7*M0 ; gamma_n itself contains no M0"
+    },
+    {
+      "tag": "P3e",
+      "name": "immunity is graded by homogeneity degree d: only d = 0 survives M0 -> lambda*M0",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": "d=0: ratio 1 ; d=1: ratio 3.7 (lambda^1) ; d=2: ratio 13.69 (lambda^2) ; d=3: ratio 50.653 (lambda^3)"
+    }
+  ],
+  "N_O38": "1.801881574872959e+40",
+  "mu": "92.692235158072",
+  "stated": {
+    "gap_collapse": "N_O38, F_e, f_p^-1, M_Pl/M0 are four faces of ONE unknown mu = ln N_O38 (rank 1)",
+    "localisation": "by M25-T (scripts/10), mu lies outside the image of every spectral functional; O38's spectral/number-theoretic scans were categorically doomed",
+    "boundary": "this does NOT derive N_O38; it localises it and proves the mass sector has exactly one irreducible input"
+  },
+  "ref_numbers": {
+    "M0_MeV": "27.9009145112",
+    "hbar_omega_MeV": "1.5484322e-39",
+    "N_O38_quoted": "1.80188233461e+40",
+    "M_Pl_MeV": "1.22089e+22",
+    "m_e_MeV": "0.51099895",
+    "m_p_MeV": "938.272",
+    "h_cmb_quoted": "0.67407",
+    "mu_M30_quoted": "2.2852928658622822e-21",
+    "M8_density_lambda_quoted": "0.00187",
+    "M8_scope_note": "[REF] M8 555-candidate scan null rate (their self-report); quoted in docs/14 §8 only",
+    "M31_S14_hint": "record-layer S12/S14 scans (data/logs lifecycle, convention mirrors)",
+    "provenance": "[REF] = O38 (v10) 19th doc, final_result, scripts/22/34/35; PDG; read-only"
+  },
+  "provenance": "v11 read of v10 O38 (allowed direction); zero writes to v10; alignment only",
+  "own_checks": {
+    "script": "scripts/14_o38_anchor_alignment.py",
+    "n_pass": 13,
+    "n_total": 13,
+    "n_fail": 0
+  }
+}

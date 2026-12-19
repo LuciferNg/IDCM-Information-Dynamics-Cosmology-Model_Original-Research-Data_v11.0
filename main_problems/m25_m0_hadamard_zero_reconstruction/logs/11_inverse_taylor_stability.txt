@@ -1,0 +1,19 @@
+====================================================================================================
+M25 scripts/11 — inverse-Taylor feasibility in three layers   (dps = 60)
+  [OK] F1   closed-form moments are integers and match spectral sums (m<=12)   val=12.0 dev=0.0
+  [OK] F2   S_0 = sum gamma^0 = 44 (with the -1/2 normalisation)               val=44.0 dev=0.0
+  [OK] F3   det H_k = sum_{|S|=k} det(V_S)^2 > 0 (exact, control spectrum)     val=0.0 dev=0.0
+  [OK] F4   kappa_2(H_k) grows exponentially (log-slope per mode >= 1)         val=1.0 dev=0.0
+  [OK] F5   Delta_min = gamma_1 - gamma_0 (adjacent distinct roots)            val=0.00509577077949292 dev=0.0
+  [OK] F6a  delta* = Delta_min/kappa at k=10 below 1e-12                       val=1.0 dev=0.0
+  [OK] F6b  delta* = Delta_min/kappa at k=12 below 1e-12                       val=1.0 dev=0.0
+  [OK] F6c  delta* at k=44 (all modes) below 1e-80                             val=1.0 dev=0.0
+  [OK] F7a  H_k(lambda*gamma) = D H_k(gamma) D exactly (diagonal similarity, k=6,12) val=0.0 dev=0.0
+  [OK] F7b  raw kappa_2 changes under rescaling (confirms it is NOT scale-invariant) val=1.0 dev=0.0
+  [OK] F8   S_m(lambda*gamma) = lambda^m * S_m(gamma) (16 cases)               val=2.65452998241438e-61 dev=2.6545e-61
+  [OK] F9   analytic gamma_n = 4sin^2(pi n/N) reproduces S_m exactly (no inversion needed) val=8.73405653033143e-62 dev=8.7341e-62
+  [OK] F10  three-layer verdict is internally consistent (all three established above) val=1.0 dev=0.0
+
+====================================================================================================
+RESULT: 13/13 PASS  (FAIL=0)
+json -> data/11_inverse_taylor_stability.json

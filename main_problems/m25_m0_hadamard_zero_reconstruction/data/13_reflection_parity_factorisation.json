@@ -1,0 +1,215 @@
+{
+  "script": "scripts/13_reflection_parity_factorisation.py",
+  "pass": 18,
+  "fail": 0,
+  "total": 18,
+  "checks": [
+    {
+      "tag": "J1",
+      "name": "Q = 2T_44((x-2)/2) monic deg 44 with integer coefficients",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": "deg Q = 44, leading = 1, integral = True"
+    },
+    {
+      "tag": "J2",
+      "name": "P = Q^2 - 4 coefficient-exact (integer convolution)",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": "deg P = 88 ; P(0) = 0 ; P(1) = -3"
+    },
+    {
+      "tag": "J3",
+      "name": "Q-2 vanishes on even-index modes, Q+2 on odd-index modes (45 checks)",
+      "ok": true,
+      "value": "0.0",
+      "target": "0.0",
+      "note": "max |value| = 7.85457e-109 (dps 140)"
+    },
+    {
+      "tag": "J4a",
+      "name": "distinct roots: 23 (even sector) + 22 (odd sector) = 45",
+      "ok": true,
+      "value": "45.0",
+      "target": "45.0",
+      "note": "even = 23, odd = 22"
+    },
+    {
+      "tag": "J4b",
+      "name": "multiplicity sums 44 + 44 = 88 = deg P",
+      "ok": true,
+      "value": "88.0",
+      "target": "88.0",
+      "note": "each factor has degree 44 (= N_d)"
+    },
+    {
+      "tag": "J5a",
+      "name": "sum of roots of Q-2 = 88 (= N)",
+      "ok": true,
+      "value": "88.0",
+      "target": "88.0",
+      "note": "Vieta"
+    },
+    {
+      "tag": "J5b",
+      "name": "sum of roots of Q+2 = 88 (= N) -- sector traces are EQUAL",
+      "ok": true,
+      "value": "88.0",
+      "target": "88.0",
+      "note": "Q-2 and Q+2 differ only in the constant term"
+    },
+    {
+      "tag": "J5c",
+      "name": "total = 176 = sum of the 88-mode spectrum",
+      "ok": true,
+      "value": "176.0",
+      "target": "176.0",
+      "note": "cross-check with the 88-mode sum"
+    },
+    {
+      "tag": "J6a",
+      "name": "control (monic): Res(f, f+c) = c^deg(f) for deg 2 and deg 3",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": "deg2 -> 25 (want 25) ; deg3 -> 343 (want 343)"
+    },
+    {
+      "tag": "J6b",
+      "name": "Res(Q-2, Q+2) = 4^44 = 2^88 (algebraic step + exact constant terms)",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": "Res(f,f+c) = c^deg f with c = 4, deg = 44 -> 4^44 = 2^88 = 309485009821345068724781056"
+    },
+    {
+      "tag": "J7",
+      "name": "Q(0) = Q(2) = Q(4) = 2 => 0, 2, 4 are roots in the even sector",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": "P(0)=P(2)=P(4)=0 (P(1) = -3, so P(1) is NOT a root)"
+    },
+    {
+      "tag": "J8a",
+      "name": "R L R = L (reflection commutes with the cycle Laplacian)",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": "88x88 integer check"
+    },
+    {
+      "tag": "J8b",
+      "name": "reflection sectors are 45/43, NOT 44/44 (correcting the initial hypothesis)",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": "tr R = 2 => dims 45/43 ; the 44/44 split is spectral (index parity), a different decomposition"
+    },
+    {
+      "tag": "J9",
+      "name": "power sums from each factor = sums over the corresponding modes (k = 1,2,3)",
+      "ok": true,
+      "value": "0.0",
+      "target": "0.0",
+      "note": "sector spectra are exactly the two families"
+    },
+    {
+      "tag": "J11a",
+      "name": "parity sectors have IDENTICAL power sums for k = 1..43",
+      "ok": true,
+      "value": "43.0",
+      "target": "43.0",
+      "note": "Q-2 and Q+2 differ only in the constant term (0 vs 4)"
+    },
+    {
+      "tag": "J11b",
+      "name": "first split at k = 44 = N_d with p44(even) - p44(odd) = 176 = N*4 = total gamma sum",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": "difference = 176 ; 44 * (4 - 0) = 176 ; also = sum of the 88-mode spectrum"
+    },
+    {
+      "tag": "J11c",
+      "name": "for k <= 43 each sector's moment is exactly half the 88-mode ladder N*C(2k,k)",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": "sector moments = S_k^(88)/2 = N*C(2k,k)/2 -- the ladder is blind to the parity split until k = 44"
+    },
+    {
+      "tag": "J10",
+      "name": "consistent with docs/01 & docs/12: 45 distinct, double where Q'=0, band bound -4..0",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": "Q'(2) = 0 (double), Q'(0), Q'(4) != 0 (simple)"
+    }
+  ],
+  "theorem": "P = (Q-2)(Q+2) with Q = 2T_44((x-2)/2) monic in Z[x], deg 44",
+  "consequences": {
+    "factorisation": "char poly of the 88-cycle Laplacian factors over Z into two degree-44 factors",
+    "sectors": "Q-2 vanishes on even-index modes (23 distinct), Q+2 on odd-index (22 distinct)",
+    "traces": "sum of roots = 88 in each sector (equal), total 176",
+    "resultant": "Res(Q-2, Q+2) = 4^44 = 2^88",
+    "operator": "R L R = L with dim ker(R-1) = dim ker(R+1) = 44"
+  },
+  "Q_coefficients": [
+    2,
+    -1936,
+    312180,
+    -20104392,
+    691806489,
+    -14758538432,
+    213663385936,
+    -2230551831200,
+    17537713772810,
+    -107289543080720,
+    523742374775620,
+    -2081365801056360,
+    6843621248038575,
+    -18867337348438656,
+    44098657532660192,
+    -88197315065320384,
+    152122586770930622,
+    -227777135271981680,
+    297737255391233196,
+    -341360210306307192,
+    344642520020790915,
+    -307416324478475520,
+    242910890642347200,
+    -170389668218689920,
+    106266960631071240,
+    -58989006717655872,
+    29160855130786896,
+    -12838112321730080,
+    5031039471535132,
+    -1753102683366144,
+    542273287651392,
+    -148544454258816,
+    35920347942050,
+    -7636213828240,
+    1419638523380,
+    -229258395080,
+    31886290865,
+    -3777716800,
+    375783408,
+    -30783456,
+    2021382,
+    -102256,
+    3740,
+    -88,
+    1
+  ],
+  "P_degree": 88,
+  "provenance": "one step beyond docs/12 (M25-T7): the square root Q is itself a monic integer polynomial, so the factorisation is a Z-splitting, not merely a real one",
+  "own_checks": {
+    "script": "scripts/13_reflection_parity_factorisation.py",
+    "n_pass": 18,
+    "n_total": 18,
+    "n_fail": 0
+  }
+}

@@ -1,0 +1,57 @@
+====================================================================================================
+M25 scripts/06 — doc cross-check
+
+[G1] every doc has its script, its log, and a log banner matching the documented total
+  [OK] G1  docs/01_zero_object.md -> scripts/01_zero_object.py (log banner 36/36) doc=True scr=True log=True banner=True
+  [OK] G1  docs/02_moment_ladder.md -> scripts/02_moment_ladder.py (log banner 31/31) doc=True scr=True log=True banner=True
+  [OK] G1  docs/03_forced_points.md -> scripts/03_forced_points.py (log banner 13/13) doc=True scr=True log=True banner=True
+  [OK] G1  docs/04_scale_theorem.md -> scripts/04_scale_theorem.py (log banner 17/17) doc=True scr=True log=True banner=True
+  [OK] G1  docs/05_audit_and_verdict.md -> scripts/05_audit_independent.py (log banner 38/38) doc=True scr=True log=True banner=True
+
+[G2] data JSON pass/fail totals
+  [OK] G2  data/00_reproduction_gate.json pass=44 fail=0                  
+  [OK] G2  data/01_zero_object.json pass=36 fail=0                        
+  [OK] G2  data/02_moment_ladder.json pass=31 fail=0                      
+  [OK] G2  data/03_forced_points.json pass=13 fail=0                      
+  [OK] G2  data/04_scale_theorem.json pass=17 fail=0                      
+  [OK] G2  data/05_audit_independent.json pass=38 fail=0                  
+
+[G3] documented numbers, recomputed from definitions (presence + numeric check)
+  [OK] G3  recompute 44                                                   dev 1.214e-78
+  [OK] G3  recompute 176                                                  dev 0.0
+  [OK] G3  recompute 7744                                                 dev 1.062e-75
+  [OK] G3  recompute 90                                                   dev 0.0
+  [OK] G3  recompute 272                                                  dev 5.398e-79
+  [OK] G3  recompute 912                                                  dev 1.08e-78
+  [OK] G3  recompute 3208                                                 dev 4.318e-78
+  [OK] G3  recompute 11600                                                dev 3.454e-77
+  [OK] G3  L_176 - 2 recomputed digs (37 digits)                          digits=37
+  [OK] G3  01_zero_object.md contains '6050965600552329018623146299409643805' 
+  [OK] G3  01_zero_object.md contains '36/36'                             
+  [OK] G3  02_moment_ladder.md contains '4^m/2 + N_d·C(2m,m)'             
+  [OK] G3  02_moment_ladder.md contains '31/31'                           
+  [OK] G3  03_forced_points.md contains '13/13'                           
+  [OK] G3  03_forced_points.md contains '6.36352e−7'                      
+  [OK] G3  04_scale_theorem.md contains '2511.082306008'                  
+  [OK] G3  04_scale_theorem.md contains '17/17'                           
+  [OK] G3  05_audit_and_verdict.md contains '177 / 177'                   
+  [OK] G3  05_audit_and_verdict.md contains '38/38'                       
+
+[G4] markdown table blocks: uniform pipe count (no raw pipe inside a cell)
+  [OK] G4  all table blocks have consistent pipe counts                   violations=0 []
+
+[G5] each result doc has a verdict section and cites its script
+  [OK] G5  01_zero_object.md cites 01_zero_object.py and has a verdict    
+  [OK] G5  02_moment_ladder.md cites 02_moment_ladder.py and has a verdict 
+  [OK] G5  03_forced_points.md cites 03_forced_points.py and has a verdict 
+  [OK] G5  04_scale_theorem.md cites 04_scale_theorem.py and has a verdict 
+  [OK] G5  05_audit_and_verdict.md cites 05_audit_independent.py and has a verdict 
+
+[G6] frozen contract integrity
+  [OK] G6  docs/00 keeps the original I7 line verbatim (frozen row untouched) 
+  [OK] G6  docs/00 has the append-only correction appendix (§8)           
+  [OK] G6  docs/00 lists three frozen point classes A/B/C                 
+
+====================================================================================================
+RESULT: 39/39 PASS  (FAIL=0)
+json -> data/06_doc_crosscheck.json

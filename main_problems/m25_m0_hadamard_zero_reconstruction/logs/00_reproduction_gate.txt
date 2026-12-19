@@ -1,0 +1,73 @@
+====================================================================================================
+M25 scripts/00 — reproduction gate   (dps = 150)
+
+[P1] definition: 4sin^2(pi k/88) = 2 - 2cos(2pi k/88) = |1-zeta^k|^2
+  max deviation over k=0..88 : 6.1099e-151
+  [OK] P1 three-form max dev = 6.1099e-151
+
+[P2] landmark values / symmetry
+  [OK] P2   gamma_22 = 2 (exact centre)                          val=2.0 dev=0.0
+  [OK] P2   gamma_44 = 4 (band top = B)                          val=4.0 dev=0.0
+  [OK] P2   gamma_0 = 0                                          val=0.0 dev=0.0
+  [OK] P2   symmetry gamma_k = gamma_{88-k}                      val=1.221974545399842e-150 dev=1.222e-150
+
+[P3/P4] moment ladder (recorded values)
+  [OK] P3   sum_{n=1..44} gamma_n^1 = 90                         val=90.0 dev=0.0
+  [OK] P3   sum_{n=1..44} gamma_n^2 = 272                        val=272.0 dev=3.9103e-149
+  [OK] P3   sum_{n=1..44} gamma_n^3 = 912                        val=912.0 dev=1.5641e-148
+  [OK] P4   sum_{n=1..44} gamma_n^4 = 3208                       val=3208.0 dev=6.2565e-148
+  [OK] P4   sum_{n=1..44} gamma_n^5 = 11600                      val=11600.0 dev=2.5026e-147
+  [OK] P3   90 = B(N_d+1)/2                                      val=90.0 dev=0.0
+
+[P5] zero products
+  [OK] P5   Pi_{n=1..43} gamma_n = N_d = 44                      val=44.0 dev=1.0753e-148
+  [OK] P5   Pi_{n=1..44} gamma_n = 4N_d = 176                    val=176.0 dev=4.3014e-148
+  [OK] P5   Pi_{n=1..87} gamma_n = N^2 = 7744                    val=7744.0 dev=1.1074e-145
+
+[P6/P7] phase object Z(z) = Pi_{n=1..44}(1 - z zeta^n)
+  [OK] P6   |Z(1)|^2 = 176                                       val=176.0 dev=5.0834e-148
+  [OK] P6   |Z(1)| = 2 sqrt(N_d)                                 val=13.2664991614216 dev=1.833e-149
+  [OK] P7   |Z(1/phi)|^2 = phi^3 - phi^-85                       val=4.23606797749979 dev=6.7209e-150
+  [OK] P7   |Z(phi)|^2 = phi^91 - phi^3                          val=1.042018099911716e+19 dev=2.2541e-131
+  [OK] P7   |Z(-phi)|^2 = phi^85 - phi^-3                        val=5.806967845438568e+17 dev=1.3208e-132
+
+[P8/P9] M8 exact product identities
+  [OK] P8   Pi_{n!=22}(1-gamma_n/2) = N_d/2^43                   val=5.002220859751105e-12 dev=1.1669e-161
+  [OK] P9   Pi_{n=1..43} cos(pi n/88) = sqrt(N_d)/2^43           val=7.541131686492463e-13 dev=2.709e-162
+
+[P10] Chebyshev product identity (small N first, then N=88)
+  [OK] P10  N=2 u=0.3 identity                                   val=-3.91 dev=0.0
+  [OK] P10  N=2 u=0.333333 identity                              val=-3.888888888888889 dev=3.0549e-151
+  [OK] P10  N=2 u=2.7 identity                                   val=3.29 dev=3.0549e-151
+  [OK] P10  N=3 u=0.3 identity                                   val=-2.873 dev=3.0549e-151
+  [OK] P10  N=3 u=0.333333 identity                              val=-2.962962962962963 dev=3.0549e-151
+  [OK] P10  N=3 u=2.7 identity                                   val=9.583 dev=0.0
+  [OK] P10  N=4 u=0.3 identity                                   val=-0.3519 dev=7.2555e-151
+  [OK] P10  N=4 u=0.333333 identity                              val=-0.4320987654320988 dev=7.6373e-151
+  [OK] P10  N=4 u=2.7 identity                                   val=23.9841 dev=4.8879e-150
+  [OK] P10  N=5 u=0.3 identity                                   val=-0.63257 dev=1.5275e-151
+  [OK] P10  N=5 u=0.333333 identity                              val=-0.51440329218107 dev=1.5275e-151
+  [OK] P10  N=5 u=2.7 identity                                   val=56.57407 dev=9.7758e-150
+  [OK] P10  N=6 u=0.3 identity                                   val=-3.237871 dev=1.222e-150
+  [OK] P10  N=6 u=0.333333 identity                              val=-3.072702331961591 dev=0.0
+  [OK] P10  N=6 u=2.7 identity                                   val=130.165889 dev=1.9552e-149
+  [OK] P10  N=88 product-over-gamma vs Chebyshev P-form (x=1.0)  val=-3.0 dev=1.1609e-149
+  [OK] P10  N=88 product-over-gamma vs Chebyshev P-form (x=2.618034) val=-3.618033988749895 dev=1.6497e-149
+  [OK] P10  N=88 product-over-gamma vs Chebyshev P-form (x=-1.0) val=6.050965600552329e+36 dev=1.8679e-113
+  [OK] P10  N=88 product-over-gamma vs Chebyshev P-form (x=0.5)  val=-0.5624543727889695 dev=1.6802e-149
+  [OK] P10  N=88 product-over-gamma vs Chebyshev P-form (x=3.0)  val=-3.0 dev=5.1934e-150
+
+[P11] target definitions (sanity: dex readout only)
+  T1 M_Pl/M0             = 4.3758067e+20     log10 = 20.64105813
+  T2 N_O38               = 1.8019e+40        log10 = 40.25573069
+  T3a M0/E_kchain        = 6871700000.0      log10 = 9.837064191
+  T3b M0/E_kchain(M8)    = 6417006419.0      log10 = 9.807332474
+
+[P12] cross-record cited constants ([REF]; recomputed here so that every number quoted in
+      01_problem_record §二 is machine-traceable inside this record's data/ or logs/)
+  [OK] P12  O31 f_IDCM(0) = Pi n/(n+1/2) = 0.132478387258588     val=0.1324783872585885 dev=4.7998e-16
+  [OK] P12  M_Pl/M0 / |Z(phi)|^2 = 41.9936 (the 42x 'decade coincidence') val=41.99357669862678 dev=2.3301e-5
+
+====================================================================================================
+RESULT: 44/44 PASS  (FAIL=0)
+json -> data/00_reproduction_gate.json

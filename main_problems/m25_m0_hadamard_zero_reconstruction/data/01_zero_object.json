@@ -1,0 +1,317 @@
+{
+  "script": "scripts/01_zero_object.py",
+  "dps": 130,
+  "pass": 36,
+  "fail": 0,
+  "total": 36,
+  "checks": [
+    {
+      "tag": "A1",
+      "name": "L v_k = gamma_k v_k (k=0..88)",
+      "ok": true,
+      "value": "8.84761e-129",
+      "target": "0",
+      "note": ""
+    },
+    {
+      "tag": "A2",
+      "name": "product vs Chebyshev at x=1.0",
+      "ok": true,
+      "value": "-3.0",
+      "target": "-3.0",
+      "note": ""
+    },
+    {
+      "tag": "A2",
+      "name": "product vs Chebyshev at x=2.618034",
+      "ok": true,
+      "value": "-3.618033988749894848205",
+      "target": "-3.618033988749894848205",
+      "note": ""
+    },
+    {
+      "tag": "A2",
+      "name": "product vs Chebyshev at x=-1.0",
+      "ok": true,
+      "value": "6.050965600552329018623e+36",
+      "target": "6.050965600552329018623e+36",
+      "note": ""
+    },
+    {
+      "tag": "A2",
+      "name": "product vs Chebyshev at x=0.5",
+      "ok": true,
+      "value": "-0.5624543727889694593043",
+      "target": "-0.5624543727889694593043",
+      "note": ""
+    },
+    {
+      "tag": "A2",
+      "name": "product vs Chebyshev at x=3.0",
+      "ok": true,
+      "value": "-3.0",
+      "target": "-3.0",
+      "note": ""
+    },
+    {
+      "tag": "A2",
+      "name": "product vs Chebyshev at x=2.5",
+      "ok": true,
+      "value": "-3.9404133722269868865",
+      "target": "-3.9404133722269868865",
+      "note": ""
+    },
+    {
+      "tag": "A2",
+      "name": "product vs Chebyshev at x=7.0",
+      "ok": true,
+      "value": "7.58226802714335808575e+59",
+      "target": "7.58226802714335808575e+59",
+      "note": ""
+    },
+    {
+      "tag": "A2",
+      "name": "product vs Chebyshev at x=1j",
+      "ok": true,
+      "value": "(-9.737392036809336197112e+27 - 3.01257651469161767601e+27j)",
+      "target": "(-9.737392036809336197112e+27 - 3.01257651469161767601e+27j)",
+      "note": ""
+    },
+    {
+      "tag": "A3",
+      "name": "P(gamma_k) = 0 for all k=0..88",
+      "ok": true,
+      "value": "0.0",
+      "target": "0.0",
+      "note": ""
+    },
+    {
+      "tag": "A3",
+      "name": "P'(gamma_k) = 0 for k=1..43 (double roots)",
+      "ok": true,
+      "value": "3.727819557315879690566e-33",
+      "target": "0.0",
+      "note": "derivative via central difference at 1e-20"
+    },
+    {
+      "tag": "A3",
+      "name": "P'(gamma_22=2 (double)) = 0",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": "|P'| = 0.0"
+    },
+    {
+      "tag": "A3",
+      "name": "P'(gamma_44=4 (simple)) != 0",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": "|P'| = 3872.0"
+    },
+    {
+      "tag": "A3",
+      "name": "distinct zero count in band = 45 (0,gamma_1..gamma_43,2,4)",
+      "ok": true,
+      "value": "45.0",
+      "target": "45.0",
+      "note": ""
+    },
+    {
+      "tag": "A4",
+      "name": "S_1^88 = 88*C(2m,m) numerically",
+      "ok": true,
+      "value": "176.0",
+      "target": "176.0",
+      "note": ""
+    },
+    {
+      "tag": "A4",
+      "name": "S_2^88 = 88*C(2m,m) numerically",
+      "ok": true,
+      "value": "528.0",
+      "target": "528.0",
+      "note": ""
+    },
+    {
+      "tag": "A4",
+      "name": "S_3^88 = 88*C(2m,m) numerically",
+      "ok": true,
+      "value": "1760.0",
+      "target": "1760.0",
+      "note": ""
+    },
+    {
+      "tag": "A4",
+      "name": "S_4^88 = 88*C(2m,m) numerically",
+      "ok": true,
+      "value": "6160.0",
+      "target": "6160.0",
+      "note": ""
+    },
+    {
+      "tag": "A4",
+      "name": "S_5^88 = 88*C(2m,m) numerically",
+      "ok": true,
+      "value": "22176.0",
+      "target": "22176.0",
+      "note": ""
+    },
+    {
+      "tag": "A4",
+      "name": "S_6^88 = 88*C(2m,m) numerically",
+      "ok": true,
+      "value": "81312.0",
+      "target": "81312.0",
+      "note": ""
+    },
+    {
+      "tag": "A4",
+      "name": "S_88^88 = 88*C(176,88) + 176",
+      "ok": true,
+      "value": "5.062076969076951453497e+53",
+      "target": "5.062076969076951453497e+53",
+      "note": ""
+    },
+    {
+      "tag": "A4",
+      "name": "all e_k(gamma) in Z (k=1..88)",
+      "ok": true,
+      "value": "0",
+      "target": "0",
+      "note": ""
+    },
+    {
+      "tag": "A4",
+      "name": "e_1 = sum over FULL 88-spectrum = 176 = 2N_d",
+      "ok": true,
+      "value": "176.0",
+      "target": "176.0",
+      "note": "convention note: 90 is the 44-mode sum, 176 the 88-mode sum -- two different objects"
+    },
+    {
+      "tag": "A4",
+      "name": "e_88 = prod gamma = 0 (zero mode present)",
+      "ok": true,
+      "value": "0.0",
+      "target": "0.0",
+      "note": ""
+    },
+    {
+      "tag": "A4",
+      "name": "P(1) from e_k (exact Z[x]) = -3",
+      "ok": true,
+      "value": "-3.0",
+      "target": "-3.0",
+      "note": ""
+    },
+    {
+      "tag": "A4",
+      "name": "P(3) from e_k (exact Z[x]) = -3",
+      "ok": true,
+      "value": "-3.0",
+      "target": "-3.0",
+      "note": ""
+    },
+    {
+      "tag": "A4",
+      "name": "P(0) from e_k (exact Z[x]) = 0",
+      "ok": true,
+      "value": "0.0",
+      "target": "0.0",
+      "note": ""
+    },
+    {
+      "tag": "A4",
+      "name": "P(4) from e_k (exact Z[x]) = 0",
+      "ok": true,
+      "value": "0.0",
+      "target": "0.0",
+      "note": ""
+    },
+    {
+      "tag": "A4",
+      "name": "P(2) from e_k (exact Z[x]) = 0",
+      "ok": true,
+      "value": "0.0",
+      "target": "0.0",
+      "note": ""
+    },
+    {
+      "tag": "A4",
+      "name": "P(-1) = L_176 - 2  (Z[x] route vs Binet)",
+      "ok": true,
+      "value": "6.050965600552329018623e+36",
+      "target": "6.050965600552329018623e+36",
+      "note": ""
+    },
+    {
+      "tag": "A5",
+      "name": "sympy Chebyshev expansion == Newton e_k polynomial (89 coefficients)",
+      "ok": true,
+      "value": "0.0",
+      "target": "0.0",
+      "note": "two independent exact routes"
+    },
+    {
+      "tag": "A5",
+      "name": "leading coefficient = 1 (monic pins the single free scale coefficient)",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": "dof(shape)=0, dof(scale)=1"
+    },
+    {
+      "tag": "A5",
+      "name": "degree(P) = N = 88",
+      "ok": true,
+      "value": "88.0",
+      "target": "88.0",
+      "note": ""
+    },
+    {
+      "tag": "A6",
+      "name": "Z(zeta^{-n}) = 0 for n=1..44",
+      "ok": true,
+      "value": "7.476153753068726905883e-131",
+      "target": "0.0",
+      "note": ""
+    },
+    {
+      "tag": "A6",
+      "name": "|Z(1)|^2 = Pi_{1..44} gamma = 4N_d = 176",
+      "ok": true,
+      "value": "176.0",
+      "target": "176.0",
+      "note": ""
+    },
+    {
+      "tag": "A6",
+      "name": "|Z(1)| = 2 sqrt(N_d)",
+      "ok": true,
+      "value": "13.26649916142159939646",
+      "target": "13.26649916142159939646",
+      "note": ""
+    }
+  ],
+  "object": {
+    "P_x": "2*(T_88(x/2-1)-1) = prod_{k=0..87}(x-gamma_k) = det(xI - L(C_88))",
+    "P_monic_degree": 88,
+    "P_in_Zx": true,
+    "e_1": 176,
+    "e_2": 15224,
+    "e_3": 862752,
+    "e_4": 36027420,
+    "e_5": 1182205024,
+    "e_88": 0,
+    "P_at_-1_is_L176_minus_2": true,
+    "P_-1_digits": 37,
+    "S88_closed_form": "88*C(2m,m) for 1<=m<=87 ; 88*C(176,88)+176 at m=88"
+  },
+  "own_checks": {
+    "script": "scripts/01_zero_object.py",
+    "n_pass": 36,
+    "n_total": 36,
+    "n_fail": 0
+  }
+}

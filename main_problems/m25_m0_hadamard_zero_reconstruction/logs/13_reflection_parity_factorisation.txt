@@ -1,0 +1,26 @@
+====================================================================================================
+M25 scripts/13 — M25-T8 reflection/parity factorisation   (dps = 140)
+  [OK] J1   Q = 2T_44((x-2)/2) monic deg 44 with integer coefficients          val=1.0 dev=0.0
+  [OK] J2   P = Q^2 - 4 coefficient-exact (integer convolution)                val=1.0 dev=0.0
+  [OK] J3   Q-2 vanishes on even-index modes, Q+2 on odd-index modes (45 checks) val=0.0 dev=0.0
+  [OK] J4a  distinct roots: 23 (even sector) + 22 (odd sector) = 45            val=45.0 dev=0.0
+  [OK] J4b  multiplicity sums 44 + 44 = 88 = deg P                             val=88.0 dev=0.0
+  [OK] J5a  sum of roots of Q-2 = 88 (= N)                                     val=88.0 dev=0.0
+  [OK] J5b  sum of roots of Q+2 = 88 (= N) -- sector traces are EQUAL          val=88.0 dev=0.0
+  [OK] J5c  total = 176 = sum of the 88-mode spectrum                          val=176.0 dev=0.0
+  [OK] J6a  control (monic): Res(f, f+c) = c^deg(f) for deg 2 and deg 3        val=1.0 dev=0.0
+  [OK] J6b  Res(Q-2, Q+2) = 4^44 = 2^88 (algebraic step + exact constant terms) val=1.0 dev=0.0
+  [OK] J7   Q(0) = Q(2) = Q(4) = 2 => 0, 2, 4 are roots in the even sector     val=1.0 dev=0.0
+  [OK] J8a  R L R = L (reflection commutes with the cycle Laplacian)           val=1.0 dev=0.0
+  [OK] J8b  reflection sectors are 45/43, NOT 44/44 (correcting the initial hypothesis) val=1.0 dev=0.0
+  [info] Newton power sums -- even sector: ['88', '264', '880']  odd sector: ['88', '264', '880']
+  [OK] J9   power sums from each factor = sums over the corresponding modes (k = 1,2,3) val=0.0 dev=0.0
+  [OK] J11a parity sectors have IDENTICAL power sums for k = 1..43             val=43.0 dev=0.0
+  [OK] J11b first split at k = 44 = N_d with p44(even) - p44(odd) = 176 = N*4 = total gamma sum val=1.0 dev=0.0
+  [info] sector p1,p2,p3 = 88 264 880 ; N*C(2k,k)/2 for k=1,2,3 = 88 264 880
+  [OK] J11c for k <= 43 each sector's moment is exactly half the 88-mode ladder N*C(2k,k) val=1.0 dev=0.0
+  [OK] J10  consistent with docs/01 & docs/12: 45 distinct, double where Q'=0, band bound -4..0 val=1.0 dev=0.0
+
+====================================================================================================
+RESULT: 18/18 PASS  (FAIL=0)
+json -> data/13_reflection_parity_factorisation.json

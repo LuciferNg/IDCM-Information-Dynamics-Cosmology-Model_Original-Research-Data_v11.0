@@ -1,0 +1,120 @@
+{
+  "script": "scripts/12_chebyshev_square_factorisation.py",
+  "pass": 12,
+  "fail": 0,
+  "total": 12,
+  "checks": [
+    {
+      "tag": "G1",
+      "name": "P(x) = 4(T_44(x/2-1)^2 - 1) = 2(T_88(x/2-1) - 1) — 24 points",
+      "ok": true,
+      "value": "1.555753819465285426786e-61",
+      "target": "0.0",
+      "note": "identity, not an approximation"
+    },
+    {
+      "tag": "G2",
+      "name": "band: -4 <= P <= 0 on [0,4] (4001-point scan); min within 1e-12 of -4",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": "min = -3.99999396917 ; max = 0.0"
+    },
+    {
+      "tag": "G3",
+      "name": "P = -4 exactly at the 44 zeros of T_44 (lower bound attained)",
+      "ok": true,
+      "value": "0.0",
+      "target": "0.0",
+      "note": "so B = gamma_max = 4 is sharp, not a loose estimate"
+    },
+    {
+      "tag": "G4a",
+      "name": "P = 0 exactly at the 45 solutions of |T_44| = 1",
+      "ok": true,
+      "value": "0.0",
+      "target": "0.0",
+      "note": "y = cos(k pi/44), k = 0..44"
+    },
+    {
+      "tag": "G4b",
+      "name": "distinct zeros in the band = 45",
+      "ok": true,
+      "value": "45.0",
+      "target": "45.0",
+      "note": "matches docs/01 (numerical diagonalisation)"
+    },
+    {
+      "tag": "G5a",
+      "name": "interior zeros are double (P'=0, P''!=0) and endpoints simple",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": "double = 43 ; simple = 2"
+    },
+    {
+      "tag": "G5b",
+      "name": "multiplicity sum = 2*43 + 2*1 = 88 = deg P",
+      "ok": true,
+      "value": "88.0",
+      "target": "88.0",
+      "note": "degree bookkeeping closes"
+    },
+    {
+      "tag": "G6",
+      "name": "Lucas doubling: L_88m - 2 = L_44m^2 - 4 (m = 1..8, exact integers)",
+      "ok": true,
+      "value": "0.0",
+      "target": "0.0",
+      "note": "source of the ladder -- not a Chebyshev accident"
+    },
+    {
+      "tag": "G7",
+      "name": "P(2+u+1/u) = u^88 + u^-88 - 2 for u = phi^m (m = 1..6)",
+      "ok": true,
+      "value": "5.687519208414394119416e-60",
+      "target": "0.0",
+      "note": "reproduces docs/03 ladder; u = phi^m gives L_88m - 2 since 88m is even"
+    },
+    {
+      "tag": "G8",
+      "name": "A-class forced points agree: P(1)=P(3)=-3, P(2)=P(4)=0",
+      "ok": true,
+      "value": "0.0",
+      "target": "0.0",
+      "note": "docs/03 table reproduced from the identity"
+    },
+    {
+      "tag": "G9",
+      "name": "outside the band P grows monotonically (cosh behaviour, x = 4.1..6.0)",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": "explains the ladder rungs used in docs/03"
+    },
+    {
+      "tag": "G10",
+      "name": "consistent with docs/01: 45 distinct zeros, x=2 double, x=4 simple",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": "same conclusions, now from an identity rather than a scan"
+    }
+  ],
+  "theorem": "P(x) = 4*(T_44(x/2-1)^2 - 1) = 2*(T_88(x/2-1) - 1)",
+  "consequences": {
+    "band": "-4 <= P <= 0 on [0,4]; lower bound attained at the 44 zeros of T_44 => B=4 sharp",
+    "zeros": "45 distinct zeros from |T_44|=1",
+    "multiplicity": "43 double (interior) + 2 simple (endpoints) = 88 = deg P",
+    "ladder": "P(2+u+1/u) = u^88 + u^-88 - 2; for u=phi^m this is L_88m-2 = L_44m^2-4 (doubling)"
+  },
+  "scan_min": "-3.9999939691682",
+  "scan_max": "0.0",
+  "provenance": "upgrades docs/03's bandwidth bound and docs/01's zero/multiplicity facts from numerical scans to an algebraic identity",
+  "own_checks": {
+    "script": "scripts/12_chebyshev_square_factorisation.py",
+    "n_pass": 12,
+    "n_total": 12,
+    "n_fail": 0
+  }
+}

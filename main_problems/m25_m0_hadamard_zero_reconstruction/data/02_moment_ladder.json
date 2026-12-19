@@ -1,0 +1,345 @@
+{
+  "script": "scripts/02_moment_ladder.py",
+  "dps": 130,
+  "pass": 31,
+  "fail": 0,
+  "total": 31,
+  "checks": [
+    {
+      "tag": "B1",
+      "name": "S_1 closed form",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": ""
+    },
+    {
+      "tag": "B1",
+      "name": "S_2 closed form",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": ""
+    },
+    {
+      "tag": "B1",
+      "name": "S_3 closed form",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": ""
+    },
+    {
+      "tag": "B1",
+      "name": "S_4 closed form",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": ""
+    },
+    {
+      "tag": "B1",
+      "name": "S_5 closed form",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": ""
+    },
+    {
+      "tag": "B1",
+      "name": "S_6 closed form",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": ""
+    },
+    {
+      "tag": "B1",
+      "name": "S_7 closed form",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": ""
+    },
+    {
+      "tag": "B1",
+      "name": "S_8 closed form",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": ""
+    },
+    {
+      "tag": "B1",
+      "name": "S_80 closed form",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": ""
+    },
+    {
+      "tag": "B1",
+      "name": "S_86 closed form",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": ""
+    },
+    {
+      "tag": "B1",
+      "name": "S_87 closed form",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": ""
+    },
+    {
+      "tag": "B1",
+      "name": "max rel dev S_m (m=1..87 subset) <= 1e-100",
+      "ok": 1,
+      "value": 1,
+      "target": 1,
+      "note": ""
+    },
+    {
+      "tag": "B2",
+      "name": "S_1 = 90 (recorded) == closed form",
+      "ok": true,
+      "value": "90.0",
+      "target": "90.0",
+      "note": ""
+    },
+    {
+      "tag": "B2",
+      "name": "S_2 = 272 (recorded) == closed form",
+      "ok": true,
+      "value": "272.0",
+      "target": "272.0",
+      "note": ""
+    },
+    {
+      "tag": "B2",
+      "name": "S_3 = 912 (recorded) == closed form",
+      "ok": true,
+      "value": "912.0",
+      "target": "912.0",
+      "note": ""
+    },
+    {
+      "tag": "B2",
+      "name": "S_4 = 3208 (recorded) == closed form",
+      "ok": true,
+      "value": "3208.0",
+      "target": "3208.0",
+      "note": ""
+    },
+    {
+      "tag": "B2",
+      "name": "S_5 = 11600 (recorded) == closed form",
+      "ok": true,
+      "value": "11600.0",
+      "target": "11600.0",
+      "note": ""
+    },
+    {
+      "tag": "B3",
+      "name": "G(w) at w=0.01 (S_0..S_400 vs closed form)",
+      "ok": true,
+      "value": "44.92814528435826513362",
+      "target": "44.92814528435826513362",
+      "note": ""
+    },
+    {
+      "tag": "B3",
+      "name": "G(w) at w=0.05 (S_0..S_400 vs closed form)",
+      "ok": true,
+      "value": "49.318495504995373321",
+      "target": "49.318495504995373321",
+      "note": ""
+    },
+    {
+      "tag": "B3",
+      "name": "G(w) at w=0.1 (S_0..S_400 vs closed form)",
+      "ok": true,
+      "value": "57.13708907770878098263",
+      "target": "57.13708907770878098263",
+      "note": ""
+    },
+    {
+      "tag": "B3",
+      "name": "singularity location equals 1/gamma_max = 1/B",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": ""
+    },
+    {
+      "tag": "B3",
+      "name": "S_41/S_40 -> B = 4 (asymptotic ratio, tol 5e-2)",
+      "ok": true,
+      "value": "3.956746637040082282977",
+      "target": "4.0",
+      "note": "m=40 ; (4-r)*m = 1.73013"
+    },
+    {
+      "tag": "B3",
+      "name": "S_81/S_80 -> B = 4 (asymptotic ratio, tol 5e-2)",
+      "ok": true,
+      "value": "3.979082794899185195914",
+      "target": "4.0",
+      "note": "m=80 ; (4-r)*m = 1.67338"
+    },
+    {
+      "tag": "B3",
+      "name": "S_87/S_86 -> B = 4 (asymptotic ratio, tol 5e-2)",
+      "ok": true,
+      "value": "3.980634025103840537073",
+      "target": "4.0",
+      "note": "m=86 ; (4-r)*m = 1.66547"
+    },
+    {
+      "tag": "B3",
+      "name": "ratio increases monotonically toward B",
+      "ok": 1,
+      "value": 1,
+      "target": 1,
+      "note": "O(1/m) approach"
+    },
+    {
+      "tag": "B4",
+      "name": "S_88 = 4^88/2 + N_d*C(176,88) + N (correction = +N)",
+      "ok": true,
+      "value": "3.009943341059065994986e+53",
+      "target": "3.009943341059065994986e+53",
+      "note": ""
+    },
+    {
+      "tag": "B4",
+      "name": "correction at m=88 equals N = 88 exactly",
+      "ok": true,
+      "value": "88.0",
+      "target": "88.0",
+      "note": "N = N_sites"
+    },
+    {
+      "tag": "B4",
+      "name": "last exact m=86 still matches naive form (correction = 0)",
+      "ok": true,
+      "value": "1.89945018748280658602e+52",
+      "target": "1.89945018748280658602e+52",
+      "note": ""
+    },
+    {
+      "tag": "B4",
+      "name": "last exact m=87 still matches naive form (correction = 0)",
+      "ok": true,
+      "value": "7.561016045283928926418e+52",
+      "target": "7.561016045283928926418e+52",
+      "note": ""
+    },
+    {
+      "tag": "B5",
+      "name": "EGF at z=0.3 (80 terms)",
+      "ok": true,
+      "value": "175.10560224976958136",
+      "target": "175.10560224976958136",
+      "note": ""
+    },
+    {
+      "tag": "B5",
+      "name": "EGF at z=0.7 (80 terms)",
+      "ok": true,
+      "value": "554.3408426095504065269",
+      "target": "554.3408426095504065269",
+      "note": ""
+    }
+  ],
+  "closed_form": {
+    "S_m_44": "4^m/2 + N_d*C(2m,m),  1 <= m <= 87",
+    "S_m_88": "88*C(2m,m),  1 <= m <= 87",
+    "S_88_88": "88*C(176,88) + 176",
+    "GF": "1/(2(1-4w)) + N_d/sqrt(1-4w), radius 1/4",
+    "EGF": "sum_k exp(gamma_k z) = 88*sum_m C(2m,m) z^m/m!",
+    "asymptotic_ratio": "S_{m+1}/S_m -> B = 4"
+  },
+  "worst_rel_dev": "3.1410413e-130",
+  "worst_m": 87,
+  "ladder": [
+    {
+      "m": 1,
+      "S_m": 90,
+      "max_term": 2,
+      "central": 88,
+      "C(2m,m)": 2
+    },
+    {
+      "m": 2,
+      "S_m": 272,
+      "max_term": 8,
+      "central": 264,
+      "C(2m,m)": 6
+    },
+    {
+      "m": 3,
+      "S_m": 912,
+      "max_term": 32,
+      "central": 880,
+      "C(2m,m)": 20
+    },
+    {
+      "m": 4,
+      "S_m": 3208,
+      "max_term": 128,
+      "central": 3080,
+      "C(2m,m)": 70
+    },
+    {
+      "m": 5,
+      "S_m": 11600,
+      "max_term": 512,
+      "central": 11088,
+      "C(2m,m)": 252
+    },
+    {
+      "m": 6,
+      "S_m": 42704,
+      "max_term": 2048,
+      "central": 40656,
+      "C(2m,m)": 924
+    },
+    {
+      "m": 7,
+      "S_m": 159200,
+      "max_term": 8192,
+      "central": 151008,
+      "C(2m,m)": 3432
+    },
+    {
+      "m": 8,
+      "S_m": 599048,
+      "max_term": 32768,
+      "central": 566280,
+      "C(2m,m)": 12870
+    },
+    {
+      "m": 9,
+      "S_m": 2270352,
+      "max_term": 131072,
+      "central": 2139280,
+      "C(2m,m)": 48620
+    },
+    {
+      "m": 10,
+      "S_m": 8653552,
+      "max_term": 524288,
+      "central": 8129264,
+      "C(2m,m)": 184756
+    }
+  ],
+  "own_checks": {
+    "script": "scripts/02_moment_ladder.py",
+    "n_pass": 31,
+    "n_total": 31,
+    "n_fail": 0
+  }
+}

@@ -1,0 +1,385 @@
+{
+  "script": "scripts/00_reproduction_gate.py",
+  "dps": 150,
+  "pass": 44,
+  "fail": 0,
+  "total": 44,
+  "checks": [
+    {
+      "tag": "P1",
+      "name": "definition three-form agreement k=0..88",
+      "ok": true,
+      "value": "6.1099e-151",
+      "target": "0",
+      "note": ""
+    },
+    {
+      "tag": "P2",
+      "name": "gamma_22 = 2 (exact centre)",
+      "ok": true,
+      "value": "2.0",
+      "target": "2.0",
+      "note": ""
+    },
+    {
+      "tag": "P2",
+      "name": "gamma_44 = 4 (band top = B)",
+      "ok": true,
+      "value": "4.0",
+      "target": "4.0",
+      "note": ""
+    },
+    {
+      "tag": "P2",
+      "name": "gamma_0 = 0",
+      "ok": true,
+      "value": "0.0",
+      "target": "0.0",
+      "note": ""
+    },
+    {
+      "tag": "P2",
+      "name": "symmetry gamma_k = gamma_{88-k}",
+      "ok": true,
+      "value": "1.2219745453998418728e-150",
+      "target": "0.0",
+      "note": ""
+    },
+    {
+      "tag": "P3",
+      "name": "sum_{n=1..44} gamma_n^1 = 90",
+      "ok": true,
+      "value": "90.0",
+      "target": "90.0",
+      "note": ""
+    },
+    {
+      "tag": "P3",
+      "name": "sum_{n=1..44} gamma_n^2 = 272",
+      "ok": true,
+      "value": "272.0",
+      "target": "272.0",
+      "note": ""
+    },
+    {
+      "tag": "P3",
+      "name": "sum_{n=1..44} gamma_n^3 = 912",
+      "ok": true,
+      "value": "912.0",
+      "target": "912.0",
+      "note": ""
+    },
+    {
+      "tag": "P4",
+      "name": "sum_{n=1..44} gamma_n^4 = 3208",
+      "ok": true,
+      "value": "3208.0",
+      "target": "3208.0",
+      "note": ""
+    },
+    {
+      "tag": "P4",
+      "name": "sum_{n=1..44} gamma_n^5 = 11600",
+      "ok": true,
+      "value": "11600.0",
+      "target": "11600.0",
+      "note": ""
+    },
+    {
+      "tag": "P3",
+      "name": "90 = B(N_d+1)/2",
+      "ok": true,
+      "value": "90.0",
+      "target": "90.0",
+      "note": ""
+    },
+    {
+      "tag": "P5",
+      "name": "Pi_{n=1..43} gamma_n = N_d = 44",
+      "ok": true,
+      "value": "44.0",
+      "target": "44.0",
+      "note": ""
+    },
+    {
+      "tag": "P5",
+      "name": "Pi_{n=1..44} gamma_n = 4N_d = 176",
+      "ok": true,
+      "value": "176.0",
+      "target": "176.0",
+      "note": ""
+    },
+    {
+      "tag": "P5",
+      "name": "Pi_{n=1..87} gamma_n = N^2 = 7744",
+      "ok": true,
+      "value": "7744.0",
+      "target": "7744.0",
+      "note": ""
+    },
+    {
+      "tag": "P6",
+      "name": "|Z(1)|^2 = 176",
+      "ok": true,
+      "value": "176.0",
+      "target": "176.0",
+      "note": ""
+    },
+    {
+      "tag": "P6",
+      "name": "|Z(1)| = 2 sqrt(N_d)",
+      "ok": true,
+      "value": "13.266499161421599396",
+      "target": "13.266499161421599396",
+      "note": ""
+    },
+    {
+      "tag": "P7",
+      "name": "|Z(1/phi)|^2 = phi^3 - phi^-85",
+      "ok": true,
+      "value": "4.2360679774997896947",
+      "target": "4.2360679774997896947",
+      "note": ""
+    },
+    {
+      "tag": "P7",
+      "name": "|Z(phi)|^2 = phi^91 - phi^3",
+      "ok": true,
+      "value": "10420180999117162545.0",
+      "target": "10420180999117162545.0",
+      "note": ""
+    },
+    {
+      "tag": "P7",
+      "name": "|Z(-phi)|^2 = phi^85 - phi^-3",
+      "ok": true,
+      "value": "580696784543856760.76",
+      "target": "580696784543856760.76",
+      "note": ""
+    },
+    {
+      "tag": "P8",
+      "name": "Pi_{n!=22}(1-gamma_n/2) = N_d/2^43",
+      "ok": true,
+      "value": "5.0022208597511053085e-12",
+      "target": "5.0022208597511053085e-12",
+      "note": ""
+    },
+    {
+      "tag": "P9",
+      "name": "Pi_{n=1..43} cos(pi n/88) = sqrt(N_d)/2^43",
+      "ok": true,
+      "value": "7.5411316864924625614e-13",
+      "target": "7.5411316864924625614e-13",
+      "note": ""
+    },
+    {
+      "tag": "P10",
+      "name": "N=2 u=0.3 identity",
+      "ok": true,
+      "value": "-3.91",
+      "target": "-3.91",
+      "note": ""
+    },
+    {
+      "tag": "P10",
+      "name": "N=2 u=0.333333 identity",
+      "ok": true,
+      "value": "-3.8888888888888888889",
+      "target": "-3.8888888888888888889",
+      "note": ""
+    },
+    {
+      "tag": "P10",
+      "name": "N=2 u=2.7 identity",
+      "ok": true,
+      "value": "3.29",
+      "target": "3.29",
+      "note": ""
+    },
+    {
+      "tag": "P10",
+      "name": "N=3 u=0.3 identity",
+      "ok": true,
+      "value": "-2.873",
+      "target": "-2.873",
+      "note": ""
+    },
+    {
+      "tag": "P10",
+      "name": "N=3 u=0.333333 identity",
+      "ok": true,
+      "value": "-2.962962962962962963",
+      "target": "-2.962962962962962963",
+      "note": ""
+    },
+    {
+      "tag": "P10",
+      "name": "N=3 u=2.7 identity",
+      "ok": true,
+      "value": "9.583",
+      "target": "9.583",
+      "note": ""
+    },
+    {
+      "tag": "P10",
+      "name": "N=4 u=0.3 identity",
+      "ok": true,
+      "value": "-0.3519",
+      "target": "-0.3519",
+      "note": ""
+    },
+    {
+      "tag": "P10",
+      "name": "N=4 u=0.333333 identity",
+      "ok": true,
+      "value": "-0.43209876543209876543",
+      "target": "-0.43209876543209876543",
+      "note": ""
+    },
+    {
+      "tag": "P10",
+      "name": "N=4 u=2.7 identity",
+      "ok": true,
+      "value": "23.9841",
+      "target": "23.9841",
+      "note": ""
+    },
+    {
+      "tag": "P10",
+      "name": "N=5 u=0.3 identity",
+      "ok": true,
+      "value": "-0.63257",
+      "target": "-0.63257",
+      "note": ""
+    },
+    {
+      "tag": "P10",
+      "name": "N=5 u=0.333333 identity",
+      "ok": true,
+      "value": "-0.51440329218106995885",
+      "target": "-0.51440329218106995885",
+      "note": ""
+    },
+    {
+      "tag": "P10",
+      "name": "N=5 u=2.7 identity",
+      "ok": true,
+      "value": "56.57407",
+      "target": "56.57407",
+      "note": ""
+    },
+    {
+      "tag": "P10",
+      "name": "N=6 u=0.3 identity",
+      "ok": true,
+      "value": "-3.237871",
+      "target": "-3.237871",
+      "note": ""
+    },
+    {
+      "tag": "P10",
+      "name": "N=6 u=0.333333 identity",
+      "ok": true,
+      "value": "-3.0727023319615912209",
+      "target": "-3.0727023319615912209",
+      "note": ""
+    },
+    {
+      "tag": "P10",
+      "name": "N=6 u=2.7 identity",
+      "ok": true,
+      "value": "130.165889",
+      "target": "130.165889",
+      "note": ""
+    },
+    {
+      "tag": "P10",
+      "name": "N=88 product-over-gamma vs Chebyshev P-form (x=1.0)",
+      "ok": true,
+      "value": "-3.0",
+      "target": "-3.0",
+      "note": ""
+    },
+    {
+      "tag": "P10",
+      "name": "N=88 product-over-gamma vs Chebyshev P-form (x=2.618034)",
+      "ok": true,
+      "value": "-3.6180339887498948482",
+      "target": "-3.6180339887498948482",
+      "note": ""
+    },
+    {
+      "tag": "P10",
+      "name": "N=88 product-over-gamma vs Chebyshev P-form (x=-1.0)",
+      "ok": true,
+      "value": "6.0509656005523290186e+36",
+      "target": "6.0509656005523290186e+36",
+      "note": ""
+    },
+    {
+      "tag": "P10",
+      "name": "N=88 product-over-gamma vs Chebyshev P-form (x=0.5)",
+      "ok": true,
+      "value": "-0.5624543727889694593",
+      "target": "-0.5624543727889694593",
+      "note": ""
+    },
+    {
+      "tag": "P10",
+      "name": "N=88 product-over-gamma vs Chebyshev P-form (x=3.0)",
+      "ok": true,
+      "value": "-3.0",
+      "target": "-3.0",
+      "note": ""
+    },
+    {
+      "tag": "P11",
+      "name": "target dex order T3a vs T3b differ by log10",
+      "ok": true,
+      "value": "0.029731717",
+      "target": ">0.02",
+      "note": "both reported (see docs/00 \u00a73)"
+    },
+    {
+      "tag": "P12",
+      "name": "O31 f_IDCM(0) = Pi n/(n+1/2) = 0.132478387258588",
+      "ok": true,
+      "value": "0.13247838725858847998",
+      "target": "0.132478387258588",
+      "note": "cross-record [REF] O31, recomputed from its own definition"
+    },
+    {
+      "tag": "P12",
+      "name": "M_Pl/M0 / |Z(phi)|^2 = 41.9936 (the 42x 'decade coincidence')",
+      "ok": true,
+      "value": "41.993576698626780321",
+      "target": "41.9936",
+      "note": "quoted in 01_problem_record \u00a7\u4e8c as non-hit"
+    }
+  ],
+  "targets": {
+    "T1": "4.3758067e+20",
+    "T2": "1.8019e+40",
+    "T3a": "6871700000.0",
+    "T3b": "6417006419.0"
+  },
+  "moments": {
+    "1": "90.0",
+    "2": "272.0",
+    "3": "912.0",
+    "4": "3208.0",
+    "5": "11600.0"
+  },
+  "zero_products": {
+    "p43": "44.0",
+    "p44": "176.0",
+    "p87": "7744.0"
+  },
+  "own_checks": {
+    "script": "scripts/00_reproduction_gate.py",
+    "n_pass": 44,
+    "n_total": 44,
+    "n_fail": 0
+  }
+}

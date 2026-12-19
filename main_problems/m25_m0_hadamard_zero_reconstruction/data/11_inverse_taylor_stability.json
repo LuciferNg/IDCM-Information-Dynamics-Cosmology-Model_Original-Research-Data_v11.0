@@ -1,0 +1,152 @@
+{
+  "script": "scripts/11_inverse_taylor_stability.py",
+  "pass": 13,
+  "fail": 0,
+  "total": 13,
+  "checks": [
+    {
+      "tag": "F1",
+      "name": "closed-form moments are integers and match spectral sums (m<=12)",
+      "ok": true,
+      "value": "12.0",
+      "target": "12.0",
+      "note": "S_m = 4^m/2 + 44*C(2m,m), m = 1..44"
+    },
+    {
+      "tag": "F2",
+      "name": "S_0 = sum gamma^0 = 44 (with the -1/2 normalisation)",
+      "ok": true,
+      "value": "44.0",
+      "target": "44.0",
+      "note": "G(w) series constant term"
+    },
+    {
+      "tag": "F3",
+      "name": "det H_k = sum_{|S|=k} det(V_S)^2 > 0 (exact, control spectrum)",
+      "ok": true,
+      "value": "0.0",
+      "target": "0.0",
+      "note": "Hankel of moments is PSD; k = 2,3 exact over Q"
+    },
+    {
+      "tag": "F4",
+      "name": "kappa_2(H_k) grows exponentially (log-slope per mode >= 1)",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": "k=6: 5.73313e+8 ; k=44: 1.69543e+84 ; slope=4.57311 per mode"
+    },
+    {
+      "tag": "F5",
+      "name": "Delta_min = gamma_1 - gamma_0 (adjacent distinct roots)",
+      "ok": true,
+      "value": "0.005095770779492917275388",
+      "target": "0.005095770779492917275388",
+      "note": "smallest separation that any reconstruction must resolve"
+    },
+    {
+      "tag": "F6a",
+      "name": "delta* = Delta_min/kappa at k=10 below 1e-12",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": "delta* = 1.06546e-19"
+    },
+    {
+      "tag": "F6b",
+      "name": "delta* = Delta_min/kappa at k=12 below 1e-12",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": "delta* = 1.06689e-23"
+    },
+    {
+      "tag": "F6c",
+      "name": "delta* at k=44 (all modes) below 1e-80",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": "delta* = 3.00559e-87 -> empirical reconstruction of the 44-mode shape is out of reach"
+    },
+    {
+      "tag": "F7a",
+      "name": "H_k(lambda*gamma) = D H_k(gamma) D exactly (diagonal similarity, k=6,12)",
+      "ok": true,
+      "value": "0.0",
+      "target": "0.0",
+      "note": "the scale enters only through an explicit diagonal factor"
+    },
+    {
+      "tag": "F7b",
+      "name": "raw kappa_2 changes under rescaling (confirms it is NOT scale-invariant)",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": "kappa(lam*gamma)/kappa(gamma) = 13752.457 (k=12) -> quote kappa at the physical scale only"
+    },
+    {
+      "tag": "F8",
+      "name": "S_m(lambda*gamma) = lambda^m * S_m(gamma) (16 cases)",
+      "ok": true,
+      "value": "2.654529982414377525941e-61",
+      "target": "0.0",
+      "note": "any scale-free ratio of moments is M0-blind"
+    },
+    {
+      "tag": "F9",
+      "name": "analytic gamma_n = 4sin^2(pi n/N) reproduces S_m exactly (no inversion needed)",
+      "ok": true,
+      "value": "8.734056530331426957395e-62",
+      "target": "0.0",
+      "note": "inverse Taylor is valid but redundant in exact arithmetic"
+    },
+    {
+      "tag": "F10",
+      "name": "three-layer verdict is internally consistent (all three established above)",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": "① redundant ② infeasible ③ impossible"
+    }
+  ],
+  "kappas": {
+    "2": "23.7738625421",
+    "3": "1026.9640327",
+    "4": "77180.5539502",
+    "6": "573313017.167",
+    "8": "5.02792988048e+12",
+    "10": "4.78270126529e+16",
+    "12": "4.77627587126e+20",
+    "16": "5.2044438763e+28",
+    "22": "6.73248845066e+40",
+    "30": "1.09482225264e+57",
+    "44": "1.69543391157e+84"
+  },
+  "log_slope_per_mode": "4.5731091",
+  "delta_min": "0.00509577077949",
+  "delta_star": {
+    "10": "1.0654587e-19",
+    "12": "1.0668921e-23",
+    "22": "7.5689261e-44",
+    "44": "3.005585e-87"
+  },
+  "verdict": {
+    "layer1_exact": "valid but redundant (F9): the closed form already gives Z",
+    "layer2_empirical": "numerically infeasible (F6): delta* below 1e-12 at k=10,12",
+    "layer3_scale": "categorically impossible (F8 + scripts/10 (T)): M0 absent from any scale-free moment ratio"
+  },
+  "moments_S1_S5": {
+    "1": "90",
+    "2": "272",
+    "3": "912",
+    "4": "3208",
+    "5": "11600"
+  },
+  "provenance": "completes the title's other half (inverse Taylor): exact-layer valid-but-redundant, empirical-layer infeasible (Hankel conditioning), scale-layer impossible (scripts/10 T)",
+  "own_checks": {
+    "script": "scripts/11_inverse_taylor_stability.py",
+    "n_pass": 13,
+    "n_total": 13,
+    "n_fail": 0
+  }
+}

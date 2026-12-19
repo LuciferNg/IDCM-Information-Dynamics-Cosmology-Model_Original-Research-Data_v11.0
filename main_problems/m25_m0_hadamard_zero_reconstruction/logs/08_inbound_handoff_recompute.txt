@@ -1,0 +1,50 @@
+====================================================================================================
+M25 scripts/08 — inbound handoff recompute   (dps = 80)
+
+[REF] M8 scripts/18: A=6417006508.57  B=6871728281.25  C=6875364116.32
+
+[B1] T3a is M8-variant B, not a wrong value
+  T3a = 6871700000.0 ; |T3a - X0_B|/X0_B = 4.11559e-6  (= 0.000412% per M8)
+  [OK] B1  T3a vs M8 variant B: rel dev <= 1e-5 (variant, not error)    val=4.11559491913663e-6 dev=4.1156e-6
+  [OK] B1  T3a is NOT canonical A: rel dev >= 1e-2 (it is a different convention) val=0.0708575705545492 dev=0.00085757
+  B vs C rel dev = 0.00052910053  (M8 內部表述作 1/2025)
+  [OK] B1  CY3 134-vs-135 ambiguity moves X0 by < 1e-3 relative         val=0.000529100529181376 dev=0.0005291
+  [OK] B1  CY3 ambiguity is >= 100x the A-vs-T3b rounding (convention dominates) val=0.000529100529181376 dev=0.0005277
+
+[B2] T3b (docs/00 frozen value) vs canonical A
+  T3b = 6417006419.0 ; |T3b - X0_A|/X0_A = 1.39582e-8
+  [OK] B2  T3b vs canonical A: rel dev <= 1e-7 (rounding of the docs/06 quote) val=1.39582217783912e-8 dev=1.3958e-8
+
+[B3] downstream impact of the convention switch on this record's readouts
+  dex(T3b)=9.80733247372 -> nearest rung gap 8.583579868
+  dex(A)  =9.80733247978 -> nearest rung gap 8.583579862
+  [OK] B3  dex shift is below the reported digit width (< 1e-7 dex)     val=6.06197873784432e-9 dev=6.062e-9
+  [OK] B3  nearest-rung gap unchanged at the quoted precision (8.58 dex) val=8.58357986221534 dev=6.062e-9
+  T1 (M_Pl/M0) and T2 (N_O38) do not contain E_kchain -> structurally unaffected
+
+[B4] M30's 0-bit claim, recomputed independently: identity holds for arbitrary lambda
+  [OK] B4  tr(mhat)/tr(L) = lambda for lambda=0.5                       val=0.5 dev=0.0
+  [OK] B4  tr(mhat)/tr(L) = lambda for lambda=1.0                       val=1.0 dev=0.0
+  [OK] B4  tr(mhat)/tr(L) = lambda for lambda=2.0                       val=2.0 dev=0.0
+  [OK] B4  tr(mhat)/tr(L) = lambda for lambda=1.61803                   val=1.61803398874989 dev=0.0
+  [OK] B4  tr(mhat)/tr(L) = lambda for lambda=1.0e+6                    val=1000000.0 dev=0.0
+  [OK] B4  tr(mhat)/tr(L) = lambda for lambda=1.0e-6                    val=1.0e-6 dev=0.0
+  [OK] B4  M0 = sum(m)/90 under lambda=0.5 (identity is lambda-independent) val=13.9504572556 dev=0.0
+  [OK] B4  M0 = sum(m)/90 under lambda=2.0 (identity is lambda-independent) val=55.8018290224 dev=0.0
+  [OK] B4  M0 = sum(m)/90 under lambda=1.0e-6 (identity is lambda-independent) val=2.79009145112e-5 dev=0.0
+
+[B5/B6] defect-anchor label coverage (M30 §4 spec applied cross-record)
+  [OK] B5  final_result.md declares -1 defect anchor                    val=1.0 dev=0.0
+  [OK] B5  README.md declares -1 defect anchor                          val=1.0 dev=0.0
+  [OK] B5  SESSION_START.md declares -1 defect anchor                   val=1.0 dev=0.0
+  [OK] B5  01_problem_record.md declares -1 defect anchor               val=1.0 dev=0.0
+  [OK] B5  docs/08_inbound_handoffs_and_labels.md declares -1 defect anchor val=1.0 dev=0.0
+  [OK] B5  docs/08 lists M_Pl/M₀ with a label                           val=1.0 dev=0.0
+  [OK] B5  docs/08 lists N_O38 with a label                             val=1.0 dev=0.0
+  [OK] B5  docs/08 lists M₀/E_kchain with a label                       val=1.0 dev=0.0
+  [OK] B5  docs/08 lists M₀ = Σm_n/90 with a label                      val=1.0 dev=0.0
+  lines containing BOTH 零參數 and M₀ (after policy/negation exclusion) : 0
+
+====================================================================================================
+RESULT: 26/26 PASS  (FAIL=0)
+json -> data/08_inbound_handoff_recompute.json

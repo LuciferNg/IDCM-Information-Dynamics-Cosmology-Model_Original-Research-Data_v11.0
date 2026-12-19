@@ -1,0 +1,64 @@
+====================================================================================================
+M25 scripts/07 — audit-verify
+
+[A1] 腳本覆蓋（scripts/[0-9][0-9]_*.py ⊂ docs/06 清冊）
+  scripts = ['00_reproduction_gate.py', '01_zero_object.py', '02_moment_ladder.py', '03_forced_points.py', '04_scale_theorem.py', '05_audit_independent.py', '06_doc_crosscheck.py', '07_audit_verify.py', '08_inbound_handoff_recompute.py', '09_m1_delta_co_propagation.py', '10_m0_category_impossibility.py', '11_inverse_taylor_stability.py', '12_chebyshev_square_factorisation.py', '13_reflection_parity_factorisation.py', '14_o38_anchor_alignment.py', '15_sector_moment_closed_form.py']
+  [OK] A1   every numbered script listed in docs/06 manifest                   missing=[]
+  [OK] A1   oneoff probes archived and listed (2)                              probes=['m25_probe.py', 'm25_probe2.py']
+
+[A2/A5] doc→script 與 docs／data／logs 顯式引用解析
+  [OK] A2   every scripts/NN_*.py reference resolves                           []
+  [OK] A5   every explicit docs/data/logs NN reference resolves                []
+
+[A3] data→doc
+  [OK] A3   every data JSON is referenced by a doc (self excluded)             unref=[]
+
+[A4] log == json（own_checks vs log banner）
+  [OK] A4   all data logs match own_checks and are FAIL=0                      []
+  [OK] A4   every non-audit script has a log                                   nol=[]
+
+[A6/A7] 四件套水位
+  [ledger] computed from own_checks = 331
+  [OK] A6   final_result states ledger 331                                     
+  [OK] A6   README states ledger 331                                           
+  [OK] A6   01_problem_record states ledger 331                                
+  [OK] A6   final_result points at the audit artefact                          
+  [OK] A6   README points at the audit artefact                                
+  [OK] A6   SESSION_START points at the audit artefact                         
+  [OK] A6   01_problem_record points at the audit artefact                     
+  [OK] A7   final_result's old 216 watermark is marked historical              216 present=True
+
+[A8] 關鍵常數由定義重算 + 文檔字串
+  [OK] A8   01_zero_object.md quotes 44 and value recomputes                   dev=1.095e-58
+  [OK] A8   01_zero_object.md quotes 176 and value recomputes                  dev=0.0
+  [OK] A8   01_zero_object.md quotes 7744 and value recomputes                 dev=1.02e-55
+  [OK] A8   02_moment_ladder.md quotes 912 and value recomputes                dev=7.965e-59
+  [OK] A8   02_moment_ladder.md quotes 3208 and value recomputes               dev=3.186e-58
+  [OK] A8   02_moment_ladder.md quotes 11600 and value recomputes              dev=1.274e-57
+  [OK] A8   L_176 - 2 recomputes to the 37-digit integer quoted in docs/01     digits=37
+
+[A9] 宣稱 vs 機核
+  [OK] A9   all non-audit scripts report FAIL=0 in their own logs              {}
+  [OK] A9   docs/05 verdict row for H1 is ✅ and for H2/H3 is 🔴                 
+  [OK] A9   docs/03 quotes the null hit-rate exactly as stored in data/03      data=6.36352e-7
+
+[A10] 跨記錄字面依賴（M30 scripts 讀本記錄 final_result.md）
+  [OK] A10  final_result keeps literal '標度定理 M25-T5' (M30 dependency)          
+  [OK] A10  final_result keeps literal '1.73 dex' (M30 dependency)             
+  [OK] A10  final_result keeps literal 'Σ_n m_n / 90' (M30 dependency)         
+  [OK] A10  final_result keeps literal 'm_22/2' (M30 dependency)               
+
+[H1-H4] 衛生
+  [OK] H1   no /tmp path in scripts (audit excluded)                           []
+  [OK] H2   no literal True passed to chk()                                    []
+  [OK] H3   no U+FFFD in any doc                                               []
+  [OK] H4   every md has an even number of ``` fences                          []
+
+[T] 數字 trace sweep（docs ≥4 位小數值 vs data∪logs 數字池）
+  tokens scanned = 138 ; orphans = 0
+  [OK] T    zero numeric orphans (allowlist: 1 documented)                     
+
+====================================================================================================
+RESULT: 34/34 PASS  (FAIL=0)
+AUDIT=34/34
+json -> data/07_audit_verify.json

@@ -1,0 +1,17 @@
+====================================================================================================
+M25 scripts/10 — M0 category impossibility (completeness)   (dps = 80)
+proposition: every dimensionless functional of {m_n = M0*gamma_n} is independent of M0
+  [OK] E1   9 dimensionless invariants invariant under M0 -> lambda*M0 (36 cases) val=1.4100703784025e-80 dev=1.4101e-80
+  [OK] E2   dI/dln(M0) = 0 for all 9 invariants (central difference)           val=4.21687917729221e-61 dev=4.2169e-61
+  [OK] E3   dimensionful quantities scale exactly (degree 1 / 44 / 1)          val=3.0 dev=0.0
+  [OK] E4   any single m_n (44 choices) gives the SAME M0 (spread = 0)         val=6.74700668366753e-80 dev=6.747e-80
+  [OK] E5a  distinct scales give 44/44 distinct masses                         val=44.0 dev=0.0
+  [OK] E5b  yet their invariant vectors coincide (kernel = 1 dim)              val=7.0503518920125e-81 dev=7.0504e-81
+  [OK] E6   operator-level dof = 0 (89 - 88 - 1)                               val=0.0 dev=0.0
+  [OK] E6b  mass level dof = +1 (normalisation only)                           val=1.0 dev=0.0
+  [OK] E7   delta-m/m = delta-M0/M0 for all 44 modes (IN-7 co-propagation)     val=1.2428532698552e-81 dev=1.2429e-81
+  [OK] E8   L spectrum = 2-2cos(2*pi*k/N) = 4sin^2(pi*k/N): no M0 anywhere     val=4.61221160016335e-81 dev=4.6122e-81
+
+====================================================================================================
+RESULT: 10/10 PASS  (FAIL=0)
+json -> data/10_m0_category_impossibility.json

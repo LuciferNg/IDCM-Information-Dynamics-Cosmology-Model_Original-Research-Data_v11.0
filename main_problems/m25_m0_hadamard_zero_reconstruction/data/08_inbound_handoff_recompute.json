@@ -1,0 +1,251 @@
+{
+  "script": "scripts/08_inbound_handoff_recompute.py",
+  "pass": 26,
+  "fail": 0,
+  "total": 26,
+  "checks": [
+    {
+      "tag": "B1",
+      "name": "T3a vs M8 variant B: rel dev <= 1e-5 (variant, not error)",
+      "ok": true,
+      "value": "0.000004115594919136631862149",
+      "target": "0.0",
+      "note": ""
+    },
+    {
+      "tag": "B1",
+      "name": "T3a is NOT canonical A: rel dev >= 1e-2 (it is a different convention)",
+      "ok": true,
+      "value": "0.07085757055454916873584",
+      "target": "0.07",
+      "note": "gap 0.0708576"
+    },
+    {
+      "tag": "B1",
+      "name": "CY3 134-vs-135 ambiguity moves X0 by < 1e-3 relative",
+      "ok": true,
+      "value": "0.0005291005291813756551101",
+      "target": "0.0",
+      "note": "the convention choice dominates the docs/06 rounding"
+    },
+    {
+      "tag": "B1",
+      "name": "CY3 ambiguity is >= 100x the A-vs-T3b rounding (convention dominates)",
+      "ok": true,
+      "value": "0.0005291005291813756551101",
+      "target": "0.000001395822177839122328444",
+      "note": "compare 0.000529101 vs 1.39582e-8"
+    },
+    {
+      "tag": "B2",
+      "name": "T3b vs canonical A: rel dev <= 1e-7 (rounding of the docs/06 quote)",
+      "ok": true,
+      "value": "1.395822177839122328444e-8",
+      "target": "0.0",
+      "note": ""
+    },
+    {
+      "tag": "B3",
+      "name": "dex shift is below the reported digit width (< 1e-7 dex)",
+      "ok": true,
+      "value": "6.061978737844324581145e-9",
+      "target": "0.0",
+      "note": ""
+    },
+    {
+      "tag": "B3",
+      "name": "nearest-rung gap unchanged at the quoted precision (8.58 dex)",
+      "ok": true,
+      "value": "8.583579862215337297667",
+      "target": "8.583579868277316035512",
+      "note": "verdict insensitive -> zero recompute"
+    },
+    {
+      "tag": "B4",
+      "name": "tr(mhat)/tr(L) = lambda for lambda=0.5",
+      "ok": true,
+      "value": "0.5",
+      "target": "0.5",
+      "note": ""
+    },
+    {
+      "tag": "B4",
+      "name": "tr(mhat)/tr(L) = lambda for lambda=1.0",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": ""
+    },
+    {
+      "tag": "B4",
+      "name": "tr(mhat)/tr(L) = lambda for lambda=2.0",
+      "ok": true,
+      "value": "2.0",
+      "target": "2.0",
+      "note": ""
+    },
+    {
+      "tag": "B4",
+      "name": "tr(mhat)/tr(L) = lambda for lambda=1.61803",
+      "ok": true,
+      "value": "1.618033988749894848205",
+      "target": "1.618033988749894848205",
+      "note": ""
+    },
+    {
+      "tag": "B4",
+      "name": "tr(mhat)/tr(L) = lambda for lambda=1.0e+6",
+      "ok": true,
+      "value": "1000000.0",
+      "target": "1000000.0",
+      "note": ""
+    },
+    {
+      "tag": "B4",
+      "name": "tr(mhat)/tr(L) = lambda for lambda=1.0e-6",
+      "ok": true,
+      "value": "0.000001",
+      "target": "0.000001",
+      "note": ""
+    },
+    {
+      "tag": "B4",
+      "name": "M0 = sum(m)/90 under lambda=0.5 (identity is lambda-independent)",
+      "ok": true,
+      "value": "13.9504572556",
+      "target": "13.9504572556",
+      "note": ""
+    },
+    {
+      "tag": "B4",
+      "name": "M0 = sum(m)/90 under lambda=2.0 (identity is lambda-independent)",
+      "ok": true,
+      "value": "55.8018290224",
+      "target": "55.8018290224",
+      "note": ""
+    },
+    {
+      "tag": "B4",
+      "name": "M0 = sum(m)/90 under lambda=1.0e-6 (identity is lambda-independent)",
+      "ok": true,
+      "value": "0.0000279009145112",
+      "target": "0.0000279009145112",
+      "note": ""
+    },
+    {
+      "tag": "B5",
+      "name": "final_result.md declares -1 defect anchor",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": ""
+    },
+    {
+      "tag": "B5",
+      "name": "README.md declares -1 defect anchor",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": ""
+    },
+    {
+      "tag": "B5",
+      "name": "SESSION_START.md declares -1 defect anchor",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": ""
+    },
+    {
+      "tag": "B5",
+      "name": "01_problem_record.md declares -1 defect anchor",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": ""
+    },
+    {
+      "tag": "B5",
+      "name": "docs/08_inbound_handoffs_and_labels.md declares -1 defect anchor",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": ""
+    },
+    {
+      "tag": "B5",
+      "name": "docs/08 lists M_Pl/M₀ with a label",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": ""
+    },
+    {
+      "tag": "B5",
+      "name": "docs/08 lists N_O38 with a label",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": ""
+    },
+    {
+      "tag": "B5",
+      "name": "docs/08 lists M₀/E_kchain with a label",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": ""
+    },
+    {
+      "tag": "B5",
+      "name": "docs/08 lists M₀ = Σm_n/90 with a label",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": ""
+    },
+    {
+      "tag": "B6",
+      "name": "no line attaches 零參數 to an M0-bearing quantity",
+      "ok": 1,
+      "value": 0,
+      "target": 0,
+      "note": "docs/08 policy text and negation-marked lines excluded"
+    }
+  ],
+  "ref_numbers": {
+    "M8_A": "6417006508.57",
+    "M8_B": "6871728281.25",
+    "M8_C": "6875364116.32",
+    "note": "[REF] = M8 self-report; not evidence, used only for M25-side consistency"
+  },
+  "rel_dev": {
+    "T3a_vs_B": "4.1155949e-6",
+    "T3a_vs_A": "0.070857571",
+    "T3b_vs_A": "1.3958222e-8",
+    "B_vs_C": "0.00052910053"
+  },
+  "impact": {
+    "dex_old": "9.8073324737208",
+    "dex_new": "9.8073324797828",
+    "gap_old": "8.583579868",
+    "gap_new": "8.583579862",
+    "zero_recompute": true
+  },
+  "labels": {
+    "M0_bearing": [
+      "M_Pl/M₀ (T1)",
+      "N_O38 (T2)",
+      "M₀/E_kchain (T3a/T3b)",
+      "M₀ = Σm_n/90 = m_22/2 (I10)"
+    ],
+    "label": "-1 defect anchor (M₀ 校準); 若 M₀ 由結構生成則升 0-anchor",
+    "non_M0": "全部矩階梯／零點物件／帶寬界／Lucas 階梯 = 0-anchor"
+  },
+  "own_checks": {
+    "script": "scripts/08_inbound_handoff_recompute.py",
+    "n_pass": 26,
+    "n_total": 26,
+    "n_fail": 0
+  }
+}

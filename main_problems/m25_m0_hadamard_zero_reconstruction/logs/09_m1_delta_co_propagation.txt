@@ -1,0 +1,17 @@
+====================================================================================================
+M25 scripts/09 — IN-7 (M1 delta-ledger reply) independent machine check   (dps = 80)
+proposition under test: m = M0 * sum_sigma gamma_n  =>  delta-m/m == delta-M0/M0 identically
+  [OK] C1  m(lambda*M0) = lambda*m(M0) for 8 sigma x 4 lambda               val=1.94376056001931e-81 dev=1.9438e-81
+  [OK] C2  delta-m/m = eps exactly when M0 -> M0(1+eps) (40 cases)          val=2.55225342491177e-81 dev=2.5523e-81
+  [OK] C3  dln(m)/dln(M0) = 1 for all sigma (|.−1| max)                     val=7.81849840907573e-57 dev=7.8185e-57
+  [OK] C4  back-solved M0 relative error = particle's own relative error    val=1.64756063564432e-81 dev=1.6476e-81
+  [OK] C5a aligned signs: induced relative error = |dsigma| exactly (4 sigma sets) val=1.64721842862977e-83 dev=1.6472e-83
+  [OK] C5b mixed signs: 0 < induced <= |dsigma| for all 4 sigma sets        val=4.0 dev=0.0
+  [OK] C6  sigma=all => S = sum(gamma) = 90 => M0 = (1/90)*sum(m_n)  [I10]  val=1.20910135059536e-81 dev=1.2091e-81
+  [OK] C6b S(sigma=all) = 90                                                val=90.0 dev=0.0
+  [OK] C7  min over |sigma|=1 of S = gamma_1 > 0                            val=0.00509577077949292 dev=0.0
+  [OK] C8  k*=1..5 give identical inversion error at fixed eta              val=1.20910095482554e-81 dev=1.2091e-81
+
+====================================================================================================
+RESULT: 10/10 PASS  (FAIL=0)
+json -> data/09_m1_delta_co_propagation.json

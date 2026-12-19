@@ -1,0 +1,17 @@
+====================================================================================================
+M25 scripts/15 — M25-T10 sector moment closed form   (dps = 60)
+  [OK] L1   p_k^(+-) = N_d*C(2k,k) +- N*C(2k,k-N_d) exact for k = 1..87        val=87.0 dev=0.0
+  [OK] L2   at k = N_d the correction is exactly +-N (>=88) and delta = 2N     val=1.0 dev=0.0
+  [OK] L3   first failure at k = 2N_d = 88, deviation = +N in BOTH sectors     val=1.0 dev=0.0
+  [OK] L4   sector sum = 2N_d*C(2k,k) = S_k^(88) for k <= 87                   val=87.0 dev=0.0
+  [OK] L4b  at k = 88 the ladder picks up +2N (docs/02 boundary term)          val=1.0 dev=0.0
+  [OK] L5   delta_k = 2N*C(2k, k-N_d) for k = 1..87                            val=87.0 dev=0.0
+  [OK] L6   delta_k = 0 for every k < N_d (degeneracy window)                  val=43.0 dev=0.0
+  [OK] L7   after the boundary the correction grows strictly (k = 89..95)      val=1.0 dev=0.0
+  [OK] L8   docs/02's 'm <= 87' bound is now DERIVED (Chebyshev-Gauss exactness 2n-1, n = N_d) val=1.0 dev=0.0
+  [OK] L9   consistent with docs/13 J11 (k <= 43 sectors agree)                val=1.0 dev=0.0
+  [OK] L10  consistent with docs/02's 88-mode closed form on the exact window  val=1.0 dev=0.0
+
+====================================================================================================
+RESULT: 11/11 PASS  (FAIL=0)
+json -> data/15_sector_moment_closed_form.json

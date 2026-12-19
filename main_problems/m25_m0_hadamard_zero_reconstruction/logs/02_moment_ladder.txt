@@ -1,0 +1,61 @@
+====================================================================================================
+M25 scripts/02 — moment ladder closed form   (dps = 130)
+
+[B1] S_m = 4^m/2 + N_d*C(2m,m),  m = 1..87  (direct sum vs closed form)
+  [OK] B1  S_1 closed form                                            val=1.0 dev=0.0
+  [OK] B1  S_2 closed form                                            val=1.0 dev=0.0
+  [OK] B1  S_3 closed form                                            val=1.0 dev=2.2541e-131
+  [OK] B1  S_4 closed form                                            val=1.0 dev=2.2541e-131
+  [OK] B1  S_5 closed form                                            val=1.0 dev=2.2541e-131
+  [OK] B1  S_6 closed form                                            val=1.0 dev=0.0
+  [OK] B1  S_7 closed form                                            val=1.0 dev=0.0
+  [OK] B1  S_8 closed form                                            val=1.0 dev=0.0
+  [OK] B1  S_80 closed form                                           val=1.0 dev=2.9304e-130
+  [OK] B1  S_86 closed form                                           val=1.0 dev=3.1558e-130
+  [OK] B1  S_87 closed form                                           val=1.0 dev=3.1558e-130
+  worst relative dev over 21 tested m (up to m=87): 3.14104e-130 at m=87
+
+[B2] reproduces every previously recorded moment (m=1..5)
+  [OK] B2  S_1 = 90 (recorded) == closed form                         val=90.0 dev=0.0
+  [OK] B2  S_2 = 272 (recorded) == closed form                        val=272.0 dev=0.0
+  [OK] B2  S_3 = 912 (recorded) == closed form                        val=912.0 dev=0.0
+  [OK] B2  S_4 = 3208 (recorded) == closed form                       val=3208.0 dev=0.0
+  [OK] B2  S_5 = 11600 (recorded) == closed form                      val=11600.0 dev=0.0
+
+[B3] G(w) = sum_{m>=0} S_m w^m = 1/(2(1-4w)) + N_d/sqrt(1-4w) - 1/2   (S_0 = N_d)
+  [OK] B3  G(w) at w=0.01 (S_0..S_400 vs closed form)                 val=44.92814528435827 dev=0.0
+  [OK] B3  G(w) at w=0.05 (S_0..S_400 vs closed form)                 val=49.31849550499537 dev=0.0
+  [OK] B3  G(w) at w=0.1 (S_0..S_400 vs closed form)                  val=57.13708907770878 dev=0.0
+  near-radius note (no check): at w=0.24 only ~1e-1 convergence is reachable with 400 terms -- the series radius IS 1/4, so approaching it is a statement about the singularity, not the identity
+  singularity at w = 1/gamma_max = 1/B = 0.25
+  [OK] B3  singularity location equals 1/gamma_max = 1/B              val=1.0 dev=0.0
+  [OK] B3  S_41/S_40 -> B = 4 (asymptotic ratio, tol 5e-2)            val=3.956746637040082 dev=0.043253
+  [OK] B3  S_81/S_80 -> B = 4 (asymptotic ratio, tol 5e-2)            val=3.979082794899185 dev=0.020917
+  [OK] B3  S_87/S_86 -> B = 4 (asymptotic ratio, tol 5e-2)            val=3.980634025103841 dev=0.019366
+
+[B4] boundary: at m = N = 88 the ladder gains EXACTLY +N (first root-of-unity alias)
+  [OK] B4  S_88 = 4^88/2 + N_d*C(176,88) + N (correction = +N)        val=3.009943341059066e+53 dev=9.4998e-77
+  correction at m=88 : 88.0  (predicted exactly N = 88)
+  [OK] B4  correction at m=88 equals N = 88 exactly                   val=88.0 dev=9.4998e-77
+  [OK] B4  last exact m=86 still matches naive form (correction = 0)  val=1.899450187482807e+52 dev=5.9374e-78
+  [OK] B4  last exact m=87 still matches naive form (correction = 0)  val=7.561016045283929e+52 dev=2.3749e-77
+
+[B5] EGF: sum_{k=0}^{87} exp(gamma_k z) = 88 * sum_m C(2m,m) z^m/m!
+  [OK] B5  EGF at z=0.3 (80 terms)                                    val=175.1056022497696 dev=1.6978e-112
+  [OK] B5  EGF at z=0.7 (80 terms)                                    val=554.3408426095504 dev=4.7509e-83
+
+[B6] ladder ledger (m, S_m, 4^m/2, N_d*C(2m,m))
+  m= 1  S_m=90            4^m/2=2             N_d*C(2m,m)=88            ratio_S/S_prev=-
+  m= 2  S_m=272           4^m/2=8             N_d*C(2m,m)=264           ratio_S/S_prev=3.0222222
+  m= 3  S_m=912           4^m/2=32            N_d*C(2m,m)=880           ratio_S/S_prev=3.3529412
+  m= 4  S_m=3208          4^m/2=128           N_d*C(2m,m)=3080          ratio_S/S_prev=3.5175439
+  m= 5  S_m=11600         4^m/2=512           N_d*C(2m,m)=11088         ratio_S/S_prev=3.6159601
+  m= 6  S_m=42704         4^m/2=2048          N_d*C(2m,m)=40656         ratio_S/S_prev=3.6813793
+  m= 7  S_m=159200        4^m/2=8192          N_d*C(2m,m)=151008        ratio_S/S_prev=3.727988
+  m= 8  S_m=599048        4^m/2=32768         N_d*C(2m,m)=566280        ratio_S/S_prev=3.7628643
+  m= 9  S_m=2270352       4^m/2=131072        N_d*C(2m,m)=2139280       ratio_S/S_prev=3.7899334
+  m=10  S_m=8653552       4^m/2=524288        N_d*C(2m,m)=8129264       ratio_S/S_prev=3.8115464
+
+====================================================================================================
+RESULT: 31/31 PASS  (FAIL=0)
+json -> data/02_moment_ladder.json

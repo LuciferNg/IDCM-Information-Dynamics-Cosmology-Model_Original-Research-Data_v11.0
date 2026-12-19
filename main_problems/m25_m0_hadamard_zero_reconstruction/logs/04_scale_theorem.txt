@@ -1,0 +1,57 @@
+====================================================================================================
+M25 scripts/04 — scale theorem   (dps = 130)
+
+[D1] scale covariance: s_n = lambda*gamma_n must satisfy every zero-derived constraint identically
+  lambda=0.5      ratios dev=0.0  profile dev=0.0  power-sum dev=0.0  product dev=0.0
+  [OK] D1  lambda=0.5 : shape invariance (ratios+profile)             val=0.0 dev=0.0
+  [OK] D1  lambda=0.5 : power/product scaling law                     val=0.0 dev=0.0
+  lambda=1.0      ratios dev=0.0  profile dev=0.0  power-sum dev=0.0  product dev=0.0
+  [OK] D1  lambda=1.0 : shape invariance (ratios+profile)             val=0.0 dev=0.0
+  [OK] D1  lambda=1.0 : power/product scaling law                     val=0.0 dev=0.0
+  lambda=2.0      ratios dev=0.0  profile dev=0.0  power-sum dev=0.0  product dev=0.0
+  [OK] D1  lambda=2.0 : shape invariance (ratios+profile)             val=0.0 dev=0.0
+  [OK] D1  lambda=2.0 : power/product scaling law                     val=0.0 dev=0.0
+  lambda=1.61803  ratios dev=2.254e-131  profile dev=7.044e-133  power-sum dev=1.592e-131  product dev=1.639e-131
+  [OK] D1  lambda=1.61803 : shape invariance (ratios+profile)         val=2.254145170357846e-131 dev=2.2541e-131
+  [OK] D1  lambda=1.61803 : power/product scaling law                 val=1.639378305714797e-131 dev=1.6394e-131
+  lambda=1.001    ratios dev=2.254e-131  profile dev=7.044e-133  power-sum dev=2.082e-131  product dev=1.639e-131
+  [OK] D1  lambda=1.001 : shape invariance (ratios+profile)           val=2.254145170357846e-131 dev=2.2541e-131
+  [OK] D1  lambda=1.001 : power/product scaling law                   val=2.082181552599023e-131 dev=2.0822e-131
+  => every zero-derived constraint is homogeneous: lambda cancels.  The system has a flat direction.
+
+[D2] dof bookkeeping (arithmetic, not a restatement)
+  [OK] D2  coefficients(89) - roots(88) - monic(1) = 0 free shape parameters val=0.0 dev=0.0
+  [OK] D2  adding the physical normalisation (-1) leaves exactly 1 free parameter val=1.0 dev=0.0
+  [OK] D2  total dof of the mass operator = 1 = O212 dof=1 (CITED, not re-derived) val=1.0 dev=0.0
+
+[D3] positive identity: M0 = tr(mhat)/tr(L) = sum_n m_n / 90
+  [OK] D3  sum_n m_n / sum_n gamma_n = M0 (trace normalisation)       val=27.9009145112 dev=0.0
+  [OK] D3  sum_n m_n = 90*M0                                          val=2511.082306008 dev=0.0
+  [OK] D3  M0 = m_22/2 (centre mode gamma_22=2 fixes the anchor)      val=27.9009145112 dev=0.0
+  sum_n m_n = 2511.082306008 MeV ; m_22 = 55.8018290224 MeV
+  => M0 is the TRACE NORMALISATION of the mass operator.  One measured mode determines it;
+     nothing in the zero set does.
+
+[D4] M0-blindness ledger: does any identity used by this record contain M0?
+    I1 Chebyshev product identity                  2(T_N(u/2)-1) = prod(u-2cos)               M0-free
+    I2 P(x) = det(xI-L) = 2(T_88(x/2-1)-1)         charpoly of an integer matrix              M0-free
+    I4 zero products                               Pi gamma = N_d ; 4N_d ; N^2                M0-free
+    I5 |Z(1)|^2 = 176                              phase-object modulus                       M0-free
+    I6 moment closed form                          4^m/2 + N_d*C(2m,m)                        M0-free
+    I7 moment GF                                   1/(2(1-4w)) + N_d/sqrt(1-4w) - 1/2         M0-free
+    I8 Lucas ladder                                P(2+-L_m) = L_{88m}-2                      M0-free
+    I9 exact forced values                         P(1)=-3 ; P(phi^2)=-(2+phi)                M0-free
+    I10 trace normalisation                        M0 = tr(mhat)/tr(L)                        CONTAINS M0
+
+[D5] relation to upstream closures (cited, NOT re-derived)
+  M8 docs/06 : single-chain determinant ceiling 1/det(1+K) = 10^-18.740 vs mu = 10^-20.641
+  M8 docs/08 : 'structure is immune to mu' (8/8 blocks carry no mass unit) -- CITES this record's D1
+  M8 docs/10 : pure-count family (14,442 values) 0 hits at 0.1%/0.5%/1%
+  M25 adds  : the flat direction is identified with ONE coefficient of the zero object
+             (its leading/scale coefficient), and the intrinsic value set is bounded by B=4.
+  (documentation only -- no check is attached here, since recomputing an M8-closed route
+   would violate the 禁區 'M8 三路已封'; the citation is traced in docs/05 §D and docs/04 §5)
+
+====================================================================================================
+RESULT: 17/17 PASS  (FAIL=0)
+json -> data/04_scale_theorem.json

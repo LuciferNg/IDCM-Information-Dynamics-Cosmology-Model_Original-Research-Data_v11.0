@@ -1,0 +1,129 @@
+====================================================================================================
+M25 scripts/03 — forced evaluation points   (dps = 130)
+
+[C1] BAND BOUND: |P(x)| <= B = 4 for all x in [0,4]  (deductive)
+  dense scan (200001 pts) : min P = -3.999999999989 at x=0.979460 ; max P = 0.000000000000 at x=0.000000
+  [OK] C1  |T_88(y)| <= 1 on a 2001-point grid of y in [-1,1]           val=1.0 dev=0.0
+  => P = 2(T_88(y)-1) maps y in [-1,1] onto [-4,0]; reachable magnitudes are bounded by B
+
+[C3] P's own extrema (critical points) take EXACTLY the values -B and 0
+  odd-k (-4) count = 44 / 44 ; even-k (0) count = 43 / 44
+  [OK] C3  hop amplitude between zeros = B = 4 (the |P| maximum)        val=4.0 dev=0.0
+
+[C2] forced in-band points: r in Q∩[0,1] with q <= 12  =>  P = 2(cos(88 r pi)-1)
+  [OK] C2  P(2+2cos(r pi)) = 2(cos(88 r pi)-1) over 47 rationals (q<=12) val=7.12309873833079e-129 dev=7.1231e-129
+  [OK] C2  every forced in-band value lies in [-B,0]                    val=1.0 dev=0.0
+  forced-value set (first 12 rows):
+    r=0      x=4.0                P=0.0            ZERO
+    r=1/12   x=3.93185165258      P=-3.0           
+    r=1/11   x=3.91898594723      P=0.0            ZERO
+    r=1/10   x=3.90211303259      P=-3.618034      
+    r=1/9    x=3.87938524157      P=-0.46791111    
+    r=1/8    x=3.84775906502      P=-4.0           ZERO
+    r=1/7    x=3.8019377358       P=-2.4450419     
+    r=1/6    x=3.73205080757      P=-3.0           
+    r=2/11   x=3.68250706566      P=0.0            ZERO
+    r=1/5    x=3.61803398875      P=-1.381966      
+    r=2/9    x=3.53208888624      P=-1.6527036     
+    r=1/4    x=3.41421356237      P=0.0            ZERO
+  => in-band forced values are exactly the 88-fold Chebyshev images of rational angles: [-4,0] only
+
+[C4] out-of-band structural ladder  U-set (frozen in docs/00 §2)
+  |U| before dedupe = 58 ; after = 53
+  [OK] C4  ladder identity P(2+u+1/u) = u^88+u^-88-2 over all |U|       val=3.29627831718805e-129 dev=3.2963e-129
+  ladder dex table (u-name : x : dex P):
+    phi^1   u=1.618033988749895 x=4.2360679774998  dex=18.39091234
+    int2    u=2.0              x=4.5              dex=26.49063962
+    phi^2   u=2.618033988749895 x=5.0              dex=36.78182468
+    int3    u=3.0              x=5.3333333333333  dex=41.98667042
+    int4    u=4.0              x=6.25             dex=52.98127924
+    phi^3   u=4.23606797749979 x=6.4721359549996  dex=55.17273703
+    int5    u=5.0              x=7.2              dex=61.50936038
+    int6    u=6.0              x=8.1666666666667  dex=68.47731003
+    phi^4   u=6.854101966249685 x=9.0              dex=73.56364937
+    int7    u=7.0              x=9.1428571428571  dex=74.36862752
+    int8    u=8.0              x=10.125           dex=79.47191886
+    int9    u=9.0              x=11.111111111111  dex=83.97334083
+    int10   u=10.0             x=12.1             dex=88.0      
+    int11   u=11.0             x=13.090909090909  dex=91.64255629
+    phi^5   u=11.09016994374947 x=13.180339887499  dex=91.95456171
+    int12   u=12.0             x=14.083333333333  dex=94.96794965
+    int13   u=13.0             x=15.076923076923  dex=98.027015 
+    int14   u=14.0             x=16.071428571429  dex=100.8592671
+    int15   u=15.0             x=17.066666666667  dex=103.4960308
+    int16   u=16.0             x=18.0625          dex=105.9625585
+    int17   u=17.0             x=19.058823529412  dex=108.2795051
+    phi^6   u=17.94427190999916 x=20.0             dex=110.3454741
+    int18   u=18.0             x=20.055555555556  dex=110.4639804
+    int19   u=19.0             x=21.052631578947  dex=112.5303169
+    int20   u=20.0             x=22.05            dex=114.4906396
+    L7      u=29.0             x=31.034482758621  dex=128.6910238
+    phi^7   u=29.03444185374863 x=31.068883707497  dex=128.7363864
+    phi^8   u=46.97871376374779 x=49.0             dex=147.1272987
+    L8      u=47.0             x=49.021276595745  dex=147.1446115
+    L9      u=76.0             x=78.013157894737  dex=165.5115961
+    phi^9   u=76.01315561749642 x=78.026311234993  dex=165.5182111
+    phi^10  u=122.9918693812442 x=125.0            dex=183.9091234
+    L10     u=123.0            x=125.0081300813   dex=183.9116498
+    L11     u=199.0            x=201.00502512563  dex=202.2990707
+    phi^11  u=199.0050249987406 x=201.01004999748  dex=202.3000358
+    phi^12  u=321.9968943799849 x=324.0            dex=220.6909481
+    L12     u=322.0            x=324.00310559006  dex=220.6913167
+    L13     u=521.0            x=523.0019193858   dex=239.0817197
+    phi^13  u=521.0019193787255 x=523.00383875745  dex=239.0818604
+    phi^14  u=842.9988137587104 x=845.0            dex=257.4727728
+    L14     u=843.0            x=845.00118623962  dex=257.4728266
+    L15     u=1364.0           x=1366.0007331378  dex=275.8636646
+    phi^15  u=1364.000733137436 x=1366.0014662749  dex=275.8636851
+    phi^16  u=2206.999546896146 x=2209.0           dex=294.2545975
+    L16     u=2207.0           x=2209.0004531038  dex=294.2546053
+    L17     u=3571.0           x=3573.0002800336  dex=312.6455068
+    phi^17  u=3571.000280033582 x=3573.0005600672  dex=312.6455098
+    phi^18  u=5777.999826929728 x=5780.0           dex=331.0364222
+    L18     u=5778.0           x=5780.0001730703  dex=331.0364233
+    L19     u=9349.0           x=9351.0001069633  dex=349.4273341
+    phi^19  u=9349.00010696331 x=9351.0002139266  dex=349.4273345
+    phi^20  u=15126.99993389304 x=15129.0          dex=367.8182468
+    L20     u=15127.0          x=15129.000066107  dex=367.818247
+
+  nearest structural rung per target (dex):
+    T1 M_Pl/M0             dex=20.641058  nearest rung=18.390912  gap=2.25015 dex
+    T2 N_O38               dex=40.255731  nearest rung=41.98667   gap=1.73094 dex
+    T3a M0/E_kchain        dex=9.8370642  nearest rung=18.390912  gap=8.55385 dex
+    T3b M0/E_kchain(M8)    dex=9.8073325  nearest rung=18.390912  gap=8.58358 dex
+
+[C5] ad-hoc A-class 11 points (frozen verbatim from 01_problem_record)
+    x=1        x=1.0            P=-3.0                         |P|=3.0            in-band
+    x=-1       x=-1.0           P=6.05096560055e+36            |P|=6.050965601e+36 OUT
+    x=phi      x=1.618033989    P=-2.72019547637               |P|=2.720195476    in-band
+    x=-phi     x=-1.618033989   P=6.60668152244e+45            |P|=6.606681522e+45 OUT
+    x=1/phi    x=0.6180339887   P=-2.80384438775               |P|=2.803844388    in-band
+    x=phi^2    x=2.618033989    P=-3.61803398875               |P|=3.618033989    in-band
+    x=1/phi^2  x=0.3819660113   P=-1.38196601125               |P|=1.381966011    in-band
+    x=2        x=2.0            P=0.0                          |P|=0.0            in-band
+    x=1/2      x=0.5            P=-0.562454372789              |P|=0.5624543728   in-band
+    x=i        x=1j             P=(-9.73739203681e+27 - 3.01257651469e+27j) |P|=1.019276316e+28 OUT
+    x=pi       x=3.141592654    P=-3.99742425479               |P|=3.997424255    in-band
+
+  closest structural approach to each target (|P|/T or T/|P|):
+    T1 M_Pl/M0             closest=C:phi^1      |P|=2.459871054e+18  dex gap=2.25015
+    T2 N_O38               closest=C:int3       |P|=9.697737298e+41  dex gap=1.73094
+    T3a M0/E_kchain        closest=C:phi^1      |P|=2.459871054e+18  dex gap=8.55385
+    T3b M0/E_kchain(M8)    closest=C:phi^1      |P|=2.459871054e+18  dex gap=8.58358
+
+[C6] inverse geometry readout: the x at which the zero object would equal each target
+    T1 M_Pl/M0             x* = 4.29885547814564       (band top 4, excess 0.298855)
+    T2 N_O38               x* = 5.215934612033451      (band top 4, excess 1.21593)
+    T3a M0/E_kchain        x* = 4.066618285360183      (band top 4, excess 0.0666183)
+    T3b M0/E_kchain(M8)    x* = 4.066213993285862      (band top 4, excess 0.066214)
+  NOTE: these x* are a READOUT of where the target sits, never used to select a point (O136).
+
+[C7] power / null statement
+  comparisons = 256 ; ladder dex span = 349.427 ; per-pair null hit prob ~ 6.364e-7
+  => expected random hits < 1e-3 : the scan had almost NO chance of hitting anything,
+     so 0 hits is a WEAK negative for the ladder as a whole.  The usable statements are:
+     (i) the BAND BOUND (deductive, C1) and (ii) the RUNG GAPS (C4, >= 1 dex).
+
+====================================================================================================
+RESULT: 13/13 PASS  (FAIL=0)
+json -> data/03_forced_points.json

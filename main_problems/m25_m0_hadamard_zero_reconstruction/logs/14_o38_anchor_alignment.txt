@@ -1,0 +1,19 @@
+====================================================================================================
+M25 scripts/14 — O38 anchor alignment (read-only)   (dps = 80)
+  [OK] P1a  N_O38 = M0 / (hbar*omega_ring) recomputed from raw values          val=1.80188157487296e+40 dev=0.0
+  [OK] P1b  agreement with O38's reported N_O38 at input precision (<=1e-6)    val=4.21635212694393e-7 dev=4.2164e-7
+  [OK] P1c  hbar*omega_ring from hbar x omega_ring agrees with docs/19 (<=1e-4) val=1.1208962768922e-6 dev=1.1209e-6
+  [OK] P2e  M0/M_Pl agrees with M30's independently computed mu at input precision (<=1e-6) val=8.74944151188153e-8 dev=8.7494e-8
+  [OK] P2a  F_e = M0/m_e reproduced from mu                                    val=1.48283884943475e-80 dev=1.4828e-80
+  [OK] P2b  f_p^-1 = m_p/M0 reproduced from mu                                 val=1.40442600526555e-80 dev=1.4044e-80
+  [OK] P2c  M_Pl/M0 reproduced from mu                                         val=1.42214136629422e-80 dev=1.4221e-80
+  [OK] P2d  d(ln gap)/d(mu) = (+1, -1, -1) => rank of the gap system is 1      val=1.0 dev=0.0
+  [OK] P3a  5 spectral invariants unchanged under M0 -> lambda*M0              val=1.4100703784025e-80 dev=1.4101e-80
+  [OK] P3b  yet mu shifts by exactly ln(lambda): identical spectrum invariants, different mu val=9.48797814890747e-81 dev=9.488e-81
+  [OK] P3c  conclusion: mu's only possible source is the single dimensionful anchor (O212 dof = 1) val=1.0 dev=0.0
+  [OK] P3d  every rational/integer combination of gamma is 0-homogeneous => layer 2 is NOT independent val=5.88638350230932e-81 dev=5.8864e-81
+  [OK] P3e  immunity is graded by homogeneity degree d: only d = 0 survives M0 -> lambda*M0 val=1.0 dev=0.0
+
+====================================================================================================
+RESULT: 13/13 PASS  (FAIL=0)
+json -> data/14_o38_anchor_alignment.json

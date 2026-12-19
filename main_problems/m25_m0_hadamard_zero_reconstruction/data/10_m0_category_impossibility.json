@@ -1,0 +1,122 @@
+{
+  "script": "scripts/10_m0_category_impossibility.py",
+  "pass": 10,
+  "fail": 0,
+  "total": 10,
+  "checks": [
+    {
+      "tag": "E1",
+      "name": "9 dimensionless invariants invariant under M0 -> lambda*M0 (36 cases)",
+      "ok": true,
+      "value": "1.410070378402500408293e-80",
+      "target": "0.0",
+      "note": "dev 0 at dps 80"
+    },
+    {
+      "tag": "E2",
+      "name": "dI/dln(M0) = 0 for all 9 invariants (central difference)",
+      "ok": true,
+      "value": "4.216879177292209289739e-61",
+      "target": "0.0",
+      "note": "no invariant carries M0 information"
+    },
+    {
+      "tag": "E3",
+      "name": "dimensionful quantities scale exactly (degree 1 / 44 / 1)",
+      "ok": true,
+      "value": "3.0",
+      "target": "3.0",
+      "note": "sum_m=1, prod_m=44, m_22=1 -> a scale is REQUIRED, not derivable"
+    },
+    {
+      "tag": "E4",
+      "name": "any single m_n (44 choices) gives the SAME M0 (spread = 0)",
+      "ok": true,
+      "value": "6.747006683667534863583e-80",
+      "target": "0.0",
+      "note": "exactly one dimensionful input closes the scale"
+    },
+    {
+      "tag": "E5a",
+      "name": "distinct scales give 44/44 distinct masses",
+      "ok": true,
+      "value": "44.0",
+      "target": "44.0",
+      "note": "spectra differ pointwise"
+    },
+    {
+      "tag": "E5b",
+      "name": "yet their invariant vectors coincide (kernel = 1 dim)",
+      "ok": true,
+      "value": "7.050351892012502041465e-81",
+      "target": "0.0",
+      "note": "reconstruction map has exactly a 1-dimensional kernel"
+    },
+    {
+      "tag": "E6",
+      "name": "operator-level dof = 0 (89 - 88 - 1)",
+      "ok": true,
+      "value": "0.0",
+      "target": "0.0",
+      "note": "mass level adds exactly +1 (normalisation) = the anchor"
+    },
+    {
+      "tag": "E6b",
+      "name": "mass level dof = +1 (normalisation only)",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": "consistent with E4/E5: one number, no more"
+    },
+    {
+      "tag": "E7",
+      "name": "delta-m/m = delta-M0/M0 for all 44 modes (IN-7 co-propagation)",
+      "ok": true,
+      "value": "1.242853269855202043796e-81",
+      "target": "0.0",
+      "note": "delta carries zero shape information -> agrees with E1/E2"
+    },
+    {
+      "tag": "E8",
+      "name": "L spectrum = 2-2cos(2*pi*k/N) = 4sin^2(pi*k/N): no M0 anywhere",
+      "ok": true,
+      "value": "4.612211600163353910653e-81",
+      "target": "0.0",
+      "note": "counterfactual: M0 is a label on the mass functional, not an entry of the operator"
+    }
+  ],
+  "theorem": "(T) every dimensionless functional of {m_n = M0*gamma_n} is independent of M0 (kernel = 1 dim); (S) exactly one dimensionful input (any single m_n) determines M0, with zero variance across the 44 choices",
+  "verdict": "M0 is not reconstructible from the zero set **as a matter of category**, not because this route failed; the converse side is exact: one measured mass closes the scale with no residual freedom.",
+  "invariants_at_M0": {
+    "ratio_m1_m2": "0.25031889192375502912",
+    "ratio_m22_m44": "0.5",
+    "norm_second_moment": "0.033580246913580246914",
+    "norm_e2": "0.48320987654320987654",
+    "max_over_min": "784.96466444239119028",
+    "skew_like": "0.20330192098633793368",
+    "norm_log_product": "-0.5981090365247731816",
+    "cv": "0.69103608024294278827",
+    "entropy": "3.4912219013813061484"
+  },
+  "invariant_derivatives": {
+    "ratio_m1_m2": "2.63555e-62",
+    "ratio_m22_m44": "0.0",
+    "norm_second_moment": "6.58887e-63",
+    "norm_e2": "0.0",
+    "max_over_min": "0.0",
+    "skew_like": "3.95332e-62",
+    "norm_log_product": "4.21688e-61",
+    "cv": "0.0",
+    "entropy": "0.0"
+  },
+  "kernel_dim": 1,
+  "sufficient_inputs": 1,
+  "M0_MeV": "27.9009145112",
+  "provenance": "extends docs/04 T5 + docs/05 H2/H3 from 'this route fails' to 'no functional of the zero set can carry M0'; converse links to IN-7 (M1) multiplicative co-propagation",
+  "own_checks": {
+    "script": "scripts/10_m0_category_impossibility.py",
+    "n_pass": 10,
+    "n_total": 10,
+    "n_fail": 0
+  }
+}

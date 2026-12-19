@@ -1,0 +1,301 @@
+{
+  "script": "scripts/07_audit_verify.py",
+  "result_line": "RESULT: 34/34 PASS  (FAIL=0)",
+  "pass": 34,
+  "fail": 0,
+  "total": 34,
+  "checks": [
+    {
+      "tag": "A1",
+      "name": "every numbered script listed in docs/06 manifest",
+      "ok": true,
+      "note": "missing=[]"
+    },
+    {
+      "tag": "A1",
+      "name": "oneoff probes archived and listed (2)",
+      "ok": true,
+      "note": "probes=['m25_probe.py', 'm25_probe2.py']"
+    },
+    {
+      "tag": "A2",
+      "name": "every scripts/NN_*.py reference resolves",
+      "ok": true,
+      "note": "[]"
+    },
+    {
+      "tag": "A5",
+      "name": "every explicit docs/data/logs NN reference resolves",
+      "ok": true,
+      "note": "[]"
+    },
+    {
+      "tag": "A3",
+      "name": "every data JSON is referenced by a doc (self excluded)",
+      "ok": true,
+      "note": "unref=[]"
+    },
+    {
+      "tag": "A4",
+      "name": "all data logs match own_checks and are FAIL=0",
+      "ok": true,
+      "note": "[]"
+    },
+    {
+      "tag": "A4",
+      "name": "every non-audit script has a log",
+      "ok": true,
+      "note": "nol=[]"
+    },
+    {
+      "tag": "A6",
+      "name": "final_result states ledger 331",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "tag": "A6",
+      "name": "README states ledger 331",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "tag": "A6",
+      "name": "01_problem_record states ledger 331",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "tag": "A6",
+      "name": "final_result points at the audit artefact",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "tag": "A6",
+      "name": "README points at the audit artefact",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "tag": "A6",
+      "name": "SESSION_START points at the audit artefact",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "tag": "A6",
+      "name": "01_problem_record points at the audit artefact",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "tag": "A7",
+      "name": "final_result's old 216 watermark is marked historical",
+      "ok": true,
+      "note": "216 present=True"
+    },
+    {
+      "tag": "A8",
+      "name": "01_zero_object.md quotes 44 and value recomputes",
+      "ok": true,
+      "note": "dev=1.095e-58"
+    },
+    {
+      "tag": "A8",
+      "name": "01_zero_object.md quotes 176 and value recomputes",
+      "ok": true,
+      "note": "dev=0.0"
+    },
+    {
+      "tag": "A8",
+      "name": "01_zero_object.md quotes 7744 and value recomputes",
+      "ok": true,
+      "note": "dev=1.02e-55"
+    },
+    {
+      "tag": "A8",
+      "name": "02_moment_ladder.md quotes 912 and value recomputes",
+      "ok": true,
+      "note": "dev=7.965e-59"
+    },
+    {
+      "tag": "A8",
+      "name": "02_moment_ladder.md quotes 3208 and value recomputes",
+      "ok": true,
+      "note": "dev=3.186e-58"
+    },
+    {
+      "tag": "A8",
+      "name": "02_moment_ladder.md quotes 11600 and value recomputes",
+      "ok": true,
+      "note": "dev=1.274e-57"
+    },
+    {
+      "tag": "A8",
+      "name": "L_176 - 2 recomputes to the 37-digit integer quoted in docs/01",
+      "ok": true,
+      "note": "digits=37"
+    },
+    {
+      "tag": "A9",
+      "name": "all non-audit scripts report FAIL=0 in their own logs",
+      "ok": true,
+      "note": "{}"
+    },
+    {
+      "tag": "A9",
+      "name": "docs/05 verdict row for H1 is ✅ and for H2/H3 is 🔴",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "tag": "A9",
+      "name": "docs/03 quotes the null hit-rate exactly as stored in data/03",
+      "ok": true,
+      "note": "data=6.36352e-7"
+    },
+    {
+      "tag": "A10",
+      "name": "final_result keeps literal '標度定理 M25-T5' (M30 dependency)",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "tag": "A10",
+      "name": "final_result keeps literal '1.73 dex' (M30 dependency)",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "tag": "A10",
+      "name": "final_result keeps literal 'Σ_n m_n / 90' (M30 dependency)",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "tag": "A10",
+      "name": "final_result keeps literal 'm_22/2' (M30 dependency)",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "tag": "H1",
+      "name": "no /tmp path in scripts (audit excluded)",
+      "ok": true,
+      "note": "[]"
+    },
+    {
+      "tag": "H2",
+      "name": "no literal True passed to chk()",
+      "ok": true,
+      "note": "[]"
+    },
+    {
+      "tag": "H3",
+      "name": "no U+FFFD in any doc",
+      "ok": true,
+      "note": "[]"
+    },
+    {
+      "tag": "H4",
+      "name": "every md has an even number of ``` fences",
+      "ok": true,
+      "note": "[]"
+    },
+    {
+      "tag": "T",
+      "name": "zero numeric orphans (allowlist: 1 documented)",
+      "ok": true,
+      "note": ""
+    }
+  ],
+  "ledger": {
+    "00": [
+      44,
+      44,
+      0
+    ],
+    "01": [
+      36,
+      36,
+      0
+    ],
+    "02": [
+      31,
+      31,
+      0
+    ],
+    "03": [
+      13,
+      13,
+      0
+    ],
+    "04": [
+      17,
+      17,
+      0
+    ],
+    "05": [
+      38,
+      38,
+      0
+    ],
+    "06": [
+      39,
+      39,
+      0
+    ],
+    "08": [
+      26,
+      26,
+      0
+    ],
+    "09": [
+      10,
+      10,
+      0
+    ],
+    "10": [
+      10,
+      10,
+      0
+    ],
+    "11": [
+      13,
+      13,
+      0
+    ],
+    "12": [
+      12,
+      12,
+      0
+    ],
+    "13": [
+      18,
+      18,
+      0
+    ],
+    "14": [
+      13,
+      13,
+      0
+    ],
+    "15": [
+      11,
+      11,
+      0
+    ]
+  },
+  "trace_tokens": 138,
+  "trace_orphans": {},
+  "trace_allow": {
+    "01_problem_record.md :: 41.9936": "frozen §二 diagnostic ratio (original text not editable); recomputed at scripts/00 P12 = 41.99357669862678"
+  },
+  "own_checks": {
+    "script": "scripts/07_audit_verify.py",
+    "n_pass": 34,
+    "n_total": 34,
+    "n_fail": 0
+  }
+}

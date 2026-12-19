@@ -1,0 +1,113 @@
+{
+  "script": "scripts/15_sector_moment_closed_form.py",
+  "pass": 11,
+  "fail": 0,
+  "total": 11,
+  "checks": [
+    {
+      "tag": "L1",
+      "name": "p_k^(+-) = N_d*C(2k,k) +- N*C(2k,k-N_d) exact for k = 1..87",
+      "ok": true,
+      "value": "87.0",
+      "target": "87.0",
+      "note": "87 exact integer identities, both sectors"
+    },
+    {
+      "tag": "L2",
+      "name": "at k = N_d the correction is exactly +-N (>=88) and delta = 2N",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": "correction = 88 ; delta = 176"
+    },
+    {
+      "tag": "L3",
+      "name": "first failure at k = 2N_d = 88, deviation = +N in BOTH sectors",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": "even dev = 88 ; odd dev = 88 (both +N -- the rule under-counts both sectors)"
+    },
+    {
+      "tag": "L4",
+      "name": "sector sum = 2N_d*C(2k,k) = S_k^(88) for k <= 87",
+      "ok": true,
+      "value": "87.0",
+      "target": "87.0",
+      "note": "agrees with docs/02's 88-mode ladder"
+    },
+    {
+      "tag": "L4b",
+      "name": "at k = 88 the ladder picks up +2N (docs/02 boundary term)",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": "sum(88) = 2N_d*C(176,88) + 176"
+    },
+    {
+      "tag": "L5",
+      "name": "delta_k = 2N*C(2k, k-N_d) for k = 1..87",
+      "ok": true,
+      "value": "87.0",
+      "target": "87.0",
+      "note": "the split term is a shifted central binomial"
+    },
+    {
+      "tag": "L6",
+      "name": "delta_k = 0 for every k < N_d (degeneracy window)",
+      "ok": true,
+      "value": "43.0",
+      "target": "43.0",
+      "note": "matches docs/13 J11a"
+    },
+    {
+      "tag": "L7",
+      "name": "after the boundary the correction grows strictly (k = 89..95)",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": "dev range = 15664 .. 139562741609280"
+    },
+    {
+      "tag": "L8",
+      "name": "docs/02's 'm <= 87' bound is now DERIVED (Chebyshev-Gauss exactness 2n-1, n = N_d)",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": "the bound is 2N_d - 1, not an empirical observation"
+    },
+    {
+      "tag": "L9",
+      "name": "consistent with docs/13 J11 (k <= 43 sectors agree)",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": "subset of L6"
+    },
+    {
+      "tag": "L10",
+      "name": "consistent with docs/02's 88-mode closed form on the exact window",
+      "ok": true,
+      "value": "1.0",
+      "target": "1.0",
+      "note": "2N_d = 88 = N"
+    }
+  ],
+  "theorem": "p_k^(+-) = N_d*C(2k,k) +- N*C(2k,k-N_d) for k = 1..2N_d-1 = 87; delta_k = 2N*C(2k,k-N_d), vanishing for k < N_d; first failure at k = 2N_d = 88 with dev = +-N",
+  "boundary": {
+    "split_index": 44,
+    "exactness_bound": 87,
+    "first_failure": 88,
+    "deviation_at_failure_both_sectors": 88,
+    "deviation_k89": "15664",
+    "deviation_k95": "139562741609280"
+  },
+  "mechanism": "Q-2 and Q+2 differ only in the constant term -> Newton's k-th identity reads a_k -> degeneracy for k < 44 and a jump of N_d*4 = 2N at k = 44; the 44-node equal-weight rule is a Chebyshev-Gauss quadrature, exact to degree 2n-1 = 87",
+  "provenance": "extends docs/13 (M25-T8) and gives docs/02's 'm <= 87' bound a structural reason",
+  "own_checks": {
+    "script": "scripts/15_sector_moment_closed_form.py",
+    "n_pass": 11,
+    "n_total": 11,
+    "n_fail": 0
+  }
+}

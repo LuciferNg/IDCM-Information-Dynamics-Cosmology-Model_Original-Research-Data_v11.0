@@ -1,0 +1,295 @@
+{
+  "script": "scripts/05_audit_independent.py",
+  "route_pairs": {
+    "P(x)": "explicit integer Laplacian determinant vs Chebyshev closed form",
+    "moment ladder": "numeric diagonalisation vs root-of-unity closed form",
+    "zero product": "sine product identity vs gamma product",
+    "forced points": "product form vs Chebyshev form"
+  },
+  "pass": 38,
+  "fail": 0,
+  "total": 38,
+  "checks": [
+    {
+      "tag": "E1",
+      "name": "L is a Laplacian (every row sums to 0)",
+      "ok": 1,
+      "value": 0,
+      "target": 0
+    },
+    {
+      "tag": "E1",
+      "name": "exact det(0*I - L) = 0",
+      "ok": true,
+      "value": "0.0",
+      "target": "0.0"
+    },
+    {
+      "tag": "E1",
+      "name": "exact det(1*I - L) = -3",
+      "ok": true,
+      "value": "-3.0",
+      "target": "-3.0"
+    },
+    {
+      "tag": "E1",
+      "name": "exact det(2*I - L) = 0",
+      "ok": true,
+      "value": "0.0",
+      "target": "0.0"
+    },
+    {
+      "tag": "E1",
+      "name": "exact det(3*I - L) = -3",
+      "ok": true,
+      "value": "-3.0",
+      "target": "-3.0"
+    },
+    {
+      "tag": "E1",
+      "name": "exact det(4*I - L) = 0",
+      "ok": true,
+      "value": "0.0",
+      "target": "0.0"
+    },
+    {
+      "tag": "E1",
+      "name": "exact det(-1*I - L) = L_176 - 2",
+      "ok": true,
+      "value": "6.050965600552329018623e+36",
+      "target": "6.050965600552329018623e+36"
+    },
+    {
+      "tag": "E1",
+      "name": "det(-1*I - L) is an integer (Z[x] confirmation)",
+      "ok": 1,
+      "value": 1,
+      "target": 1
+    },
+    {
+      "tag": "E1",
+      "name": "exact det(5*I - L) = L_176 - 2",
+      "ok": true,
+      "value": "6.050965600552329018623e+36",
+      "target": "6.050965600552329018623e+36"
+    },
+    {
+      "tag": "E1",
+      "name": "det(5*I - L) is an integer (Z[x] confirmation)",
+      "ok": 1,
+      "value": 1,
+      "target": 1
+    },
+    {
+      "tag": "E1",
+      "name": "P(-1) = P(5) (evenness of T_88 in y)",
+      "ok": true,
+      "value": "6.050965600552329018623e+36",
+      "target": "6.050965600552329018623e+36"
+    },
+    {
+      "tag": "E2",
+      "name": "numeric spectrum min = 0",
+      "ok": 1,
+      "value": -7.073999322628921e-16,
+      "target": 0.0
+    },
+    {
+      "tag": "E2",
+      "name": "numeric spectrum max = B = 4",
+      "ok": 1,
+      "value": 3.9999999999999996,
+      "target": 4.0
+    },
+    {
+      "tag": "E2",
+      "name": "numeric sum over 88 eigenvalues lambda^1 = 88*C(2m,m) = 176",
+      "ok": true,
+      "value": "176.0",
+      "target": "176.0"
+    },
+    {
+      "tag": "E2",
+      "name": "numeric sum over 88 eigenvalues lambda^2 = 88*C(2m,m) = 528",
+      "ok": true,
+      "value": "528.0",
+      "target": "528.0"
+    },
+    {
+      "tag": "E2",
+      "name": "numeric sum over 88 eigenvalues lambda^3 = 88*C(2m,m) = 1760",
+      "ok": true,
+      "value": "1759.999999999999545253",
+      "target": "1760.0"
+    },
+    {
+      "tag": "E2",
+      "name": "numeric sum over 88 eigenvalues lambda^4 = 88*C(2m,m) = 6160",
+      "ok": true,
+      "value": "6159.999999999998181011",
+      "target": "6160.0"
+    },
+    {
+      "tag": "E2",
+      "name": "numeric sum over 88 eigenvalues lambda^5 = 88*C(2m,m) = 22176",
+      "ok": true,
+      "value": "22175.99999999999272404",
+      "target": "22176.0"
+    },
+    {
+      "tag": "E2",
+      "name": "numeric sum over 88 eigenvalues lambda^6 = 88*C(2m,m) = 81312",
+      "ok": true,
+      "value": "81311.99999999997089617",
+      "target": "81312.0"
+    },
+    {
+      "tag": "E3",
+      "name": "Pi_{1..43} sin(pi k/88) = sqrt(88/2^87)",
+      "ok": true,
+      "value": "7.541131686492462561352e-13",
+      "target": "7.541131686492462561352e-13"
+    },
+    {
+      "tag": "E3",
+      "name": "4^43 * (Pi sin)^2 = N_d = 44",
+      "ok": true,
+      "value": "44.0",
+      "target": "44.0"
+    },
+    {
+      "tag": "E3",
+      "name": "classical identity at N=3",
+      "ok": true,
+      "value": "0.75",
+      "target": "0.75"
+    },
+    {
+      "tag": "E3",
+      "name": "classical identity at N=4",
+      "ok": true,
+      "value": "0.5",
+      "target": "0.5"
+    },
+    {
+      "tag": "E3",
+      "name": "classical identity at N=5",
+      "ok": true,
+      "value": "0.3125",
+      "target": "0.3125"
+    },
+    {
+      "tag": "E3",
+      "name": "classical identity at N=7",
+      "ok": true,
+      "value": "0.109375",
+      "target": "0.109375"
+    },
+    {
+      "tag": "E3",
+      "name": "classical identity at N=11",
+      "ok": true,
+      "value": "0.0107421875",
+      "target": "0.0107421875"
+    },
+    {
+      "tag": "E4",
+      "name": "product form = 2(cos(88 r pi)-1) at r=1/8",
+      "ok": true,
+      "value": "-4.0",
+      "target": "-4.0"
+    },
+    {
+      "tag": "E4",
+      "name": "product form = 2(cos(88 r pi)-1) at r=1/5",
+      "ok": true,
+      "value": "-1.381966011250105151795",
+      "target": "-1.381966011250105151795"
+    },
+    {
+      "tag": "E4",
+      "name": "product form = 2(cos(88 r pi)-1) at r=2/5",
+      "ok": true,
+      "value": "-3.618033988749894848205",
+      "target": "-3.618033988749894848205"
+    },
+    {
+      "tag": "E4",
+      "name": "product form = 2(cos(88 r pi)-1) at r=1/3",
+      "ok": true,
+      "value": "-3.0",
+      "target": "-3.0"
+    },
+    {
+      "tag": "E4",
+      "name": "product form = 2(cos(88 r pi)-1) at r=1/2",
+      "ok": true,
+      "value": "7.574500932127588052969e-119",
+      "target": "0.0"
+    },
+    {
+      "tag": "E4",
+      "name": "product form = 2(cos(88 r pi)-1) at r=1/7",
+      "ok": true,
+      "value": "-2.445041867912628808578",
+      "target": "-2.445041867912628808578"
+    },
+    {
+      "tag": "E4",
+      "name": "product form = 2(cos(88 r pi)-1) at r=3/10",
+      "ok": true,
+      "value": "-1.381966011250105151795",
+      "target": "-1.381966011250105151795"
+    },
+    {
+      "tag": "E5",
+      "name": "data/00_reproduction_gate.json exists with fail=0",
+      "ok": 1,
+      "value": 1,
+      "target": 1
+    },
+    {
+      "tag": "E5",
+      "name": "data/01_zero_object.json exists with fail=0",
+      "ok": 1,
+      "value": 1,
+      "target": 1
+    },
+    {
+      "tag": "E5",
+      "name": "data/02_moment_ladder.json exists with fail=0",
+      "ok": 1,
+      "value": 1,
+      "target": 1
+    },
+    {
+      "tag": "E5",
+      "name": "data/03_forced_points.json exists with fail=0",
+      "ok": 1,
+      "value": 1,
+      "target": 1
+    },
+    {
+      "tag": "E5",
+      "name": "data/04_scale_theorem.json exists with fail=0",
+      "ok": 1,
+      "value": 1,
+      "target": 1
+    }
+  ],
+  "det_table": {
+    "0": "0",
+    "1": "-3",
+    "2": "0",
+    "3": "-3",
+    "4": "0",
+    "-1": "6050965600552329018623146299409643805",
+    "5": "6050965600552329018623146299409643805"
+  },
+  "own_checks": {
+    "script": "scripts/05_audit_independent.py",
+    "n_pass": 38,
+    "n_total": 38,
+    "n_fail": 0
+  }
+}

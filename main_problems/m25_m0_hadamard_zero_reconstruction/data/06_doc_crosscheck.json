@@ -1,0 +1,248 @@
+{
+  "script": "scripts/06_doc_crosscheck.py",
+  "pass": 39,
+  "fail": 0,
+  "total": 39,
+  "checks": [
+    {
+      "tag": "G1",
+      "name": "docs/01_zero_object.md -> scripts/01_zero_object.py (log banner 36/36)",
+      "ok": true,
+      "note": "doc=True scr=True log=True banner=True"
+    },
+    {
+      "tag": "G1",
+      "name": "docs/02_moment_ladder.md -> scripts/02_moment_ladder.py (log banner 31/31)",
+      "ok": true,
+      "note": "doc=True scr=True log=True banner=True"
+    },
+    {
+      "tag": "G1",
+      "name": "docs/03_forced_points.md -> scripts/03_forced_points.py (log banner 13/13)",
+      "ok": true,
+      "note": "doc=True scr=True log=True banner=True"
+    },
+    {
+      "tag": "G1",
+      "name": "docs/04_scale_theorem.md -> scripts/04_scale_theorem.py (log banner 17/17)",
+      "ok": true,
+      "note": "doc=True scr=True log=True banner=True"
+    },
+    {
+      "tag": "G1",
+      "name": "docs/05_audit_and_verdict.md -> scripts/05_audit_independent.py (log banner 38/38)",
+      "ok": true,
+      "note": "doc=True scr=True log=True banner=True"
+    },
+    {
+      "tag": "G2",
+      "name": "data/00_reproduction_gate.json pass=44 fail=0",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "tag": "G2",
+      "name": "data/01_zero_object.json pass=36 fail=0",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "tag": "G2",
+      "name": "data/02_moment_ladder.json pass=31 fail=0",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "tag": "G2",
+      "name": "data/03_forced_points.json pass=13 fail=0",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "tag": "G2",
+      "name": "data/04_scale_theorem.json pass=17 fail=0",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "tag": "G2",
+      "name": "data/05_audit_independent.json pass=38 fail=0",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "tag": "G3",
+      "name": "recompute 44",
+      "ok": true,
+      "note": "dev 1.214e-78"
+    },
+    {
+      "tag": "G3",
+      "name": "recompute 176",
+      "ok": true,
+      "note": "dev 0.0"
+    },
+    {
+      "tag": "G3",
+      "name": "recompute 7744",
+      "ok": true,
+      "note": "dev 1.062e-75"
+    },
+    {
+      "tag": "G3",
+      "name": "recompute 90",
+      "ok": true,
+      "note": "dev 0.0"
+    },
+    {
+      "tag": "G3",
+      "name": "recompute 272",
+      "ok": true,
+      "note": "dev 5.398e-79"
+    },
+    {
+      "tag": "G3",
+      "name": "recompute 912",
+      "ok": true,
+      "note": "dev 1.08e-78"
+    },
+    {
+      "tag": "G3",
+      "name": "recompute 3208",
+      "ok": true,
+      "note": "dev 4.318e-78"
+    },
+    {
+      "tag": "G3",
+      "name": "recompute 11600",
+      "ok": true,
+      "note": "dev 3.454e-77"
+    },
+    {
+      "tag": "G3",
+      "name": "L_176 - 2 recomputed digs (37 digits)",
+      "ok": true,
+      "note": "digits=37"
+    },
+    {
+      "tag": "G3",
+      "name": "01_zero_object.md contains '6050965600552329018623146299409643805'",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "tag": "G3",
+      "name": "01_zero_object.md contains '36/36'",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "tag": "G3",
+      "name": "02_moment_ladder.md contains '4^m/2 + N_d·C(2m,m)'",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "tag": "G3",
+      "name": "02_moment_ladder.md contains '31/31'",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "tag": "G3",
+      "name": "03_forced_points.md contains '13/13'",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "tag": "G3",
+      "name": "03_forced_points.md contains '6.36352e−7'",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "tag": "G3",
+      "name": "04_scale_theorem.md contains '2511.082306008'",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "tag": "G3",
+      "name": "04_scale_theorem.md contains '17/17'",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "tag": "G3",
+      "name": "05_audit_and_verdict.md contains '177 / 177'",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "tag": "G3",
+      "name": "05_audit_and_verdict.md contains '38/38'",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "tag": "G4",
+      "name": "all table blocks have consistent pipe counts",
+      "ok": true,
+      "note": "violations=0 []"
+    },
+    {
+      "tag": "G5",
+      "name": "01_zero_object.md cites 01_zero_object.py and has a verdict",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "tag": "G5",
+      "name": "02_moment_ladder.md cites 02_moment_ladder.py and has a verdict",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "tag": "G5",
+      "name": "03_forced_points.md cites 03_forced_points.py and has a verdict",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "tag": "G5",
+      "name": "04_scale_theorem.md cites 04_scale_theorem.py and has a verdict",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "tag": "G5",
+      "name": "05_audit_and_verdict.md cites 05_audit_independent.py and has a verdict",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "tag": "G6",
+      "name": "docs/00 keeps the original I7 line verbatim (frozen row untouched)",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "tag": "G6",
+      "name": "docs/00 has the append-only correction appendix (§8)",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "tag": "G6",
+      "name": "docs/00 lists three frozen point classes A/B/C",
+      "ok": true,
+      "note": ""
+    }
+  ],
+  "own_checks": {
+    "script": "scripts/06_doc_crosscheck.py",
+    "n_pass": 39,
+    "n_total": 39,
+    "n_fail": 0
+  }
+}
