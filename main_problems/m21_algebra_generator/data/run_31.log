@@ -1,0 +1,14 @@
+[PASS] E31.1 Hom_{GL₅}(Sym², Λ²) = 0（M39 之死因 (b)）  intertwiner 空間維數 = 0（未知數 = 10×15 = 150）
+[PASS] E31.2 End_{GL₅}(Sym²) = 1（純量；M39 之死因 (a) 之一）  commutant 維數 = 1
+[PASS] E31.3 End_{GL₅}(Λ²) = 1（純量；M39 之死因 (a) 之二）  commutant 維數 = 1
+[PASS] E31.4 dim Sym²ℂ⁵ = 15、dim Λ²ℂ⁵ = 10  15／10
+[PASS] E31.5 98 = Σ_{{i<j}} d_i d_j（A₅ 五 irrep；與 M39 之 Π 無關）  = 98
+[PASS] E31.6 36 = 9·4（m₄(Sym²V)·dim V₄；δ-free，與分次層無關）  9·4 = 36
+[PASS] E31.7a |A₅| = 60  60
+[PASS] E31.7b χ₅ 為 5 維 irrep（χ₅(e) = 5）  5
+[PASS] E31.7 End_{A₅}(Sym²V₅) 維數（>1 ⟹ A₅ 層仍有選擇自由度）  ⟨χ_Sym²,χ_Sym²⟩ = 6
+[PASS] E31.8 End_{A₅}(Λ²V₅) 維數  3
+[PASS] E31.9 Hom_{A₅}(Sym²V₅, Λ²V₅) 維數（GL 層為 0；A₅ 層可能 >0）  ⟨χ_Sym²,χ_Λ²⟩ = 1
+
+scripts/31 結果：11/11 PASS ｜ 0 FAIL
+JSON -> /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m21_algebra_generator/data/31_m39_equivariance_audit.json

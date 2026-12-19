@@ -67,6 +67,7 @@ PAIRS = [
     ("28", "28_character_decomposition.json"),
     ("29", "29_inbound_verify.json"),
     ("30", "30_m37_grading_audit.json"),
+    ("31", "31_m39_equivariance_audit.json"),
 ]
 
 print("=" * 78)
@@ -96,8 +97,8 @@ for num, jf in PAIRS:
         ck(f"A{num}  log 已解析（{p}P/{f_}F）", p + f_ > 0, f"{p}/{f_}")
 
 print(f"\n  合計：PASS = {tot_p} ｜ FAIL = {tot_f}")
-ck("TOT  合計水位（303 PASS / 7 FAIL，scripts 00–05 ＋ 07–08 ＋ 10–30；恆真行已轉 [LOG]）",
-   (tot_p, tot_f) == (303, 7), f"{tot_p}/{tot_f}")
+ck("TOT  合計水位（314 PASS / 7 FAIL，scripts 00–05 ＋ 07–08 ＋ 10–31；恆真行已轉 [LOG]）",
+   (tot_p, tot_f) == (314, 7), f"{tot_p}/{tot_f}")
 
 # 決定性重跑（byte-identical）
 print("\n── 決定性重跑（00–05，比對 stdout） ──")

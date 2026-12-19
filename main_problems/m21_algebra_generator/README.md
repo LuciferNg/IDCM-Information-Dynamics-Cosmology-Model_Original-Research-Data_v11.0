@@ -4,7 +4,7 @@
 
 🟡 **partial — 部分閉合**（2026-12-04；二十二輪：R1–R5 ／ M22 ／ audit ／ DA ／ M24 回執 ／ sector＋DF4 ／ BR3＋DF5 ／ AB2 預言 ／ AB3＋AB4 ／ 八步收尾 ／ P9.1 判別力）｜本 O 自身殘項 **4**
 （`h11 = 36` 維數缺口、h11/h21 算子身份、`N₂ = B²` 身份、`BR1` 只餘 count-level 約定）
-📎 交付：`scripts/00–30`（31 支）｜`docs/00–36`（37 份）｜`data/` 31 JSON ＋ 31 log｜五檔（含 `problem_start.md`）
+📎 交付：`scripts/00–31`（32 支）｜`docs/00–37`（38 份）｜`data/` 32 JSON ＋ 32 log｜五檔（含 `problem_start.md`）
 📎 第三輪 audit-verify：`scripts/09` **64 checks 全綠**（A 檔案／B 重跑／C 獨立重算 19／D 文檔 10×100%／E 斷鏈 0／F 表格／G 自查）
 📎 第四輪（`§十四 D` 三入口）：`DA1 🔴 vacuous`｜`DA2 🔴 真缺口（候選 4 條）`｜`DA3 🔴 粗標籤` ⟹ **D 段清空**
 
@@ -76,7 +76,7 @@
 第五輪（13）     ＋15 PASS（M24 回執核證 15/15）
 第四輪（10–12）  ＋15 PASS / ＋2 FAIL（DA1 8/8；DA2 3/4；DA3 4/5，FAIL = E2a／E3a 結論）
 第三輪  09 全鏈審計 64/64 PASS（段 B 含 NONDET 白名單）
-全鏈              **303 PASS / 7 FAIL**（第十五輪起只計實質閘）｜06 58/58｜09 **111/111**｜trace 孤兒 0
+全鏈              **314 PASS / 7 FAIL**（第十五輪起只計實質閘）｜06 59/59｜09 **113/113**｜trace 孤兒 0
 （7 FAIL 全屬預先寫死而被機核否證之假設）
 ```
 
@@ -139,7 +139,7 @@ gap = 38.612274 − 2.894296 = 35.717977 dex = 5.223686e35×   （「缺口」�
         ④ AB2 ⚫ 四軸全空｜⑤ 次數互斥定理（塊層 ∪ 群層，k ≤ 6）｜⑥ 跡不變 134 = N_d + Σγ、dof = 1
 殘留：  N6 🔴 blocked（M12 無 (p,q)）｜N7 🔴 no-go｜N9 🟡（v10 O211）｜N10 → M37｜跨層 functor → M39
 重開：  ① M37 分次判詞 ② M39 functor 生死 ③ O211 改判 ④ 98 之新免選擇讀法 ⑤ 2B 可定之算子陳述
-驗證：  scripts 31／docs 37／data 31｜303 PASS / 7 FAIL｜06 58/58｜09 111/111｜trace 孤兒 0
+驗證：  scripts 32／docs 38／data 32｜314 PASS / 7 FAIL｜06 59/59｜09 113/113｜trace 孤兒 0
 凍結後：除重開條件外不再 append；新結構一律新節（append-only）
 ```
 

@@ -273,7 +273,7 @@
         ④ AB2 ⚫ 四軸全空｜⑤ 次數互斥定理（塊層）｜⑥ 跡不變 134 = 44 + 90、dof = 1
 殘留    N6 🔴 blocked（M12 無 (p,q)）｜N7 🔴 no-go｜N9 🟡（O211 判權）｜N10 → M37｜跨層 functor → M39
 重開    ① M37 分次判詞 ② M39 functor 生死 ③ O211 改判 ④ 98 之新免選擇讀法 ⑤ 使 2B 可定之算子陳述
-驗證    scripts 31／docs 37／data 31｜鏈 303 PASS / 7 FAIL｜06 58/58｜09 111/111｜trace 孤兒 0
+驗證    scripts 32／docs 38／data 32｜鏈 314 PASS / 7 FAIL｜06 59/59｜09 113/113｜trace 孤兒 0
 凍結    除重開條件外不再 append；新結構一律新節（append-only）
 ```
 

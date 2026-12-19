@@ -143,7 +143,7 @@ Q4 Ω 3:16:41 不可 A₅-等變落 60 格 ✅（|R| = 23 不含 ∅；M22 報 2
 ## 交付層
 
 ```
-scripts/ 00–30（31 支）｜data/ 31 JSON ＋ 31 log｜docs/ 00–36（37 份）｜五檔（含 problem_start.md）
+scripts/ 00–31（32 支）｜data/ 32 JSON ＋ 32 log｜docs/ 00–37（38 份）｜五檔（含 problem_start.md）
 register：progress M21 verdict=partial（三輪）＋ notes → M15／M6／M8 ＋ handoff → M22（回執）＋ mirror
 審計：scripts/09 全鏈 59/59 PASS（A 檔案／B 重跑／C 獨立重算 19／D 文檔 8×100%／E 斷鏈 0／F 表格／G 自查）
 ```
@@ -160,7 +160,7 @@ register：progress M21 verdict=partial（三輪）＋ notes → M15／M6／M8 �
        ⑥ 跡不變 h11 + h21 = 134 = N_d + Σγ；缺陷對稱 8；dof = 1
 殘留   N6 🔴｜N7 🔴 no-go｜N9 🟡（v10 O211）｜N10 📥 M37｜跨層 functor 📥 M39
 重開   ① M37 (p,q) 判詞 ② M39 functor 生死 ③ O211 改判 ④ 98 新免選擇讀法 ⑤ 2B 可定之算子陳述
-驗證   303 PASS / 7 FAIL｜06 58/58｜09 111/111｜trace 孤兒 0｜scripts 31／docs 37
+驗證   314 PASS / 7 FAIL｜06 59/59｜09 113/113｜trace 孤兒 0｜scripts 32／docs 38
 ```
 
 ## 第二十二輪（2026-12-04）：十四條入向 —— ★AB1 → AB1′、跡不變、負命中規則
@@ -176,7 +176,7 @@ register：progress M21 verdict=partial（三輪）＋ notes → M15／M6／M8 �
 方法論採納：**負命中無證據力**（稀疏池 15.2% 覆蓋 ⟹ 0 命中 p≈0.85）⟹ 本 O 6 處「0 命中」宣稱全部收窄（docs/35 §5）
 M34 指正：硬編碼外部清單 = 快照失效模式之位移 ⟹ scripts/05 改**指標**（指向其 docs/08 §更新節、docs/13），NDR1-h 改核指標
 次數互斥定理加**層級限定**：範疇 = 塊層 ∪ 群層，不含等型層（docs/32 §3b）
-水位：303 PASS / 7 FAIL｜06 58/58｜09 111/111｜trace 孤兒 0
+水位：314 PASS / 7 FAIL｜06 59/59｜09 113/113｜trace 孤兒 0
 ```
 
 ## 第二十輪（2026-12-04）：五條入向 —— AB1 措辭更正、M27 商障礙、M34 快照語義

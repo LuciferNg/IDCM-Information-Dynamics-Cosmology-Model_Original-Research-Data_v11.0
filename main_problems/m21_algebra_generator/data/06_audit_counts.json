@@ -146,9 +146,14 @@
       "detail": "17/0"
     },
     {
-      "tag": "TOT  合計水位（303 PASS / 7 FAIL，scripts 00–05 ＋ 07–08 ＋ 10–30；恆真行已轉 [LOG]）",
+      "tag": "A31  log(11P/0F) ≡ JSON(n_pass=11,n_fail=0)",
       "pass": true,
-      "detail": "303/7"
+      "detail": "11/0"
+    },
+    {
+      "tag": "TOT  合計水位（314 PASS / 7 FAIL，scripts 00–05 ＋ 07–08 ＋ 10–31；恆真行已轉 [LOG]）",
+      "pass": true,
+      "detail": "314/7"
     },
     {
       "tag": "B00  重跑 stdout byte-identical",
@@ -291,11 +296,11 @@
       "detail": "rc=0, diff=0"
     }
   ],
-  "n_pass": 58,
+  "n_pass": 59,
   "n_fail": 0,
-  "n_total": 58,
+  "n_total": 59,
   "watermark": {
-    "pass": 303,
+    "pass": 314,
     "fail": 7
   }
 }

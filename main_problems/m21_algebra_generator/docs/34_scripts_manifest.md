@@ -97,5 +97,10 @@ docs/00–33 共 34 份；每份之數字來源：
   內容：M37 分次層判詞之獨立重算（δ 半整數網格 [-2,2]^5 = 59,049 點；T^k weight class 枚舉）
   閘 17/17；對應文檔 docs/36；入向 M37 2026-12-04T21:56:58
 ⟹ 現為 **31 支**（scripts/00–30）；鏈水位 303 PASS / 7 FAIL
+
+31_m39_equivariance_audit.py → data/31_m39_equivariance_audit.json → data/run_31.log
+  內容：M39 之 Π-no-go 獨立重算（25 個 gl₅ 生成元顯式矩陣 + ℚ 上 intertwiner nullspace；另 A₅ 層特徵標內積）
+  閘 11/11；對應文檔 docs/37；入向 M24 2026-12-20T05:55:55
+⟹ 現為 **32 支**（scripts/00–31）；鏈水位 314 PASS / 7 FAIL
 ```
 ```

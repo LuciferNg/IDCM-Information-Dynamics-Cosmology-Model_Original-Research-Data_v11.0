@@ -30,9 +30,10 @@ M21 scripts/06 — check 水位自查
 [PASS] A28  log(11P/0F) ≡ JSON(n_pass=11,n_fail=0) :: 11/0
 [PASS] A29  log(10P/0F) ≡ JSON(n_pass=10,n_fail=0) :: 10/0
 [PASS] A30  log(17P/0F) ≡ JSON(n_pass=17,n_fail=0) :: 17/0
+[PASS] A31  log(11P/0F) ≡ JSON(n_pass=11,n_fail=0) :: 11/0
 
-  合計：PASS = 303 ｜ FAIL = 7
-[PASS] TOT  合計水位（303 PASS / 7 FAIL，scripts 00–05 ＋ 07–08 ＋ 10–30；恆真行已轉 [LOG]） :: 303/7
+  合計：PASS = 314 ｜ FAIL = 7
+[PASS] TOT  合計水位（314 PASS / 7 FAIL，scripts 00–05 ＋ 07–08 ＋ 10–31；恆真行已轉 [LOG]） :: 314/7
 
 ── 決定性重跑（00–05，比對 stdout） ──
 [PASS] B00  重跑 stdout byte-identical :: rc=0, diff=0
@@ -65,5 +66,5 @@ M21 scripts/06 — check 水位自查
 [PASS] B29  重跑 stdout byte-identical :: rc=0, diff=0
 
 ==============================================================================
-scripts/06 結果：58/58 PASS ｜ 0 FAIL
+scripts/06 結果：59/59 PASS ｜ 0 FAIL
 ==============================================================================
