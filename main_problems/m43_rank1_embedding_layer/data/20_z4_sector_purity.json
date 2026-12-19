@@ -1,0 +1,70 @@
+{
+  "as_of": "2026-12-19T23:55:38",
+  "cases": [
+    {
+      "name": "A_w0_Pl2",
+      "w": 0,
+      "z": 2,
+      "pq": [
+        2,
+        0
+      ],
+      "mixed": false,
+      "anchors": [
+        "M_Pl"
+      ],
+      "desc": "ζ ∝ M_Pl²（W 無量綱）"
+    },
+    {
+      "name": "B_w1_Pl",
+      "w": 1,
+      "z": 1,
+      "pq": [
+        1,
+        0
+      ],
+      "mixed": false,
+      "anchors": [
+        "M_Pl"
+      ],
+      "desc": "ζ ∝ M_Pl（W 為 canonical 純量）"
+    },
+    {
+      "name": "C_w0_mu",
+      "w": 0,
+      "z": 2,
+      "pq": [
+        1,
+        1
+      ],
+      "mixed": true,
+      "anchors": [
+        "M_Pl",
+        "M₀"
+      ],
+      "desc": "ζ ∝ μ·M_Pl² = M₀·M_Pl（M63 之混合假設）"
+    },
+    {
+      "name": "D_w1_M0",
+      "w": 1,
+      "z": 1,
+      "pq": [
+        0,
+        1
+      ],
+      "mixed": false,
+      "anchors": [
+        "M_Pl",
+        "M₀"
+      ],
+      "desc": "ζ ∝ M₀（純於 M₀，但用第二錨）"
+    }
+  ],
+  "dof_registered": 1,
+  "compatible": [
+    "A_w0_Pl2",
+    "B_w1_Pl"
+  ],
+  "pass": 10,
+  "fail": 0
+}

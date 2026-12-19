@@ -43,6 +43,8 @@ run 17_audit_r4.txt        scripts/17_audit_r4.py
 # ---- R5：交叉裁決（M50 Q7 ⟷ M43 二分法；docs/18 預註冊）
 run 18_r5.txt              scripts/18_r5_power_counting.py
 run 19_audit_r5.txt        scripts/19_audit_r5.py
+# ---- handoff M63→M43：ζ 之量綱身份（docs/20）
+run 20_z4.txt              scripts/20_z4_sector_purity.py
 
 if [ "$EXEC" -eq 1 ]; then
   echo "fail=$fail"

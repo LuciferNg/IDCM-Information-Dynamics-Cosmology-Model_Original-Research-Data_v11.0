@@ -1,0 +1,18 @@
+[PASS] Z1a   EH：M_Pl²(2) + R(2) = 4 = 密度量綱 ✓
+[PASS] Z1b   Λ 之量綱 = 4（密度量綱本身）
+  A_w0_Pl2   w=0 z=2 (p,q)=(2, 0) dim_ok=True mixed=False 作用量錨=['M_Pl']  ζ ∝ M_Pl²（W 無量綱）
+  B_w1_Pl    w=1 z=1 (p,q)=(1, 0) dim_ok=True mixed=False 作用量錨=['M_Pl']  ζ ∝ M_Pl（W 為 canonical 純量）
+  C_w0_mu    w=0 z=2 (p,q)=(1, 1) dim_ok=True mixed=True 作用量錨=['M_Pl', 'M₀']  ζ ∝ μ·M_Pl² = M₀·M_Pl（M63 之混合假設）
+  D_w1_M0    w=1 z=1 (p,q)=(0, 1) dim_ok=True mixed=False 作用量錨=['M_Pl', 'M₀']  ζ ∝ M₀（純於 M₀，但用第二錨）
+[PASS] Z2    四情形之量綱自洽：z = 2 − w 且 p+q = z（全中）
+[PASS] Z3a   混合情形數 = 1（唯一 = ζ∝M₀M_Pl）
+[PASS] Z3b   混合情形之錨數 = 2 ⟹ 混合 ⟺ 兩錨
+[PASS] Z3c   作用量層單錨情形（2 個）全為純 ⟹ 錨數 1 ⟹ 純
+[PASS] Z4    與 dof=1 相容之情形 = 2 個：['A_w0_Pl2', 'B_w1_Pl']
+[PASS] Z5a   相容情形全為純 ⟹ 在已註冊錨帳下 ζ 必純（混合被 dof 帳排除）
+[PASS] Z5b   M63 之混合假設（ζ∝μM_Pl²）不在相容集 ⟹ M63 H4 不需重開（除非 dof=1 被推翻）
+[PASS] Z5c   判詞可寫成單句：ζ 混合 ⟹ 兩錨 ⟹ 違 dof=1；故 ζ 純，M63 之 8 項全純結論不受影響
+
+ζ 之量綱身份：z = 2 − w；混合 ⟺ (p,q) 兩非零 ⟺ 兩錨 ⟹ 違已註冊 dof = 1。
+⟹ 在現行錨帳下 ζ 必純（M_Pl² 或 M_Pl），M63 之 8 項全純不受影響。
+RESULT 10/10 PASS
