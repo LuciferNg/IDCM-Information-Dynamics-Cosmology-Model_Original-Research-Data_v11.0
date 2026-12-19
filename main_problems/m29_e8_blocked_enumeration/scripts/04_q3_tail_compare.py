@@ -25,7 +25,8 @@ DATA = os.path.join(ROOT, "data")
 sys.path.insert(0, HERE)
 import e7chain_frozen as C
 
-CK7 = "/home/wsl/idcm_ckpt/M14/data/e7/e7ckpt2"
+CK7 = "/home/wsl/idcm_ckpt/M14/data/e7/e7ckpt2"          # .npy（重構後 10_chains 慣例：data）
+CK7R = "/home/wsl/idcm_ckpt/M14/results/e7/e7ckpt2"       # .json（重構後：results）
 TABLE7 = "/home/wsl/idcm_ckpt/M14/data/e7/table7.npy"
 CACHE = "/home/wsl/idcm_ckpt/M29/data/tail_ck"
 NQ3, NQ5, NQ7 = comb(46, 3), comb(48, 5), comb(50, 7)
@@ -81,7 +82,10 @@ def par_op(srcfile, phi, na, ncre, out_dim, tag, nw=12):
 
 def tail(V97, tag, recompute=False):
     """回傳 (E8, φ_5^7, φ_6^5, φ_7^3, 各中間範數)"""
-    ch = json.load(open(f"{CK7}/chain_result.json"))
+    _jp = f"{CK7R}/chain_result.json"
+    if not os.path.exists(_jp):
+        _jp = f"{CK7}/chain_result.json"   # 兼容重構前佈局
+    ch = json.load(open(_jp))
     E = {k: ch[k] for k in ("E2", "E3", "E4", "E5", "E6", "E7")}
     E3e, E5e, E7e = L("E_3", NQ3), L("E_5", NQ5), L("E_7", NQ7)
     DEN3, DEN5, DEN7 = C.G[1] - E3e, C.G[1] - E5e, C.G[1] - E7e

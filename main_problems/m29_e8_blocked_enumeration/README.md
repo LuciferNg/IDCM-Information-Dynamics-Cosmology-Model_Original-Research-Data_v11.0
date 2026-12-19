@@ -29,6 +29,7 @@ docs/04_t3_two_runs.md     T3 兩跑同碼
 docs/05_scripts_manifest.md 腳本清冊（逐支 → 產物 → 文檔節）
 docs/06_audit_report.md    收尾審計報告（A1–A10 ＋ H1–H4）
 docs/07_ckpt_retention.md  ckpt 封存／刪除裁定（sha256 實證 ＋ manifest）
+docs/08_inbound_2026_12_20.md 入向發還／回執處理（6 條；04 恢復 3/3）
 ```
 
 ## 水位與產物（機械核）

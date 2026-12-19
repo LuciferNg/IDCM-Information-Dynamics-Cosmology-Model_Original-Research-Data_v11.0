@@ -230,3 +230,15 @@ M29：11 GiB ⟹ 1.5 GiB｜磁碟可用 356 GB
 恢復條件：由 /mnt/e 還原 M14/data/e8 之 p79f（12 × 2.28 GB）＋ p97C（8 × 763 MB）約 33 GiB，
           並補 led_w*.json（若備份有），即可復活 03／04／06
 ```
+
+## §9 2026-12-10／12-20 補記（上游還原到位後）
+
+```
+12-10 M14 裁定 p97C【① 還原】並執行：M14/data/e8/p97C_0..7.npy 8 檔在位（各 799,075,328 B）
+12-20 本 M 補還原 M14/data/e7/e7ckpt2（53 檔 7.1 GiB，sha 抽核 MATCH）
+      ＋ 修 scripts/04 ghost path（.json 已隨重構移至 M14/results/e7/e7ckpt2）
+      ＋ 04 runA 重跑 3/3 PASS（1170 s，冷啟），判詞與 12-03 逐位相同
+備份位置已遷：/mnt/e/IDCM Backup/idcm_ckpt ⟹ /mnt/e/idcm_ckpt（108 GiB）
+仍不可跑：00（缺 p79f 27.41 GiB）、03（缺 led_w*.json）、06（缺 acc ＋ p79f）
+詳 docs/08_inbound_2026_12_20.md §3–§5
+```
