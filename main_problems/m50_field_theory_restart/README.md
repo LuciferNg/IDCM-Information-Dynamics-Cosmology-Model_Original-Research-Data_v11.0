@@ -5,8 +5,8 @@
 
 ## 狀態（現況，2026-12-12 R46 後）
 
-🟡 **partial** — scripts 65（canon 63 ＋ lib 1 ＋ audit 1）｜docs 119｜data 63 json（＋2 txt）｜logs 63（canon 63；審計輪另計 11）｜
-**621 checks ＝ 620 PASS ＋ 1 FAIL**｜register = partial / partial（六十一次收案／R56 後）
+🟡 **partial** — scripts 66（canon 64 ＋ lib 1 ＋ audit 1）｜docs 120｜data 64 json（＋2 txt）｜logs 64（canon 64；審計輪另計）｜
+**628 checks ＝ 627 PASS ＋ 1 FAIL**｜register = partial / partial（六十一次收案／R56 後）
 ★ 殘留 A／B／D 已閉：檔名單一化（58-L1.2）｜v10 資產 1 bit｜MT1 由 M51 R18/R19 閉（docs/116）
 ★ E → M53 已開（IR／跨標度層，另 session 推；handoff M50→M53）
 
@@ -23,6 +23,9 @@
    ★ 2026-12-14 更新：F7 之【係數】已由 M51 R18／R19 導出（β_y=(3+2N_f/3)y³/16π²；N_f=N_c
      ⟹ 夸克 5＝錨值、輕子 11/3）；「禁抄 β 表」之限制解除，但 IRFP 路線仍 🔴 死（M51）。
      詳見 docs/116。
+     ⚠ 2026-12-19（R60）：M51 R28／R29 已【撤回】上述係數及「N_f = N_c ⟹ 5」之識別
+       ⟹ 此行降為【歷史／條件性】；代入其新式 β₁ = N + 2N·n_s，IDCM 之 (N,n_s) = (3,·) ⟹ 9/15/27 ≠ 5。
+       詳見 docs/120 §二。
 ⚠ 03 之 Z1 自查 FAIL（947 命中／42 支）⟹ Z1 字面已破；裁決見 `docs/78` §八 R-a
 ★ R41 裁決：上列全部改讀【條件於 AX1–AX3 ＋ 3 條選擇原則】；「0 成本」＝邊際 0
 ★ R42：v₃ 分支完成（3 參數、**Y33 = Y11**）；★★ CP 定理：單一 flavon ⟹ **無 CP 破壞**（任何方向／相位）

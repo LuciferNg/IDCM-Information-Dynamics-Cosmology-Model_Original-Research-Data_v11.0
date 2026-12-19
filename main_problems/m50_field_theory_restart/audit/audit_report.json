@@ -1,13 +1,13 @@
 {
- "scripts": 63,
- "total_pass": 620,
+ "scripts": 64,
+ "total_pass": 627,
  "total_fail": 1,
- "total_checks": 621,
+ "total_checks": 628,
  "nonzero_or_fail": [
   "03_r2_operator_inventory.py"
  ],
  "mismatch_vs_backup": [],
- "compare_dir": "/home/wsl/backups/m50_base16_20261216T194558Z",
+ "compare_dir": "/home/wsl/backups/m50_base21_20261219T145836Z",
  "rows": [
   {
    "script": "01_r1_content_dof.py",
@@ -703,11 +703,10 @@
    "checks": 6,
    "json": "data/50_r49_v10_operator_identity_triage.json",
    "stdout_lines": 203,
-   "base_pass": 6,
-   "base_checks": 6,
-   "gate_match": true,
-   "stdout_match": false,
-   "json_match": true
+   "external": true,
+   "gate_match": null,
+   "stdout_match": null,
+   "json_match": null
   },
   {
    "script": "51_r51_pool_enumeration.py",
@@ -870,7 +869,7 @@
    "fail": 0,
    "checks": 16,
    "json": "data/62_r58_r42_axis_correction.json",
-   "stdout_lines": 97,
+   "stdout_lines": 98,
    "base_pass": 16,
    "base_checks": 16,
    "gate_match": true,
@@ -889,6 +888,20 @@
    "base_checks": 13,
    "gate_match": true,
    "stdout_match": false,
+   "json_match": null
+  },
+  {
+   "script": "64_r60_handoff_receipts.py",
+   "exit": 0,
+   "pass": 7,
+   "fail": 0,
+   "checks": 7,
+   "json": null,
+   "stdout_lines": 25,
+   "base_pass": 7,
+   "base_checks": 7,
+   "gate_match": true,
+   "stdout_match": true,
    "json_match": null
   }
  ]

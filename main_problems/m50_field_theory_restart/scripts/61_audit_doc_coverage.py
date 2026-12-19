@@ -8,6 +8,7 @@ M50 文檔覆蓋審計（② 之機具；不污染 canon glob 以外任何檔）
   C4 每個 logs/*.txt 對應 canon stem，或屬審計輪（audit_8step_run*）
   C5 docs 編號 1..max 無缺口
   C6 四件套（README／SESSION_START／01_problem_record／final_result）皆載現水位
+     （checks = Σ 其餘 canon logs ＋ 自身 data json n_total；次序無關；audit_report 只作交叉核）
   C7 canon 支之 data／log stem 三者相等（腳本 basename ≡ json ≡ logs）
 輸出：data/61_audit_doc_coverage.json（含 n_pass／n_fail／n_total）
 """
@@ -87,13 +88,24 @@ if os.path.exists(rep):
     except Exception:
         live = None
 tot_p = tot_f = 0
+OWN = "61_audit_doc_coverage"
 for s in stems:
+    if s == OWN:
+        continue
     lg = os.path.join("logs", s + ".txt")
     if os.path.exists(lg):
         t = open(lg, encoding="utf-8").read()
         tot_p += len(re.findall(r"^\[PASS\]", t, re.M))
         tot_f += len(re.findall(r"^\[FAIL\]", t, re.M))
-checks = live if live is not None else (tot_p + tot_f - (npass + nfail))
+# 自身：由上一輪之 data json 取 n_total（本支 log 於執行中被 shell 重定向 ⟹ 不可讀）
+own_total = npass + nfail
+if os.path.exists(os.path.join("data", SELF_JSON)):
+    try:
+        own_total = json.load(open(os.path.join("data", SELF_JSON), encoding="utf-8")).get("n_total", own_total)
+    except Exception:
+        pass
+checks = tot_p + tot_f + own_total
+xcheck = "" if live is None else f"｜audit_report {live}（Δ {checks - live}）"
 want = {"checks": checks, "docs": len(docs), "data": len(jsons), "logs": len(logs_canon)}
 c6_bad = []
 for f in FOUR:
@@ -104,7 +116,7 @@ for f in FOUR:
         c6_bad.append(f + ":docs")
     if not re.search(rf"logs\s*{len(logs_canon)}\b|\b{len(logs_canon)}\s*（canon", t):
         c6_bad.append(f + ":logs")
-gate("C6 四件套水位＝實算值", not c6_bad, f"checks {checks}（源：{'audit_report' if live is not None else 'logs 求和−自身'}）／"
+gate("C6 四件套水位＝實算值", not c6_bad, f"checks {checks}（源：logs 求和＋自身 json{xcheck}）／"
      f"docs {len(docs)}／data {len(jsons)}／logs {len(logs_canon)}（canon；審計輪 {len(logs)-len(logs_canon)} 不計）｜不符 {c6_bad}")
 
 # C7 stem 三者相等

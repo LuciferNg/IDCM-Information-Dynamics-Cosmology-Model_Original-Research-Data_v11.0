@@ -39,8 +39,14 @@ for s in scripts:
     jpath = os.path.join("data", jsons[0]) if jsons else None
     row = {"script": s, "exit": p.returncode, "pass": npass, "fail": nfail,
            "checks": ntot, "json": jpath, "stdout_lines": out.count("\n")}
-    # 與備份比對
-    if args.compare_dir:
+    # 與備份比對（★ EXTERNAL：內容取自他版本活樹／他 O 之檔，跨輪必變 ⟹ 不納入決定性比對）
+    EXTERNAL = {"50_r49_v10_operator_identity_triage.py"}
+    if args.compare_dir and s in EXTERNAL:
+        row["external"] = True
+        row["gate_match"] = None
+        row["stdout_match"] = None
+        row["json_match"] = None
+    elif args.compare_dir:
         blog = os.path.join(args.compare_dir, "logs", base + ".txt")
         if os.path.exists(blog):
             btxt = open(blog, encoding="utf-8").read()
@@ -65,7 +71,7 @@ for s in scripts:
     rows.append(row)
     print(f"  {s:34s} exit={p.returncode} PASS={npass:3d} FAIL={nfail} "
           f"gate_match={row.get('gate_match')} json_match={row.get('json_match')} "
-          f"stdout_match={row.get('stdout_match')}")
+          f"stdout_match={row.get('stdout_match')}" + ("  [external]" if row.get("external") else ""))
 
 os.makedirs("audit", exist_ok=True)
 tot_pass = sum(r["pass"] for r in rows)

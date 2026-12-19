@@ -1910,7 +1910,7 @@ D3 🟡 skill idcm-audit-verify 已達 100,000 字上限 ⟹ 新通則只能落 
 
 ```
 判    🟡 partial（結構完結；數字來源封閉；v10 資產 1 bit；R42 恢復；R58 撤銷）
-交付  scripts 65 支（canon 63＋lib 1＋audit 1）｜docs 119 份｜data 63 json（＋2 txt）｜logs 63（canon）
+交付  scripts 65 支（canon 63＋lib 1＋audit 1）｜docs 118 份｜data 63 json（＋2 txt）｜logs 63（canon 63）
       checks 621（含 R59 之 13；唯一 FAIL = 03 Z1）
 ★ 殘留：🔴 03 Z1 永久 FAIL｜🟡 E 已答 partial（M53）｜🟡 O-R59-1（軸秩之 invariant 表述）
      ｜🟡 R38／R39 之限定（Z₂ 條件／座標值）｜🟡 R45 CP 判準已更正
@@ -1935,7 +1935,7 @@ C1 → 🔴 M52 之 B⁻¹Y 判別式 no-go：未重算；惟其「R42 取錯方
   canon 62→63），連帶改動了 01_problem_record 內【歷史收案區塊】之數字（R56 時代之 458／62 檔、
   六十三次收案、§十三 D1）。
 ⟹ 已逐項復原（data 62 檔、scripts 64（canon 62）／docs 117／data 62／logs 74／608 checks、
-   D1 之 608／117／62／73／62）；本次「六十五次收案」為現行水位（621／118／63／63／63）。
+   D1 之 608／117／62／73／62）；本次「六十五次收案」為當時水位（621／118／63／63／63）；現行水位見 §十六（628／120／64／64／64）。
 ★ 教訓（新增通則）：水位更新只可【定點 patch】，禁對記錄檔做全域數字替換 ——
   歷史收案區塊必然含同名數字，全域替換即等於回溯污染。
 ```
@@ -1943,8 +1943,30 @@ C1 → 🔴 M52 之 B⁻¹Y 判別式 no-go：未重算；惟其「R42 取錯方
 ## 十六 · 現行水位（live；本節為四件套之唯一水位來源，禁在歷史收案區塊改數）
 
 ```
-canon 63｜docs 119｜data 63 json（＋2 txt）｜logs 63（canon；審計輪另計）｜scripts 65（含 lib／audit）
-621 checks ＝ 620 PASS ＋ 1 FAIL（唯一 FAIL = 03 之 Z1 自掃）
+canon 64｜docs 120｜data 64 json（＋2 txt）｜logs 64（canon；審計輪另計）｜scripts 66（含 lib／audit）
+628 checks ＝ 627 PASS ＋ 1 FAIL（唯一 FAIL = 03 之 Z1 自掃）
 最新審計：run16（base15）mismatch vs backup = []
 ★ 規則：水位只改本節（定點），歷史區塊之數字凍結於其時代
+```
+
+### 第六十四輪 — 2026-12-19（R60：三條入向回執處理）
+
+```
+來源：M52 R18（12-17T04:26＋04:27）、M51 R29（12-19T21:55）、M53 ack（12-15T18:26）
+腳本：scripts/64_r60_handoff_receipts.py（7 gates；判準凍結於 docstring；data/64 json）
+文檔：docs/120_r60_handoff_receipts.md
+
+結果：
+ ① M52「表象空間錯配」之【前提不成立】：χ(R5) = (5,1,−1,0,0)、⟨χ,χ⟩ = 1 ⟹ R5 係不可約
+    5-irrep；χ(perm5) = (5,1,2,0,0)、⟨χ_perm5,χ_R5⟩ = 0 ⟹ R5 ≇ perm5；dim fix_{A₅}(R5) = 0；
+    |Stab(v_r)| = 6 ⟹ v_r 只單元素固定。⟹ 「兩側同撤」接受，但撤嘅係【可比性】非「我方算錯」。
+ ② M51 決定性問題：N_c = 3、n_H = 1 complex doublet、逐代頂點 ⟹ N = 3（夸克味）；
+    代入其 β₁ = N + 2N·n_s ⟹ (3,4/2/1) = 27/15/9，皆 ≠ 5 ⟹【5 = 無色 Dirac + complex 純量】。
+    其 b = 2N·n_s 之 SM 極限測試（目標 3/2）未過 ⟹ 錨值 5 之識別不成立（我方不代定）。
+ ③ 我方下游更正：docs/116 §五 附註 ＋ README 註記 —— R18/R19 之 (3+2N_f/3) 已被 M51 撤回
+    ⟹ 「夸克 5＝錨值」降為【歷史／條件性】。
+ ④ M53：純收據（無義務）。
+
+閘改造（本輪副產）：61 之 C6 由「讀 audit_report」改為「Σ 其餘 canon logs ＋ 自身 data json」，
+  消除【審計同輪次序】造成之自我參照偽 FAIL（run19 曾因此假 FAIL 1）；audit_report 只作交叉核。
 ```

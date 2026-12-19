@@ -1,4 +1,4 @@
-scripts=63 pass=620 fail=1 checks=621
+scripts=64 pass=627 fail=1 checks=628
 nonzero_or_fail=['03_r2_operator_inventory.py']
 mismatch_vs_backup=[]
 01_r1_content_dof.py exit=0 P=15 F=0 gate=True json=True out=True
@@ -50,7 +50,7 @@ mismatch_vs_backup=[]
 47_r46_number_provenance_audit.py exit=0 P=16 F=0 gate=True json=True out=False
 48_r47_zm2_identity.py exit=0 P=11 F=0 gate=True json=True out=True
 49_r48_123_identity_and_176_withdrawal.py exit=0 P=9 F=0 gate=True json=True out=False
-50_r49_v10_operator_identity_triage.py exit=0 P=6 F=0 gate=True json=True out=False
+50_r49_v10_operator_identity_triage.py exit=0 P=6 F=0 gate=None json=None out=None
 51_r51_pool_enumeration.py exit=0 P=6 F=0 gate=True json=True out=True
 52_r52_phi_power_kill.py exit=0 P=10 F=0 gate=True json=True out=True
 53_r53_dump_question_lines.py exit=0 P=0 F=0 gate=True json=None out=False
@@ -64,3 +64,4 @@ mismatch_vs_backup=[]
 61_audit_doc_coverage.py exit=0 P=7 F=0 gate=True json=True out=False
 62_r58_r42_axis_correction.py exit=0 P=16 F=0 gate=True json=True out=False
 63_r59_handoff_verification.py exit=0 P=13 F=0 gate=True json=None out=False
+64_r60_handoff_receipts.py exit=0 P=7 F=0 gate=True json=None out=True

@@ -114,3 +114,4 @@ oneoff／probes          無 —— 本記錄全部探針為 `python3 -c`／here
 | 61 | `61_audit_doc_coverage.py` | `61_audit_doc_coverage.json` | 111_audit_8step_round2.md §十二 |
 | 62 | `62_r58_r42_axis_correction.py` | `62_r58_r42_axis_correction.json` | 117_r58_r42_axis_correction.md |
 | 63 | `63_r59_handoff_verification.py` | `63_r59_handoff_verification.json` | 118_r59_handoff_round.md |
+| 64 | `64_r60_handoff_receipts.py` | `64_r60_handoff_receipts.json` | 120_r60_handoff_receipts.md |
