@@ -278,7 +278,10 @@ ALLOW = {
     "1.74e-41": "§三十七·2 M1 恆等式 worst dev（scripts/25 V1）",
     "3.97e8": "§三十七·6 和差族對數（|F| = 19912 ⟹ 3.97e8 對；scripts/26）",
     "2.285310850464476e-21": "§三十七·6 獨立核 N_O38/N_IDCM（scripts/26 §10·3）",
-    "7.78e-6": "§三十七·6 上述比值對 μ 之相對差（輸入位數）",}
+    "7.78e-6": "§三十七·6 上述比值對 μ 之相對差（輸入位數）",
+    "1.021e-7": "§三十八·5 M59 兩值相對差（scripts/27 C5a；輸入位數級）",
+    "0.021849": "§三十八·2 1/45 與 Ω_bh² 之相對差（scripts/27 C3）",
+    "2.18": "同上百分比陳述（跨句引用）",}
 unexplained = [(f, n) for f, n in untraced if norm_minus(n) not in ALLOW]
 print(f"  可追溯 = {traced}，未對應 = {len(untraced)}，其中未申報 = {len(unexplained)}")
 for f, n in untraced:
@@ -380,9 +383,9 @@ rows = re.findall(r"^\| (\d+) \| 2026-\d\d-\d\d \|", rec, re.M)
 print(f"  時序 row 數 = {len(rows)}：{rows}")
 cited = set(re.findall(r"`docs/(\d+)_[\w_]+\.md`", norm_minus(rec)))
 print(f"  被引用 docs = {sorted(cited)}")
-missing_docs = sorted(set(f"{i:02d}" for i in range(1, 28)) - cited)
-chk("F1 每個 docs/01–27 至少被時序表或結果節引用一次", not missing_docs, f"未引用 = {missing_docs}")
-chk("F2 時序 row 數 = 25（+入向裁定）", len(rows) == 25, f"rows = {rows}")
+missing_docs = sorted(set(f"{i:02d}" for i in range(1, 29)) - cited)
+chk("F1 每個 docs/01–28 至少被時序表或結果節引用一次", not missing_docs, f"未引用 = {missing_docs}")
+chk("F2 時序 row 數 = 26（+12-20 批）", len(rows) == 26, f"rows = {rows}")
 chk("F3 時序表保留『推翻／撤回／撤銷』字樣（append-only 更正可見）",
     (rec.count("推翻") + rec.count("撤回") + rec.count("撤銷")) >= 3,
     f"推翻={rec.count('推翻')} 撤回={rec.count('撤回')} 撤銷={rec.count('撤銷')}")
@@ -568,7 +571,7 @@ def _pass_of(num):
     return sum(1 for ln in f.read_text(encoding="utf-8").splitlines() if ln.startswith("[PASS]"))
 
 l1 = sum(_pass_of(n) or 0 for n in ["01", "02", "03", "04", "05", "06", "07", "08",
-                                    "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26"])
+                                    "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27"])
 l2 = _pass_of("10") or 0
 l3 = _pass_of("11") or 0
 FOUR_NAMES = ("01_problem_record.md", "final_result.md", "README.md", "SESSION_START.md")

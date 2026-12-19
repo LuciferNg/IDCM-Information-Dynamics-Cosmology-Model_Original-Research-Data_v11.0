@@ -43,6 +43,7 @@
 | 24 | `24_handoff_verify.py` | `24_handoff_verify.json` | `docs/25`（入向回執機核） |
 | 25 | `25_inbound_adjudication.py` | `25_inbound_adjudication.json` | `docs/27`（入向裁定機核） |
 | 26 | `26_sumdiff_family.py` | `26_sumdiff_family.json` | `docs/27 §10`（和差族補測） |
+| 27 | `27_inbound_2.py` | `27_inbound_2.json` | `docs/28`（12-20 批入向裁定）|
 
 ## §3 審計層
 

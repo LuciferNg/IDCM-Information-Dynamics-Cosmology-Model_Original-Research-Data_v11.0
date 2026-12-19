@@ -1,12 +1,12 @@
 {
   "_counts": {
-    "TRACE": 426,
-    "RECORD-KEEP": 24,
+    "TRACE": 429,
+    "RECORD-KEEP": 26,
     "TRUNC": 46,
     "CROSS": 4,
     "EXTERNAL": 4,
     "HIST": 2,
-    "DOCONLY": 27
+    "DOCONLY": 34
   },
   "_trunc": [
     {
@@ -287,7 +287,7 @@
     }
   ],
   "_unclassified": [],
-  "_total": 533,
+  "_total": 545,
   "_summary": {
     "unclassified": 0,
     "fail": 0
