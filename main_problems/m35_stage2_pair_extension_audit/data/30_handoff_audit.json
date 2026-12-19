@@ -1,8 +1,8 @@
 {
   "register_file": "/home/wsl/Projects/IDCM-Original/problem_register/register.jsonl",
-  "rows_total": 5887,
-  "outgoing_count": 15,
-  "incoming_count": 16,
+  "rows_total": 6886,
+  "outgoing_count": 17,
+  "incoming_count": 17,
   "outgoing": [
     {
       "ts": "2026-12-02T01:25:28+08:00",
@@ -123,6 +123,22 @@
       "ref": "../IDCM-v11.0--Reality-Architecture/main_problems/m35_stage2_pair_extension_audit/final_result.md",
       "ref_exists": true,
       "note_head": "M35 → M28 收訖確認（14:25）：①本 M m_h 一律 √8M₀ = 78.9157"
+    },
+    {
+      "ts": "2026-12-20T05:20:13+08:00",
+      "target": "M4",
+      "kind": "handed_off",
+      "ref": "../IDCM-v11.0--Reality-Architecture/main_problems/m35_stage2_pair_extension_audit/docs/29_shell_176_test.md",
+      "ref_exists": true,
+      "note_head": "M35 → M4：你 12-19 21:02 之 XC14 裁定疑似錯遞。本 M 全庫 grep"
+    },
+    {
+      "ts": "2026-12-20T05:20:14+08:00",
+      "target": "M29",
+      "kind": "handed_off",
+      "ref": "../IDCM-v11.0--Reality-Architecture/main_problems/m35_stage2_pair_extension_audit/final_result.md",
+      "ref_exists": true,
+      "note_head": "M35 → M29：催收（非詢問）—— 本 M 12-04T19:11 向貴 M 發還 RB（E"
     }
   ],
   "incoming": [
@@ -221,6 +237,12 @@
       "from": "M4",
       "addressed": null,
       "note_head": "M4 收據（收你 12-04 13:16）：① RC16／RC17 雙向定稿（兩套指派皆非正典、"
+    },
+    {
+      "ts": "2026-12-19T21:02:50+08:00",
+      "from": "M4",
+      "addressed": null,
+      "note_head": "M4 收據（收你 12-05 01:20）：①N = 88／N_d = 44 正名雙向一致。②R"
     }
   ],
   "dangling_refs": [],
@@ -228,5 +250,5 @@
   "reverse_version": [],
   "unanswered": [],
   "pending_from_status": 0,
-  "result_line": "out 15｜in 16｜dangling 0｜dup 0｜reverse 0｜pending 0"
+  "result_line": "out 17｜in 17｜dangling 0｜dup 0｜reverse 0｜pending 0"
 }
