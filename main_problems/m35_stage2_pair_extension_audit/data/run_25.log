@@ -15,6 +15,6 @@ docs=29 scripts=42 data=84
   [PASS] A11   無字面 chk(...,True)（審計器除外）
   [PASS] A13   擴充 registry 全部值皆有來源綁定
   [PASS] A14   trace 孤兒全部歸類（U 未溯源 = 0）
-INFO trace orphans = 48；樣本 = ['0.00437', '0.00455132', '0.00487190', '0.01188', '0.0119', '0.016667', '0.0561464', '0.123145']
+INFO trace orphans = 49；樣本 = ['0.00437', '0.00455132', '0.00487190', '0.01188', '0.0119', '0.016667', '0.0561464', '0.123145']
 result_line = 15/15 PASS
 data -> /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m35_stage2_pair_extension_audit/data/25_audit_full.json
