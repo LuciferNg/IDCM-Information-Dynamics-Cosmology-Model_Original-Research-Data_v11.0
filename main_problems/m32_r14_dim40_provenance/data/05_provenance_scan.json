@@ -9,9 +9,23 @@
   },
   {
    "file": "README.md",
-   "line": 286,
+   "line": 320,
    "ext": ".md",
    "text": "| M32 | R14 溯源：`m=88` 之 `dim 40` vs `φ(88)/2 = 20` | `40` 從未由計算產生；唯一源係 M3 檔頭筆誤，同 script 實算輸出 20 | 全部閉合 |",
+   "role": "下游引用／摘要"
+  },
+  {
+   "file": "TOPIC_MAP.md",
+   "line": 78,
+   "ext": ".md",
+   "text": "├─ M32 🟢 R14 溯源：m=88 之 dim 40 vs …",
+   "role": "下游引用／摘要"
+  },
+  {
+   "file": "TOPIC_MAP.md",
+   "line": 137,
+   "ext": ".md",
+   "text": "| M32 | R14 溯源：m=88 之 dim 40 vs φ(88)/2 = 20 上界 | 🟢 closed/closed | M14 | — |",
    "role": "下游引用／摘要"
   },
   {
@@ -274,6 +288,27 @@
    "role": "下游宣告／轉抄（M14）"
   },
   {
+   "file": "main_problems/m56_cross_version_gap_ledger/data/02_attribution.json",
+   "line": 4529,
+   "ext": ".json",
+   "text": "\"title\": \"R14 溯源：m=88 之 dim 40 vs φ(88)/2 = 20 上界\"",
+   "role": "矛盾引述（記錄本 M 已開，非宣告值）"
+  },
+  {
+   "file": "main_problems/m56_cross_version_gap_ledger/data/01_register_snapshot.json",
+   "line": 9188,
+   "ext": ".json",
+   "text": "\"slug\": \"m32_r14_dim40_provenance\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m56_cross_version_gap_ledger/data/01_register_snapshot.json",
+   "line": 9189,
+   "ext": ".json",
+   "text": "\"title\": \"R14 溯源：m=88 之 dim 40 vs φ(88)/2 = 20 上界\",",
+   "role": "矛盾引述（記錄本 M 已開，非宣告值）"
+  },
+  {
    "file": "main_problems/m3_omega_ratio_lock/SESSION_START.md",
    "line": 484,
    "ext": ".md",
@@ -282,14 +317,14 @@
   },
   {
    "file": "main_problems/m3_omega_ratio_lock/01_problem_record.md",
-   "line": 1255,
+   "line": 1264,
    "ext": ".md",
    "text": "原句（保留）: §5 γ_1 之代數次數 = φ(176)/2 = 40",
    "role": "下游宣告／轉抄（M14）"
   },
   {
    "file": "main_problems/m3_omega_ratio_lock/01_problem_record.md",
-   "line": 1263,
+   "line": 1272,
    "ext": ".md",
    "text": "| `deg(γ_1)` @ m=176 | **40** | = φ(176)/2（176 鏈）|",
    "role": "下游宣告／轉抄（M14）"
@@ -373,7 +408,7 @@
   },
   {
    "file": "main_problems/m3_omega_ratio_lock/scripts/l3_doc_crosscheck.py",
-   "line": 85,
+   "line": 92,
    "ext": ".py",
    "text": "(\"21_round21_handoff_processing.md\",\"deg@176\", \"deg_g1_176\",\"**40** = φ(176)/2\", 5e-3, \"num\"),",
    "role": "下游宣告／轉抄（M14）"
@@ -401,98 +436,98 @@
   },
   {
    "file": "main_problems/m21_algebra_generator/data/05_registry_Nd.json",
-   "line": 543,
+   "line": 550,
    "ext": ".json",
    "text": "\"IDCM-v11.0--Reality-Architecture/main_problems/m32_r14_dim40_provenance/final_result.md\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m21_algebra_generator/data/05_registry_Nd.json",
-   "line": 544,
+   "line": 551,
    "ext": ".json",
    "text": "\"IDCM-v11.0--Reality-Architecture/main_problems/m32_r14_dim40_provenance/SESSION_START.md\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m21_algebra_generator/data/05_registry_Nd.json",
-   "line": 545,
+   "line": 552,
    "ext": ".json",
    "text": "\"IDCM-v11.0--Reality-Architecture/main_problems/m32_r14_dim40_provenance/01_problem_record.md\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m21_algebra_generator/data/05_registry_Nd.json",
-   "line": 546,
+   "line": 553,
    "ext": ".json",
    "text": "\"IDCM-v11.0--Reality-Architecture/main_problems/m32_r14_dim40_provenance/README.md\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m21_algebra_generator/data/05_registry_Nd.json",
-   "line": 547,
+   "line": 554,
    "ext": ".json",
    "text": "\"IDCM-v11.0--Reality-Architecture/main_problems/m32_r14_dim40_provenance/docs/50_odd_m_universality.md\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m21_algebra_generator/data/05_registry_Nd.json",
-   "line": 548,
+   "line": 555,
    "ext": ".json",
    "text": "\"IDCM-v11.0--Reality-Architecture/main_problems/m32_r14_dim40_provenance/docs/22_involution_freeze.md\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m21_algebra_generator/data/05_registry_Nd.json",
-   "line": 549,
+   "line": 556,
    "ext": ".json",
    "text": "\"IDCM-v11.0--Reality-Architecture/main_problems/m32_r14_dim40_provenance/docs/19_parity_law_freeze.md\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m21_algebra_generator/data/05_registry_Nd.json",
-   "line": 550,
+   "line": 557,
    "ext": ".json",
    "text": "\"IDCM-v11.0--Reality-Architecture/main_problems/m32_r14_dim40_provenance/docs/49_odd_m_freeze.md\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m21_algebra_generator/data/05_registry_Nd.json",
-   "line": 551,
+   "line": 558,
    "ext": ".json",
    "text": "\"IDCM-v11.0--Reality-Architecture/main_problems/m32_r14_dim40_provenance/docs/20_parity_two_state_law.md\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m21_algebra_generator/data/05_registry_Nd.json",
-   "line": 552,
+   "line": 559,
    "ext": ".json",
    "text": "\"IDCM-v11.0--Reality-Architecture/main_problems/m32_r14_dim40_provenance/docs/65_open_problems_inventory.md\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m21_algebra_generator/data/05_registry_Nd.json",
-   "line": 553,
+   "line": 560,
    "ext": ".json",
    "text": "\"IDCM-v11.0--Reality-Architecture/main_problems/m32_r14_dim40_provenance/docs/63_residual_shape_result.md\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m21_algebra_generator/data/05_registry_Nd.json",
-   "line": 554,
+   "line": 561,
    "ext": ".json",
    "text": "\"IDCM-v11.0--Reality-Architecture/main_problems/m32_r14_dim40_provenance/docs/37_galois_noncovariance.md\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m21_algebra_generator/data/05_registry_Nd.json",
-   "line": 555,
+   "line": 562,
    "ext": ".json",
    "text": "\"IDCM-v11.0--Reality-Architecture/main_problems/m32_r14_dim40_provenance/docs/23_channel_and_involution_result.md\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m21_algebra_generator/data/05_registry_Nd.json",
-   "line": 556,
+   "line": 563,
    "ext": ".json",
    "text": "\"IDCM-v11.0--Reality-Architecture/main_problems/m32_r14_dim40_provenance/scripts/24_involution_merges.py\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
@@ -547,6 +582,104 @@
    "role": "下游引用／摘要"
   },
   {
+   "file": "main_problems/m31_record_layer_audit/data/13_s11_generation.json",
+   "line": 27,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/01_problem_record.md\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/13_s11_generation.json",
+   "line": 28,
+   "ext": ".json",
+   "text": "\"record\": \"m32_r14_dim40_provenance\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/13_s11_generation.json",
+   "line": 35,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/docs/120_cu8_freeze.md\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/13_s11_generation.json",
+   "line": 36,
+   "ext": ".json",
+   "text": "\"record\": \"m32_r14_dim40_provenance\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/13_s11_generation.json",
+   "line": 43,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/docs/121_cu8_result.md\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/13_s11_generation.json",
+   "line": 44,
+   "ext": ".json",
+   "text": "\"record\": \"m32_r14_dim40_provenance\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/02_adjudication.json",
+   "line": 324,
+   "ext": ".json",
+   "text": "\"key\": \"main_problems/m32_r14_dim40_provenance/README.md:56:AGG\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/02_adjudication.json",
+   "line": 326,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/README.md\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/02_adjudication.json",
+   "line": 337,
+   "ext": ".json",
+   "text": "\"key\": \"main_problems/m32_r14_dim40_provenance/data/05_provenance_scan.json:707:AGG\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/02_adjudication.json",
+   "line": 339,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/data/05_provenance_scan.json\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/02_adjudication.json",
+   "line": 350,
+   "ext": ".json",
+   "text": "\"key\": \"main_problems/m32_r14_dim40_provenance/data/05_provenance_scan.json:1506:AGG\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/02_adjudication.json",
+   "line": 352,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/data/05_provenance_scan.json\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/02_adjudication.json",
+   "line": 363,
+   "ext": ".json",
+   "text": "\"key\": \"main_problems/m32_r14_dim40_provenance/logs/05.log:160:AGG\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/02_adjudication.json",
+   "line": 365,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/logs/05.log\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
    "file": "main_problems/m31_record_layer_audit/data/20_s18_polysemy.json",
    "line": 169,
    "ext": ".json",
@@ -576,56 +709,56 @@
   },
   {
    "file": "main_problems/m31_record_layer_audit/data/20_s18_polysemy.json",
-   "line": 333,
+   "line": 338,
    "ext": ".json",
    "text": "\"main_problems/m32_r14_dim40_provenance/01_problem_record.md:306\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m31_record_layer_audit/data/20_s18_polysemy.json",
-   "line": 334,
+   "line": 339,
    "ext": ".json",
    "text": "\"main_problems/m32_r14_dim40_provenance/docs/17_value_set_correction.md:10\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m31_record_layer_audit/data/20_s18_polysemy.json",
-   "line": 335,
+   "line": 340,
    "ext": ".json",
    "text": "\"main_problems/m32_r14_dim40_provenance/docs/17_value_set_correction.md:73\"",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m31_record_layer_audit/data/20_s18_polysemy.json",
-   "line": 338,
+   "line": 343,
    "ext": ".json",
    "text": "\"main_problems/m32_r14_dim40_provenance/docs/16_convention_freeze.md:8\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m31_record_layer_audit/data/20_s18_polysemy.json",
-   "line": 339,
+   "line": 344,
    "ext": ".json",
    "text": "\"main_problems/m32_r14_dim40_provenance/docs/16_convention_freeze.md:19\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m31_record_layer_audit/data/20_s18_polysemy.json",
-   "line": 340,
+   "line": 345,
    "ext": ".json",
    "text": "\"main_problems/m32_r14_dim40_provenance/docs/16_convention_freeze.md:37\"",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m31_record_layer_audit/data/20_s18_polysemy.json",
-   "line": 343,
+   "line": 348,
    "ext": ".json",
    "text": "\"main_problems/m32_r14_dim40_provenance/docs/17_value_set_correction.md:11\"",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m31_record_layer_audit/data/20_s18_polysemy.json",
-   "line": 346,
+   "line": 351,
    "ext": ".json",
    "text": "\"main_problems/m32_r14_dim40_provenance/docs/17_value_set_correction.md:12\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
@@ -635,6 +768,34 @@
    "line": 35,
    "ext": ".log",
    "text": "m32_r14_dim40_provenance                   0     6          0         0",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/run_20_settle.log",
+   "line": 25,
+   "ext": ".log",
+   "text": "44 ×16   〔m14_uds_assignment:7, m32_r14_dim40_provenance:5, m36_alternate_carrier_flavour_source:2, m22_observational_field_layer:1〕  例: main_problems/m32_r14_dim40_provenance/docs/16_convention_freeze.md:8",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/run_20_settle.log",
+   "line": 32,
+   "ext": ".log",
+   "text": "45 ×7    〔m14_uds_assignment:6, m32_r14_dim40_provenance:1〕  例: main_problems/m32_r14_dim40_provenance/docs/17_value_set_correction.md:12",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/run_20_settle.log",
+   "line": 40,
+   "ext": ".log",
+   "text": "22 ×3    〔m32_r14_dim40_provenance:3〕  例: main_problems/m32_r14_dim40_provenance/01_problem_record.md:306",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/run_20_settle.log",
+   "line": 46,
+   "ext": ".log",
+   "text": "30 ×1    〔m32_r14_dim40_provenance:1〕  例: main_problems/m32_r14_dim40_provenance/docs/17_value_set_correction.md:11",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
@@ -674,79 +835,632 @@
   },
   {
    "file": "main_problems/m31_record_layer_audit/data/09_divisor_census.json",
-   "line": 379,
+   "line": 377,
    "ext": ".json",
    "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/01_problem_record.md\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m31_record_layer_audit/data/09_divisor_census.json",
-   "line": 385,
+   "line": 383,
    "ext": ".json",
    "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/docs/01_provenance_trace.md\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m31_record_layer_audit/data/09_divisor_census.json",
-   "line": 391,
+   "line": 389,
    "ext": ".json",
    "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/scripts/02_structural_identity.py\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m31_record_layer_audit/data/09_divisor_census.json",
-   "line": 3268,
+   "line": 3410,
    "ext": ".json",
    "text": "\"m32_r14_dim40_provenance\": true,",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
+   "file": "main_problems/m31_record_layer_audit/data/run_09_settle.log",
+   "line": 36,
+   "ext": ".log",
+   "text": "m32_r14_dim40_provenance                   0     6          0         0",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/run_01_settle.log",
+   "line": 47,
+   "ext": ".log",
+   "text": "main_problems/m32_r14_dim40_provenance/README.md:56 [AGG] ['17 值'] | docs/14 合併分解｜15 組合判準 C1/C2｜16 約定凍結｜17 值集更正｜18 全值集凍結｜19 奇偶律凍結",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
    "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
-   "line": 1512,
+   "line": 1792,
    "ext": ".json",
    "text": "\"window\": \"### 13.1 殘留終態（R1–R14）\\n```\\nR1    ✅ 完結：雙法認證（有序 44⁴ 去重 == 多重集）＋ 16 遮罩代數（基數律／符號同質／∩-封閉）\\nR2    🔴 結案：對象不合法（17 值聚合 vs per-path 必然 ∈[−3,+9]）⟹ 閉式不存在\\nR3/R4 ✅ 完結：支撐 4／5 全 0，完整支撐譜 {≤3:0｜4:0｜5:0｜6: 全部 22}\\nR5    ✅ 完結：分位＋分箱\\nR6    🔴 已否（原判定維持）\\nR7    🔴 凍結令（使用者 2026-11-04：只留 note、不重算）⟹ 不可動，解凍需明示\\nR8 ",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
-   "line": 19681,
+   "line": 2109,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/README.md\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 2130,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/data/05_provenance_scan.json\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 2148,
+   "ext": ".json",
+   "text": "\"window\": \"{\\n \\\"hits\\\": [\\n  {\\n   \\\"file\\\": \\\"README.md\\\",\\n   \\\"line\\\": 158,\\n   \\\"ext\\\": \\\".md\\\",\\n   \\\"text\\\": \\\"├── m32_r14_dim40_provenance/             # M32 dim 40 溯源\\\",\\n   \\\"role\\\": \\\"下游引用／摘要\\\"\\n  },\\n  {\\n   \\\"file\\\": \\\"README.md\\\",\\n   \\\"line\\\": 286,\\n   \\\"ext\\\": \\\".md\\\",\\n   \\\"text\\\": ",
+   "role": "M31 索引快照（轉錄）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 2152,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/data/05_provenance_scan.json\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 2170,
+   "ext": ".json",
+   "text": "\"window\": \"{\\n \\\"hits\\\": [\\n  {\\n   \\\"file\\\": \\\"README.md\\\",\\n   \\\"line\\\": 158,\\n   \\\"ext\\\": \\\".md\\\",\\n   \\\"text\\\": \\\"├── m32_r14_dim40_provenance/             # M32 dim 40 溯源\\\",\\n   \\\"role\\\": \\\"下游引用／摘要\\\"\\n  },\\n  {\\n   \\\"file\\\": \\\"README.md\\\",\\n   \\\"line\\\": 286,\\n   \\\"ext\\\": \\\".md\\\",\\n   \\\"text\\\": ",
+   "role": "M31 索引快照（轉錄）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 2174,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/logs/05.log\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 2192,
+   "ext": ".json",
+   "text": "\"window\": \"==============================================================================\\nM32/05 — provenance 掃描（40 之全部出處 ＋ 源頭自洽性）\\n==============================================================================\\n  總命中 110 條（排除本 M32 記錄自身）\\n    ├ 原創宣告源 : 3\\n    ├ 下游宣告   : 18\\n    ├ 下游引用   : 31\\n    └",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 2977,
+   "ext": ".json",
+   "text": "\"window\": \"## 未盡（見 `docs/07 §四`）\\n> ## ★★★ 進展四十五（2026-12-04）：處理 17 封入向 handoff（M31／M32／M27／M7／M28／M29／M24／M5／M19／M15／M12／M13），全數落 append-only 附註\\n>\\n> - **記錄層（M31 D1–D8 全部套用）**：`docs/49 §24.5`（⊕ 只在 rem 區分簽名下成立）｜`§五十`（三類量層級 7 處／\\n>   `1/λ_B = 6√5/5 − 2 ≠ Ω_Λ`／`λ_B/λ_C ≠ 90`／`16/41` 雙對象）｜`§五十一`（`/90`↔",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 18920,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/docs/79_cs1_result.md\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 24465,
+   "ext": ".json",
+   "text": "\"line_text\": \"★ **R14 反向提醒**：M14 報 corpus 記 `/88` 之 `dim = 40 > φ(88)/2 = 20` 上界，屬**其側**矛盾（已開 M32 溯源）；本 M 從未引用該值（P4 掃描 0 命中）。\",",
+   "role": "M31 索引快照（轉錄）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 24882,
+   "ext": ".json",
+   "text": "\"line_text\": \"| **P4** | `/88` 場次數提醒 | `φ(88)/2 = 20`；本 M 從未宣稱 `dim 40`（0 命中）⟹ 不需【待核】 |\",",
+   "role": "M31 索引快照（轉錄）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 26738,
+   "ext": ".json",
+   "text": "\"line_text\": \"| **P4** | `/88` 場次數提醒 | `φ(88)/2 = 20`；本 M 從未宣稱 `dim 40`（0 命中）⟹ 不需【待核】 |\",",
+   "role": "M31 索引快照（轉錄）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 29944,
    "ext": ".json",
    "text": "\"line_text\": \"| 93 | `docs/49 §四十七` | **★12 之必然：φ(90)/2＝12（§二十 由計算升定理）** | γ_n = 2 − c_n，c_n ∈ ℤ[c₁]，c₁ = 2cos(2π/90) = 1.9951281005196484952 ⟹ span ⊆ ℚ(2cos 4°)；域次數 φ(90)/2 = 12（上界）＋ §二十 下界 12 ⟹ dim=12 必然；m=180 φ/2=24 ✓；m=88 φ/2=20 vs corpus dim 40 ⟹ 40 > 上界 ⟹ 矛盾 | ✅ 12 升定理；🔴 立 R14（m=88 dim 40 待核） ",
    "role": "矛盾引述（記錄本 M 已開，非宣告值）"
   },
   {
    "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
-   "line": 41353,
+   "line": 30154,
+   "ext": ".json",
+   "text": "\"line_text\": \"| 100 | `docs/49 §52.1`（M32 MX2） | **dim 欄兩錯更正** | §21.1「m=88 dim=φ(176)/2=40」真值 20；§21.3「m=45 dim=6」真值 12；六鏈全達上界 45:12/60:8/88:20/90:12/176:40/180:24 ⟹ OOS-1≥40 失據（FAIL 不撤）＋單調序全合 ⟹ §二一係偽否證（律未證成） | ✅ 更正；原文數字不動 |\",",
+   "role": "176 鏈之 40（正確陳述）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 52628,
    "ext": ".json",
    "text": "\"line_text\": \"  ★ 事前凍結預言（鏈 B，/88）：γ_n = 4sin²(πn/88)，γ ∈ ℚ(ζ₁₇₆)^+，dim = φ(176)/2 = 40\",",
    "role": "176 鏈之 40（正確陳述）"
   },
   {
    "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
-   "line": 64780,
+   "line": 88000,
    "ext": ".json",
    "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/01_problem_record.md\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
-   "line": 64805,
+   "line": 88025,
    "ext": ".json",
    "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/01_problem_record.md\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
-   "line": 64824,
+   "line": 88044,
    "ext": ".json",
    "text": "\"line_text\": \"| Q1 | corpus 之「m88 dim 40」出自何檔何輪？其 γ 定義係 `/88` 抑或別？ |\",",
    "role": "M31 索引快照（轉錄）"
   },
   {
    "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
-   "line": 64830,
+   "line": 88050,
    "ext": ".json",
    "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/01_problem_record.md\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88075,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/README.md\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88098,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/data/05_provenance_scan.json\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88119,
+   "ext": ".json",
+   "text": "\"line_text\": \"   \\\"text\\\": \\\"| 93 | `docs/49 §四十七` | **★12 之必然：φ(90)/2＝12（§二十 由計算升定理）** | γ_n = 2 − c_n，c_n ∈ ℤ[c₁]，c₁ = 2cos(2π/90) = 1.9951281005196484952 ⟹ span ⊆ ℚ(2cos 4°)；域次數 φ(90)/2 = 12（上界）＋ §二十 下界 12 ⟹ dim=12 必然；m=180 φ/2=24 ✓；m=88 φ/2=20 vs corpus dim 40 ⟹ 40 > 上界 ⟹ 矛盾 | ✅ 12 升定理；🔴 立 R14（m",
+   "role": "矛盾引述（記錄本 M 已開，非宣告值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88125,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/data/05_provenance_scan.json\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88147,
+   "ext": ".json",
+   "text": "\"line_text\": \"   \\\"text\\\": \\\"| 100 | `docs/49 §52.1`（M32 MX2） | **dim 欄兩錯更正** | §21.1「m=88 dim=φ(176)/2=40」真值 20；§21.3「m=45 dim=6」真值 12；六鏈全達上界 45:12/60:8/88:20/90:12/176:40/180:24 ⟹ OOS-1≥40 失據（FAIL 不撤）＋單調序全合 ⟹ §二一係偽否證（律未證成） | ✅ 更正；原文數字不動 |\\\",\",",
+   "role": "176 鏈之 40（正確陳述）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88153,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/data/05_provenance_scan.json\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88179,
+   "ext": ".json",
+   "text": "\"line_text\": \"   \\\"text\\\": \\\"★ 事前凍結預言（鏈 B，/88）：γ_n = 4sin²(πn/88)，γ ∈ ℚ(ζ₁₇₆)^+，dim = φ(176)/2 = 40\\\",\",",
+   "role": "176 鏈之 40（正確陳述）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88185,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/data/05_provenance_scan.json\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88206,
+   "ext": ".json",
+   "text": "\"line_text\": \"   \\\"text\\\": \\\"| **P4** | `/88` 場次數提醒 | `φ(88)/2 = 20`；本 M 從未宣稱 `dim 40`（0 命中）⟹ 不需【待核】 |\\\",\",",
+   "role": "M31 索引快照（轉錄）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88212,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/data/05_provenance_scan.json\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88233,
+   "ext": ".json",
+   "text": "\"line_text\": \"   \\\"text\\\": \\\"★ **R14 反向提醒**：M14 報 corpus 記 `/88` 之 `dim = 40 > φ(88)/2 = 20` 上界，屬**其側**矛盾（已開 M32 溯源）；本 M 從未引用該值（P4 掃描 0 命中）。\\\",\",",
+   "role": "M31 索引快照（轉錄）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88239,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/data/05_provenance_scan.json\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88260,
+   "ext": ".json",
+   "text": "\"line_text\": \"   \\\"text\\\": \\\"| **P4** | `/88` 場次數提醒 | `φ(88)/2 = 20`；本 M 從未宣稱 `dim 40`（0 命中）⟹ 不需【待核】 |\\\",\",",
+   "role": "M31 索引快照（轉錄）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88266,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/data/05_provenance_scan.json\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88287,
+   "ext": ".json",
+   "text": "\"line_text\": \"   \\\"text\\\": \\\"\\\\\\\"line_text\\\\\\\": \\\\\\\"| 93 | `docs/49 §四十七` | **★12 之必然：φ(90)/2＝12（§二十 由計算升定理）** | γ_n = 2 − c_n，c_n ∈ ℤ[c₁]，c₁ = 2cos(2π/90) = 1.9951281005196484952 ⟹ span ⊆ ℚ(2cos 4°)；域次數 φ(90)/2 = 12（上界）＋ §二十 下界 12 ⟹ dim=12 必然；m=180 φ/2=24 ✓；m=88 φ/2=20 vs corpus dim 40 ⟹ 40 > 上界 ⟹ ",
+   "role": "矛盾引述（記錄本 M 已開，非宣告值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88293,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/data/05_provenance_scan.json\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88319,
+   "ext": ".json",
+   "text": "\"line_text\": \"   \\\"text\\\": \\\"\\\\\\\"line_text\\\\\\\": \\\\\\\"  ★ 事前凍結預言（鏈 B，/88）：γ_n = 4sin²(πn/88)，γ ∈ ℚ(ζ₁₇₆)^+，dim = φ(176)/2 = 40\\\\\\\",\\\",\",",
+   "role": "176 鏈之 40（正確陳述）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88325,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/data/05_provenance_scan.json\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88346,
+   "ext": ".json",
+   "text": "\"line_text\": \"   \\\"text\\\": \\\"\\\\\\\"line_text\\\\\\\": \\\\\\\"| Q1 | corpus 之「m88 dim 40」出自何檔何輪？其 γ 定義係 `/88` 抑或別？ |\\\\\\\",\\\",\",",
+   "role": "M31 索引快照（轉錄）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88352,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/data/05_provenance_scan.json\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88374,
+   "ext": ".json",
+   "text": "\"line_text\": \"   \\\"text\\\": \\\"| 100 | `docs/49 §52.1`（M32 MX2） | **dim 欄兩錯更正** | §21.1「m=88 dim=φ(176)/2=40」真值 20；§21.3「m=45 dim=6」真值 12；六鏈全達上界 45:12/60:8/88:20/90:12/176:40/180:24 ⟹ OOS-1≥40 失據（FAIL 不撤）＋單調序全合 ⟹ §二一係偽否證（律未證成） | ✅ 更正；原文數字不動 |\\\",\",",
+   "role": "176 鏈之 40（正確陳述）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88380,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/data/05_provenance_scan.json\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88406,
+   "ext": ".json",
+   "text": "\"line_text\": \"   \\\"text\\\": \\\"★ 事前凍結預言（鏈 B，/88）：γ_n = 4sin²(πn/88)，γ ∈ ℚ(ζ₁₇₆)^+，dim = φ(176)/2 = 40\\\",\",",
+   "role": "176 鏈之 40（正確陳述）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88412,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/data/05_provenance_scan.json\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88433,
+   "ext": ".json",
+   "text": "\"line_text\": \"   \\\"text\\\": \\\"| 93 | `docs/49 §四十七` | **★12 之必然：φ(90)/2＝12（§二十 由計算升定理）** | γ_n = 2 − c_n，c_n ∈ ℤ[c₁]，c₁ = 2cos(2π/90) = 1.9951281005196484952 ⟹ span ⊆ ℚ(2cos 4°)；域次數 φ(90)/2 = 12（上界）＋ §二十 下界 12 ⟹ dim=12 必然；m=180 φ/2=24 ✓；m=88 φ/2=20 vs corpus dim 40 ⟹ 40 > 上界 ⟹ 矛盾 | ✅ 12 升定理；🔴 立 R14（m",
+   "role": "矛盾引述（記錄本 M 已開，非宣告值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88439,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/data/05_provenance_scan.json\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88460,
+   "ext": ".json",
+   "text": "\"line_text\": \"   \\\"text\\\": \\\"| **P4** | `/88` 場次數提醒 | `φ(88)/2 = 20`；本 M 從未宣稱 `dim 40`（0 命中）⟹ 不需【待核】 |\\\",\",",
+   "role": "M31 索引快照（轉錄）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88466,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/data/05_provenance_scan.json\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88487,
+   "ext": ".json",
+   "text": "\"line_text\": \"   \\\"text\\\": \\\"★ **R14 反向提醒**：M14 報 corpus 記 `/88` 之 `dim = 40 > φ(88)/2 = 20` 上界，屬**其側**矛盾（已開 M32 溯源）；本 M 從未引用該值（P4 掃描 0 命中）。\\\",\",",
+   "role": "M31 索引快照（轉錄）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88493,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/data/05_provenance_scan.json\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88514,
+   "ext": ".json",
+   "text": "\"line_text\": \"   \\\"text\\\": \\\"| **P4** | `/88` 場次數提醒 | `φ(88)/2 = 20`；本 M 從未宣稱 `dim 40`（0 命中）⟹ 不需【待核】 |\\\",\",",
+   "role": "M31 索引快照（轉錄）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88520,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/data/05_provenance_scan.json\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88541,
+   "ext": ".json",
+   "text": "\"line_text\": \"   \\\"text\\\": \\\"\\\\\\\"line_text\\\\\\\": \\\\\\\"| 93 | `docs/49 §四十七` | **★12 之必然：φ(90)/2＝12（§二十 由計算升定理）** | γ_n = 2 − c_n，c_n ∈ ℤ[c₁]，c₁ = 2cos(2π/90) = 1.9951281005196484952 ⟹ span ⊆ ℚ(2cos 4°)；域次數 φ(90)/2 = 12（上界）＋ §二十 下界 12 ⟹ dim=12 必然；m=180 φ/2=24 ✓；m=88 φ/2=20 vs corpus dim 40 ⟹ 40 > 上界 ⟹ ",
+   "role": "矛盾引述（記錄本 M 已開，非宣告值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88547,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/data/05_provenance_scan.json\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88573,
+   "ext": ".json",
+   "text": "\"line_text\": \"   \\\"text\\\": \\\"\\\\\\\"line_text\\\\\\\": \\\\\\\"  ★ 事前凍結預言（鏈 B，/88）：γ_n = 4sin²(πn/88)，γ ∈ ℚ(ζ₁₇₆)^+，dim = φ(176)/2 = 40\\\\\\\",\\\",\",",
+   "role": "176 鏈之 40（正確陳述）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88579,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/data/05_provenance_scan.json\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88600,
+   "ext": ".json",
+   "text": "\"line_text\": \"   \\\"text\\\": \\\"\\\\\\\"line_text\\\\\\\": \\\\\\\"| Q1 | corpus 之「m88 dim 40」出自何檔何輪？其 γ 定義係 `/88` 抑或別？ |\\\\\\\",\\\",\",",
+   "role": "M31 索引快照（轉錄）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88606,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/docs/01_provenance_trace.md\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88629,
+   "ext": ".json",
+   "text": "\"line_text\": \"       ★ 事前凍結預言（鏈 B，/88）：γ_n = 4sin²(πn/88)，γ ∈ ℚ(ζ₁₇₆)^+，dim = φ(176)/2 = 40\",",
+   "role": "176 鏈之 40（正確陳述）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88635,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/docs/107_cu5_freeze.md\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88659,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/docs/107_cu5_freeze.md\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88682,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/docs/110_cu6_freeze.md\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88706,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/docs/26_support_bound.md\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88730,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/docs/65_open_problems_inventory.md\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88753,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/final_result.md\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88776,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/final_result.md\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88801,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/logs/02.log\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88825,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/logs/05.log\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88846,
+   "ext": ".json",
+   "text": "\"line_text\": \"        | 100 | `docs/49 §52.1`（M32 MX2） | **dim 欄兩錯更正** | §21.1「m=88 dim=φ(176)/2=40」真值 20；§21.3「m=45 dim=6」真值 12；六鏈全達上界 45:12/60:8/88:20/90:12/176:40/180:24 ⟹ OOS-1≥40 失據（FAIL 不撤）＋單調序全合\",",
+   "role": "176 鏈之 40（正確陳述）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88852,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/logs/05.log\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88877,
+   "ext": ".json",
+   "text": "\"line_text\": \"        ★ 事前凍結預言（鏈 B，/88）：γ_n = 4sin²(πn/88)，γ ∈ ℚ(ζ₁₇₆)^+，dim = φ(176)/2 = 40\",",
+   "role": "176 鏈之 40（正確陳述）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88883,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/logs/05.log\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88909,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/logs/05.log\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88934,
+   "ext": ".json",
+   "text": "\"line_text\": \"        \\\"line_text\\\": \\\"  ★ 事前凍結預言（鏈 B，/88）：γ_n = 4sin²(πn/88)，γ ∈ ℚ(ζ₁₇₆)^+，dim = φ(176)/2 = 40\\\",\",",
+   "role": "176 鏈之 40（正確陳述）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88940,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/logs/05.log\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88960,
+   "ext": ".json",
+   "text": "\"line_text\": \"        \\\"line_text\\\": \\\"| Q1 | corpus 之「m88 dim 40」出自何檔何輪？其 γ 定義係 `/88` 抑或別？ |\\\",\",",
+   "role": "M31 索引快照（轉錄）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88966,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/logs/27.log\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88990,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/logs/27.log\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 89014,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/logs/30.log\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 89039,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/logs/30.log\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 89064,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/logs/_canonical_md5.txt\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 89088,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/logs/_canonical_md5.txt\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 89112,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/scripts/02_structural_identity.py\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/docs/19_external_pending.md",
+   "line": 16,
+   "ext": ".md",
+   "text": "| 2 | S1 | `main_problems/m32_r14_dim40_provenance/README.md:56` | `AGG` |",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
@@ -846,14 +1560,14 @@
   },
   {
    "file": "main_problems/m3_omega_ratio_lock/01_problem_record.md",
-   "line": 1255,
+   "line": 1264,
    "ext": ".md",
    "text": "原句（保留）: §5 γ_1 之代數次數 = φ(176)/2 = 40",
    "role": "下游宣告／轉抄（M14）"
   },
   {
    "file": "main_problems/m3_omega_ratio_lock/01_problem_record.md",
-   "line": 1263,
+   "line": 1272,
    "ext": ".md",
    "text": "| `deg(γ_1)` @ m=176 | **40** | = φ(176)/2（176 鏈）|",
    "role": "下游宣告／轉抄（M14）"
@@ -895,7 +1609,7 @@
   },
   {
    "file": "main_problems/m3_omega_ratio_lock/scripts/l3_doc_crosscheck.py",
-   "line": 85,
+   "line": 92,
    "ext": ".py",
    "text": "(\"21_round21_handoff_processing.md\",\"deg@176\", \"deg_g1_176\",\"**40** = φ(176)/2\", 5e-3, \"num\"),",
    "role": "下游宣告／轉抄（M14）"
@@ -932,9 +1646,23 @@
   },
   {
    "file": "README.md",
-   "line": 286,
+   "line": 320,
    "ext": ".md",
    "text": "| M32 | R14 溯源：`m=88` 之 `dim 40` vs `φ(88)/2 = 20` | `40` 從未由計算產生；唯一源係 M3 檔頭筆誤，同 script 實算輸出 20 | 全部閉合 |",
+   "role": "下游引用／摘要"
+  },
+  {
+   "file": "TOPIC_MAP.md",
+   "line": 78,
+   "ext": ".md",
+   "text": "├─ M32 🟢 R14 溯源：m=88 之 dim 40 vs …",
+   "role": "下游引用／摘要"
+  },
+  {
+   "file": "TOPIC_MAP.md",
+   "line": 137,
+   "ext": ".md",
+   "text": "| M32 | R14 溯源：m=88 之 dim 40 vs φ(88)/2 = 20 上界 | 🟢 closed/closed | M14 | — |",
    "role": "下游引用／摘要"
   },
   {
@@ -1213,6 +1941,27 @@
    "role": "δ 計數之標籤字串（非維數計算值）"
   },
   {
+   "file": "main_problems/m56_cross_version_gap_ledger/data/02_attribution.json",
+   "line": 4529,
+   "ext": ".json",
+   "text": "\"title\": \"R14 溯源：m=88 之 dim 40 vs φ(88)/2 = 20 上界\"",
+   "role": "矛盾引述（記錄本 M 已開，非宣告值）"
+  },
+  {
+   "file": "main_problems/m56_cross_version_gap_ledger/data/01_register_snapshot.json",
+   "line": 9188,
+   "ext": ".json",
+   "text": "\"slug\": \"m32_r14_dim40_provenance\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m56_cross_version_gap_ledger/data/01_register_snapshot.json",
+   "line": 9189,
+   "ext": ".json",
+   "text": "\"title\": \"R14 溯源：m=88 之 dim 40 vs φ(88)/2 = 20 上界\",",
+   "role": "矛盾引述（記錄本 M 已開，非宣告值）"
+  },
+  {
    "file": "main_problems/m3_omega_ratio_lock/data/21_round21.out",
    "line": 3,
    "ext": ".out",
@@ -1235,98 +1984,98 @@
   },
   {
    "file": "main_problems/m21_algebra_generator/data/05_registry_Nd.json",
-   "line": 543,
+   "line": 550,
    "ext": ".json",
    "text": "\"IDCM-v11.0--Reality-Architecture/main_problems/m32_r14_dim40_provenance/final_result.md\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m21_algebra_generator/data/05_registry_Nd.json",
-   "line": 544,
+   "line": 551,
    "ext": ".json",
    "text": "\"IDCM-v11.0--Reality-Architecture/main_problems/m32_r14_dim40_provenance/SESSION_START.md\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m21_algebra_generator/data/05_registry_Nd.json",
-   "line": 545,
+   "line": 552,
    "ext": ".json",
    "text": "\"IDCM-v11.0--Reality-Architecture/main_problems/m32_r14_dim40_provenance/01_problem_record.md\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m21_algebra_generator/data/05_registry_Nd.json",
-   "line": 546,
+   "line": 553,
    "ext": ".json",
    "text": "\"IDCM-v11.0--Reality-Architecture/main_problems/m32_r14_dim40_provenance/README.md\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m21_algebra_generator/data/05_registry_Nd.json",
-   "line": 547,
+   "line": 554,
    "ext": ".json",
    "text": "\"IDCM-v11.0--Reality-Architecture/main_problems/m32_r14_dim40_provenance/docs/50_odd_m_universality.md\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m21_algebra_generator/data/05_registry_Nd.json",
-   "line": 548,
+   "line": 555,
    "ext": ".json",
    "text": "\"IDCM-v11.0--Reality-Architecture/main_problems/m32_r14_dim40_provenance/docs/22_involution_freeze.md\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m21_algebra_generator/data/05_registry_Nd.json",
-   "line": 549,
+   "line": 556,
    "ext": ".json",
    "text": "\"IDCM-v11.0--Reality-Architecture/main_problems/m32_r14_dim40_provenance/docs/19_parity_law_freeze.md\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m21_algebra_generator/data/05_registry_Nd.json",
-   "line": 550,
+   "line": 557,
    "ext": ".json",
    "text": "\"IDCM-v11.0--Reality-Architecture/main_problems/m32_r14_dim40_provenance/docs/49_odd_m_freeze.md\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m21_algebra_generator/data/05_registry_Nd.json",
-   "line": 551,
+   "line": 558,
    "ext": ".json",
    "text": "\"IDCM-v11.0--Reality-Architecture/main_problems/m32_r14_dim40_provenance/docs/20_parity_two_state_law.md\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m21_algebra_generator/data/05_registry_Nd.json",
-   "line": 552,
+   "line": 559,
    "ext": ".json",
    "text": "\"IDCM-v11.0--Reality-Architecture/main_problems/m32_r14_dim40_provenance/docs/65_open_problems_inventory.md\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m21_algebra_generator/data/05_registry_Nd.json",
-   "line": 553,
+   "line": 560,
    "ext": ".json",
    "text": "\"IDCM-v11.0--Reality-Architecture/main_problems/m32_r14_dim40_provenance/docs/63_residual_shape_result.md\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m21_algebra_generator/data/05_registry_Nd.json",
-   "line": 554,
+   "line": 561,
    "ext": ".json",
    "text": "\"IDCM-v11.0--Reality-Architecture/main_problems/m32_r14_dim40_provenance/docs/37_galois_noncovariance.md\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m21_algebra_generator/data/05_registry_Nd.json",
-   "line": 555,
+   "line": 562,
    "ext": ".json",
    "text": "\"IDCM-v11.0--Reality-Architecture/main_problems/m32_r14_dim40_provenance/docs/23_channel_and_involution_result.md\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m21_algebra_generator/data/05_registry_Nd.json",
-   "line": 556,
+   "line": 563,
    "ext": ".json",
    "text": "\"IDCM-v11.0--Reality-Architecture/main_problems/m32_r14_dim40_provenance/scripts/24_involution_merges.py\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
@@ -1344,6 +2093,104 @@
    "ext": ".log",
    "text": "φ(88) = 40 ⟹ φ(88)/2 = 20（M14 報 corpus 記 dim 40 > 上界 20 ⟹ 其側內部矛盾，已開 M32）",
    "role": "矛盾引述（記錄本 M 已開，非宣告值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/13_s11_generation.json",
+   "line": 27,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/01_problem_record.md\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/13_s11_generation.json",
+   "line": 28,
+   "ext": ".json",
+   "text": "\"record\": \"m32_r14_dim40_provenance\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/13_s11_generation.json",
+   "line": 35,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/docs/120_cu8_freeze.md\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/13_s11_generation.json",
+   "line": 36,
+   "ext": ".json",
+   "text": "\"record\": \"m32_r14_dim40_provenance\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/13_s11_generation.json",
+   "line": 43,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/docs/121_cu8_result.md\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/13_s11_generation.json",
+   "line": 44,
+   "ext": ".json",
+   "text": "\"record\": \"m32_r14_dim40_provenance\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/02_adjudication.json",
+   "line": 324,
+   "ext": ".json",
+   "text": "\"key\": \"main_problems/m32_r14_dim40_provenance/README.md:56:AGG\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/02_adjudication.json",
+   "line": 326,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/README.md\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/02_adjudication.json",
+   "line": 337,
+   "ext": ".json",
+   "text": "\"key\": \"main_problems/m32_r14_dim40_provenance/data/05_provenance_scan.json:707:AGG\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/02_adjudication.json",
+   "line": 339,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/data/05_provenance_scan.json\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/02_adjudication.json",
+   "line": 350,
+   "ext": ".json",
+   "text": "\"key\": \"main_problems/m32_r14_dim40_provenance/data/05_provenance_scan.json:1506:AGG\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/02_adjudication.json",
+   "line": 352,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/data/05_provenance_scan.json\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/02_adjudication.json",
+   "line": 363,
+   "ext": ".json",
+   "text": "\"key\": \"main_problems/m32_r14_dim40_provenance/logs/05.log:160:AGG\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/02_adjudication.json",
+   "line": 365,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/logs/05.log\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m31_record_layer_audit/data/20_s18_polysemy.json",
@@ -1375,56 +2222,56 @@
   },
   {
    "file": "main_problems/m31_record_layer_audit/data/20_s18_polysemy.json",
-   "line": 333,
+   "line": 338,
    "ext": ".json",
    "text": "\"main_problems/m32_r14_dim40_provenance/01_problem_record.md:306\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m31_record_layer_audit/data/20_s18_polysemy.json",
-   "line": 334,
+   "line": 339,
    "ext": ".json",
    "text": "\"main_problems/m32_r14_dim40_provenance/docs/17_value_set_correction.md:10\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m31_record_layer_audit/data/20_s18_polysemy.json",
-   "line": 335,
+   "line": 340,
    "ext": ".json",
    "text": "\"main_problems/m32_r14_dim40_provenance/docs/17_value_set_correction.md:73\"",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m31_record_layer_audit/data/20_s18_polysemy.json",
-   "line": 338,
+   "line": 343,
    "ext": ".json",
    "text": "\"main_problems/m32_r14_dim40_provenance/docs/16_convention_freeze.md:8\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m31_record_layer_audit/data/20_s18_polysemy.json",
-   "line": 339,
+   "line": 344,
    "ext": ".json",
    "text": "\"main_problems/m32_r14_dim40_provenance/docs/16_convention_freeze.md:19\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m31_record_layer_audit/data/20_s18_polysemy.json",
-   "line": 340,
+   "line": 345,
    "ext": ".json",
    "text": "\"main_problems/m32_r14_dim40_provenance/docs/16_convention_freeze.md:37\"",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m31_record_layer_audit/data/20_s18_polysemy.json",
-   "line": 343,
+   "line": 348,
    "ext": ".json",
    "text": "\"main_problems/m32_r14_dim40_provenance/docs/17_value_set_correction.md:11\"",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m31_record_layer_audit/data/20_s18_polysemy.json",
-   "line": 346,
+   "line": 351,
    "ext": ".json",
    "text": "\"main_problems/m32_r14_dim40_provenance/docs/17_value_set_correction.md:12\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
@@ -1434,6 +2281,34 @@
    "line": 35,
    "ext": ".log",
    "text": "m32_r14_dim40_provenance                   0     6          0         0",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/run_20_settle.log",
+   "line": 25,
+   "ext": ".log",
+   "text": "44 ×16   〔m14_uds_assignment:7, m32_r14_dim40_provenance:5, m36_alternate_carrier_flavour_source:2, m22_observational_field_layer:1〕  例: main_problems/m32_r14_dim40_provenance/docs/16_convention_freeze.md:8",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/run_20_settle.log",
+   "line": 32,
+   "ext": ".log",
+   "text": "45 ×7    〔m14_uds_assignment:6, m32_r14_dim40_provenance:1〕  例: main_problems/m32_r14_dim40_provenance/docs/17_value_set_correction.md:12",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/run_20_settle.log",
+   "line": 40,
+   "ext": ".log",
+   "text": "22 ×3    〔m32_r14_dim40_provenance:3〕  例: main_problems/m32_r14_dim40_provenance/01_problem_record.md:306",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/run_20_settle.log",
+   "line": 46,
+   "ext": ".log",
+   "text": "30 ×1    〔m32_r14_dim40_provenance:1〕  例: main_problems/m32_r14_dim40_provenance/docs/17_value_set_correction.md:11",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
@@ -1473,79 +2348,625 @@
   },
   {
    "file": "main_problems/m31_record_layer_audit/data/09_divisor_census.json",
-   "line": 379,
+   "line": 377,
    "ext": ".json",
    "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/01_problem_record.md\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m31_record_layer_audit/data/09_divisor_census.json",
-   "line": 385,
+   "line": 383,
    "ext": ".json",
    "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/docs/01_provenance_trace.md\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m31_record_layer_audit/data/09_divisor_census.json",
-   "line": 391,
+   "line": 389,
    "ext": ".json",
    "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/scripts/02_structural_identity.py\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m31_record_layer_audit/data/09_divisor_census.json",
-   "line": 3268,
+   "line": 3410,
    "ext": ".json",
    "text": "\"m32_r14_dim40_provenance\": true,",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
+   "file": "main_problems/m31_record_layer_audit/data/run_09_settle.log",
+   "line": 36,
+   "ext": ".log",
+   "text": "m32_r14_dim40_provenance                   0     6          0         0",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/run_01_settle.log",
+   "line": 47,
+   "ext": ".log",
+   "text": "main_problems/m32_r14_dim40_provenance/README.md:56 [AGG] ['17 值'] | docs/14 合併分解｜15 組合判準 C1/C2｜16 約定凍結｜17 值集更正｜18 全值集凍結｜19 奇偶律凍結",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
    "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
-   "line": 1512,
+   "line": 1792,
    "ext": ".json",
    "text": "\"window\": \"### 13.1 殘留終態（R1–R14）\\n```\\nR1    ✅ 完結：雙法認證（有序 44⁴ 去重 == 多重集）＋ 16 遮罩代數（基數律／符號同質／∩-封閉）\\nR2    🔴 結案：對象不合法（17 值聚合 vs per-path 必然 ∈[−3,+9]）⟹ 閉式不存在\\nR3/R4 ✅ 完結：支撐 4／5 全 0，完整支撐譜 {≤3:0｜4:0｜5:0｜6: 全部 22}\\nR5    ✅ 完結：分位＋分箱\\nR6    🔴 已否（原判定維持）\\nR7    🔴 凍結令（使用者 2026-11-04：只留 note、不重算）⟹ 不可動，解凍需明示\\nR8 ",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
-   "line": 19681,
+   "line": 2109,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/README.md\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 2130,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/data/05_provenance_scan.json\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 2148,
+   "ext": ".json",
+   "text": "\"window\": \"{\\n \\\"hits\\\": [\\n  {\\n   \\\"file\\\": \\\"README.md\\\",\\n   \\\"line\\\": 158,\\n   \\\"ext\\\": \\\".md\\\",\\n   \\\"text\\\": \\\"├── m32_r14_dim40_provenance/             # M32 dim 40 溯源\\\",\\n   \\\"role\\\": \\\"下游引用／摘要\\\"\\n  },\\n  {\\n   \\\"file\\\": \\\"README.md\\\",\\n   \\\"line\\\": 286,\\n   \\\"ext\\\": \\\".md\\\",\\n   \\\"text\\\": ",
+   "role": "M31 索引快照（轉錄）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 2152,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/data/05_provenance_scan.json\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 2170,
+   "ext": ".json",
+   "text": "\"window\": \"{\\n \\\"hits\\\": [\\n  {\\n   \\\"file\\\": \\\"README.md\\\",\\n   \\\"line\\\": 158,\\n   \\\"ext\\\": \\\".md\\\",\\n   \\\"text\\\": \\\"├── m32_r14_dim40_provenance/             # M32 dim 40 溯源\\\",\\n   \\\"role\\\": \\\"下游引用／摘要\\\"\\n  },\\n  {\\n   \\\"file\\\": \\\"README.md\\\",\\n   \\\"line\\\": 286,\\n   \\\"ext\\\": \\\".md\\\",\\n   \\\"text\\\": ",
+   "role": "M31 索引快照（轉錄）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 2174,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/logs/05.log\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 2192,
+   "ext": ".json",
+   "text": "\"window\": \"==============================================================================\\nM32/05 — provenance 掃描（40 之全部出處 ＋ 源頭自洽性）\\n==============================================================================\\n  總命中 110 條（排除本 M32 記錄自身）\\n    ├ 原創宣告源 : 3\\n    ├ 下游宣告   : 18\\n    ├ 下游引用   : 31\\n    └",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 2977,
+   "ext": ".json",
+   "text": "\"window\": \"## 未盡（見 `docs/07 §四`）\\n> ## ★★★ 進展四十五（2026-12-04）：處理 17 封入向 handoff（M31／M32／M27／M7／M28／M29／M24／M5／M19／M15／M12／M13），全數落 append-only 附註\\n>\\n> - **記錄層（M31 D1–D8 全部套用）**：`docs/49 §24.5`（⊕ 只在 rem 區分簽名下成立）｜`§五十`（三類量層級 7 處／\\n>   `1/λ_B = 6√5/5 − 2 ≠ Ω_Λ`／`λ_B/λ_C ≠ 90`／`16/41` 雙對象）｜`§五十一`（`/90`↔",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 18920,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/docs/79_cs1_result.md\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 24465,
+   "ext": ".json",
+   "text": "\"line_text\": \"★ **R14 反向提醒**：M14 報 corpus 記 `/88` 之 `dim = 40 > φ(88)/2 = 20` 上界，屬**其側**矛盾（已開 M32 溯源）；本 M 從未引用該值（P4 掃描 0 命中）。\",",
+   "role": "M31 索引快照（轉錄）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 24882,
+   "ext": ".json",
+   "text": "\"line_text\": \"| **P4** | `/88` 場次數提醒 | `φ(88)/2 = 20`；本 M 從未宣稱 `dim 40`（0 命中）⟹ 不需【待核】 |\",",
+   "role": "M31 索引快照（轉錄）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 26738,
+   "ext": ".json",
+   "text": "\"line_text\": \"| **P4** | `/88` 場次數提醒 | `φ(88)/2 = 20`；本 M 從未宣稱 `dim 40`（0 命中）⟹ 不需【待核】 |\",",
+   "role": "M31 索引快照（轉錄）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 29944,
    "ext": ".json",
    "text": "\"line_text\": \"| 93 | `docs/49 §四十七` | **★12 之必然：φ(90)/2＝12（§二十 由計算升定理）** | γ_n = 2 − c_n，c_n ∈ ℤ[c₁]，c₁ = 2cos(2π/90) = 1.9951281005196484952 ⟹ span ⊆ ℚ(2cos 4°)；域次數 φ(90)/2 = 12（上界）＋ §二十 下界 12 ⟹ dim=12 必然；m=180 φ/2=24 ✓；m=88 φ/2=20 vs corpus dim 40 ⟹ 40 > 上界 ⟹ 矛盾 | ✅ 12 升定理；🔴 立 R14（m=88 dim 40 待核） ",
    "role": "矛盾引述（記錄本 M 已開，非宣告值）"
   },
   {
    "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
-   "line": 41353,
+   "line": 30154,
+   "ext": ".json",
+   "text": "\"line_text\": \"| 100 | `docs/49 §52.1`（M32 MX2） | **dim 欄兩錯更正** | §21.1「m=88 dim=φ(176)/2=40」真值 20；§21.3「m=45 dim=6」真值 12；六鏈全達上界 45:12/60:8/88:20/90:12/176:40/180:24 ⟹ OOS-1≥40 失據（FAIL 不撤）＋單調序全合 ⟹ §二一係偽否證（律未證成） | ✅ 更正；原文數字不動 |\",",
+   "role": "176 鏈之 40（正確陳述）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 52628,
    "ext": ".json",
    "text": "\"line_text\": \"  ★ 事前凍結預言（鏈 B，/88）：γ_n = 4sin²(πn/88)，γ ∈ ℚ(ζ₁₇₆)^+，dim = φ(176)/2 = 40\",",
    "role": "176 鏈之 40（正確陳述）"
   },
   {
    "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
-   "line": 64780,
+   "line": 88000,
    "ext": ".json",
    "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/01_problem_record.md\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
-   "line": 64805,
+   "line": 88025,
    "ext": ".json",
    "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/01_problem_record.md\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   },
   {
    "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
-   "line": 64824,
+   "line": 88044,
    "ext": ".json",
    "text": "\"line_text\": \"| Q1 | corpus 之「m88 dim 40」出自何檔何輪？其 γ 定義係 `/88` 抑或別？ |\",",
    "role": "M31 索引快照（轉錄）"
   },
   {
    "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
-   "line": 64830,
+   "line": 88050,
    "ext": ".json",
    "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/01_problem_record.md\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88075,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/README.md\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88098,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/data/05_provenance_scan.json\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88119,
+   "ext": ".json",
+   "text": "\"line_text\": \"   \\\"text\\\": \\\"| 93 | `docs/49 §四十七` | **★12 之必然：φ(90)/2＝12（§二十 由計算升定理）** | γ_n = 2 − c_n，c_n ∈ ℤ[c₁]，c₁ = 2cos(2π/90) = 1.9951281005196484952 ⟹ span ⊆ ℚ(2cos 4°)；域次數 φ(90)/2 = 12（上界）＋ §二十 下界 12 ⟹ dim=12 必然；m=180 φ/2=24 ✓；m=88 φ/2=20 vs corpus dim 40 ⟹ 40 > 上界 ⟹ 矛盾 | ✅ 12 升定理；🔴 立 R14（m",
+   "role": "矛盾引述（記錄本 M 已開，非宣告值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88125,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/data/05_provenance_scan.json\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88147,
+   "ext": ".json",
+   "text": "\"line_text\": \"   \\\"text\\\": \\\"| 100 | `docs/49 §52.1`（M32 MX2） | **dim 欄兩錯更正** | §21.1「m=88 dim=φ(176)/2=40」真值 20；§21.3「m=45 dim=6」真值 12；六鏈全達上界 45:12/60:8/88:20/90:12/176:40/180:24 ⟹ OOS-1≥40 失據（FAIL 不撤）＋單調序全合 ⟹ §二一係偽否證（律未證成） | ✅ 更正；原文數字不動 |\\\",\",",
+   "role": "176 鏈之 40（正確陳述）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88153,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/data/05_provenance_scan.json\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88179,
+   "ext": ".json",
+   "text": "\"line_text\": \"   \\\"text\\\": \\\"★ 事前凍結預言（鏈 B，/88）：γ_n = 4sin²(πn/88)，γ ∈ ℚ(ζ₁₇₆)^+，dim = φ(176)/2 = 40\\\",\",",
+   "role": "176 鏈之 40（正確陳述）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88185,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/data/05_provenance_scan.json\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88206,
+   "ext": ".json",
+   "text": "\"line_text\": \"   \\\"text\\\": \\\"| **P4** | `/88` 場次數提醒 | `φ(88)/2 = 20`；本 M 從未宣稱 `dim 40`（0 命中）⟹ 不需【待核】 |\\\",\",",
+   "role": "M31 索引快照（轉錄）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88212,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/data/05_provenance_scan.json\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88233,
+   "ext": ".json",
+   "text": "\"line_text\": \"   \\\"text\\\": \\\"★ **R14 反向提醒**：M14 報 corpus 記 `/88` 之 `dim = 40 > φ(88)/2 = 20` 上界，屬**其側**矛盾（已開 M32 溯源）；本 M 從未引用該值（P4 掃描 0 命中）。\\\",\",",
+   "role": "M31 索引快照（轉錄）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88239,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/data/05_provenance_scan.json\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88260,
+   "ext": ".json",
+   "text": "\"line_text\": \"   \\\"text\\\": \\\"| **P4** | `/88` 場次數提醒 | `φ(88)/2 = 20`；本 M 從未宣稱 `dim 40`（0 命中）⟹ 不需【待核】 |\\\",\",",
+   "role": "M31 索引快照（轉錄）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88266,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/data/05_provenance_scan.json\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88287,
+   "ext": ".json",
+   "text": "\"line_text\": \"   \\\"text\\\": \\\"\\\\\\\"line_text\\\\\\\": \\\\\\\"| 93 | `docs/49 §四十七` | **★12 之必然：φ(90)/2＝12（§二十 由計算升定理）** | γ_n = 2 − c_n，c_n ∈ ℤ[c₁]，c₁ = 2cos(2π/90) = 1.9951281005196484952 ⟹ span ⊆ ℚ(2cos 4°)；域次數 φ(90)/2 = 12（上界）＋ §二十 下界 12 ⟹ dim=12 必然；m=180 φ/2=24 ✓；m=88 φ/2=20 vs corpus dim 40 ⟹ 40 > 上界 ⟹ ",
+   "role": "矛盾引述（記錄本 M 已開，非宣告值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88293,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/data/05_provenance_scan.json\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88319,
+   "ext": ".json",
+   "text": "\"line_text\": \"   \\\"text\\\": \\\"\\\\\\\"line_text\\\\\\\": \\\\\\\"  ★ 事前凍結預言（鏈 B，/88）：γ_n = 4sin²(πn/88)，γ ∈ ℚ(ζ₁₇₆)^+，dim = φ(176)/2 = 40\\\\\\\",\\\",\",",
+   "role": "176 鏈之 40（正確陳述）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88325,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/data/05_provenance_scan.json\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88346,
+   "ext": ".json",
+   "text": "\"line_text\": \"   \\\"text\\\": \\\"\\\\\\\"line_text\\\\\\\": \\\\\\\"| Q1 | corpus 之「m88 dim 40」出自何檔何輪？其 γ 定義係 `/88` 抑或別？ |\\\\\\\",\\\",\",",
+   "role": "M31 索引快照（轉錄）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88352,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/data/05_provenance_scan.json\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88374,
+   "ext": ".json",
+   "text": "\"line_text\": \"   \\\"text\\\": \\\"| 100 | `docs/49 §52.1`（M32 MX2） | **dim 欄兩錯更正** | §21.1「m=88 dim=φ(176)/2=40」真值 20；§21.3「m=45 dim=6」真值 12；六鏈全達上界 45:12/60:8/88:20/90:12/176:40/180:24 ⟹ OOS-1≥40 失據（FAIL 不撤）＋單調序全合 ⟹ §二一係偽否證（律未證成） | ✅ 更正；原文數字不動 |\\\",\",",
+   "role": "176 鏈之 40（正確陳述）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88380,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/data/05_provenance_scan.json\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88406,
+   "ext": ".json",
+   "text": "\"line_text\": \"   \\\"text\\\": \\\"★ 事前凍結預言（鏈 B，/88）：γ_n = 4sin²(πn/88)，γ ∈ ℚ(ζ₁₇₆)^+，dim = φ(176)/2 = 40\\\",\",",
+   "role": "176 鏈之 40（正確陳述）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88412,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/data/05_provenance_scan.json\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88433,
+   "ext": ".json",
+   "text": "\"line_text\": \"   \\\"text\\\": \\\"| 93 | `docs/49 §四十七` | **★12 之必然：φ(90)/2＝12（§二十 由計算升定理）** | γ_n = 2 − c_n，c_n ∈ ℤ[c₁]，c₁ = 2cos(2π/90) = 1.9951281005196484952 ⟹ span ⊆ ℚ(2cos 4°)；域次數 φ(90)/2 = 12（上界）＋ §二十 下界 12 ⟹ dim=12 必然；m=180 φ/2=24 ✓；m=88 φ/2=20 vs corpus dim 40 ⟹ 40 > 上界 ⟹ 矛盾 | ✅ 12 升定理；🔴 立 R14（m",
+   "role": "矛盾引述（記錄本 M 已開，非宣告值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88439,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/data/05_provenance_scan.json\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88460,
+   "ext": ".json",
+   "text": "\"line_text\": \"   \\\"text\\\": \\\"| **P4** | `/88` 場次數提醒 | `φ(88)/2 = 20`；本 M 從未宣稱 `dim 40`（0 命中）⟹ 不需【待核】 |\\\",\",",
+   "role": "M31 索引快照（轉錄）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88466,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/data/05_provenance_scan.json\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88487,
+   "ext": ".json",
+   "text": "\"line_text\": \"   \\\"text\\\": \\\"★ **R14 反向提醒**：M14 報 corpus 記 `/88` 之 `dim = 40 > φ(88)/2 = 20` 上界，屬**其側**矛盾（已開 M32 溯源）；本 M 從未引用該值（P4 掃描 0 命中）。\\\",\",",
+   "role": "M31 索引快照（轉錄）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88493,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/data/05_provenance_scan.json\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88514,
+   "ext": ".json",
+   "text": "\"line_text\": \"   \\\"text\\\": \\\"| **P4** | `/88` 場次數提醒 | `φ(88)/2 = 20`；本 M 從未宣稱 `dim 40`（0 命中）⟹ 不需【待核】 |\\\",\",",
+   "role": "M31 索引快照（轉錄）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88520,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/data/05_provenance_scan.json\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88541,
+   "ext": ".json",
+   "text": "\"line_text\": \"   \\\"text\\\": \\\"\\\\\\\"line_text\\\\\\\": \\\\\\\"| 93 | `docs/49 §四十七` | **★12 之必然：φ(90)/2＝12（§二十 由計算升定理）** | γ_n = 2 − c_n，c_n ∈ ℤ[c₁]，c₁ = 2cos(2π/90) = 1.9951281005196484952 ⟹ span ⊆ ℚ(2cos 4°)；域次數 φ(90)/2 = 12（上界）＋ §二十 下界 12 ⟹ dim=12 必然；m=180 φ/2=24 ✓；m=88 φ/2=20 vs corpus dim 40 ⟹ 40 > 上界 ⟹ ",
+   "role": "矛盾引述（記錄本 M 已開，非宣告值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88547,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/data/05_provenance_scan.json\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88573,
+   "ext": ".json",
+   "text": "\"line_text\": \"   \\\"text\\\": \\\"\\\\\\\"line_text\\\\\\\": \\\\\\\"  ★ 事前凍結預言（鏈 B，/88）：γ_n = 4sin²(πn/88)，γ ∈ ℚ(ζ₁₇₆)^+，dim = φ(176)/2 = 40\\\\\\\",\\\",\",",
+   "role": "176 鏈之 40（正確陳述）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88579,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/data/05_provenance_scan.json\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88600,
+   "ext": ".json",
+   "text": "\"line_text\": \"   \\\"text\\\": \\\"\\\\\\\"line_text\\\\\\\": \\\\\\\"| Q1 | corpus 之「m88 dim 40」出自何檔何輪？其 γ 定義係 `/88` 抑或別？ |\\\\\\\",\\\",\",",
+   "role": "M31 索引快照（轉錄）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88606,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/docs/01_provenance_trace.md\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88629,
+   "ext": ".json",
+   "text": "\"line_text\": \"       ★ 事前凍結預言（鏈 B，/88）：γ_n = 4sin²(πn/88)，γ ∈ ℚ(ζ₁₇₆)^+，dim = φ(176)/2 = 40\",",
+   "role": "176 鏈之 40（正確陳述）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88635,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/docs/107_cu5_freeze.md\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88659,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/docs/107_cu5_freeze.md\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88682,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/docs/110_cu6_freeze.md\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88706,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/docs/26_support_bound.md\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88730,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/docs/65_open_problems_inventory.md\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88753,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/final_result.md\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88776,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/final_result.md\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88801,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/logs/02.log\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88825,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/logs/05.log\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88846,
+   "ext": ".json",
+   "text": "\"line_text\": \"        | 100 | `docs/49 §52.1`（M32 MX2） | **dim 欄兩錯更正** | §21.1「m=88 dim=φ(176)/2=40」真值 20；§21.3「m=45 dim=6」真值 12；六鏈全達上界 45:12/60:8/88:20/90:12/176:40/180:24 ⟹ OOS-1≥40 失據（FAIL 不撤）＋單調序全合\",",
+   "role": "176 鏈之 40（正確陳述）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88852,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/logs/05.log\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88877,
+   "ext": ".json",
+   "text": "\"line_text\": \"        ★ 事前凍結預言（鏈 B，/88）：γ_n = 4sin²(πn/88)，γ ∈ ℚ(ζ₁₇₆)^+，dim = φ(176)/2 = 40\",",
+   "role": "176 鏈之 40（正確陳述）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88883,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/logs/05.log\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88909,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/logs/05.log\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88934,
+   "ext": ".json",
+   "text": "\"line_text\": \"        \\\"line_text\\\": \\\"  ★ 事前凍結預言（鏈 B，/88）：γ_n = 4sin²(πn/88)，γ ∈ ℚ(ζ₁₇₆)^+，dim = φ(176)/2 = 40\\\",\",",
+   "role": "176 鏈之 40（正確陳述）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88940,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/logs/05.log\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88960,
+   "ext": ".json",
+   "text": "\"line_text\": \"        \\\"line_text\\\": \\\"| Q1 | corpus 之「m88 dim 40」出自何檔何輪？其 γ 定義係 `/88` 抑或別？ |\\\",\",",
+   "role": "M31 索引快照（轉錄）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88966,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/logs/27.log\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 88990,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/logs/27.log\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 89014,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/logs/30.log\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 89039,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/logs/30.log\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 89064,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/logs/_canonical_md5.txt\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 89088,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/logs/_canonical_md5.txt\",",
+   "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
+  },
+  {
+   "file": "main_problems/m31_record_layer_audit/data/01_scan_layer_tags.json",
+   "line": 89112,
+   "ext": ".json",
+   "text": "\"file\": \"main_problems/m32_r14_dim40_provenance/scripts/02_structural_identity.py\",",
    "role": "路徑名假陽性（m32_r14_dim40 目錄名，非維數值）"
   }
  ],

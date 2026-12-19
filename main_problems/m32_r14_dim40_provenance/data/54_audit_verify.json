@@ -38,17 +38,17 @@
   {
    "name": "C10 腳本→docs 引用無斷鏈",
    "pass": true,
-   "detail": "113 條引用，斷 0：[]"
+   "detail": "133 條引用，斷 0：[]"
   },
   {
    "name": "C10b docs→scripts 引用無斷鏈（缺號申報豁免）",
    "pass": true,
-   "detail": "158 條引用，斷 0：[]"
+   "detail": "170 條引用，斷 0：[]"
   },
   {
    "name": "C9 SESSION_START registry 必填欄齊",
    "pass": true,
-   "detail": "缺 []｜{'pid': 'M32', 'title': 'R14 溯源：m=88 dim 40 vs φ(88)/2=20', 'state': 'closed', 'verdict': 'closed', 'flags': 'closed-with-followups; append-only-rounds', 'owner': 'M32', 'created': '2026-11-27', 'updated': '2026-12-03', 'prereq': 'M14 §四十七／§二十', 'source': '調律者 2026-11-27「各自分派到新M另開session執行」'}"
+   "detail": "缺 []｜{'pid': 'M32', 'title': 'R14 溯源：m=88 dim 40 vs φ(88)/2=20', 'state': 'closed', 'verdict': 'closed', 'flags': 'closed-with-followups; append-only-rounds; phase-closeout-2026-12-04', 'owner': 'M32', 'created': '2026-11-27', 'updated': '2026-12-04', 'prereq': 'M14 §四十七／§二十', 'source': '調律者 2026-11-27「各自分派到新M另開session執行」'}"
   }
  ],
  "doc_gaps": [
@@ -173,6 +173,86 @@
    "doc": "126_cu10b_result.md",
    "val": "0.4000",
    "why": "DECLARED: μ=2/3 之 pred：(2/3)/(5/3) = 0.4（data/90）"
+  },
+  {
+   "doc": "128_cu11_result.md",
+   "val": "0.3864",
+   "why": "DECLARED: L255 引用 docs/124 之舊值（σ ≥ 0 慣例）：17/44 = 0.386364，校正後 16/44 = 0.363636"
+  },
+  {
+   "doc": "128_cu11_result.md",
+   "val": "0.4333",
+   "why": "DECLARED: L255 引用 docs/124 之舊值：26/60 = 0.433333，校正後 25/60 = 0.416667"
+  },
+  {
+   "doc": "128_cu11_result.md",
+   "val": "0.4083",
+   "why": "DECLARED: L255 引用 docs/124 之舊值：49/120 = 0.408333，校正後 48/120 = 0.400000"
+  },
+  {
+   "doc": "131_cu12_result.md",
+   "val": "3.2",
+   "why": "DECLARED: r_med 1.0318 之偏差 3.2%（敘述）"
+  },
+  {
+   "doc": "131_cu12_result.md",
+   "val": "0.40",
+   "why": "DECLARED: rate ≈ 0.40（九鏈均值 0.4038 之敘述近似）"
+  },
+  {
+   "doc": "131_cu12_result.md",
+   "val": "5.7",
+   "why": "DECLARED: 拋物 2^-1/2 = 0.7071 對 0.6667 之差 5.7%（敘述）"
+  },
+  {
+   "doc": "133_closeout_2026-12-04.md",
+   "val": "0.131",
+   "why": "DECLARED: x 之逐點散佈 median|r−1|（docs/131 §二）"
+  },
+  {
+   "doc": "133_closeout_2026-12-04.md",
+   "val": "0.6667",
+   "why": "DECLARED: 偶四鏈 μ_med（docs/128 表）"
+  },
+  {
+   "doc": "133_closeout_2026-12-04.md",
+   "val": "0.6538",
+   "why": "DECLARED: m=91 之 μ_med（docs/128 表）"
+  },
+  {
+   "doc": "133_closeout_2026-12-04.md",
+   "val": "0.6893",
+   "why": "DECLARED: m=105 之 μ_med（docs/128 表）"
+  },
+  {
+   "doc": "133_closeout_2026-12-04.md",
+   "val": "0.267",
+   "why": "DECLARED: 定理 D 下界 LB/S 之下緣（docs/128：0.2667）"
+  },
+  {
+   "doc": "133_closeout_2026-12-04.md",
+   "val": "0.364",
+   "why": "DECLARED: 九鏈 rate 下限（m=88 之 0.3636，docs/128）"
+  },
+  {
+   "doc": "133_closeout_2026-12-04.md",
+   "val": "0.444",
+   "why": "DECLARED: 九鏈 rate 上限（m=90 之 0.4444，docs/128）"
+  },
+  {
+   "doc": "133_closeout_2026-12-04.md",
+   "val": "52.2",
+   "why": "DECLARED: M14 docs/49 節號 §52.2（外部引用）"
+  },
+  {
+   "doc": "134_handoff_ledger_2026-12-20.md",
+   "val": "52.1",
+   "why": "DECLARED: M14 docs/49 節號 §52.1（外部引用）"
+  },
+  {
+   "doc": "134_handoff_ledger_2026-12-20.md",
+   "val": "52.2",
+   "why": "DECLARED: M14 docs/49 節號 §52.2（外部引用）"
   },
   {
    "doc": "13_mechanism_and_verdict.md",
@@ -541,11 +621,11 @@
   }
  ],
  "counts": {
-  "scripts": 91,
-  "docs": 123,
-  "data": 93,
-  "logs": 92,
-  "chain": 91
+  "scripts": 94,
+  "docs": 131,
+  "data": 96,
+  "logs": 95,
+  "chain": 94
  },
  "fail": 0
 }

@@ -5,10 +5,10 @@ pid:     M32
 title:   R14 溯源：m=88 dim 40 vs φ(88)/2=20
 state:   closed
 verdict: closed
-flags:   closed-with-followups; append-only-rounds
+flags:   closed-with-followups; append-only-rounds; phase-closeout-2026-12-04
 owner:   M32
 created: 2026-11-27
-updated: 2026-12-03
+updated: 2026-12-04
 prereq:  M14 §四十七／§二十
 source:  調律者 2026-11-27「各自分派到新M另開session執行」
 -->
@@ -319,4 +319,66 @@ L231 二次圖像失效（q_n 0.129–0.146）
 pred（μ=2/3）0.400；奇鏈（樣本外）μ 0.6538／0.6893 ⟹ pred 0.3953／0.4080 仍中
 ⟹「3/8」結構值 = 2/5（0.400）；0.375 係離散落點
 產物：docs/123,124,125,126｜scripts/90,91｜data/90,91｜logs/90,91
+```
+
+## 二十八、第五十六輪（CU11：reach 雙側精確界 ＋ 九鏈）
+
+```
+定理 C（上界）：σ ≥ 1 ⟹ reach ≤ ⌊S/2⌋ ⟹ rate ≤ 1/2（恰等）
+定理 D（下界）：γ_max ≥ (γ_n − 4γ₁)/5 ⟹ max(E_n) ≥ ⌈γ⁻¹((γ_n−4γ₁)/5)⌉
+             ⟹ reach ≥ #{n : 1 ≤ S−n ≤ K(n)}；LB/S 0.2667–0.2727
+九鏈（新增 90／176／210）：rate 0.3636–0.4444、均值 0.4038、公式誤 ≤ 0.0370
+定義校正：採 σ ≥ 1，復現 docs/26 之 16／20／25／35／35／44／48
+產物：docs/127,128｜scripts/92｜data/92｜logs/92
+```
+
+## 二十九、第五十七輪（CU12／CU12b：argmin「半—半」結構）
+
+```
+九鏈 649 點：f1_med 0.5202｜ρ 1.000000｜N₁ 3｜Spearman(x,f1) +0.802
+x½(n) = γ⁻¹(γ_n/2)/n ⟹ r_med 1.0318（偏 3.2%）、逐點散佈 0.131
+rate = x/(1+x) = 0.3994（實測均值 0.4038，差 1.1%）
+⟹ [0.267, 0.500] 帶寬未用盡係機制所致（「1+4」型僅 8.9%）
+自捉恆真閘（P6）；P2 未中、R1 0/9 如實記錄
+產物：docs/129,130,131｜scripts/93,94｜data/93,94｜logs/93,94
+```
+
+## 三十、第五十八輪（交接與審計，2026-12-04）
+
+```
+① 腳本清點：94 支編號（00–94 跳 11，含 07A）＋4 支非編號；全在鏈、全有 log/data、全被引用
+② 審計：C1–C10 全 PASS；C7 1577 格未命中 0；未審計腳本 0、未檢查文檔 0
+③ 漂移：表格數字 0 未命中；腳本→doc 123 條斷 0；文檔→文檔 2 條為已申報缺號
+④ Handoff：入站 3 條全為回執（M3 2026-12-01、M14 2026-12-04 ×2）；出站 MX1／MX2／MX5 閉環
+⑤ 回執核實：M3 scripts/09 更正註、M14 docs/49 §52.1／§52.2 逐項一致，原文未動
+⑥ 外部 register REF-MISSING 22 條非本 M（M16／M4／O124／O140／O142），依指令不動
+⑥b 外部標籤：M24 docs/50 §一「M32 40」→ φ(176)/2（176 鏈）；已發 handoff MX6 → M24
+⑦ 殘留：R1–R5（見 docs/65 §CC）
+產物：docs/132｜record §七十五（L264–L269）
+```
+
+## 三十一、階段性 Closeout（2026-12-04）
+
+```
+state = closed｜verdict = closed｜flags = closed-with-followups; phase-closeout-2026-12-04
+主問題：m=88 dim = 20 = φ(88)/2；40 = φ(176)/2（176 鏈）⟹ 矛盾解除，非結構缺陷
+凍結：δ=(G/2)U｜定理 A/B/C/D｜rate=μ/(1+μ)（九鏈 9/9）｜argmin「半—半」
+殘留：R1–R5（🟡 非阻塞，各附重開條件）
+禁區：L62／BB1／κ,p,q,C,α,β／L106／CO1,CP1,CK1,AD1
+Handoff：MX1/MX2/MX5 已回執；MX6→M24 待回執
+驗證：chain_fail=0｜C1–C10 PASS｜C7 1577 格 0 未命中｜191/191
+全文：docs/133｜record §七十六
+```
+
+## 三十二、發還與回執核（2026-12-20）
+
+```
+入向 3 條（M3 12-01；M14 12-04 ×2）⟹ 16 日後覆核仍在位、零漂移 ⟹ 全收結、待承接 0
+出向 MX1/MX2/MX5 閉環｜MX6→M24 無效投遞（M24 17:41 封存 ／ MX6 18:28，遲 47 分）
+MX6 影響：僅 m24/docs/50 L22–23 標籤層，無下游引用；40/20、命中 2/5 不變
+新發 MX7 → M12（docs/51 L54「已開 M32 溯源」→ 應為已結案、dim=20）
+register check：M32 零 HARD DRIFT／零 REF-MISSING（全庫 6,882 筆）
+外部新增：M56（提及計數）／M31（引 M14 README，一致）⟹ 無需處理
+state 不變：closed（closed-with-followups；phase-closeout-2026-12-04）
+全文：docs/134｜record §七十七（L277–L281）｜docs/65 §EE
 ```

@@ -111,6 +111,9 @@ run 88 scripts/88_cu8_max_mode.py
 run 89 scripts/89_theorems.py
 run 90 scripts/90_cu10_reach.py
 run 91 scripts/91_cu10b_odd.py
+run 92 scripts/92_cu11_bounds.py
+run 93 scripts/93_cu12_profile.py
+run 94 scripts/94_cu12b_half.py
 /usr/bin/python3 scripts/normalise_canonical.py > logs/_normalise.out 2>&1
 run 54 scripts/54_audit_verify.py
 echo "# chain_fail=$fail" >> "$out"
