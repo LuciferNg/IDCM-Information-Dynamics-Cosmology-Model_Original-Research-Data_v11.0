@@ -1,13 +1,13 @@
 {
- "scripts": 65,
- "total_pass": 633,
+ "scripts": 66,
+ "total_pass": 638,
  "total_fail": 1,
- "total_checks": 634,
+ "total_checks": 639,
  "nonzero_or_fail": [
   "03_r2_operator_inventory.py"
  ],
  "mismatch_vs_backup": [],
- "compare_dir": "/home/wsl/backups/m50_base23_20261219T174646Z",
+ "compare_dir": "/home/wsl/backups/m50_base25_20261219T185546Z",
  "rows": [
   {
    "script": "01_r1_content_dof.py",
@@ -917,6 +917,20 @@
    "gate_match": true,
    "stdout_match": true,
    "json_match": true
+  },
+  {
+   "script": "66_r62_axis_labeling.py",
+   "exit": 0,
+   "pass": 5,
+   "fail": 0,
+   "checks": 5,
+   "json": null,
+   "stdout_lines": 7,
+   "base_pass": 5,
+   "base_checks": 5,
+   "gate_match": true,
+   "stdout_match": true,
+   "json_match": null
   }
  ]
 }

@@ -1,0 +1,7 @@
+[PASS] A1 A₅ 階 = 60  | |⟨g₃,g₅⟩| = 60；ord(g₃)=3, ord(g₅)=5
+[PASS] A2 5-irrep 60 個互異矩陣  | 互異矩陣 = 60（若 < 60 則兩生成元非同態）
+[PASS] A3 |Stab(v_r)|  | |Stab(v_r)| = 6（6 = D₃ 型 3 重軸；10 = D₅ 型 5 重軸）
+[PASS] A4 v_r 之 orbit 長度  | |Orbit(v_r)| = 10（60/|Stab| = 10）
+[PASS] A5 MF·v_r = −60·v_l（對偶點）  | MF·v_r = (60, -60, 60, 60, -60)；−60v_l = (60, -60, 60, 60, -60)
+TOTAL: PASS=5 FAIL=0 checks=5
+VERDICT: v_r 係 3 重軸（D₃，|Stab|=6）⟹ 按 M57 自家表 v₃ ⟹ 3；其『v_r ⟹ 2』與其表矛盾

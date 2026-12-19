@@ -1,0 +1,62 @@
+{
+ "script": "66_r62_axis_labeling.py",
+ "n_total": 5,
+ "n_pass": 5,
+ "n_fail": 0,
+ "checks": [
+  {
+   "id": "A1",
+   "name": "A₅ 階 = 60",
+   "ok": true,
+   "detail": "|⟨g₃,g₅⟩| = 60；ord(g₃)=3, ord(g₅)=5"
+  },
+  {
+   "id": "A2",
+   "name": "5-irrep 60 個互異矩陣",
+   "ok": true,
+   "detail": "互異矩陣 = 60（若 < 60 則兩生成元非同態）"
+  },
+  {
+   "id": "A3",
+   "name": "|Stab(v_r)|",
+   "ok": true,
+   "detail": "|Stab(v_r)| = 6（6 = D₃ 型 3 重軸；10 = D₅ 型 5 重軸）"
+  },
+  {
+   "id": "A4",
+   "name": "v_r 之 orbit 長度",
+   "ok": true,
+   "detail": "|Orbit(v_r)| = 10（60/|Stab| = 10）"
+  },
+  {
+   "id": "A5",
+   "name": "MF·v_r = −60·v_l（對偶點）",
+   "ok": true,
+   "detail": "MF·v_r = (60, -60, 60, 60, -60)；−60v_l = (60, -60, 60, 60, -60)"
+  }
+ ],
+ "vr": [
+  1,
+  0,
+  1,
+  1,
+  0
+ ],
+ "stab_size": 6,
+ "orbit": 10,
+ "axes": {
+  "(1,0,1,1,0)=v_r": {
+   "orbit": 10,
+   "stab": 6
+  },
+  "(1,1,1,1,1)": {
+   "orbit": 6,
+   "stab": 10
+  },
+  "(−1,1,−1,−1,1)=v_l": {
+   "orbit": 30,
+   "stab": 2
+  }
+ },
+ "verdict": "v_r 係 3 重軸（D₃，|Stab|=6）⟹ 按 M57 自家表 v₃ ⟹ 3；其『v_r ⟹ 2』與其表矛盾"
+}

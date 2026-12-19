@@ -116,3 +116,4 @@ oneoff／probes          無 —— 本記錄全部探針為 `python3 -c`／here
 | 63 | `63_r59_handoff_verification.py` | `63_r59_handoff_verification.json` | 118_r59_handoff_round.md |
 | 64 | `64_r60_handoff_receipts.py` | `64_r60_handoff_receipts.json` | 120_r60_handoff_receipts.md |
 | 65 | `65_r62_m51_beta_recompute.py` | `65_r62_m51_beta_recompute.json` | 123_r62_five_inbound_receipts.md §一 |
+| 66 | `66_r62_axis_labeling.py` | `66_r62_axis_labeling.json` | 124_r62_texture_map_dual_branch.md §二 |
