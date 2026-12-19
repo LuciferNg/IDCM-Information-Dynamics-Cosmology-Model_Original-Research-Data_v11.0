@@ -1,0 +1,13 @@
+[PASS] G1 對偶 ⟹ γ_a+γ_{44−a}=γ_44 精確: max|γ_a+γ_{44−a}−γ_{44}| = 5.0e-40（a=1..43）；⟹ k=3 之 exact null 至少 2×21 = 42
+[PASS] G2 {1,γ₁} 無整數關係（⟹ ℤ-span 稠密）: pslq = None；ℤ-span ⊇ ℤ·4 + ℤ·γ₁ ⟹ 無界係數下可任意逼近 0 ⟹ 容量無上限
+    k=1: evals=88 nulls=0 min_nz=0.005095770779 max=4.0 cap=784.9646644 cap/span=0.225744
+    k=2: evals=3784 nulls=0 min_nz=0.005095770779 max=7.994904229 cap=1568.929329 cap/span=0.451201
+    k=3: evals=105952 nulls=42 min_nz=0.0004105310426 max=11.97454711 cap=29168.43276 cap/span=8.38841
+    k=4: evals=2172016 nulls=420 min_nz=2.06707194e-5 max=15.92884084 cap=770599.249 cap/span=221.613
+[PASS] G3 容量表 k=1..4；k=1/2 重現 K1/K2: k=1:784.96466｜k=2:1568.9293｜k=3:29168.432｜k=4:770599.24
+[PASS] G4 容量 ≥ 扇區跨度之最小 k: crossover k = 3（k=1 784.9646、k=2 1568.929 皆 < 3477.22828）
+[PASS] G5 指派成本 bits(k) = 9·log₂C(44,k) ≫ 0: k=1:49.1｜k=2:89.0｜k=3:123.2｜k=4:153.5｜結構可供 = 0 bits（M7 味盲／M34 地板 log₂5 = 2.3219）
+[PASS] G6 判詞二元: z4_verdict = crossover ⟹ 容量論證適用域 = k ≤ 2；k ≥ 3 由【指派／dof】封
+
+== Z4 6/6 PASS ==
+verdict: crossover | crossover k = 3

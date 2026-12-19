@@ -104,9 +104,10 @@ out = {"schemes": schemes, "scheme_of": SCHEME,
        "O120_cross_scheme": {"r_RGI": mp.nstr(r_rgi, 10), "r_MSbar": mp.nstr(r_ms, 10),
                              "z_RGI": mp.nstr(z_rgi, 8), "status": "跨 scheme ⟹ 不作判據"},
        "checks": CHECKS}
+npass = sum(1 for c in CHECKS if c["pass"])
+out["own_checks"] = {"script": "04_scheme_audit", "n_pass": npass, "n_total": len(CHECKS), "n_fail": len(CHECKS) - npass}
 with open(os.path.join(DATA, "04_scheme_audit.json"), "w") as fh:
     json.dump(out, fh, indent=1, ensure_ascii=False)
 
-npass = sum(1 for c in CHECKS if c["pass"])
 print(f"\n== {npass}/{len(CHECKS)} PASS ==")
 sys.exit(0 if npass == len(CHECKS) else 1)

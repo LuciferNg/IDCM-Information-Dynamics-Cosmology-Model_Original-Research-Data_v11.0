@@ -48,7 +48,7 @@ u,d,s → MS̄ 2 GeV ｜ c,b → m(m)（M14 正典）｜ t,e,μ,τ → pole
 
 ```
 障① 係數障   ：含逐味係數者 ≡ C_f ⟹ dof = 9 ⟹ 🔴
-障② 指派障   ：43 軌 ≠ 44 站；Aut={e}；需 18.47 bits 供 0 ⟹ 結構指派 ill-posed、排序指派 0 bits ⟹ 🔴
+障② 指派障   ：43 類／22 軌 ≠ 44 站；Aut={e}；需 18.47 bits 供 0 ⟹ 結構指派 ill-posed、排序指派 0 bits ⟹ 🔴
 障③ 承載障   ：K1–K7 全 🔴（容量／成員／null／秩／dof 五路各封其類）⟹ 🔴
 scheme 層    ：單一 scheme 扇區缺口 2.95×–4.43× > 換算可救 1.19× ⟹ 🔴
 
@@ -60,7 +60,7 @@ VERDICT = 死（C_f 之外，無【單一 scheme】之結構通道）
 
 | # | 項 | 歸屬 |
 |:-:|:--|:--|
-| Z1 | 味標籤之結構座標（43 軌 vs 44 站之基數衝突） | M14／M15（已判 ill-posed） |
+| Z1 | 味標籤之結構座標（43 類／22 軌 vs 44 站之基數衝突） | M14／M15（已判 ill-posed） |
 | Z2 | `M₀` 絕對標度（有量綱輸入 = 2） | M30（F 生效） |
 | Z3 | 若質量非譜通道，則 Yukawa 之來源是否為譜外層 | 未開（本 M 不推） |
 
@@ -71,9 +71,9 @@ VERDICT = 死（C_f 之外，無【單一 scheme】之結構通道）
 ## 八、三層核（L1/L2/L3）
 
 ```
-L1 scripts/01–05  ：40 檢查 0 FAIL（判準寫死於 docstring）
-L2 l2_independent_verify：9/9 —— 唔 import 任何 01–05；Σγ 由複指數和路徑、43 軌由 union-find、
+L1 scripts/01–05  ：130 檢查 0 FAIL（判準寫死於 docstring）
+L2 l2_independent_verify：9/9 —— 唔 import 任何 01–05；Σγ 由複指數和路徑、43 類由 union-find、
                           κ 秩由自寫 Fraction 消去 ＋ K³=5K 整數恆等（非 sympy）
-L3 l3_doc_crosscheck：42/42 —— docs/README/final_result 之 40 個 needle 逐字對獨立重算值
-合計 91 檢查 0 FAIL
+L3 l3_doc_crosscheck：55/55 —— docs/README/final_result 之 40 個 needle 逐字對獨立重算值
+canonical 合計 112/112 0 FAIL；audit 06 另計 17/18 ⟹ 全鏈 121
 ```

@@ -81,6 +81,71 @@
    "detail": "present"
   },
   {
+   "tag": "L3 02_dof_and_assignment.md :: 21 軌大小 44 ＋ 1 軌大小 22",
+   "pass": true,
+   "detail": "present"
+  },
+  {
+   "tag": "L3 02_dof_and_assignment.md :: 真群作用",
+   "pass": true,
+   "detail": "present"
+  },
+  {
+   "tag": "L3 final_result.md :: 22 軌",
+   "pass": true,
+   "detail": "present"
+  },
+  {
+   "tag": "L3 01_problem_record.md :: 22 軌",
+   "pass": true,
+   "detail": "present"
+  },
+  {
+   "tag": "L3 README.md :: 22 軌",
+   "pass": true,
+   "detail": "present"
+  },
+  {
+   "tag": "L3 SESSION_START.md :: 22 軌",
+   "pass": true,
+   "detail": "present"
+  },
+  {
+   "tag": "L3 07_inbound_and_anchor.md :: M26 P8 之裁定",
+   "pass": true,
+   "detail": "present"
+  },
+  {
+   "tag": "L3 01_problem_record.md :: §十五 八步協議第二輪",
+   "pass": true,
+   "detail": "present"
+  },
+  {
+   "tag": "L3 final_result.md :: 1 defect anchor `M₀`",
+   "pass": true,
+   "detail": "present"
+  },
+  {
+   "tag": "L3 final_result.md :: 真群作用 `ℤ₄₄⋊Z₂` 於 44-循環 2-子集 = **22 軌**",
+   "pass": true,
+   "detail": "present"
+  },
+  {
+   "tag": "L3 08_support_k_capacity.md :: 29168.43276",
+   "pass": true,
+   "detail": "present"
+  },
+  {
+   "tag": "L3 08_support_k_capacity.md :: 123.2",
+   "pass": true,
+   "detail": "present"
+  },
+  {
+   "tag": "L3 final_result.md :: 29168.43276",
+   "pass": true,
+   "detail": "present"
+  },
+  {
    "tag": "L3 03_carrier_closure.md :: 71.324824",
    "pass": true,
    "detail": "present"
@@ -146,7 +211,7 @@
    "detail": "present"
   },
   {
-   "tag": "L3 final_result.md :: 91 檢查、0 FAIL",
+   "tag": "L3 final_result.md :: canonical 合計 112/112",
    "pass": true,
    "detail": "present"
   },
@@ -156,7 +221,7 @@
    "detail": "present"
   },
   {
-   "tag": "L3 04_scheme_audit_and_verdict.md :: 91 檢查 0 FAIL",
+   "tag": "L3 04_scheme_audit_and_verdict.md :: L3 l3_doc_crosscheck：55/55",
    "pass": true,
    "detail": "present"
   },
@@ -181,7 +246,7 @@
    "detail": "present｜anchor conv_b=1.19475"
   },
   {
-   "tag": "L3 README.md :: 91 檢查 0 FAIL",
+   "tag": "L3 README.md :: 130 檢查 0 FAIL",
    "pass": true,
    "detail": "present"
   },
@@ -201,9 +266,9 @@
    "detail": "783.96466444239"
   },
   {
-   "tag": "L3 data/02 軌數 = 43",
+   "tag": "L3 data/02 真軌 22 ＋ |Δ| 類 43",
    "pass": true,
-   "detail": "43"
+   "detail": "true_group=22｜delta_classes=43"
   },
   {
    "tag": "L3 data/04 缺口最小值 ↔ 重算",
@@ -223,5 +288,11 @@
   "def_Q": "2.94544",
   "conv_c": "1.14675",
   "conv_b": "1.19475"
+ },
+ "own_checks": {
+  "script": "l3_doc_crosscheck",
+  "n_pass": 55,
+  "n_total": 55,
+  "n_fail": 0
  }
 }

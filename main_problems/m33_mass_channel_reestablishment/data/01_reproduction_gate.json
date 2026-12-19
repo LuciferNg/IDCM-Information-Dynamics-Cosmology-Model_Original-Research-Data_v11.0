@@ -191,5 +191,11 @@
    "pass": true,
    "detail": "362880"
   }
- ]
+ ],
+ "own_checks": {
+  "script": "01_reproduction_gate",
+  "n_pass": 15,
+  "n_total": 15,
+  "n_fail": 0
+ }
 }

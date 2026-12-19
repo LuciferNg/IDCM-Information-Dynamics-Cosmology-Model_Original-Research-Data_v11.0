@@ -48,7 +48,8 @@ g4 = json.load(open(os.path.join(DATA, "04_scheme_audit.json")))
 
 ob1 = any("dof = N_f" in c["tag"] and c["pass"] for c in g2["checks"])
 ob2 = all([
-    any("43 軌" in c["tag"] and c["pass"] for c in g2["checks"]),
+    any("B2c 基數衝突" in c["tag"] and c["pass"] for c in g2["checks"]),
+    any("B2b 真群作用" in c["tag"] and c["pass"] for c in g2["checks"]),
     any("Aut(diag" in c["tag"] and c["pass"] for c in g2["checks"]),
     any("無 dim ∈ {3,6,9}" in c["tag"] and c["pass"] for c in g2["checks"]),
 ])
@@ -78,10 +79,11 @@ out = {"checks": CHECKS, "per_script": per,
        "obstructions": {"coefficient": ob1, "assignment": ob2, "carrier": ob3},
        "deficit_min": deficit, "max_conversion": conv,
        "coverage": map_cover, "verdict": verdict}
+npass = sum(1 for c in CHECKS if c["pass"])
+out["own_checks"] = {"script": "05_verdict", "n_pass": npass, "n_total": len(CHECKS), "n_fail": len(CHECKS) - npass}
 with open(os.path.join(DATA, "05_verdict.json"), "w") as fh:
     json.dump(out, fh, indent=1, ensure_ascii=False)
 
-npass = sum(1 for c in CHECKS if c["pass"])
 print(f"\n== {npass}/{len(CHECKS)} PASS ==")
 print("VERDICT:", verdict)
 sys.exit(0 if npass == len(CHECKS) else 1)

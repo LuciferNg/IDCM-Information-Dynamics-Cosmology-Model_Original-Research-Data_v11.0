@@ -71,5 +71,11 @@
    "pass": true,
    "detail": "存活載體 0 個｜K1–K7 全 🔴（scripts/03 7/7）｜dof 帳全 🔴（scripts/02 7/7）"
   }
- ]
+ ],
+ "own_checks": {
+  "script": "04_scheme_audit",
+  "n_pass": 6,
+  "n_total": 6,
+  "n_fail": 0
+ }
 }

@@ -15,6 +15,19 @@
 [PASS] L3 02_dof_and_assignment.md :: 5,082,517,440: present
 [PASS] L3 02_dof_and_assignment.md :: 257,256,702,743,040: present
 [PASS] L3 02_dof_and_assignment.md :: 0.1312: present
+[PASS] L3 02_dof_and_assignment.md :: 21 軌大小 44 ＋ 1 軌大小 22: present
+[PASS] L3 02_dof_and_assignment.md :: 真群作用: present
+[PASS] L3 final_result.md :: 22 軌: present
+[PASS] L3 01_problem_record.md :: 22 軌: present
+[PASS] L3 README.md :: 22 軌: present
+[PASS] L3 SESSION_START.md :: 22 軌: present
+[PASS] L3 07_inbound_and_anchor.md :: M26 P8 之裁定: present
+[PASS] L3 01_problem_record.md :: §十五 八步協議第二輪: present
+[PASS] L3 final_result.md :: 1 defect anchor `M₀`: present
+[PASS] L3 final_result.md :: 真群作用 `ℤ₄₄⋊Z₂` 於 44-循環 2-子集 = **22 軌**: present
+[PASS] L3 08_support_k_capacity.md :: 29168.43276: present
+[PASS] L3 08_support_k_capacity.md :: 123.2: present
+[PASS] L3 final_result.md :: 29168.43276: present
 [PASS] L3 03_carrier_closure.md :: 71.324824: present
 [PASS] L3 03_carrier_closure.md :: 58.309387: present
 [PASS] L3 03_carrier_closure.md :: 7,881,196: present
@@ -28,18 +41,18 @@
 [PASS] L3 04_scheme_audit_and_verdict.md :: 1.19475: present｜anchor conv_b=1.19475
 [PASS] L3 04_scheme_audit_and_verdict.md :: 1.43945: present
 [PASS] L3 04_scheme_audit_and_verdict.md :: 1.0346: present
-[PASS] L3 final_result.md :: 91 檢查、0 FAIL: present
+[PASS] L3 final_result.md :: canonical 合計 112/112: present
 [PASS] L3 final_result.md :: L2 scripts/l2_independent_verify: present
-[PASS] L3 04_scheme_audit_and_verdict.md :: 91 檢查 0 FAIL: present
+[PASS] L3 04_scheme_audit_and_verdict.md :: L3 l3_doc_crosscheck：55/55: present
 [PASS] L3 final_result.md :: 784.964664442: present｜anchor cap_r=784.964664442
 [PASS] L3 final_result.md :: 783.964664442: present｜anchor cap_d=783.964664442
 [PASS] L3 final_result.md :: 18.469: present
 [PASS] L3 final_result.md :: 1.19475: present｜anchor conv_b=1.19475
-[PASS] L3 README.md :: 91 檢查 0 FAIL: present
+[PASS] L3 README.md :: 130 檢查 0 FAIL: present
 [PASS] L3 README.md :: 783.964664442: present｜anchor cap_d=783.964664442
 [PASS] L3 data/03 K1 cap ↔ docs: 784.96466444239
 [PASS] L3 data/03 K2 cap ↔ 引理 D: 783.96466444239
-[PASS] L3 data/02 軌數 = 43: 43
+[PASS] L3 data/02 真軌 22 ＋ |Δ| 類 43: true_group=22｜delta_classes=43
 [PASS] L3 data/04 缺口最小值 ↔ 重算: 2.94544149
 
-== L3 42/42 PASS ==
+== L3 55/55 PASS ==

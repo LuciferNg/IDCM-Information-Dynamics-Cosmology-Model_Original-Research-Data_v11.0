@@ -85,23 +85,44 @@ def member_set_minmax(vals, r):
 D1 = sorted({gamma[b] - gamma[a] for a in range(1, 45) for b in range(a + 1, 45)})
 cap2 = max(D1) / min(D1)
 
-# K3 五模和（一次掃描，兩個統計量同出）
+# K3 五模和（EQ = Σ₅γ；Σ₅−γ_min）
+# 容量判定只需 min/max；全枚舉 1,086,008 組合以 float64（相對 1e-16）掃，
+# 再由 argmin/argmax 組合以 dps 50 精確確認（判據差距 3+ 個數量級，float64 足夠）
+import math
+gfl = {n: float(gamma[n]) for n in range(1, 45)}
 combos = list(itertools.combinations(range(1, 45), 5))
-sums = []
+best_eq = (math.inf, None); worst_eq = (-math.inf, None)
+best_m = (math.inf, None); worst_m = (-math.inf, None)
 for c in combos:
-    s = mp.fsum(gamma[n] for n in c)
-    sums.append((s, min(gamma[n] for n in c)))
-S5 = sorted(s for s, _ in sums)
-S5_minus = sorted(s - mn for s, mn in sums)
-cap3 = max(S5) / min(S5)
-cap3b = max(S5_minus) / min(S5_minus)
+    s = 0.0
+    mn = math.inf
+    for n in c:
+        v = gfl[n]; s += v
+        if v < mn: mn = v
+    if s < best_eq[0]: best_eq = (s, c)
+    if s > worst_eq[0]: worst_eq = (s, c)
+    t2 = s - mn
+    if t2 < best_m[0]: best_m = (t2, c)
+    if t2 > worst_m[0]: worst_m = (t2, c)
+EQ_min, EQ_max = mp.mpf(best_eq[0]), mp.mpf(worst_eq[0])
+M_min, M_max = mp.mpf(best_m[0]), mp.mpf(worst_m[0])
+# dps 50 確認
+eq_lo = mp.fsum(gamma[n] for n in best_eq[1]); eq_hi = mp.fsum(gamma[n] for n in worst_eq[1])
+m_lo = mp.fsum(gamma[n] for n in best_m[1]) - min(gamma[n] for n in best_m[1])
+m_hi = mp.fsum(gamma[n] for n in worst_m[1]) - min(gamma[n] for n in worst_m[1])
+assert abs(eq_lo / EQ_min - 1) < mp.mpf("1e-15") and abs(eq_hi / EQ_max - 1) < mp.mpf("1e-15")
+assert abs(m_lo / M_min - 1) < mp.mpf("1e-15") and abs(m_hi / M_max - 1) < mp.mpf("1e-15")
+cap3 = eq_hi / eq_lo
+cap3b = m_hi / m_lo
+n_combos = len(combos)
 
 ck("K1 γ 比：容量", cap1 < span_L and cap1 < span_Q,
    f"cap={mp.nstr(cap1, 8)} < span_L={mp.nstr(span_L, 8)} 且 < span_Q={mp.nstr(span_Q, 8)} ⟹ 🔴")
 ck("K2 γ 差：容量", cap2 < span_L and cap2 < span_Q,
    f"cap={mp.nstr(cap2, 8)}（= 比值天花板 − 1，雙對偶恆等）< spans ⟹ 🔴")
 ck("K3 五模和：容量", cap3 < span_L and cap3b < span_L,
-   f"EQ cap={mp.nstr(cap3, 8)}｜Σ₅−γ_n cap={mp.nstr(cap3b, 8)} ⟹ 🔴（多模和令容量更差）")
+   f"EQ cap={mp.nstr(cap3, 8)}（{n_combos} 組合全掃；float64 掃 + dps50 確認 argmin/argmax）"
+   f"｜Σ₅−γ_min cap={mp.nstr(cap3b, 8)} ⟹ 🔴（多模和令容量更差）")
 
 # ---- K4 φ^Δℓ ----
 phi = (1 + mp.sqrt(5)) / 2
@@ -177,7 +198,7 @@ out = {
     "span_L": mp.nstr(span_L, 20), "span_Q": mp.nstr(span_Q, 20),
     "K1": {"cap": mp.nstr(cap1, 20), "n_vals": len(R1)},
     "K2": {"cap": mp.nstr(cap2, 20), "n_vals": len(D1)},
-    "K3": {"cap_EQ": mp.nstr(cap3, 20), "cap_S5minus": mp.nstr(cap3b, 20), "n_vals": len(S5)},
+    "K3": {"cap_EQ": mp.nstr(cap3, 20), "cap_S5minus": mp.nstr(cap3b, 20), "n_combos": n_combos},
     "K4": {"cap": mp.nstr(cap4, 20), "worst_dl_dev": mp.nstr(max(hits4.values()), 12),
            "null_p": mp.nstr(p4, 10), "hits": {k: mp.nstr(v, 8) for k, v in hits4.items()}},
     "K5": {"cap": "6.186e9 (M26)", "hits_at_1e-6": hit5,
@@ -185,10 +206,11 @@ out = {
     "K6": {"rank": int(rank), "charpoly": str(cp)},
     "checks": CHECKS,
 }
+npass = sum(1 for c in CHECKS if c["pass"])
+out["own_checks"] = {"script": "03_carrier_closure", "n_pass": npass, "n_total": len(CHECKS), "n_fail": len(CHECKS) - npass}
 with open(os.path.join(DATA, "03_carrier_closure.json"), "w") as fh:
     json.dump(out, fh, indent=1, ensure_ascii=False)
 
-npass = sum(1 for c in CHECKS if c["pass"])
 print(f"\n== {npass}/{len(CHECKS)} PASS ==")
 print("carrier verdicts: K1 🔴 K2 🔴 K3 🔴 K4 🔴 K5 🔴 K6 🔴 K7 🔴")
 sys.exit(0 if npass == len(CHECKS) else 1)

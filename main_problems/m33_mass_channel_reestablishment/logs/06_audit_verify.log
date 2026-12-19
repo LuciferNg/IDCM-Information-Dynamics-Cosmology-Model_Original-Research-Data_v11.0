@@ -1,0 +1,21 @@
+[PASS] A1 腳本覆蓋（scripts/*.py ⊆ 清冊）: py=9｜未列=0
+[PASS] A2 文檔→腳本存在性（0 斷鏈）: 斷鏈=0｜跨記錄=0
+[PASS] A3 data→文檔（每份 json 被引用）: json=9｜未引用=0
+[PASS] A4 log↔json 計數一致: 01_reproduction_gate:15/15｜02_dof_ledger:9/9｜03_carrier_closure:7/7｜04_scheme_audit:6/6｜05_verdict:5/5｜07_support_k_capacity:6/6｜l2_independent_verify:9/9｜l3_doc_crosscheck:55/55
+[PASS] A5 引用解析（data／logs／docs 簡寫）: 斷鏈=0
+[PASS] A6 四件套水位（canonical 合計出現於四份）: watermark=112/112｜未見=0
+[PASS] A7 文檔索引（每份 docs 被 3 份入口提過）: docs=8｜未索引=0
+[PASS] A8 關鍵常數獨立重算（γ₁／Σγ=90／cap_r／cap_d）: cap_r=784.964664442｜cap_d=783.964664442｜Σγ=90.0
+[PASS] A9 宣稱 vs 機核（22 軌／43 類／dof9／κ／0-8／0-9）: 軌=22｜類=43｜恆等殘差=0.0｜K³=5K=True｜K4 命中=0｜K5 命中=0
+[PASS] A10 跨記錄（兄弟字面依賴清單 ＋ 外部輸入存在／sha256）: 兄弟依賴=0｜外部={'m14_mass_inputs': 'd2ddbfd4fb44', 'o53_kappa': 'ed9b804b84b5'}
+[PASS] A12 Z4 交叉點（k=2 容量不足、k=3 容量已足）: k=2 cap=1568.929329 < span=3477.228280 < k=3 cap=29168.433｜data crossover_k=3
+[PASS] A13 文檔標題計數 ↔ own_checks: 01:15/15｜02:9/9｜03:7/7｜07:6/6｜命中 4 份（≥3）｜自指排除=docs/06
+[PASS] A14 活句措辭守衛（43 軌／零參數 只准出現於更正語境）: 違者 0：[]
+[PASS] A11 anchor 規格（含 M₀ ⟹ −1；可升級條款；四件套均申報）: docs/07 三要件=True｜四件套申報=[]
+[PASS] H1 scripts 無臨時目錄字串: 違者=0
+[PASS] H2 無字面 True 判據: 違者=0
+[PASS] H3 md 無 U+FFFD: 違者=0
+[PASS] H4 md 圍欄數偶數: 違者=0
+
+結果：18/18 PASS ｜ 0 FAIL
+

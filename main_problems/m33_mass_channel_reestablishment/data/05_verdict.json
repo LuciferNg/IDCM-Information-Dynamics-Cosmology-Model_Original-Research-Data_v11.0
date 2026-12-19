@@ -3,7 +3,7 @@
   {
    "tag": "E1 機械重算 checks（FAIL=0）",
    "pass": true,
-   "detail": "01_reproduction_gate:15/15｜02_dof_ledger:7/7｜03_carrier_closure:7/7｜04_scheme_audit:6/6｜總 35/35"
+   "detail": "01_reproduction_gate:15/15｜02_dof_ledger:9/9｜03_carrier_closure:7/7｜04_scheme_audit:6/6｜總 37/37"
   },
   {
    "tag": "E2 三障礙同時成立",
@@ -32,7 +32,7 @@
    "FAIL": 0
   },
   "02_dof_ledger": {
-   "PASS": 7,
+   "PASS": 9,
    "FAIL": 0
   },
   "03_carrier_closure": {
@@ -56,5 +56,11 @@
   "CY₃ 投影": "障③ K6（M12 R3-P1：κ 收縮 rank 2、char x³⁴(x²−5)；本輪由 o53 data 精確重建）",
   "K_tree 譜比": "障③ K4/K5（M26：φ^Δℓ 成員 0/8、乘積譜 0/9 @1e−6；容量雖過但無律）"
  },
- "verdict": "死（無單一 scheme 之結構通道）"
+ "verdict": "死（無單一 scheme 之結構通道）",
+ "own_checks": {
+  "script": "05_verdict",
+  "n_pass": 5,
+  "n_total": 5,
+  "n_fail": 0
+ }
 }

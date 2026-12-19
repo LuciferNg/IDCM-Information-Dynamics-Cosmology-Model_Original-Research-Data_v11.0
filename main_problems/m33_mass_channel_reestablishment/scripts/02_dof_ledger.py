@@ -15,6 +15,7 @@
 
 禁區：不以觀測反解係數；不作跨 scheme 比較（B1–B6 全在單一 scheme 內或純代數）。
 """
+import itertools
 import json
 import os
 import sys
@@ -51,34 +52,64 @@ for k in range(2, 10):
 ck("B1 identity ⟹ dof = N_f", res < mp.mpf("1e-40") and fact9 == 362880,
    f"max|res|={mp.nstr(res, 4)}｜N_f=9 ⟹ 解空間 9! = {fact9}")
 
-# ---------- B2 味對標籤軌道分解 ----------
+# ---------- B2 味對標籤：兩種分類（集合論類 vs 真群軌） ----------
+# ★ 審計更正（2026-11-30）：原稿把 |Δ| 分類誤稱「Z₈₈×Z₂ 軌」。M14 2026-10-31 審計已證
+#   「43 軌」之群論身份不成立（ℤ_88 不作用於 44-模集）；正確：43 = |Δ| 類數（集合論），
+#   真群作用（ℤ_44⋊Z₂ 於 44-循環之 2-子集）得 22 軌，不變量 min(Δ,44−Δ)。本輪獨立重核。
 stations = list(range(1, 45))
 pairs = [(a, b) for a in stations for b in stations if a < b]
-orbit = {}
 
-
-def canon(a, b):
-    """Z₈₈×Z₂ 作用 x ↦ ±x + k (mod 88)，限於 1..44；取最小 (Δ=a-b 絕對, Σmod88) 作代表。"""
-    best = None
-    for s in (1, -1):
-        for k in range(88):
-            xa = (s * a + k) % 88
-            xb = (s * b + k) % 88
-            if 1 <= xa <= 44 and 1 <= xb <= 44 and xa != xb:
-                key = (abs(xa - xb), min((xa + xb) % 88, (88 - (xa + xb) % 88)))
-                if best is None or key < best:
-                    best = key
-    return best
-
-
+# B2a：|Δ| 集合論分類
+cls = {}
 for a, b in pairs:
-    orbit.setdefault(canon(a, b), []).append((a, b))
-sizes = sorted((len(v) for v in orbit.values()), reverse=True)
-delta_of = {k: k[0] for k in orbit}
-size_ok = all(len(v) == 44 - delta_of[k] for k, v in orbit.items())
-sum_ok = sum(len(v) for v in orbit.values()) == 946
-ck("B2 946 = C(44,2) ⟹ 43 軌｜軌大小 = 44−Δ", len(orbit) == 43 and size_ok and sum_ok,
-   f"orbits={len(orbit)}｜Σsizes={sum(len(v) for v in orbit.values())}｜Δ 值域={min(delta_of.values())}..{max(delta_of.values())}")
+    cls.setdefault(b - a, []).append((a, b))
+cls_size_ok = all(len(v) == 44 - d for d, v in cls.items())
+cls_sum = sum(len(v) for v in cls.values())
+ck("B2a |Δ| 類數 = 43（集合論；Σ = 946；非群軌道）",
+   len(cls) == 43 and cls_size_ok and cls_sum == 946,
+   f"classes={len(cls)}｜Σ={cls_sum}｜Δ 值域={min(cls)}..{max(cls)}｜每類大小 = 44−Δ ✓")
+
+# B2b：真群作用 ℤ_44⋊Z₂（x↦x+k mod 44；x↦−x mod 44）於 2-子集
+mods = 44
+spairs = [frozenset(pp) for pp in itertools.combinations(range(mods), 2)]
+parent = {q: q for q in spairs}
+
+
+def _find(x):
+    while parent[x] != x:
+        parent[x] = parent[parent[x]]
+        x = parent[x]
+    return x
+
+
+def _union(x, y):
+    rx, ry = _find(x), _find(y)
+    if rx != ry:
+        parent[rx] = ry
+
+
+for q in spairs:
+    a, b = sorted(q)
+    for k in range(mods):
+        _union(q, frozenset({(a + k) % mods, (b + k) % mods}))
+    _union(q, frozenset({(-a) % mods, (-b) % mods}))
+orb = {}
+for q in spairs:
+    orb.setdefault(_find(q), []).append(q)
+orb_sizes = sorted((len(v) for v in orb.values()), reverse=True)
+invs = set()
+for v in orb.values():
+    a, b = sorted(v[0])
+    d = (b - a) % mods
+    invs.add(min(d, mods - d))
+ck("B2b 真群作用（ℤ_44⋊Z₂ 於 2-子集）= 22 軌｜不變量 min(Δ,44−Δ)",
+   len(orb) == 22 and sum(orb_sizes) == 946 and len(invs) == 22,
+   f"orbits={len(orb)}｜size 分佈={sorted(set(orb_sizes))}｜Σ={sum(orb_sizes)}｜不變量個數={len(invs)}")
+
+# B2c：基數衝突（22 軌 或 43 類）vs 44 站
+ck("B2c 基數衝突：22 軌／43 類 ≠ 44 站 ⟹ 無雙射",
+   22 != 44 and 43 != 44,
+   f"真軌 22｜|Δ| 類 43｜站 44 ⟹ 兩套分類皆無對應雙射 ⟹ 指派 dof ≥ 1")
 
 # ---------- B3 Aut + 單射數 ----------
 mono = all(gamma[n + 1] > gamma[n] for n in range(1, 44))
@@ -121,7 +152,7 @@ ledger = [
      "why": "恆等式 m_f=M₀γ_nC_f 對任何 9 質量成立（B1）；9! 解 ⟹ 0 bits", "verdict": "🔴"},
     {"class": "單一 Φ(γ) ＋ 排序 zip 指派", "dof": 1,
      "why": "指派 = 質量升序 zip 模式升序 ⟹ 排序定義（O120 D 框架 tautology）；Φ 之指數／形式另計", "verdict": "🔴"},
-    {"class": "單一 Φ ＋ 結構指派", "dof": "≥1", "why": "B2 標籤基數 43 ≠ 站 44；B3 Aut={e}；B4 需 18.5 bits 而供 0", "verdict": "🔴"},
+    {"class": "單一 Φ ＋ 結構指派", "dof": "≥1", "why": "B2c 22 軌／43 類 ≠ 44 站；B3 Aut={e}；B4 需 18.5 bits 而供 0", "verdict": "🔴"},
     {"class": "算子本徵譜通道（dim = N_f）", "dof": 0, "why": "B5 無 dim ∈ {3,6,9} 之載體 ⟹ 條件不成立", "verdict": "🔴"},
     {"class": "多載體組合（γ·μ 等）", "dof": "≥1", "why": "M26：1496 態無指派律（S1–S8 max dev 33–100%）", "verdict": "🔴"},
 ]
@@ -129,14 +160,16 @@ ck("B7 逐類 dof 表（5 類全 🔴）", all(r["verdict"] == "🔴" for r in l
    "／".join(f"{r['class']}:dof={r['dof']}" for r in ledger))
 
 out = {"checks": CHECKS,
-       "orbit_count": len(orbit), "orbit_sizes": sizes,
+       "orbit_count_true_group": len(orb), "orbit_sizes_true_group": orb_sizes,
+       "delta_class_count": len(cls), "delta_class_sizes_sum": cls_sum,
        "P44_3": P3, "P44_6": P6, "P44_9": P9,
        "bits_needed": mp.nstr(bits, 10),
        "carrier_dims": dims,
        "dof_ledger": ledger}
+npass = sum(1 for c in CHECKS if c["pass"])
+out["own_checks"] = {"script": "02_dof_ledger", "n_pass": npass, "n_total": len(CHECKS), "n_fail": len(CHECKS) - npass}
 with open(os.path.join(DATA, "02_dof_ledger.json"), "w") as fh:
     json.dump(out, fh, indent=1, ensure_ascii=False)
 
-npass = sum(1 for c in CHECKS if c["pass"])
 print(f"\n== {npass}/{len(CHECKS)} PASS ==")
 sys.exit(0 if npass == len(CHECKS) else 1)

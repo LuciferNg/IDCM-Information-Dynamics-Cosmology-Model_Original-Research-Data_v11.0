@@ -81,6 +81,19 @@ CLAIMS = [
     ("docs/02_dof_and_assignment.md", "5,082,517,440", None),
     ("docs/02_dof_and_assignment.md", "257,256,702,743,040", None),
     ("docs/02_dof_and_assignment.md", "0.1312", None),
+    ("docs/02_dof_and_assignment.md", "21 軌大小 44 ＋ 1 軌大小 22", None),
+    ("docs/02_dof_and_assignment.md", "真群作用", None),
+    ("final_result.md", "22 軌", None),
+    ("01_problem_record.md", "22 軌", None),
+    ("README.md", "22 軌", None),
+    ("SESSION_START.md", "22 軌", None),
+    ("docs/07_inbound_and_anchor.md", "M26 P8 之裁定", None),
+    ("01_problem_record.md", "§十五 八步協議第二輪", None),
+    ("final_result.md", "1 defect anchor `M₀`", None),
+    ("final_result.md", "真群作用 `ℤ₄₄⋊Z₂` 於 44-循環 2-子集 = **22 軌**", None),
+    ("docs/08_support_k_capacity.md", "29168.43276", None),
+    ("docs/08_support_k_capacity.md", "123.2", None),
+    ("final_result.md", "29168.43276", None),
     ("docs/03_carrier_closure.md", "71.324824", None),
     ("docs/03_carrier_closure.md", "58.309387", None),
     ("docs/03_carrier_closure.md", "7,881,196", None),
@@ -94,14 +107,14 @@ CLAIMS = [
     ("docs/04_scheme_audit_and_verdict.md", "1.19475", "conv_b"),
     ("docs/04_scheme_audit_and_verdict.md", "1.43945", None),
     ("docs/04_scheme_audit_and_verdict.md", "1.0346", None),
-    ("final_result.md", "91 檢查、0 FAIL", None),
+    ("final_result.md", "canonical 合計 112/112", None),
     ("final_result.md", "L2 scripts/l2_independent_verify", None),
-    ("docs/04_scheme_audit_and_verdict.md", "91 檢查 0 FAIL", None),
+    ("docs/04_scheme_audit_and_verdict.md", "L3 l3_doc_crosscheck：55/55", None),
     ("final_result.md", "784.964664442", "cap_r"),
     ("final_result.md", "783.964664442", "cap_d"),
     ("final_result.md", "18.469", None),
     ("final_result.md", "1.19475", "conv_b"),
-    ("README.md", "91 檢查 0 FAIL", None),
+    ("README.md", "130 檢查 0 FAIL", None),
     ("README.md", "783.964664442", "cap_d"),
 ]
 
@@ -124,12 +137,14 @@ ck("L3 data/03 K1 cap ↔ docs", mp.nstr(mp.mpf(d3["K1"]["cap"]), 12) == ANCH["c
    f'{d3["K1"]["cap"][:15]}')
 ck("L3 data/03 K2 cap ↔ 引理 D", mp.nstr(mp.mpf(d3["K2"]["cap"]), 12) == ANCH["cap_d"],
    f'{d3["K2"]["cap"][:15]}')
-ck("L3 data/02 軌數 = 43", d2["orbit_count"] == 43, str(d2["orbit_count"]))
+ck("L3 data/02 真軌 22 ＋ |Δ| 類 43", d2["orbit_count_true_group"] == 22 and d2["delta_class_count"] == 43,
+   f'true_group={d2["orbit_count_true_group"]}｜delta_classes={d2["delta_class_count"]}')
 ck("L3 data/04 缺口最小值 ↔ 重算", mp.nstr(min(mp.mpf(d4["deficit_L"]), mp.mpf(d4["deficit_Q"])), 6) == ANCH["def_Q"],
    f'{d4["deficit_Q"][:10]}')
 
 npass = sum(1 for c in CHECKS if c["pass"])
 print(f"\n== L3 {npass}/{len(CHECKS)} PASS ==")
+OWN = {"script": "l3_doc_crosscheck", "n_pass": npass, "n_total": len(CHECKS), "n_fail": len(CHECKS) - npass}
 with open(os.path.join(ROOT, "data", "l3_doc_crosscheck.json"), "w") as fh:
-    json.dump({"checks": CHECKS, "anchors": ANCH}, fh, indent=1, ensure_ascii=False)
+    json.dump({"checks": CHECKS, "anchors": ANCH, "own_checks": OWN}, fh, indent=1, ensure_ascii=False)
 sys.exit(0 if npass == len(CHECKS) else 1)

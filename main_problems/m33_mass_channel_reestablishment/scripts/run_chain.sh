@@ -3,9 +3,9 @@
 set -u
 cd "$(dirname "$0")/.."
 mkdir -p logs
-EXPECT="15 7 7 6 5 9 42"
+EXPECT="15 9 7 6 5 6 9 55 18"
 tp=0; tf=0; i=0
-for s in 01_reproduction_gate 02_dof_ledger 03_carrier_closure 04_scheme_audit 05_verdict l2_independent_verify l3_doc_crosscheck; do
+for s in 01_reproduction_gate 02_dof_ledger 03_carrier_closure 04_scheme_audit 05_verdict 07_support_k_capacity l2_independent_verify l3_doc_crosscheck 06_audit_verify; do
   i=$((i+1))
   PYTHONDONTWRITEBYTECODE=1 /usr/bin/python3 "scripts/${s}.py" > "logs/${s}.log" 2>&1
   rc=$?

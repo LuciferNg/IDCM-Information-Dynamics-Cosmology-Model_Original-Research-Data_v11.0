@@ -184,10 +184,11 @@ out = {
     "required_te": mp.nstr(te, 20),
     "checks": CHECKS,
 }
+npass = sum(1 for c in CHECKS if c["pass"])
+out["own_checks"] = {"script": "01_reproduction_gate", "n_pass": npass, "n_total": len(CHECKS), "n_fail": len(CHECKS) - npass}
 with open(os.path.join(DATA, "01_reproduction_gate.json"), "w") as fh:
     json.dump(out, fh, indent=1, ensure_ascii=False)
 
-npass = sum(1 for c in CHECKS if c["pass"])
 print(f"\n== {npass}/{len(CHECKS)} PASS ==")
 print("ceiling(ratio,/88) =", mp.nstr(cap_ratio, 12),
       "| ceiling(diff,/88) =", mp.nstr(cap_diff, 12))

@@ -16,9 +16,9 @@
    "detail": "γ₁=0.005095770779492917275388｜γ₄₄=4.0"
   },
   {
-   "tag": "I4 946 對 ⟹ 43 軌（union-find 路徑）",
+   "tag": "I4 |Δ| 類 43 ＋ 真群軌 22（獨立 union-find）",
    "pass": true,
-   "detail": "pairs=946｜orbits=43｜sizes[:5]=[43, 42, 41, 40, 39]｜Σ=946"
+   "detail": "|Δ| 類=43｜真軌=22｜size 集=[22, 44]｜Σ=946"
   },
   {
    "tag": "I5 單射數",
@@ -45,5 +45,13 @@
    "pass": true,
    "detail": "τ/e=3477.22828002｜b/u(MSbar)=2312.06944444"
   }
- ]
+ ],
+ "own_checks": {
+  "script": "l2_independent_verify",
+  "n_pass": 9,
+  "n_total": 9,
+  "n_fail": 0
+ },
+ "true_group_orbits": 22,
+ "delta_classes": 43
 }

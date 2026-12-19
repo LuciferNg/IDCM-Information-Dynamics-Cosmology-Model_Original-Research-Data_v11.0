@@ -49,9 +49,16 @@ ck("I2 γ_n+γ_{44−n}=4（cos(π−x)=−cos x）", d < mp.mpf("1e-70"), f"max
 ck("I3 γ₁、γ₄₄", abs(gam[1] - mp.mpf("0.0050957707794929172754")) < mp.mpf("1e-18") and gam[44] == 4,
    f"γ₁={mp.nstr(gam[1],22)}｜γ₄₄={mp.nstr(gam[44],4)}")
 
-# I4：union-find（生成元 x↦x+1、x↦−x mod 88，限 1..44）
+# I4：兩種分類獨立重核（審計更正後）
+#  (a) |Δ| 集合論類數 = 43；(b) 真群作用 ℤ_44⋊Z₂ 於 44-循環之 2-子集 = 22 軌
+import itertools
 pairs = [(a, b) for a in range(1, 45) for b in range(a + 1, 45)]
-parent = {p: p for p in pairs}
+cls = {}
+for a, b in pairs:
+    cls.setdefault(b - a, []).append((a, b))
+mods = 44
+spairs = [frozenset(pp) for pp in itertools.combinations(range(mods), 2)]
+parent = {q: q for q in spairs}
 
 
 def find(x):
@@ -67,24 +74,19 @@ def union(x, y):
         parent[rx] = ry
 
 
-idx = {p: p for p in pairs}
-for (a, b) in pairs:
-    for gen in ("+1", "neg"):
-        if gen == "+1":
-            na, nb = a + 1, b + 1
-        else:
-            na, nb = -a % 88, -b % 88
-        ok = 1 <= na <= 44 and 1 <= nb <= 44 and na != nb
-        if not ok:
-            continue
-        q = (min(na, nb), max(na, nb))
-        union((a, b), q)
-roots = {}
-for p in pairs:
-    roots.setdefault(find(p), []).append(p)
-sizes = sorted((len(v) for v in roots.values()), reverse=True)
-ck("I4 946 對 ⟹ 43 軌（union-find 路徑）", len(pairs) == 946 and len(roots) == 43 and sum(sizes) == 946,
-   f"pairs={len(pairs)}｜orbits={len(roots)}｜sizes[:5]={sizes[:5]}｜Σ={sum(sizes)}")
+for q in spairs:
+    a, b = sorted(q)
+    for k in range(mods):
+        union(q, frozenset({(a + k) % mods, (b + k) % mods}))
+    union(q, frozenset({(-a) % mods, (-b) % mods}))
+orb = {}
+for q in spairs:
+    orb.setdefault(find(q), []).append(q)
+orb_sizes = sorted((len(v) for v in orb.values()), reverse=True)
+ck("I4 |Δ| 類 43 ＋ 真群軌 22（獨立 union-find）",
+   len(pairs) == 946 and len(cls) == 43 and sum(len(v) for v in cls.values()) == 946
+   and len(orb) == 22 and sum(orb_sizes) == 946,
+   f"|Δ| 類={len(cls)}｜真軌={len(orb)}｜size 集={sorted(set(orb_sizes))}｜Σ=946")
 
 
 def perm(n, k):
@@ -163,7 +165,10 @@ ck("I9 扇區跨度", abs(span_L / mp.mpf("3477.22828002") - 1) < mp.mpf("1e-10"
 
 npass = sum(1 for c in CHECKS if c["pass"])
 print(f"\n== L2 {npass}/{len(CHECKS)} PASS ==")
-out = {"checks": CHECKS}
+out = {"checks": CHECKS,
+       "own_checks": {"script": "l2_independent_verify", "n_pass": npass,
+                      "n_total": len(CHECKS), "n_fail": len(CHECKS) - npass},
+       "true_group_orbits": len(orb), "delta_classes": len(cls)}
 with open(os.path.join(ROOT, "data", "l2_independent_verify.json"), "w") as fh:
     json.dump(out, fh, indent=1, ensure_ascii=False)
 sys.exit(0 if npass == len(CHECKS) else 1)

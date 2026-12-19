@@ -1,10 +1,12 @@
 01_reproduction_gate     rc=0  15 PASS   0 FAIL  (expect 15)
-02_dof_ledger            rc=0   7 PASS   0 FAIL  (expect 7)
+02_dof_ledger            rc=0   9 PASS   0 FAIL  (expect 9)
 03_carrier_closure       rc=0   7 PASS   0 FAIL  (expect 7)
 04_scheme_audit          rc=0   6 PASS   0 FAIL  (expect 6)
 05_verdict               rc=0   5 PASS   0 FAIL  (expect 5)
+07_support_k_capacity    rc=0   6 PASS   0 FAIL  (expect 6)
 l2_independent_verify    rc=0   9 PASS   0 FAIL  (expect 9)
-l3_doc_crosscheck        rc=0  42 PASS   0 FAIL  (expect 42)
+l3_doc_crosscheck        rc=0  55 PASS   0 FAIL  (expect 55)
+06_audit_verify          rc=0  18 PASS   0 FAIL  (expect 18)
 ------------------------------------------------------------
-TOTAL: 91 PASS  0 FAIL
+TOTAL: 130 PASS  0 FAIL
 ✅ 全鏈 0 FAIL
