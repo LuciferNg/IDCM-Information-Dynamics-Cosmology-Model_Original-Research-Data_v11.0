@@ -1943,7 +1943,7 @@ C1 → 🔴 M52 之 B⁻¹Y 判別式 no-go：未重算；惟其「R42 取錯方
 ## 十六 · 現行水位（live；本節為四件套之唯一水位來源，禁在歷史收案區塊改數）
 
 ```
-canon 64｜docs 121｜data 64 json（＋2 txt）｜logs 64（canon；審計輪另計）｜scripts 66（含 lib／audit）
+canon 64｜docs 122｜data 64 json（＋2 txt）｜logs 64（canon；審計輪另計）｜scripts 66（含 lib／audit）
 628 checks ＝ 627 PASS ＋ 1 FAIL（唯一 FAIL = 03 之 Z1 自掃）
 最新審計：run16（base15）mismatch vs backup = []
 ★ 規則：水位只改本節（定點），歷史區塊之數字凍結於其時代
@@ -1987,4 +1987,16 @@ canon 64｜docs 121｜data 64 json（＋2 txt）｜logs 64（canon；審計輪�
  ④ 措辭義務：引用 M51 β₁ 必須寫「情境依賴 (N, n_s)」。
 
 閘：58 引用 475 斷鏈 0｜61 7/7（C5 docs 121、C6 水位相符）
+```
+
+## 十七 · 殘留清冊（2026-12-19／R61；append-only）
+
+```
+權威清單移至 docs/122_residual_register.md（雙字母碼，本檔不再重複列）
+ AK1 🟡 軸上秩之 basis-free 表述（M52＋M57；本輪已發還，ref docs/122）
+ BK2 🟡 R38 容 2 三次時 R39 判準（M50 內部，凍結）
+ CK3 🟡 R45 ↔ 紋理 p=2 接口（M50 內部，凍結）
+ DK4 🟡 M52 之 B⁻¹Y no-go 待其自核（已告知）
+ EK5 🔴 03 Z1 自掃永久 FAIL（記錄不修）
+已結：A2/E → M53｜5-anchor → 死（三方收斂）｜ζ → M43｜M51 A7 → 其方法債
 ```

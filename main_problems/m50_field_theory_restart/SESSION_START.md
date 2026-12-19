@@ -16,7 +16,7 @@ source:  調律者 2026-12-10「開新M…從M50開始，保留M46-M49號碼作�
 ## §一 狀態：**已推至 R56（partial）—— 殘留 A／B 雙閉：檔名規則單一化 ＋ v10 資產量化 1 bit**
 
 ```
-腳本 66（canon 64＋lib 1＋audit 1）｜docs 121｜data 64 json（＋2 txt）｜logs 64（canon 64；審計輪另計）
+腳本 66（canon 64＋lib 1＋audit 1）｜docs 122｜data 64 json（＋2 txt）｜logs 64（canon 64；審計輪另計）
 628 checks ＝ 627 PASS ＋ 1 FAIL
 ★ run10（base11）：mismatch vs backup = []
 register：M50 = partial / partial（六十一次收案）
@@ -115,7 +115,8 @@ M46–M49 ∉ M50 範圍；已由調律者明示保留作【扇區理論備用�
 ```
 verdict partial｜621 checks（620 PASS ＋ 1 FAIL = 03 Z1）｜run17（base16）mismatch vs backup = []
 已交付：R59 九條入向裁決（docs/118）｜R58 撤銷｜R42 恢復｜R38／R39／R45 限定與更正
-重開條件：① 可判 O-R59-1／O-R59-2 之新結構 ② M53 回送 E ③ 新扇區／新公設之 handoff
+殘留權威清冊：docs/122（AK1 外部／BK2・CK3 內部／DK4 他O／EK5 永久）
+重開條件：① 可判 AK1／BK2 之新結構 ② M53 回送 E ③ 新扇區／新公設之 handoff
          ④ 可證偽 v₅ vs v₃ 之新數據
 ★ 接手者先讀：docs/118（R59 正本）→ docs/117 §九（撤銷）→ docs/83 §九（恢復）→ §十六 水位
 ```
