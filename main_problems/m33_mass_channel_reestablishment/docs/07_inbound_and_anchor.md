@@ -178,3 +178,15 @@ R2 觸發式：「M38 判 negative ＋ 明示『質量比 = 外部輸入（新�
 本 M 檔案改動：僅 docs/07 本節 ＋ SESSION_START／01／final_result 事件行（append-only）
 判詞、數字、水位：全不變
 ```
+
+
+### 五之五、記錄層修復（本輪意外發現）
+
+```
+事實：12-04 之收尾 commit 2d729f0／2442a7f 已不在現行分支血脈（git merge-base --is-ancestor ⟹ 否）
+      現行 HEAD 血脈中 m33 最新 commit 仍為 1b159d0（11-28，91 檢查）⟹ 收尾內容一度只在物件庫、不在主線
+影響：無內容遺失（物件仍在，git show 2d729f0 可取）；但若不重建，讀者 checkout 主線會見到 11-28 舊態
+處置：本輪於現行分支重建 —— 6c5de29（37 檔：docs/05–08、scripts/06–07、data/logs 06–07、§十六、§十七）
+      越界（非 m33）= 0；本目錄殘留 = 0；全鏈 130 PASS 0 FAIL（與凍結水位一致）
+註：成因（他 session 之 reset／rebase）不在本 M 職權，只記錄事實，不追究、不改他域
+```
