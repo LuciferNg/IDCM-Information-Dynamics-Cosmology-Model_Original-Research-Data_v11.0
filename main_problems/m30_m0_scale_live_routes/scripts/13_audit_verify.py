@@ -318,6 +318,15 @@ chk("A8ac docs/22 之裁定與 data/28 一致（(a)(b) 兩判 ＋ 容量差 ＋ 
     and all(pid in d22 for pid, _ in d28["inbound_new_1215"]),
     f"shortfall={d28['shortfall_dex']} 新入向={len(d28['inbound_new_1215'])}")
 
+# ── A8ad docs/23 ↔ data/29（M62 R4 收訖輪）─────────────────────
+d23 = docs["23_receipts_2026_12_20.md"]
+d29 = json.load(open(os.path.join(DATA, "29_m62_r4_verification.json")))
+chk("A8ad docs/23 之 R4 重算值與 data/29 一致（span／閉式／dex／缺口／非獨立）",
+    d29["span"][:12] in d23 and d29["sup_identity_rel"] in d23
+    and d29["dex_max"][:6] in d23 and d29["shortfall_new"][:9] in d23
+    and "非獨立" in d23 and d29["amp_rel"] in d23,
+    f"span={d29['span'][:12]} dex_max={d29['dex_max'][:6]} shortfall={d29['shortfall_new'][:9]}")
+
 # ── A9 宣稱 vs 機核 ───────────────────────────────────────────
 m25 = rd(V11 + "/main_problems/m25_m0_hadamard_zero_reconstruction/final_result.md")
 chk("A9a 缺陷表述出處可核（M25 載 Σ_n m_n / 90 與 m_22/2）",

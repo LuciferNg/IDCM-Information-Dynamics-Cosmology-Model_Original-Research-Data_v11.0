@@ -38,7 +38,7 @@
  ],
  "verdict": "137^{28.5}：非算子身份（dev = 11.4× 凍結 tol）；條件顯著性 3.5σ，預註冊候選 20 條 ⟹ 0.8%（2.6σ）、120 條 ⟹ 4.8%（2σ）⟹ 只可作【弱結構候選】",
  "laundering": {
-  "total": 88,
+  "total": 91,
   "by_record": {
    "m40_relation_lattice_layer": {
     "tagged": 1,
@@ -63,6 +63,10 @@
    "m2_sync_desync_exchange": {
     "tagged": 3,
     "untagged": 1
+   },
+   "m62_nonhermitian_spectral_span": {
+    "tagged": 3,
+    "untagged": 0
    },
    "m59_discrete_rg_mera_scale_flow": {
     "tagged": 1,

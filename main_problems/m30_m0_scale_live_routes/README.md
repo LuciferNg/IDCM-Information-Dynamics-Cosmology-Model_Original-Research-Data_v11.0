@@ -59,6 +59,7 @@ verdict = falsified ｜ state = closed ｜ flags = defect-anchor; no-reattack
 | `docs/20_short_number_gate.md` | 短數字閘（3–5 位近似命中偵測；揭 docs/10 解析 null 算術錯） |
 | `docs/21_a3_null_robustness.md` | A3 null 敏感度（半整數網格／可達性；p = 4.5–6.9%，MC 6.18%） |
 | `docs/22_handoff_adjudication_1215.md` | 入向裁定（M55 (a)(b)／M59 收訖；μ ≡ M₀/M_Pl；容量差 17.746208 dex） |
+| `docs/23_receipts_2026_12_20.md` | 入向回執輪（M62 R1/R2/R4 收訖；閉式 4span²−2 獨立重核；缺口 14.249298 dex；6.3918 與 2.8949 非獨立）|
 
 ### scripts（L1／L2／L3；`run_chain.sh --run` 全綠）
 
@@ -69,7 +70,7 @@ verdict = falsified ｜ state = closed ｜ flags = defect-anchor; no-reattack
 lib_spectrum.py（共用）｜oneoff/probes_M30/（3 支 doc-only 探針）
 ```
 
-水位：**317 檢查 0 FAIL**（00–12、14–28 之 pass 合計 308 ＋ 06 之 own_checks 9）；audit 見 `data/13_audit_verify.json`（46 檢查）。合計 **363**。
+水位：**325 檢查 0 FAIL**（00–12、14–29 之 pass 合計 316 ＋ 06 之 own_checks 9）；audit 見 `data/13_audit_verify.json`（47 檢查）。合計 **372**。
 data 24 份（穩定子集 md5 逐位一致；data/13 審計 meta；data/16、18 語料快照、data/20 隨 register 增長 ⟹ volatile）
 logs 24 份 canon｜docs 18 份。
 
@@ -80,6 +81,6 @@ logs 24 份 canon｜docs 18 份。
 
 ```
 state = closed｜verdict = falsified｜flags = defect-anchor; no-reattack
-水位 317 ＋ audit 46 ＝ 363｜29 支腳本（00–28）｜docs 23｜data 29
+水位 325 ＋ audit 47 ＝ 372｜30 支腳本（00–29）｜docs 24｜data 30
 重開條件見 01 §29.4（三條）；凍結後只收 register handoff，不主動推導
 ```

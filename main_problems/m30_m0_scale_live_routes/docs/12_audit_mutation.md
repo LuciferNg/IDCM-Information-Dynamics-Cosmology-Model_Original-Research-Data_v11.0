@@ -135,7 +135,7 @@ data/NN.json 會更新而 logs/NN.log 仍係舊版 ⟹ 下一輪 A4 報假 FAIL�
 修：改用【機器標記】而非自然語言片語；敘述段不得複製標記本身。
 ```
 
-<!-- COVERAGE=25/25 -->
+<!-- COVERAGE=26/26 -->
 
 ## §13 第九輪：活賬快照令 control 假 FAIL（append-only，2026-12-04）
 
@@ -220,4 +220,17 @@ volatile（不入 md5 穩定集）：data/13（審計 meta）、data/16／18（�
 判：此為閘之結構盲點（非放寬標準）；凡新閘讀文檔必走 `docs[...]`（絕對），禁 `rd("docs/…")`
 驗：M25 修前 got=[]（假 PASS）；修後 got=['A4','A8w','A8ac'] ✓
 通則：新增任何「文檔 ↔ data」對一致性閘，必以 mutation 驗其【在沙盒內可被觸發】，不以真樹綠燈推定
+```
+
+## §22 沙盒內「舊 log vs 新 data」之假 FAIL（2026-12-20）
+
+```
+現象：control C0 rc=1 fail=['A4']；dbg 顯示 bad=[('28','行數 6/1 vs json 7/0'), ('29', …)]
+成因：17 之沙盒重跑活產物依賴（20／25／26／27／28／29）時用 capture_output
+      ⟹ data/ 被新寫、logs/ 仍是【複製自真樹之舊 log】；活賬（register）持續有新事件
+      ⟹ A4（log == json）必然對不上 ⟹ 控制組假 FAIL
+處置：依賴一律導向沙盒 logs/NN.log（open(...,'w') + stdout），令 log 與 data 同批產生
+判：非放寬標準；A4 之語義（log 與 json 一致）不變，只保證兩者同源
+驗：修前 C0 rc=1 fail=['A4']；修後 C0 rc=0 fail=[]，mutation 26/26（27 PASS）
+通則：凡沙盒內重跑之活產物，其 log 必須同批寫入；用 capture_output 會令 A4 類閘失去意義
 ```

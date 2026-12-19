@@ -91,6 +91,8 @@ chk("H5 待承接 = 0（H6b：終端回執不計）", not pending,
 # ── H6 未回應（分類：內容 vs 回執）──────────────────────
 def is_receipt(r):
     t = (r.get("note") or "").lstrip()
+    if t.startswith("回執請求"):
+        return False          # H6d：請求回執 ≠ 回執（其屬內容型請求，非 ack）
     return t.startswith("回執") or t.startswith("終端回執")
 
 CLOSE_MARK = ("closed", "已關閉", "結案", "零行動", "終端")

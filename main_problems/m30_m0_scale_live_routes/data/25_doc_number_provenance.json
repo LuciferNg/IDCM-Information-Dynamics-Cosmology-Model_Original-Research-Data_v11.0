@@ -1,14 +1,14 @@
 {
- "pool_size": 1044,
+ "pool_size": 1081,
  "per_file": {
   "README.md": {
-   "n_tokens": 3,
+   "n_tokens": 4,
    "n_unattributed": 0,
    "unattributed": [],
    "external_cited": []
   },
   "SESSION_START.md": {
-   "n_tokens": 47,
+   "n_tokens": 50,
    "n_unattributed": 0,
    "unattributed": [],
    "external_cited": [
@@ -17,7 +17,7 @@
    ]
   },
   "01_problem_record.md": {
-   "n_tokens": 34,
+   "n_tokens": 41,
    "n_unattributed": 0,
    "unattributed": [],
    "external_cited": [
@@ -27,7 +27,7 @@
    ]
   },
   "final_result.md": {
-   "n_tokens": 30,
+   "n_tokens": 33,
    "n_unattributed": 0,
    "unattributed": [],
    "external_cited": []
@@ -81,7 +81,7 @@
    "external_cited": []
   },
   "08_scripts_manifest.md": {
-   "n_tokens": 4,
+   "n_tokens": 8,
    "n_unattributed": 0,
    "unattributed": [],
    "external_cited": []
@@ -176,7 +176,13 @@
    "external_cited": []
   },
   "22_handoff_adjudication_1215.md": {
-   "n_tokens": 22,
+   "n_tokens": 29,
+   "n_unattributed": 0,
+   "unattributed": [],
+   "external_cited": []
+  },
+  "23_receipts_2026_12_20.md": {
+   "n_tokens": 34,
    "n_unattributed": 0,
    "unattributed": [],
    "external_cited": []

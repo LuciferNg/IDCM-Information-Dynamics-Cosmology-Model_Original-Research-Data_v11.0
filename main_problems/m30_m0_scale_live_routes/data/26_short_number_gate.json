@@ -1,8 +1,8 @@
 {
- "pool_size": 823,
+ "pool_size": 860,
  "per_file": {
   "README.md": {
-   "n_tokens": 6,
+   "n_tokens": 8,
    "near_miss": [],
    "n_near": 0,
    "n_orphan": 2,
@@ -12,7 +12,7 @@
    ]
   },
   "SESSION_START.md": {
-   "n_tokens": 49,
+   "n_tokens": 53,
    "near_miss": [
     {
      "tok": "0.0503",
@@ -73,7 +73,7 @@
    ]
   },
   "01_problem_record.md": {
-   "n_tokens": 46,
+   "n_tokens": 49,
    "near_miss": [
     {
      "tok": "0.0503",
@@ -106,7 +106,7 @@
    ]
   },
   "final_result.md": {
-   "n_tokens": 46,
+   "n_tokens": 50,
    "near_miss": [
     {
      "tok": "0.0503",
@@ -239,7 +239,7 @@
    ]
   },
   "08_scripts_manifest.md": {
-   "n_tokens": 20,
+   "n_tokens": 23,
    "near_miss": [
     {
      "tok": "0.0503",
@@ -480,7 +480,7 @@
    ]
   },
   "22_handoff_adjudication_1215.md": {
-   "n_tokens": 4,
+   "n_tokens": 6,
    "near_miss": [],
    "n_near": 0,
    "n_orphan": 2,
@@ -488,6 +488,13 @@
     "27.901",
     "9.79"
    ]
+  },
+  "23_receipts_2026_12_20.md": {
+   "n_tokens": 4,
+   "near_miss": [],
+   "n_near": 0,
+   "n_orphan": 0,
+   "orphans": []
   }
  },
  "n_untagged_near_miss": 0,

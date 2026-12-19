@@ -206,3 +206,18 @@
       ⟹ 裁定 M55 之 (a)【是】、(b)【是：須新算子類】；產物 `data/28_inbound_handoff_adjudication.json`
 生效：L1/L2/L3 共 **29** 支（00–28）；data **29**；logs **29**；docs **23**；檢查 **316**；audit **46**；合計 **362**
 ```
+
+## §23 更新節十九（append-only，2026-12-20）
+
+```
+新增 `29_m62_r4_verification.py`（7 checks）：入向回執輪 ——
+      register 全解析（6,870 events、入向 27、新入向 6）＋ M62 閉式獨立重核
+      （span = csc²(π/88) = 784.96466444239；coth²(γ/2) ≟ 4span² − 2，相對差 1.646e−13）
+      ＋ dex 帳（6.391760；缺口 14.249298，16.9286 作廢）
+      ＋ ★關係（6.3918 ≟ 2·2.8949 + log10 4，差 6.1e−8 ⟹ 非獨立量）＋ dof 軸不併入
+      產物 `data/29_m62_r4_verification.json`
+配套：docs/23（回執輪記錄）｜docs/22 §3（附註）｜audit A8ad｜mutation M26
+      ｜scripts/20 H6d（「回執請求」≠ 回執）｜docs/15 §13
+生效：L1/L2/L3 共 **30** 支（00–29）；data **30**；logs **30**；docs **24**
+      檢查 **325**；audit **47**；合計 **372**；mutation **26/26**（27 PASS）
+```

@@ -61,8 +61,7 @@
     "A8c"
    ],
    "got": [
-    "A3b",
-    "A4"
+    "A3b"
    ],
    "ok": true
   },
@@ -253,16 +252,26 @@
     "A8ac"
    ],
    "got": [
-    "A4",
     "A8w",
     "A8ac"
    ],
    "ok": true
+  },
+  {
+   "mutation": "M26 docs/23 缺口 14.249298 → 14.250298（全改）",
+   "expect": [
+    "A8ad"
+   ],
+   "got": [
+    "A8w",
+    "A8ad"
+   ],
+   "ok": true
   }
  ],
- "caught": 25,
- "total": 25,
- "pass": 26,
+ "caught": 26,
+ "total": 26,
+ "pass": 27,
  "fail": 0,
  "failed": []
 }

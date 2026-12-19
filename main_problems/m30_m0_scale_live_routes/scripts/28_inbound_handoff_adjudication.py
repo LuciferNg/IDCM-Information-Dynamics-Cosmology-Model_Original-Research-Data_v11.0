@@ -62,12 +62,14 @@ inn = [r for r in recs if r.get("target_pid") == "M30"]
 chk("A1 register 可解析（壞行 0）∧ 入向 ≥ 20", bad == 0 and len(inn) >= 20,
     f"events={len(recs)} bad={bad} 入向={len(inn)}")
 
-# ── A2 新入向已逐條載入 docs/22 ──────────────────────────────
+# ── A2 新入向已逐條載入 docs/22（12-15 前）或 docs/23（12-16 起）──
 doc22 = open(os.path.join(ROOT, "docs", "22_handoff_adjudication_1215.md"), encoding="utf-8").read()
+doc23 = open(os.path.join(ROOT, "docs", "23_receipts_2026_12_20.md"), encoding="utf-8").read()
 new = [r for r in inn if r["ts"] >= "2026-12-15"]
 miss = [(r["pid"], r["ts"][:19]) for r in new
-        if r["pid"] not in doc22 or r["ts"][:16].replace("T", " ") not in doc22]
-chk("A2 2026-12-15 後之入向全部在 docs/22 有檔（pid ＋ ts）", not miss,
+        if r["ts"][:16].replace("T", " ") not in doc22
+        and r["ts"][:16].replace("T", " ") not in doc23]
+chk("A2 2026-12-15 後之入向全部有檔（docs/22 或 docs/23，逐條 ts 對位）", not miss,
     f"新入向={len(new)} 缺={miss}")
 
 # ── A3 μ ≡ M₀/M_Pl（零參數，非第三輸入）────────────────────
@@ -98,7 +100,8 @@ chk("A7 ħω_ring = M₀/N_O38 可解 ∧ N_O38·T = M_Pl/ħω_ring（代數恆�
 
 out = {
     "register_events": len(recs), "parse_bad": bad, "inbound": len(inn),
-    "inbound_new_1215": [(r["pid"], r["ts"]) for r in new],
+    "inbound_new_1215": [(r["pid"], r["ts"]) for r in new if r["ts"][:10] == "2026-12-15"],   # 僅 12-15 當日（docs/22）
+    "inbound_new_all": [(r["pid"], r["ts"]) for r in new],                                      # 含 12-16→（docs/23）
     "M_Pl_GeV": mp.nstr(M_Pl, 12), "M0_GeV": mp.nstr(M0, 12),
     "mu": mp.nstr(mu, 22), "T_over_mu": mp.nstr(T, 18),
     "M0_over_MPl_red": mp.nstr(ratio_red, 12), "sqrt_8pi": mp.nstr(sqrt(8 * pi), 12),

@@ -34,6 +34,7 @@ SCRIPTS=(
   26_short_number_gate.py
   27_a3_null_robustness.py
   28_inbound_handoff_adjudication.py
+  29_m62_r4_verification.py
   13_audit_verify.py
 )
 

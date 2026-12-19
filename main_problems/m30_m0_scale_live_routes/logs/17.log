@@ -4,7 +4,7 @@ PASS  C0 control：未注入之沙盒必全綠（0 FAIL；水位不寫死，依 
           M3 logs/06 總結行 9 → 8 PASS（json 唔動） ⟹ rc=1 FAIL=['A4'] ✓
         M3b logs/06 «合計 89» → «合計 88»（只改合計行） ⟹ rc=1 FAIL=['A4b'] ✓
                    M4 docs/08 刪清冊行 15（清冊缺一支） ⟹ rc=1 FAIL=['A1', 'A8h'] ✓
-                          M5 刪 data/12（產物缺失） ⟹ rc=1 FAIL=['A3b', 'A4'] ✓
+                          M5 刪 data/12（產物缺失） ⟹ rc=1 FAIL=['A3b'] ✓
           M6 docs/10 «5.718e−4» → «5.719e−4» ⟹ rc=1 FAIL=['A8j'] ✓
                   M7 README 移除 falsified（全改） ⟹ rc=1 FAIL=['A6b'] ✓
              M8 final_result 注入漂白句（M₀ 併入零參數） ⟹ rc=1 FAIL=['A9b'] ✓
@@ -23,13 +23,14 @@ PASS  C0 control：未注入之沙盒必全綠（0 FAIL；水位不寫死，依 
        M21 docs/20 «近似命中（未標）**0 條**» → «1 條» ⟹ rc=1 FAIL=['A8y'] ✓
    M23 docs/10 «4.90%» → «6.36%»（全改，撤回後仍須一致） ⟹ rc=1 FAIL=['A8j', 'A8aa'] ✓
          M24 docs/21 «4.5–6.9%» → «4.5–6.8%» ⟹ rc=1 FAIL=['A8ab'] ✓
-       M25 docs/22 容量差 17.7462 → 17.7472（全改） ⟹ rc=1 FAIL=['A4', 'A8w', 'A8ac'] ✓
+       M25 docs/22 容量差 17.7462 → 17.7472（全改） ⟹ rc=1 FAIL=['A8w', 'A8ac'] ✓
+    M26 docs/23 缺口 14.249298 → 14.250298（全改） ⟹ rc=1 FAIL=['A8w', 'A8ad'] ✓
 PASS  mutation 被抓：M1 data/00 N_O38 ×(1+1e−3)  got=['A8a']
 PASS  mutation 被抓：M2 docs/07 «3,509×» → «4,509×»  got=['A8g']
 PASS  mutation 被抓：M3 logs/06 總結行 9 → 8 PASS（json 唔動）  got=['A4']
 PASS  mutation 被抓：M3b logs/06 «合計 89» → «合計 88»（只改合計行）  got=['A4b']
 PASS  mutation 被抓：M4 docs/08 刪清冊行 15（清冊缺一支）  got=['A1', 'A8h']
-PASS  mutation 被抓：M5 刪 data/12（產物缺失）  got=['A3b', 'A4']
+PASS  mutation 被抓：M5 刪 data/12（產物缺失）  got=['A3b']
 PASS  mutation 被抓：M6 docs/10 «5.718e−4» → «5.719e−4»  got=['A8j']
 PASS  mutation 被抓：M7 README 移除 falsified（全改）  got=['A6b']
 PASS  mutation 被抓：M8 final_result 注入漂白句（M₀ 併入零參數）  got=['A9b']
@@ -48,6 +49,7 @@ PASS  mutation 被抓：M20 docs/19 r₃ 尾位改動  got=['A8x']
 PASS  mutation 被抓：M21 docs/20 «近似命中（未標）**0 條**» → «1 條»  got=['A8y']
 PASS  mutation 被抓：M23 docs/10 «4.90%» → «6.36%»（全改，撤回後仍須一致）  got=['A8j', 'A8aa']
 PASS  mutation 被抓：M24 docs/21 «4.5–6.9%» → «4.5–6.8%»  got=['A8ab']
-PASS  mutation 被抓：M25 docs/22 容量差 17.7462 → 17.7472（全改）  got=['A4', 'A8w', 'A8ac']
+PASS  mutation 被抓：M25 docs/22 容量差 17.7462 → 17.7472（全改）  got=['A8w', 'A8ac']
+PASS  mutation 被抓：M26 docs/23 缺口 14.249298 → 14.250298（全改）  got=['A8w', 'A8ad']
 
-=== M30/17 審計器 mutation：25/25 注入缺陷被抓｜26 PASS / 0 FAIL ===
+=== M30/17 審計器 mutation：26/26 注入缺陷被抓｜27 PASS / 0 FAIL ===

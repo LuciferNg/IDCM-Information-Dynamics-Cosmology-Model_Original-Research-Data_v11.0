@@ -43,11 +43,15 @@ def run_audit():
     # 活產物（活賬／語料／文檔數字／短數／null 敏感度）：沙盒內重跑，否則相關閘以舊值假 FAIL
     for _dep in ("20_handoff_ledger_audit.py", "25_doc_number_provenance.py",
                  "26_short_number_gate.py", "27_a3_null_robustness.py",
-                 "28_inbound_handoff_adjudication.py"):
+                 "28_inbound_handoff_adjudication.py",
+                 "29_m62_r4_verification.py"):
         _p = os.path.join(SBOX, "scripts", _dep)
         if os.path.exists(_p):
-            subprocess.run([sys.executable, _p], capture_output=True, text=True, env=env,
-                           cwd=SBOX, timeout=600)
+            # 導向沙盒 log（非 capture_output）：否則活賬漂移時 A4 會拿【舊 log】對【新 data】⟹ 假 FAIL
+            _lp = os.path.join(SBOX, "logs", f"{_dep[:2]}.log")
+            with open(_lp, "w", encoding="utf-8") as _fh:
+                subprocess.run([sys.executable, _p], stdout=_fh, stderr=subprocess.STDOUT,
+                               text=True, env=env, cwd=SBOX, timeout=600)
     r = subprocess.run([sys.executable, os.path.join(SBOX, "scripts/13_audit_verify.py")],
                        capture_output=True, text=True, env=env, timeout=300)
     tags = [ln.split()[1] for ln in r.stdout.splitlines() if ln.startswith("FAIL")]
@@ -136,6 +140,9 @@ mut("M24 docs/21 «4.5–6.9%» → «4.5–6.8%»", {"A8ab"}, lambda: sub(
 
 mut("M25 docs/22 容量差 17.7462 → 17.7472（全改）", {"A8ac"}, lambda: sub(
     "docs/22_handoff_adjudication_1215.md", "17.7462", "17.7472", -1))
+
+mut("M26 docs/23 缺口 14.249298 → 14.250298（全改）", {"A8ad"}, lambda: sub(
+    "docs/23_receipts_2026_12_20.md", "14.249298", "14.250298", -1))
 
 # ── control（置於 MUTS 之後，令 data/17 之 synthetic 用真總數）──
 fresh()
