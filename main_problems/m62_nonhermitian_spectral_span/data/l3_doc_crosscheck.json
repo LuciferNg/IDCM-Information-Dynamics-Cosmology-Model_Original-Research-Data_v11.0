@@ -1,7 +1,7 @@
 {
- "pass_": 36,
+ "pass_": 37,
  "fail": 0,
- "total": 36,
+ "total": 37,
  "rows": [
   "01_prereg.md｜log10(T) = 20.641058136129｜L2←log10T=20.64105814｜hit=20.641058136129 rel=1.41e-12",
   "01_prereg.md｜span(88) = 784.9646644424｜L2←span88_csc2=784.9646644｜hit=784.9646644424 rel=1.13e-14",
@@ -27,7 +27,8 @@
   "11_audit_r4.md｜R_OBC(8100) = 5157.256420｜L2←ROBC_8100=5157.25642｜hit=5157.256420 rel=9.09e-11",
   "11_audit_r4.md｜κ(S) = 3.64920379718e+31｜L2←kappaS_41_60_87=3.649203797e+31｜hit=3.64920379718e+31 rel=0.00e+00",
   "11_audit_r4.md｜步距/窗 = 392482.33｜L2←step_over_window=392482.33｜hit=392482.33 rel=0.00e+00",
-  "final_result.md｜R3 段 sup｜L2←sup105_exact=2464676.098｜hit=2.464676e+06 rel=3.96e-08",
+  "12_m55_handoff_adjudication.md｜§1／§4 缺口 14.2493 dex｜L2←gap_dex_r3=14.24929828｜hit=14.2493 rel=1.21e-07",
+  "final_result.md｜R3 段 sup｜L2←sup105_exact=2464676.098｜hit=2464676.097692 rel=8.11e-13",
   "final_result.md｜R3 段缺口｜L2←gap_dex_r3=14.24929828｜hit=14.2493 rel=1.21e-07",
   "final_result.md｜整數牆｜L2←log2T=68.56811093｜hit=68.56811093 rel=8.75e-12",
   "README.md｜M62 README R3 條目｜L2←sup105_exact=2464676.098｜hit=2.464676e+06 rel=3.96e-08",
@@ -40,7 +41,7 @@
   "README.md｜repo 主 README 缺口｜L2←gap_dex_r3=14.24929828｜hit=14.2493 rel=1.21e-07",
   "docs 覆蓋分母 10/10（缺=[]）"
  ],
- "n_claims": 35,
+ "n_claims": 36,
  "docs_covered": [
   "01_prereg.md",
   "02_theorems_and_bounds.md",
@@ -52,6 +53,7 @@
   "08_r62c_state_count.md",
   "09_prereg_r3.md",
   "10_r3_capacity_withdrawal.md",
-  "11_audit_r4.md"
+  "11_audit_r4.md",
+  "12_m55_handoff_adjudication.md"
  ]
 }

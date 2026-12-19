@@ -62,30 +62,8 @@ M59 十輪（385 檢查）之結果：五類厄米載體（Δ^m／Hodge／Dirac�
 - `docs/09_prereg_r3.md` —— R3 凍結（H1–H6）＋ §7 勘誤 F1–F8（首兩版被自身數據否證）
 - `docs/10_r3_capacity_withdrawal.md` —— 撤回 `sup ≤1e5`、改判量化步距牆 ＋ §7 閉式 `coth²(γ/2)`
 - `docs/11_audit_r4.md` —— R4 全鏈審計（清單／L1 決定性／L2 28／L3 32／數值追溯／缺陷修復）
+- `docs/12_m55_handoff_adjudication.md` —— 入站裁定：M55 `ZZ9`（`R62-b` 結案，13/13 逐位復現 ＋ 程序自查）
 
 ## 邊界
 
 唔重開 M59 已封路線；唔在本 M 決定載體命名；四問皆死 ⟹ 總述改為「標度缺口 = 1 外部量測（M₀ = defect anchor）」。
-
----
-
-## 附註（2026-12-17，外部審計）：兩類天花板之方向
-
-```text
-凍結族（240 組合）  sup R_λ = 5,157.2564 = 3.7124 dex  <  厄米 4.2373 dex   ✓（R1 原述正確）
-整類（105 象徵）    sup R_λ = 2,464,676 = 6.3918 dex   >  厄米 4.2373 dex   ★（高 2.15 dex）
-⟹ 「非厄米更低」只在凍結族內成立；整類天花板反而更高（sup ∝ span²）。
-   但兩者皆遠低於 T：缺口 = min(16.404, 14.2493) = 14.2493 dex ⟹ 判詞 falsified 不變。
-詳 final_result §R6、docs/05 §附註 EC2、docs/10 §8 EC1。
-```
-
----
-
-## ★ 階段性收尾（2026-12-17）：closed ／ falsified
-
-```text
-四件套齊｜register 13 events（3 條 handoff→M30，R4 條明言取代 R1／R2）｜外派 R62-b → M55
-判詞不變：非厄米／開放譜不能零參數承載 T = 4.3758e20。
-天花板：凍結族 3.7124 dex｜整類 6.3918 dex（精確閉式 coth²(γ/2)）｜缺口 14.2493 dex。
-三條勘誤（append-only）：EC1 步距方向（docs/10 §8）｜ER2 精度（final_result §R5-3）｜EC2 跨類 max（§R6-2）。
-```

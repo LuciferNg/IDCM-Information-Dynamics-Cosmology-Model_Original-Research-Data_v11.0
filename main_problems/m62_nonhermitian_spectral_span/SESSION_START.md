@@ -114,11 +114,12 @@ timeout = terminal ≤ 600；長跑轉 background
 
 ---
 
-## ★ 階段性收尾狀態（2026-12-17）
+## §7 入站處理快照（append-only；2026-12-20 01:26 HKT）
 
 ```text
-本 M 已完成並 closeout：closed ／ verdict = falsified（四件套齊、register 13 events）。
-接手者【不需】重推；若要重開，唯一合資格之推翻條件見 final_result §R2-1（R62-a 之「C₈₈ 誘導唯一非均勻內積」，
-已由 45 維三路排除）—— 否則任何重開須先證明該 45 維論證有誤。
-已知未覆蓋三項（scripts/05 重跑、docs/07 C2、docs/08 λ_loc）見 01_problem_record §十七。
+入站 1 條：M55 handoff 2026-12-19T23:54（ZZ9）→ R62-b 判【否】，我方 13/13 逐位復現（scripts/22）
+文件：docs/12_m55_handoff_adjudication.md｜data/22_m55_r62b_check.json｜logs/22_m55_r62b_check{,_b}.txt
+程序自查：R62-b 原只發 kind=note（無 target）⟹ register orphan；本輪補發 handoff → M55
+狀態不變：closed / falsified；數字零改動；殘留只剩 R62-f／R62-g／R62-h（本記錄內部開放）
+非入站但涉本方：M55 → M56 之 ZZ8／ZZ11 引本方 sup 6.3918 dex、缺 14.2493 dex（與本記錄一致）⟹ 無需行動
 ```

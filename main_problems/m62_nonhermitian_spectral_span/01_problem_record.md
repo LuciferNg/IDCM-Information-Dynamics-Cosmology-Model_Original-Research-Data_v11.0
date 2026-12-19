@@ -304,28 +304,28 @@ l3_doc_crosscheck.py      L3 文檔核（32/32；期望值只取 L2）          
 
 ---
 
-## §十七 R5：外部審計輪（2026-12-17；獨立復現 ＋ 兩條勘誤）
+## §十七 ✅ 入站裁定：M55 `ZZ9`（2026-12-20；`R62-b` 結案 ＋ 程序自查）
 
-> 審計者：另一 session（M59 線）｜未 import `00_lib`、未讀 docs 取期望值｜判詞**不變**（falsified）
-> 備份：`/home/wsl/backups/m62_audit_fix_20261217_013511/`｜產物：`docs/10 §8`（EC1）、`final_result §R5`
-
-```text
-復現 8/8：定理 E（rel 5.7e−14）｜定理 A（R_Re = 2.000000000000）｜定理 C（譜差 9.1e−15、R = 56.62680445）
-          sup 閉式（rel 1.0e−15）｜2(N+1)/π（dev 6.9e−8）｜45 維｜整數牆三值｜缺口 14.249298 dex
-EC1  docs/10 §D2 步距不等式方向倒轉 —— 「r ≥ s ⟹ 步距 ≥ 785」錯；正解 步距 = 1/r ∈ [2, 785]，
-     承載界 = 「r ≤ 1/2 ⟹ 步距 ≥ 2」（步距/窗 ≥ 1.0e3）。量化牆仍成立，判詞不變。
-ER2  「= 4·span² − 2」宜讀作「− 2.0000004（至 1.6e−13）」（非代數恆等，殘項 O(s⁴)）。
-未覆蓋：scripts/05 未重跑；docs/07 C2 收斂率；docs/08 λ_loc 之 4555 候選計數。
-```
-
----
-
-## ★ 階段性收尾（2026-12-17）
+> 來源：M55 `handed_off` 2026-12-19T23:54（ref `m55_tick_cost_conservation/docs/07_full_chain_audit.md` §12）
+> 裁定文件：`docs/12_m55_handoff_adjudication.md`｜機核：`scripts/22_m55_r62b_check.py`（**13/13 PASS**，兩跑 sha 相同 `dc9fb80bd1b9`）
 
 ```text
-狀態：closed｜verdict = falsified｜四件套齊｜register 13 events（含 3 條 handoff→M30、R62-b→M55）
-本輪增量：外部審計（另一 session，未用本記錄腳本）8/8 復現頭條值 ＋ 三條 append-only 勘誤
-        EC1（docs/10 §8 步距方向）｜ER2（4span²−2 精度）｜EC2（跨類 max 反轉：6.3918 > 4.2374）
-再驗水位：l3 36/36｜09 43/43｜18 5/5；改動 6 檔全為 .md（非 md 改動 = 0）
-殘留：R62-b → M55 外派；scripts/05 未重跑；docs/07 C2、docs/08 λ_loc 未核（已於 §十七 列明）
+入站 1 條（M55 ZZ9）｜全庫 6,810 事件｜本方出站 3 條（全 M30）
+三腿逐位復現（不採其結論，逐腿自算）：
+  ① t_tick = T_ring ÷ 88 = 84637/88000 = 0.961784090909… Gyr；2π ÷ (88ω_ring) 與之相差 1.15e−41 ⟹ 恆等
+     M55 報 0.96176，rel 2.5e−5 ⟹ 取整級（≤1e−4），不標不可復現
+     M54 N6「時間生成元 = 外加公理、v11 無主」命中 3 行 ⟹ tick 係【單位】非【生成元】✅
+  ② t = n·t_tick ⟹ n = t ÷ t_tick（回代差 <1e−35），n 仍自由實參數，秩 1 ⟹ dof 不降 ✅
+  ③ Σγ = 88+2 = 90；消耗 123 = 2⟨W⟩²（⟨W⟩²=61.5）；透支 33 = 11/30 = 36.667%
+     N_pass = 90 ÷ 61.5 = 60/41 = 1.4634146 < τ_deco = 2（缺 22/41）✅
+本方加核（M55 未做）—— 死因精確化：
+  tick 無生成元 ⟹ n 無整性 ⟹ 連續參數保留；欲以 tick 救 K2 之唯一路徑 = 引入時間生成元作新 primitive
+  （dof +1）⟹ 該路徑本身違反 K2 判準 ⟹ K2 之否證【自指封閉】（否整類補救路徑，非只否一條）
+判：R62-b 判【否】—— 維持，並由「外派（未回）」升為 ✅ 閉。
+程序自查（我方缺陷，非對方問題）：
+  register 機核 M62 → M55 handoff = 0（P9a）；R62-b 只以 kind=note（無 target）宣稱外派 ⟹ register 層 orphan
+  ⟹ 本輪補發 handoff → M55 回執；日後跨記錄交付一律 handoff --target-pid（note 只作自己 timeline）
+影響：判詞不變（closed/falsified）、數字零改動；新增 docs/12、scripts/22、data/22、logs/22×2
+殘留：R62-f／R62-g／R62-h 維持 🟡 開（屬本記錄內部，非外派）
 ```
+

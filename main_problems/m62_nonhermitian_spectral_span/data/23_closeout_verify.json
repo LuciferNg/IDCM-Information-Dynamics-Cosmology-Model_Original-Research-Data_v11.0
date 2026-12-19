@@ -1,0 +1,118 @@
+{
+  "script": "23_closeout_verify",
+  "purge_backup": "m62_prepurge_20261220_022142",
+  "checks": [
+    {
+      "tag": "A1 備份 tar 存在且 sha256 與存檔一致",
+      "pass": true,
+      "detail": "69802c65de1766de"
+    },
+    {
+      "tag": "A2 blocks 12 份 ＋ manifest 合計 259 行",
+      "pass": true,
+      "detail": "12 份／259 行"
+    },
+    {
+      "tag": "A3 12 段之首行標記在現行 7 檔 = 0 命中",
+      "pass": true,
+      "detail": "全 0"
+    },
+    {
+      "tag": "A4 外來指紋 token 在 7 檔 = 0 命中",
+      "pass": true,
+      "detail": "{'外部審計': 0, 'M59 session': 0, '20261217': 0, '20261215': 0}"
+    },
+    {
+      "tag": "A5 三處更正已落（步距界／max 反轉／精度）",
+      "pass": true,
+      "detail": "步距=True max=True 精度=True"
+    },
+    {
+      "tag": "A6 2.1545 dex 由本 M 兩值重出（rel ≤ 1e−6）",
+      "pass": true,
+      "detail": "2.1544871"
+    },
+    {
+      "tag": "A7 final_result 含本 M 自寫 §R5（ZZ9 ＋ 收尾狀態）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "A8 無條件界：∀r∈(0,1) 步距/窗 > 500（掃 103 點，最小值 > 500）",
+      "pass": true,
+      "detail": "min = 500.05001（r 近 1 端）"
+    },
+    {
+      "tag": "A9 階梯核：1/2→1.0e3、1/4→2.0e3、1/88→4.4e4、sin²(π/88)→3.925e5",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "tag": "A10 scripts/16c docstring 舊句已標更正（原文保留）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "B1 ① 清單閘 18 全 PASS（逐支 log／data stem／doc 覆蓋）",
+      "pass": true,
+      "detail": "5/5"
+    },
+    {
+      "tag": "B2 ② 19 終輪全 PASS",
+      "pass": true,
+      "detail": "9/9｜fail=0"
+    },
+    {
+      "tag": "B3 ③ 19-A3 未追溯 = 0",
+      "pass": true,
+      "detail": "untraceable=[]"
+    },
+    {
+      "tag": "B4 ④ 入站 ZZ9 已回應（→M55 handoff 時戳 ≥ 入站）",
+      "pass": true,
+      "detail": "入站 2026-12-19T23:54｜回執 2026-12-20T01:31"
+    },
+    {
+      "tag": "B5 ④ 衛生通知已發 M59",
+      "pass": true,
+      "detail": "2 條"
+    },
+    {
+      "tag": "B5b ④ 第二封入站（M59 基建通報）已回執",
+      "pass": true,
+      "detail": "入站 2026-12-20T02:33｜回執 2026-12-20T03:01"
+    },
+    {
+      "tag": "B6 ⑤ 冒名 2 條仍在帳（記錄事實、不代撤）",
+      "pass": true,
+      "detail": "2 條"
+    },
+    {
+      "tag": "B7 ⑥ 無文檔晚於 19 終輪 log",
+      "pass": true,
+      "detail": "晚於者 []"
+    },
+    {
+      "tag": "B8 ⑦ 四件套 4/4 提 falsified",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "B9 ⑦ README 已列 docs/12",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "B10 ⑧ 殘留 R62-f／g／h 三條在案",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "B11 ⑧ M30 出向 4 條",
+      "pass": true,
+      "detail": "4 條"
+    }
+  ],
+  "pass": 22,
+  "total": 22
+}
