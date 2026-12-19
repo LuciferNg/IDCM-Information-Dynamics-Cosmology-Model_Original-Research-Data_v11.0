@@ -1,0 +1,38 @@
+================================================================================
+M31 S24 — m_h = 10.0629631（層 C）三層作用域去重 ＋ 盯梢
+================================================================================
+併集 34 行 ⟹ {'artifact': 30, 'labeled': 4}
+
+[labeled] 4｜{'m28_wfield_selfcoupling_g4': 2, 'm35_stage2_pair_extension_audit': 2}
+   main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md:447  → M35：層 A/B 排除 ＋ 層 C 鎖定（m_h = 10.0629631、σ = 0.2404452 M₀³ 不變）
+   main_problems/m28_wfield_selfcoupling_g4/README.md:10  > 註：`data/*.json` 內含 27 條層 C 時期之執行紀錄（m_h = 10.0629631），屬歷史輸出不可重寫；
+   main_problems/m35_stage2_pair_extension_audit/docs/12_round1_r1_r2_r3.md:93  本檔真值表列 `v = 2M₀ ⟹ m_h = 10.0630`、`v = √123/4 M₀ ⟹ m_h = 13.9505`，屬**層 C／O37 之歷史公約**。
+   main_problems/m35_stage2_pair_extension_audit/scripts/28_apply_notes.py:109  本檔真值表列 `v = 2M₀ ⟹ m_h = 10.0630`、`v = √123/4 M₀ ⟹ m_h = 13.9505`，屬**層 C／O37 之歷史公約**。
+
+[artifact] 30｜{'m14_uds_assignment': 2, 'm28_wfield_selfcoupling_g4': 27, 'm35_stage2_pair_extension_audit': 1}
+   main_problems/m14_uds_assignment/data/xcheck_corrections.json:162  "m_h_layer_C_4M0_over_sqrt123_MeV": "10.062963134",
+   main_problems/m14_uds_assignment/data/xcheck_corrections.json:38  "4M0_over_sqrt123_MeV": "10.062963134",
+   main_problems/m28_wfield_selfcoupling_g4/data/00_repro_gate.json:10  "m_h_C_MeV": "10.062963133975",
+   main_problems/m28_wfield_selfcoupling_g4/data/01_mdelta_provenance.json:6  "adopted_mh_MeV": "10.06296313397483",
+   main_problems/m28_wfield_selfcoupling_g4/data/02_amplitude_sigma.json:14  "mh_MeV": "10.06296313397483",
+   main_problems/m28_wfield_selfcoupling_g4/data/04_b2_branch.json:7  "m_radial_MeV": "10.062963134"
+   main_problems/m28_wfield_selfcoupling_g4/data/05_final_audit.json:5  "mh_MeV": "10.06296313397483",
+   main_problems/m28_wfield_selfcoupling_g4/data/09_wall_tension.json:16  "layerC_mh_MeV": "10.062963134",
+
+--- 盯梢（真殘留）---
+  🟡 corrected main_problems/m22_observational_field_layer/docs/25_t3_final.md:13
+  🔴 open      main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md:144
+  🟡 corrected main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md:152
+  ✅ fixed     main_problems/m28_wfield_selfcoupling_g4/docs/01_conventions_and_layer_ledger.md:101
+  ✅ fixed     main_problems/m28_wfield_selfcoupling_g4/docs/01_conventions_and_layer_ledger.md:64
+  🟡 corrected main_problems/m28_wfield_selfcoupling_g4/docs/01_conventions_and_layer_ledger.md:72
+  🔴 open      main_problems/m28_wfield_selfcoupling_g4/docs/05_audit_verify.md:26
+  🔴 open      main_problems/m28_wfield_selfcoupling_g4/docs/06_residual_p5_p8.md:72
+  🟡 corrected main_problems/m28_wfield_selfcoupling_g4/docs/09_string_tension.md:14
+  🔴 open      main_problems/m28_wfield_selfcoupling_g4/docs/11_residual_adjudication.md:16
+  🔴 open      main_problems/m28_wfield_selfcoupling_g4/scripts/01_mdelta_provenance.py:172
+  🔴 open      main_problems/m28_wfield_selfcoupling_g4/scripts/l3_doc_crosscheck.py:134
+  🔴 open      main_problems/m35_stage2_pair_extension_audit/docs/11_attack_routes.md:13
+  進度 6/13｜{'corrected': 4, 'open': 7, 'fixed': 2}
+
+written: docs/10_mh_final_list.md｜data/26_mh_final.json

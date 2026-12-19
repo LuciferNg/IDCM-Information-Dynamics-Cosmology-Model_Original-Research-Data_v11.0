@@ -1,26 +1,32 @@
 {
- "files": 2395,
+ "files": 3864,
  "stat": {
   "N": {
-   "skipped_not_scanable": 364002
+   "skipped_not_scanable": 579005
   },
   "N_gen": {
-   "canon": 99,
+   "canon": 161,
    "alt": 7,
    "unknown": 6
   },
   "N_d": {
-   "canon": 281,
-   "forbidden": 15,
-   "alt": 15,
-   "refuted_mention": 21,
-   "unknown": 2
+   "canon": 397,
+   "refuted_mention": 45,
+   "covered_mention": 50,
+   "alt": 16,
+   "unknown": 5,
+   "forbidden": 4
   },
   "Sigma_gamma": {
-   "canon": 352,
-   "alt": 114,
+   "canon": 455,
+   "alt": 137,
    "alt_conditional": 3,
    "refuted_mention": 8
+  },
+  "h11": {
+   "canon": 131,
+   "unknown": 1,
+   "forbidden": 2
   },
   "N_q": {
    "canon": 37,
@@ -28,41 +34,40 @@
    "alt_conditional": 2
   },
   "gamma_max": {
-   "canon": 65,
+   "canon": 97,
+   "unknown": 8,
    "alt": 1
   },
-  "h11": {
-   "canon": 108,
-   "unknown": 1,
-   "forbidden": 2
-  },
   "h21": {
-   "canon": 72
+   "canon": 80
   },
   "Ω_Λ": {
-   "canon": 23,
+   "canon": 50,
    "refuted_mention": 1,
-   "alt": 3
+   "alt": 5,
+   "unknown": 6
   },
   "m_h": {
    "canon": 11,
-   "unknown": 20,
+   "unknown": 19,
    "forbidden": 4,
-   "refuted_mention": 3
+   "refuted_mention": 5,
+   "covered_mention": 1
   },
   "λ_C": {
    "canon": 14
   },
   "Ω_b": {
-   "canon": 50,
-   "refuted_mention": 1,
+   "canon": 72,
+   "refuted_mention": 10,
    "alt": 6,
+   "unknown": 4,
    "alt_conditional": 1,
-   "unknown": 1
+   "covered_mention": 2
   },
   "Ω_DM": {
    "alt": 2,
-   "canon": 2
+   "canon": 3
   },
   "L9": {
    "canon": 4
@@ -75,7 +80,8 @@
    "alt": 2
   },
   "E_6": {
-   "forbidden": 4,
+   "covered_mention": 1,
+   "forbidden": 3,
    "refuted_mention": 3,
    "canon": 5
   },
@@ -88,6 +94,58 @@
   "λ_P": {}
  },
  "hits": {
+  "gamma_max": {
+   "unknown": [
+    {
+     "file": "main_problems/m37_bigrading_layer/docs/12_prereg_round4.md",
+     "line": 12,
+     "value": "3.998725651313983",
+     "text": "γ_max = 3.998725651313983、Σγ = 88、0/44 落偶譜"
+    },
+    {
+     "file": "main_problems/m41_noncommuting_span_layer/docs/12_handoff_adjudication.md",
+     "line": 87,
+     "value": "3.998726",
+     "text": "M40 之 ℤ₂ = 176 模之偶／奇扇區（偶扇區 γ_max = 4.000000、Σγ = 90；奇扇區 γ_max = 3.998726、Σγ = 88）"
+    },
+    {
+     "file": "main_problems/m41_noncommuting_span_layer/docs/16_176_r7_reading.md",
+     "line": 13,
+     "value": "3.998725651313983",
+     "text": "奇扇區 span = 3,137.858339080863｜γ_max = 3.998725651313983｜Σγ = 176"
+    },
+    {
+     "file": "main_problems/m40_relation_lattice_layer/final_result.md",
+     "line": 27,
+     "value": "3.918985947",
+     "text": "**迴路方面（R13）**：固定 88 站下 `b₁` ↑ ⟹ 相異模數 `44/k`（實測任何 `b₁ ≥ 2` 之分解都嚴格少於 44：雙／三迴路上限 43、四迴路 42）；奇長迴路令 `γ_max = 3.918985947 < 4`（B 失效）；`Σγ` 由 90 跌至 46（b₁=2）；讀"
+    },
+    {
+     "file": "main_problems/m40_relation_lattice_layer/final_result.md",
+     "line": 40,
+     "value": "3.998725651313983",
+     "text": "- 扇區前件：`γ_n(88) ≡ γ̃_{2n}(176)`（44/44 殘差 0）；176 奇模 0/44 落偶譜；偶 `γ_max = 4`、`Σγ = 90`；奇 `γ_max = 3.998725651313983`、`Σγ = 88`"
+    },
+    {
+     "file": "main_problems/m40_relation_lattice_layer/01_problem_record.md",
+     "line": 406,
+     "value": "3.998725651313983",
+     "text": "V2  θ = π ⟹ γ_max = 3.998725651313983 = 4cos²(π/176) ⟹ 半圈 = R6 之同一 ℤ₂"
+    },
+    {
+     "file": "main_problems/m40_relation_lattice_layer/docs/16_r9_result.md",
+     "line": 22,
+     "value": "3.998725651313983",
+     "text": "θ = π      → γ_max = 3.998725651313983 = 4cos²(π/176)"
+    },
+    {
+     "file": "main_problems/m40_relation_lattice_layer/docs/16_r9_result.md",
+     "line": 31,
+     "value": "3.998725651313983",
+     "text": "θ = π ⟹ γ_max = 3.998725651313983 = 4cos²(π/176)"
+    }
+   ]
+  },
   "N_d": {
    "forbidden": [
     {
@@ -115,10 +173,70 @@
      "text": "- `l2_independent_verify.py`：**零 L1 import、零 docs 讀**，由原始輸入（FLAG24／PDG／O257 R7／`N_d=88`／`L9=76`）重推 33 項；其中譜代數由 **pslq 精確最小多項式 ＋ Fraction 精確消元** 得出 `ra"
     },
     {
+     "file": "main_problems/m4_mass_spectral_readout/01_problem_record.md",
+     "line": 1379,
+     "value": "88",
+     "text": "## 五十、第十二輪入站（2026-12-04，三源）＋ 記號正名（`N_d = 88` → `N = 88`）"
+    },
+    {
+     "file": "main_problems/m4_mass_spectral_readout/01_problem_record.md",
+     "line": 1393,
+     "value": "88",
+     "text": "| ① | `01_problem_record.md:571` | 結構常數清單 `N_d=88` | **`N = 88`** |"
+    },
+    {
+     "file": "main_problems/m4_mass_spectral_readout/01_problem_record.md",
+     "line": 1394,
+     "value": "88",
+     "text": "| ② | `01_problem_record.md:746` | 「`N_d=88`」列 l2 輸入 | **`N = 88`** |"
+    },
+    {
+     "file": "main_problems/m4_mass_spectral_readout/01_problem_record.md",
+     "line": 1395,
+     "value": "88",
+     "text": "| ③ | `docs/30_prediction_envelope.md:18` | 模型類常數 `N_d = 88` | **`N = 88`**（該檔已 append 附註） |"
+    },
+    {
+     "file": "main_problems/m4_mass_spectral_readout/01_problem_record.md",
+     "line": 1396,
+     "value": "88",
+     "text": "| ④ | `docs/29_operator_structure.md:84` | `V5` 許可常數 `N_d = 88` | **`N = 88`**（該檔已 append 附註） |"
+    },
+    {
+     "file": "main_problems/m4_mass_spectral_readout/01_problem_record.md",
+     "line": 1397,
+     "value": "88",
+     "text": "| ⑤ | `scripts/30_prediction_envelope.py:10` | docstring `N_d = 88` | **`N = 88`**（改後輸出 JSON **完全相同**） |"
+    },
+    {
+     "file": "main_problems/m4_mass_spectral_readout/01_problem_record.md",
+     "line": 1398,
+     "value": "88",
+     "text": "| ⑥ | `scripts/l2_independent_verify.py:47` | `N_d = 88  # IDCM 鏈長` | 改名 **`N_CHAIN = 88`**（8 處；重跑 **34/34**，105 個數值鍵**零差異**） |"
+    },
+    {
+     "file": "main_problems/m4_mass_spectral_readout/01_problem_record.md",
+     "line": 1400,
+     "value": "88",
+     "text": "**判據（M31 四項機核 ＋ 本 O 自查）**：`Σ_{1..44} 4sin²(πn/88) = 90`（殘差 `1.5e−39`）；`B(N_d+1)/2` 於 `N_d = 88` 得 `178` ✗、於 `44` 得 `90` ✓；`C(44,2) = 946`；`γ_n + γ_{44"
+    },
+    {
      "file": "main_problems/m4_mass_spectral_readout/docs/29_operator_structure.md",
      "line": 84,
      "value": "88",
      "text": "| V5 | 不得引入未註冊常數；`B = 4`、`N_d = 88`、`N_gen = 3` 之外唔准加 |"
+    },
+    {
+     "file": "main_problems/m4_mass_spectral_readout/docs/29_operator_structure.md",
+     "line": 149,
+     "value": "88",
+     "text": "## 附註（2026-12-04）★記號正名：`N_d = 88` → `N = 88`（依 M31 `S15`／`S16`／`S21`）"
+    },
+    {
+     "file": "main_problems/m4_mass_spectral_readout/docs/29_operator_structure.md",
+     "line": 151,
+     "value": "88",
+     "text": "M31 審計（`docs/06`／`docs/08`／`docs/13`）指本記錄有 `N_d = 88` 之寫法，與本 O 自身 2026-12-04 之裁定（`N_d = 44`、`N = 88 = 2N_d`）矛盾。**本 O 接受並正名**。"
     },
     {
      "file": "main_problems/m4_mass_spectral_readout/docs/30_prediction_envelope.md",
@@ -127,16 +245,16 @@
      "text": "## 二、模型類（12 個，全部係數只由已註冊整數 `B = 4`、`N_q = 3`、`N_d = 88`、`N_gen = 3` 構成）"
     },
     {
-     "file": "main_problems/m4_mass_spectral_readout/scripts/30_prediction_envelope.py",
-     "line": 10,
+     "file": "main_problems/m4_mass_spectral_readout/docs/30_prediction_envelope.md",
+     "line": 128,
      "value": "88",
-     "text": "P1 模型類**事前寫死**（見 MODELS），每個形式之係數只能由已註冊整數 `B = 4`、`N_q = 3`、`N_d = 88`、`N_gen = 3` 構成。"
+     "text": "## 附註（2026-12-04）★記號正名：`N_d = 88` → `N = 88`（依 M31 `S15`／`S16`／`S21`）"
     },
     {
-     "file": "main_problems/m4_mass_spectral_readout/scripts/l2_independent_verify.py",
-     "line": 47,
+     "file": "main_problems/m4_mass_spectral_readout/docs/30_prediction_envelope.md",
+     "line": 130,
      "value": "88",
-     "text": "N_d = 88                      # IDCM 鏈長（結構常數）"
+     "text": "M31 審計（`docs/06`／`docs/08`／`docs/13`）指本記錄有 `N_d = 88` 之寫法，與本 O 自身 2026-12-04 之裁定（`N_d = 44`、`N = 88 = 2N_d`）矛盾。**本 O 接受並正名**。"
     },
     {
      "file": "main_problems/m13_flavour_orthogonality/01_problem_record.md",
@@ -145,10 +263,88 @@
      "text": "- (e) 全部標度可追溯至已註冊常數（`K_chain γ_n`、`K_tree`、`N_d = 88`、`Σγ = 90`、`M₀`、A₅、`h11 = 36`／`h21 = 98`）。"
     },
     {
-     "file": "main_problems/m10_existence_legality/docs/04_topology_gate.md",
-     "line": 69,
+     "file": "main_problems/m13_flavour_orthogonality/01_problem_record.md",
+     "line": 1347,
+     "value": "88",
+     "text": "三核（`scripts/34` P1，殘差 < 1e−35）：`Σ_{1..44}4sin²(πn/88) = 90`；`B(N_d+1)/2`: `N_d=44 → 90 ✓`、`N_d=88 → 178 ✗`；`γ_n+γ_{44−n} = 4`。"
+    },
+    {
+     "file": "main_problems/m13_flavour_orthogonality/docs/27_inbound_r6.md",
+     "line": 11,
+     "value": "88",
+     "text": "**事實**：`01_problem_record.md:46` 之「已註冊常數清單」寫 `N_d = 88`。正典 **`N_d = 44`、`N = 88 = 2N_d`**。"
+    },
+    {
+     "file": "main_problems/m13_flavour_orthogonality/docs/27_inbound_r6.md",
+     "line": 16,
+     "value": "88",
+     "text": "B(N_d+1)/2 於 N_d = 44 → 90 ✓ ；於 N_d = 88 → 178 ✗"
+    },
+    {
+     "file": "main_problems/m10_existence_legality/SESSION_START.md",
+     "line": 808,
+     "value": "88",
+     "text": "三封指同一行：`docs/04_topology_gate.md` §四 T2b 首行原寫 `N_d = 88 = 8 × 11`。"
+    },
+    {
+     "file": "main_problems/m10_existence_legality/SESSION_START.md",
+     "line": 815,
+     "value": "88",
+     "text": "| ② | `B(N_d+1)/2`，`B=4` | 44→90 ✅／88→**178** ✗ | `N_d = 88` 不可用 |"
+    },
+    {
+     "file": "main_problems/m10_existence_legality/01_problem_record.md",
+     "line": 981,
+     "value": "88",
+     "text": "三封指同一行：`docs/04_topology_gate.md` §四 T2b 首行原寫 `N_d = 88 = 8 × 11`。"
+    },
+    {
+     "file": "main_problems/m10_existence_legality/01_problem_record.md",
+     "line": 988,
+     "value": "88",
+     "text": "| ② | `B(N_d+1)/2`，`B=4` | 44→90 ✅／88→**178** ✗ | `N_d = 88` 不可用 |"
+    },
+    {
+     "file": "main_problems/m10_existence_legality/docs/30_r30_m31_nd_rename.md",
+     "line": 14,
      "value": "88",
      "text": "N_d = 88 = 8 × 11，N_gen = 3，88 mod 3 = 1 ≠ 0"
+    },
+    {
+     "file": "main_problems/m10_existence_legality/docs/30_r30_m31_nd_rename.md",
+     "line": 25,
+     "value": "88",
+     "text": "| ② | `B(N_d+1)/2`，`B = 4` | `N_d=44 → 90` ✅ ／ `N_d=88 → 178` ✗ | 與 ① 互鎖 ⟹ `N_d = 88` 不可用 |"
+    },
+    {
+     "file": "main_problems/m10_existence_legality/docs/30_r30_m31_nd_rename.md",
+     "line": 25,
+     "value": "88",
+     "text": "| ② | `B(N_d+1)/2`，`B = 4` | `N_d=44 → 90` ✅ ／ `N_d=88 → 178` ✗ | 與 ① 互鎖 ⟹ `N_d = 88` 不可用 |"
+    },
+    {
+     "file": "main_problems/m10_existence_legality/scripts/26_nd_rename_verify.py",
+     "line": 8,
+     "value": "88",
+     "text": "`N_d = 88 = 8 × 11，N_gen = 3，88 mod 3 = 1 ≠ 0`"
+    },
+    {
+     "file": "main_problems/m10_existence_legality/scripts/26_nd_rename_verify.py",
+     "line": 14,
+     "value": "88",
+     "text": "② `B(N_d+1)/2`，`B = 4`：`N_d = 44 ⟹ 90 ✅`；`N_d = 88 ⟹ 178 ✗`（互鎖）"
+    },
+    {
+     "file": "main_problems/m10_existence_legality/scripts/26_nd_rename_verify.py",
+     "line": 57,
+     "value": "88",
+     "text": "ck(\"C2.2 N_d = 88 給 178 ⟹ 反證 `N_d = 88` 不可用\", 4 * 89 / 2 == 178, \"178\")"
+    },
+    {
+     "file": "main_problems/m10_existence_legality/scripts/26_nd_rename_verify.py",
+     "line": 89,
+     "value": "88",
+     "text": "ck(\"C5.1 `N_d = 88` 殘留 = 0\", len(hits) == 0, str(hits))"
     },
     {
      "file": "main_problems/m11_em_channel_operator_layer/01_problem_record.md",
@@ -157,10 +353,28 @@
      "text": "1. **R2-Q1｜`Ô` 之 inventory**：零參數結構算子之候選族 `ℐ` 須事前封閉（來源限 `{K_chain γ_n, K_tree, M₀/ħω_ring, N_d=88, A₅ 節點, q 標籤}`）；族上限須先寫死，否則「存在性」不可證偽（C4）。"
     },
     {
+     "file": "main_problems/m11_em_channel_operator_layer/01_problem_record.md",
+     "line": 704,
+     "value": "88",
+     "text": "| `B(N_d+1)/2` | `N_d = 44 ⟹ 90`（合）｜`N_d = 88 ⟹ 178`（不合，差 `88`）|"
+    },
+    {
+     "file": "main_problems/m11_em_channel_operator_layer/01_problem_record.md",
+     "line": 706,
+     "value": "88",
+     "text": "| `N_d=88` 碰撞處 | **7 處**（非 3 處）：`docs/01` 2、`docs/03` 2、`01_problem_record` 1、`scripts/02` 2 |"
+    },
+    {
      "file": "main_problems/m11_em_channel_operator_layer/docs/01_r1_criteria_and_target.md",
      "line": 32,
      "value": "88",
      "text": "| C3 | 零參數鐵律：`Ô` 只准由既有存貨 `{K_chain γ_n, K_tree, M₀/ħω_ring, N_d=88, A₅ 節點, q 標籤}` 組成；dof 逐項列 |"
+    },
+    {
+     "file": "main_problems/m11_em_channel_operator_layer/docs/01_r1_criteria_and_target.md",
+     "line": 253,
+     "value": "88",
+     "text": "- `B(N_d+1)/2`：`N_d = 44 ⟹ 90`（合）／`N_d = 88 ⟹ 178`（不合，差 `88`）"
     },
     {
      "file": "main_problems/m11_em_channel_operator_layer/docs/03_r2_inventory_scan.md",
@@ -169,16 +383,10 @@
      "text": "存貨（C3）：K_chain γ_n、K_tree、M₀/ħω_ring、N_d=88、A₅ 節點、q 標籤"
     },
     {
-     "file": "main_problems/m12_cy3_flavour_operator/01_problem_record.md",
-     "line": 14,
+     "file": "main_problems/m11_em_channel_operator_layer/docs/22_nd_symbol_rename.md",
+     "line": 10,
      "value": "88",
-     "text": "2. 其標度／形狀**全部**由已註冊結構常數（`K_chain γ_n`、`K_tree`、`N_d = 88`、`Σγ = 90`、`M₀`、`φ`-階梯、A₅）給出，**零新參數**；"
-    },
-    {
-     "file": "main_problems/m12_cy3_flavour_operator/docs/01_problem_statement.md",
-     "line": 38,
-     "value": "88",
-     "text": "- **G4 剛性**：算子不得含可調參數；任何標度須追至已註冊常數（`K_chain γ_n`、`K_tree`、`N_d=88`、`Σγ=90`、`M₀`、`φ`-階梯、A₅）。"
+     "text": "| S15 | C3 存貨清單寫 `N_d=88`，正典係 `N_d = 44`（`88 = N = 2N_d`）| **成立** |"
     }
    ],
    "unknown": [
@@ -193,6 +401,24 @@
      "line": 3,
      "value": "244.2372173",
      "text": "上游：docs/10 §四（M_EW = M_Pl γ₁⁸ N_d = 244.2372173 GeV vs v_SM 246.2196 ⟹ dev 0.8051%；"
+    },
+    {
+     "file": "main_problems/m61_three_ledger_unification/01_problem_record.md",
+     "line": 422,
+     "value": "43",
+     "text": "N_d = 43／45 ⟹ 三路同值集 = ∅（E(4) = 40.982143／41.015625）"
+    },
+    {
+     "file": "main_problems/m61_three_ledger_unification/scripts/07_r4_b_source.py",
+     "line": 186,
+     "value": "41",
+     "text": "\"|A₂| slip 測試：14（N_d=41）⟹ E=%.4f vs H=%d（不等）；15 ⟹ E=%s = H=%d（相等）；\""
+    },
+    {
+     "file": "main_problems/m61_three_ledger_unification/scripts/07_r4_b_source.py",
+     "line": 187,
+     "value": "47",
+     "text": "\"16（N_d=47）⟹ E=%.4f vs H=%d（不等）\""
     }
    ]
   },
@@ -398,6 +624,46 @@
     }
    ]
   },
+  "Ω_b": {
+   "unknown": [
+    {
+     "file": "main_problems/m56_cross_version_gap_ledger/01_problem_record.md",
+     "line": 247,
+     "value": "19/450",
+     "text": "GN-E  O14 之 Ω_b = 19/450 ⟺ Ω_b/Ω_m = 2/15，已由 O168 正典 3/19 排除（−14.47σ）"
+    },
+    {
+     "file": "main_problems/m3_omega_ratio_lock/docs/27_round27_r9_three_layer.md",
+     "line": 33,
+     "value": "3",
+     "text": "即：`Ω_m = 19` 係純平方（`1+9+9`）；`Ω_dm = 16`／`Ω_b = 3` 之 16:3 分割**跨層**（平方層 + 維度／特徵標層），唔可能係同一層嘅分割。"
+    },
+    {
+     "file": "main_problems/m8_m0_fan_rederivation/docs/28_inbound_2026_12_20.md",
+     "line": 33,
+     "value": "1/45",
+     "text": "| `docs/08_r7prime_power_audit_selfcorrection.md:24` | `Ω_b = 1/45` | `Ω_b = 3/60 = 1/20`；`1/45 = C_energy = μ²/Σγ`（另列） |"
+    },
+    {
+     "file": "main_problems/m8_m0_fan_rederivation/docs/28_inbound_2026_12_20.md",
+     "line": 34,
+     "value": "1/45",
+     "text": "| `docs/05_r3prime_r4prime_audit.md:31` | `Ω_b = 1/45` | 同上 |"
+    },
+    {
+     "file": "main_problems/m8_m0_fan_rederivation/docs/08_r7prime_power_audit_selfcorrection.md",
+     "line": 24,
+     "value": "1/45",
+     "text": "| 計數比 | `Ω_Λ = 41/60`、`Ω_m = 19/60`、`Ω_b = 1/45`、`Ω_dm/Ω_b = 16/3` | 4 |"
+    },
+    {
+     "file": "main_problems/m8_m0_fan_rederivation/scripts/27_inbound_2.py",
+     "line": 8,
+     "value": "1/45",
+     "text": "C1  M31 之問：`Ω_b = 1/45`（我方 docs/08:24、docs/05:31）—— 何者為真？"
+    }
+   ]
+  },
   "N_gen": {
    "unknown": [
     {
@@ -438,17 +704,48 @@
     }
    ]
   },
-  "Ω_b": {
+  "Ω_Λ": {
    "unknown": [
     {
-     "file": "main_problems/m8_m0_fan_rederivation/docs/08_r7prime_power_audit_selfcorrection.md",
-     "line": 24,
-     "value": "1/45",
-     "text": "| 計數比 | `Ω_Λ = 41/60`、`Ω_m = 19/60`、`Ω_b = 1/45`、`Ω_dm/Ω_b = 16/3` | 4 |"
+     "file": "main_problems/m3_omega_ratio_lock/scripts/27_round27_r9_three_layer.py",
+     "line": 79,
+     "value": "41",
+     "text": "print(\"  ① Ω_Λ=41、Ω_m=19、Ω_dm=16 皆為層 A（A₅ 平方）之互斥子集和 —— 但 16 ⊂ 41。\")"
+    },
+    {
+     "file": "main_problems/m61_three_ledger_unification/01_problem_record.md",
+     "line": 222,
+     "value": "42/60",
+     "text": "判準 A（純不變性）    Λ = 1+16+25 = 42 ⟹ Ω_Λ = 42/60 = 0.700000（主裁 41/60 分歧 1/60）"
+    },
+    {
+     "file": "main_problems/m61_three_ledger_unification/01_problem_record.md",
+     "line": 224,
+     "value": "0.6889",
+     "text": "次裁（只報告）Planck 2018 Ω_Λ = 0.6889 ± 0.0056 ⟹ z(A) = +1.98σ、z(B) = −0.99σ（與主裁同向）"
+    },
+    {
+     "file": "main_problems/m61_three_ledger_unification/docs/06_r2_prereg.md",
+     "line": 38,
+     "value": "42/60",
+     "text": "H_A（判準 A）：Λ 維度 = 1 + 16 + 25 = **42**  ⟹ Ω_Λ = 42/60 = 0.700000"
+    },
+    {
+     "file": "main_problems/m61_three_ledger_unification/docs/06_r2_prereg.md",
+     "line": 51,
+     "value": "0.6889",
+     "text": "次裁（只作報告，不作判據）= Planck 2018 TT,TE,EE+lowE+lensing Ω_Λ = 0.6889 ± 0.0056："
+    },
+    {
+     "file": "main_problems/m61_three_ledger_unification/docs/15_prereg_r6.md",
+     "line": 48,
+     "value": "0.6889",
+     "text": "預測 Q4  以 Planck 2018 Ω_Λ = 0.6889 ± 0.0056 計，B ∈ {3, 4, 5} 之 z："
     }
    ]
   }
  },
- "total_forbidden": 25,
- "total_unknown": 30
+ "total_forbidden": 13,
+ "total_unknown": 49,
+ "total_covered_mention": 54
 }

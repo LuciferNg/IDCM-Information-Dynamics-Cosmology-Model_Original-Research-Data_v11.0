@@ -11,10 +11,10 @@
 
 - `main_problems/m14_uds_assignment/data/chain_matrix.json:122` 〔artifact〕 — "old": "-199887.348002301500",
 
-## token `93.510317`（{'artifact': 1, 'defect': 1}）
+## token `93.510317`（{'labeled': 1, 'defect': 1}）
 
-- `main_problems/m22_observational_field_layer/data/27_t3_final.log:14` 〔artifact〕 — ln(L_ring/ξ) = 93.510317｜ln(1Mpc/ξ) = 83.3464192｜μ 變 10.8693%
-- `main_problems/m22_observational_field_layer/docs/25_t3_final.md:54` 〔defect〕 — 對數因子：ln(L_ring/ξ) = 93.510317（L_ring = 8.0071e41 fm）
+- `main_problems/m22_observational_field_layer/docs/25_t3_final.md:169` 〔labeled〕 — | `ln(L_ring/ξ)` | `93.510317` | `95.569832` | 改 |
+- `main_problems/m22_observational_field_layer/docs/25_t3_final.md:58` 〔defect〕 — 對數因子：ln(L_ring/ξ) = 93.510317（L_ring = 8.0071e41 fm）
 
 ## token `5.2472222222`（{'artifact': 4, 'defect': 1, 'labeled': 2}）
 

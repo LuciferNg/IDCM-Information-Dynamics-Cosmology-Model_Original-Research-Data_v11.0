@@ -1,30 +1,120 @@
 {
- "m28_wfield_selfcoupling_g4": {
+ "m22_observational_field_layer": {
+  "93.510317": [
+   {
+    "file": "main_problems/m22_observational_field_layer/docs/25_t3_final.md",
+    "line": 58,
+    "marked": false,
+    "text": "對數因子：ln(L_ring/ξ) = 93.510317（L_ring = 8.0071e41 fm）"
+   },
+   {
+    "file": "main_problems/m22_observational_field_layer/docs/25_t3_final.md",
+    "line": 169,
+    "marked": false,
+    "text": "| `ln(L_ring/ξ)` | `93.510317` | `95.569832` | 改 |"
+   }
+  ]
+ },
+ "m35_stage2_pair_extension_audit": {
   "10.0629631": [
    {
-    "file": "main_problems/m28_wfield_selfcoupling_g4/final_result.md",
-    "line": 59,
+    "file": "main_problems/m35_stage2_pair_extension_audit/data/18_wall_tension_recompute.json",
+    "line": 7,
     "marked": false,
-    "text": "與 g₄ = 16/41 並用之自洽值：m_h = 4M₀/√123 = 10.0629631 MeV（λ = 2/123 反解自洽）"
+    "text": "\"m_h_MeV\": \"10.06296313\""
+   }
+  ]
+ },
+ "m14_uds_assignment": {
+  "10.0629631": [
+   {
+    "file": "main_problems/m14_uds_assignment/data/xcheck_corrections.json",
+    "line": 38,
+    "marked": false,
+    "text": "\"4M0_over_sqrt123_MeV\": \"10.062963134\","
    },
    {
-    "file": "main_problems/m28_wfield_selfcoupling_g4/SESSION_START.md",
-    "line": 123,
+    "file": "main_problems/m14_uds_assignment/data/xcheck_corrections.json",
+    "line": 162,
     "marked": false,
-    "text": "裁定：與 g₄ = 16/41 自洽之值 = 4M₀/√123 = 10.0629631339748326 MeV（λ = m²/(8⟨φ⟩²) 反解）"
+    "text": "\"m_h_layer_C_4M0_over_sqrt123_MeV\": \"10.062963134\","
+   }
+  ],
+  "546.319250994": [
+   {
+    "file": "main_problems/m14_uds_assignment/01_problem_record.md",
+    "line": 137,
+    "marked": false,
+    "text": "| 38 | `docs/51`＋GPU 7 模態 kernel | **E_6 閉合** | 7 模通道 `V^{5→7}`／`V^{7→5}` 建立；kernel 單態 40/40（6e−8）；`E_6 = −546.319250994`、7 模貢獻 `−1.2650777`（0.232%）；比值 3.18/11.06/13.44/1"
    },
    {
-    "file": "main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md",
-    "line": 144,
+    "file": "main_problems/m14_uds_assignment/data/run_l3_doc_crosscheck.log",
+    "line": 146,
     "marked": false,
-    "text": "3. 與 g₄ = 16/41 自洽之 λ 反解：λ = m²/(8⟨φ⟩²) ⟹ m_h = 4M₀/√123 = 10.0629631339748326 MeV"
+    "text": "[PASS] C.51_precise_vertex_.E_6 = −546.319250994  |  L2 -546.319 ↔ 文檔 546.319（rel 1.4e-13）"
    },
    {
-    "file": "main_problems/m28_wfield_selfcoupling_g4/README.md",
-    "line": 26,
+    "file": "main_problems/m14_uds_assignment/data/l3_doc_crosscheck.json",
+    "line": 550,
     "marked": false,
-    "text": "未裁定、無獨立推導）；與 `g₄ = 16/41` 自洽之值為 `m_h = 4M₀/√123 = 10.0629631 MeV`（λ_C = 2/123 反解）。"
+    "text": "\"C.51_precise_vertex_.E_6 = −546.319250994\": {"
    },
+   {
+    "file": "main_problems/m14_uds_assignment/data/l2_independent_verify.json",
+    "line": 434,
+    "marked": false,
+    "text": "\"X92 E_6（7 模態）= −546.319250994\": {"
+   },
+   {
+    "file": "main_problems/m14_uds_assignment/data/l2_independent_verify.json",
+    "line": 436,
+    "marked": false,
+    "text": "\"detail\": \"-546.319250994\""
+   },
+   {
+    "file": "main_problems/m14_uds_assignment/docs/52_e7_full_cpu_chain.md",
+    "line": 4,
+    "marked": false,
+    "text": "> **★ 本文附帶一項更正**：`docs/51` 之 `E_6 = −546.319250994` 建於 GPU `V^{7→5}` 通道，該通道有標度錯；"
+   },
+   {
+    "file": "main_problems/m14_uds_assignment/docs/52_e7_full_cpu_chain.md",
+    "line": 90,
+    "marked": false,
+    "text": "`docs/51` 之 `E_6 = −546.319250994` 來自 GPU `V^{7→5}` 通道。全 CPU 重建後分解："
+   },
+   {
+    "file": "main_problems/m14_uds_assignment/docs/51_precise_vertex_e6.md",
+    "line": 67,
+    "marked": false,
+    "text": "E_6      −545.054173272       **−546.319250994**"
+   }
+  ],
+  "0.006584778229912735": [
+   {
+    "file": "main_problems/m14_uds_assignment/data/gpu_chain_B.json",
+    "line": 10,
+    "marked": false,
+    "text": "\"E7\": 0.006584778229912735,"
+   },
+   {
+    "file": "main_problems/m14_uds_assignment/data/e8_chain_clean.json",
+    "line": 47,
+    "marked": false,
+    "text": "\"E7_gpu_legacy_polluted\": 0.006584778229912735"
+   }
+  ],
+  "199887.348002301500": [
+   {
+    "file": "main_problems/m14_uds_assignment/data/chain_matrix.json",
+    "line": 122,
+    "marked": false,
+    "text": "\"old\": \"-199887.348002301500\","
+   }
+  ]
+ },
+ "m28_wfield_selfcoupling_g4": {
+  "10.0629631": [
    {
     "file": "main_problems/m28_wfield_selfcoupling_g4/data/02_amplitude_sigma.json",
     "line": 14,
@@ -186,182 +276,88 @@
     "line": 39,
     "marked": false,
     "text": "✅ m_h[C] = √8·a = 4M₀/√123 = 10.0629631340 MeV                 10.062963133975 MeV"
+   }
+  ],
+  "93.510314": [
+   {
+    "file": "main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md",
+    "line": 358,
+    "marked": false,
+    "text": "ln(L_ring/ξ) = 93.510314｜L = 1 Mpc ⟹ 85.649004（差 9.179%）⟹ log 非結構"
    },
    {
-    "file": "main_problems/m28_wfield_selfcoupling_g4/docs/01_conventions_and_layer_ledger.md",
-    "line": 64,
+    "file": "main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md",
+    "line": 418,
     "marked": false,
-    "text": "| **C**（本 M 採用） | 4M₀/√123 = 10.0629631 MeV | **2/123** | ✅ | ✅ 三重結構：μ² = Σγ_even−Σγ_odd（譜恆等）；⟨W⟩² = Ω_ΛΣγ（能量預算）；且 O204 U3 給機制 `λ = μ²/E_J`（徑向質量² ÷ 相位剛度，E_J = 2⟨W⟩² = 123"
+    "text": "P13 ln(L/ξ) 85.649004–93.510314（變 9.179%）⟹ 無結構值 ⟹ P13 ✅（記錄性）"
    },
    {
-    "file": "main_problems/m28_wfield_selfcoupling_g4/docs/01_conventions_and_layer_ledger.md",
-    "line": 72,
+    "file": "main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md",
+    "line": 480,
     "marked": false,
-    "text": "**裁定（R1）**：採用包 C —— `m_h = 4M₀/√123 = 10.0629631339748326 MeV`。"
+    "text": "Gμ 3.0685e−39 → 1.9287e−37｜ln(L_ring/ξ) 93.510314 → 95.569832"
    },
    {
-    "file": "main_problems/m28_wfield_selfcoupling_g4/docs/05_audit_verify.md",
-    "line": 26,
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/13_residual_adjudication.json",
+    "line": 61,
     "marked": false,
-    "text": "anchor 值：M_thr = 64/41、g₄ = 16/41、m_h = 10.0629631 MeV、a·m_h = −2/(41π)"
+    "text": "\"93.510314\""
    },
    {
-    "file": "main_problems/m28_wfield_selfcoupling_g4/docs/05_audit_verify.md",
-    "line": 131,
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/l3_doc_crosscheck.json",
+    "line": 402,
     "marked": false,
-    "text": "> 量化：m_h 由 13.9505 → 10.0629631（−27.9%）；σ ∝ m_h⁻² ⟹ 全部絕對截面升 1.9219×；"
+    "text": "\"C.09_string_tensio.93.510314\": {"
+   },
+   {
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/run_11_string_tension.log",
+    "line": 13,
+    "marked": false,
+    "text": "✅ B2 ln(L_ring/ξ) = 93.510314（L_ring/ξ = 4.0833177e+40）          log 只依 IR 選擇"
+   },
+   {
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/run_l3.log",
+    "line": 109,
+    "marked": false,
+    "text": "[PASS] C.09_string_tensio.93.510314  |  L2 93.5103 ↔ 文檔 93.5103（rel 5.0e-09）"
+   },
+   {
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/run_13_residual_adjudication.log",
+    "line": 35,
+    "marked": false,
+    "text": "✅ P13-1 log 範圍 85.649004–93.510314（變 9.179%）⟹ 無結構值               IR 依賴"
+   },
+   {
+    "file": "main_problems/m28_wfield_selfcoupling_g4/docs/12_layer_correction.md",
+    "line": 56,
+    "marked": false,
+    "text": "| ln(L_ring/ξ) | 93.510314 | **95.569832** | — |"
    },
    {
     "file": "main_problems/m28_wfield_selfcoupling_g4/docs/11_residual_adjudication.md",
-    "line": 16,
+    "line": 77,
     "marked": false,
-    "text": "m_h = 2√(μ²)·a = 4M₀/√123 = 10.0629631 MeV"
-   },
-   {
-    "file": "main_problems/m28_wfield_selfcoupling_g4/docs/09_string_tension.md",
-    "line": 14,
-    "marked": false,
-    "text": "core：ξ = ħc/m_h = 197.3269804/10.0629631 = 19.609232 fm = 1.96092e−12 cm"
-   }
-  ]
- },
- "m35_stage2_pair_extension_audit": {
-  "10.0629631": [
-   {
-    "file": "main_problems/m35_stage2_pair_extension_audit/data/18_wall_tension_recompute.json",
-    "line": 7,
-    "marked": false,
-    "text": "\"m_h_MeV\": \"10.06296313\""
-   },
-   {
-    "file": "main_problems/m35_stage2_pair_extension_audit/docs/11_attack_routes.md",
-    "line": 13,
-    "marked": false,
-    "text": "| 散射／標度 | **M28-R1 `m_δW=13.9505` 層級**（O37 `κ_lat=B⁻²`，超臨界 13.73×，未裁定；自洽值 `m_h=4M₀/√123=10.0629631`） | 同上；`√123/8 = 1.3863 ≠ 1` ⟹ 不同位勢 | 🟡 未裁（標度層） |"
-   }
-  ]
- },
- "m22_observational_field_layer": {
-  "10.0629631": [
-   {
-    "file": "main_problems/m22_observational_field_layer/data/27_t3_final.json",
-    "line": 48,
-    "marked": false,
-    "text": "\"m_h_MeV\": \"10.062963134\","
-   },
-   {
-    "file": "main_problems/m22_observational_field_layer/data/27_t3_final.log",
-    "line": 13,
-    "marked": false,
-    "text": "m_h = 10.06296313 MeV｜ξ = 19.60923217 fm｜2πM₀² = 4891.215081 MeV²"
-   },
-   {
-    "file": "main_problems/m22_observational_field_layer/docs/25_t3_final.md",
-    "line": 13,
-    "marked": false,
-    "text": "| `03:03:43` | **M28** | 終局更新：唯一自洽層 = C（m_h = 4M₀/√123 = 10.0629631；⟨W⟩² = 61.5；λ = 2/123）；**g₄ = 24λ = 16/41 ≡ Ω_DM/Ω_Λ（恆等）**；Ω_Λ 兩值角色分離（預算必用 41/60 ⟹ 61.5 EXACT；代數 4/(φ⁴"
+    "text": "ln(L/ξ) 範圍 85.649004（1 Mpc）– 93.510314（L_ring），變 9.179%"
    }
   ],
-  "93.510317": [
+  "10.0629631339748326": [
    {
-    "file": "main_problems/m22_observational_field_layer/data/27_t3_final.log",
-    "line": 14,
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/l3_doc_crosscheck.json",
+    "line": 218,
     "marked": false,
-    "text": "ln(L_ring/ξ) = 93.510317｜ln(1Mpc/ξ) = 83.3464192｜μ 變 10.8693%"
+    "text": "\"C.SESSION_START.md.10.0629631339748326 MeV\": {"
    },
    {
-    "file": "main_problems/m22_observational_field_layer/docs/25_t3_final.md",
-    "line": 54,
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/run_l3.log",
+    "line": 63,
     "marked": false,
-    "text": "對數因子：ln(L_ring/ξ) = 93.510317（L_ring = 8.0071e41 fm）"
-   }
-  ]
- },
- "m14_uds_assignment": {
-  "10.0629631": [
-   {
-    "file": "main_problems/m14_uds_assignment/data/xcheck_corrections.json",
-    "line": 38,
-    "marked": false,
-    "text": "\"4M0_over_sqrt123_MeV\": \"10.062963134\","
+    "text": "[PASS] C.SESSION_START.md.10.0629631339748326 MeV  |  L2 10.063 ↔ 文檔 10.063（rel 0.0e+00）"
    },
    {
-    "file": "main_problems/m14_uds_assignment/data/xcheck_corrections.json",
-    "line": 162,
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/l2_independent_verify.json",
+    "line": 112,
     "marked": false,
-    "text": "\"m_h_layer_C_4M0_over_sqrt123_MeV\": \"10.062963134\","
-   }
-  ],
-  "546.319250994": [
-   {
-    "file": "main_problems/m14_uds_assignment/01_problem_record.md",
-    "line": 137,
-    "marked": false,
-    "text": "| 38 | `docs/51`＋GPU 7 模態 kernel | **E_6 閉合** | 7 模通道 `V^{5→7}`／`V^{7→5}` 建立；kernel 單態 40/40（6e−8）；`E_6 = −546.319250994`、7 模貢獻 `−1.2650777`（0.232%）；比值 3.18/11.06/13.44/1"
-   },
-   {
-    "file": "main_problems/m14_uds_assignment/data/run_l3_doc_crosscheck.log",
-    "line": 146,
-    "marked": false,
-    "text": "[PASS] C.51_precise_vertex_.E_6 = −546.319250994  |  L2 -546.319 ↔ 文檔 546.319（rel 1.4e-13）"
-   },
-   {
-    "file": "main_problems/m14_uds_assignment/data/l3_doc_crosscheck.json",
-    "line": 550,
-    "marked": false,
-    "text": "\"C.51_precise_vertex_.E_6 = −546.319250994\": {"
-   },
-   {
-    "file": "main_problems/m14_uds_assignment/data/l2_independent_verify.json",
-    "line": 434,
-    "marked": false,
-    "text": "\"X92 E_6（7 模態）= −546.319250994\": {"
-   },
-   {
-    "file": "main_problems/m14_uds_assignment/data/l2_independent_verify.json",
-    "line": 436,
-    "marked": false,
-    "text": "\"detail\": \"-546.319250994\""
-   },
-   {
-    "file": "main_problems/m14_uds_assignment/docs/52_e7_full_cpu_chain.md",
-    "line": 4,
-    "marked": false,
-    "text": "> **★ 本文附帶一項更正**：`docs/51` 之 `E_6 = −546.319250994` 建於 GPU `V^{7→5}` 通道，該通道有標度錯；"
-   },
-   {
-    "file": "main_problems/m14_uds_assignment/docs/52_e7_full_cpu_chain.md",
-    "line": 90,
-    "marked": false,
-    "text": "`docs/51` 之 `E_6 = −546.319250994` 來自 GPU `V^{7→5}` 通道。全 CPU 重建後分解："
-   },
-   {
-    "file": "main_problems/m14_uds_assignment/docs/51_precise_vertex_e6.md",
-    "line": 67,
-    "marked": false,
-    "text": "E_6      −545.054173272       **−546.319250994**"
-   }
-  ],
-  "0.006584778229912735": [
-   {
-    "file": "main_problems/m14_uds_assignment/data/gpu_chain_B.json",
-    "line": 10,
-    "marked": false,
-    "text": "\"E7\": 0.006584778229912735,"
-   },
-   {
-    "file": "main_problems/m14_uds_assignment/data/e8_chain_clean.json",
-    "line": 47,
-    "marked": false,
-    "text": "\"E7_gpu_legacy_polluted\": 0.006584778229912735"
-   }
-  ],
-  "199887.348002301500": [
-   {
-    "file": "main_problems/m14_uds_assignment/data/chain_matrix.json",
-    "line": 122,
-    "marked": false,
-    "text": "\"old\": \"-199887.348002301500\","
+    "text": "\"str\": \"10.06296313397483263212823\""
    }
   ]
  },

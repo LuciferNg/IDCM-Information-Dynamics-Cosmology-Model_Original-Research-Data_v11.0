@@ -1,0 +1,101 @@
+{
+ "ts": "2026-12-20T05:22:33",
+ "base": {
+  "open_total": 0,
+  "open_by_family": {
+   "N_d": 0,
+   "m_h": 0,
+   "conv": 0
+  },
+  "ledger_open_files": [],
+  "s14_hits": [],
+  "s34_hits": [
+   "main_problems/m25_m0_hadamard_zero_reconstruction/docs/04_scale_theorem.md:116",
+   "main_problems/m25_m0_hadamard_zero_reconstruction/docs/05_audit_and_verdict.md:125",
+   "main_problems/m25_m0_hadamard_zero_reconstruction/docs/07_audit_report.md:126",
+   "main_problems/m25_m0_hadamard_zero_reconstruction/docs/08_inbound_handoffs_and_labels.md:216",
+   "main_problems/m25_m0_hadamard_zero_reconstruction/docs/08_inbound_handoffs_and_labels.md:228"
+  ],
+  "s34_a_class": 0,
+  "s22_forbidden": 25,
+  "s22_unknown": 30,
+  "stale_h": {
+   "28_dashboard.json": 0.06,
+   "16_s14_mirror.json": 0.06,
+   "35_divisor_value_collision.json": 1.09,
+   "22_s20_registry_check.json": 1.11
+  },
+  "ts": "2026-12-04T17:14:37"
+ },
+ "cur": {
+  "open_total": 0,
+  "open_by_family": {
+   "N_d": 0,
+   "m_h": 0,
+   "conv": 0
+  },
+  "ledger_open_files": [],
+  "s14_hits": [],
+  "s34_hits": [],
+  "s34_a_class": 0,
+  "s22_forbidden": 13,
+  "s22_unknown": 54,
+  "stale_h": {
+   "28_dashboard.json": 0.0,
+   "16_s14_mirror.json": 0.0,
+   "35_divisor_value_collision.json": 0.0,
+   "22_s20_registry_check.json": 0.0
+  }
+ },
+ "results": {
+  "R1": {
+   "cur": 0,
+   "base": 0,
+   "pass": true
+  },
+  "R2": {
+   "new": [],
+   "pass": true
+  },
+  "R3": {
+   "new": [],
+   "base_a": 0,
+   "cur_a": 0,
+   "pass": true
+  },
+  "R4": {
+   "cur": 13,
+   "base": 25,
+   "pass": true
+  },
+  "R5": {
+   "new": [],
+   "pass": true
+  },
+  "R6": {
+   "base_open": 0,
+   "base_s14": 0,
+   "base_s34_a": 0,
+   "pass": true
+  },
+  "SELFTEST": {
+   "must_fail": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5"
+   ],
+   "failed": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5"
+   ],
+   "pass": true
+  }
+ },
+ "stale": false,
+ "all_pass": true
+}

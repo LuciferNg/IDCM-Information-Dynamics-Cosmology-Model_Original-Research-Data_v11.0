@@ -3,8 +3,8 @@
   "files": [
    {
     "file": "README.md",
-    "d90": 55,
-    "d88": 47,
+    "d90": 56,
+    "d88": 48,
     "verdict": "mixed"
    },
    {
@@ -15,7 +15,13 @@
    },
    {
     "file": "docs/49_final_push.md",
-    "d90": 24,
+    "d90": 42,
+    "d88": 32,
+    "verdict": "mixed"
+   },
+   {
+    "file": "01_problem_record.md",
+    "d90": 25,
     "d88": 17,
     "verdict": "mixed"
    },
@@ -23,12 +29,6 @@
     "file": "scripts/21_odd_even_phase_gap.py",
     "d90": 20,
     "d88": 19,
-    "verdict": "mixed"
-   },
-   {
-    "file": "01_problem_record.md",
-    "d90": 19,
-    "d88": 11,
     "verdict": "mixed"
    },
    {
@@ -182,6 +182,12 @@
     "verdict": "mixed"
    },
    {
+    "file": "docs/57_residual_and_physics_application.md",
+    "d90": 6,
+    "d88": 6,
+    "verdict": "mixed"
+   },
+   {
     "file": "scripts/24_charge_kernel_and_complement.py",
     "d90": 9,
     "d88": 3,
@@ -248,12 +254,6 @@
     "verdict": "mixed"
    },
    {
-    "file": "docs/57_residual_and_physics_application.md",
-    "d90": 5,
-    "d88": 5,
-    "verdict": "mixed"
-   },
-   {
     "file": "scripts/18_triples_vs_tpipe.py",
     "d90": 10,
     "d88": 0,
@@ -311,6 +311,12 @@
     "file": "scripts/oneoff/probes_m14/probe_op_dual_chain_nogo.py",
     "d90": 4,
     "d88": 5,
+    "verdict": "mixed"
+   },
+   {
+    "file": "final_result.md",
+    "d90": 4,
+    "d88": 4,
     "verdict": "mixed"
    },
    {
@@ -422,6 +428,12 @@
     "verdict": "d90"
    },
    {
+    "file": "scripts/oneoff/probes_m14/probe_xcheck_corrections.py",
+    "d90": 4,
+    "d88": 3,
+    "verdict": "mixed"
+   },
+   {
     "file": "scripts/oneoff/probes_m14/probe_delta_alg.py",
     "d90": 7,
     "d88": 0,
@@ -492,12 +504,6 @@
     "d90": 0,
     "d88": 5,
     "verdict": "d88"
-   },
-   {
-    "file": "final_result.md",
-    "d90": 2,
-    "d88": 2,
-    "verdict": "mixed"
    },
    {
     "file": "docs/41_dynamics_machine.md",
@@ -904,8 +910,8 @@
    },
    {
     "head": "§二十四 ★ w=+3 之 88 個簽名 = 2·N_d：對角線 44 ＋ 反射配對 44（2026-11-26）",
-    "d90": 0,
-    "d88": 0
+    "d90": 3,
+    "d88": 4
    },
    {
     "head": "§二十五 ★ 四腿 W 之完整分類：全部只 16 個遮罩（65,536 中）＋ |w| ≤ 3 之結構理由（2026-1",
@@ -1031,6 +1037,21 @@
     "head": "§四十九 ★ ⑤ 之終局：雙鏈不可譯（no-go）（2026-11-27）",
     "d90": 3,
     "d88": 4
+   },
+   {
+    "head": "§五十 ★ M31 記錄層審計附註（append-only；2026-11-28；M14 於 2026-12-04 套用",
+    "d90": 3,
+    "d88": 2
+   },
+   {
+    "head": "§五十一 ★ 約定標註總表：`/90`（Dirichlet Z₉₀）↔ `/88`（環鏈）（append-only；M3",
+    "d90": 12,
+    "d88": 8
+   },
+   {
+    "head": "§五十二 ★ 2026-11-28 – 12-04 交叉核更正總表（append-only；原文／原數字一律不動）",
+    "d90": 0,
+    "d88": 1
    }
   ]
  },
@@ -1211,8 +1232,8 @@
    {
     "file": "main_problems/m8_m0_fan_rederivation/01_problem_record.md",
     "block": [
-     194,
-     196
+     195,
+     197
     ],
     "heading": "### 十一·2 層級歸約（目標 38.6123 → 9.8073 dex）",
     "families": [
@@ -1224,8 +1245,8 @@
    {
     "file": "main_problems/m8_m0_fan_rederivation/01_problem_record.md",
     "block": [
-     994,
-     997
+     995,
+     998
     ],
     "heading": "### 二十七·4 M25 `E_kchain` 慣例裁定（11-25 `note`）",
     "families": [
@@ -1255,8 +1276,8 @@
    {
     "file": "main_problems/m8_m0_fan_rederivation/README.md",
     "block": [
-     125,
-     129
+     128,
+     132
     ],
     "heading": "## 下一步（未做，不得當已完成）",
     "families": [
@@ -1370,6 +1391,51 @@
     "strict_lines": [
      14
     ],
+    "tags": [
+     "defect anchor",
+     "1 defect"
+    ]
+   },
+   {
+    "file": "main_problems/m33_mass_channel_reestablishment/final_result.md",
+    "block": [
+     152,
+     156
+    ],
+    "heading": "## 更正記錄（2026-12-04；八步協議第二輪）",
+    "strict_lines": [
+     154
+    ],
+    "tags": [
+     "defect anchor",
+     "1 defect"
+    ]
+   },
+   {
+    "file": "main_problems/m33_mass_channel_reestablishment/SESSION_START.md",
+    "block": [
+     56,
+     56
+    ],
+    "heading": "## 本 session 完成（2026-11-30 八步收尾）",
+    "strict_lines": [
+     56
+    ],
+    "tags": [
+     "defect anchor",
+     "1 defect"
+    ]
+   },
+   {
+    "file": "main_problems/m33_mass_channel_reestablishment/README.md",
+    "block": [
+     51,
+     51
+    ],
+    "heading": "## 進展 02（2026-11-30 八步收尾）",
+    "strict_lines": [
+     51
+    ],
     "tags": []
    },
    {
@@ -1391,6 +1457,23 @@
     ]
    },
    {
+    "file": "main_problems/m33_mass_channel_reestablishment/docs/07_inbound_and_anchor.md",
+    "block": [
+     103,
+     107
+    ],
+    "heading": "## 四、第二輪入向（2026-12-04；八步協議重跑）",
+    "strict_lines": [
+     105,
+     106
+    ],
+    "tags": [
+     "defect anchor",
+     "0-anchor",
+     "1 defect"
+    ]
+   },
+   {
     "file": "main_problems/m4_mass_spectral_readout/SESSION_START.md",
     "block": [
      121,
@@ -1401,6 +1484,87 @@
      123
     ],
     "tags": []
+   },
+   {
+    "file": "main_problems/m4_mass_spectral_readout/01_problem_record.md",
+    "block": [
+     1354,
+     1361
+    ],
+    "heading": "## 四十九、第十一輪入站（2026-12-03→12-04，六源）＋ ★記號更正（`N_d` vs `N`）",
+    "strict_lines": [
+     1356
+    ],
+    "tags": []
+   },
+   {
+    "file": "main_problems/m4_mass_spectral_readout/docs/55_stage_closeout.md",
+    "block": [
+     131,
+     134
+    ],
+    "heading": "## 附註三（2026-12-04）：觸發器表修訂 —— `T2` 判死、`T5` 結案",
+    "strict_lines": [
+     132
+    ],
+    "tags": [
+     "defect anchor",
+     "0-anchor"
+    ]
+   },
+   {
+    "file": "main_problems/m7_hadron_model_basis/data/snapshots/37_handoff_adjudication_20261203.md",
+    "block": [
+     26,
+     26
+    ],
+    "heading": "## 三、M11｜defect-anchor 規則",
+    "strict_lines": [
+     26
+    ],
+    "tags": []
+   },
+   {
+    "file": "main_problems/m7_hadron_model_basis/data/snapshots/31_m2_identity_propagation.md",
+    "block": [
+     117,
+     119
+    ],
+    "heading": "## 追加更正（append-only，2026-12-03；依 M2 12-01 16:11 回執與 M11 12-01 18:47 建議）",
+    "strict_lines": [
+     119
+    ],
+    "tags": [
+     "defect-anchor",
+     "1 defect"
+    ]
+   },
+   {
+    "file": "main_problems/m7_hadron_model_basis/docs/37_handoff_adjudication_20261203.md",
+    "block": [
+     26,
+     26
+    ],
+    "heading": "## 三、M11｜defect-anchor 規則",
+    "strict_lines": [
+     26
+    ],
+    "tags": []
+   },
+   {
+    "file": "main_problems/m7_hadron_model_basis/docs/31_m2_identity_propagation.md",
+    "block": [
+     117,
+     119
+    ],
+    "heading": "## 追加更正（append-only，2026-12-03；依 M2 12-01 16:11 回執與 M11 12-01 18:47 建議）",
+    "strict_lines": [
+     119
+    ],
+    "tags": [
+     "defect-anchor",
+     "1 defect"
+    ]
    },
    {
     "file": "main_problems/m9_lepton_sector_audit/01_problem_record.md",
@@ -1485,15 +1649,27 @@
     ]
    },
    {
+    "file": "main_problems/m30_m0_scale_live_routes/final_result.md",
+    "block": [
+     202,
+     207
+    ],
+    "heading": "### 零參數閘＋rank-1 比值（2026-11-30 第六輪；`docs/13` ／ `scripts/18` 10/10）",
+    "strict_lines": [
+     203
+    ],
+    "tags": []
+   },
+   {
     "file": "main_problems/m30_m0_scale_live_routes/SESSION_START.md",
     "block": [
-     275,
-     281
+     276,
+     282
     ],
     "heading": "## §十二 錨數硬化＋漂白掃描（append-only；`docs/11` ／ `scripts/16`）",
     "strict_lines": [
-     278,
-     279
+     279,
+     280
     ],
     "tags": [
      "0-anchor"
@@ -1546,6 +1722,56 @@
     ]
    },
    {
+    "file": "main_problems/m30_m0_scale_live_routes/docs/13_zero_param_gate.md",
+    "block": [
+     3,
+     4
+    ],
+    "heading": "# docs/13 — 零參數閘（可機檢定義）＋ rank-1 之三條可證偽比值",
+    "strict_lines": [
+     4
+    ],
+    "tags": []
+   },
+   {
+    "file": "main_problems/m30_m0_scale_live_routes/docs/13_zero_param_gate.md",
+    "block": [
+     19,
+     25
+    ],
+    "heading": "## §1 G 段 — 判別器（定義落地）",
+    "strict_lines": [
+     22,
+     24,
+     25
+    ],
+    "tags": []
+   },
+   {
+    "file": "main_problems/m30_m0_scale_live_routes/docs/13_zero_param_gate.md",
+    "block": [
+     29,
+     39
+    ],
+    "heading": "## §2 A 段 — 套落活語料（v11，除本 M）",
+    "strict_lines": [
+     30
+    ],
+    "tags": []
+   },
+   {
+    "file": "main_problems/m30_m0_scale_live_routes/docs/13_zero_param_gate.md",
+    "block": [
+     84,
+     95
+    ],
+    "heading": "## §6 更正：24 條「未標」≠ 24 條違規（採 M31 裁定，append-only，2026-12-04）",
+    "strict_lines": [
+     90
+    ],
+    "tags": []
+   },
+   {
     "file": "main_problems/m30_m0_scale_live_routes/docs/05_verdict_and_residuals.md",
     "block": [
      60,
@@ -1559,6 +1785,18 @@
      "defect anchor",
      "1 defect"
     ]
+   },
+   {
+    "file": "main_problems/m30_m0_scale_live_routes/docs/12_audit_mutation.md",
+    "block": [
+     47,
+     57
+    ],
+    "heading": "## §5 注入矩陣（修補後重跑）",
+    "strict_lines": [
+     57
+    ],
+    "tags": []
    },
    {
     "file": "main_problems/m30_m0_scale_live_routes/docs/11_anchor_number_hardening.md",
@@ -1665,6 +1903,18 @@
     ]
    },
    {
+    "file": "main_problems/m26_product_spectrum_mass_carrier/docs/13_handoff_round_self_corrections.md",
+    "block": [
+     55,
+     65
+    ],
+    "heading": "## 三、M14 OB4 之域判（明判，不升級）",
+    "strict_lines": [
+     59
+    ],
+    "tags": []
+   },
+   {
     "file": "main_problems/m21_algebra_generator/final_result.md",
     "block": [
      11,
@@ -1743,12 +1993,12 @@
    {
     "file": "main_problems/m11_em_channel_operator_layer/docs/21_stage_closeout.md",
     "block": [
-     40,
-     49
+     41,
+     50
     ],
     "heading": "## 三、域內判詞表（本階段終值）",
     "strict_lines": [
-     48
+     49
     ],
     "tags": [
      "defect anchor",
@@ -1805,6 +2055,30 @@
     "tags": []
    },
    {
+    "file": "main_problems/m12_cy3_flavour_operator/docs/61_r44_inbound_processing.md",
+    "block": [
+     72,
+     85
+    ],
+    "heading": "### F 其餘 5 條",
+    "strict_lines": [
+     80
+    ],
+    "tags": []
+   },
+   {
+    "file": "main_problems/m12_cy3_flavour_operator/docs/61_r44_inbound_processing.md",
+    "block": [
+     111,
+     114
+    ],
+    "heading": "## 七 M31 之答（F7）與 `M₀` 措辭",
+    "strict_lines": [
+     114
+    ],
+    "tags": []
+   },
+   {
     "file": "main_problems/m25_m0_hadamard_zero_reconstruction/final_result.md",
     "block": [
      62,
@@ -1842,12 +2116,12 @@
    {
     "file": "main_problems/m25_m0_hadamard_zero_reconstruction/README.md",
     "block": [
-     55,
-     61
+     65,
+     71
     ],
     "heading": "## 收尾（2026-11-30）",
     "strict_lines": [
-     58
+     68
     ],
     "tags": [
      "defect anchor",
@@ -1984,6 +2258,38 @@
     "tags": []
    },
    {
+    "file": "main_problems/m28_wfield_selfcoupling_g4/final_result.md",
+    "block": [
+     17,
+     19
+    ],
+    "heading": "## 一句話",
+    "strict_lines": [
+     19
+    ],
+    "tags": [
+     "defect anchor",
+     "−1 defect",
+     "1 defect"
+    ]
+   },
+   {
+    "file": "main_problems/m28_wfield_selfcoupling_g4/SESSION_START.md",
+    "block": [
+     321,
+     328
+    ],
+    "heading": "## §十九 第十四輪快照（S24 落地 ＋ handoff 清算，2026-12-04）",
+    "strict_lines": [
+     324
+    ],
+    "tags": [
+     "defect anchor",
+     "−1 defect",
+     "1 defect"
+    ]
+   },
+   {
     "file": "main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md",
     "block": [
      16,
@@ -2006,6 +2312,23 @@
      385
     ],
     "tags": []
+   },
+   {
+    "file": "main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md",
+    "block": [
+     639,
+     643
+    ],
+    "heading": "### 36.2 −1 defect anchor（受理）",
+    "strict_lines": [
+     640,
+     642
+    ],
+    "tags": [
+     "defect anchor",
+     "−1 defect",
+     "1 defect"
+    ]
    },
    {
     "file": "main_problems/m8_m0_fan_rederivation/final_result.md",
@@ -2060,12 +2383,12 @@
    {
     "file": "main_problems/m8_m0_fan_rederivation/01_problem_record.md",
     "block": [
-     1001,
-     1006
+     1002,
+     1007
     ],
     "heading": "### 二十七·5 `M₀` 標籤申報（M30 `docs/07`，調律者 2026-11-28）",
     "strict_lines": [
-     1005
+     1006
     ],
     "tags": [
      "defect anchor",
@@ -2078,12 +2401,12 @@
    {
     "file": "main_problems/m8_m0_fan_rederivation/01_problem_record.md",
     "block": [
-     1008,
-     1010
+     1009,
+     1011
     ],
     "heading": "### 二十七·5 `M₀` 標籤申報（M30 `docs/07`，調律者 2026-11-28）",
     "strict_lines": [
-     1009
+     1010
     ],
     "tags": [
      "defect anchor"
@@ -2092,12 +2415,12 @@
    {
     "file": "main_problems/m8_m0_fan_rederivation/01_problem_record.md",
     "block": [
-     1242,
-     1246
+     1243,
+     1247
     ],
     "heading": "### 三十三·3 對外三句（措辭固定，見 `docs/24 §5`）",
     "strict_lines": [
-     1245
+     1246
     ],
     "tags": [
      "defect anchor",
@@ -2109,12 +2432,12 @@
    {
     "file": "main_problems/m8_m0_fan_rederivation/01_problem_record.md",
     "block": [
-     1250,
-     1252
+     1251,
+     1253
     ],
     "heading": "### 三十三·4 防誤引（`docs/24 §7`）",
     "strict_lines": [
-     1251
+     1252
     ],
     "tags": []
    },
@@ -2124,7 +2447,7 @@
      5,
      7
     ],
-    "heading": "## 狀態: 🟡 **partial — 階段性 closeout（2026-12-01）**（scoped 定理 `M8-T1` 已立；三門全封；收尾摘要 `docs/26_stage_closeout.md`；觸發器只四類）｜**L1 233／L2 34／L3 42**（全部 0 FAIL；audit 見 `data/09_full_audit.json`）",
+    "heading": "## 狀態: 🟡 **partial — 階段性 closeout（2026-12-01）**（scoped 定理 `M8-T1` 已立；三門全封；收尾摘要 `docs/26_stage_closeout.md`；觸發器只四類）｜**L1 263／L2 34／L3 42**（全部 0 FAIL；audit 見 `data/09_full_audit.json`）",
     "strict_lines": [
      6
     ],
@@ -2179,6 +2502,47 @@
     "tags": []
    },
    {
+    "file": "main_problems/m8_m0_fan_rederivation/docs/27_inbound_2026_12_04.md",
+    "block": [
+     25,
+     25
+    ],
+    "heading": "## §2 M4 OB7（`M₀` 獨立錨定）—— 本域已判死",
+    "strict_lines": [
+     25
+    ],
+    "tags": []
+   },
+   {
+    "file": "main_problems/m8_m0_fan_rederivation/docs/27_inbound_2026_12_04.md",
+    "block": [
+     33,
+     35
+    ],
+    "heading": "## §2 M4 OB7（`M₀` 獨立錨定）—— 本域已判死",
+    "strict_lines": [
+     33
+    ],
+    "tags": [
+     "defect anchor",
+     "0-anchor"
+    ]
+   },
+   {
+    "file": "main_problems/m8_m0_fan_rederivation/docs/27_inbound_2026_12_04.md",
+    "block": [
+     65,
+     69
+    ],
+    "heading": "## §4 M4 `U4`（`A = 87γ₁⁴M₀` 之 `A` 算子身份）—— ★ 其讀法有 N_d／N 混用",
+    "strict_lines": [
+     68
+    ],
+    "tags": [
+     "defect-anchor"
+    ]
+   },
+   {
     "file": "main_problems/m8_m0_fan_rederivation/docs/24_deliverable_summary.md",
     "block": [
      72,
@@ -2209,7 +2573,7 @@
     "tags": []
    }
   ],
-  "tagged": 33,
-  "untagged": 25
+  "tagged": 45,
+  "untagged": 38
  }
 }

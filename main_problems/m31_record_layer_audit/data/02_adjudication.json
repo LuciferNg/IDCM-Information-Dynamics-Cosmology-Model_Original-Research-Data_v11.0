@@ -2,26 +2,29 @@
  "coverage": {
   "missing": 0,
   "extra": 0,
-  "md_untagged_adjudicated": 20
+  "md_untagged_adjudicated": 15
  },
  "tally": {
   "s1": {
-   "N/A-artifact": 7,
-   "not-violation": 4,
+   "N/A-artifact": 10,
+   "not-violation": 3,
    "violation": 8,
+   "external-pending": 2,
    "N/A-script": 3
   },
   "s3": {
-   "false-positive": 1,
-   "not-violation": 6,
-   "violation": 1,
-   "N/A-artifact": 2
+   "external-pending": 17,
+   "quoted-corrected": 13,
+   "not-violation": 13,
+   "N/A-artifact": 17
   },
   "s4": {
-   "N/A-artifact": 14,
-   "violation": 8,
-   "not-violation": 4,
-   "sector-not-chain": 3
+   "N/A-artifact": 31,
+   "violation": 5,
+   "external-pending": 8,
+   "not-violation": 6,
+   "quoted-corrected": 2,
+   "sector-not-chain": 2
   }
  },
  "rows": {
@@ -237,17 +240,17 @@
     "diff": "-"
    },
    {
-    "key": "main_problems/m14_uds_assignment/docs/49_final_push.md:1283:AGG",
+    "key": "main_problems/m14_uds_assignment/docs/49_final_push.md:1296:AGG",
     "class": "md",
     "file": "main_problems/m14_uds_assignment/docs/49_final_push.md",
-    "line": 1283,
+    "line": 1296,
     "quant": "AGG",
     "tokens": [
      "17 值",
      "[−10,+30]"
     ],
-    "verdict": "not-violation",
-    "reason": "本行係 §二十六 標題（更正宣告本身）；掃描器只看標題行故判未標",
+    "verdict": "external-pending",
+    "reason": "他記錄新增行、且非更正語境；本 M 不代裁（docs/19 登記）",
     "diff": "-"
    },
    {
@@ -316,16 +319,89 @@
     "verdict": "N/A-script",
     "reason": "腳本層；未標處皆 probe 源頭 docstring（其量由 §五十 文檔附註覆蓋）",
     "diff": "-"
+   },
+   {
+    "key": "main_problems/m32_r14_dim40_provenance/README.md:56:AGG",
+    "class": "md",
+    "file": "main_problems/m32_r14_dim40_provenance/README.md",
+    "line": 56,
+    "quant": "AGG",
+    "tokens": [
+     "17 值"
+    ],
+    "verdict": "external-pending",
+    "reason": "他記錄新增行、且非更正語境；本 M 不代裁（docs/19 登記）",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m32_r14_dim40_provenance/data/05_provenance_scan.json:707:AGG",
+    "class": "artifact",
+    "file": "main_problems/m32_r14_dim40_provenance/data/05_provenance_scan.json",
+    "line": 707,
+    "quant": "AGG",
+    "tokens": [
+     "17 值"
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層（JSON key／log）；非文檔；key 名多自帶層名",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m32_r14_dim40_provenance/data/05_provenance_scan.json:1506:AGG",
+    "class": "artifact",
+    "file": "main_problems/m32_r14_dim40_provenance/data/05_provenance_scan.json",
+    "line": 1506,
+    "quant": "AGG",
+    "tokens": [
+     "17 值"
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層（JSON key／log）；非文檔；key 名多自帶層名",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m32_r14_dim40_provenance/logs/05.log:160:AGG",
+    "class": "artifact",
+    "file": "main_problems/m32_r14_dim40_provenance/logs/05.log",
+    "line": 160,
+    "quant": "AGG",
+    "tokens": [
+     "17 值"
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層（JSON key／log）；非文檔；key 名多自帶層名",
+    "diff": "-"
    }
   ],
   "s3": [
    {
-    "key": "main_problems/m12_cy3_flavour_operator/README.md:19-76",
+    "key": "README.md:253-288",
+    "class": "md",
+    "file": "README.md",
+    "block": [
+     253,
+     288
+    ],
+    "fams": [
+     "C"
+    ],
+    "tokens": [
+     "16/41",
+     "24λ",
+     "61.5",
+     "g₄"
+    ],
+    "verdict": "external-pending",
+    "reason": "他記錄新增行、且非更正語境；本 M 不代裁（docs/19 登記）",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m12_cy3_flavour_operator/README.md:19-87",
     "class": "md",
     "file": "main_problems/m12_cy3_flavour_operator/README.md",
     "block": [
      19,
-     76
+     87
     ],
     "fams": [
      "C"
@@ -335,17 +411,65 @@
      "16/41",
      "61.5"
     ],
-    "verdict": "false-positive",
-    "reason": "block = 檔案索引大表；16/41 與 Ω_Λ 分處不同列，非同一算式",
+    "verdict": "external-pending",
+    "reason": "他記錄新增行、且非更正語境；本 M 不代裁（docs/19 登記）",
     "diff": "-"
    },
    {
-    "key": "main_problems/m14_uds_assignment/docs/49_final_push.md:2279-2286",
+    "key": "main_problems/m14_uds_assignment/01_problem_record.md:100-207",
+    "class": "md",
+    "file": "main_problems/m14_uds_assignment/01_problem_record.md",
+    "block": [
+     100,
+     207
+    ],
+    "fams": [
+     "B",
+     "C",
+     "P"
+    ],
+    "tokens": [
+     "0.390243902439",
+     "1/32",
+     "123/2",
+     "16/41",
+     "2/123",
+     "24λ",
+     "61.5",
+     "g₄"
+    ],
+    "verdict": "quoted-corrected",
+    "reason": "該行處更正語境（正名／讀作／歷史記載／反證）⟹ 引述非新缺陷",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m14_uds_assignment/README.md:757-769",
+    "class": "md",
+    "file": "main_problems/m14_uds_assignment/README.md",
+    "block": [
+     757,
+     769
+    ],
+    "fams": [
+     "B",
+     "C"
+    ],
+    "tokens": [
+     "16/41",
+     "λ_B",
+     "λ_C"
+    ],
+    "verdict": "external-pending",
+    "reason": "他記錄新增行、且非更正語境；本 M 不代裁（docs/19 登記）",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m14_uds_assignment/docs/49_final_push.md:2292-2299",
     "class": "md",
     "file": "main_problems/m14_uds_assignment/docs/49_final_push.md",
     "block": [
-     2279,
-     2286
+     2292,
+     2299
     ],
     "fams": [
      "C"
@@ -359,17 +483,17 @@
      "61.5",
      "g₄"
     ],
-    "verdict": "not-violation",
-    "reason": "⟨W⟩² = Ω_Λ·90 係 λ_C 之結構輸入（能量預算層）；16/41 之雙對象附註見 D2 §50.2",
-    "diff": "D2 §50.2"
+    "verdict": "external-pending",
+    "reason": "他記錄新增行、且非更正語境；本 M 不代裁（docs/19 登記）",
+    "diff": "-"
    },
    {
-    "key": "main_problems/m14_uds_assignment/docs/49_final_push.md:2290-2297",
+    "key": "main_problems/m14_uds_assignment/docs/49_final_push.md:2303-2310",
     "class": "md",
     "file": "main_problems/m14_uds_assignment/docs/49_final_push.md",
     "block": [
-     2290,
-     2297
+     2303,
+     2310
     ],
     "fams": [
      "B",
@@ -386,9 +510,36 @@
      "2/123",
      "24λ_B"
     ],
-    "verdict": "violation",
-    "reason": "§48.2 括號『1/λ_B = 0.68328157299974763569 = Ω_Λ』為跨層恆等誤標（精確差 −5.176e−5／−7.5747e−5 相對）",
-    "diff": "D2 §50.2"
+    "verdict": "external-pending",
+    "reason": "他記錄新增行、且非更正語境；本 M 不代裁（docs/19 登記）",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m14_uds_assignment/docs/49_final_push.md:2438-2446",
+    "class": "md",
+    "file": "main_problems/m14_uds_assignment/docs/49_final_push.md",
+    "block": [
+     2438,
+     2446
+    ],
+    "fams": [
+     "B",
+     "C",
+     "P"
+    ],
+    "tokens": [
+     "0.68328157299974763569",
+     "1.4635",
+     "1/32",
+     "16/41",
+     "2/123",
+     "24λ",
+     "61.5",
+     "g₄"
+    ],
+    "verdict": "external-pending",
+    "reason": "他記錄新增行、且非更正語境；本 M 不代裁（docs/19 登記）",
+    "diff": "-"
    },
    {
     "key": "main_problems/m14_uds_assignment/scripts/oneoff/probes_m14/probe_op_z_normalization.py:1-10",
@@ -410,6 +561,439 @@
     ],
     "verdict": "not-violation",
     "reason": "已標層／鏈名（λ_C/λ_B/標度層）；非搬字",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m22_observational_field_layer/01_problem_record.md:468-481",
+    "class": "md",
+    "file": "main_problems/m22_observational_field_layer/01_problem_record.md",
+    "block": [
+     468,
+     481
+    ],
+    "fams": [
+     "C"
+    ],
+    "tokens": [
+     "123/2",
+     "16/41",
+     "24λ",
+     "61.5",
+     "g₄"
+    ],
+    "verdict": "external-pending",
+    "reason": "他記錄新增行、且非更正語境；本 M 不代裁（docs/19 登記）",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m22_observational_field_layer/SESSION_START.md:109-136",
+    "class": "md",
+    "file": "main_problems/m22_observational_field_layer/SESSION_START.md",
+    "block": [
+     109,
+     136
+    ],
+    "fams": [
+     "C"
+    ],
+    "tokens": [
+     "16/41",
+     "24λ",
+     "g₄"
+    ],
+    "verdict": "external-pending",
+    "reason": "他記錄新增行、且非更正語境；本 M 不代裁（docs/19 登記）",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m22_observational_field_layer/data/06_audit.json:1-775",
+    "class": "artifact",
+    "file": "main_problems/m22_observational_field_layer/data/06_audit.json",
+    "block": [
+     1,
+     775
+    ],
+    "fams": [
+     "C"
+    ],
+    "tokens": [
+     "16/41",
+     "24λ",
+     "g₄"
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m22_observational_field_layer/data/06_audit.log:1-155",
+    "class": "artifact",
+    "file": "main_problems/m22_observational_field_layer/data/06_audit.log",
+    "block": [
+     1,
+     155
+    ],
+    "fams": [
+     "C"
+    ],
+    "tokens": [
+     "16/41",
+     "24λ",
+     "g₄"
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m22_observational_field_layer/data/27_t3_final.json:1-128",
+    "class": "artifact",
+    "file": "main_problems/m22_observational_field_layer/data/27_t3_final.json",
+    "block": [
+     1,
+     128
+    ],
+    "fams": [
+     "B",
+     "C"
+    ],
+    "tokens": [
+     "0.683281572999748",
+     "123/2",
+     "16/41",
+     "24λ",
+     "61.5",
+     "g₄"
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m22_observational_field_layer/data/27_t3_final.log:1-22",
+    "class": "artifact",
+    "file": "main_problems/m22_observational_field_layer/data/27_t3_final.log",
+    "block": [
+     1,
+     22
+    ],
+    "fams": [
+     "B",
+     "C"
+    ],
+    "tokens": [
+     "0.390243902",
+     "0.683281573",
+     "123/2",
+     "16/41",
+     "2/123",
+     "24λ",
+     "61.5",
+     "g₄"
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m22_observational_field_layer/docs/25_t3_final.md:3-3",
+    "class": "md",
+    "file": "main_problems/m22_observational_field_layer/docs/25_t3_final.md",
+    "block": [
+     3,
+     3
+    ],
+    "fams": [
+     "C"
+    ],
+    "tokens": [
+     "16/41",
+     "g₄"
+    ],
+    "verdict": "quoted-corrected",
+    "reason": "該行處更正語境（正名／讀作／歷史記載／反證）⟹ 引述非新缺陷",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m22_observational_field_layer/docs/25_t3_final.md:9-13",
+    "class": "md",
+    "file": "main_problems/m22_observational_field_layer/docs/25_t3_final.md",
+    "block": [
+     9,
+     13
+    ],
+    "fams": [
+     "B",
+     "C"
+    ],
+    "tokens": [
+     "16/41",
+     "2/123",
+     "24λ",
+     "61.5",
+     "g₄",
+     "φ⁴−1"
+    ],
+    "verdict": "quoted-corrected",
+    "reason": "該行處更正語境（正名／讀作／歷史記載／反證）⟹ 引述非新缺陷",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m22_observational_field_layer/docs/25_t3_final.md:35-41",
+    "class": "md",
+    "file": "main_problems/m22_observational_field_layer/docs/25_t3_final.md",
+    "block": [
+     35,
+     41
+    ],
+    "fams": [
+     "C"
+    ],
+    "tokens": [
+     "123/2",
+     "16/41",
+     "2/123",
+     "24λ",
+     "61.5",
+     "g₄"
+    ],
+    "verdict": "quoted-corrected",
+    "reason": "該行處更正語境（正名／讀作／歷史記載／反證）⟹ 引述非新缺陷",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m22_observational_field_layer/docs/25_t3_final.md:45-51",
+    "class": "md",
+    "file": "main_problems/m22_observational_field_layer/docs/25_t3_final.md",
+    "block": [
+     45,
+     51
+    ],
+    "fams": [
+     "B",
+     "C"
+    ],
+    "tokens": [
+     "0.683281572999748",
+     "61.5",
+     "φ⁴−1"
+    ],
+    "verdict": "quoted-corrected",
+    "reason": "該行處更正語境（正名／讀作／歷史記載／反證）⟹ 引述非新缺陷",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m22_observational_field_layer/docs/25_t3_final.md:81-88",
+    "class": "md",
+    "file": "main_problems/m22_observational_field_layer/docs/25_t3_final.md",
+    "block": [
+     81,
+     88
+    ],
+    "fams": [
+     "C"
+    ],
+    "tokens": [
+     "16/41",
+     "g₄"
+    ],
+    "verdict": "quoted-corrected",
+    "reason": "該行處更正語境（正名／讀作／歷史記載／反證）⟹ 引述非新缺陷",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m22_observational_field_layer/docs/32_stage_closeout.md:39-55",
+    "class": "md",
+    "file": "main_problems/m22_observational_field_layer/docs/32_stage_closeout.md",
+    "block": [
+     39,
+     55
+    ],
+    "fams": [
+     "C"
+    ],
+    "tokens": [
+     "16/41",
+     "61.5",
+     "g₄"
+    ],
+    "verdict": "external-pending",
+    "reason": "他記錄新增行、且非更正語境；本 M 不代裁（docs/19 登記）",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m22_observational_field_layer/final_result.md:223-233",
+    "class": "md",
+    "file": "main_problems/m22_observational_field_layer/final_result.md",
+    "block": [
+     223,
+     233
+    ],
+    "fams": [
+     "C"
+    ],
+    "tokens": [
+     "16/41",
+     "24λ",
+     "g₄"
+    ],
+    "verdict": "quoted-corrected",
+    "reason": "該行處更正語境（正名／讀作／歷史記載／反證）⟹ 引述非新缺陷",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m22_observational_field_layer/scripts/06_audit.py:134-235",
+    "class": "script",
+    "file": "main_problems/m22_observational_field_layer/scripts/06_audit.py",
+    "block": [
+     134,
+     235
+    ],
+    "fams": [
+     "C"
+    ],
+    "tokens": [
+     "16/41",
+     "24λ",
+     "g₄"
+    ],
+    "verdict": "not-violation",
+    "reason": "已標層／鏈名（λ_C/λ_B/標度層）；非搬字",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m22_observational_field_layer/scripts/27_t3_final.py:1-22",
+    "class": "script",
+    "file": "main_problems/m22_observational_field_layer/scripts/27_t3_final.py",
+    "block": [
+     1,
+     22
+    ],
+    "fams": [
+     "B",
+     "C"
+    ],
+    "tokens": [
+     "16/41",
+     "24λ",
+     "61.5",
+     "g₄",
+     "φ⁴−1"
+    ],
+    "verdict": "not-violation",
+    "reason": "已標層／鏈名（λ_C/λ_B/標度層）；非搬字",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m22_observational_field_layer/scripts/27_t3_final.py:72-84",
+    "class": "script",
+    "file": "main_problems/m22_observational_field_layer/scripts/27_t3_final.py",
+    "block": [
+     72,
+     84
+    ],
+    "fams": [
+     "C"
+    ],
+    "tokens": [
+     "16/41",
+     "2/123",
+     "24λ",
+     "61.5",
+     "g₄"
+    ],
+    "verdict": "not-violation",
+    "reason": "已標層／鏈名（λ_C/λ_B/標度層）；非搬字",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m22_observational_field_layer/scripts/oneoff/backup_M22/27_t3_final.py.pre_layerD_20261204T163054:1-22",
+    "class": "other",
+    "file": "main_problems/m22_observational_field_layer/scripts/oneoff/backup_M22/27_t3_final.py.pre_layerD_20261204T163054",
+    "block": [
+     1,
+     22
+    ],
+    "fams": [
+     "B",
+     "C"
+    ],
+    "tokens": [
+     "16/41",
+     "24λ",
+     "61.5",
+     "g₄",
+     "φ⁴−1"
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m22_observational_field_layer/scripts/oneoff/backup_M22/27_t3_final.py.pre_layerD_20261204T163054:72-84",
+    "class": "other",
+    "file": "main_problems/m22_observational_field_layer/scripts/oneoff/backup_M22/27_t3_final.py.pre_layerD_20261204T163054",
+    "block": [
+     72,
+     84
+    ],
+    "fams": [
+     "C"
+    ],
+    "tokens": [
+     "16/41",
+     "2/123",
+     "24λ",
+     "61.5",
+     "g₄"
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m22_observational_field_layer/scripts/oneoff/backup_M22/27_t3_final.py.pre_unitfix_20261203T192222:1-22",
+    "class": "other",
+    "file": "main_problems/m22_observational_field_layer/scripts/oneoff/backup_M22/27_t3_final.py.pre_unitfix_20261203T192222",
+    "block": [
+     1,
+     22
+    ],
+    "fams": [
+     "B",
+     "C"
+    ],
+    "tokens": [
+     "16/41",
+     "24λ",
+     "61.5",
+     "g₄",
+     "φ⁴−1"
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m22_observational_field_layer/scripts/oneoff/backup_M22/27_t3_final.py.pre_unitfix_20261203T192222:72-84",
+    "class": "other",
+    "file": "main_problems/m22_observational_field_layer/scripts/oneoff/backup_M22/27_t3_final.py.pre_unitfix_20261203T192222",
+    "block": [
+     72,
+     84
+    ],
+    "fams": [
+     "C"
+    ],
+    "tokens": [
+     "16/41",
+     "2/123",
+     "24λ",
+     "61.5",
+     "g₄"
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層",
     "diff": "-"
    },
    {
@@ -435,6 +1019,221 @@
     "verdict": "not-violation",
     "reason": "§三 前置表：⟨W⟩² = Ω_Λ·90 為輸入；16/41 雙對象附註見 D6",
     "diff": "D6"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md:195-209",
+    "class": "md",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md",
+    "block": [
+     195,
+     209
+    ],
+    "fams": [
+     "B",
+     "C"
+    ],
+    "tokens": [
+     "16/41",
+     "24λ",
+     "61.5",
+     "g₄",
+     "λ_B",
+     "λ_C",
+     "φ⁴−1"
+    ],
+    "verdict": "external-pending",
+    "reason": "他記錄新增行、且非更正語境；本 M 不代裁（docs/19 登記）",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md:257-265",
+    "class": "md",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md",
+    "block": [
+     257,
+     265
+    ],
+    "fams": [
+     "B",
+     "C"
+    ],
+    "tokens": [
+     "16/41",
+     "g₄",
+     "φ⁴−1"
+    ],
+    "verdict": "quoted-corrected",
+    "reason": "該行處更正語境（正名／讀作／歷史記載／反證）⟹ 引述非新缺陷",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md:323-338",
+    "class": "md",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md",
+    "block": [
+     323,
+     338
+    ],
+    "fams": [
+     "C"
+    ],
+    "tokens": [
+     "16/41",
+     "61.5",
+     "g₄"
+    ],
+    "verdict": "external-pending",
+    "reason": "他記錄新增行、且非更正語境；本 M 不代裁（docs/19 登記）",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md:404-420",
+    "class": "md",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md",
+    "block": [
+     404,
+     420
+    ],
+    "fams": [
+     "B",
+     "C",
+     "P"
+    ],
+    "tokens": [
+     "0.683281573",
+     "1/32",
+     "16/41",
+     "2/123",
+     "24λ",
+     "61.5",
+     "g₄",
+     "λ_C"
+    ],
+    "verdict": "quoted-corrected",
+    "reason": "該行處更正語境（正名／讀作／歷史記載／反證）⟹ 引述非新缺陷",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/SESSION_START.md:141-149",
+    "class": "md",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/SESSION_START.md",
+    "block": [
+     141,
+     149
+    ],
+    "fams": [
+     "B",
+     "C"
+    ],
+    "tokens": [
+     "16/41",
+     "24λ",
+     "61.5",
+     "g₄",
+     "λ_B",
+     "λ_C",
+     "φ⁴−1"
+    ],
+    "verdict": "external-pending",
+    "reason": "他記錄新增行、且非更正語境；本 M 不代裁（docs/19 登記）",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/SESSION_START.md:274-285",
+    "class": "md",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/SESSION_START.md",
+    "block": [
+     274,
+     285
+    ],
+    "fams": [
+     "B",
+     "C"
+    ],
+    "tokens": [
+     "16/41",
+     "g₄",
+     "φ⁴−1"
+    ],
+    "verdict": "external-pending",
+    "reason": "他記錄新增行、且非更正語境；本 M 不代裁（docs/19 登記）",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/data/13_residual_adjudication.json:1-68",
+    "class": "artifact",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/13_residual_adjudication.json",
+    "block": [
+     1,
+     68
+    ],
+    "fams": [
+     "C",
+     "P"
+    ],
+    "tokens": [
+     "0.0162601626",
+     "0.03125",
+     "0.390243902439",
+     "61.5"
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層；§C 三層 λ 帳已標層名",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/data/l2_independent_verify.json:1-557",
+    "class": "artifact",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/l2_independent_verify.json",
+    "block": [
+     1,
+     557
+    ],
+    "fams": [
+     "B",
+     "C",
+     "P"
+    ],
+    "tokens": [
+     "0.0162601626016260162601626",
+     "0.016260162601626018",
+     "0.03125",
+     "0.3902439024390243902439024",
+     "0.3902439024390244",
+     "0.6832815729997476356910084",
+     "0.6832815729997477",
+     "16/41"
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層；§C 三層 λ 帳已標層名",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/data/l3_doc_crosscheck.json:1-759",
+    "class": "artifact",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/l3_doc_crosscheck.json",
+    "block": [
+     1,
+     759
+    ],
+    "fams": [
+     "B",
+     "C",
+     "P"
+    ],
+    "tokens": [
+     "0.03125",
+     "0.39024390243902",
+     "0.39024390243902439024",
+     "0.683281573",
+     "1/32",
+     "16/41",
+     "2/123",
+     "24λ"
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層；§C 三層 λ 帳已標層名",
+    "diff": "-"
    },
    {
     "key": "main_problems/m28_wfield_selfcoupling_g4/data/run_00_repro_gate.log:13-20",
@@ -486,6 +1285,287 @@
     ],
     "verdict": "N/A-artifact",
     "reason": "輸出層；§C 三層 λ 帳已標層名",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/data/run_10_p5_uniqueness.log:16-21",
+    "class": "artifact",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/run_10_p5_uniqueness.log",
+    "block": [
+     16,
+     21
+    ],
+    "fams": [
+     "C"
+    ],
+    "tokens": [
+     "0.0162601626016",
+     "123/2",
+     "16/41",
+     "2/123",
+     "24λ",
+     "61.5",
+     "g₄",
+     "λ_C"
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層；§C 三層 λ 帳已標層名",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/data/run_13_residual_adjudication.log:21-26",
+    "class": "artifact",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/run_13_residual_adjudication.log",
+    "block": [
+     21,
+     26
+    ],
+    "fams": [
+     "B",
+     "C"
+    ],
+    "tokens": [
+     "0.683281573",
+     "123/2",
+     "16/41",
+     "61.5",
+     "g₄",
+     "φ⁴−1"
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層；§C 三層 λ 帳已標層名",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/data/run_13_residual_adjudication.log:28-32",
+    "class": "artifact",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/run_13_residual_adjudication.log",
+    "block": [
+     28,
+     32
+    ],
+    "fams": [
+     "C"
+    ],
+    "tokens": [
+     "0.3902439024",
+     "0.390243902439",
+     "16/41",
+     "24λ",
+     "61.5",
+     "g₄",
+     "λ_C"
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層；§C 三層 λ 帳已標層名",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/data/run_l3.log:8-157",
+    "class": "artifact",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/run_l3.log",
+    "block": [
+     8,
+     157
+    ],
+    "fams": [
+     "B",
+     "C",
+     "P"
+    ],
+    "tokens": [
+     "0.03125",
+     "0.39024390243902",
+     "0.39024390243902439024",
+     "0.683281573",
+     "1/32",
+     "16/41",
+     "2/123",
+     "24λ"
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層；§C 三層 λ 帳已標層名",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/docs/05_audit_verify.md:87-102",
+    "class": "md",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/docs/05_audit_verify.md",
+    "block": [
+     87,
+     102
+    ],
+    "fams": [
+     "B",
+     "C"
+    ],
+    "tokens": [
+     "16/41",
+     "24λ",
+     "61.5",
+     "g₄",
+     "λ_B",
+     "λ_C",
+     "φ⁴−1"
+    ],
+    "verdict": "external-pending",
+    "reason": "他記錄新增行、且非更正語境；本 M 不代裁（docs/19 登記）",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/docs/05_audit_verify.md:138-146",
+    "class": "md",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/docs/05_audit_verify.md",
+    "block": [
+     138,
+     146
+    ],
+    "fams": [
+     "B",
+     "C"
+    ],
+    "tokens": [
+     "16/41",
+     "g₄",
+     "φ⁴−1"
+    ],
+    "verdict": "quoted-corrected",
+    "reason": "該行處更正語境（正名／讀作／歷史記載／反證）⟹ 引述非新缺陷",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/docs/08_p5_uniqueness.md:17-30",
+    "class": "md",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/docs/08_p5_uniqueness.md",
+    "block": [
+     17,
+     30
+    ],
+    "fams": [
+     "C"
+    ],
+    "tokens": [
+     "123/2",
+     "16/41",
+     "61.5",
+     "g₄"
+    ],
+    "verdict": "external-pending",
+    "reason": "他記錄新增行、且非更正語境；本 M 不代裁（docs/19 登記）",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/docs/11_residual_adjudication.md:22-26",
+    "class": "md",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/docs/11_residual_adjudication.md",
+    "block": [
+     22,
+     26
+    ],
+    "fams": [
+     "C",
+     "P"
+    ],
+    "tokens": [
+     "0.0162602",
+     "0.03125",
+     "1/32",
+     "2/123",
+     "61.5"
+    ],
+    "verdict": "external-pending",
+    "reason": "他記錄新增行、且非更正語境；本 M 不代裁（docs/19 登記）",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/docs/11_residual_adjudication.md:50-58",
+    "class": "md",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/docs/11_residual_adjudication.md",
+    "block": [
+     50,
+     58
+    ],
+    "fams": [
+     "B",
+     "C"
+    ],
+    "tokens": [
+     "0.683281573",
+     "123/2",
+     "16/41",
+     "24λ",
+     "61.5",
+     "g₄",
+     "φ⁴−1"
+    ],
+    "verdict": "quoted-corrected",
+    "reason": "該行處更正語境（正名／讀作／歷史記載／反證）⟹ 引述非新缺陷",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/docs/11_residual_adjudication.md:64-70",
+    "class": "md",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/docs/11_residual_adjudication.md",
+    "block": [
+     64,
+     70
+    ],
+    "fams": [
+     "C"
+    ],
+    "tokens": [
+     "0.390243902439",
+     "16/41",
+     "24λ",
+     "61.5",
+     "g₄",
+     "λ_C"
+    ],
+    "verdict": "external-pending",
+    "reason": "他記錄新增行、且非更正語境；本 M 不代裁（docs/19 登記）",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/final_result.md:196-204",
+    "class": "md",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/final_result.md",
+    "block": [
+     196,
+     204
+    ],
+    "fams": [
+     "B",
+     "C",
+     "P"
+    ],
+    "tokens": [
+     "1/32",
+     "16/41",
+     "24λ",
+     "g₄",
+     "φ⁴−1"
+    ],
+    "verdict": "quoted-corrected",
+    "reason": "該行處更正語境（正名／讀作／歷史記載／反證）⟹ 引述非新缺陷",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/final_result.md:234-246",
+    "class": "md",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/final_result.md",
+    "block": [
+     234,
+     246
+    ],
+    "fams": [
+     "C"
+    ],
+    "tokens": [
+     "16/41",
+     "g₄"
+    ],
+    "verdict": "quoted-corrected",
+    "reason": "該行處更正語境（正名／讀作／歷史記載／反證）⟹ 引述非新缺陷",
     "diff": "-"
    },
    {
@@ -558,6 +1638,125 @@
      "24λ_B",
      "61.5",
      "κ/2"
+    ],
+    "verdict": "not-violation",
+    "reason": "已標層／鏈名（λ_C/λ_B/標度層）；非搬字",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/scripts/10_p5_uniqueness.py:91-110",
+    "class": "script",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/scripts/10_p5_uniqueness.py",
+    "block": [
+     91,
+     110
+    ],
+    "fams": [
+     "C"
+    ],
+    "tokens": [
+     "123/2",
+     "16/41",
+     "2/123",
+     "24λ",
+     "61.5",
+     "g₄",
+     "λ_C"
+    ],
+    "verdict": "not-violation",
+    "reason": "已標層／鏈名（λ_C/λ_B/標度層）；非搬字",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/scripts/13_residual_adjudication.py:5-13",
+    "class": "script",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/scripts/13_residual_adjudication.py",
+    "block": [
+     5,
+     13
+    ],
+    "fams": [
+     "C"
+    ],
+    "tokens": [
+     "16/41",
+     "2/123",
+     "24λ",
+     "g₄",
+     "λ_C"
+    ],
+    "verdict": "not-violation",
+    "reason": "已標層／鏈名（λ_C/λ_B/標度層）；非搬字",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/scripts/13_residual_adjudication.py:120-138",
+    "class": "script",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/scripts/13_residual_adjudication.py",
+    "block": [
+     120,
+     138
+    ],
+    "fams": [
+     "B",
+     "C"
+    ],
+    "tokens": [
+     "123/2",
+     "16/41",
+     "61.5",
+     "g₄",
+     "φ⁴−1"
+    ],
+    "verdict": "not-violation",
+    "reason": "已標層／鏈名（λ_C/λ_B/標度層）；非搬字",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/scripts/13_residual_adjudication.py:140-152",
+    "class": "script",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/scripts/13_residual_adjudication.py",
+    "block": [
+     140,
+     152
+    ],
+    "fams": [
+     "C"
+    ],
+    "tokens": [
+     "0.3902439024",
+     "16/41",
+     "24λ",
+     "61.5",
+     "g₄",
+     "λ_C"
+    ],
+    "verdict": "not-violation",
+    "reason": "已標層／鏈名（λ_C/λ_B/標度層）；非搬字",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/scripts/l3_doc_crosscheck.py:46-214",
+    "class": "script",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/scripts/l3_doc_crosscheck.py",
+    "block": [
+     46,
+     214
+    ],
+    "fams": [
+     "B",
+     "C",
+     "P"
+    ],
+    "tokens": [
+     "0.03125",
+     "0.390243902439",
+     "0.39024390243902",
+     "0.39024390243902439024",
+     "0.683281573",
+     "1/32",
+     "16/41",
+     "2/123"
     ],
     "verdict": "not-violation",
     "reason": "已標層／鏈名（λ_C/λ_B/標度層）；非搬字",
@@ -750,6 +1949,66 @@
     "diff": "-"
    },
    {
+    "key": "main_problems/m14_uds_assignment/data/xcheck_corrections.json:4",
+    "class": "artifact",
+    "file": "main_problems/m14_uds_assignment/data/xcheck_corrections.json",
+    "line": 4,
+    "value_tokens": [
+     [
+      "90",
+      "0.00487189948035150477"
+     ]
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層；屬機器輸出，非文檔宣告",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m14_uds_assignment/data/xcheck_corrections.json:6",
+    "class": "artifact",
+    "file": "main_problems/m14_uds_assignment/data/xcheck_corrections.json",
+    "line": 6,
+    "value_tokens": [
+     [
+      "90",
+      "820.035002083294682"
+     ]
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層；屬機器輸出，非文檔宣告",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m14_uds_assignment/data/xcheck_corrections.json:41",
+    "class": "artifact",
+    "file": "main_problems/m14_uds_assignment/data/xcheck_corrections.json",
+    "line": 41,
+    "value_tokens": [
+     [
+      "90",
+      "0.0048718994803515"
+     ]
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層；屬機器輸出，非文檔宣告",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m14_uds_assignment/data/xcheck_corrections.json:47",
+    "class": "artifact",
+    "file": "main_problems/m14_uds_assignment/data/xcheck_corrections.json",
+    "line": 47,
+    "value_tokens": [
+     [
+      "90",
+      "820.035002083"
+     ]
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層；屬機器輸出，非文檔宣告",
+    "diff": "-"
+   },
+   {
     "key": "main_problems/m14_uds_assignment/docs/49_final_push.md:1213",
     "class": "md",
     "file": "main_problems/m14_uds_assignment/docs/49_final_push.md",
@@ -765,10 +2024,10 @@
     "diff": "D1／D2 §50.3"
    },
    {
-    "key": "main_problems/m14_uds_assignment/docs/49_final_push.md:1889",
+    "key": "main_problems/m14_uds_assignment/docs/49_final_push.md:1902",
     "class": "md",
     "file": "main_problems/m14_uds_assignment/docs/49_final_push.md",
-    "line": 1889,
+    "line": 1902,
     "value_tokens": [
      [
       "90",
@@ -779,39 +2038,39 @@
       "0.00487189948035"
      ]
     ],
-    "verdict": "violation",
-    "reason": "§40.2 γ₁ = 0.00487189948035、span 820.035002083 屬 /90，節內未標約定",
-    "diff": "D2 §50.3"
+    "verdict": "external-pending",
+    "reason": "他記錄新增行、且非更正語境；本 M 不代裁（docs/19 登記）",
+    "diff": "-"
    },
    {
-    "key": "main_problems/m14_uds_assignment/docs/49_final_push.md:1891",
+    "key": "main_problems/m14_uds_assignment/docs/49_final_push.md:1904",
     "class": "md",
     "file": "main_problems/m14_uds_assignment/docs/49_final_push.md",
-    "line": 1891,
+    "line": 1904,
     "value_tokens": [
      [
       "90",
       "820.035"
      ]
     ],
-    "verdict": "violation",
-    "reason": "同上（m ∝ γ 之最大質量比 820.035）",
-    "diff": "D2 §50.3"
+    "verdict": "external-pending",
+    "reason": "他記錄新增行、且非更正語境；本 M 不代裁（docs/19 登記）",
+    "diff": "-"
    },
    {
-    "key": "main_problems/m14_uds_assignment/docs/49_final_push.md:2179",
+    "key": "main_problems/m14_uds_assignment/docs/49_final_push.md:2192",
     "class": "md",
     "file": "main_problems/m14_uds_assignment/docs/49_final_push.md",
-    "line": 2179,
+    "line": 2192,
     "value_tokens": [
      [
       "90",
       "Σγ = 88"
      ]
     ],
-    "verdict": "violation",
-    "reason": "§46.2『與 Σγ = 88 差 0.510335』之 Σγ=88 屬 /90 鏈，未標",
-    "diff": "D2 §50.1（§46.2 列）"
+    "verdict": "external-pending",
+    "reason": "他記錄新增行、且非更正語境；本 M 不代裁（docs/19 登記）",
+    "diff": "-"
    },
    {
     "key": "main_problems/m14_uds_assignment/docs/57_residual_and_physics_application.md:212",
@@ -908,6 +2167,25 @@
     "diff": "-"
    },
    {
+    "key": "main_problems/m1_mass_file_schema/docs/19_nq_capacity_r6.md:54",
+    "class": "md",
+    "file": "main_problems/m1_mass_file_schema/docs/19_nq_capacity_r6.md",
+    "line": 54,
+    "value_tokens": [
+     [
+      "90",
+      "Σγ = 88"
+     ],
+     [
+      "88",
+      "Σγ = 90"
+     ]
+    ],
+    "verdict": "quoted-corrected",
+    "reason": "該行處更正語境（正名／讀作／歷史記載／反證）⟹ 引述非新缺陷",
+    "diff": "-"
+   },
+   {
     "key": "main_problems/m26_product_spectrum_mass_carrier/01_problem_record.md:26",
     "class": "md",
     "file": "main_problems/m26_product_spectrum_mass_carrier/01_problem_record.md",
@@ -957,10 +2235,10 @@
     "diff": "D6"
    },
    {
-    "key": "main_problems/m28_wfield_selfcoupling_g4/SESSION_START.md:123",
+    "key": "main_problems/m28_wfield_selfcoupling_g4/SESSION_START.md:129",
     "class": "md",
     "file": "main_problems/m28_wfield_selfcoupling_g4/SESSION_START.md",
-    "line": 123,
+    "line": 129,
     "value_tokens": [
      [
       "90",
@@ -971,9 +2249,99 @@
       "Σγ = 90"
      ]
     ],
-    "verdict": "sector-not-chain",
-    "reason": "同上；未標鏈名",
-    "diff": "D7"
+    "verdict": "quoted-corrected",
+    "reason": "該行處更正語境（正名／讀作／歷史記載／反證）⟹ 引述非新缺陷",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/data/l2_independent_verify.json:163",
+    "class": "artifact",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/l2_independent_verify.json",
+    "line": 163,
+    "value_tokens": [
+     [
+      "90",
+      "0.004871899480351505"
+     ]
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層；屬機器輸出，非文檔宣告",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/data/l2_independent_verify.json:164",
+    "class": "artifact",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/l2_independent_verify.json",
+    "line": 164,
+    "value_tokens": [
+     [
+      "90",
+      "0.004871899480351504773674639"
+     ]
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層；屬機器輸出，非文檔宣告",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/data/l3_doc_crosscheck.json:126",
+    "class": "artifact",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/l3_doc_crosscheck.json",
+    "line": 126,
+    "value_tokens": [
+     [
+      "90",
+      "Σγ = 88"
+     ]
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層；屬機器輸出，非文檔宣告",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/data/l3_doc_crosscheck.json:186",
+    "class": "artifact",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/l3_doc_crosscheck.json",
+    "line": 186,
+    "value_tokens": [
+     [
+      "90",
+      "Σγ = 88"
+     ]
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層；屬機器輸出，非文檔宣告",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/data/l3_doc_crosscheck.json:258",
+    "class": "artifact",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/l3_doc_crosscheck.json",
+    "line": 258,
+    "value_tokens": [
+     [
+      "90",
+      "0.004871899480351505"
+     ]
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層；屬機器輸出，非文檔宣告",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/data/l3_doc_crosscheck.json:282",
+    "class": "artifact",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/l3_doc_crosscheck.json",
+    "line": 282,
+    "value_tokens": [
+     [
+      "90",
+      "Σγ = 88"
+     ]
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層；屬機器輸出，非文檔宣告",
+    "diff": "-"
    },
    {
     "key": "main_problems/m28_wfield_selfcoupling_g4/data/run_05_final_audit.log:14",
@@ -991,6 +2359,160 @@
     "diff": "-"
    },
    {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/data/run_06_audit.log:60",
+    "class": "artifact",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/run_06_audit.log",
+    "line": 60,
+    "value_tokens": [
+     [
+      "90",
+      "Σγ = 88"
+     ]
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層；屬機器輸出，非文檔宣告",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/data/run_10_p5_uniqueness.log:5",
+    "class": "artifact",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/run_10_p5_uniqueness.log",
+    "line": 5,
+    "value_tokens": [
+     [
+      "90",
+      "Σγ = 88.0"
+     ],
+     [
+      "88",
+      "Σγ = 90.0"
+     ]
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層；屬機器輸出，非文檔宣告",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/data/run_l3.log:40",
+    "class": "artifact",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/run_l3.log",
+    "line": 40,
+    "value_tokens": [
+     [
+      "90",
+      "Σγ = 88"
+     ]
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層；屬機器輸出，非文檔宣告",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/data/run_l3.log:55",
+    "class": "artifact",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/run_l3.log",
+    "line": 55,
+    "value_tokens": [
+     [
+      "90",
+      "Σγ = 88"
+     ]
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層；屬機器輸出，非文檔宣告",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/data/run_l3.log:73",
+    "class": "artifact",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/run_l3.log",
+    "line": 73,
+    "value_tokens": [
+     [
+      "90",
+      "0.004871899480351505"
+     ]
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層；屬機器輸出，非文檔宣告",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/data/run_l3.log:79",
+    "class": "artifact",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/data/run_l3.log",
+    "line": 79,
+    "value_tokens": [
+     [
+      "90",
+      "Σγ = 88"
+     ]
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層；屬機器輸出，非文檔宣告",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/docs/05_audit_verify.md:59",
+    "class": "md",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/docs/05_audit_verify.md",
+    "line": 59,
+    "value_tokens": [
+     [
+      "90",
+      "Σγ=88"
+     ]
+    ],
+    "verdict": "external-pending",
+    "reason": "他記錄新增行、且非更正語境；本 M 不代裁（docs/19 登記）",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/docs/05_audit_verify.md:98",
+    "class": "md",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/docs/05_audit_verify.md",
+    "line": 98,
+    "value_tokens": [
+     [
+      "90",
+      "Σγ = 88"
+     ]
+    ],
+    "verdict": "external-pending",
+    "reason": "他記錄新增行、且非更正語境；本 M 不代裁（docs/19 登記）",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/docs/05_audit_verify.md:99",
+    "class": "md",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/docs/05_audit_verify.md",
+    "line": 99,
+    "value_tokens": [
+     [
+      "90",
+      "0.004871899480351505"
+     ]
+    ],
+    "verdict": "external-pending",
+    "reason": "他記錄新增行、且非更正語境；本 M 不代裁（docs/19 登記）",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/docs/08_p5_uniqueness.md:67",
+    "class": "md",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/docs/08_p5_uniqueness.md",
+    "line": 67,
+    "value_tokens": [
+     [
+      "90",
+      "Σγ=88"
+     ]
+    ],
+    "verdict": "external-pending",
+    "reason": "他記錄新增行、且非更正語境；本 M 不代裁（docs/19 登記）",
+    "diff": "-"
+   },
+   {
     "key": "main_problems/m28_wfield_selfcoupling_g4/scripts/05_final_audit.py:88",
     "class": "script",
     "file": "main_problems/m28_wfield_selfcoupling_g4/scripts/05_final_audit.py",
@@ -999,6 +2521,40 @@
      [
       "90",
       "Σγ = 88"
+     ]
+    ],
+    "verdict": "not-violation",
+    "reason": "腳本內變數名已自帶鏈標（gam90_1／mtx_E1 等）或屬半整數扇區",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/scripts/06_audit_verify.py:156",
+    "class": "script",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/scripts/06_audit_verify.py",
+    "line": 156,
+    "value_tokens": [
+     [
+      "90",
+      "Σγ = 88"
+     ]
+    ],
+    "verdict": "not-violation",
+    "reason": "腳本內變數名已自帶鏈標（gam90_1／mtx_E1 等）或屬半整數扇區",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m28_wfield_selfcoupling_g4/scripts/07_sector_twist.py:5",
+    "class": "script",
+    "file": "main_problems/m28_wfield_selfcoupling_g4/scripts/07_sector_twist.py",
+    "line": 5,
+    "value_tokens": [
+     [
+      "90",
+      "Σγ=88"
+     ],
+     [
+      "88",
+      "Σγ=90"
      ]
     ],
     "verdict": "not-violation",
@@ -1018,6 +2574,36 @@
      [
       "90",
       "Σγ=88.0"
+     ]
+    ],
+    "verdict": "N/A-artifact",
+    "reason": "輸出層；屬機器輸出，非文檔宣告",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m35_stage2_pair_extension_audit/docs/11_attack_routes.md:45",
+    "class": "md",
+    "file": "main_problems/m35_stage2_pair_extension_audit/docs/11_attack_routes.md",
+    "line": 45,
+    "value_tokens": [
+     [
+      "90",
+      "Σγ=88"
+     ]
+    ],
+    "verdict": "external-pending",
+    "reason": "他記錄新增行、且非更正語境；本 M 不代裁（docs/19 登記）",
+    "diff": "-"
+   },
+   {
+    "key": "main_problems/m36_alternate_carrier_flavour_source/data/01_carrier_library.json:101",
+    "class": "artifact",
+    "file": "main_problems/m36_alternate_carrier_flavour_source/data/01_carrier_library.json",
+    "line": 101,
+    "value_tokens": [
+     [
+      "90",
+      "820.0350020832947"
      ]
     ],
     "verdict": "N/A-artifact",

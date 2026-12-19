@@ -1,7 +1,34 @@
 {
- "files": 2368,
- "hits": 13,
+ "files": 2409,
+ "hits": 44,
  "found": [
+  {
+   "file": "main_problems/m34_a5_breaking_label_source/final_result.md",
+   "record": "m34_a5_breaking_label_source",
+   "line": 204,
+   "symbol": "N_d",
+   "canon": "44（88 = 2N_d）",
+   "bad": "N_d=88",
+   "text": "S16（M31）：m34 之 N_d=88 僅 1 處（scripts/04 docstring）→ 改 N/2=45／88；N_d ≡ 44；計算零變動"
+  },
+  {
+   "file": "main_problems/m34_a5_breaking_label_source/docs/09_audit_report.md",
+   "record": "m34_a5_breaking_label_source",
+   "line": 358,
+   "symbol": "N_d",
+   "canon": "44（88 = 2N_d）",
+   "bad": "N_d = 88",
+   "text": "M31 報：m34 有 `N_d = 88` 1 處（全庫 17 次／7 記錄之一）。"
+  },
+  {
+   "file": "main_problems/m34_a5_breaking_label_source/docs/09_audit_report.md",
+   "record": "m34_a5_breaking_label_source",
+   "line": 359,
+   "symbol": "N_d",
+   "canon": "44（88 = 2N_d）",
+   "bad": "N_d = 88",
+   "text": "實核：**1 處**＝`scripts/04_rigidity.py:15` docstring「N = 90（N_d = 45）、N = 176（N_d = 88）」。"
+  },
   {
    "file": "main_problems/m4_mass_spectral_readout/01_problem_record.md",
    "record": "m4_mass_spectral_readout",
@@ -21,6 +48,96 @@
    "text": "- `l2_independent_verify.py`：**零 L1 import、零 docs 讀**，由原始輸入（FLAG24／PDG／O257 R7／`N_d=88`／`L9=76`）重推 33 項；其中譜代數由 **pslq 精確最小多項式 ＋ Fraction 精確消元** 得出 `rank_ℚ = 20`（此前只係"
   },
   {
+   "file": "main_problems/m4_mass_spectral_readout/01_problem_record.md",
+   "record": "m4_mass_spectral_readout",
+   "line": 1379,
+   "symbol": "N_d",
+   "canon": "44（88 = 2N_d）",
+   "bad": "N_d = 88",
+   "text": "## 五十、第十二輪入站（2026-12-04，三源）＋ 記號正名（`N_d = 88` → `N = 88`）"
+  },
+  {
+   "file": "main_problems/m4_mass_spectral_readout/01_problem_record.md",
+   "record": "m4_mass_spectral_readout",
+   "line": 1393,
+   "symbol": "N_d",
+   "canon": "44（88 = 2N_d）",
+   "bad": "N_d=88",
+   "text": "| ① | `01_problem_record.md:571` | 結構常數清單 `N_d=88` | **`N = 88`** |"
+  },
+  {
+   "file": "main_problems/m4_mass_spectral_readout/01_problem_record.md",
+   "record": "m4_mass_spectral_readout",
+   "line": 1394,
+   "symbol": "N_d",
+   "canon": "44（88 = 2N_d）",
+   "bad": "N_d=88",
+   "text": "| ② | `01_problem_record.md:746` | 「`N_d=88`」列 l2 輸入 | **`N = 88`** |"
+  },
+  {
+   "file": "main_problems/m4_mass_spectral_readout/01_problem_record.md",
+   "record": "m4_mass_spectral_readout",
+   "line": 1395,
+   "symbol": "N_d",
+   "canon": "44（88 = 2N_d）",
+   "bad": "N_d = 88",
+   "text": "| ③ | `docs/30_prediction_envelope.md:18` | 模型類常數 `N_d = 88` | **`N = 88`**（該檔已 append 附註） |"
+  },
+  {
+   "file": "main_problems/m4_mass_spectral_readout/01_problem_record.md",
+   "record": "m4_mass_spectral_readout",
+   "line": 1396,
+   "symbol": "N_d",
+   "canon": "44（88 = 2N_d）",
+   "bad": "N_d = 88",
+   "text": "| ④ | `docs/29_operator_structure.md:84` | `V5` 許可常數 `N_d = 88` | **`N = 88`**（該檔已 append 附註） |"
+  },
+  {
+   "file": "main_problems/m4_mass_spectral_readout/01_problem_record.md",
+   "record": "m4_mass_spectral_readout",
+   "line": 1397,
+   "symbol": "N_d",
+   "canon": "44（88 = 2N_d）",
+   "bad": "N_d = 88",
+   "text": "| ⑤ | `scripts/30_prediction_envelope.py:10` | docstring `N_d = 88` | **`N = 88`**（改後輸出 JSON **完全相同**） |"
+  },
+  {
+   "file": "main_problems/m4_mass_spectral_readout/01_problem_record.md",
+   "record": "m4_mass_spectral_readout",
+   "line": 1398,
+   "symbol": "N_d",
+   "canon": "44（88 = 2N_d）",
+   "bad": "N_d = 88",
+   "text": "| ⑥ | `scripts/l2_independent_verify.py:47` | `N_d = 88  # IDCM 鏈長` | 改名 **`N_CHAIN = 88`**（8 處；重跑 **34/34**，105 個數值鍵**零差異**） |"
+  },
+  {
+   "file": "main_problems/m4_mass_spectral_readout/01_problem_record.md",
+   "record": "m4_mass_spectral_readout",
+   "line": 1400,
+   "symbol": "N_d",
+   "canon": "44（88 = 2N_d）",
+   "bad": "N_d = 88",
+   "text": "**判據（M31 四項機核 ＋ 本 O 自查）**：`Σ_{1..44} 4sin²(πn/88) = 90`（殘差 `1.5e−39`）；`B(N_d+1)/2` 於 `N_d = 88` 得 `178` ✗、於 `44` 得 `90` ✓；`C(44,2) = 946`；`γ_n + γ_{44−n} = 4` ⟹ 對稱軸 "
+  },
+  {
+   "file": "main_problems/m4_mass_spectral_readout/docs/29_operator_structure.md",
+   "record": "m4_mass_spectral_readout",
+   "line": 149,
+   "symbol": "N_d",
+   "canon": "44（88 = 2N_d）",
+   "bad": "N_d = 88",
+   "text": "## 附註（2026-12-04）★記號正名：`N_d = 88` → `N = 88`（依 M31 `S15`／`S16`／`S21`）"
+  },
+  {
+   "file": "main_problems/m4_mass_spectral_readout/docs/29_operator_structure.md",
+   "record": "m4_mass_spectral_readout",
+   "line": 151,
+   "symbol": "N_d",
+   "canon": "44（88 = 2N_d）",
+   "bad": "N_d = 88",
+   "text": "M31 審計（`docs/06`／`docs/08`／`docs/13`）指本記錄有 `N_d = 88` 之寫法，與本 O 自身 2026-12-04 之裁定（`N_d = 44`、`N = 88 = 2N_d`）矛盾。**本 O 接受並正名**。"
+  },
+  {
    "file": "main_problems/m4_mass_spectral_readout/docs/30_prediction_envelope.md",
    "record": "m4_mass_spectral_readout",
    "line": 18,
@@ -30,22 +147,22 @@
    "text": "## 二、模型類（12 個，全部係數只由已註冊整數 `B = 4`、`N_q = 3`、`N_d = 88`、`N_gen = 3` 構成）"
   },
   {
-   "file": "main_problems/m4_mass_spectral_readout/scripts/30_prediction_envelope.py",
+   "file": "main_problems/m4_mass_spectral_readout/docs/30_prediction_envelope.md",
    "record": "m4_mass_spectral_readout",
-   "line": 10,
+   "line": 128,
    "symbol": "N_d",
    "canon": "44（88 = 2N_d）",
    "bad": "N_d = 88",
-   "text": "P1 模型類**事前寫死**（見 MODELS），每個形式之係數只能由已註冊整數 `B = 4`、`N_q = 3`、`N_d = 88`、`N_gen = 3` 構成。"
+   "text": "## 附註（2026-12-04）★記號正名：`N_d = 88` → `N = 88`（依 M31 `S15`／`S16`／`S21`）"
   },
   {
-   "file": "main_problems/m4_mass_spectral_readout/scripts/l2_independent_verify.py",
+   "file": "main_problems/m4_mass_spectral_readout/docs/30_prediction_envelope.md",
    "record": "m4_mass_spectral_readout",
-   "line": 47,
+   "line": 130,
    "symbol": "N_d",
    "canon": "44（88 = 2N_d）",
    "bad": "N_d = 88",
-   "text": "N_d = 88                      # IDCM 鏈長（結構常數）"
+   "text": "M31 審計（`docs/06`／`docs/08`／`docs/13`）指本記錄有 `N_d = 88` 之寫法，與本 O 自身 2026-12-04 之裁定（`N_d = 44`、`N = 88 = 2N_d`）矛盾。**本 O 接受並正名**。"
   },
   {
    "file": "main_problems/m13_flavour_orthogonality/01_problem_record.md",
@@ -55,6 +172,78 @@
    "canon": "44（88 = 2N_d）",
    "bad": "N_d = 88",
    "text": "- (e) 全部標度可追溯至已註冊常數（`K_chain γ_n`、`K_tree`、`N_d = 88`、`Σγ = 90`、`M₀`、A₅、`h11 = 36`／`h21 = 98`）。"
+  },
+  {
+   "file": "main_problems/m13_flavour_orthogonality/01_problem_record.md",
+   "record": "m13_flavour_orthogonality",
+   "line": 1345,
+   "symbol": "N_d",
+   "canon": "44（88 = 2N_d）",
+   "bad": "N_d = 88",
+   "text": "> **閱讀規則**：凡本檔（含歷史節）出現 `N_d = 88`，一律讀作 `N = 88`；`N_d` 恆為 **44**。"
+  },
+  {
+   "file": "main_problems/m13_flavour_orthogonality/01_problem_record.md",
+   "record": "m13_flavour_orthogonality",
+   "line": 1347,
+   "symbol": "N_d",
+   "canon": "44（88 = 2N_d）",
+   "bad": "N_d=88",
+   "text": "三核（`scripts/34` P1，殘差 < 1e−35）：`Σ_{1..44}4sin²(πn/88) = 90`；`B(N_d+1)/2`: `N_d=44 → 90 ✓`、`N_d=88 → 178 ✗`；`γ_n+γ_{44−n} = 4`。"
+  },
+  {
+   "file": "main_problems/m13_flavour_orthogonality/docs/27_inbound_r6.md",
+   "record": "m13_flavour_orthogonality",
+   "line": 11,
+   "symbol": "N_d",
+   "canon": "44（88 = 2N_d）",
+   "bad": "N_d = 88",
+   "text": "**事實**：`01_problem_record.md:46` 之「已註冊常數清單」寫 `N_d = 88`。正典 **`N_d = 44`、`N = 88 = 2N_d`**。"
+  },
+  {
+   "file": "main_problems/m13_flavour_orthogonality/docs/27_inbound_r6.md",
+   "record": "m13_flavour_orthogonality",
+   "line": 16,
+   "symbol": "N_d",
+   "canon": "44（88 = 2N_d）",
+   "bad": "N_d = 88",
+   "text": "B(N_d+1)/2 於 N_d = 44 → 90 ✓ ；於 N_d = 88 → 178 ✗"
+  },
+  {
+   "file": "main_problems/m10_existence_legality/SESSION_START.md",
+   "record": "m10_existence_legality",
+   "line": 808,
+   "symbol": "N_d",
+   "canon": "44（88 = 2N_d）",
+   "bad": "N_d = 88",
+   "text": "三封指同一行：`docs/04_topology_gate.md` §四 T2b 首行原寫 `N_d = 88 = 8 × 11`。"
+  },
+  {
+   "file": "main_problems/m10_existence_legality/01_problem_record.md",
+   "record": "m10_existence_legality",
+   "line": 981,
+   "symbol": "N_d",
+   "canon": "44（88 = 2N_d）",
+   "bad": "N_d = 88",
+   "text": "三封指同一行：`docs/04_topology_gate.md` §四 T2b 首行原寫 `N_d = 88 = 8 × 11`。"
+  },
+  {
+   "file": "main_problems/m10_existence_legality/scripts/26_nd_rename_verify.py",
+   "record": "m10_existence_legality",
+   "line": 14,
+   "symbol": "N_d",
+   "canon": "44（88 = 2N_d）",
+   "bad": "N_d = 88",
+   "text": "② `B(N_d+1)/2`，`B = 4`：`N_d = 44 ⟹ 90 ✅`；`N_d = 88 ⟹ 178 ✗`（互鎖）"
+  },
+  {
+   "file": "main_problems/m10_existence_legality/scripts/26_nd_rename_verify.py",
+   "record": "m10_existence_legality",
+   "line": 89,
+   "symbol": "N_d",
+   "canon": "44（88 = 2N_d）",
+   "bad": "N_d = 88",
+   "text": "ck(\"C5.1 `N_d = 88` 殘留 = 0\", len(hits) == 0, str(hits))"
   },
   {
    "file": "main_problems/m14_uds_assignment/01_problem_record.md",
@@ -109,6 +298,96 @@
    "canon": "44（88 = 2N_d）",
    "bad": "N_d=88",
    "text": "存貨（C3）：K_chain γ_n、K_tree、M₀/ħω_ring、N_d=88、A₅ 節點、q 標籤"
+  },
+  {
+   "file": "main_problems/m11_em_channel_operator_layer/docs/22_nd_symbol_rename.md",
+   "record": "m11_em_channel_operator_layer",
+   "line": 10,
+   "symbol": "N_d",
+   "canon": "44（88 = 2N_d）",
+   "bad": "N_d=88",
+   "text": "| S15 | C3 存貨清單寫 `N_d=88`，正典係 `N_d = 44`（`88 = N = 2N_d`）| **成立** |"
+  },
+  {
+   "file": "main_problems/m11_em_channel_operator_layer/docs/22_nd_symbol_rename.md",
+   "record": "m11_em_channel_operator_layer",
+   "line": 21,
+   "symbol": "N_d",
+   "canon": "44（88 = 2N_d）",
+   "bad": "N_d=88",
+   "text": "4. **P4／P5** 符號碰撞實錄：`N_d=88` **7 處**；`N_d = 44` **0 處**；樹層向量 `N_d = [1,4,12,36,108]` **3 處**；`Σγ` 以 88 為上界 **0 處**。"
+  },
+  {
+   "file": "main_problems/m11_em_channel_operator_layer/docs/22_nd_symbol_rename.md",
+   "record": "m11_em_channel_operator_layer",
+   "line": 25,
+   "symbol": "N_d",
+   "canon": "44（88 = 2N_d）",
+   "bad": "N_d=88",
+   "text": "| 檔 | `N_d=88` | 樹層向量 |"
+  },
+  {
+   "file": "main_problems/m11_em_channel_operator_layer/scripts/23_nd_symbol_audit.py",
+   "record": "m11_em_channel_operator_layer",
+   "line": 7,
+   "symbol": "N_d",
+   "canon": "44（88 = 2N_d）",
+   "bad": "N_d=88",
+   "text": "M11 之 C3「零參數鐵律」存貨清單寫 `N_d=88`（`docs/01:32`、`docs/03:14`、`01_problem_record:32`），"
+  },
+  {
+   "file": "main_problems/m11_em_channel_operator_layer/scripts/23_nd_symbol_audit.py",
+   "record": "m11_em_channel_operator_layer",
+   "line": 16,
+   "symbol": "N_d",
+   "canon": "44（88 = 2N_d）",
+   "bad": "N_d=88",
+   "text": "P4 掃本記錄之符號碰撞：`N_d=88` 幾處、`N_d = 44` 幾處、`docs/14`／`scripts/15` 之 `N_d` 屬**第三義**（樹層節點向量）"
+  },
+  {
+   "file": "main_problems/m11_em_channel_operator_layer/scripts/23_nd_symbol_audit.py",
+   "record": "m11_em_channel_operator_layer",
+   "line": 17,
+   "symbol": "N_d",
+   "canon": "44（88 = 2N_d）",
+   "bad": "N_d=88",
+   "text": "P5 核 M11 是否**真用過** `N_d=88` 入 `Σγ` 型公式（M31 判：0）"
+  },
+  {
+   "file": "main_problems/m11_em_channel_operator_layer/scripts/23_nd_symbol_audit.py",
+   "record": "m11_em_channel_operator_layer",
+   "line": 67,
+   "symbol": "N_d",
+   "canon": "44（88 = 2N_d）",
+   "bad": "N_d=88",
+   "text": "print(f\"\\n[P2] B(N_d+1)/2  @N_d=44 → {v44}｜@N_d=88 → {v88}\")"
+  },
+  {
+   "file": "main_problems/m11_em_channel_operator_layer/scripts/23_nd_symbol_audit.py",
+   "record": "m11_em_channel_operator_layer",
+   "line": 94,
+   "symbol": "N_d",
+   "canon": "44（88 = 2N_d）",
+   "bad": "N_d=88",
+   "text": "print(f\"     {f:52s} N_d=88:{c['nd88']}｜N_d=44:{c['nd44']}｜樹層向量:{c['tree_layers']}\")"
+  },
+  {
+   "file": "main_problems/m11_em_channel_operator_layer/scripts/23_nd_symbol_audit.py",
+   "record": "m11_em_channel_operator_layer",
+   "line": 98,
+   "symbol": "N_d",
+   "canon": "44（88 = 2N_d）",
+   "bad": "N_d=88",
+   "text": "print(f\"\\n[P4] 碰撞統計：`N_d=88` {tot88} 處｜`N_d = 44` {tot44} 處｜樹層向量 {tottree} 處\")"
+  },
+  {
+   "file": "main_problems/m11_em_channel_operator_layer/scripts/23_nd_symbol_audit.py",
+   "record": "m11_em_channel_operator_layer",
+   "line": 134,
+   "symbol": "N_d",
+   "canon": "44（88 = 2N_d）",
+   "bad": "N_d=88",
+   "text": "print(\"     `N_d=88` 之值 88 本身在池內（鏈長）且從未入 Σγ ⟹ **判詞零變動**\")"
   },
   {
    "file": "main_problems/m12_cy3_flavour_operator/01_problem_record.md",

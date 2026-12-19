@@ -1,7 +1,9 @@
 {
- "files": 2539,
+ "files": 2508,
  "hits": {
-  "lambda": [
+  "lambda": [],
+  "omega": [],
+  "declared": [
    {
     "file": "main_problems/m28_wfield_selfcoupling_g4/docs/11_residual_adjudication.md",
     "line": 30,
@@ -9,8 +11,7 @@
     "value": "1/512",
     "text": "κ_B/κ_crit = 0.8583（亞臨界，但 λ_B = 1/512 ≠ 已註冊）"
    }
-  ],
-  "omega": []
+  ]
  },
- "verdict": "NEED_CARD"
+ "verdict": "NO_CARD_NEEDED"
 }

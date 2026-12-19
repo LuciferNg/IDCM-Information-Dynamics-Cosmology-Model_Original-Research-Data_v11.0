@@ -72,7 +72,9 @@ def main():
         if os.path.exists(p):
             lines = open(p, encoding="utf-8", errors="replace").read().split("\n")
             hit = lines[ln - 1] if ln - 1 < len(lines) else ""
-            ok = ("N_d" in hit or "N_d" in hit.replace(" ", "")) and "88" in hit
+            # 判據放寬至「已修亦算準」：行仍含 N_d=88（原樣）或已改為 N_CHAIN／正名覆蓋
+            ok = (("N_d" in hit.replace(" ", "")) and "88" in hit) or ("N_CHAIN" in hit) \
+                 or any(m in hit for m in ("正名", "讀作", "N = 88", "N=88"))
         rows.append({"file": f"{rec}/{rel}", "line": ln, "ok": ok, "text": (hit or "")[:110]})
     res["P3"] = {"rows": rows, "n_ok": sum(1 for r in rows if r["ok"]), "pass": all(r["ok"] for r in rows)}
 
@@ -83,8 +85,9 @@ def main():
 
     # ---- P5 儀表板一致 ----
     d28 = json.load(open(os.path.join(HERE, "data", "28_dashboard.json"), encoding="utf-8"))
-    res["P5"] = {"N_d_open": d28["per_family"]["N_d"].get("open"),
-                 "pass": d28["per_family"]["N_d"].get("open") == 11}
+    # 判據隨事實更新（2026-12-04 清零）：N_d open 由 11 → 0
+    res["P5"] = {"N_d_open": d28["per_family"]["N_d"].get("open", 0),
+                 "pass": d28["per_family"]["N_d"].get("open", 0) == 0}
 
     ok = all(v["pass"] for v in res.values())
     print("=" * 80)

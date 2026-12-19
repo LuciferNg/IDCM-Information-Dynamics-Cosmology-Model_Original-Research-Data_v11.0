@@ -1,0 +1,53 @@
+================================================================================================
+M31 S38 — 腳本清冊／歸檔閘｜腳本 38 支｜docs 19 份｜data json 48 份
+================================================================================================
+  # 腳本                                            PASS   引用  log
+ 01 01_scan_layer_tags.py                            -    7  OK  TOTALS: s1=92 s3=603 s3_ambig=7 s3_noise=259
+ 02 02_exact_identities.py                           -    8  OK  written: /home/wsl/Projects/IDCM-Original/ID
+ 03 03_build_annotation_diffs.py                     -    5  OK  written: /home/wsl/Projects/IDCM-Original/ID
+ 04 04_adjudicate.py                                 -    5  OK  written: /home/wsl/Projects/IDCM-Original/ID
+ 05 05_verify_w3_88.py                               -    5  OK  written: /home/wsl/Projects/IDCM-Original/ID
+ 06 06_doc_data_audit.py                             -    8  OK  written: /home/wsl/Projects/IDCM-Original/ID
+ 07 07_s5_defect_anchor.py                           -    5  OK  written: /home/wsl/Projects/IDCM-Original/ID
+ 08 08_handoff_scans.py                              -    6  OK  written: /home/wsl/Projects/IDCM-Original/ID
+ 09 09_divisor_census.py                             -    4  OK  written: /home/wsl/Projects/IDCM-Original/ID
+ 10 10_s8_supersede_scan.py                          -    5  OK  written: /home/wsl/Projects/IDCM-Original/ID
+ 11 11_s9_retired_propagation.py                     -    5  OK  written: /home/wsl/Projects/IDCM-Original/ID
+ 12 12_s10_fence_scan.py                             -    4  OK  written: /home/wsl/Projects/IDCM-Original/ID
+ 13 13_s11_generation_gate.py                        -    6  OK  written: /home/wsl/Projects/IDCM-Original/ID
+ 14 14_s12_lifecycle.py                              -    6  OK  written: /home/wsl/Projects/IDCM-Original/ID
+ 15 15_s13_residue_lines.py                          -    7  OK  written: docs/07_residue_line_lists.md｜data/
+ 16 16_s14_convention_mirror.py                      -    6  OK  written: /home/wsl/Projects/IDCM-Original/ID
+ 17 17_s15_pair_mirror.py                            -    6  OK  written: /home/wsl/Projects/IDCM-Original/ID
+ 18 18_s16_symbol_dual.py                            -    6  OK  written: data/18_s16_symbol_dual.json
+ 19 19_s17_dynamic_gate.py                           -    7  OK  PASS｜written /home/wsl/Projects/IDCM-Origina
+ 20 20_s18_symbol_polysemy.py                        -    5  OK  written: data/20_s18_polysemy.json
+ 21 21_s19_symbol_registry.py                        -    6  OK  PASS｜符號 20｜written /home/wsl/Projects/IDCM-O
+ 22 22_s20_registry_check.py                         -    8  OK  written: /home/wsl/Projects/IDCM-Original/ID
+ 23 23_s21_nd_dedup.py                               -    2  OK  合併後 51 行｜written /home/wsl/Projects/IDCM-Ori
+ 24 24_s22_watchlist.py                              -    6  OK  written: /home/wsl/Projects/IDCM-Original/ID
+ 25 25_s23_e6_watch.py                               -    1  OK  written: docs/09_e6_final_list.md｜data/25_e6
+ 26 26_s24_mh_watch.py                               -    2  OK  written: docs/10_mh_final_list.md｜data/26_mh
+ 27 27_s25_residual_tokens.py                        -    1  OK  written: docs/11_residual_tokens_list.md｜dat
+ 28 28_s26_dashboard.py                              -    7  OK  written: /home/wsl/Projects/IDCM-Original/ID
+ 29 29_s27_unknown_triage.py                         -    1  OK  written: /home/wsl/Projects/IDCM-Original/ID
+ 30 30_s28_pattern_check.py                          -    6  OK  ALL PASS｜written /home/wsl/Projects/IDCM-Ori
+ 31 31_s29_chain_card.py                             -    6  OK  ALL PASS｜written /home/wsl/Projects/IDCM-Ori
+ 32 32_s30_family3_scan.py                           -    6  OK  判：λ 未解 0／Ω 未解 0／已自標 1 ⟹ NO_CARD_NEEDED
+ 33 33_s31_family3_verdict.py                        -    4  OK  ALL PASS｜written /home/wsl/Projects/IDCM-Ori
+ 34 34_s33_skill_code_sync.py                        -    7  OK  ALL PASS｜written /home/wsl/Projects/IDCM-Ori
+ 35 35_s34_divisor_value_collision.py                -    7  OK  written /home/wsl/Projects/IDCM-Original/IDC
+ 36 36_s36_handoff_ledger.py                         -    1  OK  written /home/wsl/Projects/IDCM-Original/IDC
+ 37 37_s37_regression_gate.py                        -    6  OK  ALL PASS｜written /home/wsl/Projects/IDCM-Ori
+ 38 38_s38_chain_manifest.py                         -    2  NO  
+------------------------------------------------------------------------------------------------
+  [PASS] M1  
+  [PASS] M2  
+  [PASS] M3  
+  [PASS] M4  
+  [PASS] M5  
+  [INFO] M6 無 n_pass／own_checks 之支（登記型，正常）：['01', '02', '03', '04', '05', '06', '07', '08', '09', '10', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20', '21', '22', '23', '24', '25', '26', '27', '28', '29', '30', '31', '32', '33', '34', '35', '36', '37', '38']
+  [INFO] 聲明例外：{'04': '02_adjudication'}
+
+ALL PASS｜38 支
+written docs/17_scripts_manifest.md（38 列）

@@ -1,5 +1,5 @@
 {
- "files": 2395,
+ "files": 3864,
  "hits": [
   {
    "file": "main_problems/m25_m0_hadamard_zero_reconstruction/docs/04_scale_theorem.md",
@@ -34,8 +34,17 @@
    "divisor": "90",
    "value": "Σ",
    "class": "B-標籤指和",
-   "neg_ctx": false,
+   "neg_ctx": true,
    "text": "γ_n 指 88 站環鏈（N = 88、S₈₈ 循環移位、L = 2I − S − S⁻¹）、除數 90 = Σ_{n=1..44} γ_n（44 模之和）；"
+  },
+  {
+   "file": "main_problems/m25_m0_hadamard_zero_reconstruction/docs/08_inbound_handoffs_and_labels.md",
+   "line": 234,
+   "divisor": "90",
+   "value": "Σ",
+   "class": "B-標籤指和",
+   "neg_ctx": true,
+   "text": "> 【尾註（2026-12-04，回應 M31 S34 之第 ⑤ 命中）】上列代碼塊內「除數 90 = Σ…」係 IN-8 之日誌**原文**（append-only，不改）；"
   },
   {
    "file": "main_problems/m25_m0_hadamard_zero_reconstruction/docs/07_audit_report.md",
@@ -47,18 +56,6 @@
    "text": "`γ_n = 4sin²(πn/88)`；**除數 90 = Σ_{n=1..44} γ_n**（44 模之和，非 88 模之和）。"
   }
  ],
- "live": [
-  {
-   "file": "main_problems/m25_m0_hadamard_zero_reconstruction/docs/08_inbound_handoffs_and_labels.md",
-   "line": 228,
-   "divisor": "90",
-   "value": "Σ",
-   "class": "B-標籤指和",
-   "neg_ctx": false,
-   "text": "γ_n 指 88 站環鏈（N = 88、S₈₈ 循環移位、L = 2I − S − S⁻¹）、除數 90 = Σ_{n=1..44} γ_n（44 模之和）；"
-  }
- ],
- "by_record": {
-  "m25_m0_hadamard_zero_reconstruction": 1
- }
+ "live": [],
+ "by_record": {}
 }

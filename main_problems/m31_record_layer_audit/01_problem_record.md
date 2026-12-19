@@ -788,3 +788,109 @@ register 5788 事件：出向 96（26 目標）｜入向 38（14 來源）｜本
 ★ 判據修正兩處：H10 由「入向 note 數 == 0」（恆 FAIL）改為「每條之後有同源處置」；
   再補「回覆型 note 落對方 pid」之偵測（pid = 來源 ∧ note 含 M31 ∧ 收訖／回執／ACK／REPLY）
 ```
+
+---
+
+## §五十 儀表板清零 27/27（第四十輪；2026-12-04；append-only）
+
+```
+親核三處：m13 §33.1 append 正名（原文不動）＋閱讀規則｜m10 docs/04:69 已直接改 N = 88｜
+  M6 scripts/17 檔首加樣式 1 鏈名約定、01:892 就地改正、:893 註記
+儀表板：N_d open 0（blanket 9／fixed 2）｜m_h open 0（blanket 8／corrected 3／fixed 2）｜conv fixed 3 ⟹ 27/27
+S14：3 → 0；★ 修一處假陽性（892 已兩對皆正確，R3 誤判）⟹ scripts/16 加【正確成對守衛】
+06 判據隨事實更新三處（B17/B31/B33）＋修閘自身 bug（.get("open",99) 令清零反而 FAIL）
+06 = 218/218 PASS
+```
+
+---
+
+## §五十一 回歸閘（第四十一輪；2026-12-04；append-only）
+
+```
+scripts/37_s37_regression_gate.py：基線式動態閘（--init／--refresh／--selftest）
+R1 open 總數｜R2 S14 新命中｜R3 S34 新命中＋A 類數｜R4 forbidden 總數｜R5 27 行 open 檔集｜R6 基線完整性｜STALE 6h
+基線：open 0／S14 0／S34 A 0／forbidden 25（17:14:37）
+實跑：R1–R6 全 PASS；SELFTEST 五項合成回歸全判 FAIL ⟹ 閘會 FAIL
+基線檔拒絕覆寫（防調低標準）
+```
+
+---
+
+## §五十二 八步收尾第一輪（第四十二輪；2026-12-04；append-only）
+
+```
+全鏈重跑：06 = 222/222 PASS｜38（新）ALL PASS｜37 ALL PASS＋SELFTEST 全 FAIL ✓｜36 十二閘｜31 C1–C7｜34 K1–K8｜19 M1–M5
+★ 真 bug：scripts/32（S30）無 SELF 排除 ⟹ 本記錄 docs 之 λ／Ω 表自餵 ⟹ λ 1→3、Ω 0→3、verdict 反轉
+  修：SELF ＋「≠ 已註冊」collision 分流 ⟹ λ 0／Ω 0／declared 1 ⟹ NO_CARD_NEEDED 復原
+★ 系統病灶：絕對計數在並行語料上恆 FAIL（上游補正名節 ⟹ 舊值次數上升）
+  修：新增 scripts/_cov.py（行窗／節標題／檔級宣告／反證語境四層覆蓋判別）
+      ＋ 接入 22／18／19／04 ＋ 06 之 26 條判據改「單調下限／未標佔比／未覆蓋計數／超集」
+★ 新發現：N_d = 88 真殘留 7 行（m10 五、m11 二）⟹ docs/18 聲明 ＋ handoff
+★ 04 覆蓋語義：EXTRA 降 WARN；他記錄非更正語境行標 external-pending（docs/19，27 條）
+```
+
+```
+補記（同輪）：06 由 222 → 229（新增 B42 七閘：docs/17–20 在檔／38 全 PASS 且 38 列／宣告數==未覆蓋實測／docs/19 條數==external-pending 數）；
+37 之 SELFTEST 改為預設執行（原旗標式，令 06 讀到無 SELFTEST 欄之 json 而假 FAIL）。
+```
+
+---
+
+## §五十三 階段性 closeout（2026-12-04；append-only）
+
+### 53.1 凍結狀態
+
+```
+state = closed｜verdict = closed｜verdict 依據：三族 27 行清零 ＋ 兩類慣例掃描歸零 ＋ 十二閘全 PASS
+重開條件見 §53.5；未達者不重開
+```
+
+### 53.2 產物水位（真跑，非自報）
+
+```
+腳本：正典 38（scripts/01–38）＋ 輔助 1（scripts/_cov.py，`_` 前綴不入 glob）
+文檔：20 份（docs/01–20）｜data json 48｜log 82（零 NUL）
+總審計：scripts/06 = 229/229 PASS（B1–B42）
+回歸閘：scripts/37 = R1–R6 ＋ SELFTEST（五項合成回歸全判 FAIL）ALL PASS
+清冊閘：scripts/38 = M1–M5 ALL PASS（38 支全列、零孤兒 json）
+handoff 閘：scripts/36 = 十二閘 ALL PASS（出 102／入 42／待承接 0）
+卡／同步／動態：31 = C1–C7｜34 = K1–K8｜19 = M1–M5｜30 = P1–P5
+掃描族：16（S14）0 行｜35（S34）A 類 0｜22（S20）未覆蓋 forbidden 24／unknown 29
+儀表板：27/27（fixed 7｜blanket 17｜corrected 3）
+基線（凍結）：data/37_baseline.json = open 0｜S14 0｜S34 A 0｜forbidden 25（17:14:37）
+```
+
+### 53.3 殘留總表（全部已聲明／已發 handoff）
+
+| # | 項 | 數量 | 歸屬 | 處置 |
+|:--|:--|:--:|:--|:--|
+| 1 | `N_d = 88` 未覆蓋 | **7 行** | m10 五、m11 二 | `docs/18` 逐行聲明 ＋ handoff（16:5x） |
+| 2 | external-pending | **27 條** | m28 12｜m14 8｜m22 3｜m35／m32／m12／README 各 1 | `docs/19`（腳本 04 生成）；本 M 不代裁 |
+| 3 | M8 `Ω_b = 1/45` | 1 項 | M8 | 三選項、3 輪 handoff 未回 |
+| 4 | 手動裁定項已消失 | 8 項 | 本 M | EXTRA 降 WARN（`docs/06 §四十七`） |
+
+### 53.4 本輪方法論遺產（最重要）
+
+```
+① scripts/_cov.py：四層覆蓋判別（行窗 ±2／章節標題／檔級宣告／反證語境）
+② 判據語義：絕對計數 → 單調下限／未標佔比／未覆蓋計數／集合超集（06 之 26 條）
+③ 自餵類 bug 之機核樣式：掃 corpus 必帶 SELF（實錄 scripts/32）
+④ 閘之自證：37 之 SELFTEST 必須能 FAIL，否則綠燈無意義
+⑤ 04 之覆蓋語義：EXTRA（上游已修）≠ 缺陷；他記錄新行 = external-pending
+```
+
+### 53.5 重開條件（四項，任一成立才重開）
+
+```
+R1 M10／M11 回覆修妥 ⟹ 下調 _ND_DECL_N（7 → 0）＋ 重跑 06／19／37，並更新本表
+R2 上游新結構（v11 新記錄、新層規則、新常數註冊）⟹ 全庫重掃（01→38 鏈）
+R3 M8 回覆或改判 ⟹ 更新第三族判定（Ω_b）
+R4 scripts/37 回歸閘 FAIL（任何新引入之 N_d=88／m_h 舊值／除數倒置）⟹ 即時處理
+```
+
+### 53.6 不重開之情形
+
+```
+他記錄一般編輯（未引入舊值）、他記錄新增正名節（⟹ 未覆蓋數不變）、
+M31 內部文檔修辭改寫（不改判據、不改數值）—— 以上皆屬「維持態」，不需重開
+```

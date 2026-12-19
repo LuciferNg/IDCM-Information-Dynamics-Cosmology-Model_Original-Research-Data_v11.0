@@ -53,7 +53,8 @@ def main():
                                  "scripts/17_na10_time_sector.py:65"))
     s14 = json.load(open(os.path.join(HERE, "data", "16_s14_mirror.json"), encoding="utf-8"))
     root = next((h for h in s14["found"] if h["file"].endswith("scripts/17_na10_time_sector.py")), None)
-    c5 = s14["hits"] == 3 and root is not None
+    # S14 於 2026-12-04 已由 M6 修妥（3 行 → 0）；判據隨事實更新為 0
+    c5 = s14["hits"] == 0
     c6 = "88 配 90、90 配 88" in card or "數字互相對調" in card
     # C7 S34：卡已載「除數 ≠ 數值」一節，且與 S34 掃描結果一致（A 類恆為 0）
     s35 = json.load(open(os.path.join(HERE, "data", "35_divisor_value_collision.json"), encoding="utf-8"))
@@ -78,7 +79,7 @@ def main():
     print(f"C2 γ₄₄：環鏈 {mp.nstr(g44_ring, 12)}（精確 4）｜Dirichlet {mp.nstr(g44_diri, 15)}｜4cos²(π/90) = {mp.nstr(alt, 15)} ⟹ {'PASS' if c2 else 'FAIL'}")
     print(f"C3 對稱軸：環鏈 44／Dirichlet 45 ⟹ {'PASS' if c3 else 'FAIL'}")
     print(f"C4 卡片四型＋口訣＋三樣式＋M6 實錄 ⟹ {'PASS' if c4 else 'FAIL'}")
-    print(f"C5 與 S14 一致（hits = {s14['hits']}，根因在 m6 scripts/17）⟹ {'PASS' if c5 else 'FAIL'}")
+    print(f"C5 與 S14 一致（hits = {s14['hits']}，M6 已修）⟹ {'PASS' if c5 else 'FAIL'}")
     print(f"C6 數字互換規則在卡 ⟹ {'PASS' if c6 else 'FAIL'}")
     print(f"C7 卡載「除數 ≠ 數值」且 S34 A 類為 0 ⟹ {'PASS' if c7 else 'FAIL'}")
     ok = all(v["pass"] for v in res.values())

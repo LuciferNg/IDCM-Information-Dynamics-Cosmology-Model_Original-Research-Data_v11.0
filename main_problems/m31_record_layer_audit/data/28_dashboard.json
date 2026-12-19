@@ -1,28 +1,25 @@
 {
- "ts": "2026-12-04T16:19:13+08:00",
+ "ts": "2026-12-20T05:22:32+08:00",
  "counts": {
-  "blanket": 16,
-  "open": 6,
-  "fixed": 3,
-  "corrected": 2
+  "blanket": 17,
+  "fixed": 7,
+  "corrected": 3
  },
  "per_family": {
   "N_d": {
-   "blanket": 8,
-   "open": 2,
-   "fixed": 1
+   "blanket": 9,
+   "fixed": 2
   },
   "m_h": {
-   "open": 1,
+   "corrected": 3,
    "blanket": 8,
-   "corrected": 2,
    "fixed": 2
   },
   "conv": {
-   "open": 3
+   "fixed": 3
   }
  },
- "progress": "21/27",
+ "progress": "27/27",
  "rows": [
   {
    "family": "N_d",
@@ -47,9 +44,9 @@
    "file": "main_problems/m13_flavour_orthogonality/01_problem_record.md",
    "line": 46,
    "text": "- (e) 全部標度可追溯至已註冊常數（`K_chain γ_n`、`K_tree`、`N_d = 88`、`Σγ = 90`、`M₀`、A₅、`h11 = 36`／`h21 = 98`）。",
-   "status": "open",
+   "status": "blanket",
    "now_line": 46,
-   "trigger": null
+   "trigger": "01_problem_record.md: > **閱讀規則**：凡本檔（含歷史節）出現 `N_d = 88`，一律讀作 `N = 88`；`N_d` 恆為 **44**。"
   },
   {
    "family": "N_d",
@@ -101,8 +98,8 @@
    "file": "main_problems/m10_existence_legality/docs/04_topology_gate.md",
    "line": 69,
    "text": "N_d = 88 = 8 × 11，N_gen = 3，88 mod 3 = 1 ≠ 0",
-   "status": "open",
-   "now_line": 69,
+   "status": "fixed",
+   "now_line": null,
    "trigger": null
   },
   {
@@ -128,9 +125,9 @@
    "file": "main_problems/m22_observational_field_layer/docs/25_t3_final.md",
    "line": 13,
    "text": "| `03:03:43` | **M28** | 終局更新：唯一自洽層 = C（m_h = 4M₀/√123 = 10.0629631；⟨W⟩² = 61.5；λ = 2/123）；**g₄ = 24λ = 16/41 ≡ Ω_DM/Ω_Λ（恆等）**；Ω_Λ 兩值角色分離（預算必用 41/60 ⟹ 61.5 EXACT；代數 4/(φ⁴",
-   "status": "open",
+   "status": "corrected",
    "now_line": 13,
-   "trigger": null
+   "trigger": "> M28 已於 `2026-12-03T18:55` 改**層 D**（裁定 R2：`m_h = √8·M₀ = 78.9157047912 MeV`）⟹ 現行值讀層 D，見 §七。"
   },
   {
    "family": "m_h",
@@ -245,8 +242,8 @@
    "file": "main_problems/m6_scale_dof_theorem/01_problem_record.md",
    "line": 892,
    "text": "`scripts/17` 於 `ATOMS` 首次 γ 處標明「環鏈正典（N=88、Σγ=90）；除數 88 = Dirichlet Σγ=88」⟹ 重跑 **4/4 PASS**，零數值變動。",
-   "status": "open",
-   "now_line": 892,
+   "status": "fixed",
+   "now_line": null,
    "trigger": null
   },
   {
@@ -254,8 +251,8 @@
    "file": "main_problems/m6_scale_dof_theorem/docs/28_handoff_round2.md",
    "line": 77,
    "text": "除數 90 ⟹ 環鏈正典 Σγ=90；除數 88 ⟹ Dirichlet 鏈 Σγ=88",
-   "status": "open",
-   "now_line": 77,
+   "status": "fixed",
+   "now_line": null,
    "trigger": null
   },
   {
@@ -263,8 +260,8 @@
    "file": "main_problems/m6_scale_dof_theorem/scripts/17_na10_time_sector.py",
    "line": 65,
    "text": "#   Σγ = 90）。除數 90 ⟹ 環鏈正典之 Σγ=90；除數 88 ⟹ Dirichlet 鏈（Σγ=88）。",
-   "status": "open",
-   "now_line": 65,
+   "status": "fixed",
+   "now_line": null,
    "trigger": null
   }
  ]

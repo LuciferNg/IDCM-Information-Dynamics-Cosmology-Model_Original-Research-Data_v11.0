@@ -1,5 +1,5 @@
 {
- "files": 2361,
+ "files": 2409,
  "syms": {
   "B": {
    "canon": "4（分支數）",
@@ -15,7 +15,7 @@
      "m7_hadron_model_basis": 8,
      "m2_sync_desync_exchange": 3,
      "m30_m0_scale_live_routes": 1,
-     "m13_flavour_orthogonality": 15,
+     "m13_flavour_orthogonality": 16,
      "m14_uds_assignment": 3,
      "m16_group_selection_principle": 16,
      "m6_scale_dof_theorem": 5,
@@ -24,7 +24,7 @@
      "m3_omega_ratio_lock": 38,
      "m26_product_spectrum_mass_carrier": 1,
      "m21_algebra_generator": 25,
-     "m11_em_channel_operator_layer": 1,
+     "m11_em_channel_operator_layer": 2,
      "m12_cy3_flavour_operator": 5,
      "m25_m0_hadamard_zero_reconstruction": 5
     },
@@ -115,7 +115,7 @@
      "main_problems/m13_flavour_orthogonality/docs/22_r2_target_correction.md:23"
     ],
     "16": [
-     "main_problems/m24_structural_language_layer/README.md:34"
+     "main_problems/m24_structural_language_layer/README.md:37"
     ],
     "3": [
      "main_problems/m4_mass_spectral_readout/docs/31_flavour_insertion_negative.md:58",
@@ -153,7 +153,7 @@
      "main_problems/m5_hadron_bound_state_spectrum/docs/35_third_family.md:38"
     ],
     "45": [
-     "main_problems/m3_omega_ratio_lock/01_problem_record.md:407"
+     "main_problems/m3_omega_ratio_lock/01_problem_record.md:408"
     ],
     "36": [
      "main_problems/m21_algebra_generator/docs/02_cy3_route_and_pool_gate.md:28",
@@ -182,36 +182,40 @@
      "m32_r14_dim40_provenance": 1,
      "m14_uds_assignment": 6
     },
-    "88": {
+    "90": {
+     "m34_a5_breaking_label_source": 2,
+     "m36_alternate_carrier_flavour_source": 2,
+     "m14_uds_assignment": 1
+    },
+    "176": {
      "m34_a5_breaking_label_source": 3,
+     "m14_uds_assignment": 3,
+     "m19_mode_index_registry": 1
+    },
+    "88": {
+     "m34_a5_breaking_label_source": 4,
+     "m35_stage2_pair_extension_audit": 1,
      "m24_structural_language_layer": 2,
      "m22_observational_field_layer": 3,
      "m36_alternate_carrier_flavour_source": 1,
      "m1_mass_file_schema": 3,
-     "m4_mass_spectral_readout": 3,
+     "m4_mass_spectral_readout": 17,
      "m7_hadron_model_basis": 2,
      "m2_sync_desync_exchange": 1,
+     "m13_flavour_orthogonality": 4,
+     "m10_existence_legality": 8,
      "m14_uds_assignment": 4,
-     "m6_scale_dof_theorem": 7,
+     "m6_scale_dof_theorem": 8,
      "m5_hadron_bound_state_spectrum": 6,
      "m3_omega_ratio_lock": 1,
      "m19_mode_index_registry": 6,
-     "m12_cy3_flavour_operator": 2,
+     "m11_em_channel_operator_layer": 6,
+     "m12_cy3_flavour_operator": 8,
      "m25_m0_hadamard_zero_reconstruction": 6,
      "m28_wfield_selfcoupling_g4": 1
     },
     "00": {
      "m34_a5_breaking_label_source": 2
-    },
-    "176": {
-     "m34_a5_breaking_label_source": 2,
-     "m14_uds_assignment": 3,
-     "m19_mode_index_registry": 1
-    },
-    "90": {
-     "m34_a5_breaking_label_source": 1,
-     "m36_alternate_carrier_flavour_source": 2,
-     "m14_uds_assignment": 1
     },
     "100": {
      "m35_stage2_pair_extension_audit": 1
@@ -237,7 +241,8 @@
      "m4_mass_spectral_readout": 2,
      "m15_cross_carrier_flavour": 1,
      "m26_product_spectrum_mass_carrier": 1,
-     "m21_algebra_generator": 2
+     "m21_algebra_generator": 2,
+     "m11_em_channel_operator_layer": 1
     },
     "16": {
      "m22_observational_field_layer": 6,
@@ -347,24 +352,24 @@
      "main_problems/m14_uds_assignment/docs/42_second_order_selfenergy.md:64",
      "main_problems/m14_uds_assignment/docs/37_k3_closed_form_theorem.md:6"
     ],
+    "90": [
+     "main_problems/m34_a5_breaking_label_source/docs/09_audit_report.md:359",
+     "main_problems/m34_a5_breaking_label_source/docs/05_rigidity_and_verdict.md:54",
+     "main_problems/m36_alternate_carrier_flavour_source/docs/06_T4_rigidity.md:4"
+    ],
+    "176": [
+     "main_problems/m34_a5_breaking_label_source/docs/09_audit_report.md:359",
+     "main_problems/m34_a5_breaking_label_source/docs/05_rigidity_and_verdict.md:49",
+     "main_problems/m34_a5_breaking_label_source/docs/05_rigidity_and_verdict.md:54"
+    ],
     "88": [
      "main_problems/m34_a5_breaking_label_source/docs/07_sector_pinning_cgb.md:110",
      "main_problems/m34_a5_breaking_label_source/docs/02_a5_chain_disjointness.md:106",
-     "main_problems/m34_a5_breaking_label_source/docs/05_rigidity_and_verdict.md:54"
+     "main_problems/m34_a5_breaking_label_source/docs/13_residual_register.md:49"
     ],
     "00": [
      "main_problems/m34_a5_breaking_label_source/docs/08_scripts_manifest.md:9",
      "main_problems/m34_a5_breaking_label_source/docs/08_scripts_manifest.md:54"
-    ],
-    "176": [
-     "main_problems/m34_a5_breaking_label_source/docs/05_rigidity_and_verdict.md:49",
-     "main_problems/m34_a5_breaking_label_source/docs/05_rigidity_and_verdict.md:54",
-     "main_problems/m14_uds_assignment/README.md:38"
-    ],
-    "90": [
-     "main_problems/m34_a5_breaking_label_source/docs/05_rigidity_and_verdict.md:54",
-     "main_problems/m36_alternate_carrier_flavour_source/docs/06_T4_rigidity.md:4",
-     "main_problems/m36_alternate_carrier_flavour_source/docs/06_T4_rigidity.md:34"
     ],
     "100": [
      "main_problems/m35_stage2_pair_extension_audit/docs/26_dm_law_recheck.md:55"
@@ -494,13 +499,14 @@
      "ROOT": 1,
      "m34_a5_breaking_label_source": 4,
      "m35_stage2_pair_extension_audit": 1,
-     "m24_structural_language_layer": 8,
+     "m24_structural_language_layer": 11,
      "m22_observational_field_layer": 1,
      "m36_alternate_carrier_flavour_source": 1,
      "m1_mass_file_schema": 1,
-     "m4_mass_spectral_readout": 5,
+     "m4_mass_spectral_readout": 10,
      "m2_sync_desync_exchange": 3,
-     "m13_flavour_orthogonality": 1,
+     "m13_flavour_orthogonality": 4,
+     "m10_existence_legality": 9,
      "m14_uds_assignment": 2,
      "m16_group_selection_principle": 7,
      "m6_scale_dof_theorem": 6,
@@ -510,9 +516,23 @@
      "m21_algebra_generator": 30,
      "m27_delta_generation_trisection": 1,
      "m19_mode_index_registry": 1,
+     "m11_em_channel_operator_layer": 9,
+     "m12_cy3_flavour_operator": 4,
      "m25_m0_hadamard_zero_reconstruction": 7,
      "m17_cmb_large_scale_anomalies": 1,
      "m8_m0_fan_rederivation": 4
+    },
+    "88": {
+     "m34_a5_breaking_label_source": 2,
+     "m4_mass_spectral_readout": 13,
+     "m13_flavour_orthogonality": 5,
+     "m10_existence_legality": 7,
+     "m11_em_channel_operator_layer": 9,
+     "m12_cy3_flavour_operator": 8
+    },
+    "45": {
+     "m34_a5_breaking_label_source": 1,
+     "m3_omega_ratio_lock": 3
     },
     "60": {
      "m24_structural_language_layer": 1,
@@ -525,13 +545,6 @@
      "m24_structural_language_layer": 3,
      "m21_algebra_generator": 6
     },
-    "88": {
-     "m4_mass_spectral_readout": 3,
-     "m13_flavour_orthogonality": 1,
-     "m10_existence_legality": 1,
-     "m11_em_channel_operator_layer": 2,
-     "m12_cy3_flavour_operator": 2
-    },
     "132": {
      "m4_mass_spectral_readout": 1
     },
@@ -541,9 +554,6 @@
     },
     "90": {
      "m5_hadron_bound_state_spectrum": 2
-    },
-    "45": {
-     "m3_omega_ratio_lock": 3
     },
     "40": {
      "m3_omega_ratio_lock": 1
@@ -556,7 +566,17 @@
     "44": [
      "README.md:275",
      "main_problems/m34_a5_breaking_label_source/final_result.md:51",
-     "main_problems/m34_a5_breaking_label_source/README.md:12"
+     "main_problems/m34_a5_breaking_label_source/README.md:21"
+    ],
+    "88": [
+     "main_problems/m34_a5_breaking_label_source/docs/09_audit_report.md:358",
+     "main_problems/m34_a5_breaking_label_source/docs/09_audit_report.md:359",
+     "main_problems/m4_mass_spectral_readout/01_problem_record.md:746"
+    ],
+    "45": [
+     "main_problems/m34_a5_breaking_label_source/docs/09_audit_report.md:359",
+     "main_problems/m3_omega_ratio_lock/01_problem_record.md:399",
+     "main_problems/m3_omega_ratio_lock/docs/10_round10_omega_b_fork.md:16"
     ],
     "60": [
      "main_problems/m24_structural_language_layer/docs/30_ab3_l0_s1_verdict.md:4",
@@ -571,11 +591,6 @@
      "main_problems/m24_structural_language_layer/docs/04_l0_meta_language_result.md:39",
      "main_problems/m24_structural_language_layer/docs/04_l0_meta_language_result.md:88"
     ],
-    "88": [
-     "main_problems/m4_mass_spectral_readout/01_problem_record.md:746",
-     "main_problems/m4_mass_spectral_readout/docs/29_operator_structure.md:84",
-     "main_problems/m4_mass_spectral_readout/docs/30_prediction_envelope.md:18"
-    ],
     "132": [
      "main_problems/m4_mass_spectral_readout/docs/12_A_spectral_identity.md:38"
     ],
@@ -587,11 +602,6 @@
     "90": [
      "main_problems/m5_hadron_bound_state_spectrum/final_result.md:178",
      "main_problems/m5_hadron_bound_state_spectrum/docs/31_scale_identifiability.md:49"
-    ],
-    "45": [
-     "main_problems/m3_omega_ratio_lock/01_problem_record.md:398",
-     "main_problems/m3_omega_ratio_lock/docs/10_round10_omega_b_fork.md:16",
-     "main_problems/m3_omega_ratio_lock/docs/10_round10_omega_b_fork.md:28"
     ],
     "40": [
      "main_problems/m3_omega_ratio_lock/docs/03_round3_r3_operatorization.md:53"
@@ -611,7 +621,7 @@
      "m4_mass_spectral_readout": 6,
      "m2_sync_desync_exchange": 1,
      "m13_flavour_orthogonality": 1,
-     "m10_existence_legality": 3,
+     "m10_existence_legality": 10,
      "m14_uds_assignment": 6,
      "m6_scale_dof_theorem": 1,
      "m20_third_factor_carrier": 1,
@@ -735,12 +745,13 @@
   },
   "h11": {
    "canon": "36",
-   "n_values": 5,
+   "n_values": 6,
    "values": {
     "36": {
      "m37_bigrading_layer": 3,
      "m34_a5_breaking_label_source": 1,
-     "m24_structural_language_layer": 19,
+     "m24_structural_language_layer": 23,
+     "m39_rep_layer_functor": 1,
      "m13_flavour_orthogonality": 1,
      "m15_cross_carrier_flavour": 7,
      "m21_algebra_generator": 25,
@@ -749,6 +760,9 @@
     "8": {
      "m24_structural_language_layer": 1,
      "m15_cross_carrier_flavour": 3
+    },
+    "9": {
+     "m24_structural_language_layer": 1
     },
     "44": {
      "m24_structural_language_layer": 1
@@ -771,6 +785,9 @@
      "main_problems/m15_cross_carrier_flavour/01_problem_record.md:1091",
      "main_problems/m15_cross_carrier_flavour/docs/08_ninth_candidate_h11_minus_M.md:79"
     ],
+    "9": [
+     "main_problems/m24_structural_language_layer/01_problem_record.md:2489"
+    ],
     "44": [
      "main_problems/m24_structural_language_layer/docs/44_defect_symmetry.md:12"
     ],
@@ -789,7 +806,7 @@
     "98": {
      "m37_bigrading_layer": 3,
      "m34_a5_breaking_label_source": 1,
-     "m24_structural_language_layer": 12,
+     "m24_structural_language_layer": 14,
      "m13_flavour_orthogonality": 1,
      "m15_cross_carrier_flavour": 3,
      "m21_algebra_generator": 15,
@@ -836,7 +853,7 @@
      "ROOT": 1,
      "m18_hadron_bound_state_layer": 4,
      "m29_e8_blocked_enumeration": 2,
-     "m24_structural_language_layer": 8,
+     "m24_structural_language_layer": 11,
      "m22_observational_field_layer": 1,
      "m33_mass_channel_reestablishment": 3,
      "m1_mass_file_schema": 12,
@@ -845,10 +862,11 @@
      "m9_lepton_sector_audit": 1,
      "m2_sync_desync_exchange": 20,
      "m30_m0_scale_live_routes": 1,
-     "m13_flavour_orthogonality": 1,
+     "m13_flavour_orthogonality": 4,
+     "m10_existence_legality": 1,
      "m14_uds_assignment": 13,
      "m16_group_selection_principle": 4,
-     "m6_scale_dof_theorem": 7,
+     "m6_scale_dof_theorem": 8,
      "m15_cross_carrier_flavour": 14,
      "m3_omega_ratio_lock": 3,
      "m26_product_spectrum_mass_carrier": 2,
@@ -876,22 +894,27 @@
      "m29_e8_blocked_enumeration": 3,
      "m35_stage2_pair_extension_audit": 1,
      "m33_mass_channel_reestablishment": 1,
+     "m13_flavour_orthogonality": 4,
      "m14_uds_assignment": 18,
      "m20_third_factor_carrier": 1,
      "m15_cross_carrier_flavour": 7,
      "m26_product_spectrum_mass_carrier": 4,
      "m12_cy3_flavour_operator": 1,
+     "m25_m0_hadamard_zero_reconstruction": 4,
      "m28_wfield_selfcoupling_g4": 12
     },
     "1": {
-     "m35_stage2_pair_extension_audit": 1
+     "m35_stage2_pair_extension_audit": 1,
+     "m6_scale_dof_theorem": 2
     },
     "8": {
      "m24_structural_language_layer": 2,
+     "m39_rep_layer_functor": 1,
      "m15_cross_carrier_flavour": 1
     },
     "134": {
-     "m24_structural_language_layer": 2
+     "m24_structural_language_layer": 3,
+     "m39_rep_layer_functor": 1
     },
     "98": {
      "m24_structural_language_layer": 1
@@ -967,15 +990,18 @@
      "main_problems/m29_e8_blocked_enumeration/docs/00_freeze.md:130"
     ],
     "1": [
-     "main_problems/m35_stage2_pair_extension_audit/docs/10_forced_import_attempts.md:24"
+     "main_problems/m35_stage2_pair_extension_audit/docs/10_forced_import_attempts.md:24",
+     "main_problems/m6_scale_dof_theorem/01_problem_record.md:935",
+     "main_problems/m6_scale_dof_theorem/docs/28_handoff_round2.md:78"
     ],
     "8": [
      "main_problems/m24_structural_language_layer/SESSION_START.md:1042",
      "main_problems/m24_structural_language_layer/01_problem_record.md:2121",
-     "main_problems/m15_cross_carrier_flavour/docs/19_handoff_m14_ids_and_z3.md:74"
+     "main_problems/m39_rep_layer_functor/01_problem_record.md:25"
     ],
     "134": [
      "main_problems/m24_structural_language_layer/docs/45_2B_dof_theorem.md:14",
+     "main_problems/m24_structural_language_layer/docs/52_m39_launch_package.md:77",
      "main_problems/m24_structural_language_layer/docs/44_defect_symmetry.md:1"
     ],
     "98": [
@@ -1142,15 +1168,15 @@
     "44",
     "8",
     "16",
+    "2",
     "50",
     "10",
-    "2",
     "6",
     "45",
-    "43",
     "176",
-    "800",
+    "43",
     "90",
+    "800",
     "3",
     "10000",
     "600",
@@ -1181,11 +1207,11 @@
    "canon": "44（半維度；88 = N）",
    "values": [
     "44",
-    "2",
     "88",
+    "2",
+    "45",
     "4",
     "60",
-    "45",
     "90",
     "6",
     "132",
@@ -1222,6 +1248,7 @@
    "values": [
     "36",
     "8",
+    "9",
     "44",
     "134",
     "43"
@@ -1248,13 +1275,13 @@
     "41",
     "19",
     "8",
-    "10",
     "134",
+    "1",
+    "10",
     "27",
     "585",
     "180",
     "4",
-    "1",
     "98",
     "55",
     "43",

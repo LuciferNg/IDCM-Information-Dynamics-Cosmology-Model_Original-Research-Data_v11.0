@@ -73,6 +73,12 @@ def main():
                     rules.append("R4 Σγ=88↔環鏈")
                 if not rules or EXCL.search(ln):
                     continue
+                # ★ 正確成對守衛（2026-12-04 新增）：同一行若【兩對皆正確】，屬陳述正典而非倒置
+                #   實錄：m6 01:892「環鏈正典（N=88、Σγ=90）與 Dirichlet 鏈（N=90、Σγ=88）」被判 R3 假陽性
+                ok_ring = re.search(r"(環鏈|环链)[^；;。]{0,24}Σγ\s*=\s*90|Σγ\s*=\s*90[^；;。]{0,24}(環鏈|环链)", ln)
+                ok_diri = re.search(r"(Dirichlet)[^；;。]{0,24}Σγ\s*=\s*88|Σγ\s*=\s*88[^；;。]{0,24}(Dirichlet)", ln)
+                if ok_ring and ok_diri:
+                    continue
                 rec = rel.split("/")[1] if rel.startswith("main_problems/") else "ROOT"
                 hits.append({"file": rel, "record": rec, "line": i + 1,
                              "rules": rules, "text": ln.strip()[:170]})

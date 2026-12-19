@@ -27,12 +27,13 @@ OM_ALT = {"b": ["3/60", "1/20"], "DM": ["16/60", "4/15"], "Λ": ["41/60"]}
 NEG = re.compile(r"作廢|作废|誤|误|更正|讀作|读作|已改|補正|陷阱|倒置|非結構|不計|撤回|已廢|禁")
 UNIT = re.compile(r"(MeV|GeV|TeV|keV|eV|fm|Mpc|Gyr|K|%|s|Hz)$")
 RANGE = re.compile(r"…|至|到|\.\.")
+DECL = re.compile(r"≠\s*已註冊|非註冊|未註冊|不屬已註冊|不在註冊表")
 SKIP_DIRS = {".git", "data", "_backup", "__pycache__", "node_modules"}
 EXT = (".md", ".py", ".json", ".log")
 
 
 def scan():
-    hits = {"lambda": [], "omega": []}
+    hits = {"lambda": [], "omega": [], "declared": []}
     nfiles = 0
     for dp, dn, fn in os.walk(ROOT):
         dn[:] = [d for d in dn if d not in SKIP_DIRS]
@@ -48,6 +49,11 @@ def scan():
                 continue
             nfiles += 1
             rel = os.path.relpath(p, ROOT)
+            # ★ SELF 排除（2026-12-04 修）：原無此守衛 ⟹ 本記錄 docs/14／15／17 之 λ／Ω 表
+            #   被當成語料 ⟹ λ 1→3、Ω 0→3、verdict 由 NO_CARD_NEEDED 變 NEED_CARD（自餵）
+            if rel.startswith("main_problems/m31_record_layer_audit/"):
+                nfiles -= 1
+                continue
             for i, ln in enumerate(txt.split("\n"), 1):
                 if NEG.search(ln):
                     continue
@@ -68,8 +74,13 @@ def scan():
                     ok_set = LAM.get(tag, [])
                     canon = any(val.startswith(v) for v in ok_set)
                     if not canon:
-                        hits["lambda"].append({"file": rel, "line": i, "tag": tag, "value": val,
-                                               "text": ln.strip()[:130]})
+                        item = {"file": rel, "line": i, "tag": tag, "value": val,
+                                "text": ln.strip()[:130]}
+                        # ★ 自標非註冊者屬 collision 而非倒置（實錄 m28 docs/11:30「λ_B = 1/512 ≠ 已註冊」）
+                        if DECL.search(ln):
+                            hits["declared"].append(item)
+                        else:
+                            hits["lambda"].append(item)
                 # ---- Ω 三份額 ----
                 for m in re.finditer(r"Ω[_]?\{?(b|DM|Λ|m)\}?\s*(?:=|≈|∓|≠)\s*([0-9./]+)", ln):
                     tag, val = m.group(1), m.group(2)
@@ -85,8 +96,12 @@ def scan():
                     # 只當 val 屬「另一份額之正典值」才記倒置
                     others = {k: v for k, v in OM_ALT.items() if k != tag}
                     if any(val.startswith(v) for vs in others.values() for v in vs):
-                        hits["omega"].append({"file": rel, "line": i, "tag": tag, "value": val,
-                                              "text": ln.strip()[:130]})
+                        item = {"file": rel, "line": i, "tag": tag, "value": val,
+                                "text": ln.strip()[:130]}
+                        if DECL.search(ln):
+                            hits["declared"].append(item)
+                        else:
+                            hits["omega"].append(item)
     return nfiles, hits
 
 
@@ -100,8 +115,12 @@ def main():
         for x in h[k][:12]:
             print(f"  {x['file']}:{x['line']}  {x['tag']} = {x['value']}")
             print(f"      {x['text']}")
+    if h["declared"]:
+        print(f"\n[已自標非註冊 ⟹ collision，非倒置] {len(h['declared'])} 條")
+        for x in h["declared"][:5]:
+            print(f"  {x['file']}:{x['line']}  {x['tag']} = {x['value']}")
     verdict = "NEED_CARD" if (h["lambda"] or h["omega"]) else "NO_CARD_NEEDED"
-    print(f"\n判：λ {len(h['lambda'])}／Ω {len(h['omega'])} ⟹ {verdict}")
+    print(f"\n判：λ 未解 {len(h['lambda'])}／Ω 未解 {len(h['omega'])}／已自標 {len(h['declared'])} ⟹ {verdict}")
     json.dump({"files": nfiles, "hits": h, "verdict": verdict},
               open(os.path.join(HERE, "data", "32_family3_scan.json"), "w", encoding="utf-8"),
               ensure_ascii=False, indent=1)

@@ -3,14 +3,10 @@
 > 用途：各記錄可據此一次過 patch。判定式見 `docs/06 §十七`（S12）與 `docs/01 §九`（S5）。
 > 「未標」= 該行 ±2 行內無 作廢／舊／曾／前言／否證 等標記。
 
-## m28_wfield_selfcoupling_g4（37 行）
+## m28_wfield_selfcoupling_g4（40 行）
 
-### token `10.0629631`（37 行）
+### token `10.0629631`（27 行）
 
-- `main_problems/m28_wfield_selfcoupling_g4/final_result.md:59` — 與 g₄ = 16/41 並用之自洽值：m_h = 4M₀/√123 = 10.0629631 MeV（λ = 2/123 反解自洽）
-- `main_problems/m28_wfield_selfcoupling_g4/SESSION_START.md:123` — 裁定：與 g₄ = 16/41 自洽之值 = 4M₀/√123 = 10.0629631339748326 MeV（λ = m²/(8⟨φ⟩²) 反解）
-- `main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md:144` — 3. 與 g₄ = 16/41 自洽之 λ 反解：λ = m²/(8⟨φ⟩²) ⟹ m_h = 4M₀/√123 = 10.0629631339748326 MeV
-- `main_problems/m28_wfield_selfcoupling_g4/README.md:26` — 未裁定、無獨立推導）；與 `g₄ = 16/41` 自洽之值為 `m_h = 4M₀/√123 = 10.0629631 MeV`（λ_C = 2/123 反解）。
 - `main_problems/m28_wfield_selfcoupling_g4/data/02_amplitude_sigma.json:14` — "mh_MeV": "10.06296313397483",
 - `main_problems/m28_wfield_selfcoupling_g4/data/13_residual_adjudication.json:24` — "m_h_MeV": "10.06296313",
 - `main_problems/m28_wfield_selfcoupling_g4/data/13_residual_adjudication.json:32` — "canonical": "C: m_h = 4M0/sqrt(123) = 10.0629631 MeV",
@@ -38,12 +34,25 @@
 - `main_problems/m28_wfield_selfcoupling_g4/data/l2_independent_verify.json:111` — "float": 10.062963133974833,
 - `main_problems/m28_wfield_selfcoupling_g4/data/l2_independent_verify.json:112` — "str": "10.06296313397483263212823"
 - `main_problems/m28_wfield_selfcoupling_g4/data/run_00_repro_gate.log:39` — ✅ m_h[C] = √8·a = 4M₀/√123 = 10.0629631340 MeV                 10.062963133975 MeV
-- `main_problems/m28_wfield_selfcoupling_g4/docs/01_conventions_and_layer_ledger.md:64` — | **C**（本 M 採用） | 4M₀/√123 = 10.0629631 MeV | **2/123** | ✅ | ✅ 三重結構：μ² = Σγ_even−Σγ_odd（譜恆等）；⟨W⟩² = Ω_ΛΣγ（能量預算）；且 O204 U3 給機制 `λ = μ²/E_J`（徑向質量² ÷ 相位剛度，E_J = 2⟨W⟩² = 123
-- `main_problems/m28_wfield_selfcoupling_g4/docs/01_conventions_and_layer_ledger.md:72` — **裁定（R1）**：採用包 C —— `m_h = 4M₀/√123 = 10.0629631339748326 MeV`。
-- `main_problems/m28_wfield_selfcoupling_g4/docs/05_audit_verify.md:26` — anchor 值：M_thr = 64/41、g₄ = 16/41、m_h = 10.0629631 MeV、a·m_h = −2/(41π)
-- `main_problems/m28_wfield_selfcoupling_g4/docs/05_audit_verify.md:131` — > 量化：m_h 由 13.9505 → 10.0629631（−27.9%）；σ ∝ m_h⁻² ⟹ 全部絕對截面升 1.9219×；
-- `main_problems/m28_wfield_selfcoupling_g4/docs/11_residual_adjudication.md:16` — m_h = 2√(μ²)·a = 4M₀/√123 = 10.0629631 MeV
-- `main_problems/m28_wfield_selfcoupling_g4/docs/09_string_tension.md:14` — core：ξ = ħc/m_h = 197.3269804/10.0629631 = 19.609232 fm = 1.96092e−12 cm
+
+### token `93.510314`（10 行）
+
+- `main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md:358` — ln(L_ring/ξ) = 93.510314｜L = 1 Mpc ⟹ 85.649004（差 9.179%）⟹ log 非結構
+- `main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md:418` — P13 ln(L/ξ) 85.649004–93.510314（變 9.179%）⟹ 無結構值 ⟹ P13 ✅（記錄性）
+- `main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md:480` — Gμ 3.0685e−39 → 1.9287e−37｜ln(L_ring/ξ) 93.510314 → 95.569832
+- `main_problems/m28_wfield_selfcoupling_g4/data/13_residual_adjudication.json:61` — "93.510314"
+- `main_problems/m28_wfield_selfcoupling_g4/data/l3_doc_crosscheck.json:402` — "C.09_string_tensio.93.510314": {
+- `main_problems/m28_wfield_selfcoupling_g4/data/run_11_string_tension.log:13` — ✅ B2 ln(L_ring/ξ) = 93.510314（L_ring/ξ = 4.0833177e+40）          log 只依 IR 選擇
+- `main_problems/m28_wfield_selfcoupling_g4/data/run_l3.log:109` — [PASS] C.09_string_tensio.93.510314  |  L2 93.5103 ↔ 文檔 93.5103（rel 5.0e-09）
+- `main_problems/m28_wfield_selfcoupling_g4/data/run_13_residual_adjudication.log:35` — ✅ P13-1 log 範圍 85.649004–93.510314（變 9.179%）⟹ 無結構值               IR 依賴
+- `main_problems/m28_wfield_selfcoupling_g4/docs/12_layer_correction.md:56` — | ln(L_ring/ξ) | 93.510314 | **95.569832** | — |
+- `main_problems/m28_wfield_selfcoupling_g4/docs/11_residual_adjudication.md:77` — ln(L/ξ) 範圍 85.649004（1 Mpc）– 93.510314（L_ring），變 9.179%
+
+### token `10.0629631339748326`（3 行）
+
+- `main_problems/m28_wfield_selfcoupling_g4/data/l3_doc_crosscheck.json:218` — "C.SESSION_START.md.10.0629631339748326 MeV": {
+- `main_problems/m28_wfield_selfcoupling_g4/data/run_l3.log:63` — [PASS] C.SESSION_START.md.10.0629631339748326 MeV  |  L2 10.063 ↔ 文檔 10.063（rel 0.0e+00）
+- `main_problems/m28_wfield_selfcoupling_g4/data/l2_independent_verify.json:112` — "str": "10.06296313397483263212823"
 
 ## m2_sync_desync_exchange（18 行）
 
@@ -119,22 +128,15 @@
 
 - `main_problems/m7_hadron_model_basis/data/36_m2_structure_verify.json:99` — "m2_dev": 585.609229546,
 
-## m22_observational_field_layer（5 行）
-
-### token `10.0629631`（3 行）
-
-- `main_problems/m22_observational_field_layer/data/27_t3_final.json:48` — "m_h_MeV": "10.062963134",
-- `main_problems/m22_observational_field_layer/data/27_t3_final.log:13` — m_h = 10.06296313 MeV｜ξ = 19.60923217 fm｜2πM₀² = 4891.215081 MeV²
-- `main_problems/m22_observational_field_layer/docs/25_t3_final.md:13` — | `03:03:43` | **M28** | 終局更新：唯一自洽層 = C（m_h = 4M₀/√123 = 10.0629631；⟨W⟩² = 61.5；λ = 2/123）；**g₄ = 24λ = 16/41 ≡ Ω_DM/Ω_Λ（恆等）**；Ω_Λ 兩值角色分離（預算必用 41/60 ⟹ 61.5 EXACT；代數 4/(φ⁴
+## m22_observational_field_layer（2 行）
 
 ### token `93.510317`（2 行）
 
-- `main_problems/m22_observational_field_layer/data/27_t3_final.log:14` — ln(L_ring/ξ) = 93.510317｜ln(1Mpc/ξ) = 83.3464192｜μ 變 10.8693%
-- `main_problems/m22_observational_field_layer/docs/25_t3_final.md:54` — 對數因子：ln(L_ring/ξ) = 93.510317（L_ring = 8.0071e41 fm）
+- `main_problems/m22_observational_field_layer/docs/25_t3_final.md:58` — 對數因子：ln(L_ring/ξ) = 93.510317（L_ring = 8.0071e41 fm）
+- `main_problems/m22_observational_field_layer/docs/25_t3_final.md:169` — | `ln(L_ring/ξ)` | `93.510317` | `95.569832` | 改 |
 
-## m35_stage2_pair_extension_audit（2 行）
+## m35_stage2_pair_extension_audit（1 行）
 
-### token `10.0629631`（2 行）
+### token `10.0629631`（1 行）
 
 - `main_problems/m35_stage2_pair_extension_audit/data/18_wall_tension_recompute.json:7` — "m_h_MeV": "10.06296313"
-- `main_problems/m35_stage2_pair_extension_audit/docs/11_attack_routes.md:13` — | 散射／標度 | **M28-R1 `m_δW=13.9505` 層級**（O37 `κ_lat=B⁻²`，超臨界 13.73×，未裁定；自洽值 `m_h=4M₀/√123=10.0629631`） | 同上；`√123/8 = 1.3863 ≠ 1` ⟹ 不同位勢 | 🟡 未裁（標度層） |

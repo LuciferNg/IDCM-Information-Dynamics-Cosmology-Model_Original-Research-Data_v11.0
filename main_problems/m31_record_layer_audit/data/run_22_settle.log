@@ -1,0 +1,90 @@
+================================================================================
+M31 S20 — 註冊表驅動之賦值檢查（14 符號）
+================================================================================
+掃描檔 = 3864
+
+符號                canon   alt  altcond  refuted  FORBID   unk
+N                     0     0        0        0       0     0
+N_d                 397    16        0       45       4     5
+Sigma_gamma         455   137        3        8       0     0
+Sigma_gamma_odd      23     2        0        0       0     0
+gamma_max            97     1        0        0       0     8
+h11                 131     0        0        0       2     1
+h21                  80     0        0        0       0     0
+N_gen               161     7        0        0       0     6
+N_q                  37     5        2        0       0     0
+L9                    4     0        0        0       0     0
+L7                    3     0        0        0       0     0
+E_6                   5     0        0        3       3     0
+E_7                   3     0        0        0       0     0
+m_h                  11     0        0        5       4    19
+λ_C                  14     0        0        0       0     0
+λ_B                   0     0        0        0       0     0
+Ω_b                  72     6        1       10       0     4
+Ω_DM                  3     2        0        0       0     0
+Ω_Λ                  50     5        0        1       0     6
+
+合計：forbidden 13｜unknown 49｜已覆蓋引述 54（正名／讀作／歷史記載語境）
+
+[gamma_max / unknown] 8 例：
+   main_problems/m37_bigrading_layer/docs/12_prereg_round4.md:12  3.998725651313983  γ_max = 3.998725651313983、Σγ = 88、0/44 落偶譜
+   main_problems/m41_noncommuting_span_layer/docs/12_handoff_adjudication.md:87  3.998726  M40 之 ℤ₂ = 176 模之偶／奇扇區（偶扇區 γ_max = 4.000000、Σγ = 90；奇扇區 γ_max = 3.998726、Σγ = 88）
+   main_problems/m41_noncommuting_span_layer/docs/16_176_r7_reading.md:13  3.998725651313983  奇扇區 span = 3,137.858339080863｜γ_max = 3.998725651313983｜Σγ = 176
+   main_problems/m40_relation_lattice_layer/final_result.md:27  3.918985947  **迴路方面（R13）**：固定 88 站下 `b₁` ↑ ⟹ 相異模數 `44/k`（實測任何 `b₁ ≥ 2` 之分解都嚴格少於 44：雙／三迴路上限 43、四迴路 42）；奇長迴路令 `γ_max = 3.9189
+
+[N_d / forbidden] 40 例：
+   main_problems/m34_a5_breaking_label_source/docs/09_audit_report.md:358  88  M31 報：m34 有 `N_d = 88` 1 處（全庫 17 次／7 記錄之一）。
+   main_problems/m34_a5_breaking_label_source/docs/09_audit_report.md:359  88  實核：**1 處**＝`scripts/04_rigidity.py:15` docstring「N = 90（N_d = 45）、N = 176（N_d = 88）」。
+   main_problems/m4_mass_spectral_readout/01_problem_record.md:571  88  **判別力檢定**：12 個結構形式（係數只由 `B=4`、`N_q=3`、`N_d=88`、`N_gen=3` 構成）中 **7 個通過 χ²<3**
+   main_problems/m4_mass_spectral_readout/01_problem_record.md:746  88  - `l2_independent_verify.py`：**零 L1 import、零 docs 讀**，由原始輸入（FLAG24／PDG／O257 R7／`N_d=88`／`L9=76`）重推 33 項；其中譜代數由
+
+[N_d / unknown] 5 例：
+   main_problems/m4_mass_spectral_readout/docs/15_exponent8.md:12  244.2372173  上游：docs/10 §四（M_EW = M_Pl γ₁⁸ N_d = 244.2372173 GeV vs v_SM 246.2196 ⟹ dev 0.8051%；
+   main_problems/m4_mass_spectral_readout/scripts/15_exponent8.py:3  244.2372173  上游：docs/10 §四（M_EW = M_Pl γ₁⁸ N_d = 244.2372173 GeV vs v_SM 246.2196 ⟹ dev 0.8051%；
+   main_problems/m61_three_ledger_unification/01_problem_record.md:422  43  N_d = 43／45 ⟹ 三路同值集 = ∅（E(4) = 40.982143／41.015625）
+   main_problems/m61_three_ledger_unification/scripts/07_r4_b_source.py:186  41  "|A₂| slip 測試：14（N_d=41）⟹ E=%.4f vs H=%d（不等）；15 ⟹ E=%s = H=%d（相等）；"
+
+[m_h / forbidden] 4 例：
+   main_problems/m35_stage2_pair_extension_audit/docs/12_round1_r1_r2_r3.md:93  13.9505  本檔真值表列 `v = 2M₀ ⟹ m_h = 10.0630`、`v = √123/4 M₀ ⟹ m_h = 13.9505`，屬**層 C／O37 之歷史公約**。
+   main_problems/m35_stage2_pair_extension_audit/scripts/28_apply_notes.py:109  13.9505  本檔真值表列 `v = 2M₀ ⟹ m_h = 10.0630`、`v = √123/4 M₀ ⟹ m_h = 13.9505`，屬**層 C／O37 之歷史公約**。
+   main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md:447  10.0629631  → M35：層 A/B 排除 ＋ 層 C 鎖定（m_h = 10.0629631、σ = 0.2404452 M₀³ 不變）
+   main_problems/m28_wfield_selfcoupling_g4/README.md:10  10.0629631  > 註：`data/*.json` 內含 27 條層 C 時期之執行紀錄（m_h = 10.0629631），屬歷史輸出不可重寫；
+
+[m_h / unknown] 20 例：
+   main_problems/m35_stage2_pair_extension_audit/docs/12_round1_r1_r2_r3.md:93  10.0630  本檔真值表列 `v = 2M₀ ⟹ m_h = 10.0630`、`v = √123/4 M₀ ⟹ m_h = 13.9505`，屬**層 C／O37 之歷史公約**。
+   main_problems/m35_stage2_pair_extension_audit/scripts/28_apply_notes.py:109  10.0630  本檔真值表列 `v = 2M₀ ⟹ m_h = 10.0630`、`v = √123/4 M₀ ⟹ m_h = 13.9505`，屬**層 C／O37 之歷史公約**。
+   main_problems/m14_uds_assignment/docs/49_final_push.md:1998  125.25  λ_SM = 0.12907（v_SM = 246.2196 GeV、m_h = 125.25 GeV）
+   main_problems/m14_uds_assignment/scripts/oneoff/probes_m14/probe_s2_lambda_trap.py:22  125.25  LAM_OBS = mp.mpf("0.12907")      # SM Higgs quartic λ = m_h²/(2v²)（v=246.2196 GeV, m_h=125.25）
+
+[h11 / forbidden] 2 例：
+   main_problems/m24_structural_language_layer/scripts/02_l1_hodge_functor.py:193  59  ck("F2-b  除子數 = Σ_非單位元素 1 = |G| − 1 = 59（恆等）⟹ F2 給 h11 = 59 ≠ 36",
+   main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/02_l1_hodge_functor.py:188  59  ck("F2-b  除子數 = Σ_非單位元素 1 = |G| − 1 = 59（恆等）⟹ F2 給 h11 = 59 ≠ 36",
+
+[h11 / unknown] 1 例：
+   main_problems/m24_structural_language_layer/docs/17_audit_report.md:119  43  `h11 = 43` 是否任何已註冊量？（未查；若無，屬新數字，須另案）
+
+[E_6 / forbidden] 4 例：
+   main_problems/m14_uds_assignment/01_problem_record.md:137  −546.319250994  | 38 | `docs/51`＋GPU 7 模態 kernel | **E_6 閉合** | 7 模通道 `V^{5→7}`／`V^{7→5}` 建立；kernel 單態 40/40（6e−8）；`E_6 = −546
+   main_problems/m14_uds_assignment/README.md:524  −546.319250994  > - **結果（n=1）**：`E_6 = −546.319250994`（5 模截斷為 `−545.054173272`）⟹ **7 模貢獻 = −1.2650777（0.232%）**。
+   main_problems/m14_uds_assignment/docs/52_e7_full_cpu_chain.md:90  −546.319250994  `docs/51` 之 `E_6 = −546.319250994` 來自 GPU `V^{7→5}` 通道。全 CPU 重建後分解：
+   main_problems/m14_uds_assignment/scripts/l3_doc_crosscheck.py:254  −546.319250994  {"doc": "docs/51_precise_vertex_e6.md", "key": "pv_E6", "label": "E_6 = −546.319250994",
+
+[Ω_b / unknown] 6 例：
+   main_problems/m56_cross_version_gap_ledger/01_problem_record.md:247  19/450  GN-E  O14 之 Ω_b = 19/450 ⟺ Ω_b/Ω_m = 2/15，已由 O168 正典 3/19 排除（−14.47σ）
+   main_problems/m3_omega_ratio_lock/docs/27_round27_r9_three_layer.md:33  3  即：`Ω_m = 19` 係純平方（`1+9+9`）；`Ω_dm = 16`／`Ω_b = 3` 之 16:3 分割**跨層**（平方層 + 維度／特徵標層），唔可能係同一層嘅分割。
+   main_problems/m8_m0_fan_rederivation/docs/28_inbound_2026_12_20.md:33  1/45  | `docs/08_r7prime_power_audit_selfcorrection.md:24` | `Ω_b = 1/45` | `Ω_b = 3/60 = 1/20`；`1/45 = C_energy = μ
+   main_problems/m8_m0_fan_rederivation/docs/28_inbound_2026_12_20.md:34  1/45  | `docs/05_r3prime_r4prime_audit.md:31` | `Ω_b = 1/45` | 同上 |
+
+[N_gen / unknown] 6 例：
+   main_problems/m15_cross_carrier_flavour/docs/10_tenth_candidate_downgrade.md:45  2.95837208  實算：r = 0.1888076409 ⟹ B = 3.95837208 ⟹ N_gen = 2.95837208
+   main_problems/m15_cross_carrier_flavour/docs/10_tenth_candidate_downgrade.md:49  2.958  ⟹ 回代**恆等**（依構造必然）⟹ 「`N_gen = 2.958 ± 0.185`」不含任何獨立於輸入之信息；
+   main_problems/m15_cross_carrier_flavour/docs/09_tenth_candidate_ngen_equals_B_minus_1.md:53  2.95837  r = 0.1888076409 ± 0.005841  ⟹  B = 3.95837 ± 0.18517  ⟹  N_gen = 2.95837 ± 0.18517
+   main_problems/m15_cross_carrier_flavour/docs/09_tenth_candidate_ngen_equals_B_minus_1.md:89  2.958  | H2／§3b：整數唯一性 | ✅ | 實測 `N_gen = 2.958 ± 0.185` ⟹ 唯一整數 3；k=2 −5.2σ、k=4 +5.6σ |
+
+[Ω_Λ / unknown] 6 例：
+   main_problems/m3_omega_ratio_lock/scripts/27_round27_r9_three_layer.py:79  41  print("  ① Ω_Λ=41、Ω_m=19、Ω_dm=16 皆為層 A（A₅ 平方）之互斥子集和 —— 但 16 ⊂ 41。")
+   main_problems/m61_three_ledger_unification/01_problem_record.md:222  42/60  判準 A（純不變性）    Λ = 1+16+25 = 42 ⟹ Ω_Λ = 42/60 = 0.700000（主裁 41/60 分歧 1/60）
+   main_problems/m61_three_ledger_unification/01_problem_record.md:224  0.6889  次裁（只報告）Planck 2018 Ω_Λ = 0.6889 ± 0.0056 ⟹ z(A) = +1.98σ、z(B) = −0.99σ（與主裁同向）
+   main_problems/m61_three_ledger_unification/docs/06_r2_prereg.md:38  42/60  H_A（判準 A）：Λ 維度 = 1 + 16 + 25 = **42**  ⟹ Ω_Λ = 42/60 = 0.700000
+
+written: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m31_record_layer_audit/data/22_s20_registry_check.json

@@ -10,18 +10,19 @@
 
 - 目的：S2 §二十四 措辭附註（⊕ 讀法＋Σγ 鏈名）
 - 模式：`before`；anchor ×1
-- 行數：2401 → 2413（插入 12 行，刪除 0）
-- sha256 before：`f3fb185d330b6f4b56a1d5960e4b018be46e94d2ad9ea57ec70d9027acb1b939`
-- sha256 after ：`aeae5eb18e6354846681433947a7f9c0328ce729b1ea34c6d31be304cd69e758`
+- 行數：2605 → 2617（插入 12 行，刪除 0）
+- sha256 before：`1ae44f02492ab19f94faeef2345b340624b1e7fb7e5965ad7d6c9f492816a8e3`
+- sha256 after ：`85d455a3977f45fd3fe5ff20e590435cd311a4d21e232a5fa50d457d8d7af75e`
 - 檢定：opcodes 只含 equal／insert = PASS；反向還原 = PASS
 
 ```diff
 --- a/main_problems/m14_uds_assignment/docs/49_final_push.md
 +++ b/main_problems/m14_uds_assignment/docs/49_final_push.md
-@@ -1220,6 +1220,18 @@
- ```
- data/mrB_w3struct.log（88 簽名、mod 90 分佈、結構計數 c1/c2/c3）｜探針 probe_w3struct.py
- ```
+@@ -1232,6 +1232,18 @@
+   v11 正典 **/88 環鏈** Σγ = 90（k = 1..44、4sin²(kπ/88)）。兩值皆精確（M31 `scripts/02` D1／D2；
+   本記錄重算見 `data/xcheck_corrections.json`：Σγ(/88) = 90.0、Σγ(/90) = 88.0）。
+   同值 88 另有 **/88 半整數扇區** 實現（M31 D3）⟹ 「Σγ 之數值」本身不辨約定，引用必連鏈名。
++- **結構身份不變**：`88 = 2·N_d` ✅（結論不動；本附註只限措辭與加註鏈名）。
 +
 +### 24.5 附註（append-only；M31 記錄層審計 2026-11-28）
 +
@@ -33,26 +34,25 @@
 +- **Σγ = 88 之鏈屬**：本節「兩者數值相等（Σγ = 88）」之 Σγ = 88 屬 **Dirichlet /90 鏈**（n = 1..44、4sin²(nπ/90)）；
 +  v11 正典 **/88 環鏈** Σγ = 90（k = 1..44、4sin²(kπ/88)）。兩值皆精確（M31 `scripts/02` D1／D2）。
 +  同值 88 另有 **/88 半整數扇區** 實現（D3）⟹ 「Σγ 之數值」本身不辨約定，引用必連鏈名。
-+- **結構身份不變**：`88 = 2·N_d` ✅（結論不動；本附註只限措辭與加註鏈名）。
+ - **結構身份不變**：`88 = 2·N_d` ✅（結論不動；本附註只限措辭與加註鏈名）。
  
  ## §二十五 ★ 四腿 W 之完整分類：全部只 16 個遮罩（65,536 中）＋ |w| ≤ 3 之結構理由（2026-11-26）
- 
 ```
 
 ## D2 — `main_problems/m14_uds_assignment/docs/49_final_push.md`
 
 - 目的：S1 層級標註 ＋ S3 三層 λ ＋ S4 記法約定（§五十）
 - 模式：`append`
-- 行數：2401 → 2441（插入 40 行，刪除 0）
-- sha256 before：`f3fb185d330b6f4b56a1d5960e4b018be46e94d2ad9ea57ec70d9027acb1b939`
-- sha256 after ：`ef484ffebc8a16ed23d7076b1f8ad0982e54d02ed57c05bd9f857e13dfc4b544`
+- 行數：2605 → 2645（插入 40 行，刪除 0）
+- sha256 before：`1ae44f02492ab19f94faeef2345b340624b1e7fb7e5965ad7d6c9f492816a8e3`
+- sha256 after ：`7ffa01276c03e551c2c060e5c48563c973fdbc9865c1565d5da50da74a31cc81`
 - 檢定：opcodes 只含 equal／insert = PASS；反向還原 = PASS
 
 ```diff
 --- a/main_problems/m14_uds_assignment/docs/49_final_push.md
 +++ b/main_problems/m14_uds_assignment/docs/49_final_push.md
-@@ -2400,3 +2400,43 @@
- data/op_dual_chain_nogo.json｜探針 probe_op_dual_chain_nogo.py
+@@ -2604,3 +2604,43 @@
+ ⟹ 已 handoff M31（不代其裁決）
  ```
  
 +---
@@ -101,16 +101,16 @@
 
 - 目的：S1 R12 列層級誤標 ＋ S4 820.035 鏈名
 - 模式：`append`
-- 行數：420 → 430（插入 10 行，刪除 0）
-- sha256 before：`f8effce35fbfb7d382c1b14da42d6244ac205111a62a06ea4dc8619a1351e767`
-- sha256 after ：`2872a3e189fae8066c32792c3d3f72f50320f340b096c35a57fe081aa37be089`
+- 行數：476 → 486（插入 10 行，刪除 0）
+- sha256 before：`defca16eecfa43cf3f72d9b115c2004010f9ed94287f46bcb3b54b15c5242d8c`
+- sha256 after ：`1b696c765a7cd05d3c65b6710cbc8b880b96baa590084ce019411c7c2a3e587f`
 - 檢定：opcodes 只含 equal／insert = PASS；反向還原 = PASS
 
 ```diff
 --- a/main_problems/m14_uds_assignment/docs/57_residual_and_physics_application.md
 +++ b/main_problems/m14_uds_assignment/docs/57_residual_and_physics_application.md
-@@ -419,3 +419,13 @@
- M14 本記錄封定後，上述路線全部轉交對應 M；M14 內不再攻
+@@ -475,3 +475,13 @@
+ R11 未開（擴通道）｜R14 ✅ 已答（M32：dim 欄錯，真 dim 20）｜★R15 🟡 檔層除數加註（新）
  ```
  
 +---
@@ -129,16 +129,16 @@
 
 - 目的：S4 820.035 鏈名（判詞表）
 - 模式：`append`
-- 行數：454 → 462（插入 8 行，刪除 0）
-- sha256 before：`a7e8f8b479530da5dcc7a84056a45f13ac56e24a7367bfc7d7bf3081e1518779`
-- sha256 after ：`a4799a16a052631d74802662c1768c6f6fabd4bf4e30eba9d1635afd462e468c`
+- 行數：484 → 492（插入 8 行，刪除 0）
+- sha256 before：`7c21081f378186583c4fe303da9d44479ded90c4916cc89a792e2de07442f3bb`
+- sha256 after ：`9ef1c6b56f7fad4ad7dce6b8ab923ce97a0790472eac207cd34c08fe00ae8eb7`
 - 檢定：opcodes 只含 equal／insert = PASS；反向還原 = PASS
 
 ```diff
 --- a/main_problems/m14_uds_assignment/final_result.md
 +++ b/main_problems/m14_uds_assignment/final_result.md
-@@ -453,3 +453,11 @@
- 八個下游 M 已開檔註冊（M26–M33）；路線定義處 = docs/57 §十三
+@@ -483,3 +483,11 @@
+             ⟹ 本記錄措辭由「用錯尺」改為「𝒜 不足以供值」；結論更強
  ```
  
 +---
@@ -155,16 +155,16 @@
 
 - 目的：S4 820.035 鏈名（M26 歸屬審計引用）
 - 模式：`append`
-- 行數：278 → 285（插入 7 行，刪除 0）
-- sha256 before：`210c6d7c15693ba9ee5d9dc725003b09c1f92ab78a6246bc3bb5420337babe42`
-- sha256 after ：`6e96c5753e1b9235f870e0cfc41b5a152d00fec700084c0ce6ad87135e30ee69`
+- 行數：360 → 367（插入 7 行，刪除 0）
+- sha256 before：`127355a1bfc24ba2dfcbd00bb413934355da3f59c73cd5e57dfdc24c27132628`
+- sha256 after ：`aa2f64ade4204ca9b53442cd7e465567fccb62fbf8572e8eec06966c00e69ab3`
 - 檢定：opcodes 只含 equal／insert = PASS；反向還原 = PASS
 
 ```diff
 --- a/main_problems/m26_product_spectrum_mass_carrier/01_problem_record.md
 +++ b/main_problems/m26_product_spectrum_mass_carrier/01_problem_record.md
-@@ -277,3 +277,10 @@
- 權威檔：docs/09_audit_round.md
+@@ -359,3 +359,10 @@
+ M14 OB4 域判：M26 域內已死（無指派律），標度部分屬 M30；已發還（不重開本 M）
  ```
  
 +---
@@ -180,16 +180,16 @@
 
 - 目的：S4 半整數扇區 ＋ S3 16/41 雙對象 ＋ λ_B/Ω_Λ 標籤
 - 模式：`append`
-- 行數：457 → 468（插入 11 行，刪除 0）
-- sha256 before：`6daacff77fdd0d9ea509665661f5a165bd7cf6b3eba22c998b2583a0e4aabeab`
-- sha256 after ：`1c29cb3d42b98511788052f83ebb24bf13e354f17fcfa32a57103c8891f5343c`
+- 行數：708 → 719（插入 11 行，刪除 0）
+- sha256 before：`b0456810b47f0fc7a479bbc344b021e9098bd43120957ba6ed4de7984e6fbffa`
+- sha256 after ：`f4ffd951379314bcadb2eae654136fe409f24add45307e992d5001aaeac51acd`
 - 檢定：opcodes 只含 equal／insert = PASS；反向還原 = PASS
 
 ```diff
 --- a/main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md
 +++ b/main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md
-@@ -456,3 +456,14 @@
- 殘留：P6 🔴 外部（v10.0 版本閘）｜P12 🔴 外部擱置（M₀ 缺口）
+@@ -707,3 +707,14 @@
+ 重開條件：SESSION_START §18.3（R1–R5）；未命中不開新輪
  ```
  
 +---
@@ -209,16 +209,16 @@
 
 - 目的：S4 半整數扇區 ＋ S3 λ 恆等標籤
 - 模式：`append`
-- 行數：209 → 217（插入 8 行，刪除 0）
-- sha256 before：`8fb707fe0ba41e979245762e49034f8b1a1b8214b5e192a4a4a683512b9c6437`
-- sha256 after ：`a1ff200fd1492376ac71cd26b87b919c9bbe0fd30c22888e3316458e98fb98e7`
+- 行數：352 → 360（插入 8 行，刪除 0）
+- sha256 before：`86ad1fc308360de3ef8b3ed83b6642cd60ca229042eab158fa77358d7eee03c6`
+- sha256 after ：`6c0ba51eb90b3ac3c98d870b2481123fd4a0c534b678e65a151b6d076d9bc835`
 - 檢定：opcodes 只含 equal／insert = PASS；反向還原 = PASS
 
 ```diff
 --- a/main_problems/m28_wfield_selfcoupling_g4/SESSION_START.md
 +++ b/main_problems/m28_wfield_selfcoupling_g4/SESSION_START.md
-@@ -208,3 +208,11 @@
- 狀態不變：partial（T1 ✅／T2 🔴／T3 ✅）
+@@ -351,3 +351,11 @@
+ 重開條件：§18.3 R1–R5 不變
  ```
  
 +---
@@ -235,16 +235,16 @@
 
 - 目的：S4b 約定標註總表（/90 ↔ /88；回應 M27 handoff）
 - 模式：`append`
-- 行數：2401 → 2437（插入 36 行，刪除 0）
-- sha256 before：`f3fb185d330b6f4b56a1d5960e4b018be46e94d2ad9ea57ec70d9027acb1b939`
-- sha256 after ：`4a07ffb5498e4e50b13e6809af58b1c1e3a49c73affaa3b529bff18d3bf3c593`
+- 行數：2605 → 2641（插入 36 行，刪除 0）
+- sha256 before：`1ae44f02492ab19f94faeef2345b340624b1e7fb7e5965ad7d6c9f492816a8e3`
+- sha256 after ：`c1a0b3c3f3e818b33b3c9b867430cd799a9a1d206fd38803b4e6bed0a91715d9`
 - 檢定：opcodes 只含 equal／insert = PASS；反向還原 = PASS
 
 ```diff
 --- a/main_problems/m14_uds_assignment/docs/49_final_push.md
 +++ b/main_problems/m14_uds_assignment/docs/49_final_push.md
-@@ -2400,3 +2400,39 @@
- data/op_dual_chain_nogo.json｜探針 probe_op_dual_chain_nogo.py
+@@ -2604,3 +2604,39 @@
+ ⟹ 已 handoff M31（不代其裁決）
  ```
  
 +---

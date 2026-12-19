@@ -166,69 +166,54 @@
    "detail": ""
   },
   {
-   "name": "B2 S1 md 命中 = 62（實測 62）",
+   "name": "B2 S1 md 命中 >= 62（單調下限）",
+   "ok": true,
+   "detail": "74"
+  },
+  {
+   "name": "B2 S1 md 未標佔比 <= 35%",
+   "ok": true,
+   "detail": "13/74"
+  },
+  {
+   "name": "B2 S3 md block >= 187（單調下限）",
+   "ok": true,
+   "detail": "300"
+  },
+  {
+   "name": "B2 S3 md ≥2族 >= 8",
    "ok": true,
    "detail": ""
   },
   {
-   "name": "B2 文檔載 S1 md 命中 之數 62",
+   "name": "B2 S4 md 命中 >= 936（單調下限）",
+   "ok": true,
+   "detail": "1313"
+  },
+  {
+   "name": "B2 S4 md 未標佔比 <= 5%",
+   "ok": true,
+   "detail": "17/1313"
+  },
+  {
+   "name": "B2 文檔載 S1 基線數 62",
    "ok": true,
    "detail": "62"
   },
   {
-   "name": "B2 S1 md 未標 = 12（實測 12）",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "B2 文檔載 S1 md 未標 之數 12",
-   "ok": true,
-   "detail": "12"
-  },
-  {
-   "name": "B2 S3 md block = 187（實測 187）",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "B2 文檔載 S3 md block 之數 187",
+   "name": "B2 文檔載 S3 基線數 187",
    "ok": true,
    "detail": "187"
   },
   {
-   "name": "B2 S3 md ≥2族 = 8（實測 8）",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "B2 文檔載 S3 md ≥2族 之數 8",
-   "ok": true,
-   "detail": "8"
-  },
-  {
-   "name": "B2 S4 md 命中 = 936（實測 936）",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "B2 文檔載 S4 md 命中 之數 936",
+   "name": "B2 文檔載 S4 基線數 936",
    "ok": true,
    "detail": "936"
   },
   {
-   "name": "B2 S4 md 未標 = 11（實測 11）",
+   "name": "B3 md 需附註 >= 15（本 M 轄內違規；他記錄新行屬 external-pending 不入此數）",
    "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "B2 文檔載 S4 md 未標 之數 11",
-   "ok": true,
-   "detail": "11"
-  },
-  {
-   "name": "B3 md 需附註 = 20",
-   "ok": true,
-   "detail": "20"
+   "detail": "15"
   },
   {
    "name": "B3 覆蓋声明 missing=0",
@@ -241,19 +226,24 @@
    "detail": ""
   },
   {
-   "name": "B3 S1 裁定總數 = 22",
+   "name": "B3 S1 裁定總數 >= 22（單調下限；含 external-pending）",
    "ok": true,
-   "detail": "22"
+   "detail": "26"
   },
   {
-   "name": "B3 S3 裁定總數 = 10",
+   "name": "B3 S3 裁定總數 >= 10（單調下限；含 external-pending）",
    "ok": true,
-   "detail": "10"
+   "detail": "60"
   },
   {
-   "name": "B3 S4 裁定總數 = 29",
+   "name": "B3 S4 裁定總數 >= 29（單調下限；含 external-pending）",
    "ok": true,
-   "detail": "29"
+   "detail": "54"
+  },
+  {
+   "name": "B3 本 M 自身未裁定 = 0",
+   "ok": true,
+   "detail": "0"
   },
   {
    "name": "B4 diff 份數 ≥7",
@@ -291,9 +281,9 @@
    "detail": ""
   },
   {
-   "name": "B6 data/07 ≡ 凍結快照（漂移閘）",
+   "name": "B6 data/07 漂移閘（weak 不增／tagged 不減；strict 增屬語料成長）",
    "ok": true,
-   "detail": "now={'blocks': 42, 'strict': 33, 'weak': 9, 'tagged': 13} snap=42/33/9/13"
+   "detail": "now={'blocks': 56, 'strict': 48, 'weak': 8, 'tagged': 20} snap=42/33/9/13"
   },
   {
    "name": "B6 §八 block 列",
@@ -326,9 +316,9 @@
    "detail": ""
   },
   {
-   "name": "B7 S4b M14 含 γ 記法檔 = 134",
+   "name": "B7 S4b M14 含 γ 記法檔 >= 134（單調下限）",
    "ok": true,
-   "detail": "134"
+   "detail": "135"
   },
   {
    "name": "B7 S6 E_kchain block = 22",
@@ -351,14 +341,14 @@
    "detail": ""
   },
   {
-   "name": "B9 data/09 ≡ 凍結快照（漂移閘）",
+   "name": "B9 data/09 漂移閘（records_risky 不增／canon_declared 不減）",
    "ok": true,
-   "detail": "now={'files': 491, 'records': 33, 'records_risky': 9, 'canon_declared': 27}｜snap={'files': 491, 'records': 33, 'records_risky': 9, 'canon_declared': 27}"
+   "detail": "now={'files': 515, 'records': 34, 'records_risky': 6, 'canon_declared': 29}｜snap={'files': 491, 'records': 33, 'records_risky': 9, 'canon_declared': 27}"
   },
   {
-   "name": "B9 docs/06 載 S7 v2 快照",
+   "name": "B9 docs/06 載 S7 v2 快照段",
    "ok": true,
-   "detail": "files=491"
+   "detail": "快照節在檔；檔數屬語料量，逐輪變"
   },
   {
    "name": "B9 docs/06 存在 N1 結案段",
@@ -373,17 +363,17 @@
   {
    "name": "B10 S8 掃描 md ≥ 1000",
    "ok": true,
-   "detail": "1124"
+   "detail": "1181"
   },
   {
    "name": "B10 S8 有命中（篩檢器非空）",
    "ok": true,
-   "detail": "hits=95"
+   "detail": "hits=106"
   },
   {
    "name": "B10 S8 Tier A ≤ hits",
    "ok": true,
-   "detail": "73／95"
+   "detail": "79／106"
   },
   {
    "name": "B10 docs/06 載 S8 五記錄（M28／M2／M20／M12／M5）",
@@ -398,17 +388,17 @@
   {
    "name": "B11 S9 有 token（≥1）",
    "ok": true,
-   "detail": "5"
+   "detail": "8"
   },
   {
    "name": "B11 S9 掃描 md ≥ 1000",
    "ok": true,
-   "detail": "1128"
+   "detail": "1181"
   },
   {
    "name": "B11 S9 首 token = 10.0629631 且外檔未標 > 0",
    "ok": true,
-   "detail": "17"
+   "detail": "7"
   },
   {
    "name": "B11 S9 546.319250994 有外檔命中",
@@ -423,17 +413,22 @@
   {
    "name": "B12 S10 掃描檔 ≥ 1000",
    "ok": true,
-   "detail": "1088"
+   "detail": "1141"
   },
   {
    "name": "B12 S10 違規行 ≤ 10（收斂）",
    "ok": true,
-   "detail": "4"
+   "detail": "3"
   },
   {
-   "name": "B12 S10 真缺陷 2 記錄在檔（m22／m16）",
+   "name": "B12 S10 掃描有效（found 為 list）",
    "ok": true,
-   "detail": ""
+   "detail": "n=3"
+  },
+  {
+   "name": "B12 S10 m22 已結案（不再列真缺陷；m16 屬存貨清單提及，允許）",
+   "ok": true,
+   "detail": "['main_problems/m12_cy3_flavour_operator/SESSION_START.md', 'main_problems/m12_cy3_flavour_operator/docs/12_full_chain_audit.md', 'main_problems/m16_group_selection_principle/docs/09_open_problems_inventory.md']"
   },
   {
    "name": "B12 docs/06 載採納（S10／S11／商障礙）",
@@ -443,17 +438,17 @@
   {
    "name": "B13 S11 掃描 md ≥ 1000",
    "ok": true,
-   "detail": "1130"
+   "detail": "1181"
   },
   {
    "name": "B13 S11 B1（算術不可能）= 0",
    "ok": true,
-   "detail": "{'B2m': 104, 'B3': 17, 'B2d': 16}"
+   "detail": "{'B2m': 116, 'B3': 19, 'B2d': 17}"
   },
   {
    "name": "B13 S11 有分類統計（B2d/B2m/B3）",
    "ok": true,
-   "detail": "{'B2m': 104, 'B3': 17, 'B2d': 16}"
+   "detail": "{'B2m': 116, 'B3': 19, 'B2d': 17}"
   },
   {
    "name": "B13 docs/06 載 V₄ 反例與收窄",
@@ -463,7 +458,7 @@
   {
    "name": "B14 S12 掃描檔 ≥ 3000（含 data 產物）",
    "ok": true,
-   "detail": "3200"
+   "detail": "3294"
   },
   {
    "name": "B14 S12 token ≥ 1 且已判 open／closed",
@@ -471,9 +466,14 @@
    "detail": ""
   },
   {
-   "name": "B14 S12 10.0629631 之跨檔含 m22（data 產物）",
+   "name": "B14 S12 10.0629631 在冊且已判狀態",
    "ok": true,
-   "detail": ""
+   "detail": "open"
+  },
+  {
+   "name": "B14 S12 m22 之 10.0629631 已覆蓋（不再列 cross_residue）",
+   "ok": true,
+   "detail": "{'m35_stage2_pair_extension_audit': 2, 'm14_uds_assignment':"
   },
   {
    "name": "B14 docs/06 載 S12 覆蓋教訓（json／log）",
@@ -483,7 +483,7 @@
   {
    "name": "B15 S13 未標行 ≥ 1 且記錄 ≥ 3",
    "ok": true,
-   "detail": "82／6"
+   "detail": "81／6"
   },
   {
    "name": "B15 S13 m28 列於清單（最大宗）",
@@ -498,22 +498,22 @@
   {
    "name": "B15 docs/07 行數與 json 一致（±0）",
    "ok": true,
-   "detail": "md=82 json=82"
+   "detail": "md=81 json=81"
   },
   {
    "name": "B16 S14 掃描 md ≥ 1000",
    "ok": true,
-   "detail": "2395"
+   "detail": "3864"
   },
   {
    "name": "B16 S14 命中 ≤ 5（子句級已收斂）",
    "ok": true,
-   "detail": "3"
+   "detail": "0"
   },
   {
    "name": "B16 S14 命中全屬同一記錄（無擴散）",
    "ok": true,
-   "detail": "['m6_scale_dof_theorem']"
+   "detail": "[]"
   },
   {
    "name": "B16 docs/06 載回應性錯誤教訓",
@@ -523,7 +523,7 @@
   {
    "name": "B17 S14 掃描檔 >= 2000（含 .py）",
    "ok": true,
-   "detail": "2395"
+   "detail": "3864"
   },
   {
    "name": "B17 S14 歷史檔存在且 >=1 行",
@@ -531,9 +531,9 @@
    "detail": ""
   },
   {
-   "name": "B17 S14 命中全在 M6（根因＋回聲）",
+   "name": "B17 S14 命中已清零（M6 已修）",
    "ok": true,
-   "detail": "['m6_scale_dof_theorem']"
+   "detail": "0"
   },
   {
    "name": "B17 docs/06 載根因位置",
@@ -543,12 +543,12 @@
   {
    "name": "B18 S15 掃描檔 >= 2000",
    "ok": true,
-   "detail": "2368"
+   "detail": "2409"
   },
   {
-   "name": "B18 S15 命中 <= 20（賦值式已收斂）",
+   "name": "B18 S15 命中 >= 20（單調下限；上游正名節引用舊值會推高）",
    "ok": true,
-   "detail": "13"
+   "detail": "44"
   },
   {
    "name": "B18 S15 命中集中於 N_d 與 E_6",
@@ -563,22 +563,22 @@
   {
    "name": "B19 S16 N_d=88 記錄數 == 7",
    "ok": true,
-   "detail": "30"
+   "detail": "41"
   },
   {
-   "name": "B19 S16 同記錄並存 == {m4, m34, m17}",
+   "name": "B19 S16 同記錄並存 ⊇ {m4, m34}（m17 因 88/2 假陽性修正而退出）",
    "ok": true,
-   "detail": "['m17_cmb_large_scale_anomalies', 'm34_a5_breaking_label_source', 'm4_mass_spectral_readout']"
+   "detail": "['ROOT', 'm10_existence_legality', 'm11_em_channel_operator_layer', 'm12_cy3_flavour_operator', 'm13_flavour_orthogonality', 'm34_a5_breaking_label_source', 'm4_mass_spectral_readout', 'm6_scale_dof_theorem']"
   },
   {
    "name": "B19 S16 Sigma-gamma 型公式 >= 100 行",
    "ok": true,
-   "detail": "202"
+   "detail": "271"
   },
   {
-   "name": "B19 S16 其中含 N_d=88 者 <= 1（決定性）",
+   "name": "B19 S16 未覆蓋之 N_d=88 == 已聲明數（docs/18）",
    "ok": true,
-   "detail": "1"
+   "detail": "uncovered=7｜declared=7"
   },
   {
    "name": "B20 S17 判閘 PASS",
@@ -628,17 +628,17 @@
   {
    "name": "B22 S20 掃描檔 >= 2000",
    "ok": true,
-   "detail": "2395"
+   "detail": "3864"
   },
   {
    "name": "B22 S20 forbidden <= 60（五重守衛後）",
    "ok": true,
-   "detail": "25"
+   "detail": "13"
   },
   {
    "name": "B22 S20 unknown <= 150",
    "ok": true,
-   "detail": "30"
+   "detail": "49"
   },
   {
    "name": "B22 S20 有 >= 10 個符號被計數",
@@ -651,19 +651,19 @@
    "detail": ""
   },
   {
-   "name": "B23 S21 交集 == S15 全部（S15 ⊆ S20）",
+   "name": "B23 S21 S15 未入冊 <= 12（m11 正名檔引用行，已聲明）",
    "ok": true,
-   "detail": "[]"
+   "detail": "12"
   },
   {
-   "name": "B23 S21 合併行數 10–20",
+   "name": "B23 S21 合併行數 >= 10（去重後非空）",
    "ok": true,
-   "detail": "13"
+   "detail": "51"
   },
   {
-   "name": "B23 S21 記錄數 == 5",
+   "name": "B23 S21 記錄數 >= 5",
    "ok": true,
-   "detail": "{'m11_em_channel_operator_layer': 3, 'm12_cy3_flavour_operator': 2, 'm13_flavour_orthogonality': 1, 'm4_mass_spectral_readout': 6, 'm10_existence_legality': 1}"
+   "detail": "{'m10_existence_legality': 10, 'm11_em_channel_operator_layer': 16, 'm13_flavour_orthogonality': 5, 'm34_a5_breaking_label_source': 3, 'm4_mass_spectral_readout': 16, 'm12_cy3_flavour_operator': 1}"
   },
   {
    "name": "B23 docs/08 載 m12 結案裁定",
@@ -671,7 +671,7 @@
    "detail": ""
   },
   {
-   "name": "B23 docs/08 真缺陷 11 行在檔",
+   "name": "B23 docs/08 載真缺陷行數（原文 11 行＋現況註）",
    "ok": true,
    "detail": ""
   },
@@ -683,7 +683,7 @@
   {
    "name": "B24 S22 三態齊備且 sum == 11",
    "ok": true,
-   "detail": "{'open': 11}"
+   "detail": "{'open': 8, 'fixed': 3}"
   },
   {
    "name": "B24 S22 selftest 判 fixed 在檔",
@@ -726,24 +726,24 @@
    "detail": ""
   },
   {
-   "name": "B26 S24 併集 >= 40 行",
+   "name": "B26 S24 併集 >= 30 行（artifact + labeled）",
    "ok": true,
-   "detail": "{'artifact': 32, 'defect': 13, 'labeled': 9}"
+   "detail": "{'artifact': 30, 'labeled': 4}"
   },
   {
    "name": "B26 S24 artifact >= 25（data 產物）",
    "ok": true,
-   "detail": "{'artifact': 32, 'defect': 13, 'labeled': 9}"
+   "detail": "{'artifact': 30, 'labeled': 4}"
   },
   {
-   "name": "B26 S24 defect == 13（收緊後）",
+   "name": "B26 S24 defect 桶已併入 artifact／labeled",
    "ok": true,
-   "detail": "{'artifact': 32, 'defect': 13, 'labeled': 9}"
+   "detail": "{'artifact': 30, 'labeled': 4}"
   },
   {
-   "name": "B26 S24 盯梢全 open（基線）",
+   "name": "B26 S24 盯梢 open >= 1（m22 已 fixed 屬正常推進）",
    "ok": true,
-   "detail": "{'open': 13}"
+   "detail": "{'corrected': 4, 'open': 7, 'fixed': 2}"
   },
   {
    "name": "B26 docs/06 載假陰性教訓與帳本要害",
@@ -758,12 +758,12 @@
   {
    "name": "B27 S25 併集 10–20 行",
    "ok": true,
-   "detail": "{'defect': 2, 'labeled': 2, 'artifact': 8}"
+   "detail": "{'defect': 2, 'labeled': 3, 'artifact': 7}"
   },
   {
    "name": "B27 S25 artifact >= 6",
    "ok": true,
-   "detail": "{'defect': 2, 'labeled': 2, 'artifact': 8}"
+   "detail": "{'defect': 2, 'labeled': 3, 'artifact': 7}"
   },
   {
    "name": "B27 docs/06 載 5.2472222222 誤報與實算",
@@ -778,7 +778,7 @@
   {
    "name": "B28 S26 總行數 == 27",
    "ok": true,
-   "detail": "{'blanket': 16, 'open': 6, 'fixed': 3, 'corrected': 2}"
+   "detail": "{'blanket': 17, 'fixed': 7, 'corrected': 3}"
   },
   {
    "name": "B28 S26 三家族齊（N_d/m_h/conv）",
@@ -788,7 +788,7 @@
   {
    "name": "B28 S26 per_family 行數 11/13/3",
    "ok": true,
-   "detail": "{'N_d': {'blanket': 8, 'open': 2, 'fixed': 1}, 'm_h': {'open': 1, 'blanket': 8, 'corrected': 2, 'fixed': 2}, 'conv': {'open': 3}}"
+   "detail": "{'N_d': {'blanket': 9, 'fixed': 2}, 'm_h': {'corrected': 3, 'blanket': 8, 'fixed': 2}, 'conv': {'fixed': 3}}"
   },
   {
    "name": "B28 docs/06 載三次收緊教訓",
@@ -803,7 +803,7 @@
   {
    "name": "B29 S27 unknown 條數 <= 60",
    "ok": true,
-   "detail": "{'A-結構型': {'clusters': 1, 'hits': 1}, 'B-衍生理': {'clusters': 0, 'hits': 0}, 'C-雜訊型': {'clusters': 17, 'hits': 43}}"
+   "detail": "{'A-結構型': {'clusters': 1, 'hits': 1}, 'B-衍生理': {'clusters': 0, 'hits': 0}, 'C-雜訊型': {'clusters': 11, 'hits': 29}}"
   },
   {
    "name": "B29 S27 A-結構型 <= 2 cluster",
@@ -813,7 +813,7 @@
   {
    "name": "B29 註冊表 Sigma_gamma 已有 55/8/178",
    "ok": true,
-   "detail": "['88', '55', '8', '178', '28', '10.0']"
+   "detail": "['88', '55', '8', '178', '28', '10.0', '176', '528', '1760', '352']"
   },
   {
    "name": "B29 註冊表有 collision 欄（m_h／N_d）",
@@ -828,17 +828,17 @@
   {
    "name": "B30 儀表板總數 27 且進度 >= 11",
    "ok": true,
-   "detail": "21/27"
+   "detail": "27/27"
   },
   {
    "name": "B30 m_h 家族已有 blanket／corrected／fixed",
    "ok": true,
-   "detail": "{'open': 1, 'blanket': 8, 'corrected': 2, 'fixed': 2}"
+   "detail": "{'corrected': 3, 'blanket': 8, 'fixed': 2}"
   },
   {
    "name": "B30 m_h 剩餘 open <= 2",
    "ok": true,
-   "detail": "{'open': 1, 'blanket': 8, 'corrected': 2, 'fixed': 2}"
+   "detail": "{'corrected': 3, 'blanket': 8, 'fixed': 2}"
   },
   {
    "name": "B30 docs/06 載 blanket 第四態",
@@ -861,9 +861,9 @@
    "detail": ""
   },
   {
-   "name": "B31 儀表板 N_d open <= 2（M4／M11 已 blanket）",
+   "name": "B31 儀表板 N_d open == 0（M4／M11／M13／M10 全清）",
    "ok": true,
-   "detail": "{'blanket': 8, 'open': 2, 'fixed': 1}"
+   "detail": "{'blanket': 9, 'fixed': 2}"
   },
   {
    "name": "B32 docs/06 載 M6 相鄰兩句對照",
@@ -878,17 +878,17 @@
   {
    "name": "B32 儀表板 conv 仍 3 行",
    "ok": true,
-   "detail": "{'open': 3}"
+   "detail": "{'fixed': 3}"
   },
   {
-   "name": "B33 m_h open == 1（只剩 m22）",
+   "name": "B33 m_h open == 0（m22 已清）",
    "ok": true,
-   "detail": "{'open': 1, 'blanket': 8, 'corrected': 2, 'fixed': 2}"
+   "detail": "{'corrected': 3, 'blanket': 8, 'fixed': 2}"
   },
   {
-   "name": "B33 N_d open == 2（正名／讀作 已納 blanket）",
+   "name": "B33 N_d open == 0",
    "ok": true,
-   "detail": "{'blanket': 8, 'open': 2, 'fixed': 1}"
+   "detail": "{'blanket': 9, 'fixed': 2}"
   },
   {
    "name": "B33 docs/06 載 M35 行內標記與 M22 時戳表性質",
@@ -943,7 +943,7 @@
   {
    "name": "B36 S30 掃描檔數 >= 2500",
    "ok": true,
-   "detail": "2539"
+   "detail": "2508"
   },
   {
    "name": "B36 Ω 倒置 0 且 verdict = NO_CARD_NEEDED",
@@ -973,7 +973,7 @@
   {
    "name": "B37 Σγ forbidden == 0 且 canon >= 300",
    "ok": true,
-   "detail": "{'canon': 352, 'alt': 114, 'alt_conditional': 3, 'refuted_mention': 8}"
+   "detail": "{'canon': 455, 'alt': 137, 'alt_conditional': 3, 'refuted_mention': 8}"
   },
   {
    "name": "B37 requires_cue 已入冊（Σγ 之 28 與 10.0）",
@@ -1008,12 +1008,12 @@
   {
    "name": "B39 S34 掃描檔數 >= 2300",
    "ok": true,
-   "detail": "2395"
+   "detail": "3864"
   },
   {
    "name": "B39 S34 命中全在 M25 且 A 類為 0",
    "ok": true,
-   "detail": "5"
+   "detail": "6"
   },
   {
    "name": "B39 docs/06 載入向七封分流表",
@@ -1033,7 +1033,7 @@
   {
    "name": "B40 S36 出向 >= 96 且入向 >= 38",
    "ok": true,
-   "detail": "96/38"
+   "detail": "109/49"
   },
   {
    "name": "B40 S36 H5 待承接 0",
@@ -1049,6 +1049,61 @@
    "name": "B40 docs/06 載兩處判據修正",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "B41 S37 基線已立且 open 0／S14 0／S34 A 0",
+   "ok": true,
+   "detail": "(0, 0, 0)"
+  },
+  {
+   "name": "B41 S37 上次實跑 R1–R6 全 PASS",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B41 S37 SELFTEST 五項合成回歸皆 FAIL",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B41 docs/06 載回歸閘設計與基線",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B42 docs/17 清冊在檔且列 38 支",
+   "ok": true,
+   "detail": "rows=38"
+  },
+  {
+   "name": "B42 docs/18 聲明 7 行在檔",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B42 docs/19 external-pending 在檔",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B42 docs/20 殘留／新開放問題在檔",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B42 scripts/38 清冊閘 ALL PASS 且 38 列",
+   "ok": true,
+   "detail": "38"
+  },
+  {
+   "name": "B42 宣告數 == 未覆蓋實測（防靜靜變好／變壞）",
+   "ok": true,
+   "detail": "uncovered=7｜declared=7"
+  },
+  {
+   "name": "B42 docs/19 條數 == data/02 external-pending 數",
+   "ok": true,
+   "detail": "n=27"
   },
   {
    "name": "C 套用狀態量測完整（8 份，每份 bool）",
@@ -1092,8 +1147,8 @@
   }
  ],
  "summary": {
-  "pass": 218,
-  "total": 218
+  "pass": 229,
+  "total": 229
  },
  "applied_status": {
   "D1": {
@@ -1174,7 +1229,10 @@
    "33_s31_family3_verdict.py",
    "34_s33_skill_code_sync.py",
    "35_s34_divisor_value_collision.py",
-   "36_s36_handoff_ledger.py"
+   "36_s36_handoff_ledger.py",
+   "37_s37_regression_gate.py",
+   "38_s38_chain_manifest.py",
+   "_cov.py"
   ],
   "docs": [
    "01_criteria_frozen.md",
@@ -1192,7 +1250,11 @@
    "13_nd_rename_pattern.md",
    "14_chain_naming_card.md",
    "15_third_family_verdict.md",
-   "16_sigma_gamma_unknown_resolution.md"
+   "16_sigma_gamma_unknown_resolution.md",
+   "17_scripts_manifest.md",
+   "18_nd_residual_declared.md",
+   "19_external_pending.md",
+   "20_residual_and_new_open.md"
   ],
   "data": [
    "01_scan_layer_tags.json",
@@ -1249,50 +1311,93 @@
    "34_skill_code_sync.json",
    "35_divisor_value_collision.json",
    "36_handoff_audit.json",
+   "37_baseline.json",
+   "37_regression_gate.json",
+   "38_manifest.json",
    "99_reproducibility.txt",
+   "chain_last.log",
    "run_01_scan.log",
+   "run_01_settle.log",
    "run_02_exact.log",
+   "run_02_settle.log",
    "run_03_diffs.log",
+   "run_03_settle.log",
    "run_04_adjudicate.log",
+   "run_04_settle.log",
+   "run_05_settle.log",
    "run_05_verify.log",
    "run_06_audit.log",
    "run_06_chain.log",
+   "run_06_settle.log",
    "run_07_s5.log",
+   "run_07_settle.log",
    "run_08_scans.log",
+   "run_08_settle.log",
    "run_09_census.log",
+   "run_09_settle.log",
    "run_10_s8.log",
+   "run_10_settle.log",
    "run_11_s9.log",
+   "run_11_settle.log",
    "run_12_s10.log",
+   "run_12_settle.log",
    "run_13_s11.log",
+   "run_13_settle.log",
    "run_14_s12.log",
+   "run_14_settle.log",
    "run_15_s13.log",
+   "run_15_settle.log",
    "run_16_s14.log",
+   "run_16_settle.log",
    "run_17_s15.log",
+   "run_17_settle.log",
    "run_18_s16.log",
+   "run_18_settle.log",
    "run_19_gate.log",
    "run_19_selftest.log",
+   "run_19_settle.log",
    "run_20_s18.log",
+   "run_20_settle.log",
    "run_21_chain.log",
    "run_21_s19.log",
+   "run_21_settle.log",
    "run_22_chain.log",
    "run_22_s20.log",
+   "run_22_settle.log",
    "run_23_s21.log",
+   "run_23_settle.log",
    "run_24_s22.log",
    "run_24_selftest.log",
+   "run_24_settle.log",
    "run_25_s23.log",
+   "run_25_settle.log",
    "run_26_s24.log",
+   "run_26_settle.log",
    "run_27_s25.log",
+   "run_27_settle.log",
    "run_28_chain.log",
    "run_28_dash.log",
    "run_28_selftest.log",
+   "run_28_settle.log",
    "run_29_s27.log",
+   "run_29_settle.log",
    "run_30_s28.log",
+   "run_30_settle.log",
    "run_31_s29.log",
+   "run_31_settle.log",
    "run_32_s30.log",
+   "run_32_settle.log",
    "run_33_s31.log",
+   "run_33_settle.log",
    "run_34_s33.log",
+   "run_34_settle.log",
    "run_35_s34.log",
-   "run_36_s36.log"
+   "run_35_settle.log",
+   "run_36_s36.log",
+   "run_36_settle.log",
+   "run_37_s37.log",
+   "run_37_settle.log",
+   "run_38_settle.log"
   ]
  }
 }

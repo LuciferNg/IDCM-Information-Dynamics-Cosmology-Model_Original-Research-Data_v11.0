@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-04T06:10:39+08:00",
+ "ts": "2026-12-04T17:18:55+08:00",
  "rows": [
   {
    "key": "main_problems/m11_em_channel_operator_layer/docs/01_r1_criteria_and_target.md:32",
@@ -54,24 +54,21 @@
    "file": "main_problems/m4_mass_spectral_readout/scripts/30_prediction_envelope.py",
    "line": 10,
    "text": "P1 模型類**事前寫死**（見 MODELS），每個形式之係數只能由已註冊整數 `B = 4`、`N_q = 3`、`N_d = 88`、`N_gen = 3` 構成。",
-   "status": "open",
-   "now_line": 10
+   "status": "fixed"
   },
   {
    "key": "main_problems/m4_mass_spectral_readout/scripts/l2_independent_verify.py:47",
    "file": "main_problems/m4_mass_spectral_readout/scripts/l2_independent_verify.py",
    "line": 47,
    "text": "N_d = 88 # IDCM 鏈長（結構常數）",
-   "status": "open",
-   "now_line": 47
+   "status": "fixed"
   },
   {
    "key": "main_problems/m10_existence_legality/docs/04_topology_gate.md:69",
    "file": "main_problems/m10_existence_legality/docs/04_topology_gate.md",
    "line": 69,
    "text": "N_d = 88 = 8 × 11，N_gen = 3，88 mod 3 = 1 ≠ 0",
-   "status": "open",
-   "now_line": 69
+   "status": "fixed"
   },
   {
    "key": "main_problems/m11_em_channel_operator_layer/01_problem_record.md:32",
@@ -91,7 +88,8 @@
   }
  ],
  "counts": {
-  "open": 11
+  "open": 8,
+  "fixed": 3
  },
- "progress": "0/11"
+ "progress": "3/11"
 }

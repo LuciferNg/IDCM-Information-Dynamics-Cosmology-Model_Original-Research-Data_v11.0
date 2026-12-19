@@ -83,6 +83,30 @@
      "condition": "五元子集之部分和（非全鏈；該行同時輸出 Σcos）",
      "evidence": "m14 docs/49_final_push.md:989–991",
      "requires_cue": "Σcos"
+    },
+    {
+     "value": "176",
+     "condition": "全集 88 站之第一階矩 Σ_{n=1..88} γ_n = 2·90 − γ_44 = 176（γ_44 = 4）",
+     "evidence": "M31 機核 2026-12-20（dps 40 精確整數）：88 站 176／528／1760；半鏈 1..44 為 90／272／912",
+     "requires_cue": "全集|全 88 站|全環|並集|R8|奇扇區|r7|R7"
+    },
+    {
+     "value": "528",
+     "condition": "全集 88 站之第二階矩 Σγ² = 528（⟨γ²⟩ = C(4,2) = 6）",
+     "evidence": "同上機核（M6／M40 R8 並集會計）",
+     "requires_cue": "全集|全 88 站|全環|並集|R8|Σγ²"
+    },
+    {
+     "value": "1760",
+     "condition": "全集 88 站之第三階矩 Σγ³ = 1760（⟨γ³⟩ = C(6,3) = 20）",
+     "evidence": "同上機核（M6／M40 R8 並集會計）",
+     "requires_cue": "全集|全 88 站|全環|並集|R8|Σγ³"
+    },
+    {
+     "value": "352",
+     "condition": "並集（兩支求和）之 Σγ = B·N_sites（每站均值 4）—— 上游陳述，本 M 未機核",
+     "evidence": "m6 docs/35_m40_union_accounting.md:11、scripts/35_m40_union_accounting.py:6",
+     "requires_cue": "並集|兩支|N_sites"
     }
    ],
    "forbidden": []

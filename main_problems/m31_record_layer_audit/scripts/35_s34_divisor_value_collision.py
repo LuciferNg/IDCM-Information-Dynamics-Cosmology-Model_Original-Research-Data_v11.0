@@ -13,6 +13,9 @@ import os
 import re
 import sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from _cov import covered  # 2026-12-20：更正語境／檔級宣告判別
+
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ROOT = "/home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture"
 SELF = "main_problems/m31_record_layer_audit/"
@@ -39,7 +42,11 @@ def main():
                 lines = open(p, encoding="utf-8", errors="replace").read().split("\n")
             except OSError:
                 continue
+            fence = False   # 2026-12-20：代碼塊內之日誌原文屬引述（實錄 m25 docs/08:228 由尾註聲明）
             for i, ln in enumerate(lines, 1):
+                if ln.lstrip().startswith("```"):
+                    fence = not fence
+                    continue
                 for m in PAT.finditer(ln):
                     div, val = m.group(1), m.group(2)
                     if div not in ("88", "90"):
@@ -50,7 +57,8 @@ def main():
                             continue
                         cls = "A-標籤指數值"
                     hits.append({"file": rel, "line": i, "divisor": div, "value": val, "class": cls,
-                                 "neg_ctx": bool(NEG.search(ln)), "text": ln.strip()[:150]})
+                                 "neg_ctx": bool(NEG.search(ln)) or fence or covered(lines, i - 1),
+                                 "text": ln.strip()[:150]})
     print("=" * 80)
     print(f"M31 S34 — 「除數 N」標籤／數值碰撞｜掃 {nfiles} 檔（.md/.py，排除自身）")
     print("=" * 80)

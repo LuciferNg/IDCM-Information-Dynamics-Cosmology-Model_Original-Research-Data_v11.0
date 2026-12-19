@@ -1,0 +1,75 @@
+==============================================================================
+M31 S5 — 零參數宣稱 ∧ M₀ 引用（defect-anchor 標註掃描）
+==============================================================================
+block 命中 = 56｜檔數 = 36｜已帶 anchor 標註 = 20｜未標 = 36
+  strict（同句）= 48｜weak（鄰行）= 8  細分 {'prose': 6, 'code-short': 2}
+  weak 候選（code-short／prose）= 8
+按記錄分佈：
+   15  m30_m0_scale_live_routes
+    6  m33_mass_channel_reestablishment
+    6  m2_sync_desync_exchange
+    6  m25_m0_hadamard_zero_reconstruction
+    4  m7_hadron_model_basis
+    4  m11_em_channel_operator_layer
+    4  m28_wfield_selfcoupling_g4
+    3  m12_cy3_flavour_operator
+    3  m8_m0_fan_rederivation
+    1  m36_alternate_carrier_flavour_source
+    1  m1_mass_file_schema
+    1  m4_mass_spectral_readout
+    1  m9_lepton_sector_audit
+    1  m5_hadron_bound_state_spectrum
+
+未標（候選違規）前 25 行：
+  main_problems/m36_alternate_carrier_flavour_source/final_result.md:71-75  zp=['零參數']  M₀×1
+      - **MQ1 → M26**：`docs/12` 之 sha 誤寫（`0796329b…` vs 磁碟 `6ac3fd15…`）；數值逐位可復現，本 M 未改其檔
+  main_problems/m33_mass_channel_reestablishment/README.md:51-51  zp=['零參數']  M₀×1
+      - **第二輪八步（2026-12-04）**：`A14` 活句措辭守衛（「43 軌」／「零參數」只准更正語境）；修 9 處舊措辭 ＋ `M₀` anchor 措辭；回 M26 P8（差值讀法無通道）／M30（限定已套用
+  main_problems/m1_mass_file_schema/final_result.md:31-36  zp=['零參數']  M₀×1
+      ## 🔴 否證（不得重推）
+  main_problems/m4_mass_spectral_readout/SESSION_START.md:121-125  zp=['零參數']  M₀×1
+      **終值**：`Q1` `m_u = 2.149815 MeV`（`R = 12.0055 ± 0.0398`，0.141σ）｜`span = 12` 候選｜γ 動差 `Σ_{1..43}γ²=256=B^B`、`Σ_{
+  main_problems/m7_hadron_model_basis/data/snapshots/36_stage_closeout.md:68-72  zp=['零參數']  M₀×1
+      1. O38／O170 對 `M₀` 標度身份作出裁定 ⟹ 重開 #2 之域外半（連續夸克質量參數）。
+  main_problems/m7_hadron_model_basis/data/snapshots/37_handoff_adjudication_20261203.md:26-26  zp=['零參數']  M₀×3
+      對方建議：「含 `M₀` 之式記 −1，不得自稱零參數」。本 M 自查：`docs/31` §B 之下限含 `M₀` 因子 ⟹ **屬 `−1` 錨（非零參數）**；已在 `docs/31` 加規則行，並確認本 M 無「
+  main_problems/m7_hadron_model_basis/docs/36_stage_closeout.md:68-72  zp=['零參數']  M₀×1
+      1. O38／O170 對 `M₀` 標度身份作出裁定 ⟹ 重開 #2 之域外半（連續夸克質量參數）。
+  main_problems/m7_hadron_model_basis/docs/37_handoff_adjudication_20261203.md:26-26  zp=['零參數']  M₀×3
+      對方建議：「含 `M₀` 之式記 −1，不得自稱零參數」。本 M 自查：`docs/31` §B 之下限含 `M₀` 因子 ⟹ **屬 `−1` 錨（非零參數）**；已在 `docs/31` 加規則行，並確認本 M 無「
+  main_problems/m9_lepton_sector_audit/01_problem_record.md:50-51  zp=['零參數']  M₀×1
+      ### Q4（優勢可否轉成預言）
+  main_problems/m2_sync_desync_exchange/docs/04_open_problems_inventory.md:16-25  zp=['零參數']  M₀×6
+      | 碼 | 項 | 交付狀態 | 需哪個 pid／層 | 否證出口 |
+  main_problems/m2_sync_desync_exchange/docs/01_exchange_law.md:78-81  zp=['零參數']  M₀×4
+      ```
+  main_problems/m2_sync_desync_exchange/docs/01_exchange_law.md:193-198  zp=['零參數']  M₀×2
+      ```
+  main_problems/m2_sync_desync_exchange/docs/01_exchange_law.md:225-229  zp=['零參數']  M₀×1
+      1. **`ΔE = 2|h_i|` 唔係每 mode 互換量子** — 三重阻斷：(a) `123/88` 唔屬 `{γ_n}` 任何一個（代數整數論證，唔係數值比較）；(b) 差 6.15e12 個數量級（μK 讀數
+  main_problems/m30_m0_scale_live_routes/final_result.md:164-169  zp=['零參數']  M₀×2
+      ```
+  main_problems/m30_m0_scale_live_routes/final_result.md:202-207  zp=['零參數']  M₀×4
+      ```
+  main_problems/m30_m0_scale_live_routes/SESSION_START.md:276-282  zp=['零參數']  M₀×3
+      ```
+  main_problems/m30_m0_scale_live_routes/01_problem_record.md:187-195  zp=['零參數']  M₀×2
+      ```
+  main_problems/m30_m0_scale_live_routes/docs/13_zero_param_gate.md:3-4  zp=['零參數']  M₀×1
+      > 2026-11-30 ｜ `scripts/18`（**10/10 PASS**）｜ `data/18_zero_param_gate.json`
+  main_problems/m30_m0_scale_live_routes/docs/13_zero_param_gate.md:29-39  zp=['零參數']  M₀×2
+      ```
+  main_problems/m30_m0_scale_live_routes/docs/13_zero_param_gate.md:84-95  zp=['零參數']  M₀×1
+      ```
+  main_problems/m30_m0_scale_live_routes/docs/12_audit_mutation.md:47-57  zp=['零參數']  M₀×2
+      | # | 注入 | 預期 tag | 結果 |
+  main_problems/m30_m0_scale_live_routes/docs/11_anchor_number_hardening.md:3-4  zp=['零參數']  M₀×1
+      > 2026-11-30 ｜ `scripts/16`（4/4 PASS）｜ `data/16_anchor_number_hardening.json`
+  main_problems/m30_m0_scale_live_routes/docs/11_anchor_number_hardening.md:40-40  zp=['零參數']  M₀×2
+      ## §2 P2 — 漂白掃描（「零參數」×「M₀／N_O38」並存句）
+  main_problems/m30_m0_scale_live_routes/docs/11_anchor_number_hardening.md:51-57  zp=['零參數']  M₀×4
+      | 記錄 | 已標 | 未標 | 性質 |
+  main_problems/m30_m0_scale_live_routes/docs/08_scripts_manifest.md:75-80  zp=['零參數']  M₀×1
+      ```
+
+written: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m31_record_layer_audit/data/07_s5_defect_anchor.json

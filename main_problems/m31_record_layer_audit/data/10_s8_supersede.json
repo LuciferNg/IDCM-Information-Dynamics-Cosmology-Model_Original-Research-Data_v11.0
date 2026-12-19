@@ -1,8 +1,8 @@
 {
- "files": 1124,
- "hit_files": 49,
- "hits": 95,
- "tierA": 73,
+ "files": 1181,
+ "hit_files": 57,
+ "hits": 106,
+ "tierA": 79,
  "found": [
   {
    "file": "main_problems/m5_hadron_bound_state_spectrum/final_result.md",
@@ -50,6 +50,86 @@
      "tierA_sample": "`A_f` = π **4.5936**、K **3.9340**、D **4.8200** ⟹ **`A* = 4.4492 ± 0.4603 MeV`（10.35%）** ⟹ 通用標度**成立**（三族）。",
      "retire_line": "| `docs/42` 自審 | 「通用 `A_EM = 4.4492` MeV」**撤回**：Dashen 分解得 `q = (0, +8.53, −0.23, +4.90)`，`q_D/q_K` 與 `q_B/q_D` 皆與 `1/m_h` 不相容，且無 `A ∈ [4.3,5]` 可救；3 點 10.3% 離散不",
      "live_sample": "| E2 副產物 | `|ΔM|(π/K/D) = 4.4492 ± 0.4603 MeV`（10.3%），`B` 抑制 **14.4×** | ★ 新目標：`A_EM^univ` |"
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md",
+   "record": "m28_wfield_selfcoupling_g4",
+   "hits": [
+    {
+     "retired_at": 146,
+     "token": "13.9505",
+     "live_lines": [
+      62,
+      81,
+      152,
+      446,
+      559
+     ],
+     "n_live": 5,
+     "tierA": [
+      152,
+      446,
+      559
+     ],
+     "n_tierA": 3,
+     "tierA_sample": "O125：樹層表／Π_h／閾值表以 m_h = 13.9505 算出 ⟹ 需其自身重算",
+     "retire_line": "裁定：本 M 採 (3)；13.9505 降為替代約定（並報於 docs/02 §五）【已作廢（層 C 值）：現行 Layer D，見 docs/01 R2／final_result §十七】",
+     "live_sample": "| `m_δW` | 13.9505 MeV | O37 記錄（**須核精度**）|"
+    },
+    {
+     "retired_at": 471,
+     "token": "10.0629631",
+     "live_lines": [
+      447,
+      648
+     ],
+     "n_live": 2,
+     "tierA": [
+      648
+     ],
+     "n_tierA": 1,
+     "tierA_sample": "其 ② 仍寫「唯一自洽層 C：m_h = 4M₀/√123 = 10.0629631 MeV」⟹ 與其 ③（已落 docs/49 §52.5 之 Layer D）",
+     "retire_line": "m_h = √8M₀ = 78.9157047912 MeV（舊 10.0629631 作廢）",
+     "live_sample": "→ M35：層 A/B 排除 ＋ 層 C 鎖定（m_h = 10.0629631、σ = 0.2404452 M₀³ 不變）"
+    },
+    {
+     "retired_at": 585,
+     "token": "13.9505",
+     "live_lines": [
+      62,
+      81,
+      152,
+      446,
+      559
+     ],
+     "n_live": 5,
+     "tierA": [
+      152,
+      446,
+      559
+     ],
+     "n_tierA": 3,
+     "tierA_sample": "O125：樹層表／Π_h／閾值表以 m_h = 13.9505 算出 ⟹ 需其自身重算",
+     "retire_line": "M14  closed（13.9505 作廢之更正已入其隊列，待承接 14 由該 session 處理，非本 M）",
+     "live_sample": "| `m_δW` | 13.9505 MeV | O37 記錄（**須核精度**）|"
+    },
+    {
+     "retired_at": 679,
+     "token": "10.0629631",
+     "live_lines": [
+      447,
+      648
+     ],
+     "n_live": 2,
+     "tierA": [
+      648
+     ],
+     "n_tierA": 1,
+     "tierA_sample": "其 ② 仍寫「唯一自洽層 C：m_h = 4M₀/√123 = 10.0629631 MeV」⟹ 與其 ③（已落 docs/49 §52.5 之 Layer D）",
+     "retire_line": "S24 殘留掃描（機器，非肉眼）：全庫搜 10.0629631／4M₀/√123 且無作廢標記之現在式",
+     "live_sample": "→ M35：層 A/B 排除 ＋ 層 C 鎖定（m_h = 10.0629631、σ = 0.2404452 M₀³ 不變）"
     }
    ]
   },
@@ -363,45 +443,38 @@
    ]
   },
   {
-   "file": "main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md",
-   "record": "m28_wfield_selfcoupling_g4",
+   "file": "main_problems/m35_stage2_pair_extension_audit/docs/11_attack_routes.md",
+   "record": "m35_stage2_pair_extension_audit",
    "hits": [
     {
-     "retired_at": 471,
-     "token": "10.0629631",
-     "live_lines": [
-      144,
-      447
-     ],
-     "n_live": 2,
-     "tierA": [
-      144
-     ],
-     "n_tierA": 1,
-     "tierA_sample": "3. 與 g₄ = 16/41 自洽之 λ 反解：λ = m²/(8⟨φ⟩²) ⟹ m_h = 4M₀/√123 = 10.0629631339748326 MeV",
-     "retire_line": "m_h = √8M₀ = 78.9157047912 MeV（舊 10.0629631 作廢）",
-     "live_sample": "3. 與 g₄ = 16/41 自洽之 λ 反解：λ = m²/(8⟨φ⟩²) ⟹ m_h = 4M₀/√123 = 10.0629631339748326 MeV"
-    },
-    {
-     "retired_at": 585,
+     "retired_at": 13,
      "token": "13.9505",
      "live_lines": [
-      62,
-      81,
-      152,
-      446,
-      559
+      125
      ],
-     "n_live": 5,
+     "n_live": 1,
      "tierA": [
-      152,
-      446,
-      559
+      125
      ],
-     "n_tierA": 3,
-     "tierA_sample": "O125：樹層表／Π_h／閾值表以 m_h = 13.9505 算出 ⟹ 需其自身重算",
-     "retire_line": "M14  closed（13.9505 作廢之更正已入其隊列，待承接 14 由該 session 處理，非本 M）",
-     "live_sample": "| `m_δW` | 13.9505 MeV | O37 記錄（**須核精度**）|"
+     "n_tierA": 1,
+     "tierA_sample": "（`data/20_wall_tension_canonical.json`）；`scripts/07` 只把 10.063／13.9505 列為「未註冊 v」之診斷值，",
+     "retire_line": "| 散射／標度 | **M28-R1 `m_δW=13.9505` 層級**（O37 `κ_lat=B⁻²`，超臨界 13.73×，未裁定；自洽值 `m_h=4M₀/√123=10.0629631`）**【兩個舊值皆屬舊層 C，已作廢；層 D = √8M₀ = 78.9157048 MeV，見本檔 §追加】** | 同",
+     "live_sample": "（`data/20_wall_tension_canonical.json`）；`scripts/07` 只把 10.063／13.9505 列為「未註冊 v」之診斷值，"
+    },
+    {
+     "retired_at": 13,
+     "token": "78.9157048",
+     "live_lines": [
+      119
+     ],
+     "n_live": 1,
+     "tierA": [
+      119
+     ],
+     "n_tierA": 1,
+     "tierA_sample": "現行（M28 2026-12-03T18:55 定案，layers A–D 全表）：v = √61.5 M₀、m_h = √8 M₀ = 78.9157048 MeV",
+     "retire_line": "| 散射／標度 | **M28-R1 `m_δW=13.9505` 層級**（O37 `κ_lat=B⁻²`，超臨界 13.73×，未裁定；自洽值 `m_h=4M₀/√123=10.0629631`）**【兩個舊值皆屬舊層 C，已作廢；層 D = √8M₀ = 78.9157048 MeV，見本檔 §追加】** | 同",
+     "live_sample": "現行（M28 2026-12-03T18:55 定案，layers A–D 全表）：v = √61.5 M₀、m_h = √8 M₀ = 78.9157048 MeV"
     }
    ]
   },
@@ -745,42 +818,6 @@
    ]
   },
   {
-   "file": "main_problems/m28_wfield_selfcoupling_g4/SESSION_START.md",
-   "record": "m28_wfield_selfcoupling_g4",
-   "hits": [
-    {
-     "retired_at": 17,
-     "token": "78.9157048",
-     "live_lines": [
-      235
-     ],
-     "n_live": 1,
-     "tierA": [
-      235
-     ],
-     "n_tierA": 1,
-     "tierA_sample": "κ 裁定：κ ≡ μ² = 2 ⟹ m_δW = √8M₀ = 78.9157048 MeV = m_h",
-     "retire_line": "> `m_h = √8M₀ = 78.9157048 MeV`（舊 10.0629631 作廢，因層 C 令 μ² = 2 失效）、",
-     "live_sample": "κ 裁定：κ ≡ μ² = 2 ⟹ m_δW = √8M₀ = 78.9157048 MeV = m_h"
-    },
-    {
-     "retired_at": 17,
-     "token": "10.0629631",
-     "live_lines": [
-      123
-     ],
-     "n_live": 1,
-     "tierA": [
-      123
-     ],
-     "n_tierA": 1,
-     "tierA_sample": "裁定：與 g₄ = 16/41 自洽之值 = 4M₀/√123 = 10.0629631339748326 MeV（λ = m²/(8⟨φ⟩²) 反解）",
-     "retire_line": "> `m_h = √8M₀ = 78.9157048 MeV`（舊 10.0629631 作廢，因層 C 令 μ² = 2 失效）、",
-     "live_sample": "裁定：與 g₄ = 16/41 自洽之值 = 4M₀/√123 = 10.0629631339748326 MeV（λ = m²/(8⟨φ⟩²) 反解）"
-    }
-   ]
-  },
-  {
    "file": "main_problems/m28_wfield_selfcoupling_g4/docs/14_ban_audit_kappa_m0.md",
    "record": "m28_wfield_selfcoupling_g4",
    "hits": [
@@ -817,6 +854,28 @@
    ]
   },
   {
+   "file": "main_problems/m22_observational_field_layer/docs/25_t3_final.md",
+   "record": "m22_observational_field_layer",
+   "hits": [
+    {
+     "retired_at": 160,
+     "token": "10.0629631",
+     "live_lines": [
+      13,
+      167
+     ],
+     "n_live": 2,
+     "tierA": [
+      13
+     ],
+     "n_tierA": 1,
+     "tierA_sample": "| `03:03:43` | **M28** | 終局更新：唯一自洽層 = C（m_h = 4M₀/√123 = 10.0629631；⟨W⟩² = 61.5；λ = 2/123）；**g₄ = 24λ = 16/41 ≡ Ω_DM/Ω_Λ（恆等）**；Ω_Λ 兩值角色分離（預算必用 41/60 ⟹ 61.5 EXAC",
+     "retire_line": "`docs/25` 之 `m_h = 4M₀/√123 = 10.0629631` 屬**已作廢之層 C**，而 M28 已於 2026-12-03T18:55 改**層 D**",
+     "live_sample": "| `03:03:43` | **M28** | 終局更新：唯一自洽層 = C（m_h = 4M₀/√123 = 10.0629631；⟨W⟩² = 61.5；λ = 2/123）；**g₄ = 24λ = 16/41 ≡ Ω_DM/Ω_Λ（恆等）**；Ω_Λ 兩值角色分離（預算必用 41/60 ⟹ 61.5 EXAC"
+    }
+   ]
+  },
+  {
    "file": "main_problems/m4_mass_spectral_readout/docs/10_gamma1_gamma6_bridge.md",
    "record": "m4_mass_spectral_readout",
    "hits": [
@@ -834,6 +893,50 @@
      "tierA_sample": "**僅存項**：`M_EW = M_Pl·γ₁⁸·N_d = 244.2372173 GeV`（vs v_SM 246.2196，dev **0.8051%**）；族 1638 組合 multiplicity：thr 0.5%／0.8% → **0**、thr 1.0% → **1**（γ₁⁸×44）。γ₁ 級距 = ",
      "retire_line": "| O89 三階梯 | 🔴 硬編碼目標（O85 作廢）；僅 M_EW 式 🟡 0.8051% |",
      "live_sample": "**僅存項**：`M_EW = M_Pl·γ₁⁸·N_d = 244.2372173 GeV`（vs v_SM 246.2196，dev **0.8051%**）；族 1638 組合 multiplicity：thr 0.5%／0.8% → **0**、thr 1.0% → **1**（γ₁⁸×44）。γ₁ 級距 = "
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m30_m0_scale_live_routes/01_problem_record.md",
+   "record": "m30_m0_scale_live_routes",
+   "hits": [
+    {
+     "retired_at": 390,
+     "token": "0.9175",
+     "live_lines": [
+      342,
+      352
+     ],
+     "n_live": 2,
+     "tierA": [
+      342
+     ],
+     "n_tierA": 1,
+     "tierA_sample": "③★密度地板：E(1e−4)=0.9175／E(1e−5)=0.3075 ⟹ 該容差帶命中無判別力，須 ≤1e−6",
+     "retire_line": "① 前提錯 —— 0.9175 = 367/400 等係【觀測頻率】非解析期望 ⟹ 本 M「必須線性」推論作廢",
+     "live_sample": "③★密度地板：E(1e−4)=0.9175／E(1e−5)=0.3075 ⟹ 該容差帶命中無判別力，須 ≤1e−6"
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m30_m0_scale_live_routes/docs/20_short_number_gate.md",
+   "record": "m30_m0_scale_live_routes",
+   "hits": [
+    {
+     "retired_at": 29,
+     "token": "0.0503",
+     "live_lines": [
+      8,
+      38
+     ],
+     "n_live": 2,
+     "tierA": [
+      8
+     ],
+     "n_tierA": 1,
+     "tierA_sample": "docs/18 只掃 ≥6 位有效數字 ⟹ 84.637（5 位）、0.0503（4 位）一類不入閘。",
+     "retire_line": "| ② | `0.0503`（SST／01／docs10） | 0.050248 | **本支首判「算術錯」係假陽性**（我用錯底集）⟹ 已撤回（docs/10 §7）：權威 BASES 得 E = 0.050248、P = 4.9007%、1/E = 19.901，0.0503 屬 3–4 位捨入寫法；白名單標「捨入",
+     "live_sample": "docs/18 只掃 ≥6 位有效數字 ⟹ 84.637（5 位）、0.0503（4 位）一類不入閘。"
     }
    ]
   },
@@ -894,7 +997,7 @@
      "token": "1.27175",
      "live_lines": [
       615,
-      885
+      887
      ],
      "n_live": 2,
      "tierA": [],
@@ -917,7 +1020,7 @@
      "live_sample": "| 裕量／缺口 | —— | **0.00505／0.01733** | —— |"
     },
     {
-     "retired_at": 729,
+     "retired_at": 731,
      "token": "1.2718",
      "live_lines": [
       182,
@@ -1168,45 +1271,23 @@
    ]
   },
   {
-   "file": "main_problems/m28_wfield_selfcoupling_g4/final_result.md",
+   "file": "main_problems/m28_wfield_selfcoupling_g4/SESSION_START.md",
    "record": "m28_wfield_selfcoupling_g4",
    "hits": [
     {
-     "retired_at": 5,
-     "token": "10.0629631",
+     "retired_at": 17,
+     "token": "78.9157048",
      "live_lines": [
-      48,
-      59
-     ],
-     "n_live": 2,
-     "tierA": [
-      48
-     ],
-     "n_tierA": 1,
-     "tierA_sample": "絕對值（採用層 C，m_h = 10.0629631 MeV）：",
-     "retire_line": "> `m_h = √8M₀ = 78.9157048 MeV`（舊 10.0629631 作廢，因層 C 令 μ² = 2 失效）、",
-     "live_sample": "絕對值（採用層 C，m_h = 10.0629631 MeV）："
-    }
-   ]
-  },
-  {
-   "file": "main_problems/m28_wfield_selfcoupling_g4/README.md",
-   "record": "m28_wfield_selfcoupling_g4",
-   "hits": [
-    {
-     "retired_at": 12,
-     "token": "10.0629631",
-     "live_lines": [
-      26
+      235
      ],
      "n_live": 1,
      "tierA": [
-      26
+      235
      ],
      "n_tierA": 1,
-     "tierA_sample": "未裁定、無獨立推導）；與 `g₄ = 16/41` 自洽之值為 `m_h = 4M₀/√123 = 10.0629631 MeV`（λ_C = 2/123 反解）。",
+     "tierA_sample": "κ 裁定：κ ≡ μ² = 2 ⟹ m_δW = √8M₀ = 78.9157048 MeV = m_h",
      "retire_line": "> `m_h = √8M₀ = 78.9157048 MeV`（舊 10.0629631 作廢，因層 C 令 μ² = 2 失效）、",
-     "live_sample": "未裁定、無獨立推導）；與 `g₄ = 16/41` 自洽之值為 `m_h = 4M₀/√123 = 10.0629631 MeV`（λ_C = 2/123 反解）。"
+     "live_sample": "κ 裁定：κ ≡ μ² = 2 ⟹ m_δW = √8M₀ = 78.9157048 MeV = m_h"
     }
    ]
   },
@@ -1226,6 +1307,26 @@
      "tierA_sample": "",
      "retire_line": "| v1 | 0.377422 | 0.7884 | 🔴 **作廢**（M5 `docs/27/28`）|",
      "live_sample": "| 觀測 | ΔE (MeV) | 所需 `t` (MeV) | vs M5 `t = 0.7884` ⚠ **此欄版本落後，見 §更正（v2 `t = 1.7711`）** |"
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m22_observational_field_layer/docs/33_handoff_adjudication_2026-12-04.md",
+   "record": "m22_observational_field_layer",
+   "hits": [
+    {
+     "retired_at": 13,
+     "token": "10.0629631",
+     "live_lines": [
+      17,
+      37
+     ],
+     "n_live": 2,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "| 3 | 12-04 02:15 | M31 | **更正** | S9：`docs/25:13` 之 `m_h = 10.0629631` 屬層 C 已作廢 | §三 接受，改 |",
+     "live_sample": "| 7 | 12-04 03:14 | M31 | 逐行清單 | S13：5 行未標（`10.0629631` ×3、`93.510317` ×2） | §三 已標 |"
     }
    ]
   },
@@ -1296,6 +1397,64 @@
      "tierA_sample": "",
      "retire_line": "2. **memory 先例 0.031% 唔成立為結構**：`F_μ/F_e = 4.30688` 對任何結構常數偏差 ≥3.96%（最好 L7/F7 = 3.9592%）⟹ 「兩因子相乘剛好命中」= 後驗凑因子，該先例作廢為結構聲明。",
      "live_sample": "| [B] | `γ7/γ1 = 48.008835`；反解 `F_μ/F_e = 4.306880`；候選 dev：L5 60.85%、F5 13.86%、12 64.11%、L5/F5 95.77%、**B=4 → 7.6720%**、3 → 43.56%、**L7/F7 = 4.1429 → 3.9592%** "
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m30_m0_scale_live_routes/final_result.md",
+   "record": "m30_m0_scale_live_routes",
+   "hits": [
+    {
+     "retired_at": 334,
+     "token": "0.065688",
+     "live_lines": [
+      324
+     ],
+     "n_live": 1,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "★ 自我撤回：上輪把 0.050248 誤判為算術錯（0.065688）—— 用錯底集（docs/02 族底 vs scripts/15 BASES）",
+     "live_sample": "★ 揭 docs/10 §2 解析 null 算術錯：E 0.0503 → **0.065688**；P(≥1) 4.90% → **6.358%**；1/E → 15.22"
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m30_m0_scale_live_routes/SESSION_START.md",
+   "record": "m30_m0_scale_live_routes",
+   "hits": [
+    {
+     "retired_at": 266,
+     "token": "0.0503",
+     "live_lines": [
+      442
+     ],
+     "n_live": 1,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "11.3 A3：14 底×半整數指數唯一命中；解析 null E=0.0503 ⟹ P(≥1)=4.90%（未達 5σ，結構候選 🟡）（⚠ 註：docs/10 §6 曾誤判「算術錯」，已於 §7 撤回 —— 權威底集 {2,4,22,33,44,45,55,60,88,89,90,137,176,421} 得 E = ",
+     "live_sample": "25.4 84.637、11100.9、5.719e−4、13.92、2.9838、13.95、0.0503 共 7 條白名單皆載原因"
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m30_m0_scale_live_routes/docs/12_audit_mutation.md",
+   "record": "m30_m0_scale_live_routes",
+   "hits": [
+    {
+     "retired_at": 191,
+     "token": "0.0503",
+     "live_lines": [
+      184,
+      185
+     ],
+     "n_live": 2,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "新增 A8aa（docs/10 之 0.0503／4.90% ↔ data/15 之 E05/p05；並要求 §6 撤回在冊）＋ M23",
+     "live_sample": "閘迫出三個手算值機核化（0.0503／28.95 dex／3.974×），並揭發 docs/10 §2 之算術錯"
     }
    ]
   },
@@ -1735,6 +1894,59 @@
      "tierA_sample": "",
      "retire_line": "域壁貢獻上界 0.08109263266752165（8.11%，95%，MASTER 去偏；pseudo 版 6.67% 已作廢）",
      "live_sample": "T3 🟡 位置固定 —— ℓ_d = 44 = N_d；域壁上界 0.08109263266752165（8.11%，MASTER 去偏）"
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m28_wfield_selfcoupling_g4/final_result.md",
+   "record": "m28_wfield_selfcoupling_g4",
+   "hits": [
+    {
+     "retired_at": 64,
+     "token": "13.9505",
+     "live_lines": [
+      57
+     ],
+     "n_live": 1,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "**裁定**：本 M 採 `m_h = 4M₀/√123`；`13.9505 MeV` 降為替代約定。【已作廢（層 C 值）：現行 Layer D，見 docs/01 R2／final_result §十七】",
+     "live_sample": "13.9505 MeV = M₀/2 之出處：O37 §4c.3，m = 2M₀√κ，κ = B⁻² = 1/16"
+    }
+   ]
+  },
+  {
+   "file": "main_problems/m28_wfield_selfcoupling_g4/docs/01_conventions_and_layer_ledger.md",
+   "record": "m28_wfield_selfcoupling_g4",
+   "hits": [
+    {
+     "retired_at": 86,
+     "token": "13.9505",
+     "live_lines": [
+      31,
+      122
+     ],
+     "n_live": 2,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "④ 兩值比（層 C：層 D）= 4/√123 : √8 = 1 : 2.7726341；13.9505 = M₀/2（κ = 1/16）亦作廢",
+     "live_sample": "## §二 m_δW = 13.9505 MeV 之出處（可復現，但層級有問題）"
+    },
+    {
+     "retired_at": 117,
+     "token": "13.9505",
+     "live_lines": [
+      31,
+      122
+     ],
+     "n_live": 2,
+     "tierA": [],
+     "n_tierA": 0,
+     "tierA_sample": "",
+     "retire_line": "① O125（v10.0）樹層表用 m_h = 13.9505 MeV。若改 10.063【已作廢（層 C 值）：現行 Layer D，見 docs/01 R2／final_result §十七】，其 M⁽⁰⁾、Π_h(0)、閾值表全部位移",
+     "live_sample": "## §二 m_δW = 13.9505 MeV 之出處（可復現，但層級有問題）"
     }
    ]
   }

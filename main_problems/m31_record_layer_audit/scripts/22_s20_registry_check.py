@@ -16,9 +16,12 @@ import collections
 import datetime
 import json
 import os
+import sys
 import re
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from _cov import covered  # 更正語境判別（正名／讀作／歷史記載／原文不動…）
 ROOT = os.path.join("/home/wsl/Projects/IDCM-Original", "IDCM-v11.0--Reality-Architecture")
 SELF = "main_problems/m31_record_layer_audit/"
 REG = os.path.join(HERE, "data", "21_symbol_domain.json")
@@ -151,7 +154,11 @@ def main():
                             kind = "refuted_mention"
                         elif kind == "alt" and CONDCTX.search(ln):
                             kind = "alt_conditional"
-                        stat[sym][kind] += 1
+                        # ★ 覆蓋判別（2026-12-04）：上游正名節必然引用舊值 ⟹ 引述非缺陷
+                        if kind in ("forbidden", "unknown") and covered(lines, i):
+                            stat[sym]["covered_mention"] += 1
+                        else:
+                            stat[sym][kind] += 1
                         if kind in ("forbidden", "unknown") and len(hits[sym][kind]) < 40:
                             hits[sym][kind].append({"file": rel, "line": i + 1,
                                                     "value": raw, "text": ln.strip()[:150]})
@@ -160,16 +167,17 @@ def main():
     print("=" * 80)
     print(f"掃描檔 = {files}\n")
     print(f"{'符號':16s} {'canon':>6s} {'alt':>5s} {'altcond':>8s} {'refuted':>8s} {'FORBID':>7s} {'unk':>5s}")
-    tot_f = tot_u = 0
+    tot_f = tot_u = tot_c = 0
     for sym in PAT:
         c = stat[sym]
         if not c:
             continue
         tot_f += c["forbidden"]
         tot_u += c["unknown"]
+        tot_c += c["covered_mention"]
         print(f"{sym:16s} {c['canon']:6d} {c['alt']:5d} {c['alt_conditional']:8d} "
               f"{c['refuted_mention']:8d} {c['forbidden']:7d} {c['unknown']:5d}")
-    print(f"\n合計：forbidden {tot_f}｜unknown {tot_u}")
+    print(f"\n合計：forbidden {tot_f}｜unknown {tot_u}｜已覆蓋引述 {tot_c}（正名／讀作／歷史記載語境）")
     for sym in hits:
         for kind in ("forbidden", "unknown"):
             if hits[sym].get(kind):
@@ -179,7 +187,8 @@ def main():
     json.dump({"files": files,
                "stat": {k: dict(v) for k, v in stat.items()},
                "hits": {k: {kk: vv for kk, vv in v.items()} for k, v in hits.items()},
-               "total_forbidden": tot_f, "total_unknown": tot_u},
+               "total_forbidden": tot_f, "total_unknown": tot_u,
+               "total_covered_mention": tot_c},
               open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     with open(HIST, "a", encoding="utf-8") as fh:
         fh.write(json.dumps({"ts": datetime.datetime.now().astimezone().isoformat(timespec="seconds"),

@@ -1,0 +1,645 @@
+{
+ "rows": [
+  {
+   "n": "01",
+   "script": "01_scan_layer_tags.py",
+   "json": "01_scan_layer_tags.json",
+   "log": "run_01_scan.log, run_01_settle.log",
+   "log_sum": true,
+   "log_tail": "TOTALS: s1=92 s3=603 s3_ambig=7 s3_noise=259 s4=3482",
+   "n_pass": "-",
+   "cited_in": [
+    "02_scan_report.md",
+    "04_reaudit_report.md",
+    "17_scripts_manifest.md",
+    "19_external_pending.md"
+   ],
+   "cited_n": 7
+  },
+  {
+   "n": "02",
+   "script": "02_exact_identities.py",
+   "json": "02_adjudication.json, 02_exact_identities.json",
+   "log": "run_02_exact.log, run_02_settle.log",
+   "log_sum": true,
+   "log_tail": "written: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architec",
+   "n_pass": "-",
+   "cited_in": [
+    "02_scan_report.md",
+    "03_annotation_diffs.md",
+    "04_reaudit_report.md",
+    "05_handoff_adjudication.md"
+   ],
+   "cited_n": 8
+  },
+  {
+   "n": "03",
+   "script": "03_build_annotation_diffs.py",
+   "json": "03_diffs.json",
+   "log": "run_03_diffs.log, run_03_settle.log",
+   "log_sum": true,
+   "log_tail": "written: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architec",
+   "n_pass": "-",
+   "cited_in": [
+    "02_scan_report.md",
+    "03_annotation_diffs.md",
+    "04_reaudit_report.md",
+    "05_handoff_adjudication.md"
+   ],
+   "cited_n": 5
+  },
+  {
+   "n": "04",
+   "script": "04_adjudicate.py",
+   "json": "-",
+   "log": "run_04_adjudicate.log, run_04_settle.log",
+   "log_sum": true,
+   "log_tail": "written: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architec",
+   "n_pass": "-",
+   "cited_in": [
+    "02_scan_report.md",
+    "04_reaudit_report.md",
+    "08_nd_final_list.md",
+    "17_scripts_manifest.md"
+   ],
+   "cited_n": 5
+  },
+  {
+   "n": "05",
+   "script": "05_verify_w3_88.py",
+   "json": "05_w3_independent.json",
+   "log": "run_05_settle.log, run_05_verify.log",
+   "log_sum": true,
+   "log_tail": "written: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architec",
+   "n_pass": "-",
+   "cited_in": [
+    "04_reaudit_report.md",
+    "17_scripts_manifest.md",
+    "README.md",
+    "01_problem_record.md"
+   ],
+   "cited_n": 5
+  },
+  {
+   "n": "06",
+   "script": "06_doc_data_audit.py",
+   "json": "06_doc_data_audit.json",
+   "log": "run_06_audit.log, run_06_chain.log, run_06_settle.log",
+   "log_sum": true,
+   "log_tail": "written: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architec",
+   "n_pass": "-",
+   "cited_in": [
+    "04_reaudit_report.md",
+    "05_handoff_adjudication.md",
+    "06_residual_push.md",
+    "17_scripts_manifest.md"
+   ],
+   "cited_n": 8
+  },
+  {
+   "n": "07",
+   "script": "07_s5_defect_anchor.py",
+   "json": "07_s5_defect_anchor.json, 07_snapshot.json",
+   "log": "run_07_s5.log, run_07_settle.log",
+   "log_sum": true,
+   "log_tail": "written: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architec",
+   "n_pass": "-",
+   "cited_in": [
+    "04_reaudit_report.md",
+    "05_handoff_adjudication.md",
+    "17_scripts_manifest.md",
+    "README.md"
+   ],
+   "cited_n": 5
+  },
+  {
+   "n": "08",
+   "script": "08_handoff_scans.py",
+   "json": "08_handoff_scans.json",
+   "log": "run_08_scans.log, run_08_settle.log",
+   "log_sum": true,
+   "log_tail": "written: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architec",
+   "n_pass": "-",
+   "cited_in": [
+    "03_annotation_diffs.md",
+    "05_handoff_adjudication.md",
+    "06_residual_push.md",
+    "17_scripts_manifest.md"
+   ],
+   "cited_n": 6
+  },
+  {
+   "n": "09",
+   "script": "09_divisor_census.py",
+   "json": "09_divisor_census.json, 09_snapshot.json",
+   "log": "run_09_census.log, run_09_settle.log",
+   "log_sum": true,
+   "log_tail": "written: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architec",
+   "n_pass": "-",
+   "cited_in": [
+    "06_residual_push.md",
+    "17_scripts_manifest.md",
+    "01_problem_record.md",
+    "final_result.md"
+   ],
+   "cited_n": 4
+  },
+  {
+   "n": "10",
+   "script": "10_s8_supersede_scan.py",
+   "json": "10_s8_supersede.json",
+   "log": "run_10_s8.log, run_10_settle.log",
+   "log_sum": true,
+   "log_tail": "written: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architec",
+   "n_pass": "-",
+   "cited_in": [
+    "06_residual_push.md",
+    "17_scripts_manifest.md",
+    "SESSION_START.md",
+    "01_problem_record.md"
+   ],
+   "cited_n": 5
+  },
+  {
+   "n": "11",
+   "script": "11_s9_retired_propagation.py",
+   "json": "11_s9_propagation.json",
+   "log": "run_11_s9.log, run_11_settle.log",
+   "log_sum": true,
+   "log_tail": "written: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architec",
+   "n_pass": "-",
+   "cited_in": [
+    "17_scripts_manifest.md",
+    "README.md",
+    "SESSION_START.md",
+    "01_problem_record.md"
+   ],
+   "cited_n": 5
+  },
+  {
+   "n": "12",
+   "script": "12_s10_fence_scan.py",
+   "json": "12_s10_fence.json",
+   "log": "run_12_s10.log, run_12_settle.log",
+   "log_sum": true,
+   "log_tail": "written: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architec",
+   "n_pass": "-",
+   "cited_in": [
+    "06_residual_push.md",
+    "17_scripts_manifest.md",
+    "01_problem_record.md",
+    "final_result.md"
+   ],
+   "cited_n": 4
+  },
+  {
+   "n": "13",
+   "script": "13_s11_generation_gate.py",
+   "json": "13_s11_generation.json",
+   "log": "run_13_s11.log, run_13_settle.log",
+   "log_sum": true,
+   "log_tail": "written: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architec",
+   "n_pass": "-",
+   "cited_in": [
+    "05_handoff_adjudication.md",
+    "06_residual_push.md",
+    "17_scripts_manifest.md",
+    "SESSION_START.md"
+   ],
+   "cited_n": 6
+  },
+  {
+   "n": "14",
+   "script": "14_s12_lifecycle.py",
+   "json": "14_s12_lifecycle.json",
+   "log": "run_14_s12.log, run_14_settle.log",
+   "log_sum": true,
+   "log_tail": "written: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architec",
+   "n_pass": "-",
+   "cited_in": [
+    "06_residual_push.md",
+    "17_scripts_manifest.md",
+    "README.md",
+    "SESSION_START.md"
+   ],
+   "cited_n": 6
+  },
+  {
+   "n": "15",
+   "script": "15_s13_residue_lines.py",
+   "json": "15_residue_lines.json",
+   "log": "run_15_s13.log, run_15_settle.log",
+   "log_sum": true,
+   "log_tail": "written: docs/07_residue_line_lists.md｜data/15_residue_lines.json",
+   "n_pass": "-",
+   "cited_in": [
+    "06_residual_push.md",
+    "07_residue_line_lists.md",
+    "08_nd_final_list.md",
+    "17_scripts_manifest.md"
+   ],
+   "cited_n": 7
+  },
+  {
+   "n": "16",
+   "script": "16_s14_convention_mirror.py",
+   "json": "16_s14_mirror.json",
+   "log": "run_16_s14.log, run_16_settle.log",
+   "log_sum": true,
+   "log_tail": "written: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architec",
+   "n_pass": "-",
+   "cited_in": [
+    "06_residual_push.md",
+    "17_scripts_manifest.md",
+    "README.md",
+    "SESSION_START.md"
+   ],
+   "cited_n": 6
+  },
+  {
+   "n": "17",
+   "script": "17_s15_pair_mirror.py",
+   "json": "17_s15_pair.json",
+   "log": "run_17_s15.log, run_17_settle.log",
+   "log_sum": true,
+   "log_tail": "written: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architec",
+   "n_pass": "-",
+   "cited_in": [
+    "06_residual_push.md",
+    "17_scripts_manifest.md",
+    "README.md",
+    "SESSION_START.md"
+   ],
+   "cited_n": 6
+  },
+  {
+   "n": "18",
+   "script": "18_s16_symbol_dual.py",
+   "json": "18_s16_symbol_dual.json",
+   "log": "run_18_s16.log, run_18_settle.log",
+   "log_sum": true,
+   "log_tail": "written: data/18_s16_symbol_dual.json",
+   "n_pass": "-",
+   "cited_in": [
+    "06_residual_push.md",
+    "17_scripts_manifest.md",
+    "18_nd_residual_declared.md",
+    "SESSION_START.md"
+   ],
+   "cited_n": 6
+  },
+  {
+   "n": "19",
+   "script": "19_s17_dynamic_gate.py",
+   "json": "19_s17_baseline.json, 19_s17_gate.json",
+   "log": "run_19_gate.log, run_19_selftest.log, run_19_settle.log",
+   "log_sum": true,
+   "log_tail": "PASS｜written /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Arch",
+   "n_pass": "-",
+   "cited_in": [
+    "06_residual_push.md",
+    "17_scripts_manifest.md",
+    "18_nd_residual_declared.md",
+    "README.md"
+   ],
+   "cited_n": 7
+  },
+  {
+   "n": "20",
+   "script": "20_s18_symbol_polysemy.py",
+   "json": "20_s18_polysemy.json",
+   "log": "run_20_s18.log, run_20_settle.log",
+   "log_sum": true,
+   "log_tail": "written: data/20_s18_polysemy.json",
+   "n_pass": "-",
+   "cited_in": [
+    "06_residual_push.md",
+    "17_scripts_manifest.md",
+    "README.md",
+    "01_problem_record.md"
+   ],
+   "cited_n": 5
+  },
+  {
+   "n": "21",
+   "script": "21_s19_symbol_registry.py",
+   "json": "21_symbol_domain.json",
+   "log": "run_21_chain.log, run_21_s19.log, run_21_settle.log",
+   "log_sum": true,
+   "log_tail": "PASS｜符號 20｜written /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Realit",
+   "n_pass": "-",
+   "cited_in": [
+    "06_residual_push.md",
+    "16_sigma_gamma_unknown_resolution.md",
+    "17_scripts_manifest.md",
+    "README.md"
+   ],
+   "cited_n": 6
+  },
+  {
+   "n": "22",
+   "script": "22_s20_registry_check.py",
+   "json": "22_s20_registry_check.json",
+   "log": "run_22_chain.log, run_22_s20.log, run_22_settle.log",
+   "log_sum": true,
+   "log_tail": "written: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architec",
+   "n_pass": "-",
+   "cited_in": [
+    "06_residual_push.md",
+    "13_nd_rename_pattern.md",
+    "15_third_family_verdict.md",
+    "17_scripts_manifest.md"
+   ],
+   "cited_n": 8
+  },
+  {
+   "n": "23",
+   "script": "23_s21_nd_dedup.py",
+   "json": "23_nd_final.json",
+   "log": "run_23_s21.log, run_23_settle.log",
+   "log_sum": true,
+   "log_tail": "合併後 51 行｜written /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-",
+   "n_pass": "-",
+   "cited_in": [
+    "06_residual_push.md",
+    "17_scripts_manifest.md"
+   ],
+   "cited_n": 2
+  },
+  {
+   "n": "24",
+   "script": "24_s22_watchlist.py",
+   "json": "24_watchlist.json, 24_watchlist_baseline.json",
+   "log": "run_24_s22.log, run_24_selftest.log, run_24_settle.log",
+   "log_sum": true,
+   "log_tail": "written: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architec",
+   "n_pass": "-",
+   "cited_in": [
+    "06_residual_push.md",
+    "17_scripts_manifest.md",
+    "README.md",
+    "SESSION_START.md"
+   ],
+   "cited_n": 6
+  },
+  {
+   "n": "25",
+   "script": "25_s23_e6_watch.py",
+   "json": "25_e6_baseline.json, 25_e6_final.json",
+   "log": "run_25_s23.log, run_25_settle.log",
+   "log_sum": true,
+   "log_tail": "written: docs/09_e6_final_list.md｜data/25_e6_final.json",
+   "n_pass": "-",
+   "cited_in": [
+    "17_scripts_manifest.md"
+   ],
+   "cited_n": 1
+  },
+  {
+   "n": "26",
+   "script": "26_s24_mh_watch.py",
+   "json": "26_mh_baseline.json, 26_mh_final.json",
+   "log": "run_26_s24.log, run_26_settle.log",
+   "log_sum": true,
+   "log_tail": "written: docs/10_mh_final_list.md｜data/26_mh_final.json",
+   "n_pass": "-",
+   "cited_in": [
+    "06_residual_push.md",
+    "17_scripts_manifest.md"
+   ],
+   "cited_n": 2
+  },
+  {
+   "n": "27",
+   "script": "27_s25_residual_tokens.py",
+   "json": "27_tokens_baseline.json, 27_tokens_final.json",
+   "log": "run_27_s25.log, run_27_settle.log",
+   "log_sum": true,
+   "log_tail": "written: docs/11_residual_tokens_list.md｜data/27_tokens_final.json",
+   "n_pass": "-",
+   "cited_in": [
+    "17_scripts_manifest.md"
+   ],
+   "cited_n": 1
+  },
+  {
+   "n": "28",
+   "script": "28_s26_dashboard.py",
+   "json": "28_dashboard.json, 28_dashboard_baseline.json",
+   "log": "run_28_chain.log, run_28_dash.log, run_28_selftest.log, run_28_settle.log",
+   "log_sum": true,
+   "log_tail": "written: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architec",
+   "n_pass": "-",
+   "cited_in": [
+    "06_residual_push.md",
+    "13_nd_rename_pattern.md",
+    "17_scripts_manifest.md",
+    "README.md"
+   ],
+   "cited_n": 7
+  },
+  {
+   "n": "29",
+   "script": "29_s27_unknown_triage.py",
+   "json": "29_unknown_triage.json",
+   "log": "run_29_s27.log, run_29_settle.log",
+   "log_sum": true,
+   "log_tail": "written: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architec",
+   "n_pass": "-",
+   "cited_in": [
+    "17_scripts_manifest.md"
+   ],
+   "cited_n": 1
+  },
+  {
+   "n": "30",
+   "script": "30_s28_pattern_check.py",
+   "json": "30_pattern_check.json",
+   "log": "run_30_s28.log, run_30_settle.log",
+   "log_sum": true,
+   "log_tail": "ALL PASS｜written /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-",
+   "n_pass": "-",
+   "cited_in": [
+    "06_residual_push.md",
+    "17_scripts_manifest.md",
+    "README.md",
+    "SESSION_START.md"
+   ],
+   "cited_n": 6
+  },
+  {
+   "n": "31",
+   "script": "31_s29_chain_card.py",
+   "json": "31_chain_card.json",
+   "log": "run_31_s29.log, run_31_settle.log",
+   "log_sum": true,
+   "log_tail": "ALL PASS｜written /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-",
+   "n_pass": "-",
+   "cited_in": [
+    "06_residual_push.md",
+    "17_scripts_manifest.md",
+    "README.md",
+    "SESSION_START.md"
+   ],
+   "cited_n": 6
+  },
+  {
+   "n": "32",
+   "script": "32_s30_family3_scan.py",
+   "json": "32_family3_scan.json",
+   "log": "run_32_s30.log, run_32_settle.log",
+   "log_sum": true,
+   "log_tail": "判：λ 未解 0／Ω 未解 0／已自標 1 ⟹ NO_CARD_NEEDED",
+   "n_pass": "-",
+   "cited_in": [
+    "06_residual_push.md",
+    "15_third_family_verdict.md",
+    "17_scripts_manifest.md",
+    "README.md"
+   ],
+   "cited_n": 6
+  },
+  {
+   "n": "33",
+   "script": "33_s31_family3_verdict.py",
+   "json": "33_family3_verdict.json, 33_registry_before.json",
+   "log": "run_33_s31.log, run_33_settle.log",
+   "log_sum": true,
+   "log_tail": "ALL PASS｜written /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-",
+   "n_pass": "-",
+   "cited_in": [
+    "15_third_family_verdict.md",
+    "17_scripts_manifest.md",
+    "01_problem_record.md",
+    "final_result.md"
+   ],
+   "cited_n": 4
+  },
+  {
+   "n": "34",
+   "script": "34_s33_skill_code_sync.py",
+   "json": "34_skill_code_sync.json",
+   "log": "run_34_s33.log, run_34_settle.log",
+   "log_sum": true,
+   "log_tail": "ALL PASS｜written /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-",
+   "n_pass": "-",
+   "cited_in": [
+    "06_residual_push.md",
+    "08_nd_final_list.md",
+    "16_sigma_gamma_unknown_resolution.md",
+    "17_scripts_manifest.md"
+   ],
+   "cited_n": 7
+  },
+  {
+   "n": "35",
+   "script": "35_s34_divisor_value_collision.py",
+   "json": "35_divisor_value_collision.json",
+   "log": "run_35_s34.log, run_35_settle.log",
+   "log_sum": true,
+   "log_tail": "written /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architect",
+   "n_pass": "-",
+   "cited_in": [
+    "06_residual_push.md",
+    "14_chain_naming_card.md",
+    "17_scripts_manifest.md",
+    "README.md"
+   ],
+   "cited_n": 7
+  },
+  {
+   "n": "36",
+   "script": "36_s36_handoff_ledger.py",
+   "json": "36_handoff_audit.json",
+   "log": "run_36_s36.log, run_36_settle.log",
+   "log_sum": true,
+   "log_tail": "written /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architect",
+   "n_pass": "-",
+   "cited_in": [
+    "17_scripts_manifest.md"
+   ],
+   "cited_n": 1
+  },
+  {
+   "n": "37",
+   "script": "37_s37_regression_gate.py",
+   "json": "37_baseline.json, 37_regression_gate.json",
+   "log": "run_37_s37.log, run_37_settle.log",
+   "log_sum": true,
+   "log_tail": "ALL PASS｜written /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-",
+   "n_pass": "-",
+   "cited_in": [
+    "06_residual_push.md",
+    "17_scripts_manifest.md",
+    "README.md",
+    "SESSION_START.md"
+   ],
+   "cited_n": 6
+  },
+  {
+   "n": "38",
+   "script": "38_s38_chain_manifest.py",
+   "json": "38_manifest.json",
+   "log": "run_38_settle.log",
+   "log_sum": false,
+   "log_tail": "",
+   "n_pass": "-",
+   "cited_in": [
+    "06_residual_push.md",
+    "17_scripts_manifest.md"
+   ],
+   "cited_n": 2
+  }
+ ],
+ "fails": {
+  "M1": [],
+  "M2": [],
+  "M3": [],
+  "M4": [],
+  "M5": []
+ },
+ "deferred": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "07",
+  "08",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27",
+  "28",
+  "29",
+  "30",
+  "31",
+  "32",
+  "33",
+  "34",
+  "35",
+  "36",
+  "37",
+  "38"
+ ],
+ "declared": {
+  "04": "02_adjudication"
+ },
+ "all_pass": true
+}

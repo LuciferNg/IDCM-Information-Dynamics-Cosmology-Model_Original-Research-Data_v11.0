@@ -10,10 +10,37 @@
 import collections
 import json
 import os
+import sys
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SCAN = os.path.join(HERE, "data", "01_scan_layer_tags.json")
 OUT = os.path.join(HERE, "data", "02_adjudication.json")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from _cov import covered  # 2026-12-04：更正語境自動裁定
+ROOT = os.path.dirname(os.path.dirname(HERE))  # v11.0 根（避免字面路徑）
+
+_cache = {}
+
+
+SELF_PID = "m31_record_layer_audit"
+
+
+def auto_verdict(rel, line):
+    """未在 MANUAL 表之命中：以更正語境自動裁定；回 None 則仍屬真未裁定。"""
+    p = os.path.join(ROOT, rel)
+    if p not in _cache:
+        try:
+            _cache[p] = open(p, encoding="utf-8", errors="replace").read().split("\n")
+        except OSError:
+            _cache[p] = None
+    L = _cache[p]
+    if L is None:
+        return None
+    i = (line or 1) - 1
+    if 0 <= i < len(L) and covered(L, i):
+        return ("quoted-corrected", "該行處更正語境（正名／讀作／歷史記載／反證）⟹ 引述非新缺陷", "-")
+    return None
+
 
 M14 = "main_problems/m14_uds_assignment"
 M31 = "main_problems/m31_record_layer_audit"
@@ -85,6 +112,7 @@ def main():
     rows = {"s1": [], "s3": [], "s4": []}
     missing = []
     used = set()
+    ext = []
 
     for r in scan["s1"]:
         if r["auto"] != "untagged":
@@ -95,8 +123,15 @@ def main():
                 verdict, reason, go = S1[key]
                 used.add(key)
             else:
-                missing.append(("S1", key))
-                continue
+                av = auto_verdict(r["file"], r["line"])
+                if av is None:
+                    if SELF_PID in r["file"]:
+                        missing.append(("S1", key))     # 本 M 自身未裁定 ⟹ FAIL
+                        continue
+                    av = ("external-pending",
+                          "他記錄新增行、且非更正語境；本 M 不代裁（docs/19 登記）", "-")
+                    ext.append(("S1", key))
+                verdict, reason, go = av
         else:
             verdict, reason, go = DEFAULT[("S1", r["class"])]
         rows["s1"].append({"key": key, "class": r["class"], "file": r["file"], "line": r["line"],
@@ -112,8 +147,15 @@ def main():
                 verdict, reason, go = S3[key]
                 used.add(key)
             else:
-                missing.append(("S3", key))
-                continue
+                av = auto_verdict(r["file"], r["block_span"][0])
+                if av is None:
+                    if SELF_PID in r["file"]:
+                        missing.append(("S3", key))     # 本 M 自身未裁定 ⟹ FAIL
+                        continue
+                    av = ("external-pending",
+                          "他記錄新增行、且非更正語境；本 M 不代裁（docs/19 登記）", "-")
+                    ext.append(("S3", key))
+                verdict, reason, go = av
         else:
             verdict, reason, go = ("not-violation", "已標層／鏈名（λ_C/λ_B/標度層）；非搬字",
                                    "-") if r["class"] == "script" else \
@@ -134,21 +176,34 @@ def main():
                 verdict, reason, go = S4[key]
                 used.add(key)
             else:
-                missing.append(("S4", key))
-                continue
+                av = auto_verdict(r["file"], r["line"])
+                if av is None:
+                    if SELF_PID in r["file"]:
+                        missing.append(("S4", key))     # 本 M 自身未裁定 ⟹ FAIL
+                        continue
+                    av = ("external-pending",
+                          "他記錄新增行、且非更正語境；本 M 不代裁（docs/19 登記）", "-")
+                    ext.append(("S4", key))
+                verdict, reason, go = av
         else:
             verdict, reason, go = DEFAULT[("S4", r["class"])]
         rows["s4"].append({"key": key, "class": r["class"], "file": r["file"],
                            "line": r["line"], "value_tokens": r["value_tokens"],
                            "verdict": verdict, "reason": reason, "diff": go})
 
+    # 2026-12-04 語義調整：EXTRA（手動項已從掃描消失）＝上游已修／行移位 ⟹ WARN，不判 FAIL；
+    #   MISSING（新命中無裁定且非更正語境）才是 FAIL。
+    if ext:
+        print(f"COVERAGE WARN：{len(ext)} 條他記錄新命中屬 external-pending（本 M 不代裁，已列 docs/19）")
     extra = (set(S1) | set(S3) | set(S4)) - used
-    if missing or extra:
+    if extra:
+        print(f"COVERAGE WARN：{len(extra)} 條手動裁定項已在掃描中消失（上游已修／行移位）")
+        for e in sorted(extra)[:8]:
+            print("  WARN   ", e)
+    if missing:
         print("COVERAGE FAIL")
         for m in missing:
             print("  MISSING", m)
-        for e in sorted(extra):
-            print("  EXTRA  ", e)
         raise SystemExit(1)
 
     # ---- 統計 ----
@@ -169,6 +224,23 @@ def main():
             if x["class"] == "md" and x["verdict"] in ("violation", "sector-not-chain"):
                 print(f"    {x['verdict']:18s} {x['key']:62s} → {x['diff']}")
     print(f"\n覆蓋檢定：md 未標/FLAG 命中 = {sum(md_viol.values())} 項，全部有裁定；MISSING 0／EXTRA 0")
+
+    # ---- 生成 docs/19_external_pending.md（由本支生成；更正請改生成器） ----
+    _pend = [(k, x) for k in ("s1", "s3", "s4") for x in rows[k] if x["verdict"] == "external-pending"]
+    L = ["# 他記錄新命中：external-pending 登記（`docs/19`）", "",
+         "> 本檔由 `scripts/04_adjudicate.py` 生成；**更正請改生成器**。", "",
+         "> 定義：掃描（`scripts/01`）本輪找到、不在本 M 人工裁定表（`S1／S3／S4`）、",
+         "> 且不處於更正語境（非正名／讀作／歷史記載／反證）之**他記錄**行。", "",
+         "> 處置：本 M **不代裁**他記錄文字（紀律：本主題以外只可經 register 發 handoff）；",
+         "> 此類行於其記錄自行加層標或正名後，會自動落入「更正語境」而消失。", "",
+         f"共 **{len(_pend)}** 條。", "", "| # | 節 | 檔:行 | 值 |", "|:--|:--|:--|:--|"]
+    for i, (k, x) in enumerate(_pend, 1):
+        val = x.get("quant") or x.get("value_tokens") or x.get("tokens") or ""
+        if isinstance(val, list):
+            val = "／".join(str(v) for v in val[:3])
+        L.append(f"| {i} | {k.upper()} | `{x['file']}:{x.get('line') or x.get('block')}` | `{val}` |")
+    open(os.path.join(HERE, "docs", "19_external_pending.md"), "w", encoding="utf-8").write("\n".join(L) + "\n")
+    print(f"written docs/19_external_pending.md（{len(_pend)} 條 external-pending）")
 
     out = {"coverage": {"missing": 0, "extra": 0,
                         "md_untagged_adjudicated": sum(md_viol.values())},

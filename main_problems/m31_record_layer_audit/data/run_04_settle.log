@@ -1,0 +1,41 @@
+COVERAGE WARN：27 條他記錄新命中屬 external-pending（本 M 不代裁，已列 docs/19）
+COVERAGE WARN：8 條手動裁定項已在掃描中消失（上游已修／行移位）
+  WARN    main_problems/m12_cy3_flavour_operator/README.md:19-76
+  WARN    main_problems/m14_uds_assignment/docs/49_final_push.md:1283:AGG
+  WARN    main_problems/m14_uds_assignment/docs/49_final_push.md:1889
+  WARN    main_problems/m14_uds_assignment/docs/49_final_push.md:1891
+  WARN    main_problems/m14_uds_assignment/docs/49_final_push.md:2179
+  WARN    main_problems/m14_uds_assignment/docs/49_final_push.md:2279-2286
+  WARN    main_problems/m14_uds_assignment/docs/49_final_push.md:2290-2297
+  WARN    main_problems/m28_wfield_selfcoupling_g4/SESSION_START.md:123
+==============================================================================
+M31 逐命中裁定（md 類逐行）
+==============================================================================
+
+[S1] 裁定總數 26｜{'N/A-artifact': 10, 'not-violation': 3, 'violation': 8, 'external-pending': 2, 'N/A-script': 3}
+  md 類需附註（violation／sector-not-chain）= 8
+    violation          main_problems/m14_uds_assignment/docs/49_final_push.md:505:PATH → D2 §50.1
+    violation          main_problems/m14_uds_assignment/docs/49_final_push.md:565:PATH → D2 §50.1
+    violation          main_problems/m14_uds_assignment/docs/49_final_push.md:713:PATH → D2 §50.1
+    violation          main_problems/m14_uds_assignment/docs/49_final_push.md:753:PATH → D2 §50.1
+    violation          main_problems/m14_uds_assignment/docs/49_final_push.md:762:PATH → D2 §50.1
+    violation          main_problems/m14_uds_assignment/docs/49_final_push.md:488:AGG → D2 §50.1
+    violation          main_problems/m14_uds_assignment/docs/49_final_push.md:514:AGG → D2 §50.1
+    violation          main_problems/m14_uds_assignment/docs/57_residual_and_physics_application.md:23:PATH → D3
+
+[S3] 裁定總數 60｜{'external-pending': 17, 'quoted-corrected': 13, 'not-violation': 13, 'N/A-artifact': 17}
+  md 類需附註（violation／sector-not-chain）= 0
+
+[S4] 裁定總數 54｜{'N/A-artifact': 31, 'violation': 5, 'external-pending': 8, 'not-violation': 6, 'quoted-corrected': 2, 'sector-not-chain': 2}
+  md 類需附註（violation／sector-not-chain）= 7
+    violation          main_problems/m14_uds_assignment/docs/49_final_push.md:1213    → D1／D2 §50.3
+    violation          main_problems/m14_uds_assignment/docs/57_residual_and_physics_application.md:212 → D3
+    violation          main_problems/m14_uds_assignment/docs/57_residual_and_physics_application.md:379 → D3
+    violation          main_problems/m14_uds_assignment/final_result.md:412           → D4
+    violation          main_problems/m26_product_spectrum_mass_carrier/01_problem_record.md:26 → D5
+    sector-not-chain   main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md:135 → D6
+    sector-not-chain   main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md:162 → D6
+
+覆蓋檢定：md 未標/FLAG 命中 = 15 項，全部有裁定；MISSING 0／EXTRA 0
+written docs/19_external_pending.md（27 條 external-pending）
+written: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m31_record_layer_audit/data/02_adjudication.json

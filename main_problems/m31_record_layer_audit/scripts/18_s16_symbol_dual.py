@@ -12,13 +12,17 @@ import collections
 import json
 import os
 import re
+import sys
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = os.path.join("/home/wsl/Projects/IDCM-Original")
 ROOT = os.path.join(BASE, "IDCM-v11.0--Reality-Architecture")
 SELF = "main_problems/m31_record_layer_audit/"
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from _cov import covered  # 更正語境（正名／讀作／節級／檔級）
 
-RE_88 = re.compile(r"(?<![0-9])N_?d\s*=\s*88\b")
+RE_88 = re.compile(r"(?<![0-9])N_?d\s*=\s*88\b(?!/)")  # 排除 88/2 一類除法（m17 14_domain_scale 實錄）
+OK_TUPLE = re.compile(r"N\s*,\s*N_?d\s*=\s*88\s*,\s*44\b")  # 正確元組賦值（N=88、N_d=44）⟹ 非缺陷  # 排除 88/2 一類除法（m17 14_domain_scale 實錄）
 RE_44 = re.compile(r"(?<![0-9])N_?d\s*=\s*44\b")
 RE_SG = re.compile(r"N_?d\s*\+\s*1")
 RE_B = re.compile(r"\bB\b\s*\(?\s*N_?d")
@@ -26,6 +30,8 @@ RE_B = re.compile(r"\bB\b\s*\(?\s*N_?d")
 
 def main():
     dist = collections.defaultdict(lambda: [0, 0])
+    unc = collections.defaultdict(int)   # 未覆蓋之 N_d=88（真缺陷計數）
+    unc_items = []
     sg_lines, mixed = [], []
     nfiles = 0
     for dp, dn, fn in os.walk(ROOT):
@@ -49,10 +55,16 @@ def main():
                 dist[rec][1] += b
                 if a and b:
                     mixed.append(rec)
-            for i, ln in enumerate(txt.split("\n")):
+            L = txt.split("\n")
+            for i, ln in enumerate(L):
+                if RE_88.search(ln) and not OK_TUPLE.search(ln) and not covered(L, i):
+                    unc[rec] += 1
+                    if len(unc_items) < 80:
+                        unc_items.append({"file": rel, "line": i + 1, "record": rec,
+                                          "text": ln.strip()[:130]})
                 if RE_SG.search(ln):
                     sg_lines.append({"file": rel, "line": i + 1, "text": ln.strip()[:150],
-                                     "has88": bool(RE_88.search(ln)),
+                                     "has88": bool(RE_88.search(ln)) and not OK_TUPLE.search(ln),
                                      "has44": bool(RE_44.search(ln))})
     print("=" * 78)
     print("M31 S16 — N_d 符號雙義影響面量化")
@@ -65,6 +77,8 @@ def main():
         flag = "  ← 同記錄兩義並存" if rec in mixed else ""
         print(f"  {rec:44s} {a:7d} {b:7d}{flag}")
     print()
+    print(f"★ 未覆蓋之 N_d=88（真缺陷計數）= {sum(unc.values())}"
+          f"{('：' + str(dict(unc))) if unc else ''}")
     print(f"Σγ 型公式（N_d + 1）出現行 = {len(sg_lines)}；其中同句含 N_d=88 者 =",
           sum(1 for x in sg_lines if x["has88"]))
     for x in sg_lines[:10]:
@@ -73,7 +87,10 @@ def main():
                "dist": {k: {"nd88": v[0], "nd44": v[1]} for k, v in dist.items()},
                "mixed_records": sorted(set(mixed)),
                "sg_lines": sg_lines,
-               "sg_with_88": sum(1 for x in sg_lines if x["has88"])},
+               "sg_with_88": sum(1 for x in sg_lines if x["has88"]),
+               "nd88_uncovered": sum(unc.values()),
+               "nd88_uncovered_by_record": dict(unc),
+               "nd88_uncovered_items": unc_items},
               open(os.path.join(HERE, "data", "18_s16_symbol_dual.json"), "w", encoding="utf-8"),
               ensure_ascii=False, indent=1)
     print("\nwritten: data/18_s16_symbol_dual.json")

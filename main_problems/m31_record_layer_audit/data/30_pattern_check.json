@@ -45,13 +45,13 @@
     "file": "m4_mass_spectral_readout/scripts/30_prediction_envelope.py",
     "line": 10,
     "ok": true,
-    "text": "  P1 模型類**事前寫死**（見 MODELS），每個形式之係數只能由已註冊整數 `B = 4`、`N_q = 3`、`N_d = 88`、`N_gen = 3` 構成。"
+    "text": "  P1 模型類**事前寫死**（見 MODELS），每個形式之係數只能由已註冊整數 `B = 4`、`N_q = 3`、`N = 88`（鏈長；`N_d = 44`）、`N_gen = 3` 構成。"
    },
    {
     "file": "m4_mass_spectral_readout/scripts/l2_independent_verify.py",
     "line": 47,
     "ok": true,
-    "text": "N_d = 88                      # IDCM 鏈長（結構常數）"
+    "text": "N_CHAIN = 88                  # IDCM 鏈長 N（結構常數；N_CHAIN = 44 另有其義）"
    },
    {
     "file": "m11_em_channel_operator_layer/01_problem_record.md",
@@ -81,7 +81,7 @@
     "file": "m10_existence_legality/docs/04_topology_gate.md",
     "line": 69,
     "ok": true,
-    "text": "N_d = 88 = 8 × 11，N_gen = 3，88 mod 3 = 1 ≠ 0"
+    "text": "N = 88 = 8 × 11（鏈長；`N_d = 44` 為半維度），`N_gen = 3`，88 mod 3 = 1 ≠ 0"
    }
   ],
   "n_ok": 11,
@@ -100,7 +100,7 @@
   "pass": true
  },
  "P5": {
-  "N_d_open": 11,
+  "N_d_open": 0,
   "pass": true
  }
 }

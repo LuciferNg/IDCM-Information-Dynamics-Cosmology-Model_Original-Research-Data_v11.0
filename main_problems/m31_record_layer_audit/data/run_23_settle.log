@@ -1,0 +1,41 @@
+==============================================================================
+M31 S21 — N_d 禁值清單去重（S15 ∪ S20）
+==============================================================================
+S15 = 40 行｜S20 = 40 行｜交集 = 28｜僅 S15 = 12｜僅 S20 = 11
+
+--- 僅 S15（S20 未計，需裁）---
+  main_problems/m11_em_channel_operator_layer/docs/22_nd_symbol_rename.md:21  4. **P4／P5** 符號碰撞實錄：`N_d=88` **7 處**；`N_d = 44` **0 處**；樹層向量 `N_d = [1,4,12,36,108]` **3 處**；`Σγ` 以 88 為上界 **0 處**。
+  main_problems/m11_em_channel_operator_layer/docs/22_nd_symbol_rename.md:25  | 檔 | `N_d=88` | 樹層向量 |
+  main_problems/m11_em_channel_operator_layer/scripts/23_nd_symbol_audit.py:134  print("     `N_d=88` 之值 88 本身在池內（鏈長）且從未入 Σγ ⟹ **判詞零變動**")
+  main_problems/m11_em_channel_operator_layer/scripts/23_nd_symbol_audit.py:16  P4 掃本記錄之符號碰撞：`N_d=88` 幾處、`N_d = 44` 幾處、`docs/14`／`scripts/15` 之 `N_d` 屬**第三義**（樹層節點向量）
+  main_problems/m11_em_channel_operator_layer/scripts/23_nd_symbol_audit.py:17  P5 核 M11 是否**真用過** `N_d=88` 入 `Σγ` 型公式（M31 判：0）
+  main_problems/m11_em_channel_operator_layer/scripts/23_nd_symbol_audit.py:67  print(f"\n[P2] B(N_d+1)/2  @N_d=44 → {v44}｜@N_d=88 → {v88}")
+  main_problems/m11_em_channel_operator_layer/scripts/23_nd_symbol_audit.py:7  M11 之 C3「零參數鐵律」存貨清單寫 `N_d=88`（`docs/01:32`、`docs/03:14`、`01_problem_record:32`），
+  main_problems/m11_em_channel_operator_layer/scripts/23_nd_symbol_audit.py:94  print(f"     {f:52s} N_d=88:{c['nd88']}｜N_d=44:{c['nd44']}｜樹層向量:{c['tree_layers']}")
+  main_problems/m11_em_channel_operator_layer/scripts/23_nd_symbol_audit.py:98  print(f"\n[P4] 碰撞統計：`N_d=88` {tot88} 處｜`N_d = 44` {tot44} 處｜樹層向量 {tottree} 處")
+  main_problems/m12_cy3_flavour_operator/01_problem_record.md:14  2. 其標度／形狀**全部**由已註冊結構常數（`K_chain γ_n`、`K_tree`、`N_d = 88`、`Σγ = 90`、`M₀`、`φ`-階梯、A₅）給出，**零新參數**；
+  main_problems/m13_flavour_orthogonality/01_problem_record.md:1345  > **閱讀規則**：凡本檔（含歷史節）出現 `N_d = 88`，一律讀作 `N = 88`；`N_d` 恆為 **44**。
+  main_problems/m34_a5_breaking_label_source/final_result.md:204  S16（M31）：m34 之 N_d=88 僅 1 處（scripts/04 docstring）→ 改 N/2=45／88；N_d ≡ 44；計算零變動
+
+--- 僅 S20（S15 排除，需裁）---
+  main_problems/m10_existence_legality/01_problem_record.md:988  | ② | `B(N_d+1)/2`，`B=4` | 44→90 ✅／88→**178** ✗ | `N_d = 88` 不可用 |
+  main_problems/m10_existence_legality/SESSION_START.md:815  | ② | `B(N_d+1)/2`，`B=4` | 44→90 ✅／88→**178** ✗ | `N_d = 88` 不可用 |
+  main_problems/m10_existence_legality/docs/30_r30_m31_nd_rename.md:14  N_d = 88 = 8 × 11，N_gen = 3，88 mod 3 = 1 ≠ 0
+  main_problems/m10_existence_legality/docs/30_r30_m31_nd_rename.md:25  | ② | `B(N_d+1)/2`，`B = 4` | `N_d=44 → 90` ✅ ／ `N_d=88 → 178` ✗ | 與 ① 互鎖 ⟹ `N_d = 88` 不可用 |
+  main_problems/m10_existence_legality/scripts/26_nd_rename_verify.py:57  ck("C2.2 N_d = 88 給 178 ⟹ 反證 `N_d = 88` 不可用", 4 * 89 / 2 == 178, "178")
+  main_problems/m10_existence_legality/scripts/26_nd_rename_verify.py:8  `N_d = 88 = 8 × 11，N_gen = 3，88 mod 3 = 1 ≠ 0`
+  main_problems/m11_em_channel_operator_layer/01_problem_record.md:32  1. **R2-Q1｜`Ô` 之 inventory**：零參數結構算子之候選族 `ℐ` 須事前封閉（來源限 `{K_chain γ_n, K_tree, M₀/ħω_ring, N_d=88, A₅ 節點, q 標籤}`）；族上限須先寫死
+  main_problems/m11_em_channel_operator_layer/01_problem_record.md:704  | `B(N_d+1)/2` | `N_d = 44 ⟹ 90`（合）｜`N_d = 88 ⟹ 178`（不合，差 `88`）|
+  main_problems/m11_em_channel_operator_layer/01_problem_record.md:706  | `N_d=88` 碰撞處 | **7 處**（非 3 處）：`docs/01` 2、`docs/03` 2、`01_problem_record` 1、`scripts/02` 2 |
+  main_problems/m11_em_channel_operator_layer/docs/01_r1_criteria_and_target.md:253  - `B(N_d+1)/2`：`N_d = 44 ⟹ 90`（合）／`N_d = 88 ⟹ 178`（不合，差 `88`）
+  main_problems/m4_mass_spectral_readout/docs/29_operator_structure.md:84  | V5 | 不得引入未註冊常數；`B = 4`、`N_d = 88`、`N_gen = 3` 之外唔准加 |
+
+--- 按記錄（合併後）---
+  m11_em_channel_operator_layer                   16 行
+  m4_mass_spectral_readout                        16 行
+  m10_existence_legality                          10 行
+  m13_flavour_orthogonality                        5 行
+  m34_a5_breaking_label_source                     3 行
+  m12_cy3_flavour_operator                         1 行
+
+合併後 51 行｜written /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m31_record_layer_audit/docs/08_nd_final_list.md｜/home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m31_record_layer_audit/data/23_nd_final.json

@@ -1,0 +1,62 @@
+==============================================================================
+M31 S16 — N_d 符號雙義影響面量化
+==============================================================================
+掃描檔 = 3863
+
+記錄                                              N_d=88  N_d=44
+  m15_cross_carrier_flavour                          0      82
+  m21_algebra_generator                              0      55
+  m11_em_channel_operator_layer                     28      25  ← 同記錄兩義並存
+  m4_mass_spectral_readout                          24      21  ← 同記錄兩義並存
+  m10_existence_legality                            18      26  ← 同記錄兩義並存
+  m3_omega_ratio_lock                                0      39
+  m12_cy3_flavour_operator                          15      22  ← 同記錄兩義並存
+  m6_scale_dof_theorem                               1      26  ← 同記錄兩義並存
+  m24_structural_language_layer                      0      26
+  m13_flavour_orthogonality                         10       9  ← 同記錄兩義並存
+  m16_group_selection_principle                      0      19
+  m50_field_theory_restart                           0      18
+  m34_a5_breaking_label_source                       3      13  ← 同記錄兩義並存
+  m2_sync_desync_exchange                            0      13
+  m25_m0_hadamard_zero_reconstruction                0      13
+  m40_relation_lattice_layer                         0      10
+  m8_m0_fan_rederivation                             0      10
+  ROOT                                               1       7  ← 同記錄兩義並存
+  m7_hadron_model_basis                              0       7
+  m61_three_ledger_unification                       0       7
+  m63_scale_anchor_structuring                       0       6
+  m14_uds_assignment                                 0       5
+  m35_stage2_pair_extension_audit                    0       4
+  m45_selfconsistent_readout                         0       4
+  m26_product_spectrum_mass_carrier                  0       4
+  m27_delta_generation_trisection                    0       4
+  m53_ir_cross_scale_layer                           0       4
+  m20_third_factor_carrier                           0       3
+  m38_algebraic_identity_carrier                     0       3
+  m18_hadron_bound_state_layer                       0       2
+  m22_observational_field_layer                      0       2
+  m36_alternate_carrier_flavour_source               0       2
+  m1_mass_file_schema                                0       2
+  m19_mode_index_registry                            0       2
+  m17_cmb_large_scale_anomalies                      0       2
+  m37_bigrading_layer                                0       1
+  m57_flavon_condensate_dynamics                     0       1
+  m30_m0_scale_live_routes                           0       1
+  m59_discrete_rg_mera_scale_flow                    0       1
+  m55_tick_cost_conservation                         0       1
+  m23_readout_source_structure                       0       1
+
+★ 未覆蓋之 N_d=88（真缺陷計數）= 7：{'m10_existence_legality': 5, 'm11_em_channel_operator_layer': 2}
+Σγ 型公式（N_d + 1）出現行 = 271；其中同句含 N_d=88 者 = 17
+  README.md:211  - **M62（2026-12-16，閉合，判 falsified）**：**非厄米／開放譜亦不能零參數承載 `M_Pl/M₀ = 4.3758e20`（20.641 dex）**；三層獨立判死。① **定義層**：實部範圍 `R_Re =
+  main_problems/m40_relation_lattice_layer/01_problem_record.md:327  352 = 2B·N_d ｜ 90 = B(N_d+1)/2 ｜ 88 = 2N_d ⟹ 90 與 88 皆係半環約定產物（T-依賴）
+  main_problems/m40_relation_lattice_layer/01_problem_record.md:341  | `Σγ = B(N_d+1)/2 = 90` | T-依賴 | 1 |
+  main_problems/m40_relation_lattice_layer/01_problem_record.md:389  Σγ = 90 = B(N_d+1)/2   →  ⟨γ^k⟩ = C(2k,k)（無 +1 修正）
+  main_problems/m40_relation_lattice_layer/docs/14_r8_result.md:50  Σγ = 90 = B(N_d+1)/2        →  ⟨γ^k⟩ = C(2k,k)（無 +1 修正）
+  main_problems/m40_relation_lattice_layer/docs/12_r7_result.md:26  352 = 4 × 88 = 2B·N_d ｜ 90 = B(N_d+1)/2 ｜ 88 = 2N_d
+  main_problems/m40_relation_lattice_layer/docs/12_r7_result.md:59  | `Σγ = B(N_d+1)/2 = 90` | 同上（含 +1 半環修正） | T-依賴 | 1 |
+  main_problems/m40_relation_lattice_layer/scripts/08_r7_twist_sensitivity.py:81  {"num": "Σγ = B(N_d+1)/2 = 90", "value": "同上（含 +1 半環修正）", "class": "T-依賴", "bit": 1},
+  main_problems/m34_a5_breaking_label_source/docs/09_audit_report.md:363  ★ 性質：命名衝突 ≠ 算錯（M31 決定性檢定：202 行「N_d+1」型公式僅 1 行共現且屬 FP）。
+  main_problems/m35_stage2_pair_extension_audit/docs/10_forced_import_attempts.md:23  ε 候選（10 個）：1/B=1/4、1/(B−1)=1/3、1/B²=1/16、1/N_d=1/44、1/(N_d+1)=1/45、
+
+written: data/18_s16_symbol_dual.json

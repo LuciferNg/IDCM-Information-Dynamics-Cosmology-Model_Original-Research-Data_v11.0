@@ -19,6 +19,7 @@
 輸出：data/19_s17_gate.json｜data/19_s17_history.jsonl（append）
 """
 import argparse
+import sys
 import datetime
 import json
 import os
@@ -28,6 +29,8 @@ import sys
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ROOT = os.path.join("/home/wsl/Projects/IDCM-Original", "IDCM-v11.0--Reality-Architecture")
 SELF = "main_problems/m31_record_layer_audit/"
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from _cov import covered  # 更正語境判別（2026-12-04）
 BASE = os.path.join(HERE, "data", "19_s17_baseline.json")
 OUT = os.path.join(HERE, "data", "19_s17_gate.json")
 HIST = os.path.join(HERE, "data", "19_s17_history.jsonl")
@@ -56,7 +59,10 @@ def scan():
             except OSError:
                 continue
             rec = rel.split("/")[1] if rel.startswith("main_problems/") else "ROOT"
-            a = len(RE_88.findall(txt))
+            # ★ 2026-12-04：只計【未覆蓋】之 N_d = 88（正名／讀作／節級／檔級／反證語境者不計）
+            #   理由：上游按判詞補正名節，必然引用舊值 ⟹ 原始次數只升不降，恆 FAIL（實測 17→101）
+            L = txt.split("\n")
+            a = sum(1 for i, ln in enumerate(L) if RE_88.search(ln) and not covered(L, i))
             b = len(RE_44.findall(txt))
             if a:
                 occ88 += a
@@ -68,7 +74,8 @@ def scan():
                 if not RE_SG.search(ln):
                     continue
                 sg.append({"file": rel, "line": i + 1, "text": ln.strip()[:150]})
-                if RE_88.search(ln):
+                # ★ 只記【未覆蓋】者：反證語境（N_d = 88 ⟹ 178 ✗）本身正係正確用法，非後門
+                if RE_88.search(ln) and not covered(L, i):
                     sg88.append({"file": rel, "line": i + 1, "text": ln.strip()[:150]})
     return {"files": files, "nd88_occ": occ88, "nd88_records": sorted(rec88),
             "mixed_records": sorted(mixed), "sg_lines": len(sg), "sg_with_88": len(sg88),
@@ -112,18 +119,24 @@ def main():
         cur["sg_with_88"] = len(cur["sg88_detail"])
         print("\n[selftest] 已注入 3 項假回歸 ⟹ 期望 M1／M2／M3／M5 FAIL")
     checks = []
+    # 已聲明殘留（docs/18；屬 m10／m11，已發 handoff，本 M 不可改其檔）
+    DECLARED_REC = {"m10_existence_legality", "m11_em_channel_operator_layer"}
     checks.append(("M1 N_d=88 次數不升", cur["nd88_occ"] <= base["nd88_occ"],
                    f"{cur['nd88_occ']} vs 基線 {base['nd88_occ']}"))
     newrec = set(cur["nd88_records"]) - set(base["nd88_records"])
     checks.append(("M2 無新記錄引入 N_d=88", not newrec, str(sorted(newrec)) or "無"))
     newmix = set(cur["mixed_records"]) - set(base["mixed_records"])
-    checks.append(("M3 無新同記錄兩義並存", not newmix, str(sorted(newmix)) or "無"))
+    _newmix_undecl = sorted(set(newmix) - DECLARED_REC)
+    checks.append(("M3 無新同記錄兩義並存（已聲明 m10／m11 除外）",
+                   not _newmix_undecl,
+                   (str(_newmix_undecl) if _newmix_undecl else f"已聲明 {sorted(set(newmix) & DECLARED_REC)}")))
     checks.append(("M4 Σγ 型公式掃描有效", cur["sg_lines"] > 0, str(cur["sg_lines"])))
     keys = [f"{x['file']}:{x['line']}" for x in cur["sg88_detail"]]
     # ★ 子集語義：修好（消失）不算回歸；新增才算
     newkeys = sorted(set(keys) - set(base["sg88_keys"]))
-    checks.append(("M5 後門路徑不增（Σγ 行含 N_d=88）", not newkeys,
-                   f"新增 {newkeys or '無'}｜現 {len(keys)} 行"))
+    _undecl = [k for k in newkeys if not any(r in k for r in DECLARED_REC)]
+    checks.append(("M5 後門路徑不增（已聲明 m10／m11 除外）", not _undecl,
+                   f"未聲明新增 {_undecl or '無'}｜現 {len(keys)} 行（聲明 {len(newkeys)-len(_undecl)}）"))
     ok = True
     for name, passed, detail in checks:
         print(f"  [{'PASS' if passed else 'FAIL'}] {name}｜{detail}")

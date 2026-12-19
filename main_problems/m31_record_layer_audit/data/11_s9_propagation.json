@@ -1,54 +1,7 @@
 {
- "files": 1128,
- "tokens": 5,
+ "files": 1181,
+ "tokens": 8,
  "rows": [
-  {
-   "token": "10.0629631",
-   "src": "main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md",
-   "n_all": 28,
-   "n_ext": 25,
-   "n_ext_unmarked": 17,
-   "records": [
-    "m14_uds_assignment",
-    "m22_observational_field_layer",
-    "m28_wfield_selfcoupling_g4",
-    "m35_stage2_pair_extension_audit"
-   ],
-   "examples": [
-    {
-     "file": "main_problems/m35_stage2_pair_extension_audit/docs/11_attack_routes.md",
-     "line": 13,
-     "record": "m35_stage2_pair_extension_audit",
-     "marked": false,
-     "is_src": false,
-     "text": "| 散射／標度 | **M28-R1 `m_δW=13.9505` 層級**（O37 `κ_lat=B⁻²`，超臨界 13.73×，未裁定；自洽值 `m_h=4M₀/√123=10.0629631`） | 同上；`√123/8 = 1.3863 ≠ 1` ⟹ 不同位勢 | 🟡 未裁（標度層） |"
-    },
-    {
-     "file": "main_problems/m22_observational_field_layer/docs/25_t3_final.md",
-     "line": 13,
-     "record": "m22_observational_field_layer",
-     "marked": false,
-     "is_src": false,
-     "text": "| `03:03:43` | **M28** | 終局更新：唯一自洽層 = C（m_h = 4M₀/√123 = 10.0629631；⟨W⟩² = 61.5；λ = 2/123）；**g₄ = 24λ = 16/41 ≡ Ω_DM/Ω_Λ（恆等）**；Ω_Λ 兩值角色分離（預算必用 41/60 ⟹"
-    },
-    {
-     "file": "main_problems/m28_wfield_selfcoupling_g4/final_result.md",
-     "line": 48,
-     "record": "m28_wfield_selfcoupling_g4",
-     "marked": false,
-     "is_src": false,
-     "text": "絕對值（採用層 C，m_h = 10.0629631 MeV）："
-    },
-    {
-     "file": "main_problems/m28_wfield_selfcoupling_g4/final_result.md",
-     "line": 59,
-     "record": "m28_wfield_selfcoupling_g4",
-     "marked": false,
-     "is_src": false,
-     "text": "與 g₄ = 16/41 並用之自洽值：m_h = 4M₀/√123 = 10.0629631 MeV（λ = 2/123 反解自洽）"
-    }
-   ]
-  },
   {
    "token": "585.609229546",
    "src": "main_problems/m2_sync_desync_exchange/docs/01_exchange_law.md",
@@ -91,6 +44,53 @@
      "marked": false,
      "is_src": false,
      "text": "| M2 之「45 不可達」 | 🔴 **否證**（反例）；其 `dev_min = 585.609229546` 高於真最小 `2.5e−5 MeV` |"
+    }
+   ]
+  },
+  {
+   "token": "10.0629631",
+   "src": "main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md",
+   "n_all": 45,
+   "n_ext": 40,
+   "n_ext_unmarked": 7,
+   "records": [
+    "m14_uds_assignment",
+    "m22_observational_field_layer",
+    "m28_wfield_selfcoupling_g4",
+    "m35_stage2_pair_extension_audit"
+   ],
+   "examples": [
+    {
+     "file": "main_problems/m35_stage2_pair_extension_audit/docs/28_residual_register.md",
+     "line": 232,
+     "record": "m35_stage2_pair_extension_audit",
+     "marked": false,
+     "is_src": false,
+     "text": "本 M 之 m_h 一律為 √8M₀ = 78.91570479 MeV（docs/27 §九、scripts/20、data/20）；docs/27 無 10.0629631 引用 ⟹ 零重算"
+    },
+    {
+     "file": "main_problems/m22_observational_field_layer/docs/25_t3_final.md",
+     "line": 13,
+     "record": "m22_observational_field_layer",
+     "marked": false,
+     "is_src": false,
+     "text": "| `03:03:43` | **M28** | 終局更新：唯一自洽層 = C（m_h = 4M₀/√123 = 10.0629631；⟨W⟩² = 61.5；λ = 2/123）；**g₄ = 24λ = 16/41 ≡ Ω_DM/Ω_Λ（恆等）**；Ω_Λ 兩值角色分離（預算必用 41/60 ⟹"
+    },
+    {
+     "file": "main_problems/m22_observational_field_layer/docs/25_t3_final.md",
+     "line": 15,
+     "record": "m22_observational_field_layer",
+     "marked": false,
+     "is_src": false,
+     "text": "> ⚠ **本列為歷史記載**（M31 S9–S31 指出）：該 `m_h = 4M₀/√123 = 10.0629631` 屬**層 C**，"
+    },
+    {
+     "file": "main_problems/m28_wfield_selfcoupling_g4/README.md",
+     "line": 10,
+     "record": "m28_wfield_selfcoupling_g4",
+     "marked": false,
+     "is_src": false,
+     "text": "> 註：`data/*.json` 內含 27 條層 C 時期之執行紀錄（m_h = 10.0629631），屬歷史輸出不可重寫；"
     }
    ]
   },
@@ -140,6 +140,53 @@
    ]
   },
   {
+   "token": "78.9157048",
+   "src": "main_problems/m28_wfield_selfcoupling_g4/final_result.md",
+   "n_all": 27,
+   "n_ext": 22,
+   "n_ext_unmarked": 6,
+   "records": [
+    "m14_uds_assignment",
+    "m28_wfield_selfcoupling_g4",
+    "m30_m0_scale_live_routes",
+    "m35_stage2_pair_extension_audit"
+   ],
+   "examples": [
+    {
+     "file": "main_problems/m35_stage2_pair_extension_audit/docs/12_round1_r1_r2_r3.md",
+     "line": 94,
+     "record": "m35_stage2_pair_extension_audit",
+     "marked": false,
+     "is_src": false,
+     "text": "M28 2026-12-03T18:55 已定案 **層 D**：`v = √61.5 M₀`、`m_h = √8M₀ = 78.9157048 MeV`"
+    },
+    {
+     "file": "main_problems/m35_stage2_pair_extension_audit/docs/27_closeout_and_inbound.md",
+     "line": 65,
+     "record": "m35_stage2_pair_extension_audit",
+     "marked": false,
+     "is_src": false,
+     "text": "m_22 = √2 M₀ = 39.4578524 MeV；m_h = 78.9157048 MeV ⟹ m_h/m_22 = 2.0000000000000004"
+    },
+    {
+     "file": "main_problems/m14_uds_assignment/docs/49_final_push.md",
+     "line": 2562,
+     "record": "m14_uds_assignment",
+     "marked": false,
+     "is_src": false,
+     "text": "與 4sin²(π/4) = 2 雙重來源）⟹ 層 D：m_δW = √8·M₀ = 78.9157048 MeV = m_h"
+    },
+    {
+     "file": "main_problems/m28_wfield_selfcoupling_g4/SESSION_START.md",
+     "line": 235,
+     "record": "m28_wfield_selfcoupling_g4",
+     "marked": false,
+     "is_src": false,
+     "text": "κ 裁定：κ ≡ μ² = 2 ⟹ m_δW = √8M₀ = 78.9157048 MeV = m_h"
+    }
+   ]
+  },
+  {
    "token": "546.319250994",
    "src": "main_problems/m14_uds_assignment/docs/52_e7_full_cpu_chain.md",
    "n_all": 9,
@@ -168,6 +215,17 @@
    ]
   },
   {
+   "token": "10.0629631339748326",
+   "src": "main_problems/m28_wfield_selfcoupling_g4/01_problem_record.md",
+   "n_all": 3,
+   "n_ext": 2,
+   "n_ext_unmarked": 0,
+   "records": [
+    "m28_wfield_selfcoupling_g4"
+   ],
+   "examples": []
+  },
+  {
    "token": "585.688458716",
    "src": "main_problems/m2_sync_desync_exchange/docs/01_exchange_law.md",
    "n_all": 1,
@@ -175,7 +233,18 @@
    "n_ext_unmarked": 0,
    "records": [],
    "examples": []
+  },
+  {
+   "token": "93.510317",
+   "src": "main_problems/m22_observational_field_layer/docs/25_t3_final.md",
+   "n_all": 7,
+   "n_ext": 3,
+   "n_ext_unmarked": 0,
+   "records": [
+    "m22_observational_field_layer"
+   ],
+   "examples": []
   }
  ],
- "risk_tokens": 4
+ "risk_tokens": 5
 }
