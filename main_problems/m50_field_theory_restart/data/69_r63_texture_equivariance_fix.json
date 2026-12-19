@@ -1,0 +1,45 @@
+{
+ "script": "69_r63_texture_equivariance_fix.py",
+ "n_total": 5,
+ "n_pass": 5,
+ "n_fail": 0,
+ "checks": [
+  {
+   "id": "F1",
+   "name": "固定子維數（R3ᵀYR3 = Y）",
+   "ok": true,
+   "detail": "Stab(V₃)：|H| = 6 ⟹ dim = 2｜Stab(V₅)：|H| = 10 ⟹ dim = 2"
+  },
+  {
+   "id": "F2",
+   "name": "舊 v₅ 紋理合法（違反 0）",
+   "ok": true,
+   "detail": "違反 0 次"
+  },
+  {
+   "id": "F3",
+   "name": "★舊 v₃ 紋理非物理（違反 > 0）",
+   "ok": true,
+   "detail": "違反 12 次 ⟹ 其秩 3 係等變條件用錯之產物"
+  },
+  {
+   "id": "F4",
+   "name": "★矛盾明文：rank(v₃) = 3 > 上限 2",
+   "ok": true,
+   "detail": "rank(v₃) = 3 > dim = 2｜rank(v₅) = 2 = dim = 2"
+  },
+  {
+   "id": "F5",
+   "name": "齊次性 Y(λφ) = λ²Y(φ) 不受影響（CP 定理仍立）",
+   "ok": true,
+   "detail": "λ = 3"
+  }
+ ],
+ "dim_fixed_D3": 2,
+ "dim_fixed_D5": 2,
+ "viol_v3": 12,
+ "viol_v5": 0,
+ "rank3_old": 3,
+ "rank5": 2,
+ "verdict": "R42 §三 之 v₃ 秩 3 非物理：舊紋理違反 R3ᵀYR3 = Y；上限 2。重建正確基底未完成（生成元方程給 dim 0 ⟹ RS/End 配對約定待解，列 AK7）。v₅ 分支合法（秩 2 = 上限），惟『v₅ 預言力多 1』之比較須待 v₃ 以正確基底重算。"
+}

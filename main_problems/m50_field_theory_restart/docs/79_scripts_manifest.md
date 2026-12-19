@@ -118,3 +118,5 @@ oneoff／probes          無 —— 本記錄全部探針為 `python3 -c`／here
 | 65 | `65_r62_m51_beta_recompute.py` | `65_r62_m51_beta_recompute.json` | 123_r62_five_inbound_receipts.md §一 |
 | 66 | `66_r62_axis_labeling.py` | `66_r62_axis_labeling.json` | 124_r62_texture_map_dual_branch.md §二 |
 | 67 | `67_r62_k2_invariant_count.py` | `67_r62_k2_invariant_count.json` | 125_r62_k2_invariant_count.md §二 |
+| 68 | `68_r62_k2b_axis_stab_rank.py` | `68_r62_k2b_axis_stab_rank.json` | 126_r63_texture_equivariance_root_cause.md §二 |
+| 69 | `69_r63_texture_equivariance_fix.py` | `69_r63_texture_equivariance_fix.json` | 126_r63_texture_equivariance_root_cause.md §二 |

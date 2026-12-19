@@ -1,13 +1,13 @@
 {
- "scripts": 67,
- "total_pass": 643,
+ "scripts": 69,
+ "total_pass": 656,
  "total_fail": 1,
- "total_checks": 644,
+ "total_checks": 657,
  "nonzero_or_fail": [
   "03_r2_operator_inventory.py"
  ],
  "mismatch_vs_backup": [],
- "compare_dir": "/home/wsl/backups/m50_base27_20261219T194542Z",
+ "compare_dir": "/home/wsl/backups/m50_base29_20261219T202703Z",
  "rows": [
   {
    "script": "01_r1_content_dof.py",
@@ -869,7 +869,7 @@
    "fail": 0,
    "checks": 16,
    "json": "data/62_r58_r42_axis_correction.json",
-   "stdout_lines": 100,
+   "stdout_lines": 101,
    "base_pass": 16,
    "base_checks": 16,
    "gate_match": true,
@@ -940,6 +940,34 @@
    "checks": 5,
    "json": null,
    "stdout_lines": 10,
+   "base_pass": 5,
+   "base_checks": 5,
+   "gate_match": true,
+   "stdout_match": true,
+   "json_match": null
+  },
+  {
+   "script": "68_r62_k2b_axis_stab_rank.py",
+   "exit": 0,
+   "pass": 8,
+   "fail": 0,
+   "checks": 8,
+   "json": null,
+   "stdout_lines": 9,
+   "base_pass": 8,
+   "base_checks": 8,
+   "gate_match": true,
+   "stdout_match": true,
+   "json_match": null
+  },
+  {
+   "script": "69_r63_texture_equivariance_fix.py",
+   "exit": 0,
+   "pass": 5,
+   "fail": 0,
+   "checks": 5,
+   "json": null,
+   "stdout_lines": 7,
    "base_pass": 5,
    "base_checks": 5,
    "gate_match": true,
