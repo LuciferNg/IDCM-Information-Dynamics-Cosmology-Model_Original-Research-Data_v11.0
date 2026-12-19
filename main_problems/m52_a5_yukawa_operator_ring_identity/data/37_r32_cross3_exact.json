@@ -1,0 +1,161 @@
+{
+ "C": {
+  "C1": [
+   [
+    [
+     "-4",
+     "0"
+    ],
+    [
+     "1",
+     "1"
+    ],
+    [
+     "1",
+     "-1"
+    ]
+   ],
+   [
+    [
+     "1",
+     "-1"
+    ],
+    [
+     "1",
+     "0"
+    ],
+    [
+     "-3/2",
+     "1/2"
+    ]
+   ],
+   [
+    [
+     "1",
+     "1"
+    ],
+    [
+     "-3/2",
+     "-1/2"
+    ],
+    [
+     "1",
+     "0"
+    ]
+   ]
+  ],
+  "C2": [
+   [
+    [
+     "-9",
+     "0"
+    ],
+    [
+     "7/2",
+     "5/2"
+    ],
+    [
+     "7/2",
+     "-5/2"
+    ]
+   ],
+   [
+    [
+     "7/2",
+     "-5/2"
+    ],
+    [
+     "1",
+     "0"
+    ],
+    [
+     "-4",
+     "0"
+    ]
+   ],
+   [
+    [
+     "7/2",
+     "5/2"
+    ],
+    [
+     "-4",
+     "0"
+    ],
+    [
+     "1",
+     "0"
+    ]
+   ]
+  ]
+ },
+ "detail": {
+  "m2": {
+   "image_dim": 2,
+   "membership": [
+    true,
+    true
+   ],
+   "span_of_forms": 2
+  },
+  "m3": {
+   "image_dim": 2,
+   "membership": [
+    true,
+    true
+   ],
+   "span_of_forms": 2
+  },
+  "m4": {
+   "image_dim": 2,
+   "membership": [
+    true,
+    true
+   ],
+   "span_of_forms": 2
+  },
+  "m5": {
+   "image_dim": 2,
+   "membership": [
+    true,
+    true
+   ],
+   "span_of_forms": 2
+  }
+ },
+ "denominators": [
+  1,
+  2
+ ],
+ "rows": [
+  {
+   "gate": "R0 machinery reproduction (head of 01_r1 silent)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "X1 the exact q(sqrt5) nullspace at m = 2 for the cross-rep has dimension 3 (matches R25)",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "gate": "X2 the exact evaluation at the 3-cycle axis has image dimension 2",
+   "ok": true,
+   "detail": "2"
+  },
+  {
+   "gate": "X3 the exact generators have small height (all denominators <= 240)",
+   "ok": true,
+   "detail": "[1, 2]"
+  },
+  {
+   "gate": "X4 ★★ the two exact q(sqrt5) generators lie in the cross x 3-cycle image AND generate it at every m = 2, 3, 4, 5 => this cell is degree-independent at the level of explicit matrices too",
+   "ok": true,
+   "detail": "{'m2': {'image_dim': 2, 'membership': [True, True], 'span_of_forms': 2}, 'm3': {'image_dim': 2, 'membership': [True, True], 'span_of_forms': 2}, 'm4': {'image_dim': 2, 'membership': [True, True], 'span_of_forms': 2}, 'm5': {'image_dim': 2, 'membership': [True, True], 'span_of_forms': 2}}"
+  }
+ ],
+ "summary": {
+  "pass": 5,
+  "fail": 0
+ }
+}

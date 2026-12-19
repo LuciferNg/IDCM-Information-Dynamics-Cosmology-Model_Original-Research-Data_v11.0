@@ -1,0 +1,88 @@
+{
+ "new_M": [
+  [
+   1,
+   616991991,
+   1,
+   691504011,
+   691504013,
+   691504011,
+   1,
+   616991991,
+   1
+  ]
+ ],
+ "old_M": [
+  [
+   1,
+   691504011,
+   1,
+   308495995,
+   1,
+   308495995,
+   1,
+   691504011,
+   1
+  ]
+ ],
+ "lifted": [
+  [
+   "(Fraction(1, 1), Fraction(0, 1))",
+   "(Fraction(-2, 1), Fraction(1, 1))",
+   "(Fraction(1, 1), Fraction(0, 1))"
+  ],
+  [
+   "(Fraction(-3, 2), Fraction(-1, 2))",
+   "(Fraction(1, 2), Fraction(-1, 2))",
+   "(Fraction(-3, 2), Fraction(-1, 2))"
+  ],
+  [
+   "(Fraction(1, 1), Fraction(0, 1))",
+   "(Fraction(-2, 1), Fraction(1, 1))",
+   "(Fraction(1, 1), Fraction(0, 1))"
+  ]
+ ],
+ "rank": 1,
+ "trace": 691504015,
+ "rows": [
+  {
+   "gate": "W1 ★ the convention-free equivariance space at m = 2 (cross-rep, 5-cycle axis) is 1-dimensional => a UNIQUE rank-1 Yukawa texture, as in the old construction",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "gate": "W2 ★★ the new rank-1 matrix has the SCALE-INVARIANT structure of the old M0: rank 1 and charpoly x^2(x - t) with t != 0, i.e. EXACTLY ONE non-zero and TWO zero eigenvalues.  The trace is NOT scale-invariant (a rank-1 matrix is defined up to a scalar), so \"tr = 3\" is a normalisation artefact of the old construction and must not be quoted as an invariant",
+   "ok": true,
+   "detail": "{'rank': 1, 'trace_mod_p': 691504015, 's': 0, 'd': 0, 'old': {'rank': 1, 'trace_mod_p': 3, 's': 0, 'd': 0}}"
+  },
+  {
+   "gate": "W3 ★ the two rank-1 matrices lie on DIFFERENT lines (union dim 2): the rank-1 RAY itself is scale-invariant, so this is a genuine difference of texture, not a normalisation artefact",
+   "ok": true,
+   "detail": "{'union_dim': 2}"
+  },
+  {
+   "gate": "W4 the new matrix lifts to Q(sqrt5) with small-height entries => it is a genuine closed form in the field of the theory",
+   "ok": true,
+   "detail": "[[(Fraction(1, 1), Fraction(0, 1)), (Fraction(-2, 1), Fraction(1, 1)), (Fraction(1, 1), Fraction(0, 1))], [(Fraction(-3, 2), Fraction(-1, 2)), (Fraction(1, 2), Fraction(-1, 2)), (Fraction(-3, 2), Fraction(-1, 2))], [(Fraction(1, 1), Fraction(0, 1)), (Fraction(-2, 1), Fraction(1, 1)), (Fraction(1, 1), Fraction(0, 1))]]"
+  },
+  {
+   "gate": "W5 the lifted Q(sqrt5) matrix reproduces the mod-p matrix entry by entry",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "W6 ★★★ the re-extracted texture has the EXACT closed form M' = (1,-phi^2,1)^T (1,phi^-3,1) up to scale, while the old construction gave (1,-phi^2,1)^T (1,-phi^2,1) -- the two differ only in the SECOND factor: -phi^2 = -2.618... becomes phi^-3 = 0.236... = sqrt5-2",
+   "ok": true,
+   "detail": "{'scale': 1, 'match': True}"
+  },
+  {
+   "gate": "W7 the old construction is recovered as the symmetric case (1,-phi^2,1)^T(1,-phi^2,1) — so the convention fix changes only the second factor, and the old M0 is a special (non-canonical) case",
+   "ok": true,
+   "detail": "{'scale': 1, 'match': True}"
+  }
+ ],
+ "summary": {
+  "pass": 7,
+  "fail": 0
+ }
+}

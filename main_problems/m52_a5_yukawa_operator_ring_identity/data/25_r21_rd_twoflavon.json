@@ -1,0 +1,37 @@
+{
+ "ranks": [
+  10,
+  10,
+  10,
+  10
+ ],
+ "nparam": 28,
+ "nobs": 10,
+ "verdict": "R-D CLOSED (negative): the two-flavon texture model Y = S + c*A0 (14 real params per sector) is a SUBMERSION onto the 10-dimensional observable space, hence it imposes ZERO relations. A blind window cannot be defined on this route: any observed (masses, angles, delta) is reachable, so nothing is predicted.",
+ "rows": [
+  {
+   "gate": "T1 setup: A0 antisymmetric, rank 2",
+   "ok": true,
+   "detail": "A0 = [[0,1,0],[-1,0,0],[0,0,0]]"
+  },
+  {
+   "gate": "T2 the observable map is well defined (10 real outputs: 6 log-masses + 3 angles + delta)",
+   "ok": true,
+   "detail": "10 observables"
+  },
+  {
+   "gate": "T3 ★ the Jacobian has rank 10 at every random point => the observable map is a SUBMERSION => no parameter-independent relation among the 10 observables => the two-flavon window is EMPTY",
+   "ok": true,
+   "detail": "[10, 10, 10, 10]"
+  },
+  {
+   "gate": "T4 rank reaches the number of observables (not just the number of parameters) => the 28-dim parameter space maps onto an OPEN set of the 10-dim observable space",
+   "ok": true,
+   "detail": "28 params -> 10 obs"
+  }
+ ],
+ "summary": {
+  "pass": 4,
+  "fail": 0
+ }
+}

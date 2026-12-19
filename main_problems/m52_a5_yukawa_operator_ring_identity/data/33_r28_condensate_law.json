@@ -1,0 +1,123 @@
+{
+ "mults": {
+  "1": {
+   "1": "1",
+   "3": "0",
+   "3p": "0",
+   "4": "1",
+   "5": "2"
+  },
+  "2": {
+   "1": "3",
+   "3": "1",
+   "3p": "1",
+   "4": "4",
+   "5": "6"
+  },
+  "3": {
+   "1": "6",
+   "3": "3",
+   "3p": "3",
+   "4": "9",
+   "5": "12"
+  },
+  "4": {
+   "1": "10",
+   "3": "6",
+   "3p": "6",
+   "4": "16",
+   "5": "20"
+  },
+  "5": {
+   "1": "15",
+   "3": "10",
+   "3p": "10",
+   "4": "25",
+   "5": "30"
+  },
+  "6": {
+   "1": "21",
+   "3": "15",
+   "3p": "15",
+   "4": "36",
+   "5": "42"
+  }
+ },
+ "dims": {
+  "same": {
+   "1": "3",
+   "2": "10",
+   "3": "21",
+   "4": "36",
+   "5": "55",
+   "6": "78"
+  },
+  "cross": {
+   "1": "3",
+   "2": "10",
+   "3": "21",
+   "4": "36",
+   "5": "55",
+   "6": "78"
+  },
+  "majorana": {
+   "1": "3",
+   "2": "9",
+   "3": "18",
+   "4": "30",
+   "5": "45",
+   "6": "63"
+  }
+ },
+ "rows": [
+  {
+   "gate": "R0 machinery reproduction (head of 01_r1 silent)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "E1 n = 3 multiplicities reproduce R10 J1 exactly ({1:6, 3:3, 3':3, 4:9, 5:12})",
+   "ok": true,
+   "detail": "{'1': '6', '3': '3', '3p': '3', '4': '9', '5': '12'}"
+  },
+  {
+   "gate": "E2 ★ anchors reproduced: same-rep dim = 3, 10, 21 for n = 1, 2, 3 (R1 / R9 / R10)",
+   "ok": true,
+   "detail": "['3', '10', '21']"
+  },
+  {
+   "gate": "E3 ★ CLOSED FORM: same-rep dim(n) = 2n^2 + n for every n = 1..6",
+   "ok": true,
+   "detail": "{1: '3', 2: '10', 3: '21', 4: '36', 5: '55', 6: '78'}"
+  },
+  {
+   "gate": "E4 ★ closed form for Majorana: dim(n) = 3n(n+1)/2 = 3*mult_1 for every n = 1..6 (my first guess \"2n^2+n-1\" was WRONG -- refuted by the data, see the FROZEN log)",
+   "ok": true,
+   "detail": "{1: '3', 2: '9', 3: '18', 4: '30', 5: '45', 6: '63'}"
+  },
+  {
+   "gate": "E5 ★ same-rep and cross-rep have the SAME dimension 2n^2+n at every n, and same - majorana = C(n,2) = mult_3 = mult_3'  (the antisymmetric/symmetric difference is exactly the 3-channel count)",
+   "ok": true,
+   "detail": "{'same-cross': {1: '0', 2: '0', 3: '0', 4: '0', 5: '0', 6: '0'}, 'same-majorana': {1: '0', 2: '1', 3: '3', 4: '6', 5: '10', 6: '15'}, 'C(n,2)': {1: 0, 2: 1, 3: 3, 4: 6, 5: 10, 6: 15}}"
+  },
+  {
+   "gate": "E6 multiplication identity: mult_1 = n(n+1)/2, i.e. the count of quadratic invariants of n 5-plets grows quadratically (the source of the 2n^2 + n law)",
+   "ok": true,
+   "detail": "{1: '1', 2: '3', 3: '6', 4: '10', 5: '15', 6: '21'}"
+  },
+  {
+   "gate": "E7 ★ SATURATION: relations(n) = 9 - rank; rank(3) = 9 (R10 J3) and the operator space is nested in n (set the extra condensates to zero) => rank is monotone => rank(n) = 9 for ALL n >= 3 => relations(n) = 0 for all n >= 3 (no computation needed for n = 4, 5, 6, ...)",
+   "ok": true,
+   "detail": "nestedness is exact; rank(3) = 9 machine-verified in R10 J3"
+  },
+  {
+   "gate": "E8 therefore R-E is closed: the law is 6, 2, 0, 0, 0, ... and the sequence saturates, not decaying further; dims grow as 2n^2 + n while the rank stays at 9 (so the space is far from exhausted -- the zero relation count is a RANK saturation, not a space shortage)",
+   "ok": true,
+   "detail": "{1: 3, 2: 10, 3: 21, 4: 36, 5: 55, 6: 78}"
+  }
+ ],
+ "summary": {
+  "pass": 9,
+  "fail": 0
+ }
+}

@@ -1,0 +1,16 @@
+[probe] singlet 9-vector reshaped 3x3:
+[[        1 666666673 666666673]
+ [666666673         1 666666673]
+ [666666673 666666673         1]]
+[probe] invariant form sum R^T R:
+[[72 24 24]
+ [24 72 24]
+ [24 24 72]]
+[probe] sum R R^T:
+[[       72 999999991 999999991]
+ [999999991        72 999999991]
+ [999999991 999999991        72]]
+[probe] invariance violations of B out of 60: 0
+[probe] sing vs B proportional? True
+[probe] ratio test sing[0,0]/sing[0,1] vs B[0,0]/B[0,1]:
+   sing: 1 666666673  B: 72 24

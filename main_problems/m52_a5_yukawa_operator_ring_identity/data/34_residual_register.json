@@ -1,0 +1,528 @@
+{
+ "generated_by": "scripts/34_residual_register.py",
+ "items": [
+  {
+   "cls": "MA",
+   "code": "MA6",
+   "cost": "1 輪",
+   "ev": [
+    [
+     "docs/65_r40_reextract.md",
+     "W6"
+    ]
+   ],
+   "legacy": [],
+   "next": "其餘五格之 2 維空間閉式（無唯一射線，須另定正規化）；φ⁻³ 之結構來源",
+   "owner": "M52",
+   "title": "顯式矩陣重抽（cross×5-環已完成：M′=(1,−φ²,1)ᵀ(1,φ⁻³,1)）；其餘五格 2 維空間待定正規化"
+  },
+  {
+   "cls": "MA",
+   "code": "MA1",
+   "cost": "~2 h",
+   "ev": [
+    [
+     "docs/58_r31_r32_result.md",
+     "生成性"
+    ],
+    [
+     "docs/52_r25_result.md",
+     "子空間"
+    ]
+   ],
+   "legacy": [
+    "R-A"
+   ],
+   "next": "把 R31/R32 之成員性＋生成性管線推至 m=6（1890 未知數，估 ~2 h）",
+   "owner": "M52",
+   "title": "m ≥ 6 之顯式生成元（m=2..5 之六格已封）"
+  },
+  {
+   "cls": "MA",
+   "code": "MA3",
+   "cost": "0.5 輪",
+   "ev": [
+    [
+     "docs/60_r34_result.md",
+     "群論好奇"
+    ]
+   ],
+   "legacy": [],
+   "next": "查 (Λ²3 ⊗ Sym^m 5)^{A5} 之唯一不變量在 C_k 固定點上之求值；不阻塞任何質量預言",
+   "owner": "M52",
+   "title": "群論好奇：反對稱 3-通道於 C_k 固定點上恆消失之成因（無物理後果）"
+  },
+  {
+   "cls": "MA",
+   "code": "MA4",
+   "cost": "2 h",
+   "ev": [
+    [
+     "docs/52_r25_result.md",
+     "m = 6"
+    ]
+   ],
+   "legacy": [],
+   "next": "1890 未知數之模算術；記憶體與時間為瓶頸（估 ~2 h）",
+   "owner": "M52",
+   "title": "m ≥ 6 之軸圖像（degree 無關性之延伸）"
+  },
+  {
+   "cls": "MA",
+   "code": "MA7",
+   "cost": "1 輪",
+   "ev": [
+    [
+     "docs/68_r42_channels.md",
+     "C4"
+    ]
+   ],
+   "legacy": [],
+   "next": "以 Λ^5（行列式型分量）證 m=5 之分裂；m=9,10 之閉式",
+   "owner": "M52",
+   "title": "m=5 分裂之推導（Λ⁵V₅=1 → μ₁+μ₃−μ₄=n，現為候選機制）；m ≥ 9 之閉式；degree ≥ 3 之秩行為"
+  },
+  {
+   "cls": "MA",
+   "code": "MA5",
+   "cost": "1 輪",
+   "ev": [
+    [
+     "docs/62_r36_result.md",
+     "秩律"
+    ],
+    [
+     "docs/61_r35_result.md",
+     "多項式"
+    ]
+   ],
+   "legacy": [],
+   "next": "對 (n=4,m=2)、(n=2,m=4) 等做模算術直算秩，擴驗證點",
+   "owner": "M52",
+   "title": "秩律之 n ≥ 4 / m ≥ 5 機核（律已立，驗證點 8 個）"
+  },
+  {
+   "cls": "MB",
+   "code": "MB1",
+   "cost": "—",
+   "ev": [
+    [
+     "docs/54_r28_handoff_processing.md",
+     "未固定"
+    ]
+   ],
+   "legacy": [],
+   "next": "由 M50 固定：色是否 factor out／開幾個 sector／5-plet 重數",
+   "owner": "M50",
+   "title": "場內容 (N, n_s)：環內不可定，屬模型定義"
+  },
+  {
+   "cls": "MB",
+   "code": "MB2",
+   "cost": "—",
+   "ev": [
+    [
+     "docs/42_residuals_and_open.md",
+     "表象空間"
+    ]
+   ],
+   "legacy": [],
+   "next": "由 M50 定表象空間；本 M 不再追",
+   "owner": "M50",
+   "title": "表象空間未定（perm5 = 1⊕4 與 5 維 irrep 之間 Hom = 0，不可互搬）"
+  },
+  {
+   "cls": "MB",
+   "code": "MB3",
+   "cost": "—",
+   "ev": [
+    [
+     "docs/42_residuals_and_open.md",
+     "現無結構依據"
+    ]
+   ],
+   "legacy": [
+    "N-E"
+   ],
+   "next": "須在 5-irrep 基下重做臨界集分析（M57）",
+   "owner": "M57",
+   "title": "flavon VEV 之方向（位能臨界集分析）無結構依據"
+  },
+  {
+   "cls": "MB",
+   "code": "MB4",
+   "cost": "—",
+   "ev": [
+    [
+     "docs/53_r26_r27_result.md",
+     "V₄|C₅"
+    ]
+   ],
+   "legacy": [],
+   "next": "任何 C₅ 穩定子方向皆應塌縮、C₃ 則無；由 M53／M57 以獨立管線驗",
+   "owner": "M53",
+   "title": "C₅ 塌縮之結構預測待他主題獨立檢驗"
+  },
+  {
+   "cls": "MC",
+   "code": "MC1",
+   "cost": "—",
+   "ev": [
+    [
+     "docs/53_r26_r27_result.md",
+     "特徵標定理"
+    ]
+   ],
+   "legacy": [],
+   "next": "檢索 A₅ 味模型之 C₅ 固定方向簡併結果；本 M 未做文獻對比",
+   "owner": "外部文獻",
+   "title": "A₅ 紋理模型文獻是否已載 C₅ 軸塌縮（優先權核對）"
+  },
+  {
+   "cls": "MD",
+   "code": "MD1",
+   "cost": "—",
+   "ev": [
+    [
+     "docs/48_r21_result.md",
+     "判死"
+    ]
+   ],
+   "legacy": [
+    "R-D"
+   ],
+   "next": "—",
+   "owner": "M52",
+   "title": "兩 flavon 之盲測窗：判死（淹沒，Jacobian 秩 10/10）",
+   "verdict": "dead"
+  },
+  {
+   "cls": "MD",
+   "code": "MD2",
+   "cost": "—",
+   "ev": [
+    [
+     "docs/55_r28_result.md",
+     "6, 2, 0, 0"
+    ]
+   ],
+   "legacy": [
+    "R-E"
+   ],
+   "next": "—",
+   "owner": "M52",
+   "title": "凝聚律 n ≥ 3 ⟹ 零關係（R10 機核 ＋ R28 飽和定理）",
+   "verdict": "closed"
+  },
+  {
+   "cls": "MD",
+   "code": "MD3",
+   "cost": "—",
+   "ev": [
+    [
+     "docs/42_residuals_and_open.md",
+     "R-G 封閉"
+    ]
+   ],
+   "legacy": [
+    "R-G"
+   ],
+   "next": "—",
+   "owner": "M52",
+   "title": "判別式（∃）vs 矩陣秩（∀）之量詞裁決",
+   "verdict": "closed"
+  },
+  {
+   "cls": "MD",
+   "code": "MD4",
+   "cost": "—",
+   "ev": [
+    [
+     "docs/41_correction_ledger.md",
+     "更正丙"
+    ]
+   ],
+   "legacy": [],
+   "next": "—",
+   "owner": "M52",
+   "title": "「恰一零質量」措辭更正為「恰一非零 ＋ 兩零質量」",
+   "verdict": "corrected"
+  },
+  {
+   "cls": "MD",
+   "code": "MD5",
+   "cost": "—",
+   "ev": [
+    [
+     "docs/51_r24_result.md",
+     "降級為觀察"
+    ]
+   ],
+   "legacy": [],
+   "next": "—",
+   "owner": "M52",
+   "title": "「全部元素黃金有理」降級為觀察（ℚ(√5)=ℚ(φ) ⟹ 必然）",
+   "verdict": "corrected"
+  },
+  {
+   "cls": "MD",
+   "code": "MD6",
+   "cost": "—",
+   "ev": [
+    [
+     "docs/53_r26_r27_result.md",
+     "平凡重數"
+    ]
+   ],
+   "legacy": [
+    "R-J",
+    "R-C",
+    "R-H"
+   ],
+   "next": "—",
+   "owner": "M52",
+   "title": "軸簡併之機制：特徵標定理（V₄|C₅ 平凡重數 = 0）",
+   "verdict": "closed"
+  },
+  {
+   "cls": "MD",
+   "code": "MD7",
+   "cost": "—",
+   "ev": [
+    [
+     "docs/50_r23_result.md",
+     "M₀"
+    ]
+   ],
+   "legacy": [
+    "R-B",
+    "R-I"
+   ],
+   "next": "—",
+   "owner": "M52",
+   "title": "塌縮算符 M₀ 之黃金比閉式（秩 1、跡 3、degree 無關）",
+   "verdict": "closed"
+  },
+  {
+   "cls": "MD",
+   "code": "MD8",
+   "cost": "—",
+   "ev": [
+    [
+     "docs/54_r28_handoff_processing.md",
+     "錨值 5"
+    ]
+   ],
+   "legacy": [],
+   "next": "—",
+   "owner": "M52",
+   "title": "「錨值 5 = 夸克常數」撤回（M51 R28 1-loop 更正）",
+   "verdict": "retracted"
+  },
+  {
+   "cls": "MD",
+   "code": "MD9",
+   "cost": "—",
+   "ev": [
+    [
+     "docs/46_r19_result.md",
+     "行列式證書"
+    ]
+   ],
+   "legacy": [
+    "R-F"
+   ],
+   "next": "—",
+   "owner": "M52",
+   "title": "R-F：rank-3 格之精確非零行列式證書（部分；低秩格屬模＋對照級）",
+   "verdict": "closed"
+  },
+  {
+   "cls": "MD",
+   "code": "MD10",
+   "cost": "—",
+   "ev": [
+    [
+     "docs/57_r30_result.md",
+     "MA2 封閉"
+    ]
+   ],
+   "legacy": [],
+   "next": "—",
+   "owner": "M52",
+   "title": "Majorana（Sym²3）之通道分裂（B 共軛入 9 槽）",
+   "verdict": "closed"
+  },
+  {
+   "cls": "MD",
+   "code": "MD11",
+   "cost": "—",
+   "ev": [
+    [
+     "docs/57_r30_result.md",
+     "B⁻¹"
+    ]
+   ],
+   "legacy": [],
+   "next": "—",
+   "owner": "M52",
+   "title": "同 rep 圖像 2 < 上界 3：1-通道給 B⁻¹、5-通道軸上塌至 1",
+   "verdict": "closed"
+  },
+  {
+   "cls": "MD",
+   "code": "MD12",
+   "cost": "—",
+   "ev": [
+    [
+     "docs/58_r31_r32_result.md",
+     "C₁"
+    ]
+   ],
+   "legacy": [
+    "R-A"
+   ],
+   "next": "—",
+   "owner": "M52",
+   "title": "六格之顯式 ℚ(√5) 生成元於 m=2..5 之成員性＋生成性（含新 C₁、C₂）",
+   "verdict": "closed"
+  },
+  {
+   "cls": "MD",
+   "code": "MD16",
+   "cost": "—",
+   "ev": [
+    [
+     "docs/61_r35_result.md",
+     "否證"
+    ]
+   ],
+   "legacy": [],
+   "next": "—",
+   "owner": "M52",
+   "title": "兩個自然模型之否證：關係數 = 9 − dim；逐通道維數可相加",
+   "verdict": "closed"
+  },
+  {
+   "cls": "MD",
+   "code": "MD17",
+   "cost": "—",
+   "ev": [
+    [
+     "docs/62_r36_result.md",
+     "1 + mult_5(n,m)"
+    ]
+   ],
+   "legacy": [],
+   "next": "—",
+   "owner": "M52",
+   "title": "秩律：同 rep = min(6,1+mult_5)+min(3,mult_3)；cross = min(9,mult_4+mult_5)",
+   "verdict": "closed"
+  },
+  {
+   "cls": "MD",
+   "code": "MD13",
+   "cost": "—",
+   "ev": [
+    [
+     "docs/59_r33_result.md",
+     "軸恆定"
+    ]
+   ],
+   "legacy": [],
+   "next": "—",
+   "owner": "M52",
+   "title": "逐通道圖像於 m=2,3,4：軸恆定 / 一般點增長（cross 3→6→9）",
+   "verdict": "closed"
+  },
+  {
+   "cls": "MD",
+   "code": "MD14",
+   "cost": "—",
+   "ev": [
+    [
+     "docs/60_r34_result.md",
+     "反對稱"
+    ]
+   ],
+   "legacy": [],
+   "next": "—",
+   "owner": "M52",
+   "title": "同 rep 3-通道之圖像全為反對稱 ⟹ 對稱質量矩陣貢獻 0（物理惰性）",
+   "verdict": "closed"
+  },
+  {
+   "cls": "MD",
+   "code": "MD15",
+   "cost": "—",
+   "ev": [
+    [
+     "docs/61_r35_result.md",
+     "m 次多項式"
+    ]
+   ],
+   "legacy": [],
+   "next": "—",
+   "owner": "M52",
+   "title": "維數律（任意 degree）：dim(n,m) = Σ mult_r(Sym^m 5^n)，對 n 為 m 次多項式",
+   "verdict": "closed"
+  }
+ ],
+ "md5": "ff57fdf2b8deeb1e35705f26873f2a9e",
+ "rows": [
+  {
+   "detail": "28",
+   "gate": "P1 every item carries code / cls / title / owner / ev / next and codes are unique",
+   "ok": true
+  },
+  {
+   "detail": "['MA6', 'MA1', 'MA3', 'MA4', 'MA7', 'MA5', 'MB1', 'MB2', 'MB3', 'MB4', 'MC1', 'MD1', 'MD2', 'MD3', 'MD4', 'MD5', 'MD6', 'MD7', 'MD8', 'MD9', 'MD10', 'MD11', 'MD12', 'MD16', 'MD17', 'MD13', 'MD14', 'MD15']",
+   "gate": "P2 code format: two letters + number (never single letter + digit, never dotted)",
+   "ok": true
+  },
+  {
+   "detail": "[]",
+   "gate": "P3 every evidence pointer resolves (file exists AND needle present)",
+   "ok": true
+  },
+  {
+   "detail": "{'MA': 6, 'MB': 4, 'MC': 1, 'MD': 17}",
+   "gate": "P4 class counts are MA=6, MB=4, MC=1, MD=17 (total 28)",
+   "ok": true
+  },
+  {
+   "detail": "['MB1→M50', 'MB2→M50', 'MB3→M57', 'MB4→M53']",
+   "gate": "P5 every MB item names its target owner",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "P6 every MA item has a concrete next step and a cost estimate",
+   "ok": true
+  },
+  {
+   "detail": "{'MD1': 'dead', 'MD2': 'closed', 'MD3': 'closed', 'MD4': 'corrected', 'MD5': 'corrected', 'MD6': 'closed', 'MD7': 'closed', 'MD8': 'retracted', 'MD9': 'closed', 'MD10': 'closed', 'MD11': 'closed', 'MD12': 'closed', 'MD16': 'closed', 'MD17': 'closed', 'MD13': 'closed', 'MD14': 'closed', 'MD15': 'closed'}",
+   "gate": "P7 every MD item carries one of closed / dead / retracted / corrected",
+   "ok": true
+  },
+  {
+   "detail": "{'missing': [], 'covered': ['N-E', 'R-A', 'R-B', 'R-C', 'R-D', 'R-E', 'R-F', 'R-G', 'R-H', 'R-I', 'R-J']}",
+   "gate": "P8 every legacy residual code R-A..R-J of docs/42 is mapped to a register item",
+   "ok": true
+  },
+  {
+   "detail": "28/28",
+   "gate": "P9 the doc mirror carries one row per register item",
+   "ok": true
+  },
+  {
+   "detail": "ff57fdf2b8deeb1e35705f26873f2a9e",
+   "gate": "P10 register is deterministic (canonical JSON, md5 recorded)",
+   "ok": true
+  }
+ ],
+ "summary": {
+  "fail": 0,
+  "pass": 10
+ }
+}

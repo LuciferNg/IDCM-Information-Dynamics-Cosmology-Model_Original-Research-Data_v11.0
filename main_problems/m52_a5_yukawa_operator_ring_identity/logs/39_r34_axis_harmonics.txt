@@ -1,0 +1,16 @@
+[PASS] R0 machinery reproduction (head of 01_r1 silent)
+[INFO] m=2 isotypic projector ranks (should be d_r x mult) | {'1': 1, '3': 0, '3p': 0, '4': 4, '5': 10}
+[INFO] m=2: is v^m nonzero after projection? | {'fix5cycle': {'1': 1, '3': 0, '3p': 0, '4': 1, '5': 1}, 'fix3cycle': {'1': 1, '3': 0, '3p': 0, '4': 1, '5': 1}, 'generic': {'1': 1, '3': 0, '3p': 0, '4': 1, '5': 1}}
+[INFO] m=3 isotypic projector ranks (should be d_r x mult) | {'1': 2, '3': 3, '3p': 3, '4': 12, '5': 15}
+[INFO] m=3: is v^m nonzero after projection? | {'fix5cycle': {'1': 1, '3': 1, '3p': 1, '4': 1, '5': 1}, 'fix3cycle': {'1': 1, '3': 1, '3p': 1, '4': 1, '5': 1}, 'generic': {'1': 1, '3': 1, '3p': 1, '4': 1, '5': 1}}
+[INFO] m=4 isotypic projector ranks (should be d_r x mult) | {'1': 2, '3': 6, '3p': 6, '4': 16, '5': 40}
+[INFO] m=4: is v^m nonzero after projection? | {'fix5cycle': {'1': 1, '3': 1, '3p': 1, '4': 1, '5': 1}, 'fix3cycle': {'1': 1, '3': 1, '3p': 1, '4': 1, '5': 1}, 'generic': {'1': 1, '3': 1, '3p': 1, '4': 1, '5': 1}}
+[PASS] Z1 ★ 假設②【被否證】：v³ 之 3-isotypic 投影於兩軸【並不為零】（原猜「為零」錯） | {'5cycle': 1, '3cycle': 1, 'generic': 1}
+[PASS] Z2 ★ 同樣於 m = 4：v⁴ 之 3-isotypic 投影於兩軸皆非零（假設②在 m=4 亦被否證） | {'5cycle': 1, '3cycle': 1, 'generic': 1}
+[PASS] Z3 at m = 2 there is no 3-channel at all in Sym^2 5, so the projection is 0 everywhere (which is why the 3-channel is absent from the start) | {'1': 1, '3': 0, '3p': 0, '4': 1, '5': 1}
+[PASS] Z4 ★ contrast: the 1-, 4- and 5-isotypic projections of v^m are NONZERO at both axes at every m (so the vanishing is specific to the 3-channel, not a global collapse) | {2: {'fix5cycle': {'1': 1, '4': 1, '5': 1}, 'fix3cycle': {'1': 1, '4': 1, '5': 1}}, 3: {'fix5cycle': {'1': 1, '4': 1, '5': 1}, 'fix3cycle': {'1': 1, '4': 1, '5': 1}}, 4: {'fix5cycle': {'1': 1, '4': 1, '5': 1}, 'fix3cycle': {'1': 1, '4': 1, '5': 1}}}
+[FAIL] Z5 ★★ COMBINED CRITERION: a channel contributes at an axis <=> (i) V_r|H contains the trivial rep AND (ii) P_s(v^m) =/= 0 -- reproduces all 36 measured cells of R33 | {'violations': [('same', 3, 'fix5cycle', '3', 0, True, True), ('same', 3, 'fix3cycle', '3', 0, True, True), ('same', 4, 'fix5cycle', '3', 0, True, True), ('same', 4, 'fix3cycle', '3', 0, True, True)]}
+[PASS] Z6 ★ the same-rep 3-channel image consists of ANTISYMMETRIC matrices only (M + M^T = 0) at the generic point, m = 3 and 4 | {'m3': {'count': 4, 'antisymmetric': True, 'sample': [[0, 239470265, 973329124], [760529744, 0, 869401369], [26670885, 130598640, 0]]}, 'm4': {'count': 12, 'antisymmetric': True, 'sample': [[0, 591358746, 820535053], [408641263, 0, 187139222], [179464956, 812860787, 0]]}}
+[PASS] Z7 ★⟹ PHYSICAL READING: an antisymmetric Yukawa contributes ZERO to the symmetric fermion mass matrix (u^T Y u vanishes for antisymmetric Y), so the 3-channel carries no mass information -- its vanishing on the axes is a curiosity, not a physical constraint | see Z6
+
+SUMMARY: PASS=7 FAIL=1

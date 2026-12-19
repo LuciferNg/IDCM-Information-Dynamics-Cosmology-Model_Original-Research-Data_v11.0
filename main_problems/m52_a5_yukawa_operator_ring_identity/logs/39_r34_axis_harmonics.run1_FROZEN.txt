@@ -1,0 +1,6 @@
+[PASS] R0 machinery reproduction (head of 01_r1 silent)
+Traceback (most recent call last):
+  File "/home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m52_a5_yukawa_operator_ring_identity/scripts/39_r34_axis_harmonics.py", line 186, in <module>
+    acc = (acc + (cv(CHI[r][gi]) % P) * ((mats[gi] @ e) % P)) % P
+                                         ~~~~~~~~~~~~~~~^~~
+TypeError: unsupported operand type(s) for %: 'Q5' and 'int'

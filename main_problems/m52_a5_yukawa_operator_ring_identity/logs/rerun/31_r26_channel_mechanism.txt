@@ -1,0 +1,13 @@
+[PASS] R0 machinery reproduction (head of 01_r1 silent)
+[INFO] same projectors (1,3,5): idempotent=True, sum=I=True, ranks={'1': 1, '3': 3, '5': 5}
+[INFO] cross projectors (4,5): idempotent=True, sum=I=True, ranks={'4': 4, '5': 5}
+[PASS] K1 all channel projectors are idempotent, mutually orthogonal and sum to the identity | {'same': True, 'cross': True}
+[INFO] cross: per-channel image dims | {'fix5cycle': {'4': 0, '5': 1}, 'fix3cycle': {'4': 1, '5': 1}}
+[INFO] same: per-channel image dims | {'fix5cycle': {'1': 1, '3': 0, '5': 1}, 'fix3cycle': {'1': 1, '3': 0, '5': 1}}
+[PASS] K2 ★★ MECHANISM (cross): the 4-channel evaluation VANISHES at the 5-cycle axis (image dim 0) but SURVIVES at the 3-cycle axis (image dim 1) | {'5cycle': {'image_dim': 0, 'nonzero_elements': 0}, '3cycle': {'image_dim': 1, 'nonzero_elements': 3}}
+[PASS] K3 cross: the 5-channel is 1-dimensional at BOTH axes | {'5cycle': {'image_dim': 1, 'nonzero_elements': 2}, '3cycle': {'image_dim': 1, 'nonzero_elements': 3}}
+[PASS] K4 same-rep: the 1-channel (invariant bilinear form x quadratic) SURVIVES at both axes, the 3-channel has no partner (dim 0), the 5-channel is 1-dimensional | {'fix5cycle': {'1': 1, '3': 0, '5': 1}, 'fix3cycle': {'1': 1, '3': 0, '5': 1}}
+[PASS] K5 the per-channel dims sum to the total image dims of R25 (cross 1 / 2 ; same 2 / 2) | {'cross': {'fix5cycle': 1, 'fix3cycle': 2}, 'same': {'fix5cycle': 2, 'fix3cycle': 2}}
+[PASS] K6 Majorana channel split NOT attempted: Sym^2 3 sits in the 9-slot layout with symmetry constraints, so the 6-dim projector does not act directly (declared, not silently skipped) | declared limitation
+
+SUMMARY: PASS=7 FAIL=0

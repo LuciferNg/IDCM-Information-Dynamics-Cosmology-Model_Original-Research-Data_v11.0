@@ -1,0 +1,53 @@
+[PASS] G1a |A5| = 60 | 60
+[PASS] G1b closed
+[PASS] G1c inverse
+[PASS] G1d identity
+[PASS] G2a #classes = 5 | 5
+[PASS] G2b class sizes {1,15,20,12,12} | [1, 12, 12, 15, 20]
+[PASS] G2c sum sizes = 60 | 60
+[PASS] G3a a_ijk nonneg integers
+[PASS] G3b sum_k #{pairs in C_k} = |C_i||C_j|
+[PASS] G3c c_ijk = a_ijk/|C_k| are integers
+[PASS] G4a character derivation produced 5 homomorphisms | 5
+[INFO] 5-cycle class indices (5A,5B) | (1, 2)
+[INFO] class order (size,order,rep) | [(1, 1), (12, 5), (12, 5), (15, 2), (20, 3)]
+[INFO] dimensions | ['1', '3', '3', '4', '5']
+[INFO] character table rows [chi_1A, 2A, 3A, 5A, 5B] | [['1', '1', '1', '1', '1'], ['3', '(1/2+1/2*sqrt5)', '(1/2-1/2*sqrt5)', '-1', '0'], ['3', '(1/2-1/2*sqrt5)', '(1/2+1/2*sqrt5)', '-1', '0'], ['4', '-1', '-1', '0', '1'], ['5', '0', '0', '1', '-1']]
+[PASS] G4b dims are integers {1,3,3,4,5} | ['1', '3', '3', '4', '5']
+[PASS] G5 orthogonality 25/25 | 25/25
+[PASS] G6a sum d^2 = 60 | 60
+[PASS] G6b chi_1 == 1 | ['1', '1', '1', '1', '1']
+[PASS] G4c irrep labels consistent | idx 1/3A/3B/4/5 = [0, 1, 2, 3, 4]
+[PASS] G4d 3 / 3' distinguished by 5-cycle chirality | chi3(5A)=(1/2+1/2*sqrt5) chi3p(5A)=(1/2-1/2*sqrt5)
+[PASS] G7 V4 trace = #fix-1 (all 60)
+[PASS] G7b V4 trace = chi (all 60)
+[PASS] G7b V4 homomorphism (all 60^2 pairs)
+[PASS] G8a Lambda2(V4) dim = 6 (= 3 xor 3p) | 6
+[PASS] G8b iso projector rank for 3 in Lambda2(V4) = 3
+[PASS] G8c 3 trace = chi (all 60)
+[PASS] G8c 3 homomorphism (all 60^2 pairs)
+[PASS] G8b iso projector rank for 3p in Lambda2(V4) = 3
+[PASS] G8c 3p trace = chi (all 60)
+[PASS] G8c 3p homomorphism (all 60^2 pairs)
+[PASS] G9a Sym2(V4) dim 10 | 10
+[PASS] G9b iso projector rank for 4 in Sym2(V4) = 4
+[PASS] G9c 4 trace = chi (all 60)
+[PASS] G9c 4 homomorphism (all 60^2 pairs)
+[PASS] G9b iso projector rank for 5 in Sym2(V4) = 5
+[PASS] G9c 5 trace = chi (all 60)
+[PASS] G9c 5 homomorphism (all 60^2 pairs)
+[PASS] G10a chi_{Sym^m f}(1) = C(m+d-1,m) | []
+[PASS] G11 REGRESSION ANCHOR n_m(3,3;5) = 1,1,3,6,12 | [1, 1, 3, 6, 12]
+[PASS] G10c all n_m integers | 0 non-integer entries
+[FAIL] G15a no invariant in Sym^m f (x) Lambda^2 V_r  (all pairs, m<=4) | 35 nonzero of 80
+[FAIL] G15b consequence: Y^{ij} = Y^{ji} is a ring identity, not a direction accident | antisymmetric channel empty -> every invariant is symmetric
+[INFO] POSTHOC anti-channel nonzero entries | {'3|3|1': '1', '3|3|3': '1', '3|3p|3': '1', '3|4|3': '1', '3|4|4': '1', '3|5|3': '1', '3|5|4': '2', '3p|3|3': '1', '3p|3p|1': '1', '3p|3p|3': '1', '3p|4|3': '1', '3p|4|4': '1', '3p|5|3': '1', '3p|5|4': '2', '4|3|1': '1', '4|3|3': '2', '4|3p|1': '1', '4|3p|3': '2', '4|4|3': '2', '4|4|4': '2', '4|5|3': '2', '4|5|4': '4', '5|3|1': '1', '5|3|3': '3', '5|3|4': '1', '5|3p|1': '1', '5|3p|3': '3', '5|3p|4': '1', '5|4|1': '1', '5|4|2': '1', '5|4|3': '4', '5|4|4': '5', '5|5|2': '1', '5|5|3': '5', '5|5|4': '8'}
+[PASS] POSTHOC-1 anti channel vanishes for the physical case (r=3, f=5, m<=2) | ['0', '0', '0']
+[PASS] POSTHOC-2 same channel is NON-empty at m=3,4 for (r=3, f=5) -> symmetry forced only through m=2 | ['1', '2']
+[PASS] POSTHOC-3 support is f-dependent: (r=3,f=5,m=1) empty but (r=3,f=3,m=1) non-empty | ['0', '1']
+dim basis 3
+violating (g, op) count = 132 first 8 = [(3, 0), (3, 1), (3, 2), (4, 0), (4, 1), (4, 2), (5, 0), (5, 1)]
+pair (0, 0) hom True anti True
+pair (7, 13) hom False anti False
+pair (14, 26) hom False anti False
+pair (21, 39) hom False anti False

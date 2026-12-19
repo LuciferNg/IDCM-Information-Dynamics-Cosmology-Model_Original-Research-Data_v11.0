@@ -1,0 +1,6 @@
+[INFO] scripts / logs(main) / data | (60, 59, 49)
+[PASS] A1 每支腳本都有對應日誌（本名或已記錄之歷史別名） | []
+[FAIL] A2 每支非 probe 腳本都有 data json（或已聲明無 data） | ['probe_p3_antisym']
+[PASS] A3 無孤兒日誌／數據（每支都溯源到腳本；凍結檔另計） | {'orphan_log': [], 'orphan_data': []}
+[PASS] A4 每個凍結檔（run1/run2_FROZEN）都在文檔中有記錄 | ['05_r5_m3_operators', '06_r6_param_audit', '11_r11_relation_max', '13_r12_lepton', '17_r16_pmns', '19_r18_rank_semantics', '20_audit_verify', '21_r19_matrix_rank_m34', '23_r20_m4_modular', '26_r22_rj_theorem', '29_r24_closed_forms', '31_r26_channel_mechanism', '32_r27_theorem', '33_r28_condensate_law', '35_r30_channels_complete', '36_r31_closed_forms_m45', '37_r32_cross3_exact', '38_r33_channels_m34', '39_r34_axis_harmonics', '40_r35_condensate_law_degree', '42_r37_rank_law_checks', '43_r38_basis_free_rank', '44_r39_equivariance_test', '45_r40_reextract_closed_forms', '46_r41_degree_law']
+[PASS] A5 R1–R18（含 R6b）每輪都有 docs 條目 | []

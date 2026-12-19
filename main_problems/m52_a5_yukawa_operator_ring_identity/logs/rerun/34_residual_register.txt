@@ -1,0 +1,13 @@
+[PASS] P1 every item carries code / cls / title / owner / ev / next and codes are unique | 28
+[PASS] P2 code format: two letters + number (never single letter + digit, never dotted) | ['MA6', 'MA1', 'MA3', 'MA4', 'MA7', 'MA5', 'MB1', 'MB2', 'MB3', 'MB4', 'MC1', 'MD1', 'MD2', 'MD3', 'MD4', 'MD5', 'MD6', 'MD7', 'MD8', 'MD9', 'MD10', 'MD11', 'MD12', 'MD16', 'MD17', 'MD13', 'MD14', 'MD15']
+[PASS] P3 every evidence pointer resolves (file exists AND needle present) | []
+[INFO] class counts | {'MA': 6, 'MB': 4, 'MC': 1, 'MD': 17}
+[PASS] P4 class counts are MA=6, MB=4, MC=1, MD=17 (total 28) | {'MA': 6, 'MB': 4, 'MC': 1, 'MD': 17}
+[PASS] P5 every MB item names its target owner | ['MB1→M50', 'MB2→M50', 'MB3→M57', 'MB4→M53']
+[PASS] P6 every MA item has a concrete next step and a cost estimate
+[PASS] P7 every MD item carries one of closed / dead / retracted / corrected | {'MD1': 'dead', 'MD2': 'closed', 'MD3': 'closed', 'MD4': 'corrected', 'MD5': 'corrected', 'MD6': 'closed', 'MD7': 'closed', 'MD8': 'retracted', 'MD9': 'closed', 'MD10': 'closed', 'MD11': 'closed', 'MD12': 'closed', 'MD16': 'closed', 'MD17': 'closed', 'MD13': 'closed', 'MD14': 'closed', 'MD15': 'closed'}
+[PASS] P8 every legacy residual code R-A..R-J of docs/42 is mapped to a register item | {'missing': [], 'covered': ['N-E', 'R-A', 'R-B', 'R-C', 'R-D', 'R-E', 'R-F', 'R-G', 'R-H', 'R-I', 'R-J']}
+[PASS] P9 the doc mirror carries one row per register item | 28/28
+[PASS] P10 register is deterministic (canonical JSON, md5 recorded) | ff57fdf2b8deeb1e35705f26873f2a9e
+
+SUMMARY: PASS=10 FAIL=0

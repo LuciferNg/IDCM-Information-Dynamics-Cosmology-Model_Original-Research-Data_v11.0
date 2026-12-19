@@ -1,0 +1,8 @@
+[probe] P3 == antisymmetriser ? True
+[probe] P3 == symmetriser ? False
+[probe] ||P3 - ANTI|| entries nonzero: 0
+[probe] ||P3 - SYM|| entries nonzero: 9
+[probe] P3 @ SYM == 0 ? True
+[probe] P3 @ ANTI == ANTI ? True
+[probe] first row of P3: [0 0 0 0 0 0 0 0 0]
+[probe] first row of ANTI: [0 0 0 0 0 0 0 0 0]

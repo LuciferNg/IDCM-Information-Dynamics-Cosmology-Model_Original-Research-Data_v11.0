@@ -1,0 +1,9 @@
+[INFO] scripts / logs(main) / data | (26, 25, 22)
+[PASS] A1 每支腳本都有對應日誌（本名或已記錄之歷史別名） | []
+[PASS] A2 每支非 probe 腳本都有 data json（或已聲明無 data） | []
+[FAIL] A3 無孤兒日誌／數據（每支都溯源到腳本） | {'orphan_log': [], 'orphan_data': ['05_r5_m3_operators.run1_FROZEN', '06_r6_param_audit.run1_FROZEN', '11_r11_relation_max.run1_FROZEN']}
+[PASS] A4 每個凍結檔（run1/run2_FROZEN）都在文檔中有記錄 | ['05_r5_m3_operators', '06_r6_param_audit', '11_r11_relation_max', '13_r12_lepton', '17_r16_pmns', '19_r18_rank_semantics']
+[FAIL] A5 R1–R18（含 R6b）每輪都有 docs 條目 | ['r1', 'r2', 'r3', 'r4', 'r5', 'r6', 'r7', 'r8', 'r9', 'r10', 'r11', 'r12', 'r13', 'r14', 'r15', 'r16', 'r17', 'r18', 'r6b']
+[INFO] rerun 01_r1_operator_set         counts=(58, 3) identical=True
+[INFO] rerun 02_r2_relation_identity    counts=(16, 0) identical=True
+[INFO] rerun 03_r3_dof_degeneracy       counts=(13, 0) identical=True

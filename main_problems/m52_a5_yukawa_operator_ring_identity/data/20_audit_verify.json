@@ -1,0 +1,864 @@
+{
+ "rerun": {
+  "01_r1_operator_set": {
+   "archive": "01_r1_operator_set",
+   "byte_identical": true,
+   "rerun_counts": [
+    58,
+    3
+   ],
+   "archive_counts": [
+    58,
+    3
+   ],
+   "exit_marker": false
+  },
+  "02_r2_relation_identity": {
+   "archive": "02_r2_relation_identity",
+   "byte_identical": true,
+   "rerun_counts": [
+    16,
+    0
+   ],
+   "archive_counts": [
+    16,
+    0
+   ],
+   "exit_marker": false
+  },
+  "03_r3_dof_degeneracy": {
+   "archive": "03_r3_dof_degeneracy",
+   "byte_identical": true,
+   "rerun_counts": [
+    13,
+    0
+   ],
+   "archive_counts": [
+    13,
+    0
+   ],
+   "exit_marker": false
+  },
+  "04_r4_crossrep": {
+   "archive": "04_r4_crossrep",
+   "byte_identical": true,
+   "rerun_counts": [
+    10,
+    1
+   ],
+   "archive_counts": [
+    10,
+    1
+   ],
+   "exit_marker": false
+  },
+  "05_r5_m3_operators": {
+   "archive": "05_r5_m3_operators",
+   "byte_identical": true,
+   "rerun_counts": [
+    12,
+    0
+   ],
+   "archive_counts": [
+    12,
+    0
+   ],
+   "exit_marker": false
+  },
+  "06_r6_param_audit": {
+   "archive": "06_r6_param_audit",
+   "byte_identical": true,
+   "rerun_counts": [
+    14,
+    2
+   ],
+   "archive_counts": [
+    14,
+    2
+   ],
+   "exit_marker": false
+  },
+  "07_r6b_normaliser": {
+   "archive": "07_r6b_normaliser",
+   "byte_identical": true,
+   "rerun_counts": [
+    5,
+    0
+   ],
+   "archive_counts": [
+    5,
+    0
+   ],
+   "exit_marker": false
+  },
+  "08_r7_equivalence_audit": {
+   "archive": "07_r7_equivalence_audit",
+   "byte_identical": true,
+   "rerun_counts": [
+    10,
+    2
+   ],
+   "archive_counts": [
+    10,
+    2
+   ],
+   "exit_marker": false
+  },
+  "09_r8_twoflavon": {
+   "archive": "08_r8_twoflavon",
+   "byte_identical": true,
+   "rerun_counts": [
+    13,
+    2
+   ],
+   "archive_counts": [
+    13,
+    2
+   ],
+   "exit_marker": false
+  },
+  "10_r9_genericity": {
+   "archive": "09_r9_genericity",
+   "byte_identical": true,
+   "rerun_counts": [
+    9,
+    2
+   ],
+   "archive_counts": [
+    9,
+    2
+   ],
+   "exit_marker": false
+  },
+  "11_r10_threecondensate": {
+   "archive": "10_r10_threecondensate",
+   "byte_identical": true,
+   "rerun_counts": [
+    10,
+    0
+   ],
+   "archive_counts": [
+    10,
+    0
+   ],
+   "exit_marker": false
+  },
+  "12_r11_relation_max": {
+   "archive": "11_r11_relation_max",
+   "byte_identical": true,
+   "rerun_counts": [
+    9,
+    0
+   ],
+   "archive_counts": [
+    9,
+    0
+   ],
+   "exit_marker": false
+  },
+  "12_r12_degree3": {
+   "archive": "12_r12_degree3",
+   "byte_identical": true,
+   "rerun_counts": [
+    6,
+    0
+   ],
+   "archive_counts": [
+    6,
+    0
+   ],
+   "exit_marker": false
+  },
+  "13_r12_lepton": {
+   "archive": "13_r12_lepton",
+   "byte_identical": true,
+   "rerun_counts": [
+    10,
+    0
+   ],
+   "archive_counts": [
+    10,
+    0
+   ],
+   "exit_marker": false
+  },
+  "14_r13_lepton_close": {
+   "archive": "14_r13_lepton_close",
+   "byte_identical": true,
+   "rerun_counts": [
+    9,
+    2
+   ],
+   "archive_counts": [
+    9,
+    2
+   ],
+   "exit_marker": false
+  },
+  "15_r14_m4_rank": {
+   "archive": "15_r14_m4_rank",
+   "byte_identical": true,
+   "rerun_counts": [
+    10,
+    0
+   ],
+   "archive_counts": [
+    10,
+    0
+   ],
+   "exit_marker": false
+  },
+  "16_r15_crossrep_high": {
+   "archive": "16_r15_crossrep_high",
+   "byte_identical": true,
+   "rerun_counts": [
+    8,
+    0
+   ],
+   "archive_counts": [
+    8,
+    0
+   ],
+   "exit_marker": false
+  },
+  "17_r16_pmns": {
+   "archive": "17_r16_pmns",
+   "byte_identical": true,
+   "rerun_counts": [
+    7,
+    1
+   ],
+   "archive_counts": [
+    7,
+    1
+   ],
+   "exit_marker": false
+  },
+  "18_r17_crossrep_m4": {
+   "archive": "18_r17_crossrep_m4",
+   "byte_identical": true,
+   "rerun_counts": [
+    7,
+    0
+   ],
+   "archive_counts": [
+    7,
+    0
+   ],
+   "exit_marker": false
+  },
+  "19_r18_rank_semantics": {
+   "archive": "19_r18_rank_semantics",
+   "byte_identical": true,
+   "rerun_counts": [
+    9,
+    0
+   ],
+   "archive_counts": [
+    9,
+    0
+   ],
+   "exit_marker": false
+  },
+  "21_r19_matrix_rank_m34": {
+   "archive": "21_r19_matrix_rank_m34",
+   "byte_identical": true,
+   "rerun_counts": [
+    10,
+    3
+   ],
+   "archive_counts": [
+    10,
+    3
+   ],
+   "exit_marker": false
+  },
+  "22_r19b_m4_product": {
+   "archive": "22_r19b_m4_product",
+   "byte_identical": true,
+   "rerun_counts": [
+    7,
+    0
+   ],
+   "archive_counts": [
+    7,
+    0
+   ],
+   "exit_marker": false
+  },
+  "23_r20_m4_modular": {
+   "archive": "23_r20_m4_modular",
+   "byte_identical": true,
+   "rerun_counts": [
+    11,
+    0
+   ],
+   "archive_counts": [
+    11,
+    0
+   ],
+   "exit_marker": false
+  },
+  "24_r20b_m3_xcheck": {
+   "archive": "24_r20b_m3_xcheck",
+   "byte_identical": true,
+   "rerun_counts": [
+    4,
+    0
+   ],
+   "archive_counts": [
+    4,
+    0
+   ],
+   "exit_marker": false
+  },
+  "25_r21_rd_twoflavon": {
+   "archive": "25_r21_rd_twoflavon",
+   "byte_identical": true,
+   "rerun_counts": [
+    4,
+    0
+   ],
+   "archive_counts": [
+    4,
+    0
+   ],
+   "exit_marker": false
+  },
+  "26_r22_rj_theorem": {
+   "archive": "26_r22_rj_theorem",
+   "byte_identical": true,
+   "rerun_counts": [
+    5,
+    2
+   ],
+   "archive_counts": [
+    5,
+    2
+   ],
+   "exit_marker": false
+  },
+  "27_r23_rj_mechanism": {
+   "archive": "27_r23_rj_mechanism",
+   "byte_identical": true,
+   "rerun_counts": [
+    4,
+    2
+   ],
+   "archive_counts": [
+    4,
+    2
+   ],
+   "exit_marker": false
+  },
+  "28_r23b_m0_identity": {
+   "archive": "28_r23b_m0_identity",
+   "byte_identical": true,
+   "rerun_counts": [
+    6,
+    0
+   ],
+   "archive_counts": [
+    6,
+    0
+   ],
+   "exit_marker": false
+  },
+  "29_r24_closed_forms": {
+   "archive": "29_r24_closed_forms",
+   "byte_identical": true,
+   "rerun_counts": [
+    5,
+    0
+   ],
+   "archive_counts": [
+    5,
+    0
+   ],
+   "exit_marker": false
+  },
+  "30_r25_degree_independence": {
+   "archive": "30_r25_degree_independence",
+   "byte_identical": true,
+   "rerun_counts": [
+    5,
+    0
+   ],
+   "archive_counts": [
+    5,
+    0
+   ],
+   "exit_marker": false
+  },
+  "31_r26_channel_mechanism": {
+   "archive": "31_r26_channel_mechanism",
+   "byte_identical": true,
+   "rerun_counts": [
+    7,
+    0
+   ],
+   "archive_counts": [
+    7,
+    0
+   ],
+   "exit_marker": false
+  },
+  "32_r27_theorem": {
+   "archive": "32_r27_theorem",
+   "byte_identical": true,
+   "rerun_counts": [
+    8,
+    0
+   ],
+   "archive_counts": [
+    8,
+    0
+   ],
+   "exit_marker": false
+  },
+  "33_r28_condensate_law": {
+   "archive": "33_r28_condensate_law",
+   "byte_identical": true,
+   "rerun_counts": [
+    9,
+    0
+   ],
+   "archive_counts": [
+    9,
+    0
+   ],
+   "exit_marker": false
+  },
+  "34_residual_register": {
+   "archive": "34_residual_register",
+   "byte_identical": true,
+   "rerun_counts": [
+    10,
+    0
+   ],
+   "archive_counts": [
+    10,
+    0
+   ],
+   "exit_marker": false
+  },
+  "35_r30_channels_complete": {
+   "archive": "35_r30_channels_complete",
+   "byte_identical": true,
+   "rerun_counts": [
+    10,
+    0
+   ],
+   "archive_counts": [
+    10,
+    0
+   ],
+   "exit_marker": false
+  },
+  "36_r31_closed_forms_m45": {
+   "archive": "36_r31_closed_forms_m45",
+   "byte_identical": true,
+   "rerun_counts": [
+    5,
+    0
+   ],
+   "archive_counts": [
+    5,
+    0
+   ],
+   "exit_marker": false
+  },
+  "37_r32_cross3_exact": {
+   "archive": "37_r32_cross3_exact",
+   "byte_identical": true,
+   "rerun_counts": [
+    5,
+    0
+   ],
+   "archive_counts": [
+    5,
+    0
+   ],
+   "exit_marker": false
+  },
+  "38_r33_channels_m34": {
+   "archive": "38_r33_channels_m34",
+   "byte_identical": true,
+   "rerun_counts": [
+    7,
+    0
+   ],
+   "archive_counts": [
+    7,
+    0
+   ],
+   "exit_marker": false
+  },
+  "39_r34_axis_harmonics": {
+   "archive": "39_r34_axis_harmonics",
+   "byte_identical": true,
+   "rerun_counts": [
+    7,
+    1
+   ],
+   "archive_counts": [
+    7,
+    1
+   ],
+   "exit_marker": false
+  },
+  "40_r35_condensate_law_degree": {
+   "archive": "40_r35_condensate_law_degree",
+   "byte_identical": true,
+   "rerun_counts": [
+    8,
+    0
+   ],
+   "archive_counts": [
+    8,
+    0
+   ],
+   "exit_marker": false
+  },
+  "41_r36_rank_law": {
+   "archive": "41_r36_rank_law",
+   "byte_identical": true,
+   "rerun_counts": [
+    6,
+    0
+   ],
+   "archive_counts": [
+    6,
+    0
+   ],
+   "exit_marker": false
+  },
+  "42_r37_rank_law_checks": {
+   "archive": "42_r37_rank_law_checks",
+   "byte_identical": true,
+   "rerun_counts": [
+    3,
+    0
+   ],
+   "archive_counts": [
+    3,
+    0
+   ],
+   "exit_marker": false
+  },
+  "43_r38_basis_free_rank": {
+   "archive": "43_r38_basis_free_rank",
+   "byte_identical": true,
+   "rerun_counts": [
+    5,
+    2
+   ],
+   "archive_counts": [
+    5,
+    2
+   ],
+   "exit_marker": false
+  },
+  "44_r39_equivariance_test": {
+   "archive": "44_r39_equivariance_test",
+   "byte_identical": true,
+   "rerun_counts": [
+    2,
+    2
+   ],
+   "archive_counts": [
+    2,
+    2
+   ],
+   "exit_marker": false
+  },
+  "45_r40_reextract_closed_forms": {
+   "archive": "45_r40_reextract_closed_forms",
+   "byte_identical": true,
+   "rerun_counts": [
+    7,
+    0
+   ],
+   "archive_counts": [
+    7,
+    0
+   ],
+   "exit_marker": false
+  },
+  "46_r41_degree_law": {
+   "archive": "46_r41_degree_law",
+   "byte_identical": true,
+   "rerun_counts": [
+    5,
+    0
+   ],
+   "archive_counts": [
+    5,
+    0
+   ],
+   "exit_marker": false
+  },
+  "47_r42_channels_mult": {
+   "archive": "47_r42_channels_mult",
+   "byte_identical": true,
+   "rerun_counts": [
+    7,
+    0
+   ],
+   "archive_counts": [
+    7,
+    0
+   ],
+   "exit_marker": false
+  },
+  "probe_1channel_image": {
+   "archive": "probe_1channel_image",
+   "byte_identical": true,
+   "rerun_counts": [
+    0,
+    0
+   ],
+   "archive_counts": [
+    0,
+    0
+   ],
+   "exit_marker": false
+  },
+  "probe_a1a2_rank": {
+   "archive": "probe_a1a2_rank",
+   "byte_identical": true,
+   "rerun_counts": [
+    0,
+    0
+   ],
+   "archive_counts": [
+    0,
+    0
+   ],
+   "exit_marker": false
+  },
+  "probe_foundation_control": {
+   "archive": "probe_foundation_control",
+   "byte_identical": true,
+   "rerun_counts": [
+    0,
+    0
+   ],
+   "archive_counts": [
+    0,
+    0
+   ],
+   "exit_marker": false
+  },
+  "probe_gen_pair": {
+   "archive": "probe_gen_pair",
+   "byte_identical": true,
+   "rerun_counts": [
+    0,
+    0
+   ],
+   "archive_counts": [
+    0,
+    0
+   ],
+   "exit_marker": false
+  },
+  "probe_image_ratio": {
+   "archive": "probe_image_ratio",
+   "byte_identical": true,
+   "rerun_counts": [
+    0,
+    0
+   ],
+   "archive_counts": [
+    0,
+    0
+   ],
+   "exit_marker": false
+  },
+  "probe_inv": {
+   "archive": "probe_inv",
+   "byte_identical": true,
+   "rerun_counts": [
+    40,
+    2
+   ],
+   "archive_counts": [
+    40,
+    2
+   ],
+   "exit_marker": false
+  },
+  "probe_invariance_check": {
+   "archive": "probe_invariance_check",
+   "byte_identical": true,
+   "rerun_counts": [
+    0,
+    0
+   ],
+   "archive_counts": [
+    0,
+    0
+   ],
+   "exit_marker": false
+  },
+  "probe_m50_conv": {
+   "archive": "probe_m50_conv",
+   "byte_identical": true,
+   "rerun_counts": [
+    0,
+    0
+   ],
+   "archive_counts": [
+    0,
+    0
+   ],
+   "exit_marker": false
+  },
+  "probe_m50_conv2": {
+   "archive": "probe_m50_conv2",
+   "byte_identical": true,
+   "rerun_counts": [
+    0,
+    0
+   ],
+   "archive_counts": [
+    0,
+    0
+   ],
+   "exit_marker": false
+  },
+  "probe_m50_v3": {
+   "archive": "probe_m50_v3",
+   "byte_identical": true,
+   "rerun_counts": [
+    0,
+    0
+   ],
+   "archive_counts": [
+    0,
+    0
+   ],
+   "exit_marker": false
+  },
+  "probe_p3_antisym": {
+   "archive": "probe_p3_antisym",
+   "byte_identical": true,
+   "rerun_counts": [
+    0,
+    0
+   ],
+   "archive_counts": [
+    0,
+    0
+   ],
+   "exit_marker": false
+  },
+  "probe_r8_channels": {
+   "archive": "probe_r8_channels",
+   "byte_identical": true,
+   "rerun_counts": [
+    0,
+    0
+   ],
+   "archive_counts": [
+    0,
+    0
+   ],
+   "exit_marker": false
+  },
+  "probe_sym2_rep": {
+   "archive": "probe_sym2_rep",
+   "byte_identical": true,
+   "rerun_counts": [
+    0,
+    0
+   ],
+   "archive_counts": [
+    0,
+    0
+   ],
+   "exit_marker": false
+  }
+ },
+ "four_piece_state": {
+  "01_problem_record.md": [
+   "partial",
+   "partial"
+  ],
+  "SESSION_START.md": [
+   "partial",
+   "partial"
+  ],
+  "README.md": [
+   "partial",
+   "partial"
+  ]
+ },
+ "rows": [
+  {
+   "gate": "A1 每支腳本都有對應日誌（本名或已記錄之歷史別名）",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "gate": "A2 每支非 probe 腳本都有 data json（或已聲明無 data）",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "gate": "A3 無孤兒日誌／數據（每支都溯源到腳本；凍結檔另計）",
+   "ok": true,
+   "detail": "{'orphan_log': [], 'orphan_data': []}"
+  },
+  {
+   "gate": "A4 每個凍結檔（run1/run2_FROZEN）都在文檔中有記錄",
+   "ok": true,
+   "detail": "['05_r5_m3_operators', '06_r6_param_audit', '11_r11_relation_max', '13_r12_lepton', '17_r16_pmns', '19_r18_rank_semantics', '20_audit_verify', '21_r19_matrix_rank_m34', '23_r20_m4_modular', '26_r22_rj_theorem', '29_r24_closed_forms', '31_r26_channel_mechanism', '32_r27_theorem', '33_r28_condensate_law', '35_r30_channels_complete', '36_r31_closed_forms_m45', '37_r32_cross3_exact', '38_r33_channels_m34', '39_r34_axis_harmonics', '40_r35_condensate_law_degree', '42_r37_rank_law_checks', '43_r38_basis_free_rank', '44_r39_equivariance_test', '45_r40_reextract_closed_forms', '46_r41_degree_law', '47_r42_channels_mult']"
+  },
+  {
+   "gate": "A5 R1–R18（含 R6b）每輪都有 docs 條目",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "gate": "A6 重跑閘數與存檔日誌一致（全 60 支）",
+   "ok": true,
+   "detail": "{}"
+  },
+  {
+   "gate": "A7 重跑輸出與存檔逐 byte 相同（決定性／已定種；全 60 支）",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "gate": "A8 每個 data json 之 summary 與重跑一致",
+   "ok": true,
+   "detail": "{}"
+  },
+  {
+   "gate": "A9 每支非 probe 腳本之重跑閘數（PASS/FAIL）在 docs 中有被引用",
+   "ok": true,
+   "detail": "{}"
+  },
+  {
+   "gate": "A10 append-only：更正節存在（docs/06 §附註三、docs/23 §附註二）",
+   "ok": true,
+   "detail": "(True, True)"
+  },
+  {
+   "gate": "A11 append-only：被更正之原文仍在（未被刪改）",
+   "ok": true,
+   "detail": "True"
+  },
+  {
+   "gate": "A12 四件套 registry block 內 state/verdict 三檔一致且 = partial/partial",
+   "ok": true,
+   "detail": "{'01_problem_record.md': ('partial', 'partial'), 'SESSION_START.md': ('partial', 'partial'), 'README.md': ('partial', 'partial')}"
+  }
+ ],
+ "summary": {
+  "pass": 12,
+  "fail": 0
+ }
+}

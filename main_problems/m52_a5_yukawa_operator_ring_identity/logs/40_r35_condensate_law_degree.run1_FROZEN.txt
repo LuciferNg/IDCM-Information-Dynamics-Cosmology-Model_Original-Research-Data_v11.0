@@ -1,0 +1,12 @@
+[PASS] R0 machinery reproduction (head of 01_r1 silent)
+[INFO] mult_r(Sym^m 5^n) — sanity at n=1, m=2 (should be 1:1, 4:1, 5:2) | {'1': '1', '3': '0', '3p': '0', '4': '1', '5': '2'}
+[PASS] E1 sanity: mult_r(Sym^2 5) = {1:1, 3:0, 3':0, 4:1, 5:2} and the n=3, m=2 row reproduces R10 J1 ({1:6, 3:3, 3':3, 4:9, 5:12}) | {'n1m2': {'1': '1', '3': '0', '3p': '0', '4': '1', '5': '2'}, 'n3m2': {'1': '6', '3': '3', '3p': '3', '4': '9', '5': '12'}}
+[PASS] E2 ★★ anchors reproduced for every sector, degree and small n (R1/R9/R10/R19/R20 values) | all match
+[INFO] same-rep dim(n, m): values and finite differences | {2: {'differences': [3, 7, 4, 0], 'n1..4': [3, 10, 21, 36], 'check_n5': 55}, 3: {'differences': [6, 30, 43, 19], 'n1..4': [6, 36, 109, 244], 'check_n5': 460}, 4: {'differences': [12, 102, 261, 265], 'n1..4': [12, 114, 477, 1366], 'check_n5': 3046}, 5: {'differences': [21, 291, 1179, 2037], 'n1..4': [21, 312, 1782, 6468], 'check_n5': 16407}}
+[FAIL] E3 ★ degree 2 reproduces the R28 closed form 2n^2 + n (finite differences 3, 4, 2, 0) | {'differences': [3, 7, 4, 0], 'n1..4': [3, 10, 21, 36], 'check_n5': 55}
+[PASS] E4 ★ degree 3 and 4 have a POLYNOMIAL law in n too (finite differences of order m+1 vanish), so dim(n, m) is a polynomial of degree m in n for every m checked | {2: [3, 7, 4, 0], 3: [6, 30, 43, 19], 4: [12, 102, 261, 265], 5: [21, 291, 1179, 2037]}
+[INFO] relations(n, m) = max(0, 9 - dim) for cross-rep | {2: {1: Fraction(6, 1), 2: 0, 3: 0, 4: 0}, 3: {1: Fraction(3, 1), 2: 0, 3: 0, 4: 0}, 4: {1: 0, 2: 0, 3: 0, 4: 0}, 5: {1: 0, 2: 0, 3: 0, 4: 0}}
+[FAIL] E5 ★ the saturation is monotone in BOTH directions: more condensates OR higher degree both kill the texture; relations = 0 as soon as dim >= 9 | {'m2': {1: 6, 2: 0, 3: 0, 4: 0}, 'm4': {1: 0, 2: 0, 3: 0, 4: 0}}
+[FAIL] E6 ★★ saturation degree: the smallest flavon degree that already gives all of Mat3 (zero texture) is m* = 4 for n = 1 and m* = 3 for n = 2, 3 — a two-parameter frontier | {1: 4, 2: 2, 3: 2, 4: 2}
+
+SUMMARY: PASS=4 FAIL=3

@@ -1,0 +1,5 @@
+[probe] homomorphism violations out of 200: 0
+[probe] rank P1/P5: 1 5
+[probe] idempotent P1/P5: True True
+[probe] P1+P5 == I: True
+[probe] P1@P5 == 0: True

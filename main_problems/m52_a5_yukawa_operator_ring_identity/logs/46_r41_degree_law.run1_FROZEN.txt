@@ -1,0 +1,81 @@
+[INFO] A5 class data (sizes sum) | 60
+[INFO] class 1A size 1  chi3=3 chi4=4 chi5=5  sum(ev)=5
+[INFO] class 2A size 15  chi3=-1 chi4=0 chi5=1  sum(ev)=1
+[INFO] class 3A size 20  chi3=0 chi4=1 chi5=-1  sum(ev)=-1
+[INFO] class 5A size 12  chi3=t**12 + t**3 + 1 chi4=-1 chi5=0  sum(ev)=0
+[INFO] class 5B size 12  chi3=-t**12 - t**3 chi4=-1 chi5=0  sum(ev)=0
+[PASS] Y1 ★ the character computation reproduces the entire R28 table at m = 2 (same/cross = 2n^2+n, Majorana = 3n(n+1)/2, n = 1..6) — so the method is calibrated
+[INFO] dim(n=1, m=3) = {'same': 6, 'cross': 6, 'maj': 5}
+[INFO] dim(n=2, m=3) = {'same': 36, 'cross': 36, 'maj': 28}
+[INFO] dim(n=3, m=3) = {'same': 109, 'cross': 109, 'maj': 82}
+[INFO] dim(n=4, m=3) = {'same': 244, 'cross': 244, 'maj': 180}
+[INFO] dim(n=5, m=3) = {'same': 460, 'cross': 460, 'maj': 335}
+[INFO] dim(n=6, m=3) = {'same': 776, 'cross': 776, 'maj': 560}
+[INFO] dim(n=1, m=4) = {'same': 12, 'cross': 12, 'maj': 10}
+[INFO] dim(n=2, m=4) = {'same': 114, 'cross': 114, 'maj': 85}
+[INFO] dim(n=3, m=4) = {'same': 477, 'cross': 477, 'maj': 342}
+[INFO] dim(n=4, m=4) = {'same': 1366, 'cross': 1366, 'maj': 961}
+[INFO] dim(n=5, m=4) = {'same': 3140, 'cross': 3140, 'maj': 2185}
+[INFO] dim(n=6, m=4) = {'same': 6252, 'cross': 6252, 'maj': 4320}
+[INFO] dim(n=1, m=5) = {'same': 21, 'cross': 20, 'maj': 16}
+[INFO] dim(n=2, m=5) = {'same': 312, 'cross': 310, 'maj': 222}
+[INFO] dim(n=3, m=5) = {'same': 1782, 'cross': 1779, 'maj': 1236}
+[INFO] dim(n=4, m=5) = {'same': 6468, 'cross': 6464, 'maj': 4432}
+[INFO] dim(n=5, m=5) = {'same': 18004, 'cross': 17999, 'maj': 12253}
+[INFO] dim(n=6, m=5) = {'same': 42090, 'cross': 42084, 'maj': 28524}
+[INFO] dim(n=1, m=6) = {'same': 34, 'cross': 34, 'maj': 26}
+[INFO] dim(n=2, m=6) = {'same': 770, 'cross': 770, 'maj': 539}
+[INFO] dim(n=3, m=6) = {'same': 5889, 'cross': 5889, 'maj': 4026}
+[INFO] dim(n=4, m=6) = {'same': 26776, 'cross': 26776, 'maj': 18132}
+[INFO] dim(n=5, m=6) = {'same': 89555, 'cross': 89555, 'maj': 60355}
+[INFO] dim(n=6, m=6) = {'same': 244468, 'cross': 244468, 'maj': 164304}
+[INFO] dim(n=1, m=7) = {'same': 52, 'cross': 52, 'maj': 38}
+[INFO] dim(n=2, m=7) = {'same': 1744, 'cross': 1744, 'maj': 1200}
+[INFO] dim(n=3, m=7) = {'same': 17577, 'cross': 17577, 'maj': 11898}
+[INFO] dim(n=4, m=7) = {'same': 99112, 'cross': 99112, 'maj': 66664}
+[INFO] dim(n=5, m=7) = {'same': 395590, 'cross': 395590, 'maj': 265265}
+[INFO] dim(n=6, m=7) = {'same': 1254744, 'cross': 1254744, 'maj': 839952}
+[PASS] Y2 every computed dimension is a non-negative INTEGER (exactness check on the Q(zeta_15) arithmetic)
+[INFO] 
+[INFO] ==== table: dim_same(n, m) ====
+[INFO] m=2  same : [3, 10, 21, 36, 55, 78]
+[INFO] m=3  same : [6, 36, 109, 244, 460, 776]
+[INFO] m=4  same : [12, 114, 477, 1366, 3140, 6252]
+[INFO] m=5  same : [21, 312, 1782, 6468, 18004, 42090]
+[INFO] m=6  same : [34, 770, 5889, 26776, 89555, 244468]
+[INFO] m=7  same : [52, 1744, 17577, 99112, 395590, 1254744]
+[INFO] ==== table: dim_cross(n, m) ====
+[INFO] m=2  cross: [3, 10, 21, 36, 55, 78]
+[INFO] m=3  cross: [6, 36, 109, 244, 460, 776]
+[INFO] m=4  cross: [12, 114, 477, 1366, 3140, 6252]
+[INFO] m=5  cross: [20, 310, 1779, 6464, 17999, 42084]
+[INFO] m=6  cross: [34, 770, 5889, 26776, 89555, 244468]
+[INFO] m=7  cross: [52, 1744, 17577, 99112, 395590, 1254744]
+[INFO] ==== table: dim_maj(n, m) ====
+[INFO] m=2  maj  : [3, 9, 18, 30, 45, 63]
+[INFO] m=3  maj  : [5, 28, 82, 180, 335, 560]
+[INFO] m=4  maj  : [10, 85, 342, 961, 2185, 4320]
+[INFO] m=5  maj  : [16, 222, 1236, 4432, 12253, 28524]
+[INFO] m=6  maj  : [26, 539, 4026, 18132, 60355, 164304]
+[INFO] m=7  maj  : [38, 1200, 11898, 66664, 265265, 839952]
+[INFO] same m=2 : dim(n) = 2*n**2 + n
+[INFO] cross m=2 : dim(n) = 2*n**2 + n
+[INFO] maj m=2 : dim(n) = 3*n**2/2 + 3*n/2
+[INFO] same m=3 : dim(n) = 19*n**3/6 + 5*n**2/2 + n/3
+[INFO] cross m=3 : dim(n) = 19*n**3/6 + 5*n**2/2 + n/3
+[INFO] maj m=3 : dim(n) = 13*n**3/6 + 5*n**2/2 + n/3
+[INFO] same m=4 : dim(n) = 47*n**4/12 + 5*n**3 + 31*n**2/12 + n/2
+[INFO] cross m=4 : dim(n) = 47*n**4/12 + 5*n**3 + 31*n**2/12 + n/2
+[INFO] maj m=4 : dim(n) = 21*n**4/8 + 15*n**3/4 + 23*n**2/8 + 3*n/4
+[INFO] same m=5 : dim(n) = 469*n**5/120 + 95*n**4/12 + 151*n**3/24 + 25*n**2/12 + 4*n/5
+[INFO] cross m=5 : dim(n) = 469*n**5/120 + 95*n**4/12 + 151*n**3/24 + 25*n**2/12 - n/5
+[INFO] maj m=5 : dim(n) = 313*n**5/120 + 65*n**4/12 + 127*n**3/24 + 25*n**2/12 + 3*n/5
+[INFO] same m=6 : dim(n) = c6*n**6 - 21*c6*n**5 + 175*c6*n**4 - 735*c6*n**3 + 1624*c6*n**2 - 1764*c6*n + 720*c6 + 9379*n**5/120 - 2233*n**4/4 + 57593*n**3/24 - 21139*n**2/4 + 86147*n/15 - 2344
+[INFO] cross m=6 : dim(n) = c6*n**6 - 21*c6*n**5 + 175*c6*n**4 - 735*c6*n**3 + 1624*c6*n**2 - 1764*c6*n + 720*c6 + 9379*n**5/120 - 2233*n**4/4 + 57593*n**3/24 - 21139*n**2/4 + 86147*n/15 - 2344
+[INFO] maj m=6 : dim(n) = c6*n**6 - 21*c6*n**5 + 175*c6*n**4 - 735*c6*n**3 + 1624*c6*n**2 - 1764*c6*n + 720*c6 + 1043*n**5/20 - 8921*n**4/24 + 3203*n**3/2 - 84547*n**2/24 + 76597*n/20 - 1563
+[INFO] same m=7 : dim(n) = c6*n**6 - 21*c6*n**5 + 175*c6*n**4 - 735*c6*n**3 + 1624*c6*n**2 - 1764*c6*n + 720*c6 + c7*n**7 - 266*c7*n**5 + 2940*c7*n**4 - 13811*c7*n**3 + 32340*c7*n**2 - 36324*c7*n + 15120*c7 + 8401*n**5/10 - 17063*n**4/2 + 39302*n**3 - 91063*n**2 + 508482*n/5 - 42192
+[INFO] cross m=7 : dim(n) = c6*n**6 - 21*c6*n**5 + 175*c6*n**4 - 735*c6*n**3 + 1624*c6*n**2 - 1764*c6*n + 720*c6 + c7*n**7 - 266*c7*n**5 + 2940*c7*n**4 - 13811*c7*n**3 + 32340*c7*n**2 - 36324*c7*n + 15120*c7 + 8401*n**5/10 - 17063*n**4/2 + 39302*n**3 - 91063*n**2 + 508482*n/5 - 42192
+[INFO] maj m=7 : dim(n) = c6*n**6 - 21*c6*n**5 + 175*c6*n**4 - 735*c6*n**3 + 1624*c6*n**2 - 1764*c6*n + 720*c6 + c7*n**7 - 266*c7*n**5 + 2940*c7*n**4 - 13811*c7*n**3 + 32340*c7*n**2 - 36324*c7*n + 15120*c7 + 67249*n**5/120 - 5688*n**4 + 629011*n**3/24 - 121443*n**2/2 + 678123*n/10 - 28134
+[PASS] Y3 for every m = 2..7 the dimension is an exact polynomial in n of degree <= m (interpolated through n = 1..6 and verified to fit all of them)
+
+SUMMARY: PASS=3 FAIL=0

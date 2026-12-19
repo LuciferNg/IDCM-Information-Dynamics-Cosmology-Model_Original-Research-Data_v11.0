@@ -1,0 +1,6 @@
+[PASS] R0 machinery reproduction (head of 01_r1 silent)
+Traceback (most recent call last):
+  File "/home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m52_a5_yukawa_operator_ring_identity/scripts/42_r37_rank_law_checks.py", line 228, in <module>
+    lg('%s (n=%d, m=%d): space %d, generic rank %d' % (name, n, m), len(basis), r)
+       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+TypeError: not enough arguments for format string

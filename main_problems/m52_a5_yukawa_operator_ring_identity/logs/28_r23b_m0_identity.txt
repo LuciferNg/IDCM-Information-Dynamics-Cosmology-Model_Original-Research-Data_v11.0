@@ -1,0 +1,11 @@
+[PASS] R0 machinery reproduction (head of 01_r1 silent)
+[PASS] C1 closed form: -phi^2 and -phi^{-2} are the two roots of t^2 + 3t + 1 = 0 and multiply to 1 | ('X=-phi^2', 691504011, 'Y=-phi^-2', 308495995)
+[INFO] m=2: space dim=3, image dim=1 | M0 = [[1, 691504011, 1], [308495995, 1, 308495995], [1, 691504011, 1]]
+[INFO] m=3: space dim=6, image dim=1 | M0 = [[1, 691504011, 1], [308495995, 1, 308495995], [1, 691504011, 1]]
+[INFO] m=4: space dim=12, image dim=1 | M0 = [[1, 691504011, 1], [308495995, 1, 308495995], [1, 691504011, 1]]
+[PASS] C2 image dim = 1 at the 5-cycle line for m = 2, 3, 4 | {2: 1, 3: 1, 4: 1}
+[PASS] C3 ★ M0 is bit-identical for m = 2, 3, 4 => the collapse is DEGREE INDEPENDENT | {2: [1, 691504011, 1], 3: [1, 691504011, 1], 4: [1, 691504011, 1]}
+[PASS] C4 rank(M0) = 1 and tr(M0) = 3 | (1, 3)
+[PASS] C5 ★ M0 equals the CLOSED FORM (1, -phi^-2, 1)^T (1, -phi^2, 1) bit for bit | [[1, 691504011, 1], [308495995, 1, 308495995], [1, 691504011, 1]]
+
+SUMMARY: PASS=6 FAIL=0

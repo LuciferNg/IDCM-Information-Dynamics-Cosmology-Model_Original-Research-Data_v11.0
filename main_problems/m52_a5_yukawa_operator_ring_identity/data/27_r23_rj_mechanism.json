@@ -1,0 +1,208 @@
+{
+ "table": {
+  "cross/m2/fix5cycle": {
+   "dim": 1,
+   "rank_max": 1,
+   "into_u": false,
+   "kills_w": false,
+   "generic_fails_H1": true
+  },
+  "cross/m2/fix3cycle": {
+   "dim": 2,
+   "rank_max": 3,
+   "into_u": false,
+   "kills_w": false,
+   "generic_fails_H1": true
+  },
+  "cross/m3/fix5cycle": {
+   "dim": 1,
+   "rank_max": 1,
+   "into_u": false,
+   "kills_w": false,
+   "generic_fails_H1": true
+  },
+  "cross/m3/fix3cycle": {
+   "dim": 2,
+   "rank_max": 3,
+   "into_u": false,
+   "kills_w": false,
+   "generic_fails_H1": true
+  },
+  "cross/m4/fix5cycle": {
+   "dim": 1,
+   "rank_max": 1,
+   "into_u": false,
+   "kills_w": false,
+   "generic_fails_H1": true
+  },
+  "cross/m4/fix3cycle": {
+   "dim": 2,
+   "rank_max": 3,
+   "into_u": false,
+   "kills_w": false,
+   "generic_fails_H1": true
+  },
+  "cross/m5/fix5cycle": {
+   "dim": 1,
+   "rank_max": 1,
+   "into_u": false,
+   "kills_w": false,
+   "generic_fails_H1": true
+  },
+  "cross/m5/fix3cycle": {
+   "dim": 2,
+   "rank_max": 3,
+   "into_u": false,
+   "kills_w": false,
+   "generic_fails_H1": true
+  },
+  "same/m2/fix5cycle": {
+   "dim": 2,
+   "rank_max": 3,
+   "into_u": false,
+   "kills_w": false,
+   "generic_fails_H1": true
+  },
+  "same/m2/fix3cycle": {
+   "dim": 2,
+   "rank_max": 3,
+   "into_u": false,
+   "kills_w": false,
+   "generic_fails_H1": true
+  },
+  "same/m3/fix5cycle": {
+   "dim": 2,
+   "rank_max": 3,
+   "into_u": false,
+   "kills_w": false,
+   "generic_fails_H1": true
+  },
+  "same/m3/fix3cycle": {
+   "dim": 2,
+   "rank_max": 3,
+   "into_u": false,
+   "kills_w": false,
+   "generic_fails_H1": true
+  },
+  "same/m4/fix5cycle": {
+   "dim": 2,
+   "rank_max": 3,
+   "into_u": false,
+   "kills_w": false,
+   "generic_fails_H1": true
+  },
+  "same/m4/fix3cycle": {
+   "dim": 2,
+   "rank_max": 3,
+   "into_u": false,
+   "kills_w": false,
+   "generic_fails_H1": true
+  },
+  "same/m5/fix5cycle": {
+   "dim": 2,
+   "rank_max": 3,
+   "into_u": false,
+   "kills_w": false,
+   "generic_fails_H1": true
+  },
+  "same/m5/fix3cycle": {
+   "dim": 2,
+   "rank_max": 3,
+   "into_u": false,
+   "kills_w": false,
+   "generic_fails_H1": true
+  },
+  "majorana/m2/fix5cycle": {
+   "dim": 2,
+   "rank_max": 3,
+   "into_u": false,
+   "kills_w": false,
+   "generic_fails_H1": true
+  },
+  "majorana/m2/fix3cycle": {
+   "dim": 2,
+   "rank_max": 3,
+   "into_u": false,
+   "kills_w": false,
+   "generic_fails_H1": true
+  },
+  "majorana/m3/fix5cycle": {
+   "dim": 2,
+   "rank_max": 3,
+   "into_u": false,
+   "kills_w": false,
+   "generic_fails_H1": true
+  },
+  "majorana/m3/fix3cycle": {
+   "dim": 2,
+   "rank_max": 3,
+   "into_u": false,
+   "kills_w": false,
+   "generic_fails_H1": true
+  },
+  "majorana/m4/fix5cycle": {
+   "dim": 2,
+   "rank_max": 3,
+   "into_u": false,
+   "kills_w": false,
+   "generic_fails_H1": true
+  },
+  "majorana/m4/fix3cycle": {
+   "dim": 2,
+   "rank_max": 3,
+   "into_u": false,
+   "kills_w": false,
+   "generic_fails_H1": true
+  },
+  "majorana/m5/fix5cycle": {
+   "dim": 2,
+   "rank_max": 3,
+   "into_u": false,
+   "kills_w": false,
+   "generic_fails_H1": true
+  },
+  "majorana/m5/fix3cycle": {
+   "dim": 2,
+   "rank_max": 3,
+   "into_u": false,
+   "kills_w": false,
+   "generic_fails_H1": true
+  }
+ },
+ "rows": [
+  {
+   "gate": "R0 machinery reproduction (head of 01_r1 silent)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "M1 each 3-dim rep has a 1-dim fixed line on both axes (the axis direction)",
+   "ok": true,
+   "detail": "{('3', 'fix5'): 1, ('3p', 'fix5'): 1, ('3', 'fix3'): 1, ('3p', 'fix3'): 1}"
+  },
+  {
+   "gate": "M2 ★ H (cross-rep, 5-cycle line, m=2..5): every image element maps INTO the h-fixed line of V3 => the image is the rank-1 map onto the axis direction",
+   "ok": false,
+   "detail": "{2: False, 3: False, 4: False, 5: False}"
+  },
+  {
+   "gate": "M3 ★ H holds for the cross-rep 5-cycle line but NOT for the same-rep / Majorana images (those have dim 2 and are not confined to one line)",
+   "ok": true,
+   "detail": "{'same': {2: False, 3: False, 4: False}, 'majorana': {2: False, 3: False, 4: False}}"
+  },
+  {
+   "gate": "M4 cross-rep at the 3-cycle line does NOT satisfy H (it has dim 2) => the 5-vs-3 dichotomy is exactly the survival of a single invariant line",
+   "ok": true,
+   "detail": "{2: (2, False), 3: (2, False), 4: (2, False), 5: (2, False)}"
+  },
+  {
+   "gate": "M5 cross-rep at the 5-cycle line also KILLS the h-fixed line of V3-prime (full rank-1 structure)",
+   "ok": false,
+   "detail": "{2: False, 3: False, 4: False, 5: False}"
+  }
+ ],
+ "summary": {
+  "pass": 4,
+  "fail": 2
+ }
+}

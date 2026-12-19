@@ -1,0 +1,211 @@
+{
+ "image_dims": {
+  "cross/m2/fix5cycle": 1,
+  "cross/m2/fix3cycle": 2,
+  "cross/m3/fix5cycle": 1,
+  "cross/m3/fix3cycle": 2,
+  "cross/m4/fix5cycle": 1,
+  "cross/m4/fix3cycle": 2,
+  "cross/m5/fix5cycle": 1,
+  "cross/m5/fix3cycle": 2,
+  "same/m2/fix5cycle": 2,
+  "same/m2/fix3cycle": 2,
+  "same/m3/fix5cycle": 2,
+  "same/m3/fix3cycle": 2,
+  "same/m4/fix5cycle": 2,
+  "same/m4/fix3cycle": 2,
+  "same/m5/fix5cycle": 2,
+  "same/m5/fix3cycle": 2,
+  "majorana/m2/fix5cycle": 2,
+  "majorana/m2/fix3cycle": 2,
+  "majorana/m3/fix5cycle": 2,
+  "majorana/m3/fix3cycle": 2,
+  "majorana/m4/fix5cycle": 2,
+  "majorana/m4/fix3cycle": 2,
+  "majorana/m5/fix5cycle": 2,
+  "majorana/m5/fix3cycle": 2
+ },
+ "space_dims": {
+  "cross/m2": 3,
+  "cross/m3": 6,
+  "cross/m4": 12,
+  "cross/m5": 20,
+  "same/m2": 3,
+  "same/m3": 6,
+  "same/m4": 12,
+  "same/m5": 21,
+  "majorana/m2": 3,
+  "majorana/m3": 5,
+  "majorana/m4": 10,
+  "majorana/m5": 16
+ },
+ "membership": {
+  "M0@cross/fix5cycle": {
+   "2": true,
+   "3": true,
+   "4": true,
+   "5": true
+  },
+  "A1@same/fix5cycle": {
+   "2": true,
+   "3": true,
+   "4": true,
+   "5": true
+  },
+  "A2@same/fix5cycle": {
+   "2": true,
+   "3": true,
+   "4": true,
+   "5": true
+  },
+  "B1@same/fix3cycle": {
+   "2": true,
+   "3": true,
+   "4": true,
+   "5": true
+  },
+  "B2@same/fix3cycle": {
+   "2": true,
+   "3": true,
+   "4": true,
+   "5": true
+  },
+  "A1@majorana/fix5cycle": {
+   "2": true,
+   "3": true,
+   "4": true,
+   "5": true
+  },
+  "A2@majorana/fix5cycle": {
+   "2": true,
+   "3": true,
+   "4": true,
+   "5": true
+  },
+  "B1@majorana/fix3cycle": {
+   "2": true,
+   "3": true,
+   "4": true,
+   "5": true
+  },
+  "B2@majorana/fix3cycle": {
+   "2": true,
+   "3": true,
+   "4": true,
+   "5": true
+  }
+ },
+ "generation": {
+  "cross/fix5cycle/m2": [
+   1,
+   1
+  ],
+  "cross/fix5cycle/m3": [
+   1,
+   1
+  ],
+  "cross/fix5cycle/m4": [
+   1,
+   1
+  ],
+  "cross/fix5cycle/m5": [
+   1,
+   1
+  ],
+  "same/fix5cycle/m2": [
+   2,
+   2
+  ],
+  "same/fix5cycle/m3": [
+   2,
+   2
+  ],
+  "same/fix5cycle/m4": [
+   2,
+   2
+  ],
+  "same/fix5cycle/m5": [
+   2,
+   2
+  ],
+  "same/fix3cycle/m2": [
+   2,
+   2
+  ],
+  "same/fix3cycle/m3": [
+   2,
+   2
+  ],
+  "same/fix3cycle/m4": [
+   2,
+   2
+  ],
+  "same/fix3cycle/m5": [
+   2,
+   2
+  ],
+  "majorana/fix5cycle/m2": [
+   2,
+   2
+  ],
+  "majorana/fix5cycle/m3": [
+   2,
+   2
+  ],
+  "majorana/fix5cycle/m4": [
+   2,
+   2
+  ],
+  "majorana/fix5cycle/m5": [
+   2,
+   2
+  ],
+  "majorana/fix3cycle/m2": [
+   2,
+   2
+  ],
+  "majorana/fix3cycle/m3": [
+   2,
+   2
+  ],
+  "majorana/fix3cycle/m4": [
+   2,
+   2
+  ],
+  "majorana/fix3cycle/m5": [
+   2,
+   2
+  ]
+ },
+ "rows": [
+  {
+   "gate": "R0 machinery reproduction (head of 01_r1 silent)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "V1 image dims reproduce R25 (cross 1 @5-cycle / 2 @3-cycle; same 2/2; majorana 2/2) at every m",
+   "ok": true,
+   "detail": "{'cross/m2/fix5cycle': 1, 'cross/m2/fix3cycle': 2, 'cross/m3/fix5cycle': 1, 'cross/m3/fix3cycle': 2, 'cross/m4/fix5cycle': 1, 'cross/m4/fix3cycle': 2, 'cross/m5/fix5cycle': 1, 'cross/m5/fix3cycle': 2, 'same/m2/fix5cycle': 2, 'same/m2/fix3cycle': 2, 'same/m3/fix5cycle': 2, 'same/m3/fix3cycle': 2, 'same/m4/fix5cycle': 2, 'same/m4/fix3cycle': 2, 'same/m5/fix5cycle': 2, 'same/m5/fix3cycle': 2, 'majorana/m2/fix5cycle': 2, 'majorana/m2/fix3cycle': 2, 'majorana/m3/fix5cycle': 2, 'majorana/m3/fix3cycle': 2, 'majorana/m4/fix5cycle': 2, 'majorana/m4/fix3cycle': 2, 'majorana/m5/fix5cycle': 2, 'majorana/m5/fix3cycle': 2}"
+  },
+  {
+   "gate": "V2 ★★ every published closed form (M0, A1, A2, B1, B2) LIES IN the image at every m = 2, 3, 4, 5 (cross x 5-cycle, same x both axes, majorana x both axes)",
+   "ok": true,
+   "detail": "all in"
+  },
+  {
+   "gate": "V3 ★★ the closed forms GENERATE the whole image at every m (dim of their span = image dim = the R25 value) => degree independence holds at the level of explicit matrices, not just subspaces",
+   "ok": true,
+   "detail": "{}"
+  },
+  {
+   "gate": "V4 the linear system expressing each closed form in the image basis is CONSISTENT at every m (independent confirmation of V2 via augmented-rref, not just rank arithmetic)",
+   "ok": true,
+   "detail": "all consistent"
+  }
+ ],
+ "summary": {
+  "pass": 5,
+  "fail": 0
+ }
+}

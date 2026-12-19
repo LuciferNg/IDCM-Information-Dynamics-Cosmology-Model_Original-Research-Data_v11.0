@@ -1,0 +1,14 @@
+[PASS] R0 machinery reproduction (head of 01_r1 silent)
+[INFO] mult_r(Sym^m 5^n) — sanity at n=1, m=2 (should be 1:1, 4:1, 5:2) | {'1': '1', '3': '0', '3p': '0', '4': '1', '5': '2'}
+[PASS] E1 sanity: mult_r(Sym^2 5) = {1:1, 3:0, 3':0, 4:1, 5:2} and the n=3, m=2 row reproduces R10 J1 ({1:6, 3:3, 3':3, 4:9, 5:12}) | {'n1m2': {'1': '1', '3': '0', '3p': '0', '4': '1', '5': '2'}, 'n3m2': {'1': '6', '3': '3', '3p': '3', '4': '9', '5': '12'}}
+[PASS] E2 ★★ anchors reproduced for every sector, degree and small n (R1/R9/R10/R19/R20 values) | all match
+[INFO] same-rep dim(n, m): values and finite differences | {2: {'differences': [3, 7, 4, 0], 'n1..4': [3, 10, 21, 36], 'check_n5': 55}, 3: {'differences': [6, 30, 43, 19], 'n1..4': [6, 36, 109, 244], 'check_n5': 460}, 4: {'differences': [12, 102, 261, 265], 'n1..4': [12, 114, 477, 1366], 'check_n5': 3046}, 5: {'differences': [21, 291, 1179, 2037], 'n1..4': [21, 312, 1782, 6468], 'check_n5': 16407}}
+[PASS] E3 ★ degree 2 reproduces the R28 closed form 2n^2 + n (values 3, 10, 21, 36; forward differences 3, 7, 4, 0 -- my first expectation [3,4,2] was the wrong bookkeeping) | {'differences': [3, 7, 4, 0], 'n1..4': [3, 10, 21, 36], 'check_n5': 55}
+[PASS] E4 ★ degree 3 and 4 have a POLYNOMIAL law in n too (finite differences of order m+1 vanish), so dim(n, m) is a polynomial of degree m in n for every m checked | {2: [3, 7, 4, 0], 3: [6, 30, 43, 19], 4: [12, 102, 261, 265], 5: [21, 291, 1179, 2037]}
+[INFO] naive relations = 9 - dim (cross-rep) | {2: {1: 6, 2: -1, 3: -12, 4: -27}, 3: {1: 3, 2: -27, 3: -100, 4: -235}, 4: {1: -3, 2: -105, 3: -468, 4: -1357}, 5: {1: -11, 2: -301, 3: -1770, 4: -6455}}
+[PASS] E5 ★★ 假設「關係數 = 9 − dim」【被否證】：(n=2, m=2) 之空間維數 = 10 ≥ 9，但 R9 機核之一般點求值秩 = 7（非 9）⟹ 關係數 2 ≠ 0；同 rep 之矩陣分對稱（1⊕5 通道）與反對稱（3 通道）兩半，反對稱只 1 維可達 | {'dim(n=2,m=2)': 10, 'R9 rank': 7, 'R9 relations': 2}
+[PASS] E6 ★★ 假設「逐通道維數可相加」【被否證】：同 rep、n=1、m=3 之逐通道實測為 1+1+3 = 5，而 dim_{1⊕5} + dim_3 = 5 + 1 = 6 ⟹ 有 1 維重疊（1-通道之圖像 ∝ B⁻¹ 落喺對稱空間內，與 5-通道之圖像可重疊）⟹ 秩 ≠ 逐通道維數之和 | {'measured same generic m=3': 5, 'dim_1plus5 + dim_3': 6}
+[INFO] smallest m with dim >= 9 (space, not rank) | {1: 4, 2: 2, 3: 2, 4: 2}
+[PASS] E7 the SPACE saturates Mat3 (dim >= 9) at m = 4 for n = 1 and m = 2 for n >= 2, but this is only a space statement — the rank (E5) can be strictly smaller | {1: 4, 2: 2, 3: 2, 4: 2}
+
+SUMMARY: PASS=8 FAIL=0

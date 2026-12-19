@@ -1,0 +1,7 @@
+[PASS] R0 machinery reproduction (head of 01_r1 silent)
+[PASS] U0 incidence matrix: G = B^T B = diag(1,1,1,2,2,2) as expected | [1, 1, 1, 2, 2, 2]
+Traceback (most recent call last):
+  File "/home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m52_a5_yukawa_operator_ring_identity/scripts/35_r30_channels_complete.py", line 200, in <module>
+    PROJ[r] = (B @ P6[r] % P) @ invG % P
+               ~~^~~~~~~
+ValueError: matmul: Input operand 1 has a mismatch in its core dimension 0, with gufunc signature (n?,k),(k,m?)->(n?,m?) (size 3 is different from 6)

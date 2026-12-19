@@ -1,0 +1,8 @@
+[PASS] R0 machinery reproduction (head of 01_r1 silent)
+[INFO] image dims (m=2) | {'cross/5': 1, 'same/5': 2, 'same/3': 2, 'majorana/5': 2, 'cross/3': 2, 'majorana/3': 2}
+[PASS] Y1 ★★ basis-freedom (a): conjugation by a random S in GL_3(q(sqrt5)) leaves every image DIMENSION and every element-wise MATRIX RANK unchanged, in all six cells, 3 random S | {'trial0': (True, True), 'trial1': (True, True), 'trial2': (True, True)}
+[FAIL] Y2 ★★ basis-freedom (b): a random change of the Sym^2 5 monomial basis leaves the image SUBSPACE of Mat3 exactly unchanged (dims equal AND the union has the same dimension), all six cells, 2 random T | {'cross/5/t0': False, 'same/5/t0': False, 'same/3/t0': False, 'majorana/5/t0': False, 'cross/3/t0': False, 'majorana/3/t0': False, 'cross/5/t1': False, 'same/5/t1': False, 'same/3/t1': False, 'majorana/5/t1': False, 'cross/3/t1': False, 'majorana/3/t1': False}
+[FAIL] Y3 ★ the two tests together give the basis-free statement: rank(Y) is the rank of the linear map V -> V (resp. V' -> V), which is invariant under changes of basis in BOTH the fermion space and the flavon monomial space -- so the M52 axis ranks are NOT basis-relative
+[PASS] Y4 ★ comparability of two constructions requires exactly the three conditions (i)-(iii); M57 has exhibited (i) for M50's R5 (S rho5 S^-1 = R5, 60/60), so the remaining gap is (ii) | ["(i) an explicit intertwiner S with S rho(g) S^-1 = rho'(g) for ALL 60 elements", '(ii) the same texture map (identical monomial degrees and normalization)', '(iii) the same rank definition (span of the evaluated matrices in the 9-dim space)']
+
+SUMMARY: PASS=3 FAIL=2

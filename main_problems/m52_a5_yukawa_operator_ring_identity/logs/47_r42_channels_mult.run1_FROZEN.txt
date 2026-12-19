@@ -1,0 +1,65 @@
+[INFO] n=1 m=2 : mults = {'1': 1, '3': 0, '3p': 0, '4': 1, '5': 2}
+[INFO] n=2 m=2 : mults = {'1': 3, '3': 1, '3p': 1, '4': 4, '5': 6}
+[INFO] n=3 m=2 : mults = {'1': 6, '3': 3, '3p': 3, '4': 9, '5': 12}
+[INFO] n=4 m=2 : mults = {'1': 10, '3': 6, '3p': 6, '4': 16, '5': 20}
+[INFO] n=5 m=2 : mults = {'1': 15, '3': 10, '3p': 10, '4': 25, '5': 30}
+[INFO] n=6 m=2 : mults = {'1': 21, '3': 15, '3p': 15, '4': 36, '5': 42}
+[INFO] n=1 m=3 : mults = {'1': 2, '3': 1, '3p': 1, '4': 3, '5': 3}
+[INFO] n=2 m=3 : mults = {'1': 8, '3': 8, '3p': 8, '4': 16, '5': 20}
+[INFO] n=3 m=3 : mults = {'1': 20, '3': 27, '3p': 27, '4': 47, '5': 62}
+[INFO] n=4 m=3 : mults = {'1': 40, '3': 64, '3p': 64, '4': 104, '5': 140}
+[INFO] n=5 m=3 : mults = {'1': 70, '3': 125, '3p': 125, '4': 195, '5': 265}
+[INFO] n=6 m=3 : mults = {'1': 112, '3': 216, '3p': 216, '4': 328, '5': 448}
+[INFO] n=1 m=4 : mults = {'1': 2, '3': 2, '3p': 2, '4': 4, '5': 8}
+[INFO] n=2 m=4 : mults = {'1': 16, '3': 29, '3p': 29, '4': 45, '5': 69}
+[INFO] n=3 m=4 : mults = {'1': 63, '3': 135, '3p': 135, '4': 198, '5': 279}
+[INFO] n=4 m=4 : mults = {'1': 175, '3': 405, '3p': 405, '4': 580, '5': 786}
+[INFO] n=5 m=4 : mults = {'1': 395, '3': 955, '3p': 955, '4': 1350, '5': 1790}
+[INFO] n=6 m=4 : mults = {'1': 777, '3': 1932, '3p': 1932, '4': 2709, '5': 3543}
+[INFO] n=1 m=5 : mults = {'1': 4, '3': 5, '3p': 5, '4': 8, '5': 12}
+[INFO] n=2 m=5 : mults = {'1': 46, '3': 90, '3p': 90, '4': 134, '5': 176}
+[INFO] n=3 m=5 : mults = {'1': 237, '3': 546, '3p': 546, '4': 780, '5': 999}
+[INFO] n=4 m=5 : mults = {'1': 816, '3': 2036, '3p': 2036, '4': 2848, '5': 3616}
+[INFO] n=5 m=5 : mults = {'1': 2202, '3': 5751, '3p': 5751, '4': 7948, '5': 10051}
+[INFO] n=6 m=5 : mults = {'1': 5046, '3': 13566, '3p': 13566, '4': 18606, '5': 23478}
+[INFO] n=1 m=6 : mults = {'1': 7, '3': 8, '3p': 8, '4': 15, '5': 19}
+[INFO] n=2 m=6 : mults = {'1': 106, '3': 231, '3p': 231, '4': 337, '5': 433}
+[INFO] n=3 m=6 : mults = {'1': 726, '3': 1863, '3p': 1863, '4': 2589, '5': 3300}
+[INFO] n=4 m=6 : mults = {'1': 3164, '3': 8644, '3p': 8644, '4': 11808, '5': 14968}
+[INFO] n=5 m=6 : mults = {'1': 10370, '3': 29200, '3p': 29200, '4': 39570, '5': 49985}
+[INFO] n=6 m=6 : mults = {'1': 27993, '3': 80164, '3p': 80164, '4': 108157, '5': 136311}
+[INFO] n=1 m=7 : mults = {'1': 7, '3': 14, '3p': 14, '4': 21, '5': 31}
+[INFO] n=2 m=7 : mults = {'1': 212, '3': 544, '3p': 544, '4': 756, '5': 988}
+[INFO] n=3 m=7 : mults = {'1': 2052, '3': 5679, '3p': 5679, '4': 7731, '5': 9846}
+[INFO] n=4 m=7 : mults = {'1': 11360, '3': 32448, '3p': 32448, '4': 43808, '5': 55304}
+[INFO] n=5 m=7 : mults = {'1': 44905, '3': 130325, '3p': 130325, '4': 175230, '5': 220360}
+[INFO] n=6 m=7 : mults = {'1': 141624, '3': 414792, '3p': 414792, '4': 556416, '5': 698328}
+[INFO] n=1 m=8 : mults = {'1': 12, '3': 21, '3p': 21, '4': 33, '5': 45}
+[INFO] n=2 m=8 : mults = {'1': 454, '3': 1170, '3p': 1170, '4': 1624, '5': 2068}
+[INFO] n=3 m=8 : mults = {'1': 5598, '3': 15741, '3p': 15741, '4': 21339, '5': 26874}
+[INFO] n=4 m=8 : mults = {'1': 37980, '3': 110097, '3p': 110097, '4': 148077, '5': 185841}
+[INFO] n=5 m=8 : mults = {'1': 178100, '3': 523300, '3p': 523300, '4': 701400, '5': 878960}
+[INFO] n=6 m=8 : mults = {'1': 650250, '3': 1923984, '3p': 1923984, '4': 2574234, '5': 3223386}
+[PASS] C1 every channel multiplicity is a non-negative integer (exactness)
+[PASS] C2 the channel multiplicities reproduce R41 exactly through same = 1+3+5, cross = 4+5, maj = 1+5 (m = 2..5, n = 1..6) — the sectors are now decomposed into channels
+[PASS] C3 mult_3 == mult_3' at every computed (n, m) — the two complex-conjugate 3-channels always appear with equal multiplicity
+[INFO] DIFF m=2 = [0, -1, -3, -6, -10, -15] (expected [0, 0, 0, 0, 0, 0])
+[INFO] mult_1 - mult_4 at m=2 : [0, -1, -3, -6, -10, -15]
+[INFO] DIFF m=3 = [-1, -8, -27, -64, -125, -216] (expected [0, 0, 0, 0, 0, 0])
+[INFO] mult_1 - mult_4 at m=3 : [-1, -8, -27, -64, -125, -216]
+[INFO] DIFF m=4 = [-2, -29, -135, -405, -955, -1932] (expected [0, 0, 0, 0, 0, 0])
+[INFO] mult_1 - mult_4 at m=4 : [-2, -29, -135, -405, -955, -1932]
+[INFO] DIFF m=5 = [-4, -88, -543, -2032, -5746, -13560] (expected [1, 2, 3, 4, 5, 6])
+[INFO] mult_1 - mult_4 at m=5 : [-4, -88, -543, -2032, -5746, -13560]
+[INFO] DIFF m=6 = [-8, -231, -1863, -8644, -29200, -80164] (expected [0, 0, 0, 0, 0, 0])
+[INFO] mult_1 - mult_4 at m=6 : [-8, -231, -1863, -8644, -29200, -80164]
+[INFO] DIFF m=7 = [-14, -544, -5679, -32448, -130325, -414792] (expected [0, 0, 0, 0, 0, 0])
+[INFO] mult_1 - mult_4 at m=7 : [-14, -544, -5679, -32448, -130325, -414792]
+[INFO] DIFF m=8 = [-21, -1170, -15741, -110097, -523300, -1923984] (expected [0, 0, 0, 0, 0, 0])
+[INFO] mult_1 - mult_4 at m=8 : [-21, -1170, -15741, -110097, -523300, -1923984]
+[FAIL] C4 ★★★ THEOREM: mult_1(Sym^m(n.5)) - mult_4(Sym^m(n.5)) = n * [m = 5] EXACTLY, for every m = 2..8 and n = 1..6 — this is the structural content of the R41 observation dim_same - dim_cross = n at m = 5 only | {'m2': [0, -1, -3, -6, -10, -15], 'm3': [-1, -8, -27, -64, -125, -216], 'm4': [-2, -29, -135, -405, -955, -1932], 'm5': [-4, -88, -543, -2032, -5746, -13560], 'm6': [-8, -231, -1863, -8644, -29200, -80164], 'm7': [-14, -544, -5679, -32448, -130325, -414792], 'm8': [-21, -1170, -15741, -110097, -523300, -1923984]}
+[INFO] n=7 check: mult_1-mult_4 = -28189 (identity predicts 7)
+[FAIL] C5 the m = 5 identity also holds at n = 7, computed fresh (not used in the fit)
+[PASS] C6 ★ the 5-plet representation is ORTHOGONAL with det = +1 for all 60 elements, i.e. A5 embeds in SO(5) => Lambda^5 (V5) is the TRIVIAL representation.  This is the structural reason why the splitting appears exactly at m = dim V5 = 5: the top exterior power contributes a singlet that is invisible to the 4-channel but counted by the 1-channel | det = 1 on all 60
+
+SUMMARY: PASS=4 FAIL=2

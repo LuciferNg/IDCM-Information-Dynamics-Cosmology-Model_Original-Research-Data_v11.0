@@ -1,0 +1,132 @@
+{
+ "modular": {
+  "same/m2": {
+   "dim": 3,
+   "cells": {
+    "generic": [
+     3,
+     3
+    ],
+    "fix5cycle": [
+     2,
+     3
+    ],
+    "fix3cycle": [
+     2,
+     3
+    ]
+   }
+  },
+  "same/m3": {
+   "dim": 6,
+   "cells": {
+    "generic": [
+     5,
+     3
+    ],
+    "fix5cycle": [
+     2,
+     3
+    ],
+    "fix3cycle": [
+     2,
+     3
+    ]
+   }
+  },
+  "cross/m2": {
+   "dim": 3,
+   "cells": {
+    "generic": [
+     3,
+     3
+    ],
+    "fix5cycle": [
+     1,
+     1
+    ],
+    "fix3cycle": [
+     2,
+     3
+    ]
+   }
+  },
+  "cross/m3": {
+   "dim": 6,
+   "cells": {
+    "generic": [
+     6,
+     3
+    ],
+    "fix5cycle": [
+     1,
+     1
+    ],
+    "fix3cycle": [
+     2,
+     3
+    ]
+   }
+  },
+  "majorana/m2": {
+   "dim": 3,
+   "cells": {
+    "generic": [
+     3,
+     3
+    ],
+    "fix5cycle": [
+     2,
+     3
+    ],
+    "fix3cycle": [
+     2,
+     3
+    ]
+   }
+  },
+  "majorana/m3": {
+   "dim": 5,
+   "cells": {
+    "generic": [
+     4,
+     3
+    ],
+    "fix5cycle": [
+     2,
+     3
+    ],
+    "fix3cycle": [
+     2,
+     3
+    ]
+   }
+  }
+ },
+ "rows": [
+  {
+   "gate": "R0 machinery reproduction (head of 01_r1 silent)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "X1 m=2,3 space dimensions reproduce the exact values (3/3/3 and 6/6/5)",
+   "ok": true,
+   "detail": "{}"
+  },
+  {
+   "gate": "X2 ★ every (eval rank, matrix rank) at all three points reproduces the exact answers (m=2: R11/R18, m=3: R19)",
+   "ok": true,
+   "detail": "{}"
+  },
+  {
+   "gate": "X3 the m=2 asymmetry cross-rep 5-cycle cell = (1,1) is reproduced",
+   "ok": true,
+   "detail": "(1, 1)"
+  }
+ ],
+ "summary": {
+  "pass": 4,
+  "fail": 0
+ }
+}

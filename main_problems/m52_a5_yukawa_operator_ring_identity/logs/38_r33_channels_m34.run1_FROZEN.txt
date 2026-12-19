@@ -1,0 +1,11 @@
+[PASS] R0 machinery reproduction (head of 01_r1 silent)
+[INFO] cross | {2: {'fix5cycle': {'4': 0, '5': 1}, 'fix3cycle': {'4': 1, '5': 1}, 'generic': {'4': 1, '5': 2}}, 3: {'fix5cycle': {'4': 0, '5': 1}, 'fix3cycle': {'4': 1, '5': 1}, 'generic': {'4': 3, '5': 3}}, 4: {'fix5cycle': {'4': 0, '5': 1}, 'fix3cycle': {'4': 1, '5': 1}, 'generic': {'4': 4, '5': 5}}}
+[INFO] same | {2: {'fix5cycle': {'1': 1, '3': 0, '5': 1}, 'fix3cycle': {'1': 1, '3': 0, '5': 1}, 'generic': {'1': 1, '3': 0, '5': 2}}, 3: {'fix5cycle': {'1': 1, '3': 0, '5': 1}, 'fix3cycle': {'1': 1, '3': 0, '5': 1}, 'generic': {'1': 1, '3': 1, '5': 3}}, 4: {'fix5cycle': {'1': 1, '3': 0, '5': 1}, 'fix3cycle': {'1': 1, '3': 0, '5': 1}, 'generic': {'1': 1, '3': 2, '5': 5}}}
+[INFO] majorana | {2: {'fix5cycle': {'1': 1, '5': 1}, 'fix3cycle': {'1': 1, '5': 1}, 'generic': {'1': 1, '5': 2}}, 3: {'fix5cycle': {'1': 1, '5': 1}, 'fix3cycle': {'1': 1, '5': 1}, 'generic': {'1': 1, '5': 3}}, 4: {'fix5cycle': {'1': 1, '5': 1}, 'fix3cycle': {'1': 1, '5': 1}, 'generic': {'1': 1, '5': 5}}}
+[PASS] Y1 cross x 5-cycle: the 4-channel image is 0-dimensional and the 5-channel 1-dimensional at EVERY m = 2, 3, 4 (the C5 mechanism is degree independent) | {2: {'4': 0, '5': 1}, 3: {'4': 0, '5': 1}, 4: {'4': 0, '5': 1}}
+[PASS] Y2 the per-channel bound dim <= min(n_r, mult(trivial|C_k)) holds at m = 2, 3, 4 as well (all 36 cells) | []
+[FAIL] Y3 ★★ the WHOLE per-channel split is identical for m = 2, 3, 4 in every sector and at every point => the degree independence extends to the channel decomposition itself | {'cross/fix5cycle': True, 'cross/fix3cycle': True, 'cross/generic': False, 'same/fix5cycle': True, 'same/fix3cycle': True, 'same/generic': False, 'majorana/fix5cycle': True, 'majorana/fix3cycle': True, 'majorana/generic': False}
+[PASS] Y4 the per-channel sums reproduce the R25/R31 image dims at every m (cross 1 @5-cycle, else 2) | {}
+[FAIL] Y5 at the generic point the 5-channel reaches its FULL multiplicity 2 at every m (so the axis collapse is a C_k effect, not a shortage of operators) | {'cross': {2: 2, 3: 3, 4: 5}, 'same': {2: 2, 3: 3, 4: 5}, 'majorana': {2: 2, 3: 3, 4: 5}}
+
+SUMMARY: PASS=4 FAIL=2

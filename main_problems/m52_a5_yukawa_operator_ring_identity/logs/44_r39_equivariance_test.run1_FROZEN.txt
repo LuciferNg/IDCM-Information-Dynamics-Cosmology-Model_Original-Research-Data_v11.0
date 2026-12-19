@@ -1,0 +1,10 @@
+[INFO] cross: equivariant dim 0, image 0 | naive dim 3, image 1 | same space None
+[INFO] cross3: equivariant dim 0, image 0 | naive dim 3, image 2 | same space None
+[INFO] same: equivariant dim 1, image 1 | naive dim 3, image 2 | same space False
+[INFO] same3: equivariant dim 1, image 1 | naive dim 3, image 2 | same space False
+[FAIL] Z1 the EQUIVARIANCE-defined operator space has dimension 3 at m = 2 (cross-rep) — the multiplicity anchor | {'dim_equiv': 0, 'img_equiv': 0, 'dim_naive': 3, 'img_naive': 1, 'same_space': None}
+[FAIL] Z2 ★★★ the equivariance-defined space and the naive (A5M, pair 1,15) space are THE SAME subspace at m = 2 (cross-rep and same-rep) => the naive construction was CORRECT, and the invariance test of docs/63 was testing the wrong group action | {'cross': None, 'cross3': None, 'same': False, 'same3': False}
+[FAIL] Z3 ★★★ the equivariance-defined image at the 5-cycle axis is 1-dimensional for cross-rep (the character theorem of R27) and 2-dimensional for same-rep — exactly the R19/R25 values | {'cross': (0, 0), 'cross3': (0, 0), 'same': (1, 1), 'same3': (1, 1)}
+[FAIL] Z4 therefore the operator identity of R19-R37 stands: "A5-invariant Yukawa operators" = the equivariance-defined space; the dimension, the images and the ranks all agree
+
+SUMMARY: PASS=0 FAIL=4

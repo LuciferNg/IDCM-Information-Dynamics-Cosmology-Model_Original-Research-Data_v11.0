@@ -1,0 +1,23 @@
+[PASS] R0 machinery reproduction (head of 01_r1 silent)
+[INFO] single-flavon operator space dim (m=2, (3,3;5)) | 3
+[PASS] G1 single-flavon space dim = 3 (R1 anchor) | 3
+[INFO] mixed (1,1) channel dim | 4
+[PASS] G2 mixed channel dim = 4 (R8 anchor) | 4
+[INFO] number of evaluated operators (two flavons, degree 2) | 10
+[INFO] evaluation rank at a generic (phi, chi) | 7
+[FAIL] H1 rank = 9 => the 10 operators span ALL 3x3 matrices => no texture relation survives | 7
+[INFO] control: evaluation rank at (phi, 0) | 3
+[PASS] H2 control rank = 3 (single-flavon texture, R1) | 3
+[INFO] rank of the symmetric part of the image | 6
+[PASS] H3 symmetric image rank = 6 => every symmetric 3x3 matrix is reachable | 6
+[INFO] rank of the ANTIsymmetric part of the image | 1
+[INFO] relations surviving (9 - rank) | 2
+[PASS] POSTHOC-3 rank = 7 = 6 (symmetric, full) + 1 (antisymmetric, rigid) | (7, 6, 1)
+[PASS] POSTHOC-4 the antisymmetric part spans only ONE direction => Y - Y^T is rigid (3 components, only 1 reachable) => exactly 2 texture relations survive | 2
+[INFO] kernel of coefficient -> matrix map (10 -> 9) | 3
+[FAIL] H5 kernel dim = 1 (exactly one unobservable combination of the 10 coefficients) | 3
+[PASS] POSTHOC-5 measured kernel dim = 3 (three coefficient combinations are invisible at a fixed (phi, chi); consistent with rank 7 from 10 operators) | 3
+[INFO] rank with an extra symmetric witness E11 | 7
+[PASS] POSTHOC-6 the symmetric witness E11 is already inside the image (rank unchanged) => symmetric part is full
+
+SUMMARY: PASS=9 FAIL=2

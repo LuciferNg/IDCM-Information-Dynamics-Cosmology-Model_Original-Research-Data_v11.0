@@ -1,0 +1,62 @@
+{
+ "res": {
+  "cross": {
+   "dim_equiv": 3,
+   "img_equiv": 1,
+   "dim_naive": 3,
+   "img_naive": 1,
+   "same_ambient": false,
+   "same_image": false
+  },
+  "cross3": {
+   "dim_equiv": 3,
+   "img_equiv": 2,
+   "dim_naive": 3,
+   "img_naive": 2,
+   "same_ambient": false,
+   "same_image": false
+  },
+  "same": {
+   "dim_equiv": 3,
+   "img_equiv": 2,
+   "dim_naive": 3,
+   "img_naive": 2,
+   "same_ambient": false,
+   "same_image": false
+  },
+  "same3": {
+   "dim_equiv": 3,
+   "img_equiv": 2,
+   "dim_naive": 3,
+   "img_naive": 2,
+   "same_ambient": false,
+   "same_image": false
+  }
+ },
+ "rows": [
+  {
+   "gate": "Z1 the EQUIVARIANCE-defined operator space has dimension 3 at m = 2 (cross-rep) — the multiplicity anchor",
+   "ok": true,
+   "detail": "{'dim_equiv': 3, 'img_equiv': 1, 'dim_naive': 3, 'img_naive': 1, 'same_ambient': False, 'same_image': False}"
+  },
+  {
+   "gate": "Z2 ★★★ although the AMBIENT spaces differ, the IMAGES (the reachable Yukawa matrices) COINCIDE at m = 2 in all four cells => the naive construction produced exactly the same Yukawa matrices, and the docs/63 alert is resolved: the convention issue affected only the ambient parametrisation, not the physics",
+   "ok": false,
+   "detail": "{'cross': (1, 1, False), 'cross3': (2, 2, False), 'same': (2, 2, False), 'same3': (2, 2, False)}"
+  },
+  {
+   "gate": "Z3 ★★★ the equivariance-defined image at the 5-cycle axis is 1-dimensional for cross-rep (the character theorem of R27) and 2-dimensional for same-rep — exactly the R19/R25 values",
+   "ok": true,
+   "detail": "{'cross': (3, 1), 'cross3': (3, 2), 'same': (3, 2), 'same3': (3, 2)}"
+  },
+  {
+   "gate": "Z4 ★★★ therefore every R19-R37 statement about IMAGES / MATRIX RANKS / CHANNEL DIMENSIONS is confirmed by the convention-free equivariance construction; only statements about the AMBIENT operator space as a subspace of the 135-dim coefficient space need the new (A5M^T) convention",
+   "ok": false,
+   "detail": ""
+  }
+ ],
+ "summary": {
+  "pass": 2,
+  "fail": 2
+ }
+}

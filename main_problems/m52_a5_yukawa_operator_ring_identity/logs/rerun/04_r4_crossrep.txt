@@ -1,0 +1,15 @@
+[PASS] R0 machinery reproduction (head of 01_r1 silent)
+[PASS] V1a same-rep (3,3;5;2) dim = 3, invariant under all 60 | 3
+[PASS] V1b cross-rep (3,3p;5;2) dim = 3, invariant under all 60 | 3
+[PASS] V2 cross-rep: Y^T is NOT in the same operator space (no Sym^2 channel; 3 vs larger span) | rank(space)=3 rank(space + transposes)=6
+[PASS] V3a invariant form on V3: dim 1, symmetric, nondegenerate
+[PASS] V3b invariant form on V3': dim 1, symmetric, nondegenerate
+[PASS] V5 M = B3p^-1 Y B3^-1 Y^T is congruence-covariant (eigenvalues basis-independent)
+[INFO] cross-rep rank / forced degeneracy per direction | {'v5': (1, True), 'v3': (2, True), 'generic': (3, False)}
+[FAIL] V4 cross-rep: rank = 2 at both axes (same as same-rep), rank 3 generically | {'v5': 1, 'v3': 2, 'generic': 3}
+[INFO] cross-rep axis degeneracy status | {'v5': 'forced (disc identically 0)', 'v3': 'forced (disc identically 0)'}
+[PASS] V6 Y(z phi) = z^2 Y(phi) exactly (same-rep AND cross-rep, axes AND generic) -> single flavon gives one common phase only | (True, True, True, True)
+[PASS] W3 consequence: no single-flavon rep assignment can produce CP violation (delta in {0, pi}) | real coefficients + common z^2 phase
+[PASS] W4 cross-rep branch is dead either way (forced degeneracy OR no single-flavon CP) | degen v5/v3 = True/True ; homogeneity = True/True
+
+SUMMARY: PASS=10 FAIL=1

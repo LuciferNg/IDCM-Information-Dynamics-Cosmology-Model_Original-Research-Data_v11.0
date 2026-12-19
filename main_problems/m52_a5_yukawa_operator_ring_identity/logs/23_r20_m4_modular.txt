@@ -1,0 +1,26 @@
+[PASS] R0 machinery reproduction (head of 01_r1 silent)
+[INFO] m=4 monomial count | 70
+[INFO] prime 1000000009  sqrt5 mod p (s^2 = 5 holds: True) | 616991993
+[INFO] same dim=12 | {'generic': (8, 3), 'generic2': (8, 3), 'fix5cycle': (2, 3), 'fix3cycle': (2, 3)}
+[INFO] cross dim=12 | {'generic': (9, 3), 'generic2': (9, 3), 'fix5cycle': (1, 1), 'fix3cycle': (2, 3)}
+[INFO] majorana dim=10 | {'generic': (6, 3), 'generic2': (6, 3), 'fix5cycle': (2, 3), 'fix3cycle': (2, 3)}
+[INFO] prime 1000000241  sqrt5 mod p (s^2 = 5 holds: True) | 179466219
+[INFO] same dim=12 | {'generic': (8, 3), 'generic2': (8, 3), 'fix5cycle': (2, 3), 'fix3cycle': (2, 3)}
+[INFO] cross dim=12 | {'generic': (9, 3), 'generic2': (9, 3), 'fix5cycle': (1, 1), 'fix3cycle': (2, 3)}
+[INFO] majorana dim=10 | {'generic': (6, 3), 'generic2': (6, 3), 'fix5cycle': (2, 3), 'fix3cycle': (2, 3)}
+[INFO] prime 1000000271  sqrt5 mod p (s^2 = 5 holds: True) | 838613109
+[INFO] same dim=12 | {'generic': (8, 3), 'generic2': (8, 3), 'fix5cycle': (2, 3), 'fix3cycle': (2, 3)}
+[INFO] cross dim=12 | {'generic': (9, 3), 'generic2': (9, 3), 'fix5cycle': (1, 1), 'fix3cycle': (2, 3)}
+[INFO] majorana dim=10 | {'generic': (6, 3), 'generic2': (6, 3), 'fix5cycle': (2, 3), 'fix3cycle': (2, 3)}
+[PASS] R1 cross-rep m=4 space dim = 12 at both primes (matches the R17 intertwiner count) => the modular reduction is faithful | [12, 12, 12]
+[PASS] R2 both primes give identical dims in all three sectors | {'same': [12, 12, 12], 'cross': [12, 12, 12], 'majorana': [10, 10, 10]}
+[PASS] R3 same-rep m=4 dim >= 9 (R14 eval rank 9 saturating Mat3) | [12, 12, 12]
+[PASS] R4 Majorana m=4 dim >= 6 (Sym^2 3 bound) | [10, 10, 10]
+[PASS] R5 both primes agree on every (sector, point) eval rank AND matrix rank | {'same': {'generic': [(8, 3), (8, 3), (8, 3)], 'fix5cycle': [(2, 3), (2, 3), (2, 3)], 'fix3cycle': [(2, 3), (2, 3), (2, 3)]}, 'cross': {'generic': [(9, 3), (9, 3), (9, 3)], 'fix5cycle': [(1, 1), (1, 1), (1, 1)], 'fix3cycle': [(2, 3), (2, 3), (2, 3)]}, 'majorana': {'generic': [(6, 3), (6, 3), (6, 3)], 'fix5cycle': [(2, 3), (2, 3), (2, 3)], 'fix3cycle': [(2, 3), (2, 3), (2, 3)]}}
+[PASS] R6 ★ same-rep & Majorana m=4: a NON-SINGULAR element exists at BOTH axis lines (det != 0 mod p at both primes) => no forced degeneracy | {'same': {'fix5cycle': [3, 3, 3], 'fix3cycle': [3, 3, 3]}, 'majorana': {'fix5cycle': [3, 3, 3], 'fix3cycle': [3, 3, 3]}}
+[PASS] R7 ★ cross-rep m=4 at the 5-cycle line: matrix rank (R-C / R-H verdict) | {1000000009: (1, 1), 1000000241: (1, 1), 1000000271: (1, 1)}
+[PASS] R8 cross-rep m=4 at the 3-cycle line: matrix rank = 3 (no degeneracy) | {1000000009: 3, 1000000241: 3, 1000000271: 3}
+[PASS] R9 R-I: the true m=4 same-rep dim (>=9) vs the product subspace span 8 => the subspace was one short | {1000000009: 12, 1000000241: 12, 1000000271: 12}
+[PASS] R10 ★ reduction q(sqrt5) -> F_p is a ring homomorphism (600 random + and * checks per prime) | bad=0
+
+SUMMARY: PASS=11 FAIL=0

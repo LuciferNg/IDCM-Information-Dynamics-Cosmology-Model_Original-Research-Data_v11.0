@@ -1,0 +1,26 @@
+[PASS] R0 machinery reproduction (head of 01_r1 silent)
+[PASS] A1a p1 and p2 are NOT in the same A5 orbit (modulo scale) | []
+[PASS] A1b generic stabiliser is trivial (orbit size 60) | 1
+[FAIL] A3a stabiliser of the 5-fold axis has order 5 (frozen prereg expectation) | 10
+[FAIL] A3b stabiliser of the 3-fold axis has order 3 (frozen prereg expectation) | 6
+[PASS] POSTHOC-1 measured residual groups are D5 (order 10) and S3 (order 6) = the normalisers | (10, 6)
+[PASS] POSTHOC-2 the residual groups are strictly larger than the cyclic ones (=> the R3/R4 degeneracy constraints are stronger, not weaker)
+[PASS] A0 operator space (3,3;5;2) dim = 3 | 3
+[INFO] texture ranks | {'p1': 3, 'p2': 3, 'union': 5}
+[PASS] A2 the flavon direction is physically distinguishable: texture spaces of p1 and p2 differ (union rank > 3) | (3, 3, 5)
+[INFO] n_0(5->5) =  | 1
+[INFO] n_1(5->5) =  | 0
+[INFO] n_2(5->5) =  | 1
+[INFO] n_3(5->5) =  | 2
+[INFO] n_4(5->5) =  | 2
+[PASS] A4a n_1 = 0 (no invariant linear form -> no canonical direction) | 0
+[PASS] A4b n_2 = 1 and n_4 = 2 (at most 3 renormalisable couplings) | ('1', '2')
+[PASS] A4c n_3 = 2 (degree-3 invariants exist but are non-renormalisable in the potential) | 2
+[INFO] renormalisable couplings / naive flat-direction count | (3, 2)
+[PASS] A5 at most 3 renormalisable invariants => critical set has >= 2 flat directions (5 - 3); rank argument, not an exact dimension claim
+[INFO] parameter audit | {'observables_total': 9, 'observables_scale_invariant': 7, 'branch_generic_params_min': 8, 'branch_generic_params_max': 10, 'branch_axis_params': 4, 'R3_T8b_claimed_pred': 1, 'corrected_pred_min': -1, 'corrected_pred_max': -3}
+[PASS] A6a viable (generic) branch is strictly over-parameterised: 7 observables vs >= 8 params => prediction count <= -1 | (-1, -3)
+[PASS] A6b R3 T8b claim of 1 prediction required a fixed direction, which needs >= 5 independent invariants; the ring supplies only 3 at degree <= 4 => the premise fails (correction)
+[PASS] A6c axis branches keep 3 predictions (4 params vs 7) but are already dead by the R3/R4 no-gos | 3
+
+SUMMARY: PASS=14 FAIL=2

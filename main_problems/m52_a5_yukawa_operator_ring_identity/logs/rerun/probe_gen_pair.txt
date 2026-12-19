@@ -1,0 +1,11 @@
+[probe] pair (1, 15) closure 60 rows 270 nullspace dim 3
+[probe] pair (1, 16) closure 60 rows 270 nullspace dim 3
+[probe] pair (2, 16) closure 60 rows 270 nullspace dim 3
+[probe] pair (3, 7) closure 12 rows 270 nullspace dim 12
+[probe] image dims 1 1
+[probe] union dim 2
+[probe] same span? False
+[probe] (1,15) basis vector NOT invariant under these g: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10] count 58
+[probe] (1,16) basis vector NOT invariant under these g: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10] count 58
+[probe] W15 subset W16 ? False
+[probe] union dim of spaces 6

@@ -1,0 +1,40 @@
+[INFO] scripts / logs(main) / data | (26, 25, 22)
+[PASS] A1 每支腳本都有對應日誌（本名或已記錄之歷史別名） | []
+[PASS] A2 每支非 probe 腳本都有 data json（或已聲明無 data） | []
+[PASS] A3 無孤兒日誌／數據（每支都溯源到腳本；凍結檔另計） | {'orphan_log': [], 'orphan_data': []}
+[PASS] A4 每個凍結檔（run1/run2_FROZEN）都在文檔中有記錄 | ['05_r5_m3_operators', '06_r6_param_audit', '11_r11_relation_max', '13_r12_lepton', '17_r16_pmns', '19_r18_rank_semantics', '20_audit_verify']
+[PASS] A5 R1–R18（含 R6b）每輪都有 docs 條目 | []
+[INFO] rerun 01_r1_operator_set         counts=(58, 3) identical=True
+[INFO] rerun 02_r2_relation_identity    counts=(16, 0) identical=True
+[INFO] rerun 03_r3_dof_degeneracy       counts=(13, 0) identical=True
+[INFO] rerun 04_r4_crossrep             counts=(10, 1) identical=True
+[INFO] rerun 05_r5_m3_operators         counts=(12, 0) identical=True
+[INFO] rerun 06_r6_param_audit          counts=(14, 2) identical=True
+[INFO] rerun 07_r6b_normaliser          counts=(5, 0) identical=True
+[INFO] rerun 08_r7_equivalence_audit    counts=(10, 2) identical=True
+[INFO] rerun 09_r8_twoflavon            counts=(13, 2) identical=True
+[INFO] rerun 10_r9_genericity           counts=(9, 2) identical=True
+[INFO] rerun 11_r10_threecondensate     counts=(10, 0) identical=True
+[INFO] rerun 12_r11_relation_max        counts=(9, 0) identical=True
+[INFO] rerun 12_r12_degree3             counts=(6, 0) identical=True
+[INFO] rerun 13_r12_lepton              counts=(10, 0) identical=True
+[INFO] rerun 14_r13_lepton_close        counts=(9, 2) identical=True
+[INFO] rerun 15_r14_m4_rank             counts=(10, 0) identical=True
+[INFO] rerun 16_r15_crossrep_high       counts=(8, 0) identical=True
+[INFO] rerun 17_r16_pmns                counts=(7, 1) identical=True
+[INFO] rerun 18_r17_crossrep_m4         counts=(7, 0) identical=True
+[INFO] rerun 19_r18_rank_semantics      counts=(9, 0) identical=True
+[INFO] rerun probe_inv                  counts=(40, 2) identical=True
+[INFO] rerun probe_m50_conv             counts=(0, 0) identical=True
+[INFO] rerun probe_m50_conv2            counts=(0, 0) identical=True
+[INFO] rerun probe_m50_v3               counts=(0, 0) identical=True
+[INFO] rerun probe_r8_channels          counts=(0, 0) identical=True
+[PASS] A6 重跑閘數與存檔日誌一致（全 19 支） | {}
+[PASS] A7 重跑輸出與存檔逐 byte 相同（決定性／已定種） | []
+[PASS] A8 每個 data json 之 summary 與重跑一致 | {}
+[FAIL] A9 每支腳本之重跑閘數（PASS/FAIL）在 docs 中有被引用 | {'02_r2_relation_identity': (16, 0), '03_r3_dof_degeneracy': (13, 0), '04_r4_crossrep': (10, 1), '05_r5_m3_operators': (12, 0), '06_r6_param_audit': (14, 2), '07_r6b_normaliser': (5, 0), '08_r7_equivalence_audit': (10, 2), '10_r9_genericity': (9, 2), '11_r10_threecondensate': (10, 0), '12_r11_relation_max': (9, 0), '12_r12_degree3': (6, 0), '13_r12_lepton': (10, 0), '14_r13_lepton_close': (9, 2), '15_r14_m4_rank': (10, 0), '16_r15_crossrep_high': (8, 0), '17_r16_pmns': (7, 1), '18_r17_crossrep_m4': (7, 0), '19_r18_rank_semantics': (9, 0), 'probe_m50_conv': (0, 0), 'probe_m50_conv2': (0, 0), 'probe_m50_v3': (0, 0), 'probe_r8_channels': (0, 0)}
+[PASS] A10 append-only：更正節存在（docs/06 §附註三、docs/23 §附註二） | (True, True)
+[PASS] A11 append-only：被更正之原文仍在（未被刪改） | True
+[PASS] A12 四件套 registry block 內 state/verdict 三檔一致且 = partial/partial | {'01_problem_record.md': ('partial', 'partial'), 'SESSION_START.md': ('partial', 'partial'), 'README.md': ('partial', 'partial')}
+
+SUMMARY: PASS=11 FAIL=1

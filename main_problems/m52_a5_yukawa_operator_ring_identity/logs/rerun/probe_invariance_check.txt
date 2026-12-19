@@ -1,0 +1,6 @@
+[probe] dim W(1,15) = 3
+[probe] (a) group elements under which some W(1,15) basis vector is NOT invariant: [3, 4, 5, 6, 7, 8, 9, 10] count 44
+[probe] (b) |<g1, g15>| = 60
+[probe] (b) |<g1, g16>| = 60
+[probe] (c) homomorphism failures (g,h) among sampled pairs: 36 [(7, 11, 2), (7, 22, 40), (7, 33, 27)]
+[probe] (c) reverse-order failures: 0 []

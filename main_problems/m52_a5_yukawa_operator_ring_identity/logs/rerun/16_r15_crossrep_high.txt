@@ -1,0 +1,16 @@
+[PASS] R0 machinery reproduction (head of 01_r1 silent)
+[INFO] mult_r(3 x 3p) | {'1': '0', '3': '0', '3p': '0', '4': '1', '5': '1'}
+[PASS] U4a 3 x 3p = 4 (+) 5 and contains NO singlet (structural obstruction to products) | {'1': '0', '3': '0', '3p': '0', '4': '1', '5': '1'}
+[INFO] mult_r(Sym^3 5) and cross-rep operator dim | ({'1': '2', '3': '1', '3p': '1', '4': '3', '5': '3'}, '6')
+[INFO] mult_r(Sym^4 5) and cross-rep operator dim | ({'1': '2', '3': '2', '3p': '2', '4': '4', '5': '8'}, '12')
+[PASS] U1 cross-rep m=3 operator dim = 3*0 + ... = computed from characters; equals mult_4+mult_5 of Sym^3 | 6
+[PASS] U5 cross-rep m=4 operator dim = 4 + 8 = 12 | 12
+[INFO] cross-rep m=3 explicit dim | 6
+[PASS] U2 cross-rep m=3 explicit dim matches the character count | (6, '6')
+[INFO] cross-rep m=3 evaluation ranks | {'generic': 6, 'v5': 1, 'v3': 2}
+[PASS] U3 cross-rep m=3 relations = 9 - rank | {'generic': 3, 'v5': 8, 'v3': 7}
+[PASS] G1 cross-rep m=2 dim = 3 (R11/R12-B anchor) | 3
+[INFO] product family for cross-rep (eta*Y only): count and rank | (3, 3)
+[PASS] U4b for cross-rep only eta*Y products exist (3 candidates) => the R14 product method CANNOT touch the ceiling of 9; the m=4 cross-rep rank stays UNDETERMINED (upper bound 9) | 3
+
+SUMMARY: PASS=8 FAIL=0

@@ -1,0 +1,12 @@
+[PASS] R0 machinery reproduction (head of 01_r1 silent)
+[INFO] m=4 product subspace (same) n2=3 eta=True n_cand=10 | {'generic': (8, 3), 'generic2': (8, 3), 'fix5cycle': (4, 3), 'fix3cycle': (4, 3)}
+[INFO] m=4 product subspace (cross) n2=3 eta=False n_cand=6 | {'generic': (6, 3), 'generic2': (6, 3), 'fix5cycle': (1, 1), 'fix3cycle': (3, 3)}
+[INFO] m=4 product subspace (majorana) n2=3 eta=True n_cand=10 | {'generic': (6, 3), 'generic2': (6, 3), 'fix5cycle': (3, 3), 'fix3cycle': (3, 3)}
+[PASS] E1 ★ same-rep m=4: a NON-SINGULAR element exists (matrix rank 3, exact non-zero determinant) inside an invariant subspace => hence inside the full space => NO forced degeneracy at m=4 | (8, 3)
+[PASS] E2 ★ Majorana m=4: after symmetrisation the product subspace saturates the isotypic bound 6 = dim Sym^2 3 at a generic point | 6
+[PASS] E3 cross-rep m=4: NO singlet (3x3p = 4+5) => the product method CANNOT reach 9; the generic rank 9 comes from R17 (channel method, trustworthy at saturation). Documented limitation, not a failure. | (6, 'product-only lower bound')
+[PASS] E4 same-rep & Majorana m=4 at BOTH axis lines: the product subspace already reaches matrix rank 3 => NO forced degeneracy at the axes (sufficient direction) | {'same': {'fix5cycle': 3, 'fix3cycle': 3}, 'majorana': {'fix5cycle': 3, 'fix3cycle': 3}}
+[PASS] E5 cross-rep m=4 at the 5-cycle line: product subspace matrix rank recorded (R17 said 5; that channel value is DOWNGRADED to undetermined by the R19 discrepancy) | 1
+[PASS] E6 determinant certificates (exact, non-zero) for every rank-3 cell here | {('cross', 'fix5cycle'): 1}
+
+SUMMARY: PASS=7 FAIL=0

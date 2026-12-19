@@ -1,0 +1,18 @@
+[probe] cell | dim(naive=A5M) | dim(corrected=A5M^T) | img dim naive | img dim corrected | same subspace?
+[probe] cross/5   |   3 |   3 |  1 |  3 | no (union 4)
+[probe] same/5    |   3 |   3 |  2 |  3 | no (union 4)
+[probe] cross/3   |   3 |   3 |  2 |  3 | no (union 5)
+[probe] same/3    |   3 |   3 |  2 |  3 | no (union 4)
+[probe] corrected space: group elements failing invariance on one vector: [] count 0
+[probe] naive space:    group elements failing invariance on one vector: [3, 4, 5, 6, 7, 8] count 44
+
+[probe] ---- contragredient construction ----
+[probe] cross/5   dim 3, image dim 3
+[probe] same/5    dim 3, image dim 3
+[probe] cross/3   dim 3, image dim 3
+[probe] same/3    dim 3, image dim 3
+[probe] contragredient space: invariance failures over 60 elements: [3, 4, 5, 6, 7, 8] count 44
+[probe] (e) cross/5   naive space invariant under K3_g = Ra Rb A5M(g^-1)? failures = 56
+[probe] (e) same/5    naive space invariant under K3_g = Ra Rb A5M(g^-1)? failures = 56
+[probe] (e) cross/3   naive space invariant under K3_g = Ra Rb A5M(g^-1)? failures = 56
+[probe] (e) same/3    naive space invariant under K3_g = Ra Rb A5M(g^-1)? failures = 56

@@ -1,0 +1,14 @@
+3A: dim fix(R5)=1 dim fix(R5^T)=1  same space? False
+   fix(R5)   = ['1', '0', '1', '1', '0']
+   fix(R5^T) = ['-1', '1', '-1', '-1', '1']
+   rank texture(fix R5)   = 3
+   rank texture(fix R5^T) = 2
+   rho^T Y rho = Y : for fix(R5) 0/3 ; for fix(R5^T) 3/3
+   generic equivariance with phi -> R5^T phi : 3/3 match rho^T Y rho
+5A: dim fix(R5)=1 dim fix(R5^T)=1  same space? True
+   fix(R5)   = ['1', '1', '1', '1', '1']
+   fix(R5^T) = ['1', '1', '1', '1', '1']
+   rank texture(fix R5)   = 2
+   rank texture(fix R5^T) = 2
+   rho^T Y rho = Y : for fix(R5) 3/3 ; for fix(R5^T) 3/3
+   generic equivariance with phi -> R5^T phi : 3/3 match rho^T Y rho

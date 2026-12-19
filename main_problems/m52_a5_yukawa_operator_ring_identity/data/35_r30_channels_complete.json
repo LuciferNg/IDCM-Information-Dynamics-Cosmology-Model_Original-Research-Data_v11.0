@@ -1,0 +1,110 @@
+{
+ "per_channel": {
+  "cross": {
+   "fix5cycle": {
+    "4": 0,
+    "5": 1
+   },
+   "fix3cycle": {
+    "4": 1,
+    "5": 1
+   },
+   "generic": {
+    "4": 1,
+    "5": 2
+   }
+  },
+  "same": {
+   "fix5cycle": {
+    "1": 1,
+    "3": 0,
+    "5": 1
+   },
+   "fix3cycle": {
+    "1": 1,
+    "3": 0,
+    "5": 1
+   },
+   "generic": {
+    "1": 1,
+    "3": 0,
+    "5": 2
+   }
+  },
+  "majorana": {
+   "fix5cycle": {
+    "1": 1,
+    "5": 1
+   },
+   "fix3cycle": {
+    "1": 1,
+    "5": 1
+   },
+   "generic": {
+    "1": 1,
+    "5": 2
+   }
+  }
+ },
+ "space_dims": {
+  "cross": 3,
+  "same": 3,
+  "majorana": 3
+ },
+ "rows": [
+  {
+   "gate": "R0 machinery reproduction (head of 01_r1 silent)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "U0 incidence matrix: G = B^T B = diag(1,1,1,2,2,2) as expected",
+   "ok": true,
+   "detail": "[1, 1, 1, 2, 2, 2]"
+  },
+  {
+   "gate": "U0b the 6x6 Sym^2 3 representation is a homomorphism (60 pairs) and its 1/5 projectors have ranks 1 and 5 with P1+P5 = I",
+   "ok": true,
+   "detail": "{'bad': 0}"
+  },
+  {
+   "gate": "U1 ★ majorana projectors (9-slot, via B conjugation) are idempotent and sum to the symmetriser Pi",
+   "ok": true,
+   "detail": "{'ranks': {'1': 1, '5': 5}}"
+  },
+  {
+   "gate": "U2 ★ MA2 CLOSED: majorana channel split now measurable -- 1-channel and 5-channel both give a 1-dimensional image at BOTH axes (total 2, matching R25)",
+   "ok": true,
+   "detail": "{'5cycle': {'1': 1, '5': 1}, '3cycle': {'1': 1, '5': 1}}"
+  },
+  {
+   "gate": "U3 ★ MA3: the same-rep 5-channel reaches its FULL 2 at a generic point but only 1 at the axes => the deficiency is axis-specific (a C_k fixed-point effect), not structural",
+   "ok": true,
+   "detail": "{'generic': {'1': 1, '3': 0, '5': 2}, '5cycle': {'1': 1, '3': 0, '5': 1}, '3cycle': {'1': 1, '3': 0, '5': 1}}"
+  },
+  {
+   "gate": "U4 ★★ SHARPER RULE: per-channel image dim <= min( n_r , mult(trivial in V_r|C_k) ) -- holds in all 12 measured cells (R27 only bounded the total)",
+   "ok": true,
+   "detail": "{'violations': []}"
+  },
+  {
+   "gate": "U5 totals reproduce R25 (cross 1 @5-cycle / 2 @3-cycle; same 2 / 2; majorana 2 / 2)",
+   "ok": true,
+   "detail": "{'cross': (1, 2), 'same': (2, 2), 'majorana': (2, 2)}"
+  },
+  {
+   "gate": "U6a the invariant form B is invertible mod p (so the dual form is well defined)",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "gate": "U6 ★★ the same-rep 1-channel image at the 5-cycle axis is proportional to the DUAL invariant form B^{-1} (equivalently ∝ I - J/5), NOT to B itself -- the first guess was refuted by the data",
+   "ok": true,
+   "detail": "{'image': [[487299092, 878175236, 878175236], [878175236, 487299092, 878175236], [878175236, 878175236, 487299092]], 'B': [[72, 24, 24], [24, 72, 24], [24, 24, 72]], 'B_inv': [[183333335, 704166673, 704166673], [704166673, 183333335, 704166673], [704166673, 704166673, 183333335]], 'rank(image,Binv)': 1, 'rank(image,B)': 2}"
+  }
+ ],
+ "summary": {
+  "pass": 10,
+  "fail": 0
+ }
+}

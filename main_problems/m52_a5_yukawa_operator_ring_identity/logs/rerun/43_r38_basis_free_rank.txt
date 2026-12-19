@@ -1,0 +1,12 @@
+[PASS] R0 machinery reproduction (head of 01_r1 silent)
+[INFO] image dims (m=2) | {'cross/5': 1, 'same/5': 2, 'same/3': 2, 'majorana/5': 2, 'cross/3': 2, 'majorana/3': 2}
+[PASS] Y1 ★★ basis-freedom (a): conjugation by a random S in GL_3(q(sqrt5)) leaves every image DIMENSION and every element-wise MATRIX RANK unchanged, in all six cells, 3 random S | {'trial0': (True, True), 'trial1': (True, True), 'trial2': (True, True)}
+[PASS] Y2 ★★ the construction does not depend on the MONOMIAL ORDER: permuting the monomial list (and the values consistently) leaves the image subspace of Mat3 exactly unchanged, all six cells | all unchanged
+[INFO] closure of (1,15) / (3,7) | (60, 12)
+[PASS] Y2a ★ the constraint pair (1,15) GENERATES A5 (closure 60) whereas (3,7) does not (closure < 60) -- so a non-generating pair legitimately gives a different, larger invariant space; this is a property of the subgroup, not a basis artefact | {'(1,15)': 60, '(3,7)': 12}
+[INFO] a second generating pair found | (1, 16)
+[FAIL] Y2b ★★ the construction does not depend on WHICH generating pair is used: any pair that generates A5 gives the same image subspace in all six cells | {'cross/5': False, 'same/5': False, 'majorana/5': False}
+[FAIL] Y3 ★ the tests together give the basis-free statement: rank(Y) is the rank of the linear map V -> V (resp. V' -> V); it is invariant under conjugation in the fermion space (Y1) and the construction is independent of monomial order and constraint generators (Y2, Y2b) -- so the M52 axis ranks are NOT basis-relative quantities
+[PASS] Y4 ★ comparability of two constructions requires exactly the three conditions (i)-(iii); M57 has exhibited (i) for M50's R5 (S rho5 S^-1 = R5, 60/60), so the remaining gap is (ii) | ["(i) an explicit intertwiner S with S rho(g) S^-1 = rho'(g) for ALL 60 elements", '(ii) the same texture map (identical monomial degrees and normalization)', '(iii) the same rank definition (span of the evaluated matrices in the 9-dim space)']
+
+SUMMARY: PASS=5 FAIL=2

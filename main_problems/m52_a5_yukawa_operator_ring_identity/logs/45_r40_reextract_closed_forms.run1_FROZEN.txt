@@ -1,0 +1,14 @@
+[INFO] cross-rep m=2: equivariance dim 3, image dim 1
+[INFO] new rank-1 matrix (mod p, normalised) | [np.int64(1), np.int64(616991991), np.int64(1), np.int64(691504011), np.int64(691504013), np.int64(691504011), np.int64(1), np.int64(616991991), np.int64(1)]
+[INFO] old rank-1 matrix (mod p, normalised) | [np.int64(1), np.int64(691504011), np.int64(1), np.int64(308495995), np.int64(1), np.int64(308495995), np.int64(1), np.int64(691504011), np.int64(1)]
+[INFO] union dim of the two lines (2 => different lines) | 2
+[INFO] NEW: rank 1, tr 691504015, charpoly x^3 - 691504015 x^2 + 0 x - 0
+[INFO] OLD: rank 1, tr 3, charpoly x^3 - 3 x^2 + 0 x - 0
+[INFO] lifted NEW matrix to Q(sqrt5) (c + d*sqrt5): | [[(Fraction(1, 1), Fraction(0, 1)), (Fraction(245551, 718), Fraction(0, 1)), (Fraction(1, 1), Fraction(0, 1))], [(Fraction(-812795, 671), Fraction(0, 1)), (Fraction(-811453, 671), Fraction(0, 1)), (Fraction(-812795, 671), Fraction(0, 1))], [(Fraction(1, 1), Fraction(0, 1)), (Fraction(245551, 718), Fraction(0, 1)), (Fraction(1, 1), Fraction(0, 1))]]
+[PASS] W1 ★ the convention-free equivariance space at m = 2 (cross-rep, 5-cycle axis) is 1-dimensional => a UNIQUE rank-1 Yukawa texture, as in the old construction | 3
+[FAIL] W2 ★★ the new rank-1 matrix has the SAME structural invariants as the old M0: rank 1, trace 3, charpoly x^2(x-3) -- so the M53 cross-check (rank 1, tr 3, two massless generations) is UNCHANGED by the convention fix | {'rank': 1, 'trace': 691504015, 'charpoly': (1, -691504015, 0, 0)}
+[PASS] W3 the two rank-1 matrices are DIFFERENT lines (union dim 2), as R39 predicted: the old and new constructions reach different but structurally identical textures | {'union_dim': 2}
+[PASS] W4 the new matrix lifts to Q(sqrt5) with small-height entries => it is a genuine closed form in the field of the theory | [[(Fraction(1, 1), Fraction(0, 1)), (Fraction(245551, 718), Fraction(0, 1)), (Fraction(1, 1), Fraction(0, 1))], [(Fraction(-812795, 671), Fraction(0, 1)), (Fraction(-811453, 671), Fraction(0, 1)), (Fraction(-812795, 671), Fraction(0, 1))], [(Fraction(1, 1), Fraction(0, 1)), (Fraction(245551, 718), Fraction(0, 1)), (Fraction(1, 1), Fraction(0, 1))]]
+[PASS] W5 the lifted Q(sqrt5) matrix reproduces the mod-p matrix entry by entry
+
+SUMMARY: PASS=4 FAIL=1

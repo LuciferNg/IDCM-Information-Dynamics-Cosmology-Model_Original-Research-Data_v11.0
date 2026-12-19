@@ -1,0 +1,12 @@
+[PASS] R0 machinery reproduction (head of 01_r1 silent)
+[INFO] same m=2 dim=3 | {'generic': (3, 3), 'fix5cycle': (2, 3), 'fix3cycle': (2, 3)}
+[INFO] same m=3 dim=6 | {'generic': (5, 3), 'fix5cycle': (2, 3), 'fix3cycle': (2, 3)}
+[INFO] cross m=2 dim=3 | {'generic': (3, 3), 'fix5cycle': (1, 1), 'fix3cycle': (2, 3)}
+[INFO] cross m=3 dim=6 | {'generic': (6, 3), 'fix5cycle': (1, 1), 'fix3cycle': (2, 3)}
+[INFO] majorana m=2 dim=3 | {'generic': (3, 3), 'fix5cycle': (2, 3), 'fix3cycle': (2, 3)}
+[INFO] majorana m=3 dim=5 | {'generic': (4, 3), 'fix5cycle': (2, 3), 'fix3cycle': (2, 3)}
+[PASS] X1 m=2,3 space dimensions reproduce the exact values (3/3/3 and 6/6/5) | {}
+[PASS] X2 ★ every (eval rank, matrix rank) at all three points reproduces the exact answers (m=2: R11/R18, m=3: R19) | {}
+[PASS] X3 the m=2 asymmetry cross-rep 5-cycle cell = (1,1) is reproduced | (1, 1)
+
+SUMMARY: PASS=4 FAIL=0

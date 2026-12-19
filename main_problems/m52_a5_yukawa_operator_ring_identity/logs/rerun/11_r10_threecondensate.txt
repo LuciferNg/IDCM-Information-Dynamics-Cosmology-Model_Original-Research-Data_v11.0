@@ -1,0 +1,20 @@
+[PASS] R0 machinery reproduction (head of 01_r1 silent)
+[INFO] mult_r(Sym^2(5+5+5)) | {'1': '6', '3': '3', '3p': '3', '4': '9', '5': '12'}
+[INFO] weighted dim sum (must equal dim Sym^2(15) = 120) | 120
+[PASS] J1 mult_r(Sym^2(5+5+5)) = {1:6, 3:3, 3p:3, 4:9, 5:12}; weighted sum = 120 EXACT | {'1': '6', '3': '3', '3p': '3', '4': '9', '5': '12'}
+[INFO] operator dimension (three condensates, degree 2) | 21
+[PASS] J2 operator dim = 21 = 9 (three (2,0)-type, 3 each) + 12 (three (1,1)-type pairs, 4 each) | 21
+[PASS] G1 single-type space dim = 3 (R1 anchor) | 3
+[PASS] G2 mixed pair space dim = 4 (R8 anchor) | 4
+[INFO] number of evaluated operators | 21
+[PASS] J2b explicit construction gives 21 operators | 21
+[INFO] evaluation rank at a generic (phi, chi, psi) | 9
+[PASS] J3 rank = 9 => the reachable set is ALL 3x3 matrices => relation count = 0 | 9
+[INFO] relations surviving (9 - rank) | 0
+[INFO] symmetric / antisymmetric image ranks | (6, 3)
+[PASS] J4 antisymmetric image rank = 3 (the whole of Lambda^2 3) => even asymmetry is unconstrained | (6, 3)
+[INFO] charge-vector rank (three condensates) | 3
+[PASS] J5 charge rank = 3 => two independent physical phases | 3
+[PASS] J6 relation-count law machine-checked: n=1 -> 6, n=2 -> 2, n=3 -> 0 | {1: 6, 2: 2, 3: 0}
+
+SUMMARY: PASS=10 FAIL=0

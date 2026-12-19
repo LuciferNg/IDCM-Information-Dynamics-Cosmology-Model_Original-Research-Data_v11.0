@@ -1,0 +1,61 @@
+{
+ "cases": {
+  "same/n1/m5": {
+   "space": 21,
+   "rank": 9,
+   "secs": 79.3,
+   "law": 9
+  },
+  "cross/n1/m5": {
+   "space": 20,
+   "rank": 9,
+   "secs": 152.8,
+   "law": 9
+  },
+  "same/n2/m3": {
+   "space": 36,
+   "rank": 9,
+   "secs": 59.0,
+   "law": 9
+  },
+  "cross/n2/m3": {
+   "space": 36,
+   "rank": 9,
+   "secs": 119.1,
+   "law": 9
+  },
+  "same/n4/m2": {
+   "space": 36,
+   "rank": 9,
+   "secs": 21.9,
+   "law": 9
+  },
+  "cross/n4/m2": {
+   "space": 36,
+   "rank": 9,
+   "secs": 44.6,
+   "law": 9
+  }
+ },
+ "rows": [
+  {
+   "gate": "R0 machinery reproduction (head of 01_r1 silent)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "X1 ★★★ the rank law holds at the three NEW points (n=1,m=5), (n=2,m=3), (n=4,m=2), computed by direct mod-p invariant nullspace + generic-point evaluation",
+   "ok": true,
+   "detail": "all 6 sector-points match"
+  },
+  {
+   "gate": "X2 the new points are exactly where the law was previously only a PREDICTION (n >= 4 or m = 5) -- the verification set grows from 8 to 14 machine-computed ranks",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "summary": {
+  "pass": 3,
+  "fail": 0
+ }
+}

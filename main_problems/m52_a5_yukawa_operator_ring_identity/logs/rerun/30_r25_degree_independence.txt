@@ -1,0 +1,10 @@
+[PASS] R0 machinery reproduction (head of 01_r1 silent)
+[INFO] cross: (space dim, image dim @5, image dim @3) | {2: (3, 1, 2), 3: (6, 1, 2), 4: (12, 1, 2), 5: (20, 1, 2)}
+[INFO] same: (space dim, image dim @5, image dim @3) | {2: (3, 2, 2), 3: (6, 2, 2), 4: (12, 2, 2), 5: (21, 2, 2)}
+[INFO] majorana: (space dim, image dim @5, image dim @3) | {2: (3, 2, 2), 3: (5, 2, 2), 4: (10, 2, 2), 5: (16, 2, 2)}
+[PASS] A1 image dimensions: cross x 5-cycle = 1, all other cells = 2, at EVERY m = 2..5 | {}
+[PASS] A2 ★★ the axis image SUBSPACE (canonical rref form) is IDENTICAL for m = 2, 3, 4, 5 in all six sector x axis cells => degree independence to m = 5 | {'cross/fix5cycle': True, 'cross/fix3cycle': True, 'same/fix5cycle': True, 'same/fix3cycle': True, 'majorana/fix5cycle': True, 'majorana/fix3cycle': True}
+[PASS] A3 cross x 5-cycle at every m is spanned by a single RANK-1 matrix | {2: (1, True), 3: (1, True), 4: (1, True), 5: (1, True)}
+[PASS] A4 same-rep and Majorana give the SAME image subspace in both axes (at m=2..5) | {2: {'fix5cycle': True, 'fix3cycle': True}, 3: {'fix5cycle': True, 'fix3cycle': True}, 4: {'fix5cycle': True, 'fix3cycle': True}, 5: {'fix5cycle': True, 'fix3cycle': True}}
+
+SUMMARY: PASS=5 FAIL=0

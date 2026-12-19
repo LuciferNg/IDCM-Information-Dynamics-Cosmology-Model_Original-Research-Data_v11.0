@@ -1,0 +1,298 @@
+{
+ "dims": {
+  "same": {
+   "1000000009": 12,
+   "1000000241": 12,
+   "1000000271": 12
+  },
+  "cross": {
+   "1000000009": 12,
+   "1000000241": 12,
+   "1000000271": 12
+  },
+  "majorana": {
+   "1000000009": 10,
+   "1000000241": 10,
+   "1000000271": 10
+  }
+ },
+ "cells": {
+  "same/p1000000009/generic": {
+   "eval_rank": 8,
+   "matrix_rank": 3,
+   "det_nonzero": true,
+   "forced_degenerate": false
+  },
+  "same/p1000000009/generic2": {
+   "eval_rank": 8,
+   "matrix_rank": 3,
+   "det_nonzero": true,
+   "forced_degenerate": false
+  },
+  "same/p1000000009/fix5cycle": {
+   "eval_rank": 2,
+   "matrix_rank": 3,
+   "det_nonzero": true,
+   "forced_degenerate": false
+  },
+  "same/p1000000009/fix3cycle": {
+   "eval_rank": 2,
+   "matrix_rank": 3,
+   "det_nonzero": true,
+   "forced_degenerate": false
+  },
+  "cross/p1000000009/generic": {
+   "eval_rank": 9,
+   "matrix_rank": 3,
+   "det_nonzero": true,
+   "forced_degenerate": false
+  },
+  "cross/p1000000009/generic2": {
+   "eval_rank": 9,
+   "matrix_rank": 3,
+   "det_nonzero": true,
+   "forced_degenerate": false
+  },
+  "cross/p1000000009/fix5cycle": {
+   "eval_rank": 1,
+   "matrix_rank": 1,
+   "det_nonzero": false,
+   "forced_degenerate": true
+  },
+  "cross/p1000000009/fix3cycle": {
+   "eval_rank": 2,
+   "matrix_rank": 3,
+   "det_nonzero": true,
+   "forced_degenerate": false
+  },
+  "majorana/p1000000009/generic": {
+   "eval_rank": 6,
+   "matrix_rank": 3,
+   "det_nonzero": true,
+   "forced_degenerate": false
+  },
+  "majorana/p1000000009/generic2": {
+   "eval_rank": 6,
+   "matrix_rank": 3,
+   "det_nonzero": true,
+   "forced_degenerate": false
+  },
+  "majorana/p1000000009/fix5cycle": {
+   "eval_rank": 2,
+   "matrix_rank": 3,
+   "det_nonzero": true,
+   "forced_degenerate": false
+  },
+  "majorana/p1000000009/fix3cycle": {
+   "eval_rank": 2,
+   "matrix_rank": 3,
+   "det_nonzero": true,
+   "forced_degenerate": false
+  },
+  "same/p1000000241/generic": {
+   "eval_rank": 8,
+   "matrix_rank": 3,
+   "det_nonzero": true,
+   "forced_degenerate": false
+  },
+  "same/p1000000241/generic2": {
+   "eval_rank": 8,
+   "matrix_rank": 3,
+   "det_nonzero": true,
+   "forced_degenerate": false
+  },
+  "same/p1000000241/fix5cycle": {
+   "eval_rank": 2,
+   "matrix_rank": 3,
+   "det_nonzero": true,
+   "forced_degenerate": false
+  },
+  "same/p1000000241/fix3cycle": {
+   "eval_rank": 2,
+   "matrix_rank": 3,
+   "det_nonzero": true,
+   "forced_degenerate": false
+  },
+  "cross/p1000000241/generic": {
+   "eval_rank": 9,
+   "matrix_rank": 3,
+   "det_nonzero": true,
+   "forced_degenerate": false
+  },
+  "cross/p1000000241/generic2": {
+   "eval_rank": 9,
+   "matrix_rank": 3,
+   "det_nonzero": true,
+   "forced_degenerate": false
+  },
+  "cross/p1000000241/fix5cycle": {
+   "eval_rank": 1,
+   "matrix_rank": 1,
+   "det_nonzero": false,
+   "forced_degenerate": true
+  },
+  "cross/p1000000241/fix3cycle": {
+   "eval_rank": 2,
+   "matrix_rank": 3,
+   "det_nonzero": true,
+   "forced_degenerate": false
+  },
+  "majorana/p1000000241/generic": {
+   "eval_rank": 6,
+   "matrix_rank": 3,
+   "det_nonzero": true,
+   "forced_degenerate": false
+  },
+  "majorana/p1000000241/generic2": {
+   "eval_rank": 6,
+   "matrix_rank": 3,
+   "det_nonzero": true,
+   "forced_degenerate": false
+  },
+  "majorana/p1000000241/fix5cycle": {
+   "eval_rank": 2,
+   "matrix_rank": 3,
+   "det_nonzero": true,
+   "forced_degenerate": false
+  },
+  "majorana/p1000000241/fix3cycle": {
+   "eval_rank": 2,
+   "matrix_rank": 3,
+   "det_nonzero": true,
+   "forced_degenerate": false
+  },
+  "same/p1000000271/generic": {
+   "eval_rank": 8,
+   "matrix_rank": 3,
+   "det_nonzero": true,
+   "forced_degenerate": false
+  },
+  "same/p1000000271/generic2": {
+   "eval_rank": 8,
+   "matrix_rank": 3,
+   "det_nonzero": true,
+   "forced_degenerate": false
+  },
+  "same/p1000000271/fix5cycle": {
+   "eval_rank": 2,
+   "matrix_rank": 3,
+   "det_nonzero": true,
+   "forced_degenerate": false
+  },
+  "same/p1000000271/fix3cycle": {
+   "eval_rank": 2,
+   "matrix_rank": 3,
+   "det_nonzero": true,
+   "forced_degenerate": false
+  },
+  "cross/p1000000271/generic": {
+   "eval_rank": 9,
+   "matrix_rank": 3,
+   "det_nonzero": true,
+   "forced_degenerate": false
+  },
+  "cross/p1000000271/generic2": {
+   "eval_rank": 9,
+   "matrix_rank": 3,
+   "det_nonzero": true,
+   "forced_degenerate": false
+  },
+  "cross/p1000000271/fix5cycle": {
+   "eval_rank": 1,
+   "matrix_rank": 1,
+   "det_nonzero": false,
+   "forced_degenerate": true
+  },
+  "cross/p1000000271/fix3cycle": {
+   "eval_rank": 2,
+   "matrix_rank": 3,
+   "det_nonzero": true,
+   "forced_degenerate": false
+  },
+  "majorana/p1000000271/generic": {
+   "eval_rank": 6,
+   "matrix_rank": 3,
+   "det_nonzero": true,
+   "forced_degenerate": false
+  },
+  "majorana/p1000000271/generic2": {
+   "eval_rank": 6,
+   "matrix_rank": 3,
+   "det_nonzero": true,
+   "forced_degenerate": false
+  },
+  "majorana/p1000000271/fix5cycle": {
+   "eval_rank": 2,
+   "matrix_rank": 3,
+   "det_nonzero": true,
+   "forced_degenerate": false
+  },
+  "majorana/p1000000271/fix3cycle": {
+   "eval_rank": 2,
+   "matrix_rank": 3,
+   "det_nonzero": true,
+   "forced_degenerate": false
+  }
+ },
+ "rows": [
+  {
+   "gate": "R0 machinery reproduction (head of 01_r1 silent)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "R1 cross-rep m=4 space dim = 12 at both primes (matches the R17 intertwiner count) => the modular reduction is faithful",
+   "ok": true,
+   "detail": "[12, 12, 12]"
+  },
+  {
+   "gate": "R2 both primes give identical dims in all three sectors",
+   "ok": true,
+   "detail": "{'same': [12, 12, 12], 'cross': [12, 12, 12], 'majorana': [10, 10, 10]}"
+  },
+  {
+   "gate": "R3 same-rep m=4 dim >= 9 (R14 eval rank 9 saturating Mat3)",
+   "ok": true,
+   "detail": "[12, 12, 12]"
+  },
+  {
+   "gate": "R4 Majorana m=4 dim >= 6 (Sym^2 3 bound)",
+   "ok": true,
+   "detail": "[10, 10, 10]"
+  },
+  {
+   "gate": "R5 both primes agree on every (sector, point) eval rank AND matrix rank",
+   "ok": true,
+   "detail": "{'same': {'generic': [(8, 3), (8, 3), (8, 3)], 'fix5cycle': [(2, 3), (2, 3), (2, 3)], 'fix3cycle': [(2, 3), (2, 3), (2, 3)]}, 'cross': {'generic': [(9, 3), (9, 3), (9, 3)], 'fix5cycle': [(1, 1), (1, 1), (1, 1)], 'fix3cycle': [(2, 3), (2, 3), (2, 3)]}, 'majorana': {'generic': [(6, 3), (6, 3), (6, 3)], 'fix5cycle': [(2, 3), (2, 3), (2, 3)], 'fix3cycle': [(2, 3), (2, 3), (2, 3)]}}"
+  },
+  {
+   "gate": "R6 ★ same-rep & Majorana m=4: a NON-SINGULAR element exists at BOTH axis lines (det != 0 mod p at both primes) => no forced degeneracy",
+   "ok": true,
+   "detail": "{'same': {'fix5cycle': [3, 3, 3], 'fix3cycle': [3, 3, 3]}, 'majorana': {'fix5cycle': [3, 3, 3], 'fix3cycle': [3, 3, 3]}}"
+  },
+  {
+   "gate": "R7 ★ cross-rep m=4 at the 5-cycle line: matrix rank (R-C / R-H verdict)",
+   "ok": true,
+   "detail": "{1000000009: (1, 1), 1000000241: (1, 1), 1000000271: (1, 1)}"
+  },
+  {
+   "gate": "R8 cross-rep m=4 at the 3-cycle line: matrix rank = 3 (no degeneracy)",
+   "ok": true,
+   "detail": "{1000000009: 3, 1000000241: 3, 1000000271: 3}"
+  },
+  {
+   "gate": "R9 R-I: the true m=4 same-rep dim (>=9) vs the product subspace span 8 => the subspace was one short",
+   "ok": true,
+   "detail": "{1000000009: 12, 1000000241: 12, 1000000271: 12}"
+  },
+  {
+   "gate": "R10 ★ reduction q(sqrt5) -> F_p is a ring homomorphism (600 random + and * checks per prime)",
+   "ok": true,
+   "detail": "bad=0"
+  }
+ ],
+ "summary": {
+  "pass": 11,
+  "fail": 0
+ }
+}

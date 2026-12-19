@@ -1,0 +1,454 @@
+{
+ "sym_mults": {
+  "2": {
+   "1": "1",
+   "3": "0",
+   "3p": "0",
+   "4": "1",
+   "5": "2"
+  },
+  "3": {
+   "1": "2",
+   "3": "1",
+   "3p": "1",
+   "4": "3",
+   "5": "3"
+  },
+  "4": {
+   "1": "2",
+   "3": "2",
+   "3p": "2",
+   "4": "4",
+   "5": "8"
+  },
+  "5": {
+   "1": "4",
+   "3": "5",
+   "3p": "5",
+   "4": "8",
+   "5": "12"
+  },
+  "6": {
+   "1": "7",
+   "3": "8",
+   "3p": "8",
+   "4": "15",
+   "5": "19"
+  }
+ },
+ "table": {
+  "same/m2/generic": {
+   "dim": 3,
+   "eval_rank": 3,
+   "relations": 6,
+   "matrix_rank": 3,
+   "det_certificate_nonzero": true,
+   "det": "(235563734759949925/340736+101055059622420075/170368*sqrt5)",
+   "forced_degenerate": false
+  },
+  "same/m2/generic2": {
+   "dim": 3,
+   "eval_rank": 3,
+   "relations": 6,
+   "matrix_rank": 3,
+   "det_certificate_nonzero": true,
+   "det": "(365249237516748505625/10903552+299938170969329725225/10903552*sqrt5)",
+   "forced_degenerate": false
+  },
+  "same/m2/fix5cycle": {
+   "dim": 3,
+   "eval_rank": 2,
+   "relations": 7,
+   "matrix_rank": 3,
+   "det_certificate_nonzero": true,
+   "det": "(-54109601039375/10903552-53810745875375/10903552*sqrt5)",
+   "forced_degenerate": false
+  },
+  "same/m2/fix3cycle": {
+   "dim": 3,
+   "eval_rank": 2,
+   "relations": 7,
+   "matrix_rank": 3,
+   "det_certificate_nonzero": true,
+   "det": "(7863044625/1408+3742142625/1408*sqrt5)",
+   "forced_degenerate": false
+  },
+  "same/m3/generic": {
+   "dim": 6,
+   "eval_rank": 5,
+   "relations": 4,
+   "matrix_rank": 3,
+   "det_certificate_nonzero": true,
+   "det": "(-2383014744188744855095/757944-388527584903126580325/757944*sqrt5)",
+   "forced_degenerate": false
+  },
+  "same/m3/generic2": {
+   "dim": 6,
+   "eval_rank": 5,
+   "relations": 4,
+   "matrix_rank": 3,
+   "det_certificate_nonzero": true,
+   "det": "(-66324441227283861019448253645/33240841216-4945839166435471138889532285/33240841216*sqrt5)",
+   "forced_degenerate": false
+  },
+  "same/m3/fix5cycle": {
+   "dim": 6,
+   "eval_rank": 2,
+   "relations": 7,
+   "matrix_rank": 3,
+   "det_certificate_nonzero": true,
+   "det": "(24636094276849030625/28046959776-16115438296874562625/112187839104*sqrt5)",
+   "forced_degenerate": false
+  },
+  "same/m3/fix3cycle": {
+   "dim": 6,
+   "eval_rank": 2,
+   "relations": 7,
+   "matrix_rank": 3,
+   "det_certificate_nonzero": true,
+   "det": "(-18757046475/638+350939925/638*sqrt5)",
+   "forced_degenerate": false
+  },
+  "cross/m2/generic": {
+   "dim": 3,
+   "eval_rank": 3,
+   "relations": 6,
+   "matrix_rank": 3,
+   "det_certificate_nonzero": true,
+   "det": "-698978161965275/32",
+   "forced_degenerate": false
+  },
+  "cross/m2/generic2": {
+   "dim": 3,
+   "eval_rank": 3,
+   "relations": 6,
+   "matrix_rank": 3,
+   "det_certificate_nonzero": true,
+   "det": "-11445438208943625/8",
+   "forced_degenerate": false
+  },
+  "cross/m2/fix5cycle": {
+   "dim": 3,
+   "eval_rank": 1,
+   "relations": 8,
+   "matrix_rank": 1,
+   "det_certificate_nonzero": false,
+   "det": "0",
+   "forced_degenerate": true
+  },
+  "cross/m2/fix3cycle": {
+   "dim": 3,
+   "eval_rank": 2,
+   "relations": 7,
+   "matrix_rank": 3,
+   "det_certificate_nonzero": true,
+   "det": "-818120250",
+   "forced_degenerate": false
+  },
+  "cross/m3/generic": {
+   "dim": 6,
+   "eval_rank": 6,
+   "relations": 3,
+   "matrix_rank": 3,
+   "det_certificate_nonzero": true,
+   "det": "4839795151131800506225/2048",
+   "forced_degenerate": false
+  },
+  "cross/m3/generic2": {
+   "dim": 6,
+   "eval_rank": 6,
+   "relations": 3,
+   "matrix_rank": 3,
+   "det_certificate_nonzero": true,
+   "det": "1732610246149465364919325/1536",
+   "forced_degenerate": false
+  },
+  "cross/m3/fix5cycle": {
+   "dim": 6,
+   "eval_rank": 1,
+   "relations": 8,
+   "matrix_rank": 1,
+   "det_certificate_nonzero": false,
+   "det": "0",
+   "forced_degenerate": true
+  },
+  "cross/m3/fix3cycle": {
+   "dim": 6,
+   "eval_rank": 2,
+   "relations": 7,
+   "matrix_rank": 3,
+   "det_certificate_nonzero": true,
+   "det": "1540572300",
+   "forced_degenerate": false
+  },
+  "majorana/m2/generic": {
+   "dim": 3,
+   "eval_rank": 3,
+   "relations": 6,
+   "matrix_rank": 3,
+   "det_certificate_nonzero": true,
+   "det": "(235563734759949925/340736+101055059622420075/170368*sqrt5)",
+   "forced_degenerate": false
+  },
+  "majorana/m2/generic2": {
+   "dim": 3,
+   "eval_rank": 3,
+   "relations": 6,
+   "matrix_rank": 3,
+   "det_certificate_nonzero": true,
+   "det": "(365249237516748505625/10903552+299938170969329725225/10903552*sqrt5)",
+   "forced_degenerate": false
+  },
+  "majorana/m2/fix5cycle": {
+   "dim": 3,
+   "eval_rank": 2,
+   "relations": 7,
+   "matrix_rank": 3,
+   "det_certificate_nonzero": true,
+   "det": "(-54109601039375/10903552-53810745875375/10903552*sqrt5)",
+   "forced_degenerate": false
+  },
+  "majorana/m2/fix3cycle": {
+   "dim": 3,
+   "eval_rank": 2,
+   "relations": 7,
+   "matrix_rank": 3,
+   "det_certificate_nonzero": true,
+   "det": "(7863044625/1408+3742142625/1408*sqrt5)",
+   "forced_degenerate": false
+  },
+  "majorana/m3/generic": {
+   "dim": 5,
+   "eval_rank": 4,
+   "relations": 5,
+   "matrix_rank": 3,
+   "det_certificate_nonzero": true,
+   "det": "(-11234658846562553379124495/3868546176-2680248098141086672249327/7737092352*sqrt5)",
+   "forced_degenerate": false
+  },
+  "majorana/m3/generic2": {
+   "dim": 5,
+   "eval_rank": 4,
+   "relations": 5,
+   "matrix_rank": 3,
+   "det_certificate_nonzero": true,
+   "det": "(-1071113358330868425617488203885/531853459456+1003392727044359693520137607/132963364864*sqrt5)",
+   "forced_degenerate": false
+  },
+  "majorana/m3/fix5cycle": {
+   "dim": 5,
+   "eval_rank": 2,
+   "relations": 7,
+   "matrix_rank": 3,
+   "det_certificate_nonzero": true,
+   "det": "(4856181223032990707275/3590010851328-2774949180316925649775/14360043405312*sqrt5)",
+   "forced_degenerate": false
+  },
+  "majorana/m3/fix3cycle": {
+   "dim": 5,
+   "eval_rank": 2,
+   "relations": 7,
+   "matrix_rank": 3,
+   "det_certificate_nonzero": true,
+   "det": "(-10196918375/352+47681655/88*sqrt5)",
+   "forced_degenerate": false
+  }
+ },
+ "m4_product": {
+  "same/generic": {
+   "n_candidates": 6,
+   "eval_rank_lower": 6,
+   "matrix_rank": 3,
+   "det_certificate_nonzero": true,
+   "forced_degenerate": false
+  },
+  "same/generic2": {
+   "n_candidates": 6,
+   "eval_rank_lower": 6,
+   "matrix_rank": 3,
+   "det_certificate_nonzero": true,
+   "forced_degenerate": false
+  },
+  "same/fix5cycle": {
+   "n_candidates": 6,
+   "eval_rank_lower": 4,
+   "matrix_rank": 3,
+   "det_certificate_nonzero": true,
+   "forced_degenerate": false
+  },
+  "same/fix3cycle": {
+   "n_candidates": 6,
+   "eval_rank_lower": 3,
+   "matrix_rank": 3,
+   "det_certificate_nonzero": true,
+   "forced_degenerate": false
+  },
+  "cross/generic": {
+   "n_candidates": 6,
+   "eval_rank_lower": 6,
+   "matrix_rank": 3,
+   "det_certificate_nonzero": true,
+   "forced_degenerate": false
+  },
+  "cross/generic2": {
+   "n_candidates": 6,
+   "eval_rank_lower": 6,
+   "matrix_rank": 3,
+   "det_certificate_nonzero": true,
+   "forced_degenerate": false
+  },
+  "cross/fix5cycle": {
+   "n_candidates": 6,
+   "eval_rank_lower": 1,
+   "matrix_rank": 1,
+   "det_certificate_nonzero": false,
+   "forced_degenerate": true
+  },
+  "cross/fix3cycle": {
+   "n_candidates": 6,
+   "eval_rank_lower": 3,
+   "matrix_rank": 3,
+   "det_certificate_nonzero": true,
+   "forced_degenerate": false
+  },
+  "majorana/generic": {
+   "n_candidates": 6,
+   "eval_rank_lower": 6,
+   "matrix_rank": 3,
+   "det_certificate_nonzero": true,
+   "forced_degenerate": false
+  },
+  "majorana/generic2": {
+   "n_candidates": 6,
+   "eval_rank_lower": 6,
+   "matrix_rank": 3,
+   "det_certificate_nonzero": true,
+   "forced_degenerate": false
+  },
+  "majorana/fix5cycle": {
+   "n_candidates": 6,
+   "eval_rank_lower": 4,
+   "matrix_rank": 3,
+   "det_certificate_nonzero": true,
+   "forced_degenerate": false
+  },
+  "majorana/fix3cycle": {
+   "n_candidates": 6,
+   "eval_rank_lower": 3,
+   "matrix_rank": 3,
+   "det_certificate_nonzero": true,
+   "forced_degenerate": false
+  }
+ },
+ "forced": {
+  "cross/m2/fix5cycle": 1,
+  "cross/m3/fix5cycle": 1,
+  "cross/m4/fix5cycle": 1
+ },
+ "det_certificates": {
+  "same/m2/generic": "(235563734759949925/340736+101055059622420075/170368*sqrt5)",
+  "same/m2/generic2": "(365249237516748505625/10903552+299938170969329725225/10903552*sqrt5)",
+  "same/m2/fix5cycle": "(-54109601039375/10903552-53810745875375/10903552*sqrt5)",
+  "same/m2/fix3cycle": "(7863044625/1408+3742142625/1408*sqrt5)",
+  "same/m3/generic": "(-2383014744188744855095/757944-388527584903126580325/757944*sqrt5)",
+  "same/m3/generic2": "(-66324441227283861019448253645/33240841216-4945839166435471138889532285/33240841216*sqrt5)",
+  "same/m3/fix5cycle": "(24636094276849030625/28046959776-16115438296874562625/112187839104*sqrt5)",
+  "same/m3/fix3cycle": "(-18757046475/638+350939925/638*sqrt5)",
+  "cross/m2/generic": "-698978161965275/32",
+  "cross/m2/generic2": "-11445438208943625/8",
+  "cross/m2/fix3cycle": "-818120250",
+  "cross/m3/generic": "4839795151131800506225/2048",
+  "cross/m3/generic2": "1732610246149465364919325/1536",
+  "cross/m3/fix3cycle": "1540572300",
+  "majorana/m2/generic": "(235563734759949925/340736+101055059622420075/170368*sqrt5)",
+  "majorana/m2/generic2": "(365249237516748505625/10903552+299938170969329725225/10903552*sqrt5)",
+  "majorana/m2/fix5cycle": "(-54109601039375/10903552-53810745875375/10903552*sqrt5)",
+  "majorana/m2/fix3cycle": "(7863044625/1408+3742142625/1408*sqrt5)",
+  "majorana/m3/generic": "(-11234658846562553379124495/3868546176-2680248098141086672249327/7737092352*sqrt5)",
+  "majorana/m3/generic2": "(-1071113358330868425617488203885/531853459456+1003392727044359693520137607/132963364864*sqrt5)",
+  "majorana/m3/fix5cycle": "(4856181223032990707275/3590010851328-2774949180316925649775/14360043405312*sqrt5)",
+  "majorana/m3/fix3cycle": "(-10196918375/352+47681655/88*sqrt5)",
+  "same/m4/generic": "det != 0 (product subspace)",
+  "same/m4/generic2": "det != 0 (product subspace)",
+  "same/m4/fix5cycle": "det != 0 (product subspace)",
+  "same/m4/fix3cycle": "det != 0 (product subspace)",
+  "cross/m4/generic": "det != 0 (product subspace)",
+  "cross/m4/generic2": "det != 0 (product subspace)",
+  "cross/m4/fix3cycle": "det != 0 (product subspace)",
+  "majorana/m4/generic": "det != 0 (product subspace)",
+  "majorana/m4/generic2": "det != 0 (product subspace)",
+  "majorana/m4/fix5cycle": "det != 0 (product subspace)",
+  "majorana/m4/fix3cycle": "det != 0 (product subspace)"
+ },
+ "rows": [
+  {
+   "gate": "R0 machinery reproduction (head of 01_r1 silent)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "V8 character-level: Sym^2..5 5 dimensions are 15/35/70/126",
+   "ok": true,
+   "detail": "{2: '15', 3: '35', 4: '70', 5: '126'}"
+  },
+  {
+   "gate": "D1a same-rep m=2 eval ranks = 3 / 2 / 2 (R11 anchor)",
+   "ok": true,
+   "detail": "[3, 3, 2, 2]"
+  },
+  {
+   "gate": "D1b cross-rep m=2 eval ranks = 3 / 1 / 2 (R11 anchor)",
+   "ok": true,
+   "detail": "[3, 3, 1, 2]"
+  },
+  {
+   "gate": "D1c m=2 matrix ranks reproduce R18 exactly (same 3/3/3, cross 3/1/3, majorana 3/3/3)",
+   "ok": true,
+   "detail": "{('same', 'generic'): 3, ('same', 'fix5cycle'): 3, ('same', 'fix3cycle'): 3, ('cross', 'generic'): 3, ('cross', 'fix5cycle'): 1, ('cross', 'fix3cycle'): 3, ('majorana', 'generic'): 3, ('majorana', 'fix5cycle'): 3, ('majorana', 'fix3cycle'): 3}"
+  },
+  {
+   "gate": "D2 m=3 space dims = 6 / 6 / 5 (same / cross / majorana)",
+   "ok": true,
+   "detail": "{'same': 6, 'cross': 6, 'majorana': 5}"
+  },
+  {
+   "gate": "D3 m=3 eval ranks reproduce the R12-A / R15 anchors (same 5/2/2, cross 6/1/2)",
+   "ok": true,
+   "detail": "{'same': [5, 5, 2, 2], 'cross': [6, 6, 1, 2]}"
+  },
+  {
+   "gate": "D4a m=4 same-rep: the product subspace alone reaches eval rank 9 at a generic point => the FULL space contains all of Mat3 => matrix rank 3 without sampling",
+   "ok": false,
+   "detail": "6"
+  },
+  {
+   "gate": "D4b m=4 cross-rep: product subspace reaches 9 at a generic point (R17 agrees)",
+   "ok": false,
+   "detail": "6"
+  },
+  {
+   "gate": "D4c m=4 Majorana: product subspace reaches 6 = dim Sym^2 3 at a generic point",
+   "ok": true,
+   "detail": "6"
+  },
+  {
+   "gate": "D5 ★ forced-degeneracy census over {3 sectors} x {m=2,3,4} x {4 points}: only the cross-rep 5-cycle cells survive as forced degeneracy",
+   "ok": false,
+   "detail": "['cross/m2/fix5cycle', 'cross/m3/fix5cycle', 'cross/m4/fix5cycle']"
+  },
+  {
+   "gate": "D6 ★ every rank-3 cell carries an exact nonzero determinant certificate (sampling upgraded to a symbolic genericity proof)",
+   "ok": true,
+   "detail": "33"
+  },
+  {
+   "gate": "D7 m=3 ranks: same-rep 3/3/3, cross-rep 3/1/3, Majorana 3/3/3 at (generic, fix5, fix3)",
+   "ok": true,
+   "detail": "{'same': {'generic': 3, 'generic2': 3, 'fix5cycle': 3, 'fix3cycle': 3}, 'cross': {'generic': 3, 'generic2': 3, 'fix5cycle': 1, 'fix3cycle': 3}, 'majorana': {'generic': 3, 'generic2': 3, 'fix5cycle': 3, 'fix3cycle': 3}}"
+  }
+ ],
+ "summary": {
+  "pass": 10,
+  "fail": 3
+ }
+}

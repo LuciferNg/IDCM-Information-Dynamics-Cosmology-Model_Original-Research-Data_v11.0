@@ -1,0 +1,13 @@
+[PASS] R0 machinery reproduction (head of 01_r1 silent)
+[INFO] restriction multiplicities to C5 | {'1': '1', '3': '1', '3p': '1', '4': '0', '5': '1'}
+[INFO] restriction multiplicities to C3 | {'1': '1', '3': '1', '3p': '1', '4': '2', '5': '1'}
+[PASS] T1 chi4(5-cycle) = -1 and chi4(3-cycle) = +1 (exact q(sqrt5)) | ('-1', '1')
+[PASS] T2 ★★ V4 restricted to C5 contains NO trivial rep (multiplicity 0); restricted to C3 it contains TWO => the 4-channel is FORBIDDEN at every 5-cycle axis and ALLOWED at 3-cycle axes | ('0', '2')
+[PASS] T3 V5 restricted to C5 and C3 contains exactly one trivial rep (that is the axis line itself) | ('1', '1')
+[PASS] T4 the trivial rep of C5 and C3 is trivially contained in V1 (multiplicity 1 in both) | ('1', '1')
+[INFO] surviving channel multiplicities | {('cross', 5): {'4': 0, '5': 1}, ('cross', 3): {'4': 2, '5': 1}, ('same', 5): {'1': 1, '3': 0, '5': 1}, ('same', 3): {'1': 1, '3': 0, '5': 1}}
+[PASS] T5 ★★ THEOREM: at a 5-cycle axis the cross-rep sector keeps only the 5-channel (the 4-channel is forbidden), at a 3-cycle axis it keeps BOTH (4 and 5) => the number of surviving channels is 1 vs 2, which is exactly the R26 measurement | {'5cycle': {'4': '0', '5': '1'}, '3cycle': {'4': '2', '5': '1'}}
+[PASS] T6 ★★ THEOREM: same-rep has TWO surviving channels at BOTH axes (1 and 5) => image dim 2 => no forced collapse, at any axis | ('2', '2')
+[PASS] T7 ★ the character bound (number of invariants in surviving channels) is satisfied by the measured image dims of R25/R26: cross 1 <= 2 @5-cycle, 2 <= 3 @3-cycle, same 2 <= 3 @both | bounds: cross@5 <= 1 (measured 1), cross@3 <= 3 (measured 2), same@5 <= 2, same@3 <= 2 (measured 2)
+
+SUMMARY: PASS=8 FAIL=0

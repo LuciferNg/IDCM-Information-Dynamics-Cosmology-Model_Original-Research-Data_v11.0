@@ -44,3 +44,13 @@ M3  L4 之「兩個質量恰零」必須由秩 1 直接推，禁以「看起來�
 docs/22_r11_prereg.md → scripts/12_r11_relation_max.py → docs/23_r11_result.md
 ＋ data/11_r11_relation_max.json ＋ logs/11_r11_relation_max.txt
 ```
+
+---
+
+## §附註一（凍結後指針，2026-12-19）
+
+```text
+本預註冊凍結之判準「rank(Y) = 非零質量數」經 R18 判為【錯】（求值秩 ≠ 矩陣秩）。
+依預註冊紀律：本檔【不改】（判準凍結）；更正落在 docs/23_r11_result.md §附註二 與 docs/39 §二。
+本檔保留原文以存證「預註冊當時之判準」，勿引作現行判準。
+```

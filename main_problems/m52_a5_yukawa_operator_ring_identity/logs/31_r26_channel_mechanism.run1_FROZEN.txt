@@ -1,0 +1,15 @@
+[PASS] R0 machinery reproduction (head of 01_r1 silent)
+[INFO] same projectors (1,3,5): idempotent=True, sum=I=True, ranks={'1': 1, '3': 3, '5': 5}
+[INFO] cross projectors (4,5): idempotent=True, sum=I=True, ranks={'4': 4, '5': 5}
+[INFO] majorana projectors (1,5): idempotent=False, sum=I=False, ranks={'1': 1, '5': 3}
+[FAIL] K1 all channel projectors are idempotent, mutually orthogonal and sum to the identity | {'same': True, 'cross': True, 'majorana': False}
+[INFO] cross: per-channel image dims | {'fix5cycle': {'4': 0, '5': 1}, 'fix3cycle': {'4': 1, '5': 1}}
+[INFO] same: per-channel image dims | {'fix5cycle': {'1': 1, '3': 0, '5': 1}, 'fix3cycle': {'1': 1, '3': 0, '5': 1}}
+Traceback (most recent call last):
+  File "/home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m52_a5_yukawa_operator_ring_identity/scripts/31_r26_channel_mechanism.py", line 303, in <module>
+    ops = [eval_vec(project_vec(w, PROJ[name][r], nm), mons, nm, v) for w in W]
+                    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m52_a5_yukawa_operator_ring_identity/scripts/31_r26_channel_mechanism.py", line 266, in project_vec
+    pb = (Pr @ blk) % P
+          ~~~^~~~~
+ValueError: matmul: Input operand 1 has a mismatch in its core dimension 0, with gufunc signature (n?,k),(k,m?)->(n?,m?) (size 9 is different from 6)

@@ -1,0 +1,13 @@
+[PASS] R0 machinery reproduction (head of 01_r1 silent)
+[INFO] exact constraint built | 270 rows x 135 cols
+[INFO] exact invariant space dim (m=2, cross) | 3
+[PASS] X1 the exact q(sqrt5) nullspace at m = 2 for the cross-rep has dimension 3 (matches R25) | 3
+[INFO] exact image dim at the 3-cycle axis | 3
+[FAIL] X2 the exact evaluation at the 3-cycle axis has image dimension 2 | 3
+[INFO] C1 | [[('673/24', '0'), ('469/72', '7/3'), ('497/36', '-27/2')], [('469/72', '-7/3'), ('1519/72', '0'), ('-1403/36', '-25/6')], [('497/36', '27/2'), ('-1403/36', '25/6'), ('83/9', '0')]]
+[INFO] C2 | [[('-2251/48', '0'), ('593/16', '-25/6'), ('-173/24', '169/12')], [('593/16', '25/6'), ('-1751/48', '0'), ('187/24', '3/4')], [('-173/24', '-169/12'), ('187/24', '-3/4'), ('-56/3', '0')]]
+[INFO] denominators appearing | [1, 2, 3, 4, 6, 9, 12, 16, 24, 36, 48, 72]
+[PASS] X3 the exact generators have small height (all denominators <= 240) | [1, 2, 3, 4, 6, 9, 12, 16, 24, 36, 48, 72]
+[FAIL] X4 ★★ the two exact q(sqrt5) generators lie in the cross x 3-cycle image AND generate it at every m = 2, 3, 4, 5 => this cell is degree-independent at the level of explicit matrices too | {'m2': {'image_dim': 2, 'membership': [False, False], 'span_of_forms': 2}, 'm3': {'image_dim': 2, 'membership': [False, False], 'span_of_forms': 2}, 'm4': {'image_dim': 2, 'membership': [False, False], 'span_of_forms': 2}, 'm5': {'image_dim': 2, 'membership': [False, False], 'span_of_forms': 2}}
+
+SUMMARY: PASS=3 FAIL=2
