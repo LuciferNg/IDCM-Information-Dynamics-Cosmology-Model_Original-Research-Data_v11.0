@@ -1,13 +1,13 @@
 {
- "scripts": 64,
- "total_pass": 627,
+ "scripts": 65,
+ "total_pass": 633,
  "total_fail": 1,
- "total_checks": 628,
+ "total_checks": 634,
  "nonzero_or_fail": [
   "03_r2_operator_inventory.py"
  ],
  "mismatch_vs_backup": [],
- "compare_dir": "/home/wsl/backups/m50_base21_20261219T145836Z",
+ "compare_dir": "/home/wsl/backups/m50_base23_20261219T174646Z",
  "rows": [
   {
    "script": "01_r1_content_dof.py",
@@ -869,7 +869,7 @@
    "fail": 0,
    "checks": 16,
    "json": "data/62_r58_r42_axis_correction.json",
-   "stdout_lines": 98,
+   "stdout_lines": 99,
    "base_pass": 16,
    "base_checks": 16,
    "gate_match": true,
@@ -903,6 +903,20 @@
    "gate_match": true,
    "stdout_match": true,
    "json_match": null
+  },
+  {
+   "script": "65_r62_m51_beta_recompute.py",
+   "exit": 0,
+   "pass": 6,
+   "fail": 0,
+   "checks": 6,
+   "json": "data/65_r62_m51_beta_recompute.json",
+   "stdout_lines": 7,
+   "base_pass": 6,
+   "base_checks": 6,
+   "gate_match": true,
+   "stdout_match": true,
+   "json_match": true
   }
  ]
 }

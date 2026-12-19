@@ -1,4 +1,4 @@
-scripts=64 pass=627 fail=1 checks=628
+scripts=65 pass=633 fail=1 checks=634
 nonzero_or_fail=['03_r2_operator_inventory.py']
 mismatch_vs_backup=[]
 01_r1_content_dof.py exit=0 P=15 F=0 gate=True json=True out=True
@@ -65,3 +65,4 @@ mismatch_vs_backup=[]
 62_r58_r42_axis_correction.py exit=0 P=16 F=0 gate=True json=True out=False
 63_r59_handoff_verification.py exit=0 P=13 F=0 gate=True json=None out=False
 64_r60_handoff_receipts.py exit=0 P=7 F=0 gate=True json=None out=True
+65_r62_m51_beta_recompute.py exit=0 P=6 F=0 gate=True json=True out=True
