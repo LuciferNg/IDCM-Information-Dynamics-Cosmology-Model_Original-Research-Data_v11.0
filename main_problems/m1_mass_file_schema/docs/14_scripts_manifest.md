@@ -76,3 +76,5 @@
 | `scripts/oneoff/nq_window.py` | `data/24_nq_window.json` | R7 容量窗；置 oneoff 以免改動 L1 之 `scripts/[0-9][0-9]_*.py` 掃描集（保 16/16 認證）；15/15 PASS 兩跑 byte-identical |
 
 **audit ② 已納入**：`scripts/audit_chain.py` 之生產者掃描現涵蓋 `scripts/oneoff/*.py`，故 `data/24` 有 producer、不再列孤兒。
+| `scripts/oneoff/nq_window_r7d.py` | `data/25_r7_correction.json` | R7-d 攻堅：撤回 R7 之窗上界與空窗（per-file cap vs 共享池跨層誤用）；11/11 PASS 兩跑 byte-identical |
+| `scripts/oneoff/m0_sensitivity.py` | `data/26_m0_sensitivity.json` | R7-f：`M₀` 敏感度與安全窗（解析門檻）；6/6 PASS 兩跑 byte-identical |

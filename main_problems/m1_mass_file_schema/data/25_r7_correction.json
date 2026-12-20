@@ -1,0 +1,208 @@
+{
+ "kind": "correction",
+ "single_file": {
+  "e": {
+   "t": "0.018314774227",
+   "single_file": true,
+   "k_star": 1
+  },
+  "u": {
+   "t": "0.0774168172564",
+   "single_file": true,
+   "k_star": 1
+  },
+  "d": {
+   "t": "0.167378026198",
+   "single_file": true,
+   "k_star": 1
+  },
+  "s": {
+   "t": "3.34756052396",
+   "single_file": true,
+   "k_star": 1
+  },
+  "mu": {
+   "t": "3.78691442023",
+   "single_file": true,
+   "k_star": 1
+  },
+  "c": {
+   "t": "45.6257446145",
+   "single_file": true,
+   "k_star": 13
+  },
+  "tau": {
+   "t": "63.6846508844",
+   "single_file": true,
+   "k_star": 19
+  },
+  "b": {
+   "t": "149.815877839",
+   "single_file": false,
+   "k_star": null
+  },
+  "t": {
+   "t": "6185.10192312",
+   "single_file": false,
+   "k_star": null
+  }
+ },
+ "supersedes": "docs/20 (R7) 之 §二 R7-b／R7-c 與 §三 之窗上界",
+ "readings": {
+  "A_per_file_cap": "每檔 Σσγ ≤ 90 ⟹ n_q ≥ ⌈t/90⌉；無上界（M2 §7 正典）",
+  "B_shared_pool": "一檔內所有量子共用 90 ⟹ 總和 = t ≤ 90 ⟹ t > 90 之粒子不可表示"
+ },
+ "verdict": "R7 之窗混用 A 之 per-file cap 與 B 之共享池 ⟹ 上界 ⌊90/S_k⌋ 與空窗（t 支撐 ≤5、n_q 312–323）皆撤回；站立者僅下界族 n_q ≥ ⌈t/λ_max(k)⌉，最優 k = 44 得 ⌈t/90⌉。",
+ "checks": [
+  {
+   "name": "Σγ = 90（1e−30）",
+   "ok": true,
+   "detail": "90.0"
+  },
+  {
+   "name": "λ_max(44) = Σγ = 90（k = 44 即滿支撐）",
+   "ok": true,
+   "detail": "90.0"
+  },
+  {
+   "name": "⌈t/λ_max(44)⌉ == ⌈t/90⌉（逐粒子）",
+   "ok": true,
+   "detail": "{\"e\": 1, \"u\": 1, \"d\": 1, \"s\": 1, \"mu\": 1, \"c\": 1, \"tau\": 1, \"b\": 2, \"t\": 69}"
+  },
+  {
+   "name": "下界族對 k 單調不增（1…44 全粒子）",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "R7 上界之矛盾見證：所有給出『空窗』之粒子皆 t > 90",
+   "ok": true,
+   "detail": "4 個見證：[{\"particle\": \"b\", \"k\": 6, \"t\": \"149.8158778\", \"R7_upper\": 196, \"why\": \"t > 90 ⟹ (B) 讀法下不可表示\"}, {\"particle\": \"b\", \"k\": 8, \"t\": \"149.8158778\", \"R7_upper\": 88, \"why\": \"t > 90 ⟹ (B) 讀法下不可表示\"}]"
+  },
+  {
+   "name": "R7 之 t 窗與總和等式衝突（312×S_5 ≠ 6185.10…，且 312×λ_max(5) 僅 ≈ 6185）",
+   "ok": true,
+   "detail": "312×S_5 = 86.82141245 vs t = 6185.101923"
+  },
+  {
+   "name": "k=8 下界重現 data/22（c 2、τ 3、b 5、t 198）",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "⌈t/90⌉ 重現 docs/19 §D（b 2、t 69）",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "單檔可行性 ⟺ t ≤ 90（逐粒子）",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "單檔粒之最小支撐 k*：c = 13、τ = 19（與 M19 獨立 k* 相同 ⟹ 互證）",
+   "ok": true,
+   "detail": "{\"e\": 1, \"u\": 1, \"d\": 1, \"s\": 1, \"mu\": 1, \"c\": 13, \"tau\": 19, \"b\": null, \"t\": null}"
+  },
+  {
+   "name": "b、t 皆 t > 90 ⟹ 不可為單檔（b ≥ 2 檔、t ≥ 69 檔）",
+   "ok": true,
+   "detail": "b t=149.815877839；t t=6185.10192312"
+  }
+ ],
+ "n_pass": 11,
+ "n_total": 11,
+ "n_fail": 0,
+ "table": [
+  {
+   "particle": "e",
+   "t": "0.018314774227",
+   "n_q_min_k1": 1,
+   "n_q_min_k4": 1,
+   "n_q_min_k8": 1,
+   "n_q_min_k44": 1,
+   "n_q_min_pool": 1,
+   "k_opt": 1
+  },
+  {
+   "particle": "u",
+   "t": "0.0774168172564",
+   "n_q_min_k1": 1,
+   "n_q_min_k4": 1,
+   "n_q_min_k8": 1,
+   "n_q_min_k44": 1,
+   "n_q_min_pool": 1,
+   "k_opt": 1
+  },
+  {
+   "particle": "d",
+   "t": "0.167378026198",
+   "n_q_min_k1": 1,
+   "n_q_min_k4": 1,
+   "n_q_min_k8": 1,
+   "n_q_min_k44": 1,
+   "n_q_min_pool": 1,
+   "k_opt": 1
+  },
+  {
+   "particle": "s",
+   "t": "3.34756052396",
+   "n_q_min_k1": 1,
+   "n_q_min_k4": 1,
+   "n_q_min_k8": 1,
+   "n_q_min_k44": 1,
+   "n_q_min_pool": 1,
+   "k_opt": 1
+  },
+  {
+   "particle": "mu",
+   "t": "3.78691442023",
+   "n_q_min_k1": 1,
+   "n_q_min_k4": 1,
+   "n_q_min_k8": 1,
+   "n_q_min_k44": 1,
+   "n_q_min_pool": 1,
+   "k_opt": 1
+  },
+  {
+   "particle": "c",
+   "t": "45.6257446145",
+   "n_q_min_k1": 12,
+   "n_q_min_k4": 3,
+   "n_q_min_k8": 2,
+   "n_q_min_k44": 1,
+   "n_q_min_pool": 1,
+   "k_opt": 13
+  },
+  {
+   "particle": "tau",
+   "t": "63.6846508844",
+   "n_q_min_k1": 16,
+   "n_q_min_k4": 4,
+   "n_q_min_k8": 3,
+   "n_q_min_k44": 1,
+   "n_q_min_pool": 1,
+   "k_opt": 19
+  },
+  {
+   "particle": "b",
+   "t": "149.815877839",
+   "n_q_min_k1": 38,
+   "n_q_min_k4": 10,
+   "n_q_min_k8": 5,
+   "n_q_min_k44": 2,
+   "n_q_min_pool": 2,
+   "k_opt": 23
+  },
+  {
+   "particle": "t",
+   "t": "6185.10192312",
+   "n_q_min_k1": 1547,
+   "n_q_min_k4": 389,
+   "n_q_min_k8": 198,
+   "n_q_min_k44": 69,
+   "n_q_min_pool": 69,
+   "k_opt": 39
+  }
+ ]
+}

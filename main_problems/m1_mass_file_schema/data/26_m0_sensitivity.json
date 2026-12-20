@@ -1,0 +1,795 @@
+{
+ "kind": "sensitivity",
+ "question": "M₀ 改動時，n_q 下界族與 k* 之翻格門檻",
+ "M0_nominal_MeV": "27.9009145112",
+ "eps_set": [
+  "0.001",
+  "-0.001",
+  "0.01",
+  "-0.01",
+  "0.05",
+  "-0.05"
+ ],
+ "rows": [
+  {
+   "particle": "e",
+   "eps": "0.001",
+   "t": "0.0182964777493",
+   "pool": 1,
+   "k8": 1,
+   "kstar": 1,
+   "flip": {
+    "pool": false,
+    "k8": false,
+    "kstar": false
+   }
+  },
+  {
+   "particle": "e",
+   "eps": "-0.001",
+   "t": "0.0183331073344",
+   "pool": 1,
+   "k8": 1,
+   "kstar": 1,
+   "flip": {
+    "pool": false,
+    "k8": false,
+    "kstar": false
+   }
+  },
+  {
+   "particle": "e",
+   "eps": "0.01",
+   "t": "0.0181334398287",
+   "pool": 1,
+   "k8": 1,
+   "kstar": 1,
+   "flip": {
+    "pool": false,
+    "k8": false,
+    "kstar": false
+   }
+  },
+  {
+   "particle": "e",
+   "eps": "-0.01",
+   "t": "0.0184997719465",
+   "pool": 1,
+   "k8": 1,
+   "kstar": 1,
+   "flip": {
+    "pool": false,
+    "k8": false,
+    "kstar": false
+   }
+  },
+  {
+   "particle": "e",
+   "eps": "0.05",
+   "t": "0.017442642121",
+   "pool": 1,
+   "k8": 1,
+   "kstar": 1,
+   "flip": {
+    "pool": false,
+    "k8": false,
+    "kstar": false
+   }
+  },
+  {
+   "particle": "e",
+   "eps": "-0.05",
+   "t": "0.0192787097127",
+   "pool": 1,
+   "k8": 1,
+   "kstar": 1,
+   "flip": {
+    "pool": false,
+    "k8": false,
+    "kstar": false
+   }
+  },
+  {
+   "particle": "u",
+   "eps": "0.001",
+   "t": "0.0773394777786",
+   "pool": 1,
+   "k8": 1,
+   "kstar": 1,
+   "flip": {
+    "pool": false,
+    "k8": false,
+    "kstar": false
+   }
+  },
+  {
+   "particle": "u",
+   "eps": "-0.001",
+   "t": "0.077494311568",
+   "pool": 1,
+   "k8": 1,
+   "kstar": 1,
+   "flip": {
+    "pool": false,
+    "k8": false,
+    "kstar": false
+   }
+  },
+  {
+   "particle": "u",
+   "eps": "0.01",
+   "t": "0.0766503141152",
+   "pool": 1,
+   "k8": 1,
+   "kstar": 1,
+   "flip": {
+    "pool": false,
+    "k8": false,
+    "kstar": false
+   }
+  },
+  {
+   "particle": "u",
+   "eps": "-0.01",
+   "t": "0.0781988053095",
+   "pool": 1,
+   "k8": 1,
+   "kstar": 1,
+   "flip": {
+    "pool": false,
+    "k8": false,
+    "kstar": false
+   }
+  },
+  {
+   "particle": "u",
+   "eps": "0.05",
+   "t": "0.073730302149",
+   "pool": 1,
+   "k8": 1,
+   "kstar": 1,
+   "flip": {
+    "pool": false,
+    "k8": false,
+    "kstar": false
+   }
+  },
+  {
+   "particle": "u",
+   "eps": "-0.05",
+   "t": "0.0814913865857",
+   "pool": 1,
+   "k8": 1,
+   "kstar": 1,
+   "flip": {
+    "pool": false,
+    "k8": false,
+    "kstar": false
+   }
+  },
+  {
+   "particle": "d",
+   "eps": "0.001",
+   "t": "0.167210815382",
+   "pool": 1,
+   "k8": 1,
+   "kstar": 1,
+   "flip": {
+    "pool": false,
+    "k8": false,
+    "kstar": false
+   }
+  },
+  {
+   "particle": "d",
+   "eps": "-0.001",
+   "t": "0.16754557177",
+   "pool": 1,
+   "k8": 1,
+   "kstar": 1,
+   "flip": {
+    "pool": false,
+    "k8": false,
+    "kstar": false
+   }
+  },
+  {
+   "particle": "d",
+   "eps": "0.01",
+   "t": "0.165720818018",
+   "pool": 1,
+   "k8": 1,
+   "kstar": 1,
+   "flip": {
+    "pool": false,
+    "k8": false,
+    "kstar": false
+   }
+  },
+  {
+   "particle": "d",
+   "eps": "-0.01",
+   "t": "0.169068713331",
+   "pool": 1,
+   "k8": 1,
+   "kstar": 1,
+   "flip": {
+    "pool": false,
+    "k8": false,
+    "kstar": false
+   }
+  },
+  {
+   "particle": "d",
+   "eps": "0.05",
+   "t": "0.159407643998",
+   "pool": 1,
+   "k8": 1,
+   "kstar": 1,
+   "flip": {
+    "pool": false,
+    "k8": false,
+    "kstar": false
+   }
+  },
+  {
+   "particle": "d",
+   "eps": "-0.05",
+   "t": "0.176187395998",
+   "pool": 1,
+   "k8": 1,
+   "kstar": 1,
+   "flip": {
+    "pool": false,
+    "k8": false,
+    "kstar": false
+   }
+  },
+  {
+   "particle": "s",
+   "eps": "0.001",
+   "t": "3.34421630765",
+   "pool": 1,
+   "k8": 1,
+   "kstar": 1,
+   "flip": {
+    "pool": false,
+    "k8": false,
+    "kstar": false
+   }
+  },
+  {
+   "particle": "s",
+   "eps": "-0.001",
+   "t": "3.35091143539",
+   "pool": 1,
+   "k8": 1,
+   "kstar": 1,
+   "flip": {
+    "pool": false,
+    "k8": false,
+    "kstar": false
+   }
+  },
+  {
+   "particle": "s",
+   "eps": "0.01",
+   "t": "3.31441636035",
+   "pool": 1,
+   "k8": 1,
+   "kstar": 1,
+   "flip": {
+    "pool": false,
+    "k8": false,
+    "kstar": false
+   }
+  },
+  {
+   "particle": "s",
+   "eps": "-0.01",
+   "t": "3.38137426662",
+   "pool": 1,
+   "k8": 1,
+   "kstar": 1,
+   "flip": {
+    "pool": false,
+    "k8": false,
+    "kstar": false
+   }
+  },
+  {
+   "particle": "s",
+   "eps": "0.05",
+   "t": "3.18815287996",
+   "pool": 1,
+   "k8": 1,
+   "kstar": 1,
+   "flip": {
+    "pool": false,
+    "k8": false,
+    "kstar": false
+   }
+  },
+  {
+   "particle": "s",
+   "eps": "-0.05",
+   "t": "3.52374791996",
+   "pool": 1,
+   "k8": 1,
+   "kstar": 1,
+   "flip": {
+    "pool": false,
+    "k8": false,
+    "kstar": false
+   }
+  },
+  {
+   "particle": "mu",
+   "eps": "0.001",
+   "t": "3.78313128894",
+   "pool": 1,
+   "k8": 1,
+   "kstar": 1,
+   "flip": {
+    "pool": false,
+    "k8": false,
+    "kstar": false
+   }
+  },
+  {
+   "particle": "mu",
+   "eps": "-0.001",
+   "t": "3.79070512535",
+   "pool": 1,
+   "k8": 1,
+   "kstar": 1,
+   "flip": {
+    "pool": false,
+    "k8": false,
+    "kstar": false
+   }
+  },
+  {
+   "particle": "mu",
+   "eps": "0.01",
+   "t": "3.74942021805",
+   "pool": 1,
+   "k8": 1,
+   "kstar": 1,
+   "flip": {
+    "pool": false,
+    "k8": false,
+    "kstar": false
+   }
+  },
+  {
+   "particle": "mu",
+   "eps": "-0.01",
+   "t": "3.82516608104",
+   "pool": 1,
+   "k8": 1,
+   "kstar": 1,
+   "flip": {
+    "pool": false,
+    "k8": false,
+    "kstar": false
+   }
+  },
+  {
+   "particle": "mu",
+   "eps": "0.05",
+   "t": "3.60658516212",
+   "pool": 1,
+   "k8": 1,
+   "kstar": 1,
+   "flip": {
+    "pool": false,
+    "k8": false,
+    "kstar": false
+   }
+  },
+  {
+   "particle": "mu",
+   "eps": "-0.05",
+   "t": "3.9862257055",
+   "pool": 1,
+   "k8": 1,
+   "kstar": 1,
+   "flip": {
+    "pool": false,
+    "k8": false,
+    "kstar": false
+   }
+  },
+  {
+   "particle": "c",
+   "eps": "0.001",
+   "t": "45.5801644501",
+   "pool": 1,
+   "k8": 2,
+   "kstar": 13,
+   "flip": {
+    "pool": false,
+    "k8": false,
+    "kstar": false
+   }
+  },
+  {
+   "particle": "c",
+   "eps": "-0.001",
+   "t": "45.6714160306",
+   "pool": 1,
+   "k8": 2,
+   "kstar": 13,
+   "flip": {
+    "pool": false,
+    "k8": false,
+    "kstar": false
+   }
+  },
+  {
+   "particle": "c",
+   "eps": "0.01",
+   "t": "45.1740045688",
+   "pool": 1,
+   "k8": 2,
+   "kstar": 12,
+   "flip": {
+    "pool": false,
+    "k8": false,
+    "kstar": true
+   }
+  },
+  {
+   "particle": "c",
+   "eps": "-0.01",
+   "t": "46.0866107218",
+   "pool": 1,
+   "k8": 2,
+   "kstar": 13,
+   "flip": {
+    "pool": false,
+    "k8": false,
+    "kstar": false
+   }
+  },
+  {
+   "particle": "c",
+   "eps": "0.05",
+   "t": "43.4530901091",
+   "pool": 1,
+   "k8": 2,
+   "kstar": 12,
+   "flip": {
+    "pool": false,
+    "k8": false,
+    "kstar": true
+   }
+  },
+  {
+   "particle": "c",
+   "eps": "-0.05",
+   "t": "48.0270995942",
+   "pool": 1,
+   "k8": 2,
+   "kstar": 13,
+   "flip": {
+    "pool": false,
+    "k8": false,
+    "kstar": false
+   }
+  },
+  {
+   "particle": "tau",
+   "eps": "0.001",
+   "t": "63.6210298545",
+   "pool": 1,
+   "k8": 3,
+   "kstar": 19,
+   "flip": {
+    "pool": false,
+    "k8": false,
+    "kstar": false
+   }
+  },
+  {
+   "particle": "tau",
+   "eps": "-0.001",
+   "t": "63.7483992836",
+   "pool": 1,
+   "k8": 3,
+   "kstar": 19,
+   "flip": {
+    "pool": false,
+    "k8": false,
+    "kstar": false
+   }
+  },
+  {
+   "particle": "tau",
+   "eps": "0.01",
+   "t": "63.0541097865",
+   "pool": 1,
+   "k8": 3,
+   "kstar": 18,
+   "flip": {
+    "pool": false,
+    "k8": false,
+    "kstar": true
+   }
+  },
+  {
+   "particle": "tau",
+   "eps": "-0.01",
+   "t": "64.3279301862",
+   "pool": 1,
+   "k8": 3,
+   "kstar": 19,
+   "flip": {
+    "pool": false,
+    "k8": false,
+    "kstar": false
+   }
+  },
+  {
+   "particle": "tau",
+   "eps": "0.05",
+   "t": "60.6520484613",
+   "pool": 1,
+   "k8": 2,
+   "kstar": 17,
+   "flip": {
+    "pool": false,
+    "k8": true,
+    "kstar": true
+   }
+  },
+  {
+   "particle": "tau",
+   "eps": "-0.05",
+   "t": "67.0364746151",
+   "pool": 1,
+   "k8": 3,
+   "kstar": 20,
+   "flip": {
+    "pool": false,
+    "k8": false,
+    "kstar": true
+   }
+  },
+  {
+   "particle": "b",
+   "eps": "0.001",
+   "t": "149.666211627",
+   "pool": 2,
+   "k8": 5,
+   "kstar": null,
+   "flip": {
+    "pool": false,
+    "k8": false,
+    "kstar": false
+   }
+  },
+  {
+   "particle": "b",
+   "eps": "-0.001",
+   "t": "149.965843682",
+   "pool": 2,
+   "k8": 5,
+   "kstar": null,
+   "flip": {
+    "pool": false,
+    "k8": false,
+    "kstar": false
+   }
+  },
+  {
+   "particle": "b",
+   "eps": "0.01",
+   "t": "148.332552316",
+   "pool": 2,
+   "k8": 5,
+   "kstar": null,
+   "flip": {
+    "pool": false,
+    "k8": false,
+    "kstar": false
+   }
+  },
+  {
+   "particle": "b",
+   "eps": "-0.01",
+   "t": "151.329169534",
+   "pool": 2,
+   "k8": 5,
+   "kstar": null,
+   "flip": {
+    "pool": false,
+    "k8": false,
+    "kstar": false
+   }
+  },
+  {
+   "particle": "b",
+   "eps": "0.05",
+   "t": "142.681788418",
+   "pool": 2,
+   "k8": 5,
+   "kstar": null,
+   "flip": {
+    "pool": false,
+    "k8": false,
+    "kstar": false
+   }
+  },
+  {
+   "particle": "b",
+   "eps": "-0.05",
+   "t": "157.700924041",
+   "pool": 2,
+   "k8": 6,
+   "kstar": null,
+   "flip": {
+    "pool": false,
+    "k8": true,
+    "kstar": false
+   }
+  },
+  {
+   "particle": "t",
+   "eps": "0.001",
+   "t": "6178.92300012",
+   "pool": 69,
+   "k8": 198,
+   "kstar": null,
+   "flip": {
+    "pool": false,
+    "k8": false,
+    "kstar": false
+   }
+  },
+  {
+   "particle": "t",
+   "eps": "-0.001",
+   "t": "6191.29321634",
+   "pool": 69,
+   "k8": 198,
+   "kstar": null,
+   "flip": {
+    "pool": false,
+    "k8": false,
+    "kstar": false
+   }
+  },
+  {
+   "particle": "t",
+   "eps": "0.01",
+   "t": "6123.86329022",
+   "pool": 69,
+   "k8": 196,
+   "kstar": null,
+   "flip": {
+    "pool": false,
+    "k8": true,
+    "kstar": false
+   }
+  },
+  {
+   "particle": "t",
+   "eps": "-0.01",
+   "t": "6247.57770012",
+   "pool": 70,
+   "k8": 200,
+   "kstar": null,
+   "flip": {
+    "pool": true,
+    "k8": true,
+    "kstar": false
+   }
+  },
+  {
+   "particle": "t",
+   "eps": "0.05",
+   "t": "5890.57326011",
+   "pool": 66,
+   "k8": 189,
+   "kstar": null,
+   "flip": {
+    "pool": true,
+    "k8": true,
+    "kstar": false
+   }
+  },
+  {
+   "particle": "t",
+   "eps": "-0.05",
+   "t": "6510.63360328",
+   "pool": 73,
+   "k8": 209,
+   "kstar": null,
+   "flip": {
+    "pool": true,
+    "k8": true,
+    "kstar": false
+   }
+  }
+ ],
+ "thresholds": [
+  {
+   "particle": "t",
+   "n": 69,
+   "M0_crit": "27.7890499195",
+   "rel_to_nominal": "-0.0040093522"
+  },
+  {
+   "particle": "t",
+   "n": 70,
+   "M0_crit": "27.3920634921",
+   "rel_to_nominal": "-0.01823779"
+  },
+  {
+   "particle": "b",
+   "n": 2,
+   "M0_crit": "23.2222222222",
+   "rel_to_nominal": "-0.16768957"
+  },
+  {
+   "particle": "tau",
+   "n": 1,
+   "M0_crit": "19.7428888889",
+   "rel_to_nominal": "-0.29239277"
+  }
+ ],
+ "kstar_thresholds": {
+  "c": {
+   "k_star": 13,
+   "rel_up": "0.002639104",
+   "rel_down": "-0.065340633"
+  },
+  "tau": {
+   "k_star": 19,
+   "rel_up": "0.0015913826",
+   "rel_down": "-0.037224395"
+  }
+ },
+ "safety_window_rel": {
+  "lower": "-0.0040093522",
+  "upper": "0.0015913826",
+  "binding": "k*(tau) 之上翻格最敏感"
+ },
+ "checks": [
+  {
+   "name": "±0.1 % 之下零翻格",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "±1 % 之下之翻格清單（供引用時標明）",
+   "ok": true,
+   "detail": "[[\"c\", \"0.01\", {\"pool\": false, \"k8\": false, \"kstar\": true}], [\"tau\", \"0.01\", {\"pool\": false, \"k8\": false, \"kstar\": true}], [\"t\", \"0.01\", {\"pool\": false, \"k8\": true, \"kstar\": false}], [\"t\", \"-0.01\", {\"pool\": true, \"k8\": true, \"kstar\": false}]]"
+  },
+  {
+   "name": "最近之 ⌈t/90⌉ 翻格門檻 == t 之 −0.40093522 %（M₀ = 27.7890499195）",
+   "ok": true,
+   "detail": "t n=69 rel=-0.0040093522"
+  },
+  {
+   "name": "k*(c) = 13 之上翻格門檻 == +0.2639104 %",
+   "ok": true,
+   "detail": "0.002639104"
+  },
+  {
+   "name": "k*(τ) = 19 之上翻格門檻 == +0.15913826 %（全族最敏感）",
+   "ok": true,
+   "detail": "0.0015913826"
+  },
+  {
+   "name": "安全窗 = [−0.40093522 %, +0.15913826 %] ⟹ M8 之取位差 2.1935e−9 遠小於此 ⟹ 零影響",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "n_pass": 6,
+ "n_total": 6,
+ "n_fail": 0
+}
