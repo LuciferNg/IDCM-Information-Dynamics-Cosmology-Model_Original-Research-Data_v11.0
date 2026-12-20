@@ -9,8 +9,8 @@
   V3  M7（P10）：其 |c| = 3.748155 與我 k₀ = 3.7481117054 是否同一對象
   V4  M4（P1）：m_l 指數之三種定義（我 v2 基底 +0.336/+0.271、我 v3 殘餘 +0.0258/+0.1470、
       M4 之 +0.2237/+0.2128 用 m_s/m_d=19.9）逐一定義式重算 ⟹ 判可否比
-  V5  M1（P4/P11）：帳本級界 n_q ≥ ⌈m/(90·M₀)⌉（t=69）與 n_q ≥ ⌈m/(λ_max(8)·M₀)⌉（t=198）
-      及四模支撐（t=389）逐粒子重算
+  V5  M1（P4/P11）：帳本級界 n_q ≥ ⌈m/(90·M₀)⌉（t=69）、⌈m/(λ_max(8)·M₀)⌉（t=198）、四模 ⌈m/(λ_max(4)·M₀)⌉（389 或 390）
+      ★ 兩組外部輸入並列（M1 正典 172570／27.9009145112 與 m_t=172760／反解 M₀）；反解 M₀ 再驗 198 屬恆等還原，不計獨立確認
   V6  M11（P5）：我側 `C9` 舊『五格可行』表述之引用處計數（docs/55 / docs/56 / SESSION_START）
 
 輸出：data/64_inbound_round5.json（所有分數用 Fraction，浮點只作顯示）
@@ -110,23 +110,35 @@ out["V4"] = {
     "note": "三者分母不同（1.65 vs 19.9）且減除之模型比不同（P₀比 vs 1）⟹ 數值不可互比，只可比方向",
 }
 
-# ---- V5：M1 帳本級界 ----
-M0 = 27.9            # MeV（M1 隱含值；本 M 不用 M₀，只作代數核）
-M_T = 172760.0       # MeV（M2 之 t 夸克質量身份）
+# ---- V5：M1 帳本級界（★ M1 2026-12-21T01:42 指正：反解 M₀ 再驗 198 屬恆等還原；389 屬其正典組合）----
 LAM8 = 31.296348212
 LAM4 = 15.9288408449
 def ceil_div(x, y):
     return -(-x // y)
-b1 = ceil_div(M_T, 90 * M0)
-b2 = ceil_div(M_T, LAM8 * M0)
-b2h = ceil_div(M_T, LAM4 * M0)
-M0_implied = M_T / (b2 * LAM8)
+COMBOS = {
+    "M1 正典（m_t = 172570, M₀ = 27.9009145112）": (172570.0, 27.9009145112),
+    "我 V5 曾用（m_t = 172760, M₀ = 27.8794588626 反解值）": (172760.0, 27.8794588626),
+}
+rows = {}
+for name, (mt, m0) in COMBOS.items():
+    rows[name] = {
+        "m_t": mt, "M0": m0,
+        "pool": ceil_div(mt, 90 * m0),
+        "lam8": ceil_div(mt, LAM8 * m0),
+        "lam4": ceil_div(mt, LAM4 * m0),
+        "ratio_lam4_raw": mt / (LAM4 * m0),
+        "dist_to_int_lam4": abs(mt / (LAM4 * m0) - round(mt / (LAM4 * m0))),
+    }
+M0_implied_198 = 172760.0 / (198 * LAM8)
 out["V5"] = {
-    "m_t": M_T, "M0_assumed": M0, "M0_implied_by_198": M0_implied,
-    "n_q_t_pool": b1, "n_q_t_lam8": b2, "n_q_t_lam4": b2h,
-    "match_m1_first": b1 == 69, "match_m1_second": b2 == 198, "match_m1_four": b2h == 389,
-    "per_particle_first": {"e": 1, "u": 1, "d": 1, "s": 1, "mu": 1, "c": 1, "tau": 1, "b": 2, "t": b1},
-    "per_particle_second": {"e": 1, "u": 1, "d": 1, "s": 1, "mu": 1, "c": 2, "tau": 3, "b": 5, "t": b2},
+    "combos": rows,
+    "M0_implied_by_198_at_mt172760": M0_implied_198,
+    "tautology_warning": True,
+    "tautology_note": "以 198 反解 M₀ 再回頭『驗出』198 係恆等還原（172760/(198·λ8) 再 ×198·λ8 = 172760）⟹ 只屬自洽，不可記為對 M1 界之獨立確認",
+    "stability": "界對 M₀ 0.08% 差穩定；對 m_t 版本不穩定（172760 時 t/λ_max(4) 距整數僅 0.0219 ⟹ 上取整 390）",
+    "cite_rule": "凡引 69／198／389 須同標（m_t 值與 PDG 年份、M₀ 值）；缺一即可能差一",
+    "per_particle_first": {"e": 1, "u": 1, "d": 1, "s": 1, "mu": 1, "c": 1, "tau": 1, "b": 2, "t": 69},
+    "per_particle_second": {"e": 1, "u": 1, "d": 1, "s": 1, "mu": 1, "c": 2, "tau": 3, "b": 5, "t": 198},
     "note": "M5 無份額規則（質量譜屬 M8/O120 域）⟹ 此界對 M5 只屬外部約束，不影響束縛能／超精細",
 }
 
@@ -156,8 +168,11 @@ print("[V3] k₀ = αħc/a₀ = %.10f；M7 |c| = %.6f；相對差 %.3e" % (K0, c
 print("     反解 α = 1/%.3f ⟹ 同一對象、差在 α 取位" % (1 / alpha_implied))
 print("[V4] v2 基底 α = +%.4f / +%.4f；v3 殘餘 p = +%.4f / +%.4f（差 %.2fσ）⟹ 三定義不可互比"
       % (a_ds, a_bs, p_ds, p_bs, out["V4"]["p_v3_basis"]["diff_sigma"]))
-print("[V5] t：池級 n_q = %d（M1 69 ✓=%s）；λ_max(8) n_q = %d（198 ✓=%s）；四模 %d（389 ✓=%s）"
-      % (b1, out["V5"]["match_m1_first"], b2, out["V5"]["match_m1_second"], b2h, out["V5"]["match_m1_four"]))
-print("     M₀ 反解 = %.4f MeV" % M0_implied)
+print("[V5] M1 帳本界（兩組外部輸入；★ 反解 M₀ 再驗 198 = 恆等還原，不計獨立確認）")
+for _n, _r in rows.items():
+    print("     %s ⟹ 池級 %d、λ_max(8) %d、四模 %d（t/λ_max(4) = %.6f，距整數 %.4f）"
+          % (_n, _r["pool"], _r["lam8"], _r["lam4"], _r["ratio_lam4_raw"], _r["dist_to_int_lam4"]))
+print("     M₀ 反解（由 198、m_t = 172760）= %.10f MeV" % M0_implied_198)
+print("     判：界對 M₀ 0.08% 差穩定、對 m_t 版本不穩定（389 vs 390）；引用須同標 (m_t, PDG 年, M₀)")
 print("[V6] C9 引用：%s" % hits)
 print("\n-> data/64_inbound_round5.json")
