@@ -10,7 +10,7 @@
     },
     "② 每個 data/*.json 有 producer": {
       "pass": true,
-      "detail": "31 個 json；孤兒 = []"
+      "detail": "32 個 json；孤兒 = []"
     },
     "②b 每份 docs/NN 綁 data 產物（canon 表除外）": {
       "pass": true,
@@ -130,6 +130,7 @@
       "29_kstar_curve_and_total_support.json",
       "30_min_slots_exact.json",
       "31_resolution_null_test.json",
+      "32_light_sector_nogo.json",
       "audit_chain.json",
       "inputs.json",
       "l1_reproducibility.json",
@@ -178,6 +179,9 @@
     "25_min_slots_and_resolution_null_test.md": [
       "30_min_slots_exact.json",
       "31_resolution_null_test.json"
+    ],
+    "26_light_sector_nogo_and_r75.md": [
+      "32_light_sector_nogo.json"
     ]
   },
   "producers": {
@@ -271,13 +275,17 @@
       "oneoff/kstar_existence.py"
     ],
     "29_kstar_curve_and_total_support.json": [
-      "oneoff/kstar_curve_total_support.py"
+      "oneoff/kstar_curve_total_support.py",
+      "oneoff/light_sector_nogo.py"
     ],
     "30_min_slots_exact.json": [
       "oneoff/min_slots_exact.py"
     ],
     "31_resolution_null_test.json": [
       "oneoff/resolution_null_test.py"
+    ],
+    "32_light_sector_nogo.json": [
+      "oneoff/light_sector_nogo.py"
     ],
     "audit_chain.json": [
       "10_doc_index.py",

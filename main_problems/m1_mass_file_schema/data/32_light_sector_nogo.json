@@ -1,0 +1,97 @@
+{
+ "kind": "light_sector_nogo_and_r75",
+ "A_R7_5prime_a": {
+  "source": "data/29 best_by_k（k = 1…44）",
+  "rows": {
+   "s": {
+    "k_min": 6,
+    "best": "6.423704e-07",
+    "k_gt10_best": "4.582307e-04",
+    "k_gt10_argmin": 11,
+    "k_gt10_lower": false
+   },
+   "mu": {
+    "k_min": 3,
+    "best": "4.180406e-08",
+    "k_gt10_best": "2.257802e-04",
+    "k_gt10_argmin": 11,
+    "k_gt10_lower": false
+   },
+   "c": {
+    "k_min": 22,
+    "best": "1.589254e-12",
+    "k_gt10_best": "1.589254e-12",
+    "k_gt10_argmin": 22,
+    "k_gt10_lower": false
+   },
+   "tau": {
+    "k_min": 30,
+    "best": "9.076387e-13",
+    "k_gt10_best": "9.076387e-13",
+    "k_gt10_argmin": 30,
+    "k_gt10_lower": false
+   }
+  },
+  "verdict": "s 之觸底 6.423704e−07 在 k = 6；k > 10 段最小 4.582307e−04，不更低 ⟹ R7⁵-a 閉"
+ },
+ "B_e_nogo": {
+  "t": "0.018314774227",
+  "gamma1": "0.00509577077949",
+  "gamma44": "4.0",
+  "m_max": 3,
+  "enumerated_combos": 16214,
+  "best_rel_err": "0.11151336",
+  "best_modes": [
+   2
+  ],
+  "verdict": "e 之純 γ 表示精度下限 = 11.151336 %（完全枚舉，非估計）⟹ e 須走 F1（docs/03 §2）"
+ },
+ "C_m_max_pure": {
+  "u": {
+   "t": "0.0774168172564",
+   "m_max_pure": 15
+  },
+  "d": {
+   "t": "0.167378026198",
+   "m_max_pure": 32
+  },
+  "s": {
+   "t": "3.34756052396",
+   "m_max_pure": 656
+  },
+  "mu": {
+   "t": "3.78691442023",
+   "m_max_pure": 743
+  }
+ },
+ "checks": [
+  {
+   "name": "s 之全域最小仍為 6.423704e−07（k = 6），且 k > 10 段不更低",
+   "ok": true,
+   "detail": "{\"k_min\": 6, \"best\": \"6.423704e-07\", \"k_gt10_best\": \"4.582307e-04\", \"k_gt10_argmin\": 11, \"k_gt10_lower\": false}"
+  },
+  {
+   "name": "c、τ 之全域最小亦不被 k > 10 段超越",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "e 之純 γ 最大槽數 m_max = ⌊t/γ₁⌋ = 3",
+   "ok": true,
+   "detail": "m_max = 3"
+  },
+  {
+   "name": "e 之枚舉完全（16214 個組合）",
+   "ok": true,
+   "detail": "16214"
+  },
+  {
+   "name": "e 之最佳相對誤差 = 0.11151336（單槽 γ₂），與 data/27 一致",
+   "ok": true,
+   "detail": "best = 0.11151336｜組合長度 1｜γ 索引 [2]"
+  }
+ ],
+ "n_pass": 5,
+ "n_total": 5,
+ "n_fail": 0
+}

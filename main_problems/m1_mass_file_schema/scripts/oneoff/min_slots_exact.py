@@ -37,7 +37,7 @@ GMAX = float(max(Gf))          # 4.0（γ44）
 
 # 預先建 j = 1,2,3 之組合和（float，供搜尋）
 COMB = {}
-for j in (1, 2, 3):
+for j in (1, 2, 3, 4, 5):
     sums = []
     for idx in itertools.combinations_with_replacement(range(ND), j):
         sums.append(sum(Gf[i] for i in idx))
@@ -56,7 +56,7 @@ def min_m(t, eps, max_extra=6):
     tol = eps * t
     m0 = int(np.ceil(float(t / GMAX)))
     for m in range(m0, m0 + max_extra + 1):
-        for j in range(1, 4):
+        for j in range(1, 6):
             c = m - j
             if c < 0:
                 continue
@@ -108,8 +108,8 @@ C("e／u／d／s／μ／τ 之 ε=1e−6 值：本支**未定**（方法族限�
 out = {
     "kind": "min_slots_exact",
     "model": "多檔、模可重用；槽值 ∈ Γ；單槽上限 γ44 = 4 ⟹ 下界 ⌈t/4⌉",
-    "method": "結構化搜尋：c 個 γ44 ＋ j ∈ {1,2,3} 個調整模（組合表預建）",
-    "family_limit": "搜尋族 = (m − j) 個 γ44 ＋ j ≤ 3 個調整模；未涵蓋『不以 γ44 為主』之檔集 ⟹ 'not_found' 只代表**未在此族內找到**",
+    "method": "結構化搜尋：c 個 γ44 ＋ j ∈ {1,…,5} 個調整模（組合表預建，j=5 為 1,712,304 項）",
+    "family_limit": "搜尋族 = (m − j) 個 γ44 ＋ j ≤ 5 個調整模；未涵蓋『不以 γ44 為主』之檔集 ⟹ 'not_found' 只代表**未在此族內找到**",
     "status": {"1e-3": "9 粒子中 6 已定（c/τ/b/t tight；s=3、μ=2 為族內最小）", "1e-6": "b/t/c 給出上界；e/u/d/s/μ/τ 未定"},
     "rows": rows,
     "checks": chk,

@@ -83,3 +83,4 @@
 | `scripts/oneoff/kstar_curve_total_support.py` | `data/29_kstar_curve_and_total_support.json` | R7‴-a／b：`k*(ε)` 曲線與多檔最小總支撐；6/6 PASS 兩跑 byte-identical |
 | `scripts/oneoff/min_slots_exact.py` | `data/30_min_slots_exact.json` | R7⁗-a：最小總支撐結構化搜尋（ε=1e−3 四粒子 tight）；8/8 PASS 兩跑 byte-identical |
 | `scripts/oneoff/resolution_null_test.py` | `data/31_resolution_null_test.json` | R7⁗-b：`s` 分辨極限之 null test（判巧合，p=0.0784）；4/4 PASS 兩跑 byte-identical |
+| `scripts/oneoff/light_sector_nogo.py` | `data/32_light_sector_nogo.json` | R7⁵-a 收口 ＋ `e` 之結構 no-go（11.151336 %）；5/5 PASS 兩跑 byte-identical |

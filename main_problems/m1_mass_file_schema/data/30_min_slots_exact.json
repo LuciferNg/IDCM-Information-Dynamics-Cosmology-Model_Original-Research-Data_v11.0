@@ -1,8 +1,8 @@
 {
  "kind": "min_slots_exact",
  "model": "多檔、模可重用；槽值 ∈ Γ；單槽上限 γ44 = 4 ⟹ 下界 ⌈t/4⌉",
- "method": "結構化搜尋：c 個 γ44 ＋ j ∈ {1,2,3} 個調整模（組合表預建）",
- "family_limit": "搜尋族 = (m − j) 個 γ44 ＋ j ≤ 3 個調整模；未涵蓋『不以 γ44 為主』之檔集 ⟹ 'not_found' 只代表**未在此族內找到**",
+ "method": "結構化搜尋：c 個 γ44 ＋ j ∈ {1,…,5} 個調整模（組合表預建，j=5 為 1,712,304 項）",
+ "family_limit": "搜尋族 = (m − j) 個 γ44 ＋ j ≤ 5 個調整模；未涵蓋『不以 γ44 為主』之檔集 ⟹ 'not_found' 只代表**未在此族內找到**",
  "status": {
   "1e-3": "9 粒子中 6 已定（c/τ/b/t tight；s=3、μ=2 為族內最小）",
   "1e-6": "b/t/c 給出上界；e/u/d/s/μ/τ 未定"
@@ -39,8 +39,10 @@
    "t": "0.167378026198",
    "lower_bound": 1,
    "1e-3": {
-    "m": null,
-    "status": "not_found_upto_m0+6"
+    "m": 4,
+    "j": 4,
+    "rel_err": "3.377e-04",
+    "tight": false
    },
    "1e-6": {
     "m": null,
@@ -58,8 +60,10 @@
     "tight": false
    },
    "1e-6": {
-    "m": null,
-    "status": "not_found_upto_m0+6"
+    "m": 5,
+    "j": 5,
+    "rel_err": "4.632e-07",
+    "tight": false
    }
   },
   {
@@ -90,10 +94,10 @@
     "tight": true
    },
    "1e-6": {
-    "m": 13,
-    "j": 3,
-    "rel_err": "9.288e-07",
-    "tight": false
+    "m": 12,
+    "j": 4,
+    "rel_err": "8.541e-07",
+    "tight": true
    }
   },
   {
@@ -107,8 +111,10 @@
     "tight": true
    },
    "1e-6": {
-    "m": null,
-    "status": "not_found_upto_m0+6"
+    "m": 17,
+    "j": 5,
+    "rel_err": "1.829e-07",
+    "tight": false
    }
   },
   {
@@ -122,10 +128,10 @@
     "tight": true
    },
    "1e-6": {
-    "m": 39,
-    "j": 3,
-    "rel_err": "7.836e-08",
-    "tight": false
+    "m": 38,
+    "j": 5,
+    "rel_err": "7.531e-07",
+    "tight": true
    }
   },
   {
@@ -175,17 +181,17 @@
   {
    "name": "ε=1e−6：b 之最小槽數 ≤ 39（= 下界 + 1，上界）",
    "ok": true,
-   "detail": "{\"m\": 39, \"j\": 3, \"rel_err\": \"7.836e-08\", \"tight\": false}"
+   "detail": "{\"m\": 38, \"j\": 5, \"rel_err\": \"7.531e-07\", \"tight\": true}"
   },
   {
    "name": "ε=1e−6：c 之最小槽數 ≤ 13（= 下界 + 1，上界）",
    "ok": true,
-   "detail": "{\"m\": 13, \"j\": 3, \"rel_err\": \"9.288e-07\", \"tight\": false}"
+   "detail": "{\"m\": 12, \"j\": 4, \"rel_err\": \"8.541e-07\", \"tight\": true}"
   },
   {
    "name": "e／u／d／s／μ／τ 之 ε=1e−6 值：本支**未定**（方法族限制，非不可行）",
    "ok": true,
-   "detail": "{\"e\": null, \"u\": null, \"d\": null, \"s\": null, \"mu\": 3, \"tau\": null}"
+   "detail": "{\"e\": null, \"u\": null, \"d\": null, \"s\": 5, \"mu\": 3, \"tau\": 17}"
   }
  ],
  "n_pass": 8,
