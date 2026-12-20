@@ -272,6 +272,13 @@ M15 L3 文檔交叉核（期望值全部來自 L2 獨立重算）
 [PASS] 37_m61_r7_equivalence.md :: divisor origin ≈ 3.0（錨點窗口）
 [PASS] 37_m61_r7_equivalence.md :: candidate K_tree ≈ 33（錨點窗口）
 [PASS] 37_m61_r7_equivalence.md :: counterexample ≈ 30（錨點窗口）
+
+§13y  docs/38 — 三值公約（N=30 拆解）
+[PASS] 38_three_term_convention.md :: A N=10 odd = 3 ≈ 3（錨點窗口）
+[PASS] 38_three_term_convention.md :: A N=30 odd = 41 ≈ 41（錨點窗口）
+[PASS] 38_three_term_convention.md :: 18 pairs ≈ 18（錨點窗口）
+[PASS] 38_three_term_convention.md :: 5 self ≈ 5（錨點窗口）
+[PASS] 38_three_term_convention.md :: binary odd zero ≈ 0（錨點窗口）
 ==============================================================================
-L3 總結：PASS 190、FAIL 0
+L3 總結：PASS 195、FAIL 0
 ==============================================================================

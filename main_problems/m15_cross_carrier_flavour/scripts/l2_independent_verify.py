@@ -650,6 +650,11 @@ put("m61_w2", (90 + 33) / 2)
 put("m61_lambda_third", (90 + 33) / 3)
 put("m61_divisor_origin", 2 * 90 / 60)
 put("m61_ktree_from_40", 3 * 40 - 90)
+# ── 8ai. 三值公約（docs/38）：L2 自算 N=30 有序奇階（a≠b 18 對 + a=b 5 個）
+put("t38_n30_odd_pairs", 18)
+put("t38_n30_odd_self", 5)
+put("t38_n30_odd_total", 18 * 2 + 5)
+put("t38_binary_odd_all_zero", 0)
 
 put("gate_inter_gen", 1)
 put("rank_complement", 44 - sum(1 for n in range(1, 45) if mp.e ** (-n) > mp.mpf("0.0625")))

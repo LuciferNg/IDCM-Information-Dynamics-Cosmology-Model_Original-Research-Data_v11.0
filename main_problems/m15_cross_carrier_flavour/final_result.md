@@ -288,7 +288,7 @@ L1 34/34｜L2 222 keys｜L3 182/182｜audit 18/18（FAIL 0、WARN 0）
 ## §現況同步 v13（2026-12-17；R4 收束）
 
 ```
-L1 36/36｜L2 230 keys｜L3 190/190｜audit 18/18（FAIL 0、WARN 0）
+L1 37/37｜L2 234 keys｜L3 195/195｜audit 18/18（FAIL 0、WARN 0）
 ```
 
 ★ 殘留終態：R4 🟡 partial-close（`M ≡ N_gen` 別名）｜R5 🔴 no-go｜R6 🟢 生產式｜N4／R7 closed-record｜其餘全閉。本 O 內未決殘留 = 0。
@@ -296,10 +296,11 @@ L1 36/36｜L2 230 keys｜L3 190/190｜audit 18/18（FAIL 0、WARN 0）
 
 ```
 state = closed｜verdict = partial
-L1 36/36｜L2 230 keys｜L3 190/190｜audit 18/18（FAIL 0、WARN 0）
+L1 37/37｜L2 234 keys｜L3 195/195｜audit 18/18（FAIL 0、WARN 0）
 ```
 
 ★ 溯源缺口（本輪揭發）：§十四 MC null 之 `p = 0.5416615`、`max F p = 0.9995224` **無產者**（早期 oneoff，log 未存）⟹ 降級不可引用，原文保留，指針見 01 §四十七。
 ★ 殘留終態：R4 partial-close（別名）｜R5 no-go｜R6 生產式 `N_d = Σd² − B²`｜N4／R7 closed-record ⟹ 本 O 內未決 0。
 ★ 入向清帳（12-20）：實質四條（M61 R7／M19 度數 2／M16 9.29%／M40 B2）已判並回覆；`減一 ⟺ K_tree=33` 判等價非推論。純收據八條依例不回。詳 01 §四十九、docs/37。
+★ 入向清帳二（12-21，M9）：三值計數公約 C1–C6 已公開並復現（3／13／41／13／3）；`scripts/38`（4/4）＋ `docs/38`；N=30 之 41 = 18×2 + 5（a=b），23 條 multiset 清單已公開供 M9 逐條核。
 

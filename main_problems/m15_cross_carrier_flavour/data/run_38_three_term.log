@@ -1,0 +1,37 @@
+N= 10｜半譜   5 點
+     A_ordered_rep        奇    3｜偶   24
+     B_index_abc          奇    0｜偶    1
+     C_pair               奇    0｜偶    0
+     E_distinct_values    奇    0｜偶    1
+
+N= 20｜半譜  10 點
+     A_ordered_rep        奇   13｜偶   54
+     B_index_abc          奇    2｜偶    2
+     C_pair               奇    0｜偶    0
+     E_distinct_values    奇    2｜偶    2
+
+N= 30｜半譜  15 點
+     A_ordered_rep        奇   41｜偶  100
+     B_index_abc          奇    5｜偶    7
+     C_pair               奇    0｜偶    0
+     E_distinct_values    奇    5｜偶    7
+
+N= 40｜半譜  20 點
+     A_ordered_rep        奇   13｜偶  114
+     B_index_abc          奇    2｜偶    5
+     C_pair               奇    0｜偶    0
+     E_distinct_values    奇    2｜偶    5
+
+N= 50｜半譜  25 點
+     A_ordered_rep        奇    3｜偶  144
+     B_index_abc          奇    0｜偶    7
+     C_pair               奇    0｜偶    0
+     E_distinct_values    奇    0｜偶    7
+
+[PASS] A 公約 N=30 奇階 = 41（本 O 原報值）  |  41
+[PASS] A 公約五載體奇階遞增後回落（峰在 N=30）  |  [3, 13, 41, 13, 3]
+[PASS] C 公約（二值）奇階恆 0  |  [0, 0, 0, 0, 0]
+[PASS] A ≥ B（有序可重複 ⊇ 索引 a<b<c）  |  ok
+
+§自審：PASS 4、FAIL 0
+寫出: 38_three_term_convention.json

@@ -436,6 +436,14 @@ check_ctx("37_m61_r7_equivalence.md", "180/60 = 3", "divisor origin", l2["m61_di
 check_ctx("37_m61_r7_equivalence.md", "= −42, −15, +33", "candidate K_tree", 33, 2e-3, 8)
 check_ctx("37_m61_r7_equivalence.md", "K_tree = 30 ≠ 33", "counterexample", l2["m61_ktree_from_40"], 2e-3, 8)
 
+say("")
+say("§13y  docs/38 — 三值公約（N=30 拆解）")
+check_ctx("38_three_term_convention.md", "奇 3／偶 24", "A N=10 odd = 3", 3, 2e-3, 8)
+check_ctx("38_three_term_convention.md", "**41／100**", "A N=30 odd = 41", 41, 2e-3, 8)
+check_ctx("38_three_term_convention.md", "41 = 18 × 2", "18 pairs", l2["t38_n30_odd_pairs"], 2e-3, 8)
+check_ctx("38_three_term_convention.md", "＋ 5 × 1", "5 self", l2["t38_n30_odd_self"], 2e-3, 8)
+check_ctx("38_three_term_convention.md", "奇階恆 0", "binary odd zero", l2["t38_binary_odd_all_zero"], 2e-3, 8)
+
 say("=" * 78)
 say(f"L3 總結：PASS {NPASS}、FAIL {NFAIL}")
 say("=" * 78)

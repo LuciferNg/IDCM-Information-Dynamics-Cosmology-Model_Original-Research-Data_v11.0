@@ -66,6 +66,7 @@ LOGS = {
     "35_kfree_reconstruction_scan": "run_35_kfree.log",
     "36_r4_alias_closure": "run_36_r4.log",
     "37_m61_r7_equivalence": "run_37_m61r7.log",
+    "38_three_term_convention": "run_38_three_term.log",
 }
 EXTRA = [("L2", "l2_independent_verify.py", "run_l2_independent_verify.log"),
          ("L3", "l3_doc_crosscheck.py", "run_l3_doc_crosscheck.log")]
@@ -106,6 +107,7 @@ DOC_PROD = {
     "35_kfree_residuals_in_house.md": ["35"],
     "36_r4_alias_closure.md": ["36"],
     "37_m61_r7_equivalence.md": ["37"],
+    "38_three_term_convention.md": ["38"],
 }
 EXEMPT_DOCS = set()      # 全部 doc 納入 L3（2026-11-01 全面審計）
 L3_COVERED = {d for d in DOC_PROD if d not in EXEMPT_DOCS}
