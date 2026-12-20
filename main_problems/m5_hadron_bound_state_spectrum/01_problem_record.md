@@ -434,3 +434,8 @@ L2 exit=0 重跑 byte-identical；L3 exit=0 重跑 byte-identical
 | `62` 殘留與上游清單 | `RB1`–`RB7` 七項 ＋ 上游 12 條更新作用表 | ★ 權威清單（`final_result` 只放摘要）|
 
 **現值（2026-12-01 之二）**：`docs = 62`、`scripts = 63`（編號）＋`l2`／`l3`；殘留 🟡2／🔴2／⚫3。
+
+## 2026-12-21 — 第五輪入站（append-only 附註）
+
+- `docs/63_inbound_round5.md`（`scripts/64_inbound_round5.py`）：14 條發還／回執結清；`W1` 理由改 `dof`；`m_l` 指數三定義；`|c|` vs `k₀` 同一對象；`EX1`。
+- 現值：`docs = 63`、`scripts = 66`（前值 62／65 之快照保留不動）。

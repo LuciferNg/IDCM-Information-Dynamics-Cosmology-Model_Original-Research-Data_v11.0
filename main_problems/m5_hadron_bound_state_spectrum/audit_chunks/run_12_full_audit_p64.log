@@ -1,0 +1,25 @@
+================================================================================================
+M5 docs/11 — 全量審計（63 支腳本（不含本審計器） × 62 份推導文檔（不含 docs/11 本身））
+================================================================================================
+[harness] RANGE 64-64 ⟹ 只跑 1/65 組
+
+配對 1 組；deprecated（按設計排除，只列 INFO）=['10_v1_minE_bug.py']
+docs=63 scripts=64 logs=71 json=67
+[harness] 有效 per-pair timeout = 900s；TAG = _p64
+臨時目錄：/tmp/m5audit_agohl67a
+  [64] exit=0 重跑=True docstring=True T3 3/0/0 未解釋=0 結構=True json=[True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True]
+
+[完整性掃描]
+  I1_tmp_write: 0 
+  I2_ghost_path: 0 
+  I3_vacuous_check: 0 
+  I4_orphan_json: 1 ['12_full_audit_p64.json']
+  I5_nondocumented_script: 0 
+  I6_missing_root_files: 0 
+
+[計數] actual docs=63 scripts=64 logs=71 json=67；README 宣稱 {'docs': ['62'], 'scripts': ['65'], 'log_json': []}
+
+[違規] 1
+  - I4_orphan_json: ['12_full_audit_p64.json']
+
+→ data/12_full_audit.json
