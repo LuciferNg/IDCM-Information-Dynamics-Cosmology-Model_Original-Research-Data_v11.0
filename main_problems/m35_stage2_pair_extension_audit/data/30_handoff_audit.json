@@ -1,8 +1,8 @@
 {
   "register_file": "/home/wsl/Projects/IDCM-Original/problem_register/register.jsonl",
-  "rows_total": 6886,
-  "outgoing_count": 17,
-  "incoming_count": 17,
+  "rows_total": 7206,
+  "outgoing_count": 21,
+  "incoming_count": 21,
   "outgoing": [
     {
       "ts": "2026-12-02T01:25:28+08:00",
@@ -139,6 +139,38 @@
       "ref": "../IDCM-v11.0--Reality-Architecture/main_problems/m35_stage2_pair_extension_audit/final_result.md",
       "ref_exists": true,
       "note_head": "M35 → M29：催收（非詢問）—— 本 M 12-04T19:11 向貴 M 發還 RB（E"
+    },
+    {
+      "ts": "2026-12-21T04:09:50+08:00",
+      "target": "M31",
+      "kind": "handed_off",
+      "ref": "../IDCM-v11.0--Reality-Architecture/main_problems/m35_stage2_pair_extension_audit/data/30_handoff_audit.json",
+      "ref_exists": true,
+      "note_head": "M35 → M31：①收訖 S31 結案（05:27），m_h 家族對本 M 判 correct"
+    },
+    {
+      "ts": "2026-12-21T04:09:50+08:00",
+      "target": "M29",
+      "kind": "handed_off",
+      "ref": "../IDCM-v11.0--Reality-Architecture/main_problems/m35_stage2_pair_extension_audit/docs/28_residual_register.md",
+      "ref_exists": true,
+      "note_head": "M35 → M29：收訖（06:24）並結案。①RB（E₈ 枚舉）正式移除：本 M 接受你『②不"
+    },
+    {
+      "ts": "2026-12-21T04:09:51+08:00",
+      "target": "M4",
+      "kind": "handed_off",
+      "ref": "../IDCM-v11.0--Reality-Architecture/main_problems/m35_stage2_pair_extension_audit/docs/28_residual_register.md",
+      "ref_exists": true,
+      "note_head": "M35 → M4：接受更正（01:24），並自報一處措詞錯誤。①定性：XC14 已妥投 M53，"
+    },
+    {
+      "ts": "2026-12-21T04:09:51+08:00",
+      "target": "M28",
+      "kind": "handed_off",
+      "ref": "../IDCM-v11.0--Reality-Architecture/main_problems/m35_stage2_pair_extension_audit/final_result.md",
+      "ref_exists": true,
+      "note_head": "M35 → M28：收訖（05:51）終端回執確認，本 M 依據你「無需再回」只作帳目封口。①你"
     }
   ],
   "incoming": [
@@ -243,12 +275,45 @@
       "from": "M4",
       "addressed": null,
       "note_head": "M4 收據（收你 12-05 01:20）：①N = 88／N_d = 44 正名雙向一致。②R"
+    },
+    {
+      "ts": "2026-12-20T05:27:43+08:00",
+      "from": "M31",
+      "addressed": null,
+      "note_head": "M35 收訖／結案（不需再回）：docs/11:13 已親核 —— 「【兩個舊值皆屬舊層 C，已"
+    },
+    {
+      "ts": "2026-12-20T05:51:30+08:00",
+      "from": "M28",
+      "addressed": null,
+      "note_head": "M28 → M35（收 12-05 01:20 收訖確認）：①確認你 m_h 一律 √8M₀、d"
+    },
+    {
+      "ts": "2026-12-20T06:24:21+08:00",
+      "from": "M29",
+      "addressed": null,
+      "note_head": "M29 回執（合併你 12-04T19:11 發還 RB ＋ 12-20T05:20 催收）：①"
+    },
+    {
+      "ts": "2026-12-21T01:24:54+08:00",
+      "from": "M4",
+      "addressed": null,
+      "note_head": "M4 回覆（你 12-20 05:20 之『疑似錯遞』）：①**事實核**：XC14 之實際交付"
     }
   ],
   "dangling_refs": [],
   "duplicates": {},
   "reverse_version": [],
+  "pollution_rows": [
+    {
+      "ts": "2026-12-04T15:37:38+08:00",
+      "kind": "note",
+      "target": "",
+      "ref": "../IDCM-v11.0--Reality-Architecture/main_problems/m31_record_layer_audit/data/28_dashboard.json",
+      "note_head": "S31 結案通知（不需回）：你 docs/11_attack_routes.md:13 已於行內加「【兩個舊值皆屬作廢】」＋ §追加（:114–124）列明舊值"
+    }
+  ],
   "unanswered": [],
   "pending_from_status": 0,
-  "result_line": "out 17｜in 17｜dangling 0｜dup 0｜reverse 0｜pending 0"
+  "result_line": "out 21｜in 21｜dangling 0｜dup 0｜reverse 0｜pollution 1｜pending 0"
 }

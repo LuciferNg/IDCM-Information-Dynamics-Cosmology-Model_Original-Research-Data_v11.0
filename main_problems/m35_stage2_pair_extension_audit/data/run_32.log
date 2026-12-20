@@ -1,8 +1,7 @@
 === scripts/32 — 殘留問題權威清單 ===
 [RA 本 M 可動] 0 項
-[RB 外部移交] 1 項
-  RB4  M29 E₈ 枚舉（算力）  [open]
-[RC 已結] 17 項
+[RB 外部移交] 0 項
+[RC 已結] 18 項
   RC1  味值層不可由 𝒯 導出  [closed]
   RC2  T3 域壁通道  [closed]
   RC3  律 A 三形態（質量預言／量級律／排序律）  [closed]
@@ -20,5 +19,6 @@
   RC15  176 環（分形雙覆蓋）之殼層地位  [closed]
   RC16  兩套指派不相容（fermion→mode vs mode→fermion）  [closed]
   RC17  |dm| 構造之產權與可移植性  [closed]
-counts = {'RA': 0, 'RB': 1, 'RC': 17, 'RD': 0, 'total': 18}｜本 M 可動 open = 0
+  RC18  M29 E₈ 枚舉發還（RB4）  [closed]
+counts = {'RA': 0, 'RB': 0, 'RC': 18, 'RD': 0, 'total': 18}｜本 M 可動 open = 0
 data -> /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m35_stage2_pair_extension_audit/data/32_residual_register.json

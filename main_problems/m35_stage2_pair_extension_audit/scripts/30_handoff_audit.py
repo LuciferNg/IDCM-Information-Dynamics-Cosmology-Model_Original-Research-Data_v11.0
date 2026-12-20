@@ -11,6 +11,7 @@ M35 scripts/30 — Handoff 賬目審計（read-only 掃 register.jsonl）
   H4 版本方向：v11 → v10 是否出現（逆向，政策禁）
   H5 重複：同一 (target, ref, note 前 40 字) 出現 >1 次
   H6 入向未回應（待承接）
+  H7 register 污染（pid=M35 但 ref 指向他 M 目錄）
 """
 import json
 import os
@@ -68,6 +69,13 @@ for r in in_rows:
                     "note_head": (r.get("note", "") or "")[:48]})
 
 reverse = [r for r in out_rows if "v10" in str(r.get("version", "")) or "v10" in str(r.get("target_version", ""))]
+
+# H7：pid=M35 但 ref 不指向本目錄 ⟹ 他人以錯誤 --pid 落庫（register 污染）
+SELF_TAG = "m35_stage2_pair_extension_audit"
+pollution = [{"ts": r.get("ts"), "kind": r.get("kind"), "target": tgt_of(r),
+              "ref": r.get("ref"), "note_head": (r.get("note", "") or "")[:80]}
+             for r in rows if pid_of(r) == "M35"
+             and r.get("ref") and SELF_TAG not in r["ref"]]
 dups = {f"{k[0]}|{k[1]}|{k[2]}": v for k, v in dup.items() if v > 1}
 unanswered = []
 try:
@@ -94,10 +102,11 @@ rep = {
     "dangling_refs": dangling,
     "duplicates": dups,
     "reverse_version": reverse,
+    "pollution_rows": pollution,
     "unanswered": unanswered,
     "pending_from_status": pending,
     "result_line": (f"out {len(out_list)}｜in {len(in_list)}｜dangling {len(dangling)}｜"
-                    f"dup {len(dups)}｜reverse {len(reverse)}｜pending {pending}"),
+                    f"dup {len(dups)}｜reverse {len(reverse)}｜pollution {len(pollution)}｜pending {pending}"),
 }
 with open(os.path.join(ROOT, "data", "30_handoff_audit.json"), "w", encoding="utf-8") as f:
     json.dump(rep, f, ensure_ascii=False, indent=2)

@@ -1,16 +1,6 @@
 {
   "RA_local": [],
-  "RB_external": [
-    {
-      "id": "RB4",
-      "item": "M29 E₈ 枚舉（算力）",
-      "state": "open",
-      "detail": "3,679,075,400 態，屬 M29 域",
-      "next_cut": "M29 自行排程",
-      "kill": "與本 M 無交叉",
-      "owner": "M29"
-    }
-  ],
+  "RB_external": [],
   "RC_closed": [
     {
       "id": "RC1",
@@ -130,13 +120,20 @@
       "state": "closed",
       "detail": "本 M 已獨立重建（std_A5 = 1.536211 命中，ddof=1）；律 A 全埋葬但構造可移植，惟不得附任何質量對應陳述；方法層改為先驗指派族枚舉（M4 建議，本 M 已採用）",
       "verdict": "結案（構造可移植、無質量語義）"
+    },
+    {
+      "id": "RC18",
+      "item": "M29 E₈ 枚舉發還（RB4）",
+      "state": "closed",
+      "detail": "M29 2026-12-20T06:24 回執：E₈ 分塊全枚舉係其 12-03 交付本身，已 closed —— runA 220/220（56.8 h）、runA2 220/220（58.5 h）、未剪枝 3,679,075,400 態、雙跑 digest 逐字節相同、Q3 尾鏈相對差 1.456e−16；對本 M『② 不需』",
+      "verdict": "結案（發還撤回；RB 清零）"
     }
   ],
   "RD_new_open": [],
   "counts": {
     "RA": 0,
-    "RB": 1,
-    "RC": 17,
+    "RB": 0,
+    "RC": 18,
     "RD": 0,
     "total": 18
   },
