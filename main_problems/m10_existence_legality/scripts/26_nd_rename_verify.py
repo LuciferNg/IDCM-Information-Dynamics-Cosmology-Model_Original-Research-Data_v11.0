@@ -5,7 +5,7 @@ M10 scripts/26 — R30：`N_d` 正名（M31 三封入向，S21／S38 記錄層�
 
 問題（M31 `b3eceef3`／`1349a003`／`2b24edbe`，三封同項）
   `docs/04_topology_gate.md` §四 T2b 首行原寫：
-      `N_d = 88 = 8 × 11，N_gen = 3，88 mod 3 = 1 ≠ 0`
+      `N_d = 88 = 8 × 11，N_gen = 3，88 mod 3 = 1 ≠ 0`　【正名：N = 88（鏈長）；N_d = 44】
   算術全對（8×11 = 88、88 mod 3 = 1），但**符號錯**：正典 `N_d = 44`（半維度），
   鏈長應寫 `N = 88 = 2N_d`。
 
@@ -69,24 +69,28 @@ ck("C4.1 88 mod 3 = 1 ≠ 0 且 44 mod 3 = 2 ≠ 0 ⟹ 結論不依 token", 88 %
    "3 ∤ 88 亦 3 ∤ 44")
 
 # ------------------------------------------------------------------ C5
-print("\n[C5] corpus 掃描：M10 內不得再有 `N_d = 88` 式誤用")
-SKIP_SELF = {"26_nd_rename_verify.py", "30_r30_m31_nd_rename.md"}
+print("\n[C5] corpus 掃描（★R31 判據升級：由「殘留 = 0」改為「**未覆蓋 = 0**」）")
+# 判據（M31 `dddef3f8` 之建議 A 形態）
+#   任何 `N_d = 88` 字串若屬**引述原文**（diff 之 − 行、引用塊、反證演示）皆可保留，
+#   但該行必須帶覆蓋標記；未帶者 = 未覆蓋 ⟹ 違規。
+COVER = ("正名", "反證", "178", "不可用", "原始錯誤")   # 覆蓋詞
 pat = re.compile(r"N_d\s*[=＝]\s*88")
-hits = []
-for sub in ("docs", "scripts"):
-    d = os.path.join(ROOT, sub)
-    for fn in os.listdir(d):
-        if not fn.endswith((".md", ".py")):
-            continue
-        # 引述錯誤字串者排除（本腳本 ＋ 修正記錄本身）；其餘一律掃
-        if fn in SKIP_SELF:
-            continue
-        p = os.path.join(d, fn)
-        for i, ln in enumerate(open(p, encoding="utf-8").read().splitlines(), 1):
-            if pat.search(ln):
-                hits.append(f"{sub}/{fn}:{i}")
-print(f"     命中 = {len(hits)}  {hits}")
-ck("C5.1 `N_d = 88` 殘留 = 0", len(hits) == 0, str(hits))
+scan = [("docs", fn) for fn in os.listdir(os.path.join(ROOT, "docs")) if fn.endswith(".md")]
+scan += [("scripts", fn) for fn in os.listdir(os.path.join(ROOT, "scripts")) if fn.endswith(".py")]
+scan += [("", fn) for fn in ("SESSION_START.md", "01_problem_record.md", "README.md", "final_result.md")]
+total, covered, uncovered = 0, [], []
+for sub, fn in scan:
+    p = os.path.join(ROOT, sub, fn) if sub else os.path.join(ROOT, fn)
+    for i, ln in enumerate(open(p, encoding="utf-8").read().splitlines(), 1):
+        if pat.search(ln):
+            total += 1
+            tag = f"{sub}/{fn}:{i}" if sub else f"{fn}:{i}"
+            (covered if any(c in ln for c in COVER) else uncovered).append(tag)
+print(f"     出現總數 = {total}｜已覆蓋 = {len(covered)}｜**未覆蓋 = {len(uncovered)}**")
+if uncovered:
+    print("     未覆蓋清單:", uncovered)
+ck("C5.1 「未覆蓋」= 0（引述者可留，但須帶正名／反證標記）", len(uncovered) == 0, str(uncovered))
+ck("C5.2 出現總數 ≥ 5（證明掃描確有對象，非空掃）", total >= 5, f"total={total}")
 
 # ------------------------------------------------------------------ C6
 print("\n[C6] 修正行內容確認（`docs/04` §四 T2b）")
@@ -110,7 +114,8 @@ out = {"script": "26_nd_rename_verify.py", "role": "R30 N_d 正名（M31 三封�
        "sum_gamma_check": {"sum_1_43": mp.nstr(s43, 20), "sum_1_44": mp.nstr(s44, 20)},
        "locked": {"B": 4, "Sigma_gamma_44": 90, "Sigma_gamma_88_wrong": 178},
        "C_Nd_2": c44, "mod3": {"N": 88 % 3, "N_d": 44 % 3},
-       "residual_Nd_88_hits": hits, "scan_scope": "docs/*.md + scripts/*.py，排除引述者（26 腳本、docs/30）", "skipped": sorted(SKIP_SELF),
+       "occurrences_total": total, "occurrences_covered": len(covered), "uncovered": uncovered,
+       "scan_scope": "docs/*.md + scripts/*.py + 四件套；判據 = 未覆蓋計數（引述者須帶正名／反證標記）",
        "fixed_line": line[0].strip() if line else None,
        "checks_passed": len(PASS), "checks_total": len(PASS) + len(FAIL), "failures": FAIL}
 with open(os.path.join(DATA, "26_nd_rename.json"), "w", encoding="utf-8") as fh:

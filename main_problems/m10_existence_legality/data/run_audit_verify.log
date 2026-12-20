@@ -8,7 +8,7 @@ M10 audit_verify — 全鏈審計
   [PASS] A1.3 外部數據 2 份  ['mass.mas20.txt', 'nubase2020.txt']
 
 [A2] 引用路徑斷鏈掃描
-     引用總數：docs 63／scripts 76／data 42
+     引用總數：docs 66／scripts 77／data 42
   [PASS] A2.1 零斷鏈  斷鏈 0：[]
 
 [A3] 四件套與水位
@@ -26,7 +26,7 @@ M10 audit_verify — 全鏈審計
 ===================================
 
 [A6] register（M10）
-  [PASS] A6.1 M10 事件 ref 全部可解析  87 事件，缺 0
+  [PASS] A6.1 M10 事件 ref 全部可解析  93 事件，缺 0
   [PASS] A6.2 反向推送（v11→v10）已全撤回  5 條，已撤回目標 ['O120', 'O124', 'O168', 'O85']
 
 [A7] README 檔案表覆蓋
