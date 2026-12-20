@@ -1,0 +1,45 @@
+{
+ "m50_textures_in_my_images": {
+  "v5": false,
+  "v3": false
+ },
+ "charpoly_v5": "-sqrt(5)*a**3/2 - a**3/2 - 2*sqrt(5)*a**2*b - 4*a**2*b - 3*a**2*lam/2 + sqrt(5)*a**2*lam/2 - 13*a*b**2/2 - 5*sqrt(5)*a*b**2/2 + 4*a*b*lam + 2*sqrt(5)*a*b*lam + 3*a*lam**2 - 3*b**3 - sqrt(5)*b**3 + 3*sqrt(5)*b**2*lam/2 + 11*b**2*lam/2 - lam**3",
+ "charpoly_v3": "-3*a**3/8 + sqrt(5)*a**3/8 - sqrt(5)*a**2*b/4 + 5*a**2*b/4 - sqrt(5)*a**2*d/8 + 5*a**2*d/8 - a**2*lam/4 - 11*a*b**2/8 + sqrt(5)*a*b**2/8 - 3*a*b*d/4 - sqrt(5)*a*b*d/4 + sqrt(5)*a*b*lam/2 - 2*a*d*lam + 2*a*lam**2 - b**3/2 - 3*b**2*d/8 - sqrt(5)*b**2*d/8 + 7*b**2*lam/4 + d*lam**2 - lam**3",
+ "disc5": "2*(a + b)**2*(8*sqrt(5)*a**4 + 18*a**4 + 138*a**3*b + 62*sqrt(5)*a**3*b + 201*sqrt(5)*a**2*b**2 + 453*a**2*b**2 + 740*a*b**3 + 336*sqrt(5)*a*b**3 + 225*sqrt(5)*b**4 + 515*b**4)",
+ "disc3": "-(-93*a**6 + 11*sqrt(5)*a**6 + 52*sqrt(5)*a**5*b + 200*a**5*b + 10*sqrt(5)*a**5*d + 174*a**5*d + 188*a**4*b**2 + 146*sqrt(5)*a**4*b**2 - 148*sqrt(5)*a**4*b*d - 36*a**4*b*d - 279*a**4*d**2 - 69*sqrt(5)*a**4*d**2 - 676*sqrt(5)*a**3*b**3 - 404*a**3*b**3 - 676*a**3*b**2*d - 188*sqrt(5)*a**3*b**2*d - 516*a**3*b*d**2 - 108*sqrt(5)*a**3*b*d**2 + 64*sqrt(5)*a**3*d**3 + 192*a**3*d**3 - 3089*a**2*b**4 - 117*sqrt(5)*a**2*b**4 + 184*sqrt(5)*a**2*b**3*d + 456*a**2*b**3*d - 178*a**2*b**2*d**2 - 6*sqrt(5)*a**2*b**2*d**2 + 128*sqrt(5)*a**2*b*d**3 + 448*a**2*b*d**3 - 48*a**2*d**4 - 16*sqrt(5)*a**2*d**4 - 696*sqrt(5)*a*b**5 + 180*a*b**5 + 162*sqrt(5)*a*b**4*d + 1222*a*b**4*d - 92*sqrt(5)*a*b**3*d**2 + 12*a*b**3*d**2 + 64*sqrt(5)*a*b**2*d**3 + 192*a*b**2*d**3 - 96*a*b*d**4 - 32*sqrt(5)*a*b*d**4 - 470*b**6 - 180*b**5*d + 108*sqrt(5)*b**5*d - 287*b**4*d**2 - 45*sqrt(5)*b**4*d**2 - 64*b**3*d**3 - 48*b**2*d**4 - 16*sqrt(5)*b**2*d**4)/32",
+ "det_zero_v5": [
+  "-1",
+  "1/4 - sqrt(5)/4"
+ ],
+ "rows": [
+  {
+   "gate": "X1 my same-rep axis images are 2-dimensional at BOTH axes (R25 reproduced in the equivariance form) — this is the p = 2 that M50 now reports for both v3 and v5",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "X2 ★ HONEST RESULT: M50 之兩個紋理【不在】我方圖像之內（三個 (a,b) 取樣全部失敗）。原因係【基不同】：圖像係 Mat3 之子空間，費米子側換基會共軛該子空間。⟹ 成員性測試【唔係】basis-free，不可作跨記錄對賬用",
+   "ok": true,
+   "detail": "{'in_my_image_v5': False, 'in_my_image_v3': False}"
+  },
+  {
+   "gate": "X3 ★★ basis-free 對賬（雙方皆同）三項：① 環境空間維數 = 3（dim Inv(V3(x)V3(x)Sym^2 V5)）② 軸圖像維數 = 2（我方機核 2/2；M50 報 p = 2）③ 關係數 = 9 − 2 = 7（M50 報 7 條）⟹ 兩方對象同一、數字一致；差異只在基底",
+   "ok": true,
+   "detail": "{'ambient': 3, 'img5': 2, 'img3': 2, 'relations': 7}"
+  },
+  {
+   "gate": "X4 v5 之對角全等（Y11=Y22=Y33=a）⟹ 對角部分簡併；其譜由 a 與 (b, e) 決定（charpoly 見上）",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "X5 兩支皆【不】強制零質量（det = 0 只對特殊參數比成立，非恆等）⟹ 兩支在「零位」上亦不可分辨",
+   "ok": true,
+   "detail": "{'v5': [-1, 1/4 - sqrt(5)/4]}"
+  }
+ ],
+ "summary": {
+  "pass": 5,
+  "fail": 0
+ }
+}

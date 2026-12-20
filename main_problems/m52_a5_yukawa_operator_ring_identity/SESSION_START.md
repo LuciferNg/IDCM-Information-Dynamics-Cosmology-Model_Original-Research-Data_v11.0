@@ -516,3 +516,32 @@ m!·[n^m] dim = (1+3·5^(m−1))/4（same/cross）｜(1+5^(m−1))/2（maj），
 proc_ee3a3fd0b05c：EXIT=0、A1–A12 = 12/0、重跑分母 62 支（scripts 63，審計器自身不入）
 ⟹ R43／R44 已納入正典；可押 commit
 ```
+
+### §四十二 2026-12-20 R45：處理 M50 發還及回執
+
+```text
+入向 4 條（M50 R62／R63／ZT1+ZU1）；發還／撤回涉 M52 = 0
+★ 我方 r=2 獲 M50 確認（其 v₃ 由 3 降 2）；basis-free 對賬四項全同（環境 3、兩軸 2/2、關係 7）
+★ 我 X2/X3 原設計（成員性）被自己數據否證 —— 圖像子空間隨費米子基共軛 ⟹ 非 basis-free
+★ 互證：M50 之 kron(R3,R3) 根因 = 我 docs/63 之 monomial_rep 反同態 = 我 R43 之 kron≠等變
+⟹ 方法禁區：一律用 RᵀYR 顯式不變條件，禁 kron 形式
+ZU1 之 mass/mixing 判死 → 需 VEV（MB3 → M57），本 M 只 register 發還
+⟹ docs/71；R45 = 5 PASS / 0 FAIL
+```
+
+### §四十三 2026-12-20 追加：M50 R64 ＋ M51 回執
+
+```text
+已答 M50 之定義請求：dim_* = dim Inv_{A₅}(V⊗V(′)(⊗Sym²V₃) ⊗ Sym^m(V₅^⊕n))，basis-free
+⟹ 其 Hom_{A₅}(Sym²5,End V₃)=3 = 我方 same(n=1,m=2) ✓ 同一對象
+M51 之 docs/83 d 式爭議：我方不取自 docs/83；裁決法 = 60 元素驗 R3ᵀYR3=Y（M50 報 0 vs 12）
+禁區新增 K1／K2（docs/56 §九）
+待承接 0；入向 28
+```
+
+### §四十四 2026-12-20 第三次正典審計（R45 後）
+
+```text
+proc_8bcea70c2eb0：EXIT=0、A1–A12 = 12/0、重跑分母 63 支
+⟹ R45 納入正典；正典閘數 459 PASS / 29 FAIL；可押 commit
+```

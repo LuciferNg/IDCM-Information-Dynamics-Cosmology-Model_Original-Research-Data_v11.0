@@ -325,3 +325,16 @@ proc_ee3a3fd0b05c｜EXIT=0｜A1–A12 = 12 PASS / 0 FAIL｜重跑分母 = 62 支
 ```text
 ⟹ 正典成立（獨佔 ＋ EXIT=0 ＋ 分母 = 62）；全鏈一致、零漂移
 ```
+
+---
+
+## §十八 正典審計（2026-12-20，R45 後）
+
+```text
+proc_8bcea70c2eb0｜EXIT=0｜A1–A12 = 12 PASS / 0 FAIL｜重跑分母 = 63 支
+（新增 scripts/50_r45_m50_textures 及 R45 之 run1_FROZEN）
+```
+
+```text
+⟹ 正典成立（獨佔 ＋ EXIT=0 ＋ 分母 63）；R45 已納入，可押 commit
+```
