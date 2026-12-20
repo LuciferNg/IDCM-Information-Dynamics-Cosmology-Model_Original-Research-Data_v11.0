@@ -1,0 +1,16 @@
+{
+ "script": "17_precision_attribution.py",
+ "sha256": "ce94f5914cdaa116e5ebb8bcc1668b89eb3d019b73f51fdac7e16ae9e685f899",
+ "dps": 50,
+ "gamma1": "0.005095770779492917275388486",
+ "gamma44": "4.0",
+ "span_chain": "784.964664442391190282152",
+ "span_tree": "7881196.000000126884295226",
+ "span_prod": "6186460373.544815278975161",
+ "T": "437580677268111099582.218",
+ "shortfall_exact": "10.8496159006670847",
+ "shortfall_from_4dp": "10.8496482204618844",
+ "shortfall_from_10dp": "10.8496159006702308",
+ "delta_dex": "3.23197948e-5",
+ "verdict": "10.849648 = artifact of quoting 6.186e9 (4 s.f.); M26 value 10.849616 correct to 9.9e-8"
+}

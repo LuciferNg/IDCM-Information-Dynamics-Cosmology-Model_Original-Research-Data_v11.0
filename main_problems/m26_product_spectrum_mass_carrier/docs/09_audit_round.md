@@ -187,3 +187,11 @@ scripts/16 新增（三項自我更正機核）；scripts/14 修正 K 標籤後�
 全鏈重跑 17 支：EXIT 0 ×17｜stdout 17/17 逐行 identical｜JSON 17/17 sha256 identical
 權威 log：data/audit_rerun_v3.log｜更正內容見 docs/13
 ```
+
+### §十.4 第四輪（v4；2026-12-21，回執 12-21 ＋ scripts/17）
+
+```
+新增 scripts/17（精度歸因 dps50：10.849616 vs 10.849648；取位在引用方）
+全鏈重跑 18 支：EXIT 0 ×18｜stdout 18/18 逐行 identical｜JSON 18/18 sha256 identical
+權威 log：data/audit_rerun_v4.log｜事由見 01 §二十二
+```
