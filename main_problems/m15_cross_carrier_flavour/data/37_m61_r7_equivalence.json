@@ -1,0 +1,29 @@
+{
+ "Sigma_gamma": 90,
+ "K_tree": 33,
+ "W2": "123/2",
+ "Omega_Lambda": "41/60",
+ "Lambda": "41",
+ "identity": "Lambda = (SumGamma+K_tree)/3 == (SumGamma+K_tree)*60/(2*SumGamma)/60",
+ "divisor_origin": "3 = 2*SumGamma/60 (accounting ratio), not N_gen",
+ "candidates": [
+  {
+   "Lambda": 16,
+   "rest": 44,
+   "K_tree_implied": -42
+  },
+  {
+   "Lambda": 25,
+   "rest": 35,
+   "K_tree_implied": -15
+  },
+  {
+   "Lambda": 41,
+   "rest": 19,
+   "K_tree_implied": 33
+  }
+ ],
+ "verdict": "equivalence (⟺), NOT derivation (⟸); circular if K_tree back-solved from Lambda",
+ "pass": 16,
+ "fail": 0
+}

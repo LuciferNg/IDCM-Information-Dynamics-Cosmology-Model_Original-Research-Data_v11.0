@@ -645,6 +645,11 @@ put("r4_L5", _luc(5))
 put("r4_M_route1", 3 * _luc(5))
 put("r4_chi", 3 * 44 + 2)
 put("r4_span", 291 - 258)
+# ── 8ah. M61 R7（docs/37）：Σγ＋K_tree 與預算恆等
+put("m61_w2", (90 + 33) / 2)
+put("m61_lambda_third", (90 + 33) / 3)
+put("m61_divisor_origin", 2 * 90 / 60)
+put("m61_ktree_from_40", 3 * 40 - 90)
 
 put("gate_inter_gen", 1)
 put("rank_complement", 44 - sum(1 for n in range(1, 45) if mp.e ** (-n) > mp.mpf("0.0625")))

@@ -428,6 +428,14 @@ check_ctx("36_r4_alias_closure.md", "291.5 \u2212 258.5 = 33", "span = 33", 33, 
 say("§14  豁免：無（全部 12 份 doc 均納入 L3；判準凍結文件 01／判詞文件 07 以錨點上下文核）")
 
 say("")
+say("")
+say("§13x  docs/37 — M61 R7 等價判（含 /3 來源）")
+check_ctx("37_m61_r7_equivalence.md", "= 61.5 = 123/2", "W2 = 61.5", l2["m61_w2"], 2e-3, 8)
+check_ctx("37_m61_r7_equivalence.md", "= 41/60 EXACT", "Lambda = 41", 41, 2e-3, 8)
+check_ctx("37_m61_r7_equivalence.md", "180/60 = 3", "divisor origin", l2["m61_divisor_origin"], 2e-3, 8)
+check_ctx("37_m61_r7_equivalence.md", "= −42, −15, +33", "candidate K_tree", 33, 2e-3, 8)
+check_ctx("37_m61_r7_equivalence.md", "K_tree = 30 ≠ 33", "counterexample", l2["m61_ktree_from_40"], 2e-3, 8)
+
 say("=" * 78)
 say(f"L3 總結：PASS {NPASS}、FAIL {NFAIL}")
 say("=" * 78)

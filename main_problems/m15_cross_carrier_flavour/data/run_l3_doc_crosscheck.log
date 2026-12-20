@@ -265,6 +265,13 @@ M15 L3 文檔交叉核（期望值全部來自 L2 獨立重算）
 [PASS] 36_r4_alias_closure.md :: span = 33 ≈ 33（錨點窗口）
 §14  豁免：無（全部 12 份 doc 均納入 L3；判準凍結文件 01／判詞文件 07 以錨點上下文核）
 
+
+§13x  docs/37 — M61 R7 等價判（含 /3 來源）
+[PASS] 37_m61_r7_equivalence.md :: W2 = 61.5 ≈ 61.5（錨點窗口）
+[PASS] 37_m61_r7_equivalence.md :: Lambda = 41 ≈ 41（錨點窗口）
+[PASS] 37_m61_r7_equivalence.md :: divisor origin ≈ 3.0（錨點窗口）
+[PASS] 37_m61_r7_equivalence.md :: candidate K_tree ≈ 33（錨點窗口）
+[PASS] 37_m61_r7_equivalence.md :: counterexample ≈ 30（錨點窗口）
 ==============================================================================
-L3 總結：PASS 185、FAIL 0
+L3 總結：PASS 190、FAIL 0
 ==============================================================================

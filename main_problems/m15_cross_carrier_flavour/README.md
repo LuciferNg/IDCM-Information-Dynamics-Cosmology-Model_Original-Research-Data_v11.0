@@ -257,7 +257,7 @@ L2 78 keys｜L3 90/90（13/13 doc、零豁免）｜audit 13/13 PASS（FAIL 0、W
 
 ## 目錄
 
-檔案數：docs/（34 份）｜scripts/（38 支）｜data/（run logs ＋ JSON）
+檔案數：docs/（35 份）｜scripts/（39 支）｜data/（run logs ＋ JSON）
 
 ```
 m15_cross_carrier_flavour/
@@ -492,7 +492,7 @@ Q4 `m_ρ(n)` 表之其他用途
 > ## 🟢 收束水位（2026-12-17 第三輪）
 >
 > ```
-> L1 35/35｜L2 226 keys｜L3 185/185｜audit 18/18（FAIL 0、WARN 0）
+> L1 36/36｜L2 230 keys｜L3 190/190｜audit 18/18（FAIL 0、WARN 0）
 > ```
 >
 > `docs/36`：R4 partial-close（別名）＋ N4／R7 closed-record ⟹ 本 O 內未決殘留 0。
@@ -500,8 +500,9 @@ Q4 `m_ρ(n)` 表之其他用途
 >
 > ```
 > state = closed｜verdict = partial
-> L1 35/35｜L2 226 keys｜L3 185/185｜audit 18/18（FAIL 0、WARN 0）
+> L1 36/36｜L2 230 keys｜L3 190/190｜audit 18/18（FAIL 0、WARN 0）
 > ```
 >
 > 八步全過；唯一未過項 = 溯源缺口 2 個（MC null p 值無產者，已降級不可引用）。殘留本 O 內 0。
+> **入向清帳（12-20）**：實質 4 條已判（`減一 ⟺ K_tree = 33` 等價、非推論）；純收據 8 條依例不回。見 `docs/37`、01 §四十九。
 
