@@ -23,6 +23,9 @@ X  已死      命題已被否證／永久不可判／結構 no-go／屬禁區�
 A   帳務·state 滯後   verdict=closed 而 state≠closed（機械可判，17 項）
 A2  帳務·閉合未登記   結論自述閉合／完成，但 state 仍 open/partial 且 verdict 空
                      （判據＝該項 title 或 conclusion 之結論語句）
+I   非缺口·恆等式型   該等式在自洽常數下恆成立、無自由參數、不可導出新數
+                     ⟹ 無獨立內容、無 dof ⟹ 既不可當缺口、亦不可當閉環證據
+                     （準入三條全中；實例：真空扇區 V_Λ ≡ 2lnN + 2ln(8π/√base)，M55 ZZ11）
 ```
 
 ★ A2 係本帳最大宗誤導源：v10 之「open 87」內含大量結論已閉但從未 close 者。

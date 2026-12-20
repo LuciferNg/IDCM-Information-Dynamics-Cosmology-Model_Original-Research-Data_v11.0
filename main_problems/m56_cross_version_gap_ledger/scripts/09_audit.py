@@ -62,7 +62,7 @@ def main():
                                   and evid["main_count"] + evid["sub_count"] == 226))
     rows = st["mains"] + st["subs"]
     ck("B2 分類帳行數 = 226", len(rows) == 226, "%d" % len(rows))
-    ck("B3 態取值合法", all(r["態"] in ("S", "D", "B", "X", "A", "A2", "U") for r in rows))
+    ck("B3 態取值合法", all(r["態"] in ("S", "D", "B", "X", "A", "A2", "I", "U") for r in rows))
     tot = {}
     for r in rows:
         tot[r["態"]] = tot.get(r["態"], 0) + 1
@@ -88,6 +88,8 @@ def main():
     ck("C4b 原文覆核 52 項／變更 50", st["verified"] == 52 and len(st["changes"]) == 50,
        "verified=%d changes=%d" % (st["verified"], len(st["changes"])))
     ck("C4c 仍待核 = 5", len(st["lowconf"]) == 5, " ".join(st["lowconf"]))
+    ck("C4d 非缺口類 I = 1（恆等式型）",
+       sum(1 for r in st["subs"] + st["mains"] if r["態"] == "I") == 1)
     ck("C5 GL3 等數據 11（含子項）", len(res["v10"]["D"]) == 11, str(res["v10"]["D"]))
     ck("C6 GL4 陳舊表 10 條", len(stale["table"]) == 10)
     ck("C7 GL4 受影響檔 716", stale["affected_files"] == 716,
@@ -108,13 +110,15 @@ def main():
                    ("08_dag.md", "GL5"), ("09_resistance.md", "GL6"),
                    ("10_verify.md", "GN1+GN2 覆核"),
                    ("11_accounting_worklist.md", "三件優先① 交付"),
-                   ("12_sector_map.md", "第三輪 扇區對賬")):
+                   ("12_sector_map.md", "第三輪 扇區對賬"),
+                   ("13_return_handling.md", "第四輪 發還／回執")):
         ck("D:%s" % f, os.path.exists(DOC(f)), tag)
 
     print("§E 版本方向與檔案紀律")
-    # v10 零寫入：v10 樹內不得有 mtime 晚於本次 session 起點（2026-12-15 21:10 本地）
+    # v10 零寫入：本輪起點（2026-12-21 02:30 HKT，date -d 實算）之後不得有 v10 檔變動。
+    # 註：12-15 之後其他 session 有 v10 活動（紀錄本身要求），非本 M 可判，故只核本輪。
     v10 = "/home/wsl/Projects/IDCM-Original/IDCM-v10.0--It-From-Beat"
-    cutoff = 1797340200.0  # 2026-12-15 21:10 HKT（本 session 起點；date -d 實算）
+    cutoff = 1797791400.0
     newer = []
     for dp, dns, fns in os.walk(v10):
         dns[:] = [d for d in dns if d not in (".git", "__pycache__")]
