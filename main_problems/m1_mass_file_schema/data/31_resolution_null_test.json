@@ -1,0 +1,331 @@
+{
+ "kind": "resolution_null_test",
+ "question": "s 之 6.42e−07 分辨極限係結構抑或巧合",
+ "null": "子集和無結構 ⟹ 最近距離期望 ≈ 1/(2·N_k·f_k(t))",
+ "method": "obs(k) 由分組 MITM 精確求；f_k(t) 由 40 萬次隨機 k 子集在窗 1% t 內估密度",
+ "rows": [
+  {
+   "particle": "s",
+   "k": 2,
+   "N_k": 946,
+   "observed_rel": "1.109e-03",
+   "density_at_t": "0.1749",
+   "mc_hits_in_window": 17565,
+   "expected_min_rel": "9.027e-04",
+   "ratio_obs_over_exp": "1.228",
+   "p_value_under_null": "0.7072"
+  },
+  {
+   "particle": "s",
+   "k": 3,
+   "N_k": 13244,
+   "observed_rel": "2.338e-04",
+   "density_at_t": "0.0819",
+   "mc_hits_in_window": 8220,
+   "expected_min_rel": "1.378e-04",
+   "ratio_obs_over_exp": "1.697",
+   "p_value_under_null": "0.8167"
+  },
+  {
+   "particle": "s",
+   "k": 4,
+   "N_k": 135751,
+   "observed_rel": "6.914e-06",
+   "density_at_t": "0.0306",
+   "mc_hits_in_window": 3074,
+   "expected_min_rel": "3.595e-05",
+   "ratio_obs_over_exp": "0.192",
+   "p_value_under_null": "0.1750"
+  },
+  {
+   "particle": "s",
+   "k": 5,
+   "N_k": 1086008,
+   "observed_rel": "8.306e-06",
+   "density_at_t": "0.0096",
+   "mc_hits_in_window": 960,
+   "expected_min_rel": "1.439e-05",
+   "ratio_obs_over_exp": "0.577",
+   "p_value_under_null": "0.4386"
+  },
+  {
+   "particle": "s",
+   "k": 6,
+   "N_k": 7059052,
+   "observed_rel": "6.424e-07",
+   "density_at_t": "0.0027",
+   "mc_hits_in_window": 270,
+   "expected_min_rel": "7.870e-06",
+   "ratio_obs_over_exp": "0.082",
+   "p_value_under_null": "0.0784"
+  },
+  {
+   "particle": "s",
+   "k": 7,
+   "N_k": 38320568,
+   "observed_rel": "5.154e-06",
+   "density_at_t": "0.0005",
+   "mc_hits_in_window": 52,
+   "expected_min_rel": "7.528e-06",
+   "ratio_obs_over_exp": "0.685",
+   "p_value_under_null": "0.4957"
+  },
+  {
+   "particle": "s",
+   "k": 8,
+   "N_k": 177232627,
+   "observed_rel": "1.659e-06",
+   "density_at_t": "0.0001",
+   "mc_hits_in_window": 10,
+   "expected_min_rel": "8.463e-06",
+   "ratio_obs_over_exp": "0.196",
+   "p_value_under_null": "0.1780"
+  },
+  {
+   "particle": "s",
+   "k": 9,
+   "N_k": 708930508,
+   "observed_rel": "4.547e-05",
+   "density_at_t": "0.0000",
+   "mc_hits_in_window": 1,
+   "expected_min_rel": "2.116e-05",
+   "ratio_obs_over_exp": "2.149",
+   "p_value_under_null": "0.8834"
+  },
+  {
+   "particle": "s",
+   "k": 10,
+   "N_k": 2481256778,
+   "observed_rel": "1.913e-05",
+   "density_at_t": "0",
+   "mc_hits_in_window": 0,
+   "expected_min_rel": "n/a",
+   "ratio_obs_over_exp": "n/a",
+   "note": "該 k 之子集和到不了 t（密度 0）⟹ 不參與比對"
+  },
+  {
+   "particle": "c",
+   "k": 2,
+   "N_k": 946,
+   "observed_rel": "8.248e-01",
+   "density_at_t": "0",
+   "mc_hits_in_window": 0,
+   "expected_min_rel": "n/a",
+   "ratio_obs_over_exp": "n/a",
+   "note": "該 k 之子集和到不了 t（密度 0）⟹ 不參與比對"
+  },
+  {
+   "particle": "c",
+   "k": 3,
+   "N_k": 13244,
+   "observed_rel": "7.375e-01",
+   "density_at_t": "0",
+   "mc_hits_in_window": 0,
+   "expected_min_rel": "n/a",
+   "ratio_obs_over_exp": "n/a",
+   "note": "該 k 之子集和到不了 t（密度 0）⟹ 不參與比對"
+  },
+  {
+   "particle": "c",
+   "k": 4,
+   "N_k": 135751,
+   "observed_rel": "6.509e-01",
+   "density_at_t": "0",
+   "mc_hits_in_window": 0,
+   "expected_min_rel": "n/a",
+   "ratio_obs_over_exp": "n/a",
+   "note": "該 k 之子集和到不了 t（密度 0）⟹ 不參與比對"
+  },
+  {
+   "particle": "c",
+   "k": 5,
+   "N_k": 1086008,
+   "observed_rel": "5.650e-01",
+   "density_at_t": "0",
+   "mc_hits_in_window": 0,
+   "expected_min_rel": "n/a",
+   "ratio_obs_over_exp": "n/a",
+   "note": "該 k 之子集和到不了 t（密度 0）⟹ 不參與比對"
+  },
+  {
+   "particle": "c",
+   "k": 6,
+   "N_k": 7059052,
+   "observed_rel": "4.801e-01",
+   "density_at_t": "0",
+   "mc_hits_in_window": 0,
+   "expected_min_rel": "n/a",
+   "ratio_obs_over_exp": "n/a",
+   "note": "該 k 之子集和到不了 t（密度 0）⟹ 不參與比對"
+  },
+  {
+   "particle": "c",
+   "k": 7,
+   "N_k": 38320568,
+   "observed_rel": "3.964e-01",
+   "density_at_t": "0",
+   "mc_hits_in_window": 0,
+   "expected_min_rel": "n/a",
+   "ratio_obs_over_exp": "n/a",
+   "note": "該 k 之子集和到不了 t（密度 0）⟹ 不參與比對"
+  },
+  {
+   "particle": "c",
+   "k": 8,
+   "N_k": 177232627,
+   "observed_rel": "3.141e-01",
+   "density_at_t": "0",
+   "mc_hits_in_window": 0,
+   "expected_min_rel": "n/a",
+   "ratio_obs_over_exp": "n/a",
+   "note": "該 k 之子集和到不了 t（密度 0）⟹ 不參與比對"
+  },
+  {
+   "particle": "c",
+   "k": 9,
+   "N_k": 708930508,
+   "observed_rel": "2.334e-01",
+   "density_at_t": "0",
+   "mc_hits_in_window": 0,
+   "expected_min_rel": "n/a",
+   "ratio_obs_over_exp": "n/a",
+   "note": "該 k 之子集和到不了 t（密度 0）⟹ 不參與比對"
+  },
+  {
+   "particle": "c",
+   "k": 10,
+   "N_k": 2481256778,
+   "observed_rel": "1.544e-01",
+   "density_at_t": "0",
+   "mc_hits_in_window": 0,
+   "expected_min_rel": "n/a",
+   "ratio_obs_over_exp": "n/a",
+   "note": "該 k 之子集和到不了 t（密度 0）⟹ 不參與比對"
+  },
+  {
+   "particle": "tau",
+   "k": 2,
+   "N_k": 946,
+   "observed_rel": "8.745e-01",
+   "density_at_t": "0",
+   "mc_hits_in_window": 0,
+   "expected_min_rel": "n/a",
+   "ratio_obs_over_exp": "n/a",
+   "note": "該 k 之子集和到不了 t（密度 0）⟹ 不參與比對"
+  },
+  {
+   "particle": "tau",
+   "k": 3,
+   "N_k": 13244,
+   "observed_rel": "8.120e-01",
+   "density_at_t": "0",
+   "mc_hits_in_window": 0,
+   "expected_min_rel": "n/a",
+   "ratio_obs_over_exp": "n/a",
+   "note": "該 k 之子集和到不了 t（密度 0）⟹ 不參與比對"
+  },
+  {
+   "particle": "tau",
+   "k": 4,
+   "N_k": 135751,
+   "observed_rel": "7.499e-01",
+   "density_at_t": "0",
+   "mc_hits_in_window": 0,
+   "expected_min_rel": "n/a",
+   "ratio_obs_over_exp": "n/a",
+   "note": "該 k 之子集和到不了 t（密度 0）⟹ 不參與比對"
+  },
+  {
+   "particle": "tau",
+   "k": 5,
+   "N_k": 1086008,
+   "observed_rel": "6.883e-01",
+   "density_at_t": "0",
+   "mc_hits_in_window": 0,
+   "expected_min_rel": "n/a",
+   "ratio_obs_over_exp": "n/a",
+   "note": "該 k 之子集和到不了 t（密度 0）⟹ 不參與比對"
+  },
+  {
+   "particle": "tau",
+   "k": 6,
+   "N_k": 7059052,
+   "observed_rel": "6.275e-01",
+   "density_at_t": "0",
+   "mc_hits_in_window": 0,
+   "expected_min_rel": "n/a",
+   "ratio_obs_over_exp": "n/a",
+   "note": "該 k 之子集和到不了 t（密度 0）⟹ 不參與比對"
+  },
+  {
+   "particle": "tau",
+   "k": 7,
+   "N_k": 38320568,
+   "observed_rel": "5.675e-01",
+   "density_at_t": "0",
+   "mc_hits_in_window": 0,
+   "expected_min_rel": "n/a",
+   "ratio_obs_over_exp": "n/a",
+   "note": "該 k 之子集和到不了 t（密度 0）⟹ 不參與比對"
+  },
+  {
+   "particle": "tau",
+   "k": 8,
+   "N_k": 177232627,
+   "observed_rel": "5.086e-01",
+   "density_at_t": "0",
+   "mc_hits_in_window": 0,
+   "expected_min_rel": "n/a",
+   "ratio_obs_over_exp": "n/a",
+   "note": "該 k 之子集和到不了 t（密度 0）⟹ 不參與比對"
+  },
+  {
+   "particle": "tau",
+   "k": 9,
+   "N_k": 708930508,
+   "observed_rel": "4.507e-01",
+   "density_at_t": "0",
+   "mc_hits_in_window": 0,
+   "expected_min_rel": "n/a",
+   "ratio_obs_over_exp": "n/a",
+   "note": "該 k 之子集和到不了 t（密度 0）⟹ 不參與比對"
+  },
+  {
+   "particle": "tau",
+   "k": 10,
+   "N_k": 2481256778,
+   "observed_rel": "3.942e-01",
+   "density_at_t": "0",
+   "mc_hits_in_window": 0,
+   "expected_min_rel": "n/a",
+   "ratio_obs_over_exp": "n/a",
+   "note": "該 k 之子集和到不了 t（密度 0）⟹ 不參與比對"
+  }
+ ],
+ "verdict": "巧合（不能拒斥零假設）：s 之最佳子集和與 1/(2N_k f_k(t)) 同數量級，p > 0.01 ⟹ 格式之分辨極限係子集和計數所致，**不構成結構下界**",
+ "checks": [
+  {
+   "name": "s 之全域最佳（k ≤ 10）落在 6.42e−07 量級",
+   "ok": true,
+   "detail": "{\"particle\": \"s\", \"k\": 6, \"N_k\": 7059052, \"observed_rel\": \"6.424e-07\", \"density_at_t\": \"0.0027\", \"mc_hits_in_window\": 270, \"expected_min_rel\": \"7.870e-06\", \"ratio_obs_over_exp\": \"0.082\", \"p_value_under_null\": \"0.0784\"}"
+  },
+  {
+   "name": "s 之最佳點在零假設下 p > 0.01（不拒斥『巧合』）",
+   "ok": true,
+   "detail": "p = 0.0784｜obs/exp = 0.082"
+  },
+  {
+   "name": "s 全部有效 k（密度 > 0）之 p 皆 > 0.01",
+   "ok": true,
+   "detail": "{\"2\": \"0.7072\", \"3\": \"0.8167\", \"4\": \"0.1750\", \"5\": \"0.4386\", \"6\": \"0.0784\", \"7\": \"0.4957\", \"8\": \"0.1780\", \"9\": \"0.8834\"}"
+  },
+  {
+   "name": "c、τ 於 k ≤ 10 之密度全為 0（子集和到不了 t）⟹ 不可比，非反例",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "n_pass": 4,
+ "n_total": 4,
+ "n_fail": 0
+}

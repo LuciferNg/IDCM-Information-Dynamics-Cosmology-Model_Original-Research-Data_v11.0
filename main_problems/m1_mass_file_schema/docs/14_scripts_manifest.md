@@ -81,3 +81,5 @@
 | `scripts/oneoff/realize_mass.py` | `data/27_explicit_decomposition.json` | R7′-d：meet-in-the-middle 顯式分解（ε=1e−6）；30/30 PASS 兩跑 byte-identical |
 | `scripts/oneoff/kstar_existence.py` | `data/28_kstar_existence.json` | R7″-a／b：`k*` 之 F0 解存在性 ＋ 復算 docs/03 簡併度（1／7／4285／513）；9/9 PASS 兩跑 byte-identical |
 | `scripts/oneoff/kstar_curve_total_support.py` | `data/29_kstar_curve_and_total_support.json` | R7‴-a／b：`k*(ε)` 曲線與多檔最小總支撐；6/6 PASS 兩跑 byte-identical |
+| `scripts/oneoff/min_slots_exact.py` | `data/30_min_slots_exact.json` | R7⁗-a：最小總支撐結構化搜尋（ε=1e−3 四粒子 tight）；8/8 PASS 兩跑 byte-identical |
+| `scripts/oneoff/resolution_null_test.py` | `data/31_resolution_null_test.json` | R7⁗-b：`s` 分辨極限之 null test（判巧合，p=0.0784）；4/4 PASS 兩跑 byte-identical |
