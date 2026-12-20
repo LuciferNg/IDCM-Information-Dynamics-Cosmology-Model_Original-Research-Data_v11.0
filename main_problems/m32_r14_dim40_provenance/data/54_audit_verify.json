@@ -38,12 +38,12 @@
   {
    "name": "C10 腳本→docs 引用無斷鏈",
    "pass": true,
-   "detail": "133 條引用，斷 0：[]"
+   "detail": "135 條引用，斷 0：[]"
   },
   {
    "name": "C10b docs→scripts 引用無斷鏈（缺號申報豁免）",
    "pass": true,
-   "detail": "170 條引用，斷 0：[]"
+   "detail": "176 條引用，斷 0：[]"
   },
   {
    "name": "C9 SESSION_START registry 必填欄齊",
@@ -251,6 +251,16 @@
   },
   {
    "doc": "134_handoff_ledger_2026-12-20.md",
+   "val": "52.2",
+   "why": "DECLARED: M14 docs/49 節號 §52.2（外部引用）"
+  },
+  {
+   "doc": "135_handoff_ledger_2026-12-21.md",
+   "val": "52.1",
+   "why": "DECLARED: M14 docs/49 節號 §52.1（外部引用）"
+  },
+  {
+   "doc": "135_handoff_ledger_2026-12-21.md",
    "val": "52.2",
    "why": "DECLARED: M14 docs/49 節號 §52.2（外部引用）"
   },
@@ -622,7 +632,7 @@
  ],
  "counts": {
   "scripts": 94,
-  "docs": 131,
+  "docs": 132,
   "data": 96,
   "logs": 95,
   "chain": 94

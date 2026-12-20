@@ -382,3 +382,16 @@ register check：M32 零 HARD DRIFT／零 REF-MISSING（全庫 6,882 筆）
 state 不變：closed（closed-with-followups；phase-closeout-2026-12-04）
 全文：docs/134｜record §七十七（L277–L281）｜docs/65 §EE
 ```
+
+## 三十三、發還與回執核・第二輪（2026-12-21）
+
+```
+入向 5（新增 M24 12-20T05:55、M12 12-21T00:41）｜出向 6｜待承接 0
+MX6 → M24 ✅ 閉環：判成立已修，docs/50 L25 append「★更正…標籤錯對象」；原文兩列保留
+   ⟹ 前判「無效投遞」（§三十二）作廢：partial 封存 → TR1 重啟後消化，遲 15 日
+MX7 → M12 ✅ 閉環：M12 R49，scripts/69_r49_m32_closure.py P1–P3b 全 PASS；docs/51 L169–184
+連帶：M12 → M14 §四十七 反例前提失效（非本 M，不重複發，只記錄）
+state 不變 closed（closed-with-followups；phase-closeout-2026-12-04）
+驗證：54 A=0、C1–C10 PASS、C7 1588 格 0 未命中
+全文：docs/135｜record §七十八（L282–L287）｜docs/65 §FF
+```
