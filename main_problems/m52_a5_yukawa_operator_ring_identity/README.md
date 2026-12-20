@@ -163,6 +163,8 @@ state = partial｜verdict = partial｜輪次 = R1–R18（＋R6b、R6-A/B）｜�
 | R40 | `45_r40_reextract_closed_forms.py` | 同名 | 同名 | **65**（7 PASS / 0 FAIL；★ M′=(1,−φ²,1)ᵀ(1,φ⁻³,1)；tr 非不變量） |
 | R41 | `46_r41_degree_law.py` | 同名 | 同名 | **66**（5 PASS / 0 FAIL；★ degree≥3 維數律 m ≤ 8；兩結構定理） |
 | R42 | `47_r42_channels_mult.py` | 同名 | 同名 | **68**（7 PASS / 0 FAIL；★ 通道級定理 μ₁+μ₃−μ₄ = n·[m=5]） |
+| R43 | `48_r43_degree6.py` | 同名 | 同名 | **70**（3 PASS / 0 FAIL；★ degree 無關性至 m=6；秩律於 degree 6 成立） |
+| R44 | `49_r44_leading_law.py` | 同名 | 同名 | **69**（5 PASS / 0 FAIL；★ 首項律 (1+3·5^(m−1))/4、(1+5^(m−1))/2） |
 | 探針 | `probe_p3_antisym.py` | 同名 | 無（NO_DATA） | 60 §八 |
 | 審計 | `20_audit_verify.py` | 同名 | 同名 | 44 |
 
@@ -205,6 +207,8 @@ docs/65_r40_reextract.md            ★★ R40（MA6）：新閉式 M′=(1,−�
 docs/66_r41_degree3_law.md          ★★ R41（MA5）：degree≥3 維數律閉式 ＋ 兩條結構定理
 docs/67_closeout_2026_12_19.md      ★ 八步收尾：水位／判詞／殘留單一入口
 docs/68_r42_channels.md             ★ R42（MA7①）：通道級定理 μ₁+μ₃−μ₄ = n·[m=5]
+docs/69_r44_leading_law.md          ★ R44（MA7②）：首項係數精確閉式（m ≤ 12）
+docs/70_r43_degree6_axis.md          ★★ R43（MA4/MA7③）：等變形式更正；degree 無關性至 m=6
 ```
 
 ### §D 重跑指令（全鏈）

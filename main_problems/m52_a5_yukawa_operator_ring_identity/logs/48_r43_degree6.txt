@@ -1,0 +1,13 @@
+[INFO] cross/5 m=2 : space 3, image dim 1
+[INFO] cross/5 m=3 : space 6, image dim 1
+[INFO] cross/5 m=4 : space 12, image dim 1
+[INFO] cross/5 m=5 : space 20, image dim 1
+[INFO] cross/5 m=6 : space 34, image dim 1
+[PASS] Z1 ★★ cross/5 : the axis image subspace is EXACTLY the same for m = 2,3,4,5,6 (canonical rref identical) — degree independence of the axis texture extends past m = 5, which R25 could not test | {2: 1, 3: 1, 4: 1, 5: 1, 6: 1}
+[INFO] multiplicities at n=1, m=6 | {'1': 7, '3': 8, '3p': 8, '4': 15, '5': 19}
+[INFO] cross m=6 : space 34
+[INFO] m=6 n=1 : cross rank 9 (law 9) | same rank 9 (law 9)
+[PASS] Z2 ★ the rank law of docs/62 is degree-aware: at m = 6 (n = 1) it predicts cross rank 9 and same rank 9 from the Sym^6 channel multiplicities, and the machine gives exactly those | {'cross': (9, 9), 'same': (9, 9), 'mults': {'1': 7, '3': 8, '3p': 8, '4': 15, '5': 19}}
+[PASS] Z3 the m = 6 general-point rank saturates the 9-dimensional ambient for cross-rep (zero relations at degree 6), consistent with R33 s saturation at m = 4 | 9
+
+SUMMARY: PASS=3 FAIL=0

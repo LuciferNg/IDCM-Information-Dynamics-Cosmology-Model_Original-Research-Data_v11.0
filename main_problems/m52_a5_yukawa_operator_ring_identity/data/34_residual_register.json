@@ -55,17 +55,17 @@
   {
    "cls": "MA",
    "code": "MA4",
-   "cost": "2 h",
+   "cost": "1 h",
    "ev": [
     [
-     "docs/52_r25_result.md",
-     "m = 6"
+     "docs/70_r43_degree6_axis.md",
+     "m = 2..6"
     ]
    ],
    "legacy": [],
-   "next": "1890 未知數之模算術；記憶體與時間為瓶頸（估 ~2 h）",
+   "next": "等變形式（非 kron）＋ 兩生成元；m = 7 空間 55 ⟹ 列數 2·C(11,7)·9",
    "owner": "M52",
-   "title": "m ≥ 6 之軸圖像（degree 無關性之延伸）"
+   "title": "m ≥ 7 之軸圖像（m = 6 已於 R43 完成；空間維數 55 起）"
   },
   {
    "cls": "MA",
@@ -73,14 +73,14 @@
    "cost": "1 輪",
    "ev": [
     [
-     "docs/68_r42_channels.md",
-     "C4"
+     "docs/69_r44_leading_law.md",
+     "(1 + 3·5^(m−1)) / 4"
     ]
    ],
    "legacy": [],
-   "next": "以 Λ^5（行列式型分量）證 m=5 之分裂；m=9,10 之閉式",
+   "next": "以 Λ^5 行列式分量證 m=5 分裂；degree ≥ 3 之逐通道秩分解",
    "owner": "M52",
-   "title": "m=5 分裂之推導（Λ⁵V₅=1 → μ₁+μ₃−μ₄=n，現為候選機制）；m ≥ 9 之閉式；degree ≥ 3 之秩行為"
+   "title": "m=5 分裂之推導（Λ⁵V₅=1 → μ₁+μ₃−μ₄=n，候選機制未證）；degree ≥ 3 之逐通道分解"
   },
   {
    "cls": "MA",
@@ -468,7 +468,7 @@
    "verdict": "closed"
   }
  ],
- "md5": "ff57fdf2b8deeb1e35705f26873f2a9e",
+ "md5": "a954e40f32d58e576cbdff885cd178e9",
  "rows": [
   {
    "detail": "28",
@@ -516,7 +516,7 @@
    "ok": true
   },
   {
-   "detail": "ff57fdf2b8deeb1e35705f26873f2a9e",
+   "detail": "a954e40f32d58e576cbdff885cd178e9",
    "gate": "P10 register is deterministic (canonical JSON, md5 recorded)",
    "ok": true
   }

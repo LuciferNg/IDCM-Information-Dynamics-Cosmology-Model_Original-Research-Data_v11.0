@@ -296,3 +296,32 @@ orchestrator 起跑前 orphans = 0（前兩輪之遺留子進程已全部清除�
 另：A2 首輪抓到 probe_p3_antisym 缺 data ⟹ 已入 NO_DATA
 ⟹ 正典成立：獨佔 ＋ EXIT=0 ＋ 分母 = 60
 ```
+
+---
+
+## §十七 正典審計（2026-12-19，R43／R44 後）
+
+```text
+proc_ee3a3fd0b05c｜EXIT=0｜A1–A12 = 12 PASS / 0 FAIL｜重跑分母 = 62 支
+（scripts 共 63 支，其中一支為審計器自身、不入重跑集）
+★ 與 §十六 之分別：多咗 R43（48）與 R44（49）兩支，及 R43 之 run1–run3 凍結檔
+```
+
+| 閘 | 果 |
+|:--|:--:|
+| A1 每支腳本有日誌（本名／ALIAS） | ✅ |
+| A2 非 probe 腳本有 data json | ✅ |
+| A3 無孤兒日誌／數據 | ✅ |
+| A4 凍結檔全在文檔記載 | ✅ |
+| A5 R1–R18 每輪有 docs 條目 | ✅ |
+| A6 重跑閘數一致（62 支） | ✅ |
+| A7 重跑逐 byte 相同（62 支） | ✅ |
+| A8 data json summary 一致 | ✅ |
+| A9 閘數在 docs 被引用 | ✅ |
+| A10 append-only 更正節存在 | ✅ |
+| A11 被更正原文仍在 | ✅ |
+| A12 四件套 registry block = partial/partial | ✅ |
+
+```text
+⟹ 正典成立（獨佔 ＋ EXIT=0 ＋ 分母 = 62）；全鏈一致、零漂移
+```

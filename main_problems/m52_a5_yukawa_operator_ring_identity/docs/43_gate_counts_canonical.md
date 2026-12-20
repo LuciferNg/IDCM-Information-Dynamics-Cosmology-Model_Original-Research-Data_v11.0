@@ -423,3 +423,30 @@ docs/34_r16_result.md（6→7）
   R36 6 PASS / 0 FAIL｜R37 3 PASS / 0 FAIL｜R38 5 PASS / 2 FAIL｜R39 2 PASS / 2 FAIL｜
   R40 7 PASS / 0 FAIL｜R41 5 PASS / 0 FAIL｜R42 7 PASS / 0 FAIL
 ```
+
+---
+
+## §四十 R43／R44（2026-12-19）
+
+| 輪 | PASS | FAIL | 備註 |
+|:--|:--:|:--:|:--|
+| R44（`49_r44_leading_law`，run2 正典） | **5** | **0** | ★ 首項律 a_m=(1+3·5^(m−1))/4、b_m=(1+5^(m−1))/2（m ≤ 12） |
+| R43 | 見 docs/70 | — | MA4／MA7③；run1、run2 皆崩潰（見 docs/70 §五） |
+
+```text
+逐支閘數追加：R44 5 PASS / 0 FAIL
+正典總計（R44 後）：PASS 451｜FAIL 29
+```
+
+---
+
+## §四十一 R43 正典（2026-12-19）
+
+| 輪 | PASS | FAIL | 備註 |
+|:--|:--:|:--:|:--|
+| R43（`48_r43_degree6`，run4 正典） | **3** | **0** | ★ degree 無關性至 m=6；秩律於 degree 6 成立 |
+
+```text
+逐支閘數追加：R43 3 PASS / 0 FAIL
+正典總計（R43 ＋ R44 後）：PASS 454｜FAIL 29
+```
