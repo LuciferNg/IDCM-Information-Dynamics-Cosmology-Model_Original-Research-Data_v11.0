@@ -1,17 +1,17 @@
 ================================================================================
 M31 S20 — 註冊表驅動之賦值檢查（14 符號）
 ================================================================================
-掃描檔 = 3864
+掃描檔 = 3935
 
 符號                canon   alt  altcond  refuted  FORBID   unk
 N                     0     0        0        0       0     0
-N_d                 397    16        0       45       4     5
-Sigma_gamma         455   137        3        8       0     0
+N_d                 421    16        0       65       0     5
+Sigma_gamma         468   149        3       10       0     0
 Sigma_gamma_odd      23     2        0        0       0     0
-gamma_max            97     1        0        0       0     8
-h11                 131     0        0        0       2     1
-h21                  80     0        0        0       0     0
-N_gen               161     7        0        0       0     6
+gamma_max           108     1        0        0       0     8
+h11                 132     0        0        0       2     1
+h21                  81     0        0        0       0     0
+N_gen               164     7        0        0       0     7
 N_q                  37     5        2        0       0     0
 L9                    4     0        0        0       0     0
 L7                    3     0        0        0       0     0
@@ -20,17 +20,23 @@ E_7                   3     0        0        0       0     0
 m_h                  11     0        0        5       4    19
 λ_C                  14     0        0        0       0     0
 λ_B                   0     0        0        0       0     0
-Ω_b                  72     6        1       10       0     4
+Ω_b                  74     6        1       10       0     4
 Ω_DM                  3     2        0        0       0     0
-Ω_Λ                  50     5        0        1       0     6
+Ω_Λ                  53     5        0        1       0     6
 
-合計：forbidden 13｜unknown 49｜已覆蓋引述 54（正名／讀作／歷史記載語境）
+合計：forbidden 9｜unknown 50｜已覆蓋引述 62（正名／讀作／歷史記載語境）
 
 [gamma_max / unknown] 8 例：
    main_problems/m37_bigrading_layer/docs/12_prereg_round4.md:12  3.998725651313983  γ_max = 3.998725651313983、Σγ = 88、0/44 落偶譜
    main_problems/m41_noncommuting_span_layer/docs/12_handoff_adjudication.md:87  3.998726  M40 之 ℤ₂ = 176 模之偶／奇扇區（偶扇區 γ_max = 4.000000、Σγ = 90；奇扇區 γ_max = 3.998726、Σγ = 88）
    main_problems/m41_noncommuting_span_layer/docs/16_176_r7_reading.md:13  3.998725651313983  奇扇區 span = 3,137.858339080863｜γ_max = 3.998725651313983｜Σγ = 176
    main_problems/m40_relation_lattice_layer/final_result.md:27  3.918985947  **迴路方面（R13）**：固定 88 站下 `b₁` ↑ ⟹ 相異模數 `44/k`（實測任何 `b₁ ≥ 2` 之分解都嚴格少於 44：雙／三迴路上限 43、四迴路 42）；奇長迴路令 `γ_max = 3.9189
+
+[N_gen / unknown] 7 例：
+   main_problems/m37_bigrading_layer/docs/24_r19_n4_generations.md:14  62  此結論與具體對無關 —— 係「分拆成兩數」本身之定理。故 (36,98) 亦死：|Δh| = 62 ⟹ N_gen = 62。
+   main_problems/m15_cross_carrier_flavour/docs/10_tenth_candidate_downgrade.md:45  2.95837208  實算：r = 0.1888076409 ⟹ B = 3.95837208 ⟹ N_gen = 2.95837208
+   main_problems/m15_cross_carrier_flavour/docs/10_tenth_candidate_downgrade.md:49  2.958  ⟹ 回代**恆等**（依構造必然）⟹ 「`N_gen = 2.958 ± 0.185`」不含任何獨立於輸入之信息；
+   main_problems/m15_cross_carrier_flavour/docs/09_tenth_candidate_ngen_equals_B_minus_1.md:53  2.95837  r = 0.1888076409 ± 0.005841  ⟹  B = 3.95837 ± 0.18517  ⟹  N_gen = 2.95837 ± 0.18517
 
 [N_d / forbidden] 40 例：
    main_problems/m34_a5_breaking_label_source/docs/09_audit_report.md:358  88  M31 報：m34 有 `N_d = 88` 1 處（全庫 17 次／7 記錄之一）。
@@ -74,12 +80,6 @@ m_h                  11     0        0        5       4    19
    main_problems/m3_omega_ratio_lock/docs/27_round27_r9_three_layer.md:33  3  即：`Ω_m = 19` 係純平方（`1+9+9`）；`Ω_dm = 16`／`Ω_b = 3` 之 16:3 分割**跨層**（平方層 + 維度／特徵標層），唔可能係同一層嘅分割。
    main_problems/m8_m0_fan_rederivation/docs/28_inbound_2026_12_20.md:33  1/45  | `docs/08_r7prime_power_audit_selfcorrection.md:24` | `Ω_b = 1/45` | `Ω_b = 3/60 = 1/20`；`1/45 = C_energy = μ
    main_problems/m8_m0_fan_rederivation/docs/28_inbound_2026_12_20.md:34  1/45  | `docs/05_r3prime_r4prime_audit.md:31` | `Ω_b = 1/45` | 同上 |
-
-[N_gen / unknown] 6 例：
-   main_problems/m15_cross_carrier_flavour/docs/10_tenth_candidate_downgrade.md:45  2.95837208  實算：r = 0.1888076409 ⟹ B = 3.95837208 ⟹ N_gen = 2.95837208
-   main_problems/m15_cross_carrier_flavour/docs/10_tenth_candidate_downgrade.md:49  2.958  ⟹ 回代**恆等**（依構造必然）⟹ 「`N_gen = 2.958 ± 0.185`」不含任何獨立於輸入之信息；
-   main_problems/m15_cross_carrier_flavour/docs/09_tenth_candidate_ngen_equals_B_minus_1.md:53  2.95837  r = 0.1888076409 ± 0.005841  ⟹  B = 3.95837 ± 0.18517  ⟹  N_gen = 2.95837 ± 0.18517
-   main_problems/m15_cross_carrier_flavour/docs/09_tenth_candidate_ngen_equals_B_minus_1.md:89  2.958  | H2／§3b：整數唯一性 | ✅ | 實測 `N_gen = 2.958 ± 0.185` ⟹ 唯一整數 3；k=2 −5.2σ、k=4 +5.6σ |
 
 [Ω_Λ / unknown] 6 例：
    main_problems/m3_omega_ratio_lock/scripts/27_round27_r9_three_layer.py:79  41  print("  ① Ω_Λ=41、Ω_m=19、Ω_dm=16 皆為層 A（A₅ 平方）之互斥子集和 —— 但 16 ⊂ 41。")

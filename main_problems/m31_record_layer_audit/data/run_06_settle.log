@@ -98,11 +98,11 @@
 [PASS] B15 S13 m28 列於清單（最大宗）
 [PASS] B15 docs/07 存在且含 m28 節
 [PASS] B15 docs/07 行數與 json 一致（±0）  md=81 json=81
-[PASS] B16 S14 掃描 md ≥ 1000  3864
+[PASS] B16 S14 掃描 md ≥ 1000  3934
 [PASS] B16 S14 命中 ≤ 5（子句級已收斂）  0
 [PASS] B16 S14 命中全屬同一記錄（無擴散）  []
 [PASS] B16 docs/06 載回應性錯誤教訓
-[PASS] B17 S14 掃描檔 >= 2000（含 .py）  3864
+[PASS] B17 S14 掃描檔 >= 2000（含 .py）  3934
 [PASS] B17 S14 歷史檔存在且 >=1 行
 [PASS] B17 S14 命中已清零（M6 已修）  0
 [PASS] B17 docs/06 載根因位置
@@ -123,9 +123,9 @@
 [PASS] B21 S19 每筆必有 canon 與 role
 [PASS] B21 S19 每筆 alt 必附 condition、forbidden 必附 why
 [PASS] B21 docs/06 載 S18 判死理由（精度 0/4）
-[PASS] B22 S20 掃描檔 >= 2000  3864
-[PASS] B22 S20 forbidden <= 60（五重守衛後）  13
-[PASS] B22 S20 unknown <= 150  49
+[PASS] B22 S20 掃描檔 >= 2000  3935
+[PASS] B22 S20 forbidden <= 60（五重守衛後）  9
+[PASS] B22 S20 unknown <= 150  50
 [PASS] B22 S20 有 >= 10 個符號被計數  19
 [PASS] B22 docs/06 載 N_d 第三義（族參數）
 [PASS] B23 S21 S15 未入冊 <= 12（m11 正名檔引用行，已聲明）  12
@@ -192,14 +192,14 @@
 [PASS] B36 docs/15 載「入冊 ≠ 生效」教訓
 [PASS] B36 docs/06 載 M8 Ω_b = 1/45 疑點
 [PASS] B37 Σγ unknown == 0  0
-[PASS] B37 Σγ forbidden == 0 且 canon >= 300  {'canon': 455, 'alt': 137, 'alt_conditional': 3, 'refuted_mention': 8}
+[PASS] B37 Σγ forbidden == 0 且 canon >= 300  {'canon': 468, 'alt': 149, 'alt_conditional': 3, 'refuted_mention': 10}
 [PASS] B37 requires_cue 已入冊（Σγ 之 28 與 10.0）
 [PASS] B37 A6 自檢通過且 20 符號  20
 [PASS] B37 docs/16 載 requires_cue 教訓
 [PASS] B38 S33 八條斷言全 PASS  {'K1_21_has_A6': True, 'K2_registry_20_and_pass': True, 'K3_22_gates_requires_cue': True, 'K4_22_negctx_has_beng': True, 'K5_22_guard3_skips_space': True, 'K6_22_collision_branch': True, 'K7_22_guards_7_8_9_10': True, 'K8_skill_has_four_keys': True}
 [PASS] B38 S33 註冊表 20 符號  20
 [PASS] B38 docs/06 載「先查後寫」與 K7 假 FAIL 教訓
-[PASS] B39 S34 掃描檔數 >= 2300  3864
+[PASS] B39 S34 掃描檔數 >= 2300  3934
 [PASS] B39 S34 命中全在 M25 且 A 類為 0  6
 [PASS] B39 docs/06 載入向七封分流表
 [PASS] B39 docs/06 載 S34 新類定義

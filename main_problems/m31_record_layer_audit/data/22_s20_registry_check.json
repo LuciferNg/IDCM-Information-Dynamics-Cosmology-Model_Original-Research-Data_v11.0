@@ -1,8 +1,8 @@
 {
- "files": 3934,
+ "files": 3935,
  "stat": {
   "N": {
-   "skipped_not_scanable": 591354
+   "skipped_not_scanable": 591476
   },
   "N_gen": {
    "canon": 164,
@@ -18,10 +18,9 @@
   },
   "Sigma_gamma": {
    "canon": 468,
-   "alt": 147,
+   "alt": 149,
    "alt_conditional": 3,
-   "refuted_mention": 10,
-   "unknown": 2
+   "refuted_mention": 10
   },
   "h11": {
    "canon": 132,
@@ -670,22 +669,6 @@
     }
    ]
   },
-  "Sigma_gamma": {
-   "unknown": [
-    {
-     "file": "main_problems/m20_third_factor_carrier/docs/09_handoff_processing.md",
-     "line": 157,
-     "value": "176",
-     "text": "Σγ = 88 = N_d；勿與 88-site 環鏈（γ = 4sin²(πk/88)，Σγ = 176）混淆；本檔無第二鏈"
-    },
-    {
-     "file": "main_problems/m20_third_factor_carrier/scripts/04_residual_sweep.py",
-     "line": 19,
-     "value": "176",
-     "text": "切勿與 88-site 環鏈（γ = 4·sin²(πk/88)，Σγ = 176）混淆；本檔無第二鏈。"
-    }
-   ]
-  },
   "Ω_b": {
    "unknown": [
     {
@@ -768,6 +751,6 @@
   }
  },
  "total_forbidden": 9,
- "total_unknown": 52,
+ "total_unknown": 50,
  "total_covered_mention": 62
 }

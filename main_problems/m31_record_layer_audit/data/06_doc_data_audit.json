@@ -628,7 +628,7 @@
   {
    "name": "B22 S20 掃描檔 >= 2000",
    "ok": true,
-   "detail": "3934"
+   "detail": "3935"
   },
   {
    "name": "B22 S20 forbidden <= 60（五重守衛後）",
@@ -638,7 +638,7 @@
   {
    "name": "B22 S20 unknown <= 150",
    "ok": true,
-   "detail": "52"
+   "detail": "50"
   },
   {
    "name": "B22 S20 有 >= 10 個符號被計數",
@@ -967,13 +967,13 @@
   },
   {
    "name": "B37 Σγ unknown == 0",
-   "ok": false,
-   "detail": "2"
+   "ok": true,
+   "detail": "0"
   },
   {
    "name": "B37 Σγ forbidden == 0 且 canon >= 300",
    "ok": true,
-   "detail": "{'canon': 468, 'alt': 147, 'alt_conditional': 3, 'refuted_mention': 10, 'unknown': 2}"
+   "detail": "{'canon': 468, 'alt': 149, 'alt_conditional': 3, 'refuted_mention': 10}"
   },
   {
    "name": "B37 requires_cue 已入冊（Σγ 之 28 與 10.0）",
@@ -1157,7 +1157,7 @@
   }
  ],
  "summary": {
-  "pass": 230,
+  "pass": 231,
   "total": 231
  },
  "applied_status": {
