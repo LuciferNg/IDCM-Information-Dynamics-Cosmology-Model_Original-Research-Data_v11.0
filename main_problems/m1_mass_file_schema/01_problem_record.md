@@ -361,10 +361,10 @@ F 滿載+餘額  b: 90 + 59.815877839 ✓                  t: 68 × 90 + 65.1019
 
 | # | 檔案 | mtime | 類 | 狀態 |
 |:-:|:--|:--|:--|:--|
-| 1 | `01_problem_record.md` | 2026-12-03 23:09 | 文檔 | ✅ 已驗 |
+| 1 | `01_problem_record.md` | 2026-12-21 01:40 | 文檔 | ✅ 已驗 |
 | 2 | `README.md` | 2026-12-03 22:41 | 文檔 | ✅ 已驗 |
 | 3 | `SESSION_START.md` | 2026-12-03 22:41 | 文檔 | ✅ 已驗 |
-| 4 | `final_result.md` | 2026-12-03 22:41 | 文檔 | ✅ 已驗 |
+| 4 | `final_result.md` | 2026-12-21 01:40 | 文檔 | ✅ 已驗 |
 | 5 | `docs/01_layer_reduction.md` | 2026-10-28 13:45 | 文檔 | ✅ 已驗 |
 | 6 | `docs/02_multiplicity.md` | 2026-11-30 15:34 | 文檔 | ✅ 已驗 |
 | 7 | `docs/03_canonical_form.md` | 2026-12-03 20:44 | 文檔 | ✅ 已驗 |
@@ -372,18 +372,18 @@ F 滿載+餘額  b: 90 + 59.815877839 ✓                  t: 68 × 90 + 65.1019
 | 9 | `docs/05_prereg_results.md` | 2026-11-30 15:51 | 文檔 | ✅ 已驗 |
 | 10 | `docs/06_multiquantum.md` | 2026-11-30 16:10 | 文檔 | ✅ 已驗 |
 | 11 | `docs/07_incoming_handoff_audit.md` | 2026-11-22 19:07 | 文檔 | ✅ 已驗 |
-| 12 | `docs/08_downstream_impact.md` | 2026-12-03 22:41 | 文檔 | ✅ 已驗 |
+| 12 | `docs/08_downstream_impact.md` | 2026-12-21 01:40 | 文檔 | ✅ 已驗 |
 | 13 | `docs/09_handoff_adjudication_r2.md` | 2026-11-30 15:34 | 文檔 | ✅ 已驗 |
 | 14 | `docs/10_canonical_values.md` | 2026-12-02 13:11 | 文檔 | ✅ 已驗 |
 | 15 | `docs/11_audit_verify_report.md` | 2026-12-03 22:59 | 文檔 | ✅ 已驗 |
-| 16 | `docs/12_open_problems_inventory.md` | 2026-12-03 22:41 | 文檔 | ✅ 已驗 |
+| 16 | `docs/12_open_problems_inventory.md` | 2026-12-21 01:40 | 文檔 | ✅ 已驗 |
 | 17 | `docs/13_residual_push.md` | 2026-11-23 03:19 | 文檔 | ✅ 已驗 |
 | 18 | `docs/14_scripts_manifest.md` | 2026-12-03 22:36 | 文檔 | ✅ 已驗 |
 | 19 | `docs/15_inbound_r3_adjudication.md` | 2026-12-01 01:44 | 文檔 | ✅ 已驗 |
 | 20 | `docs/16_closeout_r3_audit.md` | 2026-11-30 23:59 | 文檔 | ✅ 已驗 |
-| 21 | `docs/17_residual_push_r4.md` | 2026-12-03 22:41 | 文檔 | ✅ 已驗 |
+| 21 | `docs/17_residual_push_r4.md` | 2026-12-21 01:40 | 文檔 | ✅ 已驗 |
 | 22 | `docs/18_coverage_tail_r5.md` | 2026-12-01 01:45 | 文檔 | ✅ 已驗 |
-| 23 | `docs/19_nq_capacity_r6.md` | 2026-12-03 22:35 | 文檔 | ✅ 已驗 |
+| 23 | `docs/19_nq_capacity_r6.md` | 2026-12-21 01:42 | 文檔 | ✅ 已驗 |
 | 24 | `scripts/00_layer_perturbation.py` | 2026-10-28 13:18 | 腳本 | ✅ 已驗 |
 | 25 | `scripts/01_multiplicity_engine.py` | 2026-11-30 15:48 | 腳本 | ✅ 已驗 |
 | 26 | `scripts/02_mc_null.py` | 2026-10-28 13:23 | 腳本 | ✅ 已驗 |
@@ -420,9 +420,9 @@ F 滿載+餘額  b: 90 + 59.815877839 ✓                  t: 68 × 90 + 65.1019
 | 57 | `data/18_residual_push2.json` | 2026-12-03 19:43 | 數據 | ✅ 已驗 |
 | 58 | `data/19_coverage_tail.json` | 2026-12-03 20:43 | 數據 | ✅ 已驗 |
 | 59 | `data/20_nq_capacity.json` | 2026-12-03 20:43 | 數據 | ✅ 已驗 |
-| 60 | `data/21_single_mode_window.json` | 2026-12-03 22:41 | 數據 | ✅ 已驗 |
-| 61 | `data/22_nq_bound_support.json` | 2026-12-03 22:35 | 數據 | ✅ 已驗 |
-| 62 | `data/audit_chain.json` | 2026-12-03 22:59 | 數據 | 🔁 自指產物（每次審計更新） |
+| 60 | `data/21_single_mode_window.json` | 2026-12-21 01:39 | 數據 | ✅ 已驗 |
+| 61 | `data/22_nq_bound_support.json` | 2026-12-21 01:42 | 數據 | ✅ 已驗 |
+| 62 | `data/audit_chain.json` | 2026-12-21 01:40 | 數據 | 🔁 自指產物（每次審計更新） |
 | 63 | `data/inputs.json` | 2026-11-22 18:50 | 數據 | ✅ 已驗 |
 | 64 | `data/l1_reproducibility.json` | 2026-12-03 20:43 | 數據 | 🔁 自指產物（每次審計更新） |
 | 65 | `data/l2_independent_verify.json` | 2026-12-03 22:42 | 數據 | 🔁 自指產物（每次審計更新） |
@@ -441,7 +441,7 @@ F 滿載+餘額  b: 90 + 59.815877839 ✓                  t: 68 × 90 + 65.1019
 | 78 | `data/run_10_doc_index.log` | 2026-11-30 16:15 | 數據 | ✅ 已驗 |
 | 79 | `data/run_11_residual_push.log` | 2026-11-30 16:15 | 數據 | ✅ 已驗 |
 | 80 | `data/run_12_reference_values.log` | 2026-11-30 16:15 | 數據 | ✅ 已驗 |
-| 81 | `data/run_audit.log` | 2026-12-03 22:59 | 數據 | ✅ 已驗 |
+| 81 | `data/run_audit.log` | 2026-12-21 01:40 | 數據 | ✅ 已驗 |
 | 82 | `data/run_audit_chain.log` | 2026-11-23 03:28 | 數據 | ✅ 已驗 |
 | 83 | `data/run_chain_final.log` | 2026-11-22 19:25 | 數據 | ✅ 已驗 |
 | 84 | `data/run_chain_final2.log` | 2026-11-23 03:28 | 數據 | ✅ 已驗 |
