@@ -1,0 +1,143 @@
+#!/usr/bin/env python3
+"""R7″-a／b：最小支撐 k* 之 F0 解是否存在（並復算簡併度）—— 生產 data/28_kstar_existence.json
+
+問題
+    docs/22 之 MITM 找到 c 之解支撐 k = 22、τ 之 k = 30，但容量下界說 k* = 13（c）、19（τ）。
+    故「是否存在支撐恰為 k* 之 F0 解」未定；搜索空間 C(44,13) ≈ 1.5e10，樸素枚舉不可行。
+
+方法
+    「按大小分組之 MITM」：兩半各 2^22 子集連 popcount 一併枚舉；
+    對每個 (左半大小 s, 右半大小 j = k − s)，把右半該組排序，對左半該組逐一二分搜尋。
+    成本 Σ_s |A_s| · log|B_{k−s}| ≤ 2^22 · log(2^22) —— 可行。
+    命中判據：|sum − t| / t ≤ ε，同時記命中數（簡併度）。
+
+交叉核（強）
+    docs/03 §1 報：c（k=13）在 1e−3 窗內 4285 個編碼；τ（k=19）513 個。
+    本支獨立復算此兩數；相同即為獨立互證。
+"""
+import json
+import os
+import numpy as np
+from mpmath import mp, mpf, sin, pi, nstr
+
+mp.dps = 40
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE) if os.path.basename(HERE) == "oneoff" else HERE
+if not os.path.isdir(os.path.join(ROOT, "data")):
+    ROOT = os.path.dirname(ROOT)
+
+N = 88
+ND = 44
+M0 = mpf("27.9009145112")
+TARGETS = [("c", "1273.0", 13), ("tau", "1776.86", 19)]
+G = [4 * sin(pi * mpf(n) / N) ** 2 for n in range(1, ND + 1)]
+Gf = np.array([float(g) for g in G])
+EPS_LIST = [mpf("1e-3"), mpf("1e-6")]
+
+half = ND // 2
+A, B = Gf[:half], Gf[half:]
+
+
+def enum(arr):
+    """回傳 (sums, popcounts)：2^n 個子集"""
+    sums = np.zeros(1)
+    cnts = np.zeros(1, dtype=np.int16)
+    for v in arr:
+        sums = np.concatenate([sums, sums + v])
+        cnts = np.concatenate([cnts, cnts + 1])
+    return sums, cnts
+
+
+SA, CA = enum(A)
+SB, CB = enum(B)
+SB_by_k = {}
+for j in range(0, len(B) + 1):
+    m = CB == j
+    if m.any():
+        s = np.sort(SB[m])
+        SB_by_k[j] = s
+
+chk = []
+
+
+def C(name, ok, detail=""):
+    chk.append({"name": name, "ok": bool(ok), "detail": detail})
+
+
+C("兩半子集數 = 2^22 各", SA.shape[0] == 2 ** half and SB.shape[0] == 2 ** (ND - half),
+  f"{SA.shape[0]} / {SB.shape[0]}")
+
+rows = []
+for name, m, kstar in TARGETS:
+    t = mpf(m) / M0
+    tf = float(t)
+    for k in (kstar, kstar - 1):
+        best = (1e9, None)
+        hits = {nstr(e, 3): 0 for e in EPS_LIST}
+        for s in range(0, min(k, len(A)) + 1):
+            j = k - s
+            if j < 0 or j not in SB_by_k:
+                continue
+            grp = SB_by_k[j]
+            mask = CA == s
+            if not mask.any():
+                continue
+            sa = SA[mask]
+            need = tf - sa
+            pos = np.searchsorted(grp, need)
+            for shift in (-1, 0):
+                p2 = np.clip(pos + shift, 0, grp.shape[0] - 1)
+                tot = sa + grp[p2]
+                d = np.abs(tot - tf)
+                rel = d / tf
+                if rel.size:
+                    i = int(np.argmin(rel))
+                    if rel[i] < best[0]:
+                        best = (float(rel[i]), float(tot[i]))
+                    for e in EPS_LIST:
+                        ef = float(e)
+                        hits[nstr(e, 3)] += int(np.count_nonzero(rel <= ef))
+        rows.append({"particle": name, "k": k, "t": nstr(t, 12),
+                     "best_rel_err": nstr(mpf(repr(best[0])), 8),
+                     "best_sum": (nstr(mpf(repr(best[1])), 12) if best[1] is not None else None),
+                     "hits": hits})
+
+print("[INFO] 按大小分組 MITM（每粒子 2 個 k 值）")
+print("粒子  k   最佳相對誤差      1e−3 命中數   1e−6 命中數")
+for r in rows:
+    print(f"{r['particle']:4s} {r['k']:3d}  {r['best_rel_err']:>16s}  {r['hits']['0.001']:10d}  {r['hits']['1.0e-6']:10d}")
+
+by = {(r["particle"], r["k"]): r for r in rows}
+# 交叉核：docs/03 之簡併度（c 4285 @ k=13、τ 513 @ k=19，ε = 1e−3）
+C("c（k=13）於 ε=1e−3 之命中數 == docs/03 之 4285", by[("c", 13)]["hits"]["0.001"] == 4285,
+  str(by[("c", 13)]["hits"]["0.001"]))
+C("τ（k=19）於 ε=1e−3 之命中數 == docs/03 之 513", by[("tau", 19)]["hits"]["0.001"] == 513,
+  str(by[("tau", 19)]["hits"]["0.001"]))
+# k* 之 F0 解存在性（1e−6）
+C("c 於 k = 13 存在 ε ≤ 1e−6 之 F0 解", by[("c", 13)]["hits"]["1.0e-6"] >= 1,
+  f"hits = {by[('c', 13)]['hits']['1.0e-6']}")
+C("τ 於 k = 19 存在 ε ≤ 1e−6 之 F0 解", by[("tau", 19)]["hits"]["1.0e-6"] >= 1,
+  f"hits = {by[('tau', 19)]['hits']['1.0e-6']}")
+C("k* − 1 之最佳相對誤差 > k* 者（單調性控制）",
+  mpf(by[("c", 12)]["best_rel_err"]) > mpf(by[("c", 13)]["best_rel_err"]) and
+  mpf(by[("tau", 18)]["best_rel_err"]) > mpf(by[("tau", 19)]["best_rel_err"]), "")
+
+out = {
+    "kind": "existence_kstar",
+    "question": "支撐恰為 k* 之 F0 解是否存在；並復算 docs/03 之簡併度",
+    "method": "按大小分組之 MITM（2^22 兩半，popcount 分組、逐組 binary search）",
+    "kstar": {"c": 13, "tau": 19},
+    "rows": rows,
+    "checks": chk,
+    "n_pass": sum(1 for c in chk if c["ok"]),
+    "n_total": len(chk),
+    "n_fail": sum(1 for c in chk if not c["ok"]),
+}
+with open(os.path.join(ROOT, "data", "28_kstar_existence.json"), "w", encoding="utf-8") as fh:
+    json.dump(out, fh, ensure_ascii=False, indent=1)
+
+print("")
+for c in chk:
+    print(("PASS  " if c["ok"] else "FAIL  ") + c["name"] + (f"  [{c['detail']}]" if c["detail"] else ""))
+print(f"RESULT {out['n_pass']}/{out['n_total']} PASS")
+raise SystemExit(0 if out["n_fail"] == 0 else 1)

@@ -1,0 +1,113 @@
+{
+ "kind": "existence_kstar",
+ "question": "支撐恰為 k* 之 F0 解是否存在（ε = 1e−6）；並復算 docs/03 之簡併度",
+ "method": "按大小分組之 MITM（2^22 兩半、popcount 分組、區間計數 searchsorted left/right）",
+ "correction": "早期版本查 pos−1／pos 兩鄰位並累加 ⟹ 重複計數（s k=3 得 10，真值 7）；已改區間計數",
+ "lambda_max_ref": {
+  "12": "45.50565047058945",
+  "13": "48.81537193848002",
+  "19": "66.14693037873885",
+  "20": "68.57206095784481"
+ },
+ "rows": [
+  {
+   "particle": "mu",
+   "k": 2,
+   "t": "3.78691442023",
+   "count_1e-3": 1,
+   "docs03": 1,
+   "match": true,
+   "min_abs_dist": "2.572650e-03"
+  },
+  {
+   "particle": "s",
+   "k": 3,
+   "t": "3.34756052396",
+   "count_1e-3": 7,
+   "docs03": 7,
+   "match": true,
+   "min_abs_dist": "7.826151e-04"
+  },
+  {
+   "particle": "c",
+   "k": 13,
+   "t": "45.6257446145",
+   "count_1e-3": 4285,
+   "docs03": 4285,
+   "match": true,
+   "min_abs_dist": "2.024654e-07"
+  },
+  {
+   "particle": "tau",
+   "k": 19,
+   "t": "63.6846508844",
+   "count_1e-3": 513,
+   "docs03": 513,
+   "match": true,
+   "min_abs_dist": "4.643251e-04"
+  }
+ ],
+ "kstar_eps_1e-6": {
+  "c": {
+   "k": 13,
+   "hits": 7,
+   "hits_at_12": 0
+  },
+  "tau": {
+   "k_min": 20,
+   "hits_at_19": 0,
+   "min_abs_dist_at_19": "4.643251e-04",
+   "hits_at_20": 26
+  }
+ },
+ "checks": [
+  {
+   "name": "兩半子集數 = 2^22 各",
+   "ok": true,
+   "detail": "4194304 / 4194304"
+  },
+  {
+   "name": "mu（k=2）ε=1e−3 之編碼數 == docs/03 之 1",
+   "ok": true,
+   "detail": "本支 = 1"
+  },
+  {
+   "name": "s（k=3）ε=1e−3 之編碼數 == docs/03 之 7",
+   "ok": true,
+   "detail": "本支 = 7"
+  },
+  {
+   "name": "c（k=13）ε=1e−3 之編碼數 == docs/03 之 4285",
+   "ok": true,
+   "detail": "本支 = 4285"
+  },
+  {
+   "name": "tau（k=19）ε=1e−3 之編碼數 == docs/03 之 513",
+   "ok": true,
+   "detail": "本支 = 513"
+  },
+  {
+   "name": "c 於 k = k* = 13 存在 ε ≤ 1e−6 之 F0 解",
+   "ok": true,
+   "detail": "命中 7"
+  },
+  {
+   "name": "c 於 k = 12 無 1e−6 解（容量不足）",
+   "ok": true,
+   "detail": "命中 0"
+  },
+  {
+   "name": "τ 於 k = k* = 19 **無** 1e−6 解",
+   "ok": true,
+   "detail": "命中 0；min|dist| = 4.643251e-04"
+  },
+  {
+   "name": "τ 升至 k = 20 即存在 1e−6 解",
+   "ok": true,
+   "detail": "命中 26"
+  }
+ ],
+ "n_pass": 9,
+ "n_total": 9,
+ "n_fail": 0
+}
