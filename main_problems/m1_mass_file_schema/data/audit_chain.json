@@ -10,7 +10,7 @@
     },
     "② 每個 data/*.json 有 producer": {
       "pass": true,
-      "detail": "22 個 json；孤兒 = []"
+      "detail": "23 個 json；孤兒 = []"
     },
     "②b 每份 docs/NN 綁 data 產物（canon 表除外）": {
       "pass": true,
@@ -121,6 +121,7 @@
       "20_nq_capacity.json",
       "21_single_mode_window.json",
       "22_nq_bound_support.json",
+      "23_external_quotes.json",
       "audit_chain.json",
       "inputs.json",
       "l1_reproducibility.json",
@@ -221,6 +222,9 @@
       "audit_chain.py"
     ],
     "22_nq_bound_support.json": [
+      "audit_chain.py"
+    ],
+    "23_external_quotes.json": [
       "audit_chain.py"
     ],
     "audit_chain.json": [

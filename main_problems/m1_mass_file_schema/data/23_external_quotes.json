@@ -1,0 +1,37 @@
+{
+  "purpose": "跨記錄引用之外部數值（非本 M 生產；trace_sweep 之合法來源）",
+  "entries": [
+    {
+      "pid": "M2",
+      "ts": "2026-12-21T01:43:37",
+      "ref": "m2_sync_desync_exchange/docs/01_exchange_law.md",
+      "values": {
+        "dev_min_MeV_old_superseded": "585.609229546",
+        "dev_min_MeV_current": "585.609194574",
+        "delta_min": "0",
+        "sigma_abs_hits": [
+          21,
+          22,
+          23
+        ],
+        "census_exact": 48700,
+        "census_split": [
+          11460,
+          25780,
+          11460
+        ]
+      },
+      "note": "M2 舊值係 scripts/15 遮罩映射 bug 前版本；本 M 影響零（只用池級 Σσγ ≤ 90）。舊值不得再用。"
+    },
+    {
+      "pid": "M5",
+      "ts": "2026-12-21T01:44:00",
+      "ref": "m5_hadron_bound_state_spectrum/docs/63_inbound_round5.md",
+      "values": {
+        "M0_backsolved_MeV": "27.8794588626",
+        "claimed_ratio_lam4_old": "389.022466"
+      },
+      "note": "M5 承認其 389 係混用輸入；比值本身由本 M 重算並存 data/22 §input_sensitivity.ratios。"
+    }
+  ]
+}

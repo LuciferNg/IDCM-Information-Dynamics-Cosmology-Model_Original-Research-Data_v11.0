@@ -63,7 +63,8 @@ for j in jsons:
     producers[j] = hits
 RAW_INPUTS = {"inputs.json", "15_cross_record_quotes.json", "17_retired_values.json",
               "21_single_mode_window.json",
-              "22_nq_bound_support.json"}   # 原始輸入／探針量度（非腳本產物；見 docs/17 附註）
+              "22_nq_bound_support.json",
+              "23_external_quotes.json"}   # 原始輸入／探針量度（非腳本產物；見 docs/17 附註）
 orphan = [j for j, h in producers.items() if not h and j not in RAW_INPUTS]
 chk("② 每個 data/*.json 有 producer", not orphan, f"{len(jsons)} 個 json；孤兒 = {orphan}")
 

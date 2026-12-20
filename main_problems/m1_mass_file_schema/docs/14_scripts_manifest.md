@@ -66,3 +66,4 @@
 | `data/17_retired_values.json` | 已廢／歷史值 | 手工登記 |
 | `data/21_single_mode_window.json` | 存否層 predicate ①（單模窗）之二百點對照量度 | 一次性探針（`f ∈ [0.8,1.25]`、ε 三檔）；**未納入 L1 腳本集**，故不影響 `scripts` 之 16 支認證 |
 | `data/22_nq_bound_support.json` | `n_q` 支撐收緊界（`λ_max(8)`、`λ_max(4)`） | 一次性探針；未入 L1 腳本集 |
+| `data/23_external_quotes.json` | 跨記錄引用之外部數值（M2 更正後值、M5 反解 `M₀`） | 非本 M 生產；登 `RAW_INPUTS` 以令文檔引用可溯源 |
