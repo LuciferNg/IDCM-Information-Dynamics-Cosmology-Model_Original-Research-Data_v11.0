@@ -1,0 +1,16 @@
+{
+ "kind": "external_claim_reference",
+ "note": "M6 於 2026-12-04 02:53 之回執所主張之 tick 捨入真因與數值；非本 M 計算結果，僅作對照與溯源。本 M 之數值見 data/23_lring_derivation.json 與 data/26_na10_projection_check.json。",
+ "source": "register handoff M6 → M17（v11→v11）docs/28_handoff_round2.md、docs/26",
+ "claims": {
+  "tick_imported_definition": "tick = 84.637/88（T_ring 先取三位小數再 ÷88）",
+  "tick_abs_diff": "9.09e-10",
+  "t_ring_true_value": "84.63493",
+  "t_ring_recorded_value": "84.637",
+  "diff_from_constant_mixing": "2.514e-05",
+  "cause": "IAU／舊 Mpc 常數混用",
+  "mpc_free_route_diff": "0.0",
+  "anchor_conclusion": "錨一致、無物理殘差；M6 撤銷『更高精度 ω_ring／R_world』觸發器"
+ },
+ "m17_acceptance": "接受；本 M docs/14 §4 將「tick 捨入」措辭精化為「T_ring 三位小數截斷 ＋ IAU／舊 Mpc 常數混用」。本 M 之 2.464e-05 與此一致（同向），數值不改。"
+}

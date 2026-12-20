@@ -28,7 +28,8 @@
       "24_t3_band_debiased.py",
       "25_invariant_basis_58.py",
       "26_na10_projection_check.py",
-      "27_kappa3_high_l_masked.py"
+      "27_kappa3_high_l_masked.py",
+      "28_invariant_dim_ladder.py"
     ],
     "data_json": [
       "01_ingest.json",
@@ -45,6 +46,7 @@
       "12_trichotomy.json",
       "13_bispectrum_shape.json",
       "14_domain_scale.json",
+      "14_m6_tick_ref.json",
       "15_defect_type.json",
       "16_u_profile.json",
       "17_bispectrum_wide.json",
@@ -58,7 +60,8 @@
       "25_invariant_basis_58.json",
       "26_na10_projection_check.json",
       "27_kappa3_high_l_masked.json",
-      "27_m22_claims_ref.json"
+      "27_m22_claims_ref.json",
+      "28_invariant_dim_ladder.json"
     ],
     "docs": [
       "01_handoff_intake_and_gates.md",
@@ -73,10 +76,11 @@
       "10_na8_na9.md",
       "11_t3_debias.md",
       "12_handoff_round_dec2026.md",
-      "13_kappa3_high_l_and_t3_wording.md"
+      "13_kappa3_high_l_and_t3_wording.md",
+      "14_inbound_dec04.md"
     ]
   },
-  "ledger_script_checks": 206,
+  "ledger_script_checks": 214,
   "result_line": "結果：15/15 PASS ｜ 0 FAIL",
   "own_checks": {
     "script": "08_audit_verify",
@@ -88,7 +92,7 @@
     {
       "tag": "A1_script_coverage",
       "ok": true,
-      "detail": "27 支正典；未提及 = []"
+      "detail": "28 支正典；未提及 = []"
     },
     {
       "tag": "A2_doc_ref_scripts_exist",
@@ -98,12 +102,12 @@
     {
       "tag": "A3_data_mentioned",
       "ok": true,
-      "detail": "28 個 json；未提及 = []"
+      "detail": "30 個 json；未提及 = []"
     },
     {
       "tag": "A4_log_json_agree",
       "ok": true,
-      "detail": "檢查 28 個 json；問題 = []"
+      "detail": "檢查 30 個 json；問題 = []"
     },
     {
       "tag": "A5_doc_shortrefs",
@@ -113,12 +117,12 @@
     {
       "tag": "A6_four_docs_watermark",
       "ok": true,
-      "detail": "ledger(scripts)=27 data=28 docs=13；缺水位 = []"
+      "detail": "ledger(scripts)=28 data=30 docs=14；缺水位 = []"
     },
     {
       "tag": "A7_docs_reachable",
       "ok": true,
-      "detail": "13 份；未被索引 = []"
+      "detail": "14 份；未被索引 = []"
     },
     {
       "tag": "A8_key_constants",

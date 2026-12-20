@@ -1,0 +1,9 @@
+[PASS] matches_character_dimensions :: ℓ=0..60 之 m_ℓ vs 字符法：不符 = 無
+[PASS] matches_explicit_basis_ranks :: ℓ=0..58 之 m_ℓ vs 顯式基底秩：不符 = 無
+[PASS] ladder_identity :: m_(ℓ+30) = m_ℓ + 1 於 ℓ=0..2970：反例 0 個
+[PASS] C1_zero_set_finite :: ℓ≥2 之 m=0：14 個 = [2, 3, 4, 5, 7, 8, 9, 11, 13, 14, 17, 19, 23, 29]；ℓ≥60 之 m=0 = 0
+[PASS] C2_m1_ends_at_59 :: m=1 之 ℓ：共 30 個，最大 = 59
+[PASS] C3_refuted_by_counterexamples :: ℓ<60 且 m≥2 之 ℓ = [30, 36, 40, 42, 45, 46, 48, 50, 51, 52, 54, 55, 56, 57, 58]（共 15 個） ⟹ C3「m≥2 ⟺ ℓ≥60」被推翻
+[PASS] C4_residue_class_ladder :: 逐餘數違例 = 0
+[PASS] m_ge_2_first_value :: m ≥ 2 之最小 ℓ = 30；ℓ≤59 中 m≥2 之個數 = 15（M22 之 κ₄ 普查亦列 15 個 dim≥2 區間，與此互印）
+檢查項 = 8，PASS = 8，FAIL = 0

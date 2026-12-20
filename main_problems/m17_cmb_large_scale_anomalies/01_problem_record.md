@@ -382,3 +382,12 @@ scripts/27（7/7，N=200）：κ₃ 高 ℓ 遮罩版 —— obs |z| ≤ 0.973�
 NA-5 封閉：域壁無載體（W-field = U(1)）；T3 8.11% 改稱「ℓ=44 帶 excess 上界」
 水位：scripts 27 支｜data json 27 個｜docs 13 份
 ```
+
+### §10.23 2026-12-04 入向處理（append-only）
+
+```
+入向 6 封：M31（N_d 誤寫發還）｜M22×2｜M16／M12／M6 回執 ⟹ 全部處置（詳 docs/14）
+scripts/28（8/8）：階梯定理 m_(ℓ+30)=m_ℓ+1 反例 0；C1／C2／C4 通過；C3 被推翻（15 個 ℓ<60 已 m≥2）
+scripts/14 docstring 更正 N_d 定義（輸出未變）
+水位：scripts 28 支｜data NN json 28 個（＋3 ref；共 31）｜docs 14 份
+```
