@@ -1,0 +1,11 @@
+=== 資產 ===
+L1 支: 16 | oneoff: ['nq_window.py', 'watermark.py']
+docs: 20 | data json: 24
+=== 閘 ===
+nq_window : RESULT 15/15 PASS
+L2        : L2 = 10/10 PASS
+L3        : 檢查項 = 57，FAIL = 0
+audit     : audit = 12/12 PASS
+05        : {"claims": 207, "pass": 207, "fail": 0}
+trace     : orphans = 0  (all >=4-decimal values traceable to data/ or logs/)
+watermark : watermark regenerated | files=100 | L1 16/16 L2 10/10 L3 57/57 audit 12/12

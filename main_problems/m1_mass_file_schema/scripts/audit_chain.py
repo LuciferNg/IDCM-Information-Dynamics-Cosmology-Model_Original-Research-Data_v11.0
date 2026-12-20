@@ -56,10 +56,10 @@ producers = {}
 for j in jsons:
     key = j.replace(".json", "")
     hits = []
-    for p in sorted(SCRIPTS.glob("*.py")):
+    for p in sorted(list(SCRIPTS.glob("*.py")) + list((SCRIPTS / "oneoff").glob("*.py"))):
         txt = p.read_text(encoding="utf-8")
         if f'"{j}"' in txt or f"'{j}'" in txt:
-            hits.append(p.name)
+            hits.append(p.name if p.parent == SCRIPTS else f"oneoff/{p.name}")
     producers[j] = hits
 RAW_INPUTS = {"inputs.json", "15_cross_record_quotes.json", "17_retired_values.json",
               "21_single_mode_window.json",

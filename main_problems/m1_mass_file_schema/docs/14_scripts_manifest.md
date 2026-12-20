@@ -67,3 +67,12 @@
 | `data/21_single_mode_window.json` | 存否層 predicate ①（單模窗）之二百點對照量度 | 一次性探針（`f ∈ [0.8,1.25]`、ε 三檔）；**未納入 L1 腳本集**，故不影響 `scripts` 之 16 支認證 |
 | `data/22_nq_bound_support.json` | `n_q` 支撐收緊界（`λ_max(8)`、`λ_max(4)`） | 一次性探針；未入 L1 腳本集 |
 | `data/23_external_quotes.json` | 跨記錄引用之外部數值（M2 更正後值、M5 反解 `M₀`） | 非本 M 生產；登 `RAW_INPUTS` 以令文檔引用可溯源 |
+
+## §9 認證外生產支（`scripts/oneoff/`）
+
+| 支 | 產物 | 為何必置 oneoff |
+|:--|:--|:--|
+| `scripts/oneoff/watermark.py` | `01_problem_record.md §十五`、`data/run_watermark.log` | 機器生成水位；非推導支 |
+| `scripts/oneoff/nq_window.py` | `data/24_nq_window.json` | R7 容量窗；置 oneoff 以免改動 L1 之 `scripts/[0-9][0-9]_*.py` 掃描集（保 16/16 認證）；15/15 PASS 兩跑 byte-identical |
+
+**audit ② 已納入**：`scripts/audit_chain.py` 之生產者掃描現涵蓋 `scripts/oneoff/*.py`，故 `data/24` 有 producer、不再列孤兒。

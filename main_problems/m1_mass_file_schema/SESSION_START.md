@@ -309,3 +309,58 @@ L1 16/16 PASS（20:43:21，RC=0）｜L2 10/10｜L3 57/57｜audit 12/12｜207/207
 OB：OB2 兩版必要條件｜OB8 定義側結、量度側活｜OB9 已推 M8＋知會 M6
 出向 12 個對象；入向 25；STATUS／BLOCK-DRIFT 0
 ```
+
+---
+
+## 十八、第八輪：eight-step-closeout ＋ R7 容量窗 ＋ 殘留歸屬（2026-12-21）
+
+### 18.1 凍結狀態
+
+`state = partial｜verdict = partial`。凍結理由一句：**格式層三問已閉（正規形／多重性／判別力），而 `n_q` 之實測與份額分派不在本 M 域**。
+
+### 18.2 凍結清單（現值；活計數器，closeout 後仍可更新）
+
+```
+L1 16/16（12-03 20:43:21，RC=0；此後零至十五號腳本零改動）｜L2 10/10｜L3 57/57｜audit 12/12
+docs↔data 207/207｜trace 0 孤兒｜水位 96 檔｜docs 20／scripts 21＋oneoff 3／data 24
+R7：scripts/oneoff/nq_window.py 15/15 PASS（兩跑 byte-identical）｜data/24
+殘留：本 M 2 項（R7-d、R7-f）｜非 M1 3 項（OB2 充分性、OB8 量度、OB9 錨定）
+```
+
+### 18.3 驗證指令（一行，跑完應回到 18.2 之數字）
+
+```bash
+cd main_problems/m1_mass_file_schema \
+  && python3 scripts/oneoff/nq_window.py | tail -1 \
+  && python3 scripts/l2_independent_verify.py | tail -1 \
+  && python3 scripts/l3_doc_crosscheck.py | grep 檢查項 | tail -1 \
+  && python3 scripts/audit_chain.py | tail -1 \
+  && python3 /home/wsl/.hermes/skills/idcm/idcm-eight-step-closeout/scripts/trace_sweep.py . | tail -1
+```
+
+### 18.4 重開條件（可判死）
+
+| 碼 | 條件 | 判定 |
+|:--|:--|:--|
+| **T-a** | 外部給出 `n_q` 之非零量度（lattice 或實驗） | 可機核 ⟹ 重開 R6 觸發器③ |
+| **T-b** | `M₀` 錨值改（M6／M8 域） | 可機核：重跑 `scripts/oneoff/nq_window.py`，窗隨 `t` 平移 |
+| **T-c** | 新增算子類觸及容量（`λ_max` 或 `Σγ` 定義變） | 可機核：重跑 `scripts/15` 與 `scripts/oneoff/nq_window.py` |
+| **T-d** | 混合支撐問題被解（R7-d） | 非鏈側；屬本 M 內部下輪 |
+
+### 18.5 未閉合項去向（逐碼標 owner）
+
+```
+R7-d（混合支撐）        → M1（本 M 下輪：揀選問題）
+R7-f（M₀ 敏感度掃）     → M1（本 M 下輪）
+OB2 充分性（份額分派）  → M5
+OB8 量度側（n_q 實測）  → 非 M1，register 發還
+OB9（M₀ 錨定）          → M6／M8
+```
+
+**本記錄不再推**：OB2 之充分性、OB8 之量度、OB9 之錨定。
+
+### 18.6 凍結宣告
+
+之後對本記錄只准 **append-only**；恢復入口：`README` → 本節 → `docs/12` 殘留台帳 → `docs/20`（R7）。
+
+水位屬**活計數器**而非判詞：closeout 後仍可因新增支／新入站 handoff 而變；判詞（R7-a/b/c、格式層三問）一字不動。
