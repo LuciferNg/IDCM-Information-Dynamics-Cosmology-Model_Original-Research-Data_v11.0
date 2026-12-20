@@ -10,6 +10,13 @@ MA-C  精度需求：ℚ/41 格點要變可判別需 σ_ρd 幾多？（現值 0
 MA-D  ℚ/41 條件：3606 類內「分母 = 41」之充要條件係咩？
 
 精確性：A/C/D 全 Fraction；B 用 mpmath（dps=30，明示數值），並以 trace/行列式恆等交叉核。
+
+鏈名（M31 2026-12-04 請求標註；機核見下方 CHAIN 檢查）
+------------------------------------------------------
+本檔唯一動力學物件 K = 路徑鏈（Dirichlet 邊界）之 44×44 矩陣，
+    γ_n = 4·sin²(πn/90)，n = 1..44          # 除數 90 = 2(N_d+1) = 2·45
+    Σγ  = 88 = N_d                            # 非 90、非 88 環鏈
+切勿與 88-site 環鏈（γ = 4·sin²(πk/88)，Σγ = 176）混淆；本檔無第二鏈。
 """
 
 import sys
@@ -124,6 +131,11 @@ gam = [4 * mp.sin(mp.pi * n / 90) ** 2 for n in range(1, N + 1)]
 lam = mp.eigsy(mp.matrix(KF), eigvals_only=True)
 lam = sorted(float(x) for x in lam)
 gam_f = [float(x) for x in gam]
+
+CHAIN = {"name": "Dirichlet 路徑鏈（除數 90 = 2(N_d+1)）", "sum_gamma": 88}
+chk("CHAIN 命名錨：γ_n = 4sin²(πn/90), n=1..44 ⟹ Σγ = 88 = N_d（非 88 環鏈之 176）",
+    abs(mp.fsum(gam) - 88) < mp.mpf("1e-25"),
+    f"Σγ = {mp.nstr(mp.fsum(gam), 20)}｜Σγ/(2N) = {mp.nstr(mp.fsum(gam)/(2*N), 10)}")
 
 chk("trace(K+Φ) = trace(K) + trace(Φ) = 88 + 2（數值交叉核）",
     abs(sum(lam) - (sum(gam_f) + 2)) < 1e-9,

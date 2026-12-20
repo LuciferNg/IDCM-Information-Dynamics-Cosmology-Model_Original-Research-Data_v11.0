@@ -75,10 +75,10 @@ G = (K + Φ)⁻¹ ,  K = Dirichlet Laplacian(P₄₄) ,  G₀(i,j) = min(i,j)·(
 | scripts | **15** 支（`00`–`13` ＋ `06b`；`06` 已 SUPERSEDED 保留作自捕） |
 | docs | **12** 份（`01`–`12`） |
 | data | **15** log ＋ **7** json（`08_audit_verify`／`08_determinism`／`09`／`10`／`11`／`12`／`13`） |
-| 審計 | `scripts/08_audit_verify.py`（A1–A10 ＋ H1–H4）→ `result_line` = **103/103 PASS（0 FAIL）** |
+| 審計 | `scripts/08_audit_verify.py`（A1–A10 ＋ H1–H4）→ `result_line` = **104/104 PASS（0 FAIL）** |
 | 窮盡規模 | 3,606 ＋ 20,700 ＋ 18 ＋ 4 ＋ 2 ＝ **24,330** 成員（全 Fraction 精確） |
 | 數字追溯 | `scripts/11`：**孤兒 0**（`data/11_trace_sweep.json`） |
-| 四數（階段收尾） | 全鏈 13/13｜L1 判定 15/15｜L3 孤兒 0｜audit **103/103 FAIL 0** |
+| 四數（階段收尾） | 全鏈 13/13｜L1 判定 15/15｜L3 孤兒 0｜audit **104/104 FAIL 0** |
 
 ## 🔴 否證／🟡 後驗／⚪ 殘留
 

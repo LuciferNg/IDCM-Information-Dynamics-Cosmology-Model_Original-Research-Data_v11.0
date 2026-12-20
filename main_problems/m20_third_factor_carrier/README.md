@@ -5,12 +5,12 @@
 🟡 **partial｜verdict partial**（**2026-11-30 生效**；`state`／`verdict` 皆 `partial`，**不 close**）
 `T1 ✅ 定理`｜`T2 🔴`｜`T3 🔴`｜`T4 ✅ 類級 no-go`｜`Q1 ✅`／`Q2 🔴`／`Q3 🔴`／`Q4 ✅`
 **水位**：`scripts` **15** 支（`00`–`13` ＋ `06b`）｜`docs` **12** 份（`01`–`12`）｜`data` **15** log ＋ **7** json｜四件套齊
-**審計**：`scripts/08`（A1–A10 ＋ H1–H4）→ `data/08_audit_verify.json` 之 `result_line` = **103/103 PASS（0 FAIL）**
+**審計**：`scripts/08`（A1–A10 ＋ H1–H4）→ `data/08_audit_verify.json` 之 `result_line` = **104/104 PASS（0 FAIL）**
 **數字追溯**：`scripts/11` ＝ **0 孤兒**（全數 ≥4 位小數 token 可追溯；counts 見 `data/11_trace_sweep.json`）
 **σ 生效值**：`σ_ρd = 0.04478518`／`σ_ρu = 0.03358390`／`corr = −0.99635`（`docs/08`；M12 R27）⟹ 類級排除 2.43σ（獨立相加）／**≥3.3σ**（Mahalanobis）
 **Handoff**：入向 **6** 條全回應（**待承接 0**）｜outgoing 8 條（M12 ×2、M13 ×2、M19 ×2、M23 ×2）
 **殘留**：原 **22** ＋ 新開 **4**（`SL1`／`SL2`／`EX1`／`EX2`）＋ **1**（`SL3`，**已閉**）⟹ **25 項未閉／已閉 2（`SL3`、`SL2`）**；`MC04` **已解釋（L5）**⟹ **本 M 可動 0 項**（剩餘＝外部／前提／觀測層）
-**★ 階段性收尾（2026-12-03）**：四數 = 全鏈 13/13｜L1 判定 15/15｜L3 孤兒 0｜audit **103/103 FAIL 0**；`state=partial`／`verdict=partial`，**開放項全保留**；接手點 = `docs/03 §二十一`（總帳）＋ `01_problem_record §二十 §四`（觸發器）
+**★ 階段性收尾（2026-12-03）**：四數 = 全鏈 13/13｜L1 判定 15/15｜L3 孤兒 0｜audit **104/104 FAIL 0**；`state=partial`／`verdict=partial`，**開放項全保留**；接手點 = `docs/03 §二十一`（總帳）＋ `01_problem_record §二十 §四`（觸發器）
 **★ L5（新增定理）**：`2ρ_d + ρ_u ≡ 2` 精確（chord 兩端 ≥ 4；3,119／3,119）⟹ 單鍵類 87.58% 落於斜率 −2 之不變線；目標 `R = −1.218881068613` ⟹ 命中者必須破壞 L5（`docs/10`）
 
 > 歷史（原文保留）：`R1–R3 完成`（2026-11-19）｜`docs/01`＋`docs/02`｜`scripts/00–03`｜`T4 ✅ 類級 no-go`
@@ -79,7 +79,7 @@ MC null（10⁴）：p = 0.4334 ⟹ 無信號
 | `scripts/01` | 凍結族 F1–F5 精確評估（`N_trials` 由准入機械決定） |
 | `scripts/02` | 單鍵 ±1 類 3606 成員窮盡 ＋ MC null |
 | `scripts/03` | 結構引理 L1（簽名／kink）／L2（Comm）／L3（對易子支撐） |
-| `scripts/04` | **殘留掃描**：剛性(∀N)／譜移動／精度門檻／ℚ/41 範圍／T4 可達性（**18 PASS**；11-30 更正，原記 12 為早期版） |
+| `scripts/04` | **殘留掃描**：剛性(∀N)／譜移動／精度門檻／ℚ/41 範圍／T4 可達性 ＋ **CHAIN 命名錨**（**19 PASS**；12-04 加命名錨，11-30 由 12 更正為 18） |
 | `scripts/05` | **權衡前沿**：ρ_d 與 ρ_u 之聯合可達性（MC04 精確化） |
 | `scripts/06` | ⚠️ **作廢**（Woodbury `G₀U` 誤寫＋F1 覆蓋缺口；保留作自捕記錄） |
 | `scripts/06b` | **單位強度類 `𝒰*` 完整窮盡**（20,700 成員；禁帶；C0 回歸含 F1） |
@@ -122,7 +122,7 @@ MC null（10⁴）：p = 0.4334 ⟹ 無信號
 | `data/run_01_family_evaluation.log` | `scripts/01` | F1–F5 評估；2 FAIL = 判準否證（T2/T3） |
 | `data/run_02_single_chord_exhaustive.log` | `scripts/02` | 單鍵 3,606 窮盡 ＋ MC null |
 | `data/run_03_structural_lemmas.log` | `scripts/03` | L1b/L1c/L1d/L2/L3（18 PASS） |
-| `data/run_04_residual_sweep.log` | `scripts/04` | MA-A…MA-E（18 PASS；含譜 ≡ 閉式機核） |
+| `data/run_04_residual_sweep.log` | `scripts/04` | MA-A…MA-E（19 PASS；含譜 ≡ 閉式機核、CHAIN 命名錨） |
 | `data/run_05_tradeoff_frontier.log` | `scripts/05` | 兩類權衡前沿 |
 | `data/run_06_unit_strength_class.log` | `scripts/06` | **作廢**（Woodbury 錯；保留自捕） |
 | `data/run_06b_unit_strength_complete.log` | `scripts/06b` | 單位強度支撐 ≤2 完整 20,700 |
@@ -151,7 +151,7 @@ MC null（10⁴）：p = 0.4334 ⟹ 無信號
 | 01 | `01_family_evaluation.py` | F1–F5 評估（2 FAIL = T2/T3 否證） | `docs/02 §二–§四` | `run_01` |
 | 02 | `02_single_chord_exhaustive.py` | 單鍵 ±1 窮盡（3,606）＋ MC null | `docs/02 §五–§八` | `run_02` |
 | 03 | `03_structural_lemmas.py` | 引理 L1b/L1c/L1d/L2/L3（18 PASS） | `docs/02 §九` | `run_03` |
-| 04 | `04_residual_sweep.py` | 殘留掃描 MA-A…MA-E（18 PASS） | `docs/03 §〇` | `run_04` |
+| 04 | `04_residual_sweep.py` | 殘留掃描 MA-A…MA-E（19 PASS；含 CHAIN 命名錨） | `docs/03 §〇` | `run_04` |
 | 05 | `05_tradeoff_frontier.py` | 兩類權衡前沿 | `docs/03`（前沿節） | `run_05` |
 | 06 | `06_unit_strength_class.py` | **作廢**（Woodbury 錯；保留作自捕） | `docs/05 §一`（比對） | `run_06` |
 | 06b | `06b_unit_strength_complete.py` | 單位強度支撐 ≤2 完整（20,700） | `docs/05` | `run_06b` |

@@ -26,6 +26,7 @@ M20 / scripts/08_audit_verify — A1–A10 ＋ H1–H4
 [PASS] A2 03_residual_register.md → scripts/05_tradeoff_frontier.py
 [PASS] A2 06_r7_fractional_weights.md → scripts/07_fractional_weights.py
 [PASS] A2 08_sigma_r27_recompute.md → scripts/09_rez_sigma27.py
+[PASS] A2 09_handoff_processing.md → scripts/04_residual_sweep.py
 [PASS] A2 10_direction_geometry.md → scripts/12_class_line_geometry.py
 [PASS] A2 11_sl3_closure.md → scripts/13_sl3_coincidence.py
 [PASS] A2 12_audit_spec.md → scripts/08_audit_verify.py
@@ -121,7 +122,7 @@ M20 / scripts/08_audit_verify — A1–A10 ＋ H1–H4
 [PASS] A9 13_sl3_coincidence.py 宣稱 EXIT=0 ⟹ log 無 FAIL
 
 --- A10 跨記錄字面依賴（唯讀掃描） ---
-[PASS] A10 跨記錄依賴清單（唯讀；不代跑） :: 24 檔：['m12_cy3_flavour_operator/scripts/55_r32_coverage_audit.py', 'm12_cy3_flavour_operator/scripts/56_r34_handoff_processing.py', 'm12_cy3_flavour_operator/scripts/57_r35_upstream_reconciliation.py', 'm12_cy3_flavour_operator/scripts/59_r37_residual_push.py', 'm13_flavour_orthogonality/scripts/23_handoff_m20.py', 'm13_flavour_orthogonality/scripts/26_retired_values.py']
+[PASS] A10 跨記錄依賴清單（唯讀；不代跑） :: 32 檔：['m12_cy3_flavour_operator/scripts/55_r32_coverage_audit.py', 'm12_cy3_flavour_operator/scripts/56_r34_handoff_processing.py', 'm12_cy3_flavour_operator/scripts/57_r35_upstream_reconciliation.py', 'm12_cy3_flavour_operator/scripts/59_r37_residual_push.py', 'm12_cy3_flavour_operator/scripts/66_r44_inbound_processing.py', 'm13_flavour_orthogonality/scripts/23_handoff_m20.py']
 
 --- H1–H4 衛生 ---
 [PASS] H1 scripts 無 /tmp（排除自身） :: []
@@ -130,5 +131,5 @@ M20 / scripts/08_audit_verify — A1–A10 ＋ H1–H4
 [PASS] H4 docs 圍欄數偶數 :: []
 
 ============================================================================================
-結果：103/103 PASS ｜ 0 FAIL
+結果：104/104 PASS ｜ 0 FAIL
 ============================================================================================

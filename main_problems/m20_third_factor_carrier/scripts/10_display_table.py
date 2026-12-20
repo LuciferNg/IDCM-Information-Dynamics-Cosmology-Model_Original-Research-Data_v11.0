@@ -98,6 +98,8 @@ OUT["external"] = {
     "m23_t2_best_ru": {"value": "-2/107", "source": "同上"},
     "m23_t2_density_pct": {"value": "0.000223484", "source": "M23 docs/13 §四（Maha²<1 密度 %）"},
     "m23_l5_R0_pct": {"value": "86.6808", "source": "M23 handoff 2026-12-03（946 對之 R=0 佔比；本 M 類域為 87.58%）"},
+    "m12_R44_recompute": {"value": "-1.21888107072", "source": "M12 handoff 2026-12-04（其獨立重算 2ρ_d+ρ_u−2；與本 M 12 位差 2.11e−9）"},
+    "m13_2rhod_rhou": {"value": "0.781118931387", "source": "M13 handoff 2026-12-04（2ρ_d+ρ_u；≠2 ⟹ 不在 L5 不變類）"},
     "m23_catalog_sel_bits": {"value": "20.371", "source": "M23 final_result（自報）"},
     "m23_best_chi_free": {"value": "0.0123", "source": "M23 final_result（自報）"},
     "m20_rebuild_minchi": {"value": "3.09696", "source": "M23 獨立重建本 M 之值"},

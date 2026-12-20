@@ -92,7 +92,7 @@
 R1–R7 完成 ＋ 審計鏈（scripts/08）＋ σ(R27) 全量重算（scripts/09）
 四件套已同步：01_problem_record／final_result（新建）／README／SESSION_START（本節）
 register：入向 **6** 條全回應（**待承接 0**）；outgoing 8 條（M12 ×2、M13 ×2、M19 ×2、M23 ×2）
-審計：`scripts/08` = **103/103 PASS（0 FAIL）**；數字追溯：`scripts/11` = **0 孤兒**（counts 見 `data/11_trace_sweep.json`）
+審計：`scripts/08` = **104/104 PASS（0 FAIL）**；數字追溯：`scripts/11` = **0 孤兒**（counts 見 `data/11_trace_sweep.json`）
 水位：`scripts` **15** 支（00–13 ＋ 06b）｜`docs` **12** 份（01–12）
 狀態：state = partial｜verdict = partial —— **不 close**（殘留 22 項，全屬外部或前提）
 ```
@@ -110,7 +110,7 @@ register：入向 **6** 條全回應（**待承接 0**）；outgoing 8 條（M12
 ## §九 階段性收尾（2026-12-03）—— `partial`，開放項保留
 
 ```
-四數（本輪全鏈重跑）：全鏈 13/13｜L1 判定 15/15｜L3 285 token／0 孤兒｜audit 103/103 FAIL 0
+四數（本輪全鏈重跑）：全鏈 13/13｜L1 判定 15/15｜L3 285 token／0 孤兒｜audit 104/104 FAIL 0
 結論（最終式）：𝒞=Comm(K) ⟹ 新載體⟺[Φ,K]≠0｜Φ=+L_(2,4) ⟹ ρ_d=85/41（z_d=37.282）⟹ 否證
               L1c：|ρ_d|≡42/41（簽名只動 ρ_u）
               L5 ：兩端≥4 ⟹ 2ρ_d+ρ_u≡2（3,119/3,119；87.58%）；目標 R=−1.218881068613 ⟹ 須破 L5

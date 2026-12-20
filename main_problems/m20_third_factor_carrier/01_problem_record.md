@@ -252,11 +252,12 @@ scripts/07（C0 回歸 3/3 ✅；18 候選全報）：χ<3 者 0，最小 χ 24.
 | R4 | 殘留掃描（剛性／譜移動／精度門檻／ℚ/41 範圍／T4 可達性） | `scripts/04`、`docs/03` | 12 PASS；T4 改述為「零參數類 no-go」 |
 
 ★ **更正（2026-11-30）**：R4 之 `scripts/04` 實跑 = **18 PASS / 0 FAIL**（`data/run_04_residual_sweep.log` `TOTAL` 行）；「12 PASS」為早期版本之數，已同步 README。
+★ **更正（2026-12-04）**：依 M31 請求加 **CHAIN 命名錨**（γ_n = 4sin²(πn/90), n=1..44 ⟹ Σγ = 88 = N_d，機核 `abs(Σγ−88) < 1e−25`）⟹ 現值 **19 PASS / 0 FAIL**。
 | R5 | 權衡前沿（聯合可達性） | `scripts/05` | 兩類 0/3606、0/3376；分支表 |
 | R6 | 單位強度支撐 ≤2 完整類 | `scripts/06b`（`06` 作廢）、`docs/05` | 20,700 成員；禁帶內含**成員** 0（語義見 §十九） |
 | R7 | 具名分數權重 | `scripts/07`、`docs/06` | 18 候選全滅；`ρ_u ≡ −2/41` c-不變 |
 | — | handoff 至上游 | `docs/07`、register ×2 | M12（T0 要求形式）／M13（α provenance） |
-| **R8** | **σ(R27) 更正後全量重算**（M13 handoff 觸發） | `scripts/09`、`docs/08` | F1 z_d 47.569→**37.282**；類級 χ_Maha 17.06／13.85；斜率錯配 **15×** |
+| **R8** | **σ(R27) 更正後全量重算**（M13 handoff 觸發） | `scripts/09`、`docs/08` | F1 z_d 47.569→**37.282**；類級 χ_Maha 17.06／13.85；斜率錯配 **15×**【★2026-12-04 註：15× 已作廢，生效值 2.6768×；見 `docs/10 §一`】 |
 | **R9** | **審計鏈** | `scripts/08`、`data/08_audit_verify.json` | 結果見 `result_line`（A1–A10 ＋ H1–H4） |
 
 **Handoff 帳（`docs/09`）**：入向 4 條（M19／M23 ×2／M13）→ **待承接 0**；outgoing 6 條。
@@ -271,7 +272,7 @@ scripts/07（C0 回歸 3/3 ✅；18 候選全報）：χ<3 者 0，最小 χ 24.
 ```
 scripts/08（A1–A10 ＋ H1–H4）→ data/run_08_audit_verify.log｜data/08_audit_verify.json
    result_line = **88/88 PASS｜0 FAIL**（EXIT=0）—— **第一輪**之數（當時 13 支腳本）；
-   現行（15 支）為 **103/103 PASS｜0 FAIL**，見 `§二十` 之後之收尾行。
+   現行（15 支）為 **104/104 PASS｜0 FAIL**，見 `§二十` 之後之收尾行。
 scripts/11（數字追溯）→ data/run_11_trace_sweep.log
    0 孤兒（counts 見 data/11_trace_sweep.json）
 scripts/10（數值顯示表）→ data/10_display_table.json：derived 44／external 24／legacy 3
@@ -281,7 +282,7 @@ scripts/10（數值顯示表）→ data/10_display_table.json：derived 44／ext
 1. `scripts/00` 有**字面 True 判據**（「零 import、零讀他 M 產物」）⟹ 改為機核兩條（import 白名單／源碼無跨記錄路徑）⟹ 26 → **27 PASS**。
 2. `scripts/03` 有字面 True（「簽名對㈡無能」）⟹ 改為 `worst == 0 and worst_sign == 0`（真由兩恆等式導出）。
 3. `scripts/04` 兩處字面 True ⟹ ① 剛性改為 `len(rows)==10 and all(PD)`；② T4 可達性改為實測命中（3/3）＋新增「譜 ≡ 閉式」機核（`max|dev| = 1.183e−30`）。
-4. `scripts/04` 實跑 = **18 PASS**（原記 12 為早期版）⟹ README／本檔已更正。
+4. `scripts/04` 實跑 = **19 PASS**（原記 12 為早期版；11-30 更正為 18；12-04 加 CHAIN 命名錨 ⟹ 19）⟹ README／本檔已同步。
 **另**：`scripts/11` 輸出含 data 目錄快照 ⟹ 審計標為「非逐字決定性（設計）」，只核判詞。
 
 **慢支確定性**：`03`／`09` 一次性雙跑 byte-identical（`data/08_determinism.json`，md5 相符）。
@@ -321,7 +322,7 @@ scripts/10（數值顯示表）→ data/10_display_table.json：derived 44／ext
       SL3 = 39 近端例外 ≡ {(M,−1,1,j) : j=5..43}（集合相等；合成判準 3,606/3,606 全對）
 必要條件（定理）：任何命中者必須破壞 L5 ⟹ 支撐至少含一條觸 {1,2,3} 之弦
 殘留：27 → **26**（SL3 閉）；**本 M 可動項 = 0**
-審計：scripts/08 = **103/103 PASS｜0 FAIL**｜追溯：scripts/11 = **0 孤兒**（285 token）
+審計：scripts/08 = **104/104 PASS｜0 FAIL**｜追溯：scripts/11 = **0 孤兒**（token 數見 `data/11_trace_sweep.json`）
 水位：scripts 15｜docs **12**｜data 15 log ＋ 7 json｜四件套齊，state/verdict = partial/partial
 ```
 
@@ -339,7 +340,7 @@ scripts/10（數值顯示表）→ data/10_display_table.json：derived 44／ext
              （與 data/08_determinism.json 雙跑記錄逐位相符）；
              其餘 11 支由 scripts/08 A4 逐字重跑比對通過
 ③ L3 追溯    孤兒 0（scripts/11；≥4 位小數 token 全數可追溯，token 數隨文檔增行浮動，以 data/11_trace_sweep.json 為準）
-④ audit      103/103 PASS ｜ FAIL 0（scripts/08：A1–A10 ＋ H1–H4）
+④ audit      104/104 PASS ｜ FAIL 0（scripts/08：A1–A10 ＋ H1–H4）
 ```
 
 ### 二、結論（只列最終式）
@@ -407,6 +408,6 @@ data/12_class_line_geometry.json｜data/13_sl3_coincidence.json｜data/run_12/13
 | 項 | 值 |
 |:--|:--|
 | 階段性收尾 | 2026-12-03 19:55（全鏈終態） |
-| 四數 | 全鏈 13/13｜L1 15/15 判定｜L3 孤兒 0｜audit 103/103 FAIL 0 |
+| 四數 | 全鏈 13/13｜L1 15/15 判定｜L3 孤兒 0｜audit 104/104 FAIL 0 |
 | 狀態 | `state = partial`｜`verdict = partial`｜開放項 **保留**（26 項） |
 | 下次開工 | 先讀 `docs/03 §二十一`（總帳）＋ 本節 §四（觸發器）；觸發器未命中 ⟹ 不重推 |
