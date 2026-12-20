@@ -10,7 +10,7 @@
     },
     "② 每個 data/*.json 有 producer": {
       "pass": true,
-      "detail": "28 個 json；孤兒 = []"
+      "detail": "29 個 json；孤兒 = []"
     },
     "②b 每份 docs/NN 綁 data 產物（canon 表除外）": {
       "pass": true,
@@ -127,6 +127,7 @@
       "26_m0_sensitivity.json",
       "27_explicit_decomposition.json",
       "28_kstar_existence.json",
+      "29_kstar_curve_and_total_support.json",
       "audit_chain.json",
       "inputs.json",
       "l1_reproducibility.json",
@@ -168,6 +169,9 @@
     ],
     "23_kstar_existence_and_degeneracy.md": [
       "28_kstar_existence.json"
+    ],
+    "24_kstar_curve_and_total_support.md": [
+      "29_kstar_curve_and_total_support.json"
     ]
   },
   "producers": {
@@ -259,6 +263,9 @@
     ],
     "28_kstar_existence.json": [
       "oneoff/kstar_existence.py"
+    ],
+    "29_kstar_curve_and_total_support.json": [
+      "oneoff/kstar_curve_total_support.py"
     ],
     "audit_chain.json": [
       "10_doc_index.py",
