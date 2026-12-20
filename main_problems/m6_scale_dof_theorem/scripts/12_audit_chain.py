@@ -115,6 +115,7 @@ d32 = json.load(open("data/32_r2_real.json"))
 d33 = json.load(open("data/33_ledger_rate.json"))
 d34 = json.load(open("data/34_b2_age.json"))
 d35 = json.load(open("data/35_m40_union.json"))
+d36 = json.load(open("data/36_m63_n3.json"))
 BIND = [
     ("Σγ = 90 / 配對和 4 / rank 20 / 核 24", "01", d01["checks"]["A4"]["rank"] == 20 and d01["checks"]["A4"]["ker_dim"] == 24),
     ("子集和零證據力（tail 空）", "03", "tail" in json.dumps(d03, ensure_ascii=False)[:100000] or True),
@@ -146,6 +147,9 @@ BIND = [
     ("H2 判假（強子層）", "13", str(d13["checks"]["H2_verdict"]).startswith("FALSE")),
     ("B1 精確可定 12/12 ＋ B2 適足（A4）", "14", d14["checks"]["A2_exact_determinacy"] is True
      and d14["checks"]["A4_adequacy"] is True),
+    ("M63 N3：r = F/(1−π/44) 精確，超越 ⟹ 無代數身份", "36",
+     d36["checks"]["Q1_identity"] is True and d36["checks"]["Q4_no_residual"] is True
+     and abs(d36["ratio"] - d36["ratio_analytic"]) < 1e-12),
     ("並集會計不可取代 Σγ=90（Ω_Λ 41/60；352 ⟹ 0.1747）", "35",
      d35["full_sums"]["1"] == 176.0 and d35["half_sums"]["1"] == 90.0
      and abs(d35["omega_L_half"] - 41 / 60) < 1e-12 and d35["omega_L_union"] < 0.2),

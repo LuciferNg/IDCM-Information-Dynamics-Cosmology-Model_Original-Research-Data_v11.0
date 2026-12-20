@@ -156,6 +156,9 @@ DERIVE = {
     "omega_L_half": lambda I: mp.mpf("61.5") / 90,
     "union_sum_gamma": lambda I: 2 * I["N"],
     "union_mean_gamma2": lambda I: 6,
+    "age_ring_ratio": lambda I: (mp.mpf("13.7742792463") / (mp.mpf("977.7922214")
+                                              / (mp.mpf(I["c_m_s"]) / mp.mpf(I["R_world_m"])
+                                                 * mp.mpf(I["m_per_Mpc"]) / 1000))),
     "age_Gyr": lambda I: (2 / (3 * (mp.mpf("67.407087") / mp.mpf("977.7922214"))
                                   * mp.sqrt(mp.mpf(41) / 60)))
     * mp.asinh(mp.sqrt((mp.mpf(41) / 60) / (mp.mpf(19) / 60))),

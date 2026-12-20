@@ -50,6 +50,7 @@
   omega_L_half   = 0.68333333333333333333
   union_sum_gamma = 176.0
   union_mean_gamma2 = 6.0
+  age_ring_ratio = 1.022584262558705518
   age_Gyr        = 13.774279165199106555
   ledger_cascade = 10.0
   rates_orbit_pair = 27.0
@@ -87,7 +88,7 @@
   max_orbit      = 20.0
   sum_gamma_sq   = 272.0
   H0_z           = 0.087222222222222222222
-[PASS] D 全部 key 可推導（58 個）  |  58/58
+[PASS] D 全部 key 可推導（59 個）  |  59/59
 
 ==============================================================================
 §2 IDENTITIES（差 < 1e−30）

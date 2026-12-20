@@ -1,0 +1,25 @@
+{
+ "pass": 5,
+ "fail": 0,
+ "omega_ring": 72.59000052032054,
+ "H0": 67.40708660307695,
+ "F_frw": 0.9495719169472047,
+ "projection_inv": 1.0768897482213244,
+ "t0_Gyr": 13.774279246308218,
+ "ring_Gyr": 13.47006770066465,
+ "ratio": 1.0225842625593156,
+ "ratio_analytic": 1.0225842625593156,
+ "nearest_simple": "90/88",
+ "nearest_val": 1.0227272727272727,
+ "nearest_dist": 0.00014301016795711144,
+ "obs_sigma_rel": 0.0016670290642893382,
+ "dist_over_sigma": 0.08578744727409854,
+ "checks": {
+  "Q1_identity": true,
+  "Q2_factors": true,
+  "Q3_transcendental_and_indistinguishable": true,
+  "Q4_no_residual": true,
+  "Q5_three_quantities": true
+ },
+ "verdict": "r = F/(1−π/44) 兩因子之積，超越 ⟹ 無代數身份；最近候選 90/88 差 1.4e−4 < σ 1.7e−3 ⟹ 數據不可判；N3 不需 reopen"
+}

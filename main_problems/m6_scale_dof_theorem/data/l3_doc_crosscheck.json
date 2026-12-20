@@ -203,6 +203,10 @@
     "pass": true,
     "detail": "L2 0.683333 ↔ 文檔 0.683333（rel 4.9e-08）"
   },
+  "C.36_m63_n3_and_norm.r = t0·ω_ring = 1.0225843（= F/(1−π/44)）": {
+    "pass": true,
+    "detail": "L2 1.02258 ↔ 文檔 1.02258（rel 6.1e-08）"
+  },
   "F.docs/14_scale_axis_theorem.md 全命中（2/2）": {
     "pass": true,
     "detail": ""
@@ -331,8 +335,12 @@
     "pass": true,
     "detail": ""
   },
+  "F.docs/36_m63_n3_and_normalization.md 全命中（1/1）": {
+    "pass": true,
+    "detail": ""
+  },
   "_summary": {
-    "checks": 83,
+    "checks": 85,
     "fail": 0,
     "by_doc": {
       "docs/14_scale_axis_theorem.md": [
@@ -462,9 +470,13 @@
       "docs/35_m40_union_accounting.md": [
         1,
         1
+      ],
+      "docs/36_m63_n3_and_normalization.md": [
+        1,
+        1
       ]
     }
   },
-  "pass": 83,
+  "pass": 85,
   "fail": 0
 }

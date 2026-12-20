@@ -120,6 +120,8 @@ CLAIMS = [
      "anchor": "13.774279", "span": 25},
     {"doc": "docs/35_m40_union_accounting.md", "key": "omega_L_half", "label": "Ω_Λ = 61.5/90 = 41/60 = 0.6833333",
      "anchor": "0.6833333", "span": 25},
+    {"doc": "docs/36_m63_n3_and_normalization.md", "key": "age_ring_ratio", "label": "r = t0·ω_ring = 1.0225843（= F/(1−π/44)）",
+     "anchor": "1.0225842", "span": 30},
 ]
 
 TOK = re.compile(r"(\d+(?:\.\d+)?)(?:[eE]([+\u2212-]?\d+))?")
