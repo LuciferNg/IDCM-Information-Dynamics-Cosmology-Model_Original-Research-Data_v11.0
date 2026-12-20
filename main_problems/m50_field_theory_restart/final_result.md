@@ -899,7 +899,7 @@ data    01–09｜logs 01–09
 ## ★ 水位（2026-12-13 R55 後）
 
 ```
-腳本 73（canon 71 ＋ m50lib ＋ audit_m50）｜docs 128｜data 71 json（＋2 txt）｜logs 71（canon 71；審計輪另計）
+腳本 73（canon 71 ＋ m50lib ＋ audit_m50）｜docs 129｜data 71 json（＋2 txt）｜logs 71（canon 71；審計輪另計）
 checks 672 ＝ 671 PASS ＋ 1 FAIL     ← 唯一 FAIL = 03_r2_operator_inventory.py 之 Z1 自掃
 ★ run10（base11）：mismatch vs backup = [] ⟹ 60 支 canon 逐字一致
 ★ 檔名規則（R56）：data ≡ scripts/<stem>.py；60 檔全對齊（58-L1.2 強制；ALIAS 廢止）
