@@ -1,5 +1,5 @@
 {
- "files": 3863,
+ "files": 3930,
  "dist": {
   "ROOT": {
    "nd88": 1,
@@ -55,7 +55,7 @@
   },
   "m2_sync_desync_exchange": {
    "nd88": 0,
-   "nd44": 13
+   "nd44": 15
   },
   "m30_m0_scale_live_routes": {
    "nd88": 0,
@@ -66,8 +66,8 @@
    "nd44": 9
   },
   "m10_existence_legality": {
-   "nd88": 18,
-   "nd44": 26
+   "nd88": 23,
+   "nd44": 40
   },
   "m45_selfconsistent_readout": {
    "nd88": 0,
@@ -130,11 +130,11 @@
    "nd44": 2
   },
   "m11_em_channel_operator_layer": {
-   "nd88": 28,
-   "nd44": 25
+   "nd88": 42,
+   "nd44": 32
   },
   "m12_cy3_flavour_operator": {
-   "nd88": 15,
+   "nd88": 16,
    "nd44": 22
   },
   "m53_ir_cross_scale_layer": {
@@ -150,8 +150,8 @@
    "nd44": 13
   },
   "m17_cmb_large_scale_anomalies": {
-   "nd88": 0,
-   "nd44": 2
+   "nd88": 5,
+   "nd44": 5
   },
   "m50_field_theory_restart": {
    "nd88": 0,
@@ -172,6 +172,7 @@
   "m11_em_channel_operator_layer",
   "m12_cy3_flavour_operator",
   "m13_flavour_orthogonality",
+  "m17_cmb_large_scale_anomalies",
   "m34_a5_breaking_label_source",
   "m4_mass_spectral_readout",
   "m6_scale_dof_theorem"
@@ -480,28 +481,28 @@
   },
   {
    "file": "main_problems/m2_sync_desync_exchange/docs/01_exchange_law.md",
-   "line": 319,
+   "line": 321,
    "text": "γ_n = γ_{88−n}  (n = 1..43)  ⟹ 43 對 + 固定點 {0, 44} = 45 軌道 (= N_d+1)",
    "has88": false,
    "has44": false
   },
   {
    "file": "main_problems/m2_sync_desync_exchange/docs/01_exchange_law.md",
-   "line": 441,
+   "line": 443,
    "text": "B=4｜N_gen=3｜N_d=44｜N_d+1=45｜Σγ=90｜K_tree=33｜2E_sync=123｜2×88=176",
    "has88": false,
    "has44": true
   },
   {
    "file": "main_problems/m2_sync_desync_exchange/docs/01_exchange_law.md",
-   "line": 509,
+   "line": 511,
    "text": "S = B(N_d+1) ÷ 2 = 90                      （一階矩；B=4、N_d=44）",
    "has88": false,
    "has44": true
   },
   {
    "file": "main_problems/m2_sync_desync_exchange/docs/01_exchange_law.md",
-   "line": 523,
+   "line": 525,
    "text": "**方法自覺**：`103` 有十幾個「漂亮分解」（`2N_d+15`、`3N_d−L₇`、`123−20`、`88+15`…）—— 本節**冇**逐一凑，而係先問「`1957` 係唔係 primitive」；答案否 ⟹ 整個問題消解。呢個係 φ-冪陷阱嘅同型防禦。",
    "has88": false,
    "has44": false
@@ -559,6 +560,13 @@
    "file": "main_problems/m2_sync_desync_exchange/scripts/20_ob1b_mixing_superselection.py",
    "line": 26,
    "text": "gam = [4 * mp.sin(mp.pi * n / (2 * Nd)) ** 2 for n in range(1, Nd + 1)]",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/scripts/23_moment_table_sec24.py",
+   "line": 25,
+   "text": "gam = [2 - 2 * mp.cos(mp.pi * n / Nd) for n in range(1, Nd + 1)]",
    "has88": false,
    "has44": false
   },
@@ -657,6 +665,13 @@
    "file": "main_problems/m2_sync_desync_exchange/scripts/02_exchange_operator.py",
    "line": 83,
    "text": "dev_gamma = max(abs(abs(1 - zeta**k) ** 2 - gam[k - 1]) for k in range(1, Nd + 1))",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m2_sync_desync_exchange/scripts/22_sigma45_census.py",
+   "line": 31,
+   "text": "gam_hp = [2 - 2 * mp.cos(mp.pi * n / Nd) for n in range(1, Nd + 1)]",
    "has88": false,
    "has44": false
   },
@@ -900,7 +915,7 @@
   },
   {
    "file": "main_problems/m10_existence_legality/01_problem_record.md",
-   "line": 988,
+   "line": 989,
    "text": "| ② | `B(N_d+1)/2`，`B=4` | 44→90 ✅／88→**178** ✗ | `N_d = 88` 不可用 |",
    "has88": true,
    "has44": false
@@ -1117,7 +1132,7 @@
   },
   {
    "file": "main_problems/m6_scale_dof_theorem/scripts/l2_independent_verify.py",
-   "line": 235,
+   "line": 238,
    "text": "(\"I8 錨歸約：45 = N_d+1 ∧ 90 = N+2 ∧ 3 = B−1\",",
    "has88": false,
    "has44": false
@@ -1144,9 +1159,30 @@
    "has44": false
   },
   {
+   "file": "main_problems/m20_third_factor_carrier/docs/09_handoff_processing.md",
+   "line": 156,
+   "text": "鏈名：K = 路徑鏈（Dirichlet 邊界）之 44×44；γ_n = 4·sin²(πn/90)，n = 1..44（除數 90 = 2(N_d+1)）",
+   "has88": false,
+   "has44": false
+  },
+  {
    "file": "main_problems/m20_third_factor_carrier/scripts/00_reproduction_gate.py",
    "line": 158,
    "text": "chk(\"分母 41 之結構來源 = 45 − 4 = (N_d+1) − k_s\",",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m20_third_factor_carrier/scripts/04_residual_sweep.py",
+   "line": 17,
+   "text": "γ_n = 4·sin²(πn/90)，n = 1..44          # 除數 90 = 2(N_d+1) = 2·45",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m20_third_factor_carrier/scripts/04_residual_sweep.py",
+   "line": 135,
+   "text": "CHAIN = {\"name\": \"Dirichlet 路徑鏈（除數 90 = 2(N_d+1)）\", \"sum_gamma\": 88}",
    "has88": false,
    "has44": false
   },
@@ -1306,14 +1342,14 @@
   },
   {
    "file": "main_problems/m3_omega_ratio_lock/01_problem_record.md",
-   "line": 197,
+   "line": 198,
    "text": "**⚠️ 另一 B=4 改寫**：O211「`Σγ = B(N_d+1)/2`」與普遍式 `2N_d+2` 只喺 B=4 相等（`(B−4)(N_d+1)=0`）。",
    "has88": false,
    "has44": false
   },
   {
    "file": "main_problems/m3_omega_ratio_lock/01_problem_record.md",
-   "line": 224,
+   "line": 225,
    "text": "前兩輪把 `3 = B−1`、`Σγ = B(N_d+1)/2` 判為「B=4 專用後驗改寫」——**地位需修正**：",
    "has88": false,
    "has44": false
@@ -1684,7 +1720,7 @@
   },
   {
    "file": "main_problems/m12_cy3_flavour_operator/01_problem_record.md",
-   "line": 266,
+   "line": 267,
    "text": "- `B(N_d+1)/2 = 4·45/2 = 90` ⟹ 與 `Σγ = 90` 一致",
    "has88": false,
    "has44": false
@@ -1859,8 +1895,15 @@
   },
   {
    "file": "main_problems/m25_m0_hadamard_zero_reconstruction/scripts/14_o38_anchor_alignment.py",
-   "line": 111,
+   "line": 113,
    "text": "m = [M0v * G(k) for k in range(1, Nd + 1)]",
+   "has88": false,
+   "has44": false
+  },
+  {
+   "file": "main_problems/m25_m0_hadamard_zero_reconstruction/scripts/14_o38_anchor_alignment.py",
+   "line": 144,
+   "text": "gg = [G(k) for k in range(1, Nd + 1)]",
    "has88": false,
    "has44": false
   },
@@ -2076,53 +2119,7 @@
   }
  ],
  "sg_with_88": 17,
- "nd88_uncovered": 7,
- "nd88_uncovered_by_record": {
-  "m10_existence_legality": 5,
-  "m11_em_channel_operator_layer": 2
- },
- "nd88_uncovered_items": [
-  {
-   "file": "main_problems/m10_existence_legality/SESSION_START.md",
-   "line": 824,
-   "record": "m10_existence_legality",
-   "text": "- N_d = 88 = 8 × 11，N_gen = 3，88 mod 3 = 1 ≠ 0"
-  },
-  {
-   "file": "main_problems/m10_existence_legality/01_problem_record.md",
-   "line": 997,
-   "record": "m10_existence_legality",
-   "text": "- N_d = 88 = 8 × 11，N_gen = 3，88 mod 3 = 1 ≠ 0"
-  },
-  {
-   "file": "main_problems/m10_existence_legality/docs/30_r30_m31_nd_rename.md",
-   "line": 14,
-   "record": "m10_existence_legality",
-   "text": "N_d = 88 = 8 × 11，N_gen = 3，88 mod 3 = 1 ≠ 0"
-  },
-  {
-   "file": "main_problems/m10_existence_legality/docs/30_r30_m31_nd_rename.md",
-   "line": 35,
-   "record": "m10_existence_legality",
-   "text": "- N_d = 88 = 8 × 11，N_gen = 3，88 mod 3 = 1 ≠ 0"
-  },
-  {
-   "file": "main_problems/m10_existence_legality/scripts/26_nd_rename_verify.py",
-   "line": 8,
-   "record": "m10_existence_legality",
-   "text": "`N_d = 88 = 8 × 11，N_gen = 3，88 mod 3 = 1 ≠ 0`"
-  },
-  {
-   "file": "main_problems/m11_em_channel_operator_layer/docs/03_r2_inventory_scan.md",
-   "line": 14,
-   "record": "m11_em_channel_operator_layer",
-   "text": "存貨（C3）：K_chain γ_n、K_tree、M₀/ħω_ring、N_d=88、A₅ 節點、q 標籤"
-  },
-  {
-   "file": "main_problems/m11_em_channel_operator_layer/scripts/23_nd_symbol_audit.py",
-   "line": 7,
-   "record": "m11_em_channel_operator_layer",
-   "text": "M11 之 C3「零參數鐵律」存貨清單寫 `N_d=88`（`docs/01:32`、`docs/03:14`、`01_problem_record:32`），"
-  }
- ]
+ "nd88_uncovered": 0,
+ "nd88_uncovered_by_record": {},
+ "nd88_uncovered_items": []
 }

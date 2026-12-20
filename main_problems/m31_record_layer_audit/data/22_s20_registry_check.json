@@ -1,30 +1,30 @@
 {
- "files": 3864,
+ "files": 3934,
  "stat": {
   "N": {
-   "skipped_not_scanable": 579005
+   "skipped_not_scanable": 591354
   },
   "N_gen": {
-   "canon": 161,
-   "alt": 7,
-   "unknown": 6
+   "canon": 164,
+   "unknown": 7,
+   "alt": 7
   },
   "N_d": {
-   "canon": 397,
-   "refuted_mention": 45,
-   "covered_mention": 50,
+   "canon": 421,
+   "refuted_mention": 65,
+   "covered_mention": 58,
    "alt": 16,
-   "unknown": 5,
-   "forbidden": 4
+   "unknown": 5
   },
   "Sigma_gamma": {
-   "canon": 455,
-   "alt": 137,
+   "canon": 468,
+   "alt": 147,
    "alt_conditional": 3,
-   "refuted_mention": 8
+   "refuted_mention": 10,
+   "unknown": 2
   },
   "h11": {
-   "canon": 131,
+   "canon": 132,
    "unknown": 1,
    "forbidden": 2
   },
@@ -34,15 +34,15 @@
    "alt_conditional": 2
   },
   "gamma_max": {
-   "canon": 97,
+   "canon": 108,
    "unknown": 8,
    "alt": 1
   },
   "h21": {
-   "canon": 80
+   "canon": 81
   },
   "Ω_Λ": {
-   "canon": 50,
+   "canon": 53,
    "refuted_mention": 1,
    "alt": 5,
    "unknown": 6
@@ -58,7 +58,7 @@
    "canon": 14
   },
   "Ω_b": {
-   "canon": 72,
+   "canon": 74,
    "refuted_mention": 10,
    "alt": 6,
    "unknown": 4,
@@ -143,6 +143,52 @@
      "line": 31,
      "value": "3.998725651313983",
      "text": "θ = π ⟹ γ_max = 3.998725651313983 = 4cos²(π/176)"
+    }
+   ]
+  },
+  "N_gen": {
+   "unknown": [
+    {
+     "file": "main_problems/m37_bigrading_layer/docs/24_r19_n4_generations.md",
+     "line": 14,
+     "value": "62",
+     "text": "此結論與具體對無關 —— 係「分拆成兩數」本身之定理。故 (36,98) 亦死：|Δh| = 62 ⟹ N_gen = 62。"
+    },
+    {
+     "file": "main_problems/m15_cross_carrier_flavour/docs/10_tenth_candidate_downgrade.md",
+     "line": 45,
+     "value": "2.95837208",
+     "text": "實算：r = 0.1888076409 ⟹ B = 3.95837208 ⟹ N_gen = 2.95837208"
+    },
+    {
+     "file": "main_problems/m15_cross_carrier_flavour/docs/10_tenth_candidate_downgrade.md",
+     "line": 49,
+     "value": "2.958",
+     "text": "⟹ 回代**恆等**（依構造必然）⟹ 「`N_gen = 2.958 ± 0.185`」不含任何獨立於輸入之信息；"
+    },
+    {
+     "file": "main_problems/m15_cross_carrier_flavour/docs/09_tenth_candidate_ngen_equals_B_minus_1.md",
+     "line": 53,
+     "value": "2.95837",
+     "text": "r = 0.1888076409 ± 0.005841  ⟹  B = 3.95837 ± 0.18517  ⟹  N_gen = 2.95837 ± 0.18517"
+    },
+    {
+     "file": "main_problems/m15_cross_carrier_flavour/docs/09_tenth_candidate_ngen_equals_B_minus_1.md",
+     "line": 89,
+     "value": "2.958",
+     "text": "| H2／§3b：整數唯一性 | ✅ | 實測 `N_gen = 2.958 ± 0.185` ⟹ 唯一整數 3；k=2 −5.2σ、k=4 +5.6σ |"
+    },
+    {
+     "file": "main_problems/m15_cross_carrier_flavour/docs/09_tenth_candidate_ngen_equals_B_minus_1.md",
+     "line": 100,
+     "value": "2.958",
+     "text": "經恆等式 N_gen = B − 1 反解，得 N_gen = 2.958 ± 0.185 ⟹ 整數唯一 3"
+    },
+    {
+     "file": "main_problems/m15_cross_carrier_flavour/scripts/09_tenc_c_downgrade_audit.py",
+     "line": 89,
+     "value": "2.958",
+     "text": "\"⟹ 反演只係重寫；「N_gen = 2.958 ± 0.185」不含任何獨立信息\")"
     }
    ]
   },
@@ -284,7 +330,7 @@
      "file": "main_problems/m10_existence_legality/SESSION_START.md",
      "line": 808,
      "value": "88",
-     "text": "三封指同一行：`docs/04_topology_gate.md` §四 T2b 首行原寫 `N_d = 88 = 8 × 11`。"
+     "text": "三封指同一行：`docs/04_topology_gate.md` §四 T2b 首行原寫 `N_d = 88 = 8 × 11`　【正名：N = 88（鏈長）；N_d = 44】。"
     },
     {
      "file": "main_problems/m10_existence_legality/SESSION_START.md",
@@ -293,22 +339,46 @@
      "text": "| ② | `B(N_d+1)/2`，`B=4` | 44→90 ✅／88→**178** ✗ | `N_d = 88` 不可用 |"
     },
     {
-     "file": "main_problems/m10_existence_legality/01_problem_record.md",
-     "line": 981,
+     "file": "main_problems/m10_existence_legality/SESSION_START.md",
+     "line": 849,
      "value": "88",
-     "text": "三封指同一行：`docs/04_topology_gate.md` §四 T2b 首行原寫 `N_d = 88 = 8 × 11`。"
+     "text": "`docs/04` 修妥後，本 M 檔內仍有 **5 處同型句**（`N_d = 88` 形態）　【正名：N = 88（鏈長）；N_d = 44】：兩件套 §三十二.3 diff 之 − 行、"
+    },
+    {
+     "file": "main_problems/m10_existence_legality/SESSION_START.md",
+     "line": 861,
+     "value": "88",
+     "text": "| 掃描時**排除引述者**，只查活斷言 | **不排除任何檔**；凡 `N_d = 88` 字串皆可留，但該行須帶 `正名`／`反證`／`178`／`不可用` 標記 |"
     },
     {
      "file": "main_problems/m10_existence_legality/01_problem_record.md",
-     "line": 988,
+     "line": 982,
+     "value": "88",
+     "text": "三封指同一行：`docs/04_topology_gate.md` §四 T2b 首行原寫 `N_d = 88 = 8 × 11`　【正名：N = 88（鏈長）；N_d = 44】。"
+    },
+    {
+     "file": "main_problems/m10_existence_legality/01_problem_record.md",
+     "line": 989,
      "value": "88",
      "text": "| ② | `B(N_d+1)/2`，`B=4` | 44→90 ✅／88→**178** ✗ | `N_d = 88` 不可用 |"
+    },
+    {
+     "file": "main_problems/m10_existence_legality/01_problem_record.md",
+     "line": 1023,
+     "value": "88",
+     "text": "`docs/04` 修妥後，本 M 檔內仍有 **5 處同型句**（`N_d = 88` 形態）　【正名：N = 88（鏈長）；N_d = 44】：兩件套 §三十二.3 diff 之 − 行、"
+    },
+    {
+     "file": "main_problems/m10_existence_legality/01_problem_record.md",
+     "line": 1035,
+     "value": "88",
+     "text": "| 掃描時**排除引述者**，只查活斷言 | **不排除任何檔**；凡 `N_d = 88` 字串皆可留，但該行須帶 `正名`／`反證`／`178`／`不可用` 標記 |"
     },
     {
      "file": "main_problems/m10_existence_legality/docs/30_r30_m31_nd_rename.md",
      "line": 14,
      "value": "88",
-     "text": "N_d = 88 = 8 × 11，N_gen = 3，88 mod 3 = 1 ≠ 0"
+     "text": "N_d = 88 = 8 × 11，N_gen = 3，88 mod 3 = 1 ≠ 0　【正名：N = 88（鏈長）；N_d = 44】"
     },
     {
      "file": "main_problems/m10_existence_legality/docs/30_r30_m31_nd_rename.md",
@@ -321,12 +391,18 @@
      "line": 25,
      "value": "88",
      "text": "| ② | `B(N_d+1)/2`，`B = 4` | `N_d=44 → 90` ✅ ／ `N_d=88 → 178` ✗ | 與 ① 互鎖 ⟹ `N_d = 88` 不可用 |"
+    },
+    {
+     "file": "main_problems/m10_existence_legality/docs/30_r30_m31_nd_rename.md",
+     "line": 71,
+     "value": "88",
+     "text": "M31 指出：`docs/04` 修妥後，本 M 檔內仍有 **5 處同型句**（`N_d = 88` 形態）　【正名：N = 88（鏈長）；N_d = 44】。"
     },
     {
      "file": "main_problems/m10_existence_legality/scripts/26_nd_rename_verify.py",
      "line": 8,
      "value": "88",
-     "text": "`N_d = 88 = 8 × 11，N_gen = 3，88 mod 3 = 1 ≠ 0`"
+     "text": "`N_d = 88 = 8 × 11，N_gen = 3，88 mod 3 = 1 ≠ 0`　【正名：N = 88（鏈長）；N_d = 44】"
     },
     {
      "file": "main_problems/m10_existence_legality/scripts/26_nd_rename_verify.py",
@@ -342,15 +418,9 @@
     },
     {
      "file": "main_problems/m10_existence_legality/scripts/26_nd_rename_verify.py",
-     "line": 89,
+     "line": 74,
      "value": "88",
-     "text": "ck(\"C5.1 `N_d = 88` 殘留 = 0\", len(hits) == 0, str(hits))"
-    },
-    {
-     "file": "main_problems/m11_em_channel_operator_layer/01_problem_record.md",
-     "line": 32,
-     "value": "88",
-     "text": "1. **R2-Q1｜`Ô` 之 inventory**：零參數結構算子之候選族 `ℐ` 須事前封閉（來源限 `{K_chain γ_n, K_tree, M₀/ħω_ring, N_d=88, A₅ 節點, q 標籤}`）；族上限須先寫死，否則「存在性」不可證偽（C4）。"
+     "text": "#   任何 `N_d = 88` 字串若屬**引述原文**（diff 之 − 行、引用塊、反證演示）皆可保留，"
     },
     {
      "file": "main_problems/m11_em_channel_operator_layer/01_problem_record.md",
@@ -363,30 +433,6 @@
      "line": 706,
      "value": "88",
      "text": "| `N_d=88` 碰撞處 | **7 處**（非 3 處）：`docs/01` 2、`docs/03` 2、`01_problem_record` 1、`scripts/02` 2 |"
-    },
-    {
-     "file": "main_problems/m11_em_channel_operator_layer/docs/01_r1_criteria_and_target.md",
-     "line": 32,
-     "value": "88",
-     "text": "| C3 | 零參數鐵律：`Ô` 只准由既有存貨 `{K_chain γ_n, K_tree, M₀/ħω_ring, N_d=88, A₅ 節點, q 標籤}` 組成；dof 逐項列 |"
-    },
-    {
-     "file": "main_problems/m11_em_channel_operator_layer/docs/01_r1_criteria_and_target.md",
-     "line": 253,
-     "value": "88",
-     "text": "- `B(N_d+1)/2`：`N_d = 44 ⟹ 90`（合）／`N_d = 88 ⟹ 178`（不合，差 `88`）"
-    },
-    {
-     "file": "main_problems/m11_em_channel_operator_layer/docs/03_r2_inventory_scan.md",
-     "line": 14,
-     "value": "88",
-     "text": "存貨（C3）：K_chain γ_n、K_tree、M₀/ħω_ring、N_d=88、A₅ 節點、q 標籤"
-    },
-    {
-     "file": "main_problems/m11_em_channel_operator_layer/docs/22_nd_symbol_rename.md",
-     "line": 10,
-     "value": "88",
-     "text": "| S15 | C3 存貨清單寫 `N_d=88`，正典係 `N_d = 44`（`88 = N = 2N_d`）| **成立** |"
     }
    ],
    "unknown": [
@@ -624,6 +670,22 @@
     }
    ]
   },
+  "Sigma_gamma": {
+   "unknown": [
+    {
+     "file": "main_problems/m20_third_factor_carrier/docs/09_handoff_processing.md",
+     "line": 157,
+     "value": "176",
+     "text": "Σγ = 88 = N_d；勿與 88-site 環鏈（γ = 4sin²(πk/88)，Σγ = 176）混淆；本檔無第二鏈"
+    },
+    {
+     "file": "main_problems/m20_third_factor_carrier/scripts/04_residual_sweep.py",
+     "line": 19,
+     "value": "176",
+     "text": "切勿與 88-site 環鏈（γ = 4·sin²(πk/88)，Σγ = 176）混淆；本檔無第二鏈。"
+    }
+   ]
+  },
   "Ω_b": {
    "unknown": [
     {
@@ -661,46 +723,6 @@
      "line": 8,
      "value": "1/45",
      "text": "C1  M31 之問：`Ω_b = 1/45`（我方 docs/08:24、docs/05:31）—— 何者為真？"
-    }
-   ]
-  },
-  "N_gen": {
-   "unknown": [
-    {
-     "file": "main_problems/m15_cross_carrier_flavour/docs/10_tenth_candidate_downgrade.md",
-     "line": 45,
-     "value": "2.95837208",
-     "text": "實算：r = 0.1888076409 ⟹ B = 3.95837208 ⟹ N_gen = 2.95837208"
-    },
-    {
-     "file": "main_problems/m15_cross_carrier_flavour/docs/10_tenth_candidate_downgrade.md",
-     "line": 49,
-     "value": "2.958",
-     "text": "⟹ 回代**恆等**（依構造必然）⟹ 「`N_gen = 2.958 ± 0.185`」不含任何獨立於輸入之信息；"
-    },
-    {
-     "file": "main_problems/m15_cross_carrier_flavour/docs/09_tenth_candidate_ngen_equals_B_minus_1.md",
-     "line": 53,
-     "value": "2.95837",
-     "text": "r = 0.1888076409 ± 0.005841  ⟹  B = 3.95837 ± 0.18517  ⟹  N_gen = 2.95837 ± 0.18517"
-    },
-    {
-     "file": "main_problems/m15_cross_carrier_flavour/docs/09_tenth_candidate_ngen_equals_B_minus_1.md",
-     "line": 89,
-     "value": "2.958",
-     "text": "| H2／§3b：整數唯一性 | ✅ | 實測 `N_gen = 2.958 ± 0.185` ⟹ 唯一整數 3；k=2 −5.2σ、k=4 +5.6σ |"
-    },
-    {
-     "file": "main_problems/m15_cross_carrier_flavour/docs/09_tenth_candidate_ngen_equals_B_minus_1.md",
-     "line": 100,
-     "value": "2.958",
-     "text": "經恆等式 N_gen = B − 1 反解，得 N_gen = 2.958 ± 0.185 ⟹ 整數唯一 3"
-    },
-    {
-     "file": "main_problems/m15_cross_carrier_flavour/scripts/09_tenc_c_downgrade_audit.py",
-     "line": 89,
-     "value": "2.958",
-     "text": "\"⟹ 反演只係重寫；「N_gen = 2.958 ± 0.185」不含任何獨立信息\")"
     }
    ]
   },
@@ -745,7 +767,7 @@
    ]
   }
  },
- "total_forbidden": 13,
- "total_unknown": 49,
- "total_covered_mention": 54
+ "total_forbidden": 9,
+ "total_unknown": 52,
+ "total_covered_mention": 62
 }

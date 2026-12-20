@@ -16,7 +16,7 @@
 | `06` | `06_doc_data_audit.py` | `06_doc_data_audit.json` | `run_06_audit.log, run_06_chain.log, run_06_settle.log` | - | 04_reaudit_report.md, 05_handoff_adjudication.md, 06_residual_push.md, 17_scripts_manifest.md |
 | `07` | `07_s5_defect_anchor.py` | `07_s5_defect_anchor.json, 07_snapshot.json` | `run_07_s5.log, run_07_settle.log` | - | 04_reaudit_report.md, 05_handoff_adjudication.md, 17_scripts_manifest.md, README.md |
 | `08` | `08_handoff_scans.py` | `08_handoff_scans.json` | `run_08_scans.log, run_08_settle.log` | - | 03_annotation_diffs.md, 05_handoff_adjudication.md, 06_residual_push.md, 17_scripts_manifest.md |
-| `09` | `09_divisor_census.py` | `09_divisor_census.json, 09_snapshot.json` | `run_09_census.log, run_09_settle.log` | - | 06_residual_push.md, 17_scripts_manifest.md, 01_problem_record.md, final_result.md |
+| `09` | `09_divisor_census.py` | `09_divisor_census.json, 09_snapshot.json` | `run_09_census.log, run_09_settle.log` | - | 06_residual_push.md, 17_scripts_manifest.md, SESSION_START.md, 01_problem_record.md |
 | `10` | `10_s8_supersede_scan.py` | `10_s8_supersede.json` | `run_10_s8.log, run_10_settle.log` | - | 06_residual_push.md, 17_scripts_manifest.md, SESSION_START.md, 01_problem_record.md |
 | `11` | `11_s9_retired_propagation.py` | `11_s9_propagation.json` | `run_11_s9.log, run_11_settle.log` | - | 17_scripts_manifest.md, README.md, SESSION_START.md, 01_problem_record.md |
 | `12` | `12_s10_fence_scan.py` | `12_s10_fence.json` | `run_12_s10.log, run_12_settle.log` | - | 06_residual_push.md, 17_scripts_manifest.md, 01_problem_record.md, final_result.md |
@@ -30,22 +30,22 @@
 | `20` | `20_s18_symbol_polysemy.py` | `20_s18_polysemy.json` | `run_20_s18.log, run_20_settle.log` | - | 06_residual_push.md, 17_scripts_manifest.md, README.md, 01_problem_record.md |
 | `21` | `21_s19_symbol_registry.py` | `21_symbol_domain.json` | `run_21_chain.log, run_21_s19.log, run_21_settle.log` | - | 06_residual_push.md, 16_sigma_gamma_unknown_resolution.md, 17_scripts_manifest.md, README.md |
 | `22` | `22_s20_registry_check.py` | `22_s20_registry_check.json` | `run_22_chain.log, run_22_s20.log, run_22_settle.log` | - | 06_residual_push.md, 13_nd_rename_pattern.md, 15_third_family_verdict.md, 17_scripts_manifest.md |
-| `23` | `23_s21_nd_dedup.py` | `23_nd_final.json` | `run_23_s21.log, run_23_settle.log` | - | 06_residual_push.md, 17_scripts_manifest.md |
+| `23` | `23_s21_nd_dedup.py` | `23_nd_final.json` | `run_23_s21.log, run_23_settle.log` | - | 06_residual_push.md, 17_scripts_manifest.md, final_result.md |
 | `24` | `24_s22_watchlist.py` | `24_watchlist.json, 24_watchlist_baseline.json` | `run_24_s22.log, run_24_selftest.log, run_24_settle.log` | - | 06_residual_push.md, 17_scripts_manifest.md, README.md, SESSION_START.md |
 | `25` | `25_s23_e6_watch.py` | `25_e6_baseline.json, 25_e6_final.json` | `run_25_s23.log, run_25_settle.log` | - | 17_scripts_manifest.md |
-| `26` | `26_s24_mh_watch.py` | `26_mh_baseline.json, 26_mh_final.json` | `run_26_s24.log, run_26_settle.log` | - | 06_residual_push.md, 17_scripts_manifest.md |
+| `26` | `26_s24_mh_watch.py` | `26_mh_baseline.json, 26_mh_final.json` | `run_26_s24.log, run_26_settle.log` | - | 06_residual_push.md, 17_scripts_manifest.md, final_result.md |
 | `27` | `27_s25_residual_tokens.py` | `27_tokens_baseline.json, 27_tokens_final.json` | `run_27_s25.log, run_27_settle.log` | - | 17_scripts_manifest.md |
 | `28` | `28_s26_dashboard.py` | `28_dashboard.json, 28_dashboard_baseline.json` | `run_28_chain.log, run_28_dash.log, run_28_selftest.log, run_28_settle.log` | - | 06_residual_push.md, 13_nd_rename_pattern.md, 17_scripts_manifest.md, README.md |
 | `29` | `29_s27_unknown_triage.py` | `29_unknown_triage.json` | `run_29_s27.log, run_29_settle.log` | - | 17_scripts_manifest.md |
 | `30` | `30_s28_pattern_check.py` | `30_pattern_check.json` | `run_30_s28.log, run_30_settle.log` | - | 06_residual_push.md, 17_scripts_manifest.md, README.md, SESSION_START.md |
 | `31` | `31_s29_chain_card.py` | `31_chain_card.json` | `run_31_s29.log, run_31_settle.log` | - | 06_residual_push.md, 17_scripts_manifest.md, README.md, SESSION_START.md |
-| `32` | `32_s30_family3_scan.py` | `32_family3_scan.json` | `run_32_s30.log, run_32_settle.log` | - | 06_residual_push.md, 15_third_family_verdict.md, 17_scripts_manifest.md, README.md |
+| `32` | `32_s30_family3_scan.py` | `32_family3_scan.json` | `run_32_s30.log, run_32_settle.log` | - | 06_residual_push.md, 15_third_family_verdict.md, 17_scripts_manifest.md, 20_residual_and_new_open.md |
 | `33` | `33_s31_family3_verdict.py` | `33_family3_verdict.json, 33_registry_before.json` | `run_33_s31.log, run_33_settle.log` | - | 15_third_family_verdict.md, 17_scripts_manifest.md, 01_problem_record.md, final_result.md |
 | `34` | `34_s33_skill_code_sync.py` | `34_skill_code_sync.json` | `run_34_s33.log, run_34_settle.log` | - | 06_residual_push.md, 08_nd_final_list.md, 16_sigma_gamma_unknown_resolution.md, 17_scripts_manifest.md |
 | `35` | `35_s34_divisor_value_collision.py` | `35_divisor_value_collision.json` | `run_35_s34.log, run_35_settle.log` | - | 06_residual_push.md, 14_chain_naming_card.md, 17_scripts_manifest.md, README.md |
-| `36` | `36_s36_handoff_ledger.py` | `36_handoff_audit.json` | `run_36_s36.log, run_36_settle.log` | - | 17_scripts_manifest.md |
+| `36` | `36_s36_handoff_ledger.py` | `36_handoff_audit.json` | `run_36_s36.log, run_36_settle.log` | - | 17_scripts_manifest.md, README.md, 01_problem_record.md, final_result.md |
 | `37` | `37_s37_regression_gate.py` | `37_baseline.json, 37_regression_gate.json` | `run_37_s37.log, run_37_settle.log` | - | 06_residual_push.md, 17_scripts_manifest.md, README.md, SESSION_START.md |
-| `38` | `38_s38_chain_manifest.py` | `38_manifest.json` | `run_38_settle.log` | - | 06_residual_push.md, 17_scripts_manifest.md |
+| `38` | `38_s38_chain_manifest.py` | `38_manifest.json` | `run_38_settle.log` | - | 06_residual_push.md, 17_scripts_manifest.md, 20_residual_and_new_open.md, README.md |
 
 ## 二、類屬分組（掃描家族 ↔ 支）
 

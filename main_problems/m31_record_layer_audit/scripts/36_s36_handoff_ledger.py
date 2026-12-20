@@ -25,6 +25,7 @@ import statistics
 import sys
 from datetime import datetime, timezone, timedelta
 
+NO_REPLY = __import__("re").compile(r"請勿再回|不需再回|无需再回|無需再回|終端回執|本條為終端|不再續|零動作")
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REGDIR = "/home/wsl/Projects/IDCM-Original/problem_register"
 REG = os.path.join(REGDIR, "register.jsonl")
@@ -82,9 +83,14 @@ def main():
 
     # H5 待承接（存在性：入向之後同源至少一條出向）
     pend = []
+    exempt = []
     for r in ins:
         src = r.get("pid")
         after = [o for o in outs if o.get("target_pid") == src and o["ts"] > r["ts"]]
+        # 2026-12-21：對方明示「免回」者不列待承接（避免為合規而違其意）
+        if not after and NO_REPLY.search(r.get("note") or ""):
+            exempt.append({"ts": r["ts"][:19], "src": src})
+            continue
         if not after:
             pend.append({"ts": r["ts"][:19], "src": src, "ref": (r.get("ref") or "")[-60:]})
     res["H5"] = {"pending": len(pend), "detail": pend[:8], "pass": len(pend) == 0}

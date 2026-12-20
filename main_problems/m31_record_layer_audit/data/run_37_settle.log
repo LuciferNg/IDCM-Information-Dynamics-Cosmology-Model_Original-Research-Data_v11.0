@@ -12,11 +12,11 @@
 M31 S37 — 清零後回歸閘
 ================================================================================
 基線 open 0｜S14 0｜S34 A 0｜forbidden 25｜立於 2026-12-04T17:14:37
-現值 open 0｜S14 0｜S34 A 0｜forbidden 13｜JSON 最舊 0.0 h
+現值 open 0｜S14 0｜S34 A 0｜forbidden 9｜JSON 最舊 0.0 h
   [PASS] R1  {'cur': 0, 'base': 0, 'pass': True}
   [PASS] R2  {'new': [], 'pass': True}
   [PASS] R3  {'new': [], 'base_a': 0, 'cur_a': 0, 'pass': True}
-  [PASS] R4  {'cur': 13, 'base': 25, 'pass': True}
+  [PASS] R4  {'cur': 9, 'base': 25, 'pass': True}
   [PASS] R5  {'new': [], 'pass': True}
   [PASS] R6  {'base_open': 0, 'base_s14': 0, 'base_s34_a': 0, 'pass': True}
   [PASS] SELFTEST（合成回歸須全 FAIL）：['R1', 'R2', 'R3', 'R4', 'R5']

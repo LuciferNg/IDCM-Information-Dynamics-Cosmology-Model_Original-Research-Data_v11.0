@@ -343,7 +343,7 @@
   {
    "name": "B9 data/09 漂移閘（records_risky 不增／canon_declared 不減）",
    "ok": true,
-   "detail": "now={'files': 515, 'records': 34, 'records_risky': 6, 'canon_declared': 29}｜snap={'files': 491, 'records': 33, 'records_risky': 9, 'canon_declared': 27}"
+   "detail": "now={'files': 342, 'records': 48, 'records_risky': 3, 'canon_declared': 41}｜snap={'files': 491, 'records': 33, 'records_risky': 9, 'canon_declared': 27}"
   },
   {
    "name": "B9 docs/06 載 S7 v2 快照段",
@@ -503,7 +503,7 @@
   {
    "name": "B16 S14 掃描 md ≥ 1000",
    "ok": true,
-   "detail": "3864"
+   "detail": "3934"
   },
   {
    "name": "B16 S14 命中 ≤ 5（子句級已收斂）",
@@ -523,7 +523,7 @@
   {
    "name": "B17 S14 掃描檔 >= 2000（含 .py）",
    "ok": true,
-   "detail": "3864"
+   "detail": "3934"
   },
   {
    "name": "B17 S14 歷史檔存在且 >=1 行",
@@ -568,17 +568,17 @@
   {
    "name": "B19 S16 同記錄並存 ⊇ {m4, m34}（m17 因 88/2 假陽性修正而退出）",
    "ok": true,
-   "detail": "['ROOT', 'm10_existence_legality', 'm11_em_channel_operator_layer', 'm12_cy3_flavour_operator', 'm13_flavour_orthogonality', 'm34_a5_breaking_label_source', 'm4_mass_spectral_readout', 'm6_scale_dof_theorem']"
+   "detail": "['ROOT', 'm10_existence_legality', 'm11_em_channel_operator_layer', 'm12_cy3_flavour_operator', 'm13_flavour_orthogonality', 'm17_cmb_large_scale_anomalies', 'm34_a5_breaking_label_source', 'm4_mass_spectral_readout', 'm6_scale_dof_theorem']"
   },
   {
    "name": "B19 S16 Sigma-gamma 型公式 >= 100 行",
    "ok": true,
-   "detail": "271"
+   "detail": "277"
   },
   {
    "name": "B19 S16 未覆蓋之 N_d=88 == 已聲明數（docs/18）",
    "ok": true,
-   "detail": "uncovered=7｜declared=7"
+   "detail": "uncovered=0｜declared=0"
   },
   {
    "name": "B20 S17 判閘 PASS",
@@ -628,17 +628,17 @@
   {
    "name": "B22 S20 掃描檔 >= 2000",
    "ok": true,
-   "detail": "3864"
+   "detail": "3934"
   },
   {
    "name": "B22 S20 forbidden <= 60（五重守衛後）",
    "ok": true,
-   "detail": "13"
+   "detail": "9"
   },
   {
    "name": "B22 S20 unknown <= 150",
    "ok": true,
-   "detail": "49"
+   "detail": "52"
   },
   {
    "name": "B22 S20 有 >= 10 個符號被計數",
@@ -967,13 +967,13 @@
   },
   {
    "name": "B37 Σγ unknown == 0",
-   "ok": true,
-   "detail": "0"
+   "ok": false,
+   "detail": "2"
   },
   {
    "name": "B37 Σγ forbidden == 0 且 canon >= 300",
    "ok": true,
-   "detail": "{'canon': 455, 'alt': 137, 'alt_conditional': 3, 'refuted_mention': 8}"
+   "detail": "{'canon': 468, 'alt': 147, 'alt_conditional': 3, 'refuted_mention': 10, 'unknown': 2}"
   },
   {
    "name": "B37 requires_cue 已入冊（Σγ 之 28 與 10.0）",
@@ -1008,7 +1008,7 @@
   {
    "name": "B39 S34 掃描檔數 >= 2300",
    "ok": true,
-   "detail": "3864"
+   "detail": "3934"
   },
   {
    "name": "B39 S34 命中全在 M25 且 A 類為 0",
@@ -1033,7 +1033,7 @@
   {
    "name": "B40 S36 出向 >= 96 且入向 >= 38",
    "ok": true,
-   "detail": "109/49"
+   "detail": "122/69"
   },
   {
    "name": "B40 S36 H5 待承接 0",
@@ -1071,6 +1071,16 @@
    "detail": ""
   },
   {
+   "name": "B43 時間依賴支 ⊆ 白名單（且屬 liveness）",
+   "ok": true,
+   "detail": "{'37': 'STALE（liveness：JSON 逾 6h 請 --refresh）'}"
+  },
+  {
+   "name": "B43 全庫時間漂移閘已建檔（只報不判）",
+   "ok": true,
+   "detail": "0 支（時間法：mtime/now − N 日）；已入 docs/06 §四十九"
+  },
+  {
    "name": "B42 docs/17 清冊在檔且列 38 支",
    "ok": true,
    "detail": "rows=38"
@@ -1098,7 +1108,7 @@
   {
    "name": "B42 宣告數 == 未覆蓋實測（防靜靜變好／變壞）",
    "ok": true,
-   "detail": "uncovered=7｜declared=7"
+   "detail": "uncovered=0｜declared=0"
   },
   {
    "name": "B42 docs/19 條數 == data/02 external-pending 數",
@@ -1147,8 +1157,8 @@
   }
  ],
  "summary": {
-  "pass": 229,
-  "total": 229
+  "pass": 230,
+  "total": 231
  },
  "applied_status": {
   "D1": {

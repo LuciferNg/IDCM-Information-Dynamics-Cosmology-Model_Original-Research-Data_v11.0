@@ -36,6 +36,7 @@ OUT = os.path.join(HERE, "data", "19_s17_gate.json")
 HIST = os.path.join(HERE, "data", "19_s17_history.jsonl")
 
 RE_88 = re.compile(r"(?<![0-9])N_?d\s*=\s*88\b")
+OK_TUPLE = re.compile(r"N\s*,\s*N_?d\s*=\s*88\s*,\s*44\b")   # 2026-12-21：m6 正確元組賦值非缺陷
 RE_44 = re.compile(r"(?<![0-9])N_?d\s*=\s*44\b")
 RE_SG = re.compile(r"N_?d\s*\+\s*1")
 
@@ -62,7 +63,8 @@ def scan():
             # ★ 2026-12-04：只計【未覆蓋】之 N_d = 88（正名／讀作／節級／檔級／反證語境者不計）
             #   理由：上游按判詞補正名節，必然引用舊值 ⟹ 原始次數只升不降，恆 FAIL（實測 17→101）
             L = txt.split("\n")
-            a = sum(1 for i, ln in enumerate(L) if RE_88.search(ln) and not covered(L, i))
+            a = sum(1 for i, ln in enumerate(L)
+                    if RE_88.search(ln) and not OK_TUPLE.search(ln) and not covered(L, i))
             b = len(RE_44.findall(txt))
             if a:
                 occ88 += a
@@ -120,7 +122,7 @@ def main():
         print("\n[selftest] 已注入 3 項假回歸 ⟹ 期望 M1／M2／M3／M5 FAIL")
     checks = []
     # 已聲明殘留（docs/18；屬 m10／m11，已發 handoff，本 M 不可改其檔）
-    DECLARED_REC = {"m10_existence_legality", "m11_em_channel_operator_layer"}
+    DECLARED_REC = set()   # 2026-12-21：m10／m11 已全清 ⟹ 解除聲明豁免
     checks.append(("M1 N_d=88 次數不升", cur["nd88_occ"] <= base["nd88_occ"],
                    f"{cur['nd88_occ']} vs 基線 {base['nd88_occ']}"))
     newrec = set(cur["nd88_records"]) - set(base["nd88_records"])

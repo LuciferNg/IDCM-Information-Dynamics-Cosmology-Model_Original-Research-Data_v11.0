@@ -19,8 +19,13 @@ OUT = os.path.join(HERE, "data", "09_divisor_census.json")
 SELF = "main_problems/m31_record_layer_audit/"
 EXCL = (".git/", "_backup/", "data/gap/", "/data/snapshots/")
 
-RE_D90 = re.compile(r"(?<![\d.])/\s*90\b|÷\s*90|π\s*n\s*/\s*90|n\s*π\s*/\s*90|Z₉₀")
-RE_D88 = re.compile(r"(?<![\d.])/\s*88\b|÷\s*88|π\s*n\s*/\s*88|n\s*π\s*/\s*88|Z₈₈")
+# 2026-12-21★：分「除數標籤」與「數值除法」（回應 M1：`⌈t/90⌉` 係除以數值 90，非除數 90 標籤）
+LAB_D90 = re.compile(r"除數\s*90|除數90|Z₉₀|π\s*n\s*/\s*90|n\s*π\s*/\s*90")
+LAB_D88 = re.compile(r"除數\s*88|除數88|Z₈₈|π\s*n\s*/\s*88|n\s*π\s*/\s*88")
+VAL_D90 = re.compile(r"(?<![\d.])/\s*90\b|÷\s*90")
+VAL_D88 = re.compile(r"(?<![\d.])/\s*88\b|÷\s*88")
+RE_D90 = LAB_D90        # 別名（下游引用不變）
+RE_D88 = LAB_D88
 # ★ 只計「γ 上下文」之行（避免 1/90 Gram 前置因子、1/88 等假陽性）
 RE_GAM = re.compile(r"γ|sin²|sin\^2|sin\(")
 NAMED90 = ("Dirichlet", "環鏈", "環側", "世界側", "Z₉₀", "Σγ = 88", "Σγ=88", "Σγ = 88.0")
@@ -35,6 +40,7 @@ def read(p):
 def main():
     per_rec = {}
     files = []
+    value_use = []
     for dp, dn, fn in os.walk(ROOT):
         dn[:] = [d for d in dn if not any(x in os.path.join(dp, d) for x in (".git", "_backup"))]
         for f in fn:
@@ -45,13 +51,18 @@ def main():
             if rel.startswith(SELF) or any(x in "/" + rel for x in EXCL):
                 continue
             txt = read(p)
-            n90 = n88 = 0
+            n90 = n88 = v90 = v88 = 0
             for ln in txt.split("\n"):
                 if not RE_GAM.search(ln):
                     continue
-                n90 += len(RE_D90.findall(ln))
-                n88 += len(RE_D88.findall(ln))
+                n90 += len(LAB_D90.findall(ln))
+                n88 += len(LAB_D88.findall(ln))
+                v90 += len(VAL_D90.findall(ln))
+                v88 += len(VAL_D88.findall(ln))
             if n90 + n88 == 0:
+                # 只以「數值 90／88」參與除法（非除數標籤）⟹ 不入除數普查，另記 value_use
+                if v90 or v88:
+                    value_use.append({"file": rel, "v90": v90, "v88": v88})
                 continue
             named = (any(k in txt for k in NAMED90) if (n90 and not n88)
                      else any(k in txt for k in NAMED))

@@ -14,7 +14,7 @@
     "17_scripts_manifest.md",
     "19_external_pending.md"
    ],
-   "cited_n": 7
+   "cited_n": 8
   },
   {
    "n": "02",
@@ -62,7 +62,7 @@
     "08_nd_final_list.md",
     "17_scripts_manifest.md"
    ],
-   "cited_n": 5
+   "cited_n": 8
   },
   {
    "n": "05",
@@ -139,10 +139,10 @@
    "cited_in": [
     "06_residual_push.md",
     "17_scripts_manifest.md",
-    "01_problem_record.md",
-    "final_result.md"
+    "SESSION_START.md",
+    "01_problem_record.md"
    ],
-   "cited_n": 4
+   "cited_n": 5
   },
   {
    "n": "10",
@@ -362,9 +362,10 @@
    "n_pass": "-",
    "cited_in": [
     "06_residual_push.md",
-    "17_scripts_manifest.md"
+    "17_scripts_manifest.md",
+    "final_result.md"
    ],
-   "cited_n": 2
+   "cited_n": 3
   },
   {
    "n": "24",
@@ -405,9 +406,10 @@
    "n_pass": "-",
    "cited_in": [
     "06_residual_push.md",
-    "17_scripts_manifest.md"
+    "17_scripts_manifest.md",
+    "final_result.md"
    ],
-   "cited_n": 2
+   "cited_n": 3
   },
   {
    "n": "27",
@@ -495,9 +497,9 @@
     "06_residual_push.md",
     "15_third_family_verdict.md",
     "17_scripts_manifest.md",
-    "README.md"
+    "20_residual_and_new_open.md"
    ],
-   "cited_n": 6
+   "cited_n": 7
   },
   {
    "n": "33",
@@ -556,9 +558,12 @@
    "log_tail": "written /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architect",
    "n_pass": "-",
    "cited_in": [
-    "17_scripts_manifest.md"
+    "17_scripts_manifest.md",
+    "README.md",
+    "01_problem_record.md",
+    "final_result.md"
    ],
-   "cited_n": 1
+   "cited_n": 4
   },
   {
    "n": "37",
@@ -566,7 +571,7 @@
    "json": "37_baseline.json, 37_regression_gate.json",
    "log": "run_37_s37.log, run_37_settle.log",
    "log_sum": true,
-   "log_tail": "ALL PASS｜written /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-",
+   "log_tail": "HAS FAIL｜written /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-",
    "n_pass": "-",
    "cited_in": [
     "06_residual_push.md",
@@ -586,9 +591,11 @@
    "n_pass": "-",
    "cited_in": [
     "06_residual_push.md",
-    "17_scripts_manifest.md"
+    "17_scripts_manifest.md",
+    "20_residual_and_new_open.md",
+    "README.md"
    ],
-   "cited_n": 2
+   "cited_n": 6
   }
  ],
  "fails": {

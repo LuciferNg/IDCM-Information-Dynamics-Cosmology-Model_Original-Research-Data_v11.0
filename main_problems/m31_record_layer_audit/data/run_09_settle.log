@@ -1,51 +1,58 @@
 ==============================================================================
 M31 S7 — corpus-wide γ 除數普查（/90 Dirichlet ‖ /88 環鏈正典）
 ==============================================================================
-命中檔 = 515｜記錄 = 34
+命中檔 = 342｜記錄 = 48
 
 記錄                                       d90   d88     僅90且已標     僅90未標
-m14_uds_assignment                       335   152         39        23
-m15_cross_carrier_flavour                 69    64          4         3
-m12_cy3_flavour_operator                  42    83          7         0
-m28_wfield_selfcoupling_g4                 8    85          1         0
-m13_flavour_orthogonality                 19    35          3         0
-m27_delta_generation_trisection           20    30          1         0
-m26_product_spectrum_mass_carrier         17    27          0         0
-m8_m0_fan_rederivation                     0    44          0         0
-m35_stage2_pair_extension_audit           11    31          0         0
-m9_lepton_sector_audit                    15    27          0         0
-m6_scale_dof_theorem                       7    32          0         0
-m25_m0_hadamard_zero_reconstruction       12    27          0         0
-m7_hadron_model_basis                      0    30          0         0
-m4_mass_spectral_readout                   0    29          0         0
-m2_sync_desync_exchange                    0    28          0         0
-m3_omega_ratio_lock                        0    28          0         0
-m10_existence_legality                     0    25          0         0
-m19_mode_index_registry                    0    24          0         0
-m20_third_factor_carrier                  16     7          2         1
-m29_e8_blocked_enumeration                14     8          2         1
-m1_mass_file_schema                       11    10          1         3
-m36_alternate_carrier_flavour_source       6    13          1         0
-m18_hadron_bound_state_layer               0    18          0         0
-m24_structural_language_layer              0    16          0         0
-m33_mass_channel_reestablishment           2    13          0         0
-m11_em_channel_operator_layer              0    12          0         0
-m30_m0_scale_live_routes                   1    10          0         0
-m21_algebra_generator                      0     8          0         0
-m23_readout_source_structure               7     0          1         2
-m32_r14_dim40_provenance                   0     6          0         0
+m14_uds_assignment                        87    19         44         2
+m12_cy3_flavour_operator                  34    52          2         0
+m25_m0_hadamard_zero_reconstruction       30    21          1         0
+m23_readout_source_structure              21     7          0         1
+m8_m0_fan_rederivation                     0    26          0         0
+m27_delta_generation_trisection           14     9          1         0
+m15_cross_carrier_flavour                 10    12          0         0
+m6_scale_dof_theorem                       3    17          0         0
+m13_flavour_orthogonality                  5    12          1         0
+m4_mass_spectral_readout                   0    16          0         0
+m26_product_spectrum_mass_carrier          4    12          1         0
+m2_sync_desync_exchange                    0    14          0         0
+m1_mass_file_schema                        2    11          0         0
+m20_third_factor_carrier                  12     0          6         0
+m53_ir_cross_scale_layer                   0    12          0         0
+m18_hadron_bound_state_layer               0    10          0         0
+m35_stage2_pair_extension_audit            2     8          0         0
+m9_lepton_sector_audit                     2     8          0         1
+m11_em_channel_operator_layer              0    10          0         0
+m40_relation_lattice_layer                 0     9          0         0
+m54_resistance_forcer                      0     9          0         0
+m3_omega_ratio_lock                        0     9          0         0
+m10_existence_legality                     0     8          0         0
+m24_structural_language_layer              0     7          0         0
+m33_mass_channel_reestablishment           1     6          0         0
 m22_observational_field_layer              0     5          0         0
-m34_a5_breaking_label_source               1     3          0         0
-m5_hadron_bound_state_spectrum             0     4          0         0
+m7_hadron_model_basis                      0     5          0         0
+m45_selfconsistent_readout                 0     5          0         0
+m19_mode_index_registry                    0     5          0         0
+m57_flavon_condensate_dynamics             0     4          0         0
+m30_m0_scale_live_routes                   0     4          0         0
+m43_rank1_embedding_layer                  0     4          0         0
+m50_field_theory_restart                   0     4          0         0
 ROOT                                       0     3          0         0
-合計（≥2 命中之記錄）                             613   937
+m37_bigrading_layer                        0     3          0         0
+m41_noncommuting_span_layer                0     3          0         0
+m29_e8_blocked_enumeration                 3     0          3         0
+m36_alternate_carrier_flavour_source       2     1          0         0
+m55_tick_cost_conservation                 0     3          0         0
+m61_three_ledger_unification               0     3          0         0
+m42_four_dim_smooth_layer                  0     3          0         0
+m38_algebraic_identity_carrier             0     3          0         0
+m34_a5_breaking_label_source               0     2          0         0
+m28_wfield_selfcoupling_g4                 0     2          0         0
+合計（≥2 命中之記錄）                             232   386
 
-★ 僅用 /90 且檔內無鏈名之記錄 = 6
-  m14_uds_assignment: 23 檔（例：main_problems/m14_uds_assignment/docs/29_additive_vs_multiplicative.md）
-  m1_mass_file_schema: 3 檔（例：main_problems/m1_mass_file_schema/docs/08_downstream_impact.md）
-  m15_cross_carrier_flavour: 3 檔（例：main_problems/m15_cross_carrier_flavour/data/backup_prep_chain_label/21_upstream_identity_reconcile.py）
-  m23_readout_source_structure: 2 檔（例：main_problems/m23_readout_source_structure/SESSION_START.md）
-  m29_e8_blocked_enumeration: 1 檔（例：main_problems/m29_e8_blocked_enumeration/scripts/e7chain_frozen.py）
-  m20_third_factor_carrier: 1 檔（例：main_problems/m20_third_factor_carrier/scripts/04_residual_sweep.py）
-四件套內宣告約定之記錄 = 29/34
+★ 僅用 /90 且檔內無鏈名之記錄 = 3
+  m14_uds_assignment: 2 檔（例：main_problems/m14_uds_assignment/docs/53_e7_matrix_cpu_gpu.md）
+  m9_lepton_sector_audit: 1 檔（例：main_problems/m9_lepton_sector_audit/docs/10_global_nogo_refined.md）
+  m23_readout_source_structure: 1 檔（例：main_problems/m23_readout_source_structure/docs/02_r1r4_results.md）
+四件套內宣告約定之記錄 = 41/48
 written: /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m31_record_layer_audit/data/09_divisor_census.json

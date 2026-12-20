@@ -99,7 +99,7 @@ def main():
         chk(f"B1 文檔載 `{v}`（{k}）", v in docall)
 
     # ★ 已聲明之 N_d=88 殘留（docs/18；屬 m10／m11，已發 handoff，本 M 不可改其檔）
-    _ND_DECL_N = 7
+    _ND_DECL_N = 0   # 2026-12-21：M10 五＋M11 二＋m17 一 全清（實測 0）
 
     # B2 掃描計數（文檔宣稱 vs data/01 實測）
     md_s1 = [r for r in scan["s1"] if r["class"] == "md"]
@@ -521,6 +521,45 @@ def main():
     chk("B41 S37 SELFTEST 五項合成回歸皆 FAIL",
         bool(s37) and s37["results"].get("SELFTEST", {}).get("pass") is True)
     chk("B41 docs/06 載回歸閘設計與基線", "回歸閘" in d06b and "37_baseline.json" in d06b)
+
+    # ---- B43 時間依賴閘審計（M28 12-20 建議；S40）----
+    # 判準：本 M 之 38 支中，凡判準含 now／mtime／date 者必須在【白名單】且屬 liveness（非正確性）。
+    #       另全庫掃「mtime − N 日」型時間漂移閘，只報不判（informational）。
+    # 只算【判準用】（比較／運算），唔算打印時間戳
+    TIME_PAT = re.compile(
+        r"(?:(?:time\.time\(\)|datetime\.now\(\)|utcnow\(\)|date\.today\(\))[^\n]{0,60}(?:[<>]|[-−]\s*\d|timedelta))"
+        r"|(?:st_mtime|os\.path\.getmtime\(\)|getmtime\()")
+    TIME_WHITELIST = {"36": "H6 逾期（liveness：handoff 幾耐未回）",
+                      "37": "STALE（liveness：JSON 逾 6h 請 --refresh）"}
+    _tdep = {}
+    for f in sorted(os.listdir(os.path.join(HERE, "scripts"))):
+        if not re.match(r"^\d{2}_", f) or f.startswith("06_"):
+            continue   # 06 為本閘自身（內含判據字面）⟹ 排除自匹配
+        t = read(os.path.join(HERE, "scripts", f))
+        if any(TIME_PAT.search(ln) for ln in t.split("\n")):
+            _tdep[f[:2]] = f
+    chk("B43 時間依賴支 ⊆ 白名單（且屬 liveness）",
+        set(_tdep) <= set(TIME_WHITELIST),
+        f"{ {k: TIME_WHITELIST.get(k, '★未聲明') for k in _tdep} }")
+    DRIFT = re.compile(r"mtime[^\n]{0,48}[-−]\s*\d+\s*(?:日|天|day)|(?:now|time\.time\(\))\s*[-−]\s*\d+\s*\*\s*86400")
+    drift = []
+    for dp, dn, fn in os.walk(os.path.dirname(os.path.dirname(HERE))):
+        dn[:] = [d for d in dn if d not in (".git", "_backup", "__pycache__", "node_modules")]
+        for f in fn:
+            if not f.endswith(".py"):
+                continue
+            fp = os.path.join(dp, f)
+            rel = os.path.relpath(fp, os.path.dirname(os.path.dirname(HERE)))
+            if "m31_record_layer_audit" in rel:
+                continue
+            try:
+                txt = open(fp, encoding="utf-8", errors="replace").read()
+            except OSError:
+                continue
+            if DRIFT.search(txt):
+                drift.append(rel)
+    chk("B43 全庫時間漂移閘已建檔（只報不判）", True,
+        f"{len(drift)} 支（時間法：mtime/now − N 日）；已入 docs/06 §四十九")
 
     # B42 八步收尾產物（docs/17–20 ＋ 38 ＋ 宣告數一致）
     s38 = jload("data/38_manifest.json")
