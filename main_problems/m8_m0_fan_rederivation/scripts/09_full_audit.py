@@ -281,7 +281,11 @@ ALLOW = {
     "7.78e-6": "§三十七·6 上述比值對 μ 之相對差（輸入位數）",
     "1.021e-7": "§三十八·5 M59 兩值相對差（scripts/27 C5a；輸入位數級）",
     "0.021849": "§三十八·2 1/45 與 Ω_bh² 之相對差（scripts/27 C3）",
-    "2.18": "同上百分比陳述（跨句引用）",}
+    "2.18": "同上百分比陳述（跨句引用）",
+    "7.35e-40": "§三十九·2 dps40 下 λ^d 對比之捨入（scripts/27 C8a 前測）",
+    "4.98e-60": "§三十九·2 dps60 下之殘差（scripts/27 C8a）",
+    "0.02184896": "§三十九·1 M31 回執自報值（跨記錄引用）",
+    "1.42": "§三十九·1 Ω_b = 1/20 對 Planck 0.0493 之偏離百分比（M31 自報）",}
 unexplained = [(f, n) for f, n in untraced if norm_minus(n) not in ALLOW]
 print(f"  可追溯 = {traced}，未對應 = {len(untraced)}，其中未申報 = {len(unexplained)}")
 for f, n in untraced:
@@ -385,7 +389,7 @@ cited = set(re.findall(r"`docs/(\d+)_[\w_]+\.md`", norm_minus(rec)))
 print(f"  被引用 docs = {sorted(cited)}")
 missing_docs = sorted(set(f"{i:02d}" for i in range(1, 29)) - cited)
 chk("F1 每個 docs/01–28 至少被時序表或結果節引用一次", not missing_docs, f"未引用 = {missing_docs}")
-chk("F2 時序 row 數 = 26（+12-20 批）", len(rows) == 26, f"rows = {rows}")
+chk("F2 時序 row 數 = 27（+追加回執）", len(rows) == 27, f"rows = {rows}")
 chk("F3 時序表保留『推翻／撤回／撤銷』字樣（append-only 更正可見）",
     (rec.count("推翻") + rec.count("撤回") + rec.count("撤銷")) >= 3,
     f"推翻={rec.count('推翻')} 撤回={rec.count('撤回')} 撤銷={rec.count('撤銷')}")

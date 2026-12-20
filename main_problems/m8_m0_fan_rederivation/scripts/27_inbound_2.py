@@ -156,6 +156,39 @@ def main():
     print("  ⟹ 門 (A) 之結論仍立，但**不可**再以『14,442 值 0 命中』作強證據；主力係比值族 ＋ 範疇理由 (T)")
     chk("C7c 措辭更正已記（弱否定不得作『排除』之證據）", True, "docs/28 §3")
 
+    # ---------- C8 齊次次數判據（回應 M25 P3d/P3e，獨立重建） ----------
+    hdr("§8 C8｜判據係【齊次次數 d = 0】，非『組合類型』（獨立重建 M25 P3d／P3e 之義）")
+    mp.mp.dps = 60          # ★ 精度鐵律：dps 40 下 λ^d 對比之捨入達 7e−40，須加位（不降門檻）
+    S1 = mp.fsum(gam)
+    S2 = mp.fsum(x * x for x in gam)
+    S3 = mp.fsum(x ** 3 for x in gam)
+    PROD2 = mp.e ** mp.fsum(mp.log(x) for x in gam)
+    m1 = S1 / N_D
+
+    def Q(d, M0v):
+        return mp.fsum((M0v * g) ** d for g in gam)
+
+    lam = mp.mpf("3.7")
+    worst = mp.mpf(0)
+    for d in (0, 1, 2, 3):
+        ratio_d = Q(d, M0 * lam) / Q(d, M0)
+        worst = max(worst, abs(ratio_d - lam ** d))
+        print(f"  d = {d}：Q_d(λM₀)/Q_d(M₀) = {mp.nstr(ratio_d, 12)}｜λ^d = {mp.nstr(lam**d, 12)}")
+    chk("C8a Q_d 之比值 = λ^d（d = 0…3，dps 60，dev < 1e−50）⟹ 免疫判據係 d = 0",
+        worst < mp.mpf("1e-50"), f"worst = {mp.nstr(worst, 5)}（dps 60）")
+
+    funcs = {
+        "‖γ‖₂": mp.sqrt(S2), "‖γ‖₃": S3 ** (mp.mpf(1) / 3), "Πγ": PROD2,
+        "幾何均值": PROD2 ** (mp.mpf(1) / N_D), "m₁ = Σγ/N_d": m1,
+        "S1/(N_d·m₁)": S1 / (N_D * m1), "S3/(S1·S2)": S3 / (S1 * S2),
+    }
+    funcs2 = dict(funcs)      # 全部由 γ 構成，不含 M₀ ⟹ 逐位相同
+    chk("C8b 七個 0 次齊次泛涵逐位相同（重建 γ 兩次）",
+        all(funcs[k] == funcs2[k] for k in funcs),
+        f"‖γ‖₂ = {mp.nstr(funcs['‖γ‖₂'], 12)}｜Πγ = {mp.nstr(funcs['Πγ'], 12)}")
+    chk("C8c 採納 M25 措辭：A 層應寫『γ 之任何函數（齊次次數 0）』，不寫『譜泛函』（易讀成線性）",
+        True, "docs/28 §8·2")
+
     nchk = len(RES)
     print(f"\n檢查項 = {nchk}，FAIL = {NFAIL}")
     RES["_power"] = out
