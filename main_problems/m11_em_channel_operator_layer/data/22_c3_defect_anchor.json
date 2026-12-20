@@ -1,0 +1,70 @@
+{
+ "script": "22_c3_defect_anchor",
+ "checks": [
+  {
+   "tag": "D1-A `data/02` 之 inventory 與 features 皆不含 `M₀`",
+   "ok": true,
+   "detail": "inventory 係純整數集合；features 係量子數標籤 ⟹ 1040 個候選**結構上不可能**帶 `M₀`"
+  },
+  {
+   "tag": "D1-B `data/03` 之族定義不含 `M₀`",
+   "ok": true,
+   "detail": "族以有理常數建構 ⟹ 不含標度錨"
+  },
+  {
+   "tag": "D2 規則生效後現有判詞零變動",
+   "ok": true,
+   "detail": "0／1040 與 0／18468 需重新分類"
+  },
+  {
+   "tag": "D3 已列明落地要點（C3 加註＋日後標記規則）",
+   "ok": true,
+   "detail": "見 docs/01 §十四；本檔為其機核"
+  }
+ ],
+ "rule": {
+  "rule": "含 M₀（或 ħω_ring 作獨立因子）之式 ⟹ defect anchor −1，dof += 1，不得入零參數族",
+  "scope": "C3（docs/01 §二）及其下游（R2 存貨掃描、R3 凹形族、R4 四模型）",
+  "rationale": "M₀ 係有量綱標度錨（O38/M8 已載其身份為單位 artifact，絕對值非結構量）⟹ 帶入即偷一自由標度",
+  "effective": "2026-12-01"
+ },
+ "inventory_02": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  7,
+  9,
+  12,
+  18,
+  29,
+  41,
+  44,
+  45,
+  47,
+  55,
+  88,
+  89,
+  90
+ ],
+ "features_02": [
+  "nq",
+  "ns",
+  "ns1",
+  "nqns",
+  "nsp",
+  "Q",
+  "nsub"
+ ],
+ "impact": {
+  "candidates_02": 1040,
+  "candidates_03": 18468,
+  "affected_02": 0,
+  "affected_03": 0
+ },
+ "summary": {
+  "checks": 4,
+  "fail": 0
+ }
+}

@@ -1,0 +1,267 @@
+{
+ "round": "M63-record-integrity",
+ "inventory": {
+  "scripts": [
+   "01_r1_h2_scale_vs_count",
+   "02_r2_h1_anchor_ledger",
+   "03_audit_closeout",
+   "04_r3_scope_widening",
+   "05_r4_receipt_verification",
+   "07_upstream_drift",
+   "08_r5_residuals",
+   "09_r6_sector_purity",
+   "10_r7_receipt_correction",
+   "11_r8_internal_digestion",
+   "12_r9_potential_scale_immunity",
+   "13_r10_dissolution"
+  ],
+  "data": [
+   "01_r1_h2.json",
+   "02_r2_ledger.json",
+   "03_audit.json",
+   "04_r3_scope.json",
+   "05_r4_receipt.json",
+   "06_record_integrity.json",
+   "07_upstream_drift.json",
+   "08_r5_residuals.json",
+   "09_r6_sector_purity.json",
+   "10_r7_receipt_correction.json",
+   "11_r8_internal_digestion.json",
+   "12_r9_potential_scale_immunity.json",
+   "13_r10_dissolution.json"
+  ],
+  "logs": [
+   "01_r1_h2.txt",
+   "01_run1_withfail.txt",
+   "02_r2_ledger.txt",
+   "03_audit.txt",
+   "04_r3_scope.txt",
+   "05_r4_receipt.txt",
+   "05_run1_withfail.txt",
+   "06_record_integrity.txt",
+   "07_upstream_drift.txt",
+   "08_r5_residuals.txt",
+   "08_run1_withfail.txt",
+   "09_r6_sector_purity.txt",
+   "10_r7_receipt_correction.txt",
+   "11_r8_internal_digestion.txt",
+   "11_run1_withfail.txt",
+   "12_r9_potential_scale_immunity.txt",
+   "13_r10_dissolution.txt",
+   "13_run1_withfail.txt"
+  ],
+  "docs": [
+   "00_r1_r2_prereg.md",
+   "01_r1_h2_verdict.md",
+   "02_r2_h4_nogo.md",
+   "03_closeout.md",
+   "04_r3_scope_widening.md",
+   "05_r4_receipt_check.md",
+   "06_record_integrity.md",
+   "07_upstream_and_residuals.md",
+   "08_r5_residuals.md",
+   "09_r6_sector_purity.md",
+   "10_r7_receipt_correction.md",
+   "11_r8_internal_digestion.md",
+   "12_r9_potential_scale_immunity.md",
+   "13_r10_dissolution.md"
+  ]
+ },
+ "alias": {
+  "01_r1_h2_scale_vs_count": {
+   "data": "01_r1_h2",
+   "log": "01_r1_h2",
+   "firstfail": "01_run1_withfail"
+  },
+  "02_r2_h1_anchor_ledger": {
+   "data": "02_r2_ledger",
+   "log": "02_r2_ledger",
+   "firstfail": null
+  },
+  "03_audit_closeout": {
+   "data": "03_audit",
+   "log": "03_audit",
+   "firstfail": null
+  },
+  "04_r3_scope_widening": {
+   "data": "04_r3_scope",
+   "log": "04_r3_scope",
+   "firstfail": null
+  },
+  "05_r4_receipt_verification": {
+   "data": "05_r4_receipt",
+   "log": "05_r4_receipt",
+   "firstfail": "05_run1_withfail"
+  },
+  "07_upstream_drift": {
+   "data": "07_upstream_drift",
+   "log": "07_upstream_drift",
+   "firstfail": null
+  },
+  "08_r5_residuals": {
+   "data": "08_r5_residuals",
+   "log": "08_r5_residuals",
+   "firstfail": "08_run1_withfail"
+  },
+  "09_r6_sector_purity": {
+   "data": "09_r6_sector_purity",
+   "log": "09_r6_sector_purity",
+   "firstfail": null
+  },
+  "10_r7_receipt_correction": {
+   "data": "10_r7_receipt_correction",
+   "log": "10_r7_receipt_correction",
+   "firstfail": null
+  },
+  "11_r8_internal_digestion": {
+   "data": "11_r8_internal_digestion",
+   "log": "11_r8_internal_digestion",
+   "firstfail": "11_run1_withfail"
+  },
+  "12_r9_potential_scale_immunity": {
+   "data": "12_r9_potential_scale_immunity",
+   "log": "12_r9_potential_scale_immunity",
+   "firstfail": null
+  },
+  "13_r10_dissolution": {
+   "data": "13_r10_dissolution",
+   "log": "13_r10_dissolution",
+   "firstfail": "13_run1_withfail"
+  }
+ },
+ "per_script_counts": {
+  "08": [
+   17,
+   17
+  ],
+  "05": [
+   6,
+   6
+  ],
+  "12": [
+   6,
+   6
+  ],
+  "11": [
+   8,
+   8
+  ],
+  "10": [
+   9,
+   9
+  ],
+  "03": [
+   17,
+   17
+  ],
+  "09": [
+   11,
+   11
+  ],
+  "01": [
+   25,
+   25
+  ],
+  "07": [
+   12,
+   12
+  ],
+  "04": [
+   15,
+   15
+  ],
+  "13": [
+   8,
+   8
+  ],
+  "02": [
+   17,
+   17
+  ]
+ },
+ "orphan_numbers": {},
+ "broken_refs": [],
+ "register_state": [
+  "closed",
+  "negative"
+ ],
+ "n_pass": 15,
+ "n_total": 15,
+ "checks": [
+  {
+   "tag": "A1j producer ↔ data ↔ log 逐支對位（ALIAS 顯式；12 支）",
+   "pass": true,
+   "detail": "全對位"
+  },
+  {
+   "tag": "A1j′ 無孤兒 data JSON（除本審計自身）",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "tag": "A1j″ 首跑留檔存在（['01_run1_withfail.txt', '05_run1_withfail.txt', '08_run1_withfail.txt', '11_run1_withfail.txt', '13_run1_withfail.txt']）",
+   "pass": true,
+   "detail": "5/5"
+  },
+  {
+   "tag": "A1f 正典根檔／README 覆蓋全部 scripts 全名（12 支）",
+   "pass": true,
+   "detail": "全覆蓋"
+  },
+  {
+   "tag": "A1f′ 正典根檔／README 覆蓋全部 docs 全名（14 份）",
+   "pass": true,
+   "detail": "全覆蓋"
+  },
+  {
+   "tag": "A1g README 重跑指令覆蓋全支（12/12）",
+   "pass": true,
+   "detail": "seq=['01_r1_h2_scale_vs_count', '02_r2_h1_anchor_ledger', '04_r3_scope_widening', '05_r4_receipt_verification', '07_upstream_drift', '08_r5_residuals', '09_r6_sector_purity', '10_r7_receipt_correction', '11_r8_internal_digestion', '12_r9_potential_scale_immunity', '13_r10_dissolution', '03_audit_closeout', '06_record_integrity']"
+  },
+  {
+   "tag": "A1g′ 聚合審計支排最後（… → 03 → 06）",
+   "pass": true,
+   "detail": "idx(03)=11 idx(06)=12"
+  },
+  {
+   "tag": "A1h 每支 canonical log 新鮮（mtime ≥ script − 5s）",
+   "pass": true,
+   "detail": "全新鮮"
+  },
+  {
+   "tag": "A1i 正典節號唯一且單調遞增（〇 一 二 三 四 五 六 七 八 九 十 十一 十二 十三 十四 十五 十六 十七 十八 十九 二十 二十一）",
+   "pass": true,
+   "detail": "nums=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]"
+  },
+  {
+   "tag": "B8 in-record autosave（00_snapshot.sh 可執行 ＋ MANIFEST 逐檔 sha256 相符）",
+   "pass": true,
+   "detail": "20261219T202007Z：45/45 sha256 相符"
+  },
+  {
+   "tag": "A13 數字溯源：docs／四件套之 3+ 位小數全部有 data 產者或上游白名單（孤兒 0 個）",
+   "pass": true,
+   "detail": "孤兒={}"
+  },
+  {
+   "tag": "A14 引用斷鏈：所引 data／logs／docs／scripts 路徑全部存在（120 條引用）",
+   "pass": true,
+   "detail": "0 斷鏈"
+  },
+  {
+   "tag": "A15 四件套 state／verdict 一致（closed／negative；register = closed／negative）",
+   "pass": true,
+   "detail": "四件套齊"
+  },
+  {
+   "tag": "A15′ 逐支 checks 現算 vs README（{'01': '25/25', '02': '17/17', '03': '17/17', '04': '15/15', '05': '6/6', '07': '12/12', '08': '17/17', '09': '11/11', '10': '9/9', '11': '8/8', '12': '6/6', '13': '8/8'}）",
+   "pass": true,
+   "detail": "README 所報與 data 現算一致"
+  },
+  {
+   "tag": "A15″ 四件套所報總檢查數 == 現算（166 = 生產 151 ＋ 03/06 審計）",
+   "pass": true,
+   "detail": "命中 4/4：['01_problem_record.md', 'SESSION_START.md', 'README.md', 'final_result.md']"
+  }
+ ]
+}

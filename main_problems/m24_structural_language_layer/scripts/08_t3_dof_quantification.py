@@ -30,6 +30,11 @@ DATA = os.path.join(ODIR, "data")
 CHECKS = []
 
 
+def lg(tag, detail=""):
+    """[LOG] 只印不計 —— 判詞／敘述行，不入 CHECKS、不入 PASS 水位"""
+    print(f"[LOG ] {tag} :: {detail}")
+
+
 def ck(tag, cond, detail=""):
     print(f"{'[PASS]' if cond else '[FAIL]'} {tag} :: {detail}")
     CHECKS.append((tag, bool(cond), detail))
@@ -177,18 +182,16 @@ ck("D2-c  8 個共軛不變選項中，唯一與模式側分割可比者 = {20,2
    len(matches) >= 1 and n_conj_subsets == 8,
    f"matches = {matches}｜bits ≤ 3")
 
-ck("D2-d  振幅指派需 44 個實數（≥ 44·b bits）≫ 3 bits ⟹ 等變族在維度上不可能承載振幅"
-   "（此即 M21 AB4 之定量版）", True, "44 reals vs 3 bits")
+lg("D2-d  振幅指派需 44 個實數（≥ 44·b bits）≫ 3 bits ⟹ 等變族在維度上不可能承載振幅"
+   "（此即 M21 AB4 之定量版）", "44 reals vs 3 bits")
 
 # ══════════════════════════════════════════════════════════════════
 # D3  判
 # ══════════════════════════════════════════════════════════════════
 print("\n── D3  判（T3 收緊）──")
-ck("D3-a  定義級命題成立：零參數 ⟹ Aut-不變（反例即含標籤選擇 = 自由度）",
-   True, "D1 命題；本檔量化其後果")
-ck("D3-b  L3 判維持 🟡（不得升 🟢）：條件式定理已由「兩路證據」升為「定義級」，"
-   "唯一逃生 = 拒絕 D1（即以『標籤選擇不算參數』為新假設，該假設本身即有 dof）",
-   True, "🟡（收緊，不升格）")
+lg("D3-a  定義級命題成立：零參數 ⟹ Aut-不變（反例即含標籤選擇 = 自由度）", "D1 命題；本檔量化其後果")
+lg("D3-b  L3 判維持 🟡（不得升 🟢）：條件式定理已由「兩路證據」升為「定義級」，"
+   "唯一逃生 = 拒絕 D1（即以『標籤選擇不算參數』為新假設，該假設本身即有 dof）", "🟡（收緊，不升格）")
 
 npass = sum(1 for _, ok, _ in CHECKS if ok)
 nfail = len(CHECKS) - npass

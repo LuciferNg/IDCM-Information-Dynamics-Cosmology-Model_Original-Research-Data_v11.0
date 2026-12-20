@@ -1,0 +1,212 @@
+{
+ "checks": [
+  {
+   "id": "A1 ε=1% 時離散支/連續支 ≥ 3×",
+   "pass": true,
+   "detail": "3.52889× ⟹ 「足夠 bit」須先指明支別"
+  },
+  {
+   "id": "A2a 14.077 bit 買到之連續支精度 ≈ 30%（0.2–0.4）",
+   "pass": true,
+   "detail": "ε = 0.295325"
+  },
+  {
+   "id": "A2b 14.077 bit 之離散支精度 ≫ 1（即離散根集載體被語料自身預算排除）",
+   "pass": true,
+   "detail": "ε = 6349.35"
+  },
+  {
+   "id": "B1 PSLQ 只找到 s/d = 20 一個關係（其餘 7 個為空）",
+   "pass": true,
+   "detail": "找到 ['d/s']"
+  },
+  {
+   "id": "B2 null 全 0 命中（搜索無假陽性）",
+   "pass": true,
+   "detail": "0 命中 / 2400 抽"
+  },
+  {
+   "id": "B3 數據認證 bit ≥ 1% 所需之連續支 bit",
+   "pass": true,
+   "detail": "62.0246 ≥ 53.1508"
+  },
+  {
+   "id": "B4a s = 20d 恰成立於輸入值本身（非獨立量測）",
+   "pass": true,
+   "detail": "20 × 0.00467 = 0.0934 恰等（輸入位數 artifact）"
+  },
+  {
+   "id": "B4b 該關係之高度 20 ≪ 1/δ，不可作結構證據",
+   "pass": true,
+   "detail": "H = 20 vs 1/δ = 95 ⟹ 任何 δ 級精度都會『搵到』，屬湊數"
+  },
+  {
+   "id": "C1 五量兩兩不等（間隔 > 5%）",
+   "pass": true,
+   "detail": "8.9773｜14.077｜45.15–53.15｜58.513｜62.02｜187.56 ⟹ 混用即算術錯"
+  }
+ ],
+ "n_pass": 9,
+ "n_total": 9,
+ "ladder": [
+  {
+   "eps": "0.30",
+   "k_cont": "13.895725",
+   "k_cont_half": "21.895725",
+   "k_disc": "143.40122",
+   "ratio_disc_over_cont": "10.3198"
+  },
+  {
+   "eps": "0.20",
+   "k_cont": "18.575425",
+   "k_cont_half": "26.575425",
+   "k_disc": "148.66588",
+   "ratio_disc_over_cont": "8.00336"
+  },
+  {
+   "eps": "0.10",
+   "k_cont": "26.575425",
+   "k_cont_half": "34.575425",
+   "k_disc": "157.66588",
+   "ratio_disc_over_cont": "5.93277"
+  },
+  {
+   "eps": "0.05",
+   "k_cont": "34.575425",
+   "k_cont_half": "42.575425",
+   "k_disc": "166.66588",
+   "ratio_disc_over_cont": "4.82036"
+  },
+  {
+   "eps": "0.01",
+   "k_cont": "53.15085",
+   "k_cont_half": "61.15085",
+   "k_disc": "187.56324",
+   "ratio_disc_over_cont": "3.52889"
+  },
+  {
+   "eps": "0.001",
+   "k_cont": "79.726274",
+   "k_cont_half": "87.726274",
+   "k_disc": "217.46059",
+   "ratio_disc_over_cont": "2.72759"
+  }
+ ],
+ "C_disc": "18774.7166605",
+ "k_corpus": "14.077",
+ "eps_cont_at_corpus": "0.2953249192",
+ "eps_disc_at_corpus": "6349.346533",
+ "pslq": [
+  {
+   "pair": "e/u",
+   "ratio": "4.22701455649",
+   "delta": "0.019700552",
+   "H_max": 50,
+   "bits_certified": "5.6656202",
+   "pslq": null,
+   "null_hits": "0/300"
+  },
+  {
+   "pair": "u/d",
+   "ratio": "2.16203703704",
+   "delta": "0.021681428",
+   "H_max": 46,
+   "bits_certified": "5.5273964",
+   "pslq": null,
+   "null_hits": "0/300"
+  },
+  {
+   "pair": "d/s",
+   "ratio": "20.0",
+   "delta": "0.010441559",
+   "H_max": 95,
+   "bits_certified": "6.581519",
+   "pslq": [
+    0,
+    0,
+    -20,
+    1
+   ],
+   "null_hits": "0/300"
+  },
+  {
+   "pair": "s/mu",
+   "ratio": "1.13124599036",
+   "delta": "0.0052013068",
+   "H_max": 192,
+   "bits_certified": "7.5869101",
+   "pslq": null,
+   "null_hits": "0/300"
+  },
+  {
+   "pair": "mu/c",
+   "ratio": "12.0198705875",
+   "delta": "0.0021995287",
+   "H_max": 454,
+   "bits_certified": "8.8285899",
+   "pslq": null,
+   "null_hits": "0/300"
+  },
+  {
+   "pair": "c/tau",
+   "ratio": "1.3991023622",
+   "delta": "0.0022001118",
+   "H_max": 454,
+   "bits_certified": "8.8282075",
+   "pslq": null,
+   "null_hits": "0/300"
+  },
+  {
+   "pair": "tau/b",
+   "ratio": "2.35246445978",
+   "delta": "0.00095759191",
+   "H_max": 1044,
+   "bits_certified": "10.028301",
+   "pslq": null,
+   "null_hits": "0/300"
+  },
+  {
+   "pair": "b/t",
+   "ratio": "41.3133971292",
+   "delta": "0.0019830128",
+   "H_max": 504,
+   "bits_certified": "8.9780903",
+   "pslq": null,
+   "null_hits": "0/300"
+  }
+ ],
+ "bits_certified_adjacent": "62.0246348",
+ "bits_certified_vs_e": "87.78999875",
+ "table": [
+  {
+   "name": "M40 關係覆蓋需求",
+   "bits": "8.9773",
+   "definition": "504 條關係中揀 1（識別）"
+  },
+  {
+   "name": "語料 flavour 需求",
+   "bits": "14.077",
+   "definition": "17,282 態之詞彙容量（識別）"
+  },
+  {
+   "name": "連續支 1% 規格",
+   "bits": "45.15–53.15",
+   "definition": "8 個實數各定到 ε（規格）"
+  },
+  {
+   "name": "M45 自由度成本",
+   "bits": "58.513",
+   "definition": "8 比值 × log₂(gap/0.01)（規格，含範圍）"
+  },
+  {
+   "name": "數據認證下界（相鄰）",
+   "bits": "62.0246",
+   "definition": "當前量測精度反推（規格）"
+  },
+  {
+   "name": "離散根集支 1%",
+   "bits": "187.56",
+   "definition": "由 N 根揀 9（選擇 ×9）"
+  }
+ ]
+}

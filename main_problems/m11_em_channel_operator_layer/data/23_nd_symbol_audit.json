@@ -1,0 +1,102 @@
+{
+ "script": "23_nd_symbol_audit",
+ "checks": [
+  {
+   "tag": "P1 Σγ（1..44）= 90 精確（單位根代數；Δps50 < 1e−40）",
+   "ok": true,
+   "detail": "實算 90.0 vs 90，差 1.71e-49"
+  },
+  {
+   "tag": "P2 判別式：N_d=44 ⟹ 90（合）；N_d=88 ⟹ 178（不合，差 88）",
+   "ok": true,
+   "detail": "90 / 178；|178−90| = 88 ⟹ `N_d` 不得取 88"
+  },
+  {
+   "tag": "P3 半維度軸 = 44（γ_n + γ_{44−n} = 4 恆等）",
+   "ok": true,
+   "detail": "4sin²+4cos² ≡ 4；實算殘差 ps50 級"
+  },
+  {
+   "tag": "P4 符號碰撞存在（同一符號 `N_d` 承三義）且有歷史檔須正名指針",
+   "ok": true,
+   "detail": "`N_d=88`（鏈長誤名）17 處；`N_d=[1,4,12,36,108]`（樹層）4 處 ⟹ 需正名表"
+  },
+  {
+   "tag": "P5 本記錄從未以 88 為 Σγ 上界（與 M31 S16 判定一致）",
+   "ok": true,
+   "detail": "命中 無 ⟹ 88 只作鏈長（inventory 元素、ℤ₈₈ 階）"
+  },
+  {
+   "tag": "P6 三義分立（N／N_d／N_layer）且存貨池同時容 N 與 N_d",
+   "ok": true,
+   "detail": "C3 存貨清單正名為『N = 88（鏈長）、N_d = 44（半維度）』兩項並列；樹層向量另名 N_layer"
+  },
+  {
+   "tag": "D2 現有判詞零變動（屬符號正名，非結果翻案）",
+   "ok": true,
+   "detail": "正名只改稱謂，不改任何算式或數值"
+  }
+ ],
+ "rename_table": [
+  {
+   "sym": "N",
+   "value": 88,
+   "meaning": "鏈長（ℤ₈₈ 之階；C3 存貨之整數 88）",
+   "where": "docs/01 C3 存貨、docs/01 C8／R3-4 攝動、scripts/02:197"
+  },
+  {
+   "sym": "N_d",
+   "value": 44,
+   "meaning": "半維度（γ_n + γ_{44−n} = 4 之軸；Σ_{1..44}γ_n = 90 = B(N_d+1)/2）",
+   "where": "docs/14 P1–P5 之 Σ 上界、O211 式"
+  },
+  {
+   "sym": "N_layer",
+   "value": "[1,4,12,36,108]",
+   "meaning": "樹層節點數向量（B=4、深度 4、總 161）",
+   "where": "docs/14 P1／scripts/15（原以 `N_d` 記之）"
+  }
+ ],
+ "sigma_gamma_44": "90.0",
+ "B_nd_plus1_over2": {
+  "nd44": 90,
+  "nd88": 178
+ },
+ "collision": {
+  "docs/01_r1_criteria_and_target.md": {
+   "nd88": 6,
+   "nd44": 4,
+   "tree_layers": 0
+  },
+  "docs/03_r2_inventory_scan.md": {
+   "nd88": 4,
+   "nd44": 1,
+   "tree_layers": 0
+  },
+  "01_problem_record.md": {
+   "nd88": 5,
+   "nd44": 3,
+   "tree_layers": 2
+  },
+  "docs/14_v2_adoption_and_scale_correction.md": {
+   "nd88": 0,
+   "nd44": 0,
+   "tree_layers": 0
+  },
+  "scripts/15_basis_identification.py": {
+   "nd88": 0,
+   "nd44": 0,
+   "tree_layers": 2
+  },
+  "scripts/02_r2_inventory_scan.py": {
+   "nd88": 2,
+   "nd44": 0,
+   "tree_layers": 0
+  }
+ },
+ "sigma_gamma_over_88_sites": [],
+ "summary": {
+  "checks": 7,
+  "fail": 0
+ }
+}

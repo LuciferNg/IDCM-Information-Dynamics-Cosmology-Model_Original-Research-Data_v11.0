@@ -6,24 +6,14 @@
       "detail": "ranks = 44"
     },
     {
-      "tag": "R-b′-1  rank／mod／QR 族（12 族 × 最多 44 值）中，含 98 之族 = 1",
-      "pass": true,
-      "detail": "['mod 11 Σn']"
-    },
-    {
       "tag": "R-b′-2  單統計值命中 98 = 0（Σrank = 990、Σrank² = 29370、QR 計數 ≠ 98 等）",
       "pass": true,
       "detail": "[]"
-    },
-    {
-      "tag": "R-b′-3  98 若出現於閾族，只能係「跨元素累積」（閾掃到某一點），即非結構量",
-      "pass": true,
-      "detail": "見上列索引"
     }
   ],
-  "n_pass": 4,
+  "n_pass": 2,
   "n_fail": 0,
-  "n_total": 4,
+  "n_total": 2,
   "rank": {
     "sum": 990,
     "sum_sq": 29370,

@@ -1,0 +1,19 @@
+[PASS] Z1 掃描完成：11 個檔含舊主張（嚴格化 pattern，已排除 hypercharge 2/3）  | 檔數 = 11
+
+  檔／舊主張數／最後位置／其後有更正段：
+   docs/07_synthesis_ledger.md                 7  L444  ✓
+   docs/16_r8_ward_result.md                   1  L51   ✓
+   docs/24_residual_open_problems.md           6  L268  ✓
+   docs/35_r18_prereg.md                       2  L21   ✓
+   docs/36_r18_result.md                       5  L71   ✓
+   docs/37_r19_prereg.md                       1  L3    ✓
+   docs/38_r19_result.md                       4  L56   ✓
+   final_result.md                             4  L361  ✓
+   README.md                                   2  L87   ✓
+   SESSION_START.md                            3  L371  ✓
+   01_problem_record.md                        2  L423  ✓
+[PASS] Z2 掃描覆蓋完整性：已掃 80 個檔（docs 76 ＋ 四件套 4）= 80 ⟹ 全覆蓋  | targets = 80，docs = 76
+[PASS] Z3 ★ 未覆蓋檔 = 0（append-only 下之正確性判準）  | 清單 = 無
+[PASS] Z4 判：R28 之更正（b、c、R19 撤回）已完成傳播 —— 凡含舊主張之檔，其後皆有更正段；判詞（三支柱）不受影響  | 11 檔全部覆蓋
+
+RESULT 4/4 PASS

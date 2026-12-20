@@ -164,6 +164,7 @@ out = {
     "N_pred_rel_dev": float(N_pred / N_red - 1),
     "rho_GeV4": float(rho_L), "rho_from_V": float(rho_from_V),
     "M0_GeV": float(M0_gev), "M0_over_MPl": float(M0_over_MPl),
+    "M0_over_MPl_red": float(M0_over_MPl_red),
     "ratio_N_unred_over_NO38": float(ratio_N), "ratio_MPl_over_M0": float(ratio_M),
     "verdict": {"CC_vs_M0_same": False,
                 "relation": "N_CC/N_O38 = M_Pl/M₀ = 4.376e20（代數恆等）",

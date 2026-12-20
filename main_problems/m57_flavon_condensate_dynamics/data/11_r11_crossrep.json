@@ -1,0 +1,89 @@
+{
+  "round": "R11",
+  "scope": "R5 餘：cross-rep (3⊗3') 顯式；(4⊗5) 只維數",
+  "dim_33p_char": "(Fraction(3, 1), Fraction(0, 1))",
+  "dim_33p_explicit": 3,
+  "dim_45_char": "(Fraction(5, 1), Fraction(0, 1))",
+  "eval_rank_33p": {
+    "generic": 3,
+    "v5": 3,
+    "v3": 3
+  },
+  "cross_rep_symmetric": false,
+  "max_matrix_rank_33p": 3,
+  "gates": [
+    {
+      "name": "P1a ρ₃、ρ₃' 建成（各 3 維）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "P1b tr ρ₃ = χ₃（60/60）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "P1c tr ρ₃' = χ₃'（60/60）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "P1d 兩者皆同態",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "P1e 兩者皆不可約（commutant = 1）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "P1f ⟨χ₃,χ₃'⟩ = 0（互不相同之 irrep）",
+      "ok": true,
+      "detail": "(Fraction(0, 1), Fraction(0, 1))"
+    },
+    {
+      "name": "P2a dim (3⊗3'⊗Sym²V₅)^G = 3（特徵標）",
+      "ok": true,
+      "detail": "(Fraction(3, 1), Fraction(0, 1))"
+    },
+    {
+      "name": "P3 dim (4⊗5⊗Sym²V₅)^G = 3（特徵標）",
+      "ok": false,
+      "detail": "(Fraction(5, 1), Fraction(0, 1))"
+    },
+    {
+      "name": "P2b 顯式等變方程之解維數 = 3（與特徵標互核）",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "P4a 求值秩（3,3'；一般）= 3",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "P4b ★ 求值秩（3,3'；v₅）= 3（預言：若為 2 則 M50 R40 A1 即此通道）",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "P4c 求值秩（3,3'；v₃）= 3",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "P5 cross-rep 之紋理【非】對稱（Y 係一般 3×3）",
+      "ok": true,
+      "detail": "全對稱=False"
+    },
+    {
+      "name": "P4d 一般元素矩陣秩（3,3'）= 3（→ 無零質量夸克）",
+      "ok": true,
+      "detail": "max = 3"
+    }
+  ],
+  "n_pass": 13,
+  "n_total": 14,
+  "elapsed_s": 173.5
+}

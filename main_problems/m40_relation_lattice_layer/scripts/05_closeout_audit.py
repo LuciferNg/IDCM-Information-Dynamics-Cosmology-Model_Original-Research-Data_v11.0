@@ -109,7 +109,7 @@ def main():
         ok = bool(m) and int(m.group(1)) == int(m.group(2)) == n
         det5.append("%s %s" % (fn, m.group(0).replace("RESULT ", "") if m else "缺 RESULT 行"))
         tot += int(m.group(1)) if m else 0
-    chk("A5", all("缺" not in x for x in det5), "四支 logs 完整：%s" % "｜".join(det5))
+    chk("A5", all("缺" not in x for x in det5), "全支 logs 完整：%s" % "｜".join(det5))
 
     # A6 總計
     chk("A6", tot == 104, "全部輪次 PASS 總計 = %d（…+7 = 104）" % tot)
@@ -124,8 +124,8 @@ def main():
 
     # A8 記錄增量節
     rec = rd(D("01_problem_record.md"))
-    secs = [s for s in ("## §六", "## §七", "## §八", "## §十", "## §十三", "## §十四", "## §十五", "## §十六", "## §十七", "## §十八", "## §十九", "## §二十") if s in rec]
-    chk("A8", len(secs) == 12, "01_problem_record 含增量節：%s" % ("、".join(secs) if secs else "缺"))
+    secs = [s for s in ("## §六", "## §七", "## §八", "## §十", "## §十三", "## §十四", "## §十五", "## §十六", "## §十七", "## §十八", "## §十九", "## §二十", "## §二十一", "## §二十二", "## §二十三", "## §二十四", "## §二十五") if s in rec]
+    chk("A8", len(secs) == 17, "01_problem_record 含增量節：%s" % ("、".join(secs) if secs else "缺"))
 
     npass = sum(1 for c in res if c["pass"])
     print("\n" + "=" * 96)

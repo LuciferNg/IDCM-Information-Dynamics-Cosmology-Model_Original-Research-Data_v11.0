@@ -1,0 +1,26 @@
+== L1（--full）==
+── 01_r1_criteria.py
+── 02_r2_inventory_scan.py
+── 03_r3_concave_identifiability.py
+── 04_r4_necessity.py
+── 05_r5_k0_identity.py
+── 06_r6b_kappa_sweep.py
+── 07_em_anchor_scan.py
+── 08_g0_x_operator.py
+── 09_route_c_total_dm.py
+── 10_route_c_degeneracy.py
+── 13_k0_branch_sensitivity.py
+── 15_basis_identification.py
+── 16_q5_general_kernel.py
+── 17_q5a_assumption_lattice.py
+── 18_q5b_threshold_structure.py
+── 19_q5d_shared_hadron.py
+── 20_q5e_escape_inventory.py
+── 21_r4d_em_admissibility.py
+── 22_c3_defect_anchor.py
+── 23_nd_symbol_audit.py
+== L2（獨立重推導）==
+== L3（文檔交叉核）==
+== audit（全鏈）==
+✓ 全鏈綠燈（L1→L2→L3→audit）
+CHAIN=0

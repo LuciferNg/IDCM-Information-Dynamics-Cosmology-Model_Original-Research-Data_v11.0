@@ -1,0 +1,43 @@
+M60 00_a5lib self-check -- self-built A5 / characters / irreps (no table copied)
+[PASS] V4 preserves Gram = I + J (M^T G M = G, all 60)
+[PASS] V4 homomorphism (60^2)
+[PASS] chi_4 = #fix - 1
+[PASS] dim Lambda^2(4) = 6
+[PASS] dim Sym^2(4) = 10
+[PASS] chi_{Lambda^2} = (chi^2 - chi(g^2))/2 and chi_{Sym^2} = (chi^2 + chi(g^2))/2
+[PASS] chi_5(1) = 5 (dim)
+[PASS] discriminant a square in Q(sqrt5) for every class
+[PASS] classes with two distinct roots (need a branch choice)
+[PASS] branch choice found giving a genuine 3-dim character
+[PASS] branch map on split classes
+[PASS] subrep 3 in Lambda^2(4): ok
+[PASS] subrep 3p in Lambda^2(4): ok
+[PASS] subrep 5 in Sym^2(4): ok
+[PASS] chi_3(1) = 3, chi_3p(1) = 3, chi_5(1) = 5
+[PASS] chi_3 + chi_3p = chi_{Lambda^2 4}
+[PASS] chi_3 chi_3p = chi_4 + chi_5  (3(x)3' = 4+5)
+[PASS] chi_3p^2 = 1 + chi_3p + chi_5  (3'(x)3' = 1+3'+5)
+[PASS] chi_4^2 = 1 + chi_3 + chi_3p + chi_4 + chi_5  (4(x)4 = 1+3+3'+4+5, dims 1+3+3+4+5 = 16)
+[PASS] built rep 3 traces agree with derived character
+[PASS] built rep 3p traces agree with derived character
+[PASS] built rep 4 traces agree with derived character
+[PASS] built rep 5 traces agree with derived character
+[PASS] character table orthonormal (25/25)
+[PASS] sum d^2 = 60
+[PASS] rep 3 homomorphism (60^2)
+[PASS] rep 3p homomorphism (60^2)
+[PASS] rep 4 homomorphism (60^2)
+[PASS] rep 5 homomorphism (60^2)
+
+[INFO] DIMS = {'1': 1, '4': 4, '3': 3, '3p': 3, '5': 5}
+[INFO] classes (size, order) = [(1, 1), (12, 5), (12, 5), (15, 2), (20, 3)]
+[INFO] generators (indices in A5) = [16, 1]
+[INFO] chi(3)  on classes = ['3', '(1/2-1/2*sqrt5)', '(1/2+1/2*sqrt5)', '-1', '0']
+[INFO] chi(3p) on classes = ['3', '(1/2+1/2*sqrt5)', '(1/2-1/2*sqrt5)', '-1', '0']
+[INFO] chi(4)  on classes = ['4', '-1', '-1', '0', '1']
+[INFO] chi(5)  on classes = ['5', '0', '0', '1', '-1']
+[INFO] ANCHOR n_m(3,3;5),  m=0..5 = [1, 1, 3, 6, 12, 21]   (M52 R1 anchor m<=4: 1,1,3,6,12)
+[INFO] ANCHOR n_m(3,3';5), m=0..5 = [0, 1, 3, 6, 12, 20]   (M52 R1 anchor m<=4: 0,1,3,6,12)
+[INFO] ANCHOR n_m(3,4;5) m=0, n_m(3,5;5) m=0 = 0,0  (no Dirac singlet for R=4,5)
+
+SUMMARY: PASS=29 FAIL=0

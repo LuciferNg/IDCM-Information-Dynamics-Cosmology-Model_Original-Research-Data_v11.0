@@ -64,11 +64,28 @@
    "got": "585.688469",
    "want": "記錄",
    "note": "k = 32／0"
+  },
+  {
+   "item": "canonical M₀ 之下限（與 M2 之 585.609194574 同值）",
+   "pass_": true,
+   "got": "585.60919457396",
+   "want": "585.609194574",
+   "note": "差 < 1e−8 ⟹ 同值（顯示位數）"
+  },
+  {
+   "item": "兩版相對差 = 1.75e−8（非判詞差）",
+   "pass_": true,
+   "got": "1.75191390162e-8",
+   "want": "1.7519e−8",
+   "note": ""
   }
  ],
- "npass": 9,
- "ntotal": 9,
+ "npass": 11,
+ "ntotal": 11,
  "metrics": {
+  "m0_canonical": 27.9009145112,
+  "bound_canonical_MeV": 585.6091945739645,
+  "rel_diff_m0": 1.7519139016170442e-08,
   "prefix_min_MeV": 585.6884689762774,
   "prefix_argmin_k": 32,
   "prefix_max_MeV": 1213.3797923333334,

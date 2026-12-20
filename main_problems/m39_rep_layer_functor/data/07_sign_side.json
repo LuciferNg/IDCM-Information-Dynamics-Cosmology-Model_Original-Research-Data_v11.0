@@ -1,0 +1,100 @@
+{
+  "checks": [
+    {
+      "tag": "G15  #sign = 2（C₈₈ 偶環，二部著色恰 2）",
+      "pass": true,
+      "detail": "cnt = 2"
+    },
+    {
+      "tag": "G15′ 兩個著色互為互補（逐位相反）",
+      "pass": true,
+      "detail": "全局翻轉"
+    },
+    {
+      "tag": "G16  A₅ 單：正規子群只有 {1} 與 A₅",
+      "pass": true,
+      "detail": "大小集 [1, 60]"
+    },
+    {
+      "tag": "G16′ 無 index-2 正規子群 ⟹ Hom(A₅,ℤ₂) = 1",
+      "pass": true,
+      "detail": "故 Π_sign 之 ℤ₂-標籤不可能係 A₅-等變對象"
+    },
+    {
+      "tag": "G17-a 「4」= V₄ 時：Hom = 0（無等變分解）",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "tag": "G17-b 「4」= 數值時：Hom = 64（任何線性映射皆可，零約束）",
+      "pass": true,
+      "detail": "64"
+    },
+    {
+      "tag": "G17-c 兩值皆 ≠ 1 ⟹ Π_{2B} 無典範分解（結構級）",
+      "pass": true,
+      "detail": "{0, 64} ∌ 1"
+    },
+    {
+      "tag": "G18-a 36 與 cross 相交 20 ⟹ 於 Λ²V 內不構成 36⊕98 直和",
+      "pass": true,
+      "detail": "20"
+    },
+    {
+      "tag": "G18-b 36 + 22 + 98 ≠ 120 之三重分解不存在（22 + 98 = 120 已滿）",
+      "pass": true,
+      "detail": "22 + 98 = 120"
+    },
+    {
+      "tag": "G18-c 𝒫 內無 dim 134 之對象 ⟹ 36⊕98 非同一典範對象之互補兩塊",
+      "pass": false,
+      "detail": "134 ∈ 池 dims？True（範圍限 𝒫，見 docs/05）"
+    },
+    {
+      "tag": "G19  8 有 4 種正整數因式分解 ⟹ 「2×4」無結構唯一性（純算術）",
+      "pass": true,
+      "detail": "4"
+    }
+  ],
+  "n_pass": 10,
+  "n_fail": 1,
+  "n_total": 11,
+  "M": {
+    "sign_count": 2,
+    "a5_classes": [
+      1,
+      12,
+      12,
+      15,
+      20
+    ],
+    "normal_subgroup_sizes": [
+      1,
+      60
+    ],
+    "hom_triv8_V4": 0,
+    "hom_triv8_triv8": 64,
+    "cross": 98,
+    "diag": 22,
+    "overlap": 20,
+    "factorizations": [
+      [
+        1,
+        8
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        8,
+        1
+      ]
+    ]
+  },
+  "verdict": "#sign=2 被迫；A₅ 單 ⟹ Hom(A₅,ℤ₂)=1 ⟹ sign 標籤無 A₅-內容；dim Hom_{A₅}(triv⁸,X) ∈ {0,64}，無 1 ⟹ Π_{2B} 無典範分解"
+}

@@ -21,15 +21,15 @@ LOG, RES, NFAIL = [], {}, 0
 
 CLAIMS = [
     # docs/01（R1 判準化）—— 錨值與 k₀
-    {"doc": "docs/01_r1_criteria_and_target.md", "key": "k0_from_a0", "label": "k₀ = αħc/a₀ = 3.815262"},
-    {"doc": "docs/01_r1_criteria_and_target.md", "key": "hc_over_a0", "label": "ħc/a₀ = 522.8283"},
+    {"doc": "docs/01_r1_criteria_and_target.md", "key": "k0_from_a0", "label": "k₀ = αħc/a₀ = 3.748111（v2 正典）"},
+    {"doc": "docs/01_r1_criteria_and_target.md", "key": "hc_over_a0", "label": "ħc/a₀ = 513.6262（v2 正典）"},
     {"doc": "docs/01_r1_criteria_and_target.md", "key": "O_n-p", "label": "⟨O⟩_n−p = 1.1263"},
     {"doc": "docs/01_r1_criteria_and_target.md", "key": "O_K+-K0", "label": "⟨O⟩_K = 2.4213"},
     {"doc": "docs/01_r1_criteria_and_target.md", "key": "O_S--S0", "label": "⟨O⟩_Σ = 1.9090"},
     {"doc": "docs/01_r1_criteria_and_target.md", "key": "O_Xi--Xi0", "label": "⟨O⟩_Ξ = 2.1719"},
     # docs/06（k₀ 溯源）
-    {"doc": "docs/06_r5_k0_identity_and_sensitivity.md", "key": "k0_from_a0", "label": "k₀ 3.815262"},
-    {"doc": "docs/06_r5_k0_identity_and_sensitivity.md", "key": "hc_over_a0", "label": "522.828"},
+    {"doc": "docs/06_r5_k0_identity_and_sensitivity.md", "key": "k0_from_a0", "label": "k₀ 3.748111（v2 正典）"},
+    {"doc": "docs/06_r5_k0_identity_and_sensitivity.md", "key": "hc_over_a0", "label": "513.626（v2 正典）"},
     # docs/06（k₀^crit 四模型）—— 本輪由 L2 補算，獨立核
     {"doc": "docs/06_r5_k0_identity_and_sensitivity.md", "key": "k0_crit_D", "label": "k₀^crit(D) = 2.5425"},
     {"doc": "docs/06_r5_k0_identity_and_sensitivity.md", "key": "k0_crit_A", "label": "k₀^crit(A) = 4.0730"},
@@ -39,7 +39,7 @@ CLAIMS = [
     {"doc": "docs/05_r4_necessity_and_saturation.md", "key": "a_crit_all", "label": "docs/05 引 a^crit 0.26987"},
     {"doc": "01_problem_record.md", "key": "k0_crit_C", "label": "R5 行 k₀^crit C 5.3358"},
     # docs/07（M5 docs/52 對接）—— T₂ 兩支
-    {"doc": "docs/07_m5_docs52_xref.md", "key": "T2_aeff_over_k0", "label": "T₂ = A_eff/k₀ = 1.166158", "tol": 1e-5},
+    {"doc": "docs/07_m5_docs52_xref.md", "key": "T2_aeff_over_k0", "label": "T₂ = A_eff/k₀ = 1.18705（v2）", "tol": 1e-5},
     {"doc": "docs/07_m5_docs52_xref.md", "key": "T2_v2_branch", "label": "T₂(v2 支) = 1.187051", "tol": 1e-5},
     # docs/09（em 錨溯源）
     {"doc": "docs/09_em_anchor_provenance.md", "key": "em_eps_flag45", "label": "em(ε=0.79) = 2.2773"},
@@ -58,7 +58,7 @@ CLAIMS = [
     {"doc": "docs/11_route_c_total_dm_verdict.md", "key": "degen_np_S0Splus", "label": "退化差 1.9787 MeV"},
     {"doc": "docs/11_route_c_total_dm_verdict.md", "key": "degen_S_Xi_D", "label": "退化差 2.0430 MeV"},
     # 01_problem_record（時序／開放問題表）
-    {"doc": "01_problem_record.md", "key": "k0_from_a0", "label": "R6 行 k₀ 3.815262"},
+    {"doc": "01_problem_record.md", "key": "k0_from_a0", "label": "R6 行 k₀ 3.748111（v2 正典）"},
     {"doc": "01_problem_record.md", "key": "routeC_chi2_dof", "label": "Q16 行 χ²/dof 3154"},
     {"doc": "01_problem_record.md", "key": "G0_deficit_D", "label": "Q15 行 141"},
 ]

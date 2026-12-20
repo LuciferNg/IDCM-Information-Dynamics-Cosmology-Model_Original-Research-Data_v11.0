@@ -1,0 +1,45 @@
+{
+  "round": "R12",
+  "scope": "解析上界 vs 機核對撞",
+  "inv_dim_z5_push": 2,
+  "inv_dim_z5_dual": 2,
+  "dim_hom": 3,
+  "T_equivariant": true,
+  "Y_v5_invariant": false,
+  "eval_rank_v5": 3,
+  "gates": [
+    {
+      "name": "T1 dim{Sym²V₃}^{ℤ₅}（pushforward）= 2",
+      "ok": true,
+      "detail": "2"
+    },
+    {
+      "name": "T2 dim{Sym²V₃}^{ℤ₅}（雙線性形／對偶）= 2",
+      "ok": true,
+      "detail": "2"
+    },
+    {
+      "name": "T3a 重現 R10：dim Hom_G(Sym²V₅, Sym²V₃) = 3",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "T3b ★ 直接核：每條 T 皆等變（T(ρx) = ρ'T(x)）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "T4 ★ Y(v₅²) 於 ℤ₅ 下不變（ρYρᵀ = Y）",
+      "ok": false,
+      "detail": "[[(Fraction(45627657339992317224098, 30561223609567324925275), Fraction(6614490884556042620664, 67234691941048114835605)), (Fraction(-200555304539302607411391, "
+    },
+    {
+      "name": "T5 重現求值秩(v₅) = 3（與 T1/T4 對撞）",
+      "ok": true,
+      "detail": "3"
+    }
+  ],
+  "n_pass": 5,
+  "n_total": 6,
+  "elapsed_s": 37.4
+}

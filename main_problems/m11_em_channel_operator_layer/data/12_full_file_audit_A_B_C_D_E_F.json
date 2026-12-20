@@ -21,8 +21,8 @@
   },
   "_per_doc": {
     "01_r1_criteria_and_target.md": {
-      "total": 228,
-      "hit": 228,
+      "total": 245,
+      "hit": 245,
       "miss": []
     },
     "02_m4_handoff_adjudication.md": {
@@ -41,23 +41,23 @@
       "miss": []
     },
     "05_r4_necessity_and_saturation.md": {
-      "total": 97,
-      "hit": 97,
+      "total": 102,
+      "hit": 102,
       "miss": []
     },
     "06_r5_k0_identity_and_sensitivity.md": {
-      "total": 156,
-      "hit": 156,
+      "total": 185,
+      "hit": 185,
       "miss": []
     },
     "07_m5_docs52_xref.md": {
-      "total": 43,
-      "hit": 43,
+      "total": 46,
+      "hit": 46,
       "miss": []
     },
     "08_kappa_decision_surface.md": {
-      "total": 108,
-      "hit": 108,
+      "total": 114,
+      "hit": 114,
       "miss": []
     },
     "09_em_anchor_provenance.md": {
@@ -66,8 +66,8 @@
       "miss": []
     },
     "10_g0_x_operator_verdict.md": {
-      "total": 31,
-      "hit": 31,
+      "total": 40,
+      "hit": 40,
       "miss": []
     },
     "11_route_c_total_dm_verdict.md": {
@@ -76,18 +76,63 @@
       "miss": []
     },
     "12_handoff_adjudication.md": {
-      "total": 41,
-      "hit": 41,
+      "total": 53,
+      "hit": 53,
       "miss": []
     },
     "13_v2_branch_full_recompute.md": {
-      "total": 33,
-      "hit": 33,
+      "total": 37,
+      "hit": 37,
+      "miss": []
+    },
+    "14_v2_adoption_and_scale_correction.md": {
+      "total": 38,
+      "hit": 38,
+      "miss": []
+    },
+    "15_q5_general_kernel_criterion.md": {
+      "total": 59,
+      "hit": 59,
+      "miss": []
+    },
+    "16_q5a_assumption_lattice.md": {
+      "total": 17,
+      "hit": 17,
+      "miss": []
+    },
+    "17_q5b_threshold_structure.md": {
+      "total": 34,
+      "hit": 34,
+      "miss": []
+    },
+    "18_q5d_shared_hadron.md": {
+      "total": 39,
+      "hit": 39,
+      "miss": []
+    },
+    "19_q5e_escape_inventory.md": {
+      "total": 3,
+      "hit": 3,
+      "miss": []
+    },
+    "20_r4d_em_admissibility.md": {
+      "total": 56,
+      "hit": 56,
+      "miss": []
+    },
+    "21_stage_closeout.md": {
+      "total": 9,
+      "hit": 9,
+      "miss": []
+    },
+    "22_nd_symbol_rename.md": {
+      "total": 2,
+      "hit": 2,
       "miss": []
     },
     "01_problem_record.md": {
-      "total": 261,
-      "hit": 261,
+      "total": 348,
+      "hit": 348,
       "miss": []
     },
     "SESSION_START.md": {
@@ -96,13 +141,13 @@
       "miss": []
     },
     "README.md": {
-      "total": 13,
-      "hit": 13,
+      "total": 26,
+      "hit": 26,
       "miss": []
     },
     "final_result.md": {
-      "total": 13,
-      "hit": 13,
+      "total": 17,
+      "hit": 17,
       "miss": []
     }
   },
@@ -134,7 +179,7 @@
   "E2 README ≤ 60 行": {
     "pass": true,
     "warn": false,
-    "detail": "47 行"
+    "detail": "60 行"
   },
   "E3 final_result ≤ 20 行": {
     "pass": true,
@@ -144,12 +189,12 @@
   "E4 SESSION_START 保持快照（≤ 60 行）": {
     "pass": true,
     "warn": false,
-    "detail": "49 行"
+    "detail": "60 行"
   },
   "F1 L2 綠": {
     "pass": true,
     "warn": false,
-    "detail": "{'checks': 16, 'fail': 0, 'n_derived': 89}"
+    "detail": "{'checks': 16, 'fail': 0, 'n_derived': 90}"
   },
   "F2 L3 綠": {
     "pass": true,

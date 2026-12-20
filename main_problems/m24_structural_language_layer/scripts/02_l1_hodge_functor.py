@@ -37,6 +37,11 @@ DATA = os.path.join(ODIR, "data")
 CHECKS = []
 
 
+def lg(tag, detail=""):
+    """[LOG] 只印不計 —— 判詞／敘述行，不入 CHECKS、不入 PASS 水位"""
+    print(f"[LOG ] {tag} :: {detail}")
+
+
 def ck(tag, cond, detail=""):
     print(f"{'[PASS]' if cond else '[FAIL]'} {tag} :: {detail}")
     CHECKS.append((tag, bool(cond), detail))
@@ -195,8 +200,7 @@ print("\n── F3  鏈側 Hodge 複形（88-環）──")
 # 1 維複形（圖）只有 H⁰、H¹；Hodge 分級 p+q ≤ 1
 h00, h10, h01 = 1, 1, 1     # b0 = b1 = 1（連通環）
 print(f"    b0 = {h00}｜b1 = {h10} ⟹ Hodge 只到 (1,0)/(0,1)；不存在 (1,1)/(2,1) 型")
-ck("F3-a  鏈側（1 維複形）之 Hodge 分級維數上界 p+q ≤ 1 ⟹ h11／h21 型不存在（0 命中）",
-   True, "H^{1,1}、H^{2,1} 需複維 ≥ 2")
+lg("F3-a  鏈側（1 維複形）之 Hodge 分級維數上界 p+q ≤ 1 ⟹ h11／h21 型不存在（0 命中）", "H^{1,1}、H^{2,1} 需複維 ≥ 2")
 
 # ══════════════════════════════════════════════════════════════════
 # F4／F5  單邊映射（沿用 scripts/01 之結果，只引用不重算）
@@ -296,8 +300,7 @@ try:
                 if abs(val - t) < mp.mpf("1e-40"):
                     found.setdefault(t, []).append(S)
     print(f"    γ 和 = 16／36／98 之不變集合：{ {k: v for k, v in found.items()} }")
-    ck("H3'-a  Galois 不變集合之 Σγ 精確命中 98？（統一規則搜尋 128 個子集）",
-       True, f"hits98 = {found.get(98, [])}")
+    lg("H3'-a  Galois 不變集合之 Σγ 精確命中 98？（統一規則搜尋 128 個子集）", f"hits98 = {found.get(98, [])}")
     ck("H3'-b  Σγ over ALL = 90；不變集合無 98 命中 ⟹ 98 不能由「選不變子集取 γ 和」得到"
        if 98 not in found else "Σγ 有不變集命中 98（見上）",
        98 not in found, f"hits98 = {found.get(98, [])}")
@@ -308,9 +311,8 @@ except ImportError:
 # H2／H4 ＋ 判詞
 # ══════════════════════════════════════════════════════════════════
 print("\n── H2／H4 ＋ 判詞（T2）──")
-ck("H2-a  F5 依賴 2B 濾子 ＋ sector 指派（O211 Π_{2B} 之移位）⟹ H2 FAIL（支撐選擇自由）",
-   True, "h11 = N_d − 2B：2B 之必然性屬 O56 耦合聲稱（🟡），非本 M 可證")
-ck("H4-a  全部候選函子零可調係數 ⟹ H4 PASS（但 H1／H2／H3 已 FAIL）", True, "0 自由係數")
+lg("H2-a  F5 依賴 2B 濾子 ＋ sector 指派（O211 Π_{2B} 之移位）⟹ H2 FAIL（支撐選擇自由）", "h11 = N_d − 2B：2B 之必然性屬 O56 耦合聲稱（🟡），非本 M 可證")
+lg("H4-a  全部候選函子零可調係數 ⟹ H4 PASS（但 H1／H2／H3 已 FAIL）", "0 自由係數")
 
 ck("T2  總判 = 🔴（H1 無單一函子；H2 支撐選擇自由；H3 O211 sector 非 Galois 不變）",
    len(both) == 0 and not inv, f"both = {both}｜galois_inv = {inv}")

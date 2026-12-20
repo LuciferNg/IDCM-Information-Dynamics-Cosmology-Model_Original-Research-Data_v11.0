@@ -1,0 +1,53 @@
+{
+ "h_nonzero_degrees": [
+  6,
+  10,
+  12,
+  15,
+  16,
+  18,
+  20,
+  21,
+  22,
+  24,
+  25,
+  26,
+  27,
+  28,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44
+ ],
+ "mode_set_chiral": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  7,
+  9,
+  11,
+  13
+ ],
+ "mode_set_achiral_count": 24,
+ "truncation": {
+  "odd_max": 13,
+  "deg_delta_minus_2": 13,
+  "even_max": 4,
+  "h6_minus_2": 4
+ },
+ "act_without_6_size": 11,
+ "verdict": "v11 內完全重現 chiral 9 ＋ achiral 24；剩餘依賴 = ajn 定義之來源（屬 v10）"
+}

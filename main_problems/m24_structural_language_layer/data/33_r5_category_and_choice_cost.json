@@ -1,0 +1,172 @@
+{
+  "checks": [
+    {
+      "tag": "R5-x a  {11,22,33,44} 在 (ℤ/88)^× 下封閉（mod ±）",
+      "pass": true,
+      "detail": "違例 = 0"
+    },
+    {
+      "tag": "R5-x b  平移不置換模式集 ⟹ 模式域在仿射群下 well-posed",
+      "pass": true,
+      "detail": "相位作用"
+    },
+    {
+      "tag": "R5-x c  乘法軌道數 = 3 ⟹ dim Hom_{G'} = 3（與 docs/21 一致）",
+      "pass": true,
+      "detail": "orbits = [[11, 33], [22], [44]]"
+    },
+    {
+      "tag": "C-x a  98 之唯一讀法**免選擇**（用全集，典範塊分解）",
+      "pass": true,
+      "detail": "{'total': 1, 'choice_free': 1, 'choice_needed': 0, 'free_list': [[('1', '3', '3′', '4', '5'), 'crossΛ²']], 'need_list': []}"
+    },
+    {
+      "tag": "C-x b  36 之全部讀法**須選擇**（皆真子集；dim-9 子集 3 個）",
+      "pass": true,
+      "detail": "須選擇 9 條"
+    },
+    {
+      "tag": "C-x c  43 之唯一讀法**須選擇**（真子集 {1,3,3′,4}，排除 V₅ 屬任意）",
+      "pass": true,
+      "detail": "[[('1', '3', '3′', '4'), 'crossΛ²']]"
+    },
+    {
+      "tag": "C-x d  選擇成本譜已量出（98 = 0｜36 = 3 選 1｜43 = 任選）",
+      "pass": true,
+      "detail": "docs/38"
+    }
+  ],
+  "n_pass": 7,
+  "n_fail": 0,
+  "n_total": 7,
+  "R5": {
+    "closed": true,
+    "orbits": [
+      [
+        11,
+        33
+      ],
+      [
+        22
+      ],
+      [
+        44
+      ]
+    ],
+    "n_orbits": 3,
+    "verdict": "affine well-posed；ring rotation 為真對稱 ⟹ 容量型障礙"
+  },
+  "choice_cost": {
+    "36": {
+      "total": 9,
+      "choice_free": 0,
+      "choice_needed": 9,
+      "free_list": [],
+      "need_list": [
+        [
+          [
+            "1",
+            "5"
+          ],
+          "⊗²"
+        ],
+        [
+          [
+            "3",
+            "3′"
+          ],
+          "⊗²"
+        ],
+        [
+          [
+            "3",
+            "5"
+          ],
+          "Sym²"
+        ],
+        [
+          [
+            "3′",
+            "5"
+          ],
+          "Sym²"
+        ],
+        [
+          [
+            "4",
+            "5"
+          ],
+          "Λ²"
+        ],
+        [
+          [
+            "1",
+            "3",
+            "4"
+          ],
+          "Sym²"
+        ],
+        [
+          [
+            "1",
+            "3",
+            "5"
+          ],
+          "Λ²"
+        ],
+        [
+          [
+            "1",
+            "3′",
+            "4"
+          ],
+          "Sym²"
+        ],
+        [
+          [
+            "1",
+            "3′",
+            "5"
+          ],
+          "Λ²"
+        ]
+      ]
+    },
+    "43": {
+      "total": 1,
+      "choice_free": 0,
+      "choice_needed": 1,
+      "free_list": [],
+      "need_list": [
+        [
+          [
+            "1",
+            "3",
+            "3′",
+            "4"
+          ],
+          "crossΛ²"
+        ]
+      ]
+    },
+    "98": {
+      "total": 1,
+      "choice_free": 1,
+      "choice_needed": 0,
+      "free_list": [
+        [
+          [
+            "1",
+            "3",
+            "3′",
+            "4",
+            "5"
+          ],
+          "crossΛ²"
+        ]
+      ],
+      "need_list": []
+    }
+  },
+  "verdict": "R5 閉（條件式）；98 免選擇；36／43 須選擇"
+}

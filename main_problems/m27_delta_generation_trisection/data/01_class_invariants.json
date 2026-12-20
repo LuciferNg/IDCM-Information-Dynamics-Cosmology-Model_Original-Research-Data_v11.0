@@ -922,5 +922,11 @@
  },
  "G88_dirichlet_maxdev": "3.9827298e-59",
  "pass": 6,
- "fail": 0
+ "fail": 0,
+ "own_checks": {
+  "script": "01_class_invariants",
+  "n_pass": 6,
+  "n_total": 6,
+  "n_fail": 0
+ }
 }

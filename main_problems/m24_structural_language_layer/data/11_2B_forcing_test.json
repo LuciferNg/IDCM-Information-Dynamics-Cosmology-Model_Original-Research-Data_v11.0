@@ -11,21 +11,6 @@
       "detail": "[43, 44]"
     },
     {
-      "tag": "G3-a  「orbit 大小 ≤ c」之聯集得 36 之 c = []；若存在須查該 c 是否有統一動機",
-      "pass": true,
-      "detail": "g3_36 = []"
-    },
-    {
-      "tag": "G4-a  「gcd ≤ c」之聯集得 36 之 c = []",
-      "pass": true,
-      "detail": "g4_36 = []"
-    },
-    {
-      "tag": "R-d′-1  存在「統一規則 + 不變」之 36 sector 候選數 = 2（若有，仍不足以解釋 2B：2B = 8 與該 c 無關）",
-      "pass": true,
-      "detail": "[('gcd ≤ 4 ∪ {singleton}', (22,)), ('gcd ≤ 4 ∪ {singleton}', (44,))]"
-    },
-    {
       "tag": "R-d′-2  `2B` 之 lifted 集合 {37..44}（8 模）**非** Galois 不變 ⟹ 2B 之 sector 非典範",
       "pass": true,
       "detail": "見反例"
@@ -36,9 +21,9 @@
       "detail": "inv_m = [43, 44]｜lift_inv = False"
     }
   ],
-  "n_pass": 7,
+  "n_pass": 4,
   "n_fail": 0,
-  "n_total": 7,
+  "n_total": 4,
   "invariant_m": [
     43,
     44

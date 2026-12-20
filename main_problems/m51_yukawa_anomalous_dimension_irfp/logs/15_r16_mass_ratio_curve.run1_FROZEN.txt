@@ -1,0 +1,10 @@
+[PASS] Z1 齊次性：T(a,b) = a·T(1,0) + b·T(0,1)（兩個扇區）⟹ 扣標度後只剩 1 個射影參數 r = b/a  | T3c=True｜T5=True
+[PASS] Z2 兩扇區之比值曲線已取樣（r 之實值網格 ＋ 四個特殊方向）：T3c 84 點、T5 84 點  | 取樣 84 與 84
+[PASS] Z3 三扇區 × 兩扇區空間之最佳配均已算（含全部 6 個質量排列）  | 最佳偏離：{'上型夸克 (u:c:t)|T3c': 0.399987, '上型夸克 (u:c:t)|T5': 0.003501, '下型夸克 (d:s:b)|T3c': 0.398883, '下型夸克 (d:s:b)|T5': 0.007219, '帶電輕子 (e:μ:τ)|T3c': 0.374327, '帶電輕子 (e:μ:τ)|T5': 0.019731}
+[PASS] Z4.a 六個配均偏離有界且非 NaN（0 ≤ dev ≤ 2）⟹ 計算健全；5% 門檻下相容數 = 3  | 偏離 = {'上型夸克 (u:c:t)|T3c': 0.4, '上型夸克 (u:c:t)|T5': 0.0035, '下型夸克 (d:s:b)|T3c': 0.3989, '下型夸克 (d:s:b)|T5': 0.0072, '帶電輕子 (e:μ:τ)|T3c': 0.3743, '帶電輕子 (e:μ:τ)|T5': 0.0197}
+[FAIL] Z4.b ★ 若 0 組合相容 ⟹ 二參數 A₅ 紋理（單一扇區、單一方向）無法復現任何一扇區之質量比  | 相容數 = 3
+Traceback (most recent call last):
+  File "/home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m51_yukawa_anomalous_dimension_irfp/scripts/15_r16_mass_ratio_curve.py", line 138, in <module>
+    xs = [q[1][0] for _, q in curve["T3c"]]
+          ~~~~^^^
+TypeError: 'float' object is not subscriptable

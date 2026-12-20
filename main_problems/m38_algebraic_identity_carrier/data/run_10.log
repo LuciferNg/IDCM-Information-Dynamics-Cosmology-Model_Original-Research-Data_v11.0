@@ -1,0 +1,10 @@
+[PASS] R1 五欄齊  22 項全部五欄非空
+[PASS] R2 碼格式  全部符合 ^[A-Z]{2}[0-9]+$（無單字母＋數字、無點號式）
+[PASS] R3 碼唯一  唯一碼 22 個
+[PASS] R4 類別合法  類別集 = ['RA', 'RB', 'RC', 'RD', 'RE']
+[PASS] R5 RA 全閉  RA 共 8 項，全部標『已閉』
+[PASS] R6 RB 有外部 owner  RB：RB1→M15
+[PASS] R7 RD 全標不得重推  RD 共 5 項
+[PASS] R8 與 docs/05 §六 對賬  M38-R1…R5 全部在 docs/05 §六 出現；對應 RA/RB 見 docs/08 §二 映射表
+[PASS] R9 映射表完備  M38-R1→RA5；M38-R2→RE1；M38-R3→RB1；M38-R4→RA3；M38-R5→RA5
+[PASS] R10 鏡像一致  docs/08 缺碼 = 無；合計宣稱=22；分類 {'RA': 8, 'RB': 1, 'RC': 7, 'RD': 5, 'RE': 1}

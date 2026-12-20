@@ -1,0 +1,573 @@
+{
+ "b_term_cancels_in_projective_flow": true,
+ "checks": [
+  {
+   "check": "Z1 舊主張清單 7 條（皆為核心係數；動之必須傳播）",
+   "detail": "β_1 = 2a + b = N + 2N·n_s；β₁ = N + 2N·n_s + 2；c = 0（三角圖 UV 有限；(3,2)=17；(3,4)=29；a = N/2；a·b = 1/3",
+   "pass": true
+  },
+  {
+   "check": "Z2 掃描 80 檔、命中舊主張 70 處；未覆蓋 0 處",
+   "detail": "全部覆蓋",
+   "pass": true
+  },
+  {
+   "check": "Z3 ★ M53 之 T-M53-Y 係數（F = aY³ + b·tr(Y²)Y）：R34 (A,B) = (3,6) ＝ R28 (2a,b) = (3,6) ⟹ 不變",
+   "detail": "巧合來源：n_f + 2 = 3 ⟺ N_c（夸克 n_f=1、N_c=3）—— 數值同、身份異",
+   "pass": true
+  },
+  {
+   "check": "Z4 ★ b 項（tr(Y²)Y）在投影流 du_i/dt 中精確恆消（3 代對角顯式；∂/∂B = 0）",
+   "detail": "du2 之 B 係數 = 0；du3 之 B 係數 = 0",
+   "pass": true
+  },
+  {
+   "check": "Z4.b 投影流僅由 A 決定：du2/dt = A*u2*y1**2*(u2**2 - 1)（B 不在其中）",
+   "detail": "du2 = A*u2*y1**2*(u2**2 - 1)",
+   "pass": true
+  },
+  {
+   "check": "Z5 ★ 判：①R33/R34 之核心更正已全數傳播（未覆蓋見 Z2）；②M53 之 T-M53-Y 係數與定理【不受影響】（A/B 數值同 R28；且 b 項結構性恆消）；③A6 仍待 2-loop 逐圖分子（R27 之秩虧 1<2 令其不可由 RGE 一致性單獨定）",
+   "detail": "M53 零影響；A6 仍開",
+   "pass": true
+  }
+ ],
+ "hits": [
+  {
+   "covered": true,
+   "file": "docs/07_synthesis_ledger.md",
+   "line": 519,
+   "pattern": "a·b = 1/3",
+   "replacement": "R37：a·b = 1/2 × 2 = 1（R28 改 b、R33 改 c）"
+  },
+  {
+   "covered": true,
+   "file": "docs/07_synthesis_ledger.md",
+   "line": 600,
+   "pattern": "c = 0（三角圖 UV 有限",
+   "replacement": "R33：c = 2（三角圖對數發散，有效冪次 0）"
+  },
+  {
+   "covered": true,
+   "file": "docs/07_synthesis_ledger.md",
+   "line": 600,
+   "pattern": "a = N/2",
+   "replacement": "R34：2a = n_f（費米自能無色因子）"
+  },
+  {
+   "covered": true,
+   "file": "docs/07_synthesis_ledger.md",
+   "line": 701,
+   "pattern": "β₁ = N + 2N·n_s + 2",
+   "replacement": "R34：β₁ = n_f + 2N_c n_s + 2；夸克 (1,3,2) = 15、(1,3,4) = 27"
+  },
+  {
+   "covered": true,
+   "file": "docs/07_synthesis_ledger.md",
+   "line": 701,
+   "pattern": "(3,2)=17",
+   "replacement": "R34：(1,3,2) = 15"
+  },
+  {
+   "covered": true,
+   "file": "docs/07_synthesis_ledger.md",
+   "line": 701,
+   "pattern": "(3,4)=29",
+   "replacement": "R34：(1,3,4) = 27"
+  },
+  {
+   "covered": true,
+   "file": "docs/24_residual_open_problems.md",
+   "line": 291,
+   "pattern": "a·b = 1/3",
+   "replacement": "R37：a·b = 1/2 × 2 = 1（R28 改 b、R33 改 c）"
+  },
+  {
+   "covered": true,
+   "file": "docs/24_residual_open_problems.md",
+   "line": 342,
+   "pattern": "a·b = 1/3",
+   "replacement": "R37：a·b = 1/2 × 2 = 1（R28 改 b、R33 改 c）"
+  },
+  {
+   "covered": true,
+   "file": "docs/24_residual_open_problems.md",
+   "line": 418,
+   "pattern": "c = 0（三角圖 UV 有限",
+   "replacement": "R33：c = 2（三角圖對數發散，有效冪次 0）"
+  },
+  {
+   "covered": true,
+   "file": "docs/24_residual_open_problems.md",
+   "line": 418,
+   "pattern": "a = N/2",
+   "replacement": "R34：2a = n_f（費米自能無色因子）"
+  },
+  {
+   "covered": true,
+   "file": "docs/24_residual_open_problems.md",
+   "line": 419,
+   "pattern": "β_1 = 2a + b = N + 2N·n_s",
+   "replacement": "R34：β₁ = n_f + 2·N_c·n_s + 2（n_f 味數、N_c 色數）"
+  },
+  {
+   "covered": true,
+   "file": "docs/24_residual_open_problems.md",
+   "line": 561,
+   "pattern": "a = N/2",
+   "replacement": "R34：2a = n_f（費米自能無色因子）"
+  },
+  {
+   "covered": true,
+   "file": "docs/24_residual_open_problems.md",
+   "line": 587,
+   "pattern": "β₁ = N + 2N·n_s + 2",
+   "replacement": "R34：β₁ = n_f + 2N_c n_s + 2；夸克 (1,3,2) = 15、(1,3,4) = 27"
+  },
+  {
+   "covered": true,
+   "file": "docs/24_residual_open_problems.md",
+   "line": 615,
+   "pattern": "a = N/2",
+   "replacement": "R34：2a = n_f（費米自能無色因子）"
+  },
+  {
+   "covered": true,
+   "file": "docs/24_residual_open_problems.md",
+   "line": 618,
+   "pattern": "a = N/2",
+   "replacement": "R34：2a = n_f（費米自能無色因子）"
+  },
+  {
+   "covered": true,
+   "file": "docs/24_residual_open_problems.md",
+   "line": 688,
+   "pattern": "a·b = 1/3",
+   "replacement": "R37：a·b = 1/2 × 2 = 1（R28 改 b、R33 改 c）"
+  },
+  {
+   "covered": true,
+   "file": "docs/36_r18_result.md",
+   "line": 89,
+   "pattern": "a = N/2",
+   "replacement": "R34：2a = n_f（費米自能無色因子）"
+  },
+  {
+   "covered": true,
+   "file": "docs/36_r18_result.md",
+   "line": 92,
+   "pattern": "β_1 = 2a + b = N + 2N·n_s",
+   "replacement": "R34：β₁ = n_f + 2·N_c·n_s + 2（n_f 味數、N_c 色數）"
+  },
+  {
+   "covered": true,
+   "file": "docs/36_r18_result.md",
+   "line": 111,
+   "pattern": "c = 0（三角圖 UV 有限",
+   "replacement": "R33：c = 2（三角圖對數發散，有效冪次 0）"
+  },
+  {
+   "covered": true,
+   "file": "docs/36_r18_result.md",
+   "line": 113,
+   "pattern": "β₁ = N + 2N·n_s + 2",
+   "replacement": "R34：β₁ = n_f + 2N_c n_s + 2；夸克 (1,3,2) = 15、(1,3,4) = 27"
+  },
+  {
+   "covered": true,
+   "file": "docs/36_r18_result.md",
+   "line": 113,
+   "pattern": "a = N/2",
+   "replacement": "R34：2a = n_f（費米自能無色因子）"
+  },
+  {
+   "covered": true,
+   "file": "docs/46_r23_result.md",
+   "line": 14,
+   "pattern": "a·b = 1/3",
+   "replacement": "R37：a·b = 1/2 × 2 = 1（R28 改 b、R33 改 c）"
+  },
+  {
+   "covered": true,
+   "file": "docs/46_r23_result.md",
+   "line": 29,
+   "pattern": "a·b = 1/3",
+   "replacement": "R37：a·b = 1/2 × 2 = 1（R28 改 b、R33 改 c）"
+  },
+  {
+   "covered": true,
+   "file": "docs/46_r23_result.md",
+   "line": 78,
+   "pattern": "a·b = 1/3",
+   "replacement": "R37：a·b = 1/2 × 2 = 1（R28 改 b、R33 改 c）"
+  },
+  {
+   "covered": true,
+   "file": "docs/49_r25_register_return.md",
+   "line": 35,
+   "pattern": "a·b = 1/3",
+   "replacement": "R37：a·b = 1/2 × 2 = 1（R28 改 b、R33 改 c）"
+  },
+  {
+   "covered": true,
+   "file": "docs/49_r25_register_return.md",
+   "line": 46,
+   "pattern": "a·b = 1/3",
+   "replacement": "R37：a·b = 1/2 × 2 = 1（R28 改 b、R33 改 c）"
+  },
+  {
+   "covered": true,
+   "file": "docs/49_r25_register_return.md",
+   "line": 105,
+   "pattern": "a·b = 1/3",
+   "replacement": "R37：a·b = 1/2 × 2 = 1（R28 改 b、R33 改 c）"
+  },
+  {
+   "covered": true,
+   "file": "docs/49_r25_register_return.md",
+   "line": 108,
+   "pattern": "a·b = 1/3",
+   "replacement": "R37：a·b = 1/2 × 2 = 1（R28 改 b、R33 改 c）"
+  },
+  {
+   "covered": true,
+   "file": "docs/54_r28_prereg.md",
+   "line": 17,
+   "pattern": "a = N/2",
+   "replacement": "R34：2a = n_f（費米自能無色因子）"
+  },
+  {
+   "covered": true,
+   "file": "docs/54_r28_prereg.md",
+   "line": 33,
+   "pattern": "a = N/2",
+   "replacement": "R34：2a = n_f（費米自能無色因子）"
+  },
+  {
+   "covered": true,
+   "file": "docs/55_r28_result.md",
+   "line": 13,
+   "pattern": "a = N/2",
+   "replacement": "R34：2a = n_f（費米自能無色因子）"
+  },
+  {
+   "covered": true,
+   "file": "docs/55_r28_result.md",
+   "line": 16,
+   "pattern": "β_1 = 2a + b = N + 2N·n_s",
+   "replacement": "R34：β₁ = n_f + 2·N_c·n_s + 2（n_f 味數、N_c 色數）"
+  },
+  {
+   "covered": true,
+   "file": "docs/55_r28_result.md",
+   "line": 28,
+   "pattern": "a = N/2",
+   "replacement": "R34：2a = n_f（費米自能無色因子）"
+  },
+  {
+   "covered": true,
+   "file": "docs/55_r28_result.md",
+   "line": 51,
+   "pattern": "β_1 = 2a + b = N + 2N·n_s",
+   "replacement": "R34：β₁ = n_f + 2·N_c·n_s + 2（n_f 味數、N_c 色數）"
+  },
+  {
+   "covered": true,
+   "file": "docs/55_r28_result.md",
+   "line": 94,
+   "pattern": "β₁ = N + 2N·n_s + 2",
+   "replacement": "R34：β₁ = n_f + 2N_c n_s + 2；夸克 (1,3,2) = 15、(1,3,4) = 27"
+  },
+  {
+   "covered": true,
+   "file": "docs/55_r28_result.md",
+   "line": 103,
+   "pattern": "β₁ = N + 2N·n_s + 2",
+   "replacement": "R34：β₁ = n_f + 2N_c n_s + 2；夸克 (1,3,2) = 15、(1,3,4) = 27"
+  },
+  {
+   "covered": true,
+   "file": "docs/63_r33_prereg.md",
+   "line": 3,
+   "pattern": "a = N/2",
+   "replacement": "R34：2a = n_f（費米自能無色因子）"
+  },
+  {
+   "covered": true,
+   "file": "docs/64_r33_result.md",
+   "line": 43,
+   "pattern": "β₁ = N + 2N·n_s + 2",
+   "replacement": "R34：β₁ = n_f + 2N_c n_s + 2；夸克 (1,3,2) = 15、(1,3,4) = 27"
+  },
+  {
+   "covered": true,
+   "file": "docs/64_r33_result.md",
+   "line": 78,
+   "pattern": "β₁ = N + 2N·n_s + 2",
+   "replacement": "R34：β₁ = n_f + 2N_c n_s + 2；夸克 (1,3,2) = 15、(1,3,4) = 27"
+  },
+  {
+   "covered": true,
+   "file": "docs/67_r35_prereg.md",
+   "line": 14,
+   "pattern": "(3,2)=17",
+   "replacement": "R34：(1,3,2) = 15"
+  },
+  {
+   "covered": true,
+   "file": "docs/67_r35_prereg.md",
+   "line": 14,
+   "pattern": "(3,4)=29",
+   "replacement": "R34：(1,3,4) = 27"
+  },
+  {
+   "covered": true,
+   "file": "docs/67_r35_prereg.md",
+   "line": 14,
+   "pattern": "a = N/2",
+   "replacement": "R34：2a = n_f（費米自能無色因子）"
+  },
+  {
+   "covered": true,
+   "file": "docs/68_r35_result.md",
+   "line": 25,
+   "pattern": "β_1 = 2a + b = N + 2N·n_s",
+   "replacement": "R34：β₁ = n_f + 2·N_c·n_s + 2（n_f 味數、N_c 色數）"
+  },
+  {
+   "covered": true,
+   "file": "docs/68_r35_result.md",
+   "line": 26,
+   "pattern": "β₁ = N + 2N·n_s + 2",
+   "replacement": "R34：β₁ = n_f + 2N_c n_s + 2；夸克 (1,3,2) = 15、(1,3,4) = 27"
+  },
+  {
+   "covered": true,
+   "file": "docs/68_r35_result.md",
+   "line": 27,
+   "pattern": "c = 0（三角圖 UV 有限",
+   "replacement": "R33：c = 2（三角圖對數發散，有效冪次 0）"
+  },
+  {
+   "covered": true,
+   "file": "docs/68_r35_result.md",
+   "line": 28,
+   "pattern": "(3,2)=17",
+   "replacement": "R34：(1,3,2) = 15"
+  },
+  {
+   "covered": true,
+   "file": "docs/68_r35_result.md",
+   "line": 28,
+   "pattern": "(3,4)=29",
+   "replacement": "R34：(1,3,4) = 27"
+  },
+  {
+   "covered": true,
+   "file": "docs/68_r35_result.md",
+   "line": 29,
+   "pattern": "a = N/2",
+   "replacement": "R34：2a = n_f（費米自能無色因子）"
+  },
+  {
+   "covered": true,
+   "file": "docs/72_r37_result.md",
+   "line": 16,
+   "pattern": "a·b = 1/3",
+   "replacement": "R37：a·b = 1/2 × 2 = 1（R28 改 b、R33 改 c）"
+  },
+  {
+   "covered": true,
+   "file": "docs/72_r37_result.md",
+   "line": 19,
+   "pattern": "a·b = 1/3",
+   "replacement": "R37：a·b = 1/2 × 2 = 1（R28 改 b、R33 改 c）"
+  },
+  {
+   "covered": true,
+   "file": "final_result.md",
+   "line": 443,
+   "pattern": "a·b = 1/3",
+   "replacement": "R37：a·b = 1/2 × 2 = 1（R28 改 b、R33 改 c）"
+  },
+  {
+   "covered": true,
+   "file": "final_result.md",
+   "line": 527,
+   "pattern": "c = 0（三角圖 UV 有限",
+   "replacement": "R33：c = 2（三角圖對數發散，有效冪次 0）"
+  },
+  {
+   "covered": true,
+   "file": "final_result.md",
+   "line": 527,
+   "pattern": "a = N/2",
+   "replacement": "R34：2a = n_f（費米自能無色因子）"
+  },
+  {
+   "covered": true,
+   "file": "final_result.md",
+   "line": 528,
+   "pattern": "β_1 = 2a + b = N + 2N·n_s",
+   "replacement": "R34：β₁ = n_f + 2·N_c·n_s + 2（n_f 味數、N_c 色數）"
+  },
+  {
+   "covered": true,
+   "file": "final_result.md",
+   "line": 602,
+   "pattern": "β₁ = N + 2N·n_s + 2",
+   "replacement": "R34：β₁ = n_f + 2N_c n_s + 2；夸克 (1,3,2) = 15、(1,3,4) = 27"
+  },
+  {
+   "covered": true,
+   "file": "final_result.md",
+   "line": 602,
+   "pattern": "(3,2)=17",
+   "replacement": "R34：(1,3,2) = 15"
+  },
+  {
+   "covered": true,
+   "file": "final_result.md",
+   "line": 602,
+   "pattern": "(3,4)=29",
+   "replacement": "R34：(1,3,4) = 27"
+  },
+  {
+   "covered": true,
+   "file": "final_result.md",
+   "line": 645,
+   "pattern": "a·b = 1/3",
+   "replacement": "R37：a·b = 1/2 × 2 = 1（R28 改 b、R33 改 c）"
+  },
+  {
+   "covered": true,
+   "file": "SESSION_START.md",
+   "line": 420,
+   "pattern": "a·b = 1/3",
+   "replacement": "R37：a·b = 1/2 × 2 = 1（R28 改 b、R33 改 c）"
+  },
+  {
+   "covered": true,
+   "file": "SESSION_START.md",
+   "line": 476,
+   "pattern": "c = 0（三角圖 UV 有限",
+   "replacement": "R33：c = 2（三角圖對數發散，有效冪次 0）"
+  },
+  {
+   "covered": true,
+   "file": "SESSION_START.md",
+   "line": 476,
+   "pattern": "a = N/2",
+   "replacement": "R34：2a = n_f（費米自能無色因子）"
+  },
+  {
+   "covered": true,
+   "file": "SESSION_START.md",
+   "line": 535,
+   "pattern": "β₁ = N + 2N·n_s + 2",
+   "replacement": "R34：β₁ = n_f + 2N_c n_s + 2；夸克 (1,3,2) = 15、(1,3,4) = 27"
+  },
+  {
+   "covered": true,
+   "file": "SESSION_START.md",
+   "line": 535,
+   "pattern": "(3,2)=17",
+   "replacement": "R34：(1,3,2) = 15"
+  },
+  {
+   "covered": true,
+   "file": "SESSION_START.md",
+   "line": 535,
+   "pattern": "(3,4)=29",
+   "replacement": "R34：(1,3,4) = 27"
+  },
+  {
+   "covered": true,
+   "file": "SESSION_START.md",
+   "line": 587,
+   "pattern": "a·b = 1/3",
+   "replacement": "R37：a·b = 1/2 × 2 = 1（R28 改 b、R33 改 c）"
+  },
+  {
+   "covered": true,
+   "file": "01_problem_record.md",
+   "line": 491,
+   "pattern": "a·b = 1/3",
+   "replacement": "R37：a·b = 1/2 × 2 = 1（R28 改 b、R33 改 c）"
+  },
+  {
+   "covered": true,
+   "file": "01_problem_record.md",
+   "line": 638,
+   "pattern": "β₁ = N + 2N·n_s + 2",
+   "replacement": "R34：β₁ = n_f + 2N_c n_s + 2；夸克 (1,3,2) = 15、(1,3,4) = 27"
+  },
+  {
+   "covered": true,
+   "file": "01_problem_record.md",
+   "line": 638,
+   "pattern": "(3,2)=17",
+   "replacement": "R34：(1,3,2) = 15"
+  },
+  {
+   "covered": true,
+   "file": "01_problem_record.md",
+   "line": 638,
+   "pattern": "(3,4)=29",
+   "replacement": "R34：(1,3,4) = 27"
+  },
+  {
+   "covered": true,
+   "file": "01_problem_record.md",
+   "line": 690,
+   "pattern": "a·b = 1/3",
+   "replacement": "R37：a·b = 1/2 × 2 = 1（R28 改 b、R33 改 c）"
+  }
+ ],
+ "m53_coefficients": {
+  "R28": {
+   "2a": 3,
+   "b": 6
+  },
+  "R34": {
+   "A": 3,
+   "B": 6
+  },
+  "identical_numerically": true
+ },
+ "n_fail": 0,
+ "n_pass": 6,
+ "n_total": 6,
+ "old_claims": [
+  {
+   "pattern": "β_1 = 2a + b = N + 2N·n_s",
+   "replacement": "R34：β₁ = n_f + 2·N_c·n_s + 2（n_f 味數、N_c 色數）"
+  },
+  {
+   "pattern": "β₁ = N + 2N·n_s + 2",
+   "replacement": "R34：β₁ = n_f + 2N_c n_s + 2；夸克 (1,3,2) = 15、(1,3,4) = 27"
+  },
+  {
+   "pattern": "c = 0（三角圖 UV 有限",
+   "replacement": "R33：c = 2（三角圖對數發散，有效冪次 0）"
+  },
+  {
+   "pattern": "(3,2)=17",
+   "replacement": "R34：(1,3,2) = 15"
+  },
+  {
+   "pattern": "(3,4)=29",
+   "replacement": "R34：(1,3,4) = 27"
+  },
+  {
+   "pattern": "a = N/2",
+   "replacement": "R34：2a = n_f（費米自能無色因子）"
+  },
+  {
+   "pattern": "a·b = 1/3",
+   "replacement": "R37：a·b = 1/2 × 2 = 1（R28 改 b、R33 改 c）"
+  }
+ ],
+ "schema": "m51/33_r35_propagation",
+ "uncovered": []
+}

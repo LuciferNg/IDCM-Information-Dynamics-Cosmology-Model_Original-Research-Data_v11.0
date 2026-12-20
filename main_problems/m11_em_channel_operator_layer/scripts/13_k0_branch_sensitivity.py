@@ -72,12 +72,14 @@ def main():
           + f" ｜ a^crit(all)={k0c['a_crit_all']:.8f} fm ⟹ 定義為 |em|/|箱界|，零 k₀ 依賴")
     print(f"  C9 符號封鎖：{d1['C9'].get('sign_blocked')} ⟹ 與 k₀、κ 無關")
 
+    print(f"  標度因子 t(v1)/t(v2) = k₀(v1)/k₀(v2) = {float(K0['v1_docs13'])/float(K0['v2_m5docs28']):.9f}")
     nch = len(rows)
     print(f"\n[D] 匯總：盲測格 {nch} 個｜翻轉 {flips} 個｜模型層翻轉 "
           f"{sum(1 for l, d in permodel.items() if d['v1_docs13'] != d['v2_m5docs28'])} 個")
     print("⟹ M11 之 R4 判詞在 k₀ 兩支下" + ("**不變**" if flips == 0 else "**有翻轉，須改判**"))
 
     out = dict(k0_v1=float(K0["v1_docs13"]), k0_v2=float(K0["v2_m5docs28"]),
+               t_scale_v1_over_v2=float(K0["v1_docs13"]) / float(K0["v2_m5docs28"]),
                shift_pct=(float(K0["v2_m5docs28"]) / float(K0["v1_docs13"]) - 1) * 100,
                rows=rows, model_level=permodel, n_cells=nch, n_flips=flips,
                k0_crit=k0c["k0_crit"], a_crit_all=k0c["a_crit_all"],

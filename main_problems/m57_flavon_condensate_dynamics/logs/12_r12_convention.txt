@@ -1,0 +1,10 @@
+  v₅ = [Fraction(0, 1), Fraction(141, 151), Fraction(112377, 233899), Fraction(-147063, 1585198), Fraction(1, 1)]｜g₅ = 16（階 5）
+  v₃ = [Fraction(-141, 16), Fraction(2867, 272), Fraction(-10293, 6196), Fraction(625899, 83984), Fraction(1, 1)]｜g₃ = 1（階 3）
+[PASS] T1 dim{Sym²V₃}^{ℤ₅}（pushforward）= 2 — 2
+[PASS] T2 dim{Sym²V₃}^{ℤ₅}（雙線性形／對偶）= 2 — 2
+  … R10 系統 rref 開始 t = 0.7s
+  … 完成 t = 37.4s
+[PASS] T3a 重現 R10：dim Hom_G(Sym²V₅, Sym²V₃) = 3 — 3
+[PASS] T3b ★ 直接核：每條 T 皆等變（T(ρx) = ρ'T(x)）
+[FAIL] T4 ★ Y(v₅²) 於 ℤ₅ 下不變（ρYρᵀ = Y） — [[(Fraction(45627657339992317224098, 30561223609567324925275), Fraction(6614490884556042620664, 67234691941048114835605)), (Fraction(-200555304539302607411391, 
+[PASS] T5 重現求值秩(v₅) = 3（與 T1/T4 對撞） — 3

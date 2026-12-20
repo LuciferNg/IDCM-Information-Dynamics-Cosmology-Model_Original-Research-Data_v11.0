@@ -4,17 +4,17 @@
   {
    "id": "A1",
    "pass": true,
-   "detail": "00 10/10(A區)｜01 9/9｜02 13/13｜03 7/7｜04 3/3｜05 3/3｜06 4/4"
+   "detail": "00 10/10(A區)｜01 9/9｜02 13/13｜03 7/7｜04 3/3｜05 3/3｜06 4/4｜08 7/7｜09 7/7(K7 已復現；例外分支只核 log↔data 一致)｜10 8/8｜11 4/4｜12 4/4"
   },
   {
    "id": "A2",
    "pass": true,
-   "detail": "9 篇 docs；孤兒 = 無"
+   "detail": "10 篇 docs；孤兒 = 無"
   },
   {
    "id": "A3",
    "pass": true,
-   "detail": "掃 90 個數；≥6 位之孤兒 = 0 []｜3–5 位顯示值（唔入判）= 36"
+   "detail": "掃 179 個數；≥6 位之孤兒 = 0 []｜3–5 位顯示值（唔入判）= 44"
   },
   {
    "id": "A4",
@@ -24,7 +24,7 @@
   {
    "id": "A5",
    "pass": true,
-   "detail": "hash-seed 不變：03 61411f01｜05 d9f017ce"
+   "detail": "hash-seed 不變：02 75571b41｜03 61411f01｜05 d9f017ce｜08 1a529df7｜09 6b390b46｜10 f45a6e6e｜11 a95b1765｜12 cac587ee"
   },
   {
    "id": "A6",
@@ -45,12 +45,27 @@
    "id": "A9",
    "pass": true,
    "detail": "判準段缺 = 無"
+  },
+  {
+   "id": "A10",
+   "pass": true,
+   "detail": "script↔log/data 配對：缺 = 無"
+  },
+  {
+   "id": "A11",
+   "pass": true,
+   "detail": "四件套 state/verdict 一致=True｜水位（scripts 13／docs 10）未同步 = 無"
+  },
+  {
+   "id": "A12",
+   "pass": true,
+   "detail": "四件套 docs 引用斷鏈 = 無"
   }
  ],
- "n_pass": 9,
- "n_total": 9,
+ "n_pass": 12,
+ "n_total": 12,
  "n_orphan_numbers": 0,
- "n_docs": 9,
- "n_scripts": 9,
+ "n_docs": 10,
+ "n_scripts": 13,
  "verdict": "PASS"
 }

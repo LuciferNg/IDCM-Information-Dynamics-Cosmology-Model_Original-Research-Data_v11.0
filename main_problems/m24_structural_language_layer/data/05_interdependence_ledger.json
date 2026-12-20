@@ -6,29 +6,9 @@
       "detail": "重合數 = 0｜不變 36 集 = 4 種"
     },
     {
-      "tag": "1-b  98 ∉ 鏈側庫存（模式計數 ≤ 44；Σγ 與不變子集 γ 和皆無 98；scripts/01 C／02 H3'）",
-      "pass": true,
-      "detail": "98 = Σγ + 2B 之 +2B 屬約定移位（O211 Π_{2B}）"
-    },
-    {
-      "tag": "1-c  36 ∉ 模側分級層庫存（aggregate 層 0 命中；只在 specific pattern {3,3,4}；scripts/01 B3–B5）",
-      "pass": true,
-      "detail": "scripts/01 B3/B5"
-    },
-    {
       "tag": "1-d  16 兩側皆有（模側 Σd／Λ¹；群側 #{g²=e}）⟹ 16 係唯一跨側值",
       "pass": true,
       "detail": "16 = Σd = #inv"
-    },
-    {
-      "tag": "I1  判 FAIL：無單一 functor 輸出同一 bigrading（scripts/02 H1）⟹ L1／L2 非同一結構之兩面",
-      "pass": true,
-      "detail": "H1 = 0 函子命中 (36,98)"
-    },
-    {
-      "tag": "2-a  殺手測試 = **FAIL**（四項中三項 FAIL）⟹ (16,36,98) 非同一標籤系統之產物",
-      "pass": true,
-      "detail": "K1/K4/K6 FAIL；K3 部分"
     },
     {
       "tag": "2-b  後果：M21 之 AB1／AB2（h11／h21 算子身份）維持 🔴；AB3（N₂）在 L0 下為 F（升級候選）",
@@ -39,16 +19,11 @@
       "tag": "3-a  連續 dof 增量 = 0；新增結構約定 = 0 ⟹ 語言層之建立未引入可調參數",
       "pass": true,
       "detail": "0／0"
-    },
-    {
-      "tag": "4-a  四條復活條件皆為可證偽之結構命題（非「再找公式」）",
-      "pass": true,
-      "detail": "4 條"
     }
   ],
-  "n_pass": 9,
+  "n_pass": 4,
   "n_fail": 0,
-  "n_total": 9,
+  "n_total": 4,
   "galois_orbits": {
     "sizes": [
       20,

@@ -1,0 +1,51 @@
+01_r1_q0_count.run1_FROZEN.txt                 RESULT 14/16  [FROZEN]
+01_r1_q0_count.run2_FROZEN.txt                 RESULT 17/18  [FROZEN]
+01_r1_q0_count.txt                             RESULT 18/18
+02_r2_q1_structure.run1_FROZEN.txt             RESULT 18/19  [FROZEN]
+02_r2_q1_structure.txt                         RESULT 19/19
+03_r3_q2q3_fixedpoint.txt                      RESULT 15/15
+04_r5_mt3_stability.txt                        RESULT 14/14
+05_r6_mt1_census.txt                           RESULT 14/14
+06_r7_f7_poles.run1_FROZEN.txt                 RESULT 11/12  [FROZEN]
+06_r7_f7_poles.txt                             RESULT 13/13
+07_r8_ward_check.txt                           RESULT 7/7
+08_r9_fish_numeric.txt                         RESULT 4/4
+09_r10_routeA_consequence.run1_FROZEN.txt      RESULT 12/12  [FROZEN]
+09_r10_routeA_consequence.txt                  RESULT 12/12
+10_audit_verify.txt                            RESULT 13/13
+11_r12_m52_absorption.run1_FROZEN.txt          RESULT 13/14  [FROZEN]
+11_r12_m52_absorption.run2_FROZEN.txt          RESULT 13/15  [FROZEN]
+11_r12_m52_absorption.txt                      RESULT 15/15
+
+canonical 水位 = 144/144 PASS
+FAIL 行數（含 frozen）= 8
+    01_r1_q0_count.run1_FROZEN.txt | [FAIL] G1.c T_v3 ∪ T_v5 秩 = 5 ⟹ 交集 1  | rank=4
+    01_r1_q0_count.run1_FROZEN.txt | [FAIL] G3.g 對照：對角子族（b=c=0）平方封閉  | Y=diag(a,(1+√5/20)a,a) ⟹ Y²=diag(a²,(1+√5/20)²a²,a²) ∈ T_v3
+    01_r1_q0_count.run2_FROZEN.txt | [FAIL] G5.b 四個 1-loop 項結構全出 T_v3 ⟹ T_v3 非輻射封閉  | 反例數（Y²、Y_uY_d²、Y_d²Y_u 各一；Y_uY_dY_u 另計）= 5
+    02_r2_q1_structure.run1_FROZEN.txt | [FAIL] J5.c a = b ⟹ 0 = (d₁−d₁')g₁² 矛盾 ⟹ 無固定點  | 殘式 = g1sq*(-d1 + d1p)
+    06_r7_f7_poles.run1_FROZEN.txt | [FAIL] N7 Yukawa 全頂點極點：F + 2×(1/2)σ + (1/2)π = −1/3  | total = -5/6
+    11_r12_m52_absorption.run1_FROZEN.txt | [FAIL] Z4.a 修正基固定點條件：5 條件 / 4 參數，rank(J) = 3 ⟹ 解集維數 = 1  | rank = 3 ⟹ 4 − rank = 1 ⟹ 正維
+    11_r12_m52_absorption.run2_FROZEN.txt | [FAIL] Z6.b ★ 修正 v₃ 空間之特徵多項式判別式【恆等於 0】（任意 a,b）⟹ 恆有一對質量精確簡併  | disc = 8248*sqrt(5)*a**6/5 + 92216*a**6/25 - 145
+    11_r12_m52_absorption.run2_FROZEN.txt | [FAIL] Z6.c 修正基之例 tex3c(1,2)：存在重根（3 個相異本徵值）⟹ |V_us| 為本徵基任意性之產物（3.77585e-26），非預言  | 本徵值重數：[1, 1, 1]
+01_problem_record.md     state    -> closed       OK
+01_problem_record.md     verdict  -> negative     OK
+01_problem_record.md     updated  -> 2026-12-13   OK
+SESSION_START.md         state    -> closed       OK
+SESSION_START.md         verdict  -> negative     OK
+SESSION_START.md         updated  -> 2026-12-13   OK
+README.md                state    -> closed       OK
+README.md                verdict  -> negative     OK
+README.md                updated  -> 2026-12-13   OK
+
+四件套狀態一致: True
+01_r1_q0_count.json                n_pass/n_total = 18/18
+02_r2_q1_structure.json            n_pass/n_total = 19/19
+03_r3_q2q3_fixedpoint.json         n_pass/n_total = 15/15
+04_r5_mt3_stability.json           n_pass/n_total = 14/14
+05_r6_mt1_census.json              n_pass/n_total = 14/14
+06_r7_f7_poles.json                n_pass/n_total = 13/13
+07_r8_ward_check.json              n_pass/n_total = 7/7
+08_r9_fish_numeric.json            n_pass/n_total = 4/4
+09_r10_routeA_consequence.json     n_pass/n_total = 12/12
+10_audit_verify.json               n_pass/n_total = 13/13
+11_r12_m52_absorption.json         n_pass/n_total = 15/15

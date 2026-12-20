@@ -263,6 +263,7 @@ out = {
                 "base_3Om(1-pi/44)^2": float(base),
                 "pred_3Om(1-pi/44)^2*N": float(pred_ratio),
                 "rho_over_MPl4": float(rho_L / MPL_RED_GEV ** 4),
+                "mplw2_over_rho": float((MPL_RED_GEV * omega_gev) ** 2 / rho_L),
                 "pred_3Om(1-pi/44)^2/N^2": float(base / N_hier ** 2)},
     "checks": CHECKS, "pass": p, "total": n,
 }

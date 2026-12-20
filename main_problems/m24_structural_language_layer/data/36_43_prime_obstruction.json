@@ -1,0 +1,88 @@
+{
+  "checks": [
+    {
+      "tag": "E-c  43 ∉ 𝒟（單塊）—— 素數障礙：43 ∉ 素因子集 [2, 3, 5, 7]，故任何塊積皆 ≠ 43",
+      "pass": true,
+      "detail": "inD = False｜素因子集 = [2, 3, 5, 7]"
+    },
+    {
+      "tag": "E-c' 43 ∉ 𝒰（族聯集）—— 實測",
+      "pass": true,
+      "detail": "inU = False"
+    },
+    {
+      "tag": "E-d  16／36／98 皆有典範讀法（16：Σdim；36：單塊 V₃⊗V₃′⊗V₄；98：off-diagonal 族和）",
+      "pass": true,
+      "detail": "16=True｜36=True｜98=True"
+    },
+    {
+      "tag": "E-d' 36 之典範讀法 = 單塊（3·3·4），與 docs/40 一致",
+      "pass": true,
+      "detail": "Λ1V3⊗Λ1V3′⊗Λ1V4"
+    },
+    {
+      "tag": "E-e  判詞記錄（43 之素數障礙 ⟹ N3 負向封閉）",
+      "pass": true,
+      "detail": "docs/41"
+    }
+  ],
+  "n_pass": 5,
+  "n_fail": 0,
+  "n_total": 5,
+  "E": {
+    "n_single_blocks": 30,
+    "block_dims_min14": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      12,
+      15,
+      18,
+      20,
+      24,
+      30,
+      35
+    ],
+    "family_unions": {
+      "Λ1(V) 全和": 16,
+      "Sym1(V) 全和": 16,
+      "Λ2(V) 全和": 120,
+      "Sym2(V) 全和": 136,
+      "Λ3(V) 全和": 560,
+      "Sym3(V) 全和": 816,
+      "Λ4(V) 全和": 1820,
+      "Sym4(V) 全和": 3876,
+      "Λ² off-diagonal（Σ_{i<j} d_i d_j）": 98,
+      "Sym² off-diagonal": 98,
+      "Σdim（= dim V）": 16
+    },
+    "43_in_blocks": false,
+    "43_in_unions": false,
+    "prime_factors_of_factors": [
+      2,
+      3,
+      5,
+      7
+    ],
+    "canonical_readings": {
+      "16": [
+        "Λ1(V) 全和",
+        "Sym1(V) 全和",
+        "Σdim（= dim V）"
+      ],
+      "36": [
+        "Λ1V3⊗Λ1V3′⊗Λ1V4"
+      ],
+      "98": [
+        "Λ² off-diagonal（Σ_{i<j} d_i d_j）",
+        "Sym² off-diagonal"
+      ]
+    },
+    "verdict": "43 素數障礙：任何塊維數之素因子 ⊆ {2,3,5}"
+  },
+  "verdict": "N3 負向封閉"
+}

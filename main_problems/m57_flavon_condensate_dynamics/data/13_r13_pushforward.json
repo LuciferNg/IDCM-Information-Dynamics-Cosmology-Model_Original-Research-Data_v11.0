@@ -1,0 +1,53 @@
+{
+  "round": "R13",
+  "scope": "pushforward（兩側）之裁決計算",
+  "pushforward_ok": true,
+  "dim_hom": 3,
+  "eval_rank": {
+    "generic": 3,
+    "v5": 2,
+    "v3": 2
+  },
+  "y_invariant_z5": true,
+  "max_matrix_rank_at_v5": 3,
+  "gates": [
+    {
+      "name": "G0 SY5 係真 pushforward（x⊙x ↦ (ρx)⊙(ρx)，5 個元素逐點）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "G1 dim Hom_G(Sym²V₅, Sym²V₃) = 3（pushforward 約定）",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "G2 求值秩（一般）= 3（M50 A0）",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "G3 ★ 求值秩（v₅）= 2（M50 A1）",
+      "ok": true,
+      "detail": "2"
+    },
+    {
+      "name": "G4 求值秩（v₃）= 2",
+      "ok": true,
+      "detail": "2"
+    },
+    {
+      "name": "G5 Y(v₅) 於 ℤ₅ 下不變（ρYρᵀ = Y）⟹ 殘餘對稱被尊重",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "G6 ★ v₅ 之可達 2 維空間：最大矩陣秩 = 3（⟹ 無零質量夸克）",
+      "ok": true,
+      "detail": "3"
+    }
+  ],
+  "n_pass": 7,
+  "n_total": 7,
+  "elapsed_s": 33.3
+}

@@ -1,0 +1,248 @@
+{
+ "gate": "scripts/10_residual_register.py",
+ "checks": [
+  {
+   "id": "R1 五欄齊",
+   "pass": true,
+   "detail": "22 項全部五欄非空"
+  },
+  {
+   "id": "R2 碼格式",
+   "pass": true,
+   "detail": "全部符合 ^[A-Z]{2}[0-9]+$（無單字母＋數字、無點號式）"
+  },
+  {
+   "id": "R3 碼唯一",
+   "pass": true,
+   "detail": "唯一碼 22 個"
+  },
+  {
+   "id": "R4 類別合法",
+   "pass": true,
+   "detail": "類別集 = ['RA', 'RB', 'RC', 'RD', 'RE']"
+  },
+  {
+   "id": "R5 RA 全閉",
+   "pass": true,
+   "detail": "RA 共 8 項，全部標『已閉』"
+  },
+  {
+   "id": "R6 RB 有外部 owner",
+   "pass": true,
+   "detail": "RB：RB1→M15"
+  },
+  {
+   "id": "R7 RD 全標不得重推",
+   "pass": true,
+   "detail": "RD 共 5 項"
+  },
+  {
+   "id": "R8 與 docs/05 §六 對賬",
+   "pass": true,
+   "detail": "M38-R1…R5 全部在 docs/05 §六 出現；對應 RA/RB 見 docs/08 §二 映射表"
+  },
+  {
+   "id": "R9 映射表完備",
+   "pass": true,
+   "detail": "M38-R1→RA5；M38-R2→RE1；M38-R3→RB1；M38-R4→RA3；M38-R5→RA5"
+  },
+  {
+   "id": "R10 鏡像一致",
+   "pass": true,
+   "detail": "docs/08 缺碼 = 無；合計宣稱=22；分類 {'RA': 8, 'RB': 1, 'RC': 7, 'RD': 5, 'RE': 1}"
+  }
+ ],
+ "n_pass": 10,
+ "n_total": 10,
+ "n_items": 22,
+ "counts": {
+  "RA": 8,
+  "RB": 1,
+  "RC": 7,
+  "RD": 5,
+  "RE": 1
+ },
+ "items": [
+  {
+   "code": "RA1",
+   "cls": "RA",
+   "owner": "本 M",
+   "evidence": "docs/02 §九（3,709 類＋[29,5,5,5,5] 獨立重算）、scripts/07 T3 14/14",
+   "next": "已閉；無行動"
+  },
+  {
+   "code": "RA2",
+   "cls": "RA",
+   "owner": "本 M",
+   "evidence": "l2 之 S.* 全 mpf；C14 機核 rel = 4.2e−10（L2 23/23）",
+   "next": "已閉；無行動"
+  },
+  {
+   "code": "RA3",
+   "cls": "RA",
+   "owner": "本 M",
+   "evidence": "docs/05 §十一（四判準表）＋§十二（判據收緊）；scripts/08 8/8、09 15/15",
+   "next": "已閉；無行動"
+  },
+  {
+   "code": "RA4",
+   "cls": "RA",
+   "owner": "本 M",
+   "evidence": "docs/06 §八 pilot ＋ M41 推論 3（超越 entry ⟹ 出族 ⟹ 須 dof > 0）",
+   "next": "已閉；非代數通道由 M41 推論 3 結構性封"
+  },
+  {
+   "code": "RA5",
+   "cls": "RA",
+   "owner": "本 M",
+   "evidence": "docs/05 §六 R5：本 M 即 M36 MQ2 之承接，判 negative（M36 已收案）",
+   "next": "已閉；無行動"
+  },
+  {
+   "code": "RA6",
+   "cls": "RA",
+   "owner": "本 M",
+   "evidence": "docs/08 §四a：置換算子特徵值全為單位根 ⟹ |λ_i 除 λ_j| = 1；9 目標全部 ≠ 1 ⟹ 0/9 為模長所禁",
+   "next": "已閉；無需計算"
+  },
+  {
+   "code": "RA7",
+   "cls": "RA",
+   "owner": "本 M",
+   "evidence": "docs/06 §十一：P6 之「88² = 7,744 < 3,477」不等號反了，該推論已撤回；M41 docs/12 §1.4 提出，§1.5 明示零重算要求",
+   "next": "已閉；措辭已更正為「T1 非牆、死因 = T1′∧T3 ＋ 輕子容量」"
+  },
+  {
+   "code": "RA8",
+   "cls": "RA",
+   "owner": "本 M",
+   "evidence": "docs/05 §十四：RB1 已由 M15 docs/34 回覆並經本 M scripts/13 獨立重算（N = 7／L = 3.2188758／min dev = 0.702682 逐位相符）；結構界 比值 ≤ 6.67 ＜ 16.817 ⟹ R3 全閉",
+   "next": "已閉；非 𝒜 族之譜比路線終結"
+  },
+  {
+   "code": "RB1",
+   "cls": "RB",
+   "owner": "M15",
+   "evidence": "docs/05 §六 R3（非 𝒜 族：A₅ 軌道關聯矩陣／置換算子之譜比）未做；M41 之容量定理對【退化譜】不封（N 應取相異比值數，非 n(n−1)）",
+   "next": "handoff M15：以 A₅ 軌道鄰接矩陣（整數）之譜為族，套定理 P／X 判有無 3σ 可證命中"
+  },
+  {
+   "code": "RE1",
+   "cls": "RE",
+   "owner": "另算（新題）",
+   "evidence": "docs/05 §六 R2 ＋ §十三（79.331 bit 係成本函數，非結構量）；調律者 2026-12-20 指示：「這是要另算的問題」⟹ 本 M 不再持有",
+   "next": "已外置並發還：另立題目計算「有冇整數結構強制 9 個質量比恆等式（dof 削減）」；2026-12-20 handoff → M41（承接建議）"
+  },
+  {
+   "code": "RC1",
+   "cls": "RC",
+   "owner": "M36",
+   "evidence": "register note 2026-12-05（σ 表口徑：u,d,s 半寬÷1.645；c,b,t ±σ）；M36 已 append 落其 docs/02 §五、docs/05 §五",
+   "next": "已收訖；無行動"
+  },
+  {
+   "code": "RC2",
+   "cls": "RC",
+   "owner": "M40",
+   "evidence": "register note 2026-12-04（row pid 記成 v11.0/M40；§三 partial 而 DB registered）",
+   "next": "只記錄；未改其檔"
+  },
+  {
+   "code": "RC3",
+   "cls": "RC",
+   "owner": "M41",
+   "evidence": "register note 2026-12-05（T3 之 E ≥ 1 為密度界；可證版須 E ≤ p₃；Λ′ = Λ÷p₃ 全 > 1）",
+   "next": "已交付；M41 已收案，屬其 docs/15–17 之標註事項"
+  },
+  {
+   "code": "RC4",
+   "cls": "RC",
+   "owner": "M36",
+   "evidence": "register note 2026-12-05（可證成本 = 命名成本 ＋ 8.533 bit；C13 111.3925→119.925389）",
+   "next": "已交付；對應其 MQ7 之一半"
+  },
+  {
+   "code": "RC6",
+   "cls": "RC",
+   "owner": "M15",
+   "evidence": "handoff 回執 2026-12-17（其 docs/34 §1 三數 ＋ 譜域上限判；本 M 已獨立核並關閉 RB1）",
+   "next": "已 ACK；RB1 結案"
+  },
+  {
+   "code": "RC7",
+   "cls": "RC",
+   "owner": "M41",
+   "evidence": "handoff 回執 2026-12-17（其 docs/21_m38_round5 §一：39.2 降為歷史值、dof > 0 成立）",
+   "next": "已 ACK；零行動"
+  },
+  {
+   "code": "RC5",
+   "cls": "RC",
+   "owner": "M41",
+   "evidence": "register handoff 回執 2026-12-05（接其 docs/12 §一：四算子逐位吻合、§1.4 疑誤已採納）",
+   "next": "已 ACK；清其待承接"
+  },
+  {
+   "code": "RD1",
+   "cls": "RD",
+   "owner": "—",
+   "evidence": "M26 乘積譜、M36 C0–C11、M33 K1–K4＋Z4、M38 Λ1–Λ7、M40 R1–R3",
+   "next": "不得重推"
+  },
+  {
+   "code": "RD2",
+   "cls": "RD",
+   "owner": "—",
+   "evidence": "「加大族／加寬帶可救」——定理 P 反比（E ∝ N²、z 隨之跌）",
+   "next": "不得重推"
+  },
+  {
+   "code": "RD3",
+   "cls": "RD",
+   "owner": "—",
+   "evidence": "「精確比可繞過 dof」——精確需 ≥ 39.2 bit（M41 C）與 dof = 0 互斥",
+   "next": "不得重推"
+  },
+  {
+   "code": "RD4",
+   "cls": "RD",
+   "owner": "—",
+   "evidence": "「176／352 換環」——γ̃_(2n)(176) ≡ γ_n(88)（定義恆等）",
+   "next": "不得重推"
+  },
+  {
+   "code": "RD5",
+   "cls": "RD",
+   "owner": "—",
+   "evidence": "「密度命中可作證據」——E ≥ 1 之命中等效 ≤ 0.479σ",
+   "next": "不得重推"
+  }
+ ],
+ "map_05_six": [
+  {
+   "doc_code": "M38-R1",
+   "reg_code": "RA5",
+   "note": "已回 M33（回執）"
+  },
+  {
+   "doc_code": "M38-R2",
+   "reg_code": "RE1",
+   "note": "已外置為另算問題（12-20 指示）"
+  },
+  {
+   "doc_code": "M38-R3",
+   "reg_code": "RB1",
+   "note": "handoff M15"
+  },
+  {
+   "doc_code": "M38-R4",
+   "reg_code": "RA3",
+   "note": "判準已收緊（§十一／§十二）"
+  },
+  {
+   "doc_code": "M38-R5",
+   "reg_code": "RA5",
+   "note": "本 M 即其承接，判 negative"
+  }
+ ]
+}

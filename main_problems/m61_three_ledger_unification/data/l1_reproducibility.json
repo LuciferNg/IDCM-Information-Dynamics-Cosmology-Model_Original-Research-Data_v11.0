@@ -1,0 +1,166 @@
+{
+  "n_scripts": 16,
+  "n_fail": 0,
+  "rows": [
+    {
+      "script": "01_reproduce_fractions.py",
+      "rc1": 0,
+      "rc2": 0,
+      "md5_1": "3e1125b78f2e1da0",
+      "md5_2": "3e1125b78f2e1da0",
+      "identical": true,
+      "stdout_lines": 26,
+      "stderr_tail": ""
+    },
+    {
+      "script": "02_a5_module_and_graph.py",
+      "rc1": 0,
+      "rc2": 0,
+      "md5_1": "5356329ff9572bba",
+      "md5_2": "5356329ff9572bba",
+      "identical": true,
+      "stdout_lines": 25,
+      "stderr_tail": ""
+    },
+    {
+      "script": "03_ledger_single_source_scan.py",
+      "rc1": 0,
+      "rc2": 0,
+      "md5_1": "1744d27576192ead",
+      "md5_2": "1744d27576192ead",
+      "identical": true,
+      "stdout_lines": 37,
+      "stderr_tail": ""
+    },
+    {
+      "script": "04_label_audit.py",
+      "rc1": 0,
+      "rc2": 0,
+      "md5_1": "4b419e7673fe9975",
+      "md5_2": "4b419e7673fe9975",
+      "identical": true,
+      "stdout_lines": 39,
+      "stderr_tail": ""
+    },
+    {
+      "script": "05_branch_invariance.py",
+      "rc1": 0,
+      "rc2": 0,
+      "md5_1": "78f33a907c2a2d15",
+      "md5_2": "78f33a907c2a2d15",
+      "identical": true,
+      "stdout_lines": 36,
+      "stderr_tail": ""
+    },
+    {
+      "script": "06_r3_rigidity.py",
+      "rc1": 0,
+      "rc2": 0,
+      "md5_1": "3e0ccad61d5a56b2",
+      "md5_2": "3e0ccad61d5a56b2",
+      "identical": true,
+      "stdout_lines": 18,
+      "stderr_tail": ""
+    },
+    {
+      "script": "07_r4_b_source.py",
+      "rc1": 0,
+      "rc2": 0,
+      "md5_1": "dfb43f7437bfc162",
+      "md5_2": "dfb43f7437bfc162",
+      "identical": true,
+      "stdout_lines": 24,
+      "stderr_tail": ""
+    },
+    {
+      "script": "08_r5_label_assignment.py",
+      "rc1": 0,
+      "rc2": 0,
+      "md5_1": "43b169d9e5e932a2",
+      "md5_2": "43b169d9e5e932a2",
+      "identical": true,
+      "stdout_lines": 22,
+      "stderr_tail": ""
+    },
+    {
+      "script": "09_ux3_frustration_theorem.py",
+      "rc1": 0,
+      "rc2": 0,
+      "md5_1": "7b52c1ff3c8a03d6",
+      "md5_2": "7b52c1ff3c8a03d6",
+      "identical": true,
+      "stdout_lines": 15,
+      "stderr_tail": ""
+    },
+    {
+      "script": "10_ux4_isotypic_spectrum.py",
+      "rc1": 0,
+      "rc2": 0,
+      "md5_1": "59bff8f78d04a521",
+      "md5_2": "59bff8f78d04a521",
+      "identical": true,
+      "stdout_lines": 21,
+      "stderr_tail": ""
+    },
+    {
+      "script": "11_ux7_sensitivity.py",
+      "rc1": 0,
+      "rc2": 0,
+      "md5_1": "d8d59691a40c8137",
+      "md5_2": "d8d59691a40c8137",
+      "identical": true,
+      "stdout_lines": 12,
+      "stderr_tail": ""
+    },
+    {
+      "script": "12_ux1_augmentation.py",
+      "rc1": 0,
+      "rc2": 0,
+      "md5_1": "6183116d1c50f527",
+      "md5_2": "6183116d1c50f527",
+      "identical": true,
+      "stdout_lines": 16,
+      "stderr_tail": ""
+    },
+    {
+      "script": "13_uz2_face_parity.py",
+      "rc1": 0,
+      "rc2": 0,
+      "md5_1": "a601cb0a6c2597f5",
+      "md5_2": "a601cb0a6c2597f5",
+      "identical": true,
+      "stdout_lines": 12,
+      "stderr_tail": ""
+    },
+    {
+      "script": "14_uz1_cubic_check.py",
+      "rc1": 0,
+      "rc2": 0,
+      "md5_1": "7c7090faec64d6b8",
+      "md5_2": "7c7090faec64d6b8",
+      "identical": true,
+      "stdout_lines": 15,
+      "stderr_tail": ""
+    },
+    {
+      "script": "15_uz3_algebra.py",
+      "rc1": 0,
+      "rc2": 0,
+      "md5_1": "24a0ba18a75cf5d6",
+      "md5_2": "24a0ba18a75cf5d6",
+      "identical": true,
+      "stdout_lines": 13,
+      "stderr_tail": ""
+    },
+    {
+      "script": "16_uz3_family.py",
+      "rc1": 0,
+      "rc2": 0,
+      "md5_1": "3b8849b1ab77899a",
+      "md5_2": "3b8849b1ab77899a",
+      "identical": true,
+      "stdout_lines": 17,
+      "stderr_tail": ""
+    }
+  ]
+}

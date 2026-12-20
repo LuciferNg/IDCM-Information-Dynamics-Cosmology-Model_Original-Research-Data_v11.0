@@ -1,7 +1,7 @@
 {
  "close_out": "2026-10-26T12:59:45+08:00",
- "generated": "2026-12-01 11:08",
- "n": 115,
+ "generated": "2026-12-03 03:49",
+ "n": 116,
  "rows": [
   {
    "path": "docs/10_reproduction_gate.md",
@@ -15,7 +15,7 @@
   },
   {
    "path": "docs/12_r5_verdict.md",
-   "mtime": "2026-10-26 15:07",
+   "mtime": "2026-12-03 03:45",
    "after_close": true
   },
   {
@@ -70,7 +70,7 @@
   },
   {
    "path": "docs/23_m4_intake_recheck.md",
-   "mtime": "2026-11-30 15:21",
+   "mtime": "2026-12-03 03:49",
    "after_close": true
   },
   {
@@ -110,7 +110,7 @@
   },
   {
    "path": "docs/31_m2_identity_propagation.md",
-   "mtime": "2026-12-01 11:08",
+   "mtime": "2026-12-03 03:45",
    "after_close": true
   },
   {
@@ -135,7 +135,12 @@
   },
   {
    "path": "docs/36_stage_closeout.md",
-   "mtime": "2026-12-01 11:06",
+   "mtime": "2026-12-01 11:09",
+   "after_close": true
+  },
+  {
+   "path": "docs/37_handoff_adjudication_20261203.md",
+   "mtime": "2026-12-03 03:49",
    "after_close": true
   },
   {
@@ -145,8 +150,8 @@
   },
   {
    "path": "scripts/02_r5_mode_content_nogo.py",
-   "mtime": "2026-10-26 11:45",
-   "after_close": false
+   "mtime": "2026-12-03 03:45",
+   "after_close": true
   },
   {
    "path": "scripts/02b_r5_mode_content_nogo.py",
@@ -160,7 +165,7 @@
   },
   {
    "path": "scripts/04_doc_consistency.py",
-   "mtime": "2026-12-01 11:07",
+   "mtime": "2026-12-03 03:48",
    "after_close": true
   },
   {
@@ -175,7 +180,7 @@
   },
   {
    "path": "scripts/07_audit_full_chain.py",
-   "mtime": "2026-12-01 02:13",
+   "mtime": "2026-12-03 03:47",
    "after_close": true
   },
   {
@@ -255,7 +260,7 @@
   },
   {
    "path": "scripts/23_number_provenance.py",
-   "mtime": "2026-11-30 15:26",
+   "mtime": "2026-12-03 03:47",
    "after_close": true
   },
   {
@@ -265,7 +270,7 @@
   },
   {
    "path": "scripts/25_m2_structure_verify.py",
-   "mtime": "2026-12-01 11:07",
+   "mtime": "2026-12-03 03:44",
    "after_close": true
   },
   {
@@ -285,7 +290,7 @@
   },
   {
    "path": "data/02_r5_mode_content_nogo.json",
-   "mtime": "2026-12-01 10:55",
+   "mtime": "2026-12-03 03:45",
    "after_close": true
   },
   {
@@ -305,7 +310,7 @@
   },
   {
    "path": "data/04_doc_consistency.json",
-   "mtime": "2026-12-01 11:07",
+   "mtime": "2026-12-03 03:48",
    "after_close": true
   },
   {
@@ -320,12 +325,12 @@
   },
   {
    "path": "data/07_audit_full_chain.json",
-   "mtime": "2026-12-01 11:07",
+   "mtime": "2026-12-03 03:48",
    "after_close": true
   },
   {
    "path": "data/08_handoff_matrix.json",
-   "mtime": "2026-12-01 11:07",
+   "mtime": "2026-12-03 03:48",
    "after_close": true
   },
   {
@@ -400,7 +405,7 @@
   },
   {
    "path": "data/34_number_provenance.json",
-   "mtime": "2026-12-01 11:07",
+   "mtime": "2026-12-03 03:48",
    "after_close": true
   },
   {
@@ -410,7 +415,7 @@
   },
   {
    "path": "data/36_m2_structure_verify.json",
-   "mtime": "2026-12-01 11:08",
+   "mtime": "2026-12-03 03:44",
    "after_close": true
   },
   {
@@ -425,7 +430,7 @@
   },
   {
    "path": "data/run_02_r5_mode_content_nogo.log",
-   "mtime": "2026-12-01 10:55",
+   "mtime": "2026-12-03 03:45",
    "after_close": true
   },
   {
@@ -445,7 +450,7 @@
   },
   {
    "path": "data/run_04_doc_consistency.log",
-   "mtime": "2026-12-01 11:07",
+   "mtime": "2026-12-03 03:48",
    "after_close": true
   },
   {
@@ -460,12 +465,12 @@
   },
   {
    "path": "data/run_07_audit_full_chain.log",
-   "mtime": "2026-12-01 11:07",
+   "mtime": "2026-12-03 03:48",
    "after_close": true
   },
   {
    "path": "data/run_08_handoff_matrix.log",
-   "mtime": "2026-12-01 11:07",
+   "mtime": "2026-12-03 03:48",
    "after_close": true
   },
   {
@@ -475,7 +480,7 @@
   },
   {
    "path": "data/run_10_watermark.log",
-   "mtime": "2026-12-01 11:08",
+   "mtime": "2026-12-03 03:49",
    "after_close": true
   },
   {
@@ -540,7 +545,7 @@
   },
   {
    "path": "data/run_23_number_provenance.log",
-   "mtime": "2026-12-01 11:07",
+   "mtime": "2026-12-03 03:48",
    "after_close": true
   },
   {
@@ -550,27 +555,27 @@
   },
   {
    "path": "data/run_25_m2_structure_verify.log",
-   "mtime": "2026-12-01 11:08",
+   "mtime": "2026-12-03 03:44",
    "after_close": true
   },
   {
    "path": "data/watermark.json",
-   "mtime": "2026-12-01 11:08",
+   "mtime": "2026-12-03 03:49",
    "after_close": true
   },
   {
    "path": "01_problem_record.md",
-   "mtime": "2026-12-01 11:07",
+   "mtime": "2026-12-03 03:46",
    "after_close": true
   },
   {
    "path": "SESSION_START.md",
-   "mtime": "2026-12-01 10:58",
+   "mtime": "2026-12-03 03:46",
    "after_close": true
   },
   {
    "path": "README.md",
-   "mtime": "2026-12-01 11:06",
+   "mtime": "2026-12-03 03:46",
    "after_close": true
   },
   {

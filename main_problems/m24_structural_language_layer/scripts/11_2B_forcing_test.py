@@ -26,6 +26,11 @@ DATA = os.path.join(ODIR, "data")
 CHECKS = []
 
 
+def lg(tag, detail=""):
+    """[LOG] 只印不計 —— 判詞／敘述行，不入 CHECKS、不入 PASS 水位"""
+    print(f"[LOG ] {tag} :: {detail}")
+
+
 def ck(tag, cond, detail=""):
     print(f"{'[PASS]' if cond else '[FAIL]'} {tag} :: {detail}")
     CHECKS.append((tag, bool(cond), detail))
@@ -98,8 +103,8 @@ for c in range(1, 21):
     g3.append((c, len(S)))
 print(f"  G3：c ⟹ |S|：{g3}")
 g3_36 = [c for c, s in g3 if s == 36]
-ck("G3-a  「orbit 大小 ≤ c」之聯集得 36 之 c = " + str(g3_36) +
-   "；若存在須查該 c 是否有統一動機", True, f"g3_36 = {g3_36}")
+lg("G3-a  「orbit 大小 ≤ c」之聯集得 36 之 c = " + str(g3_36) +
+   "；若存在須查該 c 是否有統一動機", f"g3_36 = {g3_36}")
 
 # ── G4 gcd ≤ c 之 orbit 聯集 ──────────────────────────────────
 g4 = []
@@ -108,7 +113,7 @@ for c in (1, 2, 4, 8, 11, 22, 44):
     g4.append((c, len(S)))
 print(f"  G4：gcd ≤ c ⟹ |S|：{g4}")
 g4_36 = [c for c, s in g4 if s == 36]
-ck("G4-a  「gcd ≤ c」之聯集得 36 之 c = " + str(g4_36), True, f"g4_36 = {g4_36}")
+lg("G4-a  「gcd ≤ c」之聯集得 36 之 c = " + str(g4_36), f"g4_36 = {g4_36}")
 
 # ── 逐項回答：36 之所有「單一規則＋不變」讀法 ─────────────────
 print("\n── 36 之單一規則＋不變性讀法清單 ──")
@@ -126,8 +131,8 @@ for o in singles:
     if len(set(base4) | set(o)) == 36:
         cands.append(("gcd ≤ 4 ∪ {singleton}", (gcd(o[0], 88),)))
 print(f"  單一規則候選 = {cands}")
-ck("R-d′-1  存在「統一規則 + 不變」之 36 sector 候選數 = " + str(len(cands)) +
-   "（若有，仍不足以解釋 2B：2B = 8 與該 c 無關）", True, f"{cands}")
+lg("R-d′-1  存在「統一規則 + 不變」之 36 sector 候選數 = " + str(len(cands)) +
+   "（若有，仍不足以解釋 2B：2B = 8 與該 c 無關）", f"{cands}")
 
 # ── 2B = 8 之直接測試：{37..44}（lifted 8 模）是否不變/封閉 ──
 lift = set(range(37, 45))

@@ -1,0 +1,109 @@
+{
+  "round": "R8",
+  "scope": "mode→irrep 路由（H-face）＋ 各扇區 μ²",
+  "V": 12,
+  "E": 30,
+  "F": 20,
+  "face_laplacian_charpoly": "x*(x - 5)**4*(x - 3)**4*(x - 2)**5*(x**2 - 6*x + 4)**3",
+  "vertex_laplacian_charpoly": "x*(x - 6)**5*(x**2 - 10*x + 20)**3",
+  "face_eigenspace_dims": {
+    "0": 1,
+    "2": 5,
+    "3": 4,
+    "5": 4
+  },
+  "face_sqrt5_total_dim": 6,
+  "V5_commutant_dim": 1,
+  "mu2_V5_face": 2,
+  "mu2_V5_vertex": 6,
+  "mu2_by_sector": {
+    "V₅": 2,
+    "V₄": [
+      3,
+      5
+    ],
+    "V₃/3'": [
+      0.7639320225002102,
+      5.23606797749979
+    ]
+  },
+  "gates": [
+    {
+      "name": "H1a 12 頂點、5-正則",
+      "ok": true,
+      "detail": "度 = 5"
+    },
+    {
+      "name": "H1b 面數 = 20、棱數 = 30",
+      "ok": true,
+      "detail": "F = 20；E = 30"
+    },
+    {
+      "name": "H1c Euler：V − E + F = 2",
+      "ok": true,
+      "detail": "12−30+20"
+    },
+    {
+      "name": "H1d 面鄰接（對偶 dodecahedron）3-正則、30 棱",
+      "ok": true,
+      "detail": "度 = 3，E = 30"
+    },
+    {
+      "name": "H2a 旋轉群階 = 60（A₅）",
+      "ok": true,
+      "detail": "|G| = 60"
+    },
+    {
+      "name": "H2b 對 20 面之作用傳遞",
+      "ok": true,
+      "detail": "|orbit| = 20"
+    },
+    {
+      "name": "H3a 面譜 = x(x−2)⁵(x−3)⁴(x−5)⁴(x²−6x+4)³",
+      "ok": true,
+      "detail": "x*(x - 5)**4*(x - 3)**4*(x - 2)**5*(x**2 - 6*x + 4)**3"
+    },
+    {
+      "name": "H3b eigenspace 維數 = {1,3,5,4,4,3}（含 √5 兩組各 3）",
+      "ok": true,
+      "detail": "{0: 1, 2: 5, 3: 4, 5: 4}；√5: 6"
+    },
+    {
+      "name": "H4a 5 維 eigenspace（λ = 2）維數 = 5",
+      "ok": true,
+      "detail": "dim = 5"
+    },
+    {
+      "name": "H4b 該 eigenspace 上 A₅ 作用之 commutant = 1 ⟹ 不可約 ⟹ = V₅",
+      "ok": true,
+      "detail": "dim End_G = 1"
+    },
+    {
+      "name": "H5 面模組之 V₅ 分量固有值 = 2 ⟹ μ²₅ = 2（= O39 之 μ²）",
+      "ok": true,
+      "detail": "λ(V₅) = 2"
+    },
+    {
+      "name": "H6a 頂點模組之 5 維 eigenspace commutant = 1 ⟹ = V₅",
+      "ok": true,
+      "detail": "dim End_G = 1"
+    },
+    {
+      "name": "H6b 頂點讀法之 V₅ 固有值 = 2（與面讀法相同 ⟹ 讀法歧義不影響 μ²₅）",
+      "ok": false,
+      "detail": "λ(V₅, 頂點) = 6；面讀法 = 2"
+    },
+    {
+      "name": "H7 所有非平凡扇區 μ² > 0 ⟹ 全扇區凝聚（R1 之具體值）",
+      "ok": true,
+      "detail": "{'V₅': 2, 'V₄': (3, 5), \"V₃/3'\": (0.7639320225002102, 5.23606797749979)}"
+    },
+    {
+      "name": "H8 20 = d(d−1)（d=5）= |F|（同值兩讀法，假設標示）",
+      "ok": true,
+      "detail": "20 = 20 ⟹ H-face 之依據"
+    }
+  ],
+  "n_pass": 14,
+  "n_total": 15
+}

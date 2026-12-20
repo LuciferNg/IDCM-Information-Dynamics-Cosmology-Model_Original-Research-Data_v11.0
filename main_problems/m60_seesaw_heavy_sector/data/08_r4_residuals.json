@@ -1,0 +1,247 @@
+{
+ "rows": [
+  {
+   "gate": "D-1 四界單調",
+   "ok": true,
+   "detail": "['1.193', '1.354', '5.538', '43.4']"
+  },
+  {
+   "gate": "D-2 ★ 最弱界已判死（超 1.19 倍）⟹ 判死不依賴 CMB 界",
+   "ok": true,
+   "detail": "1.193"
+  },
+  {
+   "gate": "D-3 A_DW=0.8 仍 >1（超 1.11 倍）",
+   "ok": true,
+   "detail": "1.108"
+  },
+  {
+   "gate": "D-4 IDCM 自身真空能界亦可判死（超 1.35 倍）",
+   "ok": true,
+   "detail": "1.354"
+  },
+  {
+   "gate": "D-5 43.4× 屬外部界；結構自足界 1.19–1.35 倍",
+   "ok": true,
+   "detail": "('1.193', '1.354')"
+  },
+  {
+   "gate": "A-1 (1,0) 多項式 deg q=2",
+   "ok": true,
+   "detail": "True"
+  },
+  {
+   "gate": "A-2 (2,0) 多項式 deg q=4",
+   "ok": true,
+   "detail": "True"
+  },
+  {
+   "gate": "A-3 (2,2) 多項式 deg q=2（canonical 種子；見 [S] 泛型性）",
+   "ok": true,
+   "detail": "True"
+  },
+  {
+   "gate": "A-4 (1,2) 非多項式",
+   "ok": true,
+   "detail": "{'00': False}"
+  },
+  {
+   "gate": "A-5 (2,3) 非多項式",
+   "ok": true,
+   "detail": "{'00': False}"
+  },
+  {
+   "gate": "A-6 (2,4) 非多項式（切片否證：('00', 12, 0)）",
+   "ok": true,
+   "detail": "('00', 12, 0)"
+  },
+  {
+   "gate": "A-7 判詞分 case：k=0 兩支必多項式（det 為常數）；k≥1 三支皆非多項式",
+   "ok": true,
+   "detail": "{'m1_k0': True, 'm1_k2': False, 'm2_k0': True, 'm2_k2': True, 'm2_k3': False, 'm2_k4': False}"
+  },
+  {
+   "gate": "S-1 canonical 種子整除（重現 R2 當時那一點之真相）",
+   "ok": true,
+   "detail": "{'Y': [1, 0, 2], 'M': [1, 0, 2], 'per': {'00': True, '01': True}, 'divisible': True, 'secs': 209.6}"
+  },
+  {
+   "gate": "S-2 ★ 第二組獨立種子【不整除】⟹ 整除係測度零巧合，非恆等式",
+   "ok": true,
+   "detail": "{'Y': [1, 1, 1], 'M': [2, 1, 3], 'per': {'00': False, '01': False}, 'divisible': False, 'secs': 251.9}"
+  },
+  {
+   "gate": "S-3 ⟹ 泛型判詞 = 真有理 ⟹ R2 原判詞成立；「一律多項式」之說撤回",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "C-1 R2 之 bug 可重現（無 extension 出假分母）",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "gate": "C-2 加 extension=True 後全消",
+   "ok": true,
+   "detail": "0"
+  }
+ ],
+ "summary": {
+  "pass": 17,
+  "fail": 0
+ },
+ "table": {
+  "m1_k0": {
+   "p": 2,
+   "deg_det": 0,
+   "per_entry": {
+    "00": true,
+    "01": true,
+    "11": true,
+    "02": true,
+    "12": true,
+    "22": true
+   },
+   "polynomial": true,
+   "method": "exact_rem",
+   "secs": 3.8,
+   "deg_q": 2,
+   "identity": true
+  },
+  "m1_k2": {
+   "p": 0,
+   "deg_det": 6,
+   "per_entry": {
+    "00": false
+   },
+   "polynomial": false,
+   "method": "exact_rem",
+   "secs": 63.0
+  },
+  "m2_k0": {
+   "p": 4,
+   "deg_det": 0,
+   "per_entry": {
+    "00": true,
+    "01": true,
+    "11": true,
+    "02": true,
+    "12": true,
+    "22": true
+   },
+   "polynomial": true,
+   "method": "exact_rem",
+   "secs": 95.9,
+   "deg_q": 4,
+   "identity": true
+  },
+  "m2_k2": {
+   "p": 2,
+   "deg_det": 6,
+   "per_entry": {
+    "00": true,
+    "01": true,
+    "11": true,
+    "02": true,
+    "12": true,
+    "22": true
+   },
+   "polynomial": true,
+   "method": "exact_rem",
+   "secs": 270.0,
+   "deg_q": 2,
+   "identity": true
+  },
+  "m2_k3": {
+   "p": 1,
+   "deg_det": 9,
+   "per_entry": {
+    "00": false
+   },
+   "polynomial": false,
+   "method": "exact_rem",
+   "secs": 846.2
+  },
+  "m2_k4": {
+   "p": 0,
+   "polynomial": false,
+   "method": "slice",
+   "witness": [
+    "00",
+    12,
+    0
+   ],
+   "secs": 4561.5
+  }
+ },
+ "seeds": {
+  "canonical": {
+   "Y": [
+    1,
+    0,
+    2
+   ],
+   "M": [
+    1,
+    0,
+    2
+   ],
+   "per": {
+    "00": true,
+    "01": true
+   },
+   "divisible": true,
+   "secs": 209.6
+  },
+  "s2": {
+   "Y": [
+    1,
+    1,
+    1
+   ],
+   "M": [
+    2,
+    1,
+    3
+   ],
+   "per": {
+    "00": false,
+    "01": false
+   },
+   "divisible": false,
+   "secs": 251.9
+  }
+ },
+ "NQ1": {
+  "ratios": {
+   "① 壁≤ρ_crit（Ω_wall<1，最弱）": [
+    "29.464263",
+    "1.1930422",
+    "0.346789"
+   ],
+   "② 壁≤ρ_Λ（Ω_wall<41/60）": [
+    "25.952137",
+    "1.3544977",
+    "0.161931"
+   ],
+   "③ Ω_wall<0.01": [
+    "6.3478831",
+    "5.5376114",
+    "3.46789e-5"
+   ],
+   "④ CMB/BK18（外部 0.81 MeV）": [
+    "0.81",
+    "43.397667",
+    "1.49693e-10"
+   ]
+  },
+  "ADW08": {
+   "① 壁≤ρ_crit（Ω_wall<1，最弱）": "1.1075223",
+   "② 壁≤ρ_Λ（Ω_wall<41/60）": "1.2574043",
+   "③ Ω_wall<0.01": "5.1406631"
+  },
+  "rho_crit": "3.6772641e-47",
+  "t0": "6.9560378e+41",
+  "Omega_wall_today": "1.6981163"
+ }
+}

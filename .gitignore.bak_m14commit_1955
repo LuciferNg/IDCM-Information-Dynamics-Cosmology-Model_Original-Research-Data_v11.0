@@ -1,0 +1,21 @@
+# Python 位元碼與快取（F5：`docs/41` 審計發現）
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+
+# pre-patch 備份（本地留痕，不入庫）
+*.pre_patch*
+*.pre_patch2*
+*.pre_patch3*
+*.pre_patch4*
+*.pre_patch5*
+
+# M14 本地備份與一次性長跑封存（留痕不入庫）
+main_problems/m14_uds_assignment/data/*.bak_*
+main_problems/m14_uds_assignment/docs/*.bak*
+main_problems/m14_uds_assignment/scripts/*.bak*
+main_problems/m14_uds_assignment/data/archive/
+*.npy

@@ -1,0 +1,84 @@
+{
+  "checks": [
+    {
+      "tag": "A1 每支腳本皆在清冊（完整 basename）",
+      "pass": true,
+      "detail": "14 支；缺 []"
+    },
+    {
+      "tag": "A2 每支有 data（01–08）與 logs/NN.txt",
+      "pass": true,
+      "detail": "缺 []"
+    },
+    {
+      "tag": "A3 每個 data json 基名見於 docs ∪ 四件套",
+      "pass": true,
+      "detail": "缺 []"
+    },
+    {
+      "tag": "A4 log↔json 一致（PASS/FAIL 行數 ＋ 匯總 P/T）",
+      "pass": true,
+      "detail": "不一致 []"
+    },
+    {
+      "tag": "A5 文檔引用全部解析（含跨記錄）",
+      "pass": true,
+      "detail": "共 252 引用、跨記錄 69、斷鏈 []"
+    },
+    {
+      "tag": "A6 五件套皆有當前 ledger 與狀態詞",
+      "pass": true,
+      "detail": "ledger 78/89；缺 []"
+    },
+    {
+      "tag": "A7 五件套水位行逐支 = data 實際值",
+      "pass": true,
+      "detail": "異常 []"
+    },
+    {
+      "tag": "A8 關鍵常數 33 項與 data 一致",
+      "pass": true,
+      "detail": "不符 []"
+    },
+    {
+      "tag": "A9 文檔宣稱 21 條 needle 見於機核對應檔",
+      "pass": true,
+      "detail": "缺 []"
+    },
+    {
+      "tag": "A10 兄弟腳本對本記錄之路徑依賴皆存在",
+      "pass": true,
+      "detail": "涉本記錄之兄弟 scripts 數 = 1；斷鏈 []"
+    },
+    {
+      "tag": "A11 五件套行數上限",
+      "pass": true,
+      "detail": "行數 {'01_problem_record.md': 152, 'final_result.md': 24, 'README.md': 37, 'SESSION_START.md': 143, 'problem_start.md': 43}；超限 []"
+    },
+    {
+      "tag": "A12 圍欄奇偶（每份 md ``` 為偶）",
+      "pass": true,
+      "detail": "奇數 []"
+    }
+  ],
+  "warns": [
+    {
+      "tag": "A11b SESSION_START > 60 行",
+      "detail": "143（原快照 60 行不可壓；僅本 session 新節可壓）"
+    }
+  ],
+  "own_checks": {
+    "script": "90_audit_verify",
+    "n_pass": 12,
+    "n_total": 12,
+    "n_fail": 0
+  },
+  "n_pass": 12,
+  "n_fail": 0,
+  "n_total": 12,
+  "ledger": {
+    "pass": 78,
+    "total": 89
+  },
+  "verdict": "審計全綠"
+}

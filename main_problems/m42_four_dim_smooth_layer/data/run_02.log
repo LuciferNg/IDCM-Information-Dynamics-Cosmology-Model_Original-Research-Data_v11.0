@@ -1,0 +1,15 @@
+[PASS] C1   gamma_n + gamma_{44-n} = 4 for all n=1..43 (sin^2+cos^2 identity)
+[PASS] C2   gamma_n - gamma_{44-n} = -4 cos(pi n/44) for all n=1..43
+[PASS] C3   21 antisymmetric values, min gap = 0.030522691 (cos strictly decreasing on (0,pi/2))
+[PASS] C4   symmetric dof = 0 (constant 4); antisymmetric dof = 21
+[PASS] C5   B(d,s) = u(d) v(s) identically => rank 1 (outer product)
+[CLAIM] C6   therefore mode-pair multiplicity structure must be supplied by the selection projector (134x946), not by the beat operator itself
+
+numeric: gamma_1..gamma_5, differences for n=1..5
+  n=1  gamma=0.00509577077949  diff=-3.98980845844
+  n=2  gamma=0.0203571162381  diff=-3.95928576752
+  n=3  gamma=0.0457062680577  diff=-3.90858746388
+  n=4  gamma=0.0810140527710  diff=-3.83797189446
+  n=5  gamma=0.126100550000  diff=-3.74779890000
+
+RESULT 5/5 PASS (+1 CLAIM excluded)

@@ -98,3 +98,7 @@ f_proj = (57/2 − Σ_{1..26}γ)/γ_27             （使 E_proj 恰為 57/2）
 
 - `scripts/29_r13_tpipe_truncation.py`（log 56 行）／`data/run_29_r13_tpipe_truncation.log`
 - 修訂備份：`scripts/29_r13_tpipe_truncation.py.pre_patch_*`（加 A3 精確 T_pipe 權重變體）
+
+---
+
+> **鏈名標註（R44，2026-12-04，回應 M31）**：本文 γ 屬**引用型**（僅作符號引用，鏈名繼承其來源文檔）；本記錄正典鏈名對照見 `docs/61_r44_inbound_processing.md §七`。首次 γ 出現於第 22 行。

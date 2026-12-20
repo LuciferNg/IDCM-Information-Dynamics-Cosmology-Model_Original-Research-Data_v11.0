@@ -1,0 +1,27 @@
+==============================================================================
+M37 scripts/07 — R6 交付層審計
+==============================================================================
+[PASS] B1 00_reproduction_gate.json：n_pass = 41/41，n_fail = 0 :: 
+[PASS] B1 01_h3_z2xz2.json：n_pass = 33/33，n_fail = 0 :: 
+[PASS] B1 02_h2_threshold.json：n_pass = 12/12，n_fail = 0 :: 
+[PASS] B1 03_h1_z4_chain.json：n_pass = 7/7，n_fail = 0 :: 
+[PASS] B1 04_nogo_theorem.json：n_pass = 20/20，n_fail = 0 :: 
+[PASS] B1 05_audit_doc_numbers.json：n_pass = 26/26，n_fail = 0 :: 
+[PASS] B1 06_category_closure.json：n_pass = 12/12，n_fail = 0 :: 
+[LOG] B5 累計水位（歷史值；只報不閘）= 151
+[PASS] B2 docs/07 載「12 / 12 PASS」且引 scripts/06 :: 
+[LOG] B2b docs/07 §9 之水位行 文件載 151（歷史值）；現算 Σ = 151（單調容許其後增補）—— 只報不閘
+[PASS] B3 07_category_closure.md ← 「族 = 94,500」 :: len = 10｜純數值 = False
+[PASS] B3 07_category_closure.md ← 「pair-sum 單元之配置 = **3**」 :: len = 22｜純數值 = False
+[PASS] B3 07_category_closure.md ← 「|D_χ| = 4 ≥ 2」 :: len = 13｜純數值 = False
+[PASS] B3 07_category_closure.md ← 「deg(X₉₈) = 2t」 :: len = 13｜純數值 = False
+[PASS] B3 07_category_closure.md ← 「M37-T3（範疇）」 :: len = 10｜純數值 = False
+[PASS] B3 06_preregistration_round2.md ← 「形態 P  三項全撤而定理立」 :: len = 14｜純數值 = False
+[PASS] B3z D0 守衛：needle 全非純數值且 ≥ 6 字元 :: 
+[PASS] B4 docs/06 之 C1–C5 判準逐字仍在（未被跑後改寫） :: 缺 = []
+[PASS] B6 docs/05（R5）水位行未被改動：19/19 與 112/112 仍在 :: append-only 檢查
+[PASS] B7 docs/07 明示 R5 族為 T3 之子族（83,521 ⊂ 全部） :: 
+
+==============================================================================
+scripts/07 結果：18/18 PASS ｜ 0 FAIL
+==============================================================================

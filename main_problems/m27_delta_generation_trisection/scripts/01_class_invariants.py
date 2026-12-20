@@ -236,6 +236,9 @@ out = {
     "fail": FAIL,
 }
 
+out["own_checks"] = {"script": "01_class_invariants", "n_pass": PASS,
+                     "n_total": PASS + FAIL, "n_fail": FAIL}
+
 with open(os.path.join(DATA, "01_class_invariants.json"), "w", encoding="utf-8") as f:
     json.dump(out, f, ensure_ascii=False, indent=1)
 with open(os.path.join(DATA, "run_01_class_invariants.log"), "w", encoding="utf-8") as f:

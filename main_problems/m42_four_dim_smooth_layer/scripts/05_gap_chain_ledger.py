@@ -18,6 +18,7 @@ ledger of the metric, computed, not quoted:
 
 C6 scans both repos; the result is printed, not asserted.
 """
+import datetime
 import json
 import os
 import re
@@ -129,19 +130,29 @@ for tag, root in roots.items():
                 rel = os.path.relpath(path, root).split(os.sep)
                 key = rel[1] if rel[0] in ("main_problems", "open_problems_fresh") and len(rel) > 1 else rel[0]
                 owners[key] = owners.get(key, 0) + len(hits)
-    scan[tag] = {"md_files": n_files, "hits": n_hits, "owners": owners}
+    scan[tag] = {"md_files": n_files, "hits": n_hits,
+                 "owner_count": len(owners), "owners": owners}
 
 print("")
 print("corpus scan (metric-field language):")
+# 自我排除（審計陷阱：本組記錄自身會寫「度規場／g_{μν}」以討論缺口）
+SELF_OWNERS = {"m42_four_dim_smooth_layer", "m43_rank1_embedding_layer"}
 for tag in ("v11", "v10"):
     s = scan[tag]
-    print("  %s: %d md files, %d hits, owners = %s"
-          % (tag, s["md_files"], s["hits"], sorted(s["owners"]) or "none"))
+    self_hits = sum(v for k, v in s["owners"].items() if k in SELF_OWNERS)
+    s["hits_self"] = self_hits
+    s["hits_external"] = s["hits"] - self_hits
+    print("  %s: %d md files, %d hits (external %d, self-records %d), owners = %s"
+          % (tag, s["md_files"], s["hits"], s["hits_external"], self_hits,
+             sorted(s["owners"]) or "none"))
 
-check("C6", scan["v11"]["hits"] == 0,
-      "v11 never writes a metric field (0 hits) => the field layer is absent, not reduced")
+check("C6", scan["v11"]["hits_external"] == 0,
+      "v11 outside M42/M43 writes no metric field (external %d of %d total) "
+      "=> the field layer is absent, not reduced"
+      % (scan["v11"]["hits_external"], scan["v11"]["hits"]))
 
 out = {
+    "as_of": datetime.datetime.now().strftime("%Y-%m-%dT%H:%M:%S"),
     "dim_sym2_R4": dim_sym,
     "so3_invariant_dim": nullity,
     "general_metric_mod_diff": 6,

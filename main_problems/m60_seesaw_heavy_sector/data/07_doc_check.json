@@ -1,0 +1,106 @@
+{
+ "rows": [
+  {
+   "gate": "A1 every script has a stored log in logs/ (7 scripts)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "gate": "A2 every result script (01-05) has a stored JSON in data/",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "gate": "B1 every log carries a machine-readable SUMMARY line",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "gate": "C1 SUMMARY counts == mechanical [PASS]/[FAIL] recount, for every log",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "gate": "D1 each data JSON summary equals its log summary",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "gate": "E1 every scripts/logs/data reference inside docs resolves to a real file",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "gate": "F1 every script is cited by at least one doc (or the README/final_result)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "gate": "G1 every (doc number <- artefact) claim resolves on BOTH sides",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "gate": "H1 total PASS across logs = 120 ; final_result claims 檢查總數 120 PASS (must match exactly)",
+   "ok": true,
+   "detail": "(120, 120)"
+  },
+  {
+   "gate": "I1 four-piece set present (README / SESSION_START / 01_problem_record / final_result)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "gate": "I2 final_result records all three rounds (R1/R2/R3)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "I3 README records the closeout verdict and the R3 scope update",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "summary": {
+  "pass": 12,
+  "fail": 0
+ },
+ "inventory": {
+  "scripts": [
+   "00_a5lib.py",
+   "01_r1_cp_heavy.py",
+   "02_r1_operator_space.py",
+   "03_r1_audit.py",
+   "04_r2_composite.py",
+   "05_receipt_verify.py",
+   "07_doc_check.py"
+  ],
+  "docs": [
+   "01_r1_prereg.md",
+   "02_r1_result.md",
+   "03_r1_audit.md",
+   "04_r2_composite.md",
+   "05_handoff_m58.md",
+   "06_receipt_m58.md",
+   "07_residuals.md",
+   "08_final_audit.md"
+  ],
+  "logs": [
+   "00_a5lib.txt",
+   "01_r1_cp_heavy.txt",
+   "02_r1_operator_space.txt",
+   "03_r1_audit.txt",
+   "04_r2_composite.txt",
+   "05_receipt_verify.txt",
+   "07_doc_check.txt"
+  ],
+  "data": [
+   "01_r1_cp_heavy.json",
+   "02_r1_operator_space.json",
+   "03_r1_audit.json",
+   "04_r2_composite.json",
+   "05_receipt_verify.json",
+   "07_doc_check.json"
+  ]
+ }
+}

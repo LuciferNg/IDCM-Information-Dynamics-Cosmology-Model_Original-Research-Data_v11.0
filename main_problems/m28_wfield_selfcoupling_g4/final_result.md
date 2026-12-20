@@ -5,7 +5,7 @@
 > `m_h = √8M₀ = 78.9157048 MeV`（舊 10.0629631 作廢，因層 C 令 μ² = 2 失效）、
 > `v = √61.5M₀ = 218.8043762 MeV`、`σ_wall = 2518744.924 MeV³ = 115.9655 M₀³`、
 > ★ 新結構事實 `m_h = 2m_22` 精確（n = 22 = N_d/2，γ_22 = 2）。
-> 依據：`docs/12_layer_correction.md`＋`scripts/14`（25/25）。水位（十一輪）：L1 320／L2 17／L3 170／audit 65。
+> 依據：`docs/12_layer_correction.md`＋`scripts/14`（25/25）。水位（內容法修閘後）：L1 322／L2 17／L3 170／audit 65。
 
 > 腳本：`scripts/00`–`05`（34 + 21 + 24 + 19 + 18 + 21 = **137 checks**，全 EXIT 0；兩跑 byte-identical）
 > 判準：SESSION_START §二 T1/T2/T3（跑前寫死）｜01_problem_record §七（零參數／解析先於數值／dps ≥ 40）

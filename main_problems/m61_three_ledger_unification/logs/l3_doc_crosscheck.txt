@@ -1,0 +1,61 @@
+==============================================================================
+L3 唯讀 doc 對賬（期望值只出自 L2）
+==============================================================================
+[PASS] C:02_structure_result.md:邊數 :: anchor「4-regular」窗口內見 120（候選 ['120', '120']）
+[PASS] C:02_structure_result.md:對稱群階 :: anchor「旋轉對稱群」窗口內見 60（候選 ['60', '60']）
+[PASS] C:02_structure_result.md:階分佈 :: anchor「階分佈」窗口內見 {1:1, 2:15, 3:20, 5:24}（候選 ["{'1': 1, '2': 15, '3': 20, '5': 24}", '{1:1, 2:15, 3:20, 5:24}']）
+[PASS] C:02_structure_result.md:2-torsion :: anchor「2-torsion」窗口內見 16（候選 ['16']）
+[PASS] C:02_structure_result.md:度數表 :: anchor「irrep 度數」窗口內見 1（候選 ['1', '3', '3', '4', '5', '{1,3,3,4,5}']）
+[PASS] C:02_structure_result.md:原子 :: anchor「isotypic 維度」窗口內見 1（候選 ['1', '9', '9', '16', '25', '{1, 9, 9, 16, 25}']）
+[PASS] C:02_structure_result.md:非典範例數 :: anchor「互斥分割」窗口內見 30（候選 ['30', '30']）
+[PASS] C:02_structure_result.md:面數 :: anchor「F = 」窗口內見 62（候選 ['62']）
+[PASS] C:02_structure_result.md:Euler :: anchor「Euler」窗口內見 2（候選 ['2']）
+[PASS] C:03_single_source_result.md:41 分解 :: anchor「表達 41 之方式」窗口內見 (16, 25)（候選 ['[16, 25]', '(16, 25)', '16+25']）
+[PASS] C:03_single_source_result.md:密度 :: anchor「密度」窗口內見 1/4（候選 ['9|4', '1/4', '1/9']）
+[PASS] C:04_label_audit_result.md:身份多重數 :: anchor「多重數」窗口內見 {3: 3, 16: 5, 41: 3}（候選 ['{3: 3, 16: 5, 41: 3}']）
+[PASS] C:05_verdict.md:兩分 :: anchor「19 : 41」窗口內見 19 : 41（候選 ['19 : 41', '19 : 41']）
+[PASS] C:07_r2_result.md:m 表 :: anchor「m 表」窗口內見 1（候選 ['1', '0', '0', '1', '2', '[1, 0, 0, 1, 2]', '[1,0,0,1,2]']）
+[PASS] C:07_r2_result.md:Σmd :: anchor「Σ m_ρ d_ρ」窗口內見 15（候選 ['None', '15']）
+[PASS] C:07_r2_result.md:不變扇區 :: anchor「42」窗口內見 42（候選 ['42']）
+[PASS] C:09_r3_result.md:交點 :: anchor「三路同時相等」窗口內見 4（候選 ['4', '{4}']）
+[PASS] C:09_r3_result.md:密度更正 :: anchor「1/8」窗口內見 1/8（候選 ['1/8', '1/8']）
+[PASS] C:11_r4_result.md:子群階 :: anchor「D = 」窗口內見 1（候選 ['1', '2', '3', '4', '5', '6', '10', '12', '{1,2,3,4,5,6,10,12}']）
+[PASS] C:11_r4_result.md:slip 14 :: anchor「40.9821」窗口內見 40.9821（候選 ["{'14': {'N_d': 41, 'E4': '2295/56', 'H4': '38', 'equal': False, 'E4_float': 40.982143}, '15': {'N_d': 44, 'E4': '41', 'H4': '41', 'equal': True, 'E4_float': 41.0}, '16': {'N_d': 47, 'E4': '2625/64', 'H4': '44', 'equal': False, 'E4_float': 41.015625}}", '40.9821']）
+[PASS] C:11_r4_result.md:slip 16 :: anchor「41.0156」窗口內見 41.0156（候選 ["{'14': {'N_d': 41, 'E4': '2295/56', 'H4': '38', 'equal': False, 'E4_float': 40.982143}, '15': {'N_d': 44, 'E4': '41', 'H4': '41', 'equal': True, 'E4_float': 41.0}, '16': {'N_d': 47, 'E4': '2625/64', 'H4': '44', 'equal': False, 'E4_float': 41.015625}}", '41.0156', '41.015625']）
+[PASS] C:13_r5_result.md:單一排序 :: anchor「單一三分排序」窗口內見 1（候選 ['1', '18', '41', '(1, 18, 41)']）
+[PASS] C:13_r5_result.md:存活數 :: anchor「存活」窗口內見 2（候選 ['2', '2']）
+[PASS] C:final_result.md:總檢核 :: anchor「data 142/142」窗口內見 142/142（候選 ['142/142', '142/142']）
+[PASS] C:final_result.md:Λ 值 :: anchor「Tier-1」窗口內見 41（候選 ['41', '41']）
+[PASS] C:README.md:README 水位 :: anchor「腳本鏈」窗口內見 142/142（候選 ['142/142', '142/142']）
+[PASS] C:SESSION_START.md:SESSION_START 水位 :: anchor「四數：L1 16/16」窗口內見 142/142（候選 ['142/142', '142/142']）
+[PASS] C:01_problem_record.md:record 水位 :: anchor「累計 scripts 01–16」窗口內見 142/142（候選 ['142/142', '142/142']）
+[PASS] C:01_ub1_freeze.md:凍結判準 :: anchor「⟨W⟩² 必須 = 123/2」窗口內見 123/2（候選 ['123/2', '123/2']）
+[PASS] C:06_r2_prereg.md:預註冊預測 :: anchor「m_ρ 之理論值」窗口內見 1（候選 ['1', '0', '0', '1', '2', '[1,0,0,1,2]']）
+[PASS] C:08_r3_prereg.md:假配對預測 :: anchor「E 與 H 之方程」窗口內見 4（候選 ['4', '11', '11']）
+[PASS] C:10_r4_prereg.md:候選集 :: anchor「候選集 D」窗口內見 1（候選 ['1', '2', '3', '4', '5', '6', '10', '12', '{1,2,3,4,5,6,10,12}']）
+[PASS] C:12_r5_prereg.md:預註冊預測 :: anchor「W4 單一三分排序」窗口內見 1（候選 ['1', '18', '41', '(1, 18, 41)']）
+[PASS] C:14_audit_verify.md:審計報告 L2 數 :: anchor「四數（現行）」窗口內見 22/22（候選 ['27/27', '22/22']）
+[PASS] C:15_prereg_r6.md:R6 預註冊 P1 :: anchor「預測 P1」窗口內見 1（候選 ['1', '9', '9', '16', '25', '[1, 9, 9, 16, 25]']）
+[PASS] C:16_r6_result.md:UX3 奇面數 :: anchor「奇面 32 個」窗口內見 32（候選 ['32', '32']）
+[PASS] C:16_r6_result.md:UX3 精確 MaxCut :: anchor「精確」窗口內見 88（候選 ['88', '88']）
+[PASS] C:16_r6_result.md:UX7 刀鋒寬度 :: anchor「刀鋒寬度」窗口內見 1（候選 ['1', '1']）
+[PASS] C:16_r6_result.md:UX4 精確譜 :: anchor「三次因子」窗口內見 x³−x²−7x+4（候選 ['x³−x²−7x+4', 'x³−x²−7x+4']）
+[PASS] C:17_prereg_r7.md:R7 預註冊判別式 :: anchor「Λ = (Σγ + K_tree)/3」窗口內見 41（候選 ['41', '41']）
+[PASS] C:18_r7_result.md:UX1 判別式 :: anchor「(Σγ + K_tree)/3」窗口內見 41（候選 ['41', '41']）
+[PASS] C:18_r7_result.md:UZ2 判準 :: anchor「一奇一偶」窗口內見 True（候選 ['True', 'True']）
+[PASS] C:18_r7_result.md:RH 頂點構型 :: anchor「頂點構型」窗口內見 3.4.5.4（候選 ['5.4.3.4', '3.4.5.4']）
+[PASS] C:19_uz1_receipt.md:UZ1 判別式 :: anchor「disc = 1509」窗口內見 1509（候選 ['1509', '1509']）
+[PASS] C:19_uz1_receipt.md:UZ1 次數 :: anchor「無三次子域」窗口內見 20（候選 ['20', '20']）
+[PASS] C:20_uz3_handoff_to_m3.md:UZ3 扇區譜線數 :: anchor「每條重數 5」窗口內見 5（候選 ['5', '5']）
+[PASS] C:20_uz3_handoff_to_m3.md:UZ3 重數簽名 :: anchor「M₅(ℂ)」窗口內見 5（候選 ['5', '5', '5', '5', '5', '[5, 5, 5, 5, 5]']）
+[PASS] C:21_uz3_result.md:UZ3 族判（二十面體） :: anchor「族判」窗口內見 1（候選 ['1', '3', '3', '5', '[1, 3, 3, 5]']）
+[PASS] C:21_uz3_result.md:UZ3 族判（十二面體） :: anchor「multiplicity 空間維度」窗口內見 1（候選 ['1', '3', '3', '5', '8', '[1, 3, 3, 5, 8]']）
+[PASS] F:README.md:M61 舊狀態行（已收口，不應留存） :: 「已註冊（只開不推）」未出現 ✓
+[PASS] F:README.md:README 狀態行停留於 R1 之舊水位 :: 「R1 完成（**45/45 PASS**）」未出現 ✓
+[PASS] F:final_result.md:Tier-1 舊密度（R4 後為 1/8、R5 後只兩分） :: 「密度 1/4–1/9」未出現 ✓
+[PASS] F:final_result.md:舊總計（已失效，水位見 §審計） :: 「合計        73/73」未出現 ✓
+[PASS] F:final_result.md:舊總計 :: 「合計        66/66」未出現 ✓
+[PASS] F:final_result.md:舊總計 :: 「合計        59/59」未出現 ✓
+[PASS] F:final_result.md:舊總計 :: 「合計        45/45」未出現 ✓
+
+L3 RESULT 56/56 ALL PASS

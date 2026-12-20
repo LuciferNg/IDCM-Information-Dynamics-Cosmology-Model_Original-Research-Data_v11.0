@@ -90,6 +90,7 @@ LOGMAP = {
     "31_r4_m5_verify": "run_31_r4_m5",
     "32_m4_verify": "run_32_m4_verify",
     "33_new_inbound": "run_33_new_inbound",
+    "34_inbound_r6": "run_34_inbound_r6",
 }
 CANON = {p: DATA / f"{LOGMAP[p.stem]}.log" for p in L1 if p.stem in LOGMAP}
 # A4 排除本檔自身（否則 18→18 無限遞歸）；本檔之可重現性由「跑兩次 cmp」外部驗證

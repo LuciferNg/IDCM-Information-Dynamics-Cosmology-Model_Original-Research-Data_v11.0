@@ -31,3 +31,30 @@
 ```text
 只做重扇區之結構與 CP；唔重做 R12/R13 之已判部分；跨 M 更正走 register handoff
 ```
+
+---
+
+## §五 現狀（2026-12-16 收案後同步；以上原文不動）
+
+```text
+狀態：closed / negative（register 已 close；close 不撤回）
+
+已完成三輪：
+  R1  Q2＝定理級鎖死（M_ν(zφ)=z^(2m−k)M_ν(φ)，殘餘實）、Q3＝ε=0 精確、
+      Q1＝複合非新通道（m_D≡帶電輕子通道、M_N≡Majorana 通道）＋全支 pred<0（最佳 −2）
+  R2  複合態本體：k=0 多項式（degree 2m，重參數化）／k≥1 真有理（det 不整除）⟹ 非算子
+      ⚠️ 更正（R4）：取消 —— 見 docs/09。正確：一律多項式、degree 恰 p=2m−k（k=2,3,4 皆驗）
+      ⚠️ 二次更正（R4 最終）：上述更正【撤回】—— 只在一組係數種子成立（測度零巧合），
+      兩組獨立種子皆不整除 ⟹ R2 原判詞（泛型真有理 ⟹ 非算子）成立。詳 docs/09 §一–§三
+  R3  M58 回執核：H1 整體死（ℤ₂ 疇壁 σ^(1/3)=35.15 vs CMB 界 0.81，超 43.4×）、H2＝是
+      ⟹ 範圍由「單凝聚」擴至「多凝聚（條件式）」；δ 必須為輸入（與 M50 R45 同結論）
+
+檢查總數：00(29)+01(23)+02(14)+03(40)+04(5)+05(9) = 120 PASS、0 FAIL；
+          另有 scripts/07 之文檔層漂移／斷鏈審計（docs/08_final_audit.md 記錄結果）。
+
+入口：本輪全鏈審計 docs/08_final_audit.md｜殘留與新開放問題 docs/07_residuals.md
+      ｜handoff 與回執 docs/05、docs/06｜closeout final_result.md
+
+操作備註（本對話）：只可寫 m60 目錄 ＋ problem_register ＋ ~/backups；禁 git 命令；
+                    其他 M 只在 register 交件，禁寫其目錄。
+```

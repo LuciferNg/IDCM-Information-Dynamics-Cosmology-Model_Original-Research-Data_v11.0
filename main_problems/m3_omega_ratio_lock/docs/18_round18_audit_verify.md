@@ -65,3 +65,20 @@ scripts/l3_doc_crosscheck.py       data/l3_doc_crosscheck.json
 scripts/18_audit_verify.py         data/run_18_audit_verify.log
 scripts/run_chain.sh               （driver）
 ```
+
+---
+
+## 補記（2026-12-17）：審計項現況 A1–A19
+
+本輪（八步整備）擴至 **A1–A19**，新增兩項屬「文件層一致性」而非數值層：
+
+| 項 | 內容 | 由來 |
+|:--|:--|:--|
+| **A16** | 四件套四數 == 實測（regex 容忍空白，非字面子串）| 2026-12-01 收尾；字面比對曾被 `final_result` 之多空格誤判 FAIL |
+| **A17** | L2／L3 不 import 任何 L1 模組（AST 靜態核）| 審計獨立性 |
+| **A18** | `README` 開放項集 == `final_result` 殘留表集 | 2026-12-17：README 曾滯後為 `R2／R3／R4（§三十）` |
+| **A19** | 每條 `docs/…`／`scripts/…`／`data/…` 引用可解析（本目錄，或 §四十二 對照表且目標實存）| 2026-12-17：9 條跨記錄縮寫引用原本不可解析 |
+
+```
+A19 實測：338 條引用全部可解析（本目錄 + 對照表 9 條）
+```

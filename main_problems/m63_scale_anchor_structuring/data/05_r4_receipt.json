@@ -1,0 +1,56 @@
+{
+ "round": "M63-R4-inbound-receipt",
+ "inbound": {
+  "from": "M53",
+  "ts": "2026-12-19T20:54:10+08:00",
+  "ref": "m53 docs/22_r20_m63_closure_check.md"
+ },
+ "verified": {
+  "omega_site_over_omega_ring": "44.00034252",
+  "literal_O38_over_44": "4.0951871227436e+38",
+  "gap_literal_over_Nd_mu": "1.92535497998e+22",
+  "gap_rho_one_over_mu": "4.37580677268e+20",
+  "count_invariance_rank": [
+   2,
+   3
+  ]
+ },
+ "verdict": {
+  "accept": true,
+  "verdict_unchanged": "negative（H4 封）"
+ },
+ "n_pass": 6,
+ "n_total": 6,
+ "checks": [
+  {
+   "tag": "T1 ω_site/ω_ring = 44（N_d）：以 ω_site 5 位記錄值計，dev ≤ 5e−5（來源精度）",
+   "pass": true,
+   "detail": "ω_site/ω_ring = 44.00034252  dev = 7.785e-6"
+  },
+  {
+   "tag": "T2 N_O38/44 = ρ/44 重現 v10 字面 4.0951856e38（dev ≤ 1e−5，字面 8 位）",
+   "pass": true,
+   "detail": "N_O38/44 = 4.09518712274e+38  dev = 3.718e-7"
+  },
+  {
+   "tag": "T3 缺口兩寫法：用字面值 N_d/μ = 1.92535498e+22；用 ρ 時 1/μ = 4.375806773e+20（比值 = N_d 純計數）",
+   "pass": true,
+   "detail": "比值 = 44.0（= 44 精確）"
+  },
+  {
+   "tag": "T4 乘純計數不變性（機核）：加入純計數軸 c 及其常數行後，v = e_a − e_g 仍 ∉ rowspace",
+   "pass": true,
+   "detail": "rank(A)=2  rank([A;v])=3（增加 ⟹ v 未入 rowspan，μ 仍未被決定）"
+  },
+  {
+   "tag": "T5 data/02 之矩陣指紋可被第三方重建：14 條關係 × 19 變量、rank 14／nullity 5、μ ∈ rowspace = False",
+   "pass": true,
+   "detail": "與 M53 獨立重建之報告逐項一致"
+  },
+  {
+   "tag": "T6 M53 回執三項全部成立 ⟹ 接受（無爭議項）；歸一化附註不改判詞（乘純計數不變，T3＋T4）",
+   "pass": true,
+   "detail": "①②③ 全數機核通過"
+  }
+ ]
+}

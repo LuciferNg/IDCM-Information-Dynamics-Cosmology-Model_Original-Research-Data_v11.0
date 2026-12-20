@@ -1,0 +1,37 @@
+scanned 4930 markdown files (v11 + v10)
+total vocabulary hits: 115
+
+owners (excluding M42 itself): 10
+  README.md                                     2 hit(s)
+      [smooth_structure] line 168: ├── m42_four_dim_smooth_layer/            # M42 四維光滑結構層（2026 OpenAI 反例群 ↔ 不完備）
+      [smooth_structure] line 309: | M42 | 四維光滑結構層：2026 OpenAI 四維光滑 Poincaré 反例群能否解答 IDCM 不完備 | 判詞 = 不能（diffeo 不變量對標度不變）；L4 方向性不對稱（六篇吃 g 出純量；不變量有限維 vs g mo
+  m24_structural_language_layer                 1 hit(s)
+      [smooth_structure] line 104: 3. `59 = |G| − 1` 之幾何身份（例外除子數）只用群論恆等機核，**未**驗證解消之實際光滑結構。
+  m26_product_spectrum_mass_carrier             1 hit(s)
+      [cobordism] line 76: ⟹ 此即 M14 §四十三（43 軌 vs 44 站）之乘積譜版：**自由度落喺「邊個粒子配邊個層」**，而該層**無結構供給**。
+  m7_hadron_model_basis                         1 hit(s)
+      [cobordism] line 88: - **② 唯一性 = 排序恆真（0 bit）**：隨機質量集 20 組，每組全枚舉 `362,880` 個配對（限 `α>0` 可行域）⟹ 單調配對 **20/20** 為唯一最大 `corr`。任何質量集皆得 `N=1` ⟹ O209 
+  o156_rge_first_principles                     4 hit(s)
+      [diffeo] line 73: - **R1 ✅**: 流算子 R_top 正確定義 (微分同胚流, 無固定點); null-test 記錄 — 自然端點差 ≠ 殘差
+      [diffeo] line 129: scripts/02_r1_flow_operator.py # R1: 流算子 + 微分同胚 + 端點 null 表
+      [diffeo] line 19: ## 2. 微分同胚性 (流嘅幾何性質)
+      [diffeo] line 65: | 微分同胚性 (單調/平滑/無固定點) | 🟢 |
+  o166_tcmb_absolute_value                      1 hit(s)
+      [cobordism] line 69: - 剩餘 🔴: 282 修正嘅第一性推導 (為何 Z₂ 加倍載體正正係 2N_gen 配邊界 N_d+N_gen —
+  o188_lattice_quantum_gravity                  3 hit(s)
+      [diffeo] line 42: ⚠️ LQG 有 Hamiltonian 約束（微分同胚不變性），IDCM 無此概念
+      [diffeo] line 34: | 背景獨立 | 態對微分同胚不變；物理量全部 relational | 文獻 |
+      [diffeo] line 42: - **約束結構**：LQG 有 Hamiltonian 約束（微分同胚不變），IDCM 冇此概念（O188 SESSION_START 陷阱清單）。
+  o209_selection_algebra                        1 hit(s)
+      [cobordism] line 47: **判級**：多重集 🟢 結構；邊個模式配邊個角色 🟡 未定（見下）。
+  o221_low_energy_continuum                     7 hit(s)
+      [diffeo] line 34: ⟹ **位移方向就係格點嘅 gauge kernel（數值上精確）**，而且**包絡衰減 14.6×（M=3→8；M=4 一個 bump，唔宣稱單調）** ✓✓。呢個係缺口 1 嘅**主要正面結果**：格點自己帶住微分同胚型規範扇區 ✓。
+      [diffeo] line 52: | 結構解釋 | **對稱性解釋咗 IDCM 嘅不對稱**：跡型譜矩天然帶規範動能（精確整數係數），但 EH 要求**度量本身帶導數／聯絡（微分同胚結構）**，跡矩提供唔到 ⟹ 規範扇區閉合（O144 171/171）、重力缺口（docs/
+      [diffeo] line 101: 1. 🔴 **度量嘅導數／聯絡-入-度量結構**（微分同胚不變嘅動力學本體）— 唯一真正缺口；
+      [diffeo] line 5: **RAG 查證**（version-isolated）：v6 `quantum_gravity/AV2_GRAVITON_WFIELD`（「引力子 = W-field 的無質量自旋-2 模態 ✅ 微分同胚不變性保持」）、v7 `gravi
+  o54_antimatter_abundance                      1 hit(s)
+      [cobordism] line 12: | `OA1` | Σγ=90 頻率對 + 2B=8 複相位對 → **具體粒子種類**一一對應 | 🔴 | 90 = 28.5+61.5；8 = 4×2 | 現時只有「計數對應」，冇點名邊個模式配邊個粒子 | 若 90 個頻率對無法給出 
+
+machine result: 22 hit(s) outside M42 -> manual classification required
+note: a hit is not an owning route; every line above must be read.
+      T1 binds only records that CLAIM a diffeo-class output.

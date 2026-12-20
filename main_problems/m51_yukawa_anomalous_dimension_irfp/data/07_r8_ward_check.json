@@ -1,0 +1,72 @@
+{
+ "schema": "m51/07_r8_ward",
+ "prereg": "docs/15_r8_ward_prereg.md",
+ "qed": {
+  "a_coef": "1 - eps",
+  "lambda_coef": "2*(-eps**2 + 2*eps - 1)/(eps - 2)",
+  "a_at_D4": "1",
+  "lambda_at_D4": "1",
+  "gamma_identity": "γ^μ k̸ γ_μ = −(D−2)k̸",
+  "vertex_identity": "γ^α ℓ̸ γ^μ ℓ̸ γ_α → ℓ²γ^μ (D−2)²/D"
+ },
+ "weight_scan": {
+  "sigma": "1/2",
+  "pi": "-2/3",
+  "F": "-1",
+  "target": "5/2",
+  "hits": [],
+  "scanned": 25,
+  "F_needed_natural_weights": "7/3"
+ },
+ "verdict": {
+  "machinery_validated": true,
+  "basis": "QED Ward 恆等式（Z₁ = Z₂）—— 恆等式，非文獻值；零表輸入",
+  "localization": "機器（費曼參數／極點抽取／γ 代數）可信 ⟹ R7 之 σ、π、F 之計算式可信；故障在【裝配權重或某一支之結構】。權重掃描全空 ⟹ 唔可能只係權重；自然權重下需 F = 7/3 而實算 −1 ⟹ 魚圖最可疑（其次純量自能符號）。",
+  "status": "MT1 仍未閉合；σ、π、F 不得作 β 係數引用",
+  "r9_worklist": [
+   "① 魚圖獨立數值驗：歐氏硬截斷，取 ℓ² 項之 ln Λ 係數，與解析 F = −1 對比（唔經費曼參數）",
+   "② 純量自能獨立數值驗：同上（驗 π = −2/3 之符號與大小）",
+   "③ 若 ① ② 皆吻合解析 ⟹ 故障在裝配（三線性耦合之 Z_ψZ_φ^{1/2} 權重）或錨值定義",
+   "④ 裝配檢定須用【恆等式】而非文獻值：例如 m = y⟨φ⟩ 之 γ_m 與 β_y 之關係式自洽性"
+  ]
+ },
+ "checks": [
+  {
+   "check": "Q1 Σ_QED：a = (D−2)/2",
+   "pass": true,
+   "detail": "a = 1 - eps"
+  },
+  {
+   "check": "Q2 Λ_QED：λ = (D−2)²/D",
+   "pass": true,
+   "detail": "ℓ²γ^μ 係數 = 2*(-eps**2 + 2*eps - 1)/(eps - 2) = (D−2)²/D"
+  },
+  {
+   "check": "Q3 ★ Ward 恆等式：a|D=4 = λ|D=4 = 1（Z₁ = Z₂）",
+   "pass": true,
+   "detail": "a(D=4) = 1｜λ(D=4) = 1"
+  },
+  {
+   "check": "Q4 λ − a 為 O(ε)（極點層無 Ward 破壞）",
+   "pass": true,
+   "detail": "λ−a = eps*(1 - eps)/(eps - 2)；ε→0 → 0"
+  },
+  {
+   "check": "Q5 權重掃描：F = −1 固定下，{w_σ,w_π} ∈ [−2,2]² 無一使總和 = 5/2 ⟹ 故障唔可能只係權重",
+   "pass": true,
+   "detail": "命中組合 = 無（共掃 25 組）"
+  },
+  {
+   "check": "Q5′ 自然權重（w_σ=1、w_π=1/2）下，要湊到 5/2 需 F = 7/3（實算 −1）⟹ 魚圖 F 最可疑",
+   "pass": true,
+   "detail": "F_needed = 7/3 vs 實算 F = -1"
+  },
+  {
+   "check": "Q6 判詞：機器已由 Ward 恆等式驗證；MT1 未閉合；R9 工作單已列",
+   "pass": true,
+   "detail": "Z₁=Z₂ 於 D=4 成立；權重掃描 0 命中 ⟹ 魚圖最可疑"
+  }
+ ],
+ "n_pass": 7,
+ "n_total": 7
+}

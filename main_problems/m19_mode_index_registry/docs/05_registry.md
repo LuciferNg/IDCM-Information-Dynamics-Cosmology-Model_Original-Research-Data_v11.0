@@ -89,3 +89,42 @@ R4  state = STRUCT_CLASS 之值，只可用於「類別級」斷言（如 n ≡ 
 | frame 欄強制 | ✅（禁裸 k_q） |
 | 引用閘可執行 | ✅ 1 PASS / 2 BLOCK（真攔） |
 | 跨記錄不一致 3 條已列（GX1–GX3） | ✅ 見 `docs/06` |
+
+---
+
+## 七、附註（append-only，2026-11-30）：身份降級 ＋ 進口登記 ＋ 四欄閘
+
+本節**不改上文任何一行**（§一–§六 為 2026-11-14 之原文），只加三件收窄：
+
+### 七.1 `k_q` 之語義收窄（依 M1 `docs/09` §5 裁定 ＋ 本記錄 `scripts/11` 獨立核）
+
+```
+原（§一 讀法）：k_q(p) = n  ——可讀成「p 之模式索引」
+現：            k_q(p | F1) = n  ——只係「frame 條件下之賦值（座標）」
+identity_status = NOT_AN_IDENTITY（9/9 粒）
+依據：單模支撐 ρ=1 且 dev ≤ 1e−2 之粒子數 = 0（scripts/11 S6）；396 對 (粒子,模) 零精確命中（S7）；
+      μ 之 1% 級標籤 ρ=2（模 37/38 對稱夾，S3/S5）；單模可用性對 M0 敏感（S8b，217 對命中窗）
+詳：docs/10 §一
+```
+
+### 七.2 九模式集之進口登記（OB1 落地；依 M4 `docs/48` §六 H4）
+
+```
+物件        {1,2,3,4,5,7,9,11,13}（Σ = 55 = F₁₀）
+provenance  O120 docs/04 §4 (v10)
+state       import-not-derived（v11 內無獨立推導）
+owner       M19 registry（M4 判產權屬本記錄，不代登記）
+限制        引用 4.392 bit 須標「結構位元來自 v10 進口集」
+```
+
+### 七.3 引用閘由三欄擴為四欄
+
+```
+2026-11-14 版（§二）：REQUIRED = (frame, state, provenance)，樣本 1 PASS / 2 BLOCK
+現行版（2026-11-30 已實作）：REQUIRED = (frame, state, provenance, identity)
+identity ∈ {NOT_AN_IDENTITY}
+效應：任何以 k_q 作「粒子身份」之陳述，即使三欄齊備，仍 BLOCK
+實作位置：`scripts/05_registry_build.py` F4（四樣本：1 合法 ＋ 缺 frame ＋ 三欄齊但宣稱 IDENTITY ＋ 裸 k_q）
+          ⟹ `RESULT 5/5 PASS`（F4 判詞：1 PASS / 3 BLOCK）
+登記冊每行已加 `identity: NOT_AN_IDENTITY`（`data/05_registry.json`）
+```

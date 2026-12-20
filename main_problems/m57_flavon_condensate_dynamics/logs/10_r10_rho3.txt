@@ -1,0 +1,23 @@
+[PASS] G1 Λ²W₄ 之特徵標 = χ₃ + χ₃'（維 6）
+[PASS] G2 投影子之像 = 3 維（ρ₃ 基底） — rank = 3
+[PASS] G3 tr ρ₃(g) = χ₃(g) ∀g（60/60）
+[PASS] G4 找到 A₅ 之兩生成元 — gens = (1, 15)
+[PASS] G5 ρ₃ 為同態（3600 對全核）
+[PASS] G6 ρ₃ 不可約（commutant 維數 = 1） — 1
+  診斷：Λ²W₄ 之 MᵀM = I ? False（False ⟹ 座標基非正交）
+[PASS] G7' 不變對稱形 MF 存在且唯一（維 1）⟹ 以 MF 取代 δ（座標基非正交之修正） — dim = 1
+[PASS] G8a SY5 為 pushforward 且 tr = χ_{Sym²5}（1⊕4⊕2·5） — 1:(Fraction(1, 1), Fraction(0, 1)) 4:(Fraction(1, 1), Fraction(0, 1)) 5:(Fraction(2, 1), Fraction(0, 1))
+[PASS] G9 Sym²V₃ = 1 ⊕ 5（維 1+5 = 6） — 1:(Fraction(1, 1), Fraction(0, 1)) 5:(Fraction(1, 1), Fraction(0, 1))
+  … 建等變方程（90 未知數，2 生成元）t = 3.5s
+  … 方程 180 條，開始 rref t = 3.5s
+  … rref 完成 t = 56.5s
+[PASS] G10 dim Hom_G(Sym²V₅, Sym²V₃) = 3 = 1（η·δ）＋ 2（5→5） — 3
+[PASS] G10b 1 分量存在：dim(Sym²V₅)^G = 1 且 dim(Sym²V₅*)^G = 1 — 元素 1｜泛函 1（顯式 η·MF⁻¹ 之身份待 metric 修正，見 B2）
+  v₅ = [Fraction(0, 1), Fraction(141, 151), Fraction(112377, 233899), Fraction(-147063, 1585198), Fraction(1, 1)]
+  v₃ = [Fraction(-141, 16), Fraction(2867, 272), Fraction(-10293, 6196), Fraction(625899, 83984), Fraction(1, 1)]
+[PASS] G11 求值秩：一般 = 3（重現 M50 R40 A0） — 3
+[FAIL] G12 求值秩：v₅ = 2（重現 M50 R40 A1） — 3
+[FAIL] G13 求值秩：v₃ = 2 — 3
+  Stab(v₅) 之階 2 元素 g₀ = 11；階 2 之特徵標 χ₃(g₀) = −1
+  ★ G14/G15（commutant／交換對稱）【未算】：其表述須以不變形 MF 之雙線性形作用重寫；本輪只記錄 g₀ 與 χ₃(g₀) = −1（階 2 於 V₃ 之跡 = −1 ⟹ 譜 (1,−1,−1)）
+[PASS] G16 一般元素矩陣秩（v₅ 上）= 3 ⟹ 無零質量夸克（R9 結論在軸上成立） — max rank = 3

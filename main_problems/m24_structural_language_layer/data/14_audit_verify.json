@@ -28,7 +28,7 @@
     {
       "tag": "A6  四件套水位 = Σ data checks 且 final_result 存在",
       "pass": true,
-      "detail": "155/155｜命中 = {'01_problem_record.md': True, 'SESSION_START.md': True, 'README.md': True, 'final_result.md': True}"
+      "detail": "271/271｜命中 = {'problem_start.md': True, 'SESSION_START.md': True, 'README.md': True, 'final_result.md': True, '01_problem_record.md': True}"
     },
     {
       "tag": "A7  非當前水位之 PASS 數皆位於「第X輪」節內",
@@ -38,26 +38,31 @@
     {
       "tag": "A8  關鍵常數／結構句全鏈出現",
       "pass": true,
-      "detail": "{'N_d=44': 7, 'N₂=16': 4, 'Σγ=90': 9, 'h11=36': 21, 'h21=98': 11, 'B=4': 9, '2B=8': 7, '交集{16}': 9}"
+      "detail": "{'N_d=44': 15, 'N₂=16': 5, 'Σγ=90': 15, 'h11=36': 33, 'h21=98': 18, 'B=4': 21, '2B=8': 49, '交集{16}': 9}"
     },
     {
       "tag": "A9  5+ 組文檔宣稱與 data 機核值一致",
       "pass": true,
       "detail": "fail = []"
+    },
+    {
+      "tag": "A10 索引／水位一致性（標題支數・列數・Σ 式・docs 篇數・四件套）",
+      "pass": true,
+      "detail": "缺陷 = []"
     }
   ],
-  "n_pass": 9,
+  "n_pass": 10,
   "n_fail": 0,
-  "n_total": 9,
+  "n_total": 10,
   "counts": {
-    "scripts": 20,
-    "docs": 23,
-    "data": 20,
-    "logs": 20
+    "scripts": 47,
+    "docs": 54,
+    "data": 47,
+    "logs": 48
   },
   "sum_checks": {
-    "pass": 155,
-    "total": 155,
+    "pass": 271,
+    "total": 271,
     "fail": 0
   },
   "missing_ref": [],
@@ -68,13 +73,13 @@
   "cross_O_refs": 15,
   "stale": [],
   "key_constants": {
-    "N_d=44": 7,
-    "N₂=16": 4,
-    "Σγ=90": 9,
-    "h11=36": 21,
-    "h21=98": 11,
-    "B=4": 9,
-    "2B=8": 7,
+    "N_d=44": 15,
+    "N₂=16": 5,
+    "Σγ=90": 15,
+    "h11=36": 33,
+    "h21=98": 18,
+    "B=4": 21,
+    "2B=8": 49,
     "交集{16}": 9
   },
   "spot": [

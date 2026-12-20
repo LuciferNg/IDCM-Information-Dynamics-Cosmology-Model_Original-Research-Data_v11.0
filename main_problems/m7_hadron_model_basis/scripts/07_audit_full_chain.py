@@ -445,8 +445,9 @@ for ln in open(REG, encoding="utf-8"):
         regstate = (d["state"], d.get("verdict"), d.get("ts"))
 regstate = regstate or (None, None, None)
 print(f"    register: state={regstate[0]} verdict={regstate[1]} ts={regstate[2]}")
-consist = regstate[0] == "closed" and regstate[1] == "negative"
-ok("C1 register = closed/negative", consist, f"{regstate[0]}/{regstate[1]}", "closed/negative")
+EXPECT = ("partial", "partial")          # 2026-12-01 階段性 closeout ⟹ register 由 closed/negative 轉 partial
+consist = (regstate[0], regstate[1]) == EXPECT
+ok("C1 register = partial/partial（2026-12-01 closeout 後）", consist, f"{regstate[0]}/{regstate[1]}", "partial/partial")
 blocks = {}
 for f in ("01_problem_record.md", "SESSION_START.md"):
     txt = open(os.path.join(M7, f), encoding="utf-8").read()
@@ -455,7 +456,8 @@ for f in ("01_problem_record.md", "SESSION_START.md"):
     blocks[f] = (m.group(1) if m else None, v.group(1) if v else None)
 print(f"    registry block: {blocks}")
 ok("C1 registry block == register state（無 BLOCK-DRIFT）",
-   all(b[0] == "closed" and b[1] == "negative" for b in blocks.values()), blocks, "closed/negative")
+   all((b[0], b[1]) == (regstate[0], regstate[1]) for b in blocks.values()), blocks,
+   f"{regstate[0]}/{regstate[1]}")
 
 # ══════════ C2 水位（close 之後被改嘅檔） ══════════
 print("\nC2 水位：register close（2026-10-26T12:59:45）之後被改嘅檔")
@@ -490,7 +492,12 @@ tracked = [os.path.join(M7, f) for f in ("01_problem_record.md", "SESSION_START.
 tracked += [os.path.join(M7, "docs", x) for x in sorted(os.listdir(os.path.join(M7, "docs"))) if x.endswith(".md")]
 
 
-def is_live(d):   # 水位屬 live field：重生可刪舊行
+REG_FIELD = re.compile(r"^(pid|title|state|verdict|flags|owner|created|updated|prereq|source):")
+
+
+def is_live(d):   # 水位屬 live field：重生可刪舊行；registry 機器塊欄位屬 live metadata
+    if REG_FIELD.match(d.strip()):
+        return True
     return bool(re.match(r"^\| \d+ \| `", d) or d.startswith("### §檔案閉合水位")
                 or d.startswith("> live field") or d.startswith("> 判「未變」")
                 or d.startswith("| # | 檔案 |") or d.startswith("|:-:|:-----"))

@@ -1,0 +1,114 @@
+{
+ "round": "M63-R3-audit",
+ "l1_rerun_md5": {
+  "data/01_r1_h2.json": "4bc25fb119cbe42a4968ab79ef80bb5c",
+  "data/02_r2_ledger.json": "f7cae9479e1de8900a5e581d63190565",
+  "data/03_audit.json": "253655b7ac7e623047e079f3ffcd6145",
+  "data/04_r3_scope.json": "0c06a5d9662b7435f86cc4ecccdea21b",
+  "data/05_r4_receipt.json": "a94e39e03b4388c71f779e76741b86e8",
+  "data/06_record_integrity.json": "a3a8cdf2fe95b4051faeb0e68e93f2fb",
+  "data/07_upstream_drift.json": "95533cc844476e78cb5cf9d0a3e2769a",
+  "data/08_r5_residuals.json": "7a90b308d9ca13e27b67bc7aad976cf4",
+  "data/09_r6_sector_purity.json": "5c4ab91a6f55b7450e1eaa794a8b8eb9",
+  "data/10_r7_receipt_correction.json": "4895c2e6d3a57ff3834b148a993aa50b",
+  "data/11_r8_internal_digestion.json": "4caad4cda04ad5ee376c77827e7aaead",
+  "data/12_r9_potential_scale_immunity.json": "8d549396a3fd814171317b507f93b283"
+ },
+ "l2_counts": {
+  "scripts01": 25,
+  "scripts02": 17
+ },
+ "l3_doc_trace": {
+  "docs01_tokens": 5,
+  "docs02_tokens": 4
+ },
+ "n_pass": 17,
+ "n_total": 17,
+ "checks": [
+  {
+   "tag": "X1 重跑確定性：10 支生產腳本全部 exit 0，12 個 data JSON md5 逐位一致",
+   "pass": true,
+   "detail": "producers=['01_r1_h2_scale_vs_count.py', '02_r2_h1_anchor_ledger.py', '04_r3_scope_widening.py', '05_r4_receipt_verification.py', '07_upstream_drift.py', '08_r5_residuals.py', '09_r6_sector_purity.py', '10_r7_receipt_correction.py', '11_r8_internal_digestion.py', '12_r9_potential_scale_immunity.py']｜md5={'01_r1_h2.json': '4bc25fb1', '02_r2_ledger.json': 'f7cae947', '03_audit.json': '253655b7', '04_r3_scope.json': '0c06a5d9', '05_r4_receipt.json': 'a94e39e0', '06_record_integrity.json': 'a3a8cdf2', '07_upstream_drift.json': '95533cc8', '08_r5_residuals.json': '7a90b308', '09_r6_sector_purity.json': '5c4ab91a', '10_r7_receipt_correction.json': '4895c2e6', '11_r8_internal_digestion.json': '4caad4cd', '12_r9_potential_scale_immunity.json': '8d549396'}"
+  },
+  {
+   "tag": "X2a 檔件對位：每支 scripts/NN_*.py 恰對一個 data/NN_*.json（10 支）",
+   "pass": true,
+   "detail": "全對位"
+  },
+  {
+   "tag": "X2b 逐支 canonical log 之 RESULT 總數 = data n_total（01 25/25｜02 17/17｜04 15/15｜05 6/6｜07 12/12｜08 17/17｜09 11/11｜10 9/9｜11 8/8｜12 6/6）",
+   "pass": true,
+   "detail": "零死 check（動態計數）"
+  },
+  {
+   "tag": "X2c 全部生產腳本 PASS 全數（25＋17＋15＋6＋12＋17＋11＋9＋8＋6）＝ 126/126",
+   "pass": true,
+   "detail": "0 FAIL"
+  },
+  {
+   "tag": "X3 凍結次序（內容錨）：docs/00 含凍結簽與日期；首跑留檔含 4 FAIL／20-24 之原始輸出",
+   "pass": true,
+   "detail": "凍結簽=True  首跑 FAIL 行=4"
+  },
+  {
+   "tag": "X3b prereg 含 K1／K2／A1／A2 四判準（逐項凍結）",
+   "pass": true,
+   "detail": "四判準齊"
+  },
+  {
+   "tag": "X4 首跑 FAIL 歸型已留檔（logs/01_run1_withfail.txt ＋ data 之 run1_withfail）",
+   "pass": true,
+   "detail": "首跑 20/24；4 FAIL = 2×(c) 腳本單位 bug ＋ 2×(b) 過度要求"
+  },
+  {
+   "tag": "X5a docs/01 之關鍵數字全部指回 data/01（5 項）",
+   "pass": true,
+   "detail": "5/5 命中"
+  },
+  {
+   "tag": "X5b docs/02 之矩陣指紋（rank/nullity/rowspan/modulus）指回 data/02",
+   "pass": true,
+   "detail": "4/4 命中"
+  },
+  {
+   "tag": "X5c docs/01、02 皆明引自身 data 與 log 檔名（追溯鏈）",
+   "pass": true,
+   "detail": "兩檔齊"
+  },
+  {
+   "tag": "X6a 上游引用檔全部 resolve（6 項）",
+   "pass": true,
+   "detail": "全 resolve"
+  },
+  {
+   "tag": "X6b docs 內實際引用上游（≥5 個不同上游）",
+   "pass": true,
+   "detail": "引用=['M14 docs/55', 'M30 docs/00', 'M30 final_result', 'M53 docs/18', 'M59 README', 'M6 README']"
+  },
+  {
+   "tag": "X7 docs/02 明寫「上游已立」與「本記錄實質新增」之分界（禁把上游判詞當己出）",
+   "pass": true,
+   "detail": "兩段皆在"
+  },
+  {
+   "tag": "X8 判詞三處一致（data／docs/02／SESSION_START 皆記 H4 = 封／H1 ✗）",
+   "pass": true,
+   "detail": "值 = ✗（e_μ ∉ rowspan(A)：ℒ 內無跨錨真約束）｜【封】——標度族之 A 永久為外部輸入（modulus）"
+  },
+  {
+   "tag": "X9 無對其他 M 目錄之寫入殘留（__gate_probe*／M63_*）",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "tag": "X10 假綠普查（AST）：全部 10 支生產腳本之 chk 條件零「字面 True」／零「or True」恆真",
+   "pass": true,
+   "detail": "0 條（紅線 20）"
+  },
+  {
+   "tag": "X11 docs/04 之關鍵數字（階梯間距／全局錨 dof／T-M63-3／data 檔名）全部指回 data/04",
+   "pass": true,
+   "detail": "4/4 命中"
+  }
+ ]
+}

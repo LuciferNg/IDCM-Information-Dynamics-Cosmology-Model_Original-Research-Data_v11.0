@@ -84,3 +84,7 @@ L2 獨立確認 C1：rank(K1)=2 ⟹ 非零特徵值僅 ±√5，|λ| = 2.2360679
 - `scripts/30_gemini_interference_adjudication.py`／`data/run_30_gemini_interference_adjudication.log`（46 行）
 - 修訂備份：`.pre_patch_*`（R0／R1 標籤更正 —— 初版把「hopping 矩陣元作對荷」誤標為「對角差」，數值不變、標籤修正）
 - 外部模型散文依 SOUL 只作假設源；本裁決全部以本 O 內真實計算為據。
+
+---
+
+> **鏈名標註（R44，2026-12-04，回應 M31）**：本文 γ 屬**引用型**（僅作符號引用，鏈名繼承其來源文檔）；本記錄正典鏈名對照見 `docs/61_r44_inbound_processing.md §七`。首次 γ 出現於第 29 行。

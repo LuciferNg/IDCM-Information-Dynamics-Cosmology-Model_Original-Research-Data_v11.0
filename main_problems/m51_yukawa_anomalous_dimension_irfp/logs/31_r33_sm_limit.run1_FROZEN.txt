@@ -1,0 +1,11 @@
+[PASS] Z1 兩文獻錨：實純量 Yukawa 理論之 y³ 係數 = 5（UT eq.143 制；Darmstadt eq.22 為半制 5/2）  | UT=5｜Darmstadt=5/2（γ 制差 2）
+[PASS] Z2.a Γ(n−D/2) 於 n=2、D=4−ε 之極點：lim ε·Γ(ε/2) = 2 ⟹ 1/ε 係數 = 2  | Γ(ε/2) = 2/ε − γ_E + O(ε)
+Traceback (most recent call last):
+  File "/home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m51_yukawa_anomalous_dimension_irfp/scripts/31_r33_sm_limit.py", line 92, in <module>
+    kk = sum(B[i] * k for i in range(4))          # k̸（以純量 k 代表每個分量之共同大小）
+  File "/home/wsl/.local/lib/python3.13/site-packages/sympy/core/decorators.py", line 106, in binary_op_wrapper
+    return func(self, other)
+  File "/home/wsl/.local/lib/python3.13/site-packages/sympy/matrices/matrixbase.py", line 2992, in __radd__
+    return self + other
+           ~~~~~^~~~~~~
+TypeError: unsupported operand type(s) for +: 'ImmutableDenseMatrix' and 'int'

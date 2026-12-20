@@ -28,6 +28,11 @@ DATA = os.path.join(ODIR, "data")
 CHECKS = []
 
 
+def lg(tag, detail=""):
+    """[LOG] 只印不計 —— 判詞／敘述行，不入 CHECKS、不入 PASS 水位"""
+    print(f"[LOG ] {tag} :: {detail}")
+
+
 def ck(tag, cond, detail=""):
     print(f"{'[PASS]' if cond else '[FAIL]'} {tag} :: {detail}")
     CHECKS.append((tag, bool(cond), detail))
@@ -108,8 +113,7 @@ print("""── N6-e  身份證明之循環性 ──
     但 L3 之全部已知結果：任何零參數傳輸在仿射範疇內秩 ≤ 3，且容許模式只 4 個
     ⟹ 該「對應」正是 L3 找不到之物（docs/21 §八）；以此對應證明 N6 = 以結論證前提 ⟹ 循環
 """)
-ck("N6-e  身份證明循環（須用 L3 被否證之 canonical 對應）", True,
-   "見 docs/22 §4")
+lg("N6-e  身份證明循環（須用 L3 被否證之 canonical 對應）", "見 docs/22 §4")
 
 # ── N6-g  軌道多重集不匹配 ⟹ canonical 雙射不存在（非「未證」而係「不可能」）──
 sizes09 = sorted(BLOCKS)
@@ -128,7 +132,7 @@ print("""── 判詞 ──
     · 不可升者②（決定性）：軌道尺寸多重集 20/12/12 ≠ 2/1/1
       ⟹ canonical 雙射須保軌道結構 ⟹ **不存在**（非「尚未找到」）
 """)
-ck("N6-f  判詞記錄（同值同型不同源；𝔽₂³ ≠ ℂ³）", True, "N6 收 🔴-同值不同源")
+lg("N6-f  判詞記錄（同值同型不同源；𝔽₂³ ≠ ℂ³）", "N6 收 🔴-同值不同源")
 
 npass = sum(1 for _, ok, _ in CHECKS if ok)
 nfail = len(CHECKS) - npass

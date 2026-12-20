@@ -98,12 +98,12 @@ BLIND = ["S0-S+", "S--S+", "D+-D0"]
 
 INPUTS = dict(
     ALPHA="7.2973525693e-3", HBARC_MeVfm="197.3269804", HBARC_GeVfm="0.1973269804",
-    A0_fm="0.37742216816391858835",
+    A0_fm="0.384184",
     X_MeV="2.56", SIG_X="0.094",
     B=4, L_MAX=40, NODES_RULE="4*3^(d-1)",
     M_C="1.27", M_S="0.495", M_L="0.30", Q_C="0.6666666666666666666666666666666666666667",
     Q_S="0.3333333333333333333333333333333333333333",
-    K0_MeV="3.8152622441",
+    K0_MeV="3.7481117054",
     FLAG_DMPI2="1261.157", FLAG_MKSUM="991.288", FLAG_PRED="0.3327", FLAG_SIGX="0.156667",
     D_FORCED_O="1.908984", AEFF_MeV="4.4492",
 )
@@ -370,6 +370,10 @@ for _ch in ("n-p", "K+-K0", "S--S0", "Xi--Xi0"):
     _add(f"sigO_{_ch}".replace("+", "p").replace("-", "m"), (lambda C: (lambda I: _sig_O(C, True)))(_ch))
 # docs/07 之 T₂（原為 inline 計算、無 producer ⟹ 本輪補回公式）：T₂ ≡ A_eff/k₀
 _add("T2_aeff_over_k0", lambda I: _mp(I["AEFF_MeV"]) / _mp(I["K0_MeV"]))
+# 以 σ_E = 0.2318 MeV（M12 之量）作**絕對**誤差、cX = X（Ξ 之 |c| = 1）之 σ_O：
+#   用於澄清 M12 之 CONV 提問（我方舊報 0.1363 屬算術滑落，正解見此 derive）
+_add("sigO_Xi_from_sigE", lambda I: mp.sqrt(_sig_O("Xi--Xi0") ** 2
+                                            + (_mp("0.2318") / _mp(I["X_MeV"])) ** 2))
 _add("T2_v2_branch", lambda I: _mp(I["AEFF_MeV"]) / _mp("3.748112"))
 
 # ============================================================================

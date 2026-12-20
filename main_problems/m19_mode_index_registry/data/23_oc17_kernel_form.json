@@ -1,0 +1,30 @@
+{
+ "ring_identity_max_dev": 1.4578885015081105e-39,
+ "sine_sector_max_dev": 1.6759978048833396e-39,
+ "orthogonality": {
+  "diag": [
+   44.0,
+   44.0,
+   44.0
+  ],
+  "off": [
+   -2.6402705145422473e-40,
+   1.0101904577379033e-39,
+   2.1352104827675554e-39
+  ],
+  "edge": [
+   88.0,
+   88.0
+  ]
+ },
+ "haar_norm_max_dev": 1.0650369475229127e-12,
+ "density_pairs": 484,
+ "zero_coeffs": 0,
+ "monotone": {
+  "20": true,
+  "30": true
+ },
+ "verdict": "ajn 之形式 = 環模(T_n) × 帶諧(P_j) × Haar 歸一化 ⟹ 由 88 環 + Z₂ 反射商 + A₅ 調和分解迫出",
+ "oc17_status": "由『定義進口』升為『結構上被迫（餘 (2j+1)/2 歸一化）』",
+ "scope_limit": "未由 Lagrangian 第一原理導出耦合強度；Chain = 88 環係模型假設"
+}

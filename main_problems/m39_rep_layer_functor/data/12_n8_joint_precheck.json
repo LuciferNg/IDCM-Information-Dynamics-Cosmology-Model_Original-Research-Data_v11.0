@@ -1,0 +1,45 @@
+{
+  "checks": [
+    {
+      "tag": "G31  單模張量 M⊗1 之重數與 M 完全相同（不引入任何新結構）",
+      "pass": true,
+      "detail": "10 個代表（自算整空間型）"
+    },
+    {
+      "tag": "G32  令 (2,36)/(3,98) 到位所需之 mode degree 恰為 0（即 joint ≡ module）",
+      "pass": true,
+      "detail": "needs = {'36': 0, '98': 0}"
+    },
+    {
+      "tag": "G33  非零 mode degree 唔可能令 (2,36)/(3,98) 同時到位（唯一解 (0,0)）",
+      "pass": true,
+      "detail": "169 對中唯一解"
+    }
+  ],
+  "own_checks": {
+    "script": "12_n8_joint_precheck",
+    "n_pass": 3,
+    "n_total": 3,
+    "n_fail": 0
+  },
+  "n_pass": 3,
+  "n_fail": 0,
+  "n_total": 3,
+  "M": {
+    "mod_deg": {
+      "36": 2,
+      "98": 3
+    },
+    "target_deg": {
+      "36": 2,
+      "98": 3
+    },
+    "needed_deg_e": {
+      "36": 0,
+      "98": 0
+    },
+    "range_pairs": 169,
+    "solutions": 1
+  },
+  "verdict": "單模張量不改重數；令 (2,36)/(3,98) 同時到位之 mode degree 唯一解為 (0,0)，即 joint 路線 collapse 成 module 路線；任何非零賦值都改咗 Hodge 型"
+}

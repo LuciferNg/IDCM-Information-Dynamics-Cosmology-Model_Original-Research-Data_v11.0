@@ -1,0 +1,50 @@
+==============================================================================
+M24 scripts/25 — N10：模層結構自同構群之 solvability（A₅ 結構性排除）
+==============================================================================
+  |MODES| = 44
+  |im M| = 20（kernel = [[1, 87], [3, 85], [5, 83], [7, 81], [9, 79], [13, 75], [15, 73], [17, 71], [19, 69], [21, 67], [23, 65], [25, 63], [27, 61], [29, 59], [31, 57], [35, 53], [37, 51], [39, 49], [41, 47], [43, 45]]）
+[PASS] N10-a  |im M| = 20（kernel {1,−1}）且封閉、abian :: |im| = 20｜abelian = True
+
+── N10-b  im M 於 44 模之 orbit ──
+    orbit 數 = 7｜尺寸 = [20, 10, 5, 5, 2, 1, 1]
+    ⟹ 尺寸重數 {20: 1, 10: 1, 5: 2, 2: 1, 1: 2} ⟹ 容許交換因子 = Π k! = 4（各 k! 皆 Sym(k)，solvable）
+[PASS] N10-b  orbit 分割 = Galois 軌道 [20,10,5,5,2,1,1]；相等尺寸者之有效群皆 regular ⟹ 交換合法 :: [1, 1, 2, 5, 5, 10, 20]｜SWAP = 4
+
+── N10-c  各 orbit 之有效群與 |Aut(H)| ──
+    orbit size 20｜|H| = 20｜abelian = True｜|Aut(H)| = 24（2 生成元）｜|H ⋊ Aut| = 480
+    orbit size 10｜|H| = 10｜abelian = True｜|Aut(H)| =  4（1 生成元）｜|H ⋊ Aut| = 40
+    orbit size  5｜|H| =  5｜abelian = True｜|Aut(H)| =  4（1 生成元）｜|H ⋊ Aut| = 20
+    orbit size  5｜|H| =  5｜abelian = True｜|Aut(H)| =  4（1 生成元）｜|H ⋊ Aut| = 20
+    orbit size  2｜|H| =  2｜abelian = True｜|Aut(H)| =  1（1 生成元）｜|H ⋊ Aut| = 2
+    orbit size  1｜|H| =  1｜abelian = True｜|Aut(H)| =  1（0 生成元）｜|H ⋊ Aut| = 1
+    orbit size  1｜|H| =  1｜abelian = True｜|Aut(H)| =  1（0 生成元）｜|H ⋊ Aut| = 1
+[PASS] N10-c  各 orbit 有效群 abelian，且 Aut 階已精確算出 :: [(20, 24), (10, 4), (5, 4), (5, 4), (2, 1), (1, 1), (1, 1)]
+
+── N10-d  solvability ──
+    orbit size 20：|H| = 20｜|Aut(H)| = 24｜|H ⋊ Aut(H)| = 480｜solvable = True｜derived 鏈 [480, 60, 4, 1]
+    orbit size 10：|H| = 10｜|Aut(H)| = 4｜|H ⋊ Aut(H)| = 40｜solvable = True｜derived 鏈 [40, 5, 1]
+    orbit size  5：|H| = 5｜|Aut(H)| = 4｜|H ⋊ Aut(H)| = 20｜solvable = True｜derived 鏈 [20, 5, 1]
+    orbit size  5：|H| = 5｜|Aut(H)| = 4｜|H ⋊ Aut(H)| = 20｜solvable = True｜derived 鏈 [20, 5, 1]
+    orbit size  2：|H| = 2｜|Aut(H)| = 1｜|H ⋊ Aut(H)| = 2｜solvable = True｜derived 鏈 [2, 1]
+    orbit size  1：|H| = 1｜|Aut(H)| = 1｜|H ⋊ Aut(H)| = 1｜solvable = True｜derived 鏈 [1]
+    orbit size  1：|H| = 1｜|Aut(H)| = 1｜|H ⋊ Aut(H)| = 1｜solvable = True｜derived 鏈 [1]
+[PASS] N10-d  每因子 solvable ⟹ 積 solvable ⟹ Aut(S_mode) solvable ⟹ 無非阿貝爾單因子 ⟹ A₅ 不可能 :: [(20, 480, True), (10, 40, True), (5, 20, True), (5, 20, True), (2, 2, True), (1, 1, True), (1, 1, True)]
+
+── 判詞 ──
+  |Aut(S_mode)| = ∏ |H_i ⋊ Aut(H_i)| × Π k! = 61440000
+  Aut(S_mode) **solvable**（無非阿貝爾單因子）⟹ A₅（最小非阿貝爾單群）連 subquotient 都唔可能
+  ⟹ A₅ 之排除係**結構性**（非「60 ∤ 階」之巧合）
+  ⟹ N7 ✅ 獲得更強支撐：鏈側與模層兩層皆無非阿貝爾單因子作用
+
+[LOG ] N10-e  判詞記錄（結構性排除；|Aut| = 61440000） :: docs/28
+
+── N10-f  方法論要點 ──
+  60 | |Aut(S_mode)| ？ True（61440000 / 60 = 1024000）
+  ⟹ **階數判據在模層失效**（60 整除但 A₅ 仍不可能）；唯 solvability 能判
+  ⟹ 20-模 orbit 之 holomorph 之 derived 鏈 [480, 60, 4, 1]：中間出現 60，
+     但該 60 階群**非 A₅**（A₅ perfect ⟹ derived 鏈會卡在 60）；此處鏈續降至 4 ⟹ solvable
+
+[PASS] N10-f  60 | |Aut(S_mode)| 但 A₅ 仍不可能 ⟹ 階數判據失效、solvability 判據有效（並記錄 60 階假象） :: 60 | 61440000
+==============================================================================
+scripts/25 結果：5/5 PASS ｜ 0 FAIL
+==============================================================================

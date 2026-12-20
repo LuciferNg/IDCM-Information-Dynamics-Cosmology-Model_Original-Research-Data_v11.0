@@ -1,0 +1,28 @@
+{
+ "M0": 27.900915,
+ "eps": "1e-2",
+ "windows_per_particle": {
+  "e": 44,
+  "u": 44,
+  "d": 44,
+  "s": 44,
+  "mu": 44,
+  "c": 44,
+  "tau": 44,
+  "b": 44,
+  "t": 44
+ },
+ "at_s1_unique": [],
+ "global_max_unique": 4,
+ "global_max_unique_s": "3.62810147903",
+ "global_max_unique_set": [
+  "d",
+  "e",
+  "mu",
+  "s"
+ ],
+ "band_max_unique": 2,
+ "band_max_unique_s": "1.23473487123",
+ "band_max_atleast1": 3,
+ "verdict": "9 粒單模身份不可能（任何 M0 標度上限 4 粒）；常規帶上限 2"
+}

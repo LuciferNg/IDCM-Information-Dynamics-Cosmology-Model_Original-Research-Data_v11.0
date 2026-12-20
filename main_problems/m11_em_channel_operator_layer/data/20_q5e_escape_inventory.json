@@ -1,0 +1,78 @@
+{
+ "script": "20_q5e_escape_inventory",
+ "checks": [
+  {
+   "tag": "E1 逃逸 ⟺ 2w(u,u) < w(u,s₁)+w(u,s₂)",
+   "ok": true,
+   "detail": "係數 4/9 與 2/9 之比 2:1 ⟹ 不等式形式固定（S=0 為最寬）"
+  },
+  {
+   "tag": "E2 常數核下逃逸永不成立（w 與 d 無關）",
+   "ok": true,
+   "detail": "const 命中 = 0；w(uu) = w(us) = 1 ⟹ 2 < 2 假"
+  },
+  {
+   "tag": "E3 單調不增核下：逃逸 ⟺ (u,u) 邊不為唯一最短邊",
+   "ok": true,
+   "detail": "最短邊 = d01；逐指派逐核之 (rule, escape) 全一致（6 組）；命中數 exp- 2／geo 2（= 非最短邊之指派數）"
+  },
+  {
+   "tag": "E4 存貨內無任何味→位指派（故 E3 之特定指派不可得）",
+   "ok": true,
+   "detail": "四项皆為『禁』或『ill-posed』⟹ 逃逸需之指派不在存貨"
+  },
+  {
+   "tag": "E5 結論為 scoped no-go（列明失效條件）",
+   "ok": true,
+   "detail": "失效條件：味→幾何指派 或 非單調核（皆需新結構）"
+  }
+ ],
+ "escape_ineq": "2*w(u,u) < w(u,s1)+w(u,s2)",
+ "kernels": [
+  "const",
+  "exp-",
+  "geo"
+ ],
+ "esc_count": {
+  "const": 0,
+  "exp-": 2,
+  "geo": 2
+ },
+ "inventory": [
+  {
+   "item": "O140 禁區④ flavour→mode",
+   "state": "禁"
+  },
+  {
+   "item": "M14 味站指派",
+   "state": "ill-posed（𝒜 味盲）"
+  },
+  {
+   "item": "M7 味盲定理",
+   "state": "E 表達式無味指標 ⟹ Δ0 ≡ 0"
+  },
+  {
+   "item": "M11 docs/12 §二 A ④",
+   "state": "味盲定理【屬 𝒜 內】"
+  }
+ ],
+ "scoped_no_go": {
+  "channels": [
+   "S--S0",
+   "S0-S+",
+   "S--S+"
+  ],
+  "fails_if": [
+   "flavour->geometry assignment",
+   "non-monotone kernel"
+  ],
+  "independent_of": [
+   "self-term S",
+   "k0"
+  ]
+ },
+ "summary": {
+  "checks": 5,
+  "fail": 0
+ }
+}

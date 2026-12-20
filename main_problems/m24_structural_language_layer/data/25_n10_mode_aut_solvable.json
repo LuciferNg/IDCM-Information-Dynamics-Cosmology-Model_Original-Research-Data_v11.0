@@ -1,0 +1,114 @@
+{
+  "checks": [
+    {
+      "tag": "N10-a  |im M| = 20（kernel {1,−1}）且封閉、abian",
+      "pass": true,
+      "detail": "|im| = 20｜abelian = True"
+    },
+    {
+      "tag": "N10-b  orbit 分割 = Galois 軌道 [20,10,5,5,2,1,1]；相等尺寸者之有效群皆 regular ⟹ 交換合法",
+      "pass": true,
+      "detail": "[1, 1, 2, 5, 5, 10, 20]｜SWAP = 4"
+    },
+    {
+      "tag": "N10-c  各 orbit 有效群 abelian，且 Aut 階已精確算出",
+      "pass": true,
+      "detail": "[(20, 24), (10, 4), (5, 4), (5, 4), (2, 1), (1, 1), (1, 1)]"
+    },
+    {
+      "tag": "N10-d  每因子 solvable ⟹ 積 solvable ⟹ Aut(S_mode) solvable ⟹ 無非阿貝爾單因子 ⟹ A₅ 不可能",
+      "pass": true,
+      "detail": "[(20, 480, True), (10, 40, True), (5, 20, True), (5, 20, True), (2, 2, True), (1, 1, True), (1, 1, True)]"
+    },
+    {
+      "tag": "N10-f  60 | |Aut(S_mode)| 但 A₅ 仍不可能 ⟹ 階數判據失效、solvability 判據有效（並記錄 60 階假象）",
+      "pass": true,
+      "detail": "60 | 61440000"
+    }
+  ],
+  "n_pass": 5,
+  "n_fail": 0,
+  "n_total": 5,
+  "N10": {
+    "im_M_order": 20,
+    "orbits": [
+      20,
+      10,
+      5,
+      5,
+      2,
+      1,
+      1
+    ],
+    "factors": [
+      {
+        "orbit_size": 20,
+        "H_order": 20,
+        "H_abelian": true,
+        "Aut_H_order": 24,
+        "n_gens": 2,
+        "factor_order": 480
+      },
+      {
+        "orbit_size": 10,
+        "H_order": 10,
+        "H_abelian": true,
+        "Aut_H_order": 4,
+        "n_gens": 1,
+        "factor_order": 40
+      },
+      {
+        "orbit_size": 5,
+        "H_order": 5,
+        "H_abelian": true,
+        "Aut_H_order": 4,
+        "n_gens": 1,
+        "factor_order": 20
+      },
+      {
+        "orbit_size": 5,
+        "H_order": 5,
+        "H_abelian": true,
+        "Aut_H_order": 4,
+        "n_gens": 1,
+        "factor_order": 20
+      },
+      {
+        "orbit_size": 2,
+        "H_order": 2,
+        "H_abelian": true,
+        "Aut_H_order": 1,
+        "n_gens": 1,
+        "factor_order": 2
+      },
+      {
+        "orbit_size": 1,
+        "H_order": 1,
+        "H_abelian": true,
+        "Aut_H_order": 1,
+        "n_gens": 0,
+        "factor_order": 1
+      },
+      {
+        "orbit_size": 1,
+        "H_order": 1,
+        "H_abelian": true,
+        "Aut_H_order": 1,
+        "n_gens": 0,
+        "factor_order": 1
+      }
+    ],
+    "orbit_size_multiset": {
+      "20": 1,
+      "10": 1,
+      "5": 2,
+      "2": 1,
+      "1": 2
+    },
+    "swap_factor": 4,
+    "aut_S_mode_order": 61440000,
+    "solvable": true,
+    "verdict": "Aut(S_mode) solvable ⟹ A₅ 結構性排除"
+  },
+  "verdict": "N10：模層自同構群 solvable"
+}

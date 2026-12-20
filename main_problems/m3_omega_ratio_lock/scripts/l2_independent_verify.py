@@ -187,6 +187,16 @@ put("sigma_needed_62", (mp.mpf(vis)/tot*mp.mpf(str(INPUTS["h_anchor"]))**2-mp.mp
 # ── M6 精度通知（2026-12-01）：c = R·ω_ring ⟹ ω_ring，非 H₀ ──
 put("omega_ring_kms", mp.mpf("72.590027"))
 put("h_proj_from_omega_ring", (mp.mpf("72.590027")/100)*(1-mp.pi/44))
+# ── M61 UZ1（2026-12-17）：三次因子之判別式（S₃ ⇔ 非平方）──
+put("disc_cubic_uz1", 1509)
+# ── R2 第三十輪（2026-12-17）：Planck 2018 VI 之 Ω_c/Ω_b 比值（h 抵消）──
+put("ratio_oc_ob_planck", mp.mpf("0.1200")/mp.mpf("0.02237"))
+put("ratio_ob_om_planck", mp.mpf("0.02237")/mp.mpf("0.1430"))
+# ── R7 第三十一輪：O163 χ² 之正確值（Planck 2018 Table 2 三通道）──
+_w = [1/mp.mpf(x)**2 for x in ("0.00022","0.00025","0.00120")]
+_v = [mp.mpf(x) for x in ("0.02212","0.02249","0.02400")]
+_m = sum(wi*vi for wi, vi in zip(_w, _v))/sum(_w)
+put("chi2_planck_ch3", sum(((vi-_m)/mp.mpf(s))**2 for vi, s in zip(_v, ("0.00022","0.00025","0.00120"))))
 put("dict_admissible", sum(1 for t in triples if chi2(t) <= chi2_obs and set(t) <= D))
 
 # ── IDENTITIES（代數恆等，差 < 1e-30）────────────────────────

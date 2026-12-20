@@ -23,6 +23,7 @@ O = HERE.parent
 SCRIPTS, DATA, DOCS = O / "scripts", O / "data", O / "docs"
 ROOTS = ["01_problem_record.md", "SESSION_START.md", "README.md", "final_result.md"]
 PY = "/usr/bin/python3"
+TMO = int(os.environ.get("M11_AUDIT_TMO", "3600"))   # 每支單跑限時（14 遞歸鏈 >900 s）
 LOG, RES = [], {}
 NF = NW = 0
 
@@ -194,10 +195,17 @@ def script_audit(inv):
         def _run(n=2):
             o, c = [], []
             for _ in range(n):
-                r = subprocess.run([PY, rel], cwd=str(O), env=env, stdout=subprocess.PIPE,
-                                   stderr=subprocess.STDOUT, timeout=900)
-                c.append(r.returncode)
-                o.append(r.stdout.decode("utf-8", "replace"))
+                # 限時由 env 控（預設 3600 s）：14 係遞歸鏈 harness，單跑 >900 s（並行 session 爭 CPU 時更長）
+                # ★ 提高限時 ≠ 降低標準：判據（exit0／雙跑相同／canonical 相同）一字不改
+                try:
+                    r = subprocess.run([PY, rel], cwd=str(O), env=env, stdout=subprocess.PIPE,
+                                       stderr=subprocess.STDOUT, timeout=TMO)
+                    c.append(r.returncode)
+                    o.append(r.stdout.decode("utf-8", "replace"))
+                except subprocess.TimeoutExpired as e:
+                    c.append(-9)
+                    o.append((e.stdout or b"").decode("utf-8", "replace")
+                             + f"\n[AUDIT] TIMEOUT {TMO}s\n")
             return o, c
 
         outs, rc = _run(2)

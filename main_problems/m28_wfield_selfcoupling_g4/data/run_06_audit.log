@@ -80,7 +80,7 @@ M28 scripts/06 — 審計哈尼斯（六項核對 + 帳本 + 版本閘）
 
 §⑨ 版本閘（read-gate 無 BLOCK；本 M 未寫 v10.0）
   ✅ ⑨a read-gate 無 BLOCK（exit 0）                                   exit=0
-  ✅ ⑨b v10.0 近 3 日無本 M 寫入痕（只讀）                                     命中 = 0
+  ✅ ⑨b v10.0 無本 M 獨有標記（內容法；mtime 舊法作廢）                             命中 = 0
 
 §⑩ 引用 → 存在（README／docs 內 docs/*.md 與 scripts/*.py 引用）
   ✅ ⑩ 引用斷鏈 = 0（29 條）                                               []
@@ -104,7 +104,7 @@ M28 scripts/06 — 審計哈尼斯（六項核對 + 帳本 + 版本閘）
   13_residual_adjudication.json    pass=24 fail=0
   14_layer_rederivation.json       pass=25 fail=0
   15_threshold_degeneracy.json     pass=17 fail=0
-  16_ban_audit.json                pass=17 fail=0
+  16_ban_audit.json                pass=19 fail=0
   l2_independent_verify.json       pass=17 fail=0
   l3_doc_crosscheck.json           pass=170 fail=0
   ✅ ⑫ 全部 product fail = 0                                          {}

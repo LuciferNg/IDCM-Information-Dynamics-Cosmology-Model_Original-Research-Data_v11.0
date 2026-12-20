@@ -1,0 +1,76 @@
+{
+  "checks": [
+    {
+      "tag": "G24  三模之 e_ρ 皆為自然冪等（冪等／正交／完備／秩 = d·m）",
+      "pass": true,
+      "detail": "W₁（1⊕4）、Λ²W₁（4⊕3⊕3′）、Sym²W₁（1²⊕4²⊕5）"
+    },
+    {
+      "tag": "G26  陽性對照：h³⁰ = 1 有命中（> 0）",
+      "pass": true,
+      "detail": "11 個 W"
+    },
+    {
+      "tag": "G25  (36,98,1) 於此族內命中數（若 0 ⟹ 換載體逃生口在此族內不通）",
+      "pass": true,
+      "detail": "命中 0；族大小 242；陽性對照 11"
+    }
+  ],
+  "own_checks": {
+    "script": "10_natural_idempotent_and_carrier",
+    "n_pass": 3,
+    "n_total": 3,
+    "n_fail": 0
+  },
+  "n_pass": 3,
+  "n_fail": 0,
+  "n_total": 3,
+  "M": {
+    "G24": {
+      "W₁ = ℂ⁵（= 1⊕4）": {
+        "idem": true,
+        "orth": true,
+        "complete": true,
+        "ranks": {
+          "1": "1",
+          "3": "0",
+          "3′": "0",
+          "4": "4",
+          "5": "0"
+        },
+        "rank_ok": true
+      },
+      "Λ²W₁（= 4⊕3⊕3′）": {
+        "idem": true,
+        "orth": true,
+        "complete": true,
+        "ranks": {
+          "1": "0",
+          "3": "3",
+          "3′": "3",
+          "4": "4",
+          "5": "0"
+        },
+        "rank_ok": true
+      },
+      "Sym²W₁（= 1²⊕4²⊕5）": {
+        "idem": true,
+        "orth": true,
+        "complete": true,
+        "ranks": {
+          "1": "2",
+          "3": "0",
+          "3′": "0",
+          "4": "8",
+          "5": "5"
+        },
+        "rank_ok": true
+      }
+    },
+    "scan_nW": 242,
+    "hits_36_98_1": 0,
+    "h30_hits": 11,
+    "hits_sample": []
+  },
+  "verdict": "N2：等型投影係自然冪等（三模機核）⟹ 等型聯集 canonical；N5：族內（242 個 W）(36,98,1) 命中 0，h³⁰=1 陽性對照 11"
+}

@@ -1,0 +1,227 @@
+{
+ "schema": "m51/02_r2_q1_structure",
+ "prereg": "docs/03_r2_q1_prereg.md",
+ "anomalies": {
+  "U1_cub": "0",
+  "U1_grav": "0",
+  "U1_SU2sq": "0",
+  "U1_SU3sq": "0"
+ },
+ "gauge_reps": {
+  "u_legs": [
+   [
+    "Q_L",
+    "4/3",
+    "3/4",
+    "1/6"
+   ],
+   [
+    "u_R",
+    "4/3",
+    "0",
+    "2/3"
+   ]
+  ],
+  "d_legs": [
+   [
+    "Q_L",
+    "4/3",
+    "3/4",
+    "1/6"
+   ],
+   [
+    "d_R",
+    "4/3",
+    "0",
+    "-1/3"
+   ]
+  ],
+  "only_hypercharge_differs": true
+ },
+ "ansatz": {
+  "attachments": [
+   [
+    "外腳A=Y_u, 外腳B=Y_u ⟹ Y_u·(Y_u†Y_u)",
+    "Y_u Y_u† Y_u"
+   ],
+   [
+    "外腳A=Y_u, 外腳B=Y_d ⟹ Y_u·(Y_d†Y_d)",
+    "Y_u Y_d† Y_d"
+   ],
+   [
+    "閉合圈 u ⟹ Y_u·Tr(Y_u†Y_u)",
+    "Y_u·Tr(Y_u†Y_u)"
+   ],
+   [
+    "閉合圈 d ⟹ Y_u·Tr(Y_d†Y_d)",
+    "Y_u·Tr(Y_d†Y_d)"
+   ],
+   [
+    "閉合圈 e ⟹ Y_u·Tr(Y_e†Y_e)",
+    "Y_u·Tr(Y_e†Y_e)"
+   ],
+   [
+    "規範 ⟹ Y_u·C₂(R)g_a²",
+    "Y_u·g_a²·C₂"
+   ]
+  ],
+  "rank_basis": 3
+ },
+ "dichotomy": {
+  "kappa_expr": "g1sq*(d1 - d1p)/(a - b)",
+  "branch_a_ne_b": "Y_u†Y_u − Y_d†Y_d = κ·1，κ ≠ 0",
+  "branch_a_eq_b": "矛盾 ⟹ 無固定點",
+  "theorem": "1-loop Yukawa 固定點存在 ⟹ 上/下型平方譜相差恰為一個常數（整組平移）；因此固定點與「上/下譜獨立（質量層次）」不可並存"
+ },
+ "ledger": [
+  {
+   "item": "SU(3)、SU(2) 項於 M_u、M_d 恆等（上/下同表示）",
+   "status": "derived:group",
+   "basis": "C₂(3)=C₂(3̄)=4/3、C₂(2)=3/4、C₂(1)=0（J2）"
+  },
+  {
+   "item": "只有 g₁² 項可令 M_u ≠ M_d",
+   "status": "derived:group",
+   "basis": "hypercharge 差異（J2.d）"
+  },
+  {
+   "item": "ansatz 基底 {Y_u², Y_d², 1}（1-loop 兩插入）",
+   "status": "derived:structure",
+   "basis": "外腳 Yukawa 型枚舉（J3）"
+  },
+  {
+   "item": "Tr 項係數 u↔d 對稱（同一係數）",
+   "status": "derived:structure",
+   "basis": "T = Tr(3Y_u²+3Y_d²+Y_e²) 於 u↔d 交換不變"
+  },
+  {
+   "item": "譜形式 Y_u² 與 Y_d² 差 κ·1 ⟺ 整組平移",
+   "status": "derived:algebra",
+   "basis": "J4/J5"
+  },
+  {
+   "item": "係數 a（同型圈）與 b（交叉圈）之相對符號與比值 3/2、−3/2",
+   "status": "not-derived",
+   "basis": "需 1-loop 頂點積分（SU(2) ε 收縮＋極點抽取）"
+  },
+  {
+   "item": "Yukawa-4 歸一化（純 Yukawa 極限 y³ 係數）",
+   "status": "not-derived",
+   "basis": "需魚圖三點積分"
+  },
+  {
+   "item": "g₁² 係數之數值（如 17/20 與 1/4）",
+   "status": "not-derived",
+   "basis": "需規範頂點＋腳自能極點"
+  },
+  {
+   "item": "κ 之數值",
+   "status": "not-derived",
+   "basis": "依上三項"
+  }
+ ],
+ "method_status": {
+  "not_established": true,
+  "reason": "係數 a、b、g₁² 之歸一化需 1-loop 頂點積分（本輪未做）；依 K1 數值分支停",
+  "unaffected": "J5 二分定理（不依賴任何係數值）"
+ },
+ "checks": [
+  {
+   "check": "J1.a U(1)³：Σ Y³ = 0",
+   "pass": true,
+   "detail": "Σ = 0"
+  },
+  {
+   "check": "J1.b U(1)·grav²：Σ Y = 0",
+   "pass": true,
+   "detail": "Σ = 0"
+  },
+  {
+   "check": "J1.c U(1)·SU(2)²：Σ_{doublets} Y = 0",
+   "pass": true,
+   "detail": "Σ = 0"
+  },
+  {
+   "check": "J1.d U(1)·SU(3)²：Σ_{triplets} Y = 0",
+   "pass": true,
+   "detail": "Σ = 0"
+  },
+  {
+   "check": "J2.a C₂(3) = C₂(3̄) = 4/3（(N²−1)/(2N)）",
+   "pass": true,
+   "detail": "C₂(3)=4/3, C₂(3̄)=4/3"
+  },
+  {
+   "check": "J2.b C₂(2) = 3/4、C₂(1) = 0",
+   "pass": true,
+   "detail": "C₂(2)=3/4"
+  },
+  {
+   "check": "J2.c 上/下頂點之 SU(3)、SU(2) Casimir 逐腳相同",
+   "pass": true,
+   "detail": "SU3 同: True｜SU2 同: True"
+  },
+  {
+   "check": "J2.d 只有 hypercharge 不同 ⟹ 只有 g₁² 項可令 M_u ≠ M_d",
+   "pass": true,
+   "detail": "Y(Q)=1/6 共同；Y(u_R)=2/3 vs Y(d_R)=−1/3"
+  },
+  {
+   "check": "J3.a 兩插入枚舉完備（6 類，外腳B 只有兩種 Yukawa 型）",
+   "pass": true,
+   "detail": "外腳A=Y_u, 外腳B=Y_u ⟹ Y_u·(Y_u†Y_u)；外腳A=Y_u, 外腳B=Y_d ⟹ Y_u·(Y_d†Y_d)；閉合圈 u ⟹ Y_u·Tr(Y_u†Y_u)；閉合圈 d ⟹ Y_u·Tr(Y_d†Y_d)；閉合圈 e ⟹ Y_u·Tr(Y_e†Y_e)；規範 ⟹ Y_u·C₂(R)g_a²"
+  },
+  {
+   "check": "J3.b {Y_u², Y_d², 1} 世代空間線性獨立（rank 3）",
+   "pass": true,
+   "detail": "rank=3"
+  },
+  {
+   "check": "J4.a char poly(M Mᵀ) ≡ char poly(Mᵀ M)",
+   "pass": true,
+   "detail": "逐係數差 = 0（一般 3×3 實矩陣）"
+  },
+  {
+   "check": "J4.b 例：Y_u² − Y_d² = κ·1 ⟹ 譜整組平移 κ",
+   "pass": true,
+   "detail": "eig(Y_u²) = {9,25,64}；eig(Y_d²) = {9−κ,25−κ,64−κ}，κ = 7/5"
+  },
+  {
+   "check": "J5.a a ≠ b ⟹ Y_u†Y_u − Y_d†Y_d = κ·1，κ = (d₁−d₁')g₁²/(a−b)",
+   "pass": true,
+   "detail": "κ = g1sq*(d1 - d1p)/(a - b)"
+  },
+  {
+   "check": "J5.b κ ≠ 0（因 d₁ ≠ d₁' ∧ g₁² ≠ 0）",
+   "pass": true,
+   "detail": "κ = (d₁−d₁')g₁²/(a−b)，d₁≠d₁' ⟹ κ ≠ 0"
+  },
+  {
+   "check": "J5.c a = b ⟹ 0 = (d₁−d₁')g₁² 矛盾 ⟹ 無固定點",
+   "pass": true,
+   "detail": "殘式 = g1sq*(-d1 + d1p) ＝ −(d₁−d₁')g₁²"
+  },
+  {
+   "check": "J5.d ★ 二分定理（J5.a ∧ J5.b ∧ J5.c 之合取）：固定點存在 ⟹ 上/下平方譜相差恰為 κ；否則不存在",
+   "pass": true,
+   "detail": "κ = g1sq*(d1 - d1p)/(a - b)；a=b 支矛盾 —— 兩支皆已機核"
+  },
+  {
+   "check": "J6.a 係數帳：4 項 derived（群論/結構）、4 項 not-derived",
+   "pass": true,
+   "detail": "not-derived = 4"
+  },
+  {
+   "check": "J6.b 依 K1：not-derived 非空 ⟹ 數值分支（固定點數值、跑動、穩定性譜）停",
+   "pass": true,
+   "detail": "method_status = not_established（見 J7）"
+  },
+  {
+   "check": "J7 兩極限自校未執行 ⟹ method_status = not_established（K1 觸發）",
+   "pass": true,
+   "detail": "pure_yukawa_5y3: 需完整魚圖（三點）積分＋腳自能，本輪未做；qed_like: 同上；另需 U(1) 規範頂點極點"
+  }
+ ],
+ "n_pass": 19,
+ "n_total": 19
+}

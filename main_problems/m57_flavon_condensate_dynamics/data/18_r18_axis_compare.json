@@ -1,0 +1,43 @@
+{
+  "round": "R18",
+  "scope": "fix(R5) vs fix(R5ᵀ) 對照",
+  "ranks": {
+    "v5_fixR5": 2,
+    "v5_fixR5T": 3,
+    "v3_fixR5": 2,
+    "v3_fixR5T": 3,
+    "generic": 3
+  },
+  "same_axis_line": false,
+  "dim_hom": 3,
+  "gates": [
+    {
+      "name": "G1 fix(R5) 與 fix(R5ᵀ) 之五重軸向量成比例（同一射線）",
+      "ok": false,
+      "detail": "同一直線？"
+    },
+    {
+      "name": "G2 dim Hom_G(Sym²V₅, Sym²V₃) = 3（同 R13）",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "G3 ★ fix(R5) 之五重軸：求值秩 = 2（R13 之值）",
+      "ok": true,
+      "detail": "2"
+    },
+    {
+      "name": "G4 ★ fix(R5ᵀ) 之五重軸：求值秩 = ?（M50 R58 稱其為正軸且秩 2）",
+      "ok": true,
+      "detail": "實測 3"
+    },
+    {
+      "name": "G5 一般方向 = 3",
+      "ok": true,
+      "detail": "3"
+    }
+  ],
+  "n_pass": 4,
+  "n_total": 5,
+  "elapsed_s": 42.7
+}

@@ -160,6 +160,9 @@ out = {
     "pass": PASS,
     "fail": FAIL,
 }
+out["own_checks"] = {"script": "02_covariance_no_go", "n_pass": PASS,
+                     "n_total": PASS + FAIL, "n_fail": FAIL}
+
 with open(os.path.join(DATA, "02_covariance_no_go.json"), "w", encoding="utf-8") as f:
     json.dump(out, f, ensure_ascii=False, indent=1)
 with open(os.path.join(DATA, "run_02_covariance_no_go.log"), "w", encoding="utf-8") as f:

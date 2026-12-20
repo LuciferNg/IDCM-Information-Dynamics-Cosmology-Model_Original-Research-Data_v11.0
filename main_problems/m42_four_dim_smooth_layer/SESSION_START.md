@@ -8,7 +8,7 @@ verdict: negative
 flags:   type-mismatch-verdict; field-gap-quantified-5x4; no-smooth-topology-slot; h-cobordism-not-triggered
 owner:   M42
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-10
 prereq:  M6, M8, M12, M38, M41
 source:  調律者 2026-12-08「v11 開 新M … 此理論對 IDCM 不完備是否能解答」
 -->
@@ -32,8 +32,10 @@ source:  調律者 2026-12-08「v11 開 新M … 此理論對 IDCM 不完備是�
 | `scripts/01_constants_exact.py` | **7/7 PASS** | `(8√2π)² = 128π²`；`(8√6π)² = 384π²`；比值 `1/3`；`|Y| = √(界常數)` ⟹ dof 0；池 null `P = 1/8` |
 | `scripts/02_signed_pair_sector.py` | **5/5 PASS（+1 CLAIM 排除）** | `γ_n+γ_{44−n} = 4`；`γ_n−γ_{44−n} = −4cos(πn/44)`；21 值相異（最小間距 `0.030522691`）；對稱 dof 0／反稱 dof 21；`B` rank 1 |
 | `scripts/03_signed_pair_field.py` | **5/5 PASS** | `v_n = −4T_n(gen/2)`；`Q(gen)` 次數 20；族內有理比 `{1}`；**0 新常數** ⟹ M38 定理 F 管轄 |
-| `scripts/04_route_scan.py` | 掃描（無數值門檻） | 預期 **4,881 檔／76 命中／22 在外／10 owner**；若 owner-route > 0，T1 級別須重判 |
-| `scripts/05_gap_chain_ledger.py` | **7/7 PASS** | `dim Sym²(ℝ⁴)=10`；SO(3)-不變 **2**；`10−4=6`；FLRW `2−1=1`；缺 **5 函數×4 變量**；corpus：v11 **0** 命中／v10 33 命中 9 owner |
+| `scripts/04_route_scan.py` | 掃描（無數值門檻） | 結構量：**22 在外／10 owner**（不隨並行 session 漂移）；時點量見 `docs/09` §一。若 owner-route > 0，T1 級別須重判 |
+| `scripts/05_gap_chain_ledger.py` | **7/7 PASS** | `dim Sym²(ℝ⁴)=10`；SO(3)-不變 **2**；`10−4=6`；FLRW `2−1=1`；缺 **5 函數×4 變量**；corpus：**v11 外部命中 = 0**（本組自身排除）／v10 33 命中 9 owner |
+| `scripts/06_audit_verify.py` | **9/9 PASS**（A1–A9） | 腳本對稱／產物綁定／路徑衛生／driver 覆蓋／四件套／數字可追溯／引用存在／上游存在／docs/09 時點量同步 |
+| `scripts/run_chain.sh --run` | **fail=0** | 依序跑 01→06 並寫 `data/run_0X.log`（provenance）；預設 dry-run |
 
 ```
 PYTHONDONTWRITEBYTECODE=1 /usr/bin/python3 scripts/01_constants_exact.py

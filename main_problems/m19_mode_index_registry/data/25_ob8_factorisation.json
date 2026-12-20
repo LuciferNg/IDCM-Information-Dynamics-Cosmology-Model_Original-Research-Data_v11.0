@@ -1,0 +1,28 @@
+{
+ "grids": {
+  "own": [
+   0.8,
+   1.2
+  ],
+  "m1": [
+   0.8,
+   1.25
+  ]
+ },
+ "counts": {
+  "rel_m_own": 127,
+  "rel_m_m1g": 125,
+  "rel_f_m1g": 124,
+  "rel_f_m1g_935": 122,
+  "rel_f_m1g_9345": 123,
+  "mu_rel_m_own": 104,
+  "mu_rel_f_m1g": 105
+ },
+ "factors": [
+  "網格上界（1.2 vs 1.25）",
+  "ε 之相對變數（rel_m vs rel_f）",
+  "m_s（93.4 vs 93.45 vs 93.5）"
+ ],
+ "verdict": "差額三因；我方原判之 m_s 因（125→124）係 rel_m 下之非單調巧合，撤回",
+ "convention": "本記錄採 rel_m（與 scripts/13 一致）；引用時須標方向"
+}

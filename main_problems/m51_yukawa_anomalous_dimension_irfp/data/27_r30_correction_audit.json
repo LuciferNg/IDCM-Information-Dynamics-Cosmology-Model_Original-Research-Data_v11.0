@@ -1,0 +1,120 @@
+{
+ "schema": "m51/27_r30_correction_audit",
+ "criterion": "append-only: a file with stale claims must have a LATER correction section",
+ "rows": [
+  {
+   "file": "docs/07_synthesis_ledger.md",
+   "n_stale": 7,
+   "last_stale": 444,
+   "corr_after": true,
+   "sibling": null,
+   "first_lab": "純量自能 2/3"
+  },
+  {
+   "file": "docs/16_r8_ward_result.md",
+   "n_stale": 1,
+   "last_stale": 51,
+   "corr_after": true,
+   "sibling": null,
+   "first_lab": "純量自能 2/3"
+  },
+  {
+   "file": "docs/24_residual_open_problems.md",
+   "n_stale": 6,
+   "last_stale": 268,
+   "corr_after": true,
+   "sibling": null,
+   "first_lab": "N_f=3 ⟹ 5"
+  },
+  {
+   "file": "docs/35_r18_prereg.md",
+   "n_stale": 2,
+   "last_stale": 21,
+   "corr_after": true,
+   "sibling": true,
+   "first_lab": "b = (2/3)N"
+  },
+  {
+   "file": "docs/36_r18_result.md",
+   "n_stale": 5,
+   "last_stale": 71,
+   "corr_after": true,
+   "sibling": null,
+   "first_lab": "3 + 2N_f/3"
+  },
+  {
+   "file": "docs/37_r19_prereg.md",
+   "n_stale": 1,
+   "last_stale": 3,
+   "corr_after": true,
+   "sibling": true,
+   "first_lab": "N_f = N_c"
+  },
+  {
+   "file": "docs/38_r19_result.md",
+   "n_stale": 4,
+   "last_stale": 56,
+   "corr_after": true,
+   "sibling": null,
+   "first_lab": "N_f = N_c"
+  },
+  {
+   "file": "final_result.md",
+   "n_stale": 4,
+   "last_stale": 361,
+   "corr_after": true,
+   "sibling": null,
+   "first_lab": "3 + 2N_f/3"
+  },
+  {
+   "file": "README.md",
+   "n_stale": 2,
+   "last_stale": 87,
+   "corr_after": true,
+   "sibling": null,
+   "first_lab": "3 + 2N_f/3"
+  },
+  {
+   "file": "SESSION_START.md",
+   "n_stale": 3,
+   "last_stale": 371,
+   "corr_after": true,
+   "sibling": null,
+   "first_lab": "純量自能 2/3"
+  },
+  {
+   "file": "01_problem_record.md",
+   "n_stale": 2,
+   "last_stale": 423,
+   "corr_after": true,
+   "sibling": null,
+   "first_lab": "N_f=3 ⟹ 5"
+  }
+ ],
+ "uncovered": [],
+ "checks": [
+  {
+   "check": "Z1 掃描完成：11 個檔含舊主張（嚴格化 pattern，已排除 hypercharge 2/3）",
+   "pass": true,
+   "detail": "檔數 = 11"
+  },
+  {
+   "check": "Z2 掃描覆蓋完整性：已掃 80 個檔（docs 76 ＋ 四件套 4）= 80 ⟹ 全覆蓋",
+   "pass": true,
+   "detail": "targets = 80，docs = 76"
+  },
+  {
+   "check": "Z3 ★ 未覆蓋檔 = 0（append-only 下之正確性判準）",
+   "pass": true,
+   "detail": "清單 = 無"
+  },
+  {
+   "check": "Z4 判：R28 之更正（b、c、R19 撤回）已完成傳播 —— 凡含舊主張之檔，其後皆有更正段；判詞（三支柱）不受影響",
+   "pass": true,
+   "detail": "11 檔全部覆蓋"
+  }
+ ],
+ "n_pass": 4,
+ "n_fail": 0,
+ "n_total": 4
+}

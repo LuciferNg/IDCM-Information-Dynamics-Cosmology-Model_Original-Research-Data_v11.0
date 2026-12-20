@@ -1,0 +1,62 @@
+{
+  "checks": [
+    {
+      "tag": "G-a  Λ²V 之兩塊皆典範且維數 98／22（合 120）",
+      "pass": true,
+      "detail": "98+22"
+    },
+    {
+      "tag": "G-b  Λ³V 之單塊含 36（= Λ1V3⊗Λ1V3′⊗Λ1V4）但不含 98",
+      "pass": true,
+      "detail": "36: Λ1V3⊗Λ1V3′⊗Λ1V4｜98: False"
+    },
+    {
+      "tag": "G-c  (a) 兩側皆不典範｜(b) 兩側皆典範（98@deg2、36@deg3）",
+      "pass": true,
+      "detail": "a = (False, False)｜b = (True, True)"
+    },
+    {
+      "tag": "G-c'  98 於 deg 2 之典範性 = off-diagonal 族和（Σ_{i<j} d_i d_j）",
+      "pass": true,
+      "detail": "98"
+    },
+    {
+      "tag": "G-d  判詞記錄（典範配對為交換；flag 為模型相依）",
+      "pass": true,
+      "detail": "docs/42"
+    }
+  ],
+  "n_pass": 5,
+  "n_fail": 0,
+  "n_total": 5,
+  "G": {
+    "assumption": "Λ*(V) deg k ↔ H^k（假設，非推導）",
+    "H2_canonical": {
+      "off_diagonal": 98,
+      "diagonal": 22
+    },
+    "H3_blocks": [
+      1,
+      3,
+      4,
+      6,
+      9,
+      10,
+      12,
+      15,
+      18,
+      20,
+      30,
+      36,
+      40,
+      45,
+      60
+    ],
+    "H3_has36": true,
+    "H3_has98": false,
+    "assignment_current": "(36 @ H², 98 @ H³) — 兩側皆須選",
+    "assignment_canonical": "(98 @ H², 36 @ H³) — 兩側皆典範",
+    "verdict": "典範配對 = 交換次序（模型相依 flag）"
+  },
+  "verdict": "交換 flag"
+}

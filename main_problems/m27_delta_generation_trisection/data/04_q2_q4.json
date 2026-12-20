@@ -45,5 +45,11 @@
   "verdict": "3∤43 障礙未解除；42=3×14 係計數補齊"
  },
  "pass": 16,
- "fail": 0
+ "fail": 0,
+ "own_checks": {
+  "script": "04_q2_q4",
+  "n_pass": 16,
+  "n_total": 16,
+  "n_fail": 0
+ }
 }

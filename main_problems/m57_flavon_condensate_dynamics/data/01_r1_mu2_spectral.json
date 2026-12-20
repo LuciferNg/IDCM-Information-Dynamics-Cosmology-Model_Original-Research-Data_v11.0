@@ -1,0 +1,233 @@
+{
+  "round": "R1",
+  "question": "Q1 存在性：5-plet 可否凝聚",
+  "inputs": {
+    "gamma_def": "gamma_n = 4 sin^2(pi n / 88), n=1..44",
+    "N_d": 44,
+    "group": "A5 = 60 even permutations of 5 letters (自建)",
+    "free_constants": 0
+  },
+  "A5": {
+    "order": 60
+  },
+  "V5": {
+    "dim": 5,
+    "irreducible": true,
+    "chi_identity": 5
+  },
+  "n_m_m0_to_12": [
+    1,
+    0,
+    1,
+    2,
+    2,
+    4,
+    7,
+    7,
+    12,
+    17,
+    21,
+    28,
+    39
+  ],
+  "n_m_R38": [
+    1,
+    0,
+    1,
+    2,
+    2,
+    4,
+    7,
+    7,
+    12,
+    17,
+    21,
+    28,
+    39
+  ],
+  "n_m_match_R38": true,
+  "explicit_invariants": {
+    "2": 1,
+    "3": 2,
+    "4": 2
+  },
+  "sum_gamma_int": 90,
+  "sum_gamma_half": 88,
+  "mu2": 2,
+  "per_mode_diff_min": "0.0012743486860166173887",
+  "per_mode_diff_max": "0.07138466767796091152",
+  "per_mode_diff_all_positive": true,
+  "sector_bound_size20": "0.025486973720332347773",
+  "Vpp_0": -4,
+  "Vpp_min": 8,
+  "gates": [
+    {
+      "name": "A5-0 置換表示乘法相容",
+      "ok": true,
+      "detail": "不符數 = 0"
+    },
+    {
+      "name": "A5-0b W₄ 表示乘法相容",
+      "ok": true,
+      "detail": "不符數 = 0"
+    },
+    {
+      "name": "A5-0c W₄ 保 Gram（b 基底非正交）",
+      "ok": true,
+      "detail": "不符數 = 0"
+    },
+    {
+      "name": "G1a V₅ 不可約 (⟨χ,χ⟩=1)",
+      "ok": true,
+      "detail": "⟨χ₅,χ₅⟩ = 1, χ₅(1) = 5"
+    },
+    {
+      "name": "G1b dim V₅ = 5",
+      "ok": true,
+      "detail": "χ₅(identity) = 5"
+    },
+    {
+      "name": "G1c 5-plet 重數 = 1（投影像 5 維）",
+      "ok": true,
+      "detail": "rank(P₅) = 5"
+    },
+    {
+      "name": "G1d V₅ 基底維數 = 5",
+      "ok": true,
+      "detail": "5"
+    },
+    {
+      "name": "G1d2 正交化後仍 5 向量",
+      "ok": true,
+      "detail": "5"
+    },
+    {
+      "name": "G1d3 Gram 對角（正交化成功）",
+      "ok": true,
+      "detail": "diag = ['2/17', '306/1549', '1549/5249', '20996/63027', '47/223']"
+    },
+    {
+      "name": "G1f ρ₅ 乘法相容",
+      "ok": true,
+      "detail": "不符數 = 0"
+    },
+    {
+      "name": "G1g χ(ρ₅) 與 χ₅ 一致",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "G1e ρ 之不變對稱形空間維數 = 1",
+      "ok": true,
+      "detail": "rank = 14, nullity = 1"
+    },
+    {
+      "name": "G1e2 M 為 A₅-不變（全 60 元素驗）",
+      "ok": true,
+      "detail": "不符數 = 0"
+    },
+    {
+      "name": "G1e3 M 正定（η 為真二次形）",
+      "ok": true,
+      "detail": "M[0][0] = 1"
+    },
+    {
+      "name": "G3a p_k = χ(g^k) 整數",
+      "ok": true,
+      "detail": "不符數 = 0"
+    },
+    {
+      "name": "G2 n_m (m=0..4) = 1,0,1,2,2",
+      "ok": true,
+      "detail": "[1, 0, 1, 2, 2]"
+    },
+    {
+      "name": "G3b n_m 全表 = M50 R38 之表",
+      "ok": true,
+      "detail": "本輪 [1, 0, 1, 2, 2, 4, 7, 7, 12, 17, 21, 28, 39] vs R38 [1, 0, 1, 2, 2, 4, 7, 7, 12, 17, 21, 28, 39] → 一致"
+    },
+    {
+      "name": "G3c n_m 非負整數",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "G9 顯式不變量 deg 2: 像維數 = n_2",
+      "ok": true,
+      "detail": "rank = 1, n_2 = 1"
+    },
+    {
+      "name": "G9 顯式不變量 deg 3: 像維數 = n_3",
+      "ok": true,
+      "detail": "rank = 2, n_3 = 2"
+    },
+    {
+      "name": "G9 顯式不變量 deg 4: 像維數 = n_4",
+      "ok": true,
+      "detail": "rank = 2, n_4 = 2"
+    },
+    {
+      "name": "G9b n_2 = 1（η 唯一二次）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "G9c n_4 = 2（兩個四次）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "P7 n_3 = 2 ⟹ 位能有 2 個三次不變量（R38 之「3 參數」少算）",
+      "ok": true,
+      "detail": "n_3 = 2"
+    },
+    {
+      "name": "G10a η² 係四次不變量（精確多項式乘積）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "G10b η² ∈ span(I₄⁽¹⁾, I₄⁽²⁾) ⟹ 容許錐非空",
+      "ok": true,
+      "detail": "rank(tot) = 2；rank(像) = 2；加 η² 後 = 2"
+    },
+    {
+      "name": "G4 Σγ^int = 90（EXACT）",
+      "ok": true,
+      "detail": "式算 90｜配對法 90"
+    },
+    {
+      "name": "G5 Σγ^half = 88（EXACT）",
+      "ok": true,
+      "detail": "88"
+    },
+    {
+      "name": "G6 μ² = 90 − 88 = 2 = O39 之硬編碼值",
+      "ok": true,
+      "detail": "μ² = 2"
+    },
+    {
+      "name": "G12 60 位 mpmath 核對",
+      "ok": true,
+      "detail": "Σ^int = 90.0｜Σ^half = 88.0"
+    },
+    {
+      "name": "G7 γ^int(n) − γ^half(n) > 0 ∀n=1..44",
+      "ok": true,
+      "detail": "min = 0.001274348686 (n=44)｜max = 0.07138466768"
+    },
+    {
+      "name": "G8 |S|=20 之任何扇區 μ²_S > 0",
+      "ok": true,
+      "detail": "界 = 20×0.0012743487 = 0.025486974"
+    },
+    {
+      "name": "G11 V''(0) = −2μ² < 0 且 V''(⟨φ⟩) = 4μ² > 0",
+      "ok": true,
+      "detail": "V''(0) = -4｜V''(⟨φ⟩) = 8"
+    }
+  ],
+  "n_pass": 33,
+  "n_total": 33,
+  "verdict": "可凝聚（forced）：μ² = 2 > 0 由半整數譜移導出；每模貢獻皆正 ⟹ 任何扇區指派下 5-plet 之 μ² > 0 ⟹ φ=0 非極小 ⟹ 凝聚結構強制"
+}

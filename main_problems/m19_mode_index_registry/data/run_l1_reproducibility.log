@@ -11,16 +11,50 @@ M19 l1 — 可重現性（兩跑 byte-identical）
   [PASS] L1 03_admissibility_and_readings.py 與入庫 log 一致   log md5 d5249774
   [PASS] L1 04_cbt_scan_density.py 兩跑一致 ＋ rc=0   md5 534bb917 ×2
   [PASS] L1 04_cbt_scan_density.py 與入庫 log 一致   log md5 534bb917
-  [PASS] L1 05_registry_build.py 兩跑一致 ＋ rc=0   md5 cdb409a4 ×2
-  [PASS] L1 05_registry_build.py 與入庫 log 一致   log md5 cdb409a4
-  [PASS] L1 06_audit_verify.py 兩跑一致 ＋ rc=0   md5 5cfcc289 ×2
+  [PASS] L1 05_registry_build.py 兩跑一致 ＋ rc=0   md5 78d41be5 ×2
+  [PASS] L1 05_registry_build.py 與入庫 log 一致   log md5 78d41be5
+  [PASS] L1 06_audit_verify.py 兩跑一致 ＋ rc=0   md5 ecad5477 ×2
   [PASS] L1 07_slot_scope_theorem.py 兩跑一致 ＋ rc=0   md5 9dd837df ×2
   [PASS] L1 07_slot_scope_theorem.py 與入庫 log 一致   log md5 9dd837df
-  [PASS] L1 08_reverse_numeric_coverage.py 兩跑一致 ＋ rc=0   md5 0d148fbc ×2
-  [PASS] L1 08_reverse_numeric_coverage.py 與入庫 log 一致   log md5 0d148fbc
+  [PASS] L1 08_reverse_numeric_coverage.py 兩跑一致 ＋ rc=0   md5 9eecd8bc ×2
+  [PASS] L1 08_reverse_numeric_coverage.py 與入庫 log 一致   log md5 9eecd8bc
   [PASS] L1 09_naming_operator_class.py 兩跑一致 ＋ rc=0   md5 7fdf9040 ×2
   [PASS] L1 09_naming_operator_class.py 與入庫 log 一致   log md5 7fdf9040
   [PASS] L1 10_assignment_prior.py 兩跑一致 ＋ rc=0   md5 c76d8cce ×2
   [PASS] L1 10_assignment_prior.py 與入庫 log 一致   log md5 c76d8cce
+  [PASS] L1 11_single_mode_support.py 兩跑一致 ＋ rc=0   md5 65e3e4f6 ×2
+  [PASS] L1 11_single_mode_support.py 與入庫 log 一致   log md5 65e3e4f6
+  [PASS] L1 12_single_mode_scale_nogo.py 兩跑一致 ＋ rc=0   md5 b1b7a20a ×2
+  [PASS] L1 12_single_mode_scale_nogo.py 與入庫 log 一致   log md5 b1b7a20a
+  [PASS] L1 13_layer_separation.py 兩跑一致 ＋ rc=0   md5 8409470e ×2
+  [PASS] L1 13_layer_separation.py 與入庫 log 一致   log md5 8409470e
+  [PASS] L1 14_mode_set_law.py 兩跑一致 ＋ rc=0   md5 3a38e105 ×2
+  [PASS] L1 14_mode_set_law.py 與入庫 log 一致   log md5 3a38e105
+  [PASS] L1 15_scale_anchor_nogo.py 兩跑一致 ＋ rc=0   md5 7316d86a ×2
+  [PASS] L1 15_scale_anchor_nogo.py 與入庫 log 一致   log md5 7316d86a
+  [PASS] L1 16_oa3_molien.py 兩跑一致 ＋ rc=0   md5 060ba148 ×2
+  [PASS] L1 16_oa3_molien.py 與入庫 log 一致   log md5 060ba148
+  [PASS] L1 17_oa3_mode_set_reproduction.py 兩跑一致 ＋ rc=0   md5 3fe0ab37 ×2
+  [PASS] L1 17_oa3_mode_set_reproduction.py 與入庫 log 一致   log md5 3fe0ab37
+  [PASS] L1 18_oa3_n_independence.py 兩跑一致 ＋ rc=0   md5 3775dd00 ×2
+  [PASS] L1 18_oa3_n_independence.py 與入庫 log 一致   log md5 3775dd00
+  [PASS] L1 19_oa3_wall_lemma.py 兩跑一致 ＋ rc=0   md5 a4783fdb ×2
+  [PASS] L1 19_oa3_wall_lemma.py 與入庫 log 一致   log md5 a4783fdb
+  [PASS] L1 20_oa3_kernel_independence.py 兩跑一致 ＋ rc=0   md5 8f275a19 ×2
+  [PASS] L1 20_oa3_kernel_independence.py 與入庫 log 一致   log md5 8f275a19
+  [PASS] L1 21_oa3_kernel_family.py 兩跑一致 ＋ rc=0   md5 173af626 ×2
+  [PASS] L1 21_oa3_kernel_family.py 與入庫 log 一致   log md5 173af626
+  [PASS] L1 22_ob8_closure.py 兩跑一致 ＋ rc=0   md5 5b8c757a ×2
+  [PASS] L1 22_ob8_closure.py 與入庫 log 一致   log md5 5b8c757a
+  [PASS] L1 23_oc17_kernel_form.py 兩跑一致 ＋ rc=0   md5 b36be98c ×2
+  [PASS] L1 23_oc17_kernel_form.py 與入庫 log 一致   log md5 b36be98c
+  [PASS] L1 24_n2_achiral_sector.py 兩跑一致 ＋ rc=0   md5 08c731b4 ×2
+  [PASS] L1 24_n2_achiral_sector.py 與入庫 log 一致   log md5 08c731b4
+  [PASS] L1 25_ob8_factorisation.py 兩跑一致 ＋ rc=0   md5 296ed8f4 ×2
+  [PASS] L1 25_ob8_factorisation.py 與入庫 log 一致   log md5 296ed8f4
+  [PASS] L1 26_wall_law_predictions.py 兩跑一致 ＋ rc=0   md5 c03e6502 ×2
+  [PASS] L1 26_wall_law_predictions.py 與入庫 log 一致   log md5 c03e6502
+  [PASS] L1 27_wall_law_holdout.py 兩跑一致 ＋ rc=0   md5 55d51ea5 ×2
+  [PASS] L1 27_wall_law_holdout.py 與入庫 log 一致   log md5 55d51ea5
 
-RESULT 21/21 PASS
+RESULT 55/55 PASS

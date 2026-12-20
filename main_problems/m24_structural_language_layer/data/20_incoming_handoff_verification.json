@@ -1,0 +1,81 @@
+{
+  "checks": [
+    {
+      "tag": "(i-a) 旋轉與反射共 176 個置換全部保環邊（Aut ⊇ D₈₈）",
+      "pass": true,
+      "detail": "176 個"
+    },
+    {
+      "tag": "(i-b) 自同構恰 176 個 ⟹ Aut(C₈₈) = D₈₈（|Aut| = 176）",
+      "pass": true,
+      "detail": "176"
+    },
+    {
+      "tag": "(ii-a) D₈₈ 無階 3、階 5 元素（3∤176、5∤176）",
+      "pass": true,
+      "detail": "階集合 = [1, 2, 4, 8, 11, 22, 44, 88]"
+    },
+    {
+      "tag": "(ii-b) |D₈₈| = 176 且 3 ∤ 176、5 ∤ 176",
+      "pass": true,
+      "detail": "176"
+    },
+    {
+      "tag": "(ii-c) A₅ ⊄ D₈₈：|A₅| = 60 ∤ 176 ⟹ 鏈層不可能承載 A₅ 作用",
+      "pass": true,
+      "detail": "176 mod 60 = 56"
+    },
+    {
+      "tag": "(iii-a) A₅ 無階 20 子群（index 3）⟹ 3 世代非 A₅ 軌道",
+      "pass": true,
+      "detail": "階集合 = [1, 2, 3, 4, 5, 6, 10, 12, 60]"
+    },
+    {
+      "tag": "(iii-b) 群論旁證：A₅ 單純 ⟹ index-3 子群會給 A₅ ↪ S₃，60 > 6 矛盾",
+      "pass": true,
+      "detail": "簡單群 A₅，|S₃| = 6"
+    },
+    {
+      "tag": "(iv-a) M24 之 μ 有機核值（γ₇/γ₁ = 48.0088）且 ≠ M8 之 μ（M₀/M_Pl）—— 須寫全下標",
+      "pass": true,
+      "detail": "γ₇/γ₁ = 48.008835"
+    }
+  ],
+  "n_pass": 8,
+  "n_fail": 0,
+  "n_total": 8,
+  "M34": {
+    "aut_order": 176,
+    "d88_order_dist": {
+      "1": 1,
+      "2": 89,
+      "4": 2,
+      "8": 4,
+      "11": 10,
+      "22": 10,
+      "44": 20,
+      "88": 40
+    },
+    "has_order3": false,
+    "has_order5": false,
+    "a5_subgroup_orders": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      10,
+      12,
+      60
+    ],
+    "has_index3": false
+  },
+  "M8": {
+    "m24_mu_definition": "gamma7/gamma1",
+    "m24_mu_value": 48.008835454296715,
+    "m8_mu_definition": "M0/M_Pl",
+    "same_symbol": false
+  },
+  "downstream": "零重算；只增記錄（docs/23）"
+}

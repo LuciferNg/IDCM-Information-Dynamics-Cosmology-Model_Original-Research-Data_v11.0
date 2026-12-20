@@ -1,0 +1,60 @@
+{
+  "checks": [
+    {
+      "tag": "D-a  Λ³／Sym³ 之典範族分解已建（triple／middle／iso 三族，含零維剔除）",
+      "pass": true,
+      "detail": "{'Λ³': {'triple': 10, 'middle': 16, 'iso': 4}, 'Sym³': {'triple': 10, 'middle': 20, 'iso': 5}}"
+    },
+    {
+      "tag": "D-c  98 於 deg 3 **無任何免選擇讀法**（非「難以揀」，而係典範層面不存在）",
+      "pass": true,
+      "detail": "n98 = 0"
+    },
+    {
+      "tag": "D-c'  ★36 於 deg 3 **有**免選擇讀法：單一塊 V₃⊗V₃′⊗V₄ = 3·3·4 = 36（Λ³ 與 Sym³ 之 triple 族各一次，屬同一對象）⟹ 36 非次數鎖定（原預期被否證）",
+      "pass": true,
+      "detail": "n36 = 2"
+    },
+    {
+      "tag": "D-d  98 = Λ²V 與 Sym²V 之 **off-diagonal 塊**（同一 V_i⊗V_j 塊）⟹ deg 2 免選擇",
+      "pass": true,
+      "detail": "off = 98｜Λ²(16) = 120｜Sym²(16) = 136"
+    },
+    {
+      "tag": "D-e  判詞記錄（98 之 deg-3 免選擇缺席 ⟹ 次數錯配為典範級）",
+      "pass": true,
+      "detail": "docs/40"
+    }
+  ],
+  "n_pass": 5,
+  "n_fail": 0,
+  "n_total": 5,
+  "D": {
+    "Λ³": {
+      "family_dims": {
+        "triple": 284,
+        "middle": 260,
+        "iso": 16
+      },
+      "n_choice_free_cands": 37,
+      "hits98": [],
+      "hits36": [
+        "block:V3⊗V3′⊗V4"
+      ]
+    },
+    "Sym³": {
+      "family_dims": {
+        "triple": 284,
+        "middle": 456,
+        "iso": 76
+      },
+      "n_choice_free_cands": 42,
+      "hits98": [],
+      "hits36": [
+        "block:V3⊗V3′⊗V4"
+      ]
+    }
+  },
+  "off_diagonal": 98,
+  "verdict": "98 於 deg 3 無免選擇讀法；deg 2 off-diagonal 塊 = 98"
+}

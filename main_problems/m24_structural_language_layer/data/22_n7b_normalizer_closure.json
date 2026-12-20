@@ -1,0 +1,87 @@
+{
+  "checks": [
+    {
+      "tag": "N7b-a  M ≅ (ℤ/2)³ × ℤ/5（階分佈 1:1／2:7／5:4／10:28，總 40）",
+      "pass": true,
+      "detail": "{1: 1, 2: 7, 5: 4, 10: 28}"
+    },
+    {
+      "tag": "N7b-b  |Aut(M)| = 672 且 60 ∤ 672、5 ∤ 672 ⟹ hom A₅ → Aut(M) 必平凡",
+      "pass": true,
+      "detail": "672"
+    },
+    {
+      "tag": "N7b-c  所有 orbit 皆 regular（size = 有效群階）⟹ C(M) = Π（M 之商）⟹ 阿貝爾",
+      "pass": true,
+      "detail": "|C(M)| = 640000｜60 ∤ 640000？ True"
+    },
+    {
+      "tag": "N7b-d  A₅ ⊆ N(M) 不可能（平凡作用 ＋ C(M) 阿貝爾 兩重矛盾）",
+      "pass": true,
+      "detail": "Aut(M) = 672｜C(M) = 640000"
+    }
+  ],
+  "n_pass": 4,
+  "n_fail": 0,
+  "n_total": 4,
+  "N7b": {
+    "torsion2": 7,
+    "order5": 4,
+    "gl32": 168,
+    "autM": 672,
+    "orbits": [
+      {
+        "rep": 0,
+        "size": 1,
+        "kernel": 40,
+        "eff": 1
+      },
+      {
+        "rep": 1,
+        "size": 40,
+        "kernel": 1,
+        "eff": 40
+      },
+      {
+        "rep": 2,
+        "size": 20,
+        "kernel": 2,
+        "eff": 20
+      },
+      {
+        "rep": 4,
+        "size": 10,
+        "kernel": 4,
+        "eff": 10
+      },
+      {
+        "rep": 8,
+        "size": 10,
+        "kernel": 4,
+        "eff": 10
+      },
+      {
+        "rep": 11,
+        "size": 4,
+        "kernel": 10,
+        "eff": 4
+      },
+      {
+        "rep": 22,
+        "size": 2,
+        "kernel": 20,
+        "eff": 2
+      },
+      {
+        "rep": 44,
+        "size": 1,
+        "kernel": 40,
+        "eff": 1
+      }
+    ],
+    "centralizer_order": 640000,
+    "all_regular": true,
+    "verdict": "A₅ ⊆ N(M) 不可能 ⟹ swap 缺口封閉；N7 ✅ 條件式完備"
+  },
+  "verdict": "N7 升 ✅（宣告結構 {E,M} 內完備）"
+}

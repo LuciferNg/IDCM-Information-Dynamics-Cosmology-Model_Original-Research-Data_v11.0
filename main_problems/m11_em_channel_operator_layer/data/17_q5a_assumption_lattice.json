@@ -1,0 +1,489 @@
+{
+ "script": "17_q5a_assumption_lattice",
+ "checks": [
+  {
+   "tag": "P1 C1（自項自由・全域）重現 5/8（= data/01 C9）",
+   "ok": true,
+   "detail": "no-go = ['K+-K0', 'pi+-pi0', 'S0-S+', 'S--S+', 'Xi--Xi0']"
+  },
+  {
+   "tag": "P2 C3（自項自由・逐對）重現 2/8（= scripts/16）",
+   "ok": true,
+   "detail": "no-go = ['K+-K0', 'Xi--Xi0']"
+  },
+  {
+   "tag": "P3 同自項模式下 no-go 隨粒度變細而收縮",
+   "ok": true,
+   "detail": "free 與 exact 兩列皆嵌套"
+  },
+  {
+   "tag": "P4 核心 = 六格交集",
+   "ok": true,
+   "detail": "核心 = ['K+-K0', 'Xi--Xi0']"
+  },
+  {
+   "tag": "P5 C5（自項精確・每強子）之 no-go 已算出並附門檻",
+   "ok": true,
+   "detail": "C5 no-go = ['K+-K0', 'pi+-pi0', 'S--S0', 'S0-S+', 'S--S+', 'Xi--Xi0', 'D+-D0']"
+  }
+ ],
+ "k0_MeV": 3.7481117053655297,
+ "cells": {
+  "C1 自項自由・全域單一（原 C9／M4 docs/26 H2）": "free/global",
+  "C2 自項自由・每強子一重疊": "free/hadron",
+  "C3 自項自由・逐對項自由（scripts/16）": "free/pair",
+  "C4 自項精確・全域單一": "exact/global",
+  "C5 自項精確・每強子一重疊": "exact/hadron",
+  "C6 自項精確・逐對項自由": "exact/pair"
+ },
+ "table": {
+  "free/global": {
+   "n-p": {
+    "L": "-2/3",
+    "U": "0",
+    "t": -0.33795684322499847,
+    "feasible": true,
+    "need_k": null,
+    "need_ratio": null
+   },
+   "K+-K0": {
+    "L": "0",
+    "U": "2/3",
+    "t": -0.3665845919248029,
+    "feasible": false,
+    "need_k": null,
+    "need_ratio": null
+   },
+   "pi+-pi0": {
+    "L": "0",
+    "U": "1/2",
+    "t": 0.542566540129752,
+    "feasible": false,
+    "need_k": 4.0672,
+    "need_ratio": 1.085133080259504
+   },
+   "S--S0": {
+    "L": "-1/3",
+    "U": "2/3",
+    "t": 0.5995018763137061,
+    "feasible": true,
+    "need_k": null,
+    "need_ratio": null
+   },
+   "S0-S+": {
+    "L": "-2/3",
+    "U": "0",
+    "t": 0.18996232128854418,
+    "feasible": false,
+    "need_k": null,
+    "need_ratio": null
+   },
+   "S--S+": {
+    "L": "-2/3",
+    "U": "1/3",
+    "t": 0.7894641976022503,
+    "feasible": false,
+    "need_k": 8.877,
+    "need_ratio": 2.368392592806751
+   },
+   "Xi--Xi0": {
+    "L": "-1/3",
+    "U": "2/3",
+    "t": 1.1445763459660878,
+    "feasible": false,
+    "need_k": 6.435,
+    "need_ratio": 1.7168645189491316
+   },
+   "D+-D0": {
+    "L": "-1/3",
+    "U": "2/3",
+    "t": 0.6029702894833003,
+    "feasible": true,
+    "need_k": null,
+    "need_ratio": null
+   }
+  },
+  "free/hadron": {
+   "n-p": {
+    "L": "-4/3",
+    "U": "2/3",
+    "t": -0.33795684322499847,
+    "feasible": true,
+    "need_k": null,
+    "need_ratio": null
+   },
+   "K+-K0": {
+    "L": "-2/9",
+    "U": "8/9",
+    "t": -0.3665845919248029,
+    "feasible": false,
+    "need_k": 6.183,
+    "need_ratio": 1.6496306636616132
+   },
+   "pi+-pi0": {
+    "L": "-5/9",
+    "U": "19/18",
+    "t": 0.542566540129752,
+    "feasible": true,
+    "need_k": null,
+    "need_ratio": null
+   },
+   "S--S0": {
+    "L": "-2/3",
+    "U": "1",
+    "t": 0.5995018763137061,
+    "feasible": true,
+    "need_k": null,
+    "need_ratio": null
+   },
+   "S0-S+": {
+    "L": "-4/3",
+    "U": "2/3",
+    "t": 0.18996232128854418,
+    "feasible": true,
+    "need_k": null,
+    "need_ratio": null
+   },
+   "S--S+": {
+    "L": "-1",
+    "U": "2/3",
+    "t": 0.7894641976022503,
+    "feasible": false,
+    "need_k": 4.4385,
+    "need_ratio": 1.1841962964033754
+   },
+   "Xi--Xi0": {
+    "L": "-2/3",
+    "U": "1",
+    "t": 1.1445763459660878,
+    "feasible": false,
+    "need_k": 4.29,
+    "need_ratio": 1.1445763459660878
+   },
+   "D+-D0": {
+    "L": "-8/9",
+    "U": "11/9",
+    "t": 0.6029702894833003,
+    "feasible": true,
+    "need_k": null,
+    "need_ratio": null
+   }
+  },
+  "free/pair": {
+   "n-p": {
+    "L": "-17/9",
+    "U": "11/9",
+    "t": -0.33795684322499847,
+    "feasible": true,
+    "need_k": null,
+    "need_ratio": null
+   },
+   "K+-K0": {
+    "L": "-2/9",
+    "U": "8/9",
+    "t": -0.3665845919248029,
+    "feasible": false,
+    "need_k": 6.183,
+    "need_ratio": 1.6496306636616132
+   },
+   "pi+-pi0": {
+    "L": "-5/9",
+    "U": "19/18",
+    "t": 0.542566540129752,
+    "feasible": true,
+    "need_k": null,
+    "need_ratio": null
+   },
+   "S--S0": {
+    "L": "-7/9",
+    "U": "10/9",
+    "t": 0.5995018763137061,
+    "feasible": true,
+    "need_k": null,
+    "need_ratio": null
+   },
+   "S0-S+": {
+    "L": "-17/9",
+    "U": "11/9",
+    "t": 0.18996232128854418,
+    "feasible": true,
+    "need_k": null,
+    "need_ratio": null
+   },
+   "S--S+": {
+    "L": "-13/9",
+    "U": "10/9",
+    "t": 0.7894641976022503,
+    "feasible": true,
+    "need_k": null,
+    "need_ratio": null
+   },
+   "Xi--Xi0": {
+    "L": "-7/9",
+    "U": "10/9",
+    "t": 1.1445763459660878,
+    "feasible": false,
+    "need_k": 3.861,
+    "need_ratio": 1.030118711369479
+   },
+   "D+-D0": {
+    "L": "-8/9",
+    "U": "11/9",
+    "t": 0.6029702894833003,
+    "feasible": true,
+    "need_k": null,
+    "need_ratio": null
+   }
+  },
+  "exact/global": {
+   "n-p": {
+    "L": "-2/3",
+    "U": "-1/3",
+    "t": -0.33795684322499847,
+    "feasible": true,
+    "need_k": null,
+    "need_ratio": null
+   },
+   "K+-K0": {
+    "L": "1/3",
+    "U": "2/3",
+    "t": -0.3665845919248029,
+    "feasible": false,
+    "need_k": null,
+    "need_ratio": null
+   },
+   "pi+-pi0": {
+    "L": "0",
+    "U": "1/2",
+    "t": 0.542566540129752,
+    "feasible": false,
+    "need_k": 4.0672,
+    "need_ratio": 1.085133080259504
+   },
+   "S--S0": {
+    "L": "-1/3",
+    "U": "1/3",
+    "t": 0.5995018763137061,
+    "feasible": false,
+    "need_k": 6.741,
+    "need_ratio": 1.7985056289411183
+   },
+   "S0-S+": {
+    "L": "-2/3",
+    "U": "-1/3",
+    "t": 0.18996232128854418,
+    "feasible": false,
+    "need_k": null,
+    "need_ratio": null
+   },
+   "S--S+": {
+    "L": "-2/3",
+    "U": "-1/3",
+    "t": 0.7894641976022503,
+    "feasible": false,
+    "need_k": null,
+    "need_ratio": null
+   },
+   "Xi--Xi0": {
+    "L": "-1/3",
+    "U": "1/3",
+    "t": 1.1445763459660878,
+    "feasible": false,
+    "need_k": 12.87,
+    "need_ratio": 3.4337290378982632
+   },
+   "D+-D0": {
+    "L": "-1/3",
+    "U": "1/3",
+    "t": 0.6029702894833003,
+    "feasible": false,
+    "need_k": 6.78,
+    "need_ratio": 1.808910868449901
+   }
+  },
+  "exact/hadron": {
+   "n-p": {
+    "L": "-2/3",
+    "U": "-1/3",
+    "t": -0.33795684322499847,
+    "feasible": true,
+    "need_k": null,
+    "need_ratio": null
+   },
+   "K+-K0": {
+    "L": "1/3",
+    "U": "2/3",
+    "t": -0.3665845919248029,
+    "feasible": false,
+    "need_k": null,
+    "need_ratio": null
+   },
+   "pi+-pi0": {
+    "L": "0",
+    "U": "1/2",
+    "t": 0.542566540129752,
+    "feasible": false,
+    "need_k": 4.0672,
+    "need_ratio": 1.085133080259504
+   },
+   "S--S0": {
+    "L": "-1/3",
+    "U": "1/3",
+    "t": 0.5995018763137061,
+    "feasible": false,
+    "need_k": 6.741,
+    "need_ratio": 1.7985056289411183
+   },
+   "S0-S+": {
+    "L": "-2/3",
+    "U": "-1/3",
+    "t": 0.18996232128854418,
+    "feasible": false,
+    "need_k": null,
+    "need_ratio": null
+   },
+   "S--S+": {
+    "L": "-2/3",
+    "U": "-1/3",
+    "t": 0.7894641976022503,
+    "feasible": false,
+    "need_k": null,
+    "need_ratio": null
+   },
+   "Xi--Xi0": {
+    "L": "-1/3",
+    "U": "1/3",
+    "t": 1.1445763459660878,
+    "feasible": false,
+    "need_k": 12.87,
+    "need_ratio": 3.4337290378982632
+   },
+   "D+-D0": {
+    "L": "-1/3",
+    "U": "1/3",
+    "t": 0.6029702894833003,
+    "feasible": false,
+    "need_k": 6.78,
+    "need_ratio": 1.808910868449901
+   }
+  },
+  "exact/pair": {
+   "n-p": {
+    "L": "-11/9",
+    "U": "2/9",
+    "t": -0.33795684322499847,
+    "feasible": true,
+    "need_k": null,
+    "need_ratio": null
+   },
+   "K+-K0": {
+    "L": "1/3",
+    "U": "2/3",
+    "t": -0.3665845919248029,
+    "feasible": false,
+    "need_k": null,
+    "need_ratio": null
+   },
+   "pi+-pi0": {
+    "L": "0",
+    "U": "1/2",
+    "t": 0.542566540129752,
+    "feasible": false,
+    "need_k": 4.0672,
+    "need_ratio": 1.085133080259504
+   },
+   "S--S0": {
+    "L": "-4/9",
+    "U": "4/9",
+    "t": 0.5995018763137061,
+    "feasible": false,
+    "need_k": 5.05575,
+    "need_ratio": 1.3488792217058387
+   },
+   "S0-S+": {
+    "L": "-11/9",
+    "U": "2/9",
+    "t": 0.18996232128854418,
+    "feasible": true,
+    "need_k": null,
+    "need_ratio": null
+   },
+   "S--S+": {
+    "L": "-10/9",
+    "U": "1/9",
+    "t": 0.7894641976022503,
+    "feasible": false,
+    "need_k": 26.631,
+    "need_ratio": 7.105177778420253
+   },
+   "Xi--Xi0": {
+    "L": "-4/9",
+    "U": "4/9",
+    "t": 1.1445763459660878,
+    "feasible": false,
+    "need_k": 9.6525,
+    "need_ratio": 2.5752967784236973
+   },
+   "D+-D0": {
+    "L": "-1/3",
+    "U": "1/3",
+    "t": 0.6029702894833003,
+    "feasible": false,
+    "need_k": 6.78,
+    "need_ratio": 1.808910868449901
+   }
+  }
+ },
+ "nogo": {
+  "free/global": [
+   "K+-K0",
+   "pi+-pi0",
+   "S0-S+",
+   "S--S+",
+   "Xi--Xi0"
+  ],
+  "free/hadron": [
+   "K+-K0",
+   "S--S+",
+   "Xi--Xi0"
+  ],
+  "free/pair": [
+   "K+-K0",
+   "Xi--Xi0"
+  ],
+  "exact/global": [
+   "K+-K0",
+   "pi+-pi0",
+   "S--S0",
+   "S0-S+",
+   "S--S+",
+   "Xi--Xi0",
+   "D+-D0"
+  ],
+  "exact/hadron": [
+   "K+-K0",
+   "pi+-pi0",
+   "S--S0",
+   "S0-S+",
+   "S--S+",
+   "Xi--Xi0",
+   "D+-D0"
+  ],
+  "exact/pair": [
+   "K+-K0",
+   "pi+-pi0",
+   "S--S0",
+   "S--S+",
+   "Xi--Xi0",
+   "D+-D0"
+  ]
+ },
+ "core": [
+  "K+-K0",
+  "Xi--Xi0"
+ ],
+ "summary": {
+  "checks": 5,
+  "fail": 0
+ }
+}

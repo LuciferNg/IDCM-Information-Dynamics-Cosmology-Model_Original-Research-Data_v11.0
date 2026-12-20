@@ -3,7 +3,7 @@ M41 scripts/15_audit.py — 全鏈審計
 ====================================================================================================
 
 [A1] 腳本集對稱
-  [PASS] A1: 編號腳本 29 支（01–29）連續無缺號；lib ['lib_cands.py', 'lib_x88.py']；總 .py = 31
+  [PASS] A1: 編號腳本 37 支（01–37）連續無缺號；lib ['lib_cands.py', 'lib_x88.py']；總 .py = 39
 
 [A2] 逆向綁定：headline 數字 → data
   [PASS] A2: 10 個 headline 值逐個對 data（相對容差 5e−4）；不符 0
@@ -14,23 +14,23 @@ M41 scripts/15_audit.py — 全鏈審計
   [PASS] A3: scripts/*.py（豁免審計器自身 1 支）之 tmp／cache／scratch 命中 = 0；零絕對資料路徑（全部相對 repo 解析）
 
 [A4] 產物綁定
-  [PASS] A4: data JSON 28 個全部有 producer；宣告輸檔缺失 0；孤兒 []
-  [PASS] A4b: data JSON 28 == logs 28 == 計算腳本 28（審計器自身之 15_audit.json／15.txt 另計）
+  [PASS] A4: data JSON 36 個全部有 producer；宣告輸檔缺失 0；孤兒 []
+  [PASS] A4b: data JSON 36 == logs 36 == 計算腳本 36（審計器自身之 15_audit.json／15.txt 另計）
 
 [A5] driver 覆蓋
-  [PASS] A5: driver run 集 28 ⊇ 計算腳本 28；缺 []；OMP 鎖線 = True；審計器掛尾閘 = True
+  [PASS] A5: driver run 集 36 ⊇ 計算腳本 36；缺 []；OMP 鎖線 = True；審計器掛尾閘 = True
 
 [A6] 反向數值覆蓋（docs 4+ 位小數 → data/logs 池）
-     池：11354 個數（data JSON 28 ＋ logs 28；排除審計自身）
-  [PASS] A6: 掃 30 份活文檔，4+ 位小數 token 287 個；UNTRACEABLE 0；ALLOW（跨記錄／顯示精度）13
+     池：11961 個數（data JSON 36 ＋ logs 36；排除審計自身）
+  [PASS] A6: 掃 37 份活文檔，4+ 位小數 token 389 個；UNTRACEABLE 0；ALLOW（跨記錄／顯示精度）15
 
 [A7] 四件套同步
   [PASS] A7a: README 行數 60 ≤ 60（§0 內容上限）
   [PASS] A7b: final_result 零歷史（A13 五類 regex）命中 = 0
-  [PASS] A7c: state 行一致：{'record': 'open', 'readme': 'open', 'final': 'open'}；SESSION_START（快照，不載 state）= None
+  [PASS] A7c: state 行一致：{'record': 'open', 'readme': 'open', 'final': 'open'}；SESSION_START（快照，不載 state）= open
 
 [A8] 水位
-  [PASS] A8: data 合計 176/176；四件套宣稱（≥100 者）[(101, 101), (109, 109), (112, 112), (140, 140), (176, 176)]
+  [PASS] A8: data 合計 213/213；四件套宣稱（≥100 者）[(101, 101), (109, 109), (112, 112), (140, 140), (213, 213)]
 
 [A9] register
   [PASS] A9: 入站待承接 = 0（M38／M40 已回執）

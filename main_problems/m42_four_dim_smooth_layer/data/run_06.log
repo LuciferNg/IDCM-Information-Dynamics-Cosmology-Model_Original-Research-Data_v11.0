@@ -1,0 +1,12 @@
+[PASS] A1   disk=5 declared=5 (audit 06_audit_verify.py excluded) missing_on_disk=[] undeclared=[]
+[PASS] A2   6 data json ↔ 6 producer scripts, 0 orphan
+[PASS] A3   forbidden path hits = 0 []
+[PASS] A4   driver=6 disk=6 not_in_driver=[] not_on_disk=[]
+[PASS] A5   state/verdict=closed/negative｜script_files=6｜data=6｜docs=9
+[PASS] A6   all 4+dp doc tokens traceable to data pool
+[PASS] A7   22 refs checked, broken 0 []
+[PASS] A8   upstream refs 7, missing []
+[PASS] A9   docs/09 sync: 6 stable keys exact, 4 timed keys present, stale []
+
+files: scripts=6 docs=9 data=6
+AUDIT 9/9 PASS

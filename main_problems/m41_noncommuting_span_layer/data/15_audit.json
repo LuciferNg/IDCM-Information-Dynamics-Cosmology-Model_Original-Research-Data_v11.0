@@ -4,9 +4,9 @@
   {
    "id": "A1",
    "pass": true,
-   "detail": "編號腳本 29 支（01–29）連續無缺號；lib ['lib_cands.py', 'lib_x88.py']；總 .py = 31",
+   "detail": "編號腳本 37 支（01–37）連續無缺號；lib ['lib_cands.py', 'lib_x88.py']；總 .py = 39",
    "extra": {
-    "n_scripts": 29,
+    "n_scripts": 37,
     "libs": [
      "lib_cands.py",
      "lib_x88.py"
@@ -45,7 +45,7 @@
   {
    "id": "A4",
    "pass": true,
-   "detail": "data JSON 28 個全部有 producer；宣告輸檔缺失 0；孤兒 []",
+   "detail": "data JSON 36 個全部有 producer；宣告輸檔缺失 0；孤兒 []",
    "extra": {
     "orphan": [],
     "missing": []
@@ -54,13 +54,13 @@
   {
    "id": "A4b",
    "pass": true,
-   "detail": "data JSON 28 == logs 28 == 計算腳本 28（審計器自身之 15_audit.json／15.txt 另計）",
+   "detail": "data JSON 36 == logs 36 == 計算腳本 36（審計器自身之 15_audit.json／15.txt 另計）",
    "extra": null
   },
   {
    "id": "A5",
    "pass": true,
-   "detail": "driver run 集 28 ⊇ 計算腳本 28；缺 []；OMP 鎖線 = True；審計器掛尾閘 = True",
+   "detail": "driver run 集 36 ⊇ 計算腳本 36；缺 []；OMP 鎖線 = True；審計器掛尾閘 = True",
    "extra": {
     "missing": [],
     "threads": true,
@@ -70,7 +70,7 @@
   {
    "id": "A6",
    "pass": true,
-   "detail": "掃 30 份活文檔，4+ 位小數 token 287 個；UNTRACEABLE 0；ALLOW（跨記錄／顯示精度）13",
+   "detail": "掃 37 份活文檔，4+ 位小數 token 389 個；UNTRACEABLE 0；ALLOW（跨記錄／顯示精度）15",
    "extra": {
     "untraceable": [],
     "allowed": [
@@ -86,6 +86,8 @@
      "docs/12_handoff_adjudication.md:166:8.9773",
      "docs/12_handoff_adjudication.md:167:8.9773",
      "docs/15_channel_dichotomy.md:21:1.2263e-4",
+     "docs/34_n4_closure.md:31:2.67256e-18",
+     "docs/34_n4_closure.md:52:2.67256e-18",
      "final_result.md:103:1.2263e-4"
     ]
    }
@@ -107,23 +109,23 @@
   {
    "id": "A7c",
    "pass": true,
-   "detail": "state 行一致：{'record': 'open', 'readme': 'open', 'final': 'open'}；SESSION_START（快照，不載 state）= None",
+   "detail": "state 行一致：{'record': 'open', 'readme': 'open', 'final': 'open'}；SESSION_START（快照，不載 state）= open",
    "extra": {
     "states": {
      "record": "open",
      "readme": "open",
      "final": "open"
     },
-    "session": null
+    "session": "open"
    }
   },
   {
    "id": "A8",
    "pass": true,
-   "detail": "data 合計 176/176；四件套宣稱（≥100 者）[(101, 101), (109, 109), (112, 112), (140, 140), (176, 176)]",
+   "detail": "data 合計 213/213；四件套宣稱（≥100 者）[(101, 101), (109, 109), (112, 112), (140, 140), (213, 213)]",
    "extra": {
-    "n_pass": 176,
-    "n_total": 176,
+    "n_pass": 213,
+    "n_total": 213,
     "claims": [
      [
       101,
@@ -142,8 +144,8 @@
       140
      ],
      [
-      176,
-      176
+      213,
+      213
      ]
     ]
    }
@@ -157,7 +159,7 @@
  ],
  "n_pass": 14,
  "n_total": 14,
- "pool_size": 11354,
- "n_docs_scanned": 30,
+ "pool_size": 11961,
+ "n_docs_scanned": 37,
  "verdict": "PASS"
 }

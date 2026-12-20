@@ -212,9 +212,22 @@ try:
 except Exception as e:  # noqa: BLE001
     rg_out, rg_rc = f"ERR {e}", -1
 chk("⑨a read-gate 無 BLOCK（exit 0）", rg_rc == 0, "exit=%s" % rg_rc)
-v10_writes = [p for p in glob.glob(os.path.join("/home/wsl/Projects/IDCM-Original/IDCM-v10.0--It-From-Beat", "**", "*"), recursive=True)
-              if os.path.isfile(p) and os.path.getmtime(p) > os.path.getmtime(os.path.join(HERE, "00_repro_gate.py")) - 86400 * 3]
-chk("⑨b v10.0 近 3 日無本 M 寫入痕（只讀）", v10_writes == [], "命中 = %d" % len(v10_writes))
+# ⑨b 改【內容法】：舊法以 mtime > (00_repro_gate 之 mtime − 3d) 判「本 M 寫入痕」，
+#     隨日曆膨脹（他 agent 於 v10.0 合法工作亦計入；2026-12-20 誤報 1623 條）⟹ 作廢。
+#     改掃 v10.0 內含本 M 獨有標記之檔案（跨版本寫入之真偵測）。
+V10 = "/home/wsl/Projects/IDCM-Original/IDCM-v10.0--It-From-Beat"
+TOKENS = ["78.9157047912", "m28_wfield_selfcoupling"]
+v10_hits = []
+for pat in TOKENS:
+    try:
+        r = subprocess.run(["/usr/bin/grep", "-rl", "--include=*.md", "--include=*.py",
+                            "--include=*.json", "-e", pat, V10],
+                           capture_output=True, text=True, timeout=300)
+        v10_hits += [x for x in r.stdout.splitlines() if x.strip()]
+    except Exception as e:  # noqa: BLE001
+        v10_hits.append("ERR %s" % e)
+v10_hits = sorted(set(v10_hits))
+chk("⑨b v10.0 無本 M 獨有標記（內容法；mtime 舊法作廢）", v10_hits == [], "命中 = %d" % len(v10_hits))
 
 # ---------------------------------------------------------------- ⑩ 引用存在
 say("\n§⑩ 引用 → 存在（README／docs 內 docs/*.md 與 scripts/*.py 引用）")

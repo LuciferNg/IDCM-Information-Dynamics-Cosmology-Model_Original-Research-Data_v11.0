@@ -1,0 +1,89 @@
+{
+ "schema": "m51/26_r28_one_loop_recheck",
+ "trace_identity": "tr[k/slash l/slash] = 4 k.l (machine, explicit gamma matrices)",
+ "B0_pole": "1",
+ "a": "N/2",
+ "b": "2*N*n_s",
+ "c": "0",
+ "beta1_formula": "beta_1 = 2a + b = N + 2*N*n_s",
+ "anchor5": "requires N*n_s = 2",
+ "table": [
+  {
+   "label": "1 Dirac + real scalar",
+   "N": 1,
+   "n_s": 1,
+   "beta1": "3"
+  },
+  {
+   "label": "2 Dirac + real scalar",
+   "N": 2,
+   "n_s": 1,
+   "beta1": "6"
+  },
+  {
+   "label": "1 Dirac + complex scalar(2 dof)",
+   "N": 1,
+   "n_s": 2,
+   "beta1": "5"
+  },
+  {
+   "label": "3 Dirac (3 colours) + real",
+   "N": 3,
+   "n_s": 1,
+   "beta1": "9"
+  },
+  {
+   "label": "3 Dirac + complex scalar",
+   "N": 3,
+   "n_s": 2,
+   "beta1": "15"
+  }
+ ],
+ "R18_values": {
+  "a": "1/2",
+  "b": "2/3",
+  "c": "-1",
+  "beta1_Nf1": "11/3"
+ },
+ "verdict": "R19 N_f=N_c retracted; anchor 5 fixes only N*n_s=2; 3 colours => beta_1 = 9",
+ "checks": [
+  {
+   "check": "Z1 ★ Dirac 痕跡 tr[k̸ l̸] = 4(k·l)（顯式 4×4 γ 矩陣、Minkowski 度規 (1,−1,−1,−1)，機核）",
+   "pass": true,
+   "detail": "tr = 4(k·l)"
+  },
+  {
+   "check": "Z2 ★ B0(1,1) 之 1/ε 係數 = 1（應 = (4π)^{−2}·1 之 pole 結構；以 a ≡ y²/16π² 計則係數 1）",
+   "pass": true,
+   "detail": "pole(B0) = 1"
+  },
+  {
+   "check": "Z3 費米自能：Σ = y²N(−½+1)p̸B0 ⟹ 係數 ½N；N=1 時 a = 1/2，與 R18 之 a = 1/2 之比 = 1（應 = 1）",
+   "pass": true,
+   "detail": "a 一致（1:1）"
+  },
+  {
+   "check": "Z4 ★ 純量自能：iΠ = 2y²N p²B0 ⟹ b_direct(N=1) = 2 vs R18 之 2/3 ⟹ 比 = 3（差 3 倍）",
+   "pass": true,
+   "detail": "b 差 3 倍"
+  },
+  {
+   "check": "Z5 三角圖（2 費米 + 1 純量）UV 次數 = -2 < 0 ⟹ UV 有限 ⟹ c = 0（R18 記 −1）",
+   "pass": true,
+   "detail": "c = 0"
+  },
+  {
+   "check": "Z6 ★ 錨值 5 ⟺ N·n_s = 2（表中命中 1 組：1 Dirac + 複純量）；3 Dirac（3 色）+ 實純量 ⟹ β_1 = 9 ≠ 5",
+   "pass": true,
+   "detail": "5 ⟺ N·n_s = 2（N=1, n_s=2）；3 色 ⟹ 9"
+  },
+  {
+   "check": "Z7 ★ 判：R18 之 (a,b,c) = (1/2, 2/3, −1) 給 β_1 = 11/3；本輪直接算（N=1, 實純量）= 3 ⟹ 兩者不符 ⟹ R19「N_f = N_c = 3 ⟹ β = 5」【撤回】，降為 admissible reading（3 色實純量 = 9）",
+   "pass": true,
+   "detail": "R18: 11/3；直接: 3；3 色: 9"
+  }
+ ],
+ "n_pass": 7,
+ "n_fail": 0,
+ "n_total": 7
+}

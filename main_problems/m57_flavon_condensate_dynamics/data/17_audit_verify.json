@@ -1,0 +1,1196 @@
+{
+  "auditor": "M57 17_audit_verify",
+  "l1": [
+    {
+      "stem": "01_r1_mu2_spectral",
+      "rc": 0,
+      "npass": 33,
+      "nfail": 0,
+      "json_pass": 33,
+      "json_total": 33,
+      "log_pass": 33,
+      "log_fail": 0
+    },
+    {
+      "stem": "02_r2_orbits",
+      "rc": 0,
+      "npass": 26,
+      "nfail": 1,
+      "json_pass": 26,
+      "json_total": 27,
+      "log_pass": 26,
+      "log_fail": 1
+    },
+    {
+      "stem": "03_r3_timing",
+      "rc": 0,
+      "npass": 12,
+      "nfail": 0,
+      "json_pass": 12,
+      "json_total": 12,
+      "log_pass": 12,
+      "log_fail": 0
+    },
+    {
+      "stem": "04_r4_multiplicity_isotropy",
+      "rc": 0,
+      "npass": 11,
+      "nfail": 0,
+      "json_pass": 11,
+      "json_total": 11,
+      "log_pass": 11,
+      "log_fail": 0
+    },
+    {
+      "stem": "05_r5_cubic",
+      "rc": 0,
+      "npass": 6,
+      "nfail": 0,
+      "json_pass": 6,
+      "json_total": 6,
+      "log_pass": 6,
+      "log_fail": 0
+    },
+    {
+      "stem": "06_r6_joint",
+      "rc": 0,
+      "npass": 14,
+      "nfail": 0,
+      "json_pass": 14,
+      "json_total": 14,
+      "log_pass": 14,
+      "log_fail": 0
+    },
+    {
+      "stem": "07_r7_obs_selector",
+      "rc": 0,
+      "npass": 7,
+      "nfail": 0,
+      "json_pass": 7,
+      "json_total": 7,
+      "log_pass": 7,
+      "log_fail": 0
+    },
+    {
+      "stem": "08_r8_icosahedron",
+      "rc": 0,
+      "npass": 14,
+      "nfail": 1,
+      "json_pass": 14,
+      "json_total": 15,
+      "log_pass": 14,
+      "log_fail": 1
+    },
+    {
+      "stem": "09_r9_correction",
+      "rc": 0,
+      "npass": 14,
+      "nfail": 1,
+      "json_pass": 14,
+      "json_total": 15,
+      "log_pass": 14,
+      "log_fail": 1
+    },
+    {
+      "stem": "10_r10_rho3",
+      "rc": 0,
+      "npass": 13,
+      "nfail": 2,
+      "json_pass": 13,
+      "json_total": 15,
+      "log_pass": 13,
+      "log_fail": 2
+    },
+    {
+      "stem": "11_r11_crossrep",
+      "rc": 0,
+      "npass": 13,
+      "nfail": 1,
+      "json_pass": 13,
+      "json_total": 14,
+      "log_pass": 13,
+      "log_fail": 1
+    },
+    {
+      "stem": "12_r12_convention",
+      "rc": 0,
+      "npass": 5,
+      "nfail": 1,
+      "json_pass": 5,
+      "json_total": 6,
+      "log_pass": 5,
+      "log_fail": 1
+    },
+    {
+      "stem": "13_r13_pushforward",
+      "rc": 0,
+      "npass": 7,
+      "nfail": 0,
+      "json_pass": 7,
+      "json_total": 7,
+      "log_pass": 7,
+      "log_fail": 0
+    },
+    {
+      "stem": "14_r14_crossrep_pf",
+      "rc": 0,
+      "npass": 6,
+      "nfail": 1,
+      "json_pass": 6,
+      "json_total": 7,
+      "log_pass": 6,
+      "log_fail": 1
+    },
+    {
+      "stem": "15_r15_residuals",
+      "rc": 0,
+      "npass": 10,
+      "nfail": 0,
+      "json_pass": 10,
+      "json_total": 10,
+      "log_pass": 10,
+      "log_fail": 0
+    },
+    {
+      "stem": "16_r16_r2_complete",
+      "rc": 0,
+      "npass": 3,
+      "nfail": 3,
+      "json_pass": 3,
+      "json_total": 6,
+      "log_pass": 3,
+      "log_fail": 3
+    },
+    {
+      "stem": "18_r18_axis_compare",
+      "rc": 0,
+      "npass": 4,
+      "nfail": 1,
+      "json_pass": 4,
+      "json_total": 5,
+      "log_pass": 4,
+      "log_fail": 1
+    },
+    {
+      "stem": "19_r19_a1_c4_quartic",
+      "rc": 0,
+      "npass": 8,
+      "nfail": 0,
+      "json_pass": 8,
+      "json_total": 8,
+      "log_pass": 8,
+      "log_fail": 0
+    },
+    {
+      "stem": "20_r20_ak1_basis_free",
+      "rc": 0,
+      "npass": 8,
+      "nfail": 0,
+      "json_pass": 8,
+      "json_total": 8,
+      "log_pass": 8,
+      "log_fail": 0
+    }
+  ],
+  "totals": {
+    "pass": 214,
+    "fail": 12,
+    "checks": 226
+  },
+  "l2": {
+    "s_int": "90.0",
+    "s_half": "88.0",
+    "mu2": "2.0",
+    "n_44_sets": 15,
+    "min_v5": 2
+  },
+  "n_pass": 197,
+  "n_total": 197,
+  "checks": [
+    {
+      "name": "L1a 01_r1_mu2_spectral rc=0",
+      "ok": true,
+      "detail": "rc=0"
+    },
+    {
+      "name": "L1b 01_r1_mu2_spectral 即跑 PASS 數 = json n_pass",
+      "ok": true,
+      "detail": "33 vs 33"
+    },
+    {
+      "name": "L1c 01_r1_mu2_spectral 即跑 PASS+FAIL = json n_total",
+      "ok": true,
+      "detail": "33+0 vs 33"
+    },
+    {
+      "name": "L1d 01_r1_mu2_spectral log 與即跑一致（log 未 stale）",
+      "ok": true,
+      "detail": "log 33/0 vs 33/0"
+    },
+    {
+      "name": "L1a 02_r2_orbits rc=0",
+      "ok": true,
+      "detail": "rc=0"
+    },
+    {
+      "name": "L1b 02_r2_orbits 即跑 PASS 數 = json n_pass",
+      "ok": true,
+      "detail": "26 vs 26"
+    },
+    {
+      "name": "L1c 02_r2_orbits 即跑 PASS+FAIL = json n_total",
+      "ok": true,
+      "detail": "26+1 vs 27"
+    },
+    {
+      "name": "L1d 02_r2_orbits log 與即跑一致（log 未 stale）",
+      "ok": true,
+      "detail": "log 26/1 vs 26/1"
+    },
+    {
+      "name": "L1a 03_r3_timing rc=0",
+      "ok": true,
+      "detail": "rc=0"
+    },
+    {
+      "name": "L1b 03_r3_timing 即跑 PASS 數 = json n_pass",
+      "ok": true,
+      "detail": "12 vs 12"
+    },
+    {
+      "name": "L1c 03_r3_timing 即跑 PASS+FAIL = json n_total",
+      "ok": true,
+      "detail": "12+0 vs 12"
+    },
+    {
+      "name": "L1d 03_r3_timing log 與即跑一致（log 未 stale）",
+      "ok": true,
+      "detail": "log 12/0 vs 12/0"
+    },
+    {
+      "name": "L1a 04_r4_multiplicity_isotropy rc=0",
+      "ok": true,
+      "detail": "rc=0"
+    },
+    {
+      "name": "L1b 04_r4_multiplicity_isotropy 即跑 PASS 數 = json n_pass",
+      "ok": true,
+      "detail": "11 vs 11"
+    },
+    {
+      "name": "L1c 04_r4_multiplicity_isotropy 即跑 PASS+FAIL = json n_total",
+      "ok": true,
+      "detail": "11+0 vs 11"
+    },
+    {
+      "name": "L1d 04_r4_multiplicity_isotropy log 與即跑一致（log 未 stale）",
+      "ok": true,
+      "detail": "log 11/0 vs 11/0"
+    },
+    {
+      "name": "L1a 05_r5_cubic rc=0",
+      "ok": true,
+      "detail": "rc=0"
+    },
+    {
+      "name": "L1b 05_r5_cubic 即跑 PASS 數 = json n_pass",
+      "ok": true,
+      "detail": "6 vs 6"
+    },
+    {
+      "name": "L1c 05_r5_cubic 即跑 PASS+FAIL = json n_total",
+      "ok": true,
+      "detail": "6+0 vs 6"
+    },
+    {
+      "name": "L1d 05_r5_cubic log 與即跑一致（log 未 stale）",
+      "ok": true,
+      "detail": "log 6/0 vs 6/0"
+    },
+    {
+      "name": "L1a 06_r6_joint rc=0",
+      "ok": true,
+      "detail": "rc=0"
+    },
+    {
+      "name": "L1b 06_r6_joint 即跑 PASS 數 = json n_pass",
+      "ok": true,
+      "detail": "14 vs 14"
+    },
+    {
+      "name": "L1c 06_r6_joint 即跑 PASS+FAIL = json n_total",
+      "ok": true,
+      "detail": "14+0 vs 14"
+    },
+    {
+      "name": "L1d 06_r6_joint log 與即跑一致（log 未 stale）",
+      "ok": true,
+      "detail": "log 14/0 vs 14/0"
+    },
+    {
+      "name": "L1a 07_r7_obs_selector rc=0",
+      "ok": true,
+      "detail": "rc=0"
+    },
+    {
+      "name": "L1b 07_r7_obs_selector 即跑 PASS 數 = json n_pass",
+      "ok": true,
+      "detail": "7 vs 7"
+    },
+    {
+      "name": "L1c 07_r7_obs_selector 即跑 PASS+FAIL = json n_total",
+      "ok": true,
+      "detail": "7+0 vs 7"
+    },
+    {
+      "name": "L1d 07_r7_obs_selector log 與即跑一致（log 未 stale）",
+      "ok": true,
+      "detail": "log 7/0 vs 7/0"
+    },
+    {
+      "name": "L1a 08_r8_icosahedron rc=0",
+      "ok": true,
+      "detail": "rc=0"
+    },
+    {
+      "name": "L1b 08_r8_icosahedron 即跑 PASS 數 = json n_pass",
+      "ok": true,
+      "detail": "14 vs 14"
+    },
+    {
+      "name": "L1c 08_r8_icosahedron 即跑 PASS+FAIL = json n_total",
+      "ok": true,
+      "detail": "14+1 vs 15"
+    },
+    {
+      "name": "L1d 08_r8_icosahedron log 與即跑一致（log 未 stale）",
+      "ok": true,
+      "detail": "log 14/1 vs 14/1"
+    },
+    {
+      "name": "L1a 09_r9_correction rc=0",
+      "ok": true,
+      "detail": "rc=0"
+    },
+    {
+      "name": "L1b 09_r9_correction 即跑 PASS 數 = json n_pass",
+      "ok": true,
+      "detail": "14 vs 14"
+    },
+    {
+      "name": "L1c 09_r9_correction 即跑 PASS+FAIL = json n_total",
+      "ok": true,
+      "detail": "14+1 vs 15"
+    },
+    {
+      "name": "L1d 09_r9_correction log 與即跑一致（log 未 stale）",
+      "ok": true,
+      "detail": "log 14/1 vs 14/1"
+    },
+    {
+      "name": "L1a 10_r10_rho3 rc=0",
+      "ok": true,
+      "detail": "rc=0"
+    },
+    {
+      "name": "L1b 10_r10_rho3 即跑 PASS 數 = json n_pass",
+      "ok": true,
+      "detail": "13 vs 13"
+    },
+    {
+      "name": "L1c 10_r10_rho3 即跑 PASS+FAIL = json n_total",
+      "ok": true,
+      "detail": "13+2 vs 15"
+    },
+    {
+      "name": "L1d 10_r10_rho3 log 與即跑一致（log 未 stale）",
+      "ok": true,
+      "detail": "log 13/2 vs 13/2"
+    },
+    {
+      "name": "L1a 11_r11_crossrep rc=0",
+      "ok": true,
+      "detail": "rc=0"
+    },
+    {
+      "name": "L1b 11_r11_crossrep 即跑 PASS 數 = json n_pass",
+      "ok": true,
+      "detail": "13 vs 13"
+    },
+    {
+      "name": "L1c 11_r11_crossrep 即跑 PASS+FAIL = json n_total",
+      "ok": true,
+      "detail": "13+1 vs 14"
+    },
+    {
+      "name": "L1d 11_r11_crossrep log 與即跑一致（log 未 stale）",
+      "ok": true,
+      "detail": "log 13/1 vs 13/1"
+    },
+    {
+      "name": "L1a 12_r12_convention rc=0",
+      "ok": true,
+      "detail": "rc=0"
+    },
+    {
+      "name": "L1b 12_r12_convention 即跑 PASS 數 = json n_pass",
+      "ok": true,
+      "detail": "5 vs 5"
+    },
+    {
+      "name": "L1c 12_r12_convention 即跑 PASS+FAIL = json n_total",
+      "ok": true,
+      "detail": "5+1 vs 6"
+    },
+    {
+      "name": "L1d 12_r12_convention log 與即跑一致（log 未 stale）",
+      "ok": true,
+      "detail": "log 5/1 vs 5/1"
+    },
+    {
+      "name": "L1a 13_r13_pushforward rc=0",
+      "ok": true,
+      "detail": "rc=0"
+    },
+    {
+      "name": "L1b 13_r13_pushforward 即跑 PASS 數 = json n_pass",
+      "ok": true,
+      "detail": "7 vs 7"
+    },
+    {
+      "name": "L1c 13_r13_pushforward 即跑 PASS+FAIL = json n_total",
+      "ok": true,
+      "detail": "7+0 vs 7"
+    },
+    {
+      "name": "L1d 13_r13_pushforward log 與即跑一致（log 未 stale）",
+      "ok": true,
+      "detail": "log 7/0 vs 7/0"
+    },
+    {
+      "name": "L1a 14_r14_crossrep_pf rc=0",
+      "ok": true,
+      "detail": "rc=0"
+    },
+    {
+      "name": "L1b 14_r14_crossrep_pf 即跑 PASS 數 = json n_pass",
+      "ok": true,
+      "detail": "6 vs 6"
+    },
+    {
+      "name": "L1c 14_r14_crossrep_pf 即跑 PASS+FAIL = json n_total",
+      "ok": true,
+      "detail": "6+1 vs 7"
+    },
+    {
+      "name": "L1d 14_r14_crossrep_pf log 與即跑一致（log 未 stale）",
+      "ok": true,
+      "detail": "log 6/1 vs 6/1"
+    },
+    {
+      "name": "L1a 15_r15_residuals rc=0",
+      "ok": true,
+      "detail": "rc=0"
+    },
+    {
+      "name": "L1b 15_r15_residuals 即跑 PASS 數 = json n_pass",
+      "ok": true,
+      "detail": "10 vs 10"
+    },
+    {
+      "name": "L1c 15_r15_residuals 即跑 PASS+FAIL = json n_total",
+      "ok": true,
+      "detail": "10+0 vs 10"
+    },
+    {
+      "name": "L1d 15_r15_residuals log 與即跑一致（log 未 stale）",
+      "ok": true,
+      "detail": "log 10/0 vs 10/0"
+    },
+    {
+      "name": "L1a 16_r16_r2_complete rc=0",
+      "ok": true,
+      "detail": "rc=0"
+    },
+    {
+      "name": "L1b 16_r16_r2_complete 即跑 PASS 數 = json n_pass",
+      "ok": true,
+      "detail": "3 vs 3"
+    },
+    {
+      "name": "L1c 16_r16_r2_complete 即跑 PASS+FAIL = json n_total",
+      "ok": true,
+      "detail": "3+3 vs 6"
+    },
+    {
+      "name": "L1d 16_r16_r2_complete log 與即跑一致（log 未 stale）",
+      "ok": true,
+      "detail": "log 3/3 vs 3/3"
+    },
+    {
+      "name": "L1a 18_r18_axis_compare rc=0",
+      "ok": true,
+      "detail": "rc=0"
+    },
+    {
+      "name": "L1b 18_r18_axis_compare 即跑 PASS 數 = json n_pass",
+      "ok": true,
+      "detail": "4 vs 4"
+    },
+    {
+      "name": "L1c 18_r18_axis_compare 即跑 PASS+FAIL = json n_total",
+      "ok": true,
+      "detail": "4+1 vs 5"
+    },
+    {
+      "name": "L1d 18_r18_axis_compare log 與即跑一致（log 未 stale）",
+      "ok": true,
+      "detail": "log 4/1 vs 4/1"
+    },
+    {
+      "name": "L1a 19_r19_a1_c4_quartic rc=0",
+      "ok": true,
+      "detail": "rc=0"
+    },
+    {
+      "name": "L1b 19_r19_a1_c4_quartic 即跑 PASS 數 = json n_pass",
+      "ok": true,
+      "detail": "8 vs 8"
+    },
+    {
+      "name": "L1c 19_r19_a1_c4_quartic 即跑 PASS+FAIL = json n_total",
+      "ok": true,
+      "detail": "8+0 vs 8"
+    },
+    {
+      "name": "L1d 19_r19_a1_c4_quartic log 與即跑一致（log 未 stale）",
+      "ok": true,
+      "detail": "log 8/0 vs 8/0"
+    },
+    {
+      "name": "L1a 20_r20_ak1_basis_free rc=0",
+      "ok": true,
+      "detail": "rc=0"
+    },
+    {
+      "name": "L1b 20_r20_ak1_basis_free 即跑 PASS 數 = json n_pass",
+      "ok": true,
+      "detail": "8 vs 8"
+    },
+    {
+      "name": "L1c 20_r20_ak1_basis_free 即跑 PASS+FAIL = json n_total",
+      "ok": true,
+      "detail": "8+0 vs 8"
+    },
+    {
+      "name": "L1d 20_r20_ak1_basis_free log 與即跑一致（log 未 stale）",
+      "ok": true,
+      "detail": "log 8/0 vs 8/0"
+    },
+    {
+      "name": "L2a Σγ(整數模, n=1..44) = 90（50 位）",
+      "ok": true,
+      "detail": "90.0"
+    },
+    {
+      "name": "L2b Σγ(半整數模) = 88（50 位）",
+      "ok": true,
+      "detail": "88.0"
+    },
+    {
+      "name": "L2c μ² = 90 − 88 = 2（50 位）",
+      "ok": true,
+      "detail": "2.0"
+    },
+    {
+      "name": "L2d 44 = Σ d(d−1) = 6+6+12+20",
+      "ok": true,
+      "detail": "6+6+12+20"
+    },
+    {
+      "name": "L2e 55 = Σ(d²−1) ≠ 44（44 非任何自然 A₅-模之維數）",
+      "ok": true,
+      "detail": "55"
+    },
+    {
+      "name": "L2f T_c/⟨φ⟩ = √(12/7)",
+      "ok": true,
+      "detail": "1.30930734141595"
+    },
+    {
+      "name": "L2g 4⊗5 之維數 = 20 = 3+3+4+5+5（R11 之更正）",
+      "ok": true,
+      "detail": "20"
+    },
+    {
+      "name": "L2h 和為 44 之自然集多重集 = 15 組（獨立重算）",
+      "ok": true,
+      "detail": "15"
+    },
+    {
+      "name": "L2i 該 15 組之 V₅ 重數最小 = 2 ⟹ m = 1 不存在",
+      "ok": true,
+      "detail": "min=2"
+    },
+    {
+      "name": "L2j r* = B/A = 996007/647700（精確化簡）",
+      "ok": true,
+      "detail": "1.537760"
+    },
+    {
+      "name": "L2k 3⊗3 = 1⊕3⊕5（1+3+5 = 9）",
+      "ok": true,
+      "detail": "9"
+    },
+    {
+      "name": "L2l Sym²V₅ = 1⊕4⊕2·5（1+4+10 = 15）",
+      "ok": true,
+      "detail": "15"
+    },
+    {
+      "name": "L2m 棱模組 30 = 1+3+3+2·4+3·5",
+      "ok": true,
+      "detail": "30"
+    },
+    {
+      "name": "L2n 面模組 20 = 1+3+3+2·4+5",
+      "ok": true,
+      "detail": "20"
+    },
+    {
+      "name": "L2o 頂點模組 12 = 1+3+3+5",
+      "ok": true,
+      "detail": "12"
+    },
+    {
+      "name": "L3 02_r1_result.md 含「90」（Σγ 整數模）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "L3 02_r1_result.md 含「88」（Σγ 半整數）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "L3 02_r1_result.md 含「μ² = 2」（μ²）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "L3 02_r1_result.md 含「n_3 = 2」（三次不變量）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "L3 04_r2_result.md 含「996007」（閾值比分子）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "L3 04_r2_result.md 含「647700」（閾值比分母）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "L3 06_r3_result.md 含「√(12/7)」（T_c 比值）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "L3 06_r3_result.md 含「36.53」（T_c MeV）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "L3 08_r4_result.md 含「123/2」（⟨|φ|²⟩）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "L3 10_r5_result.md 含「108」（三次掃描組合數）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "L3 12_r6_result.md 含「n₂ = 4」（聯合空間二次）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "L3 12_r6_result.md 含「60」（四次不變量）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "L3 16_r8_result.md 含「μ²₅」（五重軸 μ²）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "L3 18_r9_result.md 含「⟨χ₃,χ₃⟩」（不可約）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "L3 20_r10_result.md 含「MF」（不變形）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "L3 22_r11_result.md 含「3⊕3'⊕4⊕2·5」（4⊗5 分解）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "L3 26_r13_result.md 含「A1」（M50 R40 A1）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "L3 27_r14_result.md 含「矩陣秩 = 1」（cross-rep 五重軸）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "L3 28_r15_result.md 含「3·5」（棱模組 3 份 V₅）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "L3 29_r16_result.md 含「min = 2」（44 點集最小 m）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "L3 01_problem_record.md 之總數行含現算 214",
+      "ok": true,
+      "detail": "宣稱 [('109', '110'), ('123', '125'), ('137', '140'), ('150', '155')]"
+    },
+    {
+      "name": "L3 SESSION_START.md 之總數行含現算 214",
+      "ok": true,
+      "detail": "宣稱 [('214', '226')]"
+    },
+    {
+      "name": "L3 README.md 之總數行含現算 214",
+      "ok": true,
+      "detail": "宣稱 [('214', '226')]"
+    },
+    {
+      "name": "L3 final_result.md 之總數行含現算 214",
+      "ok": true,
+      "detail": "宣稱 [('214', '226')]"
+    },
+    {
+      "name": "A1a data/01_r1_mu2_spectral.json 有對應腳本",
+      "ok": true,
+      "detail": "01_r1_mu2_spectral.py"
+    },
+    {
+      "name": "A1a data/02_r2_orbits.json 有對應腳本",
+      "ok": true,
+      "detail": "02_r2_orbits.py"
+    },
+    {
+      "name": "A1a data/03_r3_timing.json 有對應腳本",
+      "ok": true,
+      "detail": "03_r3_timing.py"
+    },
+    {
+      "name": "A1a data/04_r4_multiplicity_isotropy.json 有對應腳本",
+      "ok": true,
+      "detail": "04_r4_multiplicity_isotropy.py"
+    },
+    {
+      "name": "A1a data/05_r5_cubic.json 有對應腳本",
+      "ok": true,
+      "detail": "05_r5_cubic.py"
+    },
+    {
+      "name": "A1a data/06_r6_joint.json 有對應腳本",
+      "ok": true,
+      "detail": "06_r6_joint.py"
+    },
+    {
+      "name": "A1a data/07_r7_obs_selector.json 有對應腳本",
+      "ok": true,
+      "detail": "07_r7_obs_selector.py"
+    },
+    {
+      "name": "A1a data/08_r8_icosahedron.json 有對應腳本",
+      "ok": true,
+      "detail": "08_r8_icosahedron.py"
+    },
+    {
+      "name": "A1a data/09_r9_correction.json 有對應腳本",
+      "ok": true,
+      "detail": "09_r9_correction.py"
+    },
+    {
+      "name": "A1a data/10_r10_rho3.json 有對應腳本",
+      "ok": true,
+      "detail": "10_r10_rho3.py"
+    },
+    {
+      "name": "A1a data/11_r11_crossrep.json 有對應腳本",
+      "ok": true,
+      "detail": "11_r11_crossrep.py"
+    },
+    {
+      "name": "A1a data/12_r12_convention.json 有對應腳本",
+      "ok": true,
+      "detail": "12_r12_convention.py"
+    },
+    {
+      "name": "A1a data/13_r13_pushforward.json 有對應腳本",
+      "ok": true,
+      "detail": "13_r13_pushforward.py"
+    },
+    {
+      "name": "A1a data/14_r14_crossrep_pf.json 有對應腳本",
+      "ok": true,
+      "detail": "14_r14_crossrep_pf.py"
+    },
+    {
+      "name": "A1a data/15_r15_residuals.json 有對應腳本",
+      "ok": true,
+      "detail": "15_r15_residuals.py"
+    },
+    {
+      "name": "A1a data/16_r16_r2_complete.json 有對應腳本",
+      "ok": true,
+      "detail": "16_r16_r2_complete.py"
+    },
+    {
+      "name": "A1a data/17_audit_verify.json 有對應腳本",
+      "ok": true,
+      "detail": "17_audit_verify.py"
+    },
+    {
+      "name": "A1a data/18_r18_axis_compare.json 有對應腳本",
+      "ok": true,
+      "detail": "18_r18_axis_compare.py"
+    },
+    {
+      "name": "A1a data/19_r19_a1_c4_quartic.json 有對應腳本",
+      "ok": true,
+      "detail": "19_r19_a1_c4_quartic.py"
+    },
+    {
+      "name": "A1a data/20_r20_ak1_basis_free.json 有對應腳本",
+      "ok": true,
+      "detail": "20_r20_ak1_basis_free.py"
+    },
+    {
+      "name": "A1b 01_r1_mu2_spectral.py 有 data json",
+      "ok": true,
+      "detail": "01_r1_mu2_spectral.json"
+    },
+    {
+      "name": "A1c 01_r1_mu2_spectral.py 有 log",
+      "ok": true,
+      "detail": "01_r1_mu2_spectral.txt"
+    },
+    {
+      "name": "A1b 02_r2_orbits.py 有 data json",
+      "ok": true,
+      "detail": "02_r2_orbits.json"
+    },
+    {
+      "name": "A1c 02_r2_orbits.py 有 log",
+      "ok": true,
+      "detail": "02_r2_orbits.txt"
+    },
+    {
+      "name": "A1b 03_r3_timing.py 有 data json",
+      "ok": true,
+      "detail": "03_r3_timing.json"
+    },
+    {
+      "name": "A1c 03_r3_timing.py 有 log",
+      "ok": true,
+      "detail": "03_r3_timing.txt"
+    },
+    {
+      "name": "A1b 04_r4_multiplicity_isotropy.py 有 data json",
+      "ok": true,
+      "detail": "04_r4_multiplicity_isotropy.json"
+    },
+    {
+      "name": "A1c 04_r4_multiplicity_isotropy.py 有 log",
+      "ok": true,
+      "detail": "04_r4_multiplicity_isotropy.txt"
+    },
+    {
+      "name": "A1b 05_r5_cubic.py 有 data json",
+      "ok": true,
+      "detail": "05_r5_cubic.json"
+    },
+    {
+      "name": "A1c 05_r5_cubic.py 有 log",
+      "ok": true,
+      "detail": "05_r5_cubic.txt"
+    },
+    {
+      "name": "A1b 06_r6_joint.py 有 data json",
+      "ok": true,
+      "detail": "06_r6_joint.json"
+    },
+    {
+      "name": "A1c 06_r6_joint.py 有 log",
+      "ok": true,
+      "detail": "06_r6_joint.txt"
+    },
+    {
+      "name": "A1b 07_r7_obs_selector.py 有 data json",
+      "ok": true,
+      "detail": "07_r7_obs_selector.json"
+    },
+    {
+      "name": "A1c 07_r7_obs_selector.py 有 log",
+      "ok": true,
+      "detail": "07_r7_obs_selector.txt"
+    },
+    {
+      "name": "A1b 08_r8_icosahedron.py 有 data json",
+      "ok": true,
+      "detail": "08_r8_icosahedron.json"
+    },
+    {
+      "name": "A1c 08_r8_icosahedron.py 有 log",
+      "ok": true,
+      "detail": "08_r8_icosahedron.txt"
+    },
+    {
+      "name": "A1b 09_r9_correction.py 有 data json",
+      "ok": true,
+      "detail": "09_r9_correction.json"
+    },
+    {
+      "name": "A1c 09_r9_correction.py 有 log",
+      "ok": true,
+      "detail": "09_r9_correction.txt"
+    },
+    {
+      "name": "A1b 10_r10_rho3.py 有 data json",
+      "ok": true,
+      "detail": "10_r10_rho3.json"
+    },
+    {
+      "name": "A1c 10_r10_rho3.py 有 log",
+      "ok": true,
+      "detail": "10_r10_rho3.txt"
+    },
+    {
+      "name": "A1b 11_r11_crossrep.py 有 data json",
+      "ok": true,
+      "detail": "11_r11_crossrep.json"
+    },
+    {
+      "name": "A1c 11_r11_crossrep.py 有 log",
+      "ok": true,
+      "detail": "11_r11_crossrep.txt"
+    },
+    {
+      "name": "A1b 12_r12_convention.py 有 data json",
+      "ok": true,
+      "detail": "12_r12_convention.json"
+    },
+    {
+      "name": "A1c 12_r12_convention.py 有 log",
+      "ok": true,
+      "detail": "12_r12_convention.txt"
+    },
+    {
+      "name": "A1b 13_r13_pushforward.py 有 data json",
+      "ok": true,
+      "detail": "13_r13_pushforward.json"
+    },
+    {
+      "name": "A1c 13_r13_pushforward.py 有 log",
+      "ok": true,
+      "detail": "13_r13_pushforward.txt"
+    },
+    {
+      "name": "A1b 14_r14_crossrep_pf.py 有 data json",
+      "ok": true,
+      "detail": "14_r14_crossrep_pf.json"
+    },
+    {
+      "name": "A1c 14_r14_crossrep_pf.py 有 log",
+      "ok": true,
+      "detail": "14_r14_crossrep_pf.txt"
+    },
+    {
+      "name": "A1b 15_r15_residuals.py 有 data json",
+      "ok": true,
+      "detail": "15_r15_residuals.json"
+    },
+    {
+      "name": "A1c 15_r15_residuals.py 有 log",
+      "ok": true,
+      "detail": "15_r15_residuals.txt"
+    },
+    {
+      "name": "A1b 16_r16_r2_complete.py 有 data json",
+      "ok": true,
+      "detail": "16_r16_r2_complete.json"
+    },
+    {
+      "name": "A1c 16_r16_r2_complete.py 有 log",
+      "ok": true,
+      "detail": "16_r16_r2_complete.txt"
+    },
+    {
+      "name": "A1b 18_r18_axis_compare.py 有 data json",
+      "ok": true,
+      "detail": "18_r18_axis_compare.json"
+    },
+    {
+      "name": "A1c 18_r18_axis_compare.py 有 log",
+      "ok": true,
+      "detail": "18_r18_axis_compare.txt"
+    },
+    {
+      "name": "A1b 19_r19_a1_c4_quartic.py 有 data json",
+      "ok": true,
+      "detail": "19_r19_a1_c4_quartic.json"
+    },
+    {
+      "name": "A1c 19_r19_a1_c4_quartic.py 有 log",
+      "ok": true,
+      "detail": "19_r19_a1_c4_quartic.txt"
+    },
+    {
+      "name": "A1b 20_r20_ak1_basis_free.py 有 data json",
+      "ok": true,
+      "detail": "20_r20_ak1_basis_free.json"
+    },
+    {
+      "name": "A1c 20_r20_ak1_basis_free.py 有 log",
+      "ok": true,
+      "detail": "20_r20_ak1_basis_free.txt"
+    },
+    {
+      "name": "A1d logs/01_r1_mu2_spectral.txt 有對應腳本",
+      "ok": true,
+      "detail": "01_r1_mu2_spectral.txt"
+    },
+    {
+      "name": "A1d logs/02_r2_orbits.txt 有對應腳本",
+      "ok": true,
+      "detail": "02_r2_orbits.txt"
+    },
+    {
+      "name": "A1d logs/03_r3_timing.txt 有對應腳本",
+      "ok": true,
+      "detail": "03_r3_timing.txt"
+    },
+    {
+      "name": "A1d logs/04_r4_multiplicity_isotropy.txt 有對應腳本",
+      "ok": true,
+      "detail": "04_r4_multiplicity_isotropy.txt"
+    },
+    {
+      "name": "A1d logs/05_r5_cubic.txt 有對應腳本",
+      "ok": true,
+      "detail": "05_r5_cubic.txt"
+    },
+    {
+      "name": "A1d logs/06_r6_joint.txt 有對應腳本",
+      "ok": true,
+      "detail": "06_r6_joint.txt"
+    },
+    {
+      "name": "A1d logs/07_r7_obs_selector.txt 有對應腳本",
+      "ok": true,
+      "detail": "07_r7_obs_selector.txt"
+    },
+    {
+      "name": "A1d logs/08_r8_icosahedron.txt 有對應腳本",
+      "ok": true,
+      "detail": "08_r8_icosahedron.txt"
+    },
+    {
+      "name": "A1d logs/09_r9_correction.txt 有對應腳本",
+      "ok": true,
+      "detail": "09_r9_correction.txt"
+    },
+    {
+      "name": "A1d logs/10_r10_rho3.txt 有對應腳本",
+      "ok": true,
+      "detail": "10_r10_rho3.txt"
+    },
+    {
+      "name": "A1d logs/11_r11_crossrep.txt 有對應腳本",
+      "ok": true,
+      "detail": "11_r11_crossrep.txt"
+    },
+    {
+      "name": "A1d logs/12_r12_convention.txt 有對應腳本",
+      "ok": true,
+      "detail": "12_r12_convention.txt"
+    },
+    {
+      "name": "A1d logs/13_r13_pushforward.txt 有對應腳本",
+      "ok": true,
+      "detail": "13_r13_pushforward.txt"
+    },
+    {
+      "name": "A1d logs/14_r14_crossrep_pf.txt 有對應腳本",
+      "ok": true,
+      "detail": "14_r14_crossrep_pf.txt"
+    },
+    {
+      "name": "A1d logs/15_r15_residuals.txt 有對應腳本",
+      "ok": true,
+      "detail": "15_r15_residuals.txt"
+    },
+    {
+      "name": "A1d logs/16_r16_r2_complete.txt 有對應腳本",
+      "ok": true,
+      "detail": "16_r16_r2_complete.txt"
+    },
+    {
+      "name": "A1d logs/17_audit_verify.txt 有對應腳本",
+      "ok": true,
+      "detail": "17_audit_verify.txt"
+    },
+    {
+      "name": "A1d logs/18_r18_axis_compare.txt 有對應腳本",
+      "ok": true,
+      "detail": "18_r18_axis_compare.txt"
+    },
+    {
+      "name": "A1d logs/19_r19_a1_c4_quartic.txt 有對應腳本",
+      "ok": true,
+      "detail": "19_r19_a1_c4_quartic.txt"
+    },
+    {
+      "name": "A1d logs/20_r20_ak1_basis_free.txt 有對應腳本",
+      "ok": true,
+      "detail": "20_r20_ak1_basis_free.txt"
+    },
+    {
+      "name": "A1e 四件套 01_problem_record.md 非空（27427 B）",
+      "ok": true,
+      "detail": "27427"
+    },
+    {
+      "name": "A1e 四件套 SESSION_START.md 非空（10102 B）",
+      "ok": true,
+      "detail": "10102"
+    },
+    {
+      "name": "A1e 四件套 README.md 非空（6847 B）",
+      "ok": true,
+      "detail": "6847"
+    },
+    {
+      "name": "A1e 四件套 final_result.md 非空（11857 B）",
+      "ok": true,
+      "detail": "11857"
+    }
+  ]
+}

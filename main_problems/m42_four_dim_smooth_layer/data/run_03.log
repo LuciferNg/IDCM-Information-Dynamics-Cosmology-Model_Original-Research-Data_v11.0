@@ -1,0 +1,18 @@
+[PASS] C1   v_n = -4 T_n(gen/2) for all n=1..21 (Chebyshev, exact identity)
+[PASS] C2   deg_x polynomial = n for every n => Q-linearly independent; ratio rational => n=m => ratio 1
+[PASS] C3   minpoly(2cos(pi/44)) monic, degree 20 = phi(88)/2
+[PASS] C4   Q(v_1..v_21) = Q(gen): 21 distinct eigenvalues, 0 new constants
+[PASS] C5   rational ratios in signed-pair sector = {1}; pool overlap = {1} only
+
+numeric orientation (12 digits):
+  v_1 = -3.98980845844
+  v_2 = -3.95928576752
+  v_3 = -3.90858746388
+  v_4 = -3.83797189446
+  v_5 = -3.74779890000
+  gen  = 1.99490422922   (deg 20)
+  phi(88)/2 = 20
+
+VERDICT R1: family integral over ONE generator => M38 定理 F applies
+           => no new algebraic freedom, blind test NOT required
+RESULT 5/5 PASS

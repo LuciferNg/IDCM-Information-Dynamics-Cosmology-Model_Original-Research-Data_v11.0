@@ -1,0 +1,283 @@
+{
+ "script": "35_negbranch_scan.py",
+ "rows": [
+  {
+   "id": "F1a",
+   "kind": "grad",
+   "rank": 87,
+   "n_used": 87,
+   "lam_max": 36.91876020877769,
+   "lam_min": 0.008205279130238953,
+   "best_dev3s": 7.564135778381503,
+   "best_target": "s/d",
+   "best_dev": 0.23694428401706702,
+   "E_obs_at_best": 0
+  },
+  {
+   "id": "F1b",
+   "kind": "grad",
+   "rank": 87,
+   "n_used": 87,
+   "lam_max": 1826.7037428990684,
+   "lam_min": 0.06773584894149211,
+   "best_dev3s": 7.814936308968358,
+   "best_target": "t/c",
+   "best_dev": 0.06571181380459734,
+   "E_obs_at_best": 0
+  },
+  {
+   "id": "F1c",
+   "kind": "grad",
+   "rank": 87,
+   "n_used": 87,
+   "lam_max": 5.2239409309804847e+36,
+   "lam_min": 2.125074066708124,
+   "best_dev3s": 11.482906611910664,
+   "best_target": "s/d",
+   "best_dev": 0.3596986047461179,
+   "E_obs_at_best": 0
+  },
+  {
+   "id": "F2a",
+   "kind": "gradA",
+   "rank": 66,
+   "n_used": 66,
+   "lam_max": 39.1092040708697,
+   "lam_min": 0.4186543716890439,
+   "best_dev3s": 15.974899536000823,
+   "best_target": "s/d",
+   "best_dev": 0.5004089354953649,
+   "E_obs_at_best": 0
+  },
+  {
+   "id": "F2b",
+   "kind": "gradA",
+   "rank": 66,
+   "n_used": 66,
+   "lam_max": 460.1945129166512,
+   "lam_min": 2.5906010474976493,
+   "best_dev3s": 30.070608466265472,
+   "best_target": "s/d",
+   "best_dev": 0.941952789023226,
+   "E_obs_at_best": 0
+  },
+  {
+   "id": "F2c",
+   "kind": "gradA",
+   "rank": 66,
+   "n_used": 66,
+   "lam_max": 1.4677080666479365e+36,
+   "lam_min": 321.99689437998484,
+   "best_dev3s": 23.281540521279982,
+   "best_target": "s/d",
+   "best_dev": 0.729287272366939,
+   "E_obs_at_best": 0
+  },
+  {
+   "id": "F3a",
+   "kind": "comm",
+   "rank": 68,
+   "n_used": 68,
+   "lam_max": 5.034579693723552,
+   "lam_min": 0.05130073893701798,
+   "best_dev3s": 1.0894863227560874,
+   "best_target": "s/d",
+   "best_dev": 0.0341278322144376,
+   "E_obs_at_best": 0
+  },
+  {
+   "id": "F3b",
+   "kind": "comm",
+   "rank": 84,
+   "n_used": 84,
+   "lam_max": 5.483013780064974,
+   "lam_min": 0.045555857390387595,
+   "best_dev3s": 0.010890635972326743,
+   "best_target": "b/s",
+   "best_dev": 0.00017278429595535272,
+   "E_obs_at_best": 4
+  },
+  {
+   "id": "F4a",
+   "kind": "mat",
+   "rank": 66,
+   "n_used": 66,
+   "lam_max": 2.6364049372104934,
+   "lam_min": 0.22219137483739854,
+   "best_dev3s": 259.6842331582844,
+   "best_target": "s/d",
+   "best_dev": 8.134530698413311,
+   "E_obs_at_best": 0
+  },
+  {
+   "id": "F4b",
+   "kind": "mat",
+   "rank": 86,
+   "n_used": 86,
+   "lam_max": 5.597735188118875,
+   "lam_min": 0.03303998659702083,
+   "best_dev3s": 1.5137376111108711,
+   "best_target": "s/d",
+   "best_dev": 0.0474173765467647,
+   "E_obs_at_best": 0
+  },
+  {
+   "id": "F4c",
+   "kind": "mat",
+   "rank": 86,
+   "n_used": 86,
+   "lam_max": 8.640831102214408,
+   "lam_min": 0.08271400690646663,
+   "best_dev3s": 5.387634235219927,
+   "best_target": "b/s",
+   "best_dev": 0.08547697219545825,
+   "E_obs_at_best": 0
+  },
+  {
+   "id": "F5a",
+   "kind": "mat",
+   "rank": 87,
+   "n_used": 87,
+   "lam_max": 4.0,
+   "lam_min": 0.005095770779492918,
+   "best_dev3s": 2.4088494057645096,
+   "best_target": "s/d",
+   "best_dev": 0.07545648498075153,
+   "E_obs_at_best": 0
+  },
+  {
+   "id": "F5b",
+   "kind": "mat",
+   "rank": 87,
+   "n_used": 87,
+   "lam_max": 8.016605338176102,
+   "lam_min": 0.3731761159849778,
+   "best_dev3s": 0.19060753570885403,
+   "best_target": "s/d",
+   "best_dev": 0.005970723873819139,
+   "E_obs_at_best": 2
+  }
+ ],
+ "hits": [
+  {
+   "id": "F3b",
+   "kind": "comm",
+   "rank": 84,
+   "n_used": 84,
+   "lam_max": 5.483013780064974,
+   "lam_min": 0.045555857390387595,
+   "best_dev3s": 0.010890635972326743,
+   "best_target": "b/s",
+   "best_dev": 0.00017278429595535272,
+   "E_obs_at_best": 4
+  },
+  {
+   "id": "F5b",
+   "kind": "mat",
+   "rank": 87,
+   "n_used": 87,
+   "lam_max": 8.016605338176102,
+   "lam_min": 0.3731761159849778,
+   "best_dev3s": 0.19060753570885403,
+   "best_target": "s/d",
+   "best_dev": 0.005970723873819139,
+   "E_obs_at_best": 2
+  }
+ ],
+ "zB_cells": [
+  [
+   "F1a",
+   "mu/e",
+   0.00011617405915869558
+  ],
+  [
+   "F1b",
+   "mu/e",
+   9.578336972245267e-05
+  ],
+  [
+   "F1c",
+   "mu/e",
+   1.1662391322058473e-05
+  ],
+  [
+   "F2a",
+   "mu/e",
+   0.00012349721338578005
+  ],
+  [
+   "F2b",
+   "mu/e",
+   0.00010817398012782854
+  ],
+  [
+   "F2c",
+   "mu/e",
+   7.229665921159222e-06
+  ],
+  [
+   "F3a",
+   "mu/e",
+   0.00012974444240224366
+  ],
+  [
+   "F3b",
+   "mu/e",
+   0.00019008780866802176
+  ],
+  [
+   "F4a",
+   "mu/e",
+   0.00022651513392304995
+  ],
+  [
+   "F4b",
+   "mu/e",
+   0.00018602532836111928
+  ],
+  [
+   "F4c",
+   "mu/e",
+   0.0002053740336944382
+  ],
+  [
+   "F5a",
+   "mu/e",
+   0.00014660575988213338
+  ],
+  [
+   "F5b",
+   "mu/e",
+   0.00031860155755243094
+  ]
+ ],
+ "checks": [
+  {
+   "id": "N1",
+   "pass": true,
+   "detail": "13 載體之 |λ| 個數皆等於 data/03 之精確 rank，且 λmin > 0",
+   "extra": null
+  },
+  {
+   "id": "N2",
+   "pass": true,
+   "detail": "負譜分支命中（dev/3σ ≤ 1）= 2：F3b/b/s、F5b/s/d；全載體最佳 = 0.01089（F3b）",
+   "extra": null
+  },
+  {
+   "id": "N3",
+   "pass": true,
+   "detail": "加入 |λ| 後命中 2 個（[('F3b', 'b/s', 4), ('F5b', 's/d', 2)]）—— 全部 E_obs ≥ 2（窗內多於一條）⟹ 皆密度，非唯一命中",
+   "extra": null
+  },
+  {
+   "id": "N4",
+   "pass": true,
+   "detail": "命中者 E_obs = [4, 2]（≥ 2 ⟹ 窗內多於一條 ⟹ 密度）；E_obs = 1（唯一窗內）者 = 0 ⟹ 無『唯一命中』個案",
+   "extra": null
+  }
+ ],
+ "n_pass": 4,
+ "n_total": 4,
+ "verdict": "PASS"
+}

@@ -62,7 +62,13 @@ def snap(tree):
 
 # ⑥ 之基線快照：必須在任何計算之前落地
 SNAP0 = {t: snap(t) for t in UPSTREAM_TREES}
-print(f"  上游 data 樹基線快照：{[len(v) for v in SNAP0.values()]} 檔")
+# ★ 基線檔數寫入檔案（非 stdout）⟹ stdout 逐字可重現（見 docs/31；原 H1 項）
+_SNAPMETA = os.path.join(ODIR, "logs", "upstream_snapshot_meta.txt")
+with open(_SNAPMETA, "w", encoding="utf-8") as _f:
+    _f.write("# 上游 data 樹基線快照（檔數；時間性，非判據）\n")
+    for _t, _v in SNAP0.items():
+        _f.write(f"{len(_v)}\t{_t}\n")
+print("  上游 data 樹基線快照：已建立（檔數見 logs/upstream_snapshot_meta.txt）")
 
 
 # ══════════════════════════════════════════════════════════════════

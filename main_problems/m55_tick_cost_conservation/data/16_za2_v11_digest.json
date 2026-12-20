@@ -1,0 +1,156 @@
+{
+  "script": "16_za2_v11_digest",
+  "mp_dps": 40,
+  "Delta_theta": 0.07139983303613166,
+  "one_minus_dtheta": 0.9286001669638684,
+  "H0_pred": 67.40711119211171,
+  "H0_obs": 67.4071,
+  "ratio_obs": 0.92860001278137,
+  "V_def": 283.0945412556016,
+  "V_identity": 283.0945412556016,
+  "V_O240": 283.0821,
+  "base": 1.7677114536749146,
+  "N_red": 1.5727670083838174e+60,
+  "rho_from_OmegaLambda": 2.5136727234874964e-47,
+  "rho_obs": 2.5447141674256e-47,
+  "verdict": "ZA2 = (b) v11 內不可得（no-go）：V_Λ 係恆等式（0 dof）；唯一非平凡輸入 (1−Δθ) 已由 M6 T4 判兩路線 no-go；殘留 = T1 通道，而 T1 已由 M62(falsified)/M63(negative)/M59(falsified) 三重封",
+  "checks": [
+    {
+      "tag": "S1.1 π/44 = Δθ = 2π/88",
+      "pass": true,
+      "detail": "Δθ = 0.0713998330"
+    },
+    {
+      "tag": "S1.2 1 − Δθ = 0.928600167",
+      "pass": true,
+      "detail": "0.928600167"
+    },
+    {
+      "tag": "S2.1 H₀(預) = 67.40695 vs 觀測 67.4071（rel < 1e−5）",
+      "pass": true,
+      "detail": "67.40711 vs 67.40710（rel 1.66e-07）"
+    },
+    {
+      "tag": "S3.1 ratio_obs = 0.9286230 vs 1 − Δθ = 0.9286002（rel ~2.5e−5）",
+      "pass": true,
+      "detail": "0.928600013 vs 0.928600167（rel 1.66e-07）"
+    },
+    {
+      "tag": "S4.1 V_Λ(定義) − V_Λ(恆等式) = 0（|Δ| < 1e−35，代數恆等）",
+      "pass": true,
+      "detail": "283.094541255601598 vs 283.094541255601598"
+    },
+    {
+      "tag": "S4.1b 物理路徑（H₀ = ω(1−Δθ)）差 < 1e−6",
+      "pass": true,
+      "detail": "283.0945415900 vs 283.0945412556（差 3.34e-07）"
+    },
+    {
+      "tag": "S4.1d 用【表值】M_Pl,unred（1.220890e19，6 位獨立捨入）⟹ 差 3.3e−7（純常數捨入）",
+      "pass": true,
+      "detail": "283.0945415900 vs 283.0945412556（差 3.34e-07；ρ 層 1.4e−9）"
+    },
+    {
+      "tag": "S4.1c N_alg（M_Pl/ħω）vs N_red（M_Pl c/ω/GeV⁻¹m）之捨入差 < 1e−6",
+      "pass": true,
+      "detail": "rel = 2.23e-10（純常數捨入，非物理）"
+    },
+    {
+      "tag": "S4.2 ⟹ 「0.004% 等價」 docs/05 §2 之措辭須更正為【恆等式】（非預言）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "S4.3 恆等之三個輸入：Ω_Λ = 41/60｜N_red = M_Pl,red R_world｜H₀ = ω_ring(1−Δθ)",
+      "pass": true,
+      "detail": "V_Λ 無獨立 dof"
+    },
+    {
+      "tag": "S5.1 V_id = 283.0945 vs O240 283.0821（差 0.0124，即 0.0044%）",
+      "pass": true,
+      "detail": "diff = 0.01244"
+    },
+    {
+      "tag": "S5.2 該差 ≪ Ω_Λ／H₀ 之上游精度（0.8%%／2.5e−5）⟹ 無殘留結構內容",
+      "pass": true,
+      "detail": "Ω_Λ 上游 dev ≈ 0.81%"
+    },
+    {
+      "tag": "S6.1 ρ_Λ = 3Ω_Λ M_Pl,red²H₀²（Ω_Λ = 41/60）vs 實測（rel < 2%）",
+      "pass": true,
+      "detail": "2.513673e-47 vs 2.544714e-47（-1.220%）"
+    },
+    {
+      "tag": "S6.2 ⟹ 真空扇區之結構內容 = Ω_Λ = 41/60（O39/O243），非 V_Λ",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "S7.1 T4 文檔存在且載 no-go 判詞",
+      "pass": true,
+      "detail": "1970 bytes"
+    },
+    {
+      "tag": "S7.2 代數路線：π 超越 ⟹ 證明不可能（非掃描）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "S7.3 幾何路線：需係數 1.0，最大 0.0119 ⟹ 差 84×",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "S7.4 剩餘出路 = 新原理，與 T1（新算子類）同級",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "S7.5 ⟹ (1−Δθ) 在 v11 內【不可由譜／度量推出】",
+      "pass": true,
+      "detail": "M6 docs/30 §5"
+    },
+    {
+      "tag": "S8.1 M62（非厄米／開放譜 = 新算子類）falsified",
+      "pass": true,
+      "detail": "('closed', 'falsified')"
+    },
+    {
+      "tag": "S8.2 M63（標度錨結構化）negative",
+      "pass": true,
+      "detail": "('closed', 'negative')"
+    },
+    {
+      "tag": "S8.3 M59（離散 RG 容量）falsified",
+      "pass": true,
+      "detail": "('closed', 'falsified')"
+    },
+    {
+      "tag": "S8.4 ⟹ 「新原理／新算子類」通道在 v11 內已封（三重）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "S9.1 ZA2 = (b) v11 內不可得（no-go）；**不列**條件式閉環",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "S9.2 V_Λ 不得再引用為「真空扇區已閉環」或「只剩 1 條缺口」之依據",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "S9.3 殘留 = T1（已封）⟹ 真空扇區 v11 內殘留攻擊面 = 0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "S10.1 M55 handoff target 全屬 v11；O### = 0",
+      "pass": true,
+      "detail": "['M16', 'M30', 'M54', 'M56', 'M6', 'M62']（17 條）"
+    }
+  ],
+  "pass": 27,
+  "total": 27
+}

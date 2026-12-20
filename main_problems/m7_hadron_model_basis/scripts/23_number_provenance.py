@@ -40,6 +40,11 @@ REG = {
         "4e11": "M10 docs 06 observed rho",
         "229.9426": "O209 MASS table |dm_11| (input to scripts 12)",
         "360.2429": "O209 MASS table |dm_9| (input to scripts 12)",
+        "18.2290": "M4 docs/29 舊錨 chi2（⟨O⟩_Σ = 1.4980）；M4 docs/47 已更新為 18.9723，本 M docs/37 逐字轉錄",
+        "7.332386364": "M5 docs/60 回執轉錄：g(0) = 2581/352（與本 M 閉式 Fraction 零差）",
+        "-3.667613636": "M5 docs/60 回執轉錄：g(44) = −1291/352（與本 M 閉式 Fraction 零差）",
+        "3.748112": "M5 docs/60 回執轉錄：其 v2 basis 之 k₀",
+        "513.6262": "M5 docs/60 回執轉錄：其 v2 basis 之 ħc/a₀（MeV·fm）",
     },
     "derived": {
         "0.0634": "scripts 14 sensitivity: sigma with statistical+symmetrised syst only",
@@ -47,6 +52,9 @@ REG = {
         "-18.350342": "scripts 07 metrics corr_pct (audit-harness output; quoted in docs 17 and 01)",
         "1.0196": "scripts 07 metrics mc_ratio (audit-harness output; quoted in docs 17 and 01)",
         "9e3368": "NOT a quantity: sha256 hex fragment used as the worked example of the hex-artifact rule in docs 34",
+        "0.0072": "docs 37: chi2 difference 18.9723 (M4 docs/47) minus 18.9651 (M7 K3n) = 0.0072 (取位差)",
+        "5.2472222222": "docs 37: M2 receipt value = bound 585.609194574 / (4 * M0 27.9009145112) = 5.2472222222",
+        "3.748155": "scripts 02b（w = v² 約定）擬合之 |c|，轉錄於 docs/10 §五 與 docs/37 §九.2",
     },
 }
 REGFLAT = {}

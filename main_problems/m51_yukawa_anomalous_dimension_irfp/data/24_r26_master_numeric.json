@@ -1,0 +1,86 @@
+{
+ "schema": "m51/24_r26_master_numeric_check",
+ "correction": "z*x*y = (1-s)*s^2*tau ; s exponent = D/2-2 (R24 used 1-D/2 => overestimated)",
+ "mc": [
+  {
+   "D": 3.9,
+   "mc": 0.6276118938838025,
+   "se": 0.0008895455142584264,
+   "exact": 0.6272842822687578,
+   "ratio": 1.0005222697655676,
+   "ratio_err": 0.0014180899145776837
+  },
+  {
+   "D": 3.6,
+   "mc": 1.269568544577974,
+   "se": 0.0027491170132824885,
+   "exact": 1.2703846298281947,
+   "ratio": 0.999357607742522,
+   "ratio_err": 0.002164003679463814
+  },
+  {
+   "D": 3.2,
+   "mc": 3.519957096680162,
+   "se": 0.015885749141075628,
+   "exact": 3.545876741303116,
+   "ratio": 0.9926902014610275,
+   "ratio_err": 0.00448006242180815
+  },
+  {
+   "D": 3.05,
+   "mc": 5.343188735015229,
+   "se": 0.03219649123563742,
+   "exact": 5.41841802700549,
+   "ratio": 0.9861160044102693,
+   "ratio_err": 0.00594204638238865
+  }
+ ],
+ "gl_check": {
+  "D": 3.6,
+  "gl": 1.270384629870836,
+  "exact": 1.2703846298281947,
+  "ratio": 1.0000000000335656
+ },
+ "tolerance": 0.02,
+ "verdict": "master closed form independently validated; A6 remaining = assembly only",
+ "checks": [
+  {
+   "check": "Z1.a w = x y + z(x+y) 可寫成 s·[(1−s)+s·t(1−t)]（符號化簡 = 1）",
+   "pass": true,
+   "detail": "w = s·base"
+  },
+  {
+   "check": "Z1.b ★ z·x·y = (1−s)·s²·t(1−t)（R24 誤作 (1−s)s·t(1−t)，漏 s²之 s）",
+   "pass": true,
+   "detail": "zxy = (1−s)s²τ"
+  },
+  {
+   "check": "Z1.c 合併後 s 之指數 = D/2 - 2 ⟹ 應為 D/2−2（R24 誤用 1−D/2）",
+   "pass": true,
+   "detail": "s 指數 = D/2 - 2"
+  },
+  {
+   "check": "Z1.d 三個輔助因子之指數：base = 3 - 3*D/2｜(1−s) = D - 3｜τ = D - 3（與積分式一致）",
+   "pass": true,
+   "detail": "base 3−3D/2；(1−s)、τ 皆 D−3"
+  },
+  {
+   "check": "Z2 ★ MC 求值：4 個 D 值之 ratio 皆在 1 ± 0.02 內（固定種子，可重現）",
+   "pass": true,
+   "detail": "D=3.90: 1.0005±0.0014; D=3.60: 0.9994±0.0022; D=3.20: 0.9927±0.0045; D=3.05: 0.9861±0.0059"
+  },
+  {
+   "check": "Z3 第二路（Gauss–Legendre＋sigmoid）於 D=3.60：ratio = 1.000000（|ratio−1| < 0.02）",
+   "pass": true,
+   "detail": "GL=1.270385 vs exact=1.270385"
+  },
+  {
+   "check": "Z4 ★ 判：master 封閉式【已獨立核】（MC 4 點 ＋ GL 1 點，全在 2%% 內）⟹ R24 之「推導級」標記撤銷；A6 只剩【組裝】一步",
+   "pass": true,
+   "detail": "master 步驟閉"
+  }
+ ],
+ "n_pass": 7,
+ "n_fail": 0,
+ "n_total": 7
+}

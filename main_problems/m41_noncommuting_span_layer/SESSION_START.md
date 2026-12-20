@@ -125,9 +125,9 @@ docs/23  質量扇區研究方案：C‴ 令統計路線永久封死（L ≥ ln 
 
 **現行水位**（以此為準）：
 ```
-scripts 32（01–29 ＋ lib_x88 ＋ lib_cands ＋ driver run_chain.sh）
-docs 28（00–27）｜data 29 JSON｜logs 29
-L1 176/176 PASS（driver RUN=1 實跑 28 支計算腳本）
+scripts 40（01–37 ＋ lib_x88 ＋ lib_cands ＋ driver run_chain.sh）
+docs 35（00–34）｜data 37 JSON｜logs 37
+L1 213/213 PASS（driver RUN=1 實跑 33 支計算腳本）
 審計 scripts/15：14/14 PASS（A1–A9；A6 249 token、UNTRACEABLE 0；A8 149/149）
 register 入站 4 條全部已回執，待承接 0｜零 git
 ```
@@ -148,7 +148,7 @@ F2c    🔴 span 不可證（nullity 不符 ⟹ 解算器失準；lin 對照組�
 
 ```
 ① 腳本齊全：scripts/ 31 個 .py（編號 01–29 ＋ lib_cands ＋ lib_x88）＋ driver；driver run 集 = 28 ⊇ 計算腳本 28
-② audit-verify：15_audit.py 14/14 PASS（A1–A9；A6 287 token UNTRACEABLE 0；A8 176/176）
+② audit-verify：15_audit.py 14/14 PASS（A1–A9；A6 287 token UNTRACEABLE 0；A8 213/213）
 ③ 數字漂移：A2 headline 10 值逐個對 data（容差 5e−4）不符 0；A6 反向覆蓋 0 孤兒
 ④ 入站 handoff：7 條（M38 5｜M40 2），全部 [已回應]，待承接 0
 ⑤ 處理：本輪零新要求（M38 00:28 之更正已於 docs/21 §六 落地）
@@ -160,5 +160,28 @@ F2c    🔴 span 不可證（nullity 不符 ⟹ 解算器失準；lin 對照組�
 ⑨ 上游掃描（近 160 events）：M38／M15 之 RB1 結案（譜域上限 6.6667 < 16.817）、M57／M52 之紋理層
    （秩／零質量夸克，屬 Yukawa 層）—— 均不改本 M 數字；M38 之 39.2 更正已落地。
 
-水位：scripts 32（01–29 ＋ 2 lib ＋ driver）｜docs 28（00–27）｜data 29 JSON｜logs 29｜L1 176/176｜審計 14/14
+水位：scripts 40（01–37 ＋ 2 lib ＋ driver）｜docs 35（00–34）｜data 37 JSON｜logs 37｜L1 213/213｜審計 14/14
 確定性：scripts/28、29 二跑 data JSON sha256 逐位相同
+
+---
+
+## 2026-12-19 八項複審（續三）
+
+```
+① 腳本：scripts/ 40 檔（01–37 ＋ lib_cands ＋ lib_x88 ＋ driver）；driver run 37 = 計算腳本 37
+② 審計：15_audit.py 14/14 PASS（A6 389 token、UNTRACEABLE 0；A8 213/213）
+③ 漂移：A2 不符 0；本輪唯一更正 = docs/28 §四 之 C(R9)−C(R8) 由 8.320903 改引精確口徑（append 附註，scripts/37 4/4）
+④ 入站：10 條全部已回應（新增 M36 12-19 回執 1 條，已回）；待承接 0
+⑤ 回送：handoff → M36（收據＋接受其小更正）；MQ7 記「條件閉合（B）」
+⑥ 交付後審計：14/14 PASS（下游無改動）
+⑦ 四件套：state = open（verdict falsified）；README 59 行；final_result 零歷史；水位 213/213
+⑧ 殘留：見下
+```
+
+殘留現況：
+```
+H1′   🟡 推導形式待外部結構輸入（搜索形式已死：44 算子、146,251 對、E 10.1636）
+R-T3c 🔵 監察：F1c／F2c 譜若改動須重掃
+假說  📄 「11ℤ 缺陷子格 quasi-bound 態」（docs/08 §三）未證，需外部結構
+可算殘留 = 0（N4／F2c／R-T3a／R-T3b／N6 皆已收）
+```

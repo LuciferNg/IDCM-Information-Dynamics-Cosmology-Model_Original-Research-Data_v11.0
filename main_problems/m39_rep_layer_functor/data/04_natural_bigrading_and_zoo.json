@@ -1,0 +1,568 @@
+{
+  "checks": [
+    {
+      "tag": "G7-e  自然分次 h^(1,1) = 5 ≠ 36",
+      "pass": true,
+      "detail": "h^(1,1) = 5"
+    },
+    {
+      "tag": "G7-e′ 自然分次 h^(2,1) = 32 ≠ 98",
+      "pass": true,
+      "detail": "h^(2,1) = 32"
+    },
+    {
+      "tag": "G7-e″ 無整體 rescale 可達（36/5、98/32 皆非整數）",
+      "pass": true,
+      "detail": "36/5 = 7.200、98/32 = 3.062"
+    },
+    {
+      "tag": "G7-e‴ h^(3,0) = m₁(Λ³V) = 11 ≠ 1（CY₃ 需 1）",
+      "pass": true,
+      "detail": "h^(3,0) = 11"
+    },
+    {
+      "tag": "G9-a  對 V：A = 36、B = 98",
+      "pass": true,
+      "detail": "A = 36、B = 98"
+    },
+    {
+      "tag": "G9-b  31 個 V′ 中 A+B = 134 者 = 1（只有 V）",
+      "pass": true,
+      "detail": "命中 1：['1⊕3⊕3′⊕4⊕5']"
+    },
+    {
+      "tag": "G9-b′ 故 recipe 對 (A,B) 之 134 一致性係 V-特定",
+      "pass": true,
+      "detail": "無第二個子集可同時滿足 A、B 與鏈側跡"
+    },
+    {
+      "tag": "G10-a D₈₈ 元素數 = 176",
+      "pass": true,
+      "detail": "176"
+    },
+    {
+      "tag": "G10-a′ 無階 3、無階 5（3 ∤ 88、5 ∤ 88）",
+      "pass": true,
+      "detail": "88 = 2³·11；階集 [1, 2, 4, 8, 11, 22, 44, 88]"
+    },
+    {
+      "tag": "G10-b M37 無內容 ⟹ R5 只能標 blocked-by（不得自補分次）",
+      "pass": false,
+      "detail": "docs 22 檔、scripts 21 檔"
+    }
+  ],
+  "n_pass": 9,
+  "n_fail": 1,
+  "n_total": 10,
+  "M": {
+    "lambda_iso": {
+      "0": {
+        "1": 1,
+        "3": 0,
+        "3′": 0,
+        "4": 0,
+        "5": 0
+      },
+      "1": {
+        "1": 1,
+        "3": 1,
+        "3′": 1,
+        "4": 1,
+        "5": 1
+      },
+      "2": {
+        "1": 0,
+        "3": 8,
+        "3′": 8,
+        "4": 8,
+        "5": 8
+      },
+      "3": {
+        "1": 11,
+        "3": 28,
+        "3′": 28,
+        "4": 39,
+        "5": 45
+      }
+    },
+    "h_pq": {
+      "0,0": 1,
+      "0,1": 1,
+      "0,2": 0,
+      "0,3": 11,
+      "1,0": 1,
+      "1,1": 5,
+      "1,2": 32,
+      "1,3": 151,
+      "2,0": 0,
+      "2,1": 32,
+      "2,2": 256,
+      "2,3": 1120,
+      "3,0": 11,
+      "3,1": 151,
+      "3,2": 1120,
+      "3,3": 5235
+    },
+    "h11_nat": 5,
+    "h21_nat": 32,
+    "zoo": [
+      {
+        "sub": [
+          "1"
+        ],
+        "Sigma_d": 1,
+        "Sigma_d2": 1,
+        "m4_sym2": 0,
+        "A": 0,
+        "B": 0,
+        "A_plus_B": 0
+      },
+      {
+        "sub": [
+          "3"
+        ],
+        "Sigma_d": 3,
+        "Sigma_d2": 9,
+        "m4_sym2": 0,
+        "A": 0,
+        "B": 0,
+        "A_plus_B": 0
+      },
+      {
+        "sub": [
+          "3′"
+        ],
+        "Sigma_d": 3,
+        "Sigma_d2": 9,
+        "m4_sym2": 0,
+        "A": 0,
+        "B": 0,
+        "A_plus_B": 0
+      },
+      {
+        "sub": [
+          "4"
+        ],
+        "Sigma_d": 4,
+        "Sigma_d2": 16,
+        "m4_sym2": 1,
+        "A": 4,
+        "B": 0,
+        "A_plus_B": 4
+      },
+      {
+        "sub": [
+          "5"
+        ],
+        "Sigma_d": 5,
+        "Sigma_d2": 25,
+        "m4_sym2": 1,
+        "A": 4,
+        "B": 0,
+        "A_plus_B": 4
+      },
+      {
+        "sub": [
+          "1",
+          "3"
+        ],
+        "Sigma_d": 4,
+        "Sigma_d2": 10,
+        "m4_sym2": 0,
+        "A": 0,
+        "B": 3,
+        "A_plus_B": 3
+      },
+      {
+        "sub": [
+          "1",
+          "3′"
+        ],
+        "Sigma_d": 4,
+        "Sigma_d2": 10,
+        "m4_sym2": 0,
+        "A": 0,
+        "B": 3,
+        "A_plus_B": 3
+      },
+      {
+        "sub": [
+          "1",
+          "4"
+        ],
+        "Sigma_d": 5,
+        "Sigma_d2": 17,
+        "m4_sym2": 2,
+        "A": 8,
+        "B": 4,
+        "A_plus_B": 12
+      },
+      {
+        "sub": [
+          "1",
+          "5"
+        ],
+        "Sigma_d": 6,
+        "Sigma_d2": 26,
+        "m4_sym2": 1,
+        "A": 4,
+        "B": 5,
+        "A_plus_B": 9
+      },
+      {
+        "sub": [
+          "3",
+          "3′"
+        ],
+        "Sigma_d": 6,
+        "Sigma_d2": 18,
+        "m4_sym2": 1,
+        "A": 4,
+        "B": 9,
+        "A_plus_B": 13
+      },
+      {
+        "sub": [
+          "3",
+          "4"
+        ],
+        "Sigma_d": 7,
+        "Sigma_d2": 25,
+        "m4_sym2": 2,
+        "A": 8,
+        "B": 12,
+        "A_plus_B": 20
+      },
+      {
+        "sub": [
+          "3",
+          "5"
+        ],
+        "Sigma_d": 8,
+        "Sigma_d2": 34,
+        "m4_sym2": 2,
+        "A": 8,
+        "B": 15,
+        "A_plus_B": 23
+      },
+      {
+        "sub": [
+          "3′",
+          "4"
+        ],
+        "Sigma_d": 7,
+        "Sigma_d2": 25,
+        "m4_sym2": 2,
+        "A": 8,
+        "B": 12,
+        "A_plus_B": 20
+      },
+      {
+        "sub": [
+          "3′",
+          "5"
+        ],
+        "Sigma_d": 8,
+        "Sigma_d2": 34,
+        "m4_sym2": 2,
+        "A": 8,
+        "B": 15,
+        "A_plus_B": 23
+      },
+      {
+        "sub": [
+          "4",
+          "5"
+        ],
+        "Sigma_d": 9,
+        "Sigma_d2": 41,
+        "m4_sym2": 3,
+        "A": 12,
+        "B": 20,
+        "A_plus_B": 32
+      },
+      {
+        "sub": [
+          "1",
+          "3",
+          "3′"
+        ],
+        "Sigma_d": 7,
+        "Sigma_d2": 19,
+        "m4_sym2": 1,
+        "A": 4,
+        "B": 15,
+        "A_plus_B": 19
+      },
+      {
+        "sub": [
+          "1",
+          "3",
+          "4"
+        ],
+        "Sigma_d": 8,
+        "Sigma_d2": 26,
+        "m4_sym2": 3,
+        "A": 12,
+        "B": 19,
+        "A_plus_B": 31
+      },
+      {
+        "sub": [
+          "1",
+          "3",
+          "5"
+        ],
+        "Sigma_d": 9,
+        "Sigma_d2": 35,
+        "m4_sym2": 2,
+        "A": 8,
+        "B": 23,
+        "A_plus_B": 31
+      },
+      {
+        "sub": [
+          "1",
+          "3′",
+          "4"
+        ],
+        "Sigma_d": 8,
+        "Sigma_d2": 26,
+        "m4_sym2": 3,
+        "A": 12,
+        "B": 19,
+        "A_plus_B": 31
+      },
+      {
+        "sub": [
+          "1",
+          "3′",
+          "5"
+        ],
+        "Sigma_d": 9,
+        "Sigma_d2": 35,
+        "m4_sym2": 2,
+        "A": 8,
+        "B": 23,
+        "A_plus_B": 31
+      },
+      {
+        "sub": [
+          "1",
+          "4",
+          "5"
+        ],
+        "Sigma_d": 10,
+        "Sigma_d2": 42,
+        "m4_sym2": 4,
+        "A": 16,
+        "B": 29,
+        "A_plus_B": 45
+      },
+      {
+        "sub": [
+          "3",
+          "3′",
+          "4"
+        ],
+        "Sigma_d": 10,
+        "Sigma_d2": 34,
+        "m4_sym2": 4,
+        "A": 16,
+        "B": 33,
+        "A_plus_B": 49
+      },
+      {
+        "sub": [
+          "3",
+          "3′",
+          "5"
+        ],
+        "Sigma_d": 11,
+        "Sigma_d2": 43,
+        "m4_sym2": 4,
+        "A": 16,
+        "B": 39,
+        "A_plus_B": 55
+      },
+      {
+        "sub": [
+          "3",
+          "4",
+          "5"
+        ],
+        "Sigma_d": 12,
+        "Sigma_d2": 50,
+        "m4_sym2": 5,
+        "A": 20,
+        "B": 47,
+        "A_plus_B": 67
+      },
+      {
+        "sub": [
+          "3′",
+          "4",
+          "5"
+        ],
+        "Sigma_d": 12,
+        "Sigma_d2": 50,
+        "m4_sym2": 5,
+        "A": 20,
+        "B": 47,
+        "A_plus_B": 67
+      },
+      {
+        "sub": [
+          "1",
+          "3",
+          "3′",
+          "4"
+        ],
+        "Sigma_d": 11,
+        "Sigma_d2": 35,
+        "m4_sym2": 5,
+        "A": 20,
+        "B": 43,
+        "A_plus_B": 63
+      },
+      {
+        "sub": [
+          "1",
+          "3",
+          "3′",
+          "5"
+        ],
+        "Sigma_d": 12,
+        "Sigma_d2": 44,
+        "m4_sym2": 4,
+        "A": 16,
+        "B": 50,
+        "A_plus_B": 66
+      },
+      {
+        "sub": [
+          "1",
+          "3",
+          "4",
+          "5"
+        ],
+        "Sigma_d": 13,
+        "Sigma_d2": 51,
+        "m4_sym2": 6,
+        "A": 24,
+        "B": 59,
+        "A_plus_B": 83
+      },
+      {
+        "sub": [
+          "1",
+          "3′",
+          "4",
+          "5"
+        ],
+        "Sigma_d": 13,
+        "Sigma_d2": 51,
+        "m4_sym2": 6,
+        "A": 24,
+        "B": 59,
+        "A_plus_B": 83
+      },
+      {
+        "sub": [
+          "3",
+          "3′",
+          "4",
+          "5"
+        ],
+        "Sigma_d": 15,
+        "Sigma_d2": 59,
+        "m4_sym2": 8,
+        "A": 32,
+        "B": 83,
+        "A_plus_B": 115
+      },
+      {
+        "sub": [
+          "1",
+          "3",
+          "3′",
+          "4",
+          "5"
+        ],
+        "Sigma_d": 16,
+        "Sigma_d2": 60,
+        "m4_sym2": 9,
+        "A": 36,
+        "B": 98,
+        "A_plus_B": 134
+      }
+    ],
+    "zoo_hits_134": [
+      [
+        "1",
+        "3",
+        "3′",
+        "4",
+        "5"
+      ]
+    ],
+    "D88_orders": {
+      "1": 1,
+      "2": 89,
+      "4": 2,
+      "8": 4,
+      "11": 10,
+      "22": 10,
+      "44": 20,
+      "88": 40
+    },
+    "m37_docs": [
+      ".gitkeep",
+      "00_preregistration.md",
+      "01_reproduction_gate.md",
+      "02_h3_z2xz2.md",
+      "03_h2_threshold.md",
+      "04_h1_z4_chain.md",
+      "05_nogo_theorem.md",
+      "06_preregistration_round2.md",
+      "07_category_closure.md",
+      "08_which_line_true.md",
+      "09_preregistration_round3.md",
+      "10_r8_m39_alignment.md",
+      "11_scripts_manifest.md",
+      "12_prereg_round4.md",
+      "13_r9_m40_odd_sector.md",
+      "14_r10_reflection_z2.md",
+      "15_r11_mirror_orientation.md",
+      "16_r12_sigma_decision.md",
+      "17_r13_hodge_diamond.md",
+      "18_r14_modn.md",
+      "19_r15_v10_internal.md",
+      "20_closeout_audit.md"
+    ],
+    "m37_scripts": [
+      ".gitkeep",
+      "00_reproduction_gate.py",
+      "01_h3_z2xz2.py",
+      "02_h2_threshold.py",
+      "03_h1_z4_chain.py",
+      "04_nogo_theorem.py",
+      "05_audit_doc_numbers.py",
+      "06_category_closure.py",
+      "07_audit_r6.py",
+      "08_which_line.py",
+      "09_audit_r7.py",
+      "10_r8_isotypic.py",
+      "11_audit_r8.py",
+      "12_r9_odd_sector.py",
+      "13_r10_reflection_z2.py",
+      "14_r11_mirror_orientation.py",
+      "15_r12_sigma_decision.py",
+      "16_r13_hodge_diamond.py",
+      "17_r14_modn.py",
+      "18_r15_v10_internal.py",
+      "19_audit_closeout.py"
+    ]
+  },
+  "verdict": "自然 (p,q) 分次給 (5, 32) ≠ (36, 98)，且無整數 rescale；樣本外 31 子集中 A+B = 134 只有 V 本身"
+}

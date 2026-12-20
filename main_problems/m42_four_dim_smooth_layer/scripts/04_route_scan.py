@@ -15,6 +15,7 @@ Classification is printed, not asserted: the counts are the machine result.
 import json
 import os
 import re
+import datetime
 
 V11 = "/home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture"
 V10 = "/home/wsl/Projects/IDCM-Original/IDCM-v10.0--It-From-Beat"
@@ -81,7 +82,9 @@ print("note: a hit is not an owning route; every line above must be read.")
 print("      T1 binds only records that CLAIM a diffeo-class output.")
 
 out = {"docs_scanned": len(docs), "total_hits": len(hits),
+       "as_of": datetime.datetime.now().strftime("%Y-%m-%dT%H:%M:%S"),
        "hits_outside_M42": n_ext,
+       "owners_outside": len(external),
        "by_owner": {k: [{"tag": h["tag"], "line": h["line"], "text": h["text"]}
                         for h in v] for k, v in external.items()}}
 DATA = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")

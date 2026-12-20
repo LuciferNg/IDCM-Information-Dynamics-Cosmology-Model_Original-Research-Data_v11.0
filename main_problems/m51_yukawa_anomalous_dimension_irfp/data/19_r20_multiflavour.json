@@ -1,0 +1,55 @@
+{
+ "schema": "m51/19_r20_multiflavour",
+ "F3_R3_uses_beta_y": false,
+ "beta_multiflavour": "beta = y_t/(16 pi^2) * [ 3 y_t^2 + (2 N_c/3) Sum_i y_i^2 ]",
+ "single_coupling_Nc3": "5",
+ "sigma_Nc_m2": "3.0022892514408452",
+ "coefficient_quark": "5.0015261676272305",
+ "correction": "0.0015261676272301948",
+ "coefficient_lepton": "3.0000799910565696",
+ "checks": [
+  {
+   "check": "Z1.a R3 之腳本內【無】β_y 係數／錨值之使用（掃描正則命中 0）",
+   "pass": true,
+   "detail": "命中 = 無"
+  },
+  {
+   "check": "Z1.b R3 只依賴 b₀／b₁（規範側）與質量數據 ⟹ F3【無需重述】，R3 判詞不動",
+   "pass": true,
+   "detail": "b₀/b₁ 使用 = True；β_y 使用 = 否"
+  },
+  {
+   "check": "Z2 多味：a₁ = ½ + ½·(2N_c/3)Σ(y_i/y_t)² + 1 ⟹ β = 3 + (2N_c/3)Σ(y_i/y_t)²",
+   "pass": true,
+   "detail": "β = 2*N_c*y2**2/(3*y_t**2) + 2*N_c*y3**2/(3*y_t**2) + 2*N_c/3 + 3"
+  },
+  {
+   "check": "Z3 單耦合極限（其餘味 → 0）、N_c = 3 ⟹ β = 5 ＝ 錨值 5",
+   "pass": true,
+   "detail": "β = 5"
+  },
+  {
+   "check": "Z4.a Σ_i N_c(i)(m_i/m_t)² = 3.0022892514408452（≈ 3）⟹ 夸克係數 = 5.0015261676272305",
+   "pass": true,
+   "detail": "S = 3.00228925；係數 = 5.00152617"
+  },
+  {
+   "check": "Z4.b ★ 修正量 = 0.0015261676272301948（相對 5 之 0.0305%）⟹ 錨值 5 之恢復精度 ≪ 0.1%",
+   "pass": true,
+   "detail": "相對 Δ = 3.052e-04（門檻 1e−3）"
+  },
+  {
+   "check": "Z5 輕子扇區：N_c = 1 ⟹ 係數 = 3 + (2/3)·Σ_lept = 3.0000799910565696（Σ_lept ≈ 0.00011998658485475977）",
+   "pass": true,
+   "detail": "係數 = 3.000080"
+  },
+  {
+   "check": "Z6 ★ 判：F2 收口（多味式 + 相對修正 < 0.1%%）；F3 收口（R3 未用 β_y ⟹ 無需重述）",
+   "pass": true,
+   "detail": "兩項皆閉（相對 Δ = 3.05e-04）"
+  }
+ ],
+ "n_pass": 8,
+ "n_fail": 0,
+ "n_total": 8
+}

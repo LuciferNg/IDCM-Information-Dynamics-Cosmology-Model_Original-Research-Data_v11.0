@@ -1,0 +1,136 @@
+{
+  "n_scripts": 13,
+  "n_fail": 0,
+  "rows": [
+    {
+      "script": "01_reproduction_gate.py",
+      "rc1": 0,
+      "rc2": 0,
+      "md5_1": "3f4795cb003edbfa",
+      "md5_2": "3f4795cb003edbfa",
+      "identical": true,
+      "stdout_lines": 18,
+      "stderr_tail": ""
+    },
+    {
+      "script": "02_field_closure.py",
+      "rc1": 0,
+      "rc2": 0,
+      "md5_1": "aad9a6cd64f319f0",
+      "md5_2": "aad9a6cd64f319f0",
+      "identical": true,
+      "stdout_lines": 34,
+      "stderr_tail": ""
+    },
+    {
+      "script": "03_layer_gates.py",
+      "rc1": 0,
+      "rc2": 0,
+      "md5_1": "e7ef9c90a3773a5f",
+      "md5_2": "e7ef9c90a3773a5f",
+      "identical": true,
+      "stdout_lines": 22,
+      "stderr_tail": ""
+    },
+    {
+      "script": "04_naming_cost.py",
+      "rc1": 0,
+      "rc2": 0,
+      "md5_1": "f6b23f1daba8237c",
+      "md5_2": "f6b23f1daba8237c",
+      "identical": true,
+      "stdout_lines": 17,
+      "stderr_tail": ""
+    },
+    {
+      "script": "05_followup_probes.py",
+      "rc1": 0,
+      "rc2": 0,
+      "md5_1": "fd9244c57d96e416",
+      "md5_2": "fd9244c57d96e416",
+      "identical": true,
+      "stdout_lines": 79,
+      "stderr_tail": ""
+    },
+    {
+      "script": "07_singlesource_closure.py",
+      "rc1": 0,
+      "rc2": 0,
+      "md5_1": "7a0070aa2a342cc4",
+      "md5_2": "7a0070aa2a342cc4",
+      "identical": true,
+      "stdout_lines": 15,
+      "stderr_tail": ""
+    },
+    {
+      "script": "08_criterion_robustness.py",
+      "rc1": 0,
+      "rc2": 0,
+      "md5_1": "4f5e845ced7b48df",
+      "md5_2": "4f5e845ced7b48df",
+      "identical": true,
+      "stdout_lines": 22,
+      "stderr_tail": ""
+    },
+    {
+      "script": "09_power_limit.py",
+      "rc1": 0,
+      "rc2": 0,
+      "md5_1": "dec3472d2c66ce44",
+      "md5_2": "dec3472d2c66ce44",
+      "identical": true,
+      "stdout_lines": 27,
+      "stderr_tail": ""
+    },
+    {
+      "script": "10_residual_register.py",
+      "rc1": 0,
+      "rc2": 0,
+      "md5_1": "2d0f1384061ca5fd",
+      "md5_2": "2d0f1384061ca5fd",
+      "identical": true,
+      "stdout_lines": 11,
+      "stderr_tail": ""
+    },
+    {
+      "script": "11_k_not_invariant.py",
+      "rc1": 0,
+      "rc2": 0,
+      "md5_1": "668d8c1c0abd11af",
+      "md5_2": "668d8c1c0abd11af",
+      "identical": true,
+      "stdout_lines": 15,
+      "stderr_tail": ""
+    },
+    {
+      "script": "12_bits_provenance.py",
+      "rc1": 0,
+      "rc2": 0,
+      "md5_1": "a46cf7a483a677df",
+      "md5_2": "a46cf7a483a677df",
+      "identical": true,
+      "stdout_lines": 7,
+      "stderr_tail": ""
+    },
+    {
+      "script": "13_rb1_verify.py",
+      "rc1": 0,
+      "rc2": 0,
+      "md5_1": "de81a8923078bde5",
+      "md5_2": "de81a8923078bde5",
+      "identical": true,
+      "stdout_lines": 12,
+      "stderr_tail": ""
+    },
+    {
+      "script": "14_scope_and_height.py",
+      "rc1": 0,
+      "rc2": 0,
+      "md5_1": "57a243c1d585a05f",
+      "md5_2": "57a243c1d585a05f",
+      "identical": true,
+      "stdout_lines": 10,
+      "stderr_tail": ""
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+ "round": "M63-R3-scope-widening",
+ "anchor_dof": {
+  "mass_sector": 1,
+  "gravity_sector": 1,
+  "global": 2
+ },
+ "d1_prediction_test": {
+  "mu_observed": "2.28529286586e-21",
+  "mu_pred_d1": 1,
+  "rel_dev": "4.3758068e+20"
+ },
+ "candidate_classes": [
+  {
+   "name": "Q1 量子化／Bohr-Sommerfeld（M₀cR/ħ = 2πn）",
+   "type": "等式·自由整數",
+   "note": "RHS 含自由 n ⟹ 階梯型，非固定值（判別力見 S4）"
+  },
+  {
+   "name": "Q2 不等式／界（Bekenstein、全息熵界、能量條件）",
+   "type": "不等式",
+   "note": "半空間；解集在 a−g 方向有非零測度 ⟹ 零 bit"
+  },
+  {
+   "name": "Q3 異常匹配（anomaly matching）",
+   "type": "整數值·無量綱",
+   "note": "異常係數由荷／表示論整數構成，不含質量比 ⟹ 生成 0 條 (a,g) 方程"
+  },
+  {
+   "name": "Q4 真空接駁 Λ_eff ↔ M₀",
+   "type": "等式·可固定",
+   "note": "已判死（M30 路 C：Λ_eff 生成元不含 M₀；0/3,083）"
+  },
+  {
+   "name": "Q5 離散 RG／MERA 容量",
+   "type": "等式·可固定",
+   "note": "已判死（M59：sup reach 784.96 vs 4.3758e20）"
+  },
+  {
+   "name": "Q6 連續 β／IRFP / dimensional transmutation",
+   "type": "等式·可固定",
+   "note": "已判死（M6 docs/11；M51 negative）"
+  },
+  {
+   "name": "Q7 算子身份（N_O38 之譜恆等）",
+   "type": "等式·可固定",
+   "note": "已判死（M30 路 A：0/788 @5e−5）"
+  },
+  {
+   "name": "Q8 質量總和規則對 Planck（Σm_n = M_Pl）",
+   "type": "等式·但需公設",
+   "note": "無結構理由指定 RHS = M_Pl；指定即引入新常數／後驗凑（E1／E2 禁）"
+  }
+ ],
+ "quantization_spacing_rel": "3.487012e-40",
+ "verdict": {
+  "T-M63-2": "存活（放寬至 8 類候選類後仍 0 類可行）",
+  "T-M63-3": "跨錨比可決定性之型式封閉：可行型只餘 4，全部零 bit",
+  "H4": "維持【封】",
+  "reopen": "需 equality-class、RHS 固定（非自由整數／非不等式／非公設凑）、零新常數、樣本外預言"
+ },
+ "n_pass": 15,
+ "n_total": 15,
+ "checks": [
+  {
+   "tag": "S1a 質量扇區之錨投影秩 = 1（方向 e_a：全部質量 = M₀ × 結構，扇區內恰一個標度自由度）",
+   "pass": true,
+   "detail": "rank_proj(mass)=1"
+  },
+  {
+   "tag": "S1b 引力／真空扇區之錨投影秩 = 1（方向 e_g）",
+   "pass": true,
+   "detail": "rank_proj(grav)=1"
+  },
+  {
+   "tag": "S1c 全局（三組全含）之錨投影秩 = 2 ⟹ 有量綱輸入總數 = 2（M30 F4 之機械版）",
+   "pass": true,
+   "detail": "rank_proj(all)=2"
+  },
+  {
+   "tag": "S1d ★ 跨記錄符號裁決：M6 B2『錨恰一』= 扇區局部（每扇區 rank 1）；M30 F4『輸入 = 2』= 全局。兩者【唔矛盾】，係同名不同對象（d_local 對 d_global）",
+   "pass": true,
+   "detail": "d_local = 1+1，d_global = 2"
+  },
+  {
+   "tag": "S1e 質量扇區之 6 條關係【零】條含 g（對 ω_ring 完全盲）",
+   "pass": true,
+   "detail": "含 g 之行 = 0 / 6"
+  },
+  {
+   "tag": "S1f 引力扇區之 4 條關係【零】條含 a（對 M₀ 完全盲，= M30 路 D『時間扇區對 M₀ 盲』之機械版）",
+   "pass": true,
+   "detail": "含 a 之行 = 0 / 4"
+  },
+  {
+   "tag": "S2a ★ d = 1（兩錨同一）之【預言】μ = 1；實測 μ = 2.285292866e-21 ⟹ 相對偏離 4.3758e+20",
+   "pass": true,
+   "detail": "偏離 = 4.37581e+20 ⟹ 與任何數值容差無關地被否證"
+  },
+  {
+   "tag": "S2b 交叉核：1/μ（質量比路徑）== N_IDCM/N_O38（環量子比路徑），tol 1e−6 ⟹ d=2 之兩錨獨立性有兩路佐證",
+   "pass": true,
+   "detail": "1/μ=4.37580677268e+20  R=4.37580632591e+20  dev=1.021e-7"
+  },
+  {
+   "tag": "S3a 8 類中【零】類存活（無『可生出固定 RHS 之 a−g 等式』之可行類型）",
+   "pass": true,
+   "detail": "存活 = ∅"
+  },
+  {
+   "tag": "S3b 三類（Q1/Q2/Q3）之型必屬「自由整數／不等式／整數值」且【非】『等式·可固定』",
+   "pass": true,
+   "detail": "型 = ['等式·自由整數', '不等式', '整數值·無量綱']"
+  },
+  {
+   "tag": "S3c 四類（Q4–Q7）屬已判死並有出處（M30 路 C、M59、M6+M51、M30 路 A）",
+   "pass": true,
+   "detail": "Q4–Q7 全有上游判詞"
+  },
+  {
+   "tag": "S3d Q8 屬『可固定但需公設』⟹ 違 E1（新常數）／E2（後驗凑），不得作候選",
+   "pass": true,
+   "detail": "無結構理由指定 RHS = M_Pl；指定即引入新常數／後驗凑（E1／E2 禁）"
+  },
+  {
+   "tag": "S4 量子化階梯在 N ~ 1e40 之相對間距 = 2π/N_O38 ≈ 3.48701e-40 ⟹ ≤ 1e−30 ⟹ 任何 μ 都貼近某階梯點（零 bit）",
+   "pass": true,
+   "detail": "間距 = 3.48701e-40"
+  },
+  {
+   "tag": "S5 T-M63-2 在【放寬範圍】（ℒ ＋ 8 類候選類）下存活 ⟹ H4 維持【封】",
+   "pass": true,
+   "detail": "0 類存活；重開條件不變（需 equality-class，固定 RHS，非自由整數／非不等式／非公設凑）"
+  },
+  {
+   "tag": "S6 新增判詞 T-M63-3：『跨錨比之可決定性』在型式層被封 —— 可行者只餘 4 型，全部結構上零 bit",
+   "pass": true,
+   "detail": "型式分類見 §三；此為比 R2（只及 ℒ）更強之範圍"
+  }
+ ]
+}

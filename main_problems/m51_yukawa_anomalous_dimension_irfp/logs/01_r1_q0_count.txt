@@ -1,0 +1,20 @@
+[PASS] G1.a T_v3 秩 = 3  | rank=3
+[PASS] G1.b T_v5 秩 = 2（M50 R40 回歸）  | rank=2
+[PASS] G1.c 合併秩 = 4 ⟹ T_v3 ∩ T_v5 維數 = 3+2−4 = 1（M50 §五 回歸）  | union rank=4 ; dim(∩)=1
+[PASS] G3.a (Y²)₃₃ − (Y²)₁₁ ≢ 0（平方不保持 Y33=Y11）  | poly = (au + cu)*(sqrt(5)*au + 3*au + 2*bu + 2*sqrt(5)*bu + sqrt(5)*cu + 3*cu)/2
+[PASS] G3.b 反例 Y∈T_v3，Y² ∉ T_v3  | Y=tex3(1,2,3)；(Y²)₃₃−(Y²)₁₁ = 32 + 16*sqrt(5)
+[PASS] G3.c 「Y_u Y_d²」∉ T_v3  | (·)₃₃−(·)₁₁ = 859*sqrt(5)/20 + 471/4
+[PASS] G3.c 「Y_d² Y_u」∉ T_v3  | (·)₃₃−(·)₁₁ = 859*sqrt(5)/20 + 471/4
+[PASS] G3.c 「Y_u Y_d Y_u」∉ T_v3  | (·)₃₃−(·)₁₁ = 172 + 488*sqrt(5)/5
+[PASS] G3.d 反例 Y∈T_v5，Y² ∉ T_v5  | M00−M11 = -6
+[PASS] G3.e 封閉點集 {Y∈T_v3 : Y²∈T_v3} 為 0 維（3 條件獨立，秩 3）  | rank(J)=3 at (1/3,2/7,−1/5) ⟹ dim = 3 − 3 = 0
+[PASS] G3.f 對照假設「對角子族 b=c=0 平方封閉」⟹ 否證  | Y=diag(a,(1+√5/20)a,a) ⟹ Y²=diag(a²,(1+√5/20)²a²,a²)；比例平方後 ≠ 1+√5/20 ⟹ 出 T_v3
+[PASS] G4.a 紋理空間：5 條件 / 6 參數，rank(J)=5 ⟹ 解集（若非空）1 維  | rank=5 ; dim = 6 − 5 = 1
+[PASS] G4.b 全對稱空間：5 條件 / 12 參數，rank(J)=5 ⟹ 解集 7 維  | rank=5 ; dim = 12 − 5 = 7
+[PASS] G4.c 全空間解非空（構造 Y_u=√κ·1、Y_d=0）  | Y_u² − Y_d² = κ·1 精確成立
+[PASS] G4.d 紋理空間 κ=0 有解（Y_u = Y_d 任意 ∈ T_v3）  | Y_u=Y_d=tex3(1,2,3) ⟹ 差 = 0；κ≠0 之解數未定（預註冊：留 Q2）
+[PASS] G5.a 條件數 > 0 ⟹ 非即刻死  | naive 12/6｜structural 5/6
+[PASS] G5.b 全部 1-loop 項結構反例成立（Y²、Y_uY_d²、Y_d²Y_u、Y_uY_dY_u、v₅、對角子族）⟹ 非輻射封閉  | 成立反例數 = 6（應 6）
+[PASS] G5.c 解集維數 ≥ 1 ⟹ K5 形式條件成立（不得宣稱預言）  | 紋理 1 維｜全空間 7 維
+
+RESULT 18/18 PASS

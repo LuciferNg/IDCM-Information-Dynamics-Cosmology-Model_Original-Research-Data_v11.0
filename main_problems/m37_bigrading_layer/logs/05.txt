@@ -1,0 +1,34 @@
+==============================================================================
+M37 scripts/05 — 交付層審計（L3）
+==============================================================================
+[PASS] A1 00_reproduction_gate.json：n_pass = 41/41，n_fail = 0 :: gate tag 數 = 41
+[PASS] A1 01_h3_z2xz2.json：n_pass = 33/33，n_fail = 0 :: gate tag 數 = 33
+[PASS] A1 02_h2_threshold.json：n_pass = 12/12，n_fail = 0 :: gate tag 數 = 12
+[PASS] A1 03_h1_z4_chain.json：n_pass = 7/7，n_fail = 0 :: gate tag 數 = 7
+[PASS] A1 04_nogo_theorem.json：n_pass = 20/20，n_fail = 0 :: gate tag 數 = 20
+[LOG] A1z 全鏈水位合計（只報不閘，容許其後增補）= 113
+[PASS] A2 01_reproduction_gate.md 載「41 / 41 PASS」且引 scripts/00 :: level=True｜script=True
+[PASS] A2 02_h3_z2xz2.md 載「33 / 33 PASS」且引 scripts/01 :: level=True｜script=True
+[PASS] A2 03_h2_threshold.md 載「12 / 12 PASS」且引 scripts/02 :: level=True｜script=True
+[PASS] A2 04_h1_z4_chain.md 載「7 / 7 PASS」且引 scripts/03 :: level=True｜script=True
+[PASS] A2 05_nogo_theorem.md 載「19 / 19 PASS」且引 scripts/04 :: level=True｜script=True
+[PASS] A3 01_reproduction_gate.md ← 「P9.1 十對和內容 = (0,5,5,7,8)」 :: len=24｜純數值=False
+[PASS] A3 01_reproduction_gate.md ← 「Σd² = 60」 :: len=8｜純數值=False
+[PASS] A3 02_h3_z2xz2.md ← 「四 sector 全 = 4 ⟹ 分次退化」 :: len=21｜純數值=False
+[PASS] A3 02_h3_z2xz2.md ← 「任何 bidegree、任何 k ≤ 8 皆無 98」 :: len=26｜純數值=False
+[PASS] A3 03_h2_threshold.md ← 「deg-2 graded piece = Λ²(V₄⊕V₅) = 6 + 20 + 10 = 36」 :: len=49｜純數值=False
+[PASS] A3 03_h2_threshold.md ← 「98 跨 deg 0/1/2 三層」 :: len=17｜純數值=False
+[PASS] A3 04_h1_z4_chain.md ← 「site index mod 4 ⟹ (22, 22, 22, 22)」 :: len=35｜純數值=False
+[PASS] A3 04_h1_z4_chain.md ← 「2r ≡ 3 (mod 4) 無解」 :: len=17｜純數值=False
+[PASS] A3 05_nogo_theorem.md ← 「δ₁ = δ₃ = δ₃′ = δ₄ = δ₅ = t」 :: len=27｜純數值=False
+[PASS] A3 05_nogo_theorem.md ← 「k = 4/3 ∉ ℤ」 :: len=11｜純數值=False
+[PASS] A3 05_nogo_theorem.md ← 「命中 = 22,336」 :: len=11｜純數值=False
+[PASS] A3 00_preregistration.md ← 「E2.3  ∃gr 令 E2.1 ∧ E2.2 同時成立」 :: len=28｜純數值=False
+[PASS] A3z D0 守衛：全部 needle 皆非純數值且長度 ≥ 6 :: min len = 8
+[PASS] A4 檔集完備（scripts 00–05、docs 00–05、data 00–04、logs 00–04） :: 缺 = []
+[PASS] A5 docs/00 之 E1–E5 判準逐字仍在（未被跑後改寫） :: 缺 = []
+[PASS] A6 no-go 檔必附範圍聲明（E4）：含「涵蓋」與「未涵蓋」兩段 :: docs/05 §6
+
+==============================================================================
+scripts/05 結果：26/26 PASS ｜ 0 FAIL
+==============================================================================

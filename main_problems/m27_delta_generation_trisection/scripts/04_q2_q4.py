@@ -154,6 +154,9 @@ out = {
     },
     "pass": PASS, "fail": FAIL,
 }
+out["own_checks"] = {"script": "04_q2_q4", "n_pass": PASS,
+                     "n_total": PASS + FAIL, "n_fail": FAIL}
+
 with open(os.path.join(DATA, "04_q2_q4.json"), "w", encoding="utf-8") as f:
     json.dump(out, f, ensure_ascii=False, indent=1)
 with open(os.path.join(DATA, "run_04_q2_q4.log"), "w", encoding="utf-8") as f:

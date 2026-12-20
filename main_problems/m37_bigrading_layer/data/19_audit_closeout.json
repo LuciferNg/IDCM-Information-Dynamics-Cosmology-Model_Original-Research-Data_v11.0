@@ -1,0 +1,82 @@
+{
+  "checks": [
+    {
+      "tag": "J1 data/ 00–18 全部可解析，n_fail = 0、n_pass = n_total",
+      "pass": true,
+      "detail": "支數 = 19｜違規 = 無"
+    },
+    {
+      "tag": "J3 每支腳本有同名 stem 之 data json（00–18）",
+      "pass": true,
+      "detail": "缺 = 無"
+    },
+    {
+      "tag": "J4 logs/NN.txt 全部存在且含 [PASS] 行",
+      "pass": true,
+      "detail": "缺 = 無"
+    },
+    {
+      "tag": "J5 docs/15 之 χ = −124／+124 與 |Δh|/2 = 31 同 data/14",
+      "pass": true,
+      "detail": "data/14 chi = {'standard': -124, 'swapped': 124}"
+    },
+    {
+      "tag": "J6 docs/16 之 |χ|/2 = 62／N_gen = 3 同 data/15",
+      "pass": true,
+      "detail": "data/15 chi = -124 ⟹ |χ|/2 = 62"
+    },
+    {
+      "tag": "J7 docs/17 之物件數 29／65 同 data/16",
+      "pass": true,
+      "detail": "data/16 k2 = 29、k3 = 65"
+    },
+    {
+      "tag": "J8 docs/18 之 ℤ/5 解 t=4 同 data/17",
+      "pass": true,
+      "detail": "data/17 by_n[5] = {'t_for_98': [4], 'hits': [[4, [3, 8]]]}"
+    },
+    {
+      "tag": "J9 docs/19 之 (70, 64) 同 data/18",
+      "pass": true,
+      "detail": "data/18 pair = [70, 64]"
+    },
+    {
+      "tag": "J9b docs/19 之 σ·sign(J) = −1 同 data/18",
+      "pass": true,
+      "detail": "data/18 invariant = -1"
+    },
+    {
+      "tag": "J10 清冊 docs/11 之更新節覆蓋 scripts 12–18",
+      "pass": true,
+      "detail": "缺 = 無"
+    },
+    {
+      "tag": "J11 四件套總數一致（README == SESSION_START）",
+      "pass": true,
+      "detail": "README = 313｜SESSION_START = 313"
+    },
+    {
+      "tag": "J12 final_result 含 §R15、01_problem_record 含 §19",
+      "pass": true,
+      "detail": "最新輪在兩件套"
+    },
+    {
+      "tag": "J13 無 oneoff／probes 目錄（探針全升正典，清冊 §3 已聲明）",
+      "pass": true,
+      "detail": "scripts/oneoff 不存在"
+    },
+    {
+      "tag": "J14 四件套所引總數 == 現算 grand（含本條）",
+      "pass": true,
+      "detail": "README = 313｜SESSION_START = 313｜現算 grand = 313"
+    }
+  ],
+  "n_pass": 14,
+  "n_fail": 0,
+  "n_total": 14,
+  "baseline_00_18": 289,
+  "grand_00_19": 303,
+  "verdict": {
+    "closeout": "R9–R15 已審計；stem／log／文檔對數全綠"
+  }
+}

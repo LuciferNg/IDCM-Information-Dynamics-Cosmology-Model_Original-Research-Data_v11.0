@@ -40,5 +40,9 @@ R1 死於上游（𝔽-閉合）｜R2 H3 未觸發＋L4｜R3 0 owner-route（4,8
 
 三條 barrier 各自足夠：**B1 秩**（秩0 輸入只出秩≤0，故純量不能生 `g_{μν}`）｜**B2 基數**（不變量 ⊆ ℝ vs 場 `|ℝ^{ℝ⁴}|`）｜**B3 維數**（機核 7/7：`dim Sym²(ℝ⁴)=10`、SO(3)-不變 **2**、一般 `g mod Diff = 6` 函數×4 變量、FLRW `2−1=1` ⟹ **缺 5 函數 × 4 變量**）。
 
-corpus：v11 **0** 命中度規場語言（1,296 檔）；v10 唯一明寫場 = o86「投影度規（FLRW 有效）」⟹ L3 實際供給 = 1 函數 of `t`。
+corpus（12-10 復測）：v11 1,337 檔、33 命中**全部來自本組（M42／M43）討論文本**，external = 0；v10 唯一明寫場 = o86「投影度規（FLRW 有效）」⟹ L3 實際供給 = 1 函數 of `t`。
 ⟹ 判詞：**鏈上冇光滑拓撲位置**；O221 之缺口量 = 5 函數 × 4 變量，且不可能由任何 diffeo 不變量供給。
+
+## 審計
+
+`scripts/06_audit_verify.py`（A1–A9）**9/9 PASS**；`scripts/run_chain.sh --run` **fail=0**；時點量權威表見 `docs/09_audit_verify_report.md` §一。Handoff：incoming 0／outgoing 0。

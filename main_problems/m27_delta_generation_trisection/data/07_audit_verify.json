@@ -1,0 +1,135 @@
+{
+ "ledger": 248,
+ "per_script_total": {
+  "00": 34,
+  "01": 6,
+  "02": 12,
+  "03": 6,
+  "04": 16,
+  "05": 27,
+  "06": 45,
+  "08": 17,
+  "09": 15,
+  "10": 22,
+  "11": 10,
+  "12": 15,
+  "13": 23
+ },
+ "rows": [
+  {
+   "tag": "A1",
+   "name": "全部 scripts/NN_*.py 列入 docs/07 清冊（14 支）",
+   "ok": true,
+   "detail": "缺: 無"
+  },
+  {
+   "tag": "A2",
+   "name": "文檔引用之 scripts 前綴全部存在（14 個）",
+   "ok": true,
+   "detail": "缺: 無"
+  },
+  {
+   "tag": "A3",
+   "name": "文檔引用之 data json 全部存在（14 個）",
+   "ok": true,
+   "detail": "缺: 無"
+  },
+  {
+   "tag": "A3",
+   "name": "主鏈 00–06 之 json 皆帶 own_checks（n_total > 0）",
+   "ok": true,
+   "detail": "缺: 無"
+  },
+  {
+   "tag": "A4",
+   "name": "00–06 之 log 計數 == json own_checks（且無 NUL）",
+   "ok": true,
+   "detail": "異: 無"
+  },
+  {
+   "tag": "A5",
+   "name": "文檔引用之 docs 前綴全部存在（9 個）",
+   "ok": true,
+   "detail": "缺: 無"
+  },
+  {
+   "tag": "A5",
+   "name": "跨記錄引用可解析（6 條，唯讀）",
+   "ok": true,
+   "detail": "缺: 無"
+  },
+  {
+   "tag": "A6",
+   "name": "四件套皆載 `ledger 248`",
+   "ok": true,
+   "detail": "缺: 無"
+  },
+  {
+   "tag": "A7",
+   "name": "每份 docs/NN_* 被文檔索引提及（15 份）",
+   "ok": true,
+   "detail": "未引: 無"
+  },
+  {
+   "tag": "A8",
+   "name": "docs ≥4 位小數／≥7 位整數全部可追溯（禁千分位）",
+   "ok": true,
+   "detail": "孤兒: 無"
+  },
+  {
+   "tag": "A9",
+   "name": "final_result 逐支計數 == json（宣告 13 支）",
+   "ok": true,
+   "detail": "異: 無"
+  },
+  {
+   "tag": "A10",
+   "name": "無兄弟腳本以字面斷言本記錄之判詞數字／字串",
+   "ok": true,
+   "detail": "dep=無"
+  },
+  {
+   "tag": "H1",
+   "name": "scripts 內無 `/tmp` 字串（除元審計自身）",
+   "ok": true,
+   "detail": "無"
+  },
+  {
+   "tag": "H2",
+   "name": "無字面 `chk(..., True, ...)`（除元審計自身）",
+   "ok": true,
+   "detail": "無"
+  },
+  {
+   "tag": "H3",
+   "name": "docs 無 U+FFFD",
+   "ok": true,
+   "detail": "無"
+  },
+  {
+   "tag": "H4",
+   "name": "docs 圍欄偶數",
+   "ok": true,
+   "detail": "無"
+  },
+  {
+   "tag": "H5",
+   "name": "圍欄行必為裸 ```（docs ＋ 四件套；防圍欄與 `---` 黏連）",
+   "ok": true,
+   "detail": "無"
+  },
+  {
+   "tag": "H6",
+   "name": "`###` 標題不得黏在句尾（docs ＋ 四件套）",
+   "ok": true,
+   "detail": "無"
+  }
+ ],
+ "result_line": "結果：18/18 PASS ｜ 0 FAIL",
+ "meta": {
+  "script": "07_audit_verify",
+  "n_pass": 18,
+  "n_total": 18,
+  "n_fail": 0
+ }
+}

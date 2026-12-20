@@ -1,0 +1,127 @@
+{
+  "gate": "scripts/06_audit_verify.py",
+  "checks": [
+    {
+      "id": "A1 腳本集對稱",
+      "pass": true,
+      "detail": "磁碟 19｜宣告 19｜缺=[]｜多=[]"
+    },
+    {
+      "id": "A2 逆向綁定",
+      "pass": true,
+      "detail": "cap_r=784.964664442；C13 cost=111.3924；union min dev=3.623；union L=27.8249；class count=3709；element count=4411；C0 dev/σ=1315.0876；cost 1e−40=136.675；Λ1 min dev=0.0037728｜missing=[]"
+    },
+    {
+      "id": "A3 路徑衛生",
+      "pass": true,
+      "detail": "違規 = []（已跳過審計自身）"
+    },
+    {
+      "id": "A4 產物綁定",
+      "pass": true,
+      "detail": "無產者之 JSON = []｜{'01_reproduction_gate.json': ['04_naming_cost.py', '01_reproduction_gate.py'], '02_field_closure.json': ['05_followup_probes.py', '04_naming_cost.py', '02_field_closure.py', '08_criterion_robustness.py', '14_scope_and_height.py', '11_k_not_invariant.py', '07_singlesource_closure.py', '09_power_limit.py', 'l2_independent_verify.py', '12_bits_provenance.py'], '03_layer_gates.json': ['03_layer_gates.py'], '04_naming_cost.json': ['04_naming_cost.py', '12_bits_provenance.py'], '05_followup_probes.json': ['05_followup_probes.py', '06_audit_verify.py', '14_scope_and_height.py'], '06_audit_verify.json': ['06_audit_verify.py'], '07_singlesource_closure.json': ['l3_doc_crosscheck.py', '06_audit_verify.py', '07_singlesource_closure.py'], '08_criterion_robustness.json': ['l3_doc_crosscheck.py', '06_audit_verify.py', '08_criterion_robustness.py', '09_power_limit.py'], '09_power_limit.json': ['l3_doc_crosscheck.py', '06_audit_verify.py', '09_power_limit.py'], '10_residual_register.json': ['10_residual_register.py'], '11_k_not_invariant.json': ['l3_doc_crosscheck.py', '11_k_not_invariant.py'], '12_bits_provenance.json': ['l3_doc_crosscheck.py', '12_bits_provenance.py'], '13_rb1_verify.json': ['l3_doc_crosscheck.py', '13_rb1_verify.py'], '14_scope_and_height.json': ['l3_doc_crosscheck.py', '14_scope_and_height.py'], 'l1_reproducibility.json': ['l1_reproducibility.py'], 'l2_independent_verify.json': ['l3_doc_crosscheck.py', '08_criterion_robustness.py', 'l2_independent_verify.py'], 'l3_doc_crosscheck.json': ['l3_doc_crosscheck.py']}"
+    },
+    {
+      "id": "A5 幽靈推導",
+      "pass": true,
+      "detail": "本對話 6 組 scratch 探針已落 scripts/05（P1–P7）＋ data/05；②單源殘留已落 scripts/07（T1–T4）"
+    },
+    {
+      "id": "A6 driver 覆蓋",
+      "pass": true,
+      "detail": "driver=['01_reproduction_gate.py', '02_field_closure.py', '03_layer_gates.py', '04_naming_cost.py', '05_followup_probes.py', '07_singlesource_closure.py', '08_criterion_robustness.py', '09_power_limit.py', '10_residual_register.py', '11_k_not_invariant.py', '12_bits_provenance.py', '13_rb1_verify.py', '14_scope_and_height.py', 'l2_independent_verify.py', 'l3_doc_crosscheck.py']｜expect=['01_reproduction_gate.py', '02_field_closure.py', '03_layer_gates.py', '04_naming_cost.py', '05_followup_probes.py', '07_singlesource_closure.py', '08_criterion_robustness.py', '09_power_limit.py', '10_residual_register.py', '11_k_not_invariant.py', '12_bits_provenance.py', '13_rb1_verify.py', '14_scope_and_height.py', 'l2_independent_verify.py', 'l3_doc_crosscheck.py']"
+    },
+    {
+      "id": "A7 反向覆蓋",
+      "pass": true,
+      "detail": "UNTRACEABLE = 0｜已標註豁免 16｜樣本 = []"
+    },
+    {
+      "id": "A8 L1 重現性",
+      "pass": true,
+      "detail": "5 支 × 2 跑；違規 = []"
+    },
+    {
+      "id": "A9 四件套同步",
+      "pass": true,
+      "detail": "register=(closed,negative)｜四件套={'01_problem_record.md': ('closed', 'negative'), 'SESSION_START.md': ('closed', 'negative'), 'README.md': ('closed', 'negative'), 'final_result.md': ('closed', 'negative')}｜不一致=[]"
+    },
+    {
+      "id": "A10 水位表",
+      "pass": true,
+      "detail": "水位節存在=True｜docs 9/9 列於 01_problem_record"
+    },
+    {
+      "id": "A11 負控制（matcher）",
+      "pass": true,
+      "detail": "正控 True｜負控 False（偏移 1% 應 FAIL，rel=inf）"
+    },
+    {
+      "id": "A12 引用完整性",
+      "pass": true,
+      "detail": "引用 9 份｜缺=[]"
+    }
+  ],
+  "n_pass": 12,
+  "n_total": 12,
+  "declared": [
+    "01_reproduction_gate.py",
+    "02_field_closure.py",
+    "03_layer_gates.py",
+    "04_naming_cost.py",
+    "05_followup_probes.py",
+    "field_lib.py",
+    "07_singlesource_closure.py",
+    "08_criterion_robustness.py",
+    "09_power_limit.py",
+    "10_residual_register.py",
+    "11_k_not_invariant.py",
+    "12_bits_provenance.py",
+    "13_rb1_verify.py",
+    "14_scope_and_height.py",
+    "l1_reproducibility.py",
+    "l2_independent_verify.py",
+    "l3_doc_crosscheck.py",
+    "06_audit_verify.py",
+    "run_chain.sh"
+  ],
+  "driver_run": [
+    "01_reproduction_gate.py",
+    "02_field_closure.py",
+    "03_layer_gates.py",
+    "04_naming_cost.py",
+    "05_followup_probes.py",
+    "07_singlesource_closure.py",
+    "08_criterion_robustness.py",
+    "09_power_limit.py",
+    "10_residual_register.py",
+    "11_k_not_invariant.py",
+    "12_bits_provenance.py",
+    "13_rb1_verify.py",
+    "14_scope_and_height.py",
+    "l2_independent_verify.py",
+    "l3_doc_crosscheck.py"
+  ],
+  "untraceable": [],
+  "exempt_tokens": 16,
+  "register_state": "closed",
+  "register_verdict": "negative",
+  "quad": {
+    "01_problem_record.md": [
+      "closed",
+      "negative"
+    ],
+    "SESSION_START.md": [
+      "closed",
+      "negative"
+    ],
+    "README.md": [
+      "closed",
+      "negative"
+    ],
+    "final_result.md": [
+      "closed",
+      "negative"
+    ]
+  }
+}

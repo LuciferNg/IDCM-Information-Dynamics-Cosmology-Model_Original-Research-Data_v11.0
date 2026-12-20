@@ -187,5 +187,11 @@
  },
  "pass": 34,
  "fail": 0,
- "verdict": "重現閘 34/34"
+ "verdict": "重現閘 34/34",
+ "own_checks": {
+  "script": "00_repro_gate",
+  "n_pass": 34,
+  "n_total": 34,
+  "n_fail": 0
+ }
 }

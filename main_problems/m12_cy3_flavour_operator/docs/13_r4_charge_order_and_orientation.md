@@ -104,3 +104,7 @@ antimatter = sum（和頻, 局部激發, Q=−1）
 - `scripts/16_r4p1_charge_order.py`（61 行 log）／`scripts/17_r4p2_orientation.py`（55 行 log）
 - `data/run_16_r4p1_charge_order.log`（sha `6fa55cf…`）／`data/run_17_r4p2_orientation.log`（sha `cd1ccb5…`）
 - 質量表沿用 M12 `scripts/11`／`l2` 之既有輸入；本輪新增 decuplet／向量介子面值（PDG 2024），已於腳本內標明為樣本外新增。
+
+---
+
+> **鏈名標註（R44，2026-12-04，回應 M31）**：本文 γ 屬**引用型**（僅作符號引用，鏈名繼承其來源文檔）；本記錄正典鏈名對照見 `docs/61_r44_inbound_processing.md §七`。首次 γ 出現於第 47 行。

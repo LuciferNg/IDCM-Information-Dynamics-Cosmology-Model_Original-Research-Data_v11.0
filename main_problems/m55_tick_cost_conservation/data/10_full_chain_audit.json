@@ -1,0 +1,749 @@
+{
+  "script": "10_full_chain_audit",
+  "checks": [
+    {
+      "tag": "A.01_dim_gate 腳本存在",
+      "pass": true,
+      "detail": "13009 bytes"
+    },
+    {
+      "tag": "A.01_dim_gate log 存在且非空",
+      "pass": true,
+      "detail": "3357 bytes"
+    },
+    {
+      "tag": "A.02_conservation_law 腳本存在",
+      "pass": true,
+      "detail": "11628 bytes"
+    },
+    {
+      "tag": "A.02_conservation_law log 存在且非空",
+      "pass": true,
+      "detail": "4673 bytes"
+    },
+    {
+      "tag": "A.03_identity_measurability 腳本存在",
+      "pass": true,
+      "detail": "8890 bytes"
+    },
+    {
+      "tag": "A.03_identity_measurability log 存在且非空",
+      "pass": true,
+      "detail": "3265 bytes"
+    },
+    {
+      "tag": "A.04_closeout_audit 腳本存在",
+      "pass": true,
+      "detail": "8069 bytes"
+    },
+    {
+      "tag": "A.04_closeout_audit log 存在且非空",
+      "pass": true,
+      "detail": "3356 bytes"
+    },
+    {
+      "tag": "A.06_vacuum_m0_sector_map 腳本存在",
+      "pass": true,
+      "detail": "9285 bytes"
+    },
+    {
+      "tag": "A.06_vacuum_m0_sector_map log 存在且非空",
+      "pass": true,
+      "detail": "3233 bytes"
+    },
+    {
+      "tag": "A.08_receipts_verify 腳本存在",
+      "pass": true,
+      "detail": "8483 bytes"
+    },
+    {
+      "tag": "A.08_receipts_verify log 存在且非空",
+      "pass": true,
+      "detail": "2891 bytes"
+    },
+    {
+      "tag": "A.12_ownership_check 腳本存在",
+      "pass": true,
+      "detail": "7442 bytes"
+    },
+    {
+      "tag": "A.12_ownership_check log 存在且非空",
+      "pass": true,
+      "detail": "3009 bytes"
+    },
+    {
+      "tag": "A.14_za2_internal 腳本存在",
+      "pass": true,
+      "detail": "7022 bytes"
+    },
+    {
+      "tag": "A.14_za2_internal log 存在且非空",
+      "pass": true,
+      "detail": "2467 bytes"
+    },
+    {
+      "tag": "A.16_za2_v11_digest 腳本存在",
+      "pass": true,
+      "detail": "10311 bytes"
+    },
+    {
+      "tag": "A.16_za2_v11_digest log 存在且非空",
+      "pass": true,
+      "detail": "3289 bytes"
+    },
+    {
+      "tag": "A.05_register_sync 腳本存在",
+      "pass": true,
+      "detail": "5244 bytes"
+    },
+    {
+      "tag": "A.05_register_sync log 存在且非空",
+      "pass": true,
+      "detail": "14252 bytes"
+    },
+    {
+      "tag": "A.07_handoff_release 腳本存在",
+      "pass": true,
+      "detail": "3703 bytes"
+    },
+    {
+      "tag": "A.07_handoff_release log 存在且非空",
+      "pass": true,
+      "detail": "2247 bytes"
+    },
+    {
+      "tag": "A.09_receipts_send 腳本存在",
+      "pass": true,
+      "detail": "4472 bytes"
+    },
+    {
+      "tag": "A.09_receipts_send log 存在且非空",
+      "pass": true,
+      "detail": "2310 bytes"
+    },
+    {
+      "tag": "A.11_round_closeout_sync 腳本存在",
+      "pass": true,
+      "detail": "2641 bytes"
+    },
+    {
+      "tag": "A.11_round_closeout_sync log 存在且非空",
+      "pass": true,
+      "detail": "670 bytes"
+    },
+    {
+      "tag": "A.13_deliver 腳本存在",
+      "pass": true,
+      "detail": "3714 bytes"
+    },
+    {
+      "tag": "A.13_deliver log 存在且非空",
+      "pass": true,
+      "detail": "1131 bytes"
+    },
+    {
+      "tag": "A.15_zz10_deliver 腳本存在",
+      "pass": true,
+      "detail": "2637 bytes"
+    },
+    {
+      "tag": "A.15_zz10_deliver log 存在且非空",
+      "pass": true,
+      "detail": "676 bytes"
+    },
+    {
+      "tag": "A.17_zz11_deliver 腳本存在",
+      "pass": true,
+      "detail": "3349 bytes"
+    },
+    {
+      "tag": "A.17_zz11_deliver log 存在且非空",
+      "pass": true,
+      "detail": "678 bytes"
+    },
+    {
+      "tag": "A.01_dim_gate data JSON 存在",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "A.02_conservation_law data JSON 存在",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "A.03_identity_measurability data JSON 存在",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "A.04_closeout_audit data JSON 存在",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "A.06_vacuum_m0_sector_map data JSON 存在",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "A.08_receipts_verify data JSON 存在",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "A.12_ownership_check data JSON 存在",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "A.14_za2_internal data JSON 存在",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "A.16_za2_v11_digest data JSON 存在",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "A.05_register_sync 註冊腳本無 data JSON（設計：結果在 register）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "A.07_handoff_release 註冊腳本無 data JSON（設計：結果在 register）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "A.09_receipts_send 註冊腳本無 data JSON（設計：結果在 register）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "A.11_round_closeout_sync 註冊腳本無 data JSON（設計：結果在 register）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "A.13_deliver 註冊腳本無 data JSON（設計：結果在 register）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "A.15_zz10_deliver 註冊腳本無 data JSON（設計：結果在 register）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "A.17_zz11_deliver 註冊腳本無 data JSON（設計：結果在 register）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "B.01_dim_gate byte-identical",
+      "pass": true,
+      "detail": "302eb44ea726"
+    },
+    {
+      "tag": "C.01_dim_gate 最後 RESULT n/n",
+      "pass": true,
+      "detail": "RESULT: 30/30 PASS"
+    },
+    {
+      "tag": "C.01_dim_gate data total 對齊 (30)",
+      "pass": true,
+      "detail": "json total=30"
+    },
+    {
+      "tag": "B.02_conservation_law byte-identical",
+      "pass": true,
+      "detail": "0674ddcbaaf2"
+    },
+    {
+      "tag": "C.02_conservation_law 最後 RESULT n/n",
+      "pass": true,
+      "detail": "RESULT: 44/44 PASS"
+    },
+    {
+      "tag": "C.02_conservation_law data total 對齊 (44)",
+      "pass": true,
+      "detail": "json total=44"
+    },
+    {
+      "tag": "B.03_identity_measurability byte-identical",
+      "pass": true,
+      "detail": "7166bca6c175"
+    },
+    {
+      "tag": "C.03_identity_measurability 最後 RESULT n/n",
+      "pass": true,
+      "detail": "RESULT: 25/25 PASS"
+    },
+    {
+      "tag": "C.03_identity_measurability data total 對齊 (25)",
+      "pass": true,
+      "detail": "json total=25"
+    },
+    {
+      "tag": "B.04_closeout_audit byte-identical",
+      "pass": true,
+      "detail": "40f3cf4603fd"
+    },
+    {
+      "tag": "C.04_closeout_audit 最後 RESULT n/n",
+      "pass": true,
+      "detail": "RESULT: 51/51 PASS"
+    },
+    {
+      "tag": "C.04_closeout_audit data total 對齊 (51)",
+      "pass": true,
+      "detail": "json total=51"
+    },
+    {
+      "tag": "B.06_vacuum_m0_sector_map byte-identical",
+      "pass": true,
+      "detail": "baced853ba6a"
+    },
+    {
+      "tag": "C.06_vacuum_m0_sector_map 最後 RESULT n/n",
+      "pass": true,
+      "detail": "RESULT: 25/25 PASS"
+    },
+    {
+      "tag": "C.06_vacuum_m0_sector_map data total 對齊 (25)",
+      "pass": true,
+      "detail": "json total=25"
+    },
+    {
+      "tag": "B.08_receipts_verify byte-identical",
+      "pass": true,
+      "detail": "41bd647a2c0e"
+    },
+    {
+      "tag": "C.08_receipts_verify 最後 RESULT n/n",
+      "pass": true,
+      "detail": "RESULT: 24/24 PASS"
+    },
+    {
+      "tag": "C.08_receipts_verify data total 對齊 (24)",
+      "pass": true,
+      "detail": "json total=24"
+    },
+    {
+      "tag": "B.12_ownership_check byte-identical",
+      "pass": true,
+      "detail": "725326a27c75"
+    },
+    {
+      "tag": "C.12_ownership_check 最後 RESULT n/n",
+      "pass": true,
+      "detail": "RESULT: 27/27 PASS"
+    },
+    {
+      "tag": "C.12_ownership_check data total 對齊 (27)",
+      "pass": true,
+      "detail": "json total=27"
+    },
+    {
+      "tag": "B.14_za2_internal byte-identical",
+      "pass": true,
+      "detail": "4b723df1b52f"
+    },
+    {
+      "tag": "C.14_za2_internal 最後 RESULT n/n",
+      "pass": true,
+      "detail": "RESULT: 23/23 PASS"
+    },
+    {
+      "tag": "C.14_za2_internal data total 對齊 (23)",
+      "pass": true,
+      "detail": "json total=23"
+    },
+    {
+      "tag": "B.16_za2_v11_digest byte-identical",
+      "pass": true,
+      "detail": "70efef58ab03"
+    },
+    {
+      "tag": "C.16_za2_v11_digest 最後 RESULT n/n",
+      "pass": true,
+      "detail": "RESULT: 27/27 PASS"
+    },
+    {
+      "tag": "C.16_za2_v11_digest data total 對齊 (27)",
+      "pass": true,
+      "detail": "json total=27"
+    },
+    {
+      "tag": "C.總 計算腳本檢查數 = 276（199＋27＋23＋27）",
+      "pass": true,
+      "detail": "sum=276 {'01_dim_gate': 30, '02_conservation_law': 44, '03_identity_measurability': 25, '04_closeout_audit': 51, '06_vacuum_m0_sector_map': 25, '08_receipts_verify': 24, '12_ownership_check': 27, '14_za2_internal': 23, '16_za2_v11_digest': 27}"
+    },
+    {
+      "tag": "D.01_dim_gate 被文檔引用",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "D.02_conservation_law 被文檔引用",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "D.03_identity_measurability 被文檔引用",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "D.04_closeout_audit 被文檔引用",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "D.06_vacuum_m0_sector_map 被文檔引用",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "D.08_receipts_verify 被文檔引用",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "D.12_ownership_check 被文檔引用",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "D.14_za2_internal 被文檔引用",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "D.16_za2_v11_digest 被文檔引用",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "D.05_register_sync 被文檔引用",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "D.07_handoff_release 被文檔引用",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "D.09_receipts_send 被文檔引用",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "D.11_round_closeout_sync 被文檔引用",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "D.13_deliver 被文檔引用",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "D.15_zz10_deliver 被文檔引用",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "D.17_zz11_deliver 被文檔引用",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "D.doc1 01_dim_gate.md 引用 ≥1 個 scripts/",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "D.doc2 02_conservation_law.md 引用 ≥1 個 scripts/",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "D.doc3 03_identity_measurability.md 引用 ≥1 個 scripts/",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "D.doc4 04_closeout.md 引用 ≥1 個 scripts/",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "D.doc5 05_vacuum_m0_sector_map.md 引用 ≥1 個 scripts/",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "D.doc6 06_receipts_round2.md 引用 ≥1 個 scripts/",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "D.doc7 07_full_chain_audit.md 引用 ≥1 個 scripts/",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "D.doc8 08_za2_internal.md 引用 ≥1 個 scripts/",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "D.doc9 09_za2_v11_digest.md 引用 ≥1 個 scripts/",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "E.01 01_dim_gate.md 載 mono（9.04135e-108）",
+      "pass": true,
+      "detail": "matched=9.041346e-108（doc tokens=182）"
+    },
+    {
+      "tag": "E.02 01_dim_gate.md 載 rho_L（2.54471e-47）",
+      "pass": true,
+      "detail": "matched=2.544714e-47（doc tokens=182）"
+    },
+    {
+      "tag": "E.03 01_dim_gate.md 載 N（1.57277e+60）",
+      "pass": true,
+      "detail": "matched=1.572767e+60（doc tokens=182）"
+    },
+    {
+      "tag": "E.04 01_dim_gate.md 載 base（1.76771）",
+      "pass": true,
+      "detail": "matched=1.767711（doc tokens=182）"
+    },
+    {
+      "tag": "E.05 01_dim_gate.md 載 ratio（2.81453e+60）",
+      "pass": true,
+      "detail": "matched=2.81453e+60（doc tokens=182）"
+    },
+    {
+      "tag": "E.06 01_dim_gate.md 載 rho/Mpl4（7.23457e-121）",
+      "pass": true,
+      "detail": "matched=7.2346e-121（doc tokens=182）"
+    },
+    {
+      "tag": "E.07 01_dim_gate.md 載 pred/N2（7.14632e-121）",
+      "pass": true,
+      "detail": "matched=7.1463e-121（doc tokens=182）"
+    },
+    {
+      "tag": "E.08 01_dim_gate.md 載 ratio/N（1.78954）",
+      "pass": true,
+      "detail": "matched=1.78954（doc tokens=182）"
+    },
+    {
+      "tag": "E.09 01_dim_gate.md 載 (Mplw)2/rho（0.558803）",
+      "pass": true,
+      "detail": "matched=0.558803（doc tokens=182）"
+    },
+    {
+      "tag": "E.10 02_conservation_law.md 載 t_tick（0.96176）",
+      "pass": true,
+      "detail": "matched=0.96176（doc tokens=216）"
+    },
+    {
+      "tag": "E.11 02_conservation_law.md 載 90 ticks（86.5584）",
+      "pass": true,
+      "detail": "matched=86.558（doc tokens=216）"
+    },
+    {
+      "tag": "E.12 03_identity_measurability.md 載 base(03)（1.76771）",
+      "pass": true,
+      "detail": "matched=1.767711（doc tokens=92）"
+    },
+    {
+      "tag": "E.13 03_identity_measurability.md 載 ln rho/mono（139.19）",
+      "pass": true,
+      "detail": "matched=139.1899（doc tokens=92）"
+    },
+    {
+      "tag": "E.14 05_vacuum_m0_sector_map.md 載 V_Lambda（283.082）",
+      "pass": true,
+      "detail": "matched=283.0821（doc tokens=175）"
+    },
+    {
+      "tag": "E.15 05_vacuum_m0_sector_map.md 載 N_pred（1.56301e+60）",
+      "pass": true,
+      "detail": "matched=1.563014e+60（doc tokens=175）"
+    },
+    {
+      "tag": "E.16 05_vacuum_m0_sector_map.md 載 N_red（1.57277e+60）",
+      "pass": true,
+      "detail": "matched=1.572767e+60（doc tokens=175）"
+    },
+    {
+      "tag": "E.17 05_vacuum_m0_sector_map.md 載 N_unred（7.88469e+60）",
+      "pass": true,
+      "detail": "matched=7.884685e+60（doc tokens=175）"
+    },
+    {
+      "tag": "E.18 05_vacuum_m0_sector_map.md 載 M0（0.0279009）",
+      "pass": true,
+      "detail": "matched=0.027901（doc tokens=175）"
+    },
+    {
+      "tag": "E.19 05_vacuum_m0_sector_map.md 載 ratio N/N_O38（4.3758e+20）",
+      "pass": true,
+      "detail": "matched=4.375804688e+20（doc tokens=175）"
+    },
+    {
+      "tag": "E.20 05_vacuum_m0_sector_map.md 載 M0/MPl red（1.14568e-20）",
+      "pass": true,
+      "detail": "matched=1.145677e-20（doc tokens=175）"
+    },
+    {
+      "tag": "E.21 06_receipts_round2.md 載 log10 MPl/M0（20.6411）",
+      "pass": true,
+      "detail": "matched=20.641058（doc tokens=218）"
+    },
+    {
+      "tag": "E.22 06_receipts_round2.md 載 log10 sup reach（2.89485）",
+      "pass": true,
+      "detail": "matched=2.89485（doc tokens=218）"
+    },
+    {
+      "tag": "E.23 06_receipts_round2.md 載 gap dex（17.7462）",
+      "pass": true,
+      "detail": "matched=17.7462（doc tokens=218）"
+    },
+    {
+      "tag": "E.24 06_receipts_round2.md 載 rel residual（4.39493e-05）",
+      "pass": true,
+      "detail": "matched=4.395e-05（doc tokens=218）"
+    },
+    {
+      "tag": "F.1 全部 40 個引用檔案存在",
+      "pass": true,
+      "detail": "missing=[]"
+    },
+    {
+      "tag": "F.2 引用涵蓋 ≥3 類目錄",
+      "pass": true,
+      "detail": "['data', 'docs', 'logs', 'scripts']"
+    },
+    {
+      "tag": "G.1 M55 事件數 ≥ 12",
+      "pass": true,
+      "detail": "events=24"
+    },
+    {
+      "tag": "G.2 register 最後帶 state 事件 = closed/negative",
+      "pass": true,
+      "detail": "closed/negative @ 2026-12-15T20:21:08+08:00 kind=closed"
+    },
+    {
+      "tag": "G.3 01_problem_record.md registry 塊 state=closed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "G.4 01_problem_record.md registry 塊 verdict=negative",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "G.3 SESSION_START.md registry 塊 state=closed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "G.4 SESSION_START.md registry 塊 verdict=negative",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "G.5 README 標 closed + negative",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "G.6 final_result 標 negative",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "H.1 殘留表首欄 = TZ1–TZ4",
+      "pass": true,
+      "detail": "['TZ1', 'TZ2', 'TZ3', 'TZ4']"
+    },
+    {
+      "tag": "H.2 殘留段單字母＋數字僅外部引用（M6/N6/H2/T1）",
+      "pass": true,
+      "detail": "['H2', 'M6', 'N6', 'T1']"
+    },
+    {
+      "tag": "H.TR1 雙字母碼 TR1 出現",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "H.TR2 雙字母碼 TR2 出現",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "H.TR6 雙字母碼 TR6 出現",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "H.ZZ1 雙字母碼 ZZ1 出現",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "H.ZZ4 雙字母碼 ZZ4 出現",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "H.ZZ6 雙字母碼 ZZ6 出現",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "H.RP1 雙字母碼 RP1 出現",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "H.RP5 雙字母碼 RP5 出現",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "pass": 145,
+  "total": 145,
+  "compute_totals": {
+    "01_dim_gate": 30,
+    "02_conservation_law": 44,
+    "03_identity_measurability": 25,
+    "04_closeout_audit": 51,
+    "06_vacuum_m0_sector_map": 25,
+    "08_receipts_verify": 24,
+    "12_ownership_check": 27,
+    "14_za2_internal": 23,
+    "16_za2_v11_digest": 27
+  },
+  "m55_register_events": 24,
+  "register_last_state": {
+    "state": "closed",
+    "verdict": "negative",
+    "ts": "2026-12-15T20:21:08+08:00"
+  }
+}

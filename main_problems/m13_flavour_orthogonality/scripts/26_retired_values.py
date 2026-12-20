@@ -94,6 +94,21 @@ def main():
             "status": "retracted by M20（跨類兩點，48/119 屬 20,700 強度類）",
             "source": "M20 docs/10 §三–§四；register 2026-12-01T19:28:55 handed_off → M13",
         },
+        "foreign_quoted_M12_trace": {
+            "_why": "M12 12-04 回執自報之迹值與其反解 σ_t（本 M docs/27 §四引作對賬）；"
+                    "與本 M 正典值同物件、差 4e−4 %（屬輸入位數），非新值",
+            "value": "0.37761527964",
+            "counterpart": "0.3776152817518248",
+            "status": "foreign equivalent（same object, rel 4e−4 %）",
+            "source": "M12 docs/61 §二 A 列；register 2026-12-04T01:01:35 handed_off → M13",
+        },
+        "foreign_quoted_M12_sigma_trace": {
+            "_why": "同上：M12 由 corr = −0.99635 反解之 σ_t",
+            "value": "0.01168110949",
+            "counterpart": "0.01168105747",
+            "status": "foreign equivalent（same object, rel 4e−4 %）",
+            "source": "M12 docs/61 §二 A 列；register 2026-12-04T01:01:35 handed_off → M13",
+        },
         "alpha_channel_obsolete": {"value": "1.239146", "sigma": "0.137534",
                                    "reason": "r/3 只在 ρ_u=0 分支成立；正解 1/(2·trace) = 1.32409895511",
                                    "source": "docs/17 §六"},

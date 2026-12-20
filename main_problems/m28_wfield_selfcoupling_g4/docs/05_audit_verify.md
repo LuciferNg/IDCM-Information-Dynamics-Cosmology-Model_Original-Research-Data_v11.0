@@ -2,7 +2,7 @@
 
 > 日期：2026-11-30｜範圍：M28 全部腳本（L1／L2／L3／audit）＋全部文檔（docs/01–05、四件套）
 > 方法：`idcm-audit-verify`（§0.00 上游身份閘 → §2.4 L2/L3 必跑閘 → §3.1 六項核對 → §4 傳播）
-> 四數（第十一輪最終值）：**L1 320/320｜L2 17/17｜L3 169/169｜audit 65/65**
+> 四數（第十二輪；內容法修閘 ＋ 半更正偵測）：**L1 322/322｜L2 17/17｜L3 170/170｜audit 65/65**
 > 產物：`data/l2_independent_verify.json`、`data/l3_doc_crosscheck.json`、`data/06_audit_verify.json`
 
 ---
@@ -22,7 +22,7 @@ append／寫入工具                  （本 M 無）
 ## §一 四數與水位
 
 ```
-L1 = 320 checks（00 34｜01 21｜02 24｜03 19｜04 19｜05 21｜07 19｜08 15｜09 18｜10 15｜11 14｜12 18｜13 24｜14 25｜15 17｜16 17）—— 全 EXIT 0
+L1 = 322 checks（00 34｜01 21｜02 24｜03 19｜04 19｜05 21｜07 19｜08 15｜09 18｜10 15｜11 14｜12 18｜13 24｜14 25｜15 17｜16 19）—— 全 EXIT 0
     anchor 值：M_thr = 64/41、g₄ = 16/41、m_h = 10.0629631 MeV、a·m_h = −2/(41π)【已作廢（層 C 值）：現行 Layer D，見 docs/01 R2／final_result §十七】
 L2 = 17/17（獨立重推導；41 個 DERIVE key、9 條 IDENTITIES 差 < 1e−30）
 L3 = 169/169（137 claim × 17 檔 100% 命中；負控制 0 漏網）
@@ -172,7 +172,7 @@ scripts/12_p11_slip_rate.py      18/18   data/12_p11_slip_rate.json
 scripts/13_residual_adjudication.py 24/24 data/13_residual_adjudication.json
 scripts/14_layer_rederivation.py    25/25 data/14_layer_rederivation.json
 scripts/15_threshold_degeneracy.py  17/17 data/15_threshold_degeneracy.json
-scripts/16_ban_audit.py            17/17 data/16_ban_audit.json
+scripts/16_ban_audit.py            19/19 data/16_ban_audit.json
 scripts/l2_independent_verify.py 17/17   data/l2_independent_verify.json
 scripts/l3_doc_crosscheck.py    169/169  data/l3_doc_crosscheck.json
 scripts/run_chain.sh（driver，--go）
@@ -212,4 +212,6 @@ scripts/run_chain.sh（driver，--go）
 
 第十一輪：禁區審計＋κ 裁定（scripts/16 17/17）→ docs/14（κ ≡ μ² = 2；M₀ 範圍定理）
 最終四數：L1 320/320｜L2 17/17｜L3 169/169｜audit 65/65
+第十二輪：⑨b 由 mtime 法改【內容法】（舊法隨日曆膨脹，2026-12-20 誤報 1623）；scripts/16 加 §E 半更正偵測（E1/E2）
+第十二輪四數：L1 322/322｜L2 17/17｜L3 170/170｜audit 65/65
 ```

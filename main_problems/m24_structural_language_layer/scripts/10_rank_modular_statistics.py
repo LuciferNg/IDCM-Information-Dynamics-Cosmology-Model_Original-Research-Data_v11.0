@@ -27,6 +27,11 @@ DATA = os.path.join(ODIR, "data")
 CHECKS = []
 
 
+def lg(tag, detail=""):
+    """[LOG] 只印不計 —— 判詞／敘述行，不入 CHECKS、不入 PASS 水位"""
+    print(f"[LOG ] {tag} :: {detail}")
+
+
 def ck(tag, cond, detail=""):
     print(f"{'[PASS]' if cond else '[FAIL]'} {tag} :: {detail}")
     CHECKS.append((tag, bool(cond), detail))
@@ -111,8 +116,7 @@ for k, v in families.items():
     if hit:
         print(f"    {k:<20} 命中 {hit}")
 print(f"  含 98 之族 = {list(has98)}")
-ck("R-b′-1  rank／mod／QR 族（12 族 × 最多 44 值）中，含 98 之族 = " + str(len(has98)),
-   True, f"{list(has98)}")
+lg("R-b′-1  rank／mod／QR 族（12 族 × 最多 44 值）中，含 98 之族 = " + str(len(has98)), f"{list(has98)}")
 
 # 單值命中 98 者（逐項列明）
 single98 = [(k, v) for k, v in rk_stats.items() if v == 98]
@@ -126,8 +130,7 @@ if has98:
     for k in has98:
         idx = [i for i, x in enumerate(families[k]) if x == 98]
         print(f"    ⚠ 族 {k} 之 98 位於索引 {idx} —— 屬跨元素累積，非單一結構量")
-ck("R-b′-3  98 若出現於閾族，只能係「跨元素累積」（閾掃到某一點），即非結構量",
-   True, "見上列索引")
+lg("R-b′-3  98 若出現於閾族，只能係「跨元素累積」（閾掃到某一點），即非結構量", "見上列索引")
 
 npass = sum(1 for _, ok, _ in CHECKS if ok)
 nfail = len(CHECKS) - npass

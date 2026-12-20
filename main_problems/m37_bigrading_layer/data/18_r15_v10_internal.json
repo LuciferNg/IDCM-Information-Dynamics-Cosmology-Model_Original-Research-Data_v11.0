@@ -1,0 +1,70 @@
+{
+  "checks": [
+    {
+      "tag": "R15.1 |χ|/2 = 62、|Δh|/2 = 31 —— 皆 ≠ N_gen = 3",
+      "pass": true,
+      "detail": "χ = -124"
+    },
+    {
+      "tag": "R15.2 以 N_gen=3 為錨 ⟹ |Δh| = 6 ⟹ 配 h¹¹+h²¹ = 134 之唯一對 = (70, 64)",
+      "pass": true,
+      "detail": "(70, 64) 型"
+    },
+    {
+      "tag": "R15.3a 70 係 canonical block dim（Sym⁴V₅ = C(8,4) = 70）",
+      "pass": true,
+      "detail": "Sym⁴V₅ = 70｜70 ∈ dims = True"
+    },
+    {
+      "tag": "R15.3b 64 **不**屬 canonical block dim（全枚舉 k ≤ 12，5 個 irrep）⟹ (70,64) 兩邊不齊",
+      "pass": true,
+      "detail": "64 ∈ dims = False｜dims 內 2 之冪 = [1, 4]"
+    },
+    {
+      "tag": "R15.4 以 N_gen=3 為錨之 CY₃ 對 (70,64) 不成立（64 非 canonical block dim）⟹ 字典否決",
+      "pass": true,
+      "detail": "70 ∈ True；64 ∈ False"
+    },
+    {
+      "tag": "R15.5 已用結構全 mirror-even（R11 機核）⟹ σ 不可由結構定 ⟹ 係 gauge 而非參數",
+      "pass": true,
+      "detail": "['A₅ 模（自共軛）', 'k-分次', '反射 ℤ₂', 'γ 實譜', '維數 36/98']"
+    },
+    {
+      "tag": "R15.6 mirror 下 J → −J；故只有乘積 σ·sign(J) 為 mirror-不變量",
+      "pass": true,
+      "detail": "σ·sign(J)：翻 mirror 時 σ 與 sign(J) 同步反 ⟹ 乘積不變"
+    },
+    {
+      "tag": "R15.7 取 sign(J_PMNS) = −1（v10 O123 引用）＋ σ = +1 ⟹ 不變量 σ·sign(J) = -1",
+      "pass": true,
+      "detail": "此不變量係唯一可觀測者；σ 本身不可觀測"
+    },
+    {
+      "tag": "R15.8 判：1 bit 係 gauge ⟹ 非物理參數 ⟹ 構造之**物理自由度 = 0**",
+      "pass": true,
+      "detail": "σ 之選取改變不了任何 mirror-不變量"
+    }
+  ],
+  "n_pass": 9,
+  "n_fail": 0,
+  "n_total": 9,
+  "N4": {
+    "|chi|/2": 62,
+    "|dh|/2": 31,
+    "anchor_pair": [
+      70,
+      64
+    ],
+    "70_canonical": true,
+    "64_canonical": false,
+    "verdict": "字典否決；錨定對 (70,64) 之 64 非 canonical"
+  },
+  "N9": {
+    "sigma": 1,
+    "sign_J": -1,
+    "invariant": -1,
+    "verdict": "1 bit = gauge；物理自由度 = 0"
+  },
+  "n_dims_le8": 349
+}

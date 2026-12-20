@@ -50,6 +50,7 @@ J21 = load("21_m2_reading_verify.json")
 J22 = load("22_label_bridge_nogo.json")
 J24 = load("35_residual2_and_completeness.json")
 J25 = load("36_m2_structure_verify.json")
+J02K = load("02_r5_mode_content_nogo.json")
 J23 = load("34_number_provenance.json")
 JWD = json.load(open(os.path.join(M7, "data", "handoff_withdrawals.json"), encoding="utf-8"))
 CH = J01["checks"]
@@ -484,6 +485,12 @@ claim("§35 space", "35_residual2_and_completeness.md", M24["space"], "| 態空�
 claim("§35 range", "35_residual2_and_completeness.md", M24["range_MeV"], "| 能量範圍（MeV） |", cell=2, kth=0)
 claim("§35 classes", "35_residual2_and_completeness.md", M24["generator_classes"], "| 生成元類（唯一） |", cell=2, kth=0, integer=True)
 claim("§35 body", "35_residual2_and_completeness.md", M24["body_order_max"], "| body order 上限 |", cell=2, kth=0, integer=True)
+
+# ══════════ docs/37（入站裁定機讀表） ══════════
+claim("§37 k3n chi2", "37_handoff_adjudication_20261203.md", J02K["K3n"]["chi2"], "| K3n χ²（新錨） |", cell=2, kth=0)
+claim("§37 k3n p", "37_handoff_adjudication_20261203.md", J02K["K3n"]["p"], "| K3n p（3 dof） |", cell=2, kth=0)
+claim("§37 bound canonical", "37_handoff_adjudication_20261203.md", J25["metrics"]["bound_canonical_MeV"], "| 違反量下限（canonical M₀，MeV） |", cell=2, kth=0)
+claim("§37 rel diff", "37_handoff_adjudication_20261203.md", J25["metrics"]["rel_diff_m0"], "| 下限相對差（6dp vs canonical） |", cell=2, kth=0)
 
 # ══════════ docs/31 更正節（違反量下界） ══════════
 M25 = J25["metrics"]

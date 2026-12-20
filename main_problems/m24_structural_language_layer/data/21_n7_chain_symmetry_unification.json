@@ -1,0 +1,42 @@
+{
+  "checks": [
+    {
+      "tag": "N7-a  Aut(C₈₈) = D₈₈（|·| = 176，且 3 ∤ 176、5 ∤ 176）",
+      "pass": true,
+      "detail": "|Aut| = 176"
+    },
+    {
+      "tag": "N7-b  鏈側總對稱群 = D₈₈ ∩ M = {id, n↦−n} ≅ ℤ₂",
+      "pass": true,
+      "detail": "2 個"
+    },
+    {
+      "tag": "N7-b2  乘法幾乎全不保環邊（僅 ±1 例外）⟹ 兩結構獨立，交集極小",
+      "pass": true,
+      "detail": "38/40"
+    },
+    {
+      "tag": "N7-c  A₅ ≰ ℤ₂：|A₅| = 60 不整除 2 ⟹ 同時保 S₁ 與 S₂ 之 A₅ 作用不存在",
+      "pass": true,
+      "detail": "|ℤ₂| = 2｜|A₅| = 60"
+    },
+    {
+      "tag": "N7-d  三路資料在庫且一致（各對應一個結構：S₁／S₂／S₁⊕S₂）",
+      "pass": true,
+      "detail": "153／44／176"
+    }
+  ],
+  "n_pass": 5,
+  "n_fail": 0,
+  "n_total": 5,
+  "N7": {
+    "aut_order": 176,
+    "mult_group_order": 40,
+    "intersection_size": 2,
+    "intersection_is_Z2": true,
+    "mult_not_aut_count": 38,
+    "a5_order": 60,
+    "verdict": "鏈側總對稱 = ℤ₂；A₅ 不可能（條件式）"
+  },
+  "verdict": "N7 = 三路同源（S₁/S₂/S₁⊕S₂ 投影）"
+}

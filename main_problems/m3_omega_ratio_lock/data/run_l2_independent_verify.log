@@ -84,6 +84,10 @@
   [key] sigma_needed_62 = 5.622349227e-5
   [key] omega_ring_kms = 72.59002700
   [key] h_proj_from_omega_ring = 0.6740711119
+  [key] disc_cubic_uz1 = 1509
+  [key] ratio_oc_ob_planck = 5.364327224
+  [key] ratio_ob_om_planck = 0.1564335664
+  [key] chi2_planck_ch3 = 3.247232011
   [key] dict_admissible = 1
   [PASS] ident sig_gamma == 2M+2  |diff| = 0.0
   [PASS] ident sig_odd == M  |diff| = 0.0
@@ -96,4 +100,4 @@
   [PASS] ident E_sync/41 == E_proj/19  |diff| = 0.0
   [PASS] ident total == N_d + B^ell  |diff| = 0
 
-keys 87 ; identities 10 ; all_pass True
+keys 91 ; identities 10 ; all_pass True

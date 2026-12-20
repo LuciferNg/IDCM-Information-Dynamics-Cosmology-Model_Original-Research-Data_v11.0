@@ -8,7 +8,7 @@ verdict: negative
 flags:   type-mismatch-verdict; field-gap-quantified-5x4; no-smooth-topology-slot; h-cobordism-not-triggered
 owner:   M42
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-10
 prereq:  M6（dof=1｜γ_n 恆等式）、M8（γ_n ≡ 2(1−cos(πn/44))）、M38（可達有理比池）、M41（三門全封／容量）、M12（H₁(S²)=0）
 source:  調律者 2026-12-08「v11 開 新M，最近 OpenAI 對 B³ 和 S⁴ 的研究，對四維空間的問題的計算，以及此理論對 IDCM 不完備是否能解答」
 -->
@@ -226,3 +226,13 @@ R1/R2/R3 ✅ 全部結束
 ```
 
 **移交邊界**：B3 之「5 函數 × 4 變量」屬 O221 域，v11→v10 推送被 register 硬拒，故只以 register note 標明供參考；本 M 不再持有任何殘餘。
+## §十四 復審更正（2026-12-10，append-only；原文保留不刪）
+
+| # | 原文 | 更正 | 影響 |
+|:--|:--|:--|:--|
+| 更4 | §十三・三「v11（1,296 .md）命中 = 0」 | 12-10 復測：v11 **1,337 檔、33 命中，全部來自本組（M42／M43）討論文本；external = 0**。判準已改為 external（`scripts/05` C6） | 判詞不變；措辭更正 |
+| 更5 | §十一 R3「4,881 檔／76 命中」 | **4,926 檔／113 命中**；結構量 `hits_outside_M42 = 22`、`owners_outside = 10` **不變** | 0 owner-route 判詞不變 |
+| 更6 | 四件套未列審計 | 本輪新增 `scripts/06_audit_verify.py`（A1–A9）、`scripts/run_chain.sh`、`docs/09`、`problem_start.md`；全鏈 **fail=0**、審計 **9/9 PASS** | 無殘留 |
+
+**時點量 vs 結構量之紀律（本輪確立）**：`docs_scanned`／`md_files`／`hits` 係時點量，隨並行 session 漂移；
+判詞只可綁結構量（`hits_external`、`owners_outside`、owner-route 數）。權威表見 `docs/09` §一。

@@ -1,0 +1,90 @@
+{
+ "schema": "m51/04_r5_mt3_stability",
+ "prereg": "docs/09_r5_mt3_prereg.md",
+ "verdict": {
+  "theorem": "T-M51c（兩難）：紋理空間若於 1-loop 流下不變（H3），則 T 為交換族（J2–J6），⟹ 全部 Yukawa 同時對角化 ⟹ V_CKM = 1（J7/J11）；PDG |V_us| ≠ 0 排除此支。反之有混合（T_v3、T_v5 皆非交換，J8/J9）⟹ 必違反 H3 ⟹ 紋理只係 matching-scale 邊界條件。",
+  "hypotheses": [
+   "H1 Y 實對稱",
+   "H2 β=Y·M，M ∈ span{Y², Y'², 1}",
+   "H3 紋理對 1-loop 各項封閉",
+   "H4 T ⊆ Sym(3) 線性子空間",
+   "★ 一般性：A 之譜相異且非 λ ↦ −λ 對稱（J6）；若譜含 ± 配對則 C 可非零（J6′），定理不適用"
+  ],
+  "consequence_1": "穩定支：零混合 ⟹ 被數據排除（|V_us| = 0.225）",
+  "consequence_2": "非穩定支：紋理參數（每扇區 3 個）唔係 IR 量 ⟹ 以參數數目作預言力計數無效"
+ },
+ "checks": [
+  {
+   "check": "J1 極化恆等式 (A+B)² − A² − B² = AB + BA",
+   "pass": true,
+   "detail": "符號差 = 0"
+  },
+  {
+   "check": "J2 (A B²)ᵀ = B² A（A,B 對稱）⟹ A B² 對稱 ⟹ [A,B²] = 0",
+   "pass": true,
+   "detail": "符號差 = 0"
+  },
+  {
+   "check": "J3 [A,B²] = CB + BC（C := [A,B]）",
+   "pass": true,
+   "detail": "符號差 = 0"
+  },
+  {
+   "check": "J4 [B,A²] = −(CA + AC)",
+   "pass": true,
+   "detail": "符號差 = 0"
+  },
+  {
+   "check": "J5 C = [A,B] 反對稱（Cᵀ = −C）",
+   "pass": true,
+   "detail": "符號差 = 0"
+  },
+  {
+   "check": "J6 {C,A}=0 ∧ A=diag(1,2,3) ⟹ C=0（解空間 0 維）",
+   "pass": true,
+   "detail": "反對稱 C 之解：1 個，全部 c12=c13=c23=0"
+  },
+  {
+   "check": "J6′ 對照：A=diag(−1,1,2)（含 ± 配對）⟹ 存在非零 C（故一般性須假設譜非 ± 對稱）",
+   "pass": true,
+   "detail": "非零解 1 個（例如 c12 自由）——本輪定理之適用域因此須明示"
+  },
+  {
+   "check": "J7 交換對稱矩陣共享本徵基（R 正交有理，A、B 同基對角化）",
+   "pass": true,
+   "detail": "RᵀR = I；[A,B] = 0 —— 兩者同時對角化於 R"
+  },
+  {
+   "check": "J8 T_v3 非交換：[tex3(1,2,3), tex3(2,−1,1)] ≠ 0",
+   "pass": true,
+   "detail": "非零元素數 = 6"
+  },
+  {
+   "check": "J9 T_v5 非交換",
+   "pass": true,
+   "detail": "非零元素數 = 4"
+  },
+  {
+   "check": "J10 T_v3／T_v5 非交換 ⟹ 不可能係子代數 ⟹ 必違反 H3 ⟹ 非輻射穩定",
+   "pass": true,
+   "detail": "與 docs/02 §二 G3（Y²、Y_uY_d²、Y_d²Y_u、Y_uY_dY_u 全部出界）方向一致"
+  },
+  {
+   "check": "J11 對角代數封閉（平方仍對角）、維數 3、零混合",
+   "pass": true,
+   "detail": "Y²=diag(x1²,x2²,x3²) ∈ 對角族；dim = 3；非對角元素恆 0"
+  },
+  {
+   "check": "J12.a 穩定 ⟹ 交換（H3 之交叉項 + J2–J6）",
+   "pass": true,
+   "detail": "A B² ∈ T ⊆ Sym ⟹ [A,B²]=0；{C,A}={C,B}=0 ∧ 譜非±對稱 ⟹ C=0"
+  },
+  {
+   "check": "J12.b 交換 ⟹ V_CKM = 1 ⟹ 與 |V_us| ≠ 0 衝突 ⟹ 穩定支被數據排除",
+   "pass": true,
+   "detail": "|V_us| = 9/40；另有 V_cb、V_ub、δ_CP 非零"
+  }
+ ],
+ "n_pass": 14,
+ "n_total": 14
+}

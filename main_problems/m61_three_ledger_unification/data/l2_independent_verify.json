@@ -1,0 +1,485 @@
+{
+  "INPUTS": {
+    "N_GEN": 3,
+    "nodes_file": "v10 .../a5_nodes.txt",
+    "frust_file": "v10 .../frustration_edges.txt"
+  },
+  "DERIVE": {
+    "n_points": 60,
+    "edges": 120,
+    "deg_min": 4,
+    "deg_max": 4,
+    "knn_symmetric": true,
+    "frust_edges": 32,
+    "sum_frust": 64,
+    "frust_dist": {
+      "0": 8,
+      "1": 40,
+      "2": 12
+    },
+    "frust_subset_of_E": true,
+    "faces_by_size": {
+      "3": 20,
+      "4": 30,
+      "5": 12
+    },
+    "F": 62,
+    "euler": 2,
+    "maxcut_lower": 88,
+    "complement_bipartite": true,
+    "sym_order": 60,
+    "orbit0": 60,
+    "free_action": true,
+    "order_dist": {
+      "1": 1,
+      "2": 15,
+      "3": 20,
+      "5": 24
+    },
+    "n_classes": 5,
+    "two_torsion": 16,
+    "v4_count": 5,
+    "isotypic_dims": [
+      1,
+      9,
+      9,
+      16,
+      25
+    ],
+    "m_table": [
+      1,
+      0,
+      0,
+      1,
+      2
+    ],
+    "irrep_degrees": [
+      1,
+      3,
+      3,
+      4,
+      5
+    ],
+    "sum_d": 16,
+    "sum_d2": 60,
+    "sum_dd1": 44,
+    "sum_dm1": 11,
+    "sum_dm1sq": 33,
+    "B": 4,
+    "A2": 15,
+    "N_d": 44,
+    "L5": 11,
+    "K_tree": 33,
+    "Sigma_g": 90,
+    "W2": "123/2",
+    "total": "60",
+    "LambdaA": 42,
+    "LambdaB": 41,
+    "matter": "19",
+    "inv_atoms": [
+      1,
+      16,
+      25
+    ],
+    "noninv_atoms": [
+      9,
+      9
+    ],
+    "omega_b": "1/20",
+    "omega_dm": "4/15",
+    "omega_L": "41/60",
+    "routes_at_B4": {
+      "E": "41",
+      "M": 41,
+      "H": 41
+    },
+    "agree_1_30": [
+      4
+    ],
+    "EH_roots": [
+      4,
+      11
+    ],
+    "D_subgroup_orders": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      10,
+      12
+    ],
+    "agree_on_D": [
+      4
+    ],
+    "subsets_of_41": [
+      [
+        16,
+        25
+      ]
+    ],
+    "subsets_of_16": [
+      [
+        16
+      ]
+    ],
+    "label_survivors_invariance_only": 2,
+    "single_sorting_triple": [
+      1,
+      18,
+      41
+    ],
+    "partition_solutions": 30,
+    "label_mult": {
+      "3": 3,
+      "16": 5,
+      "41": 3
+    },
+    "two_block_pairs": 9,
+    "contiguous_splits": 4,
+    "id_3": [
+      3,
+      3,
+      3
+    ],
+    "id_16": [
+      16,
+      16,
+      16,
+      16,
+      16
+    ],
+    "id_41": [
+      41,
+      41,
+      41
+    ],
+    "slip": {
+      "14": {
+        "N_d": 41,
+        "E4": "2295/56",
+        "H4": "38",
+        "equal": false,
+        "E4_float": 40.982143
+      },
+      "15": {
+        "N_d": 44,
+        "E4": "41",
+        "H4": "41",
+        "equal": true,
+        "E4_float": 41.0
+      },
+      "16": {
+        "N_d": 47,
+        "E4": "2625/64",
+        "H4": "44",
+        "equal": false,
+        "E4_float": 41.015625
+      }
+    },
+    "odd_faces": 32,
+    "no_edge_in_two_odd": true,
+    "odd_slots": 120,
+    "cut_rest": 88,
+    "maxcut_exact": 88,
+    "charpoly_match": true,
+    "charpoly_cubic": "x³−x²−7x+4",
+    "blade_width": 1,
+    "lambda_forced": "41",
+    "k_tree_if_lambda42": "36",
+    "one_odd_one_even": true,
+    "vertex_alt": true,
+    "vertex_configs": {
+      "(3, 4, 4, 5)": 60
+    },
+    "vertex_config_cycle": "5.4.3.4",
+    "cubic_disc": 1509,
+    "cubic_disc_square": false,
+    "phi88_half": 20,
+    "gamma_degrees": {
+      "1": 20,
+      "2": 10,
+      "3": 20,
+      "4": 5,
+      "5": 20,
+      "8": 5,
+      "11": 2,
+      "22": 1
+    },
+    "v5_n_distinct": 5,
+    "v5_mults": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "iso_ico": [
+      1,
+      3,
+      3,
+      5
+    ],
+    "iso_dod": [
+      1,
+      3,
+      3,
+      5,
+      8
+    ],
+    "mult5_ico": 1,
+    "mult5_dod": 1,
+    "square_layer_subsets": 32,
+    "subsets_41": 1,
+    "subsets_19": 1,
+    "subsets_16": 1,
+    "three_representable": false
+  },
+  "IDENTITIES": [
+    {
+      "tag": "ID1",
+      "lhs": "60",
+      "rhs": "60",
+      "pass": true,
+      "kind": "identity"
+    },
+    {
+      "tag": "ID2",
+      "lhs": "16",
+      "rhs": "16",
+      "pass": true,
+      "kind": "identity"
+    },
+    {
+      "tag": "ID3",
+      "lhs": "44",
+      "rhs": "44",
+      "pass": true,
+      "kind": "identity"
+    },
+    {
+      "tag": "ID4",
+      "lhs": "44",
+      "rhs": "44",
+      "pass": true,
+      "kind": "identity"
+    },
+    {
+      "tag": "ID5",
+      "lhs": "44",
+      "rhs": "44",
+      "pass": true,
+      "kind": "definitional"
+    },
+    {
+      "tag": "ID6",
+      "lhs": "33",
+      "rhs": "33",
+      "pass": true,
+      "kind": "identity"
+    },
+    {
+      "tag": "ID7",
+      "lhs": "33",
+      "rhs": "33",
+      "pass": true,
+      "kind": "identity"
+    },
+    {
+      "tag": "ID8",
+      "lhs": "90",
+      "rhs": "90",
+      "pass": true,
+      "kind": "identity"
+    },
+    {
+      "tag": "ID9",
+      "lhs": "60",
+      "rhs": "60",
+      "pass": true,
+      "kind": "identity"
+    },
+    {
+      "tag": "ID10",
+      "lhs": "41",
+      "rhs": "41",
+      "pass": true,
+      "kind": "identity"
+    },
+    {
+      "tag": "ID11",
+      "lhs": "41",
+      "rhs": "41",
+      "pass": true,
+      "kind": "identity"
+    },
+    {
+      "tag": "ID12",
+      "lhs": "19",
+      "rhs": "19",
+      "pass": true,
+      "kind": "identity"
+    },
+    {
+      "tag": "ID13",
+      "lhs": "123/2",
+      "rhs": "123/2",
+      "pass": true,
+      "kind": "identity"
+    },
+    {
+      "tag": "ID14",
+      "lhs": "1",
+      "rhs": "1",
+      "pass": true,
+      "kind": "identity"
+    },
+    {
+      "tag": "ID15",
+      "lhs": "16",
+      "rhs": "16",
+      "pass": true,
+      "kind": "identity"
+    }
+  ],
+  "checks": [
+    {
+      "tag": "I1",
+      "pass": true,
+      "detail": "點數 = 60"
+    },
+    {
+      "tag": "I2",
+      "pass": true,
+      "detail": "|E| = 120、度數 4..4、對稱 = True"
+    },
+    {
+      "tag": "I3",
+      "pass": true,
+      "detail": "阻挫邊 32、Σfrust 64、分佈 [(0, 8), (1, 40), (2, 12)]、⊆E True"
+    },
+    {
+      "tag": "I4",
+      "pass": true,
+      "detail": "面 [(3, 20), (4, 30), (5, 12)]、F = 62、Euler = 2"
+    },
+    {
+      "tag": "I5",
+      "pass": true,
+      "detail": "補圖 88 邊二部 = True ⟹ 切值 ≥ 88"
+    },
+    {
+      "tag": "I6",
+      "pass": true,
+      "detail": "|Sym ∩ SO(3)| = 60、orbit(0) = 60、自由 = True"
+    },
+    {
+      "tag": "I7",
+      "pass": true,
+      "detail": "階分佈 [(1, 1), (2, 15), (3, 20), (5, 24)]、共軛類 5、2-torsion 16"
+    },
+    {
+      "tag": "I8",
+      "pass": true,
+      "detail": "共軛類 5 個、size [1, 12, 12, 15, 20]"
+    },
+    {
+      "tag": "I9",
+      "pass": true,
+      "detail": "isotypic 維度 = [1, 9, 9, 16, 25]"
+    },
+    {
+      "tag": "I10",
+      "pass": true,
+      "detail": "m 表 = [1, 0, 0, 1, 2]、Σ m d = 15"
+    },
+    {
+      "tag": "I11",
+      "pass": true,
+      "detail": "Σd=16 Σd²=60 Σd(d−1)=44 Σ(d−1)=11 Σ(d−1)²=33 N_d=44 K_tree=33 Σγ=90 60=60"
+    },
+    {
+      "tag": "I12",
+      "pass": true,
+      "detail": "⟨W⟩² = 123/2、不變 42、Λ 41、matter 19"
+    },
+    {
+      "tag": "I13",
+      "pass": true,
+      "detail": "B=4：E=41、M=41、H=41"
+    },
+    {
+      "tag": "I14",
+      "pass": true,
+      "detail": "1..30 交點 [4]；E=H 根 [4, 11]；D = [1, 2, 3, 4, 5, 6, 10, 12]；D 上交點 [4]"
+    },
+    {
+      "tag": "I15",
+      "pass": true,
+      "detail": "41 唯一 {16,25}；16 唯一 {16}；存活 2；單一排序 (1, 18, 41)"
+    },
+    {
+      "tag": "I15b",
+      "pass": true,
+      "detail": "互斥分割 30 例；多重數 {'3': 3, '16': 5, '41': 3}；連續分割 4"
+    },
+    {
+      "tag": "I16",
+      "pass": true,
+      "detail": "slip：14 E=40.982143 vs H=38；15 相等；16 E=41.015625 vs H=44"
+    },
+    {
+      "tag": "I19",
+      "pass": true,
+      "detail": "奇面 32（席位 120）、無邊屬兩奇面 = True；E∖F 標記切值 = 88 ⟹ #mono ≥ 32 ∩ 存在切 88 ⟹ MaxCut = 88 精確"
+    },
+    {
+      "tag": "I20",
+      "pass": true,
+      "detail": "char poly == x⁶(x−4)(x²−5)⁴(x−1)⁴(x+1)⁴(x²−5x+5)³(x²+3x+1)⁸(x³−x²−7x+4)⁵"
+    },
+    {
+      "tag": "I21",
+      "pass": true,
+      "detail": "三路同值之 B 集 = [4] ⟹ 刀鋒寬度 W = 1"
+    },
+    {
+      "tag": "I23",
+      "pass": true,
+      "detail": "Λ = (Σγ+K_tree)/3 = 41；模組側 Λ = 41；候選 Λ=42 ⟺ K_tree = 36 ≠ 33 ⟹ 42 被排除"
+    },
+    {
+      "tag": "I24",
+      "pass": true,
+      "detail": "面層一奇一偶 = True；頂點面交替 = True；構型 = [(3, 4, 4, 5)]"
+    },
+    {
+      "tag": "I25",
+      "pass": true,
+      "detail": "三次因子不可約、disc = 1509 非平方 ⟹ Gal = S₃；[ℚ(ζ₈₈)⁺:ℚ] = 20、3 ∤ 20；γ_n 次數 [1, 2, 5, 5, 10, 20, 20, 20] 全整除 20、無 3 ⟹ 無 γ 譜結構身份（UZ1 判 (b)）"
+    },
+    {
+      "tag": "I26",
+      "pass": true,
+      "detail": "V₅（25）譜 = 5 條相異值、重數 [5, 5, 5, 5, 5] ⟹ B⊗1₅；5 條值全部滿足二次或三次因子 ⟹ 三次因子住 multiplicity 空間"
+    },
+    {
+      "tag": "I27",
+      "pass": true,
+      "detail": "族：二十面體(12) 塊 [1, 3, 3, 5] ⟹ 5-irrep multiplicity 空間 1 維；十二面體(20) 塊 [1, 3, 3, 5, 8] ⟹ 亦 1 維；60 點（正則表示）塊 25 = m₅·5 ⟹ m₅=5 ⟹ 只有 60 點成員 multiplicity 空間 ≥ 2 ⟹ 2+3 分裂僅該成員可定義"
+    },
+    {
+      "tag": "I17",
+      "pass": true,
+      "detail": "IDENTITIES 全過 = True（15 條：獨立 14 ＋ 定義性 1）"
+    },
+    {
+      "tag": "I22",
+      "pass": true,
+      "detail": "平方層 2⁵ = 32 個子集：41 之寫法 1、19 1、16 1（皆唯一）；3 可表 = False ⟹ 單層三分割不可能"
+    }
+  ],
+  "n_pass": 27,
+  "n_total": 27
+}

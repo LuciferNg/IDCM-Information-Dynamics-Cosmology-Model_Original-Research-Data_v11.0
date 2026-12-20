@@ -276,17 +276,17 @@
    "note": ""
   },
   {
-   "item": "C1 register = closed/negative",
+   "item": "C1 register = partial/partial（2026-12-01 closeout 後）",
    "pass_": true,
-   "got": "closed/negative",
-   "want": "closed/negative",
+   "got": "partial/partial",
+   "want": "partial/partial",
    "note": ""
   },
   {
    "item": "C1 registry block == register state（無 BLOCK-DRIFT）",
    "pass_": true,
-   "got": "{'01_problem_record.md': ('closed', 'negative'), 'SESSION_START.md': ('closed', 'negative')}",
-   "want": "closed/negative",
+   "got": "{'01_problem_record.md': ('partial', 'partial'), 'SESSION_START.md': ('partial', 'partial')}",
+   "want": "partial/partial",
    "note": ""
   },
   {
@@ -338,6 +338,8 @@
    "docs/34_number_provenance.md",
    "docs/35_residual2_and_completeness.md",
    "docs/36_stage_closeout.md",
+   "docs/37_handoff_adjudication_20261203.md",
+   "scripts/02_r5_mode_content_nogo.py",
    "scripts/03_grep_evidence.py",
    "scripts/04_doc_consistency.py",
    "scripts/05_additivity_scope.py",
@@ -510,6 +512,7 @@
    "docs/34_number_provenance.md",
    "docs/35_residual2_and_completeness.md",
    "docs/36_stage_closeout.md",
+   "docs/37_handoff_adjudication_20261203.md",
    "final_result.md",
    "scripts/01_reproduction_gate.py",
    "scripts/02_r5_mode_content_nogo.py",
@@ -546,7 +549,7 @@
   "rows": [
    {
     "file": "01_problem_record.md",
-    "n_prev": 664,
+    "n_prev": 665,
     "n_lost": 0
    },
    {
@@ -556,7 +559,7 @@
    },
    {
     "file": "README.md",
-    "n_prev": 117,
+    "n_prev": 118,
     "n_lost": 0
    },
    {
@@ -576,7 +579,7 @@
    },
    {
     "file": "12_r5_verdict.md",
-    "n_prev": 98,
+    "n_prev": 103,
     "n_lost": 0
    },
    {
@@ -631,7 +634,7 @@
    },
    {
     "file": "23_m4_intake_recheck.md",
-    "n_prev": 67,
+    "n_prev": 68,
     "n_lost": 0
    },
    {
@@ -671,7 +674,7 @@
    },
    {
     "file": "31_m2_identity_propagation.md",
-    "n_prev": 75,
+    "n_prev": 81,
     "n_lost": 0
    },
    {
@@ -696,7 +699,12 @@
    },
    {
     "file": "36_stage_closeout.md",
-    "n_prev": 87,
+    "n_prev": 90,
+    "n_lost": 0
+   },
+   {
+    "file": "37_handoff_adjudication_20261203.md",
+    "n_prev": 64,
     "n_lost": 0
    }
   ],

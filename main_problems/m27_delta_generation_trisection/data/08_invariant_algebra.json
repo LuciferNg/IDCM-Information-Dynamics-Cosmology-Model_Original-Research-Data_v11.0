@@ -1,0 +1,63 @@
+{
+ "delta_fold_formula": "delta = 22 - abs(22 - k), k = (b-a) mod 44",
+ "k_range": "k = 1..43（k=0 需 a=b，不在 946 對內）",
+ "fold_is_Z2_quotient": "δ 只依 |22−k| ⟹ Z₂ 商（k ↔ 44−k 同軌）",
+ "induced_action_trivial": true,
+ "n_orbits": 22,
+ "element_orders": [
+  2,
+  4,
+  11,
+  22,
+  44
+ ],
+ "gcd_44_3": 1,
+ "no_Z3_grading": true,
+ "factor_946": "2*11*43",
+ "equal_trisection_946": "不可能（946/3 非整數）",
+ "covariant_size_form": "44a + 22b (a<=21, b in {0,1})",
+ "best_covariant_spread": 22,
+ "best_covariant_solutions": [
+  [
+   308,
+   308,
+   330
+  ],
+  [
+   308,
+   330,
+   308
+  ],
+  [
+   330,
+   308,
+   308
+  ]
+ ],
+ "n_best_covariant": 3,
+ "n_covariant_777": 399072960,
+ "dual_pairs_21": 21,
+ "delta_gamma_hits": [
+  [
+   2,
+   22
+  ],
+  [
+   4,
+   44
+  ]
+ ],
+ "coincidence_note": "δ 係類標籤（整數 1..22）；γ 之整數值只有 γ_22 = 2、γ_44 = 4 ⟹ 僅兩處數值巧遇，無算子身份",
+ "verdict": {
+  "T-A7": "無 ℤ/3 分次（3∤44；軌空間誘導置換恆等）",
+  "T-A8": "等分不可能；最平衡協變三分 308/308/330（3 個）",
+  "T-A9": "協變 7/7/7 = 21!/(7!7!7!) 全等價",
+  "N1": "δ = 22 − |22 − k|（Z₂ 摺疊）；非 γ 值（γ 整數值僅 2、4，屬巧遇）"
+ },
+ "own_checks": {
+  "script": "08_invariant_algebra",
+  "n_pass": 17,
+  "n_total": 17,
+  "n_fail": 0
+ }
+}

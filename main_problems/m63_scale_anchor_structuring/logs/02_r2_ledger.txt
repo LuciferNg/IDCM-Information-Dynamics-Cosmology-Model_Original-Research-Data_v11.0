@@ -1,0 +1,35 @@
+== 關係集 ℒ（14 條：dyn 10／def 4）==
+  L1  m_n = M₀√γ_n/2                             kind=dyn  錨=a  [M4／M19；v10 O38 旁證]
+  L2  m_2a = m_a·m_44−a/M₀                       kind=dyn  錨=a  [O140 FSR（v10）]
+  L3  T_c = √(12/7)·M₀                           kind=dyn  錨=a  [M57]
+  L4  Λ_IDCM = ρ√λ_max·M₀                        kind=dyn  錨=a  [O142 機制⑥（v10）]
+  L5  v_SM ∝ M₀（246.2196 GeV 已含標度）               kind=dyn  錨=a  [O142（v10）]
+  L6  κ² = M₀·ω_scale（單位語句）                      kind=dyn  錨=a  [O81/O86；M14 docs/50 §用語更正]
+  L7  G = c⁵/(ħω_ring²N²)                        kind=dyn  錨=g  [O212]
+  L8  Λ_eff = 8πM_Pl²e^{−V_Λ}（對 M₀ 盲）            kind=dyn  錨=g  [O86；V_Λ=283.0821]
+  L9  r_d = πR_world/88，R_world = c/ω_ring       kind=dyn  錨=g  [O127／O73§10]
+  L10 T_ring = 2π/ω_ring                         kind=dyn  錨=g  [O121]
+  D1  N_O38 ≡ M₀/(ħω_ring)                       kind=def  錨=a+g  [定義（M30 docs/00）]
+  D2  N_IDCM ≡ 1/(t_Pl·ω_ring)                   kind=def  錨=—  [定義；t_Pl ≡ ħ/(M_Pl c²) ⟹ A6 證其錨-free]
+  D3  X₀ ≡ M₀/E_kchain，E_kchain ≡ √(M_Pl ħω_ring) kind=def  錨=—  [M59 R3／M8]
+  D4  E_kchain ≡ √(M_Pl ħω_ring)                 kind=def  錨=g  [定義（M_Pl ≡ ħωN ⟹ E_k ≡ ħω√N，純 g）]
+
+PASS  A1a 全部 10 條【動力學】關係皆只含【恰一個】錨（齊次性；M6 docs/12 之機械版）   cross-anchor dyn = 0 條 
+PASS  A1b 含兩錨者【全部】屬定義類（def）——即每條皆引入新變量 ⟹ 非約束   含兩錨之條目 = ['D1  N_O38 ≡ M₀/(ħω_ring)']
+PASS  A1c 每條 def 皆引入至少一個『只出現一次』之新變量 ⟹ 其 rank 貢獻為定義而非約束   def 行 = 4
+PASS  A2a 係數矩陣秩（def 全含）rank(A)=14 / 變量 19   nullity=5
+PASS  A2b ★ 量測：v ≡ e_a − e_g（= μ）【不】落在 rowspan(A) ⟹ μ 未被決定   in_rowspace=False ⟹ μ 為 modulus（H1 死）
+PASS  A2c 判詞：H1 死（μ 不可由 ℒ 決定）⟹ H4 判【封】   v ∉ rowspan(A)；以 ℚ 精確高斯消元核實
+PASS  A3 正對照：加入假設性跨錨關係（m_n = κ·ħω_ring）⟹ μ 變為可決定（判準非空洞）   in_rowspace=True ⟹ 判準偵測得到跨錨約束
+PASS  A3b 第二正對照（T_ring = κ/m_n 型：時間扇區與質量扇區被同一關係綁定）同樣判 μ 可決定   in_rowspace=True
+PASS  A3c 判準之【方向性】：T_c = κ·r_d 型只綁 a+g（乘積=標度規範），【不】判 μ 可決定 ⟹ 判準不被乘積型誤觸發   in_rowspace=False
+PASS  A6 N_IDCM ≡ N（錨-free 純計數）：t_Pl ≡ ħ/(M_Pl c²)、M_Pl ≡ ħωN/c² ⟹ 1/(t_Plω) ≡ N   1/(t_Pl ω) = N
+PASS  A7a L2 齊次性：m_a = M₀α、m_44−a = M₀β ⟹ m_a m_44−a/M₀ = M₀·αβ（degree 1）   M_0*alpha*beta
+PASS  A7b E_kchain ≡ √(M_Pl·ω) = ω√N ⟹ 純 g 之函數（不引入 a）   E_k = sqrt(N)*omega
+PASS  A7c D1 恆等：N_O38 ≡ (M₀/M_Pl)·N_IDCM（H2 之 K7b 重述，μ 為唯一跨錨內容）   residual=0
+PASS  A8 已死接駁族之引用檔全部存在（8/8）   全 resolve
+PASS  A8b 引用內容抽核：C1／C5／C7 之關鍵字在引用檔內命中   3/3 命中
+PASS  A9 ★ 判詞：H1 = ✗（無算子）；H4 = 【封】；重開條件 = 新增一條同時含 a 與 g 之【真約束】（不引入新變量）＋零新常數＋樣本外預言   重開見 A3（正對照示範：此類關係一旦存在，判準即翻真）
+PASS  A10 帳本普查：含 a 之行 = 7（L1–L6＋D1）、含 g 之行 = 6（L7–L10＋D1＋D4）——逐行計數，防行內打錯錨   n_a=7 n_g=6
+
+RESULT 17/17 PASS

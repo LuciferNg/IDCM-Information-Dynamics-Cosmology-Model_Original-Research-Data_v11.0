@@ -1,0 +1,108 @@
+{
+ "R23_stale_coefficients": {
+  "R23": {
+   "a": "1/2",
+   "ab": "1/3",
+   "b": "2/3",
+   "c": "-1"
+  },
+  "note": "R23 之 a*b=1/3 用 R18 之 b=2/3、c=-1；現行 b=2、c=2 ⟹ a*b=1",
+  "now": {
+   "a": "1/2",
+   "ab": "1",
+   "b": "2",
+   "c": "2"
+  }
+ },
+ "census": {
+  "phi-phi self-energy (O(y^4))": 4,
+  "psi-bar-psi-phi vertex (O(y^5))": 50,
+  "psi-psi self-energy (O(y^4))": 10
+ },
+ "checks": [
+  {
+   "check": "Z1.a R23 枚舉（distinct）：φφ 4｜ψψ 10｜頂點 50 ＝ 64 張",
+   "detail": "四項合計 64",
+   "pass": true
+  },
+  {
+   "check": "Z1.b 可約（含雙線對）39 張｜不可約 25 張 ⟹ 25 張不可約收斂為 3 族 master",
+   "detail": "可約 39／不可約 25",
+   "pass": true
+  },
+  {
+   "check": "Z2 ★ R23 用 a=½、b=⅔、c=−1（R18 版）⟹ a·b = ⅓；現行 a=½、b=2、c=2 ⟹ a·b = 1（相差 3 倍）",
+   "detail": "R23 ⅓ → 現行 1；R23 之 Z4 須附更正",
+   "pass": true
+  },
+  {
+   "check": "Z3.a 1-loop 泡（m=0.37, Λ=1.0）：數值 7.010245 vs 封閉式 7.009479（相對差 1.09e-04）",
+   "detail": "封閉式已自證",
+   "pass": true
+  },
+  {
+   "check": "Z3.a 1-loop 泡（m=0.37, Λ=2.0）：數值 34.876433 vs 封閉式 34.873093（相對差 9.58e-05）",
+   "detail": "封閉式已自證",
+   "pass": true
+  },
+  {
+   "check": "Z3.b ★ 無質量 sunset 標度：I(2Λ)/I(Λ) = 4.000（理論 4.0；DoD = 8 − 6 = 2）",
+   "detail": "比值 = 4.000",
+   "pass": true
+  },
+  {
+   "check": "Z4 質量 sunset（m=0.3）擬合：Λ² 6149.1282｜log²Λ -1988.5481｜logΛ -4940.4419｜常數 -3852.4280（最大相對殘差 1.26e-04）",
+   "detail": "★ 數值把手；未升格為有理數（待解析約化）",
+   "pass": true
+  },
+  {
+   "check": "Z4.b 狀態：引擎（徑向對數格＋角度加權）已建；1-loop 泡封閉式與無質量 sunset 標度兩項校準皆過；質量 sunset 之擬合殘差 1.3e-04 ⟹ 可作下一步對照，但【解析極點未得】，本輪不宣稱 β₂ 之自有推導",
+   "detail": "不造假數",
+   "pass": true
+  }
+ ],
+ "engine": {
+  "calibrations": [
+   "1-loop bubble closed form",
+   "massless sunset scaling 4.0"
+  ],
+  "method": "radial log-grid x angular sin^2(theta) quadrature"
+ },
+ "irreducible": 25,
+ "massive_sunset_fit": {
+  "coef_L2": 6149.128195590278,
+  "coef_log": -4940.4418769980675,
+  "coef_log2": -1988.5480986564717,
+  "const": -3852.4279575530136,
+  "m": 0.3,
+  "max_rel_residual": 0.00012618637848824942,
+  "points": [
+   [
+    1.0,
+    2296.462340191817
+   ],
+   [
+    1.4,
+    6313.207796936837
+   ],
+   [
+    2.0,
+    16363.197907419242
+   ],
+   [
+    2.8,
+    37162.45105342144
+   ],
+   [
+    4.0,
+    83862.99084987339
+   ]
+  ]
+ },
+ "n_fail": 0,
+ "n_pass": 8,
+ "n_total": 8,
+ "reducible": 39,
+ "schema": "m51/35_r37_two_loop_engine",
+ "status": "engine validated; analytic poles not obtained; no self-derived beta_2 claimed"
+}

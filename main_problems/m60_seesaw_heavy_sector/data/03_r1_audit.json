@@ -1,0 +1,234 @@
+{
+ "rows": [
+  {
+   "gate": "A1 closure of {5-cycle, 3-cycle} has 60 elements and equals the even permutations",
+   "ok": true,
+   "detail": "60"
+  },
+  {
+   "gate": "A2 orders: 20x3, 24x5, 15x2, 1x1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "B1 V4 preserves Gram (M^T G M = G for all 60)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "B2 chi_4 = #fix - 1 for all 60",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "B3 G^{1/2} = I + ((sqrt5-1)/4) J satisfies (G^{1/2})^2 = G",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "B4 G^{1/2} invertible and inverse correct",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "B5 in the ON basis M -> G^{1/2} M G^{-1/2} the rep becomes orthogonal (M^T M = I)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "B6 star^2 = I on Lambda^2 (integral Hodge star in the orthonormalised basis)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "B7 star commutes with Lambda^2(V4) on all 60 (integrally)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "B8 the two star eigenspaces have dimension 3 each",
+   "ok": true,
+   "detail": "(3, 3)"
+  },
+  {
+   "gate": "B9 both 3-dim pieces are subrepresentations (image stable, all 60)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "B10 chi_5(identity) = 5 and chi_5 = chi_{Sym^2 4} - 1 - chi_4 reproduces (5,0,0,1,-1) on the classes",
+   "ok": true,
+   "detail": "5"
+  },
+  {
+   "gate": "B11 the projector image has dimension 5",
+   "ok": true,
+   "detail": "5"
+  },
+  {
+   "gate": "B12 the image is a subrepresentation (stable, all 60)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "B13 the 5-dim piece is a subrepresentation in matrix form with <chi,chi> = 1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "B14 dimensions {1,3,3,4,5}, sum of squares 60",
+   "ok": true,
+   "detail": "{'1': 1, '3': 3, '3p': 3, '4': 4, '5': 5}"
+  },
+  {
+   "gate": "B15 chi_3^2 = 1 + chi_3 + chi_5 ; chi_3 chi_3p = chi_4 + chi_5 ; chi_4^2 = 1+chi_3+chi_3p+chi_4+chi_5",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "B16 rep 1 homomorphism on all 60^2 pairs",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "B16 rep 3 homomorphism on all 60^2 pairs",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "B16 rep 3p homomorphism on all 60^2 pairs",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "B16 rep 4 homomorphism on all 60^2 pairs",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "B16 rep 5 homomorphism on all 60^2 pairs",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "C1 ANCHOR n_m(3,3;5) = 1,1,3,6,12 (m=0..4) recomputed from traces of explicit monomial matrices",
+   "ok": true,
+   "detail": "[Fraction(1, 1), Fraction(1, 1), Fraction(3, 1), Fraction(6, 1), Fraction(12, 1)]"
+  },
+  {
+   "gate": "C2 ANCHOR n_m(3,3';5) = 0,1,3,6,12 (m=0..4) recomputed",
+   "ok": true,
+   "detail": "[Fraction(0, 1), Fraction(1, 1), Fraction(3, 1), Fraction(6, 1), Fraction(12, 1)]"
+  },
+  {
+   "gate": "C3 ANCHOR Majorana ladder 1,1,3,5,10,16 (k=0..5) for BOTH N reps, recomputed",
+   "ok": true,
+   "detail": "([Fraction(1, 1), Fraction(1, 1), Fraction(3, 1), Fraction(5, 1), Fraction(10, 1), Fraction(16, 1)], [Fraction(1, 1), Fraction(1, 1), Fraction(3, 1), Fraction(5, 1), Fraction(10, 1), Fraction(16, 1)])"
+  },
+  {
+   "gate": "C4 projector rank of (3(x)3(x)Sym^2 5)^G = 3 (no linear-system solving in this file)",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "gate": "C5 projector rank of (Sym^2 3 (x) Sym^2 5)^G = 3",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "gate": "C6 sympy, symbolic z: the projector-built Dirac operator satisfies Y_D(z phi) = z^2 Y_D(phi) identically",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "C7 sympy, symbolic z: the projector-built Majorana matrix satisfies M_N(z phi) = z^2 M_N(phi) identically",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "C8 sympy at z = 2+3i: M_nu(z phi) = z^2 M_nu(phi) elementwise (p = 2m-k = 2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "C9 sympy: z^{-2} M_nu(z phi) has zero imaginary part => the residual M_nu is real (phases forced to 0/pi)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "C10 sympy: m_D^dag m_D real and eps_i = sum_j Im[(m_D^dag m_D)_ij^2] = 0 at z = i and z = 2+3i",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "C11 CONTROL (gate has teeth): inserting a relative phase makes the same sympy eps test non-zero",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "D1 every viable see-saw branch has 7 - params < 0; the least-bad branch needs 9 params and scores -2",
+   "ok": true,
+   "detail": "[-28, -22, -17, -16, -15, -13, -11, -9, -8, -7, -6, -4, -2]"
+  },
+  {
+   "gate": "D2 baseline M52 R13: 3+3+4 = 10 params, 7 - 10 = -3",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "E1 01_r1_cp_heavy.txt: mechanical recount PASS=23 FAIL=0 equals the claimed 23/0 and the SUMMARY line",
+   "ok": true,
+   "detail": "(23, 0)"
+  },
+  {
+   "gate": "E2 01_r1_cp_heavy.txt: data JSON summary agrees with the log",
+   "ok": true,
+   "detail": "{'pass': 23, 'fail': 0}"
+  },
+  {
+   "gate": "E1 02_r1_operator_space.txt: mechanical recount PASS=14 FAIL=0 equals the claimed 14/0 and the SUMMARY line",
+   "ok": true,
+   "detail": "(14, 0)"
+  },
+  {
+   "gate": "E2 02_r1_operator_space.txt: data JSON summary agrees with the log",
+   "ok": true,
+   "detail": "{'pass': 14, 'fail': 0}"
+  },
+  {
+   "gate": "F1 upstream M52 docs state both anchors: Dirac 1,1,3,6,12 in R1 and Majorana 1,1,3,5,10,16 in R13",
+   "ok": true,
+   "detail": "(True, True)"
+  }
+ ],
+ "summary": {
+  "pass": 40,
+  "fail": 0
+ },
+ "dims": {
+  "('3', '3', 0)": "1",
+  "('3', '3p', 0)": "0",
+  "('M', '3', 0)": "1",
+  "('M', '3p', 0)": "1",
+  "('3', '3', 1)": "1",
+  "('3', '3p', 1)": "1",
+  "('M', '3', 1)": "1",
+  "('M', '3p', 1)": "1",
+  "('3', '3', 2)": "3",
+  "('3', '3p', 2)": "3",
+  "('M', '3', 2)": "3",
+  "('M', '3p', 2)": "3",
+  "('3', '3', 3)": "6",
+  "('3', '3p', 3)": "6",
+  "('M', '3', 3)": "5",
+  "('M', '3p', 3)": "5",
+  "('3', '3', 4)": "12",
+  "('3', '3p', 4)": "12",
+  "('M', '3', 4)": "10",
+  "('M', '3p', 4)": "10",
+  "('3', '3', 5)": "21",
+  "('3', '3p', 5)": "20",
+  "('M', '3', 5)": "16",
+  "('M', '3p', 5)": "16"
+ }
+}

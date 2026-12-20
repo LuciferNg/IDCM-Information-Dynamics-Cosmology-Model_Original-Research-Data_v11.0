@@ -76,7 +76,7 @@ print("=" * 78)
 print(f"  scripts {len(scripts)}｜docs {len(docs)}｜data {len(data)}｜logs {len(logs)}")
 
 DOCTEXT = {f: open(os.path.join(DOCS, f), encoding="utf-8").read() for f in docs}
-TOPF = ["01_problem_record.md", "SESSION_START.md", "README.md", "final_result.md"]
+TOPF = ["problem_start.md", "SESSION_START.md", "README.md", "final_result.md", "01_problem_record.md"]
 TOP = {}
 for f in TOPF:
     p = os.path.join(ODIR, f)
@@ -172,7 +172,10 @@ tott = sum(json.load(open(os.path.join(DATA, j), encoding="utf-8"))["n_total"] f
 totf = sum(json.load(open(os.path.join(DATA, j), encoding="utf-8"))["n_fail"] for j in LEDGER)
 print(f"  ledger（排除 {sorted(META)}）= {len(LEDGER)} 個 json")
 print(f"  Σ checks = {totp}/{tott}（FAIL {totf}）")
-in_top = {k: (v is not None and str(totp) in v and str(tott) in v) for k, v in TOP.items()}
+# ★ 收緊（2026-12-03）：原檢查只找裸數字 ⟹ 「211」會撞「O211」之 false positive
+#   改為要求完整水位短語 "<pass> PASS / 0 FAIL" ＋ "<total>" 出現於同一檔
+PHRASE = f"{totp} PASS / 0 FAIL"
+in_top = {k: (v is not None and PHRASE in v.replace("**", "") and str(tott) in v) for k, v in TOP.items()}
 ck("A6  四件套水位 = Σ data checks 且 final_result 存在", totf == 0 and all(in_top.values()),
    f"{totp}/{tott}｜命中 = {in_top}")
 
@@ -239,6 +242,59 @@ for tag, ok in spot:
     print(f"    {'ok ' if ok else 'BAD'} {tag}")
 ck("A9  5+ 組文檔宣稱與 data 機核值一致", all(ok for _, ok in spot),
    f"fail = {[t for t, ok in spot if not ok]}")
+
+# ── A10 索引／水位一致性（N11：數量式標題與表體脫節之閘）────────
+IDX = DOCTEXT.get("29_script_doc_index.md", "")
+bad10 = []
+# (1) §一 標題之腳本支數 == 實際
+m = re.search(r"##\s*§一\s*索引（(\d+)\s*支腳本；`(\d+)`–`(\d+)`）", IDX)
+if not m:
+    bad10.append("§一 標題格式缺失")
+else:
+    n_title, lo, hi = int(m.group(1)), int(m.group(2)), int(m.group(3))
+    if n_title != len(scripts):
+        bad10.append(f"標題支數 {n_title} ≠ 實際 {len(scripts)}")
+    if hi != len(scripts) - 1:
+        bad10.append(f"標題上界 {hi} ≠ {len(scripts)-1}")
+    if lo != 0:
+        bad10.append(f"標題下界 {lo} ≠ 0")
+# (2) 索引列數（以 '| NN |' 開頭）== 腳本數
+n_rows = len(re.findall(r"(?m)^\|\s*\d{2}\s*\|", IDX))
+if n_rows != len(scripts):
+    bad10.append(f"表體列數 {n_rows} ≠ 腳本 {len(scripts)}")
+# (3) §二 之 Σ 判據式：N 支、Σ == totp、＋9 == totp+9
+m2 = re.search(r"Σ 判據 = \*\*(\d+)\*\*（(\d+) 支，排除 audit meta）＋ (\d+)（audit 自身[^）]*）= \*\*(\d+)\*\*", IDX)
+if not m2:
+    bad10.append("§二 Σ 判據式缺失")
+else:
+    s_sum, s_n, s_audit, s_tot = (int(m2.group(1)), int(m2.group(2)),
+                                  int(m2.group(3)), int(m2.group(4)))
+    if s_sum != totp:
+        bad10.append(f"Σ {s_sum} ≠ 機核 {totp}")
+    if s_n != len(scripts):
+        bad10.append(f"Σ 式支數 {s_n} ≠ {len(scripts)}")
+    n_audit = len(CHECKS) + 1          # A1..A9 ＋ A10（本輪自身）
+    if s_tot != totp + n_audit:
+        bad10.append(f"Σ 總 {s_tot} ≠ {totp}+{n_audit}")
+    if s_audit != n_audit:
+        bad10.append(f"Σ 式 audit 數 {s_audit} ≠ {n_audit}")
+# (4) docs 篇數宣稱
+m3 = re.search(r"docs 共 (\d+) 篇（00–(\d+)）", IDX)
+if not m3:
+    bad10.append("docs 篇數句缺失")
+else:
+    if int(m3.group(1)) != len(docs):
+        bad10.append(f"docs 篇數 {m3.group(1)} ≠ {len(docs)}")
+    if int(m3.group(2)) != len(docs) - 1:
+        bad10.append(f"docs 上界 {m3.group(2)} ≠ {len(docs)-1}")
+# (5) 四件套水位 == totp（與 A6 互補：此處要求字串出現且相等）
+for name, t in TOP.items():
+    # ★剝 markdown ** 後再搜（沿 A6 之教訓）
+    tt = t.replace("**", "") if t else ""
+    if tt and f"{totp} PASS" not in tt:
+        bad10.append(f"{name} 未載 {totp} PASS")
+ck("A10 索引／水位一致性（標題支數・列數・Σ 式・docs 篇數・四件套）",
+   len(bad10) == 0, f"缺陷 = {bad10}")
 
 npass = sum(1 for _, ok, _ in CHECKS if ok)
 nfail = len(CHECKS) - npass

@@ -1,0 +1,12 @@
+[PASS] Z7 定理 A 符號核：β = f(Y²)Y ⟹ β ∥ Y ⟺ f(y_i²) 全等 ⟺ (c₁≠0) |y_i| 全等（於非零譜）  | 差式 ≡ c₁(y₁²−y₂²)、c₁(y₁²−y₃²)；β 形恆等：True
+[PASS] Z8 一般 Hermitian 雙向：退化奇異值 ⟹ β ∥ Y（20+20 樣本全過）；非退化 ⟹ 必不平行（20 樣本全過）  | 退化側 True；一般側 True
+[PASS] Z9 族上射線點集（精確）：Sturm 實根數 = 精確驗證數（無漏根）  | T3c: n=1 roots=['sqrt(5)/5']（gcd 次數 1）；T5: n=1 roots=['-sqrt(5) - 2']（gcd 次數 1）
+[PASS] Z9′ 射線點之譜確為「非零模集之勢 ≤ 1」（與定理 A 一致）；且射線點 ≠ 全部退化點  | {'T3c': [{'r': 'sqrt(5)/5', 'Y2_repeated': True, 'nonzero_moduli': ['7/5'], 'n_moduli': 1}], 'T5': [{'r': '-sqrt(5) - 2', 'Y2_repeated': True, 'nonzero_moduli': ['4*sqrt(5) + 11'], 'n_moduli': 1}]}
+[PASS] Z10 簡併（非零模全等）⟹ 一對質量比 = 1；實測最小同扇區比 ≪ 1 ⟹ 排除  | 最小比 u/c = 1.701e-03 ⟹ 與 1 相差 588 倍；全部三扇區皆 ≪ 1
+[PASS] Z11 係數剛性：c₁ ≠ 0 之 5 組掃描射線點集全同；c₁ = 0 時退化為【恆等】（gcd 為常數 ⟹ 全族皆射線）  | {'same': True, 'c1=0': {'T3c': {'n': 0, 'roots': [], 'deg': 0}, 'T5': {'n': 0, 'roots': [], 'deg': 0}}}
+[PASS] Z12 定理 B：β(Y) ∉ T_p（一般 (x,y)）⟹ T_p 非 flow-closed；且因 Y ∈ T_p，ℝY 項於 T_p^⊥ 投影下消失 ⟹ 此判定對【任意 λ(x,y)】（含有理函數）完備  | {'T3c': {'dim_Tp_perp': 4, 'beta_outside': 4, 'closed': False, 'sample': {'w0': '3*(103*sqrt(5)*x**3 + 231*x**3 - 659*sqrt(5)*x**2*y - 1471*x**2*y + 1418*sqrt(5)*x*y**2 + 3174*x*y**2 - 1034*sqrt(5)*y**3 - 2310*y**3)/2', 'w1': '3*(1073*x**3 + 483*sqrt(5)*x**3 - 6908*x**2*y - 3084*sqrt(5)*x**2*y + 6669*sqrt(5)*x*y**2 + 14927*x*y**2 - 4872*sqrt(5)*y**3 - 10880*y**3)/10'}}, 'T5': {'dim_Tp_perp': 4, 'beta_outside': 2, 'closed': False, 'sample': {'w0': '3*(-15*x**3 + 7*sqrt(5)*x**3 - 42*sqrt(5)*x**2*y + 95*x**2*y - 150*x*y**2 + 67*sqrt(5)*x*y**2 - 47*sqrt(5)*y**3 + 105*y**3)', 'w1': '-3*(-45*x**3 + 13*sqrt(5)*x**3 - 78*sqrt(5)*x**2*y + 210*x**2*y - 115*x*y**2 + 43*sqrt(5)*x*y**2 - 190*y**3 + 82*sqrt(5)*y**3)/2'}}}
+[PASS] Z13 獨立重算 M51 R12 Z3：Y² ∉ T_p（兩族；以正交補投影非零作證）  | {'T3c': {'degree': 2, 'n_obstructions': 12, 'Y² ∈ T_p': False, 'sample': {'(0, 2)|w0': '20*sqrt(5) + 45', '(0, 2)|w1': '39*sqrt(5)/2 + 89/2', '(0, 2)|w2': '19*sqrt(5) + 43'}}, 'T5': {'degree': 2, 'n_obstructions': 6, 'Y² ∈ T_p': False, 'sample': {'(0, 2)|w0': '-105/2 + 47*sqrt(5)/2', '(0, 2)|w1': '175/2 - 79*sqrt(5)/2', '(1, 1)|w0': '45 - 20*sqrt(5)'}}}
+RESULT 8/8 PASS
+RAY = {'T3c': ['sqrt(5)/5'], 'T5': ['-sqrt(5) - 2']}
+EXIT=0
+RC02=0

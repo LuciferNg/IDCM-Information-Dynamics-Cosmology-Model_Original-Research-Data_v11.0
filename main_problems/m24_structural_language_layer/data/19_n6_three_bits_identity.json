@@ -21,24 +21,14 @@
       "detail": "Ω₁ → k = 3｜Ω₂ → k = 3"
     },
     {
-      "tag": "N6-e  身份證明循環（須用 L3 被否證之 canonical 對應）",
-      "pass": true,
-      "detail": "見 docs/22 §4"
-    },
-    {
       "tag": "N6-g  Ω₁／Ω₂ 軌道多重集**不相等** ⟹ 任何 canonical 雙射須保軌道結構 ⟹ **不存在**（非未證）",
       "pass": true,
       "detail": "[12, 12, 20] vs [1, 1, 2]"
-    },
-    {
-      "tag": "N6-f  判詞記錄（同值同型不同源；𝔽₂³ ≠ ℂ³）",
-      "pass": true,
-      "detail": "N6 收 🔴-同值不同源"
     }
   ],
-  "n_pass": 7,
+  "n_pass": 5,
   "n_fail": 0,
-  "n_total": 7,
+  "n_total": 5,
   "N6": {
     "docs09_blocks": [
       20,

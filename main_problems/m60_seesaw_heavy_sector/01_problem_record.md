@@ -67,3 +67,29 @@ Z4 禁以 flaovn／N 之標籤名代替結構陳述
 docs/0x_prereg.md → scripts/ → data/ logs/ → final_result.md
 成功判準：see-saw 是否改變 R13 之判詞（預期：更差）；Q2 之 CP 判詞須為定理級
 ```
+
+---
+
+## §八 收案索引（2026-12-16 追加；以上原文不動）
+
+```text
+判詞：🔴 negative（register 已 close；close 不撤回）
+  Q1 更差／複合非新通道：m_D ≡ 帶電輕子通道（0,1,3,6,12｜1,1,3,6,12）
+                          M_N ≡ 輕微中子 Majorana 通道（1,1,3,5,10,16）
+                          R_N 由結構唯一逼出為 3 維 irrep（5-plet 結構上不可能）
+                          全支 pred(CP-locked) < 0（最佳 −2 vs 基線 −3；(m=2,k=2) −6；m=0 三重簡併排除）
+  Q2 是（定理級）：M_ν(zφ) = z^(2m−k)M_ν(φ) 逐元素精確（6 組合 × 5 複 z，指數尖銳）
+                    ⟹ 殘餘實 ⟹ δ_PMNS、Majorana ∈ {0,π}；J = det[H_e,H_ν] = 0
+  Q3 不可：ε_i = Σ_j Im[(Y_D†Y_D)_ij²] = 0 精確
+  R2 複合態：k=0 ⟹ 多項式（degree 2m，重參數化）；k≥1 ⟹ 真有理函數 ⟹ 非算子
+     ⚠️ 更正（R4）：此行之「k≥1 真有理／非算子」已推翻 —— sp.cancel 未加 extension=True 遇 √5 留假分母。
+        R4 三方互核：det(M_N) | 分子，M_ν 係多項式、degree = p = 2m−k（k=2,3,4）⟹ 一律落於直接通道
+        （全程重參數化）。R1 判詞不受影響。詳 docs/09_r4_correction.md
+        ⚠️ 二次更正（R4 最終）：上述「一律多項式」撤回 —— 只在一組係數種子成立；兩組獨立
+        種子皆不整除 ⟹ R2 原判詞（泛型真有理 ⟹ 非算子）成立。詳 docs/09 §一–§三
+  R3 範圍：多凝聚亦死（M58 回執：ℤ₂ 疇壁超 CMB 界 43.4×，條件式）⟹ δ 必須為輸入
+
+檢查：00(29)+01(23)+02(14)+03(40)+04(5)+05(9) = 120 PASS、0 FAIL；另 scripts/07 文檔層審計
+入口：docs/02（R1）｜docs/03（獨立審計）｜docs/04（R2）｜docs/05–06（handoff／回執）
+      ｜docs/07_residuals（殘留）｜docs/08_final_audit（本輪全鏈審計）｜final_result.md
+```

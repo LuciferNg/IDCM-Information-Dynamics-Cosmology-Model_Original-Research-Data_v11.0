@@ -99,3 +99,7 @@ H0:  δ_x = C·[ f(γ_{k_x}) − f(γ_{k_u}) ]     ⟹  ρ_x ≡ δ_x/δ_s = [f(
 
 - `scripts/24_r10_isovector_shape.py`（log 88 行）／`data/run_24_r10_isovector_shape.log`
 - 修訂備份：`scripts/24_r10_isovector_shape.py.pre_patch_*`（T5 去重與清理）
+
+---
+
+> **鏈名標註（R44，2026-12-04，回應 M31）**：本文 γ 屬**引用型**（僅作符號引用，鏈名繼承其來源文檔）；本記錄正典鏈名對照見 `docs/61_r44_inbound_processing.md §七`。首次 γ 出現於第 11 行。

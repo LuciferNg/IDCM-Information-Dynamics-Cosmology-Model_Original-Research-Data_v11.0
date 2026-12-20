@@ -1,0 +1,164 @@
+==============================================================================
+M55 scripts/10 — 全鏈審計
+==============================================================================
+
+[A] 腳本／日誌／數據存量
+  PASS  A.01_dim_gate 腳本存在   13009 bytes
+  PASS  A.01_dim_gate log 存在且非空   3357 bytes
+  PASS  A.02_conservation_law 腳本存在   11628 bytes
+  PASS  A.02_conservation_law log 存在且非空   4673 bytes
+  PASS  A.03_identity_measurability 腳本存在   8890 bytes
+  PASS  A.03_identity_measurability log 存在且非空   3265 bytes
+  PASS  A.04_closeout_audit 腳本存在   8069 bytes
+  PASS  A.04_closeout_audit log 存在且非空   3356 bytes
+  PASS  A.06_vacuum_m0_sector_map 腳本存在   9285 bytes
+  PASS  A.06_vacuum_m0_sector_map log 存在且非空   3233 bytes
+  PASS  A.08_receipts_verify 腳本存在   8483 bytes
+  PASS  A.08_receipts_verify log 存在且非空   2891 bytes
+  PASS  A.12_ownership_check 腳本存在   7442 bytes
+  PASS  A.12_ownership_check log 存在且非空   3009 bytes
+  PASS  A.14_za2_internal 腳本存在   7022 bytes
+  PASS  A.14_za2_internal log 存在且非空   2467 bytes
+  PASS  A.16_za2_v11_digest 腳本存在   10311 bytes
+  PASS  A.16_za2_v11_digest log 存在且非空   3289 bytes
+  PASS  A.05_register_sync 腳本存在   5244 bytes
+  PASS  A.05_register_sync log 存在且非空   14252 bytes
+  PASS  A.07_handoff_release 腳本存在   3703 bytes
+  PASS  A.07_handoff_release log 存在且非空   2247 bytes
+  PASS  A.09_receipts_send 腳本存在   4472 bytes
+  PASS  A.09_receipts_send log 存在且非空   2310 bytes
+  PASS  A.11_round_closeout_sync 腳本存在   2641 bytes
+  PASS  A.11_round_closeout_sync log 存在且非空   670 bytes
+  PASS  A.13_deliver 腳本存在   3714 bytes
+  PASS  A.13_deliver log 存在且非空   1131 bytes
+  PASS  A.15_zz10_deliver 腳本存在   2637 bytes
+  PASS  A.15_zz10_deliver log 存在且非空   676 bytes
+  PASS  A.17_zz11_deliver 腳本存在   3349 bytes
+  PASS  A.17_zz11_deliver log 存在且非空   678 bytes
+  PASS  A.01_dim_gate data JSON 存在
+  PASS  A.02_conservation_law data JSON 存在
+  PASS  A.03_identity_measurability data JSON 存在
+  PASS  A.04_closeout_audit data JSON 存在
+  PASS  A.06_vacuum_m0_sector_map data JSON 存在
+  PASS  A.08_receipts_verify data JSON 存在
+  PASS  A.12_ownership_check data JSON 存在
+  PASS  A.14_za2_internal data JSON 存在
+  PASS  A.16_za2_v11_digest data JSON 存在
+  PASS  A.05_register_sync 註冊腳本無 data JSON（設計：結果在 register）
+  PASS  A.07_handoff_release 註冊腳本無 data JSON（設計：結果在 register）
+  PASS  A.09_receipts_send 註冊腳本無 data JSON（設計：結果在 register）
+  PASS  A.11_round_closeout_sync 註冊腳本無 data JSON（設計：結果在 register）
+  PASS  A.13_deliver 註冊腳本無 data JSON（設計：結果在 register）
+  PASS  A.15_zz10_deliver 註冊腳本無 data JSON（設計：結果在 register）
+  PASS  A.17_zz11_deliver 註冊腳本無 data JSON（設計：結果在 register）
+
+[B] 確定性（連跑兩次 byte-identical）＋ [C] RESULT 對齊（取最後一條）
+  PASS  B.01_dim_gate byte-identical   302eb44ea726
+  PASS  C.01_dim_gate 最後 RESULT n/n   RESULT: 30/30 PASS
+  PASS  C.01_dim_gate data total 對齊 (30)   json total=30
+  PASS  B.02_conservation_law byte-identical   0674ddcbaaf2
+  PASS  C.02_conservation_law 最後 RESULT n/n   RESULT: 44/44 PASS
+  PASS  C.02_conservation_law data total 對齊 (44)   json total=44
+  PASS  B.03_identity_measurability byte-identical   7166bca6c175
+  PASS  C.03_identity_measurability 最後 RESULT n/n   RESULT: 25/25 PASS
+  PASS  C.03_identity_measurability data total 對齊 (25)   json total=25
+  PASS  B.04_closeout_audit byte-identical   40f3cf4603fd
+  PASS  C.04_closeout_audit 最後 RESULT n/n   RESULT: 51/51 PASS
+  PASS  C.04_closeout_audit data total 對齊 (51)   json total=51
+  PASS  B.06_vacuum_m0_sector_map byte-identical   baced853ba6a
+  PASS  C.06_vacuum_m0_sector_map 最後 RESULT n/n   RESULT: 25/25 PASS
+  PASS  C.06_vacuum_m0_sector_map data total 對齊 (25)   json total=25
+  PASS  B.08_receipts_verify byte-identical   41bd647a2c0e
+  PASS  C.08_receipts_verify 最後 RESULT n/n   RESULT: 24/24 PASS
+  PASS  C.08_receipts_verify data total 對齊 (24)   json total=24
+  PASS  B.12_ownership_check byte-identical   725326a27c75
+  PASS  C.12_ownership_check 最後 RESULT n/n   RESULT: 27/27 PASS
+  PASS  C.12_ownership_check data total 對齊 (27)   json total=27
+  PASS  B.14_za2_internal byte-identical   4b723df1b52f
+  PASS  C.14_za2_internal 最後 RESULT n/n   RESULT: 23/23 PASS
+  PASS  C.14_za2_internal data total 對齊 (23)   json total=23
+  PASS  B.16_za2_v11_digest byte-identical   70efef58ab03
+  PASS  C.16_za2_v11_digest 最後 RESULT n/n   RESULT: 27/27 PASS
+  PASS  C.16_za2_v11_digest data total 對齊 (27)   json total=27
+  PASS  C.總 計算腳本檢查數 = 276（199＋27＋23＋27）   sum=276 {'01_dim_gate': 30, '02_conservation_law': 44, '03_identity_measurability': 25, '04_closeout_audit': 51, '06_vacuum_m0_sector_map': 25, '08_receipts_verify': 24, '12_ownership_check': 27, '14_za2_internal': 23, '16_za2_v11_digest': 27}
+
+[D] 文檔覆蓋
+  PASS  D.01_dim_gate 被文檔引用
+  PASS  D.02_conservation_law 被文檔引用
+  PASS  D.03_identity_measurability 被文檔引用
+  PASS  D.04_closeout_audit 被文檔引用
+  PASS  D.06_vacuum_m0_sector_map 被文檔引用
+  PASS  D.08_receipts_verify 被文檔引用
+  PASS  D.12_ownership_check 被文檔引用
+  PASS  D.14_za2_internal 被文檔引用
+  PASS  D.16_za2_v11_digest 被文檔引用
+  PASS  D.05_register_sync 被文檔引用
+  PASS  D.07_handoff_release 被文檔引用
+  PASS  D.09_receipts_send 被文檔引用
+  PASS  D.11_round_closeout_sync 被文檔引用
+  PASS  D.13_deliver 被文檔引用
+  PASS  D.15_zz10_deliver 被文檔引用
+  PASS  D.17_zz11_deliver 被文檔引用
+  PASS  D.doc1 01_dim_gate.md 引用 ≥1 個 scripts/
+  PASS  D.doc2 02_conservation_law.md 引用 ≥1 個 scripts/
+  PASS  D.doc3 03_identity_measurability.md 引用 ≥1 個 scripts/
+  PASS  D.doc4 04_closeout.md 引用 ≥1 個 scripts/
+  PASS  D.doc5 05_vacuum_m0_sector_map.md 引用 ≥1 個 scripts/
+  PASS  D.doc6 06_receipts_round2.md 引用 ≥1 個 scripts/
+  PASS  D.doc7 07_full_chain_audit.md 引用 ≥1 個 scripts/
+  PASS  D.doc8 08_za2_internal.md 引用 ≥1 個 scripts/
+  PASS  D.doc9 09_za2_v11_digest.md 引用 ≥1 個 scripts/
+
+[E] 數字漂移（docs token ↔ data 值）
+  PASS  E.01 01_dim_gate.md 載 mono（9.04135e-108）   matched=9.041346e-108（doc tokens=182）
+  PASS  E.02 01_dim_gate.md 載 rho_L（2.54471e-47）   matched=2.544714e-47（doc tokens=182）
+  PASS  E.03 01_dim_gate.md 載 N（1.57277e+60）   matched=1.572767e+60（doc tokens=182）
+  PASS  E.04 01_dim_gate.md 載 base（1.76771）   matched=1.767711（doc tokens=182）
+  PASS  E.05 01_dim_gate.md 載 ratio（2.81453e+60）   matched=2.81453e+60（doc tokens=182）
+  PASS  E.06 01_dim_gate.md 載 rho/Mpl4（7.23457e-121）   matched=7.2346e-121（doc tokens=182）
+  PASS  E.07 01_dim_gate.md 載 pred/N2（7.14632e-121）   matched=7.1463e-121（doc tokens=182）
+  PASS  E.08 01_dim_gate.md 載 ratio/N（1.78954）   matched=1.78954（doc tokens=182）
+  PASS  E.09 01_dim_gate.md 載 (Mplw)2/rho（0.558803）   matched=0.558803（doc tokens=182）
+  PASS  E.10 02_conservation_law.md 載 t_tick（0.96176）   matched=0.96176（doc tokens=216）
+  PASS  E.11 02_conservation_law.md 載 90 ticks（86.5584）   matched=86.558（doc tokens=216）
+  PASS  E.12 03_identity_measurability.md 載 base(03)（1.76771）   matched=1.767711（doc tokens=92）
+  PASS  E.13 03_identity_measurability.md 載 ln rho/mono（139.19）   matched=139.1899（doc tokens=92）
+  PASS  E.14 05_vacuum_m0_sector_map.md 載 V_Lambda（283.082）   matched=283.0821（doc tokens=175）
+  PASS  E.15 05_vacuum_m0_sector_map.md 載 N_pred（1.56301e+60）   matched=1.563014e+60（doc tokens=175）
+  PASS  E.16 05_vacuum_m0_sector_map.md 載 N_red（1.57277e+60）   matched=1.572767e+60（doc tokens=175）
+  PASS  E.17 05_vacuum_m0_sector_map.md 載 N_unred（7.88469e+60）   matched=7.884685e+60（doc tokens=175）
+  PASS  E.18 05_vacuum_m0_sector_map.md 載 M0（0.0279009）   matched=0.027901（doc tokens=175）
+  PASS  E.19 05_vacuum_m0_sector_map.md 載 ratio N/N_O38（4.3758e+20）   matched=4.375804688e+20（doc tokens=175）
+  PASS  E.20 05_vacuum_m0_sector_map.md 載 M0/MPl red（1.14568e-20）   matched=1.145677e-20（doc tokens=175）
+  PASS  E.21 06_receipts_round2.md 載 log10 MPl/M0（20.6411）   matched=20.641058（doc tokens=218）
+  PASS  E.22 06_receipts_round2.md 載 log10 sup reach（2.89485）   matched=2.89485（doc tokens=218）
+  PASS  E.23 06_receipts_round2.md 載 gap dex（17.7462）   matched=17.7462（doc tokens=218）
+  PASS  E.24 06_receipts_round2.md 載 rel residual（4.39493e-05）   matched=4.395e-05（doc tokens=218）
+
+[F] 斷鏈
+  PASS  F.1 全部 40 個引用檔案存在   missing=[]
+  PASS  F.2 引用涵蓋 ≥3 類目錄   ['data', 'docs', 'logs', 'scripts']
+
+[G] 註冊一致
+  PASS  G.1 M55 事件數 ≥ 12   events=24
+  PASS  G.2 register 最後帶 state 事件 = closed/negative   closed/negative @ 2026-12-15T20:21:08+08:00 kind=closed
+  PASS  G.3 01_problem_record.md registry 塊 state=closed
+  PASS  G.4 01_problem_record.md registry 塊 verdict=negative
+  PASS  G.3 SESSION_START.md registry 塊 state=closed
+  PASS  G.4 SESSION_START.md registry 塊 verdict=negative
+  PASS  G.5 README 標 closed + negative
+  PASS  G.6 final_result 標 negative
+
+[H] 殘留碼衛生
+  PASS  H.1 殘留表首欄 = TZ1–TZ4   ['TZ1', 'TZ2', 'TZ3', 'TZ4']
+  PASS  H.2 殘留段單字母＋數字僅外部引用（M6/N6/H2/T1）   ['H2', 'M6', 'N6', 'T1']
+  PASS  H.TR1 雙字母碼 TR1 出現
+  PASS  H.TR2 雙字母碼 TR2 出現
+  PASS  H.TR6 雙字母碼 TR6 出現
+  PASS  H.ZZ1 雙字母碼 ZZ1 出現
+  PASS  H.ZZ4 雙字母碼 ZZ4 出現
+  PASS  H.ZZ6 雙字母碼 ZZ6 出現
+  PASS  H.RP1 雙字母碼 RP1 出現
+  PASS  H.RP5 雙字母碼 RP5 出現
+
+RESULT: 145/145 PASS

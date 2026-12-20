@@ -1,0 +1,23 @@
+==============================================================================
+M39 scripts/90 — audit-verify
+==============================================================================
+scripts = ['01_reconstruction_gate.py', '02_block_structure.py', '03_grading_gate.py', '04_natural_bigrading_and_zoo.py', '05_complete_pool.py', '06_m37_compat.py', '07_sign_side.py', '08_dim134_split.py', '09_natural_selection.py', '10_natural_idempotent_and_carrier.py', '11_schur_pool_official.py', '12_n8_joint_precheck.py', '90_audit_verify.py', '99_verify_all.py']
+四件套 = ['01_problem_record.md', 'final_result.md', 'README.md', 'SESSION_START.md', 'problem_start.md']
+[PASS] A1 每支腳本皆在清冊（完整 basename） :: 14 支；缺 []
+[PASS] A2 每支有 data（01–08）與 logs/NN.txt :: 缺 []
+[PASS] A3 每個 data json 基名見於 docs ∪ 四件套 :: 缺 []
+[PASS] A4 log↔json 一致（PASS/FAIL 行數 ＋ 匯總 P/T） :: 不一致 []
+[PASS] A5 文檔引用全部解析（含跨記錄） :: 共 252 引用、跨記錄 69、斷鏈 []
+[PASS] A6 五件套皆有當前 ledger 與狀態詞 :: ledger 78/89；缺 []
+[PASS] A7 五件套水位行逐支 = data 實際值 :: 異常 []
+[PASS] A8 關鍵常數 33 項與 data 一致 :: 不符 []
+[PASS] A9 文檔宣稱 21 條 needle 見於機核對應檔 :: 缺 []
+[PASS] A10 兄弟腳本對本記錄之路徑依賴皆存在 :: 涉本記錄之兄弟 scripts 數 = 1；斷鏈 []
+[PASS] A11 五件套行數上限 :: 行數 {'01_problem_record.md': 152, 'final_result.md': 24, 'README.md': 37, 'SESSION_START.md': 143, 'problem_start.md': 43}；超限 []
+[WARN] A11b SESSION_START > 60 行 :: 143（原快照 60 行不可壓；僅本 session 新節可壓）
+[PASS] A12 圍欄奇偶（每份 md ``` 為偶） :: 奇數 []
+------------------------------------------------------------------------------
+結果：12/12 PASS ｜ 0 FAIL
+ledger（01–12）= 78/89
+WARN = 1
+==============================================================================

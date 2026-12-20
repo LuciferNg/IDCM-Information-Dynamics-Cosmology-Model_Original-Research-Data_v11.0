@@ -1,0 +1,140 @@
+{
+ "schema": "m51/10_audit_verify",
+ "canon_scripts": [
+  "01_r1_q0_count",
+  "02_r2_q1_structure",
+  "03_r3_q2q3_fixedpoint",
+  "04_r5_mt3_stability",
+  "05_r6_mt1_census",
+  "06_r7_f7_poles",
+  "07_r8_ward_check",
+  "08_r9_fish_numeric",
+  "09_r10_routeA_consequence",
+  "11_r12_m52_absorption",
+  "12_r13_residuals",
+  "13_r14_assembly",
+  "14_r15_pi_audit",
+  "15_r16_mass_ratio_curve",
+  "16_r17_ratio_relation",
+  "17_r18_beta_closure",
+  "18_r19_colour_assignment",
+  "19_r20_multiflavour",
+  "20_r21_kappa_moot",
+  "21_r22_ray_group",
+  "22_r23_two_loop_census",
+  "23_r24_masters",
+  "24_r26_master_numeric",
+  "25_r27_assembly_algebra",
+  "26_r28_one_loop_recheck",
+  "27_r30_correction_audit",
+  "28_r31_laurent_correction",
+  "29_number_provenance_scan",
+  "31_r33_sm_limit",
+  "32_r34_colour_bookkeeping",
+  "33_r35_propagation",
+  "34_r36_two_loop_anchor",
+  "35_r37_two_loop_engine",
+  "36_r38_sunset_params",
+  "37_r39_corner_audit"
+ ],
+ "water": {
+  "pass": 351,
+  "total": 351
+ },
+ "rerun": {
+  "identical_result_lines": true,
+  "md5_unchanged": true
+ },
+ "doc_trace_entries": 25,
+ "doc_trace_failures": [],
+ "checks": [
+  {
+   "check": "A1 每支正典腳本皆有 scripts/data/logs 三件（stem 逐字相等）",
+   "pass": true,
+   "detail": "缺：無"
+  },
+  {
+   "check": "A2 全部 scripts/NN_*.py 已歸類（正典 ∪ 收尾／同步工具 60–99 ∪ 審計 10）",
+   "pass": true,
+   "detail": "64 支：全部分類"
+  },
+  {
+   "check": "A1f 正典＋README＋清冊覆蓋全部 scripts 與 docs（全名；短形式不算）",
+   "pass": true,
+   "detail": "缺：無"
+  },
+  {
+   "check": "A1g README 重跑指令 glob 覆蓋全部正典支，且審計支排最後",
+   "pass": true,
+   "detail": "glob=['scripts/0[1-9]_*.py', 'scripts/1[1-9]_*.py', 'scripts/2[0-9]_*.py', 'scripts/3[0-9]_*.py']｜缺=無｜審計最後=True"
+  },
+  {
+   "check": "A1h 每支 logs 新鮮（mtime(log) ≥ mtime(script) − 5s）",
+   "pass": true,
+   "detail": "落後：無"
+  },
+  {
+   "check": "A1i 正典 `## ` 節號唯一",
+   "pass": true,
+   "detail": "重複：無（共 44 節）"
+  },
+  {
+   "check": "B1 log 之 RESULT 與 data 之 n_pass/n_total 逐支相等",
+   "pass": true,
+   "detail": "35 支全對"
+  },
+  {
+   "check": "B2 水位現算且全綠（每支 n_pass == n_total；總數不寫死）",
+   "pass": true,
+   "detail": "實算 351/351（35 支）"
+  },
+  {
+   "check": "C1 九支重跑皆 rc=0，且 RESULT 行與既有 log 逐字相同",
+   "pass": true,
+   "detail": "35/35 一致"
+  },
+  {
+   "check": "C2 ★ 重跑後 data/*.json md5 逐支不變（零漂移）",
+   "pass": true,
+   "detail": "變動：無（35/35 byte-identical）"
+  },
+  {
+   "check": "D1 文檔頭條數字逐條溯源至 data（25 條）",
+   "pass": true,
+   "detail": "全部命中"
+  },
+  {
+   "check": "D2 四件套皆載入當前水位（351/351）",
+   "pass": true,
+   "detail": "4/4"
+  },
+  {
+   "check": "E1 ★ 正典腳本零佔位閘（AST 級：chk(...,True)/or True/True if False）",
+   "pass": true,
+   "detail": "35 支全清"
+  },
+  {
+   "check": "F1 registry block：state=closed／verdict=negative／updated=2026-12-14",
+   "pass": true,
+   "detail": "3/3 一致"
+  },
+  {
+   "check": "G1 M50 錨（b₀=7、b₁=26、α*/π=76/35）與 M50 data/04 逐字相符",
+   "pass": true,
+   "detail": "b₀/b₁ = 7/26；α*/π = 76/35"
+  },
+  {
+   "check": "G2 M50 之 Clebsch（3⊗3 = 1⊕3⊕5｜3⊗3′ = 4⊕5）仍在其 final_result（未漂移）",
+   "pass": true,
+   "detail": "逐字命中"
+  },
+  {
+   "check": "H1 全部 *.runN_FROZEN.json 皆有正典兄弟（10 份凍結產物）",
+   "pass": true,
+   "detail": "孤兒：無"
+  }
+ ],
+ "n_pass": 17,
+ "n_fail": 0,
+ "n_total": 17
+}

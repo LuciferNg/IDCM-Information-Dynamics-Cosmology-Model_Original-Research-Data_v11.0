@@ -1,6 +1,6 @@
 {
- "npass": 249,
- "ntotal": 249,
+ "npass": 253,
+ "ntotal": 253,
  "nfail": 0,
  "corrected": 4,
  "verdict": "PASS",
@@ -1458,6 +1458,30 @@
    "doc": "35_residual2_and_completeness.md",
    "status": "✅",
    "detail": "doc=2 art=2（整數須全等）"
+  },
+  {
+   "name": "§37 k3n chi2",
+   "doc": "37_handoff_adjudication_20261203.md",
+   "status": "✅",
+   "detail": "doc=18.9651 art=18.9651 |Δ|=0.00e+00 ≤ 5.0e-05"
+  },
+  {
+   "name": "§37 k3n p",
+   "doc": "37_handoff_adjudication_20261203.md",
+   "status": "✅",
+   "detail": "doc=0.0002779816 art=0.0002779816 |Δ|=0.00e+00 ≤ 5.0e-11"
+  },
+  {
+   "name": "§37 bound canonical",
+   "doc": "37_handoff_adjudication_20261203.md",
+   "status": "✅",
+   "detail": "doc=585.609194573964444 art=585.609194574 |Δ|=0.00e+00 ≤ 5.0e-16"
+  },
+  {
+   "name": "§37 rel diff",
+   "doc": "37_handoff_adjudication_20261203.md",
+   "status": "✅",
+   "detail": "doc=1.75191390162e-8 art=1.75191390162e-08 |Δ|=2.96e-20 ≤ 5.0e-20"
   },
   {
    "name": "§31 lb",

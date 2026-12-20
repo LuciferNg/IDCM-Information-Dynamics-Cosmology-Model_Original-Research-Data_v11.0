@@ -1,0 +1,13 @@
+[PASS] A1 三件套齊全（scripts/data/logs stem 逐字相等）  | 3×3 齊
+[PASS] A2 水位一致（log RESULT ↔ data n_pass/n_total，逐支）  | {'01_r1_texture_rebuild': {'log': (6, 6), 'data': (6, 6)}, '02_r2_ray_and_closure': {'log': (8, 8), 'data': (8, 8)}, '03_r3_dof_leak': {'log': (9, 9), 'data': (9, 9)}, '06_r5_det_degeneracy': {'log': (3, 4), 'data': (3, 4)}, '07_r6_det_robustness': {'log': (2, 3), 'data': (2, 3)}, '08_r7_stationarity': {'log': (1, 2), 'data': (1, 2)}, '09_r8_rank_theorem': {'log': (7, 7), 'data': (7, 7)}, '10_r9_jacobian_factor': {'log': (6, 6), 'data': (6, 6)}, '11_r10_shape_flow': {'log': (4, 4), 'data': (4, 4)}, '12_r11_dome_formal': {'log': (4, 4), 'data': (4, 4)}, '13_r12_t5_enumeration': {'log': (5, 5), 'data': (5, 5)}, '14_r13_generality': {'log': (4, 4), 'data': (4, 4)}, '15_r14_degenerate_family': {'log': (5, 5), 'data': (5, 5)}, '16_r15_criterion_fix': {'log': (4, 4), 'data': (4, 4)}, '17_r16_orbit_criterion': {'log': (4, 4), 'data': (4, 4)}, '18_r17_sym3_elimination': {'log': (4, 4), 'data': (4, 4)}, '19_r18_global_classification': {'log': (7, 7), 'data': (7, 7)}, '20_r19_cross_check_m52': {'log': (5, 5), 'data': (5, 5)}, '21_r20_m63_closure_check': {'log': (5, 5), 'data': (5, 5)}, '22_r21_handoff_returns': {'log': (5, 5), 'data': (5, 5)}, '23_r22_beta2_master_values': {'log': (7, 7), 'data': (7, 7)}, '24_r23_m51_r33_r34_impact': {'log': (4, 4), 'data': (4, 4)}, '25_r24_m51_r35_ablation': {'log': (4, 4), 'data': (4, 4)}}
+[PASS] A3 判據覆蓋：prereg 之 Z 編號全部出現於腳本（含 Z9′）  | {'want': ['Z1', 'Z10', 'Z11', 'Z12', 'Z13', 'Z14', 'Z15', 'Z16', 'Z17', 'Z18', 'Z19', 'Z2', 'Z20', 'Z21', 'Z22', 'Z23', 'Z24', 'Z25', 'Z26', 'Z3', 'Z4', 'Z5', 'Z6', 'Z7', 'Z8', 'Z9'], 'missing': []}
+[PASS] A4 精度掃描：01／02 無 mpmath、無浮點門檻（03 為明示數值輪，另記）  | {'01_r1_texture_rebuild': [], '02_r2_ray_and_closure': []}
+[PASS] A5 佔位掃描（docs 全清；豁免審計自身描述行，免自我指涉假報）  | 0 命中
+[PASS] A6 register 狀態對齊（嚴格解析：DB state ≡ SESSION_START yaml ≡ 01_problem_record 末條 state 行）  | {'db_state': 'partial', 'db_verdict': 'partial', 'session_start': 'partial', 'problem_record_last': 'partial'}
+[PASS] A7 上游轉述（F4：b₀b₁ = 182、x* = −7/26）在判詞文檔中一致出現  | 見 docs/05
+[PASS] A8 檔案範圍（記錄目錄只含四件套 ＋ 四目錄）  | clean
+[PASS] A9 文檔宣稱獨立核：射線點之秩 = 1、譜 = {λ, 0, 0}（T3c λ=7/5｜T5 λ=4√5+11）  | {'T3c': {'rank': 1, 'spec': ['7/5', '0']}, 'T5': {'rank': 1, 'spec': ['4*sqrt(5) + 11', '0']}}
+[PASS] A10 data/01 之 F_T3c 與文檔凍結係數逐項成比例（單一比例 ∈ ℚ(√5)）  | {'ratio': '-5188561 - 2320395*sqrt(5)'}
+RESULT 10/10 PASS
+水位：推導 113/116 PASS（01–03）｜審計 10/10
+EXIT=0

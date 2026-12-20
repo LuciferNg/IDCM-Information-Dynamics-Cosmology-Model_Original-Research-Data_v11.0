@@ -1,5 +1,6 @@
 #!/usr/bin/python3
 # -*- coding: utf-8 -*-
+# 鏈名標註（R46，2026-12-05，回應 M31）：除數 90／Dirichlet（`Σγ = 88`；本檔 γ_n = 2 − 2cos(2πn/90)；另 φ(88)/2 屬 Q(ζ₈₈) 域次數，非本鏈 γ）
 """R35 — 上游七條新入向之核實與對齊（M18／M14×2／M27／M21／M23／M20）
 
 2026-11-30。承 R34。本輪只做**唯讀核實 ＋ 本記錄內 append 更正 ＋ register 交付**；
@@ -135,8 +136,9 @@ print("   φ(88) = %d ⟹ φ(88)/2 = %d（M14 報 corpus 記 dim 40 > 上界 20 
       % (phi88, phi88 // 2))
 # ★ 自撞防護（本輪自查，skill ⑦ 同族）：本記錄之 docs/51 **陳述** M21／M27 之禁忌語法，
 #   若把該檔納入掃描，P4/P5/P6 必然命中「陳述規則嘅文本」而假 FAIL。故排除該報告自身。
-_SELF_DOC = "51_r35_upstream_reconciliation.md"
-docs = [d for d in sorted((ROOT / "docs").glob("*.md")) if d.name != _SELF_DOC]
+_SELF_DOC = ("51_r35_upstream_reconciliation.md",
+              "61_r44_inbound_processing.md")   # R46：兩者皆陳述本判準（含「不得讀作 sector」），掃描須排除
+docs = [d for d in sorted((ROOT / "docs").glob("*.md")) if d.name not in _SELF_DOC]
 print("   掃描範圍：docs/*.md 共 %d 份（排除陳述本判準之報告 %s）" % (len(docs), _SELF_DOC))
 hits40 = []
 for p in docs:

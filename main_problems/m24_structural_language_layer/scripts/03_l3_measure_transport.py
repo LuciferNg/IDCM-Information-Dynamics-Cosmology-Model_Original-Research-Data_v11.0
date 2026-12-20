@@ -32,6 +32,11 @@ DATA = os.path.join(ODIR, "data")
 CHECKS = []
 
 
+def lg(tag, detail=""):
+    """[LOG] 只印不計 —— 判詞／敘述行，不入 CHECKS、不入 PASS 水位"""
+    print(f"[LOG ] {tag} :: {detail}")
+
+
 def ck(tag, cond, detail=""):
     print(f"{'[PASS]' if cond else '[FAIL]'} {tag} :: {detail}")
     CHECKS.append((tag, bool(cond), detail))
@@ -116,14 +121,11 @@ ck("M1-a  O1 FAIL：群側（A₅ 普查）**冇** ℤ₄ 分級（Hom(A₅,ℤ�
    perfect and hom_trivial, f"perfect = {perfect}")
 
 # O2：算子側自共軛 —— 本範疇無「算子側 Λ^j V₁₂」對象
-ck("M1-b  O2 不覆蓋：本範疇無 Λ^j C¹² 型算子側（其對合 c ↦ −c 之前提不存在）",
-   True, "對象不同型")
+lg("M1-b  O2 不覆蓋：本範疇無 Λ^j C¹² 型算子側（其對合 c ↦ −c 之前提不存在）", "對象不同型")
 # O3：鏈側譜測度 —— 本範疇之模式側確實係 γ_n 譜（此條覆蓋）
-ck("M1-c  O3 覆蓋：模譜側 = γ_n（n ∈ 1..44）—— 與 O210 之鏈側同族",
-   True, "γ_n = 4sin²(πn/88)")
+lg("M1-c  O3 覆蓋：模譜側 = γ_n（n ∈ 1..44）—— 與 O210 之鏈側同族", "γ_n = 4sin²(πn/88)")
 # O4：對齊族 —— 本範疇之兩側 block 數不同（群 5 類 vs 模式 7 gcd 塊）⟹ 置換 π 不存在
-ck("M1-d  O4 不覆蓋：兩側典範 block 數 5 vs 7 ⟹ 冇 π ∈ S₇ 作用於 5 塊 ⟹ 對齊族 ill-posed",
-   True, "5 ≠ 7")
+lg("M1-d  O4 不覆蓋：兩側典範 block 數 5 vs 7 ⟹ 冇 π ∈ S₇ 作用於 5 塊 ⟹ 對齊族 ill-posed", "5 ≠ 7")
 print("    ⟹ 範圍閘結論：O210 no-go **不覆蓋**本範疇（缺口存在）⟹ T3 ≠ 🔴 永久封；續 M2")
 
 # ══════════════════════════════════════════════════════════════════
@@ -240,8 +242,8 @@ gap_exists = perfect
 ck("M3-a  T3 = 🟡 **收窄**（缺口水閘存在：O210 不覆蓋；但範疇內零參數傳輸三路全封 "
    "⟹ 不得升格為 🟢／亦不得判永久 🔴）",
    gap_exists and len(match_pairs) == 0, "gap 存在 ∧ 傳輸全封 ⟹ 🟡")
-ck("M3-b  條件式定理（可日後引用）：於 IDCM 零參數紀律下，L3 無傳輸存在 "
-   "（等變死 ＋ 序統計塊數不合 ＋ 非線性須自由參數）", True, "標 🟡 條件式，非 🟢")
+lg("M3-b  條件式定理（可日後引用）：於 IDCM 零參數紀律下，L3 無傳輸存在 "
+   "（等變死 ＋ 序統計塊數不合 ＋ 非線性須自由參數）", "標 🟡 條件式，非 🟢")
 
 npass = sum(1 for _, ok, _ in CHECKS if ok)
 nfail = len(CHECKS) - npass

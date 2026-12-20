@@ -1,0 +1,111 @@
+{
+ "rows": [
+  {
+   "gate": "R2-1 deg Y_D = m and deg M_N = k exactly for every branch (homogeneity, symbolic phi)",
+   "ok": true,
+   "detail": "{'S_m1_k0': (1, 1, 0, 0), 'S_m2_k0': (2, 2, 0, 0), 'S_m1_k2': (1, 1, 2, 2), 'S_m2_k2': (2, 2, 2, 2), 'C_m2_k2': (2, 2, 2, 2)}"
+  },
+  {
+   "gate": "R2-2 deg(det M_N) = 3k (k=0 -> 0, k=2 -> 6)",
+   "ok": true,
+   "detail": "{'S_m1_k0': 0, 'S_m2_k0': 0, 'S_m1_k2': 6, 'S_m2_k2': 6, 'C_m2_k2': 6}"
+  },
+  {
+   "gate": "R2-3 deg(numerator) = 2m + 2k for every branch",
+   "ok": true,
+   "detail": "{'S_m1_k0': (2, 2), 'S_m2_k0': (4, 4), 'S_m1_k2': (6, 6), 'S_m2_k2': (8, 8), 'C_m2_k2': (8, 8)}"
+  },
+  {
+   "gate": "R2-4 the composite object is NOT generically a polynomial in phi for k >= 1 (det(M_N) does not divide the numerator) -- i.e. the see-saw M_nu is a genuine RATIONAL object, outside the polynomial operator algebra of degree p",
+   "ok": true,
+   "detail": "{'S_m1_k0': True, 'S_m2_k0': True, 'S_m1_k2': False, 'S_m2_k2': False, 'C_m2_k2': False}"
+  },
+  {
+   "gate": "R2-5 the k=0 branches (M_N = c*B, degree 0, det constant) ARE polynomial of degree 2m -- there the see-saw literally lands inside the direct channel space at degree 2m",
+   "ok": true,
+   "detail": "{'S_m1_k0': (2, 0), 'S_m2_k0': (4, 0)}"
+  }
+ ],
+ "summary": {
+  "pass": 5,
+  "fail": 0
+ },
+ "cases": {
+  "S_m1_k0": {
+   "m": 1,
+   "k": 0,
+   "p": 2,
+   "deg_Y_D": 1,
+   "deg_M_N": 0,
+   "deg_numerator": 2,
+   "deg_det": 0,
+   "is_polynomial": true,
+   "denominators": [
+    "1"
+   ],
+   "dim_D": 1,
+   "dim_N": 1
+  },
+  "S_m2_k0": {
+   "m": 2,
+   "k": 0,
+   "p": 4,
+   "deg_Y_D": 2,
+   "deg_M_N": 0,
+   "deg_numerator": 4,
+   "deg_det": 0,
+   "is_polynomial": true,
+   "denominators": [
+    "1"
+   ],
+   "dim_D": 3,
+   "dim_N": 1
+  },
+  "S_m1_k2": {
+   "m": 1,
+   "k": 2,
+   "p": 0,
+   "deg_Y_D": 1,
+   "deg_M_N": 2,
+   "deg_numerator": 6,
+   "deg_det": 6,
+   "is_polynomial": false,
+   "denominators": [
+    "deg=6"
+   ],
+   "dim_D": 1,
+   "dim_N": 3
+  },
+  "S_m2_k2": {
+   "m": 2,
+   "k": 2,
+   "p": 2,
+   "deg_Y_D": 2,
+   "deg_M_N": 2,
+   "deg_numerator": 8,
+   "deg_det": 6,
+   "is_polynomial": false,
+   "denominators": [
+    "1",
+    "deg=6"
+   ],
+   "dim_D": 3,
+   "dim_N": 3
+  },
+  "C_m2_k2": {
+   "m": 2,
+   "k": 2,
+   "p": 2,
+   "deg_Y_D": 2,
+   "deg_M_N": 2,
+   "deg_numerator": 8,
+   "deg_det": 6,
+   "is_polynomial": false,
+   "denominators": [
+    "deg=6"
+   ],
+   "dim_D": 3,
+   "dim_N": 3
+  }
+ }
+}

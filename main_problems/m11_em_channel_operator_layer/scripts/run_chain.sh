@@ -38,6 +38,15 @@ rounds() {
   run run_09_route_c_total_dm.log       09_route_c_total_dm.py
   run run_10_route_c_degeneracy.log     10_route_c_degeneracy.py
   run run_13_k0_branch_sensitivity.log  13_k0_branch_sensitivity.py
+  run run_15_basis_identification.log   15_basis_identification.py
+  run run_16_q5_general_kernel.log      16_q5_general_kernel.py
+  run run_17_q5a_assumption_lattice.log 17_q5a_assumption_lattice.py
+  run run_18_q5b_threshold_structure.log 18_q5b_threshold_structure.py
+  run run_19_q5d_shared_hadron.log      19_q5d_shared_hadron.py
+  run run_20_q5e_escape_inventory.log   20_q5e_escape_inventory.py
+  run run_21_r4d_em_admissibility.log   21_r4d_em_admissibility.py
+  run run_22_c3_defect_anchor.log       22_c3_defect_anchor.py
+  run run_23_nd_symbol_audit.log        23_nd_symbol_audit.py
 }
 
 echo "== L1（$MODE）=="

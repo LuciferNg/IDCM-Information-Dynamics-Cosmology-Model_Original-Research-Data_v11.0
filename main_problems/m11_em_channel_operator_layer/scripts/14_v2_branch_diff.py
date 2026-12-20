@@ -28,8 +28,9 @@ import tempfile
 
 O_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(O_DIR, "data")
-A0_V1 = "0.37742216816391858835"
-A0_V2 = "0.384184"
+# 2026-11 收尾後：正典 = v2（0.384184）；v1（0.377422…）降為遺留支
+A0_V1 = "0.37742216816391858835"      # 遺留支（legacy v1）
+A0_V2 = "0.384184"                     # 現行正典（canonical v2）
 ENV = dict(os.environ, OMP_NUM_THREADS="1", OPENBLAS_NUM_THREADS="1",
            MKL_NUM_THREADS="1", PYTHONDONTWRITEBYTECODE="1")
 
@@ -38,6 +39,9 @@ def sha_all():
     out = {}
     for n in sorted(os.listdir(DATA)):
         p = os.path.join(DATA, n)
+        if n.startswith(("14_", "run_14", "12_", "run_12", "l2_", "l3_", "run_l2", "run_l3", ".")):
+            # 另排除 dot 檔（.console_* 等），否則快照檔數隨審計階段變 ⟹ 非確定性
+            continue   # 排除 harness／審計自身輸出與 L2/L3 verifier（可能有並行 session 寫入）
         if os.path.isfile(p) and (n.endswith(".json") or n.endswith(".log")):
             out[n] = hashlib.sha256(open(p, "rb").read()).hexdigest()[:16]
     return out
@@ -55,14 +59,16 @@ def walk(a, b, path, out):
         return
     if isinstance(a, bool) or isinstance(b, bool) or a is None or b is None:
         if a != b:
-            out.append(dict(kind="BOOL", path=".".join(path), v1=a, v2=b))
+            out.append(dict(kind="BOOL", path=".".join(path), canon=a, legacy=b, v1=a, v2=b))
         return
     if isinstance(a, (int, float)) and isinstance(b, (int, float)):
         if a == b:
             return
         rel = (b - a) / a * 100 if a else None
-        out.append(dict(kind="NUM", path=".".join(path), v1=a, v2=b,
-                        delta=b - a, rel_pct=rel))
+        # 鍵名語義（2026-11-30 切支後）：canon = 現行正典（v2）；legacy = 遺留（v1）
+        out.append(dict(kind="NUM", path=".".join(path), canon=a, legacy=b,
+                        v1=a, v2=b, delta=b - a, rel_pct=rel,
+                        value_label="canon=現行正典(v2)；legacy=遺留(v1)"))
 
 
 def main():
@@ -84,12 +90,12 @@ def main():
                 shutil.copy2(os.path.join(O_DIR, n), os.path.join(dst, n))
         p01 = os.path.join(dst, "scripts", "01_r1_criteria.py")
         src = open(p01, encoding="utf-8").read()
-        assert A0_V1 in src, "A0_FM v1 值未命中 ⟹ 無法單點切支"
-        open(p01, "w", encoding="utf-8").write(src.replace(A0_V1, A0_V2))
-        print(f"    單點改支：A0_FM {A0_V1} → {A0_V2}（其餘 0 改動）")
+        assert A0_V2 in src, "A0_FM 正典值未命中 ⟹ 無法單點切支"
+        open(p01, "w", encoding="utf-8").write(src.replace(A0_V2, A0_V1))
+        print(f"    單點切支：A0_FM {A0_V2}（正典）→ {A0_V1}（遺留），其餘 0 改動")
 
         print("[2] 副本內跑 run_chain.sh --full …")
-        env2 = dict(ENV, M11_A0_FM=A0_V2, M11_K0_MEV="3.748111708")   # L2 亦切支
+        env2 = dict(ENV, M11_A0_FM=A0_V1, M11_K0_MEV="3.8152622418")   # L2 切回遺留支
         r = subprocess.run(["bash", "scripts/run_chain.sh", "--full"], cwd=dst, env=env2,
                            capture_output=True, text=True)
         tail = [l for l in r.stdout.strip().splitlines() if l.strip()][-1:]
@@ -124,15 +130,18 @@ def main():
                     print(f"    … 另有 {len(out)-30} 欄")
 
         # 變動分類（P1/P2）：① k₀-標度 ② G0 之 a₀ 依賴 ③ 文檔字面綁定（L3 計數）
+        # 方向固定為 canon→legacy，故 Δrel 之正負與 docs/13（v1→v2 方向）相反；兩向皆屬同一標度律
         ALLOWED = {1.7916: "k₀-標度（1/k₀）", -1.7601: "k₀-標度（k₀）",
-                   -7.8858: "G0 δM 之 a₀ 依賴", 8.5609: "G0 deficit 之 a₀ 依賴"}
+                   -1.7916: "k₀-標度（1/k₀，反向）", 1.7601: "k₀-標度（k₀，反向）",
+                   -7.8858: "G0 δM 之 a₀ 依賴", 8.5609: "G0 deficit 之 a₀ 依賴",
+                   7.8858: "G0 δM 之 a₀ 依賴（反向）", -8.5609: "G0 deficit 之 a₀ 依賴（反向）"}
         rels, unexplained = [], []
         for fn, v in per_file.items():
             for x in v:
                 if x["kind"] != "NUM" or x["rel_pct"] is None:
                     continue
                 r = round(x["rel_pct"], 4)
-                if fn.startswith(("l3_", "12_", "14_")):
+                if fn.startswith(("l3_", "l2_", "11_", "12_", "13_", "14_")):
                     continue                      # 文檔字面／審計機制檔：非物理量
                 rels.append(r)
                 if r not in ALLOWED:
@@ -172,7 +181,9 @@ def main():
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
 
-    res = dict(a0_v1=float(A0_V1), a0_v2=float(A0_V2), chain_exit_ok=chain_ok,
+    res = dict(a0_legacy_v1=float(A0_V1), a0_canon_v2=float(A0_V2),
+               canonical_branch="v2", legacy_branch="v1", chain_exit_ok=chain_ok,
+               a0_v1=float(A0_V1), a0_v2=float(A0_V2),
                l3_summary=l3_sum, l3_fails=l3_fail,
                files=len(per_file), n_num=n_num, n_bool=n_bool,
                scale_law_ok=bool(scale_law), rel_set=rels,

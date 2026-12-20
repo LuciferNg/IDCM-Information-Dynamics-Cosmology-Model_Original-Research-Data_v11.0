@@ -1,0 +1,14 @@
+[PASS] Z1 ★ Dirac 痕跡 tr[k̸ l̸] = 4(k·l)（顯式 4×4 γ 矩陣、Minkowski 度規 (1,−1,−1,−1)，機核）  | tr = 4(k·l)
+[PASS] Z2 ★ B0(1,1) 之 1/ε 係數 = 1（應 = (4π)^{−2}·1 之 pole 結構；以 a ≡ y²/16π² 計則係數 1）  | pole(B0) = 1
+[PASS] Z3 費米自能：Σ = y²N(−½+1)p̸B0 ⟹ 係數 ½N；N=1 時 a = 1/2，與 R18 之 a = 1/2 之比 = 1（應 = 1）  | a 一致（1:1）
+[PASS] Z4 ★ 純量自能：iΠ = 2y²N p²B0 ⟹ b_direct(N=1) = 2 vs R18 之 2/3 ⟹ 比 = 3（差 3 倍）  | b 差 3 倍
+[PASS] Z5 三角圖（2 費米 + 1 純量）UV 次數 = -2 < 0 ⟹ UV 有限 ⟹ c = 0（R18 記 −1）  | c = 0
+  1 Dirac + real scalar            N=1 n_s=1 ⟹ β_1 = 3
+  2 Dirac + real scalar            N=2 n_s=1 ⟹ β_1 = 6
+  1 Dirac + complex scalar(2 dof)  N=1 n_s=2 ⟹ β_1 = 5
+  3 Dirac (3 colours) + real       N=3 n_s=1 ⟹ β_1 = 9
+  3 Dirac + complex scalar         N=3 n_s=2 ⟹ β_1 = 15
+[PASS] Z6 ★ 錨值 5 ⟺ N·n_s = 2（表中命中 1 組：1 Dirac + 複純量）；3 Dirac（3 色）+ 實純量 ⟹ β_1 = 9 ≠ 5  | 5 ⟺ N·n_s = 2（N=1, n_s=2）；3 色 ⟹ 9
+[PASS] Z7 ★ 判：R18 之 (a,b,c) = (1/2, 2/3, −1) 給 β_1 = 11/3；本輪直接算（N=1, 實純量）= 3 ⟹ 兩者不符 ⟹ R19「N_f = N_c = 3 ⟹ β = 5」【撤回】，降為 admissible reading（3 色實純量 = 9）  | R18: 11/3；直接: 3；3 色: 9
+
+RESULT 7/7 PASS

@@ -58,6 +58,24 @@ CLAIMS = [
     ("docs/05", "GX1", "run_05_registry_build.log"),
     ("docs/06", "全 T3（χ ≡ n mod 4 全施加）可行雙射 = 0", "run_07_slot_scope_theorem.log"),
     ("docs/06", "6 粒子 vs 4 槽", "run_07_slot_scope_theorem.log"),
+    ("docs/07", 'A1b 每支含預註冊塊', "run_06_audit_verify.log"),
+    ("docs/08", '三核 × 三 act = 9 個模式集全同', "run_20_oa3_kernel_independence.log"),
+    ("docs/09", '最多 3 個可區分類 ⟹ 不可能雙射 9 模式', "run_09_naming_operator_class.log"),
+    ("docs/10", 'ρ(1e−3) = 0 對全部 9 費米子', "run_11_single_mode_support.log"),
+    ("docs/11", '|M| = (deg δ−1)/2 + (h₆−2)/2 = 7 + 2 = 9', "run_14_mode_set_law.log"),
+    ("docs/12", '對應模（同比值）之 γ 比值跨 N 不變 max|Δ| = 0.0', "run_15_scale_anchor_nogo.log"),
+    ("docs/13", 'Molien 係數為整數（j ≤ 20）', "run_16_oa3_molien.log"),
+    ("docs/14", 'chiral 模式集 = {1,2,3,4,5,7,9,11,13}', "run_17_oa3_mode_set_reproduction.log"),
+    ("docs/15", '八面體 O：|M| = 5 ≠ 9；achiral = 23 ≠ 24；act 首值 = 4 ≠ 6', "run_18_oa3_n_independence.log"),
+    ("docs/16", 'A₅ 奇部：wall = 15 ⟹ max = 13', "run_19_oa3_wall_lemma.log"),
+    ("docs/17", '生成性：∀ j ∈ act，同奇偶 n ≥ j 之 |ajn| ≥ 1e−3', "run_20_oa3_kernel_independence.log"),
+    ("docs/18", 'A2 每支有 log', "run_06_audit_verify.log"),
+    ("docs/19", '對角核 P_n ⟹ M = act 補集（16 個）', "run_21_oa3_kernel_family.log"),
+    ("docs/20", 'F3 M1 網格 ＋ m_s 93.5 ⟹ μ 105、s 124', "run_22_ob8_closure.log"),
+    ("docs/21", 'T_n(cos θ_k) = cos(nθ_k)', "run_23_oc17_kernel_form.log"),
+    ("docs/23", 'm_s 在 rel_f 下單調', "run_25_ob8_factorisation.log"),
+    ("docs/24", '五羣實際集 == 預測集', "run_27_wall_law_holdout.log"),
+    ("docs/22", '閉式 |M_ach| = 21 + wall_even/2', "run_24_n2_achiral_sector.log"),
 ]
 
 print("=" * 92)
@@ -74,7 +92,7 @@ chk("L3.1 全部 claim token 喺產物內逐字出現", not missing, f"{len(CLAI
 
 docs = sorted((ROOT / "docs").glob("*.md"))
 covered = {d for d, _, _ in CLAIMS}
-chk("L3.2 覆蓋 docs/01–06",
+chk("L3.2 覆蓋 docs/01–24",
     {f"docs/{p.name[:2]}" for p in docs} >= covered and len(covered) >= 6,
     f"{len(docs)} 份 doc；claim 覆蓋 {sorted(covered)}")
 
@@ -93,7 +111,7 @@ def floats_of(text):
 
 
 art_floats = []
-for p in list(DATA.glob("*.log")) + list(DATA.glob("0*.json")):
+for p in list(DATA.glob("*.log")) + list(DATA.glob("[0-9][0-9]_*.json")):
     art_floats.extend(floats_of(p.read_text()))
 
 unsupported = []

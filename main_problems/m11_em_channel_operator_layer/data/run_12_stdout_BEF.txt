@@ -1,0 +1,69 @@
+
+================================================================================
+A 檔案清單（全鏈・全檔）
+================================================================================
+  根檔 4｜docs 22｜NN 腳本 23｜L2/L3 2｜driver 1｜JSON 27｜log 26
+[PASS] A1 四件套齊全  |  []
+[PASS] A2 L2／L3／driver 齊備
+[PASS] A3 every JSON 有 run log 對應（06 之 log 名前綴對齊）  |  []
+
+================================================================================
+B 每份文檔數字審計（§3.4：data 域 ＋ L2 域 ＋ ALLOW 申報）
+================================================================================
+  可信值域：data+log+L2 = 9996 個數｜ALLOW 申報 38 個
+  ✅ 01_r1_criteria_and_target.md               245/245 = 100.00%
+  ✅ 02_m4_handoff_adjudication.md               20/ 20 = 100.00%
+  ✅ 03_r2_inventory_scan.md                     81/ 81 = 100.00%
+  ✅ 04_r3_concave_identifiability.md            41/ 41 = 100.00%
+  ✅ 05_r4_necessity_and_saturation.md          102/102 = 100.00%
+  ✅ 06_r5_k0_identity_and_sensitivity.md       185/185 = 100.00%
+  ✅ 07_m5_docs52_xref.md                        46/ 46 = 100.00%
+  ✅ 08_kappa_decision_surface.md               114/114 = 100.00%
+  ✅ 09_em_anchor_provenance.md                  76/ 76 = 100.00%
+  ✅ 10_g0_x_operator_verdict.md                 40/ 40 = 100.00%
+  ✅ 11_route_c_total_dm_verdict.md              33/ 33 = 100.00%
+  ✅ 12_handoff_adjudication.md                  53/ 53 = 100.00%
+  ✅ 13_v2_branch_full_recompute.md              37/ 37 = 100.00%
+  ✅ 14_v2_adoption_and_scale_correction.md      38/ 38 = 100.00%
+  ✅ 15_q5_general_kernel_criterion.md           59/ 59 = 100.00%
+  ✅ 16_q5a_assumption_lattice.md                17/ 17 = 100.00%
+  ✅ 17_q5b_threshold_structure.md               34/ 34 = 100.00%
+  ✅ 18_q5d_shared_hadron.md                     39/ 39 = 100.00%
+  ✅ 19_q5e_escape_inventory.md                   3/  3 = 100.00%
+  ✅ 20_r4d_em_admissibility.md                  56/ 56 = 100.00%
+  ✅ 21_stage_closeout.md                         9/  9 = 100.00%
+  ✅ 22_nd_symbol_rename.md                       2/  2 = 100.00%
+  ✅ 01_problem_record.md                       348/348 = 100.00%
+  ✅ SESSION_START.md                            63/ 63 = 100.00%
+  ✅ README.md                                   26/ 26 = 100.00%
+  ✅ final_result.md                             17/ 17 = 100.00%
+[PASS] B1 全部文檔數字可追溯（未申報 = 0）  |  0 個：[]
+
+================================================================================
+E 四件套（§0 狀態一致 ＋ 行數上限）
+================================================================================
+  01_problem_record.md       → '🟡 partial（2026-10-28；八處封閉＋M7 味盲定理為第九處；route A 已移交 M12）'
+  SESSION_START.md           → '🟡 partial（2026-10-28 更新；見 01_problem_record §四、§十三）'
+  README.md                  → '🟡 partial（em 通道八處封閉＋C 路線死；route A 已移交 M12）'
+  final_result.md            → '🟡 partial｜**正典**：v2（`a₀ = 0.384184` fm、`k₀ = 3.7481117053655297` MeV、`ħc/a₀ = 513.6262322220603` MeV）'
+[PASS] E1 四件套狀態一致  |  {'01_problem_record.md': 'partial', 'SESSION_START.md': 'partial', 'README.md': 'partial', 'final_result.md': 'partial'}
+  行數：{'01_problem_record.md': 715, 'SESSION_START.md': 60, 'README.md': 60, 'final_result.md': 19}
+[PASS] E2 README ≤ 60 行  |  60 行
+[PASS] E3 final_result ≤ 20 行  |  19 行
+[PASS] E4 SESSION_START 保持快照（≤ 60 行）  |  60 行
+
+================================================================================
+F L2／L3 納入（§7.3）＋ §7.2 檔數型驗證器
+================================================================================
+[PASS] F1 L2 綠  |  {'checks': 16, 'fail': 0, 'n_derived': 90}
+[PASS] F2 L3 綠  |  {'checks': 42, 'fail': 0, 'by_doc': {'docs/01_r1_criteria_and_target.md': [6, 6], 'docs/06_r5_k0_identity_and_sensitivity.md': [7, 7], 'docs/05_r4_necessity_and_saturation.md': [1, 1], '01_problem_record.md': [4, 4], 'docs/07_m5_docs52_xref.md': [2, 2], 'docs/09_em_anchor_provenance.md': [5, 5], 'docs/10_g0_x_operator_verdict.md': [2, 2], 'docs/11_route_c_total_dm_verdict.md': [6, 6]}}
+[PASS] F3 audit(11) 綠
+  M11 內以檔數作 assert 嘅驗證器：0 處
+[PASS] F4 無檔數型 canonical 驗證器需重生成  |  []
+
+================================================================================
+匯總
+================================================================================
+檢查項 = 12，FAIL = 0，WARN = 0
+
+寫出 12_full_file_audit_B_E_F.json

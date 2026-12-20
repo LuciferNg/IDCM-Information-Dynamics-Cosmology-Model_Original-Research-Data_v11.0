@@ -1,0 +1,70 @@
+{
+ "schema": "m51/18_r19_colour_assignment",
+ "C_F": "4/3",
+ "colour_factor_legs": 1,
+ "colour_factor_loop": "N_c",
+ "beta_Nc": "2*N_c/3 + 3",
+ "beta_quark": "5",
+ "beta_lepton": "11/3",
+ "coloured_scalar_alternative": "6",
+ "checks": [
+  {
+   "check": "Z1.a 8 個 Gell-Mann 生成元（T^a = λ^a/2）：厄米、無跡",
+   "pass": true,
+   "detail": "8 個"
+  },
+  {
+   "check": "Z1.b 歸一化 tr(T^a T^b) = δ^{ab}/2",
+   "pass": true,
+   "detail": "8×8 全對"
+  },
+  {
+   "check": "Z2 Σ_a T^a T^a = C_F·1，C_F = 4/3（= (N_c²−1)/(2N_c) 之 N_c=3 值）",
+   "pass": true,
+   "detail": "C_F = 4/3；公式檢核 (9−1)/(2·3) = 4/3"
+  },
+  {
+   "check": "Z3.a 取樣群元素 U = exp(iθT^a) 么正（8 個取樣）",
+   "pass": true,
+   "detail": "U†U = 1"
+  },
+  {
+   "check": "Z3.b 單態收縮 ψ̄δψ 於 8 個取樣群元素下不變（U†δU = δ）⟹ 外部腿【無】C_F 因子",
+   "pass": true,
+   "detail": "U†δU = δ（8/8）"
+  },
+  {
+   "check": "Z4 純量自能圈之色因子 = tr_色(1) = 3（N_c = 3 時）⟹ b = N_c·(2/3)",
+   "pass": true,
+   "detail": "tr(1_3) = 3"
+  },
+  {
+   "check": "Z5.a β_y(N_c) = 2*N_c/3 + 3 ⟹ = 3 + 2N_c/3",
+   "pass": true,
+   "detail": "β = 2*N_c/3 + 3"
+  },
+  {
+   "check": "Z5.b ★ 夸克（N_c = 3）β = 5 ＝ 錨值 5",
+   "pass": true,
+   "detail": "β_q = 5"
+  },
+  {
+   "check": "Z5.c ★ 輕子（N_c = 1）β = 11/3 ⟹ 與夸克【不同】⟹ 係數依色數，非普適常數",
+   "pass": true,
+   "detail": "β_l = 11/3"
+  },
+  {
+   "check": "Z6 反例：純量帶色（腿得 C_F = 4/3）⟹ β(N_c=3) = 6 ≠ 5 ⟹ 兩種模型可分辨",
+   "pass": true,
+   "detail": "β = 6（≠ 5）"
+  },
+  {
+   "check": "Z7 ★ 判：N_f = N_c（純量單態 ⟹ 腿無色因子；圈得 tr(1) = N_c）⟹ F1 收口；夸克 β = 5（錨值）、輕子 β = 11/3",
+   "pass": true,
+   "detail": "β(N_c) = 3 + 2N_c/3"
+  }
+ ],
+ "n_pass": 11,
+ "n_fail": 0,
+ "n_total": 11
+}

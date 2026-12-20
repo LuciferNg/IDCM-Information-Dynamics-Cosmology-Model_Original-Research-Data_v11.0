@@ -21,6 +21,8 @@ import mpmath as mp
 mp.mp.dps = 50
 N = 44
 phi = lambda n, j: mp.sqrt(mp.mpf(2)/45)*mp.sin(mp.pi*n*j/45)
+# 鏈名：GAM 屬 **Dirichlet /90 鏈**（γ_n = 4sin²(πn/90)、Σγ = 88）
+# 非環鏈正典（環鏈 /88：γ_n = 4sin²(πn/88)、Σγ = 90）。
 GAM = [4*mp.sin(mp.pi*n/90)**2 for n in range(1, N+1)]
 PHI = {j: [phi(n, j) for n in range(1, N+1)] for j in range(0, 14)}
 

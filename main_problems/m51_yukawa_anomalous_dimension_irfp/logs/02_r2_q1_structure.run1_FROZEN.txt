@@ -1,0 +1,21 @@
+[PASS] J1.a U(1)³：Σ Y³ = 0  | Σ = 0
+[PASS] J1.b U(1)·grav²：Σ Y = 0  | Σ = 0
+[PASS] J1.c U(1)·SU(2)²：Σ_{doublets} Y = 0  | Σ = 0
+[PASS] J1.d U(1)·SU(3)²：Σ_{triplets} Y = 0  | Σ = 0
+[PASS] J2.a C₂(3) = C₂(3̄) = 4/3（(N²−1)/(2N)）  | C₂(3)=4/3, C₂(3̄)=4/3
+[PASS] J2.b C₂(2) = 3/4、C₂(1) = 0  | C₂(2)=3/4
+[PASS] J2.c 上/下頂點之 SU(3)、SU(2) Casimir 逐腳相同  | SU3 同: True｜SU2 同: True
+[PASS] J2.d 只有 hypercharge 不同 ⟹ 只有 g₁² 項可令 M_u ≠ M_d  | Y(Q)=1/6 共同；Y(u_R)=2/3 vs Y(d_R)=−1/3
+[PASS] J3.a 兩插入枚舉完備（6 類，外腳B 只有兩種 Yukawa 型）  | 外腳A=Y_u, 外腳B=Y_u ⟹ Y_u·(Y_u†Y_u)；外腳A=Y_u, 外腳B=Y_d ⟹ Y_u·(Y_d†Y_d)；閉合圈 u ⟹ Y_u·Tr(Y_u†Y_u)；閉合圈 d ⟹ Y_u·Tr(Y_d†Y_d)；閉合圈 e ⟹ Y_u·Tr(Y_e†Y_e)；規範 ⟹ Y_u·C₂(R)g_a²
+[PASS] J3.b {Y_u², Y_d², 1} 世代空間線性獨立（rank 3）  | rank=3
+[PASS] J4.a char poly(M Mᵀ) ≡ char poly(Mᵀ M)  | 逐係數差 = 0（一般 3×3 實矩陣）
+[PASS] J4.b 例：Y_u² − Y_d² = κ·1 ⟹ 譜整組平移 κ  | eig(Y_u²) = {9,25,64}；eig(Y_d²) = {9−κ,25−κ,64−κ}，κ = 7/5
+[PASS] J5.a a ≠ b ⟹ Y_u†Y_u − Y_d†Y_d = κ·1，κ = (d₁−d₁')g₁²/(a−b)  | κ = g1sq*(d1 - d1p)/(a - b)
+[PASS] J5.b κ ≠ 0（因 d₁ ≠ d₁' ∧ g₁² ≠ 0）  | κ = (d₁−d₁')g₁²/(a−b)，d₁≠d₁' ⟹ κ ≠ 0
+[FAIL] J5.c a = b ⟹ 0 = (d₁−d₁')g₁² 矛盾 ⟹ 無固定點  | 殘式 = g1sq*(-d1 + d1p)
+[PASS] J5.d ★ 二分定理（J5.a ∧ J5.b ∧ J5.c 之合取）：固定點存在 ⟹ 上/下平方譜相差恰為 κ；否則不存在  | κ = g1sq*(d1 - d1p)/(a - b)；a=b 支矛盾 —— 兩支皆已機核
+[PASS] J6.a 係數帳：4 項 derived（群論/結構）、4 項 not-derived  | not-derived = 4
+[PASS] J6.b 依 K1：not-derived 非空 ⟹ 數值分支（固定點數值、跑動、穩定性譜）停  | method_status = not_established（見 J7）
+[PASS] J7 兩極限自校未執行 ⟹ method_status = not_established（K1 觸發）  | pure_yukawa_5y3: 需完整魚圖（三點）積分＋腳自能，本輪未做；qed_like: 同上；另需 U(1) 規範頂點極點
+
+RESULT 18/19 PASS

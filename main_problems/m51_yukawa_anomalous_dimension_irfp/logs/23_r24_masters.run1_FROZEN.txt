@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m51_yukawa_anomalous_dimension_irfp/scripts/23_r24_masters.py", line 57, in <module>
+    b1 = nu1 + nu3 - D / 2          # 傳給 l-積分之純量指數
+         ^^^
+NameError: name 'nu1' is not defined. Did you mean: 'n1'?

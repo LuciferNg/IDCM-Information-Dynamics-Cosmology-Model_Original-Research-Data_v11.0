@@ -1,0 +1,1219 @@
+{
+ "channels": {
+  "dirac_S": [
+   1,
+   1,
+   3,
+   6,
+   12,
+   21
+  ],
+  "dirac_C": [
+   0,
+   1,
+   3,
+   6,
+   12,
+   20
+  ],
+  "majorana_3": [
+   1,
+   1,
+   3,
+   5,
+   10,
+   16
+  ],
+  "majorana_3p": [
+   1,
+   1,
+   3,
+   5,
+   10,
+   16
+  ]
+ },
+ "branches": [
+  {
+   "fork": "S",
+   "m": 0,
+   "k": 0,
+   "p": 0,
+   "dim_D": 1,
+   "dim_N": 1,
+   "status": "p=0 (degree-zero M_nu: constant if phi-independent)"
+  },
+  {
+   "fork": "S",
+   "m": 0,
+   "k": 1,
+   "p": -1,
+   "dim_D": 1,
+   "dim_N": 1,
+   "status": "p<0 (inverse powers of phi: outside the operator expansion)"
+  },
+  {
+   "fork": "S",
+   "m": 0,
+   "k": 2,
+   "p": -2,
+   "dim_D": 1,
+   "dim_N": 3,
+   "status": "p<0 (inverse powers of phi: outside the operator expansion)"
+  },
+  {
+   "fork": "S",
+   "m": 0,
+   "k": 3,
+   "p": -3,
+   "dim_D": 1,
+   "dim_N": 5,
+   "status": "p<0 (inverse powers of phi: outside the operator expansion)"
+  },
+  {
+   "fork": "S",
+   "m": 0,
+   "k": 4,
+   "p": -4,
+   "dim_D": 1,
+   "dim_N": 10,
+   "status": "p<0 (inverse powers of phi: outside the operator expansion)"
+  },
+  {
+   "fork": "S",
+   "m": 0,
+   "k": 5,
+   "p": -5,
+   "dim_D": 1,
+   "dim_N": 16,
+   "status": "p<0 (inverse powers of phi: outside the operator expansion)"
+  },
+  {
+   "fork": "S",
+   "m": 1,
+   "k": 0,
+   "p": 2,
+   "dim_D": 1,
+   "dim_N": 1,
+   "status": "p>=1 (polynomial M_nu)"
+  },
+  {
+   "fork": "S",
+   "m": 1,
+   "k": 1,
+   "p": 1,
+   "dim_D": 1,
+   "dim_N": 1,
+   "status": "p>=1 (polynomial M_nu)"
+  },
+  {
+   "fork": "S",
+   "m": 1,
+   "k": 2,
+   "p": 0,
+   "dim_D": 1,
+   "dim_N": 3,
+   "status": "p=0 (degree-zero M_nu: constant if phi-independent)"
+  },
+  {
+   "fork": "S",
+   "m": 1,
+   "k": 3,
+   "p": -1,
+   "dim_D": 1,
+   "dim_N": 5,
+   "status": "p<0 (inverse powers of phi: outside the operator expansion)"
+  },
+  {
+   "fork": "S",
+   "m": 1,
+   "k": 4,
+   "p": -2,
+   "dim_D": 1,
+   "dim_N": 10,
+   "status": "p<0 (inverse powers of phi: outside the operator expansion)"
+  },
+  {
+   "fork": "S",
+   "m": 1,
+   "k": 5,
+   "p": -3,
+   "dim_D": 1,
+   "dim_N": 16,
+   "status": "p<0 (inverse powers of phi: outside the operator expansion)"
+  },
+  {
+   "fork": "S",
+   "m": 2,
+   "k": 0,
+   "p": 4,
+   "dim_D": 3,
+   "dim_N": 1,
+   "status": "p>=1 (polynomial M_nu)"
+  },
+  {
+   "fork": "S",
+   "m": 2,
+   "k": 1,
+   "p": 3,
+   "dim_D": 3,
+   "dim_N": 1,
+   "status": "p>=1 (polynomial M_nu)"
+  },
+  {
+   "fork": "S",
+   "m": 2,
+   "k": 2,
+   "p": 2,
+   "dim_D": 3,
+   "dim_N": 3,
+   "status": "p>=1 (polynomial M_nu)"
+  },
+  {
+   "fork": "S",
+   "m": 2,
+   "k": 3,
+   "p": 1,
+   "dim_D": 3,
+   "dim_N": 5,
+   "status": "p>=1 (polynomial M_nu)"
+  },
+  {
+   "fork": "S",
+   "m": 2,
+   "k": 4,
+   "p": 0,
+   "dim_D": 3,
+   "dim_N": 10,
+   "status": "p=0 (degree-zero M_nu: constant if phi-independent)"
+  },
+  {
+   "fork": "S",
+   "m": 2,
+   "k": 5,
+   "p": -1,
+   "dim_D": 3,
+   "dim_N": 16,
+   "status": "p<0 (inverse powers of phi: outside the operator expansion)"
+  },
+  {
+   "fork": "S",
+   "m": 3,
+   "k": 0,
+   "p": 6,
+   "dim_D": 6,
+   "dim_N": 1,
+   "status": "p>=1 (polynomial M_nu)"
+  },
+  {
+   "fork": "S",
+   "m": 3,
+   "k": 1,
+   "p": 5,
+   "dim_D": 6,
+   "dim_N": 1,
+   "status": "p>=1 (polynomial M_nu)"
+  },
+  {
+   "fork": "S",
+   "m": 3,
+   "k": 2,
+   "p": 4,
+   "dim_D": 6,
+   "dim_N": 3,
+   "status": "p>=1 (polynomial M_nu)"
+  },
+  {
+   "fork": "S",
+   "m": 3,
+   "k": 3,
+   "p": 3,
+   "dim_D": 6,
+   "dim_N": 5,
+   "status": "p>=1 (polynomial M_nu)"
+  },
+  {
+   "fork": "S",
+   "m": 3,
+   "k": 4,
+   "p": 2,
+   "dim_D": 6,
+   "dim_N": 10,
+   "status": "p>=1 (polynomial M_nu)"
+  },
+  {
+   "fork": "S",
+   "m": 3,
+   "k": 5,
+   "p": 1,
+   "dim_D": 6,
+   "dim_N": 16,
+   "status": "p>=1 (polynomial M_nu)"
+  },
+  {
+   "fork": "S",
+   "m": 4,
+   "k": 0,
+   "p": 8,
+   "dim_D": 12,
+   "dim_N": 1,
+   "status": "p>=1 (polynomial M_nu)"
+  },
+  {
+   "fork": "S",
+   "m": 4,
+   "k": 1,
+   "p": 7,
+   "dim_D": 12,
+   "dim_N": 1,
+   "status": "p>=1 (polynomial M_nu)"
+  },
+  {
+   "fork": "S",
+   "m": 4,
+   "k": 2,
+   "p": 6,
+   "dim_D": 12,
+   "dim_N": 3,
+   "status": "p>=1 (polynomial M_nu)"
+  },
+  {
+   "fork": "S",
+   "m": 4,
+   "k": 3,
+   "p": 5,
+   "dim_D": 12,
+   "dim_N": 5,
+   "status": "p>=1 (polynomial M_nu)"
+  },
+  {
+   "fork": "S",
+   "m": 4,
+   "k": 4,
+   "p": 4,
+   "dim_D": 12,
+   "dim_N": 10,
+   "status": "p>=1 (polynomial M_nu)"
+  },
+  {
+   "fork": "S",
+   "m": 4,
+   "k": 5,
+   "p": 3,
+   "dim_D": 12,
+   "dim_N": 16,
+   "status": "p>=1 (polynomial M_nu)"
+  },
+  {
+   "fork": "C",
+   "m": 1,
+   "k": 0,
+   "p": 2,
+   "dim_D": 1,
+   "dim_N": 1,
+   "status": "p>=1 (polynomial M_nu)"
+  },
+  {
+   "fork": "C",
+   "m": 1,
+   "k": 1,
+   "p": 1,
+   "dim_D": 1,
+   "dim_N": 1,
+   "status": "p>=1 (polynomial M_nu)"
+  },
+  {
+   "fork": "C",
+   "m": 1,
+   "k": 2,
+   "p": 0,
+   "dim_D": 1,
+   "dim_N": 3,
+   "status": "p=0 (degree-zero M_nu: constant if phi-independent)"
+  },
+  {
+   "fork": "C",
+   "m": 1,
+   "k": 3,
+   "p": -1,
+   "dim_D": 1,
+   "dim_N": 5,
+   "status": "p<0 (inverse powers of phi: outside the operator expansion)"
+  },
+  {
+   "fork": "C",
+   "m": 1,
+   "k": 4,
+   "p": -2,
+   "dim_D": 1,
+   "dim_N": 10,
+   "status": "p<0 (inverse powers of phi: outside the operator expansion)"
+  },
+  {
+   "fork": "C",
+   "m": 1,
+   "k": 5,
+   "p": -3,
+   "dim_D": 1,
+   "dim_N": 16,
+   "status": "p<0 (inverse powers of phi: outside the operator expansion)"
+  },
+  {
+   "fork": "C",
+   "m": 2,
+   "k": 0,
+   "p": 4,
+   "dim_D": 3,
+   "dim_N": 1,
+   "status": "p>=1 (polynomial M_nu)"
+  },
+  {
+   "fork": "C",
+   "m": 2,
+   "k": 1,
+   "p": 3,
+   "dim_D": 3,
+   "dim_N": 1,
+   "status": "p>=1 (polynomial M_nu)"
+  },
+  {
+   "fork": "C",
+   "m": 2,
+   "k": 2,
+   "p": 2,
+   "dim_D": 3,
+   "dim_N": 3,
+   "status": "p>=1 (polynomial M_nu)"
+  },
+  {
+   "fork": "C",
+   "m": 2,
+   "k": 3,
+   "p": 1,
+   "dim_D": 3,
+   "dim_N": 5,
+   "status": "p>=1 (polynomial M_nu)"
+  },
+  {
+   "fork": "C",
+   "m": 2,
+   "k": 4,
+   "p": 0,
+   "dim_D": 3,
+   "dim_N": 10,
+   "status": "p=0 (degree-zero M_nu: constant if phi-independent)"
+  },
+  {
+   "fork": "C",
+   "m": 2,
+   "k": 5,
+   "p": -1,
+   "dim_D": 3,
+   "dim_N": 16,
+   "status": "p<0 (inverse powers of phi: outside the operator expansion)"
+  },
+  {
+   "fork": "C",
+   "m": 3,
+   "k": 0,
+   "p": 6,
+   "dim_D": 6,
+   "dim_N": 1,
+   "status": "p>=1 (polynomial M_nu)"
+  },
+  {
+   "fork": "C",
+   "m": 3,
+   "k": 1,
+   "p": 5,
+   "dim_D": 6,
+   "dim_N": 1,
+   "status": "p>=1 (polynomial M_nu)"
+  },
+  {
+   "fork": "C",
+   "m": 3,
+   "k": 2,
+   "p": 4,
+   "dim_D": 6,
+   "dim_N": 3,
+   "status": "p>=1 (polynomial M_nu)"
+  },
+  {
+   "fork": "C",
+   "m": 3,
+   "k": 3,
+   "p": 3,
+   "dim_D": 6,
+   "dim_N": 5,
+   "status": "p>=1 (polynomial M_nu)"
+  },
+  {
+   "fork": "C",
+   "m": 3,
+   "k": 4,
+   "p": 2,
+   "dim_D": 6,
+   "dim_N": 10,
+   "status": "p>=1 (polynomial M_nu)"
+  },
+  {
+   "fork": "C",
+   "m": 3,
+   "k": 5,
+   "p": 1,
+   "dim_D": 6,
+   "dim_N": 16,
+   "status": "p>=1 (polynomial M_nu)"
+  },
+  {
+   "fork": "C",
+   "m": 4,
+   "k": 0,
+   "p": 8,
+   "dim_D": 12,
+   "dim_N": 1,
+   "status": "p>=1 (polynomial M_nu)"
+  },
+  {
+   "fork": "C",
+   "m": 4,
+   "k": 1,
+   "p": 7,
+   "dim_D": 12,
+   "dim_N": 1,
+   "status": "p>=1 (polynomial M_nu)"
+  },
+  {
+   "fork": "C",
+   "m": 4,
+   "k": 2,
+   "p": 6,
+   "dim_D": 12,
+   "dim_N": 3,
+   "status": "p>=1 (polynomial M_nu)"
+  },
+  {
+   "fork": "C",
+   "m": 4,
+   "k": 3,
+   "p": 5,
+   "dim_D": 12,
+   "dim_N": 5,
+   "status": "p>=1 (polynomial M_nu)"
+  },
+  {
+   "fork": "C",
+   "m": 4,
+   "k": 4,
+   "p": 4,
+   "dim_D": 12,
+   "dim_N": 10,
+   "status": "p>=1 (polynomial M_nu)"
+  },
+  {
+   "fork": "C",
+   "m": 4,
+   "k": 5,
+   "p": 3,
+   "dim_D": 12,
+   "dim_N": 16,
+   "status": "p>=1 (polynomial M_nu)"
+  }
+ ],
+ "p0_constancy": [
+  {
+   "fork": "S",
+   "tag": "p=0",
+   "phi_independent": false
+  },
+  {
+   "fork": "C",
+   "tag": "p=0",
+   "phi_independent": false
+  }
+ ],
+ "accounting": [
+  {
+   "fork": "S",
+   "m": 1,
+   "k": 0,
+   "p": 2,
+   "coeffs_Ye": 3,
+   "coeffs_mD": 1,
+   "coeffs_MN": 1,
+   "flavon_shape": 4,
+   "params": 9,
+   "obs_with_CP": 10,
+   "obs_CP_free": 7,
+   "pred_with_CP": 1,
+   "pred_CP_free": -2
+  },
+  {
+   "fork": "S",
+   "m": 1,
+   "k": 1,
+   "p": 1,
+   "coeffs_Ye": 3,
+   "coeffs_mD": 1,
+   "coeffs_MN": 1,
+   "flavon_shape": 4,
+   "params": 9,
+   "obs_with_CP": 10,
+   "obs_CP_free": 7,
+   "pred_with_CP": 1,
+   "pred_CP_free": -2
+  },
+  {
+   "fork": "C",
+   "m": 1,
+   "k": 0,
+   "p": 2,
+   "coeffs_Ye": 3,
+   "coeffs_mD": 1,
+   "coeffs_MN": 1,
+   "flavon_shape": 4,
+   "params": 9,
+   "obs_with_CP": 10,
+   "obs_CP_free": 7,
+   "pred_with_CP": 1,
+   "pred_CP_free": -2
+  },
+  {
+   "fork": "C",
+   "m": 1,
+   "k": 1,
+   "p": 1,
+   "coeffs_Ye": 3,
+   "coeffs_mD": 1,
+   "coeffs_MN": 1,
+   "flavon_shape": 4,
+   "params": 9,
+   "obs_with_CP": 10,
+   "obs_CP_free": 7,
+   "pred_with_CP": 1,
+   "pred_CP_free": -2
+  },
+  {
+   "fork": "S",
+   "m": 1,
+   "k": 2,
+   "p": 0,
+   "coeffs_Ye": 3,
+   "coeffs_mD": 1,
+   "coeffs_MN": 3,
+   "flavon_shape": 4,
+   "params": 11,
+   "obs_with_CP": 10,
+   "obs_CP_free": 7,
+   "pred_with_CP": -1,
+   "pred_CP_free": -4
+  },
+  {
+   "fork": "S",
+   "m": 2,
+   "k": 0,
+   "p": 4,
+   "coeffs_Ye": 3,
+   "coeffs_mD": 3,
+   "coeffs_MN": 1,
+   "flavon_shape": 4,
+   "params": 11,
+   "obs_with_CP": 10,
+   "obs_CP_free": 7,
+   "pred_with_CP": -1,
+   "pred_CP_free": -4
+  },
+  {
+   "fork": "S",
+   "m": 2,
+   "k": 1,
+   "p": 3,
+   "coeffs_Ye": 3,
+   "coeffs_mD": 3,
+   "coeffs_MN": 1,
+   "flavon_shape": 4,
+   "params": 11,
+   "obs_with_CP": 10,
+   "obs_CP_free": 7,
+   "pred_with_CP": -1,
+   "pred_CP_free": -4
+  },
+  {
+   "fork": "C",
+   "m": 1,
+   "k": 2,
+   "p": 0,
+   "coeffs_Ye": 3,
+   "coeffs_mD": 1,
+   "coeffs_MN": 3,
+   "flavon_shape": 4,
+   "params": 11,
+   "obs_with_CP": 10,
+   "obs_CP_free": 7,
+   "pred_with_CP": -1,
+   "pred_CP_free": -4
+  },
+  {
+   "fork": "C",
+   "m": 2,
+   "k": 0,
+   "p": 4,
+   "coeffs_Ye": 3,
+   "coeffs_mD": 3,
+   "coeffs_MN": 1,
+   "flavon_shape": 4,
+   "params": 11,
+   "obs_with_CP": 10,
+   "obs_CP_free": 7,
+   "pred_with_CP": -1,
+   "pred_CP_free": -4
+  },
+  {
+   "fork": "C",
+   "m": 2,
+   "k": 1,
+   "p": 3,
+   "coeffs_Ye": 3,
+   "coeffs_mD": 3,
+   "coeffs_MN": 1,
+   "flavon_shape": 4,
+   "params": 11,
+   "obs_with_CP": 10,
+   "obs_CP_free": 7,
+   "pred_with_CP": -1,
+   "pred_CP_free": -4
+  },
+  {
+   "fork": "S",
+   "m": 2,
+   "k": 2,
+   "p": 2,
+   "coeffs_Ye": 3,
+   "coeffs_mD": 3,
+   "coeffs_MN": 3,
+   "flavon_shape": 4,
+   "params": 13,
+   "obs_with_CP": 10,
+   "obs_CP_free": 7,
+   "pred_with_CP": -3,
+   "pred_CP_free": -6
+  },
+  {
+   "fork": "C",
+   "m": 2,
+   "k": 2,
+   "p": 2,
+   "coeffs_Ye": 3,
+   "coeffs_mD": 3,
+   "coeffs_MN": 3,
+   "flavon_shape": 4,
+   "params": 13,
+   "obs_with_CP": 10,
+   "obs_CP_free": 7,
+   "pred_with_CP": -3,
+   "pred_CP_free": -6
+  },
+  {
+   "fork": "S",
+   "m": 3,
+   "k": 0,
+   "p": 6,
+   "coeffs_Ye": 3,
+   "coeffs_mD": 6,
+   "coeffs_MN": 1,
+   "flavon_shape": 4,
+   "params": 14,
+   "obs_with_CP": 10,
+   "obs_CP_free": 7,
+   "pred_with_CP": -4,
+   "pred_CP_free": -7
+  },
+  {
+   "fork": "S",
+   "m": 3,
+   "k": 1,
+   "p": 5,
+   "coeffs_Ye": 3,
+   "coeffs_mD": 6,
+   "coeffs_MN": 1,
+   "flavon_shape": 4,
+   "params": 14,
+   "obs_with_CP": 10,
+   "obs_CP_free": 7,
+   "pred_with_CP": -4,
+   "pred_CP_free": -7
+  },
+  {
+   "fork": "C",
+   "m": 3,
+   "k": 0,
+   "p": 6,
+   "coeffs_Ye": 3,
+   "coeffs_mD": 6,
+   "coeffs_MN": 1,
+   "flavon_shape": 4,
+   "params": 14,
+   "obs_with_CP": 10,
+   "obs_CP_free": 7,
+   "pred_with_CP": -4,
+   "pred_CP_free": -7
+  },
+  {
+   "fork": "C",
+   "m": 3,
+   "k": 1,
+   "p": 5,
+   "coeffs_Ye": 3,
+   "coeffs_mD": 6,
+   "coeffs_MN": 1,
+   "flavon_shape": 4,
+   "params": 14,
+   "obs_with_CP": 10,
+   "obs_CP_free": 7,
+   "pred_with_CP": -4,
+   "pred_CP_free": -7
+  },
+  {
+   "fork": "S",
+   "m": 2,
+   "k": 3,
+   "p": 1,
+   "coeffs_Ye": 3,
+   "coeffs_mD": 3,
+   "coeffs_MN": 5,
+   "flavon_shape": 4,
+   "params": 15,
+   "obs_with_CP": 10,
+   "obs_CP_free": 7,
+   "pred_with_CP": -5,
+   "pred_CP_free": -8
+  },
+  {
+   "fork": "C",
+   "m": 2,
+   "k": 3,
+   "p": 1,
+   "coeffs_Ye": 3,
+   "coeffs_mD": 3,
+   "coeffs_MN": 5,
+   "flavon_shape": 4,
+   "params": 15,
+   "obs_with_CP": 10,
+   "obs_CP_free": 7,
+   "pred_with_CP": -5,
+   "pred_CP_free": -8
+  },
+  {
+   "fork": "S",
+   "m": 3,
+   "k": 2,
+   "p": 4,
+   "coeffs_Ye": 3,
+   "coeffs_mD": 6,
+   "coeffs_MN": 3,
+   "flavon_shape": 4,
+   "params": 16,
+   "obs_with_CP": 10,
+   "obs_CP_free": 7,
+   "pred_with_CP": -6,
+   "pred_CP_free": -9
+  },
+  {
+   "fork": "C",
+   "m": 3,
+   "k": 2,
+   "p": 4,
+   "coeffs_Ye": 3,
+   "coeffs_mD": 6,
+   "coeffs_MN": 3,
+   "flavon_shape": 4,
+   "params": 16,
+   "obs_with_CP": 10,
+   "obs_CP_free": 7,
+   "pred_with_CP": -6,
+   "pred_CP_free": -9
+  },
+  {
+   "fork": "S",
+   "m": 3,
+   "k": 3,
+   "p": 3,
+   "coeffs_Ye": 3,
+   "coeffs_mD": 6,
+   "coeffs_MN": 5,
+   "flavon_shape": 4,
+   "params": 18,
+   "obs_with_CP": 10,
+   "obs_CP_free": 7,
+   "pred_with_CP": -8,
+   "pred_CP_free": -11
+  },
+  {
+   "fork": "C",
+   "m": 3,
+   "k": 3,
+   "p": 3,
+   "coeffs_Ye": 3,
+   "coeffs_mD": 6,
+   "coeffs_MN": 5,
+   "flavon_shape": 4,
+   "params": 18,
+   "obs_with_CP": 10,
+   "obs_CP_free": 7,
+   "pred_with_CP": -8,
+   "pred_CP_free": -11
+  },
+  {
+   "fork": "S",
+   "m": 2,
+   "k": 4,
+   "p": 0,
+   "coeffs_Ye": 3,
+   "coeffs_mD": 3,
+   "coeffs_MN": 10,
+   "flavon_shape": 4,
+   "params": 20,
+   "obs_with_CP": 10,
+   "obs_CP_free": 7,
+   "pred_with_CP": -10,
+   "pred_CP_free": -13
+  },
+  {
+   "fork": "S",
+   "m": 4,
+   "k": 0,
+   "p": 8,
+   "coeffs_Ye": 3,
+   "coeffs_mD": 12,
+   "coeffs_MN": 1,
+   "flavon_shape": 4,
+   "params": 20,
+   "obs_with_CP": 10,
+   "obs_CP_free": 7,
+   "pred_with_CP": -10,
+   "pred_CP_free": -13
+  },
+  {
+   "fork": "S",
+   "m": 4,
+   "k": 1,
+   "p": 7,
+   "coeffs_Ye": 3,
+   "coeffs_mD": 12,
+   "coeffs_MN": 1,
+   "flavon_shape": 4,
+   "params": 20,
+   "obs_with_CP": 10,
+   "obs_CP_free": 7,
+   "pred_with_CP": -10,
+   "pred_CP_free": -13
+  },
+  {
+   "fork": "C",
+   "m": 2,
+   "k": 4,
+   "p": 0,
+   "coeffs_Ye": 3,
+   "coeffs_mD": 3,
+   "coeffs_MN": 10,
+   "flavon_shape": 4,
+   "params": 20,
+   "obs_with_CP": 10,
+   "obs_CP_free": 7,
+   "pred_with_CP": -10,
+   "pred_CP_free": -13
+  },
+  {
+   "fork": "C",
+   "m": 4,
+   "k": 0,
+   "p": 8,
+   "coeffs_Ye": 3,
+   "coeffs_mD": 12,
+   "coeffs_MN": 1,
+   "flavon_shape": 4,
+   "params": 20,
+   "obs_with_CP": 10,
+   "obs_CP_free": 7,
+   "pred_with_CP": -10,
+   "pred_CP_free": -13
+  },
+  {
+   "fork": "C",
+   "m": 4,
+   "k": 1,
+   "p": 7,
+   "coeffs_Ye": 3,
+   "coeffs_mD": 12,
+   "coeffs_MN": 1,
+   "flavon_shape": 4,
+   "params": 20,
+   "obs_with_CP": 10,
+   "obs_CP_free": 7,
+   "pred_with_CP": -10,
+   "pred_CP_free": -13
+  },
+  {
+   "fork": "S",
+   "m": 4,
+   "k": 2,
+   "p": 6,
+   "coeffs_Ye": 3,
+   "coeffs_mD": 12,
+   "coeffs_MN": 3,
+   "flavon_shape": 4,
+   "params": 22,
+   "obs_with_CP": 10,
+   "obs_CP_free": 7,
+   "pred_with_CP": -12,
+   "pred_CP_free": -15
+  },
+  {
+   "fork": "C",
+   "m": 4,
+   "k": 2,
+   "p": 6,
+   "coeffs_Ye": 3,
+   "coeffs_mD": 12,
+   "coeffs_MN": 3,
+   "flavon_shape": 4,
+   "params": 22,
+   "obs_with_CP": 10,
+   "obs_CP_free": 7,
+   "pred_with_CP": -12,
+   "pred_CP_free": -15
+  },
+  {
+   "fork": "S",
+   "m": 3,
+   "k": 4,
+   "p": 2,
+   "coeffs_Ye": 3,
+   "coeffs_mD": 6,
+   "coeffs_MN": 10,
+   "flavon_shape": 4,
+   "params": 23,
+   "obs_with_CP": 10,
+   "obs_CP_free": 7,
+   "pred_with_CP": -13,
+   "pred_CP_free": -16
+  },
+  {
+   "fork": "C",
+   "m": 3,
+   "k": 4,
+   "p": 2,
+   "coeffs_Ye": 3,
+   "coeffs_mD": 6,
+   "coeffs_MN": 10,
+   "flavon_shape": 4,
+   "params": 23,
+   "obs_with_CP": 10,
+   "obs_CP_free": 7,
+   "pred_with_CP": -13,
+   "pred_CP_free": -16
+  },
+  {
+   "fork": "S",
+   "m": 4,
+   "k": 3,
+   "p": 5,
+   "coeffs_Ye": 3,
+   "coeffs_mD": 12,
+   "coeffs_MN": 5,
+   "flavon_shape": 4,
+   "params": 24,
+   "obs_with_CP": 10,
+   "obs_CP_free": 7,
+   "pred_with_CP": -14,
+   "pred_CP_free": -17
+  },
+  {
+   "fork": "C",
+   "m": 4,
+   "k": 3,
+   "p": 5,
+   "coeffs_Ye": 3,
+   "coeffs_mD": 12,
+   "coeffs_MN": 5,
+   "flavon_shape": 4,
+   "params": 24,
+   "obs_with_CP": 10,
+   "obs_CP_free": 7,
+   "pred_with_CP": -14,
+   "pred_CP_free": -17
+  },
+  {
+   "fork": "S",
+   "m": 3,
+   "k": 5,
+   "p": 1,
+   "coeffs_Ye": 3,
+   "coeffs_mD": 6,
+   "coeffs_MN": 16,
+   "flavon_shape": 4,
+   "params": 29,
+   "obs_with_CP": 10,
+   "obs_CP_free": 7,
+   "pred_with_CP": -19,
+   "pred_CP_free": -22
+  },
+  {
+   "fork": "S",
+   "m": 4,
+   "k": 4,
+   "p": 4,
+   "coeffs_Ye": 3,
+   "coeffs_mD": 12,
+   "coeffs_MN": 10,
+   "flavon_shape": 4,
+   "params": 29,
+   "obs_with_CP": 10,
+   "obs_CP_free": 7,
+   "pred_with_CP": -19,
+   "pred_CP_free": -22
+  },
+  {
+   "fork": "C",
+   "m": 3,
+   "k": 5,
+   "p": 1,
+   "coeffs_Ye": 3,
+   "coeffs_mD": 6,
+   "coeffs_MN": 16,
+   "flavon_shape": 4,
+   "params": 29,
+   "obs_with_CP": 10,
+   "obs_CP_free": 7,
+   "pred_with_CP": -19,
+   "pred_CP_free": -22
+  },
+  {
+   "fork": "C",
+   "m": 4,
+   "k": 4,
+   "p": 4,
+   "coeffs_Ye": 3,
+   "coeffs_mD": 12,
+   "coeffs_MN": 10,
+   "flavon_shape": 4,
+   "params": 29,
+   "obs_with_CP": 10,
+   "obs_CP_free": 7,
+   "pred_with_CP": -19,
+   "pred_CP_free": -22
+  },
+  {
+   "fork": "S",
+   "m": 4,
+   "k": 5,
+   "p": 3,
+   "coeffs_Ye": 3,
+   "coeffs_mD": 12,
+   "coeffs_MN": 16,
+   "flavon_shape": 4,
+   "params": 35,
+   "obs_with_CP": 10,
+   "obs_CP_free": 7,
+   "pred_with_CP": -25,
+   "pred_CP_free": -28
+  },
+  {
+   "fork": "C",
+   "m": 4,
+   "k": 5,
+   "p": 3,
+   "coeffs_Ye": 3,
+   "coeffs_mD": 12,
+   "coeffs_MN": 16,
+   "flavon_shape": 4,
+   "params": 35,
+   "obs_with_CP": 10,
+   "obs_CP_free": 7,
+   "pred_with_CP": -25,
+   "pred_CP_free": -28
+  }
+ ],
+ "accounting_baseline_R13": {
+  "params": 10,
+  "pred_with_CP": 0,
+  "pred_CP_free": -3
+ },
+ "rows": [
+  {
+   "gate": "A1 Q1: the Dirac channel IS an M52 channel already analysed -- S: 1,1,3,6,12 ; C: 0,1,3,6,12 (compared on m=0..4, which is the M52 anchor range; m=5 is new data: S 21 / C 20)",
+   "ok": true,
+   "detail": "([1, 1, 3, 6, 12], [0, 1, 3, 6, 12], {'m5_S': 21, 'm5_C': 20})"
+  },
+  {
+   "gate": "A2 Q1: the Majorana ladder IS the light-nu ladder of R12-B/R13 -- 1,1,3,5,10,16 (both N reps equal)",
+   "ok": true,
+   "detail": "([1, 1, 3, 5, 10, 16], [1, 1, 3, 5, 10, 16])"
+  },
+  {
+   "gate": "A3 no new invariant space: every heavy operator is of the form (V3 (x) V3 (x) Sym^m V5)^G or (Sym^2 V3 (x) Sym^k V5)^G -- both already in the M52 universe",
+   "ok": true,
+   "detail": "by construction (same rep keys, same tensor shapes)"
+  },
+  {
+   "gate": "B1 the degree algebra is fixed: p = 2m - k (homogeneity of m_D and M_N under a single condensate)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "B2 explicit space dimensions match the character table (parity of construction paths)",
+   "ok": true,
+   "detail": "([3, 3, 1, 1], [1, 1, 3, 1, 1, 3])"
+  },
+  {
+   "gate": "B3 all explicitly built operators invariant (polynomial identity, all 60 elements)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "C1 Dirac channel m=2 evaluates to rank 3 at generic phi (S and C) => 9 - 3 = 6 texture relations",
+   "ok": true,
+   "detail": "([3, 3, 3], [3, 3, 3])"
+  },
+  {
+   "gate": "C2 Fork S (same-rep) Dirac matrices are symmetric as a polynomial identity (M52 G13f); Fork C is not",
+   "ok": true,
+   "detail": "S symmetric: True"
+  },
+  {
+   "gate": "D1 p=0 branch (m=1,k=2): M_nu is NOT phi-independent in general => not auto-degenerate; it stays a live (parameter-only) branch",
+   "ok": true,
+   "detail": "[('S', 'p=0', False), ('C', 'p=0', False)]"
+  },
+  {
+   "gate": "D2 the dim-4 Dirac branch (m=0,k=0) gives M_nu = alpha * B with B the invariant form => all three light masses equal => Delta m^2 = 0 => EXCLUDED (same death as R12-B m=0)",
+   "ok": true,
+   "detail": "-1"
+  },
+  {
+   "gate": "E1 baseline reproduced: M52 R13 lepton account = 10 params vs 7 CP-locked observables => -3",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "E2 every see-saw branch has pred_CP_free < 0 => no branch predicts anything (K4: no rescue)",
+   "ok": true,
+   "detail": "[-2, -2, -2, -2, -4, -4, -4, -4, -4, -4, -6, -6, -7, -7, -7, -7, -8, -8, -9, -9, -11, -11, -13, -13, -13, -13, -13, -13, -15, -15, -16, -16, -17, -17, -22, -22, -22, -22, -28, -28]"
+  },
+  {
+   "gate": "E3 the BEST see-saw branch is S m=1 k=0 with pred_CP_free = -2 (still < 0; two branches tie at -2)",
+   "ok": true,
+   "detail": "{'fork': 'S', 'm': 1, 'k': 0, 'p': 2, 'coeffs_Ye': 3, 'coeffs_mD': 1, 'coeffs_MN': 1, 'flavon_shape': 4, 'params': 9, 'obs_with_CP': 10, 'obs_CP_free': 7, 'pred_with_CP': 1, 'pred_CP_free': -2}"
+  },
+  {
+   "gate": "E4 with-CP convention reported too (trap 4 of SESSION_START): best = 1, but the CP-locked count is the physically consistent one because P4/P5 lock all phases",
+   "ok": true,
+   "detail": "[('S', 1, 0, 1), ('S', 1, 1, 1), ('C', 1, 0, 1), ('C', 1, 1, 1), ('S', 1, 2, -1), ('S', 2, 0, -1), ('S', 2, 1, -1), ('C', 1, 2, -1), ('C', 2, 0, -1), ('C', 2, 1, -1), ('S', 2, 2, -3), ('C', 2, 2, -3), ('S', 3, 0, -4), ('S', 3, 1, -4), ('C', 3, 0, -4), ('C', 3, 1, -4), ('S', 2, 3, -5), ('C', 2, 3, -5), ('S', 3, 2, -6), ('C', 3, 2, -6), ('S', 3, 3, -8), ('C', 3, 3, -8), ('S', 2, 4, -10), ('S', 4, 0, -10), ('S', 4, 1, -10), ('C', 2, 4, -10), ('C', 4, 0, -10), ('C', 4, 1, -10), ('S', 4, 2, -12), ('C', 4, 2, -12), ('S', 3, 4, -13), ('C', 3, 4, -13), ('S', 4, 3, -14), ('C', 4, 3, -14), ('S', 3, 5, -19), ('S', 4, 4, -19), ('C', 3, 5, -19), ('C', 4, 4, -19), ('S', 4, 5, -25), ('C', 4, 5, -25)]"
+  }
+ ],
+ "summary": {
+  "pass": 14,
+  "fail": 0
+ }
+}

@@ -1,0 +1,194 @@
+{
+  "A1 四件套齊全": {
+    "pass": true,
+    "warn": false,
+    "detail": "[]"
+  },
+  "A2 L2／L3／driver 齊備": {
+    "pass": true,
+    "warn": false,
+    "detail": ""
+  },
+  "A3 every JSON 有 run log 對應（06 之 log 名前綴對齊）": {
+    "pass": true,
+    "warn": false,
+    "detail": "[]"
+  },
+  "B1 全部文檔數字可追溯（未申報 = 0）": {
+    "pass": true,
+    "warn": false,
+    "detail": "0 個：[]"
+  },
+  "_per_doc": {
+    "01_r1_criteria_and_target.md": {
+      "total": 244,
+      "hit": 244,
+      "miss": []
+    },
+    "02_m4_handoff_adjudication.md": {
+      "total": 20,
+      "hit": 20,
+      "miss": []
+    },
+    "03_r2_inventory_scan.md": {
+      "total": 81,
+      "hit": 81,
+      "miss": []
+    },
+    "04_r3_concave_identifiability.md": {
+      "total": 41,
+      "hit": 41,
+      "miss": []
+    },
+    "05_r4_necessity_and_saturation.md": {
+      "total": 102,
+      "hit": 102,
+      "miss": []
+    },
+    "06_r5_k0_identity_and_sensitivity.md": {
+      "total": 185,
+      "hit": 185,
+      "miss": []
+    },
+    "07_m5_docs52_xref.md": {
+      "total": 46,
+      "hit": 46,
+      "miss": []
+    },
+    "08_kappa_decision_surface.md": {
+      "total": 114,
+      "hit": 114,
+      "miss": []
+    },
+    "09_em_anchor_provenance.md": {
+      "total": 76,
+      "hit": 76,
+      "miss": []
+    },
+    "10_g0_x_operator_verdict.md": {
+      "total": 40,
+      "hit": 40,
+      "miss": []
+    },
+    "11_route_c_total_dm_verdict.md": {
+      "total": 33,
+      "hit": 33,
+      "miss": []
+    },
+    "12_handoff_adjudication.md": {
+      "total": 53,
+      "hit": 53,
+      "miss": []
+    },
+    "13_v2_branch_full_recompute.md": {
+      "total": 37,
+      "hit": 37,
+      "miss": []
+    },
+    "14_v2_adoption_and_scale_correction.md": {
+      "total": 38,
+      "hit": 38,
+      "miss": []
+    },
+    "15_q5_general_kernel_criterion.md": {
+      "total": 59,
+      "hit": 59,
+      "miss": []
+    },
+    "16_q5a_assumption_lattice.md": {
+      "total": 17,
+      "hit": 17,
+      "miss": []
+    },
+    "17_q5b_threshold_structure.md": {
+      "total": 34,
+      "hit": 34,
+      "miss": []
+    },
+    "18_q5d_shared_hadron.md": {
+      "total": 39,
+      "hit": 39,
+      "miss": []
+    },
+    "19_q5e_escape_inventory.md": {
+      "total": 3,
+      "hit": 3,
+      "miss": []
+    },
+    "20_r4d_em_admissibility.md": {
+      "total": 56,
+      "hit": 56,
+      "miss": []
+    },
+    "21_stage_closeout.md": {
+      "total": 9,
+      "hit": 9,
+      "miss": []
+    },
+    "01_problem_record.md": {
+      "total": 346,
+      "hit": 346,
+      "miss": []
+    },
+    "SESSION_START.md": {
+      "total": 63,
+      "hit": 63,
+      "miss": []
+    },
+    "README.md": {
+      "total": 26,
+      "hit": 26,
+      "miss": []
+    },
+    "final_result.md": {
+      "total": 17,
+      "hit": 17,
+      "miss": []
+    }
+  },
+  "E1 四件套狀態一致": {
+    "pass": true,
+    "warn": false,
+    "detail": "{'01_problem_record.md': 'partial', 'SESSION_START.md': 'partial', 'README.md': 'partial', 'final_result.md': 'partial'}"
+  },
+  "E2 README ≤ 60 行": {
+    "pass": true,
+    "warn": false,
+    "detail": "60 行"
+  },
+  "E3 final_result ≤ 20 行": {
+    "pass": true,
+    "warn": false,
+    "detail": "19 行"
+  },
+  "E4 SESSION_START 保持快照（≤ 60 行）": {
+    "pass": true,
+    "warn": false,
+    "detail": "60 行"
+  },
+  "F1 L2 綠": {
+    "pass": true,
+    "warn": false,
+    "detail": "{'checks': 16, 'fail': 0, 'n_derived': 90}"
+  },
+  "F2 L3 綠": {
+    "pass": true,
+    "warn": false,
+    "detail": "{'checks': 42, 'fail': 0, 'by_doc': {'docs/01_r1_criteria_and_target.md': [6, 6], 'docs/06_r5_k0_identity_and_sensitivity.md': [7, 7], 'docs/05_r4_necessity_and_saturation.md': [1, 1], '01_problem_record.md': [4, 4], 'docs/07_m5_docs52_xref.md': [2, 2], 'docs/09_em_anchor_provenance.md': [5, 5], 'docs/10_g0_x_operator_verdict.md': [2, 2], 'docs/11_route_c_total_dm_verdict.md': [6, 6]}}"
+  },
+  "F3 audit(11) 綠": {
+    "pass": true,
+    "warn": false,
+    "detail": ""
+  },
+  "F4 無檔數型 canonical 驗證器需重生成": {
+    "pass": true,
+    "warn": false,
+    "detail": "[]"
+  },
+  "_summary": {
+    "checks": 12,
+    "fail": 0,
+    "warn": 0
+  }
+}

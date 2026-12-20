@@ -1,0 +1,79 @@
+{
+ "B_no_N2_term": true,
+ "C21": "-3*N - 9/16",
+ "C22_lepton": "75/8",
+ "C22_quark": "243/8",
+ "R27_old_values": {
+  "lepton_121_24": "implies beta1=11/3",
+  "quark_75_8": "implies beta1=5"
+ },
+ "all_N_match": "2*N + 3",
+ "anchor": {
+  "beta_y": "-eps*y + (3+2N)y^2 + 24y*lam*(lam-y) - (9/8+6N)y^3 + O(y^4)",
+  "convention": "y = squared Yukawa, rescaled y/(8pi^2) -> y; lam=0 for pure Yukawa",
+  "source": "arXiv:1703.08801 eq.(5) (PRB 96,165133)"
+ },
+ "checks": [
+  {
+   "check": "Z1 錨 [arXiv:1703.08801 eq.5]（λ = 0）：β_y = −εy + (3+2N)y² − (9/8+6N)y³ + O(y⁴)；N=1 ⟹ 1-loop 5、2-loop −57/8",
+   "detail": "1L = 2*N + 3｜2L = -6*N - 9/8（N=1: 5, −57/8）",
+   "pass": true
+  },
+  {
+   "check": "Z2 正規化映射：β_Y = A·Y² + B/2·Y³ ⟹ 一階 A ＝ 文獻 (3+2N)、二階 B/2 ＝ 文獻 2-loop",
+   "detail": "c₁ = A（=A）｜c₂ = B/2（=B/2）",
+   "pass": true
+  },
+  {
+   "check": "Z2.b 錨之 B ＝ 2×(−9/8−6N) = -12*N - 9/4（N=1 → -57/4）",
+   "detail": "B = -12*N - 9/4",
+   "pass": true
+  },
+  {
+   "check": "Z3 ★ R34 之 A = n_f + 2·N_c·n_s + 2 在 (n_f=1, n_s=1) 給 2*N + 3；文獻 A = 2*N + 3 ⟹ 對所有 N 相等",
+   "detail": "⟹ 「純量自能 = 2 × 味數」被外部獨立確認（R34 之色結構正確）",
+   "pass": true
+  },
+  {
+   "check": "Z4 ★ 錨之 B 對 N 為一次（N² 係數 = 0）⟹ 任何自有逐圖推導若出 N² 項即錯",
+   "detail": "B = -12*N - 9/4",
+   "pass": true
+  },
+  {
+   "check": "Z5 C_{2,1} = β₂/4 = -3*N - 9/16（N=1 → -57/16）；C_{2,2} = (3/8)β₁²（R27 之 (3/2)C_{1,1}² 等價）",
+   "detail": "C21 = -3*N - 9/16",
+   "pass": true
+  },
+  {
+   "check": "Z5.b 導正後：夸克 β₁=9 ⟹ C_{1,1}=9/2、C_{2,2}=243/8；輕子 β₁=5 ⟹ C_{1,1}=5/2、C_{2,2}=75/8",
+   "detail": "夸克 C22 = 243/8；輕子 C22 = 75/8",
+   "pass": true
+  },
+  {
+   "check": "Z5.c R27 舊「輕子 121/24」反解：β₁ = 11/3 ＝ 11/3（即 R15 之 max|β|）⟹ 其值係假設驅動，須以本輪取代",
+   "detail": "121/24 ⟸ β₁ = 11/3",
+   "pass": true
+  },
+  {
+   "check": "Z5.d R27 舊「夸克 75/8」反解：β₁ = 5 ⟹ 與本輪夸克 β₁ = 9（C22 = 243/8）不同",
+   "detail": "75/8 ⟸ β₁ = 5（即當時之錨值假設）",
+   "pass": true
+  },
+  {
+   "check": "Z6 A6 狀態：β₂ 之【值】已由外部錨釘死（B = −(9/4+12N)），C_{2,1} = −(9/16+3N)；但【自有逐圖推導】仍未完成（R27 秩虧 1<2 ⟹ 必須由 2-loop 圖直接給）⟹ A6 由 🟡 收窄為「值得、推導缺」",
+   "detail": "值得、推導缺",
+   "pass": true
+  }
+ ],
+ "literature_A": "2*N + 3",
+ "mapping": {
+  "B_anchor": "-12*N - 9/4",
+  "c1_equals_A": true,
+  "c2_equals_B_over_2": true
+ },
+ "n_fail": 0,
+ "n_pass": 10,
+ "n_total": 10,
+ "schema": "m51/34_r36_two_loop_anchor",
+ "status": "value anchored; own diagrammatic derivation still missing"
+}

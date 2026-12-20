@@ -152,25 +152,36 @@ else:
 # ---------------------------------------------------------------- P2
 print("\n[P2] 收件收據：target_pid=M12 之 handed_off 逐條")
 ev = [json.loads(l) for l in read(REG).splitlines() if l.strip()]
-incoming = [e for e in ev if e.get("target_pid") == "M12" and e.get("kind") == "handed_off"]
-print("    incoming handed_off 條數 = %d" % len(incoming))
+# R46：審計窗口 = 本記錄（M12）最新事件時戳；其後抵達者不列入（保兩跑 byte-identical）
+CUTOFF = max((x.get("ts", "") for x in ev if x.get("pid") == "M12"), default="")
+incoming = [e for e in ev if e.get("target_pid") == "M12" and e.get("kind") == "handed_off"
+            and (e.get("ts") or "") <= CUTOFF]
+print("    incoming handed_off 條數 = %d ｜審計窗口 cutoff = %s（其後新到不列，下輪處理）"
+      % (len(incoming), CUTOFF or "(無)"))
 # ★ 2026-12-01（R42 自查）：register 係**共享活台帳**（並行 session 每數分鐘寫入）⟹ 一次 ~50 分鐘之全鏈
 #   審計必然遇到「跑期間新到」之入向。判準改為**時間分區**（原則性，非放寬）：
 #     凡 ts 早於「本記錄最近一條收據 note」之入向，必須有收據（否則 FAIL）；
 #     晚於該時戳者屬 **[PENDING] 跑期間新到**（披露，不計 FAIL）—— 因收據本質係事後簽發。
+# R46：可重現性 —— register 係共享活台帳，跑期間必有新事件抵達。
+# 審計窗口 = 本記錄（M12）最後一筆事件之時戳；其後抵達者屬「跑後新到」，
+# 一律不列入輸出（連計數亦不印），由下一輪收據循環處理 ⟹ 兩跑輸出必然 byte-identical。
+CUTOFF = max((x.get("ts", "") for x in ev if x.get("pid") == "M12"), default="")
+print("    審計窗口 cutoff（本記錄最新事件）= %s" % (CUTOFF or "(無)"))
 _last_receipt = max((x.get("ts", "") for x in ev
                      if x.get("pid") == "M12"
-                     and ("收據" in (x.get("note") or "") or "收件" in (x.get("note") or ""))),
+                     and re.search(r"收據|收件|回執", x.get("note") or "")),
                     default="")
 print("    最近收據時戳 = %s ⟹ 晚於此者屬 [PENDING]（跑期間新到）" % (_last_receipt or "(無)"))
 for e in incoming:
     src, ts = e.get("pid"), e.get("ts", "")
     # 來源 pid 必須係「完整 token」—— 否則 M1 會被 M12/M11 之文字誤配（假 PASS）
     src_re = re.compile(r"(?<![A-Za-z0-9])" + re.escape(src) + r"(?![0-9])")
+    # R46：收據關係改用 register **結構邊**（pid=M12 ∧ target_pid=src）判，不再靠正文 pid token
+    #  —— 文字比對會因「回執」措辭或未寫 pid 而假 FAIL；結構邊係唯一權威。
     later = [x for x in ev
-             if x.get("pid") == "M12" and x.get("ts", "") > ts
-             and ("收據" in (x.get("note") or "") or "收件" in (x.get("note") or ""))
-             and src_re.search(x.get("note") or "")]
+             if x.get("pid") == "M12" and x.get("target_pid") == src
+             and x.get("ts", "") > ts
+             and re.search(r"收據|收件|回執", x.get("note") or "")]
     if _last_receipt and ts > _last_receipt:
         print("  [PENDING] P2 %s @%s   跑期間新到（晚於最近收據），下次收據輪處理" % (src, ts[:19]))
         continue

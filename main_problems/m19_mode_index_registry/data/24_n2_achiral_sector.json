@@ -1,0 +1,22 @@
+{
+ "parity_orthogonality_max": 1.6948790461379648e-16,
+ "A5": {
+  "wall_even": 6,
+  "even_modes": [
+   2,
+   4
+  ],
+  "count": 24
+ },
+ "O": {
+  "wall_even": 4,
+  "even_modes": [
+   2
+  ],
+  "count": 23
+ },
+ "closed_form": "|M_ach| = 21 + wall_even/2",
+ "synthetic_10": 26,
+ "verdict": "N2 結案：24 vs 23 之差純屬偶牆位置（6 vs 4），非獨立結構",
+ "semantic_note": "本支 achiral = even-only act；v10 之 achiral 係 −v ∈ G·v，依種子"
+}

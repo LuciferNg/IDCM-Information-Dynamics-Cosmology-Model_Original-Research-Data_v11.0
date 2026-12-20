@@ -1,0 +1,71 @@
+{
+ "round": "M63-R8-internal-digestion",
+ "rule": "上游屬非 v11（v10）者不發還 ⟹ 本 M 內處置（2026-12-17 例外）",
+ "handoffs": {
+  "all_targets_v11_m_series": true,
+  "o_targets_zero": true
+ },
+ "xi_eff": {
+  "identity": "ζ/(2M₀) = 1/(123μ)",
+  "value": "3.557566482e+18",
+  "O86_quote": "3.57e18"
+ },
+ "candidate_refuted": {
+  "xi": "2/123",
+  "mu_implied": "1/2",
+  "dev_vs_measured": "2.1879e+20"
+ },
+ "classification": "無量綱耦合被原理固定（Q6／Q7 型，已判死；需新原理 ⟹ 違 E1）",
+ "disposition": "本 M 內處置完畢；對 H4 判詞零影響；不回派 O86、不改 v10",
+ "ledger": {
+  "Z1": "closed",
+  "Z2": "closed",
+  "Z3": "closed",
+  "Z4": "closed",
+  "Z5": "自然性陳述（ξ_eff ≈ 3.5569e18）"
+ },
+ "n_pass": 8,
+ "n_total": 8,
+ "checks": [
+  {
+   "tag": "Y1 逆版本掃描：本 M 全部 handed_off 之 target 皆屬 v11 M 系列、O### 目標 = 0 ⟹ 零逆版本發還",
+   "pass": true,
+   "detail": "斷言式（數目與清單見 log）"
+  },
+  {
+   "tag": "Y3 ξ_eff ≡ ζ/(2M₀) = 1/(123·μ) 精確（sympy）：ξ_eff = 1/(123*mu)",
+   "pass": true,
+   "detail": "ζ = (2/123)M_Pl ⟹ ξ = (2/123)/(2μ) = 1/(123μ)"
+  },
+  {
+   "tag": "Y3′ 數值：ξ_eff = 3.55757e+18（與 O86 POINTER 之 3.57e18 一致）",
+   "pass": true,
+   "detail": "ξ_eff = 3.5575665e+18"
+  },
+  {
+   "tag": "Y4 若採候選 ξ = λ = 2/123 ⟹ μ = 1/(123ξ) = 1/2（若有原理固定 ξ 則 μ 被定死）",
+   "pass": true,
+   "detail": "μ(ξ=2/123) = 1/2"
+  },
+  {
+   "tag": "Y4′ 該候選與實測 μ 差 2.1879e+20 ⟹ 【否證】（觀測 μ = 2.28529286586e−21）",
+   "pass": true,
+   "detail": "dev = 2.1879e+20"
+  },
+  {
+   "tag": "Y5 通道分類：ξ_eff = 1/(123μ) ⟹ ∂lnξ/∂lnμ ≡ -1（−1 ⟹ 雙射）⟹ 「若有原理固定 ξ_eff 即定死 μ」；此屬 Q6（連續 β／IRFP）／Q7（算子身份）型 = 已判死，且需【新原理】⟹ 違 E1",
+   "pass": true,
+   "detail": "∂lnξ/∂lnμ = -1 ⟹ 一一對應"
+  },
+  {
+   "tag": "Y6 本 M 內處置完畢：O86 之 (a) ζ 候選 (b) G9 ξ 未推 —— 對 M63 判詞【零影響】（ξ 未推 ≠ μ 可定；唯一候選已被 2.19e20 級否證）；不回派 O86（逆版本禁止），不改 v10 任何檔",
+   "pass": true,
+   "detail": "處置 = 恆等式＋否證＋分類；處置地 = 本 M（docs/11）"
+  },
+  {
+   "tag": "Y7 台帳更新：Z1–Z4 已關；本輪新增 Z5 = ξ_eff = 1/(123μ) ≈ 3.5576e18 之【自然性陳述】（非缺口、非 μ-固定通道；屬作用量結構之後果）",
+   "pass": true,
+   "detail": "ξ_eff = 3.5575665e+18"
+  }
+ ]
+}

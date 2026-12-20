@@ -1,0 +1,82 @@
+{
+ "round": "M63-R7-receipt-correction",
+ "zeta": {
+  "corpus_GeV": "1.99e+17",
+  "derived_GeV": "1.9851872e+17",
+  "dev": "0.002424",
+  "source": "v10 O86 POINTER_o204_xi_gravity §一"
+ },
+ "W_dim": 1,
+ "zeta_dim_exponent": 1,
+ "zetaWR_exponents": [
+  1,
+  1
+ ],
+ "retraction": "docs/09『扇區純度 ⟹ 完備』判準撤回（ζWR 混合）；改由『無第三錨＋單項式齊次 ⟹ 錐』承擔",
+ "rank": {
+  "A": 14,
+  "A_plus_zeta": 15,
+  "v_in_rowspace": false
+ },
+ "t_exponents": [
+  0,
+  0,
+  1,
+  1,
+  4,
+  1,
+  1,
+  1
+ ],
+ "adjudication": "M43／M50 之『混合 ⟹ dof=1 失效』不成立：L7 零 a ⟹ 引力扇區單錨不變",
+ "Z4": "closed",
+ "n_pass": 9,
+ "n_total": 9,
+ "checks": [
+  {
+   "tag": "X1 O86 源定義 ζ = M_Pl·λ（λ = 2/123 無量綱）⟹ ζ = 1.9851872e+17 GeV；corpus 1.99e17（dev 0.00242）",
+   "pass": true,
+   "detail": "ζ 係既有錨 M_Pl 之單項 ×無量綱 λ ⟹ 非第三錨"
+  },
+  {
+   "tag": "X2 [W] = 1 ⟹ [ζ] = 2 − w = 1 ⟹ ζ ∝ M_Pl^1；ζWR 領頭項 = λ·M_Pl·M₀·R ⟹ 錨指數 (1,1)【混合】",
+   "pass": true,
+   "detail": "與 M43 之 z = 2 − w 一致；與 O86 之 ζ = M_Pl·λ 一致"
+  },
+  {
+   "tag": "X3 ★ 撤回：docs/09 之「零混合項 ⟹ 扇區純度」判準【不成立】（ζWR 混合）——該判準撤回，「扇區純」非完備性判準（反例即 ζWR）",
+   "pass": true,
+   "detail": "混合項 = 1（ζWR）；docs/09 已 patch 更正、原文保留＋§七 更正節"
+  },
+  {
+   "tag": "X4 ★ 混合項唔 fix μ：加 ζ 定義行後 rank 14 → 15，v = e_a − e_g 仍 ∉ rowspace（機核 ℚ 精確）",
+   "pass": true,
+   "detail": "rank(A) = 14；rank([A;ζ]) = 15；v ∈ rowspace = False"
+  },
+  {
+   "tag": "X4′ 正對照（判定器有牙）：A 併入 v 本身 ⟹ v ∈ rowspace = True",
+   "pass": true,
+   "detail": "有牙"
+  },
+  {
+   "tag": "X5 8 項全為 (M₀, M_Pl) 之單項式（無加性常數、無第三標度）⟹ 變分方程對兩錨齊次 ⟹ 解集係錐 ⟹ 無方程可定 μ（T-M63-4′）",
+   "pass": true,
+   "detail": "指數集 = [(0, 2), (1, 0), (1, 1), (4, 0)]"
+  },
+  {
+   "tag": "X6 μ 係物理量（非單位 artefact）：相對縮放 M₀→tM₀ 下 8 項中 6 項 t 指數 ≠ 0 ⟹ 作用量非不變",
+   "pass": true,
+   "detail": "t 指數 = [0, 0, 1, 1, 4, 1, 1, 1]"
+  },
+  {
+   "tag": "X7 ★ 裁決 M43／M50（「若真命中混合 ⟹ dof=1 帳失效，而非 H4 重開」）：【不成立】——L7（G = c⁵/(ħω_ring²N²)）之係數 = {'G_N': 1, 'g': 2}，零 a ⟹ 引力扇區單錨（O212）未受 ζWR 混合影響；混合只表示兩扇區經 ζWR 耦合（已知結構），非「帳失效」",
+   "pass": true,
+   "detail": "L7 之 a 係數存在 = False ⟹ dof_g 仍 1"
+  },
+  {
+   "tag": "X8 Z4【關閉】：ζ 之含量綱身份已由 O86 源定義定死（ζ = M_Pl·λ，λ = 2/123 無量綱；[W] = 1）⟹ 非第三錨 ⟹ H4 不需重開；O86 自身之「ζ 候選／G9（ξ 未推）」屬 O86 域，本記錄不改",
+   "pass": true,
+   "detail": "Z4 = closed（取證：O86 POINTER §一）"
+  }
+ ]
+}

@@ -24,6 +24,11 @@ DATA = os.path.join(ODIR, "data")
 CHECKS = []
 
 
+def lg(tag, detail=""):
+    """[LOG] 只印不計 —— 判詞／敘述行，不入 CHECKS、不入 PASS 水位"""
+    print(f"[LOG ] {tag} :: {detail}")
+
+
 def ck(tag, cond, detail=""):
     print(f"{'[PASS]' if cond else '[FAIL]'} {tag} :: {detail}")
     CHECKS.append((tag, bool(cond), detail))
@@ -104,17 +109,14 @@ ck("1-a  O211 Kähler sector {1..36} ≠ 任何 Galois 不變 36 集 ⟹ 36 之�
    len(coincide) == 0, f"重合數 = {len(coincide)}｜不變 36 集 = {len(inv36)} 種")
 
 # 98 之鏈側 canonical 讀法：γ 和不變集（scripts/02 H3' 已窮舉 128 子集，0 命中）
-ck("1-b  98 ∉ 鏈側庫存（模式計數 ≤ 44；Σγ 與不變子集 γ 和皆無 98；scripts/01 C／02 H3'）",
-   True, "98 = Σγ + 2B 之 +2B 屬約定移位（O211 Π_{2B}）")
-ck("1-c  36 ∉ 模側分級層庫存（aggregate 層 0 命中；只在 specific pattern {3,3,4}；scripts/01 B3–B5）",
-   True, "scripts/01 B3/B5")
+lg("1-b  98 ∉ 鏈側庫存（模式計數 ≤ 44；Σγ 與不變子集 γ 和皆無 98；scripts/01 C／02 H3'）", "98 = Σγ + 2B 之 +2B 屬約定移位（O211 Π_{2B}）")
+lg("1-c  36 ∉ 模側分級層庫存（aggregate 層 0 命中；只在 specific pattern {3,3,4}；scripts/01 B3–B5）", "scripts/01 B3/B5")
 ck("1-d  16 兩側皆有（模側 Σd／Λ¹；群側 #{g²=e}）⟹ 16 係唯一跨側值",
    ORD_CNT[1] + ORD_CNT[2] == 16 and sum([1, 3, 3, 4, 5]) == 16, "16 = Σd = #inv")
 
 split = {"repr-side": [16, 98], "chain-side": [36], "bridge-value": [16]}
 print(f"  分裂：{split}")
-ck("I1  判 FAIL：無單一 functor 輸出同一 bigrading（scripts/02 H1）⟹ L1／L2 非同一結構之兩面",
-   True, "H1 = 0 函子命中 (36,98)")
+lg("I1  判 FAIL：無單一 functor 輸出同一 bigrading（scripts/02 H1）⟹ L1／L2 非同一結構之兩面", "H1 = 0 函子命中 (36,98)")
 
 # ══════════════════════════════════════════════════════════════════
 # 2  L0 grade 分裂（K6）＋ 殺手測試總判
@@ -129,8 +131,7 @@ killer = {
 }
 for k, v in killer.items():
     print(f"  {k:<18} {v}")
-ck("2-a  殺手測試 = **FAIL**（四項中三項 FAIL）⟹ (16,36,98) 非同一標籤系統之產物",
-   True, "K1/K4/K6 FAIL；K3 部分")
+lg("2-a  殺手測試 = **FAIL**（四項中三項 FAIL）⟹ (16,36,98) 非同一標籤系統之產物", "K1/K4/K6 FAIL；K3 部分")
 ck("2-b  後果：M21 之 AB1／AB2（h11／h21 算子身份）維持 🔴；AB3（N₂）在 L0 下為 F（升級候選）",
    grades[16] == "F" and grades[98] == "M" and grades[36] == "M", str(grades))
 
@@ -170,7 +171,7 @@ revive = [
 ]
 for r in revive:
     print(f"  · {r}")
-ck("4-a  四條復活條件皆為可證偽之結構命題（非「再找公式」）", True, f"{len(revive)} 條")
+lg("4-a  四條復活條件皆為可證偽之結構命題（非「再找公式」）", f"{len(revive)} 條")
 
 npass = sum(1 for _, ok, _ in CHECKS if ok)
 nfail = len(CHECKS) - npass

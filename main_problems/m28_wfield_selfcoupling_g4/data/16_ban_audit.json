@@ -41,6 +41,13 @@
   "equals_m_h": true,
   "new_constants": 0
  },
+ "layer_correction_trap": {
+  "coefficient": "2 pi v^2 (v = sqrt(61.5) M0), NOT 2 pi M0^2",
+  "ratio_to_layerC": "61.5",
+  "Gmu_half_corrected": "3.1360611e-39",
+  "Gmu_canonical": "1.9286776e-37",
+  "detector": "ratio 61.5 -> missed coefficient update"
+ },
  "M0_scope": {
   "theorem": "all M28 predictions are dimensionless ratios",
   "ratios": {
@@ -53,7 +60,7 @@
   },
   "conclusion": "M0 not closable inside M28; attack must go via M30 (8 excluded paths)"
  },
- "pass": 17,
+ "pass": 19,
  "fail": 0,
- "checks": 17
+ "checks": 19
 }

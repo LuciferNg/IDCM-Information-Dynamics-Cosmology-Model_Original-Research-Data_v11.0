@@ -1,0 +1,24 @@
+==============================================================================
+M61 audit_chain — 結構閘 A1–A14
+==============================================================================
+[PASS] A1 :: L1 腳本 16 支，缺 log 者 = ∅
+[PASS] A2 :: 缺／不合格式 = ∅
+[PASS] A3 :: log 內 RESULT 行齊 = ['01', '02', '03', '04', '05', '06', '07', '08', '09', '10', '11', '12', '13', '14', '15', '16']
+[PASS] A4 :: log n/m == data n_pass == n_total 全中；異者 = ∅
+[PASS] A5 :: 未被任何 doc 引用之腳本 = ∅
+[PASS] A6 :: dangling = ∅；docs 未被 README 表列 = ∅（docs 共 21）
+[PASS] A7 :: 四件套皆含 negative = True；殘留舊狀態 = []
+[PASS] A8 :: scripts=16、docs=21、data=16；README 有宣稱 scripts 16 = False
+[PASS] A9 :: L2 27/27、L3 56/56
+[PASS] A10 :: L1 可重現：scripts=16、fail=0、全 identical=True
+[PASS] A11 :: probe 殘留 = ∅
+[PASS] A12 :: final_result 歷史字樣 = ∅
+[PASS] A13 :: final_result 含 🟢/🟡 四態標記
+[PASS] A14 :: 未被 L3 claim 覆蓋之 doc = ∅
+[PASS] A15 :: docs/*.md 引用斷鏈 = ∅
+[PASS] A16 :: scripts/*.py 引用斷鏈 = ∅
+[PASS] A17 :: data/*.json 引用斷鏈 = ∅
+[PASS] A18 :: logs/MANIFEST.md 覆蓋 L1 16 支；缺者 = ∅
+[INFO] README 行數（skill 建議 ≤60，現況） :: 60 行
+
+audit RESULT 18/18 ALL PASS

@@ -1,0 +1,84 @@
+{
+  "checks": [
+    {
+      "tag": "G27  Σ m·d = dim 且與 hook-content 相符（全部 (λ,S)）",
+      "pass": true,
+      "detail": "868 對"
+    },
+    {
+      "tag": "G28a S_λ(⊕_S) **未**新增 36@2 物件（occ = 0）",
+      "pass": true,
+      "detail": "occ36 = 0；類 = 0"
+    },
+    {
+      "tag": "G28b S_λ(⊕_S) **未**新增 98@3 物件（occ = 0）",
+      "pass": false,
+      "detail": "occ98 = 4；類 = 4"
+    },
+    {
+      "tag": "G29  n=4..6 之 36／98 出現次數已計（答 M37 之「n=4..6 情形」）",
+      "pass": true,
+      "detail": "{4: {36: {'occ': 30, 'classes': 16}, 98: {'occ': 0, 'classes': 0}}, 5: {36: {'occ': 26, 'classes': 15}, 98: {'occ': 4, 'classes': 4}}, 6: {36: {'occ': 25, 'classes': 15}, 98: {'occ': 0, 'classes': 0}}}"
+    },
+    {
+      "tag": "G30  口徑定案：自由度 = log₂(類₃₆ × 類₉₈)",
+      "pass": true,
+      "detail": "19 × 6 = 6.8329 bit"
+    }
+  ],
+  "own_checks": {
+    "script": "11_schur_pool_official",
+    "n_pass": 4,
+    "n_total": 5,
+    "n_fail": 1
+  },
+  "n_pass": 4,
+  "n_fail": 1,
+  "n_total": 5,
+  "M": {
+    "pairs": 868,
+    "objects": 21976,
+    "schur_occ36_n2": 0,
+    "schur_class36_n2": 0,
+    "schur_occ98_n3": 4,
+    "schur_class98_n3": 4,
+    "occ36_n2": 29,
+    "occ98_n3": 8,
+    "class36_n2": 19,
+    "class98_n3": 6,
+    "bits": 6.832890014164741,
+    "n456": {
+      "4": {
+        "36": {
+          "occ": 30,
+          "classes": 16
+        },
+        "98": {
+          "occ": 0,
+          "classes": 0
+        }
+      },
+      "5": {
+        "36": {
+          "occ": 26,
+          "classes": 15
+        },
+        "98": {
+          "occ": 4,
+          "classes": 4
+        }
+      },
+      "6": {
+        "36": {
+          "occ": 25,
+          "classes": 15
+        },
+        "98": {
+          "occ": 0,
+          "classes": 0
+        }
+      }
+    }
+  },
+  "verdict": "S_λ(⊕_S) 於 36@2 新增 0 個（類 0）、98@3 新增 4 個（類 4）；官方 occ 36/98 = 29/8、bits = 6.8329"
+}

@@ -1,0 +1,16 @@
+L1 腳本數 = 13  （dir=/home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m38_algebraic_identity_carrier）
+[PASS] 01_reproduction_gate.py                      rc=0/0 identical=True (1/13)
+[PASS] 02_field_closure.py                          rc=0/0 identical=True (2/13)
+[PASS] 03_layer_gates.py                            rc=0/0 identical=True (3/13)
+[PASS] 04_naming_cost.py                            rc=0/0 identical=True (4/13)
+[PASS] 05_followup_probes.py                        rc=0/0 identical=True (5/13)
+[PASS] 07_singlesource_closure.py                   rc=0/0 identical=True (6/13)
+[PASS] 08_criterion_robustness.py                   rc=0/0 identical=True (7/13)
+[PASS] 09_power_limit.py                            rc=0/0 identical=True (8/13)
+[PASS] 10_residual_register.py                      rc=0/0 identical=True (9/13)
+[PASS] 11_k_not_invariant.py                        rc=0/0 identical=True (10/13)
+[PASS] 12_bits_provenance.py                        rc=0/0 identical=True (11/13)
+[PASS] 13_rb1_verify.py                             rc=0/0 identical=True (12/13)
+[PASS] 14_scope_and_height.py                       rc=0/0 identical=True (13/13)
+
+L1 RESULT: 13/13 PASS

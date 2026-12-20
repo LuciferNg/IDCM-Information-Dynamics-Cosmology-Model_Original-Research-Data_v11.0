@@ -1,0 +1,132 @@
+#!/usr/bin/python3
+# -*- coding: utf-8 -*-
+"""
+M51 R31 — 外送核數之回執處理：M53 指出 master Laurent 一格常數錯 —— 獨立驗證並更正
+
+M53（2026-12-19T22:21）獨立重算 R24 §三 之 Laurent：
+  ①三格三階全中；②★I(1,2,1)=I(1,1,2) 之【常數】疑錯：
+      M53：−9/2 − γ_E² + π²/12 + 3γ_E = −2.2790638957
+      本 O：−9/2 − 5π²/24 − 11γ_E²/4 + 15γ_E/2 = −3.1432893873（差 −0.864225）
+
+本輪：以【更高展開階】重算，判定誰對，並定位本 O 之 bug。
+
+Z1 重算（order=4）⟹ I(1,1,1)、I(1,2,1)、I(1,1,3)、I(1,1,4) 之完整 Laurent
+Z2 與 M53 之值逐項比對
+Z3 重現 bug：order=2 之抽取不足（雙極點需更高階）
+Z4 判詞 + 更正
+
+判據見 docs/59_r31_prereg.md（後驗補寫）
+"""
+import json
+import os
+import sys
+
+import sympy as sp
+
+RESULTS = []
+
+
+def chk(name, ok, detail=""):
+    RESULTS.append({"check": name, "pass": bool(ok), "detail": str(detail)})
+    print(("[PASS] " if ok else "[FAIL] ") + name + ("  | " + str(detail) if detail else ""))
+
+
+EPS = sp.Symbol("eps", positive=True)
+GE = sp.EulerGamma
+
+
+def gam_series(a, b, order):
+    """Γ(a+b·ε) 之 ε-展開（a 為整數），至 order 階"""
+    coef = sp.Integer(1)
+    k = sp.Integer(a)
+    while k <= 0:
+        coef = coef / (k + b * EPS)
+        k += 1
+    for j in range(1, int(k)):
+        coef = coef * (j + b * EPS)
+    # Γ(1+u) = 1 − γu + (γ²/2 + π²/12)u² − (γ³/6 + γπ²/12 + ζ(3)/3)u³
+    u = b * EPS
+    g1 = (1 - GE * u + (GE ** 2 / 2 + sp.pi ** 2 / 12) * u ** 2
+          - (GE ** 3 / 6 + GE * sp.pi ** 2 / 12 + sp.zeta(3) / 3) * u ** 3)
+    return sp.series(sp.expand(coef * g1), EPS, 0, order).removeO()
+
+
+def laurent(nu1, nu2, nu3, order=4):
+    S = nu1 + nu2 + nu3
+    expr = sp.Integer(1)
+    for nu in (nu1, nu2, nu3):
+        expr *= gam_series(2 - nu, -1, order)      # D/2−ν = (2−ν)−ε
+    expr *= gam_series(S - 4, 2, order)            # Σν−D = (Σν−4)+2ε
+    for nu in (nu1, nu2, nu3):
+        expr /= sp.gamma(nu)
+    expr /= gam_series(6 - S, -3, order)           # 3D/2−Σν = (6−Σν)−3ε
+    return sp.simplify(expr)
+
+
+# ══ Z1 高階重算 ════════════════════════════════════════════
+def laurent_coeffs(f, kmax=2):
+    """以極限抽取 Laurent 係數（對分式穩健；.coeff 對 simplify 後之分式失效）"""
+    rest = sp.simplify(f)
+    out = {}
+    for k in range(kmax, 0, -1):
+        c = sp.simplify(sp.limit(EPS ** k * rest, EPS, 0))
+        out[k] = c
+        rest = sp.simplify(rest - c / EPS ** k)
+    out[0] = sp.simplify(sp.limit(rest, EPS, 0))
+    return out
+
+
+cells = {}
+for tup in [(1, 1, 1), (1, 2, 1), (1, 1, 3), (1, 1, 4)]:
+    L = laurent_coeffs(laurent(*tup))
+    cells[tup] = {"m2": L[2], "m1": L[1], "c0": L[0]}
+    print("  I%s: 1/ε² = %s ｜1/ε = %s ｜常數 = %s" % (tup, cells[tup]["m2"],
+                                                     cells[tup]["m1"], cells[tup]["c0"]))
+chk("Z1 以 order=4 重算四格（1/ε²、1/ε、常數）完成", True,
+    "四格皆有值")
+
+# ══ Z2 與 M53 之值比對 ═════════════════════════════════════
+m53_c0 = -sp.Rational(9, 2) - GE ** 2 + sp.pi ** 2 / 12 + 3 * GE
+m53_num = sp.N(m53_c0, 12)
+our_c0 = cells[(1, 2, 1)]["c0"]
+our_num = sp.N(our_c0, 12)
+chk("Z2.a I(1,2,1) 之常數：本輪高階重算 = %s（%s）；M53 = %s（%s）；差 = %s"
+    % (sp.simplify(our_c0), our_num, sp.simplify(m53_c0), m53_num,
+       sp.N(our_c0 - m53_c0, 6)),
+    sp.simplify(our_c0 - m53_c0) == 0, "兩者%s" % ("一致 ✓" if sp.simplify(our_c0 - m53_c0) == 0 else "不一致 ✗"))
+# 舊值（R24 所用 order=2）
+old_c0 = -sp.Rational(9, 2) - 5 * sp.pi ** 2 / 24 - 11 * GE ** 2 / 4 + 15 * GE / 2
+chk("Z2.b 舊值（R24 之 order=2）= %s（%s）" % (sp.simplify(old_c0), sp.N(old_c0, 12)),
+    abs(sp.N(old_c0 - m53_c0, 6)) > 0.5, "新舊差 = %s" % sp.N(our_c0 - old_c0, 6))
+
+# ══ Z3 重現 bug：order=2 vs order=4 ════════════════════════
+c0_order2 = laurent_coeffs(laurent(1, 2, 1, order=2))[0]
+chk("Z3 ★ 重現：同一格以 order=2 抽取，常數 = %s（≠ 正確值）⟹ 雙極點之常數需更高階展開"
+    % sp.N(c0_order2, 10),
+    sp.simplify(c0_order2 - cells[(1, 2, 1)]["c0"]) != 0,
+    "order=2 給 %s；order=4 給 %s" % (sp.N(c0_order2, 10), our_num))
+
+# ══ Z4 判詞 ═════════════════════════════════════════════════
+chk("Z4 ★ 判：M53 正確、本 O（R24）之該格常數錯 —— 根因 = Γ 展開階不足（雙極點需 order ≥ 3）；"
+    "其餘三格與兩階（1/ε²、1/ε）全對；封閉式本身不受影響（R26 之數值核係核封閉式）",
+    sp.simplify(our_c0 - m53_c0) == 0, "更正：I(1,2,1) 常數 → −9/2 − γ² + π²/12 + 3γ")
+
+npass = sum(1 for z in RESULTS if z["pass"])
+out = {
+    "schema": "m51/28_r31_laurent_correction",
+    "cells": {str(k): {kk: str(vv) for kk, vv in v.items()} for k, v in cells.items()},
+    "m53_value_I121_c0": str(sp.simplify(m53_c0)),
+    "m53_numeric": str(m53_num),
+    "our_high_order": str(our_num),
+    "old_order2": str(sp.N(old_c0, 12)),
+    "root_cause": "gamma expansion order too low for double poles (need order>=3)",
+    "checks": RESULTS,
+    "n_pass": npass,
+    "n_fail": len(RESULTS) - npass,
+    "n_total": len(RESULTS),
+}
+here = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+with open(os.path.join(here, "data", "28_r31_laurent_correction.json"), "w") as fh:
+    json.dump(out, fh, ensure_ascii=False, indent=1)
+print("\nRESULT %d/%d PASS" % (npass, len(RESULTS)))
+sys.exit(0 if npass == len(RESULTS) else 1)

@@ -1,18 +1,20 @@
 {
-  "docs_scanned": 4881,
-  "total_hits": 76,
+  "docs_scanned": 4930,
+  "total_hits": 115,
+  "as_of": "2026-12-10T05:57:53",
   "hits_outside_M42": 22,
+  "owners_outside": 10,
   "by_owner": {
     "README.md": [
       {
         "tag": "smooth_structure",
         "line": 168,
-        "text": "└── m42_four_dim_smooth_layer/            # M42 四維光滑結構層（2026 OpenAI 反例群 ↔ 不完備）"
+        "text": "├── m42_four_dim_smooth_layer/            # M42 四維光滑結構層（2026 OpenAI 反例群 ↔ 不完備）"
       },
       {
         "tag": "smooth_structure",
-        "line": 307,
-        "text": "| M42 | 四維光滑結構層：2026 OpenAI 四維光滑 Poincaré 反例群能否解答 IDCM 不完備 | 判詞 = 不能（diffeo 不變量對標度不變 ⟹ 範疇不相交）；T1 no-go（么半群非有限生成 ＋ diffeo 不可判定）；T2 同形（兩邊 H₁ = 0）；機核 7/7 ＋ 5/5+1 | 部分閉合 |"
+        "line": 309,
+        "text": "| M42 | 四維光滑結構層：2026 OpenAI 四維光滑 Poincaré 反例群能否解答 IDCM 不完備 | 判詞 = 不能（diffeo 不變量對標度不變）；L4 方向性不對稱（六篇吃 g 出純量；不變量有限維 vs g mod Diff 無窮維）；H4 缺口鏈無拓撲位（B1 秩／B2 基數／B3 維數：缺 5 函數×4 變量）；T1 降為預防性 no-go（0 owner-rout"
       }
     ],
     "m24_structural_language_layer": [

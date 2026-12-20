@@ -33,6 +33,11 @@ DATA = os.path.join(ODIR, "data")
 CHECKS = []
 
 
+def lg(tag, detail=""):
+    """[LOG] 只印不計 —— 判詞／敘述行，不入 CHECKS、不入 PASS 水位"""
+    print(f"[LOG ] {tag} :: {detail}")
+
+
 def ck(tag, cond, detail=""):
     print(f"{'[PASS]' if cond else '[FAIL]'} {tag} :: {detail}")
     CHECKS.append((tag, bool(cond), detail))
@@ -164,8 +169,7 @@ for _ in range(n_samp):
     if r > best:
         best = r
 print(f"  隨機 {n_samp} 個有理組合之最大秩 = {best}（精確消元）")
-ck("R5-d  記錄事實：maxrank = 44（存在滿秩等變傳輸）", True,
-   f"maxrank = {best}／44")
+lg("R5-d  記錄事實：maxrank = 44（存在滿秩等變傳輸）", f"maxrank = {best}／44")
 
 # ── R5-e  具體滿秩見證（精確核 intertwiner ＋ 秩）────────────────
 witness, widx = None, None
@@ -205,8 +209,7 @@ ck("R5-f  三層同源診斷成立（L1③／L2 S3／L3 選取）：以 dim Hom_
    dim_hom > 1, f"dim Hom_G = {dim_hom}")
 
 # ── R5-g  限制明示 ────────────────────────────────────────────────
-ck("R5-g  限制明示：只限線性等變映射；非 CT formality", True,
-   "見 docs/21 §6")
+lg("R5-g  限制明示：只限線性等變映射；非 CT formality", "見 docs/21 §6")
 
 # ══════════════════════════════════════════════════════════════════
 # R5-h  加入平移（仿射群 G' = ℤ/88 ⋊ (ℤ/88)^×）：支撐集與秩上界

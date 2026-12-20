@@ -7,12 +7,12 @@
   "① 兩側差集空（文檔有但磁碟無）": {
     "pass": false,
     "warn": true,
-    "detail": "['15', '54']"
+    "detail": "['54']"
   },
-  "② C9 K 之 t = −0.3601 → 01_r1_criteria": {
+  "② C9 K 之 t = −0.3666 → 01_r1_criteria": {
     "pass": true,
     "warn": false,
-    "detail": "token='0.3601' 命中=True"
+    "detail": "token='0.3666' 命中=True"
   },
   "② k₀ 3.815262 → 01_r1_criteria": {
     "pass": true,
@@ -102,7 +102,7 @@
   "⑥ driver 齊備": {
     "pass": true,
     "warn": false,
-    "detail": "12 輪、OMP 鎖=True"
+    "detail": "21 輪、OMP 鎖=True"
   },
   "⑦ 所有 run_*.log 無 traceback／路徑錯": {
     "pass": true,

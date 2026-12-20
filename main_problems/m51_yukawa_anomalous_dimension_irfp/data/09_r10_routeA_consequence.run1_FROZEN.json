@@ -1,0 +1,106 @@
+{
+ "schema": "m51/09_r10_routeA",
+ "prereg": "docs/19_r10_routeA_prereg.md",
+ "s1_proportional": {
+  "commutator_zero": true,
+  "implies": "V_CKM = 1"
+ },
+ "s2_data": {
+  "V_us": "9/40",
+  "excludes_proportional": true
+ },
+ "s3_independent": {
+  "commutator_nonzero_entries": 6,
+  "example_Vus": "0.30058887"
+ },
+ "s4_clebsch": {
+  "3x3": "1+3+5",
+  "3x3prime": "4+5",
+  "singlet_in3x3": true,
+  "singlet_in3x3prime": false
+ },
+ "s5_dof": {
+  "v5": 4,
+  "v3": 6,
+  "obs": 10
+ },
+ "verdict": {
+  "route_A_status": "活（有條件）",
+  "killed_branch": "最低階單一不變量 ⟹ Y_u ∝ Y_d ⟹ V_CKM = 1 ⟹ 被 |V_us| 排除（S1/S2）",
+  "alive_branch": "≥2 個獨立不變量（或 u_R/d_R 不同 A₅ rep）⟹ 可非比例 ⟹ 混合可非零（S3：例得 |V_us| ~ O(0.1)）",
+  "dof_cost": {
+   "v5": 4,
+   "v3": 6,
+   "observables": 10,
+   "nominal_predictions_v5": 6,
+   "nominal_predictions_v3": 4
+  },
+  "gain_over_free": "v₅ 相對自由 Yukawa（6 dof）只省 2 dof；v₃ 省 0",
+  "caveat": "名義預言力未扣相位（CP）與正規化；且 M40 之關係格容量（1 bit）對「紋理關係」之身份另有約束",
+  "falsifiable_next": "在活分枝上盲測：用 v₅ 之 2 dof 預言 4 個數，餘 4 個定參數；須預註冊窗口"
+ },
+ "checks": [
+  {
+   "check": "S1.a 比例情形 [Y_u,Y_d] = 0（精確）",
+   "pass": true,
+   "detail": "v₃：Y_u=3M、Y_d=−7M/2"
+  },
+  {
+   "check": "S1.b 比例情形（v₅ 亦同）[Y_u,Y_d] = 0",
+   "pass": true,
+   "detail": "v₅：倍數關係"
+  },
+  {
+   "check": "S1.c 比例情形之混合角 = 0（同本徵基 ⟹ V_CKM 只有置換/相位）",
+   "pass": true,
+   "detail": "由 [Y_u,Y_d]=0 及對稱矩陣譜定理 ⟹ 同本徵基；置換非物理混合"
+  },
+  {
+   "check": "S2 PDG |V_us| = 0.225 ≠ 0 ⟹ 「Y_u ∝ Y_d」情形被排除",
+   "pass": true,
+   "detail": "|V_us| = 9/40（另有 V_cb、V_ub、δ_CP 皆非零）"
+  },
+  {
+   "check": "S3.a 獨立元素 [Y_u,Y_d] ≠ 0（精確）",
+   "pass": true,
+   "detail": "非零交換子元素 = 6 ⟹ 本徵基不同 ⟹ 混合角 ≠ 0 可能"
+  },
+  {
+   "check": "S3.b 量級：獨立元素可給 |V_us| = O(0.1) ⟹ 機制足以產生觀測混合",
+   "pass": true,
+   "detail": "例：|V_us| ≈ 0.30059（input: Y_u=tex3(1,2,3)、Y_d=tex3(2,−1,1)）"
+  },
+  {
+   "check": "S4.a 3⊗3 = 1⊕3⊕5：維數 9 = 1+3+5（含單態 ⟹ 最低階不變量存在）",
+   "pass": true,
+   "detail": "9 = 1+3+5"
+  },
+  {
+   "check": "S4.b 3⊗3′ = 4⊕5：維數 9 = 4+5（不含單態 ⟹ 需更高階或多 flavon）",
+   "pass": true,
+   "detail": "9 = 4+5 ⟹ 3⊗3′⊗5⊗5 ⊃ 1 才可"
+  },
+  {
+   "check": "S4.c ⟹ 兩扇區若【同 rep（3,3）】則共享同一不變量集 ⟹ 可比例；若【不同 rep】則結構不同 ⟹ 可非比例",
+   "pass": true,
+   "detail": "3⊗3 含單態（1∈{1,3,5}）、3⊗3′ 不含（1∉{4,5}）⟹ 此為「有無混合」之結構分岔"
+  },
+  {
+   "check": "S5.a dof 帳：v₅ ⟹ 4、v₃ ⟹ 6（兩扇區合計）；可觀測 = 10",
+   "pass": true,
+   "detail": "名義預言力：v₅ ⟹ 6 條、v₃ ⟹ 4 條（未扣相位/正規化）"
+  },
+  {
+   "check": "S5.b 對照自由 Yukawa：兩扇區各 3 實參數（實對稱、無紋理）⟹ 6 dof ⟹ 與 v₃ 同帳 ⟹ 紋理只在 v₅ 有增益",
+   "pass": true,
+   "detail": "⟹ 「紋理」本身之增益 = 1（v₅）或 0（v₃）"
+  },
+  {
+   "check": "S6 判詞：路線 A 之最低階版本死於「比例 ⟹ 無混合」；活分枝須 ≥2 不變量且報 dof",
+   "pass": true,
+   "detail": "活分枝名義預言 6 條（v₅）／4 條（v₃）"
+  }
+ ],
+ "n_pass": 12,
+ "n_total": 12
+}

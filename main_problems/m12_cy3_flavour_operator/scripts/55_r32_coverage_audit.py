@@ -133,6 +133,11 @@ _POOL_EXCL = {"run_55_r32_coverage_audit.log", "run_28_continuity_audit.log",
 _JSON_EXCL = {"55_r32_coverage_audit.json"}   # 同理由：其 orphan_values 記錄原文 token
 # 跨記錄引用白名單（他 M／他 O 之數值，本 M 無 producer log）：須逐條附出處，披露不計 FAIL。
 EXT = {
+    # R44 / docs/61：M11 docs 20 之 R4-D 強制 em 三值（跨記錄；本 M 無 producer log）
+    "0.079999": "M11 docs 20 之 R4-D em 值 1（跨記錄引用，附 R44 append 於 docs 59）",
+    "1.614999": "M11 docs 20 之 R4-D em 值 2（同上）",
+    "1.694998": "M11 docs 20 之 R4-D em 值 3（同上）",
+    "0.0158": "M13 docs 14 之 σ(Ξ⁰) 可辨識門檻（跨記錄；本 M docs 61 引述，不作判據）",
     "3.717438495": "M13 回執之 r 值（M13 docs；跨記錄引用，本 M 無 log）",
     "0.412601": "M13 回執之 σ(r)（同上）",
     # R34 / docs/50：M23 側 SC1 收束之三值（本 M 不重算，屬跨記錄引用）

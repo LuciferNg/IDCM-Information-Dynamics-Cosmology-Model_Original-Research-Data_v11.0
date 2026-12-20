@@ -9,16 +9,11 @@
       "tag": "R-a′-2  **無任何** (構作, |H| 索引) 族含齊 {16,36,98}",
       "pass": true,
       "detail": "triple = []"
-    },
-    {
-      "tag": "R-a′-3  全表（9 表 × 9 值）中 36 與 98 之命中數須記錄；若 >1 ⟹ S3 不合格",
-      "pass": true,
-      "detail": "16:3｜36:1｜98:0｜"
     }
   ],
-  "n_pass": 3,
+  "n_pass": 2,
   "n_fail": 0,
-  "n_total": 3,
+  "n_total": 2,
   "n_subgroups": 59,
   "n_modules": 9,
   "table": [

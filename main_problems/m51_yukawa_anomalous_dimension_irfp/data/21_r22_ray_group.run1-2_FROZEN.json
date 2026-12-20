@@ -1,0 +1,82 @@
+{
+ "schema": "m51/21_r22_ray_group_identity",
+ "dim_A": 5,
+ "aut_trace_isometry_M": [
+  [
+   "-1",
+   "0",
+   "0",
+   "-1"
+  ],
+  [
+   "1",
+   "0",
+   "0",
+   "1"
+  ]
+ ],
+ "P1_fixed_points": [
+  "id",
+  "id"
+ ],
+ "nontrivial_P1": 0,
+ "rays": [
+  "1/3",
+  "sqrt(5)/5",
+  "-1/2 + sqrt(5)/2",
+  "-11/2 + 7*sqrt(5)/2"
+ ],
+ "intersection": [],
+ "verdict": "NOT group-theoretic (spectral only)",
+ "reduction": "U in O(3) normalizing span{Y1,Y2} => conj by U is an algebra automorphism of alg<Y1,Y2> preserving tr(XY)",
+ "checks": [
+  {
+   "check": "Z1 A = alg⟨Y1,Y2⟩ 之維數 = 5（由 {I, Y1, Y2, Y1², Y1Y2, Y2²} 取基）",
+   "pass": true,
+   "detail": "dim A = 5"
+  },
+  {
+   "check": "Z1.b 基可重組為 3×3 矩陣且皆 ∈ A（座標自洽）",
+   "pass": true,
+   "detail": "5 個基元素"
+  },
+  {
+   "check": "Z2 乘法表閉合：全部 5² 個基乘積皆可表為基之線性組合",
+   "pass": true,
+   "detail": "封閉"
+  },
+  {
+   "check": "Z3.a 代數自同構方程（T(Y_iY_j) = T(Y_i)T(Y_j)，3 條矩陣方程）之解有限且非空",
+   "pass": true,
+   "detail": "解數 = 2"
+  },
+  {
+   "check": "Z4 保跡形式（O(A,tr)）之自同構 = 2 個誘導矩陣",
+   "pass": true,
+   "detail": "M 清單 = ['[[-1, 0], [0, -1]]', '[[1, 0], [0, 1]]']"
+  },
+  {
+   "check": "Z5 ★ 全部 2 個保跡自同構誘導之 ℙ¹ 作用【皆為恆等】（M = ±I ⟹ r ↦ r）",
+   "pass": true,
+   "detail": "id; id"
+  },
+  {
+   "check": "Z6.a 非平凡 ℙ¹ 作用之元素數 = 0（M = ±I 皆在 ℙ¹ 上恆等）⟹ 正規化群之射影作用【平凡】",
+   "pass": true,
+   "detail": "非平凡數 = 0"
+  },
+  {
+   "check": "Z6.b 四射線 ∩（非平凡 ℙ¹ 作用之不動點）= 0 / 4 ⟹ 冇任何射線係群論不動點",
+   "pass": true,
+   "detail": "交集 = 空"
+  },
+  {
+   "check": "Z7 ★ 判：B6 = NOT group-theoretic (spectral only) —— 結論基於 N(pencil) → Aut(A)∩O(A,tr) 之【完備】歸約（非枚舉）",
+   "pass": true,
+   "detail": "交集 0/4；dim A = 5"
+  }
+ ],
+ "n_pass": 9,
+ "n_fail": 0,
+ "n_total": 9
+}

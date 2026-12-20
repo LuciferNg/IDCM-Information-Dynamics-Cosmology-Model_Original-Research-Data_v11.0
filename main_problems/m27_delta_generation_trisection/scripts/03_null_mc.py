@@ -129,10 +129,10 @@ rng = np.random.default_rng(SEED)
 A_obs = sum(1 for i, j in sp if grp_mod3[S42.index(i)] != grp_mod3[S42.index(j)])
 chk("mod-3 分組之 A 觀測值 = 14", A_obs == 14, "%d/20" % A_obs)
 
+A_hist = np.zeros(21, dtype=np.int64)
 cnt_A_ge = 0
 cnt_A_le = 0
 cnt_F_ge = 0
-A_hist = np.zeros(21, dtype=np.int64)
 nbatch = (2 if SMOKE else N_MC // BATCH)
 for b in range(nbatch):
     rnd = rng.random((BATCH, 42))
@@ -190,7 +190,8 @@ say("=" * 78)
 out = {
     "N_mc": N_MC, "seed": SEED, "statistics": {
         "A": {"observed": A_obs, "expected": float(EX_A), "sd": math.sqrt(float(VAR_A)),
-              "z": zA, "p_ge": pA_ge, "p_two": pA_two, "hist": A_hist.tolist()},
+              "z": zA, "p_ge": pA_ge, "p_two": pA_two, "hist": A_hist.tolist(),
+              "cnt_ge": cnt_A_ge, "cnt_le": cnt_A_le},
         "B": {"max_F_mod3": maxF_mod3, "p": pF,
               "F_by_quantity": {q: float(f) for q, f in zip(QN, F_mod3)}},
     },
@@ -199,6 +200,9 @@ out = {
     "T2": "🔴 無 5σ；mod-3 三分與隨機標籤不可分",
     "pass": PASS, "fail": FAIL,
 }
+out["own_checks"] = {"script": "03_null_mc", "n_pass": PASS,
+                     "n_total": PASS + FAIL, "n_fail": FAIL}
+
 with open(os.path.join(DATA, "03_null_mc.json") if not SMOKE else os.devnull, "w",
           encoding="utf-8") as f:
     json.dump(out, f, ensure_ascii=False, indent=1)

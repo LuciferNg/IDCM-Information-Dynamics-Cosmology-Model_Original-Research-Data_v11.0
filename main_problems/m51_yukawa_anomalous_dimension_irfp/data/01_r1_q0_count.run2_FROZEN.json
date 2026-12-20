@@ -1,0 +1,157 @@
+{
+ "schema": "m51/01_r1_q0_count",
+ "prereg": "docs/01_r1_q0_prereg.md",
+ "frozen_run1": {
+  "log": "logs/01_r1_q0_count.run1_FROZEN.txt",
+  "data": "data/01_r1_q0_count.run1_FROZEN.json",
+  "note": "run1 = 14/16；兩 FAIL 皆檢查期望值寫錯（G1.c 應為合併秩 4；G3.g 對角子族假設為假）"
+ },
+ "input_refs": {
+  "v3_texture": "M50 docs/83_r42_result.md §二（R2/R3）",
+  "v5_texture": "M50 docs/77_r40_result.md §三（Y₁,Y₂,Y₃）",
+  "gauge_anchors": "M50 data/04_r3_fixedpoint.json（b₀=7, b₁=26, H1b=dead）"
+ },
+ "ranks": {
+  "T_v3": 3,
+  "T_v5": 2,
+  "union": 4,
+  "dim_intersection": 1
+ },
+ "symbolic": {
+  "Ysq_33_minus_11": "(au + cu)*(sqrt(5)*au + 3*au + 2*bu + 2*sqrt(5)*bu + sqrt(5)*cu + 3*cu)/2"
+ },
+ "counts": {
+  "n_free_v3": 6,
+  "n_cond_naive": 12,
+  "n_cond_struct": 5,
+  "rankJ_textured": 5,
+  "dim_textured": 1,
+  "rankJ_full": 5,
+  "dim_full": 7,
+  "closed_locus_dim_T3": 0
+ },
+ "verdict": {
+  "naive": {
+   "conditions": 12,
+   "free": 6,
+   "note": "12 > 6 超定"
+  },
+  "structural": {
+   "conditions": 5,
+   "free": 6,
+   "note": "5 < 6 ⟹ 若解非空則 1 維族"
+  },
+  "tree": {
+   "cond_eq_0": false,
+   "sol_unique": false,
+   "k5_applies": true,
+   "note": "條件數 > 0（非即刻死）；解集 ≥1 維 ⟹ K5 形式條件成立。惟 κ ∝ g₁² 隨標度跑動 ⟹ 精確固定點另需 gauge 固定點，而 M50 R3 已排除（b₀b₁>0）⟹ 對象降格為 quasi-IRFP；解數與預言力留 Q2/Q3。"
+  },
+  "texture_closure": {
+   "closed": false,
+   "counterexamples": [
+    "Y²",
+    "Y_u Y_d²",
+    "Y_d² Y_u",
+    "Y_u Y_d Y_u"
+   ],
+   "closed_locus": "0 維（Y²∈T_v3 之點集，3 條獨立條件 / 3 參數）",
+   "refuted_hypothesis": "對角子族 b=c=0 平方封閉 —— 否證（比例 1+√5/20 平方後移位）",
+   "consequence": "「每扇區 3 參數」非輻射不變量：1-loop 流即時帶離 T_v3 ⟹ 固定點須喺全空間（12 參數）求；6 參數只喺 matching scale 有效。此為 M50 紋理參數計數之【輻射穩定性缺口】，非本輪新增假設。"
+  }
+ },
+ "checks": [
+  {
+   "check": "G1.a T_v3 秩 = 3",
+   "pass": true,
+   "detail": "rank=3"
+  },
+  {
+   "check": "G1.b T_v5 秩 = 2（M50 R40 回歸）",
+   "pass": true,
+   "detail": "rank=2"
+  },
+  {
+   "check": "G1.c 合併秩 = 4 ⟹ T_v3 ∩ T_v5 維數 = 3+2−4 = 1（M50 §五 回歸）",
+   "pass": true,
+   "detail": "union rank=4 ; dim(∩)=1"
+  },
+  {
+   "check": "G3.a (Y²)₃₃ − (Y²)₁₁ ≢ 0（平方不保持 Y33=Y11）",
+   "pass": true,
+   "detail": "poly = (au + cu)*(sqrt(5)*au + 3*au + 2*bu + 2*sqrt(5)*bu + sqrt(5)*cu + 3*cu)/2"
+  },
+  {
+   "check": "G3.b 反例 Y∈T_v3，Y² ∉ T_v3",
+   "pass": true,
+   "detail": "Y=tex3(1,2,3)；(Y²)₃₃−(Y²)₁₁ = 32 + 16*sqrt(5)"
+  },
+  {
+   "check": "G3.c 「Y_u Y_d²」∉ T_v3",
+   "pass": true,
+   "detail": "(·)₃₃−(·)₁₁ = 859*sqrt(5)/20 + 471/4"
+  },
+  {
+   "check": "G3.c 「Y_d² Y_u」∉ T_v3",
+   "pass": true,
+   "detail": "(·)₃₃−(·)₁₁ = 859*sqrt(5)/20 + 471/4"
+  },
+  {
+   "check": "G3.c 「Y_u Y_d Y_u」∉ T_v3",
+   "pass": true,
+   "detail": "(·)₃₃−(·)₁₁ = 172 + 488*sqrt(5)/5"
+  },
+  {
+   "check": "G3.d 反例 Y∈T_v5，Y² ∉ T_v5",
+   "pass": true,
+   "detail": "M00−M11 = -6"
+  },
+  {
+   "check": "G3.e 封閉點集 {Y∈T_v3 : Y²∈T_v3} 為 0 維（3 條件獨立，秩 3）",
+   "pass": true,
+   "detail": "rank(J)=3 at (1/3,2/7,−1/5) ⟹ dim = 3 − 3 = 0"
+  },
+  {
+   "check": "G3.f 對照假設「對角子族 b=c=0 平方封閉」⟹ 否證",
+   "pass": true,
+   "detail": "Y=diag(a,(1+√5/20)a,a) ⟹ Y²=diag(a²,(1+√5/20)²a²,a²)；比例平方後 ≠ 1+√5/20 ⟹ 出 T_v3"
+  },
+  {
+   "check": "G4.a 紋理空間：5 條件 / 6 參數，rank(J)=5 ⟹ 解集（若非空）1 維",
+   "pass": true,
+   "detail": "rank=5 ; dim = 6 − 5 = 1"
+  },
+  {
+   "check": "G4.b 全對稱空間：5 條件 / 12 參數，rank(J)=5 ⟹ 解集 7 維",
+   "pass": true,
+   "detail": "rank=5 ; dim = 12 − 5 = 7"
+  },
+  {
+   "check": "G4.c 全空間解非空（構造 Y_u=√κ·1、Y_d=0）",
+   "pass": true,
+   "detail": "Y_u² − Y_d² = κ·1 精確成立"
+  },
+  {
+   "check": "G4.d 紋理空間 κ=0 有解（Y_u = Y_d 任意 ∈ T_v3）",
+   "pass": true,
+   "detail": "Y_u=Y_d=tex3(1,2,3) ⟹ 差 = 0；κ≠0 之解數未定（預註冊：留 Q2）"
+  },
+  {
+   "check": "G5.a 條件數 > 0 ⟹ 非即刻死",
+   "pass": true,
+   "detail": "naive 12/6｜structural 5/6"
+  },
+  {
+   "check": "G5.b 四個 1-loop 項結構全出 T_v3 ⟹ T_v3 非輻射封閉",
+   "pass": false,
+   "detail": "反例數（Y²、Y_uY_d²、Y_d²Y_u 各一；Y_uY_dY_u 另計）= 5"
+  },
+  {
+   "check": "G5.c 解集維數 ≥ 1 ⟹ K5 形式條件成立（不得宣稱預言）",
+   "pass": true,
+   "detail": "紋理 1 維｜全空間 7 維"
+  }
+ ],
+ "n_pass": 17,
+ "n_total": 18
+}

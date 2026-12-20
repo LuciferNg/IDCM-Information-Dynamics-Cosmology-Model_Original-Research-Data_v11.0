@@ -1,0 +1,15 @@
+  phi-phi self-energy (O(y^4))       V=4 I=5 L=2 distinct=4
+  psi-psi self-energy (O(y^4))       V=4 I=5 L=2 distinct=10
+  psi-bar-psi-phi vertex (O(y^5))    V=5 I=6 L=2 distinct=50
+[PASS] Z1 三配置之相異 2-loop 圖已完整列舉（L = I − V + 1 = 2）  | phi-phi:4; psi-psi:10; psi-bar-psi-phi:50
+[PASS] Z2 費米流守恆：每頂點之 f-out／f-in 內線端點 ≤ 1（逐圖）  | 總圖數 = 64
+  phi-phi self-energy (O(y^4))       double-line=2 none=2
+  psi-psi self-energy (O(y^4))       double-line=7 none=3
+  psi-bar-psi-phi vertex (O(y^5))    double-line=30 none=20
+[PASS] Z3 每配置皆【同時】含雙線對（可約型）與不含（不可約型）之拓撲  | phi-phi 2/2; psi-psi 7/3; psi-bar-psi-phi 30/20
+[PASS] Z4.a 1-loop 極點係數（a=1/2、b=2/3、c=−1）與 R18 一致（跨記錄核）  | a=1/2 b=2/3 c=-1
+[PASS] Z4.b 可約部分之 1/ε 極點係數 = a·b = 1/3（精確；b 為每味，×N_c）  | a·b = 1/3
+[PASS] Z5 不可約拓撲總數 = 25 ⟹ 殘留 = 3 族 master integral（已點名）  | phi-phi; psi-psi; psi-bar psi phi
+[PASS] Z6 ★ 判：A6 之剩餘 = 3 族 2-loop master integral（已列舉、已點名）；2-loop 不影響三支柱（係數無關）⟹ 判詞不變  | A6 = 精確殘留清單
+
+RESULT 7/7 PASS

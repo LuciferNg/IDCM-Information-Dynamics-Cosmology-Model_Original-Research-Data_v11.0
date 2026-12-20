@@ -29,6 +29,11 @@ DATA = os.path.join(ODIR, "data")
 CHECKS = []
 
 
+def lg(tag, detail=""):
+    """[LOG] 只印不計 —— 判詞／敘述行，不入 CHECKS、不入 PASS 水位"""
+    print(f"[LOG ] {tag} :: {detail}")
+
+
 def ck(tag, cond, detail=""):
     print(f"{'[PASS]' if cond else '[FAIL]'} {tag} :: {detail}")
     CHECKS.append((tag, bool(cond), detail))
@@ -228,9 +233,8 @@ for key, chi in chars:
     if all(jacobi(5, p) == chi[p] for p in PROBES if p != 5):
         match5.append(key)
 print(f"  D = 5 與哪些 χ 在探測質數上吻合：{match5}")
-ck("C2-e  誠實：D=5 之 probe 吻合數 = " + str(len(match5)) +
-   " ⟹ ℚ(√5) 之排除**只依賴 C1 定理**（5 ramified），非依賴 probe 搜尋",
-   True, f"match5 = {match5}")
+lg("C2-e  誠實：D=5 之 probe 吻合數 = " + str(len(match5)) +
+   " ⟹ ℚ(√5) 之排除**只依賴 C1 定理**（5 ramified），非依賴 probe 搜尋", f"match5 = {match5}")
 
 nontrivial = [f for f in FINDS if f["conductor"] > 1]
 ck("C2-d  非平凡二次子域數 = 7（(Z/88)^× 之 2-rank 3 ⟹ 2³−1 = 7）",
@@ -246,8 +250,7 @@ B_ = (Fraction(1, 2), Fraction(-1, 2))
 print(f"  χ₃(5A) = (1+√5)/2 = {float(A_[0]) + float(A_[1]) * 5 ** 0.5:.6f}"
       f"｜χ₃(5B) = (1−√5)/2 = {float(B_[0]) + float(B_[1]) * 5 ** 0.5:.6f}")
 print("  ⟹ 區分 V₃ vs V₃' 需 √5 ⟹ 鏈側（ℚ(ζ₈₈)）不可分辨此二者")
-ck("C3-a  結構推論：算術自然之跨側字典 像 ⊆ ℚ（兩域交集），可携帶者僅度集之 ℚ-對稱函數",
-   True, "標「推論」，不作定理")
+lg("C3-a  結構推論：算術自然之跨側字典 像 ⊆ ℚ（兩域交集），可携帶者僅度集之 ℚ-對稱函數", "標「推論」，不作定理")
 # 具體檢：三目標之表達式是否 ℚ-對稱（symmetric in 度多重集）
 exprs = {
     "16 = Σd": sum([1, 3, 3, 4, 5]),

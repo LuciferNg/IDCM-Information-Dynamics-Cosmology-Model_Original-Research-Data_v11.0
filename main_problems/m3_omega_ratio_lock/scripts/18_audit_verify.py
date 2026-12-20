@@ -144,6 +144,24 @@ chk("README 開放項集 == final_result 殘留表集",
     bool(_rd_codes) and _rd_codes == _fr_codes,
     f"README {sorted(_rd_codes)} vs final_result {sorted(_fr_codes)}")
 
+print("\n§A19 引用可解析（本目錄或 §四十二 對照表）")
+_rec = (ROOT/"01_problem_record.md").read_text(encoding="utf-8")
+_tbl = dict(re.findall(r"^\| `([^`]+)` \| `([^`]+)` \|$", _rec, re.M))
+_md_files = ([ROOT/n for n in ("01_problem_record.md", "SESSION_START.md", "README.md", "final_result.md")]
+             + sorted(DOCS.glob("*.md")))
+_ref_re = re.compile(r"(?:^|[^\w/])((?:docs|scripts|data)/[0-9A-Za-z_\-\.]+\.(?:md|py|out|json|log|txt))")
+_unres = set()
+for f in _md_files:
+    for ref in _ref_re.findall(f.read_text(encoding="utf-8", errors="ignore")):
+        if (ROOT/ref).exists():
+            continue
+        tgt = _tbl.get(ref)
+        if tgt and any((base/tgt).exists() for base in (ROOT.parents[2], ROOT.parents[1])):
+            continue
+        _unres.add(ref)
+chk("每條引用可解析（本目錄或對照表且目標存在）", not _unres,
+    f"對照表 {len(_tbl)} 條；未解析 {sorted(_unres)}")
+
 print("\n§A9 四件套")
 four = ["01_problem_record.md", "SESSION_START.md", "README.md", "final_result.md"]
 exist = [f for f in four if (ROOT/f).exists()]

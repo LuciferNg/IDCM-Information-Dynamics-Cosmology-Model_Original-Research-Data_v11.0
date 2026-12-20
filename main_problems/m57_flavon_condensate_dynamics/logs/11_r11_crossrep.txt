@@ -1,0 +1,17 @@
+[PASS] P1a ρ₃、ρ₃' 建成（各 3 維）
+[PASS] P1b tr ρ₃ = χ₃（60/60）
+[PASS] P1c tr ρ₃' = χ₃'（60/60）
+[PASS] P1d 兩者皆同態
+[PASS] P1e 兩者皆不可約（commutant = 1）
+[PASS] P1f ⟨χ₃,χ₃'⟩ = 0（互不相同之 irrep） — (Fraction(0, 1), Fraction(0, 1))
+[PASS] P2a dim (3⊗3'⊗Sym²V₅)^G = 3（特徵標） — (Fraction(3, 1), Fraction(0, 1))
+[FAIL] P3 dim (4⊗5⊗Sym²V₅)^G = 3（特徵標） — (Fraction(5, 1), Fraction(0, 1))
+  … 建 (3,3') 等變方程（135 未知數）t = 3.1s
+  … 方程 270 條，rref 開始 t = 3.2s
+  … rref 完成 t = 173.5s
+[PASS] P2b 顯式等變方程之解維數 = 3（與特徵標互核） — 3
+[PASS] P4a 求值秩（3,3'；一般）= 3 — 3
+[PASS] P4b ★ 求值秩（3,3'；v₅）= 3（預言：若為 2 則 M50 R40 A1 即此通道） — 3
+[PASS] P4c 求值秩（3,3'；v₃）= 3 — 3
+[PASS] P5 cross-rep 之紋理【非】對稱（Y 係一般 3×3） — 全對稱=False
+[PASS] P4d 一般元素矩陣秩（3,3'）= 3（→ 無零質量夸克） — max = 3

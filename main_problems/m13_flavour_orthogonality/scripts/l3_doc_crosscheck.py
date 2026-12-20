@@ -228,6 +228,9 @@ CLAIMS = [
     # docs/26 階段性 closeout（2026-12-02）：只重述正典值，不新增推導
     {"doc": "docs/26_stage_closeout.md", "key": "z_trace", "label": "迹律 z"},
     {"doc": "docs/26_stage_closeout.md", "key": "z_trace_15_4", "label": "15/4 族迹之 z"},
+    # docs/27 入站批次（2026-12-04）
+    {"doc": "docs/27_inbound_r6.md", "key": "z_trace_15_4", "label": "15/4 之 z"},
+    {"doc": "docs/27_inbound_r6.md", "key": "sigma_trace", "label": "σ_t（與地板比）"},
 ]
 
 

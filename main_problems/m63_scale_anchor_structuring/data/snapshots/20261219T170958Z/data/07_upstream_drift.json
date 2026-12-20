@@ -1,0 +1,169 @@
+{
+ "round": "M63-upstream-drift",
+ "cases": [
+  {
+   "name": "M30 final_result｜跨扇區比無通道（d=2）",
+   "path": "m30_m0_scale_live_routes/final_result.md",
+   "needles": [
+    "跨扇區比無通道"
+   ]
+  },
+  {
+   "name": "M30 final_result｜路 A 判死 0/788",
+   "path": "m30_m0_scale_live_routes/final_result.md",
+   "needles": [
+    "0/788"
+   ]
+  },
+  {
+   "name": "M30 final_result｜路 C 判死 0/3,083",
+   "path": "m30_m0_scale_live_routes/final_result.md",
+   "needles": [
+    "3,083"
+   ]
+  },
+  {
+   "name": "M30 docs/00｜N_IDCM 結構定義",
+   "path": "m30_m0_scale_live_routes/docs/00_judgement_freeze.md",
+   "needles": [
+    "1/(t_Pl·ω_ring)",
+    "1.8018823340071709e40"
+   ]
+  },
+  {
+   "name": "M59 README｜離散 RG 容量 784.96",
+   "path": "m59_discrete_rg_mera_scale_flow/README.md",
+   "needles": [
+    "784.96"
+   ]
+  },
+  {
+   "name": "M51 README｜verdict = negative",
+   "path": "m51_yukawa_anomalous_dimension_irfp/README.md",
+   "needles": [
+    "verdict = negative"
+   ]
+  },
+  {
+   "name": "M6 README｜齊次性＋B2 適足性",
+   "path": "m6_scale_dof_theorem/README.md",
+   "needles": [
+    "齊次性",
+    "B2"
+   ]
+  },
+  {
+   "name": "M53 docs/17｜0-dof 入口＝標度族",
+   "path": "m53_ir_cross_scale_layer/docs/17_r16_orbit_criterion.md",
+   "needles": [
+    "0-dof",
+    "標度族"
+   ]
+  },
+  {
+   "name": "M53 docs/18｜XC2／XC4 移交（引用面）",
+   "path": "m53_ir_cross_scale_layer/docs/18_portable_toolkit.md",
+   "needles": [
+    "XC2／XC4",
+    "未物理化"
+   ]
+  },
+  {
+   "name": "M8 scripts/04｜ω_ring = ω_site/44（T1 機制依據）",
+   "path": "m8_m0_fan_rederivation/scripts/04_two_factor_decomposition.py",
+   "needles": [
+    "ω_ring=ω_site/44"
+   ]
+  },
+  {
+   "name": "M14 docs/55｜族級判死",
+   "path": "m14_uds_assignment/docs/55_m0_scale_attack.md",
+   "needles": [
+    "族級"
+   ]
+  }
+ ],
+ "drift": [],
+ "register_states": {
+  "M6": "partial",
+  "M6/verdict": "partial",
+  "M8": "partial",
+  "M8/verdict": "partial",
+  "M14": "closed",
+  "M14/verdict": "closed",
+  "M30": "closed",
+  "M30/verdict": "falsified",
+  "M51": "closed",
+  "M51/verdict": "negative",
+  "M53": "partial",
+  "M59": "closed",
+  "M53/verdict": "partial",
+  "M59/verdict": "falsified",
+  "M63": "closed",
+  "M63/verdict": "negative"
+ },
+ "n_pass": 12,
+ "n_total": 12,
+ "checks": [
+  {
+   "tag": "M30 final_result｜跨扇區比無通道（d=2）",
+   "pass": true,
+   "detail": "權威內容仍在"
+  },
+  {
+   "tag": "M30 final_result｜路 A 判死 0/788",
+   "pass": true,
+   "detail": "權威內容仍在"
+  },
+  {
+   "tag": "M30 final_result｜路 C 判死 0/3,083",
+   "pass": true,
+   "detail": "權威內容仍在"
+  },
+  {
+   "tag": "M30 docs/00｜N_IDCM 結構定義",
+   "pass": true,
+   "detail": "權威內容仍在"
+  },
+  {
+   "tag": "M59 README｜離散 RG 容量 784.96",
+   "pass": true,
+   "detail": "權威內容仍在"
+  },
+  {
+   "tag": "M51 README｜verdict = negative",
+   "pass": true,
+   "detail": "權威內容仍在"
+  },
+  {
+   "tag": "M6 README｜齊次性＋B2 適足性",
+   "pass": true,
+   "detail": "權威內容仍在"
+  },
+  {
+   "tag": "M53 docs/17｜0-dof 入口＝標度族",
+   "pass": true,
+   "detail": "權威內容仍在"
+  },
+  {
+   "tag": "M53 docs/18｜XC2／XC4 移交（引用面）",
+   "pass": true,
+   "detail": "權威內容仍在"
+  },
+  {
+   "tag": "M8 scripts/04｜ω_ring = ω_site/44（T1 機制依據）",
+   "pass": true,
+   "detail": "權威內容仍在"
+  },
+  {
+   "tag": "M14 docs/55｜族級判死",
+   "pass": true,
+   "detail": "權威內容仍在"
+  },
+  {
+   "tag": "register 上游狀態可讀（{'M14': 'closed', 'M30': 'closed', 'M51': 'closed', 'M53': 'partial', 'M59': 'closed', 'M6': 'partial', 'M63': 'closed', 'M8': 'partial'}）",
+   "pass": true,
+   "detail": "讀到 8 個 pid 狀態"
+  }
+ ]
+}

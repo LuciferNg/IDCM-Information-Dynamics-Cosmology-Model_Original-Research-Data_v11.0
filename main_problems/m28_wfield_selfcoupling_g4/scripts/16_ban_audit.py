@@ -153,6 +153,28 @@ chk("D3 無新常數：κ ≡ μ² 之值由 Σγ_even−Σγ_odd 算出（%s）
 note_only("D4 若日後要攻 M₀ 絕對值：必須先過 M30 §六 之 8 條已排除路徑",
           "本 M 不重開（範圍定理 C2）")
 
+# ============================================================ §E 層別雙處更正
+say("\n§E 層別更正之「雙處」陷阱（M22 23:11 反事實）")
+# 層 D：m_h = √8M₀（已改）＋ 張力係數 2πv²（必須同時改）
+M_Pl_E = mp.mpf('1.220890e22')      # MeV（已註冊）
+hbar_c_E = mp.mpf('197.3269804')    # MeV·fm
+N_O38_E = mp.mpf('1.80188e40')      # 已註冊（6 s.f.）
+L_ring_E = 2 * mp.pi * hbar_c_E / (M0 / N_O38_E)
+xi_D_E = hbar_c_E / mh
+ln_ring_E = mp.log(L_ring_E / xi_D_E)
+mu_D = 2 * mp.pi * v ** 2
+mu_C = 2 * mp.pi * M0 * M0
+G_D = mu_D * ln_ring_E / M_Pl_E ** 2
+G_half = mu_C * ln_ring_E / M_Pl_E ** 2
+chk("E1 係數比 μ_D/μ_C = 2πv²/2πM₀² = ⟨W⟩² = 61.5（v = √61.5·M₀ 之定義級恆等，零結構增益）",
+    abs(mu_D / mu_C - mp.mpf(123) / 2) < mp.mpf('1e-40'),
+    "比值 = %s；此式不產生新結構，只作偵測器" % mp.nstr(mu_D / mu_C, 10))
+chk("E2 ★半更正偵測：只改 m_h（ξ）不改係數 ⟹ Gμ = %s（低 %s 級）vs 正典 %s（%s 級）⟹ 差 61.5×"
+    % (mp.nstr(G_half, 8), mp.nstr(-mp.log(G_half, 10) - 7, 7),
+       mp.nstr(G_D, 8), mp.nstr(-mp.log(G_D, 10) - 7, 7)),
+    abs(G_D / G_half - mp.mpf(123) / 2) < mp.mpf('1e-30'),
+    "⟹ 層別更正必須同時改 m_h 與係數；61.5× 可作漏改偵測器")
+
 out = {
     "bans": {
         "phi_power": {"verdict": "permanent", "reason": "phi ∉ Q(zeta88) (5 ∤ 88)",
@@ -169,7 +191,12 @@ out = {
     },
     "kappa_verdict": {"canonical": "kappa = mu^2 = gamma_{N_d/2} = 2",
                       "m_deltaW_MeV": mp.nstr(2 * M0 * mp.sqrt(2), 12),
-                      "equals_m_h": True, "new_constants": 0},
+                      "equals_m_h": bool(abs(2 * M0 * mp.sqrt(2) - mh) < mp.mpf('1e-40')), "new_constants": 0},
+    "layer_correction_trap": {"coefficient": "2 pi v^2 (v = sqrt(61.5) M0), NOT 2 pi M0^2",
+                              "ratio_to_layerC": mp.nstr(mu_D / mu_C, 10),
+                              "Gmu_half_corrected": mp.nstr(G_half, 8),
+                              "Gmu_canonical": mp.nstr(G_D, 8),
+                              "detector": "ratio 61.5 -> missed coefficient update"},
     "M0_scope": {"theorem": "all M28 predictions are dimensionless ratios",
                  "ratios": {k: mp.nstr(x, 10) for k, x in ratio_list.items()},
                  "conclusion": "M0 not closable inside M28; attack must go via M30 (8 excluded paths)"},

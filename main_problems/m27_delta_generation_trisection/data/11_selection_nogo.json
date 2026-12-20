@@ -1,0 +1,26 @@
+{
+ "orbit_set_invariant": true,
+ "grading_exists_90": true,
+ "small_chain": {
+  "N": 6,
+  "pairs": 15,
+  "orbits": 5,
+  "n_gradings": 243,
+  "shift_orbit_size": 243
+ },
+ "ring_gradings": 0,
+ "A5_sylow3": 10,
+ "A5_sylow3_orbit": 10,
+ "verdict": {
+  "T-A12": "分級：44-環 0 個；90-鏈 3^1335 個但係 (ℤ₃)^1335-torsor（無典範元）；A₅ Sylow-3 10 個共軛傳遞",
+  "N4": "選出機制在載體內結構上不可能 ⟹ 需外部輸入",
+  "n_gradings_90": "3^1335",
+  "digits": 637
+ },
+ "own_checks": {
+  "script": "11_selection_nogo",
+  "n_pass": 10,
+  "n_total": 10,
+  "n_fail": 0
+ }
+}

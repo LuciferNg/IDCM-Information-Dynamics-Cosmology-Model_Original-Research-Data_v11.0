@@ -1,0 +1,10 @@
+[PASS] G0 SY5 係真 pushforward（x⊙x ↦ (ρx)⊙(ρx)，5 個元素逐點）
+  … rref 開始 t = 0.8s
+  … 完成 t = 33.3s
+[PASS] G1 dim Hom_G(Sym²V₅, Sym²V₃) = 3（pushforward 約定） — 3
+[PASS] G2 求值秩（一般）= 3（M50 A0） — 3
+[PASS] G3 ★ 求值秩（v₅）= 2（M50 A1） — 2
+[PASS] G4 求值秩（v₃）= 2 — 2
+[PASS] G5 Y(v₅) 於 ℤ₅ 下不變（ρYρᵀ = Y）⟹ 殘餘對稱被尊重
+  算子空間內一般元素之矩陣秩最大 = 3（於 φ 無關）
+[PASS] G6 ★ v₅ 之可達 2 維空間：最大矩陣秩 = 3（⟹ 無零質量夸克） — 3

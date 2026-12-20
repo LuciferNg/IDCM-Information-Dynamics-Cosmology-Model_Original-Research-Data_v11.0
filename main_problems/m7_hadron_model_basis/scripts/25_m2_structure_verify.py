@@ -140,10 +140,21 @@ print(f"    prefix min = {nstr(pmin, 14)} MeV（k = {pk}）")
 print(f"    prefix max = {nstr(pmax, 14)} MeV（k = {xk}）")
 ok("prefix min／max 落 JSON（供溯源）", True, nstr(pmin, 10), "記錄", f"k = {pk}／{xk}")
 
+hdr("§6 M₀ 位數敏感度（M2 2026-12-01 16:11 之回執）")
+M0C = mpf("27.9009145112")          # canonical 全精度（O204 經 M2 docs/01 §0；本 M scripts/05、07 已用）
+LBC = M0C * c0
+print(f"    canonical M₀ = {nstr(M0C, 16)} MeV ⟹ bound = {nstr(LBC, 18)} MeV")
+print(f"    本檔 §2 用 6dp M₀ = 27.900915 ⟹ {nstr(LB, 18)} MeV")
+print(f"    相對差 = {nstr(LB / LBC - 1, 12)}（M2 報 1.00000001752 ⟹ 一致）")
+ok("canonical M₀ 之下限（與 M2 之 585.609194574 同值）", abs(LBC - mpf("585.609194574")) < mpf("1e-8"),
+   nstr(LBC, 14), "585.609194574", "差 < 1e−8 ⟹ 同值（顯示位數）")
+ok("兩版相對差 = 1.75e−8（非判詞差）", abs(LB / LBC - 1 - mpf("1.7519e-8")) < mpf("1e-12"),
+   nstr(LB / LBC - 1, 12), "1.7519e−8")
+
 print("\n" + "=" * 104)
 print(f"結果：{NP[1]}/{NP[0]} PASS")
 OUT.update(npass=NP[1], ntotal=NP[0],
-           metrics=dict(prefix_min_MeV=float(pmin), prefix_argmin_k=int(pk), prefix_max_MeV=float(pmax), c0=float(c0), c0_times_90=float(c0 * 90), lower_bound_MeV=float(LB),
+           metrics=dict(m0_canonical=27.9009145112, bound_canonical_MeV=float(LBC), rel_diff_m0=float(LB/LBC-1), prefix_min_MeV=float(pmin), prefix_argmin_k=int(pk), prefix_max_MeV=float(pmax), c0=float(c0), c0_times_90=float(c0 * 90), lower_bound_MeV=float(LB),
                         delta_min_numeric=float(delta_min), abs_sigma=k_min,
                         dev_at_delta_min_MeV=float(M0 * (c0 + delta_min ** 2 / 90)),
                         m2_delta=0.0106211256217, m2_dev=585.609229546,

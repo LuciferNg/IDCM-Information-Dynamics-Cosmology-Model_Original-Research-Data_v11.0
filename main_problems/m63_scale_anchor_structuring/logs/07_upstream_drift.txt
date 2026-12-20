@@ -1,0 +1,15 @@
+== 上游漂移檢查（repo = /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture）==
+PASS  M30 final_result｜跨扇區比無通道（d=2）   權威內容仍在
+PASS  M30 final_result｜路 A 判死 0/788   權威內容仍在
+PASS  M30 final_result｜路 C 判死 0/3,083   權威內容仍在
+PASS  M30 docs/00｜N_IDCM 結構定義   權威內容仍在
+PASS  M59 README｜離散 RG 容量 784.96   權威內容仍在
+PASS  M51 README｜verdict = negative   權威內容仍在
+PASS  M6 README｜齊次性＋B2 適足性   權威內容仍在
+PASS  M53 docs/17｜0-dof 入口＝標度族   權威內容仍在
+PASS  M53 docs/18｜XC2／XC4 移交（引用面）   權威內容仍在
+PASS  M8 scripts/04｜ω_ring = ω_site/44（T1 機制依據）   權威內容仍在
+PASS  M14 docs/55｜族級判死   權威內容仍在
+PASS  register 上游狀態可讀（{'M14': 'closed', 'M30': 'closed', 'M51': 'closed', 'M53': 'partial', 'M59': 'closed', 'M6': 'partial', 'M63': 'closed', 'M8': 'partial'}）   讀到 8 個 pid 狀態
+
+RESULT 12/12 PASS

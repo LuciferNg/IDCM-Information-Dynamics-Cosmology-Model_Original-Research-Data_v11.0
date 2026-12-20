@@ -3,7 +3,7 @@
 ## 狀態
 
 🔴 **已收口（2026-12-15）** — `state = closed`，`verdict = negative`（判 (b) ＋ (c) 發還）。
-腳本 7 支 **202/202 PASS**（30＋44＋25＋51＋25＋3＋24）；判詞見 `final_result.md`、`docs/04_closeout.md`。
+腳本 17 支 **434 檢查 / 0 FAIL**（計算 276｜審計 145｜register 自檢 13）；判詞見 `final_result.md`、`docs/04_closeout.md`。
 
 > **追加（2026-12-15 晚）**：`N = M_Pl R_world` 並非未知 —— `V_Λ = 2 ln N + 2 ln(8π/√base)`（差 0.004%）、
 > `ρ_Λ = M_Pl,unred⁴ e^{−V_Λ}`（差 0.02%）⟹ 率層數值障礙 = 「V_Λ 之地位」；判詞 (b) 只由腿 2／腿 3 承擔。
@@ -87,6 +87,17 @@ H55-3  Jacobian rank = 1（u=ln N 下 (ln mono, ln ρ_Λ) 影像係曲線）⟹ 
 | `docs/06_receipts_round2.md` | 回執核實（M30／M56／M6／M16／M54）＋ TZ1 自裁＋誤引更正 |
 | `scripts/08` | 24/24（回執數值核實：M30 三數、V3.2 一致性、M16 誤引掃描、A/B 自裁） |
 | `scripts/09` | 5/5（回執發送 RP1–RP5，讀回核實） |
+| `docs/07_full_chain_audit.md` | 全鏈審計（存量／確定性／漂移／斷鏈／註冊一致）＋腳本↔文檔對照＋殘留與新開放問題 |
+| `scripts/10` | 110/110（全鏈審計；確定性 byte-identical、24 項數字漂移、斷鏈 0） |
+| `scripts/11` | 1/1（ZZ7 回送：審計結果＋殘留＋新開放問題） |
+| `scripts/12` | 27/27（ZA1 承接核查：M62／M63／M59／M8；R62-b 依據；μ 交叉核） |
+| `scripts/13` | 2/2（ZZ8 → M56 撤回「ZA1 無主」；ZZ9 → M62 回覆 R62-b） |
+| `docs/08_za2_internal.md` | ZA2 內處置：`V_Λ` 結構性（A2 條件式閉環；不逆版本發還） |
+| `scripts/14` | 23/23（ZA2 內處置：算術／0.017%／Δ 非自由／版本紀律） |
+| `scripts/15` | 1/1（ZZ10 → M56：撤回 ZZ5 外派） |
+| `docs/09_za2_v11_digest.md` | ZA2 之 v11 內消化：`V_Λ` 係恆等式；`(1−Δθ)` T4 no-go；T1 三重封 ⟹ 判 (b) |
+| `scripts/16` | 27/27（恆等式核／H₀ 關係／T4／T1 三重封） |
+| `scripts/17` | 1/1（ZZ11 → M56：A2 改判「恆等式型」） |
 | `data/`、`logs/` | 四對 JSON ＋ txt（`script`↔`data`↔`log` 逐項對齊） |
 
 ## 依賴

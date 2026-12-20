@@ -25,6 +25,10 @@
   [PASS] 25_round25_handoff_projection.md             0.6740711119           L2=0.6740711119211171049762680177991748947931  最近=0.6740711119  dev=3.13e-11
   [PASS] 26_round26_m16_m61_handoff.md                19/60                  L2=19/60  最近=0.31666666666666665  dev=0.00e+00
   [PASS] 27_round27_r9_three_layer.md                 Σ = 60                 L2=60  最近=60.0  dev=0.00e+00
+  [PASS] 28_round28_m61_uz1_cubic.md                  disc = 1509            L2=1509  最近=1509.0  dev=0.00e+00
+  [PASS] 29_round29_m61_uz3_split.md                  disc` | `1509          L2=1509  最近=1509.0  dev=0.00e+00
+  [PASS] 30_round30_r2_decomposition.md               5.364327               L2=5.364327223960661600357621814930710773357  最近=5.364327  dev=4.17e-08
+  [PASS] 31_round31_r7_o163_chi2.md                   3.247232               L2=3.247232010619403764726126314366307974999  最近=3.247232  dev=3.27e-09
   [PASS] final_result.md                              E_sync = 61.5          L2=123/2  最近=61.5  dev=0.00e+00
   [PASS] final_result.md                              統計上限 3.25σ             L2=3.246360528119658  最近=3.25  dev=1.12e-03
   [PASS] 18_round18_audit_verify.md                   整數三分 1711              L2=1711  最近=1711.0  dev=0.00e+00
@@ -47,6 +51,6 @@
   [PASS] 24_round24_joint_likelihood.md               z_rho1                 L2=2.050218331018538116319970889684031778757  最近=2.05  dev=1.06e-04
   [PASS] 24_round24_joint_likelihood.md               z_fake                 L2=4.144303883601805195130289065161600428861  最近=4.14  dev=1.04e-03
 
-  docs 在碟 = 27 ；有 claim = 28 ；缺 claim = []
+  docs 在碟 = 31 ；有 claim = 32 ；缺 claim = []
 
-L3 48/48 ；all_pass=True
+L3 52/52 ；all_pass=True

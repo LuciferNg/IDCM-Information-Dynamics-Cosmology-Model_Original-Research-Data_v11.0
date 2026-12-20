@@ -1,0 +1,42 @@
+[PASS] A1 closure of {5-cycle, 3-cycle} has 60 elements and equals the even permutations | 60
+[PASS] A2 orders: 20x3, 24x5, 15x2, 1x1
+[PASS] B1 V4 preserves Gram (M^T G M = G for all 60)
+[PASS] B2 chi_4 = #fix - 1 for all 60
+[PASS] B3 G^{1/2} = I + ((sqrt5-1)/4) J satisfies (G^{1/2})^2 = G
+[PASS] B4 G^{1/2} invertible and inverse correct
+[PASS] B5 in the ON basis M -> G^{1/2} M G^{-1/2} the rep becomes orthogonal (M^T M = I)
+[PASS] B6 star^2 = I on Lambda^2 (integral Hodge star in the orthonormalised basis)
+[PASS] B7 star commutes with Lambda^2(V4) on all 60 (integrally)
+[PASS] B8 the two star eigenspaces have dimension 3 each | (3, 3)
+[PASS] B9 both 3-dim pieces are subrepresentations (image stable, all 60)
+[PASS] B10 chi_5(identity) = 5 and chi_5 = chi_{Sym^2 4} - 1 - chi_4 reproduces (5,0,0,1,-1) on the classes | 5
+[PASS] B11 the projector image has dimension 5 | 5
+[PASS] B12 the image is a subrepresentation (stable, all 60)
+[PASS] B13 the 5-dim piece is a subrepresentation in matrix form with <chi,chi> = 1
+[PASS] B14 dimensions {1,3,3,4,5}, sum of squares 60 | {'1': 1, '3': 3, '3p': 3, '4': 4, '5': 5}
+[PASS] B15 chi_3^2 = 1 + chi_3 + chi_5 ; chi_3 chi_3p = chi_4 + chi_5 ; chi_4^2 = 1+chi_3+chi_3p+chi_4+chi_5
+[PASS] B16 rep 1 homomorphism on all 60^2 pairs
+[PASS] B16 rep 3 homomorphism on all 60^2 pairs
+[PASS] B16 rep 3p homomorphism on all 60^2 pairs
+[PASS] B16 rep 4 homomorphism on all 60^2 pairs
+[PASS] B16 rep 5 homomorphism on all 60^2 pairs
+[PASS] C1 ANCHOR n_m(3,3;5) = 1,1,3,6,12 (m=0..4) recomputed from traces of explicit monomial matrices | [Fraction(1, 1), Fraction(1, 1), Fraction(3, 1), Fraction(6, 1), Fraction(12, 1)]
+[PASS] C2 ANCHOR n_m(3,3';5) = 0,1,3,6,12 (m=0..4) recomputed | [Fraction(0, 1), Fraction(1, 1), Fraction(3, 1), Fraction(6, 1), Fraction(12, 1)]
+[PASS] C3 ANCHOR Majorana ladder 1,1,3,5,10,16 (k=0..5) for BOTH N reps, recomputed | ([Fraction(1, 1), Fraction(1, 1), Fraction(3, 1), Fraction(5, 1), Fraction(10, 1), Fraction(16, 1)], [Fraction(1, 1), Fraction(1, 1), Fraction(3, 1), Fraction(5, 1), Fraction(10, 1), Fraction(16, 1)])
+[PASS] C4 projector rank of (3(x)3(x)Sym^2 5)^G = 3 (no linear-system solving in this file) | 3
+[PASS] C5 projector rank of (Sym^2 3 (x) Sym^2 5)^G = 3 | 3
+[PASS] C6 sympy, symbolic z: the projector-built Dirac operator satisfies Y_D(z phi) = z^2 Y_D(phi) identically
+[PASS] C7 sympy, symbolic z: the projector-built Majorana matrix satisfies M_N(z phi) = z^2 M_N(phi) identically
+[PASS] C8 sympy at z = 2+3i: M_nu(z phi) = z^2 M_nu(phi) elementwise (p = 2m-k = 2)
+[PASS] C9 sympy: z^{-2} M_nu(z phi) has zero imaginary part => the residual M_nu is real (phases forced to 0/pi)
+[PASS] C10 sympy: m_D^dag m_D real and eps_i = sum_j Im[(m_D^dag m_D)_ij^2] = 0 at z = i and z = 2+3i
+[PASS] C11 CONTROL (gate has teeth): inserting a relative phase makes the same sympy eps test non-zero
+[PASS] D1 every viable see-saw branch has 7 - params < 0; the least-bad branch needs 9 params and scores -2 | [-28, -22, -17, -16, -15, -13, -11, -9, -8, -7, -6, -4, -2]
+[PASS] D2 baseline M52 R13: 3+3+4 = 10 params, 7 - 10 = -3
+[PASS] E1 01_r1_cp_heavy.txt: mechanical recount PASS=23 FAIL=0 equals the claimed 23/0 and the SUMMARY line | (23, 0)
+[PASS] E2 01_r1_cp_heavy.txt: data JSON summary agrees with the log | {'pass': 23, 'fail': 0}
+[PASS] E1 02_r1_operator_space.txt: mechanical recount PASS=14 FAIL=0 equals the claimed 14/0 and the SUMMARY line | (14, 0)
+[PASS] E2 02_r1_operator_space.txt: data JSON summary agrees with the log | {'pass': 14, 'fail': 0}
+[PASS] F1 upstream M52 docs state both anchors: Dirac 1,1,3,6,12 in R1 and Majorana 1,1,3,5,10,16 in R13 | (True, True)
+
+SUMMARY: PASS=40 FAIL=0

@@ -1,0 +1,39 @@
+{
+ "script": "37_c8_c9_diff.py",
+ "C_R9": 111.392455,
+ "C_R8_round": 103.071552,
+ "C_R8_exact": 103.071591983,
+ "diff_round": 8.320903,
+ "diff_exact": 8.320863017,
+ "m36_claim": 8.320863354,
+ "single_term_bits": 15.038747556217311,
+ "checks": [
+  {
+   "id": "R1",
+   "pass": true,
+   "detail": "本方原文之 8.320903 可復現（8.320903）⟹ 屬顯示精度，非錯算",
+   "extra": null
+  },
+  {
+   "id": "R2",
+   "pass": true,
+   "detail": "以精確 C(R8) 計得 8.320863017，與對方 8.320863354 差 3.37e-7（< 1e−6，其 C(R9) 亦應有多位）",
+   "extra": null
+  },
+  {
+   "id": "R3",
+   "pass": true,
+   "detail": "兩口徑皆 ≪ 單項（15.0387 bit）⟹ 「C(R8) 涉不同態集」之定性結論不變",
+   "extra": null
+  },
+  {
+   "id": "R4",
+   "pass": true,
+   "detail": "判：docs/28 §四 之 8.320903 改引精確口徑 8.320863；結論（差值遠小於單項 ⟹ 不可由差值反解逐項窗）不變",
+   "extra": null
+  }
+ ],
+ "n_pass": 4,
+ "n_total": 4,
+ "verdict": "PASS"
+}

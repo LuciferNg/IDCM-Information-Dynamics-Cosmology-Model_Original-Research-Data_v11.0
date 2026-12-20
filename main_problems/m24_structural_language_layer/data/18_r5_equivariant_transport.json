@@ -16,11 +16,6 @@
       "detail": "違例 = 0/153"
     },
     {
-      "tag": "R5-d  記錄事實：maxrank = 44（存在滿秩等變傳輸）",
-      "pass": true,
-      "detail": "maxrank = 44／44"
-    },
-    {
       "tag": "R5-e  取得滿秩見證（rank = 44 且逐 g intertwiner）⟹ 範疇內**無**強迫丟失",
       "pass": true,
       "detail": "見證係數非零項 = 124"
@@ -29,11 +24,6 @@
       "tag": "R5-f  三層同源診斷成立（L1③／L2 S3／L3 選取）：以 dim Hom_G = 153 > 1 為機核",
       "pass": true,
       "detail": "dim Hom_G = 153"
-    },
-    {
-      "tag": "R5-g  限制明示：只限線性等變映射；非 CT formality",
-      "pass": true,
-      "detail": "見 docs/21 §6"
     },
     {
       "tag": "R5-h1  含平移後容許模式集非空且窄（⊂ 模式集）",
@@ -51,9 +41,9 @@
       "detail": "[11, 22, 33, 44]"
     }
   ],
-  "n_pass": 10,
+  "n_pass": 8,
   "n_fail": 0,
-  "n_total": 10,
+  "n_total": 8,
   "R5": {
     "group_order": 40,
     "n_orbitals": 153,

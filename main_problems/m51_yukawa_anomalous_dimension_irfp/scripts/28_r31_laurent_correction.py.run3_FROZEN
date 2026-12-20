@@ -1,0 +1,190 @@
+#!/usr/bin/python3
+# -*- coding: utf-8 -*-
+"""
+M51 R31 — M53 外送核數之獨立驗證：master Laurent 一格常數 —— 更正本 O 之值
+
+M53（2026-12-19T22:21）獨立重算 R24 §三：三格全中，但 I(1,2,1)=I(1,1,2) 之常數疑錯
+  M53：−9/2 − γ_E² + π²/12 + 3γ_E = −2.2790638957
+  本 O：−9/2 − 5π²/24 − 11γ_E²/4 + 15γ_E/2 = −3.1432893873
+
+方法（本輪定）：自建【Laurent 級數代數】（精確、快速）——
+  每 Γ(a+bε) 以遞歸拆極點至 Γ(1+u)，u³ 階展開；級數乘除截斷至 ε^{−2}..ε^{2}。
+  （sympy 之 series/limit 對此乘積過慢；run1 limit 版、run2 數值擬合版皆不足，已凍結。）
+
+Z1 四格之精確 Laurent
+Z2 與 M53 比對
+Z3 與本 O（R24）舊值比對
+Z4 判詞（根因：Γ 展開階不足）
+"""
+import json
+import os
+import sys
+
+import sympy as sp
+
+RESULTS = []
+
+
+def chk(name, ok, detail=""):
+    RESULTS.append({"check": name, "pass": bool(ok), "detail": str(detail)})
+    print(("[PASS] " if ok else "[FAIL] ") + name + ("  | " + str(detail) if detail else ""))
+
+
+GE = sp.EulerGamma
+ZETA3 = sp.zeta(3)
+LO, HI = -3, 3          # 級數保留範圍
+
+
+def s_add(a, b):
+    out = dict(a)
+    for k, v in b.items():
+        out[k] = sp.simplify(out.get(k, 0) + v)
+    return {k: v for k, v in out.items() if v != 0}
+
+
+def s_mul(a, b):
+    out = {}
+    for k1, v1 in a.items():
+        for k2, v2 in b.items():
+            k = k1 + k2
+            if LO <= k <= HI:
+                out[k] = sp.simplify(out.get(k, 0) + v1 * v2)
+    return {k: v for k, v in out.items() if v != 0}
+
+
+def s_inv(a):
+    """一般 Laurent 倒數：a = ε^m·ã（ã 解析、ã[0]≠0）⟹ 1/a = ε^{−m}·1/ã"""
+    nz = [k for k, v in a.items() if v != 0]
+    m = min(nz)
+    shift = {k - m: v for k, v in a.items()}
+    c0 = shift[0]
+    b = {}
+    kmax = HI - m
+    for n in range(0, kmax + 1):
+        s = sp.Integer(0)
+        for k, v in b.items():
+            if (n - k) in shift:
+                s += v * shift[n - k]
+        b[n] = sp.simplify(-s / c0)
+    b[0] = sp.simplify(1 / c0)
+    out = {}
+    for n, v in b.items():
+        k = n - m
+        if LO <= k <= HI and v != 0:
+            out[k] = v
+    return out
+
+
+def s_inv_linear(c, b):
+    """1/(c + bε) 之 Laurent（c 可為 0）"""
+    if c == 0:
+        return {-1: sp.simplify(1 / b)}
+    out = {}
+    for n in range(LO, HI + 1):
+        j = n + 1
+        if j >= 0:
+            out[n] = sp.simplify((-1) ** j * b ** j / sp.Integer(c) ** (j + 1))
+    return out
+
+
+def gamma_laurent(a, b):
+    """Γ(a+bε) 之 Laurent（a 整數）"""
+    ser = {0: sp.Integer(1)}
+    k = sp.Integer(a)
+    while k <= 0:
+        ser = s_add(ser, {})  # 佔位
+        ser = s_mul(ser, s_inv_linear(k, b))
+        k += 1
+    for j in range(1, int(k)):
+        ser = s_mul(ser, {0: sp.Integer(j), 1: b})
+    # Γ(1+u), u = bε：(1) − γu + (γ²/2+π²/12)u² − (γ³/6+γπ²/12+ζ3/3)u³
+    u1, u2, u3 = b, b ** 2, b ** 3
+    ser = s_mul(ser, {0: sp.Integer(1), 1: -GE * u1,
+                      2: (GE ** 2 / 2 + sp.pi ** 2 / 12) * u2,
+                      3: -(GE ** 3 / 6 + GE * sp.pi ** 2 / 12 + ZETA3 / 3) * u3})
+    return ser
+
+
+def s_inv_linear(c, b):
+    """1/(c + bε) 之 Laurent（c 為非正整數）"""
+    out = {}
+    for n in range(LO, HI + 1):
+        # 1/(c+bε) = (1/c)·Σ (−bε/c)^j
+        j = n + 1
+        if j >= 0:
+            out[n] = sp.simplify((-1) ** j * b ** j / sp.Integer(c) ** (j + 1))
+    return out
+
+
+def laurent_cell(nu1, nu2, nu3):
+    S = nu1 + nu2 + nu3
+    ser = {0: sp.Integer(1)}
+    for nu in (nu1, nu2, nu3):
+        ser = s_mul(ser, gamma_laurent(2 - nu, -1))          # Γ(D/2−ν)
+    ser = s_mul(ser, gamma_laurent(S - 4, 2))                # Γ(Σν−D)
+    for nu in (nu1, nu2, nu3):
+        ser = s_mul(ser, {0: 1 / sp.gamma(nu)})
+    ser = s_mul(ser, s_inv(gamma_laurent(6 - S, -3)))         # 1/Γ(3D/2−Σν)
+    return ser
+
+
+cells = {}
+for tup in [(1, 1, 1), (1, 2, 1), (1, 1, 3), (1, 1, 4)]:
+    ser = laurent_cell(*tup)
+    cells[tup] = {k: sp.simplify(ser.get(k, 0)) for k in (LO, LO + 1, LO + 2, -2, -1, 0)}
+    print("  I%s: 1/e^2 = %s | 1/e = %s | c0 = %s"
+          % (tup, sp.simplify(cells[tup][-2]), sp.simplify(cells[tup][-1]),
+             sp.simplify(cells[tup][0])))
+chk("Z1 四格精確 Laurent 完成（自建級數代數）",
+    all(cells[t][-2] is not None for t in cells), "四格皆有值")
+
+m53_c0 = sp.simplify(-sp.Rational(9, 2) - GE ** 2 + sp.pi ** 2 / 12 + 3 * GE)
+our_c0 = sp.simplify(cells[(1, 2, 1)][0])
+agree = sp.simplify(our_c0 - m53_c0) == 0
+chk("Z2.a I(1,2,1) 常數：本輪 = %s（%s）；M53 = %s（%s）"
+    % (our_c0, sp.N(our_c0, 12), m53_c0, sp.N(m53_c0, 12)),
+    agree, "一致 ⟹ M53 正確" if agree else "不一致，差 = %s" % sp.N(our_c0 - m53_c0, 6))
+chk("Z2.b I(1,2,1) 之 1/e^2 = %s（應 −1/2）、1/e = %s（應 −3/2+γ_E）"
+    % (sp.simplify(cells[(1, 2, 1)][-2]), sp.simplify(cells[(1, 2, 1)][-1])),
+    sp.simplify(cells[(1, 2, 1)][-2] + sp.Rational(1, 2)) == 0
+    and sp.simplify(cells[(1, 2, 1)][-1] - (-sp.Rational(3, 2) + GE)) == 0,
+    "兩階與 R24 一致")
+
+old_c0 = sp.simplify(-sp.Rational(9, 2) - 5 * sp.pi ** 2 / 24 - 11 * GE ** 2 / 4 + 15 * GE / 2)
+chk("Z3.a 本 O（R24）舊值 = %s（%s）；新值 = %s ⟹ 舊值錯（差 %s）"
+    % (old_c0, sp.N(old_c0, 12), sp.N(our_c0, 12), sp.N(our_c0 - old_c0, 6)),
+    sp.simplify(our_c0 - old_c0) != 0, "差 −0.864225（與 M53 所述一致）")
+
+old_others = {(1, 1, 1): (-sp.Rational(1, 4), -sp.Rational(13, 8) + GE / 2),
+              (1, 1, 3): (sp.Rational(1, 2), -GE - sp.Rational(1, 2)),
+              (1, 1, 4): (sp.Integer(0), sp.Rational(1, 4))}
+ok_others = all(sp.simplify(cells[t][-1] - o[0]) == 0 and sp.simplify(cells[t][0] - o[1]) == 0
+                for t, o in old_others.items())
+chk("Z3.b 其餘三格（1/e 與常數）與 R24 舊值全中", ok_others, "(1,1,1)、(1,1,3)、(1,1,4) 全對")
+
+chk("Z4 判：M53 正確、本 O（R24）之 I(1,2,1) 常數錯；根因 = Γ 展開階不足"
+    "（雙極點需 order ≥ 3；R24 用 order=2）⟹ 封閉式本身不受影響（R26 數值核係核封閉式）",
+    agree and sp.simplify(our_c0 - old_c0) != 0,
+    "更正：−9/2 − γ² + π²/12 + 3γ")
+
+npass = sum(1 for z in RESULTS if z["pass"])
+out = {
+    "schema": "m51/28_r31_laurent_correction",
+    "method": "self-built exact Laurent algebra (gamma recurrence + series mul/inv, trunc eps^-3..eps^3)",
+    "cells": {str(k): {"1/eps2": str(sp.simplify(v[-2])), "1/eps": str(sp.simplify(v[-1])),
+                       "const": str(sp.simplify(v[0]))} for k, v in cells.items()},
+    "m53_I121_const": str(m53_c0),
+    "our_I121_const": str(our_c0),
+    "old_I121_const": str(old_c0),
+    "difference": str(sp.N(our_c0 - old_c0, 10)),
+    "root_cause": "Gamma series order too low for double pole (R24 used order=2; need >=3)",
+    "checks": RESULTS,
+    "n_pass": npass,
+    "n_fail": len(RESULTS) - npass,
+    "n_total": len(RESULTS),
+}
+here = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+with open(os.path.join(here, "data", "28_r31_laurent_correction.json"), "w") as fh:
+    json.dump(out, fh, ensure_ascii=False, indent=1)
+print("\nRESULT %d/%d PASS" % (npass, len(RESULTS)))
+sys.exit(0 if npass == len(RESULTS) else 1)

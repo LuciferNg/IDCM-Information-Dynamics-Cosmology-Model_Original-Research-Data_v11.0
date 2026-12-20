@@ -21,7 +21,7 @@
 ```
 L1    32/32   byte-identical（每支重跑 ≡ canonical log；18 = 審計器兩跑 cmp 相同）
 L2    19/19   PASS（87 derived keys；含 C0 恆等斷言）
-L3   148/148  PASS（27/27 份檔）
+L3   151/151  PASS（28/28 份檔）
 audit  38/38  PASS（FAIL 0、WARN 0；A1–A11）
 ```
 （四數之最終值以 `data/run_18_audit_verify.log` 尾行為準；本節數字為本輪實跑結果。）

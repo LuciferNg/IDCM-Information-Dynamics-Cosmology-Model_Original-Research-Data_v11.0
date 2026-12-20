@@ -1,0 +1,72 @@
+{
+ "schema": "m51/31_r33_sm_limit",
+ "literature": {
+  "UTAustin_eq143": "beta_g = 5 g^3/16pi^2 (real scalar + one Dirac)",
+  "Darmstadt_eq22": "beta_y = (5/2) y^3/16pi^2 (half-convention)"
+ },
+ "vertex_pole_coefficient": "2",
+ "R28_c": 0,
+ "R33_c": 2,
+ "root_cause": "superficial DoD 4-2*3=-2 ignores one factor of k per Dirac propagator -> effective DoD 0 -> log divergence",
+ "beta1_N1_ns1": "5",
+ "table": {
+  "(1,1)": "5",
+  "(1,2)": "7",
+  "(1,4)": "11",
+  "(1,5)": "13",
+  "(3,1)": "11",
+  "(3,2)": "17",
+  "(3,4)": "29",
+  "(3,5)": "35"
+ },
+ "checks": [
+  {
+   "check": "Z1 兩文獻錨：實純量 Yukawa 理論之 y³ 係數 = 5（UT eq.143 制；Darmstadt eq.22 為半制 5/2）",
+   "pass": true,
+   "detail": "UT=5｜Darmstadt=5/2（γ 制差 2）"
+  },
+  {
+   "check": "Z2.a Γ(n−D/2) 於 n=2、D=4−ε 之極點：lim ε·Γ(ε/2) = 2 ⟹ 1/ε 係數 = 2",
+   "pass": true,
+   "detail": "Γ(ε/2) = 2/ε − γ_E + O(ε)"
+  },
+  {
+   "check": "Z2.b 跡恆等式 k̸k̸ = (k₀²−k₁²−k₂²−k₃²)·1（4×4 顯式，Minkowski）",
+   "pass": true,
+   "detail": "k̸² = k0**2 - k1**2 - k2**2 - k3**2·1"
+  },
+  {
+   "check": "Z2.c ★ 頂點三角圖 UV 極點 = 2/ε·y³/(16π²) ⟹ c = 2（非 0）；依文獻分解 β = 2γ_ψ + γ_φ + c，c 即「直接來自頂點修正」之項",
+   "pass": true,
+   "detail": "c = 2"
+  },
+  {
+   "check": "Z3 ★ 診斷：表面冪次 = -2（看似有限）＋ 2 個費米子分子各 +1 ⟹ 有效冪次 = 0 ⟹ 對數發散⟹ R28 之 c = 0 係【只數表面冪次】之誤",
+   "pass": true,
+   "detail": "sup=-2, eff=0"
+  },
+  {
+   "check": "Z4 ★ 復現：(N,n_s) = (1,1) ⟹ β₁ = 2a + b + c = 1 + 2 + 2 = 5 = 文獻 5",
+   "pass": true,
+   "detail": "β₁ = 5"
+  },
+  {
+   "check": "Z4.b R28 之舊式（c=0）給 3 ⟹ 差 2（即文獻所稱「頂點項比外腿項更大」）",
+   "pass": true,
+   "detail": "差 = 2"
+  },
+  {
+   "check": "Z5 導正後 β₁ = N + 2N·n_s + 2（色以 N 計；c = 2 屬單費米圈，不隨 N 加乘）",
+   "pass": true,
+   "detail": "表：{\"(1,1)\": \"5\", \"(1,2)\": \"7\", \"(1,4)\": \"11\", \"(1,5)\": \"13\", \"(3,1)\": \"11\", \"(3,2)\": \"17\", \"(3,4)\": \"29\", \"(3,5)\": \"35\"}"
+  },
+  {
+   "check": "Z6 ★ 判：A7 部分結案 —— M50 之診斷【成立】（SM 極限未過）；缺陷定位 = R28 之 c = 0；以 c = 2 即復現實純量錨值 5。錨值 5 之新身份 = 一【無色】Dirac ＋ 一【實】純量；仍非 IDCM 夸克內容（N=3）⟹ 錨值識別仍死。絕對色因子 C_F 之帳未清 ⟹ 留 A7b",
+   "pass": true,
+   "detail": "M50 對；c 已更正"
+  }
+ ],
+ "n_pass": 9,
+ "n_fail": 0,
+ "n_total": 9
+}

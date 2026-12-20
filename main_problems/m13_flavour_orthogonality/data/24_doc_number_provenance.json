@@ -127,27 +127,32 @@
     },
     {
       "doc": "26_stage_closeout.md",
-      "traced": 0,
+      "traced": 1,
+      "untraced": 0
+    },
+    {
+      "doc": "27_inbound_r6.md",
+      "traced": 11,
       "untraced": 0
     },
     {
       "doc": "01_problem_record.md",
-      "traced": 124,
+      "traced": 130,
       "untraced": 0
     },
     {
       "doc": "SESSION_START.md",
-      "traced": 28,
+      "traced": 29,
       "untraced": 0
     },
     {
       "doc": "final_result.md",
-      "traced": 21,
+      "traced": 22,
       "untraced": 0
     }
   ],
   "totals": {
-    "traced": 449,
+    "traced": 469,
     "untraced": 0
   },
   "untraced_list": []

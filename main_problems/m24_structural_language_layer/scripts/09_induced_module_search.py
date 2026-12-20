@@ -27,6 +27,11 @@ DATA = os.path.join(ODIR, "data")
 CHECKS = []
 
 
+def lg(tag, detail=""):
+    """[LOG] 只印不計 —— 判詞／敘述行，不入 CHECKS、不入 PASS 水位"""
+    print(f"[LOG ] {tag} :: {detail}")
+
+
 def ck(tag, cond, detail=""):
     print(f"{'[PASS]' if cond else '[FAIL]'} {tag} :: {detail}")
     CHECKS.append((tag, bool(cond), detail))
@@ -286,8 +291,7 @@ print(f"  全表評估值數 = {len(allvals)}")
 for t in TARGETS:
     n = sum(1 for x in allvals if x == t)
     print(f"    命中 {t} = {n}/{len(allvals)}")
-ck("R-a′-3  全表（9 表 × 9 值）中 36 與 98 之命中數須記錄；若 >1 ⟹ S3 不合格",
-   True, "".join(f"{t}:{sum(1 for x in allvals if x == t)}｜" for t in TARGETS))
+lg("R-a′-3  全表（9 表 × 9 值）中 36 與 98 之命中數須記錄；若 >1 ⟹ S3 不合格", "".join(f"{t}:{sum(1 for x in allvals if x == t)}｜" for t in TARGETS))
 
 npass = sum(1 for _, ok, _ in CHECKS if ok)
 nfail = len(CHECKS) - npass

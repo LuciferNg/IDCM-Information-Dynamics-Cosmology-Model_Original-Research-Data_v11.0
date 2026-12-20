@@ -21,6 +21,7 @@
 | `docs/12_r5_verdict.md` | R5 判死閘（K1–K8）＋ 4 項結構結果 ＋ 審計項 | 🔴 |
 | `docs/13_file_deletion_audit.md` | 13:33 刪除事件審計：21 檔零缺失、6 檔離碟（全屬並行 session、全未 commit、6/6 副本在 scratch） | ✅ |
 | `docs/14_rerun_verification.md` | 全 4 腳本重跑（JSON byte-identical）＋ 文檔數字 **88/88 PASS**；發現 3 個記錄層錯（已 append-only 更正） | ✅ |
+| `docs/37_handoff_adjudication_20261203.md` | 入站 5 條裁定（M2／M11／M4／M20／M25）＋ 兩項自更正 | ✅ |
 | `docs/36_stage_closeout.md` | **階段性 closeout**（`partial`）：四數、域內清零、域外三項、重開觸發器 | ✅ |
 | `docs/35_residual2_and_completeness.md` | 殘留 #2 域內判死（`∂M/∂m_q ≡ 0`）＋ `𝒜` 完整性（答 M14 `N5`） | ✅ |
 | `docs/34_number_provenance.md` | 數字溯源閘（3/3）：嚴格子串／半-ulp／四類登記檔；零孤兒 | ✅ |

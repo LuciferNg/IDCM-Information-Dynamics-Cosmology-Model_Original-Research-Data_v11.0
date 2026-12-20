@@ -1,0 +1,139 @@
+{
+ "schema": "m51/01_r1_q0_count",
+ "prereg": "docs/01_r1_q0_prereg.md",
+ "input_refs": {
+  "v3_texture": "M50 docs/83_r42_result.md §二（R2/R3 關係）",
+  "v5_texture": "M50 docs/77_r40_result.md §三（Y₁,Y₂,Y₃）",
+  "gauge_anchors": "M50 data/04_r3_fixedpoint.json（b₀=7, b₁=26, H1b=dead）"
+ },
+ "ranks": {
+  "T_v3": 3,
+  "T_v5": 2,
+  "union": 5
+ },
+ "symbolic": {
+  "Ysq_33_minus_11": "(au + cu)*(sqrt(5)*au + 3*au + 2*bu + 2*sqrt(5)*bu + sqrt(5)*cu + 3*cu)/2"
+ },
+ "counts": {
+  "n_free_v3": 6,
+  "n_cond_naive": 12,
+  "n_cond_struct": 5,
+  "rankJ_textured": 5,
+  "dim_textured": 1,
+  "rankJ_full": 5,
+  "dim_full": 7
+ },
+ "verdict": {
+  "naive": {
+   "conditions": 12,
+   "free": 6,
+   "note": "超定 12 > 6"
+  },
+  "structural": {
+   "conditions": 5,
+   "free": 6,
+   "note": "5 < 6 ⟹ 若解非空則為 1 維族"
+  },
+  "tree": {
+   "cond_eq_0": false,
+   "sol_unique": false,
+   "k5_applies": true,
+   "note": "條件數 > 0（非即刻死）；解集維數 ≥ 1（數值上 1 維 / 全空間 7 維）⟹ K5 之形式條件成立；惟 κ ∝ g₁² 隨標度跑動 ⟹ 精確固定點要求 gauge 固定點（M50 R3 已排除）⟹ 對象降格為 quasi-IRFP，解數與預言力判詞留 Q2/Q3"
+  },
+  "texture_closure": {
+   "closed": false,
+   "counterexamples": [
+    "Y²",
+    "Y_u Y_d²",
+    "Y_d² Y_u",
+    "Y_u Y_d Y_u"
+   ],
+   "closed_sublocus": "對角子族 b=c=0（1 維）",
+   "consequence": "「每扇區 3 參數」非輻射不變量：1-loop 流將 Y 帶離 T_v3 ⟹ 固定點必須喺全空間（12 參數）求；6 參數只喺 matching scale 有效"
+  }
+ },
+ "checks": [
+  {
+   "check": "G1.a T_v3 秩 = 3",
+   "pass": true,
+   "detail": "rank=3"
+  },
+  {
+   "check": "G1.b T_v5 秩 = 2（M50 R40 回歸）",
+   "pass": true,
+   "detail": "rank=2"
+  },
+  {
+   "check": "G1.c T_v3 ∪ T_v5 秩 = 5 ⟹ 交集 1",
+   "pass": false,
+   "detail": "rank=4"
+  },
+  {
+   "check": "G3.a (Y²)₃₃ − (Y²)₁₁ ≢ 0（T_v3 之平方不保持 Y33=Y11）",
+   "pass": true,
+   "detail": "poly = (au + cu)*(sqrt(5)*au + 3*au + 2*bu + 2*sqrt(5)*bu + sqrt(5)*cu + 3*cu)/2"
+  },
+  {
+   "check": "G3.b 反例 Y∈T_v3，Y² ∉ T_v3",
+   "pass": true,
+   "detail": "Y=tex3(1,2,3)；(Y²)₃₃−(Y²)₁₁ = 32 + 16*sqrt(5)"
+  },
+  {
+   "check": "G3.c Y_u Y_d² ∉ T_v3",
+   "pass": true,
+   "detail": "(·)₃₃−(·)₁₁ = 859*sqrt(5)/20 + 471/4"
+  },
+  {
+   "check": "G3.d Y_d² Y_u ∉ T_v3",
+   "pass": true,
+   "detail": "(·)₃₃−(·)₁₁ = 859*sqrt(5)/20 + 471/4"
+  },
+  {
+   "check": "G3.e Y_u Y_d Y_u ∉ T_v3",
+   "pass": true,
+   "detail": "(·)₃₃−(·)₁₁ = 172 + 488*sqrt(5)/5"
+  },
+  {
+   "check": "G3.f 反例 Y∈T_v5，Y² ∉ 形 [[a,b,b],[b,a,c],[b,c,a]]",
+   "pass": true,
+   "detail": "M01−M02=0｜M00−M11=-6"
+  },
+  {
+   "check": "G3.g 對照：對角子族（b=c=0）平方封閉",
+   "pass": false,
+   "detail": "Y=diag(a,(1+√5/20)a,a) ⟹ Y²=diag(a²,(1+√5/20)²a²,a²) ∈ T_v3"
+  },
+  {
+   "check": "G4.a 紋理空間：5 條件 / 6 參數，Jacobian 秩 = 5 ⟹ 解集（若非空）1 維",
+   "pass": true,
+   "detail": "rank(J) = 5 ; dim = 6 − 5 = 1"
+  },
+  {
+   "check": "G4.b 全對稱空間：5 條件 / 12 參數，秩 = 5 ⟹ 解集 7 維",
+   "pass": true,
+   "detail": "rank(J) = 5 ; dim = 12 − 5 = 7"
+  },
+  {
+   "check": "G4.c 全空間解非空（構造）：Y_u=√κ·1、Y_d=0",
+   "pass": true,
+   "detail": "Y_u² − Y_d² = κ·1 精確成立"
+  },
+  {
+   "check": "G4.d 紋理空間 κ=0 有解（Y_u=Y_d∈T_v3）；κ≠0 未有解 ⟹ 解數留 Q2",
+   "pass": true,
+   "detail": "κ ∝ g₁² > 0 物理上恆非零 ⟹ κ=0 解不屬物理扇區（判詞交 Q2，本輪不解）"
+  },
+  {
+   "check": "G5 判詞：非即刻死（條件數 > 0）",
+   "pass": true,
+   "detail": "naive 12/6、structural 5/6"
+  },
+  {
+   "check": "G5 判詞：T_v3 非輻射封閉 ⟹ 6 參數非 IR 量",
+   "pass": true,
+   "detail": "封閉子空間僅對角子族（1 維）"
+  }
+ ],
+ "n_pass": 14,
+ "n_total": 16
+}

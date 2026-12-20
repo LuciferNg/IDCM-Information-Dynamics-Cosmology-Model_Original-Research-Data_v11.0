@@ -264,12 +264,17 @@ def main():
     #   v1 重校  a₀ = 0.37742216816391858835 fm ⟹ ħc/a₀ = 522.83 MeV  ← 本輪採用
     #   v2 (docs/28，已被重校取代) a₀ = 0.384184 fm ⟹ ħc/a₀ = 0.5136262 GeV
     # 舊版本腳本誤用 v2 之四捨五入值 514.0 MeV（k₀ 低 1.7%）；見 docs/01 §十 更正。
-    A0_FM = 0.37742216816391858835
-    ALPHA_INV = 137.035999
+    # ★ 2026-11 收尾：正典切 v2（a₀ = 0.384184 fm = M5 docs/55·docs/59 之 basis 判別結論）
+    #   本記錄獨立重算判別：scripts/15_basis_identification.py（P1–P5 全過：生產 H 之常數 OFF
+    #   = 歸一化層基矩陣元 √(N_{d+1}/N_d)；per-site 讀法矩陣元隨 d 變 ⟹ 不相容）
+    A0_FM = 0.384184
+    ALPHA = 7.2973525693e-3          # 與 L2 同一 CODATA 值（避免 α⁻¹ 寫死造成 1e−9 級漂移）
+    ALPHA_INV = 1.0 / ALPHA
     k0 = (HC_MEV_FM / A0_FM) / ALPHA_INV
-    emit(f"   k₀ = α ħc/a₀ ；a₀ = {A0_FM:.8f} fm（M5 docs/13 重校）⟹ ħc/a₀ = {HC_MEV_FM/A0_FM:.4f} MeV，"
+    emit(f"   k₀ = α ħc/a₀ ；a₀ = {A0_FM:.8f} fm（v2 正典：M5 docs/55·docs/59 basis 判別；本記錄獨立核 scripts/15）"
+         f"⟹ ħc/a₀ = {HC_MEV_FM/A0_FM:.4f} MeV，"
          f"α⁻¹ = {ALPHA_INV} ⟹ k₀ = {k0:.6f} MeV")
-    emit(f"   （對照：v2 docs/28 之 0.513626 GeV ⟹ k₀ = {(HC_MEV_FM/0.384184)/ALPHA_INV:.6f} MeV，已取代）")
+    emit(f"   （對照：遺留 v1 a₀ = 0.37742216816391858835 fm ⟹ k₀ = {(HC_MEV_FM/0.37742216816391858835)/ALPHA_INV:.6f} MeV，屬歷史支）")
     emit("")
     emit(f"{'channel':10s}{'ΔΣq²':>9s}{'ΔΣqq':>9s}{'E_ch':>9s}{'max(箱)':>9s}"
          f"{'t=E/k₀':>9s}{'k_req/k₀':>10s}  verdict")

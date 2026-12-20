@@ -6,21 +6,6 @@
       "detail": "perfect = True"
     },
     {
-      "tag": "M1-b  O2 不覆蓋：本範疇無 Λ^j C¹² 型算子側（其對合 c ↦ −c 之前提不存在）",
-      "pass": true,
-      "detail": "對象不同型"
-    },
-    {
-      "tag": "M1-c  O3 覆蓋：模譜側 = γ_n（n ∈ 1..44）—— 與 O210 之鏈側同族",
-      "pass": true,
-      "detail": "γ_n = 4sin²(πn/88)"
-    },
-    {
-      "tag": "M1-d  O4 不覆蓋：兩側典範 block 數 5 vs 7 ⟹ 冇 π ∈ S₇ 作用於 5 塊 ⟹ 對齊族 ill-posed",
-      "pass": true,
-      "detail": "5 ≠ 7"
-    },
-    {
       "tag": "M2-a  等變雙射必要條件（orbit 多重集相等）：命中對 = 0 / 6 ⟹ 等變傳輸不存在",
       "pass": true,
       "detail": "matches = []"
@@ -44,16 +29,11 @@
       "tag": "M3-a  T3 = 🟡 **收窄**（缺口水閘存在：O210 不覆蓋；但範疇內零參數傳輸三路全封 ⟹ 不得升格為 🟢／亦不得判永久 🔴）",
       "pass": true,
       "detail": "gap 存在 ∧ 傳輸全封 ⟹ 🟡"
-    },
-    {
-      "tag": "M3-b  條件式定理（可日後引用）：於 IDCM 零參數紀律下，L3 無傳輸存在 （等變死 ＋ 序統計塊數不合 ＋ 非線性須自由參數）",
-      "pass": true,
-      "detail": "標 🟡 條件式，非 🟢"
     }
   ],
-  "n_pass": 10,
+  "n_pass": 6,
   "n_fail": 0,
-  "n_total": 10,
+  "n_total": 6,
   "o210_scope": {
     "O1_hom_A5_Z4_trivial": true,
     "O1_covers": false,

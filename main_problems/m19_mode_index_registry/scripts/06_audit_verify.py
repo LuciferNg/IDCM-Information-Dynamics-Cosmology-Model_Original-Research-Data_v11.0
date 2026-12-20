@@ -8,7 +8,7 @@ M19 / scripts/06 — 審計（機器閘 A1–A8）
   A3  log 內 RESULT 計數 n/n 與腳本 chk(" 呼叫數（扣 def）一致
   A4  產物綁定：data/*.json 全部由本輪腳本產生，且每個 JSON 有 producer
   A5  路徑衛生：所有寫入目標均喺 m19_mode_index_registry/ 之內（零跨 M 寫）
-  A6  登記冊引用閘可重現：由 05_registry.json 重放 3 樣本，判決必須 PASS/BLOCK/BLOCK
+  A6  登記冊引用閘可重現：由 05_registry.json 重放 4 樣本（四欄版），判決必須 PASS/BLOCK/BLOCK/BLOCK
   A7  零外部 import 之外嘅越界 import：只准 stdlib ＋ mpmath/numpy（無他 M 模組）
   A8  文件交叉核（L3）之存在性：docs/ 非空且每份有「判」段
 
@@ -38,7 +38,7 @@ print("M19 scripts/06 — 審計 A1–A8")
 print("=" * 92)
 
 script_files = sorted(p for p in SCRIPTS.glob("[0-9][0-9]_*.py") if ".pre_patch_" not in p.name)
-chk("A1a 腳本數量 = 11（00–10）", len(script_files) == 11, ", ".join(p.name for p in script_files))
+chk("A1a 腳本數量 = 28（00–27）", len(script_files) == 28, ", ".join(p.name for p in script_files))
 
 no_prereg = [p.name for p in script_files if "預註冊" not in p.read_text()]
 chk("A1b 每支含預註冊塊", not no_prereg, "缺：" + str(no_prereg) if no_prereg else f"{len(script_files)}/{len(script_files)}")
@@ -72,8 +72,24 @@ jsons = sorted(DATA.glob("[0-9][0-9]_*.json"))
 expected = {"01_frame_census.json", "02_bit_decomposition.json", "03_admissibility.json",
             "04_scan_density.json", "05_registry.json", "07_slot_scope.json",
             "08_reverse_numeric_coverage.json", "09_naming_operator_class.json",
-            "10_assignment_prior.json"}
-chk("A4 產物綁定 9 個 JSON", {p.name for p in jsons} == expected,
+            "10_assignment_prior.json",
+            "11_single_mode_support.json",
+            "12_single_mode_scale_nogo.json",
+            "13_layer_separation.json",
+            "14_mode_set_law.json",
+            "15_scale_anchor_nogo.json",
+            "16_oa3_molien.json",
+            "17_oa3_mode_set_reproduction.json",
+            "18_oa3_n_independence.json",
+            "19_oa3_wall_lemma.json",
+            "20_oa3_kernel_independence.json",
+            "21_oa3_kernel_family.json",
+            "22_ob8_closure.json",
+            "23_oc17_kernel_form.json",
+            "24_n2_achiral_sector.json",
+            "25_ob8_factorisation.json",
+            "26_wall_law_predictions.json", "27_wall_law_holdout.json"}
+chk("A4 產物綁定 26 個 JSON", {p.name for p in jsons} == expected,
     ", ".join(p.name for p in jsons))
 
 # A5：路徑衛生（腳本內 OUT 定義必須指向本目錄 data/）
@@ -89,7 +105,7 @@ chk("A5 零硬編碼外部絕對路徑（除 00 之唯讀 grep 根）", not bad 
 reg = json.loads((DATA / "05_registry.json").read_text())
 samples = reg["gate"]["samples"]
 verdicts = [s["verdict"] for s in samples]
-chk("A6 引用閘重放 PASS/BLOCK/BLOCK", verdicts == ["PASS", "BLOCK", "BLOCK"], str(verdicts))
+chk("A6 引用閘重放 PASS/BLOCK/BLOCK/BLOCK", verdicts == ["PASS", "BLOCK", "BLOCK", "BLOCK"], str(verdicts))
 
 # A7：import 白名單
 allowed = {"json", "math", "sys", "itertools", "subprocess", "ast", "re", "pathlib",

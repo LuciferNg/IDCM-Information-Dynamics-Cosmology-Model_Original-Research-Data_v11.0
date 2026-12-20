@@ -1,0 +1,387 @@
+{
+ "N_rep": {
+  "single_arg_L3": {
+   "1": 0,
+   "3": 1,
+   "3p": 0,
+   "4": 0,
+   "5": 0
+  },
+  "single_arg_L3p": {
+   "1": 0,
+   "3": 0,
+   "3p": 1,
+   "4": 0,
+   "5": 0
+  },
+  "forks": {
+   "S (same-rep, N in 3)": [
+    "3",
+    "3"
+   ],
+   "C (cross-rep, N in 3')": [
+    "3",
+    "3p"
+   ]
+  }
+ },
+ "channels": {
+  "dirac_S": [
+   1,
+   1,
+   3,
+   6,
+   12
+  ],
+  "dirac_C": [
+   0,
+   1,
+   3,
+   6,
+   12
+  ],
+  "majorana": [
+   1,
+   1,
+   3,
+   5,
+   10,
+   16
+  ]
+ },
+ "see_saw_cases": {
+  "S_m1_k0": {
+   "p": 2,
+   "factorization": true,
+   "residual_real": true,
+   "exponent_sharp": true
+  },
+  "S_m2_k0": {
+   "p": 4,
+   "factorization": true,
+   "residual_real": true,
+   "exponent_sharp": true
+  },
+  "S_m2_k2": {
+   "p": 2,
+   "factorization": true,
+   "residual_real": true,
+   "exponent_sharp": true
+  },
+  "C_m1_k0": {
+   "p": 2,
+   "factorization": true,
+   "residual_real": true,
+   "exponent_sharp": true
+  },
+  "C_m2_k0": {
+   "p": 4,
+   "factorization": true,
+   "residual_real": true,
+   "exponent_sharp": true
+  },
+  "C_m2_k2": {
+   "p": 2,
+   "factorization": true,
+   "residual_real": true,
+   "exponent_sharp": true
+  }
+ },
+ "CP_invariant_J": {
+  "S_m1_k0_i": "0",
+  "S_m1_k0_2+3i": "0",
+  "S_m1_k0_(3+4i)/5": "0",
+  "S_m1_k0_phi+i": "0",
+  "S_m1_k0_-(sqrt5/2)i": "0",
+  "S_m2_k0_i": "0",
+  "S_m2_k0_2+3i": "0",
+  "S_m2_k0_(3+4i)/5": "0",
+  "S_m2_k0_phi+i": "0",
+  "S_m2_k0_-(sqrt5/2)i": "0",
+  "S_m2_k2_i": "0",
+  "S_m2_k2_2+3i": "0",
+  "S_m2_k2_(3+4i)/5": "0",
+  "S_m2_k2_phi+i": "0",
+  "S_m2_k2_-(sqrt5/2)i": "0",
+  "C_m1_k0_i": "0",
+  "C_m1_k0_2+3i": "0",
+  "C_m1_k0_(3+4i)/5": "0",
+  "C_m1_k0_phi+i": "0",
+  "C_m1_k0_-(sqrt5/2)i": "0",
+  "C_m2_k0_i": "0",
+  "C_m2_k0_2+3i": "0",
+  "C_m2_k0_(3+4i)/5": "0",
+  "C_m2_k0_phi+i": "0",
+  "C_m2_k0_-(sqrt5/2)i": "0",
+  "C_m2_k2_i": "0",
+  "C_m2_k2_2+3i": "0",
+  "C_m2_k2_(3+4i)/5": "0",
+  "C_m2_k2_phi+i": "0",
+  "C_m2_k2_-(sqrt5/2)i": "0"
+ },
+ "control_two_flavon": {
+  "J_nonzero": true,
+  "eps_nonzero": true,
+  "detail": [
+   [
+    "J",
+    "i",
+    "nonzero"
+   ],
+   [
+    "eps",
+    "i",
+    "nonzero"
+   ],
+   [
+    "J",
+    "2+3i",
+    "nonzero"
+   ],
+   [
+    "eps",
+    "2+3i",
+    "nonzero"
+   ],
+   [
+    "J",
+    "(3+4i)/5",
+    "nonzero"
+   ],
+   [
+    "eps",
+    "(3+4i)/5",
+    "nonzero"
+   ]
+  ]
+ },
+ "eps": {
+  "S_m1_i": [
+   "0",
+   "0",
+   "0"
+  ],
+  "S_m1_2+3i": [
+   "0",
+   "0",
+   "0"
+  ],
+  "S_m1_(3+4i)/5": [
+   "0",
+   "0",
+   "0"
+  ],
+  "S_m1_phi+i": [
+   "0",
+   "0",
+   "0"
+  ],
+  "S_m1_-(sqrt5/2)i": [
+   "0",
+   "0",
+   "0"
+  ],
+  "S_m2_i": [
+   "0",
+   "0",
+   "0"
+  ],
+  "S_m2_2+3i": [
+   "0",
+   "0",
+   "0"
+  ],
+  "S_m2_(3+4i)/5": [
+   "0",
+   "0",
+   "0"
+  ],
+  "S_m2_phi+i": [
+   "0",
+   "0",
+   "0"
+  ],
+  "S_m2_-(sqrt5/2)i": [
+   "0",
+   "0",
+   "0"
+  ],
+  "C_m1_i": [
+   "0",
+   "0",
+   "0"
+  ],
+  "C_m1_2+3i": [
+   "0",
+   "0",
+   "0"
+  ],
+  "C_m1_(3+4i)/5": [
+   "0",
+   "0",
+   "0"
+  ],
+  "C_m1_phi+i": [
+   "0",
+   "0",
+   "0"
+  ],
+  "C_m1_-(sqrt5/2)i": [
+   "0",
+   "0",
+   "0"
+  ],
+  "C_m2_i": [
+   "0",
+   "0",
+   "0"
+  ],
+  "C_m2_2+3i": [
+   "0",
+   "0",
+   "0"
+  ],
+  "C_m2_(3+4i)/5": [
+   "0",
+   "0",
+   "0"
+  ],
+  "C_m2_phi+i": [
+   "0",
+   "0",
+   "0"
+  ],
+  "C_m2_-(sqrt5/2)i": [
+   "0",
+   "0",
+   "0"
+  ]
+ },
+ "cheapest_branch_m1k0": {
+  "e1": "(-13381/6-353/48*sqrt5)",
+  "e2": "(7184279357/9216+15707947/4608*sqrt5)",
+  "e3": "(-21180869273845/442368-11491795105/18432*sqrt5)",
+  "disc3": "(86001629377119399124599917833/195689447424+108645842373522301361899657/48922361856*sqrt5)"
+ },
+ "rows": [
+  {
+   "gate": "R0 self-built machinery: every build_irreps gate passes (29 gates)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "gate": "R0 ANCHOR P0a: n_m(3,3;5) = 1,1,3,6,12 (m=0..4), recomputed",
+   "ok": true,
+   "detail": "[1, 1, 3, 6, 12]"
+  },
+  {
+   "gate": "R0 ANCHOR P0b: n_m(3,3';5) = 0,1,3,6,12 (m=0..4), recomputed",
+   "ok": true,
+   "detail": "[0, 1, 3, 6, 12]"
+  },
+  {
+   "gate": "R0 ANCHOR P0c: Majorana E_k = 1,1,3,5,10,16 (k=0..5), recomputed",
+   "ok": true,
+   "detail": "[1, 1, 3, 5, 10, 16]"
+  },
+  {
+   "gate": "P1 singlets exist only for a 3-dim irrep: {R : 1 in 3(x)R} = {3}, {R : 1 in 3'(x)R} = {3'}",
+   "ok": true,
+   "detail": "({'1': 0, '3': 1, '3p': 0, '4': 0, '5': 0}, {'1': 0, '3': 0, '3p': 1, '4': 0, '5': 0})"
+  },
+  {
+   "gate": "P1 consequence: the \"usual 5-plet N\" is structurally impossible -- 1 is not in 3(x)5 nor 3'(x)5",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "gate": "P1 dim-4 Dirac (m=0) exists only in the same-rep pairing: n_0(3,3;5)=1 vs n_0(3,3';5)=0",
+   "ok": true,
+   "detail": "(1, 0)"
+  },
+  {
+   "gate": "P2 Q1: m_D lands in an ALREADY-EXISTING M52 channel (same-rep 1,1,3,6,12 / cross-rep 0,1,3,6,12)",
+   "ok": true,
+   "detail": "{'S (same-rep, N in 3)': [1, 1, 3, 6, 12], \"C (cross-rep, N in 3')\": [0, 1, 3, 6, 12]}"
+  },
+  {
+   "gate": "P3 Q1: M_N channel = the SAME Majorana ladder as the light nu (R12-B/R13): 1,1,3,5,10,16",
+   "ok": true,
+   "detail": "[1, 1, 3, 5, 10, 16]"
+  },
+  {
+   "gate": "P2b explicit Dirac spaces: (3,3;1)=1, (3,3';1)=1, (3,3;2)=3, (3,3';2)=3",
+   "ok": true,
+   "detail": "(1, 1, 3, 3)"
+  },
+  {
+   "gate": "P3b explicit Majorana spaces: k=0 -> 1 (the invariant form B), k=2 -> 3, for BOTH N reps",
+   "ok": true,
+   "detail": "(1, 3, 1, 3)"
+  },
+  {
+   "gate": "P2c every explicitly built operator is invariant under all 60 elements (polynomial identity)",
+   "ok": true,
+   "detail": "[True, True, True, True, True, True, True, True]"
+  },
+  {
+   "gate": "P4a every Dirac/Majorana basis operator is homogeneous of its own degree (m resp. k), all basis vectors x 5 complex z (linearity => every coefficient set)",
+   "ok": true,
+   "detail": "{'DS1': True, 'DC1': True, 'DS2': True, 'DC2': True, 'N0': True, 'N2': True, 'N0p': True, 'N2p': True}"
+  },
+  {
+   "gate": "P4b single condensate => M_nu(z phi) = z^(2m-k) M_nu(phi), elementwise exact (6 (fork,m,k) cases x 5 complex z)",
+   "ok": true,
+   "detail": "{'S_m1_k0': {'p': 2, 'factorization': True, 'residual_real': True, 'exponent_sharp': True}, 'S_m2_k0': {'p': 4, 'factorization': True, 'residual_real': True, 'exponent_sharp': True}, 'S_m2_k2': {'p': 2, 'factorization': True, 'residual_real': True, 'exponent_sharp': True}, 'C_m1_k0': {'p': 2, 'factorization': True, 'residual_real': True, 'exponent_sharp': True}, 'C_m2_k0': {'p': 4, 'factorization': True, 'residual_real': True, 'exponent_sharp': True}, 'C_m2_k2': {'p': 2, 'factorization': True, 'residual_real': True, 'exponent_sharp': True}}"
+  },
+  {
+   "gate": "P4b2 the exponent 2m-k is SHARP: exponent +-1 fails on the same data (the gate has teeth)",
+   "ok": true,
+   "detail": "{'S_m1_k0': True, 'S_m2_k0': True, 'S_m2_k2': True, 'C_m1_k0': True, 'C_m2_k0': True, 'C_m2_k2': True}"
+  },
+  {
+   "gate": "P4c after removing z^(2m-k) the residual M_nu is REAL (every imaginary part 0)",
+   "ok": true,
+   "detail": "{'S_m1_k0': True, 'S_m2_k0': True, 'S_m2_k2': True, 'C_m1_k0': True, 'C_m2_k0': True, 'C_m2_k2': True}"
+  },
+  {
+   "gate": "P4d CP invariant det[H_e, H_nu] = 0 EXACTLY in the single-condensate heavy sector (all (fork,m,k) x all complex z)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "gate": "CONTROL (the gate has teeth): a relative phase between two condensates makes det[H_e,H_nu] != 0",
+   "ok": true,
+   "detail": "[('J', 'i', 'nonzero'), ('eps', 'i', 'nonzero'), ('J', '2+3i', 'nonzero'), ('eps', '2+3i', 'nonzero'), ('J', '(3+4i)/5', 'nonzero'), ('eps', '(3+4i)/5', 'nonzero')]"
+  },
+  {
+   "gate": "CONTROL (the gate has teeth): the same two-condensate mock makes eps != 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "P5a m_D^dag m_D is REAL in every single-condensate branch (Y_D = z^m A, A real)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "P5b leptogenesis source eps_i = sum_j Im[(m_D^dag m_D)_ij^2] = 0 EXACTLY (all branches, all complex z)",
+   "ok": true,
+   "detail": "(all zero)"
+  },
+  {
+   "gate": "P4e M_nu is A5-covariant: D3^T M_nu(D_g phi) D3 = M_nu(phi), all 60 g, all cases (exact)",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "gate": "P4f cheapest branch m=1,k=0 is NON-degenerate (cubic discriminant != 0) => see-saw is not auto-killed by Delta m^2 = 0",
+   "ok": true,
+   "detail": "(86001629377119399124599917833/195689447424+108645842373522301361899657/48922361856*sqrt5)"
+  }
+ ],
+ "summary": {
+  "pass": 23,
+  "fail": 0
+ }
+}

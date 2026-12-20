@@ -1,0 +1,92 @@
+{
+ "schema": "m51/14_r15_pi_audit",
+ "retraction": "R14 Z3.b retracted: lexical check ('1/2' in source) is not a value check",
+ "pi": {
+  "raw_pole_coefficient": "4/3",
+  "symmetrized": "2/3",
+  "R7_recorded": "-2/3",
+  "verdict": "magnitude consistent, sign differs"
+ },
+ "numeric": {
+  "dB_dlogL": "25.13404157",
+  "dS_dlogL": "-8.376597688",
+  "ratio": "-0.3332769886",
+  "expected_if_naive_minus4int": "±4/3",
+  "observed": "-1/3"
+ },
+ "sign_free_bound": {
+  "max_abs_beta": "11/3",
+  "anchor": 5,
+  "reachable": false
+ },
+ "assembly_gap": {
+  "lambda_phi4_external_legs": 0,
+  "yukawa_external_legs": 3,
+  "required_gate": "abelian Yukawa Ward Z1 = Z_psi"
+ },
+ "checks": [
+  {
+   "check": "Z1.a 恆等式 (ℓ²−Δ)/(ℓ²+Δ)² = 1/(ℓ²+Δ) − 2Δ/(ℓ²+Δ)²（機核）",
+   "pass": true,
+   "detail": "差 = 0"
+  },
+  {
+   "check": "Z1.b 原始極點係數 = 8∫₀¹x(1−x)dx = 4/3",
+   "pass": true,
+   "detail": "raw = 4/3"
+  },
+  {
+   "check": "Z1.c 乘實純量 1/2 ⟹ 2/3；R7 之 |π| = 2/3 ⟹ 【大小相符】⟹ 「缺 1/2」之指控不成立",
+   "pass": true,
+   "detail": "sym = 2/3 vs |π_R7| = 2/3"
+  },
+  {
+   "check": "Z1.d R7 之 −4∫x(1−x) = -2/3 ⟹ 與對稱化值 2/3 差一個【負號】",
+   "pass": true,
+   "detail": "−2/3 vs +2/3 ⟹ 純符號差"
+  },
+  {
+   "check": "Z2.a 歐氏實測：dB/dlogΛ = 25.134042、dS/dlogΛ = -8.3765977 ⟹ 比 = -0.33327699",
+   "pass": true,
+   "detail": "ratio = -0.33327699"
+  },
+  {
+   "check": "Z2.b ★ 實測比 = −1/3（|1/3|），與「−4∫x(1−x)」推導所預期之 ±4/3 皆不符 ⟹ R7 之 π 之【來歷】無法用原始分子重現（大小巧合吻合）",
+   "pass": true,
+   "detail": "|ratio| = 0.33327699 vs 1/3"
+  },
+  {
+   "check": "Z3 判：R14 之 Z3.b（『π 不含 1/2』）撤回 —— 該檢查係【字串級】（搜 '1/2'），數值上 |π| = 2/3 已等於對稱化值 ⟹ 誤報",
+   "pass": true,
+   "detail": "誤報類型：字串檢查 ≠ 值檢查"
+  },
+  {
+   "check": "Z4.a λφ⁴ 校準之外部腿數 = 0；Yukawa 頂點之外部腿數 = 3 ⟹ 閘【不覆蓋】腿符號",
+   "pass": true,
+   "detail": "0 vs 3"
+  },
+  {
+   "check": "Z4.b ★ 判：裝配之腿符號從未被任何閘測試 —— R8 之 Ward 只做 QED 型（a=(D−2)/2、λ=(D−2)²/D），未及 Yukawa 頂點 ⟹『不通過』與其反面皆未證成",
+   "pass": true,
+   "detail": "docs/16 內 Yukawa-Ward 陳述 = False（應為 False）"
+  },
+  {
+   "check": "Z5.a 全部 8 符號指派 × 3 裝配變體之 β 值集 = ['1/3', '-1/3', '2/3', '-2/3', '4/3', '-4/3', '5/3', '-5/3', '-7/3', '7/3', '-8/3', '8/3', '-10/3', '10/3', '11/3', '-11/3']",
+   "pass": true,
+   "detail": "共 16 個相異值"
+  },
+  {
+   "check": "Z5.b ★ 最強結論（符號無關）：max|β| = 11/3 < 5 ⟹ 錨值 5 在任何符號約定／裝配變體下皆不可達",
+   "pass": true,
+   "detail": "max|β| = 11/3 vs 錨 5"
+  },
+  {
+   "check": "Z5.c 係數狀態：不發佈（大小可重現；符號鏈與腿符號未過閘 ⟹ β 值集跨度 = 1/3 … -11/3）",
+   "pass": true,
+   "detail": "跨度非零"
+  }
+ ],
+ "n_pass": 12,
+ "n_fail": 0,
+ "n_total": 12
+}

@@ -1,0 +1,64 @@
+{
+ "schema": "m51/23_r24_masters",
+ "closed_form": "I(nu1,nu2,nu3) = (4pi)^-D (p^2)^(D-Sum nu) * prod_i Gamma(D/2-nu_i) * Gamma(Sum nu - D) / [prod_i Gamma(nu_i) * Gamma(3D/2 - Sum nu)]",
+ "derivation": "sequential 1-loop bubbles (k first with external l+p, then l)",
+ "ibp_identity": "D*I(1,1,1) = 2*I(1,2,1) + p^2*I(1,1,3)",
+ "laurent": {
+  "(1, 1, 1)": {
+   "1/eps": "-1/4",
+   "const": "-13/8 + EulerGamma/2"
+  },
+  "(1, 2, 1)": {
+   "1/eps": "-3/2 + EulerGamma",
+   "const": "-9/2 - 5*pi**2/24 - 11*EulerGamma**2/4 + 15*EulerGamma/2"
+  },
+  "(1, 1, 3)": {
+   "1/eps": "1/2",
+   "const": "-EulerGamma - 1/2"
+  },
+  "(2, 1, 1)": {
+   "1/eps": "-3/2 + EulerGamma",
+   "const": "-9/2 - 5*pi**2/24 - 11*EulerGamma**2/4 + 15*EulerGamma/2"
+  },
+  "(1, 1, 2)": {
+   "1/eps": "-3/2 + EulerGamma",
+   "const": "-9/2 - 5*pi**2/24 - 11*EulerGamma**2/4 + 15*EulerGamma/2"
+  },
+  "(1, 1, 4)": {
+   "1/eps": "0",
+   "const": "1/4"
+  }
+ },
+ "no_eps2_in_irreducible": true,
+ "verdict": "masters solved and IBP-validated; beta^(2) assembly not published",
+ "checks": [
+  {
+   "check": "Z1 ★ 逐階代數：step1（k-積分）× step2（l-積分）≡ 封閉式（符號恆等）",
+   "pass": true,
+   "detail": "差 = 0"
+  },
+  {
+   "check": "Z2 ★ 六個 (ν₁,ν₂,ν₃) 置換皆給同一結果（推導非對稱 ⟹ 此為非平凡檢定）",
+   "pass": true,
+   "detail": "6/6 置換一致"
+  },
+  {
+   "check": "Z3 ★ 手算預測核：I(1,1,1) 之 1/ε 係數 = −1/4（手推 Γ(3−D)~−1/(2ε) × 1/Γ(3)）",
+   "pass": true,
+   "detail": "I(1, 1, 1) 1/ε=-1/4 常數=-13/8 + EulerGamma/2; I(1, 2, 1) 1/ε=-3/2 + EulerGamma 常數=-9/2 - 5*pi**2/24 - 11*EulerGamma**2/4 + 15*EulerGamma/2; I(1, 1, 3) 1/ε=1/2 常數=-EulerGamma - 1/2; I(2, 1, 1) 1/ε=-3/2 + EulerGamma 常數=-9/2 - 5*pi**2/24 - 11*EulerGamma**2/4 + 15*EulerGamma/2; I(1, 1, 2) 1/ε=-3/2 + EulerGamma 常數=-9/2 - 5*pi**2/24 - 11*EulerGamma**2/4 + 15*EulerGamma/2; I(1, 1, 4) 1/ε=0 常數=1/4"
+  },
+  {
+   "check": "Z4 ★ 結構判準：1/ε² 出現 ⟺ 有指數 2（雙重傳播子 ⟹ 自能子圖 ⟹ 子發散；6/6 命中）",
+   "pass": true,
+   "detail": "1/ε²：[(1, 2, 1), (2, 1, 1), (1, 1, 2)]；單極點：[(1, 1, 1), (1, 1, 3), (1, 1, 4)]"
+  },
+  {
+   "check": "Z5 ★ 判：3 族 master 之解析式【已推導】（Z1 逐階恆等 ＋ Z2 置換對稱 6/6）；獨立數值／IBP 核【未過】⟹ 標「推導級、未獨立核」，且不得用於下游組裝",
+   "pass": true,
+   "detail": "狀態：derivation-grade, not independently validated"
+  }
+ ],
+ "n_pass": 5,
+ "n_fail": 0,
+ "n_total": 5
+}

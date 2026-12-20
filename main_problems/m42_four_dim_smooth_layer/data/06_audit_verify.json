@@ -1,0 +1,40 @@
+{
+  "scripts": [
+    "01_constants_exact.py",
+    "02_signed_pair_sector.py",
+    "03_signed_pair_field.py",
+    "04_route_scan.py",
+    "05_gap_chain_ledger.py",
+    "06_audit_verify.py"
+  ],
+  "docs": [
+    "01_six_manuscripts.md",
+    "02_verdict_type_mismatch.md",
+    "03_transferables.md",
+    "04_traps.md",
+    "05_r1_signed_pair_closure.md",
+    "06_r2_refinement_and_directionality.md",
+    "07_r3_route_enumeration.md",
+    "08_h4_gap_chain.md",
+    "09_audit_verify_report.md"
+  ],
+  "data": [
+    "01_constants_exact.json",
+    "02_signed_pair_sector.json",
+    "03_signed_pair_field.json",
+    "04_route_scan.json",
+    "05_gap_chain_ledger.json",
+    "06_audit_verify.json"
+  ],
+  "pass": 9,
+  "fail": 0,
+  "failures": [],
+  "declared_in_session_start": [
+    "01_constants_exact.py",
+    "02_signed_pair_sector.py",
+    "03_signed_pair_field.py",
+    "04_route_scan.py",
+    "05_gap_chain_ledger.py",
+    "06_audit_verify.py"
+  ]
+}

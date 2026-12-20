@@ -483,6 +483,14 @@
     "pass": true,
     "detail": "L2 -1.91633 ↔ 文檔 1.916（rel 1.7e-04）"
   },
+  "C.27_inbound_r6.15/4 之 z": {
+    "pass": true,
+    "detail": "L2 -1.91633 ↔ 文檔 1.91633（rel 1.7e-10）"
+  },
+  "C.27_inbound_r6.σ_t（與地板比）": {
+    "pass": true,
+    "detail": "L2 0.0116811 ↔ 文檔 0.0116811（rel 2.1e-10）"
+  },
   "F.01_reproduction_gate 全命中（5/5）": {
     "pass": true,
     "detail": ""
@@ -587,12 +595,16 @@
     "pass": true,
     "detail": ""
   },
+  "F.27_inbound_r6 全命中（2/2）": {
+    "pass": true,
+    "detail": ""
+  },
   "F.final_result 全命中（8/8）": {
     "pass": true,
     "detail": ""
   },
   "_summary": {
-    "checks": 148,
+    "checks": 151,
     "fail": 0,
     "by_doc": {
       "docs/01_reproduction_gate.md": "5/5",
@@ -621,7 +633,8 @@
       "docs/23_r4_handoff.md": "4/4",
       "docs/24_m4_handoff.md": "4/4",
       "docs/25_new_inbound_r5.md": "4/4",
-      "docs/26_stage_closeout.md": "2/2"
+      "docs/26_stage_closeout.md": "2/2",
+      "docs/27_inbound_r6.md": "2/2"
     }
   }
 }

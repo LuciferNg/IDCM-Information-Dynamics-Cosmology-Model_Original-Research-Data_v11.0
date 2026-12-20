@@ -31,8 +31,25 @@ run data/run_05_registry_build.log           scripts/05_registry_build.py
 run data/run_07_slot_scope_theorem.log       scripts/07_slot_scope_theorem.py
 run data/run_09_naming_operator_class.log    scripts/09_naming_operator_class.py
 run data/run_10_assignment_prior.log         scripts/10_assignment_prior.py
+run data/run_11_single_mode_support.log      scripts/11_single_mode_support.py
+run data/run_12_single_mode_scale_nogo.log   scripts/12_single_mode_scale_nogo.py
 
 # ── L2／L3／coverage／audit（依賴上面產物）
+run data/run_13_layer_separation.log scripts/13_layer_separation.py
+run data/run_14_mode_set_law.log scripts/14_mode_set_law.py
+run data/run_15_scale_anchor_nogo.log scripts/15_scale_anchor_nogo.py
+run data/run_16_oa3_molien.log scripts/16_oa3_molien.py
+run data/run_17_oa3_mode_set_reproduction.log scripts/17_oa3_mode_set_reproduction.py
+run data/run_18_oa3_n_independence.log scripts/18_oa3_n_independence.py
+run data/run_19_oa3_wall_lemma.log scripts/19_oa3_wall_lemma.py
+run data/run_20_oa3_kernel_independence.log scripts/20_oa3_kernel_independence.py
+run data/run_21_oa3_kernel_family.log scripts/21_oa3_kernel_family.py
+run data/run_22_ob8_closure.log scripts/22_ob8_closure.py
+run data/run_23_oc17_kernel_form.log scripts/23_oc17_kernel_form.py
+run data/run_24_n2_achiral_sector.log scripts/24_n2_achiral_sector.py
+run data/run_25_ob8_factorisation.log scripts/25_ob8_factorisation.py
+run data/run_26_wall_law_predictions.log scripts/26_wall_law_predictions.py
+run data/run_27_wall_law_holdout.log scripts/27_wall_law_holdout.py
 run data/run_08_reverse_numeric_coverage.log scripts/08_reverse_numeric_coverage.py
 run data/run_l1_reproducibility.log          scripts/l1_reproducibility.py
 run data/run_l2_independent_recompute.log    scripts/l2_independent_recompute.py

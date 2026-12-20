@@ -1,0 +1,49 @@
+==============================================================================
+M27 scripts/07 — 審計器（A1–A10 ＋ H1–H6）
+==============================================================================
+
+§A1 腳本覆蓋（清冊）
+  [PASS] A1   全部 scripts/NN_*.py 列入 docs/07 清冊（14 支）                         缺: 無
+
+§A2 doc→script 存在性
+  [PASS] A2   文檔引用之 scripts 前綴全部存在（14 個）                                     缺: 無
+
+§A3 data→doc 存在性 ＋ own_checks
+  [PASS] A3   文檔引用之 data json 全部存在（14 個）                                     缺: 無
+  [PASS] A3   主鏈 00–06 之 json 皆帶 own_checks（n_total > 0）                     缺: 無
+
+§A4 log == json 計數
+  [PASS] A4   00–06 之 log 計數 == json own_checks（且無 NUL）                      異: 無
+
+§A5 引用解析（本地＋跨記錄唯讀）
+  [PASS] A5   文檔引用之 docs 前綴全部存在（9 個）                                         缺: 無
+  [PASS] A5   跨記錄引用可解析（6 條，唯讀）                                               缺: 無
+
+§A6 四件套水位（ledger）
+  ledger = Σ_{00–06} n_total = 248（各支: 00:34, 01:6, 02:12, 03:6, 04:16, 05:27, 06:45, 08:17, 09:15, 10:22, 11:10, 12:15, 13:23）
+  [PASS] A6   四件套皆載 `ledger 248`                                             缺: 無
+
+§A7 文檔可達性
+  [PASS] A7   每份 docs/NN_* 被文檔索引提及（15 份）                                     未引: 無
+
+§A8 數字追溯（docs ≥4 位小數／大整數 → data 語料子串）
+  [PASS] A8   docs ≥4 位小數／≥7 位整數全部可追溯（禁千分位）                                  孤兒: 無
+
+§A9 宣稱 vs 機核（final_result checks 行）
+  [PASS] A9   final_result 逐支計數 == json（宣告 13 支）                             異: 無
+
+§A10 跨記錄字面依賴（唯讀掃兄弟 scripts）
+  兄弟 scripts 提及本記錄：['m12_cy3_flavour_operator/67_r47_three_torsion.py', 'm12_cy3_flavour_operator/57_r35_upstream_reconciliation.py', 'm12_cy3_flavour_operator/68_r48_carrier_arithmetic.py', 'm15_cross_carrier_flavour/26_generation_count_family.py', 'm15_cross_carrier_flavour/32_a5_invariant_degrees.py', 'm15_cross_carrier_flavour/33_bits_and_grading_nogo.py', 'm21_algebra_generator/29_inbound_verify.py', 'm21_algebra_generator/27_m27_quotient_audit.py', 'm21_algebra_generator/06_audit_counts.py', 'm31_record_layer_audit/03_build_annotation_diffs.py', 'm31_record_layer_audit/06_doc_data_audit.py', 'm31_record_layer_audit/12_s10_fence_scan.py', 'm31_record_layer_audit/08_handoff_scans.py']
+  [PASS] A10  無兄弟腳本以字面斷言本記錄之判詞數字／字串                                          dep=無
+
+§H 衛生（排除本審計器自身：其檢查字串本身含被禁字串）
+  [PASS] H1   scripts 內無 `/tmp` 字串（除元審計自身）                                   無
+  [PASS] H2   無字面 `chk(..., True, ...)`（除元審計自身）                              無
+  [PASS] H3   docs 無 U+FFFD                                                  無
+  [PASS] H4   docs 圍欄偶數                                                      無
+  [PASS] H5   圍欄行必為裸 ```（docs ＋ 四件套；防圍欄與 `---` 黏連）                           無
+  [PASS] H6   `###` 標題不得黏在句尾（docs ＋ 四件套）                                     無
+
+==============================================================================
+結果：18/18 PASS ｜ 0 FAIL
+==============================================================================

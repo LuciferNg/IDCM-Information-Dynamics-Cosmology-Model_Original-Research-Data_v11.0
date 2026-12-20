@@ -1,20 +1,20 @@
 ============================================================================================
 M19 scripts/06 — 審計 A1–A8
 ============================================================================================
-  [PASS] A1a 腳本數量 = 11（00–10）   00_reproduction_gate.py, 01_frame_census.py, 02_bit_decomposition.py, 03_admissibility_and_readings.py, 04_cbt_scan_density.py, 05_registry_build.py, 06_audit_verify.py, 07_slot_scope_theorem.py, 08_reverse_numeric_coverage.py, 09_naming_operator_class.py, 10_assignment_prior.py
-  [PASS] A1b 每支含預註冊塊   11/11
-  [PASS] A2 每支有 log   00, 01, 02, 03, 04, 05, 06, 07, 08, 09, 10
+  [PASS] A1a 腳本數量 = 28（00–27）   00_reproduction_gate.py, 01_frame_census.py, 02_bit_decomposition.py, 03_admissibility_and_readings.py, 04_cbt_scan_density.py, 05_registry_build.py, 06_audit_verify.py, 07_slot_scope_theorem.py, 08_reverse_numeric_coverage.py, 09_naming_operator_class.py, 10_assignment_prior.py, 11_single_mode_support.py, 12_single_mode_scale_nogo.py, 13_layer_separation.py, 14_mode_set_law.py, 15_scale_anchor_nogo.py, 16_oa3_molien.py, 17_oa3_mode_set_reproduction.py, 18_oa3_n_independence.py, 19_oa3_wall_lemma.py, 20_oa3_kernel_independence.py, 21_oa3_kernel_family.py, 22_ob8_closure.py, 23_oc17_kernel_form.py, 24_n2_achiral_sector.py, 25_ob8_factorisation.py, 26_wall_law_predictions.py, 27_wall_law_holdout.py
+  [PASS] A1b 每支含預註冊塊   28/28
+  [PASS] A2 每支有 log   00, 01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27
   [PASS] A3 RESULT n/n == chk 呼叫數（每支全 PASS）   []
-  [PASS] A4 產物綁定 9 個 JSON   01_frame_census.json, 02_bit_decomposition.json, 03_admissibility.json, 04_scan_density.json, 05_registry.json, 07_slot_scope.json, 08_reverse_numeric_coverage.json, 09_naming_operator_class.json, 10_assignment_prior.json
+  [PASS] A4 產物綁定 26 個 JSON   01_frame_census.json, 02_bit_decomposition.json, 03_admissibility.json, 04_scan_density.json, 05_registry.json, 07_slot_scope.json, 08_reverse_numeric_coverage.json, 09_naming_operator_class.json, 10_assignment_prior.json, 11_single_mode_support.json, 12_single_mode_scale_nogo.json, 13_layer_separation.json, 14_mode_set_law.json, 15_scale_anchor_nogo.json, 16_oa3_molien.json, 17_oa3_mode_set_reproduction.json, 18_oa3_n_independence.json, 19_oa3_wall_lemma.json, 20_oa3_kernel_independence.json, 21_oa3_kernel_family.json, 22_ob8_closure.json, 23_oc17_kernel_form.json, 24_n2_achiral_sector.json, 25_ob8_factorisation.json, 26_wall_law_predictions.json, 27_wall_law_holdout.json
   [PASS] A5 零硬編碼外部絕對路徑（除 00 之唯讀 grep 根）   [('00_reproduction_gate.py', '/home/wsl/Projects/IDCM-Original/IDCM-v10.0--It-From-Beat')]
-  [PASS] A6 引用閘重放 PASS/BLOCK/BLOCK   ['PASS', 'BLOCK', 'BLOCK']
+  [PASS] A6 引用閘重放 PASS/BLOCK/BLOCK/BLOCK   ['PASS', 'BLOCK', 'BLOCK', 'BLOCK']
   [PASS] A7 import 白名單（無他 M 模組）   []
-  [PASS] A8 docs 非空且含判段   9 份
+  [PASS] A8 docs 非空且含判段   24 份
   [PASS] A9 driver 覆蓋 = 磁碟腳本集（差集空）   缺跑 []｜多跑 []
   [PASS] A10 無 __pycache__／.pyc 殘留   0 個 pyc
   [PASS] A11 四件套狀態同步（四份皆 🟢／已閉合）   缺 []
   [PASS] A12 register ref 全部 resolve（6 條）   []
   [PASS] A13 路徑衛生（無 /tmp／scratch／cache 讀寫）   []
-  [PASS] A14 pre-patch 備份存在（≥8）   20 份
+  [PASS] A14 pre-patch 備份存在（≥8）   62 份
 
 RESULT 15/15 PASS

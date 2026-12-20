@@ -1,0 +1,87 @@
+{
+  "round": "R19",
+  "scope": "A1 (4,5) 通道｜C4 兩軸度規｜quartic 幅度",
+  "C4_ratio": [
+    [
+      5,
+      16,
+      "97093/366741"
+    ],
+    [
+      3,
+      1,
+      "5144/40749"
+    ]
+  ],
+  "C4_ok": true,
+  "sym4_mult": {
+    "1": 2,
+    "3": 2,
+    "4": 4,
+    "5": 8
+  },
+  "dim_quartic": 12,
+  "iso_dims": {
+    "1": 0,
+    "33p": 6,
+    "4": 4,
+    "5": 10
+  },
+  "hom_dims": {
+    "4piece": 1,
+    "5iso": 4
+  },
+  "eval_ranks": {
+    "4piece_v5": 0,
+    "4piece_v3": 1,
+    "4piece_gen": 1,
+    "5iso_v5": 2,
+    "5iso_v3": 2,
+    "5iso_gen": 4
+  },
+  "gates": [
+    {
+      "name": "T2 v(fix R5ᵀ) ∝ MF · v(fix R5)（五重與三重軸）",
+      "ok": true,
+      "detail": "[(5, 16, '97093/366741'), (3, 1, '5144/40749')]"
+    },
+    {
+      "name": "T3a Sym⁴V₅ 之分解 Σmd = 70（含 3' 之 ℚ 分量近似重數）",
+      "ok": true,
+      "detail": "2/2/2/4/8"
+    },
+    {
+      "name": "T3b dim Hom(Sym⁴V₅, Sym²V₃) = mult(1)+mult(3)+mult(5) = 12（與 R15 互核）",
+      "ok": true,
+      "detail": "= 12"
+    },
+    {
+      "name": "T1a 4⊗5 之 isotypic 維數：1 = 0｜(3⊕3') = 6｜4 = 4｜5 = 10",
+      "ok": true,
+      "detail": "{'1': 0, '33p': 6, '4': 4, '5': 10}"
+    },
+    {
+      "name": "T1b dim = 1（4-piece）＋ 4（5-isotypic）= 5",
+      "ok": true,
+      "detail": "1+4"
+    },
+    {
+      "name": "T1c (4,5) 之求值秩：一般 = 5（滿秩；★預言「<5」錯，照記）",
+      "ok": true,
+      "detail": "1+4"
+    },
+    {
+      "name": "T1e ★ 4-piece 於 v₅ 之求值秩 = 0（該分片在五重軸上完全消失）",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "name": "T1d (4,5) 於 v₅ 之求值秩 ≤ 一般之值",
+      "ok": true,
+      "detail": "0+2 vs 1+4"
+    }
+  ],
+  "n_pass": 8,
+  "n_total": 8,
+  "elapsed_s": 178.4
+}

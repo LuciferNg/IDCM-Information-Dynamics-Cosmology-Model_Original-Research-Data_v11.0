@@ -1,0 +1,23 @@
+==============================================================================
+M37 scripts/19 — 收尾審計（R9–R15）
+==============================================================================
+[PASS] J1 data/ 00–18 全部可解析，n_fail = 0、n_pass = n_total :: 支數 = 19｜違規 = 無
+[LOG] J2 baseline（00–18）對 docs/19 所引（只報不閘）= 現算 289｜docs/19 引 293｜差 -4
+[PASS] J3 每支腳本有同名 stem 之 data json（00–18） :: 缺 = 無
+[PASS] J4 logs/NN.txt 全部存在且含 [PASS] 行 :: 缺 = 無
+[PASS] J5 docs/15 之 χ = −124／+124 與 |Δh|/2 = 31 同 data/14 :: data/14 chi = {'standard': -124, 'swapped': 124}
+[PASS] J6 docs/16 之 |χ|/2 = 62／N_gen = 3 同 data/15 :: data/15 chi = -124 ⟹ |χ|/2 = 62
+[PASS] J7 docs/17 之物件數 29／65 同 data/16 :: data/16 k2 = 29、k3 = 65
+[PASS] J8 docs/18 之 ℤ/5 解 t=4 同 data/17 :: data/17 by_n[5] = {'t_for_98': [4], 'hits': [[4, [3, 8]]]}
+[PASS] J9 docs/19 之 (70, 64) 同 data/18 :: data/18 pair = [70, 64]
+[PASS] J9b docs/19 之 σ·sign(J) = −1 同 data/18 :: data/18 invariant = -1
+[PASS] J10 清冊 docs/11 之更新節覆蓋 scripts 12–18 :: 缺 = 無
+[PASS] J11 四件套總數一致（README == SESSION_START） :: README = 313｜SESSION_START = 313
+[PASS] J12 final_result 含 §R15、01_problem_record 含 §19 :: 最新輪在兩件套
+[PASS] J13 無 oneoff／probes 目錄（探針全升正典，清冊 §3 已聲明） :: scripts/oneoff 不存在
+[PASS] J14 四件套所引總數 == 現算 grand（含本條） :: README = 313｜SESSION_START = 313｜現算 grand = 313
+
+==============================================================================
+scripts/19 結果：14/14 PASS ｜ 0 FAIL
+baseline(00–18) = 289｜grand(00–19) = 303
+==============================================================================

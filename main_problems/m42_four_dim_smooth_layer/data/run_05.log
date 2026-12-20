@@ -1,0 +1,18 @@
+[PASS] C1   dim Sym^2(R^4) = 10 (= 4*5/2)
+[PASS] C2   SO(3)-invariant subspace of Sym^2(R^4): nullity = 2 (expected 2: N(t)^2, a(t)^2)
+[PASS] C2b  explicit invariant: diag(alpha, beta, beta, beta) -> g = diag(-N^2, a^2, a^2, a^2)
+[PASS] C3   general metric mod Diff: 10 components - 4 diffeo functions = 6 functions of 4 variables
+[PASS] C4   FLRW: 2 functions of t (N, a) - 1 time reparametrisation = 1 function of t
+[PASS] C5   deficit = 6 - 1 = 5 functions of 4 variables (a function space, not a number)
+
+ledger:
+  general g mod Diff : 6 functions of (t,x,y,z)
+  IDCM field content : 1 function of (t)          [FLRW slice]
+  deficit            : 5 functions of 4 variables
+
+corpus scan (metric-field language):
+  v11: 1341 md files, 37 hits (external 0, self-records 37), owners = ['m42_four_dim_smooth_layer', 'm43_rank1_embedding_layer']
+  v10: 3661 md files, 33 hits (external 33, self-records 0), owners = ['o121_black_hole_entropy', 'o124_qcd_gluon_scattering', 'o139_finite_qft_to_qed', 'o163_dm_identity', 'o169_da_spectral_first_principles', 'o204_wfield_constitution', 'o221_low_energy_continuum', 'o86_sm_gr_coupling', 'o99_light_ontology']
+[PASS] C6   v11 outside M42/M43 writes no metric field (external 0 of 37 total) => the field layer is absent, not reduced
+
+RESULT 7/7 PASS

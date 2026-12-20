@@ -9,8 +9,8 @@ M19 / scripts/05 — 登記冊落地（R4 / P4）
         INPUT_RANK   ⟺ 支撐 = 全 9 模式（值層零結構約束）＋ 觀測 rank 給值
         未註冊       ⟺ 冇任何 frame 可指（本輪預期 0）
   F3  每一行必須帶 frame 欄（禁裸 k_q）
-  F4  引用閘（可執行）：一份宣稱含 k_q 之記錄若不帶 {frame, state, provenance}
-      三欄 ⟹ gate = BLOCK。用 3 個樣本（1 合法 ＋ 2 非法）證明閘真會攔。
+  F4  引用閘（可執行，四欄）：記錄若不帶 {frame, state, provenance, identity}
+      ⟹ BLOCK；且 identity 只准 NOT_AN_IDENTITY。用 4 個樣本（1 合法 ＋ 3 非法）證明真攔。
   F5  跨記錄不一致清單（唯讀比對，唔改他 M）：
         (a) u/d 地位：M12 OP6（M4 docs/34 vs O140 docs/19 兩個地位）
         (b) M12 OP3 / M14 §附二.3：S4 阻塞於 c/b 指數
@@ -60,6 +60,7 @@ for p, n in F1.items():
         "n": n,
         "state": state,
         "provenance": prov,
+        "identity": "NOT_AN_IDENTITY",
         "note": note,
         "support": support,
         "log2_free_value_layer": None,
@@ -73,25 +74,34 @@ chk("F2 狀態由判據決定（輕子 = STRUCT_CLASS；夸克 = INPUT_RANK）",
     "3 結構類別 ＋ 6 輸入")
 chk("F3 每行帶 frame 欄（禁裸 k_q）", all(r["frame"] for r in rows), "F1_gamma_ascending ×9")
 
-# F4 引用閘：可執行 gate
-REQUIRED = ("frame", "state", "provenance")
+# F4 引用閘：可執行 gate（2026-11-30 起為**四欄**版；三欄版為 2026-11-14 之歷史）
+REQUIRED = ("frame", "state", "provenance", "identity")
+IDENTITY_OK = ("NOT_AN_IDENTITY",)
 
 
 def ref_gate(record):
     miss = [k for k in REQUIRED if k not in record or record[k] in (None, "", "-")]
-    return ("BLOCK", miss) if miss else ("PASS", [])
+    if miss:
+        return ("BLOCK", miss)
+    if record["identity"] not in IDENTITY_OK:
+        return ("BLOCK", ["identity: 不得宣稱 k_q 為粒子身份"])
+    return ("PASS", [])
 
 
 samples = [
-    ("合法：完整三欄", {"frame": "F1", "state": "INPUT_RANK", "provenance": "質量 rank"}),
-    ("非法：缺 frame", {"state": "INPUT_RANK", "provenance": "質量 rank"}),
+    ("合法：完整四欄", {"frame": "F1", "state": "INPUT_RANK", "provenance": "質量 rank",
+                    "identity": "NOT_AN_IDENTITY"}),
+    ("非法：缺 frame", {"state": "INPUT_RANK", "provenance": "質量 rank",
+                     "identity": "NOT_AN_IDENTITY"}),
+    ("非法：三欄齊但宣稱身份", {"frame": "F1", "state": "STRUCT_CLASS", "provenance": "T3 槽",
+                        "identity": "IDENTITY"}),
     ("非法：裸 k_q", {"k_q": 7}),
 ]
 verdicts = [(nm, *ref_gate(rec)) for nm, rec in samples]
 for nm, v, miss in verdicts:
-    print(f"    {nm:<16} → {v}" + (f"（缺 {miss}）" if miss else ""))
-chk("F4 引用閘 1 PASS / 2 BLOCK（真攔）",
-    [v for _, v, _ in verdicts] == ["PASS", "BLOCK", "BLOCK"], "見上" + "")
+    print(f"    {nm:<16} → {v}" + (f"（{miss}）" if miss else ""))
+chk("F4 引用閘 1 PASS / 3 BLOCK（四欄；宣稱身份亦攔）",
+    [v for _, v, _ in verdicts] == ["PASS", "BLOCK", "BLOCK", "BLOCK"], "見上" + "")
 
 # F5 跨記錄不一致（唯讀記錄）
 inconsistencies = [

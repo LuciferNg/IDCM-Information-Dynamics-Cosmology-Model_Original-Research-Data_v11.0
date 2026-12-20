@@ -1,0 +1,33 @@
+{
+  "script": "26_nd_rename_verify.py",
+  "role": "R30 N_d 正名（M31 三封同項）",
+  "canonical": {
+    "N_chain": 88,
+    "N_d": 44,
+    "relation": "N = 2·N_d"
+  },
+  "sum_gamma_check": {
+    "sum_1_43": "86.0",
+    "sum_1_44": "90.0"
+  },
+  "locked": {
+    "B": 4,
+    "Sigma_gamma_44": 90,
+    "Sigma_gamma_88_wrong": 178
+  },
+  "C_Nd_2": 946,
+  "mod3": {
+    "N": 1,
+    "N_d": 2
+  },
+  "residual_Nd_88_hits": [],
+  "scan_scope": "docs/*.md + scripts/*.py，排除引述者（26 腳本、docs/30）",
+  "skipped": [
+    "26_nd_rename_verify.py",
+    "30_r30_m31_nd_rename.md"
+  ],
+  "fixed_line": "N = 88 = 8 × 11（鏈長；`N_d = 44` 為半維度），`N_gen = 3`，88 mod 3 = 1 ≠ 0",
+  "checks_passed": 9,
+  "checks_total": 9,
+  "failures": []
+}

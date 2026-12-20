@@ -1,0 +1,7 @@
+[PASS] Z86 T-M63-1 代數核：R ≡ ħ/(M₀t_Pl) ≡ M_Pl c²/M₀ ≡ 1/μ（ω_ring 精確消去，殘差 0）  | {'R_general': 'hbar*omega/(M0*omega_ring*t_Pl)', 'R(w=w_ring)': 'hbar/(M0*t_Pl)', 'equals_hbar/(M0 t_P)': 'True', 'equals_1/mu': 'True'}
+[PASS] Z87 歸一化核：O38 字面值 = ρ/44（44 = N_d = ω_site/ω_ring）⟹ R(字面值) = N_d/μ，非 1/μ；判詞不變  | {'M0_MeV': 27.900946641034096, 'rho=M0/(hbar w_ring)': 1.8018862099697173e+40, 'O38_literal': 4.0951856e+38, 'O38_literal 之 rho 比': 44.000111007660244, 'ω_site/ω_ring': 44.000051665235105, 'μ=M0/(M_Pl c²)': 2.2852956974857764e-21, '1/μ': 4.375801350784383e+20, 'N_IDCM': 7.884696134508912e+60, 'R(用 ρ)': 4.375801363528623e+20, 'R(用 O38 字面值)': 1.925357457427305e+22, '44/μ': 1.9253525943451285e+22}
+[PASS] Z88 數值核：ρ≈1.80188e40、μ≈2.2853e−21、N_IDCM≈7.88e60、R(ρ)≈4.373e20（4 位內一致）  | {'rho': 1.8018862099697173e+40, 'mu': 2.2852956974857764e-21, 'N_IDCM': 7.884696134508912e+60, 'R_rho': 4.375801363528623e+20}
+[PASS] Z89 獨立重算 M63 之 ℒ：rank/nullity/v∉rowspace/正對照/10 條 dyn 恰一錨 全部與 M63 自報一致  | {'n_vars': 19, 'n_rels': 14, 'rank': 14, 'nullity': 5, 'v_in_rowspace': False, 'v_in_rowspace_after_adding_a−g=0': True, 'dyn_rels': 10, '每條 dyn 恰一錨': True, 'M63 自報': {'rank': 14, 'nullity': 5, 'mu_in_rowspace': False, '正對照': [True, True]}}
+[PASS] Z90 與 M53 相容性：T-M53-M/N（標度=純記帳）⟹ 外部輸入；M63 判詞同向、無衝突  | M53 T-M53-M/N：觀測量皆形狀函數，形狀流與 λ₁ 解耦 ⟹ 絕對標度為純記帳、在本扇區無觀測痕跡 ⟹ 其值只能由外部給定。M63：A = μ×Ã，μ 在 ℒ 之列空間外（v∉rowspan）⟹ μ 為 modulus ⟹ 標度永久外部輸入。兩者同向、互不衝突；M63 明示『非判 M53 之 0-dof 有誤（dof 係族參數 r）』⟹ 無誤解。
+RESULT 5/5 PASS
+EXIT=0

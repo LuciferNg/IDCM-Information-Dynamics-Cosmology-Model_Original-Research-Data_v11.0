@@ -215,5 +215,11 @@
  },
  "T1": "🔴 非平凡三分不存在（L1 level ∈ {1,2,3,22,43}；mod-3 由協變性排除）",
  "pass": 12,
- "fail": 0
+ "fail": 0,
+ "own_checks": {
+  "script": "02_covariance_no_go",
+  "n_pass": 12,
+  "n_total": 12,
+  "n_fail": 0
+ }
 }

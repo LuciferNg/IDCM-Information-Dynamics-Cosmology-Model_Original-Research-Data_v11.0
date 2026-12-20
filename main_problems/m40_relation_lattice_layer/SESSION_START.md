@@ -5,7 +5,7 @@ pid:     M40
 title:   關係格層：結構可否供質量之乘性關係（sum rule），而唔係數值比
 state:   closed
 verdict: negative
-flags:   opened-from-M36-M38; relation-lattice; round1-done; r2-done; scan-form-closed; t4-nogo; t5-form-agnostic-nogo; r5-done; bit-lower-bound-8.98; handoff-out-6; reply-round-done; r6-topological-bit; r7-twist-sensitivity; r8-convention-robust; r9-sector-count-capped; r10-range-index-duality; r11-index-not-forceable; r12-sphere-downgrade; r13-loop-trades-modes
+flags:   opened-from-M36-M38; relation-lattice; round1-done; r2-done; scan-form-closed; t4-nogo; t5-form-agnostic-nogo; r5-done; bit-lower-bound-8.98; handoff-out-6; reply-round-done; r6-topological-bit; r7-twist-sensitivity; r8-convention-robust; r9-sector-count-capped; r10-range-index-duality; r11-index-not-forceable; r12-sphere-downgrade; r13-loop-trades-modes; mera-closed
 owner:   M40
 created: 2026-12-04
 updated: 2026-12-05
@@ -96,3 +96,22 @@ P2 下界    🔴 「1 bit」否證：需 8.9773 bit，架構供 1 bit，缺口 
 
 反駁條件見 `docs/08 §6`（R-1…R-5）。**下一步入口**：奇支以外之未花 ℤ₂（R-5）。
 交接（R5 後）：M15／M6／M37／M36／M41 五條 register handoff（ref=docs/08_r5_result.md）；本 M 無未發還項，R-1…R-5 反駁條件仍屬本 M。
+## §八 同步段（2026-12-10 收口；本節為現行狀態，上節以下列為準）
+
+```
+輪次      R1（M₀ 族）→ R2（三族）→ T4（乘性二分）→ T5（形式無關）→ R5（奇支＋bit 下界）
+          → R6（拓撲扇區）→ R7（twist 分級）→ R8（並集會計）→ R9（扇區上限）
+          → R10（路徑族）→ R11（指數強逼）→ R12（球體）→ R13（迴路）
+腳本      14 支（scripts/01–14；05 為收官審計）｜全數重跑 byte-identical
+文檔      docs 24 份｜data 13 份｜logs 18 份（含 4 份首版錯版原文）
+審計      scripts/05 8/8 PASS；全部輪次 104/104
+register  closed / negative；incoming 13（全清、待承接 0）
+          第三輪：M39（N8 三問，12-20）已答 ⟹ record §二十五
+          第二輪回執：M6（分母約定）／M37（採納 N5）／M15（撤回 B2）／M41（終端）已回；docs/14 §6、docs/08 §10、record §二十四
+判詞      質量關係層永久 negative；結構需求 D = 8.9773 bit；可動用容量 a = 0 ⟹ 缺口 8.9773；
+          約定成本 c = 1 ⟹ 總外部輸入 9.9773（正典見 record §二十二；§七 之 7.9773 屬 R5 時期表述）
+封閉側    chain 側（R5–R13）＋ tree 側（M14 §五十四 = 0 bit）＋ 關係層（T4／T5）
+殘留      R10 逃逸口（0 參數規則 k_f = h(結構)）→ 另 session（見 M45 之形態，非本 M）
+```
+
+**入向已清**：M14 §54 之更新已落 `docs/08 §9` 與 `final_result`；M36 為終端回執（其明示無需再回）。

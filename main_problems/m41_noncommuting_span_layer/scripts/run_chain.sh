@@ -51,6 +51,14 @@ run 26_h1_ceiling.py 26.txt
 run 27_e1_algebraic_id.py 27.txt
 run 28_condR_compression.py 28.txt
 run 29_h1prime_family.py 29.txt
+run 30_mq7_bridge.py 30.txt
+run 31_t3_significance_zones.py 31.txt
+run 32_t3_closure.py 32.txt
+run 33_f2c_span.py 33.txt
+run 34_f1c_f2c_scan.py 34.txt
+run 35_negbranch_scan.py 35.txt
+run 36_n4_degeneracy.py 36.txt
+run 37_c8_c9_diff.py 37.txt
 
 if [ "$DRY" = "1" ]; then
   echo "dry-run: 15_audit.py（尾閘，不重定向 log；腳本自寫 logs/15.txt）"

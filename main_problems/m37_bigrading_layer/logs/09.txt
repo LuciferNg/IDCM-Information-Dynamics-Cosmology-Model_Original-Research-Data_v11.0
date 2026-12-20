@@ -1,0 +1,26 @@
+==============================================================================
+M37 scripts/09 — R7 交付層審計
+==============================================================================
+[PASS] E1 00_reproduction_gate.json：41/41，fail 0 :: 
+[PASS] E1 01_h3_z2xz2.json：33/33，fail 0 :: 
+[PASS] E1 02_h2_threshold.json：12/12，fail 0 :: 
+[PASS] E1 03_h1_z4_chain.json：7/7，fail 0 :: 
+[PASS] E1 04_nogo_theorem.json：20/20，fail 0 :: 
+[PASS] E1 05_audit_doc_numbers.json：26/26，fail 0 :: 
+[PASS] E1 06_category_closure.json：12/12，fail 0 :: 
+[PASS] E1 07_audit_r6.json：18/18，fail 0 :: 
+[PASS] E1 08_which_line.json：12/12，fail 0 :: 
+[LOG] E5 累計水位（歷史 183；現算） Σ = 181 — 只報不閘（單調容許增補）
+[PASS] E2 docs/08 載「12 / 12 PASS」且引 scripts/08 :: 
+[PASS] E3 「解 = **[(1,1,1,1)]**」 :: len = 19｜純數值 = False
+[PASS] E3 「hits/ρ = 36: **0.91**」 :: len = 21｜純數值 = False
+[PASS] E3 「|h²¹ − h¹¹|/2 = |98 − 36|/2 = **31**」 :: len = 36｜純數值 = False
+[PASS] E3 「讀法多樣性 = 零判別力」 :: len = 12｜純數值 = False
+[PASS] E3 「兩個不同物件**（分次指派 vs 規範扇區計數）」 :: len = 24｜純數值 = False
+[PASS] E3z D0 守衛：needle 全非純數值且 ≥ 6 字元 :: 
+[PASS] E4 判詞三件齊備（唯一解／誘餌級／兩層） :: 
+[PASS] E6 R5／R6 水位行未被改動（12/12、19/19、112/112 仍在） :: append-only
+
+==============================================================================
+scripts/09 結果：18/18 PASS ｜ 0 FAIL
+==============================================================================

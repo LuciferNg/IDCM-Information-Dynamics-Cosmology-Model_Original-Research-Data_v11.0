@@ -229,3 +229,76 @@ ZZ6       → M56  TZ4 觸發器 ＋ 錨 = G 屬 B 類（單位）非 S 類（�
 · 判詞與 register 狀態不變（closed / negative）。
 · 統計：scripts 01–04、06–09 = **202/202 PASS**（30＋44＋25＋51＋25＋3＋24）。
 ```
+
+## §十五 全鏈審計輪（2026-12-19，append-only）
+
+```text
+· 存量：scripts 01–11 全在；計算 6 支備 data JSON；register 4 支（05／07／09／11）以 log＋register 為證
+· 確定性：6 支計算腳本連跑兩次 stdout byte-identical（sha256 逐支比對）
+· RESULT↔data：計算 199/199 對齊；審計 scripts/10 = 110/110
+· 數字漂移：24 項 headline（mono／ρ_Λ／N／base／(M_Plω)²/ρ／t_tick／V_Λ／N_pred／N_red／
+  N_unred／M₀／N/N_O38／M₀/M_Pl／log10 三數／rel residual …）由 docs 反查 data 全部命中
+· 斷鏈：docs／scripts／data／logs 引用 0 missing；四類目錄齊
+· 註冊一致：register 19 條事件；四件套 registry 塊 = closed/negative
+· 殘留碼：TZ1–TZ4 首欄合規；段內單字母＋數字僅外部引用（M6／N6／H2／T1）
+· 本輪修正 4 項（全屬審計器／記錄面，不動任何物理結論或數字）：
+  ① RESULT 取最後一條（04 之 A7 行會引述別支腳本 RESULT）② data/01、data/06 補 2 欄
+  （mplw2_over_rho、M0_over_MPl_red）③ 補腳本↔文檔對照表（docs/07 §7）④ register handoff
+  事件 state=None 之誤判（改取最後帶 state 事件）
+· 回送：ZZ7 → M56（審計結果＋殘留狀態＋新開放問題 ZA1 掛牌）
+· 全鏈總計：計算 199 ＋ 審計 110 ＋ register 自檢 9（07:3／09:5／11:1）= **318 檢查 / 0 FAIL**
+```
+
+## §十六 ZA1 承接核查輪（2026-12-19，append-only）
+
+```text
+指令：ZA1 檢查是否已有其他 M 承接，沒有才開新 M；本 session 不承接此推導。
+
+核查（scripts/12，27/27；register.jsonl 機核）：
+  M62  closed/falsified  非厄米／開放譜 = 新算子類一類；覆蓋 T = 4.375807e20（20.6411 dex）
+                         整類 sup = coth²(γ/2) = 6.3918 dex ⟹ 缺 14.2493 dex；六路線死因只剩容量／步距
+  M63  closed/negative   標度錨結構化；R1：N_IDCM/N_O38 ≡ 1/μ（ω_ring 精確消去）⟹ 計數差 REFUTED
+  M59  closed/falsified  離散 RG／MERA 容量定理（sup reach = 2.895 dex）
+  M8   partial           M₀ 重推仍開（原始 owner 在位）
+⟹ ZA1 有【多重承接】⟹ **不開新 M**；ZZ7 之「v11 無主」已由 ZZ8 撤回。
+交叉核：我方 μ = M₀/M_Pl(未約化) = 2.285294e−21 ↔ M63 2.2853e−21（rel<1e−4）。
+
+★ 程序補回：M62 之 R62-b 自述「外派 M55」但 register 無 handoff（僅私有 note）⟹ orphan；
+  已以 ZZ9 回覆：tick 不能取代連續 t（① tick 係單位非生成元 ② 世代數 ≡ t/t_tick，t 外加
+  ③ 率層不可得 ⟹「每 tick」無依據）⟹ K2 仍不通過、dof 不降。
+
+全鏈統計（實測）：計算 226（30+44+25+51+25+24+27）｜審計 121｜register 自檢 11（07:3／09:5／11:1／13:2）
+               ＝ **358 檢查 / 0 FAIL**
+```
+
+## §十七 ZA2 內處置輪（2026-12-19/20，append-only）
+
+```text
+指令：ZA2 屬 v10（O240）⟹ 不逆版本發還；依 12-17 例外歸本 M 內處置。
+處置（docs/08；scripts/14 23/23 PASS）：
+· 算術：246 + 18 + Δ + 19 = 283.0821，Δ = 0.0821（246 = 4⟨W⟩² = E_sync；18 = L₆；
+  19 = 44−(98−90+17) = 380/20，φ(88)/2 = 20）
+· 觀測：ρ_Λ = M_Pl,unred⁴·e^{−V_Λ}，差 1.69e−4（0.017%）
+· Δ 非自由：∂lnρ/∂Δ = −1 ⟹ 0.017% 把 Δ 釘至 ±1.69e−4；e^{Δ} = 8.6% ⟹ 自由即被觀測排除
+  ⟹ Δ = 計算值，非擬合 ⟹ V_Λ 無 dof 成本
+· 若 V_Λ 取前提 ⟹ N 預言 −0.62%，零新自由參數
+判：ZA2 = **A2 條件式閉環**（唯一條件 = v10 O240 之推導；本 M 不裁、不向其發事件）
+發還處置：ZZ5（外派 M56）撤回；ZZ10 → M56 記「內處置、非 v11 無主缺口」（讀回 OK）
+版本紀律：M55 handoff 16 條 target 全屬 v11；O### 目標 = 0
+全鏈（實測）：計算 249（30+44+25+51+25+24+27+23）｜審計 133｜register 自檢 12 ＝ **394 / 0 FAIL**
+```
+
+## §十八 ZA2 v11 內消化輪（2026-12-20，append-only）
+
+```text
+指令：殘留不逆版本發還，按規則應在 v11 消化 ⟹ docs/08 之「條件 = v10 O240」撤回，重查到底。
+主定理（docs/09；scripts/16 27/27）：V_Λ ≡ −ln(ρ_Λ/M_Pl,unred⁴) = 2 ln N + 2 ln 8π − ln[3Ω_Λ(1−Δθ)²]
+  = 2 ln N + 2 ln(8π/√base) —— 【恆等式】，機核自洽常數下差 0（<1e−35），表值差 3.34e−7（ρ 1.4e−9，純捨入）
+  ⟹ 「0.004% 等價」非預言 ⟹ V_Λ 無 dof、不可作閉環證據；撤回 docs/05 §4 V9.1 之用法（加 §6 更正）
+唯一非平凡輸入 (1−Δθ) ≡ 1−π/44：H₀ = ω_ring(1−Δθ) 重算 67.40695 vs 67.4071（1.66e−7）✅
+  v11 M6 docs/30 T4：代數 no-go（證明，π 超越）＋幾何 no-go（差 84×）⟹ 只剩「新原理」= T1
+T1 通道三重封：M62 falsified｜M63 negative｜M59 falsified ⟹ ZA2 = **(b) v11 內不可得**
+帳本：真空扇區唯一結構內容 = Ω_Λ = 41/60（−1.22%）；V_Λ 改記 derived-identity；真缺口不變（M₀/M_Pl）
+交付：ZZ11 → M56（A2 改記「恆等式型」）；零 O### handoff；零新 M
+全鏈（實測）：計算 276（30+44+25+51+25+24+27+23+27）｜審計 145｜register 自檢 13 ＝ **434 / 0 FAIL**
+```

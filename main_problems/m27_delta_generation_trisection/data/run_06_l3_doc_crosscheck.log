@@ -1,0 +1,58 @@
+==============================================================================
+M27 scripts/06 — L3 文檔交叉核
+==============================================================================
+
+§A C 系列：文檔判詞數字 ↔ L2（`05_l2_independent_verify.json`）
+  [PASS] C     01_repro_gate_and_conv 含『946 = C(44,2)』且 L2[n_pairs] = 946 needle=True｜L2=946
+  [PASS] C     01_repro_gate_and_conv 含『Σγ = 90』且 L2[sum_gamma88] = 90    needle=True｜L2=90
+  [PASS] C     01_repro_gate_and_conv 含『22 軌』且 L2[n_orbits_burnside] = 22 needle=True｜L2=22
+  [PASS] C     03_covariance_no_go.md 含『43 = 2·21 + 1』且 L2[dual_identity] = 43=2*21+1 needle=True｜L2=43=2*21+1
+  [PASS] C     02_r1_inventory_and_na 含『14/14/14』且 L2[delta_mod3_sizes] = 14/14/14 needle=True｜L2=14/14/14
+  [PASS] C     03_covariance_no_go.md 含『14/21』且 L2[split_43] = 14         needle=True｜L2=14
+  [PASS] C     03_covariance_no_go.md 含『133024320』且 L2[n_cov_trisections] = 133024320 needle=True｜L2=133024320
+  [PASS] C     04_null_mc_and_criteri 含『0.5416615』且 L2[p_A_ge] = 0.5416615 needle=True｜L2=0.5416615
+  [PASS] C     04_null_mc_and_criteri 含『0.9995224』且 L2[p_F] = 0.9995224   needle=True｜L2=0.9995224
+  [PASS] C     04_null_mc_and_criteri 含『2.10624』且 L2[sd_A_exact_dependent] = 2.10624 needle=True｜L2=2.10624
+  [PASS] C     05_q2_q4_singleton.md 含『4 + γ_1』且 L2[gamma44_exact] = 4    needle=True｜L2=4
+  [PASS] C     05_q2_q4_singleton.md 含『21/21』且 L2[parity_42] = 21/21      needle=True｜L2=21/21
+  [PASS] C     06_verdict.md 含『133024320』且 L2[n_cov_trisections] = 133024320 needle=True｜L2=133024320
+  [PASS] C     final_result.md 含『14/21』且 L2[split_43] = 14                needle=True｜L2=14
+  [PASS] C     final_result.md 含『10000000』且 L2[n_mc] = 10000000           needle=True｜L2=10000000
+  [PASS] C     01_problem_record.md 含『43 = 2·21+1』且 L2[dual_identity] = 43=2*21+1 needle=True｜L2=43=2*21+1
+
+§B R 系列：引用解析（本地存在性）
+  [PASS] R     全部 script/NN_* 引用存在（7 個前綴）                                 缺: 無
+  [PASS] R     全部 json/NN_* 引用存在（7 個前綴）                                   缺: 無
+  [PASS] R     全部 log/NN_* 引用存在（5 個前綴）                                    缺: 無
+  [PASS] R     全部 doc/NN_* 引用存在（8 個前綴）                                    缺: 無
+  [PASS] R     跨記錄 M14 docs/49 可解析（唯讀）                                    m14_uds_assignment/docs/49_final_push.md
+  [PASS] R     跨記錄 M14 docs/11 可解析（唯讀）                                    m14_uds_assignment/docs/11_pair_delta_classification.md
+  [PASS] R     跨記錄 M14 docs/12 可解析（唯讀）                                    m14_uds_assignment/docs/12_three_wave_resonance.md
+  [PASS] R     跨記錄 M26 final_result 可解析（唯讀）                               m26_product_spectrum_mass_carrier/final_result.md
+  [PASS] R     跨記錄 M15 final_result 可解析（唯讀）                               m15_cross_carrier_flavour/final_result.md
+
+§C H 系列：衛生
+  [PASS] H     01_repro_gate_and_conventi 圍欄偶數                            n=6
+  [PASS] H     01_repro_gate_and_conventi 無 U+FFFD                        
+  [PASS] H     02_r1_inventory_and_na1.md 圍欄偶數                            n=8
+  [PASS] H     02_r1_inventory_and_na1.md 無 U+FFFD                        
+  [PASS] H     03_covariance_no_go.md 圍欄偶數                                n=10
+  [PASS] H     03_covariance_no_go.md 無 U+FFFD                            
+  [PASS] H     04_null_mc_and_criteria.md 圍欄偶數                            n=6
+  [PASS] H     04_null_mc_and_criteria.md 無 U+FFFD                        
+  [PASS] H     05_q2_q4_singleton.md 圍欄偶數                                 n=14
+  [PASS] H     05_q2_q4_singleton.md 無 U+FFFD                             
+  [PASS] H     06_verdict.md 圍欄偶數                                         n=8
+  [PASS] H     06_verdict.md 無 U+FFFD                                     
+  [PASS] H     README.md 圍欄偶數                                             n=2
+  [PASS] H     README.md 無 U+FFFD                                         
+  [PASS] H     final_result.md 圍欄偶數                                       n=0
+  [PASS] H     final_result.md 無 U+FFFD                                   
+  [PASS] H     01_problem_record.md 圍欄偶數                                  n=202
+  [PASS] H     01_problem_record.md 無 U+FFFD                              
+  [PASS] H     SESSION_START.md 圍欄偶數                                      n=44
+  [PASS] H     SESSION_START.md 無 U+FFFD                                  
+
+==============================================================================
+PASS = 45｜FAIL = 0
+==============================================================================

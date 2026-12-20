@@ -1,0 +1,93 @@
+{
+  "n": 60,
+  "edges": 120,
+  "faces_by_len": {
+    "5": 12,
+    "4": 30,
+    "3": 20
+  },
+  "F": 62,
+  "euler": 2,
+  "two_faces_per_edge": true,
+  "odd_faces": 32,
+  "even_faces": 30,
+  "odd_face_edges": 120,
+  "edges_in_two_odd": 0,
+  "frust_size": 32,
+  "labeling_exists": true,
+  "mono_count": 32,
+  "maxcut": 88,
+  "maxcut_lower_bound": 120,
+  "maxcut_upper_bound": 32,
+  "rest_bipartite": true,
+  "rest_edges": 88,
+  "rest_cut": 88,
+  "random_mono": {
+    "min": 44,
+    "median": 60,
+    "max": 80,
+    "draws": 2000
+  },
+  "identity_frust_2B2": {
+    "frust": 32,
+    "two_sumd": 32,
+    "sumd": 16,
+    "B2": 16,
+    "N_d": 44
+  },
+  "checks": [
+    {
+      "tag": "F1",
+      "pass": true,
+      "detail": "點 = 60、邊 = 120、度數集 = [4]"
+    },
+    {
+      "tag": "F2",
+      "pass": true,
+      "detail": "面 f₃=20、f₄=30、f₅=12、F=62；每邊恰屬 2 面 = True；Euler = 2"
+    },
+    {
+      "tag": "F3",
+      "pass": true,
+      "detail": "#奇面 = 32（△ 20 ＋ ⬠ 12）、#偶面 = 30"
+    },
+    {
+      "tag": "F4",
+      "pass": true,
+      "detail": "屬 ≥2 個奇面之邊 = 0 條（故各奇面之邊互斥）；奇面席位 = 120、所覆相異邊 = 120 ＝ |E| = 120 ⟹ 每邊恰屬一個奇面＋一個偶面；下界 #mono ≥ #奇面 = 32 成立"
+    },
+    {
+      "tag": "F5",
+      "pass": true,
+      "detail": "上游阻挫邊 = 32 條、⊆ E = True"
+    },
+    {
+      "tag": "F6",
+      "pass": true,
+      "detail": "存在 ±1 標記使 E∖F 全異色、F 全同色 = True ⟹ #mono = 32、切值 = 88"
+    },
+    {
+      "tag": "F7",
+      "pass": true,
+      "detail": "E∖F = 88 條二部 = True ⟹ 其標記之切值 = 88 ≥ 88 ⟹ MaxCut ≥ 88"
+    },
+    {
+      "tag": "F8",
+      "pass": true,
+      "detail": "#mono ≥ #奇面 = 32（任意標記 ⟹ MaxCut ≤ 88）∩ 存在切 = 88（⟹ MaxCut ≥ 88）⟹ MaxCut = 88 **精確**（非 hill-climb 上探）"
+    },
+    {
+      "tag": "F10",
+      "pass": true,
+      "detail": "#frust = |E| − MaxCut = 120 − 88 = 32；恆等鏈：2Σd² − 2N_d = 2(Σd² − Σd(d−1)) = 2Σd = 2B² = 32（Σd = B² = 16、MaxCut = 2N_d = 88、|E| = 2Σd² = 120）"
+    }
+  ],
+  "info": [
+    {
+      "tag": "F9 隨機標記",
+      "detail": "2000 個隨機 ±1 標記之 #mono：min = 44、median = 60、max = 80（下界 32）"
+    }
+  ],
+  "n_pass": 9,
+  "n_total": 9
+}

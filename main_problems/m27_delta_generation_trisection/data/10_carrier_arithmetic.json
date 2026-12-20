@@ -1,0 +1,95 @@
+{
+ "ring_symmetry_orders": {
+  "ℤ₄₄": 44,
+  "ℤ₈₈": 88,
+  "D₄₄": 88,
+  "D₈₈": 176,
+  "Aut(ℤ/44)": 20,
+  "Aut(ℤ/88)": 40
+ },
+ "aut90": {
+  "order": 24,
+  "n_units": 24,
+  "order3_units": [
+   31,
+   61
+  ]
+ },
+ "A5": {
+  "order": 60,
+  "element_orders": {
+   "1": 1,
+   "2": 15,
+   "3": 20,
+   "5": 24
+  },
+  "n_order3": 20,
+  "n_involutions": 15,
+  "n_sylow3": 10
+ },
+ "cauchy_check": [
+  "ℤ₄₄: |G|=44, 3∣|G|=False, 有3階元=False",
+  "ℤ₈₈: |G|=88, 3∣|G|=False, 有3階元=False",
+  "ℤ₉₀: |G|=90, 3∣|G|=True, 有3階元=True",
+  "Aut(ℤ/88): |G|=40, 3∣|G|=False, 有3階元=False",
+  "A₅: |G|=60, 3∣|G|=True, 有3階元=True"
+ ],
+ "quotient_obstruction": {
+  "A5_order": 60,
+  "n_g2e": 16,
+  "sum_d(d-1)": 44,
+  "3_divides_44": false
+ },
+ "V4": {
+  "order": 4,
+  "n_irreps": 4,
+  "n_nontrivial": 3,
+  "orthogonality": [
+   4,
+   0,
+   0,
+   0
+  ],
+  "element_orders": [
+   1,
+   2
+  ]
+ },
+ "T_A11_scope": "只適用機制 = 3 階元素／ℤ/3 子群之宣稱；計數型（irrep 個數／rank／維數／γ_max−1）不適用",
+ "A5_degrees": {
+  "degrees": [
+   1,
+   3,
+   3,
+   4,
+   5
+  ],
+  "sum_d": 16,
+  "sum_d2": 60,
+  "sum_dd1": 44
+ },
+ "verdict": {
+  "T-A11": "3 階元素 ⟺ 3 ∣ |G|（Cauchy）；環鏈類全部 3∤|Sym| ⟹ 永久無 ℤ/3",
+  "ring_classes": {
+   "ℤ₄₄": 44,
+   "ℤ₈₈": 88,
+   "D₄₄": 88,
+   "D₈₈": 176,
+   "Aut(ℤ/44)": 20,
+   "Aut(ℤ/88)": 40
+  },
+  "non_ring_with_3": {
+   "ℤ₉₀": 90,
+   "Aut(ℤ/90)": 24,
+   "A₅": 60
+  },
+  "quotient_obstruction": "44 = 60 − 16 ⟹ A₅ 之 3 於商映射失落（3∤44）",
+  "N3_M27_side": "3 只可來自 3∣|G| 之載體；環類永久排除（判準級，非逐一重試）"
+ },
+ "own_checks": {
+  "script": "10_carrier_arithmetic",
+  "n_pass": 22,
+  "n_total": 22,
+  "n_fail": 0
+ }
+}

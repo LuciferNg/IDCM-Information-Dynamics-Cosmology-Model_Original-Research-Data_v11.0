@@ -27,7 +27,7 @@ LOG, RES = [], {}
 NFAIL = NWARN = 0
 
 HEADLINE = {  # ② headline 數字 → 期望 producer 前綴
-    "C9 K 之 t = −0.3601": ("01", "0.3601"),
+    "C9 K 之 t = −0.3666": ("01", "0.3666"),
     "k₀ 3.815262": ("01", "3.815262"),
     "⟨O⟩_K 2.4213": ("01", "2.4213"),
     "1040 候選 0 PASS": ("02", "1040"),
@@ -69,6 +69,16 @@ ALLOW_EXPLICIT = {
     "1.279": "§14.6 之比值 σ_O(full)/σ_O(正典) = 0.132744/0.103777（兩值皆在 L2）",
     "3899.73": "外部常數 PDG `ΔM²_K = −3899.73 MeV²`（docs/09 第 9 條替代渠道；非本記錄計算量）",
     "1.79": "M5 docs/56 所述 ±1.79%（其基準）；M11 實算 −1.760%（data/13 之 shift_pct），差屬取位",
+    "0.4812": "M5 docs/55 §二 之 ⟨B⟩（v2 支外部值；本記錄不含此量之計算）",
+    "1.7711": "M5 docs/55 §二 之 t（v2 支外部值；本記錄之 t 見 data/01 與 data/04）",
+    "0.9490685223": "docs/13 分支表之取位值（R4-C 之 t，10 位）；全精度為 data/04 之 0.9490685228519432 ⟹ 取位差非孤兒",
+    "0.3601325183": "docs/13 分支表之 10 位取位（全精度見 data/04 或 data/14 之 canon 欄）",
+    "0.3665845917": "docs/13 分支表之 10 位取位（全精度見 data/04 或 data/14 之 canon 欄）",
+    "0.3774221682": "docs/13 分支表之 10 位取位（全精度見 data/04 或 data/14 之 canon 欄）",
+    "0.5570137581": "docs/13 分支表之 10 位取位（全精度見 data/04 或 data/14 之 canon 欄）",
+    "0.5669931225": "docs/13 分支表之 10 位取位（全精度見 data/04 或 data/14 之 canon 欄）",
+    "0.9323644384": "docs/13 分支表之 10 位取位（全精度見 data/04 或 data/14 之 canon 欄）",
+    "0.9490685223": "docs/13 分支表之 10 位取位（全精度見 data/04 或 data/14 之 canon 欄）",
     "0.001": "percentage 顯示（`0.001%` = 1e−5，docs/07 之 `k=2.2361≈√5` 偏差）；非 data 量",
     "0.2076": "M12 來件之導式錯值（誤乘 |O|；已於 §14.6 拆解）",
     "0.2318": "M12 來件之 σ_E（其表列值，非 M11 量）",
@@ -161,8 +171,12 @@ def main():
     chk("④ 每支腳本有 JSON 產物", not noprod, f"{noprod}", warn=True)
 
     hdr("⑤ inline 幽靈（docs ≥5 位數字，不在 data 任何 json/log）")
+    # 自我污染防護：本檢查器自身之 log／json 不得入值域（否則上輪 miss 清單會令本輪假 PASS）
+    _SELF_TAINTS = ("run_11_audit_chain.log", "11_audit_chain.json")
     hay = ""
     for f in sorted(DATA.glob("*.json")) + sorted(DATA.glob("run_*.log")):
+        if f.name in _SELF_TAINTS:
+            continue                       # 排除自身輸出（防自我污染）
         hay += f.read_text(encoding="utf-8", errors="ignore")
     num = re.compile(r"(?<!\w\.)(\d+\.\d{4,})(?![\w.])")
     hay_nums = [float(x) for x in re.findall(r"\d+\.\d+", hay)]

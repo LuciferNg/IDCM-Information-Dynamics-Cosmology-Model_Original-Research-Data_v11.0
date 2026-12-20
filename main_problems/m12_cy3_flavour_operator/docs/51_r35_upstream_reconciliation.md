@@ -160,3 +160,6 @@ M17 已於 2026-11-30 15:32:40 以 `closed`／verdict `falsified` 結案。依 a
 原文（register 內 handoff）不動。本 M 之 `scripts/48` `P3b` 只披露狀態字串、不裁其 verdict，
 故本 M 判詞零影響；根 README 之 M17 列仍缺，屬索引 owner／治理層範圍（兩側均不代寫）。
 
+---
+
+> **鏈名標註（R44，2026-12-04，回應 M31）**：本文 γ 屬**引用型**（僅作符號引用，鏈名繼承其來源文檔）；本記錄正典鏈名對照見 `docs/61_r44_inbound_processing.md §七`。首次 γ 出現於第 29 行。

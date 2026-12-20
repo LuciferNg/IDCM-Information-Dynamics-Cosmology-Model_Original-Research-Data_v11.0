@@ -1,0 +1,135 @@
+{
+ "schema": "m51/11_r12_m52_absorption",
+ "trigger": "M52 2026-12-14 回執（docs/04_r2_result.md）—— M50 R42 v₃ 取錯方向",
+ "m52_findings": {
+  "identity": "6 條關係 = 3 條 J1 恆等式 ＋ 3–4 條 J2 方向性質；零 J3 ⟹ 非擬合 ⟹ K5 不觸發",
+  "axis_nogo": "任何 A₅ 對稱軸方向 ⟹ B⁻¹Y 判別式恆 0 ⟹ 一對夸克質量精確簡併 ⟹ 軸分枝全死",
+  "alive_branch": "一般方向 dof 6（實）對可觀測 7 ⟹ 名義預言 1",
+  "dof_correction": "R10 之 v₅ 4／v₃ 6 ⟹ 改為「軸分枝 4（已死）／活分枝 6」"
+ },
+ "recompute": {
+  "r3c": 2,
+  "rank3_J": 3,
+  "dim_fp_3c": 1,
+  "closed_locus_rank": 2,
+  "Vus_example": "3.7758545e-26"
+ },
+ "old_to_new": {
+  "T_v3 秩": {
+   "old": 3,
+   "new": 2,
+   "doc": "docs/02 G1.a",
+   "affects": "R1"
+  },
+  "T_v3 參數數（每扇區）": {
+   "old": 3,
+   "new": 2,
+   "doc": "docs/02／12／20",
+   "affects": "R1, R10 dof"
+  },
+  "T_v3 紋理單項關係": {
+   "old": "Y33 = Y11",
+   "new": "Y22 = Y33",
+   "doc": "docs/02 §三 前提",
+   "affects": "R1, R5, R10"
+  },
+  "固定點解集維數（紋理）": {
+   "old": 1,
+   "new": 1,
+   "doc": "docs/02 G4.a",
+   "affects": "R1"
+  },
+  "非封閉性": {
+   "old": "是",
+   "new": "是（重驗）",
+   "doc": "docs/02 G3",
+   "affects": "—（結論不變）"
+  },
+  "非交換性": {
+   "old": "是",
+   "new": "是（重驗）",
+   "doc": "docs/10 J8",
+   "affects": "—（結論不變）"
+  }
+ },
+ "checks": [
+  {
+   "check": "Z1 修正 v₃ 空間秩 = 2（對 M52 docs/04 §三 之獨立復現；M50 R42 曾稱 3）",
+   "pass": true,
+   "detail": "rank = 2"
+  },
+  {
+   "check": "Z2 v₅ 自建參數化：秩 = 2、恆有 Y33 = Y11 及 Y23 = Y12（與 M52 R1 ③ 之 rank 2／復現 R40 一致）",
+   "pass": true,
+   "detail": "rank = 2；單項關係 = True"
+  },
+  {
+   "check": "Z3.a 修正基：Y² ∉ T3c（Y22=Y33 亦不保持）",
+   "pass": true,
+   "detail": "Y=tex3c(1,2)；(Y²)₂₂−(Y²)₃₃ = -55*sqrt(5)/2 - 115/2"
+  },
+  {
+   "check": "Z3.b 「Y_u Y_d²」∉ T3c",
+   "pass": true,
+   "detail": "(·)₂₂−(·)₃₃ = 3735/2 + 1675*sqrt(5)/2"
+  },
+  {
+   "check": "Z3.b 「Y_d² Y_u」∉ T3c",
+   "pass": true,
+   "detail": "(·)₂₂−(·)₃₃ = 3735/2 + 1675*sqrt(5)/2"
+  },
+  {
+   "check": "Z3.b 「Y_u Y_d Y_u」∉ T3c",
+   "pass": true,
+   "detail": "(·)₂₂−(·)₃₃ = -730*sqrt(5) - 1630"
+  },
+  {
+   "check": "Z3.c v₅：Y² ∉ T5c（與 M50 R40 同一結論，空間不變）",
+   "pass": true,
+   "detail": "(Y²)₀₀−(Y²)₁₁ = -205/2 + 65*sqrt(5)/2"
+  },
+  {
+   "check": "Z4.a 修正基固定點條件：5 條件 / 4 參數，rank(J) = 3 ⟹ 解集維數 = 1（正維 ⟹ K5 結論不變）",
+   "pass": true,
+   "detail": "rank = 3 ⟹ 4 − 3 = 1 維（舊基為 5/6 ⟹ 1 維，同一結論）"
+  },
+  {
+   "check": "Z4.b 修正基封閉點集：7 條件 / 2 參數，rank = 2 ⟹ 0 維（Y=0 外有限點）",
+   "pass": true,
+   "detail": "rank = 2 ⟹ dim = 2 − 2 = 0"
+  },
+  {
+   "check": "Z5 修正 v₃ 基仍非交換（T-M51c 之兩難不受影響）",
+   "pass": true,
+   "detail": "非零交換子元素 = 6"
+  },
+  {
+   "check": "Z5′ v₅ 基亦非交換（M50 R40 空間不變 ⟹ J9 原結論成立）",
+   "pass": true,
+   "detail": "非零元素 = 4"
+  },
+  {
+   "check": "Z6.a 比例情形 [Y_u,Y_d] = 0（基無關，原結論成立）",
+   "pass": true,
+   "detail": "Y_u = 3M、Y_d = −7M/2（修正基）"
+  },
+  {
+   "check": "Z6.b ★ 修正 v₃ 空間之特徵多項式判別式【恆等於 0】（任意 a,b）⟹ 恆有一對質量精確簡併",
+   "pass": false,
+   "detail": "disc = 8248*sqrt(5)*a**6/5 + 92216*a**6/25 - 1450512*a**5*b/25 - 648688*sqrt(5)*a**5*b/25 + 4241328*sqrt(5)*a**4*b**2/25 + 9483904*a**4*b**2/25 - 32991488*a**3*b**3/25 - 2950848*sqrt(5)*a**3*b**3/5 + 64398456*a**2*b**4/25 + 28799928*sqrt(5)*a**2*b**4/25 - 29907792*sqrt(5)*a*b**5/25 - 13375152*a*b**5/5 + 2581632*sqrt(5)*b**6/5 + 5772816*b**6/5 ⟹ 獨立復現 M52 之軸 no-go"
+  },
+  {
+   "check": "Z6.c 修正基之例 tex3c(1,2)：存在重根（3 個相異本徵值）⟹ |V_us| 為本徵基任意性之產物（3.77585e-26），非預言",
+   "pass": false,
+   "detail": "本徵值重數：[1, 1, 1]"
+  },
+  {
+   "check": "Z7 old→new 對照表已產（供 docs 更正；6 項）",
+   "pass": true,
+   "detail": "T_v3 秩；T_v3 參數數（每扇區）；T_v3 紋理單項關係；固定點解集維數（紋理）；非封閉性；非交換性"
+  }
+ ],
+ "n_pass": 13,
+ "n_fail": 2,
+ "n_total": 15
+}

@@ -1,0 +1,178 @@
+{
+ "round": "M63-R1-H2",
+ "dps": 60,
+ "inputs": {
+  "M_Pl_nr_GeV": "12208901282100000000.0",
+  "M0_GeV": "0.027900915",
+  "hbar_GeVs": "6.582119569e-25",
+  "t_Pl_s": "5.391247e-44",
+  "omega_ring": "2.352481687e-18"
+ },
+ "derived": {
+  "hbar_omega_ring_GeV": "1.54843157477168329e-42",
+  "N_O38": "1.80188233400717099544232e+40",
+  "N_IDCM": "7.88468811568754166106367e+60",
+  "mu": "2.28529286586228216120765e-21",
+  "mu_reduced": "1.14567594267658136e-20",
+  "one_over_mu": "4.375806772681111e+20",
+  "R_ratio": "4.37580632590638561e+20",
+  "omega_independence_spread": "1.55575e-61",
+  "t_Pl_exact_s": "5.39124644954770102e-44",
+  "t_Pl_rounding_rel": "1.02101e-7",
+  "f_R": "7.88468904167574782e+60",
+  "tau_ring_Gyr": "13.470067796549",
+  "age_Gyr_M6_docs34": "13.774279",
+  "age_ticks": "8.0627577807212e+60",
+  "age_vs_N_IDCM_rel": "0.022584237",
+  "X0": "6417031122.7466",
+  "E_kchain_GeV": "4.3479475892051e-12",
+  "N_O38_over_44": "4.09518712274357044e+38"
+ },
+ "verdict": {
+  "H2": "標度差（量綱／單位換算）",
+  "counting_difference": "REFUTED",
+  "irreducible_content": "μ = M₀/M_Pl = 2.2852928659e−21（唯一未推無量綱數）",
+  "kill_condition_triggered": "K1(a)(b)(c)(d)",
+  "note": "N_IDCM 之 τ ≡ 1/ω_ring（環週期 13.4700678 Gyr），非宇宙年齡 13.774279 Gyr；後者差 2.26 ％"
+ },
+ "run1_withfail": {
+  "n_pass": 20,
+  "n_total": 24,
+  "fails": {
+   "K9a": "(c) 腳本 bug：Gyr 換算漏 1e9（除 YR_S 得年數非 Gyr）",
+   "K9b/K9c": "(c) 同上，age_ticks 漏 1e9",
+   "K10a": "(b) 過度要求：來源 4.095e38 只 4 位有效 ⟹ tol 1e−6 太緊（dev 4.6e−5）",
+   "K11a": "(b) 跨記錄重現過緊：M59 之 6.4169538e9 與本輪重算 dev 1.2e−5，input 慣例未明 ⟹ tol 1e−4"
+  },
+  "log": "logs/01_run1_withfail.txt"
+ },
+ "n_pass": 25,
+ "n_total": 25,
+ "checks": [
+  {
+   "tag": "K1 Planck 恆等 M_Pl·t_Pl ≡ ħ/c²（sympy 精確，G 消去）",
+   "pass": true,
+   "detail": "residual=0"
+  },
+  {
+   "tag": "K2a R ≡ ħ/(M₀·t_Pl)：ω_ring 代數消去（sympy 精確）",
+   "pass": true,
+   "detail": "R_sym=hbar/(M0*t_Pl)"
+  },
+  {
+   "tag": "K2b 代入 t_Pl = ħ/(M_Pl c²) ⟹ R ≡ M_Pl·c²/M₀（純質量比）",
+   "pass": true,
+   "detail": "R_sub=M_Pl*c**2/M0"
+  },
+  {
+   "tag": "K2c ∂R/∂ω_ring ≡ 0（R 與計數基底無關）",
+   "pass": true,
+   "detail": "dR/dω=0"
+  },
+  {
+   "tag": "K3 N_O38 重現（vs corpus，tol 1e−9）",
+   "pass": true,
+   "detail": "dev=1.171e-25"
+  },
+  {
+   "tag": "K4 N_IDCM 重現（vs corpus，tol 1e−9）",
+   "pass": true,
+   "detail": "dev=3.949e-26"
+  },
+  {
+   "tag": "K5 ω_ring 掃 12 個數量級（13 點）⟹ R 相對變動 < 1e−40（缺口無計數內容）",
+   "pass": true,
+   "detail": "max_spread=1.56e-61（13 點）"
+  },
+  {
+   "tag": "K6 R 對 1/μ 偏離 ≤ 1e−6",
+   "pass": true,
+   "detail": "dev=1.02101e-7"
+  },
+  {
+   "tag": "K6b 殘差全歸 t_Pl 7 位輸入精度（|dev − t_Pl rounding| ≤ 1e−9）",
+   "pass": true,
+   "detail": "t_Pl_exact=5.39124644955e-44 s  dev=1.02101e-7  rounding=1.02101e-7"
+  },
+  {
+   "tag": "K7a f_R = R_world/L_Pl 重現 N_IDCM（tol 1e−6；L_Pl 6 位）",
+   "pass": true,
+   "detail": "f_R=7.88468904168e+60  N_IDCM=7.88468811569e+60"
+  },
+  {
+   "tag": "K7b N_O38 ≡ μ·f_R（sympy 精確：抽出 μ 後餘數 = 純幾何長度比）",
+   "pass": true,
+   "detail": "residual=0"
+  },
+  {
+   "tag": "K7c N_O38 = μ·f_R 數值殘差 ≤ 1e−6",
+   "pass": true,
+   "detail": "dev=1.534e-8"
+  },
+  {
+   "tag": "K8 非約化↔約化 Planck 質量：μ_red = μ·√(8π)（符號精確；數值 1e−12）",
+   "pass": true,
+   "detail": "μ_nr=2.285292866e-21  μ_red=1.145675943e-20  √(8π)=5.013256549"
+  },
+  {
+   "tag": "K8b 1/μ_nr = 4.3758e20 = M_Pl(非約化)/M₀（corpus M30 docs/22 之 4.375805e20，tol 1e−6）",
+   "pass": true,
+   "detail": "1/μ=4.375806773e+20"
+  },
+  {
+   "tag": "K9a 1/ω_ring = corpus τ_Gyr = 13.4700677965 Gyr（tol 1e−9）",
+   "pass": true,
+   "detail": "1/ω=13.4700677965 Gyr"
+  },
+  {
+   "tag": "K9b ★ N_IDCM【唔係】宇宙年齡之 tick 數（age/t_Pl 與 N_IDCM 之差 > 2 ％）",
+   "pass": true,
+   "detail": "age/t_Pl=8.062757781e+60 vs N_IDCM=7.884688116e+60 ⟹ 差 2.258 ％"
+  },
+  {
+   "tag": "K9c K9b 之差 = 2.26 ％ ± 0.02（機器核實，非手算）",
+   "pass": true,
+   "detail": "diff=0.0225842"
+  },
+  {
+   "tag": "K10a N_O38/44 ≈ O38 之 4.095e38（來源 4 位 ⟹ tol 1e−4；dev 照印）",
+   "pass": true,
+   "detail": "N_O38/44=4.09518712274e+38  dev=4.57e-5"
+  },
+  {
+   "tag": "K10b N_O38/(μ·44) = f_R/44 且與 N_IDCM/44 重合（μ 抽出後餘數唯一）",
+   "pass": true,
+   "detail": "餘數=1.79197475471e+59"
+  },
+  {
+   "tag": "K11a X₀ = M₀/E_kchain 重現 M59 R3 之 6.4169538e9（跨記錄重現 tol 1e−4；input 慣例未明 ⟹ dev 照印）",
+   "pass": true,
+   "detail": "X₀=6417031122.75  dev=1.205e-5"
+  },
+  {
+   "tag": "K11b X₀ ≡ μ·√N_IDCM（sympy：跨錨量只由 μ 與純計數組成，無新信息）",
+   "pass": true,
+   "detail": "μ√N_IDCM=6417030795.15"
+  },
+  {
+   "tag": "K12 判詞：K1 四項全中 ⟹【標度差】；K2 未觸發（ω 依賴 = 0）",
+   "pass": true,
+   "detail": "ω依賴=1.56e-61 ⟹ 計數差死"
+  },
+  {
+   "tag": "K13 判詞之語義敏感度：誤讀 N_IDCM = age/t_Pl 會令缺口比值偏 > 2 ％（判詞非恆真）",
+   "pass": true,
+   "detail": "R=4.375806325906e+20  R_age=4.474630573013e+20  偏=2.258 ％"
+  },
+  {
+   "tag": "K14a 缺口 = 1/μ（精確形式，t_Pl ≡ ħ/M_Pl）：N_O38 ≡ μ·N_IDCM 殘差 ≤ 1e−18",
+   "pass": true,
+   "detail": "dev=1.556e-61（機器精度）"
+  },
+  {
+   "tag": "K14b 同一恆等以 corpus 7 位 t_Pl 計：殘差 ≤ 1e−6 且逐位等於 t_Pl 舍入（歸因非結構）",
+   "pass": true,
+   "detail": "dev=1.021e-7  t_Pl舍入=1.021e-7"
+  }
+ ]
+}

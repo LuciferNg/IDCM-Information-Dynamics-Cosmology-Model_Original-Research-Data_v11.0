@@ -3,10 +3,10 @@
 ====================================================================================================
 
 [C1] 檔案鏈完整性
-   docs 01–60：60 份，缺號 無
-   scripts 01–65：63 支（EXCL=[15, 28] 另計），缺號 無
-   logs run_01–65：64 份（EXCL 另計），缺號 無
-   script ↔ log 配對：63 對（排除自身與 15 聚合器），不符 無
+   docs 01–61：61 份，缺號 無
+   scripts 01–68：66 支（EXCL=[15, 28] 另計），缺號 無
+   logs run_01–68：67 份（EXCL 另計），缺號 無
+   script ↔ log 配對：66 對（排除自身與 15 聚合器），不符 無
 
 [C2] 可重現性（逐支重跑，stdout vs canonical log）
    01 01_r1_domain_additivity            ✓
@@ -72,6 +72,9 @@
    63 63_r41_umax_and_m7                 ✓
    64 64_r42_shared_constraint           ✓
    65 65_r43_escape_impossible           ✓
+   66 66_r44_inbound_processing          ✓
+   67 67_r47_three_torsion               ✓
+   68 68_r48_carrier_arithmetic          ✓
 
 [C3] 數值溯源（docs/NN 之 ≥3 位小數，須在**同輪或更早** log 命中）
    檢查數值 799 個（docs 02–21）

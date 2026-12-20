@@ -1,0 +1,54 @@
+{
+ "script": "32_t3_closure.py",
+ "carriers": [
+  "F1a",
+  "F1b",
+  "F2a",
+  "F2b",
+  "F3a",
+  "F3b",
+  "F4a",
+  "F4b",
+  "F4c",
+  "F5a",
+  "F5b"
+ ],
+ "lep_rows": 33,
+ "lep_min_dev3s": 1.53434,
+ "lep_min_at": "F3a/tau/mu",
+ "hits_E_pos": 18,
+ "min_hit_E": 2.0,
+ "min_hit_at": "F2a/b/s",
+ "Z_B_occupied": 0,
+ "Z_C_occupied": 0,
+ "p3": 0.002699796063260189,
+ "checks": [
+  {
+   "id": "Z1",
+   "pass": true,
+   "detail": "輕子通道 33 行全零命中（最小 1.5343×3σ ≫ 1；E 全 0）⟹ 結構空缺，非密度",
+   "extra": null
+  },
+  {
+   "id": "Z2",
+   "pass": true,
+   "detail": "18 個命中之 E 全部 ≥ 2.0 ⟹ 全落 Z_D（密度區）",
+   "extra": null
+  },
+  {
+   "id": "Z3",
+   "pass": true,
+   "detail": "中段真空：無命中落 E ≤ p₃（Z_B），亦無落 p₃ < E < 1（Z_C）⟹ 三分區完備而中段無佔用",
+   "extra": null
+  },
+  {
+   "id": "Z4",
+   "pass": true,
+   "detail": "判詞對判準銳化不敏感：輕子 = 結構空缺（Z_A／零命中）、夸克命中 = 密度（Z_D，E ≥ 2）；M36 之批評雖成立（措辭須銳化），但無任何個案因此改判",
+   "extra": null
+  }
+ ],
+ "n_pass": 4,
+ "n_total": 4,
+ "verdict": "PASS"
+}

@@ -1,0 +1,20 @@
+PASS  X1 重跑確定性：11 支生產腳本全部 exit 0，13 個 data JSON md5 逐位一致   producers=['01_r1_h2_scale_vs_count.py', '02_r2_h1_anchor_ledger.py', '04_r3_scope_widening.py', '05_r4_receipt_verification.py', '07_upstream_drift.py', '08_r5_residuals.py', '09_r6_sector_purity.py', '10_r7_receipt_correction.py', '11_r8_internal_digestion.py', '12_r9_potential_scale_immunity.py', '13_r10_dissolution.py']｜md5={'01_r1_h2.json': '4bc25fb1', '02_r2_ledger.json': 'f7cae947', '03_audit.json': '9d6d0368', '04_r3_scope.json': '0c06a5d9', '05_r4_receipt.json': 'a94e39e0', '06_record_integrity.json': 'ce25a9a3', '07_upstream_drift.json': '95533cc8', '08_r5_residuals.json': '7a90b308', '09_r6_sector_purity.json': '5c4ab91a', '10_r7_receipt_correction.json': '4895c2e6', '11_r8_internal_digestion.json': '7db29863', '12_r9_potential_scale_immunity.json': 'fa4b5018', '13_r10_dissolution.json': 'fd962917'}
+PASS  X2a 檔件對位：每支 scripts/NN_*.py 恰對一個 data/NN_*.json（11 支）   全對位
+PASS  X2b 逐支 canonical log 之 RESULT 總數 = data n_total（01 25/25｜02 17/17｜04 15/15｜05 6/6｜07 12/12｜08 17/17｜09 11/11｜10 9/9｜11 8/8｜12 6/6｜13 8/8）   零死 check（動態計數）
+PASS  X2c 全部生產腳本 PASS 全數（25＋17＋15＋6＋12＋17＋11＋9＋8＋6＋8）＝ 134/134   0 FAIL
+PASS  X3 凍結次序（內容錨）：docs/00 含凍結簽與日期；首跑留檔含 4 FAIL／20-24 之原始輸出   凍結簽=True  首跑 FAIL 行=4
+[NOTE] mtime 附註（不入判據，紅線 14）：prereg 晚於 首跑 log（Δ=+4884s；同日更正編輯所致）
+PASS  X3b prereg 含 K1／K2／A1／A2 四判準（逐項凍結）   四判準齊
+PASS  X4 首跑 FAIL 歸型已留檔（logs/01_run1_withfail.txt ＋ data 之 run1_withfail）   首跑 20/24；4 FAIL = 2×(c) 腳本單位 bug ＋ 2×(b) 過度要求
+PASS  X5a docs/01 之關鍵數字全部指回 data/01（5 項）   5/5 命中
+PASS  X5b docs/02 之矩陣指紋（rank/nullity/rowspan/modulus）指回 data/02   4/4 命中
+PASS  X5c docs/01、02 皆明引自身 data 與 log 檔名（追溯鏈）   兩檔齊
+PASS  X6a 上游引用檔全部 resolve（6 項）   全 resolve
+PASS  X6b docs 內實際引用上游（≥5 個不同上游）   引用=['M14 docs/55', 'M30 docs/00', 'M30 final_result', 'M53 docs/18', 'M59 README', 'M6 README']
+PASS  X7 docs/02 明寫「上游已立」與「本記錄實質新增」之分界（禁把上游判詞當己出）   兩段皆在
+PASS  X8 判詞三處一致（data／docs/02／SESSION_START 皆記 H4 = 封／H1 ✗）   值 = ✗（e_μ ∉ rowspan(A)：ℒ 內無跨錨真約束）｜【封】——標度族之 A 永久為外部輸入（modulus）
+PASS  X9 無對其他 M 目錄之寫入殘留（__gate_probe*／M63_*）   0
+PASS  X10 假綠普查（AST）：全部 11 支生產腳本之 chk 條件零「字面 True」／零「or True」恆真   0 條（紅線 20）
+PASS  X11 docs/04 之關鍵數字（階梯間距／全局錨 dof／T-M63-3／data 檔名）全部指回 data/04   4/4 命中
+
+RESULT 17/17 PASS

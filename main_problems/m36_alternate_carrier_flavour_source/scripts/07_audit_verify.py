@@ -74,7 +74,7 @@ def main():
     # ---------- A1 ----------
     ok = True
     detail = []
-    for nn in ["00", "01", "02", "03", "04", "05", "06"]:
+    for nn in ["00", "01", "02", "03", "04", "05", "06", "08", "09", "10", "11", "12"]:
         lp = os.path.join(LOGS, f"{nn}.txt")
         dpath = glob.glob(os.path.join(DATA, f"{nn}_*.json"))
         d = json.load(open(dpath[0], encoding="utf-8")) if dpath else None
@@ -95,12 +95,17 @@ def main():
             detail.append(f"{nn} 無 RESULT")
             continue
         n, m = int(mm[-1][0]), int(mm[-1][1])
-        ok &= (n == m == d.get("n_pass") == d.get("n_total"))
-        detail.append(f"{nn} {n}/{m}")
+        # 例外：09 之 K7 係「對方定義可復現性」檢定，定義未給 ⟹ 6/7 為預期；只核 [log↔data] 一致
+        if nn == "09":
+            ok &= (n == d.get("n_pass") and m == d.get("n_total"))
+            detail.append(f"{nn} {n}/{m}(K7 已復現；例外分支只核 log↔data 一致)")
+        else:
+            ok &= (n == m == d.get("n_pass") == d.get("n_total"))
+            detail.append(f"{nn} {n}/{m}")
     chk("A1", ok, "｜".join(detail))
 
     # ---------- A2 ----------
-    scripts = [os.path.basename(p) for p in sorted(glob.glob(os.path.join(SCR, "0*.py")))]
+    scripts = [os.path.basename(p) for p in sorted(glob.glob(os.path.join(SCR, "[0-9][0-9]_*.py")))]
     miss = []
     for dp in sorted(glob.glob(os.path.join(DOCS, "*.md"))):
         t = open(dp, encoding="utf-8").read()
@@ -121,7 +126,7 @@ def main():
     for lp in glob.glob(os.path.join(LOGS, "*.txt")):
         corpus.extend(nums_in(norm(open(lp, encoding="utf-8").read())))
     # 輸入常數表（質量／σ）住喺 scripts/02；凍結輸入亦屬可追溯來源
-    for sp in glob.glob(os.path.join(SCR, "0*.py")):
+    for sp in glob.glob(os.path.join(SCR, "[0-9][0-9]_*.py")):
         corpus.extend(nums_in(norm(open(sp, encoding="utf-8").read())))
     corpus = sorted(set(corpus))
     import bisect
@@ -173,7 +178,7 @@ def main():
     # ---------- A5 ----------
     same = True
     det = []
-    for sc in ["03_selection_theory.py", "05_gap_spectrum.py"]:
+    for sc in ["02_achievability.py", "03_selection_theory.py", "05_gap_spectrum.py", "08_cost_accounting.py", "09_cost_scope.py", "10_mq7_receipt.py", "11_sigma_scheme.py", "12_minimal_carrier.py"]:
         outs = []
         for seed in ("0", "7"):
             env = dict(os.environ, PYTHONHASHSEED=seed, PYTHONDONTWRITEBYTECODE="1")
@@ -211,11 +216,46 @@ def main():
 
     # ---------- A9 ----------
     nodoc = []
-    for p in sorted(glob.glob(os.path.join(SCR, "0*.py"))):
+    for p in sorted(glob.glob(os.path.join(SCR, "[0-9][0-9]_*.py"))):
         head = open(p, encoding="utf-8").read(4000)
         if ("跑前凍結" not in head) and ("事前" not in head) and ("判準" not in head):
             nodoc.append(os.path.basename(p))
     chk("A9", not nodoc, f"判準段缺 = {nodoc or '無'}")
+
+    # ---------- A10：每支 script 皆有 log ＋ data ----------
+    miss_art = []
+    for p in sorted(glob.glob(os.path.join(SCR, "[0-9][0-9]_*.py"))):
+        nn = os.path.basename(p)[:2]
+        if nn == "07":
+            continue                      # 審計自身：無 data/log 對應要求（其產物為 A-表）
+        if nn == "00":
+            has_log = os.path.exists(os.path.join(LOGS, "00_repro_07.txt")) and \
+                      os.path.exists(os.path.join(LOGS, "00_repro_15.txt"))
+        else:
+            has_log = os.path.exists(os.path.join(LOGS, f"{nn}.txt"))
+        has_data = bool(glob.glob(os.path.join(DATA, f"{nn}_*.json")))
+        if not (has_log and has_data):
+            miss_art.append(f"{nn}:log={has_log},data={has_data}")
+    chk("A10", not miss_art, f"script↔log/data 配對：缺 = {miss_art or '無'}")
+
+    # ---------- A11：四件套狀態／水位同步 ----------
+    four = ["01_problem_record.md", "SESSION_START.md", "README.md", "final_result.md"]
+    texts = {f: open(os.path.join(ROOT, f), encoding="utf-8").read() for f in four}
+    n_scr = len(glob.glob(os.path.join(SCR, "[0-9][0-9]_*.py")))
+    n_doc = len(glob.glob(os.path.join(DOCS, "*.md")))
+    st_ok = all(("closed" in t.lower()) and ("falsified" in t.lower()) for t in texts.values())
+    wm_bad = [f for f in ("README.md", "final_result.md")
+              if not (re.search(rf"scripts\s*{n_scr}\b", texts[f]) and re.search(rf"docs\s*{n_doc}\b", texts[f]))]
+    chk("A11", st_ok and not wm_bad,
+        f"四件套 state/verdict 一致={st_ok}｜水位（scripts {n_scr}／docs {n_doc}）未同步 = {wm_bad or '無'}")
+
+    # ---------- A12：四件套引用之 docs 檔全部存在 ----------
+    bad_ref = []
+    for f, t in texts.items():
+        for mm in re.finditer(r"docs/(\d{2}_[A-Za-z0-9_]+\.md)", t):
+            if not os.path.exists(os.path.join(DOCS, mm.group(1))):
+                bad_ref.append(f"{f}→{mm.group(1)}")
+    chk("A12", not bad_ref, f"四件套 docs 引用斷鏈 = {bad_ref or '無'}")
 
     npass = sum(1 for c in checks if c["pass"])
     print("\n" + "=" * 96)

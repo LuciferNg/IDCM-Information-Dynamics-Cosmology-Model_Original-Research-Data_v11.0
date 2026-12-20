@@ -1,0 +1,167 @@
+{
+ "checks": [
+  {
+   "id": "C1 |z| < 2（𝒦 屬典型值，非恆等式亦非巧合）",
+   "pass": true,
+   "detail": "z = -0.4321"
+  },
+  {
+   "id": "C3 三條恆等式殘差 < 1e−30（bottleneck 用 1e−12 容差）",
+   "pass": true,
+   "detail": "1.378e-40｜2.204e-39｜3.099e-13"
+  },
+  {
+   "id": "C2 帳本 ≥ 12 條且覆蓋 R1–R6",
+   "pass": true,
+   "detail": "15 條"
+  },
+  {
+   "id": "C4 RETRACTED ≥ 2",
+   "pass": true,
+   "detail": "R3-b｜R4-b"
+  },
+  {
+   "id": "C5 證據集 ∩ RETRACTED = ∅",
+   "pass": true,
+   "detail": "證據 11 條｜撤回 2 條"
+  },
+  {
+   "id": "C6 零 handoff",
+   "pass": true,
+   "detail": "register handoff 事件 = 0（歷史與本輪）"
+  }
+ ],
+ "n_pass": 6,
+ "n_total": 6,
+ "K_obs_greedy": -0.10217093105215591,
+ "null": {
+  "mean": 3.0425516552253917,
+  "sd": 7.277233200717419,
+  "z": -0.4321316219421865,
+  "p_le": 0.31488,
+  "q5": -9.860301006089648,
+  "q50": 3.6402800241939888,
+  "q95": 14.085528315211526,
+  "N": 200000
+ },
+ "ledger": [
+  {
+   "id": "R1-a",
+   "claim": "533 族內 0/9 命中",
+   "cls": "STAT",
+   "evidence": "scripts/02 枚舉 533 族＋D1 陽性對照",
+   "note": "掃描事實，非普適證明"
+  },
+  {
+   "id": "R1-b",
+   "claim": "5 族達 N_sol = 9（零擬合常數）",
+   "cls": "EXACT",
+   "evidence": "scripts/02 §8 8× 細網＋mpmath 殘差 <1e−57",
+   "note": "H1 生"
+  },
+  {
+   "id": "R2-a",
+   "claim": "n(γ_k) = k（模數反函數）",
+   "cls": "IDENTITY",
+   "evidence": "scripts/09 C1（殘差 2.2e−39）",
+   "note": "arcsine 律之錨"
+  },
+  {
+   "id": "R2-b",
+   "claim": "4 − γ_(44−k) = γ_k（配對）",
+   "cls": "IDENTITY",
+   "evidence": "scripts/09 C2（殘差 1.4e−40）",
+   "note": "頂端退化之源"
+  },
+  {
+   "id": "R2-c",
+   "claim": "𝒞_un 29.4011｜𝒞_or 47.8702｜log₂9! 18.4691",
+   "cls": "EXACT",
+   "evidence": "scripts/07 Q1（整數）；恆等式 𝒞_un+log₂9!=𝒞_or 殘差 0",
+   "note": "容量"
+  },
+  {
+   "id": "R2-d",
+   "claim": "bottleneck = 1 − γ_max/x_t（上界即下界）",
+   "cls": "BOUND",
+   "evidence": "scripts/07 C1（Δ = 0.0）",
+   "note": "四重味不可達"
+  },
+  {
+   "id": "R2-e",
+   "claim": "值域因子 430.5237",
+   "cls": "IDENTITY",
+   "evidence": "scripts/07 C5a；≡ M40 之 430.5237",
+   "note": "獨立重合"
+  },
+  {
+   "id": "R3-a",
+   "claim": "重扇區赤字 20.448 vs 重加權 23.324（吻合 14%）",
+   "cls": "ARITH",
+   "evidence": "scripts/08 C5（判準 ≤20%）",
+   "note": "兩量皆算術，吻合非預言"
+  },
+  {
+   "id": "R3-b",
+   "claim": "輕扇區盈餘 +168.691 bit 作『可運輸資源』",
+   "cls": "RETRACTED",
+   "evidence": "docs/10 §7 自我修正（最壞放置 +69.354）＋ scripts/10（零超額）",
+   "note": "撤回（R5）"
+  },
+  {
+   "id": "R4-a",
+   "claim": "T_rel = 134.4226；分解 14.033＋9.290（殘差 <1e−6）",
+   "cls": "IDENTITY",
+   "evidence": "scripts/09 C4/C5",
+   "note": "天花板稅＋展寬稅"
+  },
+  {
+   "id": "R4-b",
+   "claim": "「輕扇區 C_f≡1 ⟹ 結構性」",
+   "cls": "RETRACTED",
+   "evidence": "scripts/10 C1–C4（P_cond=1、×533 後 5.37）",
+   "note": "撤回（R5）"
+  },
+  {
+   "id": "R5-a",
+   "claim": "觀測 k_eff 39.382 vs null 41.323（免先驗）",
+   "cls": "STAT",
+   "evidence": "scripts/10 C4（差 4.70%）",
+   "note": "零超額"
+  },
+  {
+   "id": "R6-a",
+   "claim": "𝒦 = −0.1022（環淨貢獻 ≈ 0）",
+   "cls": "ARITH",
+   "evidence": "scripts/11 C1；本輪 null z = -0.432",
+   "note": "典型值，非恆等式"
+  },
+  {
+   "id": "R6-b",
+   "claim": "環之相對份額 0.2767% ⟹ 重標籤",
+   "cls": "IDENTITY",
+   "evidence": "scripts/11 C3/C4（殘差 0.0）",
+   "note": "T15"
+  },
+  {
+   "id": "R6-c",
+   "claim": "Δ = 15.3754 bit 不可約（每味 ≤ 2 bit）",
+   "cls": "BOUND",
+   "evidence": "scripts/11 C2/C5（𝒦_heavy 7.974 ≤ 8）",
+   "note": "T16"
+  }
+ ],
+ "counts": {
+  "STAT": 2,
+  "EXACT": 2,
+  "IDENTITY": 5,
+  "BOUND": 2,
+  "ARITH": 2,
+  "RETRACTED": 2
+ },
+ "residuals": {
+  "pairing": "1.37753e-40",
+  "inverse": "2.20405e-39",
+  "bottleneck": "3.09862e-13"
+ }
+}

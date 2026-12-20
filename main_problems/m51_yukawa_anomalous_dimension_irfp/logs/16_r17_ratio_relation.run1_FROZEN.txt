@@ -1,0 +1,31 @@
+[PASS] Z1 e1/e2/e3 之符號式與直接矩陣計算一致（取樣 3 點 × 2 空間）  | e3 取樣：['T3c(1, 2)=1745/2 + 785*sqrt(5)/2', 'T3c(2, -1)=-445*sqrt(5) - 995', 'T3c(3, 1)=20']
+Traceback (most recent call last):
+  File "/home/wsl/.local/lib/python3.13/site-packages/sympy/polys/polyutils.py", line 229, in _parallel_dict_from_expr_if_gens
+    monom[indices[base]] = exp
+          ~~~~~~~^^^^^^
+KeyError: 1/(-1008*X**2 + 432*sqrt(5)*X**2 - 1032*X + 456*sqrt(5)*X - 267 + 119*sqrt(5))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m51_yukawa_anomalous_dimension_irfp/scripts/16_r17_ratio_relation.py", line 82, in <module>
+    sp.degree(Fs["T5"], X) + sp.degree(Fs["T5"], Y)),
+    ~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/wsl/.local/lib/python3.13/site-packages/sympy/polys/polytools.py", line 4683, in degree
+    p, _ = poly_from_expr(f, gen)
+           ~~~~~~~~~~~~~~^^^^^^^^
+  File "/home/wsl/.local/lib/python3.13/site-packages/sympy/polys/polytools.py", line 4491, in poly_from_expr
+    return _poly_from_expr(expr, opt)
+  File "/home/wsl/.local/lib/python3.13/site-packages/sympy/polys/polytools.py", line 4513, in _poly_from_expr
+    rep, opt = _dict_from_expr(expr, opt)
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/home/wsl/.local/lib/python3.13/site-packages/sympy/polys/polyutils.py", line 386, in _dict_from_expr
+    rep, gens = _dict_from_expr_if_gens(expr, opt)
+                ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/home/wsl/.local/lib/python3.13/site-packages/sympy/polys/polyutils.py", line 325, in _dict_from_expr_if_gens
+    (poly,), gens = _parallel_dict_from_expr_if_gens((expr,), opt)
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/home/wsl/.local/lib/python3.13/site-packages/sympy/polys/polyutils.py", line 234, in _parallel_dict_from_expr_if_gens
+    raise PolynomialError("%s contains an element of "
+                          "the set of generators." % factor)
+sympy.polys.polyerrors.PolynomialError: 1/(-1008*X**2 + 432*sqrt(5)*X**2 - 1032*X + 456*sqrt(5)*X - 267 + 119*sqrt(5)) contains an element of the set of generators.

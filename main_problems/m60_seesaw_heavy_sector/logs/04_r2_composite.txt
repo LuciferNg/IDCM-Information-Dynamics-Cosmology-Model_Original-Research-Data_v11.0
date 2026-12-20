@@ -1,0 +1,15 @@
+[INFO] S_m1_k0 : p=2m-k=2 | deg Y_D=1 deg M_N=0 deg num=2 deg det=0 | polynomial=True | denoms=['1']
+[INFO] S_m2_k0 : p=2m-k=4 | deg Y_D=2 deg M_N=0 deg num=4 deg det=0 | polynomial=True | denoms=['1']
+[INFO] S_m1_k2 : p=2m-k=0 | deg Y_D=1 deg M_N=2 deg num=6 deg det=6 | polynomial=False | denoms=['deg=6']
+[INFO] S_m2_k2 : p=2m-k=2 | deg Y_D=2 deg M_N=2 deg num=8 deg det=6 | polynomial=False | denoms=['1', 'deg=6']
+[INFO] C_m2_k2 : p=2m-k=2 | deg Y_D=2 deg M_N=2 deg num=8 deg det=6 | polynomial=False | denoms=['deg=6']
+[PASS] R2-1 deg Y_D = m and deg M_N = k exactly for every branch (homogeneity, symbolic phi) | {'S_m1_k0': (1, 1, 0, 0), 'S_m2_k0': (2, 2, 0, 0), 'S_m1_k2': (1, 1, 2, 2), 'S_m2_k2': (2, 2, 2, 2), 'C_m2_k2': (2, 2, 2, 2)}
+[PASS] R2-2 deg(det M_N) = 3k (k=0 -> 0, k=2 -> 6) | {'S_m1_k0': 0, 'S_m2_k0': 0, 'S_m1_k2': 6, 'S_m2_k2': 6, 'C_m2_k2': 6}
+[PASS] R2-3 deg(numerator) = 2m + 2k for every branch | {'S_m1_k0': (2, 2), 'S_m2_k0': (4, 4), 'S_m1_k2': (6, 6), 'S_m2_k2': (8, 8), 'C_m2_k2': (8, 8)}
+
+[INFO] polynomial branches: ['S_m1_k0', 'S_m2_k0']
+[INFO] rational (non-polynomial) branches: ['S_m1_k2', 'S_m2_k2', 'C_m2_k2']
+[PASS] R2-4 the composite object is NOT generically a polynomial in phi for k >= 1 (det(M_N) does not divide the numerator) -- i.e. the see-saw M_nu is a genuine RATIONAL object, outside the polynomial operator algebra of degree p | {'S_m1_k0': True, 'S_m2_k0': True, 'S_m1_k2': False, 'S_m2_k2': False, 'C_m2_k2': False}
+[PASS] R2-5 the k=0 branches (M_N = c*B, degree 0, det constant) ARE polynomial of degree 2m -- there the see-saw literally lands inside the direct channel space at degree 2m | {'S_m1_k0': (2, 0), 'S_m2_k0': (4, 0)}
+
+SUMMARY: PASS=5 FAIL=0

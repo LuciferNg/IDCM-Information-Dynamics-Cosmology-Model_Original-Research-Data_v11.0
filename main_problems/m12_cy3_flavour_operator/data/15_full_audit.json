@@ -60,7 +60,8 @@
       "57_r41_umax_and_m7.md",
       "58_r42_shared_constraint.md",
       "59_r43_escape_impossible.md",
-      "60_stage_closeout.md"
+      "60_stage_closeout.md",
+      "61_r44_inbound_processing.md"
     ],
     "scripts": [
       "01_r1_domain_additivity.py",
@@ -128,6 +129,9 @@
       "63_r41_umax_and_m7.py",
       "64_r42_shared_constraint.py",
       "65_r43_escape_impossible.py",
+      "66_r44_inbound_processing.py",
+      "67_r47_three_torsion.py",
+      "68_r48_carrier_arithmetic.py",
       "l2_independent_verify.py",
       "l3_doc_crosscheck.py"
     ],
@@ -166,6 +170,9 @@
       "63_r41_umax_and_m7.json",
       "64_r42_shared_constraint.json",
       "65_r43_escape_impossible.json",
+      "66_r44_inbound_processing.json",
+      "67_r47_three_torsion.json",
+      "68_r48_carrier_arithmetic.json",
       "l2_independent_verify.json",
       "l3_doc_crosscheck.json"
     ],
@@ -244,6 +251,9 @@
       "run_63_r41_umax_and_m7.log",
       "run_64_r42_shared_constraint.log",
       "run_65_r43_escape_impossible.log",
+      "run_66_r44_inbound_processing.log",
+      "run_67_r47_three_torsion.log",
+      "run_68_r48_carrier_arithmetic.log",
       "run_l2.log",
       "run_l2_independent_verify.log",
       "run_l3.log"
@@ -293,9 +303,9 @@
       "final_result.md.pre_patch_20261029_162942"
     ]
   },
-  "A2 NN 編號連續（1..65）": {
+  "A2 NN 編號連續（1..68）": {
     "status": "PASS",
-    "detail": "共 65 支"
+    "detail": "共 68 支"
   },
   "A3 01_r1_domain_additivity.py 重現 byte-identical": {
     "status": "PASS",
@@ -553,6 +563,18 @@
     "status": "PASS",
     "detail": "×2"
   },
+  "A3 66_r44_inbound_processing.py 重現 byte-identical": {
+    "status": "PASS",
+    "detail": "×2"
+  },
+  "A3 67_r47_three_torsion.py 重現 byte-identical": {
+    "status": "PASS",
+    "detail": "×2"
+  },
+  "A3 68_r48_carrier_arithmetic.py 重現 byte-identical": {
+    "status": "PASS",
+    "detail": "×2"
+  },
   "A4a 每個 data/*.json 有產者腳本": {
     "status": "PASS",
     "detail": ""
@@ -568,8 +590,8 @@
   "A6": {
     "01_problem_record.md": "| # | 檔案 | 上次檔案更新 (mtime) | 上次 closed-out | 已驗範圍 | 狀態 |",
     "SESSION_START.md": "**狀態**：`(3,16,41)` 屬 🟡 未決（差 0.01σ），非判死；若 `ρ_u` 之 σ 稍寬或 `δ_u` 向負方移動即通過。",
-    "README.md": "## 狀態: 🟡 partial — **R1–R43 完成 ＋ 階段性 closeout（2026-12-01）**＋三層審計＋全鏈審計＋傳播審計＋階段性 close-out＋精度預算＋支撐下界＋跨 M 裁決＋受影響重算＋**M14 自主判定**（2026-11-03）；★ R31：`12 = 大小C1(A₅) = V(Ico) = F₅(RH)` 閉合出處；`3 = h11/12` **判死**（跨載體無算子＋`B−1` 冗餘＋無選擇原理）；`σ(δ_c)` 差異源 = `Σc⁺` 誤差 0.22 vs 0.19（皆全傳播）；殘餘仍為「需**質性新載體**」",
-    "final_result.md": "**狀態**：🟡 partial（2026-11-03；**R1–R43 完成**；五類 no-go ＋ 奇宇稱定理 ＋ 單模／二模支撐定理 ＋ M13 兩路皆負 ＋ R30 受影響重算 ＋ **R31 M14 自主判定**；★ R31：`12 = 大小C1(A₅)` 出處閉合、`3 = h11/12` 判死；殘餘收窄為「需**質性新載體**」；精度閘 `σ_ρd ÷ 半格 = 3.6724`；**未 close、未裁決**）"
+    "README.md": "## 狀態: 🟡 partial — **R1–R48 完成 ＋ 階段性 closeout（2026-12-01）**＋三層審計＋全鏈審計＋傳播審計＋階段性 close-out＋精度預算＋支撐下界＋跨 M 裁決＋受影響重算＋**M14 自主判定**（2026-11-03）；★ R31：`12 = 大小C1(A₅) = V(Ico) = F₅(RH)` 閉合出處；`3 = h11/12` **判死**（跨載體無算子＋`B−1` 冗餘＋無選擇原理）；`σ(δ_c)` 差異源 = `Σc⁺` 誤差 0.22 vs 0.19（皆全傳播）；殘餘仍為「需**質性新載體**」",
+    "final_result.md": "**狀態**：🟡 partial（2026-11-03；**R1–R48 完成**；五類 no-go ＋ 奇宇稱定理 ＋ 單模／二模支撐定理 ＋ M13 兩路皆負 ＋ R30 受影響重算 ＋ **R31 M14 自主判定**；★ R31：`12 = 大小C1(A₅)` 出處閉合、`3 = h11/12` 判死；殘餘收窄為「需**質性新載體**」；精度閘 `σ_ρd ÷ 半格 = 3.6724`；**未 close、未裁決**）"
   },
   "A7 01_problem_statement.md 圍欄偶數 & 無 U+FFFD": {
     "status": "PASS",
@@ -811,15 +833,19 @@
     "status": "PASS",
     "detail": "fences=2 fffd=0"
   },
+  "A7 61_r44_inbound_processing.md 圍欄偶數 & 無 U+FFFD": {
+    "status": "PASS",
+    "detail": "fences=0 fffd=0"
+  },
   "A8 README 檔表覆蓋全部 docs": {
     "status": "PASS",
-    "detail": "README 提及 60 個 docs/ 條目 vs 實際 60 份"
+    "detail": "README 提及 61 個 docs/ 條目 vs 實際 61 份"
   },
   "_summary": {
     "fail": 0,
     "warn": 0,
-    "docs": 60,
-    "scripts_nn": 64,
+    "docs": 61,
+    "scripts_nn": 67,
     "runs": 2
   }
 }

@@ -244,6 +244,42 @@
    "pass": true
   },
   {
+   "doc": "28_round28_m61_uz1_cubic.md",
+   "label": "disc = 1509",
+   "key": "disc_cubic_uz1",
+   "expected": 1509,
+   "nearest": 1509.0,
+   "dev": 0.0,
+   "pass": true
+  },
+  {
+   "doc": "29_round29_m61_uz3_split.md",
+   "label": "disc` | `1509",
+   "key": "disc_cubic_uz1",
+   "expected": 1509,
+   "nearest": 1509.0,
+   "dev": 0.0,
+   "pass": true
+  },
+  {
+   "doc": "30_round30_r2_decomposition.md",
+   "label": "5.364327",
+   "key": "ratio_oc_ob_planck",
+   "expected": "5.364327223960661600357621814930710773357",
+   "nearest": 5.364327,
+   "dev": 4.1749999994659484e-08,
+   "pass": true
+  },
+  {
+   "doc": "31_round31_r7_o163_chi2.md",
+   "label": "3.247232",
+   "key": "chi2_planck_ch3",
+   "expected": "3.247232010619403764726126314366307974999",
+   "nearest": 3.247232,
+   "dev": 3.2702942038253277e-09,
+   "pass": true
+  },
+  {
    "doc": "final_result.md",
    "label": "E_sync = 61.5",
    "key": "E_sync",
@@ -514,6 +550,22 @@
    1,
    1
   ],
+  "28_round28_m61_uz1_cubic.md": [
+   1,
+   1
+  ],
+  "29_round29_m61_uz3_split.md": [
+   1,
+   1
+  ],
+  "30_round30_r2_decomposition.md": [
+   1,
+   1
+  ],
+  "31_round31_r7_o163_chi2.md": [
+   1,
+   1
+  ],
   "final_result.md": [
    2,
    2
@@ -548,7 +600,7 @@
   ]
  },
  "pass": true,
- "docs_on_disk": 27,
- "docs_with_claim": 28,
+ "docs_on_disk": 31,
+ "docs_with_claim": 32,
  "docs_missing_claim": []
 }

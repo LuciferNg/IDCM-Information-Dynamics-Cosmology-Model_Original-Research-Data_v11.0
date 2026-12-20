@@ -1,0 +1,379 @@
+{
+ "claims": [
+  {
+   "doc": "docs/01_repro_gate_and_conventions.md",
+   "needle": "946 = C(44,2)",
+   "key": "n_pairs",
+   "expect": "946"
+  },
+  {
+   "doc": "docs/01_repro_gate_and_conventions.md",
+   "needle": "Σγ = 90",
+   "key": "sum_gamma88",
+   "expect": "90"
+  },
+  {
+   "doc": "docs/01_repro_gate_and_conventions.md",
+   "needle": "22 軌",
+   "key": "n_orbits_burnside",
+   "expect": "22"
+  },
+  {
+   "doc": "docs/03_covariance_no_go.md",
+   "needle": "43 = 2·21 + 1",
+   "key": "dual_identity",
+   "expect": "43=2*21+1"
+  },
+  {
+   "doc": "docs/02_r1_inventory_and_na1.md",
+   "needle": "14/14/14",
+   "key": "delta_mod3_sizes",
+   "expect": "14/14/14"
+  },
+  {
+   "doc": "docs/03_covariance_no_go.md",
+   "needle": "14/21",
+   "key": "split_43",
+   "expect": "14"
+  },
+  {
+   "doc": "docs/03_covariance_no_go.md",
+   "needle": "133024320",
+   "key": "n_cov_trisections",
+   "expect": "133024320"
+  },
+  {
+   "doc": "docs/04_null_mc_and_criteria.md",
+   "needle": "0.5416615",
+   "key": "p_A_ge",
+   "expect": "0.5416615"
+  },
+  {
+   "doc": "docs/04_null_mc_and_criteria.md",
+   "needle": "0.9995224",
+   "key": "p_F",
+   "expect": "0.9995224"
+  },
+  {
+   "doc": "docs/04_null_mc_and_criteria.md",
+   "needle": "2.10624",
+   "key": "sd_A_exact_dependent",
+   "expect": "2.10624"
+  },
+  {
+   "doc": "docs/05_q2_q4_singleton.md",
+   "needle": "4 + γ_1",
+   "key": "gamma44_exact",
+   "expect": "4"
+  },
+  {
+   "doc": "docs/05_q2_q4_singleton.md",
+   "needle": "21/21",
+   "key": "parity_42",
+   "expect": "21/21"
+  },
+  {
+   "doc": "docs/06_verdict.md",
+   "needle": "133024320",
+   "key": "n_cov_trisections",
+   "expect": "133024320"
+  },
+  {
+   "doc": "final_result.md",
+   "needle": "14/21",
+   "key": "split_43",
+   "expect": "14"
+  },
+  {
+   "doc": "final_result.md",
+   "needle": "10000000",
+   "key": "n_mc",
+   "expect": "10000000"
+  },
+  {
+   "doc": "01_problem_record.md",
+   "needle": "43 = 2·21+1",
+   "key": "dual_identity",
+   "expect": "43=2*21+1"
+  }
+ ],
+ "checks": [
+  {
+   "tag": "C",
+   "name": "01_repro_gate_and_conv 含『946 = C(44,2)』且 L2[n_pairs] = 946",
+   "ok": true,
+   "detail": "needle=True｜L2=946"
+  },
+  {
+   "tag": "C",
+   "name": "01_repro_gate_and_conv 含『Σγ = 90』且 L2[sum_gamma88] = 90",
+   "ok": true,
+   "detail": "needle=True｜L2=90"
+  },
+  {
+   "tag": "C",
+   "name": "01_repro_gate_and_conv 含『22 軌』且 L2[n_orbits_burnside] = 22",
+   "ok": true,
+   "detail": "needle=True｜L2=22"
+  },
+  {
+   "tag": "C",
+   "name": "03_covariance_no_go.md 含『43 = 2·21 + 1』且 L2[dual_identity] = 43=2*21+1",
+   "ok": true,
+   "detail": "needle=True｜L2=43=2*21+1"
+  },
+  {
+   "tag": "C",
+   "name": "02_r1_inventory_and_na 含『14/14/14』且 L2[delta_mod3_sizes] = 14/14/14",
+   "ok": true,
+   "detail": "needle=True｜L2=14/14/14"
+  },
+  {
+   "tag": "C",
+   "name": "03_covariance_no_go.md 含『14/21』且 L2[split_43] = 14",
+   "ok": true,
+   "detail": "needle=True｜L2=14"
+  },
+  {
+   "tag": "C",
+   "name": "03_covariance_no_go.md 含『133024320』且 L2[n_cov_trisections] = 133024320",
+   "ok": true,
+   "detail": "needle=True｜L2=133024320"
+  },
+  {
+   "tag": "C",
+   "name": "04_null_mc_and_criteri 含『0.5416615』且 L2[p_A_ge] = 0.5416615",
+   "ok": true,
+   "detail": "needle=True｜L2=0.5416615"
+  },
+  {
+   "tag": "C",
+   "name": "04_null_mc_and_criteri 含『0.9995224』且 L2[p_F] = 0.9995224",
+   "ok": true,
+   "detail": "needle=True｜L2=0.9995224"
+  },
+  {
+   "tag": "C",
+   "name": "04_null_mc_and_criteri 含『2.10624』且 L2[sd_A_exact_dependent] = 2.10624",
+   "ok": true,
+   "detail": "needle=True｜L2=2.10624"
+  },
+  {
+   "tag": "C",
+   "name": "05_q2_q4_singleton.md 含『4 + γ_1』且 L2[gamma44_exact] = 4",
+   "ok": true,
+   "detail": "needle=True｜L2=4"
+  },
+  {
+   "tag": "C",
+   "name": "05_q2_q4_singleton.md 含『21/21』且 L2[parity_42] = 21/21",
+   "ok": true,
+   "detail": "needle=True｜L2=21/21"
+  },
+  {
+   "tag": "C",
+   "name": "06_verdict.md 含『133024320』且 L2[n_cov_trisections] = 133024320",
+   "ok": true,
+   "detail": "needle=True｜L2=133024320"
+  },
+  {
+   "tag": "C",
+   "name": "final_result.md 含『14/21』且 L2[split_43] = 14",
+   "ok": true,
+   "detail": "needle=True｜L2=14"
+  },
+  {
+   "tag": "C",
+   "name": "final_result.md 含『10000000』且 L2[n_mc] = 10000000",
+   "ok": true,
+   "detail": "needle=True｜L2=10000000"
+  },
+  {
+   "tag": "C",
+   "name": "01_problem_record.md 含『43 = 2·21+1』且 L2[dual_identity] = 43=2*21+1",
+   "ok": true,
+   "detail": "needle=True｜L2=43=2*21+1"
+  },
+  {
+   "tag": "R",
+   "name": "全部 script/NN_* 引用存在（7 個前綴）",
+   "ok": true,
+   "detail": "缺: 無"
+  },
+  {
+   "tag": "R",
+   "name": "全部 json/NN_* 引用存在（7 個前綴）",
+   "ok": true,
+   "detail": "缺: 無"
+  },
+  {
+   "tag": "R",
+   "name": "全部 log/NN_* 引用存在（5 個前綴）",
+   "ok": true,
+   "detail": "缺: 無"
+  },
+  {
+   "tag": "R",
+   "name": "全部 doc/NN_* 引用存在（8 個前綴）",
+   "ok": true,
+   "detail": "缺: 無"
+  },
+  {
+   "tag": "R",
+   "name": "跨記錄 M14 docs/49 可解析（唯讀）",
+   "ok": true,
+   "detail": "m14_uds_assignment/docs/49_final_push.md"
+  },
+  {
+   "tag": "R",
+   "name": "跨記錄 M14 docs/11 可解析（唯讀）",
+   "ok": true,
+   "detail": "m14_uds_assignment/docs/11_pair_delta_classification.md"
+  },
+  {
+   "tag": "R",
+   "name": "跨記錄 M14 docs/12 可解析（唯讀）",
+   "ok": true,
+   "detail": "m14_uds_assignment/docs/12_three_wave_resonance.md"
+  },
+  {
+   "tag": "R",
+   "name": "跨記錄 M26 final_result 可解析（唯讀）",
+   "ok": true,
+   "detail": "m26_product_spectrum_mass_carrier/final_result.md"
+  },
+  {
+   "tag": "R",
+   "name": "跨記錄 M15 final_result 可解析（唯讀）",
+   "ok": true,
+   "detail": "m15_cross_carrier_flavour/final_result.md"
+  },
+  {
+   "tag": "H",
+   "name": "01_repro_gate_and_conventi 圍欄偶數",
+   "ok": true,
+   "detail": "n=6"
+  },
+  {
+   "tag": "H",
+   "name": "01_repro_gate_and_conventi 無 U+FFFD",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "tag": "H",
+   "name": "02_r1_inventory_and_na1.md 圍欄偶數",
+   "ok": true,
+   "detail": "n=8"
+  },
+  {
+   "tag": "H",
+   "name": "02_r1_inventory_and_na1.md 無 U+FFFD",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "tag": "H",
+   "name": "03_covariance_no_go.md 圍欄偶數",
+   "ok": true,
+   "detail": "n=10"
+  },
+  {
+   "tag": "H",
+   "name": "03_covariance_no_go.md 無 U+FFFD",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "tag": "H",
+   "name": "04_null_mc_and_criteria.md 圍欄偶數",
+   "ok": true,
+   "detail": "n=6"
+  },
+  {
+   "tag": "H",
+   "name": "04_null_mc_and_criteria.md 無 U+FFFD",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "tag": "H",
+   "name": "05_q2_q4_singleton.md 圍欄偶數",
+   "ok": true,
+   "detail": "n=14"
+  },
+  {
+   "tag": "H",
+   "name": "05_q2_q4_singleton.md 無 U+FFFD",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "tag": "H",
+   "name": "06_verdict.md 圍欄偶數",
+   "ok": true,
+   "detail": "n=8"
+  },
+  {
+   "tag": "H",
+   "name": "06_verdict.md 無 U+FFFD",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "tag": "H",
+   "name": "README.md 圍欄偶數",
+   "ok": true,
+   "detail": "n=2"
+  },
+  {
+   "tag": "H",
+   "name": "README.md 無 U+FFFD",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "tag": "H",
+   "name": "final_result.md 圍欄偶數",
+   "ok": true,
+   "detail": "n=0"
+  },
+  {
+   "tag": "H",
+   "name": "final_result.md 無 U+FFFD",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "tag": "H",
+   "name": "01_problem_record.md 圍欄偶數",
+   "ok": true,
+   "detail": "n=202"
+  },
+  {
+   "tag": "H",
+   "name": "01_problem_record.md 無 U+FFFD",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "tag": "H",
+   "name": "SESSION_START.md 圍欄偶數",
+   "ok": true,
+   "detail": "n=44"
+  },
+  {
+   "tag": "H",
+   "name": "SESSION_START.md 無 U+FFFD",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "own_checks": {
+  "script": "06_l3_doc_crosscheck",
+  "n_pass": 45,
+  "n_total": 45,
+  "n_fail": 0
+ },
+ "result_line": "P=45 T=45 F=0"
+}

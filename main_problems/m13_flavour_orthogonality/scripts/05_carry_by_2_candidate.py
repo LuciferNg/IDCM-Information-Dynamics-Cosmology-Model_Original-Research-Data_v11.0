@@ -23,6 +23,8 @@ mp.mp.dps = 60
 N = 44
 phi = lambda n, j: mp.sqrt(mp.mpf(2)/45)*mp.sin(mp.pi*n*j/45)
 D = [phi(n, 3)-phi(n, 2) for n in range(1, N+1)]
+# 鏈名：G 屬 **Dirichlet /90 鏈**（γ_n = 4sin²(πn/90)、Σγ = 88）
+# 非環鏈正典（環鏈 /88：γ_n = 4sin²(πn/88)、Σγ = 90）。
 G = [4*mp.sin(mp.pi*n/90)**2 for n in range(1, N+1)]
 V = {x: [phi(n, k)*D[n-1] for n in range(1, N+1)] for x, k in (("u", 2), ("d", 3), ("s", 4))}
 

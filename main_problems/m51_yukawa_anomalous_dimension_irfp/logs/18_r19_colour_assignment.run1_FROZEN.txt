@@ -1,0 +1,12 @@
+[PASS] Z1.a 8 個 Gell-Mann 生成元（T^a = λ^a/2）：厄米、無跡  | 8 個
+[PASS] Z1.b 歸一化 tr(T^a T^b) = δ^{ab}/2  | 8×8 全對
+Traceback (most recent call last):
+  File "/home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m51_yukawa_anomalous_dimension_irfp/scripts/18_r19_colour_assignment.py", line 51, in <module>
+    CF = sp.simplify(sum(t[a] * t[a] for a in range(8)))
+                     ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wsl/.local/lib/python3.13/site-packages/sympy/core/decorators.py", line 106, in binary_op_wrapper
+    return func(self, other)
+  File "/home/wsl/.local/lib/python3.13/site-packages/sympy/matrices/matrixbase.py", line 2992, in __radd__
+    return self + other
+           ~~~~~^~~~~~~
+TypeError: unsupported operand type(s) for +: 'MutableDenseMatrix' and 'int'

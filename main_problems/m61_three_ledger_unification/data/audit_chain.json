@@ -1,0 +1,101 @@
+{
+  "gates": [
+    {
+      "tag": "A1",
+      "pass": true,
+      "detail": "L1 腳本 16 支，缺 log 者 = ∅"
+    },
+    {
+      "tag": "A2",
+      "pass": true,
+      "detail": "缺／不合格式 = ∅"
+    },
+    {
+      "tag": "A3",
+      "pass": true,
+      "detail": "log 內 RESULT 行齊 = ['01', '02', '03', '04', '05', '06', '07', '08', '09', '10', '11', '12', '13', '14', '15', '16']"
+    },
+    {
+      "tag": "A4",
+      "pass": true,
+      "detail": "log n/m == data n_pass == n_total 全中；異者 = ∅"
+    },
+    {
+      "tag": "A5",
+      "pass": true,
+      "detail": "未被任何 doc 引用之腳本 = ∅"
+    },
+    {
+      "tag": "A6",
+      "pass": true,
+      "detail": "dangling = ∅；docs 未被 README 表列 = ∅（docs 共 21）"
+    },
+    {
+      "tag": "A7",
+      "pass": true,
+      "detail": "四件套皆含 negative = True；殘留舊狀態 = []"
+    },
+    {
+      "tag": "A8",
+      "pass": true,
+      "detail": "scripts=16、docs=21、data=16；README 有宣稱 scripts 16 = False"
+    },
+    {
+      "tag": "A9",
+      "pass": true,
+      "detail": "L2 27/27、L3 56/56"
+    },
+    {
+      "tag": "A10",
+      "pass": true,
+      "detail": "L1 可重現：scripts=16、fail=0、全 identical=True"
+    },
+    {
+      "tag": "A11",
+      "pass": true,
+      "detail": "probe 殘留 = ∅"
+    },
+    {
+      "tag": "A12",
+      "pass": true,
+      "detail": "final_result 歷史字樣 = ∅"
+    },
+    {
+      "tag": "A13",
+      "pass": true,
+      "detail": "final_result 含 🟢/🟡 四態標記"
+    },
+    {
+      "tag": "A14",
+      "pass": true,
+      "detail": "未被 L3 claim 覆蓋之 doc = ∅"
+    },
+    {
+      "tag": "A15",
+      "pass": true,
+      "detail": "docs/*.md 引用斷鏈 = ∅"
+    },
+    {
+      "tag": "A16",
+      "pass": true,
+      "detail": "scripts/*.py 引用斷鏈 = ∅"
+    },
+    {
+      "tag": "A17",
+      "pass": true,
+      "detail": "data/*.json 引用斷鏈 = ∅"
+    },
+    {
+      "tag": "A18",
+      "pass": true,
+      "detail": "logs/MANIFEST.md 覆蓋 L1 16 支；缺者 = ∅"
+    }
+  ],
+  "n_pass": 18,
+  "n_total": 18,
+  "counts": {
+    "scripts": 16,
+    "docs": 21,
+    "data": 16
+  }
+}

@@ -1,0 +1,85 @@
+{
+ "script": "33_f2c_span.py",
+ "blocks": [
+  8,
+  80
+ ],
+ "block_sizes": {
+  "8": {
+   "n_pos": 3,
+   "n_zero": 2,
+   "lam_max": 7.677725056644042e+29,
+   "lam_min": 1568377805.8749921
+  },
+  "80": {
+   "n_pos": 30,
+   "n_zero": 20,
+   "lam_max": 1.4677080666479365e+36,
+   "lam_min": 321.99689437998484
+  }
+ },
+ "lambda_max": 1.4677080666479365e+36,
+ "lambda_min": 321.99689437998484,
+ "span_f2c": 4.558143548166993e+33,
+ "rank_exact": 66,
+ "n_zero": 22,
+ "stability": [
+  {
+   "dps": 90,
+   "lambda_max": 1.4677080666479365e+36,
+   "lambda_min": 321.99689437998484,
+   "span": 4.558143548166993e+33,
+   "rel_dev": 4.49182052074742e-89
+  },
+  {
+   "dps": 180,
+   "lambda_max": 1.4677080666479365e+36,
+   "lambda_min": 321.99689437998484,
+   "span": 4.558143548166993e+33,
+   "rel_dev": 1.1712210544400017e-178
+  },
+  {
+   "dps": 320,
+   "lambda_max": 1.4677080666479365e+36,
+   "lambda_min": 321.99689437998484,
+   "span": 4.558143548166993e+33,
+   "rel_dev": 0.0
+  }
+ ],
+ "residual_worst": 1.833e-320,
+ "checks": [
+  {
+   "id": "F1",
+   "pass": true,
+   "detail": "跨塊非零元素合計 = 0（精確整數）⟹ M = D A D 於同分塊為塊對角",
+   "extra": null
+  },
+  {
+   "id": "F2",
+   "pass": true,
+   "detail": "三精度之 λmax／λmin⁺ 最大相對差 4.5e-89 < 1e−25 ⟹ 譜穩定（非數值 artefact）",
+   "extra": null
+  },
+  {
+   "id": "F3",
+   "pass": true,
+   "detail": "塊零模合計 22 = 88 − rank(A_dbl) = 88 − 66 ⟹ 與精確秩一致（22 = 2 ＋ 20）",
+   "extra": null
+  },
+  {
+   "id": "F4",
+   "pass": true,
+   "detail": "逐正特徵對殘差 max ‖Mv−λv‖∞/(‖v‖λmax) = 1.83275e-320 < 1e−40 ⟹ 憑證成立",
+   "extra": null
+  },
+  {
+   "id": "F5",
+   "pass": true,
+   "detail": "f2c  span = 4.558143548e+33（穩定）⟹ docs/22「F2c 不可證」撤銷；根因係標準正交投影破壞廣義結構，非譜本身不可算",
+   "extra": null
+  }
+ ],
+ "n_pass": 5,
+ "n_total": 5,
+ "verdict": "PASS"
+}

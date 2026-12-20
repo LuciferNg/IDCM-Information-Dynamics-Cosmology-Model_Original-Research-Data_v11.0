@@ -1,0 +1,20 @@
+[PASS] T2 v(fix R5ᵀ) ∝ MF · v(fix R5)（五重與三重軸） — [(5, 16, '97093/366741'), (3, 1, '5144/40749')]
+  Sym⁴V₅ 之重數：1:2 3:2 3'?:2 4:4 5:8（Σmd = 70）
+[PASS] T3a Sym⁴V₅ 之分解 Σmd = 70（含 3' 之 ℚ 分量近似重數） — 2/2/2/4/8
+[PASS] T3b dim Hom(Sym⁴V₅, Sym²V₃) = mult(1)+mult(3)+mult(5) = 12（與 R15 互核） — = 12
+  isotypic(1) 維數 = 0
+  isotypic(33p) 維數 = 6
+  isotypic(4) 維數 = 4
+  isotypic(5) 維數 = 10
+[PASS] T1a 4⊗5 之 isotypic 維數：1 = 0｜(3⊕3') = 6｜4 = 4｜5 = 10 — {'1': 0, '33p': 6, '4': 4, '5': 10}
+  Hom(Sym²V₅, 4-piece) = 1｜Hom(Sym²V₅, 5-isotypic) = 4
+[PASS] T1b dim = 1（4-piece）＋ 4（5-isotypic）= 5 — 1+4
+  求值秩（4piece, v5）= 0
+  求值秩（4piece, v3）= 1
+  求值秩（4piece, gen）= 1
+  求值秩（5iso, v5）= 2
+  求值秩（5iso, v3）= 2
+  求值秩（5iso, gen）= 4
+[PASS] T1c (4,5) 之求值秩：一般 = 5（滿秩；★預言「<5」錯，照記） — 1+4
+[PASS] T1e ★ 4-piece 於 v₅ 之求值秩 = 0（該分片在五重軸上完全消失） — 0
+[PASS] T1d (4,5) 於 v₅ 之求值秩 ≤ 一般之值 — 0+2 vs 1+4

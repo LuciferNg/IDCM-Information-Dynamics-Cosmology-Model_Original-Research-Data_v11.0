@@ -1,0 +1,103 @@
+{
+  "n": 60,
+  "edges": 120,
+  "group_order": 60,
+  "v4_order": 4,
+  "dim_inv_A5": 1,
+  "dim_inv_V4": 15,
+  "isotypic_dims": [
+    1,
+    9,
+    9,
+    16,
+    25
+  ],
+  "invariant_sectors": [
+    1,
+    16,
+    25
+  ],
+  "invariant_sum": 42,
+  "identities": {
+    "sum_d": 16,
+    "sum_d2": 60,
+    "N_d": 44,
+    "K_tree": 33,
+    "Sigma_g": 90
+  },
+  "lambda_forced": "41",
+  "lambda_from_42_minus_1": 41,
+  "k_tree_if_42": 36,
+  "two_way_candidates": [
+    [
+      16,
+      44
+    ],
+    [
+      25,
+      35
+    ],
+    [
+      41,
+      19
+    ]
+  ],
+  "checks": [
+    {
+      "tag": "U1",
+      "pass": true,
+      "detail": "|G| = 60、V₄ 子群（階 4 初等交換）= 4 個元素"
+    },
+    {
+      "tag": "U2",
+      "pass": true,
+      "detail": "dim(Inv_{A₅}) = 1（A₅ 傳遞 ⟹ 常數唯一）、dim(Inv_{V₄}) = 15（軌道數；注意此非 42）"
+    },
+    {
+      "tag": "U3",
+      "pass": true,
+      "detail": "isotypic 扇區維度 = [1, 9, 9, 16, 25]"
+    },
+    {
+      "tag": "U4",
+      "pass": true,
+      "detail": "含 V₄-不變向量之扇區 = [1, 16, 25]、維度和 = 42（預測 42 = 1+16+25）"
+    },
+    {
+      "tag": "U5",
+      "pass": true,
+      "detail": "Σd=16、Σd²=60、K_tree=Σ(d−1)²=33、N_d=44、Σγ=90"
+    },
+    {
+      "tag": "U6",
+      "pass": true,
+      "detail": "Λ = (Σγ+K_tree)/3 = 41（EXACT）；Λ = 42 − 1 = 41 ⟹ 兩路同值 41"
+    },
+    {
+      "tag": "U7",
+      "pass": true,
+      "detail": "候選 Λ = 42 ⟺ K_tree = 3·42 − Σγ = 36 ≠ 33 = Σ(d−1)² ⟹ 被本 M 自身常數排除"
+    },
+    {
+      "tag": "U8",
+      "pass": true,
+      "detail": "合規兩分候選（單態歸物質側、無重複計）= [(16, 44), (25, 35), (41, 19)]；以 K_tree = 3Λ − Σγ 判別：Λ=16 ⟹ -42、Λ=25 ⟹ -15（皆 < 0 不可容）、Λ=41 ⟹ 33 = Σ(d−1)² ⟹ **唯一** 41"
+    }
+  ],
+  "info": [
+    {
+      "tag": "U2b 名詞",
+      "detail": "『42』係 isotypic 維度和（含 V₄-不變向量之扇區），非固定子空間維度；固定子空間只有 15 維 —— 本輪沿用 R2 之 isotypic 定義，不混用。"
+    },
+    {
+      "tag": "U9 觀測對照",
+      "detail": "Λ = 41 ⟹ Ω_Λ = 0.68333、z = -0.99σ（只記錄；本輪不以觀測選據）"
+    },
+    {
+      "tag": "U9 觀測對照",
+      "detail": "Λ = 42 ⟹ Ω_Λ = 0.70000、z = +1.98σ（只記錄；本輪不以觀測選據）"
+    }
+  ],
+  "n_pass": 8,
+  "n_total": 8
+}

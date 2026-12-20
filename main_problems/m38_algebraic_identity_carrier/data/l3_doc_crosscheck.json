@@ -1,0 +1,445 @@
+{
+  "docs/00_preregistration.md :: 𝔽 維數 160": {
+    "pass": true,
+    "detail": "L2=160.0（160）｜doc 最近=160.0｜rel=0.00e+00"
+  },
+  "docs/01_reproduction_gate.md :: γ₁": {
+    "pass": true,
+    "detail": "L2=0.005095770779492917275388486（0.005095770779）｜doc 最近=0.005095770779492918｜rel=0.00e+00"
+  },
+  "docs/01_reproduction_gate.md :: Σγ = 90": {
+    "pass": true,
+    "detail": "L2=90.0（90）｜doc 最近=90.0｜rel=0.00e+00"
+  },
+  "docs/01_reproduction_gate.md :: cap_r": {
+    "pass": true,
+    "detail": "L2=784.964664442391190282152（784.9646644）｜doc 最近=784.9646644423912｜rel=0.00e+00"
+  },
+  "docs/01_reproduction_gate.md :: cap_d": {
+    "pass": true,
+    "detail": "L2=783.964664442391190282152（783.9646644）｜doc 最近=783.9646644423912｜rel=0.00e+00"
+  },
+  "docs/01_reproduction_gate.md :: 946 對": {
+    "pass": true,
+    "detail": "L2=946.0（946）｜doc 最近=946.0｜rel=0.00e+00"
+  },
+  "docs/01_reproduction_gate.md :: t/u": {
+    "pass": true,
+    "detail": "L2=79949.07407407407407407407（79949.07407）｜doc 最近=79949.0740740741｜rel=3.64e-16"
+  },
+  "docs/01_reproduction_gate.md :: τ/e": {
+    "pass": true,
+    "detail": "L2=3477.228280018970684773423（3477.22828）｜doc 最近=3477.22828002｜rel=2.96e-13"
+  },
+  "docs/01_reproduction_gate.md :: log₂P(60,9)": {
+    "pass": true,
+    "detail": "L2=52.25236696471269717964896（52.25236696）｜doc 最近=52.252367｜rel=6.75e-10"
+  },
+  "docs/01_reproduction_gate.md :: log₂P(1496,9)": {
+    "pass": true,
+    "detail": "L2=94.88726693947521776252861（94.88726694）｜doc 最近=94.887267｜rel=6.38e-10"
+  },
+  "docs/01_reproduction_gate.md :: C13 成本": {
+    "pass": true,
+    "detail": "L2=111.3924553366233512572116（111.3924553）｜doc 最近=111.3925｜rel=4.01e-07"
+  },
+  "docs/01_reproduction_gate.md :: C13 μ/e 之 E = 18": {
+    "pass": true,
+    "detail": "L2=18.0（18）｜doc 最近=18.0｜rel=0.00e+00"
+  },
+  "docs/01_reproduction_gate.md :: C0 μ/e min dev": {
+    "pass": true,
+    "detail": "L2=0.0000286271812859340002432873（2.862718129e-05）｜doc 最近=2.8627181262e-05｜rel=8.36e-10"
+  },
+  "docs/01_reproduction_gate.md :: C0 dev/σ = 1315.0876": {
+    "pass": true,
+    "detail": "L2=1315.087595452512351148524（1315.087595）｜doc 最近=1315.0876｜rel=3.46e-09"
+  },
+  "docs/02_field_closure_rational_rigidity.md :: [𝔽:ℚ] = 160": {
+    "pass": true,
+    "detail": "L2=160.0（160）｜doc 最近=160.0｜rel=0.00e+00"
+  },
+  "docs/02_field_closure_rational_rigidity.md :: 4,411 元素": {
+    "pass": true,
+    "detail": "L2=4411.0（4411）｜doc 最近=4411.0｜rel=0.00e+00"
+  },
+  "docs/02_field_closure_rational_rigidity.md :: γ₂₂ = 2": {
+    "pass": true,
+    "detail": "L2=2.0（2）｜doc 最近=2.0｜rel=0.00e+00"
+  },
+  "docs/02_field_closure_rational_rigidity.md :: γ₄₄ = 4": {
+    "pass": true,
+    "detail": "L2=4.0（4）｜doc 最近=4.0｜rel=0.00e+00"
+  },
+  "docs/03_layer_gates.md :: Λ1 min dev": {
+    "pass": true,
+    "detail": "L2=0.003772824249037576294085738（0.003772824249）｜doc 最近=0.0037730000000000003｜rel=4.66e-05"
+  },
+  "docs/03_layer_gates.md :: Λ2 min dev": {
+    "pass": true,
+    "detail": "L2=0.000004288545557266145918151848（4.288545557e-06）｜doc 最近=4.288999999999999e-06｜rel=1.06e-04"
+  },
+  "docs/03_layer_gates.md :: Λ3 min dev": {
+    "pass": true,
+    "detail": "L2=0.000002265907146346669683964034（2.265907146e-06）｜doc 最近=2.266e-06｜rel=4.10e-05"
+  },
+  "docs/03_layer_gates.md :: Λ4 min dev": {
+    "pass": true,
+    "detail": "L2=0.000003134300095142240824469032（3.134300095e-06）｜doc 最近=3.1339999999999996e-06｜rel=9.57e-05"
+  },
+  "docs/03_layer_gates.md :: 並集 min dev": {
+    "pass": true,
+    "detail": "L2=0.0000003622891337503678160962464（3.622891338e-07）｜doc 最近=3.623e-07｜rel=3.00e-05"
+  },
+  "docs/03_layer_gates.md :: corr = −0.981": {
+    "pass": true,
+    "detail": "L2=-0.9808799152863738458460702（-0.9808799153）｜doc 最近=0.981｜rel=1.22e-04"
+  },
+  "docs/03_layer_gates.md :: slope = −1.97": {
+    "pass": true,
+    "detail": "L2=-1.972314936359462525668987（-1.972314936）｜doc 最近=1.97｜rel=1.17e-03"
+  },
+  "docs/04_naming_cost_theorem.md :: L = 27.8250": {
+    "pass": true,
+    "detail": "L2=27.82497327248720220454981（27.82497327）｜doc 最近=27.825｜rel=9.61e-07"
+  },
+  "docs/04_naming_cost_theorem.md :: C(1e−3)": {
+    "pass": true,
+    "detail": "L2=13.7640926813244581776281（13.76409268）｜doc 最近=13.764｜rel=6.73e-06"
+  },
+  "docs/04_naming_cost_theorem.md :: C(1e−6)": {
+    "pass": true,
+    "detail": "L2=23.72987696598654522123906（23.72987697）｜doc 最近=23.73｜rel=5.18e-06"
+  },
+  "docs/04_naming_cost_theorem.md :: C(1e−10)": {
+    "pass": true,
+    "detail": "L2=37.01758934553599461272033（37.01758935）｜doc 最近=37.018｜rel=1.11e-05"
+  },
+  "docs/04_naming_cost_theorem.md :: C(1e−40)": {
+    "pass": true,
+    "detail": "L2=136.6754321921568650488299（136.6754322）｜doc 最近=136.675｜rel=3.16e-06"
+  },
+  "docs/04_naming_cost_theorem.md :: N*(1e−3)": {
+    "pass": true,
+    "detail": "L2=117.9512044713558705178565（117.9512045）｜doc 最近=117.95｜rel=1.02e-05"
+  },
+  "docs/04_naming_cost_theorem.md :: N*(1e−6)": {
+    "pass": true,
+    "detail": "L2=3729.94458889721324265822（3729.944589）｜doc 最近=3729.9｜rel=1.20e-05"
+  },
+  "docs/04_naming_cost_theorem.md :: N*(1e−10)": {
+    "pass": true,
+    "detail": "L2=372994.458889721324265822（372994.4589）｜doc 最近=372990.0｜rel=1.20e-05"
+  },
+  "docs/04_naming_cost_theorem.md :: N*(1e−40)": {
+    "pass": true,
+    "detail": "L2=372994458889721324265.822（3.729944589e+20）｜doc 最近=3.7299e+20｜rel=1.20e-05"
+  },
+  "docs/04_naming_cost_theorem.md :: C13 L = 22.546": {
+    "pass": true,
+    "detail": "L2=22.54562893028700329540516（22.54562893）｜doc 最近=22.546｜rel=1.65e-05"
+  },
+  "docs/04_naming_cost_theorem.md :: ε_eff = 2.12e−3": {
+    "pass": true,
+    "detail": "L2=0.002119348225826886465585216（0.002119348226）｜doc 最近=0.0021200000000000004｜rel=3.08e-04"
+  },
+  "docs/04_naming_cost_theorem.md :: μ/e 54.26 bit": {
+    "pass": true,
+    "detail": "L2=54.26164888373178388186676（54.26164888）｜doc 最近=54.26164888373178｜rel=1.31e-16"
+  },
+  "docs/04_naming_cost_theorem.md :: τ/e 58.33 bit": {
+    "pass": true,
+    "detail": "L2=58.33349985984316284980887（58.33349986）｜doc 最近=58.33｜rel=6.00e-05"
+  },
+  "docs/04_naming_cost_theorem.md :: 詞彙 11.58 bit": {
+    "pass": true,
+    "detail": "L2=11.57931593758001411903186（11.57931594）｜doc 最近=11.58｜rel=5.91e-05"
+  },
+  "docs/04_naming_cost_theorem.md :: 選擇 3.46 bit": {
+    "pass": true,
+    "detail": "L2=3.459431618637297256199363（3.459431619）｜doc 最近=3.46｜rel=1.64e-04"
+  },
+  "docs/04_naming_cost_theorem.md :: 需注入 39.2 bit": {
+    "pass": true,
+    "detail": "L2=39.22290132751447250663553（39.22290133）｜doc 最近=39.22290132751447｜rel=0.00e+00"
+  },
+  "docs/05_verdict.md :: min dev 3.62e−07": {
+    "pass": true,
+    "detail": "L2=0.0000003622891337503678160962464（3.622891338e-07）｜doc 最近=3.6228913375e-07｜rel=1.02e-12"
+  },
+  "docs/05_verdict.md :: 136.675 bit／比": {
+    "pass": true,
+    "detail": "L2=136.6754321921568650488299（136.6754322）｜doc 最近=136.675｜rel=3.16e-06"
+  },
+  "docs/05_verdict.md :: N* = 3.7299e20": {
+    "pass": true,
+    "detail": "L2=372994458889721324265.822（3.729944589e+20）｜doc 最近=3.7299e+20｜rel=1.20e-05"
+  },
+  "docs/02_field_closure_rational_rigidity.md :: s/d 4.32 bit": {
+    "pass": true,
+    "detail": "L2=4.321928094887362347870319（4.321928095）｜doc 最近=4.32｜rel=4.46e-04"
+  },
+  "docs/02_field_closure_rational_rigidity.md :: t/u = 2158625/27": {
+    "pass": true,
+    "detail": "L2=2158625.0（2158625）｜doc 最近=2158625.0｜rel=0.00e+00"
+  },
+  "docs/06_followup_probes.md :: μ/e 分子": {
+    "pass": true,
+    "detail": "L2=2113167510.0（2113167510）｜doc 最近=2113167510.0｜rel=0.00e+00"
+  },
+  "docs/06_followup_probes.md :: μ/e 分母": {
+    "pass": true,
+    "detail": "L2=10219979.0（10219979）｜doc 最近=10219979.0｜rel=0.00e+00"
+  },
+  "docs/06_followup_probes.md :: μ/e bits（P1 表）": {
+    "pass": true,
+    "detail": "L2=54.26164888373178388186676（54.26164888）｜doc 最近=54.26｜rel=3.04e-05"
+  },
+  "docs/06_followup_probes.md :: q(1e−10) = 328297": {
+    "pass": true,
+    "detail": "L2=328297.0（328297）｜doc 最近=328297.0｜rel=0.00e+00"
+  },
+  "docs/06_followup_probes.md :: q(1e−10) τ/e = 212857": {
+    "pass": true,
+    "detail": "L2=212857.0（212857）｜doc 最近=212857.0｜rel=0.00e+00"
+  },
+  "docs/06_followup_probes.md :: p₁ = 176": {
+    "pass": true,
+    "detail": "L2=176.0（176）｜doc 最近=176.0｜rel=0.00e+00"
+  },
+  "docs/06_followup_probes.md :: p₄ = 6160": {
+    "pass": true,
+    "detail": "L2=6160.0（6160）｜doc 最近=6160.0｜rel=0.00e+00"
+  },
+  "docs/06_followup_probes.md :: t/u 分母 27": {
+    "pass": true,
+    "detail": "L2=27.0（27）｜doc 最近=27.0｜rel=0.00e+00"
+  },
+  "docs/02_field_closure_rational_rigidity.md :: 3,709 比例類": {
+    "pass": true,
+    "detail": "L2=3709（3709）｜doc 最近=3709.0｜rel=0.00e+00"
+  },
+  "docs/02_field_closure_rational_rigidity.md :: 4,411 帶標籤": {
+    "pass": true,
+    "detail": "L2=4411（4411）｜doc 最近=4411.0｜rel=0.00e+00"
+  },
+  "docs/02_field_closure_rational_rigidity.md :: 3,927 按值去重": {
+    "pass": true,
+    "detail": "L2=3927（3927）｜doc 最近=3927.0｜rel=0.00e+00"
+  },
+  "docs/02_field_closure_rational_rigidity.md :: 90 環 43 類": {
+    "pass": true,
+    "detail": "L2=43（43）｜doc 最近=43.0｜rel=0.00e+00"
+  },
+  "docs/07_audit_report.md :: 3,709（§十）": {
+    "pass": true,
+    "detail": "L2=3709（3709）｜doc 最近=3709.0｜rel=0.00e+00"
+  },
+  "docs/07_audit_report.md :: 3,927（§十）": {
+    "pass": true,
+    "detail": "L2=3927（3927）｜doc 最近=3927.0｜rel=0.00e+00"
+  },
+  "docs/05_verdict.md :: min dev = 3.62289e−7": {
+    "pass": true,
+    "detail": "L2=3.6228913390246244e-07（3.622891339e-07）｜doc 最近=3.6228899999999997e-07｜rel=3.70e-07"
+  },
+  "docs/05_verdict.md :: 密度地板 7.15041e−7": {
+    "pass": true,
+    "detail": "L2=7.150405059589645e-07（7.15040506e-07）｜doc 最近=7.15041e-07｜rel=6.91e-07"
+  },
+  "docs/05_verdict.md :: μ/e 81.79σ": {
+    "pass": true,
+    "detail": "L2=81.78791305168289（81.78791305）｜doc 最近=81.79｜rel=2.55e-05"
+  },
+  "docs/05_verdict.md :: μ/e E = 0.091": {
+    "pass": true,
+    "detail": "L2=0.09133022278552974（0.09133022279）｜doc 最近=0.091｜rel=3.62e-03"
+  },
+  "docs/05_verdict.md :: Poisson P = 0.021": {
+    "pass": true,
+    "detail": "L2=0.02122648630290888（0.0212264863）｜doc 最近=0.0212｜rel=1.25e-03"
+  },
+  "docs/05_verdict.md :: E 比 2,327×": {
+    "pass": true,
+    "detail": "L2=2326.7422866197435（2326.742287）｜doc 最近=2327.0｜rel=1.11e-04"
+  },
+  "docs/07_audit_report.md :: 0.091（§十一）": {
+    "pass": true,
+    "detail": "L2=0.09133022278552974（0.09133022279）｜doc 最近=0.091｜rel=3.62e-03"
+  },
+  "docs/07_audit_report.md :: P = 0.021（§十一）": {
+    "pass": true,
+    "detail": "L2=0.02122648630290888（0.0212264863）｜doc 最近=0.0212｜rel=1.25e-03"
+  },
+  "docs/05_verdict.md :: 𝒜 上限 1.71σ": {
+    "pass": true,
+    "detail": "L2=1.7100055838650072（1.710005584）｜doc 最近=1.71｜rel=3.27e-06"
+  },
+  "docs/05_verdict.md :: 超上限 5.812×": {
+    "pass": true,
+    "detail": "L2=5.812399461003953（5.812399461）｜doc 最近=5.812｜rel=6.87e-05"
+  },
+  "docs/05_verdict.md :: N_max = 758.895": {
+    "pass": true,
+    "detail": "L2=758.8948470582413（758.8948471）｜doc 最近=758.895｜rel=2.02e-07"
+  },
+  "docs/05_verdict.md :: N* = 14596.4": {
+    "pass": true,
+    "detail": "L2=14596.363711986525（14596.36371）｜doc 最近=14596.4｜rel=2.49e-06"
+  },
+  "docs/05_verdict.md :: 3σ 溢價 8.533": {
+    "pass": true,
+    "detail": "L2=8.53293385132495（8.532933851）｜doc 最近=8.533｜rel=7.75e-06"
+  },
+  "docs/05_verdict.md :: C13 可證 119.925389": {
+    "pass": true,
+    "detail": "L2=119.9253891879483（119.9253892）｜doc 最近=119.925389｜rel=1.57e-09"
+  },
+  "docs/05_verdict.md :: 88 維 E = 1.2263e−4": {
+    "pass": true,
+    "detail": "L2=0.00012263384992841015（0.0001226338499）｜doc 最近=0.00012263｜rel=3.14e-05"
+  },
+  "docs/05_verdict.md :: 88 維 3.84σ": {
+    "pass": true,
+    "detail": "L2=3.8408153509002725（3.840815351）｜doc 最近=3.84｜rel=2.12e-04"
+  },
+  "docs/05_verdict.md :: p₃ = 2.6998e−3": {
+    "pass": true,
+    "detail": "L2=0.002699796063260189（0.002699796063）｜doc 最近=0.0026998000000000005｜rel=1.46e-06"
+  },
+  "docs/07_audit_report.md :: 1.71σ（§十二）": {
+    "pass": true,
+    "detail": "L2=1.7100055838650072（1.710005584）｜doc 最近=1.71｜rel=3.27e-06"
+  },
+  "docs/07_audit_report.md :: C13 119.925389（§十二）": {
+    "pass": true,
+    "detail": "L2=119.9253891879483（119.9253892）｜doc 最近=119.925389｜rel=1.57e-09"
+  },
+  "docs/05_verdict.md :: 夸克 Λ′ 最小 2.315": {
+    "pass": true,
+    "detail": "L2=2.3149896709059927（2.314989671）｜doc 最近=2.315｜rel=4.46e-06"
+  },
+  "docs/05_verdict.md :: 5σ 溢價 20.734": {
+    "pass": true,
+    "detail": "L2=20.734198474007734（20.73419847）｜doc 最近=20.734｜rel=9.57e-06"
+  },
+  "docs/05_verdict.md :: 90/4 = 22.5": {
+    "pass": true,
+    "detail": "L2=22.5（22.5）｜doc 最近=22.5｜rel=0.00e+00"
+  },
+  "docs/05_verdict.md :: H ≳ 1.53128e7": {
+    "pass": true,
+    "detail": "L2=15312808.0（15312808）｜doc 最近=15312800.0｜rel=5.22e-07"
+  },
+  "docs/05_verdict.md :: 3σ = 23.8682": {
+    "pass": true,
+    "detail": "L2=23.868235526815152（23.86823553）｜doc 最近=23.8682｜rel=1.49e-06"
+  },
+  "docs/05_verdict.md :: L = 3.2188758": {
+    "pass": true,
+    "detail": "L2=3.2188758248682006（3.218875825）｜doc 最近=3.2188758｜rel=7.73e-09"
+  },
+  "docs/05_verdict.md :: min dev = 0.702682": {
+    "pass": true,
+    "detail": "L2=0.70268232865842（0.7026823287）｜doc 最近=0.702682｜rel=4.68e-07"
+  },
+  "docs/05_verdict.md :: 折合 1.076e7 σ": {
+    "pass": true,
+    "detail": "L2=10760041.048413286（10760041.05）｜doc 最近=10760000.0｜rel=3.81e-06"
+  },
+  "docs/05_verdict.md :: 比值 ≤ 6.6667": {
+    "pass": true,
+    "detail": "L2=6.666666666666667（6.666666667）｜doc 最近=6.6667｜rel=5.00e-06"
+  },
+  "docs/04_naming_cost_theorem.md :: 39.2229 來源鏈": {
+    "pass": true,
+    "detail": "L2=39.22290132751447（39.22290133）｜doc 最近=39.2229｜rel=3.38e-08"
+  },
+  "docs/04_naming_cost_theorem.md :: 3σ 需 ≥ 8.8295": {
+    "pass": true,
+    "detail": "L2=8.829487974562971（8.829487975）｜doc 最近=8.8295｜rel=1.36e-06"
+  },
+  "docs/04_naming_cost_theorem.md :: 3σ 最小 20.407": {
+    "pass": true,
+    "detail": "L2=20.406975168530877（20.40697517）｜doc 最近=20.407｜rel=1.22e-06"
+  },
+  "docs/04_naming_cost_theorem.md :: 分數相對誤差 5.96531e−11": {
+    "pass": true,
+    "detail": "L2=5.965310340801156e-11（5.965310341e-11）｜doc 最近=5.965309999999999e-11｜rel=5.71e-08"
+  },
+  "docs/05_verdict.md :: 1e−40 需 ≥ 117.838": {
+    "pass": true,
+    "detail": "L2=117.83837623927718（117.8383762）｜doc 最近=117.838｜rel=3.19e-06"
+  },
+  "docs/05_verdict.md :: k = 79.33073": {
+    "pass": true,
+    "detail": "L2=79.33073041930143（79.33073042）｜doc 最近=79.33073｜rel=5.29e-09"
+  },
+  "docs/05_verdict.md :: 漂移 29.897353": {
+    "pass": true,
+    "detail": "L2=29.897352853986263（29.89735285）｜doc 最近=29.897353｜rel=4.88e-09"
+  },
+  "docs/05_verdict.md :: ÷10⁶ ⟹ 258.7149": {
+    "pass": true,
+    "detail": "L2=258.714847543219（258.7148475）｜doc 最近=258.7149｜rel=2.03e-07"
+  },
+  "docs/05_verdict.md :: 差 0.3307": {
+    "pass": true,
+    "detail": "L2=0.33073041930142927（0.3307304193）｜doc 最近=0.3307｜rel=9.20e-05"
+  },
+  "docs/08_residual_register.md :: 3,709 類（§四）": {
+    "pass": true,
+    "detail": "L2=3709（3709）｜doc 最近=3709.0｜rel=0.00e+00"
+  },
+  "docs/08_residual_register.md :: 119.925389（RC4）": {
+    "pass": true,
+    "detail": "L2=119.9253891879483（119.9253892）｜doc 最近=119.925389｜rel=1.57e-09"
+  },
+  "docs/08_residual_register.md :: 8.533（RC4）": {
+    "pass": true,
+    "detail": "L2=8.53293385132495（8.532933851）｜doc 最近=8.533｜rel=7.75e-06"
+  },
+  "docs/07_audit_report.md :: L = 27.8250": {
+    "pass": true,
+    "detail": "L2=27.82497327248720220454981（27.82497327）｜doc 最近=27.825｜rel=9.61e-07"
+  },
+  "docs/07_audit_report.md :: 111.3924（L2 修後）": {
+    "pass": true,
+    "detail": "L2=111.3924553366233512572116（111.3924553）｜doc 最近=111.392455｜rel=3.02e-09"
+  },
+  "docs/07_audit_report.md :: 4,411 元素": {
+    "pass": true,
+    "detail": "L2=4411.0（4411）｜doc 最近=4411.0｜rel=0.00e+00"
+  },
+  "docs/07_audit_report.md :: 3.623e−07": {
+    "pass": true,
+    "detail": "L2=0.0000003622891337503678160962464（3.622891338e-07）｜doc 最近=3.622891337503678e-07｜rel=1.46e-16"
+  },
+  "pass": 104,
+  "fail": 0,
+  "_coverage": {
+    "docs_on_disk": [
+      "docs/00_preregistration.md",
+      "docs/01_reproduction_gate.md",
+      "docs/02_field_closure_rational_rigidity.md",
+      "docs/03_layer_gates.md",
+      "docs/04_naming_cost_theorem.md",
+      "docs/05_verdict.md",
+      "docs/06_followup_probes.md",
+      "docs/07_audit_report.md",
+      "docs/08_residual_register.md"
+    ],
+    "claimed": [
+      "docs/00_preregistration.md",
+      "docs/01_reproduction_gate.md",
+      "docs/02_field_closure_rational_rigidity.md",
+      "docs/03_layer_gates.md",
+      "docs/04_naming_cost_theorem.md",
+      "docs/05_verdict.md",
+      "docs/06_followup_probes.md",
+      "docs/07_audit_report.md",
+      "docs/08_residual_register.md"
+    ],
+    "unclaimed": []
+  }
+}

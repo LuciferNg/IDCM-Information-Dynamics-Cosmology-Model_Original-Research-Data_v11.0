@@ -12,7 +12,7 @@
   {
    "item": "§3 incoming 已回應",
    "pass_": true,
-   "got": "22 條 incoming",
+   "got": "29 條 incoming",
    "want": "全部有後續事件",
    "note": ""
   },
@@ -34,12 +34,13 @@
  "matrix": [
   {
    "target": "M10",
-   "n_out": 2,
-   "n_reply": 3,
+   "n_out": 3,
+   "n_reply": 4,
    "reply_ts": [
     "2026-10-28T07:35:06+08:00",
     "2026-10-28T09:36:51+08:00",
-    "2026-11-24T01:01:22+08:00"
+    "2026-11-24T01:01:22+08:00",
+    "2026-12-01T11:57:59+08:00"
    ],
    "prior_incoming": [
     "2026-10-27T19:10:41+08:00",
@@ -47,33 +48,38 @@
    ],
    "ts": [
     "2026-10-27T21:16:40+08:00",
-    "2026-11-30T15:21:45+08:00"
+    "2026-11-30T15:21:45+08:00",
+    "2026-12-03T03:49:46+08:00"
    ],
    "refs": [
     "../IDCM-v11.0--Reality-Architecture/main_problems/m7_hadron_model_basis/docs/21_incoming_triage.md",
-    "../IDCM-v11.0--Reality-Architecture/main_problems/m7_hadron_model_basis/docs/23_m4_intake_recheck.md"
+    "../IDCM-v11.0--Reality-Architecture/main_problems/m7_hadron_model_basis/docs/23_m4_intake_recheck.md",
+    "../IDCM-v11.0--Reality-Architecture/main_problems/m7_hadron_model_basis/docs/37_handoff_adjudication_20261203.md"
    ],
    "target_activity_after": 0,
    "status": "✅ 已閉環"
   },
   {
    "target": "M11",
-   "n_out": 3,
-   "n_reply": 2,
+   "n_out": 4,
+   "n_reply": 3,
    "reply_ts": [
     "2026-11-30T17:06:20+08:00",
-    "2026-12-01T02:31:29+08:00"
+    "2026-12-01T02:31:29+08:00",
+    "2026-12-01T18:47:18+08:00"
    ],
    "prior_incoming": [],
    "ts": [
     "2026-11-30T15:27:36+08:00",
     "2026-12-01T02:12:10+08:00",
-    "2026-12-01T11:07:22+08:00"
+    "2026-12-01T11:07:22+08:00",
+    "2026-12-03T03:46:38+08:00"
    ],
    "refs": [
     "../IDCM-v11.0--Reality-Architecture/main_problems/m7_hadron_model_basis/docs/28_flavour_blind_theorem.md",
     "../IDCM-v11.0--Reality-Architecture/main_problems/m7_hadron_model_basis/docs/28_flavour_blind_theorem.md",
-    "../IDCM-v11.0--Reality-Architecture/main_problems/m7_hadron_model_basis/docs/28_flavour_blind_theorem.md"
+    "../IDCM-v11.0--Reality-Architecture/main_problems/m7_hadron_model_basis/docs/28_flavour_blind_theorem.md",
+    "../IDCM-v11.0--Reality-Architecture/main_problems/m7_hadron_model_basis/docs/37_handoff_adjudication_20261203.md"
    ],
    "target_activity_after": 0,
    "status": "✅ 已閉環"
@@ -133,19 +139,20 @@
     "../IDCM-v11.0--Reality-Architecture/main_problems/m7_hadron_model_basis/docs/31_m2_identity_propagation.md",
     "../IDCM-v11.0--Reality-Architecture/main_problems/m7_hadron_model_basis/docs/29_m15_gate_scope.md"
    ],
-   "target_activity_after": 0,
+   "target_activity_after": 13,
    "status": "✅ 已閉環"
   },
   {
    "target": "M2",
-   "n_out": 7,
-   "n_reply": 5,
+   "n_out": 8,
+   "n_reply": 6,
    "reply_ts": [
     "2026-10-28T10:08:46+08:00",
     "2026-11-22T00:42:22+08:00",
     "2026-11-23T04:18:29+08:00",
     "2026-11-30T15:27:22+08:00",
-    "2026-12-01T05:18:09+08:00"
+    "2026-12-01T05:18:09+08:00",
+    "2026-12-01T16:11:13+08:00"
    ],
    "prior_incoming": [],
    "ts": [
@@ -155,7 +162,8 @@
     "2026-10-28T10:26:18+08:00",
     "2026-11-23T10:56:44+08:00",
     "2026-12-01T02:12:09+08:00",
-    "2026-12-01T11:07:21+08:00"
+    "2026-12-01T11:07:21+08:00",
+    "2026-12-03T03:46:38+08:00"
    ],
    "refs": [
     "../IDCM-v11.0--Reality-Architecture/main_problems/m7_hadron_model_basis/docs/12_r5_verdict.md",
@@ -164,20 +172,56 @@
     "../IDCM-v11.0--Reality-Architecture/main_problems/m7_hadron_model_basis/docs/25_m2_m10_replies.md",
     "../IDCM-v11.0--Reality-Architecture/main_problems/m7_hadron_model_basis/docs/31_m2_identity_propagation.md",
     "../IDCM-v11.0--Reality-Architecture/main_problems/m7_hadron_model_basis/docs/31_m2_identity_propagation.md",
-    "../IDCM-v11.0--Reality-Architecture/main_problems/m7_hadron_model_basis/docs/31_m2_identity_propagation.md"
+    "../IDCM-v11.0--Reality-Architecture/main_problems/m7_hadron_model_basis/docs/31_m2_identity_propagation.md",
+    "../IDCM-v11.0--Reality-Architecture/main_problems/m7_hadron_model_basis/docs/37_handoff_adjudication_20261203.md"
    ],
    "target_activity_after": 0,
    "status": "✅ 已閉環"
   },
   {
+   "target": "M20",
+   "n_out": 1,
+   "n_reply": 0,
+   "reply_ts": [],
+   "prior_incoming": [
+    "2026-12-03T00:39:22+08:00"
+   ],
+   "ts": [
+    "2026-12-03T03:46:40+08:00"
+   ],
+   "refs": [
+    "../IDCM-v11.0--Reality-Architecture/main_problems/m7_hadron_model_basis/docs/37_handoff_adjudication_20261203.md"
+   ],
+   "target_activity_after": 0,
+   "status": "⏳ 未閉環（無回覆）"
+  },
+  {
+   "target": "M25",
+   "n_out": 1,
+   "n_reply": 0,
+   "reply_ts": [],
+   "prior_incoming": [
+    "2026-12-03T01:56:03+08:00"
+   ],
+   "ts": [
+    "2026-12-03T03:46:41+08:00"
+   ],
+   "refs": [
+    "../IDCM-v11.0--Reality-Architecture/main_problems/m7_hadron_model_basis/docs/37_handoff_adjudication_20261203.md"
+   ],
+   "target_activity_after": 0,
+   "status": "⏳ 未閉環（無回覆）"
+  },
+  {
    "target": "M4",
-   "n_out": 7,
-   "n_reply": 4,
+   "n_out": 8,
+   "n_reply": 5,
    "reply_ts": [
     "2026-10-27T00:43:11+08:00",
     "2026-10-27T14:19:27+08:00",
     "2026-10-28T09:13:33+08:00",
-    "2026-10-28T10:16:10+08:00"
+    "2026-10-28T10:16:10+08:00",
+    "2026-12-01T19:45:30+08:00"
    ],
    "prior_incoming": [
     "2026-10-26T08:07:43+08:00"
@@ -189,7 +233,8 @@
     "2026-10-27T21:16:39+08:00",
     "2026-10-27T22:59:39+08:00",
     "2026-10-28T09:23:48+08:00",
-    "2026-10-28T10:27:39+08:00"
+    "2026-10-28T10:27:39+08:00",
+    "2026-12-03T03:46:39+08:00"
    ],
    "refs": [
     "../IDCM-v11.0--Reality-Architecture/main_problems/m7_hadron_model_basis/docs/12_r5_verdict.md",
@@ -198,17 +243,19 @@
     "../IDCM-v11.0--Reality-Architecture/main_problems/m7_hadron_model_basis/docs/21_incoming_triage.md",
     "../IDCM-v11.0--Reality-Architecture/main_problems/m7_hadron_model_basis/docs/22_external_recompute.md",
     "../IDCM-v11.0--Reality-Architecture/main_problems/m7_hadron_model_basis/docs/23_m4_intake_recheck.md",
-    "../IDCM-v11.0--Reality-Architecture/main_problems/m7_hadron_model_basis/docs/22_external_recompute.md"
+    "../IDCM-v11.0--Reality-Architecture/main_problems/m7_hadron_model_basis/docs/22_external_recompute.md",
+    "../IDCM-v11.0--Reality-Architecture/main_problems/m7_hadron_model_basis/docs/37_handoff_adjudication_20261203.md"
    ],
-   "target_activity_after": 46,
+   "target_activity_after": 0,
    "status": "✅ 已閉環"
   },
   {
    "target": "M5",
-   "n_out": 5,
-   "n_reply": 1,
+   "n_out": 6,
+   "n_reply": 2,
    "reply_ts": [
-    "2026-10-28T14:46:22+08:00"
+    "2026-10-28T14:46:22+08:00",
+    "2026-12-01T12:03:55+08:00"
    ],
    "prior_incoming": [],
    "ts": [
@@ -216,14 +263,16 @@
     "2026-10-28T09:35:21+08:00",
     "2026-10-28T16:18:20+08:00",
     "2026-10-28T17:11:02+08:00",
-    "2026-11-23T12:06:46+08:00"
+    "2026-11-23T12:06:46+08:00",
+    "2026-12-03T03:49:47+08:00"
    ],
    "refs": [
     "../IDCM-v11.0--Reality-Architecture/main_problems/m7_hadron_model_basis/docs/10_reproduction_gate.md",
     "../IDCM-v11.0--Reality-Architecture/main_problems/m7_hadron_model_basis/docs/24_session_handoff.md",
     "../IDCM-v11.0--Reality-Architecture/main_problems/m7_hadron_model_basis/docs/27_m5_operator_slot.md",
     "../IDCM-v11.0--Reality-Architecture/main_problems/m7_hadron_model_basis/docs/28_flavour_blind_theorem.md",
-    "../IDCM-v11.0--Reality-Architecture/main_problems/m7_hadron_model_basis/docs/33_label_bridge_nogo.md"
+    "../IDCM-v11.0--Reality-Architecture/main_problems/m7_hadron_model_basis/docs/33_label_bridge_nogo.md",
+    "../IDCM-v11.0--Reality-Architecture/main_problems/m7_hadron_model_basis/docs/37_handoff_adjudication_20261203.md"
    ],
    "target_activity_after": 0,
    "status": "✅ 已閉環"
@@ -255,8 +304,8 @@
  "notes_out": [],
  "npass": 4,
  "ntotal": 4,
- "n_out": 35,
- "n_in": 22,
+ "n_out": 42,
+ "n_in": 29,
  "targets": [
   "M10",
   "M11",
@@ -264,6 +313,8 @@
   "M14",
   "M15",
   "M2",
+  "M20",
+  "M25",
   "M4",
   "M5",
   "O209"

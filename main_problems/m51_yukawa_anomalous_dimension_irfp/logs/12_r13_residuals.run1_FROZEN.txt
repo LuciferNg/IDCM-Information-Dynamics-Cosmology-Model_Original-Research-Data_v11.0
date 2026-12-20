@@ -1,0 +1,43 @@
+[FAIL] Z1 T3c 之退化方向恰 = {1/3, 1/√5}（判別式實根）  | 實根 = []
+[FAIL] Z2 T5 之退化方向恰 = {1/3, −(2+√5)}  | 實根 = ['-4.23606800888594', '-4.23606794611364', '0.333333325744779', '0.333333340921888']
+[PASS] Z3.a ★ T3c(3,1) = 2·1 + J（民主型，精確）  | T3c(3,1) = [[3, 1, 1], [1, 3, 1], [1, 1, 3]]
+[PASS] Z3.b ★ T5(3,1) = 2·1 + J（同一矩陣）  | T5(3,1) = [[3, 1, 1], [1, 3, 1], [1, 1, 3]]
+[FAIL] Z3.c 民主型之譜 = {5, 2, 2}（e1 = 9、e2 = 33、e3 = 20）  | e1/e2/e3 = 9/24/20
+[PASS] Z4.a ★ T3c(1, 1/√5) = u uᵀ，u = (1, 1/√5, −1/√5)（秩一，精確）  | rank = 1
+[PASS] Z4.b 秩一型：跡 = ‖u‖² = 7/5、行列式 = 0 ⟹ 譜 {7/5, 0, 0}  | tr = 7/5｜det = 0
+Traceback (most recent call last):
+  File "/home/wsl/.local/lib/python3.13/site-packages/sympy/polys/matrices/sdm.py", line 90, in getitem
+    return self[i][j]
+           ~~~~~~~^^^
+KeyError: 1
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/wsl/.local/lib/python3.13/site-packages/sympy/matrices/repmatrix.py", line 978, in _getitem_RepMatrix
+    return self._rep.getitem_sympy(index_(i), index_(j))
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wsl/.local/lib/python3.13/site-packages/sympy/polys/matrices/domainmatrix.py", line 211, in getitem_sympy
+    return self.domain.to_sympy(self.rep.getitem(i, j))
+                                ~~~~~~~~~~~~~~~~^^^^^^
+  File "/home/wsl/.local/lib/python3.13/site-packages/sympy/polys/matrices/sdm.py", line 99, in getitem
+    raise IndexError("index out of range")
+IndexError: index out of range
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m51_yukawa_anomalous_dimension_irfp/scripts/12_r13_residuals.py", line 119, in <module>
+    rows.append([sp.expand(sp.Matrix(B[0])[i, j]), sp.expand(sp.Matrix(B[1])[i, j]),
+                           ~~~~~~~~~~~~~~~^^^^^^
+  File "/home/wsl/.local/lib/python3.13/site-packages/sympy/matrices/repmatrix.py", line 336, in __getitem__
+    return _getitem_RepMatrix(self, key)
+  File "/home/wsl/.local/lib/python3.13/site-packages/sympy/matrices/repmatrix.py", line 999, in _getitem_RepMatrix
+    return self.extract(i, j)
+           ~~~~~~~~~~~~^^^^^^
+  File "/home/wsl/.local/lib/python3.13/site-packages/sympy/matrices/matrixbase.py", line 440, in extract
+    colsList = [a2idx(k, self.cols) for k in colsList]
+                ~~~~~^^^^^^^^^^^^^^
+  File "/home/wsl/.local/lib/python3.13/site-packages/sympy/matrices/matrixbase.py", line 5392, in a2idx
+    raise IndexError("Index out of range: a[%s]" % (j,))
+IndexError: Index out of range: a[1]

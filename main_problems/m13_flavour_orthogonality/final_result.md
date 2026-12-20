@@ -28,15 +28,16 @@
 
 ## 四數（2026-11-25 八步收尾終態，全鏈重跑）
 ```
-L1    32/32   byte-identical（scripts 01–17、19–33；18 = 審計器自身兩跑 cmp 相同）
+L1    33/33   byte-identical（scripts 01–17、19–33；18 = 審計器自身兩跑 cmp 相同）
 L2    19/19   PASS（87 derived keys；含 C0 恆等斷言，差 2.3e-41）
-L3   148/148  PASS（27/27 份檔：docs 26 ＋ final_result）
+L3   151/151  PASS（28/28 份檔：docs 27 ＋ final_result）
 audit  38/38  PASS（FAIL 0、WARN 0；A1–A11）
 ```
 （四數以 `data/run_18_audit_verify.log` 尾行為準。）
 
 **階段性 closeout（2026-12-02）**：`verdict = partial`，狀態封存於 `docs/26_stage_closeout.md`。
-重開條件三條（皆外部）：R2 `σ(Ξ⁰) ≤ 0.1427 MeV` 直量｜R3b M12 交 `t*` 之 `w` 來源｜N2 任一記錄交 `α` 之**已註冊**結構 producer。
+重開條件 **2 條**（12-04 更新，原 3 條）：R3b M12 交 `t*` 之 `w` 來源｜N2 任一記錄交 `α` 之**已註冊**結構 producer。
+**R2 已關閉（負面）**：`15/4` 族需 `σ ≤ 1/120 = 0.008333`，低於 `Ξ→0` 地板 `0.010990675`，且迹與 `ρ_d` 對 `Δ_Σ` 同係數 ⟹ **永久不可辨**（`scripts/34` P2／P3；`docs/27`）。
 封定時內部項已推盡（含判死者），餘項阻塞全在外部輸入 ⟹ 本 M 停此，待新結構再開。
 
 ## 全推結果（2026-11-04）

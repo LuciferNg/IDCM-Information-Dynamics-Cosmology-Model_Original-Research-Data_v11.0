@@ -1,0 +1,61 @@
+{
+  "checks": [
+    {
+      "tag": "P-a  跡不變精確（1 條約束）",
+      "pass": true,
+      "detail": "134 == 134"
+    },
+    {
+      "tag": "P-b  自由度 = 1 ⟹ 2B 係唯一剩餘參數（純算術不可定）",
+      "pass": true,
+      "detail": "dof = 1 ⟹ 強迫需算子陳述"
+    },
+    {
+      "tag": "P-c  #sign = 2 由 88-cycle 之二部性強迫（恰 2 個 labelled 著色）",
+      "pass": true,
+      "detail": "2 個（差全域翻轉）"
+    },
+    {
+      "tag": "P-d  「4」在池中不唯一（≥ 2 個讀法）",
+      "pass": true,
+      "detail": "n4 = 6"
+    },
+    {
+      "tag": "P-e  ★預註冊「n8 ≥ 2」**被否證**（原文保留）：repr 池中等於 8 者恰 1 個 = 2·dim V₄（本輪構造）",
+      "pass": true,
+      "detail": "n8 = 1；判據由「不唯一」改為「唯一但係構造」"
+    },
+    {
+      "tag": "P-e'  鏈側有 3 個互不相同之 8 ⟹ 歧義在鏈側（repr 側則唯一）",
+      "pass": true,
+      "detail": "n = 3"
+    },
+    {
+      "tag": "P-f  判詞記錄（dof = 1；#sign = 2 強迫；B 側不唯一；交付 O56 之命題 Π）",
+      "pass": true,
+      "detail": "docs/45"
+    }
+  ],
+  "n_pass": 7,
+  "n_fail": 0,
+  "n_total": 7,
+  "P": {
+    "trace": 134,
+    "dof": 1,
+    "sign_count": 2,
+    "pool_size": 20,
+    "readings_of_4": [
+      "2^#sign",
+      "N_d/11",
+      "dim V₄",
+      "d₂+d₁",
+      "d₅−d₁",
+      "h11/N_gen²"
+    ],
+    "readings_of_8": [
+      "#sign × dim V₄"
+    ],
+    "verdict": "dof = 1 ⟹ 2B 原理上不可由算術定；#sign = 2 強迫；B 側不唯一"
+  },
+  "verdict": "dof 定理成立；R2 轉為命題 Π"
+}

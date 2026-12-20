@@ -1,0 +1,26 @@
+before: state=registered verdict=None
+$ register.py progress --pid M53 --verdict partial --ref ../IDCM-v11.0--Reality-Architecture/main_problems/m53_ir_cross_scale_layer/docs/05_h2_verdict.md --note H2=partial（分讀法）：恰一參數延伸成立；零新參數不可能（T-M53-A/B）；橋=必然輸入，定量恰 1 dof（T-M53-C）
+M53 progress  verdict=partial
+rc=0
+$ register.py note --pid M53 --ref ../IDCM-v11.0--Reality-Architecture/main_problems/m53_ir_cross_scale_layer/docs/04_r3_result.md --note T-M53-C dof 漏=恰1（Jacobian 秩2，min|det|2.5e-16）；T-M53-E UV 非完備 t_pole<=16π²/(10y²)；Z22 流不能救紋理（79%/307×），吸收假設否證
+M53 noted (state unchanged)
+rc=0
+$ register.py handoff --pid M53 --target-pid M51 --ref ../IDCM-v11.0--Reality-Architecture/main_problems/m53_ir_cross_scale_layer/docs/05_h2_verdict.md --note XC3 發還：2-loop f 為非單調多項式 ⟹ 射線點擴為代數超曲面（非簡併），其位置依賴 β^(2) 係數（M51 A6/MT2 未閉合）；M53 只取 β 之形而不用係數值
+M53 handed off to M51
+rc=0
+$ register.py handoff --pid M53 --target-pid M50 --ref ../IDCM-v11.0--Reality-Architecture/main_problems/m53_ir_cross_scale_layer/docs/05_h2_verdict.md --note 殘留 E 已答：跨標度橋之 H2 判 partial（1 dof）；內容存 M53 docs/05，純 ack 無義務
+M53 handed off to M50
+rc=0
+$ register.py withdraw --pid M53 --target-pid M50 --ref ../IDCM-v11.0--Reality-Architecture/main_problems/m53_ir_cross_scale_layer/docs/05_h2_verdict.md --note ack 收回（M50 已閉合；內容不撤）
+M53 withdrew prior handoffs to M50
+rc=0
+after: state=None verdict=None
+$ register.py status --pid M53
+version/pid        state     verdict    flags    owner    created    title
+v11.0/M53          partial   partial    -        M50      2026-12-14 IR／跨標度外推層（M50 殘留 E：M50 全結論皆 matching scale；M51 判跑動→固定點路…
+
+total=1  partial=1
+
+incoming (1 addressed to M53, **待承接 0**):
+  << 2026-12-14T23:16:49+08:00 handed_off  from M50      殘留 E 移交（調律者 2026-12-14 指令：E 開新M 開新session推）。E 之內容：M50 全部結論皆在 matching scale，從未做跨標度／IR 外推；M51 已判跑動→固…   [已回應]
+rc=0

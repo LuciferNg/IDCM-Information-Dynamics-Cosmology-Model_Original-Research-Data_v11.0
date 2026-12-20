@@ -1,0 +1,34 @@
+== 輸入 ==
+  ħω_ring        = 1.54843157477e-42 GeV
+  N_O38          = 1.801882334007171e+40
+  N_IDCM         = 7.88468811568754166e+60
+  μ = M₀/M_Pl    = 2.28529286586228216e-21
+  R = N_IDCM/N_O38 = 4.37580632590638561e+20
+
+PASS  K1 Planck 恆等 M_Pl·t_Pl ≡ ħ/c²（sympy 精確，G 消去）   residual=0
+PASS  K2a R ≡ ħ/(M₀·t_Pl)：ω_ring 代數消去（sympy 精確）   R_sym=hbar/(M0*t_Pl)
+PASS  K2b 代入 t_Pl = ħ/(M_Pl c²) ⟹ R ≡ M_Pl·c²/M₀（純質量比）   R_sub=M_Pl*c**2/M0
+PASS  K2c ∂R/∂ω_ring ≡ 0（R 與計數基底無關）   dR/dω=0
+PASS  K3 N_O38 重現（vs corpus，tol 1e−9）   dev=1.171e-25
+PASS  K4 N_IDCM 重現（vs corpus，tol 1e−9）   dev=3.949e-26
+PASS  K5 ω_ring 掃 12 個數量級（13 點）⟹ R 相對變動 < 1e−40（缺口無計數內容）   max_spread=1.56e-61（13 點）
+PASS  K6 R 對 1/μ 偏離 ≤ 1e−6   dev=1.02101e-7
+PASS  K6b 殘差全歸 t_Pl 7 位輸入精度（|dev − t_Pl rounding| ≤ 1e−9）   t_Pl_exact=5.39124644955e-44 s  dev=1.02101e-7  rounding=1.02101e-7
+PASS  K7a f_R = R_world/L_Pl 重現 N_IDCM（tol 1e−6；L_Pl 6 位）   f_R=7.88468904168e+60  N_IDCM=7.88468811569e+60
+PASS  K7b N_O38 ≡ μ·f_R（sympy 精確：抽出 μ 後餘數 = 純幾何長度比）   residual=0
+PASS  K7c N_O38 = μ·f_R 數值殘差 ≤ 1e−6   dev=1.534e-8
+PASS  K8 非約化↔約化 Planck 質量：μ_red = μ·√(8π)（符號精確；數值 1e−12）   μ_nr=2.285292866e-21  μ_red=1.145675943e-20  √(8π)=5.013256549
+PASS  K8b 1/μ_nr = 4.3758e20 = M_Pl(非約化)/M₀（corpus M30 docs/22 之 4.375805e20，tol 1e−6）   1/μ=4.375806773e+20
+PASS  K9a 1/ω_ring = corpus τ_Gyr = 13.4700677965 Gyr（tol 1e−9）   1/ω=13.4700677965 Gyr
+PASS  K9b ★ N_IDCM【唔係】宇宙年齡之 tick 數（age/t_Pl 與 N_IDCM 之差 > 2 ％）   age/t_Pl=8.062757781e+60 vs N_IDCM=7.884688116e+60 ⟹ 差 2.258 ％
+PASS  K9c K9b 之差 = 2.26 ％ ± 0.02（機器核實，非手算）   diff=0.0225842
+PASS  K10a N_O38/44 ≈ O38 之 4.095e38（來源 4 位 ⟹ tol 1e−4；dev 照印）   N_O38/44=4.09518712274e+38  dev=4.57e-5
+PASS  K10b N_O38/(μ·44) = f_R/44 且與 N_IDCM/44 重合（μ 抽出後餘數唯一）   餘數=1.79197475471e+59
+PASS  K11a X₀ = M₀/E_kchain 重現 M59 R3 之 6.4169538e9（跨記錄重現 tol 1e−4；input 慣例未明 ⟹ dev 照印）   X₀=6417031122.75  dev=1.205e-5
+PASS  K11b X₀ ≡ μ·√N_IDCM（sympy：跨錨量只由 μ 與純計數組成，無新信息）   μ√N_IDCM=6417030795.15
+PASS  K12 判詞：K1 四項全中 ⟹【標度差】；K2 未觸發（ω 依賴 = 0）   ω依賴=1.56e-61 ⟹ 計數差死
+PASS  K13 判詞之語義敏感度：誤讀 N_IDCM = age/t_Pl 會令缺口比值偏 > 2 ％（判詞非恆真）   R=4.375806325906e+20  R_age=4.474630573013e+20  偏=2.258 ％
+PASS  K14a 缺口 = 1/μ（精確形式，t_Pl ≡ ħ/M_Pl）：N_O38 ≡ μ·N_IDCM 殘差 ≤ 1e−18   dev=1.556e-61（機器精度）
+PASS  K14b 同一恆等以 corpus 7 位 t_Pl 計：殘差 ≤ 1e−6 且逐位等於 t_Pl 舍入（歸因非結構）   dev=1.021e-7  t_Pl舍入=1.021e-7
+
+RESULT 25/25 PASS

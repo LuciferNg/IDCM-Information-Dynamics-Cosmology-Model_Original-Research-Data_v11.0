@@ -1,0 +1,389 @@
+{
+  "round": "R2",
+  "question": "Q3 殘餘對稱",
+  "element_order_dist": {
+    "1": 1,
+    "2": 15,
+    "3": 20,
+    "5": 24
+  },
+  "fixed_space_dims": {
+    "5cycle": 1,
+    "3cycle": 1,
+    "2A": 3
+  },
+  "stab_v5": {
+    "order": 10,
+    "abelian": false,
+    "orders": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      5,
+      5,
+      5,
+      5
+    ],
+    "orbit": 6
+  },
+  "stab_v3": {
+    "order": 6,
+    "abelian": false,
+    "orders": [
+      1,
+      2,
+      2,
+      2,
+      3,
+      3
+    ],
+    "orbit": 10
+  },
+  "strata": [
+    {
+      "stab_order": 10,
+      "fixed_dim": 1,
+      "nonabelian": true,
+      "samples": 2
+    },
+    {
+      "stab_order": 6,
+      "fixed_dim": 1,
+      "nonabelian": true,
+      "samples": 2
+    },
+    {
+      "stab_order": 4,
+      "fixed_dim": 2,
+      "nonabelian": false,
+      "samples": 1
+    },
+    {
+      "stab_order": 2,
+      "fixed_dim": 3,
+      "nonabelian": false,
+      "samples": 1
+    },
+    {
+      "stab_order": 1,
+      "fixed_dim": 5,
+      "nonabelian": false,
+      "samples": 1
+    }
+  ],
+  "quartic_on_axes": {
+    "I1_v5": "-1389741429618657/351669336398036",
+    "I2_v5": "2082444684925348287/35166933639803600",
+    "eta_v5": "86184135/14661043",
+    "I1_v3": "811491618816297/3463352320",
+    "I2_v3": "-1959445259898477/21645952000",
+    "eta_v3": "17236827/41152",
+    "A": "-52508023/36215100",
+    "B": "-411798098143/184697010000",
+    "threshold_r": "996007/647700"
+  },
+  "scan": [
+    {
+      "r": 0.35,
+      "min_F": -0.04853255967706425,
+      "stab_order": 6,
+      "F_v5": 1.6735921086540604,
+      "F_v3": -0.04853255967706344,
+      "axis_lower": "v₃",
+      "axis_beats_min": true,
+      "best_is_axis": true
+    },
+    {
+      "r": 0.4,
+      "min_F": 0.018244088737545742,
+      "stab_order": 6,
+      "F_v5": 1.6678741029050774,
+      "F_v3": 0.01824408873754822,
+      "axis_lower": "v₃",
+      "axis_beats_min": true,
+      "best_is_axis": true
+    },
+    {
+      "r": 0.5,
+      "min_F": 0.15179738556676903,
+      "stab_order": 6,
+      "F_v5": 1.656438091407111,
+      "F_v3": 0.15179738556677147,
+      "axis_lower": "v₃",
+      "axis_beats_min": true,
+      "best_is_axis": true
+    },
+    {
+      "r": 0.6,
+      "min_F": 0.28535068239599265,
+      "stab_order": 6,
+      "F_v5": 1.6450020799091447,
+      "F_v3": 0.2853506823959947,
+      "axis_lower": "v₃",
+      "axis_beats_min": true,
+      "best_is_axis": true
+    },
+    {
+      "r": 0.8,
+      "min_F": 0.5524572760544373,
+      "stab_order": 6,
+      "F_v5": 1.6221300569132122,
+      "F_v3": 0.5524572760544412,
+      "axis_lower": "v₃",
+      "axis_beats_min": true,
+      "best_is_axis": true
+    },
+    {
+      "r": 1.0,
+      "min_F": 0.8195638697128845,
+      "stab_order": 6,
+      "F_v5": 1.5992580339172795,
+      "F_v3": 0.8195638697128876,
+      "axis_lower": "v₃",
+      "axis_beats_min": true,
+      "best_is_axis": true
+    },
+    {
+      "r": 1.2,
+      "min_F": 1.0866704633713256,
+      "stab_order": 6,
+      "F_v5": 1.5763860109213468,
+      "F_v3": 1.0866704633713342,
+      "axis_lower": "v₃",
+      "axis_beats_min": true,
+      "best_is_axis": true
+    },
+    {
+      "r": 1.54,
+      "min_F": 1.53750357182826,
+      "stab_order": 10,
+      "F_v5": 1.5375035718282617,
+      "F_v3": 1.5407516725906933,
+      "axis_lower": "v₅",
+      "axis_beats_min": true,
+      "best_is_axis": true
+    },
+    {
+      "r": 1.8,
+      "min_F": 1.5077699419335457,
+      "stab_order": 10,
+      "F_v5": 1.5077699419335493,
+      "F_v3": 1.8879902443466736,
+      "axis_lower": "v₅",
+      "axis_beats_min": true,
+      "best_is_axis": true
+    },
+    {
+      "r": 2.0,
+      "min_F": 1.484897918937615,
+      "stab_order": 10,
+      "F_v5": 1.4848979189376166,
+      "F_v3": 2.15509683800512,
+      "axis_lower": "v₅",
+      "axis_beats_min": true,
+      "best_is_axis": true
+    },
+    {
+      "r": 3.0,
+      "min_F": 1.3705378039579488,
+      "stab_order": 10,
+      "F_v5": 1.3705378039579537,
+      "F_v3": 3.4906298062973526,
+      "axis_lower": "v₅",
+      "axis_beats_min": true,
+      "best_is_axis": true
+    },
+    {
+      "r": 4.0,
+      "min_F": 1.256177688978286,
+      "stab_order": 10,
+      "F_v5": 1.2561776889782907,
+      "F_v3": 4.8261627745895845,
+      "axis_lower": "v₅",
+      "axis_beats_min": true,
+      "best_is_axis": true
+    },
+    {
+      "r": 6.0,
+      "min_F": 1.0274574590189587,
+      "stab_order": 10,
+      "F_v5": 1.0274574590189651,
+      "F_v3": 7.497228711174049,
+      "axis_lower": "v₅",
+      "axis_beats_min": true,
+      "best_is_axis": true
+    },
+    {
+      "r": 8.0,
+      "min_F": 0.7987372290596338,
+      "stab_order": 10,
+      "F_v5": 0.7987372290596392,
+      "F_v3": 10.168294647758515,
+      "axis_lower": "v₅",
+      "axis_beats_min": true,
+      "best_is_axis": true
+    },
+    {
+      "r": 12.0,
+      "min_F": 0.34129676914097623,
+      "stab_order": 10,
+      "F_v5": 0.3412967691409876,
+      "F_v3": 15.510426520927442,
+      "axis_lower": "v₅",
+      "axis_beats_min": true,
+      "best_is_axis": true
+    },
+    {
+      "r": 20.0,
+      "min_F": -0.5735841506963316,
+      "stab_order": 10,
+      "F_v5": -0.5735841506963156,
+      "F_v3": 26.194690267265305,
+      "axis_lower": "v₅",
+      "axis_beats_min": true,
+      "best_is_axis": true
+    }
+  ],
+  "gates": [
+    {
+      "name": "W1 V₅ 不可約 ⟨χ,χ⟩ = 1",
+      "ok": true,
+      "detail": "⟨χ,χ⟩ = 1, χ(1) = 5"
+    },
+    {
+      "name": "W2a 5-cycle 固定空間維數 = 1",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "name": "W2b 3-cycle 固定空間維數 = 1",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "name": "W2c 2A(階2) 固定空間維數 = 3",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "W3a Stab(v₅) 階 = 10",
+      "ok": true,
+      "detail": "10"
+    },
+    {
+      "name": "W3b Stab(v₅) 非阿貝爾（D₅）",
+      "ok": true,
+      "detail": "階分佈 [1, 2, 2, 2, 2, 2, 5, 5, 5, 5]"
+    },
+    {
+      "name": "W3c |orbit(v₅)| = 60/10 = 6",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "W4a Stab(v₃) 階 = 6",
+      "ok": true,
+      "detail": "6"
+    },
+    {
+      "name": "W4b Stab(v₃) 非阿貝爾（S₃）",
+      "ok": true,
+      "detail": "階分佈 [1, 2, 2, 2, 3, 3]"
+    },
+    {
+      "name": "W4c |orbit(v₃)| = 60/6 = 10",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "W3d |orbit(v₅)| 直接生成 = 6",
+      "ok": true,
+      "detail": "6"
+    },
+    {
+      "name": "W4d |orbit(v₃)| 直接生成 = 10",
+      "ok": true,
+      "detail": "10"
+    },
+    {
+      "name": "W8a −v₅ 不在 orbit(v₅) ⟹ 12 = 2×6 條五重軸",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "W8b −v₃ 不在 orbit(v₃) ⟹ 20 = 2×10 條三重軸",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "W5a orbit–stabilizer 一致（全 strata）",
+      "ok": true,
+      "detail": "5 型（共軛類）"
+    },
+    {
+      "name": "W5b 存在階 10 型（D₅）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "W5c 存在階 6 型（S₃）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "W5d 存在階 1 型（一般方向，完全破缺）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "W5e 存在階 4 型（V₄）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "W6a 四次不變量空間維數 = 2",
+      "ok": true,
+      "detail": "2"
+    },
+    {
+      "name": "W6b 兩軸比較 = (λ₁,λ₂) 空間之【單一線】，閾值精確可得",
+      "ok": true,
+      "detail": "閾值 = 996007/647700（≈1.537760）；方向 = λ₁/λ₂ < 閾值"
+    },
+    {
+      "name": "W6c 閾值之符號指示兩軸皆可為極小（無單一型被結構選定）",
+      "ok": true,
+      "detail": "閾值 = 1.537760 > 0 ⟹ r 大 ⟹ v₅；r 小 ⟹ v₃"
+    },
+    {
+      "name": "W7a 掃描找到 ≥2 種極小型",
+      "ok": true,
+      "detail": "型 = [6, 10]"
+    },
+    {
+      "name": "W7b 出現 D₅（階 10）極小",
+      "ok": true,
+      "detail": "型 = [6, 10]"
+    },
+    {
+      "name": "W7c 出現 S₃（階 6）極小",
+      "ok": true,
+      "detail": "型 = [6, 10]"
+    },
+    {
+      "name": "W7d 極小型含軸（階 10/6）以外之型",
+      "ok": false,
+      "detail": "型 = [6, 10]"
+    },
+    {
+      "name": "W7e 容許錐非空（∃ λ 使 V 有下界）",
+      "ok": true,
+      "detail": "容許 r = [0.4, 0.5, 0.7, 1.0, 1.5, 2.0, 3.0, 5.0, 10.0]"
+    }
+  ],
+  "n_pass": 26,
+  "n_total": 27
+}

@@ -239,6 +239,9 @@ out = {
     "verdict": "重現閘 %d/%d" % (PASS, PASS + FAIL),
 }
 
+out["own_checks"] = {"script": "00_repro_gate", "n_pass": PASS,
+                     "n_total": PASS + FAIL, "n_fail": FAIL}
+
 with open(os.path.join(DATA, "00_repro_gate.json"), "w", encoding="utf-8") as f:
     json.dump(out, f, ensure_ascii=False, indent=1)
 with open(os.path.join(DATA, "run_00_repro_gate.log"), "w", encoding="utf-8") as f:
