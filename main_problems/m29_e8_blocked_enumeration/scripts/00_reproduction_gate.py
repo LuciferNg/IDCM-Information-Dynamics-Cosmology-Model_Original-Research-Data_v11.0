@@ -91,7 +91,10 @@ for k, RLO, RHI in K.shards():
     if got != exp:
         bad.append((k, exp, got))
     tot += RHI - RLO
-    with open(f"{K.SHARD_DIR}/p79_w{k}.json") as fh:
+    _jp = f"{K.SHARD_JSON}/p79_w{k}.json"
+    if not os.path.exists(_jp):
+        _jp = f"{K.SHARD_DIR}/p79_w{k}.json"   # 兼容重構前佈局
+    with open(_jp) as fh:
         led = json.load(fh)
     if len(led["done"]) != led["nchunk"]:
         done_ok = False

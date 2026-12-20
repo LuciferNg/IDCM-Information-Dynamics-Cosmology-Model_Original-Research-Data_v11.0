@@ -29,7 +29,8 @@ NQ7 = comb(50, 7)
 NQ9 = comb(52, 9)
 REMS31 = tuple(itertools.combinations(range(9), 3))
 KEEP31 = tuple(tuple(j for j in range(9) if j not in rm) for rm in REMS31)
-SHARD_DIR = "/home/wsl/idcm_ckpt/M14/data/e8"
+SHARD_DIR = "/home/wsl/idcm_ckpt/M14/data/e8"        # .npy（p79f_w*.npy）
+SHARD_JSON = "/home/wsl/idcm_ckpt/M14/results/e8"      # .json（p79_w*.json；重構後 .json→results）
 
 _SHARDS = None
 
@@ -40,7 +41,10 @@ def shards():
     if _SHARDS is None:
         out = []
         for k in range(12):
-            with open(f"{SHARD_DIR}/p79_w{k}.json") as fh:
+            _jp = f"{SHARD_JSON}/p79_w{k}.json"
+            if not os.path.exists(_jp):
+                _jp = f"{SHARD_DIR}/p79_w{k}.json"   # 兼容重構前佈局
+            with open(_jp) as fh:
                 led = json.load(fh)
             out.append((k, int(led["RLO"]), int(led["RHI"])))
         tot = sum(b - a for _, a, b in out)
