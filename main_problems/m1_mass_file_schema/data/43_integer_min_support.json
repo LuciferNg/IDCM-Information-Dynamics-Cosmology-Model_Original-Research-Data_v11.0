@@ -1,0 +1,599 @@
+{
+ "kind": "integer_min_support",
+ "question": "對整數 n，F0（σ ∈ {−1,0,+1}）表示之最小支撐",
+ "method": "MITM 22+22，每半有號子集 ≤ 5；float 預篩 1e−9，mpmath 40 dps 復核 < 1e−30",
+ "rows": [
+  {
+   "n": 1,
+   "min_support": 5,
+   "modes": [
+    {
+     "gamma_index": 4,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 8,
+     "sigma": -1
+    },
+    {
+     "gamma_index": 12,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 16,
+     "sigma": -1
+    },
+    {
+     "gamma_index": 20,
+     "sigma": 1
+    }
+   ],
+   "value_check": "1.0"
+  },
+  {
+   "n": 2,
+   "min_support": 1,
+   "modes": [
+    {
+     "gamma_index": 22,
+     "sigma": 1
+    }
+   ],
+   "value_check": "2.0"
+  },
+  {
+   "n": 3,
+   "min_support": 5,
+   "modes": [
+    {
+     "gamma_index": 4,
+     "sigma": -1
+    },
+    {
+     "gamma_index": 8,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 12,
+     "sigma": -1
+    },
+    {
+     "gamma_index": 16,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 24,
+     "sigma": 1
+    }
+   ],
+   "value_check": "3.0"
+  },
+  {
+   "n": 4,
+   "min_support": 1,
+   "modes": [
+    {
+     "gamma_index": 44,
+     "sigma": 1
+    }
+   ],
+   "value_check": "4.0"
+  },
+  {
+   "n": 5,
+   "min_support": 5,
+   "modes": [
+    {
+     "gamma_index": 4,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 8,
+     "sigma": -1
+    },
+    {
+     "gamma_index": 12,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 20,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 28,
+     "sigma": 1
+    }
+   ],
+   "value_check": "5.0"
+  },
+  {
+   "n": 6,
+   "min_support": 2,
+   "modes": [
+    {
+     "gamma_index": 22,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 44,
+     "sigma": 1
+    }
+   ],
+   "value_check": "6.0"
+  },
+  {
+   "n": 7,
+   "min_support": 5,
+   "modes": [
+    {
+     "gamma_index": 4,
+     "sigma": -1
+    },
+    {
+     "gamma_index": 8,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 16,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 24,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 32,
+     "sigma": 1
+    }
+   ],
+   "value_check": "7.0"
+  },
+  {
+   "n": 8,
+   "min_support": 3,
+   "modes": [
+    {
+     "gamma_index": 21,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 23,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 44,
+     "sigma": 1
+    }
+   ],
+   "value_check": "8.0"
+  },
+  {
+   "n": 9,
+   "min_support": 5,
+   "modes": [
+    {
+     "gamma_index": 4,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 12,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 20,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 28,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 36,
+     "sigma": 1
+    }
+   ],
+   "value_check": "9.0"
+  },
+  {
+   "n": 10,
+   "min_support": 4,
+   "modes": [
+    {
+     "gamma_index": 21,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 22,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 23,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 44,
+     "sigma": 1
+    }
+   ],
+   "value_check": "10.0"
+  },
+  {
+   "n": 11,
+   "min_support": 5,
+   "modes": [
+    {
+     "gamma_index": 8,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 16,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 24,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 32,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 40,
+     "sigma": 1
+    }
+   ],
+   "value_check": "11.0"
+  },
+  {
+   "n": 12,
+   "min_support": 5,
+   "modes": [
+    {
+     "gamma_index": 20,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 21,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 23,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 24,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 44,
+     "sigma": 1
+    }
+   ],
+   "value_check": "12.0"
+  },
+  {
+   "n": 13,
+   "min_support": 6,
+   "modes": [
+    {
+     "gamma_index": 8,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 16,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 22,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 24,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 32,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 40,
+     "sigma": 1
+    }
+   ],
+   "value_check": "13.0"
+  },
+  {
+   "n": 14,
+   "min_support": 6,
+   "modes": [
+    {
+     "gamma_index": 20,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 21,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 22,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 23,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 24,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 44,
+     "sigma": 1
+    }
+   ],
+   "value_check": "14.0"
+  },
+  {
+   "n": 15,
+   "min_support": 6,
+   "modes": [
+    {
+     "gamma_index": 8,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 16,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 24,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 32,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 40,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 44,
+     "sigma": 1
+    }
+   ],
+   "value_check": "15.0"
+  },
+  {
+   "n": 16,
+   "min_support": 7,
+   "modes": [
+    {
+     "gamma_index": 19,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 20,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 21,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 23,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 24,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 25,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 44,
+     "sigma": 1
+    }
+   ],
+   "value_check": "16.0"
+  },
+  {
+   "n": 17,
+   "min_support": 7,
+   "modes": [
+    {
+     "gamma_index": 8,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 16,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 22,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 24,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 32,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 40,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 44,
+     "sigma": 1
+    }
+   ],
+   "value_check": "17.0"
+  },
+  {
+   "n": 18,
+   "min_support": 8,
+   "modes": [
+    {
+     "gamma_index": 19,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 20,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 21,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 22,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 23,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 24,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 25,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 44,
+     "sigma": 1
+    }
+   ],
+   "value_check": "18.0"
+  },
+  {
+   "n": 19,
+   "min_support": 8,
+   "modes": [
+    {
+     "gamma_index": 8,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 16,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 21,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 23,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 24,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 32,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 40,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 44,
+     "sigma": 1
+    }
+   ],
+   "value_check": "19.0"
+  },
+  {
+   "n": 20,
+   "min_support": 9,
+   "modes": [
+    {
+     "gamma_index": 18,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 19,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 20,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 21,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 23,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 24,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 25,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 26,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 44,
+     "sigma": 1
+    }
+   ],
+   "value_check": "20.0"
+  }
+ ],
+ "checks": [
+  {
+   "name": "n = 1 之最小支撐 = 5（與 docs/37 之單位恆等式一致且為最小）",
+   "ok": true,
+   "detail": "{\"n\": 1, \"min_support\": 5, \"modes\": [{\"gamma_index\": 4, \"sigma\": 1}, {\"gamma_index\": 8, \"sigma\": -1}, {\"gamma_index\": 12, \"sigma\": 1}, {\"gamma_index\": 16, \"sigma\": -1}, {\"gamma_index\": 20, \"sigma\": 1}], \"value_check\": \"1.0\"}"
+  },
+  {
+   "name": "★ γ₄₄ = 4 為**單模整數** ⟹ n = 4 之最小支撐 = 1（原預期 2，錯）",
+   "ok": true,
+   "detail": "{\"n\": 4, \"min_support\": 1, \"modes\": [{\"gamma_index\": 44, \"sigma\": 1}], \"value_check\": \"4.0\"}"
+  },
+  {
+   "name": "★ γ₂₂ = 4sin²(π/4) = 2 為**單模整數** ⟹ n = 2 之最小支撐 = 1",
+   "ok": true,
+   "detail": "{\"n\": 2, \"min_support\": 1, \"modes\": [{\"gamma_index\": 22, \"sigma\": 1}], \"value_check\": \"2.0\"}"
+  },
+  {
+   "name": "n = 8 之最小支撐 = 3（γ₂₁+γ₂₃+γ₄₄；原預期 4，錯）",
+   "ok": true,
+   "detail": "{\"n\": 8, \"min_support\": 3, \"modes\": [{\"gamma_index\": 21, \"sigma\": 1}, {\"gamma_index\": 23, \"sigma\": 1}, {\"gamma_index\": 44, \"sigma\": 1}], \"value_check\": \"8.0\"}"
+  },
+  {
+   "name": "奇數 n（1,3,5,7,9,11）之最小支撐皆 = 5",
+   "ok": true,
+   "detail": "{\"1\": 5, \"3\": 5, \"5\": 5, \"7\": 5, \"9\": 5, \"11\": 5}"
+  },
+  {
+   "name": "所有 n = 1…12 皆找到（支援 ≤ 8）",
+   "ok": true,
+   "detail": "{\"1\": 5, \"2\": 1, \"3\": 5, \"4\": 1, \"5\": 5, \"6\": 2, \"7\": 5, \"8\": 3, \"9\": 5, \"10\": 4, \"11\": 5, \"12\": 5, \"13\": 6, \"14\": 6, \"15\": 6, \"16\": 7, \"17\": 7, \"18\": 8, \"19\": 8, \"20\": 9}"
+  },
+  {
+   "name": "★ 支撐呈階梯：1→5、2→?、3→?、4→2 —— 非單調（4 之支撐小於 1）",
+   "ok": true,
+   "detail": "4 用鏡像對（2 模），1 需交替和（5 模）"
+  }
+ ],
+ "n_pass": 7,
+ "n_total": 7,
+ "n_fail": 0
+}

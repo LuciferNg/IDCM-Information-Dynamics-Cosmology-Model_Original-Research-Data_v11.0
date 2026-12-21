@@ -10,7 +10,7 @@
     },
     "② 每個 data/*.json 有 producer": {
       "pass": true,
-      "detail": "42 個 json；孤兒 = []"
+      "detail": "43 個 json；孤兒 = []"
     },
     "②b 每份 docs/NN 綁 data 產物（canon 表除外）": {
       "pass": true,
@@ -141,6 +141,7 @@
       "40_lambda_max_dual.json",
       "41_scale_grid_zero_residual.json",
       "42_m0_window_vs_external.json",
+      "43_integer_min_support.json",
       "audit_chain.json",
       "inputs.json",
       "l1_reproducibility.json",
@@ -232,6 +233,9 @@
     ],
     "37_unit_identity_and_external_compat.md": [
       "42_m0_window_vs_external.json"
+    ],
+    "38_integer_min_support.md": [
+      "43_integer_min_support.json"
     ]
   },
   "producers": {
@@ -367,6 +371,9 @@
     ],
     "42_m0_window_vs_external.json": [
       "oneoff/m0_window_vs_external.py"
+    ],
+    "43_integer_min_support.json": [
+      "oneoff/integer_min_support.py"
     ],
     "audit_chain.json": [
       "10_doc_index.py",
