@@ -83,5 +83,14 @@ R6 重開條件：① ~~M11 通道算子~~ **已封閉（M11 裁決「無」）*
 | `docs/33_f0_f1_crosscheck.md` | 33 — 交叉核：F0 精度下限 vs F1 退化編碼（`docs/03 §2` × `docs/27` × `docs/29`） |
 | `docs/34_m1_phase_closeout.md` | 34 — M1 階段收口報告（2026-12-21） |
 | `docs/35_eight_step_closeout.md` | 35 — 八步收尾記錄（2026-12-21，M1） |
+| `docs/36_scale_grid_zero_residual.md` | 36 — 標度層 × 格式層：零殘差之 `M₀` 網格 vs 安全窗（原假設被推翻） |
+| `docs/37_unit_identity_and_external_compat.md` | 37 — R7¹²-a 閉：窗內零殘差 `M₀` 之外部相容性 ＋ **單位恆等式 `γ₄ − γ₈ + γ₁₂ − γ₁₆ + γ₂₀ = 1`** |
+| `docs/38_integer_min_support.md` | 38 — R7¹²-d 閉：整數值之最小支撐 ＋ **`γ₂₂ = 2`、`γ₄₄ = 4` 係單模整數** |
+| `docs/39_odd_integer_lower_bound.md` | 39 — R7¹³-a 閉：支撐 ≤ 4 ⟹ 值 ∈ 2ℤ（窮盡證明）⟹ 奇整數需 5 模 |
+| `docs/40_support_le6_and_mstar_adjudication.md` | 40 — R7¹⁴-a／R7¹²-b 閉：支撐 ≤6 之整數集（奇數恰自 5 起）＋ `m*` 非結構常數 |
+| `docs/41_parity_theorem.md` | 41 — R7¹⁵-a 閉：支撐 ≤4 ⟹ 值 ∈ 2ℤ 之**代數證明**（σ 律 ＋ 兩條引理） |
+| `docs/42_even_index_lemma.md` | 42 — R7¹⁶-a 閉：偶索引支撐 ≤4 ⟹ `U ∈ {−2,0,2}`（精確有理算術） |
+| `docs/43_even_support_law.md` | 43 — R7¹³-b 閉：偶 `n` 之支撐律 `= n/2 − 1`（構造性上界 ＋ `n ≤ 20` 最小性） |
+| `docs/44_rationality_criterion.md` | 44 — R7¹⁴-b 判：二分法**不可**升為定理，改立精確判準 `N ∧ S` |
 <!-- DOCS:END -->
 - ★**階段收口（2026-12-21）**：格式層代數六件互證已完備（鏡像／對偶 λ_max／`M∩ℚ = ℤ`／核＝維度必然／7 軌道／槽數閉式）；R3–R7 系列殘留全閉，餘者可選。詳 `docs/34`。

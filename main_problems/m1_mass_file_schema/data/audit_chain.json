@@ -10,7 +10,7 @@
     },
     "② 每個 data/*.json 有 producer": {
       "pass": true,
-      "detail": "50 個 json；孤兒 = []"
+      "detail": "51 個 json；孤兒 = []"
     },
     "②b 每份 docs/NN 綁 data 產物（canon 表除外）": {
       "pass": true,
@@ -149,6 +149,7 @@
       "48_even_index_lemma.json",
       "49_even_support_law.json",
       "50_rationality_criterion.json",
+      "51_kstar_c_recheck.json",
       "audit_chain.json",
       "inputs.json",
       "l1_reproducibility.json",
@@ -192,7 +193,8 @@
       "28_kstar_existence.json"
     ],
     "24_kstar_curve_and_total_support.md": [
-      "29_kstar_curve_and_total_support.json"
+      "29_kstar_curve_and_total_support.json",
+      "51_kstar_c_recheck.json"
     ],
     "25_min_slots_and_resolution_null_test.md": [
       "30_min_slots_exact.json",
@@ -262,6 +264,9 @@
     ],
     "44_rationality_criterion.md": [
       "50_rationality_criterion.json"
+    ],
+    "45_inbound_round4_m19_m5_m8_m30.md": [
+      "51_kstar_c_recheck.json"
     ]
   },
   "producers": {
@@ -422,6 +427,10 @@
     ],
     "50_rationality_criterion.json": [
       "oneoff/rationality_criterion.py"
+    ],
+    "51_kstar_c_recheck.json": [
+      "oneoff/kstar_c_input_attribution.py",
+      "oneoff/kstar_c_recheck.py"
     ],
     "audit_chain.json": [
       "10_doc_index.py",

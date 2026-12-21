@@ -102,3 +102,4 @@
 | `scripts/oneoff/even_index_lemma.py` | `data/48_even_index_lemma.json` | R7¹⁶-a：偶索引支撐 ≤4 之有理和 ∈ {−2,0,2}（Fraction 精確）；4/4 PASS 兩跑 byte-identical |
 | `scripts/oneoff/even_support_law.py` | `data/49_even_support_law.json` | R7¹³-b：偶 n 支撐律（構造性上界 6…88 ＋ 最小性 n≤20）；2/2 PASS 兩跑 byte-identical |
 | `scripts/oneoff/rationality_criterion.py` | `data/50_rationality_criterion.json` | R7¹⁴-b：有理性判準 `N ∧ S`（σ-不變必要非充分）；3/3 PASS 兩跑 byte-identical |
+| `scripts/oneoff/kstar_c_input_attribution.py` | `data/51_kstar_c_recheck.json` | 回執核（M19）：k*(c) 差一歸因於 m_c 版本（1270 vs 1273）；4/4 PASS 兩跑 byte-identical |
