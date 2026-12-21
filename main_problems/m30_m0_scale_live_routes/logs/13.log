@@ -24,7 +24,7 @@ PASS  A8k docs/11 之 11.436×／4.65e−4 與 data/16 一致（掃描行數屬�
 PASS  A8l docs/12 之機器標記 COVERAGE=N/N ∧ data/17 全抓（caught == total）  caught=27/27
 PASS  A8m docs/13 之三條比值與 Λ 值與 data/18 一致  pairs=['663.1522697', '11.54532535', '57.43902831']
 PASS  A8n docs/14 之 μ／dex／K 重算值與 data/19 一致  mu=2.2852928658 K=84.915108
-PASS  A8o docs/15 之賬目快照 vs data/20：文檔斷鏈宣告 ∧ 不變量（斷鏈 0／待承接 0）＋ 快照 ≥ 記錄值  doc_out=[11, 26, 27, 28] live_out=28 live_in=31
+PASS  A8o docs/15 之賬目快照 vs data/20：文檔斷鏈宣告 ∧ 不變量（斷鏈 0／待承接 0）＋ 快照 ≥ 記錄值  doc_out=[11, 26, 27, 28] live_out=29 live_in=31
 PASS  A8p docs/16 兩目標值 ∧ 【0/5,600】宣告（≥2 處、無相反值）∧ data/21 命中數  N=1.80188233 mu=2.285292 n=5600
 PASS  A8q docs/17 之三比值／α／m 三元組與 data/22 一致  r45=2.98374 α=0.642956
 PASS  A8r docs/09 之 X/M₀ 值（12 字精確）與 ≤10 上界與 data/14 一致  X/M₀=0.0917532632
@@ -34,12 +34,12 @@ PASS  A8u docs/03 之 T_ring／t_true 與 data/03 一致  T=84.6349 t=11100.6
 PASS  A8v docs/04 之 V_Lambda／Λ_eff／Λ_FRW 與 data/04 一致  V=283.0821 Λe=4.2914
 PASS  A8w docs/18 之未溯源宣告 = data/25（未溯源 **0 條** ∧ 外部 9 條）  unattr=0 ext=9
 PASS  A8x docs/19 之三比值與誤差 = data/24  r1=663.152269
-PASS  A8y docs/20 之短數宣告 = data/26（未標近似命中 0 ∧ 白名單 7 條）  near=0 allow=7
+PASS  A8y docs/20 之短數宣告 = data/26（未標近似命中 0 ∧ 白名單 7 條）  near=0 allow=8
 PASS  A8aa docs/10 之解析 null（0.0503／4.90%）與 data/15（E05/p05）一致，且 §6 撤回在冊  E05=0.050248 p05=0.049007
 PASS  A8ab docs/21 之 p 區間與三 null 之 E 與 data/27 一致  E_union=0.046235 E_local=0.071463
 PASS  A8ac docs/22 之裁定與 data/28 一致（(a)(b) 兩判 ＋ 容量差 ＋ 新入向 2 條）  shortfall=17.746208 新入向=2
 PASS  A8ad docs/23 之 R4 重算值與 data/29 一致（span／閉式／dex／缺口／非獨立）  span=784.96466444 dex_max=6.3917 shortfall=14.249298
-PASS  A8ae docs/24 之 γ 恆等式／δ 反推／n=0 判與 data/30 一致  γ20=1.715370323453 ref_b=27.9009145119 n=0
+PASS  A8ae docs/24 之 γ 恆等式／δ 反推／n=0 判與 data/30 一致  γ20=1.715370323453 ref_b=27.9009145119 κ=0.928600351520 n=0
 PASS  A9a 缺陷表述出處可核（M25 載 Σ_n m_n / 90 與 m_22/2）  
 PASS  A9b 標籤規則：無「M₀ ＋ 零參數」並存而未標禁之句  n=0
 PASS  H1 scripts 內無 /tmp 字串  []

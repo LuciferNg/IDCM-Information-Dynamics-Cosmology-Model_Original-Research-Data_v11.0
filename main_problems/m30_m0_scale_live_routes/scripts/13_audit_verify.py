@@ -333,8 +333,10 @@ d30 = json.load(open(os.path.join(DATA, "30_m1_anchor_proportion.json")))
 chk("A8ae docs/24 之 γ 恆等式／δ 反推／n=0 判與 data/30 一致",
     d30["gamma_4_8_12_16_20"][4] in d24 and d30["gamma_4_8_12_16_20"][0][:12] in d24
     and d30["ref_M0_implied_b"][:14] in d24 and d30["ref_vs_canonical_rel"] in d24
-    and "n = 0" in d24 and d30["alt_sum_numeric"] in d24,
-    f"γ20={d30['gamma_4_8_12_16_20'][4][:14]} ref_b={d30['ref_M0_implied_b'][:14]} n=0")
+    and "n = 0" in d24 and d30["alt_sum_numeric"] in d24
+    and d30["kappa_H0_over_wring"][:16] in d24
+    and d30["kappa_rel"].replace("-", "−") in d24,
+    f"γ20={d30['gamma_4_8_12_16_20'][4][:14]} ref_b={d30['ref_M0_implied_b'][:14]} κ={d30['kappa_H0_over_wring'][:14]} n=0")
 
 # ── A9 宣稱 vs 機核 ───────────────────────────────────────────
 m25 = rd(V11 + "/main_problems/m25_m0_hadamard_zero_reconstruction/final_result.md")

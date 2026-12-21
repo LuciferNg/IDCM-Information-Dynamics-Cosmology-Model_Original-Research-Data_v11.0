@@ -1,5 +1,5 @@
 {
- "pool_size": 891,
+ "pool_size": 897,
  "per_file": {
   "README.md": {
    "n_tokens": 8,
@@ -12,7 +12,7 @@
    ]
   },
   "SESSION_START.md": {
-   "n_tokens": 53,
+   "n_tokens": 55,
    "near_miss": [
     {
      "tok": "0.0503",
@@ -39,13 +39,19 @@
      "allowed": true
     },
     {
+     "tok": "67.42",
+     "nearest": "67.4071",
+     "rel": "0.000191",
+     "allowed": true
+    },
+    {
      "tok": "84.637",
      "nearest": "84.634932066",
      "rel": "2.44e-5",
      "allowed": true
     }
    ],
-   "n_near": 5,
+   "n_near": 6,
    "n_orphan": 22,
    "orphans": [
     "0.0999",
@@ -73,12 +79,18 @@
    ]
   },
   "01_problem_record.md": {
-   "n_tokens": 51,
+   "n_tokens": 52,
    "near_miss": [
     {
      "tok": "0.0503",
      "nearest": "0.0502480679138",
      "rel": "0.00103",
+     "allowed": true
+    },
+    {
+     "tok": "67.42",
+     "nearest": "67.4071",
+     "rel": "0.000191",
      "allowed": true
     },
     {
@@ -88,8 +100,8 @@
      "allowed": true
     }
    ],
-   "n_near": 2,
-   "n_orphan": 13,
+   "n_near": 3,
+   "n_orphan": 11,
    "orphans": [
     "0.0849",
     "0.0999",
@@ -101,23 +113,27 @@
     "2.59",
     "23.529",
     "3.97e8",
-    "67.42",
-    "7.78e−6",
-    "72.59"
+    "7.78e−6"
    ]
   },
   "final_result.md": {
-   "n_tokens": 50,
+   "n_tokens": 51,
    "near_miss": [
     {
      "tok": "0.0503",
      "nearest": "0.0502480679138",
      "rel": "0.00103",
      "allowed": true
+    },
+    {
+     "tok": "67.42",
+     "nearest": "67.4071",
+     "rel": "0.000191",
+     "allowed": true
     }
    ],
-   "n_near": 1,
-   "n_orphan": 15,
+   "n_near": 2,
+   "n_orphan": 13,
    "orphans": [
     "0.065688",
     "0.0999",
@@ -130,9 +146,7 @@
     "3.97e8",
     "6.358",
     "6.36",
-    "67.42",
     "7.26",
-    "72.59",
     "93.8"
    ]
   },
@@ -240,7 +254,7 @@
    ]
   },
   "08_scripts_manifest.md": {
-   "n_tokens": 23,
+   "n_tokens": 24,
    "near_miss": [
     {
      "tok": "0.0503",
@@ -277,10 +291,16 @@
      "nearest": "0.0502480679138",
      "rel": "0.00103",
      "allowed": true
+    },
+    {
+     "tok": "67.42",
+     "nearest": "67.4071",
+     "rel": "0.000191",
+     "allowed": true
     }
    ],
-   "n_near": 1,
-   "n_orphan": 24,
+   "n_near": 2,
+   "n_orphan": 22,
    "orphans": [
     "0.00193",
     "0.00203",
@@ -303,9 +323,7 @@
     "2.23e−10",
     "3.95e−26",
     "6.358",
-    "6.36",
-    "67.42",
-    "72.59"
+    "6.36"
    ]
   },
   "11_anchor_number_hardening.md": {
@@ -373,9 +391,16 @@
    ]
   },
   "15_handoff_ledger_audit.md": {
-   "n_tokens": 5,
-   "near_miss": [],
-   "n_near": 0,
+   "n_tokens": 7,
+   "near_miss": [
+    {
+     "tok": "67.42",
+     "nearest": "67.4071",
+     "rel": "0.000191",
+     "allowed": true
+    }
+   ],
+   "n_near": 1,
    "n_orphan": 2,
    "orphans": [
     "0.0849",
@@ -444,7 +469,7 @@
    "orphans": []
   },
   "20_short_number_gate.md": {
-   "n_tokens": 9,
+   "n_tokens": 10,
    "near_miss": [
     {
      "tok": "0.0503",
@@ -459,13 +484,19 @@
      "allowed": true
     },
     {
+     "tok": "67.42",
+     "nearest": "67.4071",
+     "rel": "0.000191",
+     "allowed": true
+    },
+    {
      "tok": "84.637",
      "nearest": "84.634932066",
      "rel": "2.44e-5",
      "allowed": true
     }
    ],
-   "n_near": 3,
+   "n_near": 4,
    "n_orphan": 1,
    "orphans": [
     "19.901"
@@ -497,7 +528,7 @@
    "orphans": []
   },
   "24_inbound_2026_12_21.md": {
-   "n_tokens": 2,
+   "n_tokens": 3,
    "near_miss": [],
    "n_near": 0,
    "n_orphan": 1,
@@ -514,7 +545,8 @@
   "2.9838": "docs/12 §11 mutation 示例字串（非宣稱值）",
   "13.95": "賬目延遲分佈中之獨立值（非 data/20 中位 13.91）",
   "5.719e−4": "docs/12 mutation 示例字串（原值 5.718e−4）",
-  "0.0503": "E = 0.050248 之 3–4 位捨入寫法（docs/10 §7 已撤回前判）；原文保留"
+  "0.0503": "E = 0.050248 之 3–4 位捨入寫法（docs/10 §7 已撤回前判）；原文保留",
+  "67.42": "v10 O168 之引述值（N9：屬 v10 內部裁定；與本 M 之 H₀ 67.4071 非同一量）；原文保留"
  },
  "pass": 3,
  "fail": 0,

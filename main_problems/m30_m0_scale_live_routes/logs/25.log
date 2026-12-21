@@ -1,10 +1,10 @@
-  池大小：1114（data ∪ γ_n ∪ 派生）
+  池大小：1133（data ∪ γ_n ∪ 派生）
 
   逐檔：
     README.md                                  ≥6 位數   4｜未溯源  0｜外部引用 0
-    SESSION_START.md                           ≥6 位數  50｜未溯源  0｜外部引用 2
-    01_problem_record.md                       ≥6 位數  43｜未溯源  0｜外部引用 3
-    final_result.md                            ≥6 位數  33｜未溯源  0｜外部引用 0
+    SESSION_START.md                           ≥6 位數  51｜未溯源  0｜外部引用 2
+    01_problem_record.md                       ≥6 位數  46｜未溯源  0｜外部引用 3
+    final_result.md                            ≥6 位數  35｜未溯源  0｜外部引用 0
     00_judgement_freeze.md                     ≥6 位數   3｜未溯源  0｜外部引用 0
     01_route_transcription.md                  ≥6 位數   0｜未溯源  0｜外部引用 0
     02_route_A_operator_identity.md            ≥6 位數   5｜未溯源  0｜外部引用 0
@@ -20,16 +20,16 @@
     12_audit_mutation.md                       ≥6 位數   5｜未溯源  0｜外部引用 0
     13_zero_param_gate.md                      ≥6 位數  13｜未溯源  0｜外部引用 0
     14_cross_closure_absorption.md             ≥6 位數  14｜未溯源  0｜外部引用 1
-    15_handoff_ledger_audit.md                 ≥6 位數  10｜未溯源  0｜外部引用 2
+    15_handoff_ledger_audit.md                 ≥6 位數  13｜未溯源  0｜外部引用 2
     16_defect_localization.md                  ≥6 位數  10｜未溯源  0｜外部引用 3
     17_density_floor_consistency.md            ≥6 位數   0｜未溯源  0｜外部引用 0
     18_doc_number_provenance.md                ≥6 位數   4｜未溯源  0｜外部引用 1
     19_zk4_preregistration.md                  ≥6 位數  12｜未溯源  0｜外部引用 0
-    20_short_number_gate.md                    ≥6 位數   1｜未溯源  0｜外部引用 0
+    20_short_number_gate.md                    ≥6 位數   3｜未溯源  0｜外部引用 0
     21_a3_null_robustness.md                   ≥6 位數   0｜未溯源  0｜外部引用 0
     22_handoff_adjudication_1215.md            ≥6 位數  29｜未溯源  0｜外部引用 0
     23_receipts_2026_12_20.md                  ≥6 位數  34｜未溯源  0｜外部引用 0
-    24_inbound_2026_12_21.md                   ≥6 位數  19｜未溯源  0｜外部引用 0
+    24_inbound_2026_12_21.md                   ≥6 位數  23｜未溯源  0｜外部引用 0
 PASS  B1 核心推導文檔（02/03/04/13/16/17）之未溯源數 = 0  02_route_A_operator_identity.md:0；03_route_D_time_anchor.md:0；04_route_C_vacuum_bridge.md:0；13_zero_param_gate.md:0；16_defect_localization.md:0；17_density_floor_consistency.md:0
 PASS  B2 全 corpus 未溯源數 = 0（data 重算 ∪ 派生 ｜ 外部引用白名單）  tot=0
 PASS  B3 外部引用逐條標來源  9 條

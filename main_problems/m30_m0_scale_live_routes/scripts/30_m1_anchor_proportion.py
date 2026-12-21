@@ -80,6 +80,15 @@ chk("C7 錨鏈判定：H₀ 屬外部標度（scripts/18 SCALE0 白名單）；M
     h0_external and not m0_external,
     f"SCALE0={scale0}｜H₀∈SCALE0={h0_external}｜M₀∈SCALE0={m0_external}")
 
+# ── (4) κ ≡ H₀/ω_ring（M8 自更正所引之係數，獨立重核）──────────
+H0 = mpf("67.4071")            # km/s/Mpc（本 M corpus，scripts/04 之給定）
+w_ring = mpf("72.5900005203")   # km/s/Mpc（v11 M6：ω_ring = c/R_world）
+kappa = H0 / w_ring
+kappa_M8 = mpf("0.92860035152")
+chk("C8 κ ≡ H₀/ω_ring 與 M8 所報 0.92860035152 一致（相對差 < 1e−9）⟹ 其 H₀ = κ·ω_ring 與本 M corpus 同源",
+    abs(kappa - kappa_M8) / kappa_M8 < mpf(10) ** -9,
+    f"κ={nstr(kappa, 16)}｜M8={nstr(kappa_M8, 12)}｜相對差={nstr(abs(kappa-kappa_M8)/kappa_M8, 3)}")
+
 d = {
     "gamma_identity": "1",
     "alt_cos_sum": "1/2",
@@ -95,6 +104,11 @@ d = {
     "ref_vs_canonical_rel": format(float(abs(ref_b - M0) / M0), ".3e"),
     "scale0": scale0,
     "n_H0_on_M0": 0,
+    "kappa_H0_over_wring": nstr(kappa, 16),
+    "kappa_M8": "0.92860035152",
+    "kappa_rel": nstr(abs(kappa - kappa_M8) / kappa_M8, 3),
+    "H0_given_km_s_Mpc": "67.4071",
+    "w_ring_km_s_Mpc": "72.5900005203",
     "verdict": "H₀ ∝ M₀ 不成立（n=0）：H₀ 屬外部標度扇區、M₀ 屬 defect anchor，兩扇區無代數橋（μ ∉ ℚ(ζ88)，M25-T9）",
     "M1_quoted_tokens": ["−0.082739837", "0.0011107922", "0.0056007348", "172570",
                          "27.9013742926", "27.8666666667"],   # M1 原文所引（非本 M 產物，只作轉述）

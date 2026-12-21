@@ -71,7 +71,7 @@ verdict = falsified ｜ state = closed ｜ flags = defect-anchor; no-reattack
 lib_spectrum.py（共用）｜oneoff/probes_M30/（3 支 doc-only 探針）
 ```
 
-水位：**333 檢查 0 FAIL**（00–12、14–30 之 pass 合計 324 ＋ 06 之 own_checks 9）；audit 見 `data/13_audit_verify.json`（48 檢查）。合計 **381**。
+水位：**334 檢查 0 FAIL**（00–12、14–30 之 pass 合計 325 ＋ 06 之 own_checks 9）；audit 見 `data/13_audit_verify.json`（48 檢查）。合計 **382**。
 data 31 份（穩定子集 md5 逐位一致；data/13 審計 meta；data/16、18 語料快照、data/20、28、29、30 隨 register 增長 ⟹ volatile）
 logs 31 份 canon｜docs 25 份。
 
@@ -82,6 +82,6 @@ logs 31 份 canon｜docs 25 份。
 
 ```
 state = closed｜verdict = falsified｜flags = defect-anchor; no-reattack
-水位 333 ＋ audit 48 ＝ 381｜31 支腳本（00–30）｜docs 25｜data 31
+水位 334 ＋ audit 48 ＝ 382｜31 支腳本（00–30）｜docs 25｜data 31
 重開條件見 01 §29.4（三條）；凍結後只收 register handoff，不主動推導
 ```
