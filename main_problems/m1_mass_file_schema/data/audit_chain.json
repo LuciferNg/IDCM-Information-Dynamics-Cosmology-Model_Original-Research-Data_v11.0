@@ -10,7 +10,7 @@
     },
     "② 每個 data/*.json 有 producer": {
       "pass": true,
-      "detail": "38 個 json；孤兒 = []"
+      "detail": "39 個 json；孤兒 = []"
     },
     "②b 每份 docs/NN 綁 data 產物（canon 表除外）": {
       "pass": true,
@@ -137,6 +137,7 @@
       "36_kernel_galois_structure.json",
       "37_kernel_explicit_basis.json",
       "38_kernel_basis_closed_form.json",
+      "39_f0_f1_crosscheck.json",
       "audit_chain.json",
       "inputs.json",
       "l1_reproducibility.json",
@@ -206,6 +207,9 @@
     ],
     "32_kernel_basis_closed_form.md": [
       "38_kernel_basis_closed_form.json"
+    ],
+    "33_f0_f1_crosscheck.md": [
+      "39_f0_f1_crosscheck.json"
     ]
   },
   "producers": {
@@ -328,6 +332,9 @@
     ],
     "38_kernel_basis_closed_form.json": [
       "oneoff/kernel_basis_closed_form.py"
+    ],
+    "39_f0_f1_crosscheck.json": [
+      "oneoff/f0_f1_crosscheck.py"
     ],
     "audit_chain.json": [
       "10_doc_index.py",

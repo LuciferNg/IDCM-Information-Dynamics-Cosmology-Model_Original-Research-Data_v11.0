@@ -1,0 +1,158 @@
+{
+ "kind": "f0_f1_crosscheck",
+ "question": "docs/26／27 之『F1 必要』與 docs/03 §2『F1 退化』及 docs/29『零殘差不可能』是否相容",
+ "verdict": "相容，但須加限定：docs/29 之 no-go 僅限**整數重數**（F0／多槽 F0）；F1 之 σ 為實數，故可零殘差 —— 該零殘差以 1 個連續參數換取，不含譜資訊（docs/03 §2 已立）⟹ 『F1 必要』係精度層命題，非結構層命題",
+ "rows": [
+  {
+   "particle": "e",
+   "t": "0.018314774227",
+   "t_lt_4": true,
+   "f1_degenerate_sigma44": "0.00457869355675",
+   "f1_legal_count_k0_to_3": {
+    "0": 1,
+    "1": 43,
+    "2": 1387,
+    "3": 33347
+   },
+   "f0_best_rel_err_1e-6": "1.1151336000e-01",
+   "f1_exact_zero_residual": true
+  },
+  {
+   "particle": "u",
+   "t": "0.0774168172564",
+   "t_lt_4": true,
+   "f1_degenerate_sigma44": "0.0193542043141",
+   "f1_legal_count_k0_to_3": {
+    "0": 1,
+    "1": 43,
+    "2": 1392,
+    "3": 33525
+   },
+   "f0_best_rel_err_1e-6": "4.6465815000e-02",
+   "f1_exact_zero_residual": true
+  },
+  {
+   "particle": "d",
+   "t": "0.167378026198",
+   "t_lt_4": true,
+   "f1_degenerate_sigma44": "0.0418445065495",
+   "f1_legal_count_k0_to_3": {
+    "0": 1,
+    "1": 43,
+    "2": 1409,
+    "3": 33802
+   },
+   "f0_best_rel_err_1e-6": "2.6459817000e-02",
+   "f1_exact_zero_residual": true
+  },
+  {
+   "particle": "s",
+   "t": "3.34756052396",
+   "t_lt_4": true,
+   "f1_degenerate_sigma44": "0.836890130989",
+   "f1_legal_count_k0_to_3": {
+    "0": 1,
+    "1": 43,
+    "2": 1454,
+    "3": 34869
+   },
+   "f0_best_rel_err_1e-6": "6.4237038000e-07",
+   "f1_exact_zero_residual": true
+  },
+  {
+   "particle": "mu",
+   "t": "3.78691442023",
+   "t_lt_4": true,
+   "f1_degenerate_sigma44": "0.946728605057",
+   "f1_legal_count_k0_to_3": {
+    "0": 1,
+    "1": 43,
+    "2": 1411,
+    "3": 33917
+   },
+   "f0_best_rel_err_1e-6": "4.1804059000e-08",
+   "f1_exact_zero_residual": true
+  },
+  {
+   "particle": "c",
+   "t": "45.6257446145",
+   "t_lt_4": false,
+   "f1_degenerate_sigma44": "n/a",
+   "f1_legal_count_k0_to_3": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0
+   },
+   "f0_best_rel_err_1e-6": "1.5893623000e-12",
+   "f1_exact_zero_residual": false
+  },
+  {
+   "particle": "tau",
+   "t": "63.6846508844",
+   "t_lt_4": false,
+   "f1_degenerate_sigma44": "n/a",
+   "f1_legal_count_k0_to_3": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0
+   },
+   "f0_best_rel_err_1e-6": "9.0775262000e-13",
+   "f1_exact_zero_residual": false
+  },
+  {
+   "particle": "b",
+   "t": "149.815877839",
+   "t_lt_4": false,
+   "f1_degenerate_sigma44": "n/a",
+   "f1_legal_count_k0_to_3": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0
+   },
+   "f0_best_rel_err_1e-6": "3.6961637000e-14",
+   "f1_exact_zero_residual": false
+  },
+  {
+   "particle": "t",
+   "t": "6185.10192312",
+   "t_lt_4": false,
+   "f1_degenerate_sigma44": "n/a",
+   "f1_legal_count_k0_to_3": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0
+   },
+   "f0_best_rel_err_1e-6": "1.2142339000e-14",
+   "f1_exact_zero_residual": false
+  }
+ ],
+ "checks": [
+  {
+   "name": "e／u／d 之 F1 退化編碼合法（σ₄₄ = t/4 ∈ (0,1)）⟹ 零殘差",
+   "ok": true,
+   "detail": "{\"e\": \"0.00457869355675\", \"u\": \"0.0193542043141\", \"d\": \"0.0418445065495\"}"
+  },
+  {
+   "name": "重粒子（c／τ／b／t）之 t > 4 ⟹ 退化 F1 不合法（σ₄₄ > 1）",
+   "ok": true,
+   "detail": "{\"c\": \"45.6257446145\", \"tau\": \"63.6846508844\", \"b\": \"149.815877839\", \"t\": \"6185.10192312\"}"
+  },
+  {
+   "name": "e 之 F1 編碼數 > 1（簡併，非唯一）⟹ 與 docs/02 §2 之 ρ_1p 爆炸一致",
+   "ok": true,
+   "detail": "{\"0\": 1, \"1\": 43, \"2\": 1387, \"3\": 33347}"
+  },
+  {
+   "name": "e 之 F0 最佳 11.151336 % ≫ 0 ⟹ F1 之零殘差係以連續參數換取（非譜結構）",
+   "ok": true,
+   "detail": "F0 = 1.1151336000e-01｜F1 = 0（σ₄₄ = t/4）"
+  }
+ ],
+ "n_pass": 4,
+ "n_total": 4,
+ "n_fail": 0
+}
