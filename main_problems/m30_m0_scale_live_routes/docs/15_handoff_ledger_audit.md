@@ -200,4 +200,5 @@ A2 原只認 docs/22（後擴至 docs/23）；本輪新入向記於 docs/24 ⟹ 
 斷鏈 **0/31**｜待承接 0｜本輪新抵 1 條（M1 22:03 回執 → 已終端回執收口）
 寫入權：register 冒名閘觸發一次（M30 由前 session 持有）⟹ 以 --takeover 記 worker_takeover，
         理由＝同一工作鏈延續、前 session 已停手（末事件 17:36）；非並行冒名
+推送回執：`798b3fc2efe6ea58fa7254e28004c1814f896830`（本地＝origin/main 逐位相同）
 ```
