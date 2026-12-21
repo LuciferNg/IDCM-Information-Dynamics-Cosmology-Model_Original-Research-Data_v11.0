@@ -356,16 +356,26 @@ F 滿載+餘額  b: 90 + 59.815877839 ✓                  t: 68 × 90 + 65.1019
 ---
 
 | 17 | 2026-12-21 | R7 | 容量窗：`n_q ∈ [⌈t/λ_max(k)⌉, ⌊90/S_k⌋]`；判據 `λ_max(k)/S_k ≥ t/Σγ`；`t` 之齊一支撐上限 **5**、`n_q ∈ [312,323]`；八粒子 k≤9 全可行 | `docs/20`、`scripts/oneoff/nq_window.py`、`data/24` |
+| 18 | 2026-12-21 | R7-d／R7-f | 範圍錯自查（per-file cap ≠ 共享池）⟹ 撤回上界與空窗；`M₀` 安全窗 **[−0.40093522 %, +0.15913826 %]** | `docs/21`、`data/25`、`data/26`、`scripts/oneoff/nq_window_r7d.py`、`scripts/oneoff/m0_sensitivity.py` |
+| 19 | 2026-12-21 | R7′-d | 顯式分解：`b` 2 檔、`t` 69 檔 **tight**；F0 可表示集 `{μ,s,τ,c}` | `docs/22`、`data/27`、`scripts/oneoff/realize_mass.py` |
+| 20 | 2026-12-21 | R7″-a／b | `k*` 必附 ε（`c` 13／`τ` 19@1e−3、`τ` 20@1e−6）；簡併度 1／7／4285／513 **雙方法互證** | `docs/23`、`data/28`、`scripts/oneoff/kstar_existence.py` |
+| 21 | 2026-12-21 | R7‴-a／b | `k*(ε)` 全曲線（`μ` 於 1e−2 得 1；`s` 觸底 6.423704e−07）；多檔最小總支撐 | `docs/24`、`data/29`、`scripts/oneoff/kstar_curve_total_support.py` |
+| 22 | 2026-12-21 | R7⁗-a／b | 最小槽數結構化搜尋；`s` 分辨極限 null test **判巧合**（p = 0.0784）| `docs/25`、`data/30`、`data/31`、`scripts/oneoff/min_slots_exact.py`、`scripts/oneoff/resolution_null_test.py` |
+| 23 | 2026-12-21 | R7⁵／R7⁶ | `s` 觸底於 `k > 10` 不再降；輕區 `u` **1.266205 %**、`d` **3.377212e−04**；`d` 最少槽 = 4；`e` 之 **11.151336 %** no-go（完全枚舉）| `docs/26`、`docs/27`、`data/32`、`data/33` |
+| 24 | 2026-12-21 | R7⁷／R7⁸ | 零殘差**不可能**（`M∩ℚ = ℤ`）；核非 Galois 生成（7 < 25，維度必然）；7 軌道跡 `{40,20,9,11,4,2,4}`，Σ = 90 | `docs/29`、`docs/30`、`data/35`、`data/36` |
+| 25 | 2026-12-21 | R7⁹／R7¹⁰ | 核基 `{y^kΦ}`；槽數閉式 **`Σc = 2^{k−1} + v_k/2`**；`k = 24` 邊界機制（偏量 = `S_0`）| `docs/31`、`docs/32`、`data/37`、`data/38` |
+| 26 | 2026-12-21 | 交叉核＋收口 | F0／F1 三節相容（各加限定：no-go 限整數重數）；對偶 `λ_max`（`λ_max(44) = 90 = Σγ`）；四封發還；階段收口 | `docs/33`、`docs/34`、`data/39`、`data/40`、`scripts/oneoff/lambda_max_dual.py`、`scripts/oneoff/f0_f1_crosscheck.py` |
+
 ## 十五、檔案閉合水位（機器生成；`scripts/oneoff/watermark.py` 重生，禁手改）
 
 **三層驗證＋audit 四數**：`L1 16/16` ｜ `L2 10/10` ｜ `L3 57/57` ｜ `audit 12/12`
 
 | # | 檔案 | mtime | 類 | 狀態 |
 |:-:|:--|:--|:--|:--|
-| 1 | `01_problem_record.md` | 2026-12-21 14:50 | 文檔 | ✅ 已驗 |
-| 2 | `README.md` | 2026-12-21 14:49 | 文檔 | ✅ 已驗 |
+| 1 | `01_problem_record.md` | 2026-12-21 16:26 | 文檔 | ✅ 已驗 |
+| 2 | `README.md` | 2026-12-21 16:26 | 文檔 | ✅ 已驗 |
 | 3 | `SESSION_START.md` | 2026-12-21 14:49 | 文檔 | ✅ 已驗 |
-| 4 | `final_result.md` | 2026-12-21 14:49 | 文檔 | ✅ 已驗 |
+| 4 | `final_result.md` | 2026-12-21 16:24 | 文檔 | ✅ 已驗 |
 | 5 | `docs/01_layer_reduction.md` | 2026-10-28 13:45 | 文檔 | ✅ 已驗 |
 | 6 | `docs/02_multiplicity.md` | 2026-11-30 15:34 | 文檔 | ✅ 已驗 |
 | 7 | `docs/03_canonical_form.md` | 2026-12-03 20:44 | 文檔 | ✅ 已驗 |
@@ -375,7 +385,7 @@ F 滿載+餘額  b: 90 + 59.815877839 ✓                  t: 68 × 90 + 65.1019
 | 11 | `docs/07_incoming_handoff_audit.md` | 2026-11-22 19:07 | 文檔 | ✅ 已驗 |
 | 12 | `docs/08_downstream_impact.md` | 2026-12-21 04:04 | 文檔 | ✅ 已驗 |
 | 13 | `docs/09_handoff_adjudication_r2.md` | 2026-12-21 01:57 | 文檔 | ✅ 已驗 |
-| 14 | `docs/10_canonical_values.md` | 2026-12-02 13:11 | 文檔 | ✅ 已驗 |
+| 14 | `docs/10_canonical_values.md` | 2026-12-21 16:26 | 文檔 | ✅ 已驗 |
 | 15 | `docs/11_audit_verify_report.md` | 2026-12-03 22:59 | 文檔 | ✅ 已驗 |
 | 16 | `docs/12_open_problems_inventory.md` | 2026-12-21 14:47 | 文檔 | ✅ 已驗 |
 | 17 | `docs/13_residual_push.md` | 2026-11-23 03:19 | 文檔 | ✅ 已驗 |
@@ -400,115 +410,116 @@ F 滿載+餘額  b: 90 + 59.815877839 ✓                  t: 68 × 90 + 65.1019
 | 36 | `docs/32_kernel_basis_closed_form.md` | 2026-12-21 13:11 | 文檔 | ✅ 已驗 |
 | 37 | `docs/33_f0_f1_crosscheck.md` | 2026-12-21 14:48 | 文檔 | ✅ 已驗 |
 | 38 | `docs/34_m1_phase_closeout.md` | 2026-12-21 14:50 | 文檔 | ✅ 已驗 |
-| 39 | `scripts/00_layer_perturbation.py` | 2026-10-28 13:18 | 腳本 | ✅ 已驗 |
-| 40 | `scripts/01_multiplicity_engine.py` | 2026-11-30 15:48 | 腳本 | ✅ 已驗 |
-| 41 | `scripts/02_mc_null.py` | 2026-10-28 13:23 | 腳本 | ✅ 已驗 |
-| 42 | `scripts/03_canonical_form.py` | 2026-10-28 13:37 | 腳本 | ✅ 已驗 |
-| 43 | `scripts/04_three_chain_presets.py` | 2026-10-28 13:41 | 腳本 | ✅ 已驗 |
-| 44 | `scripts/05_doc_consistency.py` | 2026-11-22 19:22 | 腳本 | ✅ 已驗 |
-| 45 | `scripts/06_multiquantum.py` | 2026-10-28 14:22 | 腳本 | ✅ 已驗 |
-| 46 | `scripts/07_downstream_propagation.py` | 2026-10-29 01:47 | 腳本 | ✅ 已驗 |
-| 47 | `scripts/08_handoff_adjudication.py` | 2026-11-22 01:08 | 腳本 | ✅ 已驗 |
-| 48 | `scripts/09_canon_table.py` | 2026-11-30 15:54 | 腳本 | ✅ 已驗 |
-| 49 | `scripts/10_doc_index.py` | 2026-12-01 18:26 | 腳本 | ✅ 已驗 |
-| 50 | `scripts/11_residual_push.py` | 2026-11-23 03:15 | 腳本 | ✅ 已驗 |
-| 51 | `scripts/12_reference_values.py` | 2026-11-30 16:53 | 腳本 | ✅ 已驗 |
-| 52 | `scripts/13_residual_push2.py` | 2026-11-30 18:37 | 腳本 | ✅ 已驗 |
-| 53 | `scripts/14_coverage_tail.py` | 2026-11-30 20:58 | 腳本 | ✅ 已驗 |
-| 54 | `scripts/15_nq_capacity.py` | 2026-12-01 18:25 | 腳本 | ✅ 已驗 |
-| 55 | `scripts/audit_chain.py` | 2026-12-21 04:01 | 腳本 | ✅ 已驗 |
-| 56 | `scripts/l1_reproducibility.py` | 2026-12-02 12:49 | 腳本 | ✅ 已驗 |
-| 57 | `scripts/l2_independent_verify.py` | 2026-11-23 03:17 | 腳本 | ✅ 已驗 |
-| 58 | `scripts/l3_doc_crosscheck.py` | 2026-11-23 03:21 | 腳本 | ✅ 已驗 |
-| 59 | `scripts/run_chain.sh` | 2026-12-01 18:26 | 腳本 | ✅ 已驗 |
-| 60 | `data/00_layer_perturbation.json` | 2026-12-02 12:49 | 數據 | ✅ 已驗 |
-| 61 | `data/01_multiplicity.json` | 2026-12-02 12:56 | 數據 | ✅ 已驗 |
-| 62 | `data/02_mc_null.json` | 2026-12-02 12:56 | 數據 | ✅ 已驗 |
-| 63 | `data/03_canonical.json` | 2026-12-02 13:09 | 數據 | ✅ 已驗 |
-| 64 | `data/04_three_chain.json` | 2026-12-02 13:10 | 數據 | ✅ 已驗 |
-| 65 | `data/06_multiquantum.json` | 2026-12-02 13:11 | 數據 | ✅ 已驗 |
-| 66 | `data/07_downstream.json` | 2026-12-02 13:11 | 數據 | ✅ 已驗 |
-| 67 | `data/08_handoff_adjudication.json` | 2026-12-02 13:11 | 數據 | ✅ 已驗 |
-| 68 | `data/11_residual_push.json` | 2026-12-02 21:04 | 數據 | 🔁 自指產物（每次審計更新） |
-| 69 | `data/15_cross_record_quotes.json` | 2026-12-01 01:53 | 數據 | ✅ 已驗 |
-| 70 | `data/16_reference_values.json` | 2026-12-02 21:06 | 數據 | ✅ 已驗 |
-| 71 | `data/17_retired_values.json` | 2026-12-01 18:27 | 數據 | ✅ 已驗 |
-| 72 | `data/18_residual_push2.json` | 2026-12-03 19:43 | 數據 | ✅ 已驗 |
-| 73 | `data/19_coverage_tail.json` | 2026-12-03 20:43 | 數據 | ✅ 已驗 |
-| 74 | `data/20_nq_capacity.json` | 2026-12-03 20:43 | 數據 | ✅ 已驗 |
-| 75 | `data/21_single_mode_window.json` | 2026-12-21 01:39 | 數據 | ✅ 已驗 |
-| 76 | `data/22_nq_bound_support.json` | 2026-12-21 01:57 | 數據 | ✅ 已驗 |
-| 77 | `data/23_external_quotes.json` | 2026-12-21 01:57 | 數據 | ✅ 已驗 |
-| 78 | `data/24_nq_window.json` | 2026-12-21 04:04 | 數據 | ✅ 已驗 |
-| 79 | `data/25_r7_correction.json` | 2026-12-21 04:09 | 數據 | ✅ 已驗 |
-| 80 | `data/26_m0_sensitivity.json` | 2026-12-21 04:11 | 數據 | ✅ 已驗 |
-| 81 | `data/27_explicit_decomposition.json` | 2026-12-21 04:16 | 數據 | ✅ 已驗 |
-| 82 | `data/28_kstar_existence.json` | 2026-12-21 04:19 | 數據 | ✅ 已驗 |
-| 83 | `data/29_kstar_curve_and_total_support.json` | 2026-12-21 04:55 | 數據 | ✅ 已驗 |
-| 84 | `data/30_min_slots_exact.json` | 2026-12-21 05:19 | 數據 | ✅ 已驗 |
-| 85 | `data/31_resolution_null_test.json` | 2026-12-21 05:08 | 數據 | ✅ 已驗 |
-| 86 | `data/32_light_sector_nogo.json` | 2026-12-21 05:19 | 數據 | ✅ 已驗 |
-| 87 | `data/33_light_multislot_exact.json` | 2026-12-21 11:33 | 數據 | ✅ 已驗 |
-| 88 | `data/34_tau_min_slots_exact.json` | 2026-12-21 12:25 | 數據 | ✅ 已驗 |
-| 89 | `data/35_zero_residual_nogo.json` | 2026-12-21 12:48 | 數據 | ✅ 已驗 |
-| 90 | `data/36_kernel_galois_structure.json` | 2026-12-21 12:53 | 數據 | ✅ 已驗 |
-| 91 | `data/37_kernel_explicit_basis.json` | 2026-12-21 13:07 | 數據 | ✅ 已驗 |
-| 92 | `data/38_kernel_basis_closed_form.json` | 2026-12-21 13:12 | 數據 | ✅ 已驗 |
-| 93 | `data/39_f0_f1_crosscheck.json` | 2026-12-21 14:47 | 數據 | ✅ 已驗 |
-| 94 | `data/40_lambda_max_dual.json` | 2026-12-21 14:50 | 數據 | ✅ 已驗 |
-| 95 | `data/audit_chain.json` | 2026-12-21 14:50 | 數據 | 🔁 自指產物（每次審計更新） |
-| 96 | `data/inputs.json` | 2026-11-22 18:50 | 數據 | ✅ 已驗 |
-| 97 | `data/l1_reproducibility.json` | 2026-12-03 20:43 | 數據 | 🔁 自指產物（每次審計更新） |
-| 98 | `data/l2_independent_verify.json` | 2026-12-21 04:05 | 數據 | 🔁 自指產物（每次審計更新） |
-| 99 | `data/l3_doc_crosscheck.json` | 2026-12-21 04:05 | 數據 | 🔁 自指產物（每次審計更新） |
-| 100 | `data/run_00_layer_perturbation.log` | 2026-11-30 16:10 | 數據 | ✅ 已驗 |
-| 101 | `data/run_01_multiplicity_engine.log` | 2026-11-30 16:11 | 數據 | ✅ 已驗 |
-| 102 | `data/run_02_mc_null.log` | 2026-11-30 16:11 | 數據 | ✅ 已驗 |
-| 103 | `data/run_03_canonical_form.log` | 2026-11-30 16:12 | 數據 | ✅ 已驗 |
-| 104 | `data/run_04_three_chain_presets.log` | 2026-11-30 16:12 | 數據 | ✅ 已驗 |
-| 105 | `data/run_05_doc_consistency.log` | 2026-11-23 03:28 | 數據 | ✅ 已驗 |
-| 106 | `data/run_06_multiquantum.log` | 2026-11-30 16:13 | 數據 | ✅ 已驗 |
-| 107 | `data/run_07_downstream.log` | 2026-10-29 01:47 | 數據 | ✅ 已驗 |
-| 108 | `data/run_07_downstream_propagation.log` | 2026-11-30 16:13 | 數據 | ✅ 已驗 |
-| 109 | `data/run_08_handoff_adjudication.log` | 2026-11-30 16:13 | 數據 | ✅ 已驗 |
-| 110 | `data/run_09_canon_table.log` | 2026-11-30 16:15 | 數據 | ✅ 已驗 |
-| 111 | `data/run_10_doc_index.log` | 2026-11-30 16:15 | 數據 | ✅ 已驗 |
-| 112 | `data/run_11_residual_push.log` | 2026-11-30 16:15 | 數據 | ✅ 已驗 |
-| 113 | `data/run_12_reference_values.log` | 2026-11-30 16:15 | 數據 | ✅ 已驗 |
-| 114 | `data/run_audit.log` | 2026-12-21 14:50 | 數據 | ✅ 已驗 |
-| 115 | `data/run_audit_chain.log` | 2026-11-23 03:28 | 數據 | ✅ 已驗 |
-| 116 | `data/run_chain_final.log` | 2026-11-22 19:25 | 數據 | ✅ 已驗 |
-| 117 | `data/run_chain_final2.log` | 2026-11-23 03:28 | 數據 | ✅ 已驗 |
-| 118 | `data/run_chain_r3.log` | 2026-11-30 16:15 | 數據 | ✅ 已驗 |
-| 119 | `data/run_full_chain.log` | 2026-11-22 19:42 | 數據 | ✅ 已驗 |
-| 120 | `data/run_l1_reproducibility.log` | 2026-12-03 20:43 | 數據 | ✅ 已驗 |
-| 121 | `data/run_l2.log` | 2026-12-21 04:05 | 數據 | ✅ 已驗 |
-| 122 | `data/run_l2_independent_verify.log` | 2026-12-02 05:01 | 數據 | ✅ 已驗 |
-| 123 | `data/run_l3.log` | 2026-12-21 04:05 | 數據 | ✅ 已驗 |
-| 124 | `data/run_l3_doc_crosscheck.log` | 2026-11-30 17:20 | 數據 | ✅ 已驗 |
-| 125 | `data/run_r7_battery.log` | 2026-12-21 04:05 | 數據 | ✅ 已驗 |
-| 126 | `data/run_trace_r7d.log` | 2026-12-21 14:50 | 數據 | ✅ 已驗 |
-| 127 | `data/run_watermark.log` | 2026-11-30 19:31 | 數據 | ✅ 已驗 |
-| 128 | `data/sha_baseline.sha` | 2026-11-23 03:50 | 數據 | ✅ 已驗 |
-| 129 | `data/sha_recheck_final.log` | 2026-11-23 03:50 | 數據 | ✅ 已驗 |
-| 130 | `scripts/oneoff/f0_f1_crosscheck.py` | 2026-12-21 14:47 | 腳本 | ✅ 已驗 |
-| 131 | `scripts/oneoff/kernel_basis_closed_form.py` | 2026-12-21 13:11 | 腳本 | ✅ 已驗 |
-| 132 | `scripts/oneoff/kernel_explicit_basis.py` | 2026-12-21 13:07 | 腳本 | ✅ 已驗 |
-| 133 | `scripts/oneoff/kernel_galois_structure.py` | 2026-12-21 12:53 | 腳本 | ✅ 已驗 |
-| 134 | `scripts/oneoff/kstar_curve_total_support.py` | 2026-12-21 04:54 | 腳本 | ✅ 已驗 |
-| 135 | `scripts/oneoff/kstar_existence.py` | 2026-12-21 04:19 | 腳本 | ✅ 已驗 |
-| 136 | `scripts/oneoff/lambda_max_dual.py` | 2026-12-21 14:50 | 腳本 | ✅ 已驗 |
-| 137 | `scripts/oneoff/light_multislot_exact.py` | 2026-12-21 11:33 | 腳本 | ✅ 已驗 |
-| 138 | `scripts/oneoff/light_sector_nogo.py` | 2026-12-21 05:19 | 腳本 | ✅ 已驗 |
-| 139 | `scripts/oneoff/m0_sensitivity.py` | 2026-12-21 04:11 | 腳本 | ✅ 已驗 |
-| 140 | `scripts/oneoff/min_slots_exact.py` | 2026-12-21 05:18 | 腳本 | ✅ 已驗 |
-| 141 | `scripts/oneoff/nq_window.py` | 2026-12-21 04:01 | 腳本 | ✅ 已驗 |
-| 142 | `scripts/oneoff/nq_window_r7d.py` | 2026-12-21 04:09 | 腳本 | ✅ 已驗 |
-| 143 | `scripts/oneoff/realize_mass.py` | 2026-12-21 04:15 | 腳本 | ✅ 已驗 |
-| 144 | `scripts/oneoff/resolution_null_test.py` | 2026-12-21 05:06 | 腳本 | ✅ 已驗 |
-| 145 | `scripts/oneoff/tau_min_slots_deficit.py` | 2026-12-21 12:25 | 腳本 | ✅ 已驗 |
-| 146 | `scripts/oneoff/watermark.py` | 2026-11-30 15:22 | 腳本 | ✅ 已驗 |
-| 147 | `scripts/oneoff/zero_residual_nogo.py` | 2026-12-21 12:48 | 腳本 | ✅ 已驗 |
+| 39 | `docs/35_eight_step_closeout.md` | 2026-12-21 16:29 | 文檔 | ✅ 已驗 |
+| 40 | `scripts/00_layer_perturbation.py` | 2026-10-28 13:18 | 腳本 | ✅ 已驗 |
+| 41 | `scripts/01_multiplicity_engine.py` | 2026-11-30 15:48 | 腳本 | ✅ 已驗 |
+| 42 | `scripts/02_mc_null.py` | 2026-10-28 13:23 | 腳本 | ✅ 已驗 |
+| 43 | `scripts/03_canonical_form.py` | 2026-10-28 13:37 | 腳本 | ✅ 已驗 |
+| 44 | `scripts/04_three_chain_presets.py` | 2026-10-28 13:41 | 腳本 | ✅ 已驗 |
+| 45 | `scripts/05_doc_consistency.py` | 2026-11-22 19:22 | 腳本 | ✅ 已驗 |
+| 46 | `scripts/06_multiquantum.py` | 2026-10-28 14:22 | 腳本 | ✅ 已驗 |
+| 47 | `scripts/07_downstream_propagation.py` | 2026-10-29 01:47 | 腳本 | ✅ 已驗 |
+| 48 | `scripts/08_handoff_adjudication.py` | 2026-11-22 01:08 | 腳本 | ✅ 已驗 |
+| 49 | `scripts/09_canon_table.py` | 2026-11-30 15:54 | 腳本 | ✅ 已驗 |
+| 50 | `scripts/10_doc_index.py` | 2026-12-01 18:26 | 腳本 | ✅ 已驗 |
+| 51 | `scripts/11_residual_push.py` | 2026-11-23 03:15 | 腳本 | ✅ 已驗 |
+| 52 | `scripts/12_reference_values.py` | 2026-11-30 16:53 | 腳本 | ✅ 已驗 |
+| 53 | `scripts/13_residual_push2.py` | 2026-11-30 18:37 | 腳本 | ✅ 已驗 |
+| 54 | `scripts/14_coverage_tail.py` | 2026-11-30 20:58 | 腳本 | ✅ 已驗 |
+| 55 | `scripts/15_nq_capacity.py` | 2026-12-01 18:25 | 腳本 | ✅ 已驗 |
+| 56 | `scripts/audit_chain.py` | 2026-12-21 04:01 | 腳本 | ✅ 已驗 |
+| 57 | `scripts/l1_reproducibility.py` | 2026-12-02 12:49 | 腳本 | ✅ 已驗 |
+| 58 | `scripts/l2_independent_verify.py` | 2026-11-23 03:17 | 腳本 | ✅ 已驗 |
+| 59 | `scripts/l3_doc_crosscheck.py` | 2026-11-23 03:21 | 腳本 | ✅ 已驗 |
+| 60 | `scripts/run_chain.sh` | 2026-12-01 18:26 | 腳本 | ✅ 已驗 |
+| 61 | `data/00_layer_perturbation.json` | 2026-12-21 16:25 | 數據 | ✅ 已驗 |
+| 62 | `data/01_multiplicity.json` | 2026-12-21 16:25 | 數據 | ✅ 已驗 |
+| 63 | `data/02_mc_null.json` | 2026-12-21 16:25 | 數據 | ✅ 已驗 |
+| 64 | `data/03_canonical.json` | 2026-12-21 16:25 | 數據 | ✅ 已驗 |
+| 65 | `data/04_three_chain.json` | 2026-12-21 16:25 | 數據 | ✅ 已驗 |
+| 66 | `data/06_multiquantum.json` | 2026-12-21 16:26 | 數據 | ✅ 已驗 |
+| 67 | `data/07_downstream.json` | 2026-12-21 16:26 | 數據 | ✅ 已驗 |
+| 68 | `data/08_handoff_adjudication.json` | 2026-12-21 16:26 | 數據 | ✅ 已驗 |
+| 69 | `data/11_residual_push.json` | 2026-12-21 16:26 | 數據 | 🔁 自指產物（每次審計更新） |
+| 70 | `data/15_cross_record_quotes.json` | 2026-12-01 01:53 | 數據 | ✅ 已驗 |
+| 71 | `data/16_reference_values.json` | 2026-12-21 16:26 | 數據 | ✅ 已驗 |
+| 72 | `data/17_retired_values.json` | 2026-12-01 18:27 | 數據 | ✅ 已驗 |
+| 73 | `data/18_residual_push2.json` | 2026-12-21 16:27 | 數據 | ✅ 已驗 |
+| 74 | `data/19_coverage_tail.json` | 2026-12-21 16:28 | 數據 | ✅ 已驗 |
+| 75 | `data/20_nq_capacity.json` | 2026-12-21 16:28 | 數據 | ✅ 已驗 |
+| 76 | `data/21_single_mode_window.json` | 2026-12-21 01:39 | 數據 | ✅ 已驗 |
+| 77 | `data/22_nq_bound_support.json` | 2026-12-21 01:57 | 數據 | ✅ 已驗 |
+| 78 | `data/23_external_quotes.json` | 2026-12-21 01:57 | 數據 | ✅ 已驗 |
+| 79 | `data/24_nq_window.json` | 2026-12-21 04:04 | 數據 | ✅ 已驗 |
+| 80 | `data/25_r7_correction.json` | 2026-12-21 04:09 | 數據 | ✅ 已驗 |
+| 81 | `data/26_m0_sensitivity.json` | 2026-12-21 04:11 | 數據 | ✅ 已驗 |
+| 82 | `data/27_explicit_decomposition.json` | 2026-12-21 04:16 | 數據 | ✅ 已驗 |
+| 83 | `data/28_kstar_existence.json` | 2026-12-21 04:19 | 數據 | ✅ 已驗 |
+| 84 | `data/29_kstar_curve_and_total_support.json` | 2026-12-21 04:55 | 數據 | ✅ 已驗 |
+| 85 | `data/30_min_slots_exact.json` | 2026-12-21 05:19 | 數據 | ✅ 已驗 |
+| 86 | `data/31_resolution_null_test.json` | 2026-12-21 05:08 | 數據 | ✅ 已驗 |
+| 87 | `data/32_light_sector_nogo.json` | 2026-12-21 05:19 | 數據 | ✅ 已驗 |
+| 88 | `data/33_light_multislot_exact.json` | 2026-12-21 11:33 | 數據 | ✅ 已驗 |
+| 89 | `data/34_tau_min_slots_exact.json` | 2026-12-21 12:25 | 數據 | ✅ 已驗 |
+| 90 | `data/35_zero_residual_nogo.json` | 2026-12-21 12:48 | 數據 | ✅ 已驗 |
+| 91 | `data/36_kernel_galois_structure.json` | 2026-12-21 12:53 | 數據 | ✅ 已驗 |
+| 92 | `data/37_kernel_explicit_basis.json` | 2026-12-21 13:07 | 數據 | ✅ 已驗 |
+| 93 | `data/38_kernel_basis_closed_form.json` | 2026-12-21 13:12 | 數據 | ✅ 已驗 |
+| 94 | `data/39_f0_f1_crosscheck.json` | 2026-12-21 14:47 | 數據 | ✅ 已驗 |
+| 95 | `data/40_lambda_max_dual.json` | 2026-12-21 14:50 | 數據 | ✅ 已驗 |
+| 96 | `data/audit_chain.json` | 2026-12-21 16:25 | 數據 | 🔁 自指產物（每次審計更新） |
+| 97 | `data/inputs.json` | 2026-11-22 18:50 | 數據 | ✅ 已驗 |
+| 98 | `data/l1_reproducibility.json` | 2026-12-21 16:28 | 數據 | 🔁 自指產物（每次審計更新） |
+| 99 | `data/l2_independent_verify.json` | 2026-12-21 16:29 | 數據 | 🔁 自指產物（每次審計更新） |
+| 100 | `data/l3_doc_crosscheck.json` | 2026-12-21 16:25 | 數據 | 🔁 自指產物（每次審計更新） |
+| 101 | `data/run_00_layer_perturbation.log` | 2026-11-30 16:10 | 數據 | ✅ 已驗 |
+| 102 | `data/run_01_multiplicity_engine.log` | 2026-11-30 16:11 | 數據 | ✅ 已驗 |
+| 103 | `data/run_02_mc_null.log` | 2026-11-30 16:11 | 數據 | ✅ 已驗 |
+| 104 | `data/run_03_canonical_form.log` | 2026-11-30 16:12 | 數據 | ✅ 已驗 |
+| 105 | `data/run_04_three_chain_presets.log` | 2026-11-30 16:12 | 數據 | ✅ 已驗 |
+| 106 | `data/run_05_doc_consistency.log` | 2026-11-23 03:28 | 數據 | ✅ 已驗 |
+| 107 | `data/run_06_multiquantum.log` | 2026-11-30 16:13 | 數據 | ✅ 已驗 |
+| 108 | `data/run_07_downstream.log` | 2026-10-29 01:47 | 數據 | ✅ 已驗 |
+| 109 | `data/run_07_downstream_propagation.log` | 2026-11-30 16:13 | 數據 | ✅ 已驗 |
+| 110 | `data/run_08_handoff_adjudication.log` | 2026-11-30 16:13 | 數據 | ✅ 已驗 |
+| 111 | `data/run_09_canon_table.log` | 2026-11-30 16:15 | 數據 | ✅ 已驗 |
+| 112 | `data/run_10_doc_index.log` | 2026-11-30 16:15 | 數據 | ✅ 已驗 |
+| 113 | `data/run_11_residual_push.log` | 2026-11-30 16:15 | 數據 | ✅ 已驗 |
+| 114 | `data/run_12_reference_values.log` | 2026-11-30 16:15 | 數據 | ✅ 已驗 |
+| 115 | `data/run_audit.log` | 2026-12-21 16:25 | 數據 | ✅ 已驗 |
+| 116 | `data/run_audit_chain.log` | 2026-11-23 03:28 | 數據 | ✅ 已驗 |
+| 117 | `data/run_chain_final.log` | 2026-11-22 19:25 | 數據 | ✅ 已驗 |
+| 118 | `data/run_chain_final2.log` | 2026-11-23 03:28 | 數據 | ✅ 已驗 |
+| 119 | `data/run_chain_r3.log` | 2026-11-30 16:15 | 數據 | ✅ 已驗 |
+| 120 | `data/run_full_chain.log` | 2026-11-22 19:42 | 數據 | ✅ 已驗 |
+| 121 | `data/run_l1_reproducibility.log` | 2026-12-03 20:43 | 數據 | ✅ 已驗 |
+| 122 | `data/run_l2.log` | 2026-12-21 16:29 | 數據 | ✅ 已驗 |
+| 123 | `data/run_l2_independent_verify.log` | 2026-12-02 05:01 | 數據 | ✅ 已驗 |
+| 124 | `data/run_l3.log` | 2026-12-21 16:25 | 數據 | ✅ 已驗 |
+| 125 | `data/run_l3_doc_crosscheck.log` | 2026-11-30 17:20 | 數據 | ✅ 已驗 |
+| 126 | `data/run_r7_battery.log` | 2026-12-21 04:05 | 數據 | ✅ 已驗 |
+| 127 | `data/run_trace_r7d.log` | 2026-12-21 14:50 | 數據 | ✅ 已驗 |
+| 128 | `data/run_watermark.log` | 2026-11-30 19:31 | 數據 | ✅ 已驗 |
+| 129 | `data/sha_baseline.sha` | 2026-11-23 03:50 | 數據 | ✅ 已驗 |
+| 130 | `data/sha_recheck_final.log` | 2026-11-23 03:50 | 數據 | ✅ 已驗 |
+| 131 | `scripts/oneoff/f0_f1_crosscheck.py` | 2026-12-21 14:47 | 腳本 | ✅ 已驗 |
+| 132 | `scripts/oneoff/kernel_basis_closed_form.py` | 2026-12-21 13:11 | 腳本 | ✅ 已驗 |
+| 133 | `scripts/oneoff/kernel_explicit_basis.py` | 2026-12-21 13:07 | 腳本 | ✅ 已驗 |
+| 134 | `scripts/oneoff/kernel_galois_structure.py` | 2026-12-21 12:53 | 腳本 | ✅ 已驗 |
+| 135 | `scripts/oneoff/kstar_curve_total_support.py` | 2026-12-21 04:54 | 腳本 | ✅ 已驗 |
+| 136 | `scripts/oneoff/kstar_existence.py` | 2026-12-21 04:19 | 腳本 | ✅ 已驗 |
+| 137 | `scripts/oneoff/lambda_max_dual.py` | 2026-12-21 14:50 | 腳本 | ✅ 已驗 |
+| 138 | `scripts/oneoff/light_multislot_exact.py` | 2026-12-21 11:33 | 腳本 | ✅ 已驗 |
+| 139 | `scripts/oneoff/light_sector_nogo.py` | 2026-12-21 05:19 | 腳本 | ✅ 已驗 |
+| 140 | `scripts/oneoff/m0_sensitivity.py` | 2026-12-21 04:11 | 腳本 | ✅ 已驗 |
+| 141 | `scripts/oneoff/min_slots_exact.py` | 2026-12-21 05:18 | 腳本 | ✅ 已驗 |
+| 142 | `scripts/oneoff/nq_window.py` | 2026-12-21 04:01 | 腳本 | ✅ 已驗 |
+| 143 | `scripts/oneoff/nq_window_r7d.py` | 2026-12-21 04:09 | 腳本 | ✅ 已驗 |
+| 144 | `scripts/oneoff/realize_mass.py` | 2026-12-21 04:15 | 腳本 | ✅ 已驗 |
+| 145 | `scripts/oneoff/resolution_null_test.py` | 2026-12-21 05:06 | 腳本 | ✅ 已驗 |
+| 146 | `scripts/oneoff/tau_min_slots_deficit.py` | 2026-12-21 12:25 | 腳本 | ✅ 已驗 |
+| 147 | `scripts/oneoff/watermark.py` | 2026-11-30 15:22 | 腳本 | ✅ 已驗 |
+| 148 | `scripts/oneoff/zero_residual_nogo.py` | 2026-12-21 12:48 | 腳本 | ✅ 已驗 |
 
-> 檔數 = 147；標 🔁 者為審計自身產物（每次審計必然更新），不作漂移信號。
+> 檔數 = 148；標 🔁 者為審計自身產物（每次審計必然更新），不作漂移信號。
 > 其餘檔案改動即屬「增量待驗」，須重跑 L1→L3→audit。

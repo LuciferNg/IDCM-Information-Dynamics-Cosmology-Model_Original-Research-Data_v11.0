@@ -68,5 +68,20 @@ R6 重開條件：① ~~M11 通道算子~~ **已封閉（M11 裁決「無」）*
 | `docs/18_coverage_tail_r5.md` | M1 docs/18 — 殘留第三輪（R5）：coverage 曲線尾段（k = 9 精確、k ≥ 10 不可行） |
 | `docs/19_nq_capacity_r6.md` | M1 docs/19 — R6 追攻：閘之 ε 有效帶 ＋ `n_q` 容量下限 |
 | `docs/20_nq_window_and_class_feasibility.md` | 20 — 容量窗與支撐類可用性（R7） |
+| `docs/21_r7_scope_correction.md` | 21 — R7 範圍更正：per-file cap vs 共享池（R7-d 攻堅） |
+| `docs/22_r7d_explicit_decomposition.md` | 22 — R7′-d 閉：顯式檔案分解（存在性構造，ε = 1e−6） |
+| `docs/23_kstar_existence_and_degeneracy.md` | 23 — R7″-a／b 閉：最小支撐 `k*` 之 F0 解存在性（並復算 R3 簡併度階梯） |
+| `docs/24_kstar_curve_and_total_support.md` | 24 — R7‴：`k*(ε)` 曲線與多檔最小總支撐 |
+| `docs/25_min_slots_and_resolution_null_test.md` | 25 — R7⁗：最小總支撐之精確化（部分閉）＋ `s` 分辨極限之 null test（閉：巧合） |
+| `docs/26_light_sector_nogo_and_r75.md` | 26 — R7⁵-a 閉（`s` 觸底不再下降）＋ **輕區結構 no-go：`e` 之純 γ 精度下限 11.15 %** |
+| `docs/27_light_multislot_and_quadratic_spectrum.md` | 27 — R7⁵-b 閉：輕區（`u`、`d`）純 γ 多槽精度 ＋ **近底譜之二次結構** |
+| `docs/28_tau_min_slots_and_mirror_identity.md` | 28 — R7⁗-a 閉：`τ` 於 ε = 1e−6 之最少槽數 = 16（虧量法 ＋ 譜之鏡像恆等式） |
+| `docs/29_zero_residual_nogo.md` | 29 — R7⁷-a 閉：零殘差不可能 —— 「精確可表示之有理值 = 整數」 |
+| `docs/30_kernel_galois_orbits.md` | 30 — R7⁸：核之 Galois 來源（判：**否**，核係維度必然）＋ 44 模之 Galois 軌道分層表 |
+| `docs/31_kernel_explicit_basis.md` | 31 — R7⁹-a 閉：核之顯式基 = `Φ` 之平移，值與槽數皆 2 之冪次 |
+| `docs/32_kernel_basis_closed_form.md` | 32 — R7¹⁰-a／b 閉：核基之精確閉式 `Σc = 2^{k−1} + v_k/2` |
+| `docs/33_f0_f1_crosscheck.md` | 33 — 交叉核：F0 精度下限 vs F1 退化編碼（`docs/03 §2` × `docs/27` × `docs/29`） |
+| `docs/34_m1_phase_closeout.md` | 34 — M1 階段收口報告（2026-12-21） |
+| `docs/35_eight_step_closeout.md` | 35 — 八步收尾記錄（2026-12-21，M1） |
 <!-- DOCS:END -->
 - ★**階段收口（2026-12-21）**：格式層代數六件互證已完備（鏡像／對偶 λ_max／`M∩ℚ = ℤ`／核＝維度必然／7 軌道／槽數閉式）；R3–R7 系列殘留全閉，餘者可選。詳 `docs/34`。
