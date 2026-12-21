@@ -103,5 +103,6 @@ R6 重開條件：① ~~M11 通道算子~~ **已封閉（M11 裁決「無」）*
 | `docs/53_even_minimality_proof.md` | 53 — R7¹⁷-a **全閉**：偶 `n` 之最小支撐 `= n/2 − 1`（極值論證，非更大 MITM） |
 | `docs/54_inbound_round5_n0_consensus.md` | 54 — 入向第五批（2026-12-21 夜）：`n(M₀)` 三方定論 ＝ 0 ⟹ `ΔH₀` 傳導恆等零 |
 | `docs/55_canonical_form_audit.md` | 55 — R3 正規形側覆核（B）：`lex` 步驟未實現（根因已修）＋ 見證與簡併度之不穩定 |
+| `docs/56_canonical_order_adjudication.md` | 56 — R3-c 判死：`deg`-first 全序退化為「取最大可行支撐」 |
 <!-- DOCS:END -->
 - ★**階段收口（2026-12-21）**：格式層代數六件互證已完備（鏡像／對偶 λ_max／`M∩ℚ = ℤ`／核＝維度必然／7 軌道／槽數閉式）；R3–R7 系列殘留全閉，餘者可選。詳 `docs/34`。

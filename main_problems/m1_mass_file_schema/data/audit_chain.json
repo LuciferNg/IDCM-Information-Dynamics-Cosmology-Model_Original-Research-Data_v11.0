@@ -10,7 +10,7 @@
     },
     "② 每個 data/*.json 有 producer": {
       "pass": true,
-      "detail": "63 個 json；孤兒 = []"
+      "detail": "64 個 json；孤兒 = []"
     },
     "②b 每份 docs/NN 綁 data 產物（canon 表除外）": {
       "pass": true,
@@ -163,6 +163,7 @@
       "61_inbound_round5_quotes.json",
       "62_canonical_witness_audit.json",
       "63_canonical_prefix_record.json",
+      "64_canonical_order_dissolve.json",
       "audit_chain.json",
       "inputs.json",
       "l1_reproducibility.json",
@@ -314,6 +315,9 @@
       "03_canonical.json",
       "62_canonical_witness_audit.json",
       "63_canonical_prefix_record.json"
+    ],
+    "56_canonical_order_adjudication.md": [
+      "64_canonical_order_dissolve.json"
     ]
   },
   "producers": {
@@ -517,6 +521,9 @@
     ],
     "63_canonical_prefix_record.json": [
       "oneoff/canonical_prefix_record.py"
+    ],
+    "64_canonical_order_dissolve.json": [
+      "oneoff/canonical_order_dissolve.py"
     ],
     "audit_chain.json": [
       "10_doc_index.py",

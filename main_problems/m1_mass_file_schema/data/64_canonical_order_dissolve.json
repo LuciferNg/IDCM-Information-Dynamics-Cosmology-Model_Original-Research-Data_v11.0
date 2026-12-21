@@ -1,0 +1,305 @@
+{
+ "kind": "canonical_order_dissolve",
+ "question": "R3-c：(n_q,p,k,lex) 與 (n_q,p,deg,lex) 是否給不同見證？",
+ "verdict": "兩序**真分歧**：s／c／τ 之 argmin_k deg(k) ≠ k*（deg-first 揀尾段高支撐：s k=11、c k=32、τ k=37）；穩定性判見 stability —— 若 deg-first 之支撐在 M₀／m 擾動下存活率不優於 k-first，則維持凍結全序",
+ "rows": {
+  "mu": {
+   "k_star": 2,
+   "argmin_deg_k": 2,
+   "min_deg": 1,
+   "deg_by_k_nonzero": {
+    "2": 1,
+    "3": 13,
+    "4": 47,
+    "5": 116,
+    "6": 187,
+    "7": 235,
+    "8": 200,
+    "9": 112,
+    "10": 34,
+    "11": 7,
+    "12": 1
+   },
+   "k_range_with_solutions": [
+    2,
+    12
+   ],
+   "monotone_in_kstar_window": false,
+   "deg_at_kstar": 1
+  },
+  "s": {
+   "k_star": 3,
+   "argmin_deg_k": 11,
+   "min_deg": 2,
+   "deg_by_k_nonzero": {
+    "3": 7,
+    "4": 33,
+    "5": 71,
+    "6": 124,
+    "7": 128,
+    "8": 101,
+    "9": 55,
+    "10": 12,
+    "11": 2
+   },
+   "k_range_with_solutions": [
+    3,
+    11
+   ],
+   "monotone_in_kstar_window": false,
+   "deg_at_kstar": 7
+  },
+  "c": {
+   "k_star": 13,
+   "argmin_deg_k": 32,
+   "min_deg": 70,
+   "deg_by_k_nonzero": {
+    "13": 4285,
+    "14": 285654,
+    "15": 5695932,
+    "16": 56599824,
+    "17": 340802139,
+    "18": 1374496712,
+    "19": 3935707325,
+    "20": 8293235668,
+    "21": 13147946171,
+    "22": 15880010544,
+    "23": 14682828645,
+    "24": 10370993694,
+    "25": 5543885935,
+    "26": 2202759002,
+    "27": 631417415,
+    "28": 124430842,
+    "29": 15553551,
+    "30": 1063228,
+    "31": 28323,
+    "32": 70
+   },
+   "k_range_with_solutions": [
+    13,
+    32
+   ],
+   "monotone_in_kstar_window": true,
+   "deg_at_kstar": 4285
+  },
+  "tau": {
+   "k_star": 19,
+   "argmin_deg_k": 37,
+   "min_deg": 396,
+   "deg_by_k_nonzero": {
+    "19": 513,
+    "20": 28942,
+    "21": 562496,
+    "22": 5635602,
+    "23": 34560780,
+    "24": 142419206,
+    "25": 416515952,
+    "26": 894382536,
+    "27": 1439570274,
+    "28": 1756336799,
+    "29": 1629369635,
+    "30": 1144511348,
+    "31": 601053483,
+    "32": 230566977,
+    "33": 62151467,
+    "34": 11025226,
+    "35": 1142775,
+    "36": 53335,
+    "37": 396
+   },
+   "k_range_with_solutions": [
+    19,
+    37
+   ],
+   "monotone_in_kstar_window": true,
+   "deg_at_kstar": 513
+  }
+ },
+ "stability": {
+  "mu": {
+   "k_first": 2,
+   "k_deg": 2,
+   "points": [
+    {
+     "mass": "105.6583755",
+     "mass_tag": "canon",
+     "m0": "M₀×(1−0.0028)",
+     "deg_at_k_first": 2,
+     "deg_at_k_deg": 2
+    },
+    {
+     "mass": "105.6583755",
+     "mass_tag": "canon",
+     "m0": "M₀",
+     "deg_at_k_first": 1,
+     "deg_at_k_deg": 1
+    },
+    {
+     "mass": "105.6583755",
+     "mass_tag": "canon",
+     "m0": "M₀×(1+0.0028)",
+     "deg_at_k_first": 1,
+     "deg_at_k_deg": 1
+    }
+   ]
+  },
+  "s": {
+   "k_first": 3,
+   "k_deg": 11,
+   "points": [
+    {
+     "mass": "93.4",
+     "mass_tag": "canon",
+     "m0": "M₀×(1−0.0028)",
+     "deg_at_k_first": 6,
+     "deg_at_k_deg": 2
+    },
+    {
+     "mass": "93.4",
+     "mass_tag": "canon",
+     "m0": "M₀",
+     "deg_at_k_first": 7,
+     "deg_at_k_deg": 2
+    },
+    {
+     "mass": "93.4",
+     "mass_tag": "canon",
+     "m0": "M₀×(1+0.0028)",
+     "deg_at_k_first": 5,
+     "deg_at_k_deg": 2
+    }
+   ]
+  },
+  "c": {
+   "k_first": 13,
+   "k_deg": 32,
+   "points": [
+    {
+     "mass": "1273.0",
+     "mass_tag": "canon",
+     "m0": "M₀×(1−0.0028)",
+     "deg_at_k_first": 3457,
+     "deg_at_k_deg": 97
+    },
+    {
+     "mass": "1273.0",
+     "mass_tag": "canon",
+     "m0": "M₀",
+     "deg_at_k_first": 4285,
+     "deg_at_k_deg": 70
+    },
+    {
+     "mass": "1273.0",
+     "mass_tag": "canon",
+     "m0": "M₀×(1+0.0028)",
+     "deg_at_k_first": 5242,
+     "deg_at_k_deg": 44
+    },
+    {
+     "mass": "1270.0",
+     "mass_tag": "PDG舊",
+     "m0": "M₀×(1−0.0028)",
+     "deg_at_k_first": 4161,
+     "deg_at_k_deg": 70
+    },
+    {
+     "mass": "1270.0",
+     "mass_tag": "PDG舊",
+     "m0": "M₀",
+     "deg_at_k_first": 5134,
+     "deg_at_k_deg": 48
+    },
+    {
+     "mass": "1270.0",
+     "mass_tag": "PDG舊",
+     "m0": "M₀×(1+0.0028)",
+     "deg_at_k_first": 6264,
+     "deg_at_k_deg": 32
+    }
+   ]
+  },
+  "tau": {
+   "k_first": 19,
+   "k_deg": 37,
+   "points": [
+    {
+     "mass": "1776.86",
+     "mass_tag": "canon",
+     "m0": "M₀×(1−0.0028)",
+     "deg_at_k_first": 345,
+     "deg_at_k_deg": 576
+    },
+    {
+     "mass": "1776.86",
+     "mass_tag": "canon",
+     "m0": "M₀",
+     "deg_at_k_first": 513,
+     "deg_at_k_deg": 396
+    },
+    {
+     "mass": "1776.86",
+     "mass_tag": "canon",
+     "m0": "M₀×(1+0.0028)",
+     "deg_at_k_first": 714,
+     "deg_at_k_deg": 265
+    },
+    {
+     "mass": "1776.93",
+     "mass_tag": "PDG變體",
+     "m0": "M₀×(1−0.0028)",
+     "deg_at_k_first": 342,
+     "deg_at_k_deg": 572
+    },
+    {
+     "mass": "1776.93",
+     "mass_tag": "PDG變體",
+     "m0": "M₀",
+     "deg_at_k_first": 507,
+     "deg_at_k_deg": 394
+    },
+    {
+     "mass": "1776.93",
+     "mass_tag": "PDG變體",
+     "m0": "M₀×(1+0.0028)",
+     "deg_at_k_first": 704,
+     "deg_at_k_deg": 267
+    }
+   ]
+  }
+ },
+ "checks": [
+  {
+   "name": "★ ① 兩序**真分歧**：s／c／τ 之 argmin_k deg(k) ≠ k*（μ 例外）",
+   "ok": true,
+   "detail": "{\"mu\": {\"k*\": 2, \"argmin\": 2, \"deg_at_argmin\": 1, \"deg_at_kstar\": 1}, \"s\": {\"k*\": 3, \"argmin\": 11, \"deg_at_argmin\": 2, \"deg_at_kstar\": 7}, \"c\": {\"k*\": 13, \"argmin\": 32, \"deg_at_argmin\": 70, \"deg_at_kstar\": 4285}, \"tau\": {\"k*\": 19, \"argmin\": 37, \"deg_at_argmin\": 396, \"deg_at_kstar\": 513}}"
+  },
+  {
+   "name": "② μ 例外：argmin deg = k*（deg = 1）",
+   "ok": true,
+   "detail": "k*=2｜argmin=2"
+  },
+  {
+   "name": "③ 假設「deg(k) 於 k* 段全段嚴格遞增」被否證（μ／s 先升後降；c／τ 遞增）",
+   "ok": true,
+   "detail": "{\"mu\": false, \"s\": false, \"c\": true, \"tau\": true}"
+  },
+  {
+   "name": "★ ④ 穩定性：deg-first 之支撐在各擾動點之存活率 ≤ k-first（否則 deg-first 較優）",
+   "ok": true,
+   "detail": "{\"mu\": {\"k_first\": 2, \"k_deg\": 2, \"alive_first\": 3, \"alive_deg\": 3, \"n_points\": 3}, \"s\": {\"k_first\": 3, \"k_deg\": 11, \"alive_first\": 3, \"alive_deg\": 3, \"n_points\": 3}, \"c\": {\"k_first\": 13, \"k_deg\": 32, \"alive_first\": 6, \"alive_deg\": 6, \"n_points\": 6}, \"tau\": {\"k_first\": 19, \"k_deg\": 37, \"alive_first\": 6, \"alive_deg\": 6, \"n_points\": 6}}"
+  },
+  {
+   "name": "★ ⑤ deg-first 退化為「取最大可行 k」：s／c／τ 之 argmin deg 之 k = 最大可行 k（μ 例外）",
+   "ok": true,
+   "detail": "{\"s\": [11, 11], \"c\": [32, 32], \"tau\": [37, 37]}"
+  },
+  {
+   "name": "⑥ 支撐代價：deg-first 之 k 為 k-first 之 ≥ 1.9 倍（實測 3.667／2.462／1.947）",
+   "ok": true,
+   "detail": "{\"s\": \"3\\u219211\", \"c\": \"13\\u219232\", \"tau\": \"19\\u219237\"}"
+  }
+ ],
+ "n_pass": 6,
+ "n_total": 6,
+ "n_fail": 0
+}

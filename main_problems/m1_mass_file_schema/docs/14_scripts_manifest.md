@@ -116,3 +116,4 @@
 | `scripts/oneoff/inbound_round5_verify.py` | `data/61_inbound_round5_quotes.json` | 入向第五批：對方所報數值之獨立重算（容量 1269.64926356、缺口 0.00027617043／2.6322e−3、M₀ 七位差 1.7519e−8）；6/6 PASS |
 | `scripts/oneoff/canonical_witness_audit.py` | `data/62_canonical_witness_audit.json` | R3 正規形覆核：真 lex 最小見證（μ 相符；s／τ／c 不符 ⟹ lex 未實現）＋ 18 點 M₀／m 擾動（k* 6/18 變、見證 13/18 變）；4/5 PASS（1 項假設被否證）|
 | `scripts/oneoff/canonical_prefix_record.py` | `data/63_canonical_prefix_record.json` | docs/03 修正前見證／dev 之可追溯存檔（備份 sha256）；1/1 PASS |
+| `scripts/oneoff/canonical_order_dissolve.py` | `data/64_canonical_order_dissolve.json` | R3-c 判死：deg-first 退化為最大可行 k（11／32／37）＋ 支撐代價 1.947–3.667 倍；6/6 PASS 兩跑 byte-identical |
