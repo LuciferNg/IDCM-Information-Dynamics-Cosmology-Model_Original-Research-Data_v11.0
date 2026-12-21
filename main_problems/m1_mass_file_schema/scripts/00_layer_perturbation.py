@@ -37,8 +37,14 @@ FERMIONS = {   # PDG 2024 (MeV)：u,d,s @2GeV MS-bar；c,b @自身標度；t pol
 
 
 def spectrum(N):
-    """γ_n = 4sin²(nπ/N)，n=1..N/2（N=88 → 44 模）"""
-    return np.array([float(2 - 2 * cos(mpf(n) * pi / N)) for n in range(1, N // 2 + 1)])
+    """γ_n = 4 sin²(nπ/N) = 2 − 2cos(2πn/N)，n = 1..N/2（N=88 → 44 模）
+
+    ★ 2026-12-22 根因修正（docs/58）：原版寫 `2 − 2cos(nπ/N)`，即用咗半角 ⟹
+      spectrum(88) 之 Σγ = 32.98341 ≠ 90，與 canon 譜不同；L1 之 N=86/88/90 比較
+      全部建在錯譜上（docs/01 §2 所引數字亦隨之而錯）。
+      本版用正確倍角 2πn/N，並在 checks 加 GAMMA == GAMMA_MP 與 Σγ = 90 兩閘。
+    """
+    return np.array([float(2 - 2 * cos(2 * mpf(n) * pi / N)) for n in range(1, N // 2 + 1)])
 
 
 def subset_sums(gamma, kmax):
@@ -75,6 +81,10 @@ def main():
     checks.append(("gamma_monotone", bool((np.diff(GAMMA) > 0).all())))
     mirror_dev = max(abs(4 - GAMMA_MP[n - 1] - GAMMA_MP[44 - n - 1]) for n in range(1, 44))
     checks.append(("mirror_identity_4-gamma", mirror_dev < mpf("1e-55")))
+    # ★ 譜一致性閘（2026-12-22 加）：spectrum(88) 必等於 canon 譜，且 Σγ = 90
+    checks.append(("spectrum88_equals_canon",
+                   bool(np.allclose(GAMMA, np.array([float(g) for g in GAMMA_MP]), rtol=0, atol=1e-14))))
+    checks.append(("spectrum88_sum90", abs(mpf(float(GAMMA.sum())) - 90) < mpf("1e-10")))
 
     # ---------- L1 vertices ----------
     rows = []

@@ -10,7 +10,7 @@
     },
     "② 每個 data/*.json 有 producer": {
       "pass": true,
-      "detail": "65 個 json；孤兒 = []"
+      "detail": "66 個 json；孤兒 = []"
     },
     "②b 每份 docs/NN 綁 data 產物（canon 表除外）": {
       "pass": true,
@@ -52,7 +52,8 @@
   "n_fail": 0,
   "doc_binding": {
     "01_layer_reduction.md": [
-      "00_layer_perturbation.json"
+      "00_layer_perturbation.json",
+      "66_multiplicity_audit.json"
     ],
     "02_multiplicity.md": [
       "01_multiplicity.json",
@@ -165,6 +166,7 @@
       "63_canonical_prefix_record.json",
       "64_canonical_order_dissolve.json",
       "65_supersession_ledger.json",
+      "66_multiplicity_audit.json",
       "audit_chain.json",
       "inputs.json",
       "l1_reproducibility.json",
@@ -322,6 +324,9 @@
     ],
     "57_supersession_ledger.md": [
       "65_supersession_ledger.json"
+    ],
+    "58_multiplicity_and_layer_audit.md": [
+      "66_multiplicity_audit.json"
     ]
   },
   "producers": {
@@ -531,6 +536,9 @@
     ],
     "65_supersession_ledger.json": [
       "oneoff/supersession_ledger.py"
+    ],
+    "66_multiplicity_audit.json": [
+      "oneoff/multiplicity_audit.py"
     ],
     "audit_chain.json": [
       "10_doc_index.py",

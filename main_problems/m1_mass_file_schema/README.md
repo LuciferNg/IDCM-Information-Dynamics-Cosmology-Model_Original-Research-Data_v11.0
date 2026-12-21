@@ -105,5 +105,6 @@ R6 重開條件：① ~~M11 通道算子~~ **已封閉（M11 裁決「無」）*
 | `docs/55_canonical_form_audit.md` | 55 — R3 正規形側覆核（B）：`lex` 步驟未實現（根因已修）＋ 見證與簡併度之不穩定 |
 | `docs/56_canonical_order_adjudication.md` | 56 — R3-c 判死：`deg`-first 全序退化為「取最大可行支撐」 |
 | `docs/57_supersession_ledger.md` | 57 — 全域撤回／判死台賬（收尾審計）：`drift = 0` |
+| `docs/58_multiplicity_and_layer_audit.md` | 58 — 多重性／層約化側覆核（docs/01、docs/02）：14/14 PASS，但揪出一個**半角錯** |
 <!-- DOCS:END -->
 - ★**階段收口（2026-12-21）**：格式層代數六件互證已完備（鏡像／對偶 λ_max／`M∩ℚ = ℤ`／核＝維度必然／7 軌道／槽數閉式）；R3–R7 系列殘留全閉，餘者可選。詳 `docs/34`。
