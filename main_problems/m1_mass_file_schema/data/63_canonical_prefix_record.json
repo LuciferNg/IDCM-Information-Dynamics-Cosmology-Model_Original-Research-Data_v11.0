@@ -1,0 +1,122 @@
+{
+ "kind": "canonical_prefix_record",
+ "purpose": "docs/03 修正前見證與 dev 值之可追溯存檔（供 docs/55 與 docs/03 附註三引用）",
+ "backup_file": "backups/03_canonical.json.prepatch.bak",
+ "backup_sha256": "52b122824271fc7c0f88447775c1aea80900a57aed8241ba61cf3932a68dd611",
+ "backup_bytes": 3773,
+ "pre_patch_rows": {
+  "e": {
+   "p": 1,
+   "k": 2,
+   "encoding": [],
+   "sum_units": "0.0",
+   "dev": "0.0",
+   "degeneracy": 2,
+   "n_q": 1,
+   "sigma44": "0.004578693557"
+  },
+  "mu": {
+   "p": 0,
+   "k": 2,
+   "encoding": [
+    11,
+    31
+   ],
+   "sum_units": "3.7843417706496",
+   "dev": "0.00067935245",
+   "degeneracy": 1,
+   "n_q": 1
+  },
+  "tau": {
+   "p": 0,
+   "k": 19,
+   "encoding": [
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    34,
+    35,
+    36,
+    37,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44
+   ],
+   "sum_units": "63.623213081309",
+   "dev": "0.00096471916",
+   "degeneracy": 513,
+   "n_q": 1
+  },
+  "u": {
+   "p": 1,
+   "k": 2,
+   "encoding": [],
+   "sum_units": "0.0",
+   "dev": "0.0",
+   "degeneracy": 4,
+   "n_q": 1,
+   "sigma44": "0.01935420431"
+  },
+  "d": {
+   "p": 1,
+   "k": 2,
+   "encoding": [],
+   "sum_units": "0.0",
+   "dev": "0.0",
+   "degeneracy": 6,
+   "n_q": 1,
+   "sigma44": "0.04184450655"
+  },
+  "s": {
+   "p": 0,
+   "k": 3,
+   "encoding": [
+    2,
+    5,
+    31
+   ],
+   "sum_units": "3.3450129992613",
+   "dev": "0.0007610093",
+   "degeneracy": 7,
+   "n_q": 1
+  },
+  "c": {
+   "p": 0,
+   "k": 13,
+   "encoding": [
+    23,
+    25,
+    30,
+    33,
+    34,
+    35,
+    36,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44
+   ],
+   "sum_units": "45.580119081162",
+   "dev": "0.00099999537",
+   "degeneracy": 4285,
+   "n_q": 1
+  },
+  "b": {
+   "n_q": 2
+  },
+  "t": {
+   "n_q": 69
+  }
+ }
+}

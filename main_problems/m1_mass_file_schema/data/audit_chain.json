@@ -10,7 +10,7 @@
     },
     "② 每個 data/*.json 有 producer": {
       "pass": true,
-      "detail": "61 個 json；孤兒 = []"
+      "detail": "63 個 json；孤兒 = []"
     },
     "②b 每份 docs/NN 綁 data 產物（canon 表除外）": {
       "pass": true,
@@ -59,7 +59,8 @@
       "02_mc_null.json"
     ],
     "03_canonical_form.md": [
-      "03_canonical.json"
+      "03_canonical.json",
+      "63_canonical_prefix_record.json"
     ],
     "04_three_chain_presets.md": [
       "04_three_chain.json"
@@ -160,6 +161,8 @@
       "59_even_minimality_22.json",
       "60_even_minimality_proof.json",
       "61_inbound_round5_quotes.json",
+      "62_canonical_witness_audit.json",
+      "63_canonical_prefix_record.json",
       "audit_chain.json",
       "inputs.json",
       "l1_reproducibility.json",
@@ -306,6 +309,11 @@
     ],
     "54_inbound_round5_n0_consensus.md": [
       "61_inbound_round5_quotes.json"
+    ],
+    "55_canonical_form_audit.md": [
+      "03_canonical.json",
+      "62_canonical_witness_audit.json",
+      "63_canonical_prefix_record.json"
     ]
   },
   "producers": {
@@ -328,7 +336,8 @@
     "03_canonical.json": [
       "03_canonical_form.py",
       "05_doc_consistency.py",
-      "10_doc_index.py"
+      "10_doc_index.py",
+      "oneoff/canonical_witness_audit.py"
     ],
     "04_three_chain.json": [
       "04_three_chain_presets.py",
@@ -502,6 +511,12 @@
     ],
     "61_inbound_round5_quotes.json": [
       "oneoff/inbound_round5_verify.py"
+    ],
+    "62_canonical_witness_audit.json": [
+      "oneoff/canonical_witness_audit.py"
+    ],
+    "63_canonical_prefix_record.json": [
+      "oneoff/canonical_prefix_record.py"
     ],
     "audit_chain.json": [
       "10_doc_index.py",

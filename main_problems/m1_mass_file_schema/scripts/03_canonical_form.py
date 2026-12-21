@@ -71,21 +71,34 @@ def count_window(tabs, lo_t, hi_t, kmax, strict_lo=False, strict_hi=False):
 
 
 def first_in_window(tabs, lo_t, hi_t, kmax, strict_lo=False, strict_hi=False):
+    """窗內之**正規形見證**：先最小化支撐 k，同 k 內取索引序列字典序最小。
+
+    ★ 2026-12-22 根因修正（docs/55）：原版循 (k_A,k_B) 枚舉次序回傳首個命中，
+      與 docs/03 §0 凍結全序 (n_q, p, k, lex)↑ 之 lex 步驟**不符**。
+      本版對每個 k 收集窗內全部解（decode 後排序去重），取 min ⟹ 真 lex 最小。
+    """
     A, B = tabs["A"], tabs["B"]
-    for ka in range(0, min(kmax, len(A) - 1) + 1):
-        kb_max = min(kmax - ka, len(B) - 1)
-        sa, ma, ida = A[ka]
-        if sa.size == 0:
-            continue
-        for kb in range(0, kb_max + 1):
+    for k in range(0, kmax + 1):
+        best = None
+        for ka in range(0, min(k, len(A) - 1) + 1):
+            kb = k - ka
+            if kb < 0 or kb > len(B) - 1:
+                continue
+            sa, ma, ida = A[ka]
             sb, mb, idb = B[kb]
+            if sa.size == 0 or sb.size == 0:
+                continue
             lo_i = np.searchsorted(sb, lo_t - sa, side="right" if strict_lo else "left")
             hi_i = np.searchsorted(sb, hi_t - sa, side="left" if strict_hi else "right")
-            hit = np.nonzero(hi_i > lo_i)[0]
-            if hit.size:
-                ia = int(hit[0])
-                ib = int(lo_i[ia])
-                return decode(int(ma[ia]), ida), decode(int(mb[ib]), idb), ka + kb
+            cnt = hi_i - lo_i
+            for i in np.nonzero(cnt > 0)[0]:
+                base = decode(int(ma[i]), ida)
+                for j in range(int(lo_i[i]), int(hi_i[i])):
+                    cand = tuple(sorted(base + decode(int(mb[j]), idb)))
+                    if best is None or cand < best:
+                        best = cand
+        if best is not None:
+            return [], list(best), k
     return None, None, None
 
 
