@@ -1,0 +1,331 @@
+{
+ "kind": "even_support_law",
+ "construction": {
+  "n_mod_4_eq_0": "γ₄₄ + (n/4 − 1) 鏡像對 ⟹ 支撐 n/2 − 1（n ≥ 8）",
+  "n_mod_4_eq_2": "γ₂₂ + γ₄₄ + ((n−6)/4) 鏡像對 ⟹ 支撐 n/2 − 1（n ≥ 6）",
+  "pair_count": 21,
+  "coverage": "6 ≤ n ≤ 88（受鏡像對數 21 限制）"
+ },
+ "rows": [
+  {
+   "n": 6,
+   "support": 2,
+   "target_support": 2,
+   "value": "6.0",
+   "ok": true
+  },
+  {
+   "n": 8,
+   "support": 3,
+   "target_support": 3,
+   "value": "8.0",
+   "ok": true
+  },
+  {
+   "n": 10,
+   "support": 4,
+   "target_support": 4,
+   "value": "10.0",
+   "ok": true
+  },
+  {
+   "n": 12,
+   "support": 5,
+   "target_support": 5,
+   "value": "12.0",
+   "ok": true
+  },
+  {
+   "n": 14,
+   "support": 6,
+   "target_support": 6,
+   "value": "14.0",
+   "ok": true
+  },
+  {
+   "n": 16,
+   "support": 7,
+   "target_support": 7,
+   "value": "16.0",
+   "ok": true
+  },
+  {
+   "n": 18,
+   "support": 8,
+   "target_support": 8,
+   "value": "18.0",
+   "ok": true
+  },
+  {
+   "n": 20,
+   "support": 9,
+   "target_support": 9,
+   "value": "20.0",
+   "ok": true
+  },
+  {
+   "n": 22,
+   "support": 10,
+   "target_support": 10,
+   "value": "22.0",
+   "ok": true
+  },
+  {
+   "n": 24,
+   "support": 11,
+   "target_support": 11,
+   "value": "24.0",
+   "ok": true
+  },
+  {
+   "n": 26,
+   "support": 12,
+   "target_support": 12,
+   "value": "26.0",
+   "ok": true
+  },
+  {
+   "n": 28,
+   "support": 13,
+   "target_support": 13,
+   "value": "28.0",
+   "ok": true
+  },
+  {
+   "n": 30,
+   "support": 14,
+   "target_support": 14,
+   "value": "30.0",
+   "ok": true
+  },
+  {
+   "n": 32,
+   "support": 15,
+   "target_support": 15,
+   "value": "32.0",
+   "ok": true
+  },
+  {
+   "n": 34,
+   "support": 16,
+   "target_support": 16,
+   "value": "34.0",
+   "ok": true
+  },
+  {
+   "n": 36,
+   "support": 17,
+   "target_support": 17,
+   "value": "36.0",
+   "ok": true
+  },
+  {
+   "n": 38,
+   "support": 18,
+   "target_support": 18,
+   "value": "38.0",
+   "ok": true
+  },
+  {
+   "n": 40,
+   "support": 19,
+   "target_support": 19,
+   "value": "40.0",
+   "ok": true
+  },
+  {
+   "n": 42,
+   "support": 20,
+   "target_support": 20,
+   "value": "42.0",
+   "ok": true
+  },
+  {
+   "n": 44,
+   "support": 21,
+   "target_support": 21,
+   "value": "44.0",
+   "ok": true
+  },
+  {
+   "n": 46,
+   "support": 22,
+   "target_support": 22,
+   "value": "46.0",
+   "ok": true
+  },
+  {
+   "n": 48,
+   "support": 23,
+   "target_support": 23,
+   "value": "48.0",
+   "ok": true
+  },
+  {
+   "n": 50,
+   "support": 24,
+   "target_support": 24,
+   "value": "50.0",
+   "ok": true
+  },
+  {
+   "n": 52,
+   "support": 25,
+   "target_support": 25,
+   "value": "52.0",
+   "ok": true
+  },
+  {
+   "n": 54,
+   "support": 26,
+   "target_support": 26,
+   "value": "54.0",
+   "ok": true
+  },
+  {
+   "n": 56,
+   "support": 27,
+   "target_support": 27,
+   "value": "56.0",
+   "ok": true
+  },
+  {
+   "n": 58,
+   "support": 28,
+   "target_support": 28,
+   "value": "58.0",
+   "ok": true
+  },
+  {
+   "n": 60,
+   "support": 29,
+   "target_support": 29,
+   "value": "60.0",
+   "ok": true
+  },
+  {
+   "n": 62,
+   "support": 30,
+   "target_support": 30,
+   "value": "62.0",
+   "ok": true
+  },
+  {
+   "n": 64,
+   "support": 31,
+   "target_support": 31,
+   "value": "64.0",
+   "ok": true
+  },
+  {
+   "n": 66,
+   "support": 32,
+   "target_support": 32,
+   "value": "66.0",
+   "ok": true
+  },
+  {
+   "n": 68,
+   "support": 33,
+   "target_support": 33,
+   "value": "68.0",
+   "ok": true
+  },
+  {
+   "n": 70,
+   "support": 34,
+   "target_support": 34,
+   "value": "70.0",
+   "ok": true
+  },
+  {
+   "n": 72,
+   "support": 35,
+   "target_support": 35,
+   "value": "72.0",
+   "ok": true
+  },
+  {
+   "n": 74,
+   "support": 36,
+   "target_support": 36,
+   "value": "74.0",
+   "ok": true
+  },
+  {
+   "n": 76,
+   "support": 37,
+   "target_support": 37,
+   "value": "76.0",
+   "ok": true
+  },
+  {
+   "n": 78,
+   "support": 38,
+   "target_support": 38,
+   "value": "78.0",
+   "ok": true
+  },
+  {
+   "n": 80,
+   "support": 39,
+   "target_support": 39,
+   "value": "80.0",
+   "ok": true
+  },
+  {
+   "n": 82,
+   "support": 40,
+   "target_support": 40,
+   "value": "82.0",
+   "ok": true
+  },
+  {
+   "n": 84,
+   "support": 41,
+   "target_support": 41,
+   "value": "84.0",
+   "ok": true
+  },
+  {
+   "n": 86,
+   "support": 42,
+   "target_support": 42,
+   "value": "86.0",
+   "ok": true
+  },
+  {
+   "n": 88,
+   "support": 43,
+   "target_support": 43,
+   "value": "88.0",
+   "ok": true
+  }
+ ],
+ "minimality_n6_20": {
+  "6": 2,
+  "8": 3,
+  "10": 4,
+  "12": 5,
+  "14": 6,
+  "16": 7,
+  "18": 8,
+  "20": 9
+ },
+ "verdict": "上界對 6 ≤ n ≤ 88 為構造性定理；最小性對 n ≤ 20 由 ≤10 模窮盡證實；n ≥ 22 之最小性未證",
+ "checks": [
+  {
+   "name": "★ 上界構造：偶 n = 6…88 之顯式分解支撐恰 = n/2 − 1（42 個 n 全中）",
+   "ok": true,
+   "detail": "42/42｜示例 n=8 支撐 3、n=88 支撐 43"
+  },
+  {
+   "name": "最小性：n = 6…20 之最小支撐 = n/2 − 1（MITM 覆蓋 ≤10 模）",
+   "ok": true,
+   "detail": "{6: 2, 8: 3, 10: 4, 12: 5, 14: 6, 16: 7, 18: 8, 20: 9}"
+  }
+ ],
+ "n_pass": 2,
+ "n_total": 2,
+ "n_fail": 0
+}

@@ -10,7 +10,7 @@
     },
     "② 每個 data/*.json 有 producer": {
       "pass": true,
-      "detail": "48 個 json；孤兒 = []"
+      "detail": "49 個 json；孤兒 = []"
     },
     "②b 每份 docs/NN 綁 data 產物（canon 表除外）": {
       "pass": true,
@@ -147,6 +147,7 @@
       "46_mstar_structural_adjudication.json",
       "47_parity_theorem.json",
       "48_even_index_lemma.json",
+      "49_even_support_law.json",
       "audit_chain.json",
       "inputs.json",
       "l1_reproducibility.json",
@@ -254,6 +255,9 @@
     ],
     "42_even_index_lemma.md": [
       "48_even_index_lemma.json"
+    ],
+    "43_even_support_law.md": [
+      "49_even_support_law.json"
     ]
   },
   "producers": {
@@ -408,6 +412,9 @@
     ],
     "48_even_index_lemma.json": [
       "oneoff/even_index_lemma.py"
+    ],
+    "49_even_support_law.json": [
+      "oneoff/even_support_law.py"
     ],
     "audit_chain.json": [
       "10_doc_index.py",
