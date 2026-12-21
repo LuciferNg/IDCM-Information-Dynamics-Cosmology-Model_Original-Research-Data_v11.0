@@ -1,0 +1,702 @@
+{
+ "kind": "supersession_ledger",
+ "purpose": "全域撤回／判死台賬：已被取代之表述出現位置與分類（history／DRIFT）",
+ "items": [
+  {
+   "id": "S1a",
+   "token": "0.082739837",
+   "what": "ΔH₀（b）作為物理量",
+   "superseded": "2026-12-22",
+   "canon": [
+    "37_unit_identity_and_external_compat.md",
+    "54_inbound_round5_n0_consensus.md"
+   ],
+   "note_marker": "附註二（2026-12-22"
+  },
+  {
+   "id": "S1b",
+   "token": "0.0011107922",
+   "what": "ΔH₀（t）作為物理量",
+   "superseded": "2026-12-22",
+   "canon": [
+    "37_unit_identity_and_external_compat.md",
+    "54_inbound_round5_n0_consensus.md"
+   ],
+   "note_marker": "附註二（2026-12-22"
+  },
+  {
+   "id": "S2",
+   "token": "1.32 倍",
+   "what": "「窗比 σ(H₀)/H₀ 更緊 1.32 倍」跨範疇比較",
+   "superseded": "2026-12-22",
+   "canon": [
+    "37_unit_identity_and_external_compat.md",
+    "54_inbound_round5_n0_consensus.md"
+   ],
+   "note_marker": "附註二（2026-12-22"
+  },
+  {
+   "id": "S3",
+   "token": "層級不同",
+   "what": "n(M₀) 之「兩層並存／層級不同」措辭",
+   "superseded": "2026-12-22",
+   "canon": [
+    "45_inbound_round4_m19_m5_m8_m30.md",
+    "54_inbound_round5_n0_consensus.md"
+   ],
+   "note_marker": "附註一（2026-12-22"
+  },
+  {
+   "id": "S4a",
+   "token": "2, 5, 31",
+   "what": "s 之舊見證（非 lex 最小）",
+   "superseded": "2026-12-22",
+   "canon": [
+    "03_canonical_form.md"
+   ],
+   "note_marker": "附註三（2026-12-22"
+  },
+  {
+   "id": "S4b",
+   "token": "24..32, 34..37",
+   "what": "τ 之舊見證（非 lex 最小）",
+   "superseded": "2026-12-22",
+   "canon": [
+    "03_canonical_form.md"
+   ],
+   "note_marker": "附註三（2026-12-22"
+  },
+  {
+   "id": "S4c",
+   "token": "23, 25, 30, 33..36",
+   "what": "c 之舊見證（非 lex 最小）",
+   "superseded": "2026-12-22",
+   "canon": [
+    "03_canonical_form.md"
+   ],
+   "note_marker": "附註三（2026-12-22"
+  },
+  {
+   "id": "S5a",
+   "token": "0.0007610093",
+   "what": "s 之舊 dev",
+   "superseded": "2026-12-22",
+   "canon": [
+    "03_canonical_form.md"
+   ],
+   "note_marker": "附註三（2026-12-22"
+  },
+  {
+   "id": "S5b",
+   "token": "0.00096471916",
+   "what": "τ 之舊 dev",
+   "superseded": "2026-12-22",
+   "canon": [
+    "03_canonical_form.md"
+   ],
+   "note_marker": "附註三（2026-12-22"
+  },
+  {
+   "id": "S5c",
+   "token": "0.00099999537",
+   "what": "c 之舊 dev",
+   "superseded": "2026-12-22",
+   "canon": [
+    "03_canonical_form.md"
+   ],
+   "note_marker": "附註三（2026-12-22"
+  },
+  {
+   "id": "S6",
+   "token": "R7¹²-a",
+   "what": "R7¹²-a 之狀態（🟡 條件式 → ✅ 判結）",
+   "superseded": "2026-12-22",
+   "canon": [
+    "54_inbound_round5_n0_consensus.md",
+    "12_open_problems_inventory.md"
+   ],
+   "note_marker": "判結"
+  }
+ ],
+ "hits": [
+  {
+   "item": "S1a",
+   "token": "0.082739837",
+   "file": "37_unit_identity_and_external_compat.md",
+   "line": 14,
+   "class": "history(原節，同檔有更正)"
+  },
+  {
+   "item": "S1a",
+   "token": "0.082739837",
+   "file": "37_unit_identity_and_external_compat.md",
+   "line": 96,
+   "class": "history(原節，同檔有更正)"
+  },
+  {
+   "item": "S1a",
+   "token": "0.082739837",
+   "file": "37_unit_identity_and_external_compat.md",
+   "line": 107,
+   "class": "history(附註內)"
+  },
+  {
+   "item": "S1a",
+   "token": "0.082739837",
+   "file": "54_inbound_round5_n0_consensus.md",
+   "line": 27,
+   "class": "canonical(更正文件本身)"
+  },
+  {
+   "item": "S1a",
+   "token": "0.082739837",
+   "file": "57_supersession_ledger.md",
+   "line": 23,
+   "class": "history(同檔另有更正段)"
+  },
+  {
+   "item": "S1b",
+   "token": "0.0011107922",
+   "file": "37_unit_identity_and_external_compat.md",
+   "line": 15,
+   "class": "history(原節，同檔有更正)"
+  },
+  {
+   "item": "S1b",
+   "token": "0.0011107922",
+   "file": "37_unit_identity_and_external_compat.md",
+   "line": 96,
+   "class": "history(原節，同檔有更正)"
+  },
+  {
+   "item": "S1b",
+   "token": "0.0011107922",
+   "file": "37_unit_identity_and_external_compat.md",
+   "line": 107,
+   "class": "history(附註內)"
+  },
+  {
+   "item": "S1b",
+   "token": "0.0011107922",
+   "file": "54_inbound_round5_n0_consensus.md",
+   "line": 27,
+   "class": "canonical(更正文件本身)"
+  },
+  {
+   "item": "S1b",
+   "token": "0.0011107922",
+   "file": "57_supersession_ledger.md",
+   "line": 23,
+   "class": "history(同檔另有更正段)"
+  },
+  {
+   "item": "S2",
+   "token": "1.32 倍",
+   "file": "12_open_problems_inventory.md",
+   "line": 194,
+   "class": "history(該行屬更正語境)"
+  },
+  {
+   "item": "S2",
+   "token": "1.32 倍",
+   "file": "37_unit_identity_and_external_compat.md",
+   "line": 23,
+   "class": "history(原節，同檔有更正)"
+  },
+  {
+   "item": "S2",
+   "token": "1.32 倍",
+   "file": "37_unit_identity_and_external_compat.md",
+   "line": 96,
+   "class": "history(原節，同檔有更正)"
+  },
+  {
+   "item": "S2",
+   "token": "1.32 倍",
+   "file": "37_unit_identity_and_external_compat.md",
+   "line": 100,
+   "class": "history(附註內)"
+  },
+  {
+   "item": "S2",
+   "token": "1.32 倍",
+   "file": "37_unit_identity_and_external_compat.md",
+   "line": 106,
+   "class": "history(附註內)"
+  },
+  {
+   "item": "S2",
+   "token": "1.32 倍",
+   "file": "37_unit_identity_and_external_compat.md",
+   "line": 108,
+   "class": "history(附註內)"
+  },
+  {
+   "item": "S2",
+   "token": "1.32 倍",
+   "file": "45_inbound_round4_m19_m5_m8_m30.md",
+   "line": 63,
+   "class": "history(該行屬更正語境)"
+  },
+  {
+   "item": "S2",
+   "token": "1.32 倍",
+   "file": "54_inbound_round5_n0_consensus.md",
+   "line": 24,
+   "class": "canonical(更正文件本身)"
+  },
+  {
+   "item": "S2",
+   "token": "1.32 倍",
+   "file": "54_inbound_round5_n0_consensus.md",
+   "line": 28,
+   "class": "canonical(更正文件本身)"
+  },
+  {
+   "item": "S2",
+   "token": "1.32 倍",
+   "file": "54_inbound_round5_n0_consensus.md",
+   "line": 30,
+   "class": "canonical(更正文件本身)"
+  },
+  {
+   "item": "S2",
+   "token": "1.32 倍",
+   "file": "54_inbound_round5_n0_consensus.md",
+   "line": 98,
+   "class": "canonical(更正文件本身)"
+  },
+  {
+   "item": "S2",
+   "token": "1.32 倍",
+   "file": "57_supersession_ledger.md",
+   "line": 12,
+   "class": "history(該行屬更正語境)"
+  },
+  {
+   "item": "S2",
+   "token": "1.32 倍",
+   "file": "57_supersession_ledger.md",
+   "line": 24,
+   "class": "history(同檔另有更正段)"
+  },
+  {
+   "item": "S3",
+   "token": "層級不同",
+   "file": "20_nq_window_and_class_feasibility.md",
+   "line": 82,
+   "class": "history(同檔另有更正段)"
+  },
+  {
+   "item": "S3",
+   "token": "層級不同",
+   "file": "37_unit_identity_and_external_compat.md",
+   "line": 88,
+   "class": "history(同檔另有更正段)"
+  },
+  {
+   "item": "S3",
+   "token": "層級不同",
+   "file": "45_inbound_round4_m19_m5_m8_m30.md",
+   "line": 52,
+   "class": "history(原節，同檔有更正)"
+  },
+  {
+   "item": "S3",
+   "token": "層級不同",
+   "file": "45_inbound_round4_m19_m5_m8_m30.md",
+   "line": 75,
+   "class": "history(附註內)"
+  },
+  {
+   "item": "S3",
+   "token": "層級不同",
+   "file": "45_inbound_round4_m19_m5_m8_m30.md",
+   "line": 78,
+   "class": "history(附註內)"
+  },
+  {
+   "item": "S3",
+   "token": "層級不同",
+   "file": "45_inbound_round4_m19_m5_m8_m30.md",
+   "line": 79,
+   "class": "history(附註內)"
+  },
+  {
+   "item": "S3",
+   "token": "層級不同",
+   "file": "45_inbound_round4_m19_m5_m8_m30.md",
+   "line": 82,
+   "class": "history(附註內)"
+  },
+  {
+   "item": "S3",
+   "token": "層級不同",
+   "file": "52_residuals_closed.md",
+   "line": 46,
+   "class": "history(原節，同檔有更正)"
+  },
+  {
+   "item": "S3",
+   "token": "層級不同",
+   "file": "52_residuals_closed.md",
+   "line": 71,
+   "class": "history(附註內)"
+  },
+  {
+   "item": "S3",
+   "token": "層級不同",
+   "file": "52_residuals_closed.md",
+   "line": 73,
+   "class": "history(附註內)"
+  },
+  {
+   "item": "S3",
+   "token": "層級不同",
+   "file": "54_inbound_round5_n0_consensus.md",
+   "line": 12,
+   "class": "canonical(更正文件本身)"
+  },
+  {
+   "item": "S3",
+   "token": "層級不同",
+   "file": "54_inbound_round5_n0_consensus.md",
+   "line": 21,
+   "class": "canonical(更正文件本身)"
+  },
+  {
+   "item": "S3",
+   "token": "層級不同",
+   "file": "57_supersession_ledger.md",
+   "line": 13,
+   "class": "history(該行屬更正語境)"
+  },
+  {
+   "item": "S3",
+   "token": "層級不同",
+   "file": "57_supersession_ledger.md",
+   "line": 25,
+   "class": "history(同檔另有更正段)"
+  },
+  {
+   "item": "S3",
+   "token": "層級不同",
+   "file": "57_supersession_ledger.md",
+   "line": 34,
+   "class": "history(該行屬更正語境)"
+  },
+  {
+   "item": "S3",
+   "token": "層級不同",
+   "file": "57_supersession_ledger.md",
+   "line": 52,
+   "class": "history(該行屬更正語境)"
+  },
+  {
+   "item": "S4a",
+   "token": "2, 5, 31",
+   "file": "03_canonical_form.md",
+   "line": 102,
+   "class": "history(附註內)"
+  },
+  {
+   "item": "S4a",
+   "token": "2, 5, 31",
+   "file": "55_canonical_form_audit.md",
+   "line": 25,
+   "class": "canonical(更正文件本身)"
+  },
+  {
+   "item": "S4b",
+   "token": "24..32, 34..37",
+   "file": "03_canonical_form.md",
+   "line": 102,
+   "class": "history(附註內)"
+  },
+  {
+   "item": "S4c",
+   "token": "23, 25, 30, 33..36",
+   "file": "03_canonical_form.md",
+   "line": 103,
+   "class": "history(附註內)"
+  },
+  {
+   "item": "S5a",
+   "token": "0.0007610093",
+   "file": "03_canonical_form.md",
+   "line": 102,
+   "class": "history(附註內)"
+  },
+  {
+   "item": "S5a",
+   "token": "0.0007610093",
+   "file": "57_supersession_ledger.md",
+   "line": 27,
+   "class": "history(該行屬更正語境)"
+  },
+  {
+   "item": "S5b",
+   "token": "0.00096471916",
+   "file": "03_canonical_form.md",
+   "line": 102,
+   "class": "history(附註內)"
+  },
+  {
+   "item": "S5b",
+   "token": "0.00096471916",
+   "file": "57_supersession_ledger.md",
+   "line": 27,
+   "class": "history(該行屬更正語境)"
+  },
+  {
+   "item": "S5c",
+   "token": "0.00099999537",
+   "file": "03_canonical_form.md",
+   "line": 103,
+   "class": "history(附註內)"
+  },
+  {
+   "item": "S5c",
+   "token": "0.00099999537",
+   "file": "57_supersession_ledger.md",
+   "line": 27,
+   "class": "history(該行屬更正語境)"
+  },
+  {
+   "item": "S6",
+   "token": "R7¹²-a",
+   "file": "12_open_problems_inventory.md",
+   "line": 194,
+   "class": "history(附註內)"
+  },
+  {
+   "item": "S6",
+   "token": "R7¹²-a",
+   "file": "14_scripts_manifest.md",
+   "line": 96,
+   "class": "history(原節，同檔有更正)"
+  },
+  {
+   "item": "S6",
+   "token": "R7¹²-a",
+   "file": "14_scripts_manifest.md",
+   "line": 115,
+   "class": "history(附註內)"
+  },
+  {
+   "item": "S6",
+   "token": "R7¹²-a",
+   "file": "36_scale_grid_zero_residual.md",
+   "line": 95,
+   "class": "history(歷史快照——docs/57 裁決)"
+  },
+  {
+   "item": "S6",
+   "token": "R7¹²-a",
+   "file": "37_unit_identity_and_external_compat.md",
+   "line": 1,
+   "class": "history(原節，同檔有更正)"
+  },
+  {
+   "item": "S6",
+   "token": "R7¹²-a",
+   "file": "37_unit_identity_and_external_compat.md",
+   "line": 58,
+   "class": "history(原節，同檔有更正)"
+  },
+  {
+   "item": "S6",
+   "token": "R7¹²-a",
+   "file": "37_unit_identity_and_external_compat.md",
+   "line": 79,
+   "class": "history(原節，同檔有更正)"
+  },
+  {
+   "item": "S6",
+   "token": "R7¹²-a",
+   "file": "37_unit_identity_and_external_compat.md",
+   "line": 112,
+   "class": "history(附註內)"
+  },
+  {
+   "item": "S6",
+   "token": "R7¹²-a",
+   "file": "45_inbound_round4_m19_m5_m8_m30.md",
+   "line": 63,
+   "class": "history(該行屬更正語境)"
+  },
+  {
+   "item": "S6",
+   "token": "R7¹²-a",
+   "file": "45_inbound_round4_m19_m5_m8_m30.md",
+   "line": 68,
+   "class": "history(同檔另有更正段)"
+  },
+  {
+   "item": "S6",
+   "token": "R7¹²-a",
+   "file": "47_full_k_exactness_and_floors.md",
+   "line": 73,
+   "class": "history(歷史快照——docs/57 裁決)"
+  },
+  {
+   "item": "S6",
+   "token": "R7¹²-a",
+   "file": "48_floor_k_structure.md",
+   "line": 66,
+   "class": "history(同檔另有更正段)"
+  },
+  {
+   "item": "S6",
+   "token": "R7¹²-a",
+   "file": "49_density_heuristic_refuted.md",
+   "line": 63,
+   "class": "history(歷史快照——docs/57 裁決)"
+  },
+  {
+   "item": "S6",
+   "token": "R7¹²-a",
+   "file": "50_separation_bound.md",
+   "line": 69,
+   "class": "history(歷史快照——docs/57 裁決)"
+  },
+  {
+   "item": "S6",
+   "token": "R7¹²-a",
+   "file": "51_trace_selection_rule.md",
+   "line": 88,
+   "class": "history(歷史快照——docs/57 裁決)"
+  },
+  {
+   "item": "S6",
+   "token": "R7¹²-a",
+   "file": "52_residuals_closed.md",
+   "line": 42,
+   "class": "history(原節，同檔有更正)"
+  },
+  {
+   "item": "S6",
+   "token": "R7¹²-a",
+   "file": "52_residuals_closed.md",
+   "line": 63,
+   "class": "history(原節，同檔有更正)"
+  },
+  {
+   "item": "S6",
+   "token": "R7¹²-a",
+   "file": "52_residuals_closed.md",
+   "line": 68,
+   "class": "history(原節，同檔有更正)"
+  },
+  {
+   "item": "S6",
+   "token": "R7¹²-a",
+   "file": "52_residuals_closed.md",
+   "line": 71,
+   "class": "history(原節，同檔有更正)"
+  },
+  {
+   "item": "S6",
+   "token": "R7¹²-a",
+   "file": "52_residuals_closed.md",
+   "line": 73,
+   "class": "history(附註內)"
+  },
+  {
+   "item": "S6",
+   "token": "R7¹²-a",
+   "file": "52_residuals_closed.md",
+   "line": 74,
+   "class": "history(附註內)"
+  },
+  {
+   "item": "S6",
+   "token": "R7¹²-a",
+   "file": "53_even_minimality_proof.md",
+   "line": 65,
+   "class": "history(歷史快照——docs/57 裁決)"
+  },
+  {
+   "item": "S6",
+   "token": "R7¹²-a",
+   "file": "54_inbound_round5_n0_consensus.md",
+   "line": 18,
+   "class": "canonical(更正文件本身)"
+  },
+  {
+   "item": "S6",
+   "token": "R7¹²-a",
+   "file": "54_inbound_round5_n0_consensus.md",
+   "line": 35,
+   "class": "canonical(更正文件本身)"
+  },
+  {
+   "item": "S6",
+   "token": "R7¹²-a",
+   "file": "54_inbound_round5_n0_consensus.md",
+   "line": 40,
+   "class": "canonical(更正文件本身)"
+  },
+  {
+   "item": "S6",
+   "token": "R7¹²-a",
+   "file": "54_inbound_round5_n0_consensus.md",
+   "line": 100,
+   "class": "canonical(更正文件本身)"
+  },
+  {
+   "item": "S6",
+   "token": "R7¹²-a",
+   "file": "54_inbound_round5_n0_consensus.md",
+   "line": 109,
+   "class": "canonical(更正文件本身)"
+  },
+  {
+   "item": "S6",
+   "token": "R7¹²-a",
+   "file": "57_supersession_ledger.md",
+   "line": 28,
+   "class": "history(附註內)"
+  },
+  {
+   "item": "S6",
+   "token": "R7¹²-a",
+   "file": "57_supersession_ledger.md",
+   "line": 34,
+   "class": "history(附註內)"
+  },
+  {
+   "item": "S6",
+   "token": "R7¹²-a",
+   "file": "57_supersession_ledger.md",
+   "line": 35,
+   "class": "history(附註內)"
+  },
+  {
+   "item": "S6",
+   "token": "R7¹²-a",
+   "file": "57_supersession_ledger.md",
+   "line": 36,
+   "class": "history(附註內)"
+  },
+  {
+   "item": "S6",
+   "token": "R7¹²-a",
+   "file": "57_supersession_ledger.md",
+   "line": 50,
+   "class": "history(附註內)"
+  },
+  {
+   "item": "S6",
+   "token": "R7¹²-a",
+   "file": "57_supersession_ledger.md",
+   "line": 52,
+   "class": "history(附註內)"
+  }
+ ],
+ "drift": [],
+ "n_files": 57,
+ "n_items": 11,
+ "n_hits": 82,
+ "n_drift": 0
+}
