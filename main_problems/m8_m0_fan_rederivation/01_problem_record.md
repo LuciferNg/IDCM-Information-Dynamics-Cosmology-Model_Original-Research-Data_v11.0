@@ -1646,6 +1646,8 @@ L1 284／L2 34／L3 42（audit 見 data/09_full_audit.json）
 
 ### 四十·6 ★ M1 之問：H₀ ∝ M₀（n = 1）—— 成立，屬結構
 
+> ⚠ **本節判詞已被 §四十·8 推翻**：以 `μ` 為變量時 `n = 0`；`n = 1` 只屬整體單位重標度。本節保留作歷史，引用一律用 §四十·8。
+
 ```
 錨鏈：M₀ = N_O38·ħω_ring（N_O38 無量綱 defect anchor）｜H₀ = κ·ω_ring，κ = 0.92860035152
 ⟹ 兩者對唯一有量綱錨 ω_ring 皆 1 次齊次 ⟹ n = 1 精確（非假設）
@@ -1685,4 +1687,20 @@ L1 292／L2 34／L3 42（audit 見 data/09_full_audit.json）
 處置：即發【更正前筆：技術性截斷】append-only 補正（ledger 無改單筆功能）；內容實質不變
 紀律：今後 register note 一律不用反引號，改用「」；送出後即核頭尾完整性
 已寫入 skill：register-handoff-handling／references/register-note-pitfalls.md
+```
+
+### 四十·11 外部核帳 ＋ 下游漂移掃描（append，2026-12-21 收尾）
+
+```
+入站 43（全部 handed_off；withdrawn／retract = 0）⟹ 待承接 0
+出向 63 條，ref 路徑全部存在（0 斷鏈）
+register check：STATUS-DRIFT 1 = O78（register=closed 而 README=open）⟹ 屬 v10 O78 域，非本記錄，只報告
+★ 下游漂移：n = 1 之殘留三處（docs/28 §10·5 標題、§12 彙總行、本記錄 §四十·6 標題）
+  ⟹ 三處皆插 ⚠ 預讀警示（只插不刪）＋ docs/28 §14 立「預讀索引」列明有效／被推翻之節
+```
+
+### 四十·12 當前水位（本節為機器讀取點）
+
+```
+L1 292／L2 34／L3 42（audit 見 data/09_full_audit.json）
 ```
