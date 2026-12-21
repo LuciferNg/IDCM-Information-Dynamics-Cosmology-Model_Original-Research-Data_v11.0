@@ -1,0 +1,71 @@
+{
+ "kind": "even_index_lemma",
+ "minpoly_c": "x**10 - 11*x**8 + 44*x**6 - 77*x**4 + 55*x**2 - 11",
+ "degree": 10,
+ "notes": "x_b = 2cos(πb/22)；有理 ⟺ ℚ(c) 部分為 0；本支以 Fraction 精確算術窮盡",
+ "single_rational_b": [
+  11,
+  22
+ ],
+ "rational_sum_values": [
+  "-2",
+  "0",
+  "2"
+ ],
+ "witnesses": {
+  "-2": {
+   "modes": [
+    {
+     "b": 22,
+     "sigma": 1
+    }
+   ],
+   "count": 63
+  },
+  "0": {
+   "modes": [
+    {
+     "b": 11,
+     "sigma": 1
+    }
+   ],
+   "count": 242
+  },
+  "2": {
+   "modes": [
+    {
+     "b": 22,
+     "sigma": -1
+    }
+   ],
+   "count": 63
+  }
+ },
+ "n_rational_sums": 368,
+ "conclusion": "偶索引支撐 ≤4 之有理和 ∈ {−2,0,2} ⟹ 全偶 ⟹ R7¹⁵-a 之引理成立（精確算術）",
+ "checks": [
+  {
+   "name": "c = 2cos(π/22) = ζ₄₄ + ζ₄₄^{−1} 之 minpoly 次數 = 10（ℚ(ζ₄₄)^+；原寫 5，錯）",
+   "ok": true,
+   "detail": "x**10 - 11*x**8 + 44*x**6 - 77*x**4 + 55*x**2 - 11"
+  },
+  {
+   "name": "單項有理者僅 b = 11（x = 0）與 b = 22（x = −2）",
+   "ok": true,
+   "detail": "b = [11, 22]｜r = ['0', '-2']"
+  },
+  {
+   "name": "★ 引理：偶索引支撐 ≤4 之有理和只取 {−2, 0, 2}",
+   "ok": true,
+   "detail": "實得 ['-2', '0', '2']"
+  },
+  {
+   "name": "⟹ 每個有理和皆為偶數（含 0）",
+   "ok": true,
+   "detail": "['-2', '0', '2']"
+  }
+ ],
+ "n_pass": 4,
+ "n_total": 4,
+ "n_fail": 0
+}
