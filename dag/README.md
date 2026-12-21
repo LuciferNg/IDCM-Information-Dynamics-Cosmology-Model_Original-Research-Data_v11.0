@@ -1,4 +1,4 @@
-# dag/ — v11.0 關係圖（事實層）
+# dag/ — v11.0 關係圖（事實層）＋ 生成索引
 
 **唔係內容索引。** 內容／符號索引（邊份文、邊個函數、邊一行、file_sha）由 RAG 負責
 （Qdrant `idcm-v11-0`，15,903 points，payload: path/name/type/line/file_sha）。
@@ -6,15 +6,37 @@
 
 ## 檔案
 
-| 檔 | 內容 | 大小 |
-|:--|:--|--:|
-| `dag.json` | 節點 + 邊 + 統計 + `content_hash` | ~6.3 MB |
-| `dag_state.json` | 摘要：每記錄 docs/scripts/狀態/事件數、斷鏈分類、孤兒清單 | ~80 KB |
+| 檔 | 內容 | 誰寫 |
+|:--|:--|:--|
+| `dag.json` | 節點 + 邊 + 統計 + `content_hash`（~6.3 MB） | `tools/dag_build.py` |
+| `dag_state.json` | 摘要：每記錄 docs/scripts/狀態/事件數、斷鏈分類、孤兒 | `tools/dag_build.py` |
+| `INDEX.md` | 全版本索引（每記錄一節） | `tools/dag_render.py` |
+| `index/<PID>.md` | 單記錄切片（59 份） | `tools/dag_render.py` |
+| `index/.render.json` | 每檔 hash + overall（防手改／防過期） | `tools/dag_render.py` |
+
+## 政策（用戶裁示 2026-12-21）
+
+- **斷鏈容許存在，只作警告**，唔阻擋任何流程，亦唔會自動修。
+- `register.py check` 尾段印 `[dag]` 行（節點／邊／斷鏈／孤兒／建圖後改動）。
+- 只有 `REGISTER_DAG_STRICT=1` 才把 DAG 警告升級為 HARD DRIFT（實測 19 → 20）。
+
+## 建圖 / 渲染
+
+```bash
+/usr/bin/python3 tools/dag_build.py            # 事實層（~2.6 s）
+/usr/bin/python3 tools/dag_build.py --check    # 建圖 + 完整性檢查
+/usr/bin/python3 tools/dag_render.py           # 渲染 INDEX.md + 59 切片
+/usr/bin/python3 tools/dag_render.py --check   # 驗 hash（手改或過期 ⟹ FAIL）
+```
+
+- `content_hash` 只覆蓋 sha／結構／邊，剔除 `mtime` 與 `generated_at` ⟹ **重跑必同 hash**（已驗）。
+- 渲染排序全部確定性（平手按路徑名），否則 INDEX 每次 hash 都會變。
+- 唔用 LLM、唔用 embedding：確定性、可 diff、可驗。
 
 ## 節點
 
 ```
-rec:<PID>     記錄（M1…M63；title/status 來自 TOPIC_MAP，缺者由 README H1 + register 補）
+rec:<PID>     記錄（M1…M63；title/status 來自 TOPIC_MAP，表格截斷或未收錄者用 README H1 + register）
 file:<path>   .md → doc｜.py → script｜其他 → data
 ```
 
@@ -27,17 +49,6 @@ handoff       記錄 → 記錄（register handed_off，取每對最新一條，
 refs_doc      檔 → 檔（正文出現路徑；同名唯一者視為跨記錄引用）
 refs_script   檔 → .py（同上）
 ```
-
-## 建圖
-
-```bash
-/usr/bin/python3 tools/dag_build.py           # 重建
-/usr/bin/python3 tools/dag_build.py --check   # 重建 + 完整性檢查
-```
-
-- 執行時間：**約 2.6 秒**（7,096 節點 / 17,906 邊）。
-- `content_hash` 只覆蓋 sha／結構／邊，剔除 `mtime` 與 `generated_at` ⟹ **重跑必同 hash**（可入 CI）。
-- 唔用 LLM、唔用 embedding：確定性、可 diff、可驗。
 
 ## 檢查項（--check）
 
@@ -57,4 +68,8 @@ docs 無任何入邊（孤兒；已排除 README/SESSION_START/01_problem_record
 # 某記錄 docs 有幾多冇入邊
 ```
 
-工具未封裝成 CLI；需要時用 10 行 Python 讀 `dag.json` 即可（見根目錄決策記錄）。
+## 已知限制
+
+- TOPIC_MAP 生成於 2026-12-14，未收錄 M61–M63（fallback 補，`meta_source=fs+register`）。
+- 斷鏈分類中「搬移」用同名唯一啟發式，非真 rename 追蹤。
+- 索引「一句」取 docs 首個 H1；未接 RAG 摘要（保持零依賴、零 LLM）。
