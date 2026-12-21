@@ -1,0 +1,99 @@
+{
+ "kind": "zero_residual_nogo",
+ "question": "是否存在非負整數 c 使 Σc_nγ_n = t 精確（殘差 0，無 ε）",
+ "field": "α = 2cos(2π/88)，degree 20；L = ker(ℤ^44 → ℚ(α)/ℚ)，rank 25",
+ "minpoly": "alpha**20 - 20*alpha**18 + 169*alpha**16 - 784*alpha**14 + 2172*alpha**12 - 3664*alpha**10 + 3683*alpha**8 - 2072*alpha**6 + 575*alpha**4 - 60*alpha**2 + 1",
+ "lattice_step_M_cap_Q": "1",
+ "rows": [
+  {
+   "particle": "e",
+   "t": "1277497375/69752286278",
+   "t_over_step_is_integer": false,
+   "zero_residual_possible": false
+  },
+  {
+   "particle": "u",
+   "t": "2700000000/34876143139",
+   "t_over_step_is_integer": false,
+   "zero_residual_possible": false
+  },
+  {
+   "particle": "d",
+   "t": "5837500000/34876143139",
+   "t_over_step_is_integer": false,
+   "zero_residual_possible": false
+  },
+  {
+   "particle": "s",
+   "t": "116750000000/34876143139",
+   "t_over_step_is_integer": false,
+   "zero_residual_possible": false
+  },
+  {
+   "particle": "mu",
+   "t": "132072969375/34876143139",
+   "t_over_step_is_integer": false,
+   "zero_residual_possible": false
+  },
+  {
+   "particle": "c",
+   "t": "83750000000/1835586481",
+   "t_over_step_is_integer": false,
+   "zero_residual_possible": false
+  },
+  {
+   "particle": "tau",
+   "t": "2221075000000/34876143139",
+   "t_over_step_is_integer": false,
+   "zero_residual_possible": false
+  },
+  {
+   "particle": "b",
+   "t": "275000000000/1835586481",
+   "t_over_step_is_integer": false,
+   "zero_residual_possible": false
+  },
+  {
+   "particle": "t",
+   "t": "215712500000000/34876143139",
+   "t_over_step_is_integer": false,
+   "zero_residual_possible": false
+  }
+ ],
+ "verdict": "零殘差不可能（除測度零集）：t ∉ M∩ℚ ⟹ 質量檔案本質上係近似編碼，ε 不可免",
+ "checks": [
+  {
+   "name": "α = 2cos(2π/88) 之最小多項式 degree = 20（= φ(88)/2）",
+   "ok": true,
+   "detail": "degree = 20"
+  },
+  {
+   "name": "u_n + u_{44−n} = 0 逐係數成立（n = 1…43）⟹ γ_n + γ_{44−n} = 4",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "ℤ-核之 rank = 44 − 19 = 25",
+   "ok": true,
+   "detail": "rank = 25"
+  },
+  {
+   "name": "全部核向量之 Σc_nγ_n 皆為有理",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "M∩ℚ 之格步長 = gcd(值)/lcm(分母)",
+   "ok": true,
+   "detail": "step = 1｜G = 1｜D = 1"
+  },
+  {
+   "name": "全部 9 粒子之 t 皆**不**落在 M∩ℚ 格上 ⟹ 零殘差不可能",
+   "ok": true,
+   "detail": "[[\"e\", false], [\"u\", false], [\"d\", false], [\"s\", false], [\"mu\", false], [\"c\", false], [\"tau\", false], [\"b\", false], [\"t\", false]]"
+  }
+ ],
+ "n_pass": 6,
+ "n_total": 6,
+ "n_fail": 0
+}

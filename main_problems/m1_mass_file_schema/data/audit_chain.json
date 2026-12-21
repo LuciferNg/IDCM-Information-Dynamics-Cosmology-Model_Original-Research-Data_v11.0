@@ -10,7 +10,7 @@
     },
     "② 每個 data/*.json 有 producer": {
       "pass": true,
-      "detail": "34 個 json；孤兒 = []"
+      "detail": "35 個 json；孤兒 = []"
     },
     "②b 每份 docs/NN 綁 data 產物（canon 表除外）": {
       "pass": true,
@@ -133,6 +133,7 @@
       "32_light_sector_nogo.json",
       "33_light_multislot_exact.json",
       "34_tau_min_slots_exact.json",
+      "35_zero_residual_nogo.json",
       "audit_chain.json",
       "inputs.json",
       "l1_reproducibility.json",
@@ -190,6 +191,9 @@
     ],
     "28_tau_min_slots_and_mirror_identity.md": [
       "34_tau_min_slots_exact.json"
+    ],
+    "29_zero_residual_nogo.md": [
+      "35_zero_residual_nogo.json"
     ]
   },
   "producers": {
@@ -300,6 +304,9 @@
     ],
     "34_tau_min_slots_exact.json": [
       "oneoff/tau_min_slots_deficit.py"
+    ],
+    "35_zero_residual_nogo.json": [
+      "oneoff/zero_residual_nogo.py"
     ],
     "audit_chain.json": [
       "10_doc_index.py",
