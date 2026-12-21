@@ -1,0 +1,41 @@
+{
+ "kind": "even_minimality_proof",
+ "theorem": "偶 n ≥ 6：最小支撐 = n/2 − 1（全域）",
+ "proof": "跡閉式 q = 2A + (9a+11b)/5 + 4c₄₄（docs/51）＋ |A| ≤ k_A、|a| ≤ k_a、|b| ≤ k_b ⟹ n ≤ 2k − 0.2k_a + 0.2k_b + 2t₄₄ ≤ 2k + 3（k_b ≤ 5、t₄₄ ≤ 1）⟹ k ≥ (n−3)/2 ⟹ 偶 n ⟹ k ≥ n/2 − 1；配 docs/43 之構造 ⟹ 恰等",
+ "config_space": {
+  "k_A_max": 33,
+  "k_a_max": 5,
+  "k_b_max": 5,
+  "t44_max": 1
+ },
+ "max_slack_over_bound": 0.0,
+ "tightest_config": {
+  "k_A": 33,
+  "k_a": 0,
+  "k_b": 5,
+  "t44": 1,
+  "n_max": 81.0,
+  "bound": 81
+ },
+ "crosscheck_n22": "docs/52：MITM 覆蓋 ≤10 ⟹ k = 10 = n/2 − 1 ✓",
+ "checks": [
+  {
+   "name": "① 對全部配置（k_A ≤ 33、k_a ≤ 5、k_b ≤ 5、t₄₄ ≤ 1）皆有 n_max ≤ 2k + 3",
+   "ok": true,
+   "detail": "最大差 = 0"
+  },
+  {
+   "name": "② 故偶 n 達成之支撐 k ≥ n/2 − 1（極值論證）",
+   "ok": true,
+   "detail": "k ≥ (n−3)/2 ⟹ 偶 n ⟹ k ≥ n/2 − 1"
+  },
+  {
+   "name": "③ 交叉核 n = 22（docs/52 之 MITM 精確值 k = 10 = 22/2 − 1）",
+   "ok": true,
+   "detail": "k ≥ 10 且 docs/43 構造給 10 ⟹ = 10 ✓"
+  }
+ ],
+ "n_pass": 3,
+ "n_total": 3,
+ "n_fail": 0
+}

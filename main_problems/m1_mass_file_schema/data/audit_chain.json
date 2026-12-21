@@ -10,7 +10,7 @@
     },
     "② 每個 data/*.json 有 producer": {
       "pass": true,
-      "detail": "59 個 json；孤兒 = []"
+      "detail": "60 個 json；孤兒 = []"
     },
     "②b 每份 docs/NN 綁 data 產物（canon 表除外）": {
       "pass": true,
@@ -158,6 +158,7 @@
       "57_trace_selection_rule.json",
       "58_value_formula_all_supports.json",
       "59_even_minimality_22.json",
+      "60_even_minimality_proof.json",
       "audit_chain.json",
       "inputs.json",
       "l1_reproducibility.json",
@@ -298,6 +299,9 @@
     "52_residuals_closed.md": [
       "58_value_formula_all_supports.json",
       "59_even_minimality_22.json"
+    ],
+    "53_even_minimality_proof.md": [
+      "60_even_minimality_proof.json"
     ]
   },
   "producers": {
@@ -488,6 +492,9 @@
     ],
     "59_even_minimality_22.json": [
       "oneoff/even_minimality_22.py"
+    ],
+    "60_even_minimality_proof.json": [
+      "oneoff/even_minimality_proof.py"
     ],
     "audit_chain.json": [
       "10_doc_index.py",

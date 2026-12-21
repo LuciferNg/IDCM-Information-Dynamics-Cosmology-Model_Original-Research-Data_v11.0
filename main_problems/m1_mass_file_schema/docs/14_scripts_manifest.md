@@ -111,3 +111,4 @@
 | `scripts/oneoff/trace_selection_rule.py` | `data/57_trace_selection_rule.json` | R7²³-a：跡同餘律 4a+b≡0 (mod 5) ＋ 值之閉式 q=2A+(9a+11b)/5+4c₄₄；5/5 PASS 兩跑 byte-identical |
 | `scripts/oneoff/value_formula_all_supports.py` | `data/58_value_formula_all_supports.json` | R7²⁴-a：值閉式與支撐無關（2,646 零插入例）；3/3 PASS |
 | `scripts/oneoff/even_minimality_22.py` | `data/59_even_minimality_22.json` | R7¹⁷-a：n = 22 最小支撐 = 10（MITM ≤10）；2/2 PASS |
+| `scripts/oneoff/even_minimality_proof.py` | `data/60_even_minimality_proof.json` | R7¹⁷-a：偶 n 最小支撐 n/2−1 之極值論證（k ≥ n/2−1）；3/3 PASS 兩跑 byte-identical |
