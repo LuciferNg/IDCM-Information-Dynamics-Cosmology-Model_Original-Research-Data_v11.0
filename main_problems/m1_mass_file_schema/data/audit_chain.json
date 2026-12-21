@@ -10,7 +10,7 @@
     },
     "② 每個 data/*.json 有 producer": {
       "pass": true,
-      "detail": "44 個 json；孤兒 = []"
+      "detail": "46 個 json；孤兒 = []"
     },
     "②b 每份 docs/NN 綁 data 產物（canon 表除外）": {
       "pass": true,
@@ -143,6 +143,8 @@
       "42_m0_window_vs_external.json",
       "43_integer_min_support.json",
       "44_odd_integer_lower_bound.json",
+      "45_integer_support_le6.json",
+      "46_mstar_structural_adjudication.json",
       "audit_chain.json",
       "inputs.json",
       "l1_reproducibility.json",
@@ -240,6 +242,10 @@
     ],
     "39_odd_integer_lower_bound.md": [
       "44_odd_integer_lower_bound.json"
+    ],
+    "40_support_le6_and_mstar_adjudication.md": [
+      "45_integer_support_le6.json",
+      "46_mstar_structural_adjudication.json"
     ]
   },
   "producers": {
@@ -371,6 +377,7 @@
     ],
     "41_scale_grid_zero_residual.json": [
       "oneoff/m0_window_vs_external.py",
+      "oneoff/mstar_structural_adjudication.py",
       "oneoff/scale_grid_zero_residual.py"
     ],
     "42_m0_window_vs_external.json": [
@@ -381,6 +388,12 @@
     ],
     "44_odd_integer_lower_bound.json": [
       "oneoff/odd_integer_lower_bound.py"
+    ],
+    "45_integer_support_le6.json": [
+      "oneoff/integer_support_le6.py"
+    ],
+    "46_mstar_structural_adjudication.json": [
+      "oneoff/mstar_structural_adjudication.py"
     ],
     "audit_chain.json": [
       "10_doc_index.py",

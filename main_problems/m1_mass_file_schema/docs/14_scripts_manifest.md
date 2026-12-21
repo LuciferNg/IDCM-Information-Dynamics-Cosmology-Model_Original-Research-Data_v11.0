@@ -96,3 +96,5 @@
 | `scripts/oneoff/m0_window_vs_external.py` | `data/42_m0_window_vs_external.json` | R7¹²-a：δ 傳導至 H₀、約束階層、單位恆等式 γ₄−γ₈+γ₁₂−γ₁₆+γ₂₀=1、p 值、t 之 1551 槽構造；6/6 PASS 兩跑 byte-identical |
 | `scripts/oneoff/integer_min_support.py` | `data/43_integer_min_support.json` | R7¹²-d：整數最小支撐（MITM）＋ γ₂₂=2／γ₄₄=4 單模整數；7/7 PASS 兩跑 byte-identical |
 | `scripts/oneoff/odd_integer_lower_bound.py` | `data/44_odd_integer_lower_bound.json` | R7¹³-a：支撐 ≤4 ⟹ 值 ∈ 2ℤ（窮盡 2.28M 組合）；4/4 PASS 兩跑 byte-identical |
+| `scripts/oneoff/integer_support_le6.py` | `data/45_integer_support_le6.json` | R7¹⁴-a：支撐 ≤6 之整數集（奇數恰自 5 起）；4/4 PASS 兩跑 byte-identical |
+| `scripts/oneoff/mstar_structural_adjudication.py` | `data/46_mstar_structural_adjudication.json` | R7¹²-b：`m*` 非結構常數（`t* = 1/窗寬`，候選皆差 >0.1 %；`CAP/4.4` 剔除）；4/4 PASS 兩跑 byte-identical |
