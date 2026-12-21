@@ -120,3 +120,4 @@
 | `scripts/oneoff/supersession_ledger.py` | `data/65_supersession_ledger.json` | 全域撤回／判死台賬：掃 56 份 docs、11 項、59 處命中；drift = 0（1 附註 ＋ 8 歷史快照）|
 | `scripts/oneoff/multiplicity_audit.py` | `data/66_multiplicity_audit.json` | R1／R2 覆核：docs/02 全項重算（ρ_bin／ρ_1p／覆蓋率／MC 3 seed／λ_max）零差異；揪出 `spectrum(N)` 半角錯；14/14 PASS 兩跑 identical |
 | `scripts/oneoff/spectrum_family_sweep.py` | `data/67_spectrum_family_sweep.json` | γ 族全掃：66 檔、51 個 γ 式、偏離 0（半角錯無第二例）；13 個族腳本缺正典點閘（資訊項）|
+| `scripts/oneoff/r7_index_build.py` | `data/68_r7_index.json` | R7 系機讀索引：docs/12 44 行／41 碼；偵測同碼狀態衝突 3 → 修正後 0 |

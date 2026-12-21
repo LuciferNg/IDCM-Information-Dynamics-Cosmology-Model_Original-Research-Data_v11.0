@@ -107,5 +107,6 @@ R6 重開條件：① ~~M11 通道算子~~ **已封閉（M11 裁決「無」）*
 | `docs/57_supersession_ledger.md` | 57 — 全域撤回／判死台賬（收尾審計）：`drift = 0` |
 | `docs/58_multiplicity_and_layer_audit.md` | 58 — 多重性／層約化側覆核（docs/01、docs/02）：14/14 PASS，但揪出一個**半角錯** |
 | `docs/59_spectrum_family_sweep.md` | 59 — γ 族全掃：M1 全部 51 個 γ 式，**零偏離**（半角錯無第二例） |
+| `docs/60_public_index_r7.md` | 60 — M1 對外索引：R7 系速查 ＋ 引用紀律 ＋ 庫內漂移修正 |
 <!-- DOCS:END -->
 - ★**階段收口（2026-12-21）**：格式層代數六件互證已完備（鏡像／對偶 λ_max／`M∩ℚ = ℤ`／核＝維度必然／7 軌道／槽數閉式）；R3–R7 系列殘留全閉，餘者可選。詳 `docs/34`。
