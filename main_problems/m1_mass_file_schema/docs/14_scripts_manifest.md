@@ -109,3 +109,5 @@
 | `scripts/oneoff/integer_collisions.py` | `data/55_integer_collisions.json` | R7²¹-a 機制：整數碰撞 4／46／168／1008（累計 1226 ＝ docs/44）；5/5 PASS |
 | `scripts/oneoff/separation_bound.py` | `data/56_separation_bound.json` | R7²²-a：和集間隔界 (8k)^{−19}（ill-posed 判否）；3/3 PASS 兩跑 byte-identical |
 | `scripts/oneoff/trace_selection_rule.py` | `data/57_trace_selection_rule.json` | R7²³-a：跡同餘律 4a+b≡0 (mod 5) ＋ 值之閉式 q=2A+(9a+11b)/5+4c₄₄；5/5 PASS 兩跑 byte-identical |
+| `scripts/oneoff/value_formula_all_supports.py` | `data/58_value_formula_all_supports.json` | R7²⁴-a：值閉式與支撐無關（2,646 零插入例）；3/3 PASS |
+| `scripts/oneoff/even_minimality_22.py` | `data/59_even_minimality_22.json` | R7¹⁷-a：n = 22 最小支撐 = 10（MITM ≤10）；2/2 PASS |
