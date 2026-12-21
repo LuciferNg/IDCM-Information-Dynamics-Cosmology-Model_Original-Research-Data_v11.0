@@ -10,7 +10,7 @@
     },
     "② 每個 data/*.json 有 producer": {
       "pass": true,
-      "detail": "51 個 json；孤兒 = []"
+      "detail": "52 個 json；孤兒 = []"
     },
     "②b 每份 docs/NN 綁 data 產物（canon 表除外）": {
       "pass": true,
@@ -150,6 +150,7 @@
       "49_even_support_law.json",
       "50_rationality_criterion.json",
       "51_kstar_c_recheck.json",
+      "52_kstar_input_sensitivity.json",
       "audit_chain.json",
       "inputs.json",
       "l1_reproducibility.json",
@@ -267,6 +268,9 @@
     ],
     "45_inbound_round4_m19_m5_m8_m30.md": [
       "51_kstar_c_recheck.json"
+    ],
+    "46_kstar_input_sensitivity.md": [
+      "52_kstar_input_sensitivity.json"
     ]
   },
   "producers": {
@@ -431,6 +435,9 @@
     "51_kstar_c_recheck.json": [
       "oneoff/kstar_c_input_attribution.py",
       "oneoff/kstar_c_recheck.py"
+    ],
+    "52_kstar_input_sensitivity.json": [
+      "oneoff/kstar_input_sensitivity.py"
     ],
     "audit_chain.json": [
       "10_doc_index.py",

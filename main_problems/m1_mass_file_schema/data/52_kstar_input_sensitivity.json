@@ -1,0 +1,956 @@
+{
+ "kind": "kstar_input_sensitivity",
+ "method": "k < k_cross 解析（λ_max 形）；k ≥ k_cross 用 MITM 22+22 按基數分桶 ＋ mpmath 40 dps 復核",
+ "rows": [
+  {
+   "particle": "e",
+   "mass": "0.51099895",
+   "mass_src": "canon",
+   "M0": "27.9009145112",
+   "M0_src": "canon",
+   "t": "0.018314774227",
+   "k_cross": 1,
+   "best_at_cross": "0.11151336",
+   "single_file": true,
+   "k_star": {
+    "1e-2": null,
+    "1e-3": null,
+    "1e-4": null,
+    "1e-6": null
+   }
+  },
+  {
+   "particle": "e",
+   "mass": "0.51099895",
+   "mass_src": "canon",
+   "M0": "27.8794588626",
+   "M0_src": "M5 反解",
+   "t": "0.0183288690257",
+   "k_cross": 1,
+   "best_at_cross": "0.1106586124",
+   "single_file": true,
+   "k_star": {
+    "1e-2": null,
+    "1e-3": null,
+    "1e-4": null,
+    "1e-6": null
+   }
+  },
+  {
+   "particle": "e",
+   "mass": "0.51099895",
+   "mass_src": "canon",
+   "M0": "27.900915",
+   "M0_src": "M30 取位",
+   "t": "0.0183147739062",
+   "k_cross": 1,
+   "best_at_cross": "0.1115133794",
+   "single_file": true,
+   "k_star": {
+    "1e-2": null,
+    "1e-3": null,
+    "1e-4": null,
+    "1e-6": null
+   }
+  },
+  {
+   "particle": "u",
+   "mass": "2.16",
+   "mass_src": "canon",
+   "M0": "27.9009145112",
+   "M0_src": "canon",
+   "t": "0.0774168172564",
+   "k_cross": 1,
+   "best_at_cross": "0.04646581508",
+   "single_file": true,
+   "k_star": {
+    "1e-2": null,
+    "1e-3": null,
+    "1e-4": null,
+    "1e-6": null
+   }
+  },
+  {
+   "particle": "u",
+   "mass": "2.16",
+   "mass_src": "canon",
+   "M0": "27.8794588626",
+   "M0_src": "M5 反解",
+   "t": "0.0774763961756",
+   "k_cross": 1,
+   "best_at_cross": "0.04566108867",
+   "single_file": true,
+   "k_star": {
+    "1e-2": null,
+    "1e-3": null,
+    "1e-4": null,
+    "1e-6": null
+   }
+  },
+  {
+   "particle": "u",
+   "mass": "2.16",
+   "mass_src": "canon",
+   "M0": "27.900915",
+   "M0_src": "M30 取位",
+   "t": "0.0774168159001",
+   "k_cross": 1,
+   "best_at_cross": "0.04646583341",
+   "single_file": true,
+   "k_star": {
+    "1e-2": null,
+    "1e-3": null,
+    "1e-4": null,
+    "1e-6": null
+   }
+  },
+  {
+   "particle": "d",
+   "mass": "4.67",
+   "mass_src": "canon",
+   "M0": "27.9009145112",
+   "M0_src": "canon",
+   "t": "0.167378026198",
+   "k_cross": 1,
+   "best_at_cross": "0.07980726859",
+   "single_file": true,
+   "k_star": {
+    "1e-2": null,
+    "1e-3": null,
+    "1e-4": null,
+    "1e-6": null
+   }
+  },
+  {
+   "particle": "d",
+   "mass": "4.67",
+   "mass_src": "canon",
+   "M0": "27.8794588626",
+   "M0_src": "M5 反解",
+   "t": "0.167506838028",
+   "k_cross": 1,
+   "best_at_cross": "0.07897690279",
+   "single_file": true,
+   "k_star": {
+    "1e-2": null,
+    "1e-3": null,
+    "1e-4": null,
+    "1e-6": null
+   }
+  },
+  {
+   "particle": "d",
+   "mass": "4.67",
+   "mass_src": "canon",
+   "M0": "27.900915",
+   "M0_src": "M30 取位",
+   "t": "0.167378023266",
+   "k_cross": 1,
+   "best_at_cross": "0.07980728751",
+   "single_file": true,
+   "k_star": {
+    "1e-2": null,
+    "1e-3": null,
+    "1e-4": null,
+    "1e-6": null
+   }
+  },
+  {
+   "particle": "s",
+   "mass": "93.4",
+   "mass_src": "canon",
+   "M0": "27.9009145112",
+   "M0_src": "canon",
+   "t": "3.34756052396",
+   "k_cross": 1,
+   "best_at_cross": "0.01130347183",
+   "single_file": true,
+   "k_star": {
+    "1e-2": 2,
+    "1e-3": 3,
+    "1e-4": 4,
+    "1e-6": 6
+   }
+  },
+  {
+   "particle": "s",
+   "mass": "93.4",
+   "mass_src": "canon",
+   "M0": "27.8794588626",
+   "M0_src": "M5 反解",
+   "t": "3.35013676056",
+   "k_cross": 1,
+   "best_at_cross": "0.01206377398",
+   "single_file": true,
+   "k_star": {
+    "1e-2": 2,
+    "1e-3": 3,
+    "1e-4": 3,
+    "1e-6": null
+   }
+  },
+  {
+   "particle": "s",
+   "mass": "93.4",
+   "mass_src": "canon",
+   "M0": "27.900915",
+   "M0_src": "M30 取位",
+   "t": "3.34756046531",
+   "k_cross": 1,
+   "best_at_cross": "0.0113034545",
+   "single_file": true,
+   "k_star": {
+    "1e-2": 2,
+    "1e-3": 3,
+    "1e-4": 4,
+    "1e-6": 6
+   }
+  },
+  {
+   "particle": "s",
+   "mass": "93.45",
+   "mass_src": "M19 掃描",
+   "M0": "27.9009145112",
+   "M0_src": "canon",
+   "t": "3.34935257991",
+   "k_cross": 1,
+   "best_at_cross": "0.01183246943",
+   "single_file": true,
+   "k_star": {
+    "1e-2": 2,
+    "1e-3": 3,
+    "1e-4": 3,
+    "1e-6": 7
+   }
+  },
+  {
+   "particle": "s",
+   "mass": "93.45",
+   "mass_src": "M19 掃描",
+   "M0": "27.8794588626",
+   "M0_src": "M5 反解",
+   "t": "3.35193019565",
+   "k_cross": 1,
+   "best_at_cross": "0.01259236479",
+   "single_file": true,
+   "k_star": {
+    "1e-2": 2,
+    "1e-3": 3,
+    "1e-4": 4,
+    "1e-6": null
+   }
+  },
+  {
+   "particle": "s",
+   "mass": "93.45",
+   "mass_src": "M19 掃描",
+   "M0": "27.900915",
+   "M0_src": "M30 取位",
+   "t": "3.34935252123",
+   "k_cross": 1,
+   "best_at_cross": "0.01183245212",
+   "single_file": true,
+   "k_star": {
+    "1e-2": 2,
+    "1e-3": 3,
+    "1e-4": 3,
+    "1e-6": 7
+   }
+  },
+  {
+   "particle": "s",
+   "mass": "93.5",
+   "mass_src": "M19 掃描",
+   "M0": "27.9009145112",
+   "M0_src": "canon",
+   "t": "3.35114463587",
+   "k_cross": 1,
+   "best_at_cross": "0.01236090127",
+   "single_file": true,
+   "k_star": {
+    "1e-2": 2,
+    "1e-3": 3,
+    "1e-4": 4,
+    "1e-6": 7
+   }
+  },
+  {
+   "particle": "s",
+   "mass": "93.5",
+   "mass_src": "M19 掃描",
+   "M0": "27.8794588626",
+   "M0_src": "M5 反解",
+   "t": "3.35372363075",
+   "k_cross": 1,
+   "best_at_cross": "0.01312039026",
+   "single_file": true,
+   "k_star": {
+    "1e-2": 2,
+    "1e-3": 2,
+    "1e-4": 4,
+    "1e-6": null
+   }
+  },
+  {
+   "particle": "s",
+   "mass": "93.5",
+   "mass_src": "M19 掃描",
+   "M0": "27.900915",
+   "M0_src": "M30 取位",
+   "t": "3.35114457716",
+   "k_cross": 1,
+   "best_at_cross": "0.01236088396",
+   "single_file": true,
+   "k_star": {
+    "1e-2": 2,
+    "1e-3": 3,
+    "1e-4": 4,
+    "1e-6": 7
+   }
+  },
+  {
+   "particle": "mu",
+   "mass": "105.6583755",
+   "mass_src": "canon",
+   "M0": "27.9009145112",
+   "M0_src": "canon",
+   "t": "3.78691442023",
+   "k_cross": 1,
+   "best_at_cross": "0.008333021978",
+   "single_file": true,
+   "k_star": {
+    "1e-2": 1,
+    "1e-3": 2,
+    "1e-4": 3,
+    "1e-6": 3
+   }
+  },
+  {
+   "particle": "mu",
+   "mass": "105.6583755",
+   "mass_src": "canon",
+   "M0": "27.8794588626",
+   "M0_src": "M5 反解",
+   "t": "3.78982877755",
+   "k_cross": 1,
+   "best_at_cross": "0.007766897896",
+   "single_file": true,
+   "k_star": {
+    "1e-2": 1,
+    "1e-3": 3,
+    "1e-4": 3,
+    "1e-6": 6
+   }
+  },
+  {
+   "particle": "mu",
+   "mass": "105.6583755",
+   "mass_src": "canon",
+   "M0": "27.900915",
+   "M0_src": "M30 取位",
+   "t": "3.78691435388",
+   "k_cross": 1,
+   "best_at_cross": "0.008333004605",
+   "single_file": true,
+   "k_star": {
+    "1e-2": 1,
+    "1e-3": 2,
+    "1e-4": 3,
+    "1e-6": 3
+   }
+  },
+  {
+   "particle": "c",
+   "mass": "1273.0",
+   "mass_src": "canon",
+   "M0": "27.9009145112",
+   "M0_src": "canon",
+   "t": "45.6257446145",
+   "k_cross": 13,
+   "best_at_cross": "4.437525406e-9",
+   "single_file": true,
+   "k_star": {
+    "1e-2": 12,
+    "1e-3": 13,
+    "1e-4": 13,
+    "1e-6": 13
+   }
+  },
+  {
+   "particle": "c",
+   "mass": "1273.0",
+   "mass_src": "canon",
+   "M0": "27.8794588626",
+   "M0_src": "M5 反解",
+   "t": "45.6608575609",
+   "k_cross": 13,
+   "best_at_cross": "3.37430301e-7",
+   "single_file": true,
+   "k_star": {
+    "1e-2": 12,
+    "1e-3": 13,
+    "1e-4": 13,
+    "1e-6": 13
+   }
+  },
+  {
+   "particle": "c",
+   "mass": "1273.0",
+   "mass_src": "canon",
+   "M0": "27.900915",
+   "M0_src": "M30 取位",
+   "t": "45.6257438152",
+   "k_cross": 13,
+   "best_at_cross": "1.308161341e-8",
+   "single_file": true,
+   "k_star": {
+    "1e-2": 12,
+    "1e-3": 13,
+    "1e-4": 13,
+    "1e-6": 13
+   }
+  },
+  {
+   "particle": "c",
+   "mass": "1270.0",
+   "mass_src": "M19／M5",
+   "M0": "27.9009145112",
+   "M0_src": "canon",
+   "t": "45.5182212572",
+   "k_cross": 13,
+   "best_at_cross": "5.148089266e-8",
+   "single_file": true,
+   "k_star": {
+    "1e-2": 12,
+    "1e-3": 12,
+    "1e-4": 13,
+    "1e-6": 13
+   }
+  },
+  {
+   "particle": "c",
+   "mass": "1270.0",
+   "mass_src": "M19／M5",
+   "M0": "27.8794588626",
+   "M0_src": "M5 反解",
+   "t": "45.5532514551",
+   "k_cross": 13,
+   "best_at_cross": "7.501070453e-8",
+   "single_file": true,
+   "k_star": {
+    "1e-2": 12,
+    "1e-3": 13,
+    "1e-4": 13,
+    "1e-6": 13
+   }
+  },
+  {
+   "particle": "c",
+   "mass": "1270.0",
+   "mass_src": "M19／M5",
+   "M0": "27.900915",
+   "M0_src": "M30 取位",
+   "t": "45.5182204598",
+   "k_cross": 13,
+   "best_at_cross": "3.396175442e-8",
+   "single_file": true,
+   "k_star": {
+    "1e-2": 12,
+    "1e-3": 12,
+    "1e-4": 13,
+    "1e-6": 13
+   }
+  },
+  {
+   "particle": "tau",
+   "mass": "1776.86",
+   "mass_src": "canon",
+   "M0": "27.9009145112",
+   "M0_src": "canon",
+   "t": "63.6846508844",
+   "k_cross": 19,
+   "best_at_cross": "7.291004728e-6",
+   "single_file": true,
+   "k_star": {
+    "1e-2": 18,
+    "1e-3": 19,
+    "1e-4": 19,
+    "1e-6": 20
+   }
+  },
+  {
+   "particle": "tau",
+   "mass": "1776.86",
+   "mass_src": "canon",
+   "M0": "27.8794588626",
+   "M0_src": "M5 反解",
+   "t": "63.7336617169",
+   "k_cross": 19,
+   "best_at_cross": "2.612671129e-7",
+   "single_file": true,
+   "k_star": {
+    "1e-2": 18,
+    "1e-3": 19,
+    "1e-4": 19,
+    "1e-6": 19
+   }
+  },
+  {
+   "particle": "tau",
+   "mass": "1776.86",
+   "mass_src": "canon",
+   "M0": "27.900915",
+   "M0_src": "M30 取位",
+   "t": "63.6846497687",
+   "k_cross": 19,
+   "best_at_cross": "7.273485717e-6",
+   "single_file": true,
+   "k_star": {
+    "1e-2": 18,
+    "1e-3": 19,
+    "1e-4": 19,
+    "1e-6": 20
+   }
+  },
+  {
+   "particle": "b",
+   "mass": "4180.0",
+   "mass_src": "canon",
+   "M0": "27.9009145112",
+   "M0_src": "canon",
+   "t": "149.815877839",
+   "single_file": false,
+   "k_star": {
+    "1e-2": null,
+    "1e-3": null,
+    "1e-4": null,
+    "1e-6": null
+   },
+   "note": "t > λ_max(44) = 90 ⟹ 單檔不可表示"
+  },
+  {
+   "particle": "b",
+   "mass": "4180.0",
+   "mass_src": "canon",
+   "M0": "27.8794588626",
+   "M0_src": "M5 反解",
+   "t": "149.931174081",
+   "single_file": false,
+   "k_star": {
+    "1e-2": null,
+    "1e-3": null,
+    "1e-4": null,
+    "1e-6": null
+   },
+   "note": "t > λ_max(44) = 90 ⟹ 單檔不可表示"
+  },
+  {
+   "particle": "b",
+   "mass": "4180.0",
+   "mass_src": "canon",
+   "M0": "27.900915",
+   "M0_src": "M30 取位",
+   "t": "149.815875214",
+   "single_file": false,
+   "k_star": {
+    "1e-2": null,
+    "1e-3": null,
+    "1e-4": null,
+    "1e-6": null
+   },
+   "note": "t > λ_max(44) = 90 ⟹ 單檔不可表示"
+  },
+  {
+   "particle": "t",
+   "mass": "172570.0",
+   "mass_src": "canon",
+   "M0": "27.9009145112",
+   "M0_src": "canon",
+   "t": "6185.10192312",
+   "single_file": false,
+   "k_star": {
+    "1e-2": null,
+    "1e-3": null,
+    "1e-4": null,
+    "1e-6": null
+   },
+   "note": "t > λ_max(44) = 90 ⟹ 單檔不可表示"
+  },
+  {
+   "particle": "t",
+   "mass": "172570.0",
+   "mass_src": "canon",
+   "M0": "27.8794588626",
+   "M0_src": "M5 反解",
+   "t": "6189.8618926",
+   "single_file": false,
+   "k_star": {
+    "1e-2": null,
+    "1e-3": null,
+    "1e-4": null,
+    "1e-6": null
+   },
+   "note": "t > λ_max(44) = 90 ⟹ 單檔不可表示"
+  },
+  {
+   "particle": "t",
+   "mass": "172570.0",
+   "mass_src": "canon",
+   "M0": "27.900915",
+   "M0_src": "M30 取位",
+   "t": "6185.10181476",
+   "single_file": false,
+   "k_star": {
+    "1e-2": null,
+    "1e-3": null,
+    "1e-4": null,
+    "1e-6": null
+   },
+   "note": "t > λ_max(44) = 90 ⟹ 單檔不可表示"
+  },
+  {
+   "particle": "t",
+   "mass": "172760.0",
+   "mass_src": "M5 自述",
+   "M0": "27.9009145112",
+   "M0_src": "canon",
+   "t": "6191.91173575",
+   "single_file": false,
+   "k_star": {
+    "1e-2": null,
+    "1e-3": null,
+    "1e-4": null,
+    "1e-6": null
+   },
+   "note": "t > λ_max(44) = 90 ⟹ 單檔不可表示"
+  },
+  {
+   "particle": "t",
+   "mass": "172760.0",
+   "mass_src": "M5 自述",
+   "M0": "27.8794588626",
+   "M0_src": "M5 反解",
+   "t": "6196.67694597",
+   "single_file": false,
+   "k_star": {
+    "1e-2": null,
+    "1e-3": null,
+    "1e-4": null,
+    "1e-6": null
+   },
+   "note": "t > λ_max(44) = 90 ⟹ 單檔不可表示"
+  },
+  {
+   "particle": "t",
+   "mass": "172760.0",
+   "mass_src": "M5 自述",
+   "M0": "27.900915",
+   "M0_src": "M30 取位",
+   "t": "6191.91162727",
+   "single_file": false,
+   "k_star": {
+    "1e-2": null,
+    "1e-3": null,
+    "1e-4": null,
+    "1e-6": null
+   },
+   "note": "t > λ_max(44) = 90 ⟹ 單檔不可表示"
+  }
+ ],
+ "stability": {
+  "e": {
+   "1e-2": {
+    "values": [
+     null
+    ],
+    "stable": true
+   },
+   "1e-3": {
+    "values": [
+     null
+    ],
+    "stable": true
+   },
+   "1e-4": {
+    "values": [
+     null
+    ],
+    "stable": true
+   },
+   "1e-6": {
+    "values": [
+     null
+    ],
+    "stable": true
+   }
+  },
+  "u": {
+   "1e-2": {
+    "values": [
+     null
+    ],
+    "stable": true
+   },
+   "1e-3": {
+    "values": [
+     null
+    ],
+    "stable": true
+   },
+   "1e-4": {
+    "values": [
+     null
+    ],
+    "stable": true
+   },
+   "1e-6": {
+    "values": [
+     null
+    ],
+    "stable": true
+   }
+  },
+  "d": {
+   "1e-2": {
+    "values": [
+     null
+    ],
+    "stable": true
+   },
+   "1e-3": {
+    "values": [
+     null
+    ],
+    "stable": true
+   },
+   "1e-4": {
+    "values": [
+     null
+    ],
+    "stable": true
+   },
+   "1e-6": {
+    "values": [
+     null
+    ],
+    "stable": true
+   }
+  },
+  "s": {
+   "1e-2": {
+    "values": [
+     2
+    ],
+    "stable": true
+   },
+   "1e-3": {
+    "values": [
+     2,
+     3
+    ],
+    "stable": false
+   },
+   "1e-4": {
+    "values": [
+     3,
+     4
+    ],
+    "stable": false
+   },
+   "1e-6": {
+    "values": [
+     6,
+     7,
+     null
+    ],
+    "stable": false
+   }
+  },
+  "mu": {
+   "1e-2": {
+    "values": [
+     1
+    ],
+    "stable": true
+   },
+   "1e-3": {
+    "values": [
+     2,
+     3
+    ],
+    "stable": false
+   },
+   "1e-4": {
+    "values": [
+     3
+    ],
+    "stable": true
+   },
+   "1e-6": {
+    "values": [
+     3,
+     6
+    ],
+    "stable": false
+   }
+  },
+  "c": {
+   "1e-2": {
+    "values": [
+     12
+    ],
+    "stable": true
+   },
+   "1e-3": {
+    "values": [
+     12,
+     13
+    ],
+    "stable": false
+   },
+   "1e-4": {
+    "values": [
+     13
+    ],
+    "stable": true
+   },
+   "1e-6": {
+    "values": [
+     13
+    ],
+    "stable": true
+   }
+  },
+  "tau": {
+   "1e-2": {
+    "values": [
+     18
+    ],
+    "stable": true
+   },
+   "1e-3": {
+    "values": [
+     19
+    ],
+    "stable": true
+   },
+   "1e-4": {
+    "values": [
+     19
+    ],
+    "stable": true
+   },
+   "1e-6": {
+    "values": [
+     19,
+     20
+    ],
+    "stable": false
+   }
+  },
+  "b": {
+   "1e-2": {
+    "values": [
+     null
+    ],
+    "stable": true
+   },
+   "1e-3": {
+    "values": [
+     null
+    ],
+    "stable": true
+   },
+   "1e-4": {
+    "values": [
+     null
+    ],
+    "stable": true
+   },
+   "1e-6": {
+    "values": [
+     null
+    ],
+    "stable": true
+   }
+  },
+  "t": {
+   "1e-2": {
+    "values": [
+     null
+    ],
+    "stable": true
+   },
+   "1e-3": {
+    "values": [
+     null
+    ],
+    "stable": true
+   },
+   "1e-4": {
+    "values": [
+     null
+    ],
+    "stable": true
+   },
+   "1e-6": {
+    "values": [
+     null
+    ],
+    "stable": true
+   }
+  }
+ },
+ "unstable_particles": [
+  "s",
+  "mu",
+  "c",
+  "tau"
+ ],
+ "citation_rule": "引 k* 須同標 (m 值＋出處、M₀ 值＋出處、ε)；本表即查表依據",
+ "checks": [
+  {
+   "name": "★ 全表覆蓋 9 粒子 × 版本 × 3 個 M₀ × 4 個 ε",
+   "ok": true,
+   "detail": "39 行"
+  },
+  {
+   "name": "c 之不穩定性被機核復現（1270 → k*(1e−3)=12；1273 → 13）",
+   "ok": true,
+   "detail": "[{\"1e-2\": 12, \"1e-3\": 13, \"1e-4\": 13, \"1e-6\": 13}, {\"1e-2\": 12, \"1e-3\": 13, \"1e-4\": 13, \"1e-6\": 13}, {\"1e-2\": 12, \"1e-3\": 13, \"1e-4\": 13, \"1e-6\": 13}, {\"1e-2\": 12, \"1e-3\": 12, \"1e-4\": 13, \"1e-6\": 13}, {\"1e-2\": 12, \"1e-3\": 13, \"1e-4\": 13, \"1e-6\": 13}, {\"1e-2\": 12, \"1e-3\": 12, \"1e-4\": 13, \"1e-6\": 13}]"
+  },
+  {
+   "name": "★ 反推 M19 之輸入：m_c = 1270.0 ＋ M₀ = 27.900915 ⟹ t = 45.5182204598（與其回執逐位相同）",
+   "ok": true,
+   "detail": "45.5182204598"
+  },
+  {
+   "name": "★ 交叉核 docs/24：s（93.4, canon M₀）於 ε=1e−6 之 k* = 6，且 1e−7 無解（觸底 6.42e−7）",
+   "ok": true,
+   "detail": "{'1e-2': 2, '1e-3': 3, '1e-4': 4, '1e-6': 6}"
+  },
+  {
+   "name": "b、t 於任何版本下單檔皆不可行（t > 90）",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "★ 敏感粒子（至少一個 ε 下跨版本翻格）= s、mu、c、tau；其餘（e,u,d,b,t）全為 None 恆定",
+   "ok": true,
+   "detail": "{\"e\": [], \"u\": [], \"d\": [], \"s\": [\"1e-3\", \"1e-4\", \"1e-6\"], \"mu\": [\"1e-3\", \"1e-6\"], \"c\": [\"1e-3\"], \"tau\": [\"1e-6\"], \"b\": [], \"t\": []}"
+  },
+  {
+   "name": "★ M₀ 版本本身足以翻格：mu 於 1e−3 得 2↔3、於 1e−6 得 3↔6；tau 於 1e−6 得 20↔19",
+   "ok": true,
+   "detail": "mu 1e−3: 2↔3｜mu 1e−6: 3↔6｜tau 1e−6: 20↔19"
+  },
+  {
+   "name": "★ c 之翻格需 m 與 M₀ 配合：1270＋canon ⟹ 12；1270＋M5 反解 ⟹ 13；1273 ⟹ 13（任何 M₀）",
+   "ok": true,
+   "detail": "1270+canon 12｜1270+M5 13"
+  }
+ ],
+ "n_pass": 8,
+ "n_total": 8,
+ "n_fail": 0
+}
