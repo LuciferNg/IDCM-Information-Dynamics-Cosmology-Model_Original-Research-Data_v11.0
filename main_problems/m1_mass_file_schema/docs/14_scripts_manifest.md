@@ -119,3 +119,4 @@
 | `scripts/oneoff/canonical_order_dissolve.py` | `data/64_canonical_order_dissolve.json` | R3-c 判死：deg-first 退化為最大可行 k（11／32／37）＋ 支撐代價 1.947–3.667 倍；6/6 PASS 兩跑 byte-identical |
 | `scripts/oneoff/supersession_ledger.py` | `data/65_supersession_ledger.json` | 全域撤回／判死台賬：掃 56 份 docs、11 項、59 處命中；drift = 0（1 附註 ＋ 8 歷史快照）|
 | `scripts/oneoff/multiplicity_audit.py` | `data/66_multiplicity_audit.json` | R1／R2 覆核：docs/02 全項重算（ρ_bin／ρ_1p／覆蓋率／MC 3 seed／λ_max）零差異；揪出 `spectrum(N)` 半角錯；14/14 PASS 兩跑 identical |
+| `scripts/oneoff/spectrum_family_sweep.py` | `data/67_spectrum_family_sweep.json` | γ 族全掃：66 檔、51 個 γ 式、偏離 0（半角錯無第二例）；13 個族腳本缺正典點閘（資訊項）|

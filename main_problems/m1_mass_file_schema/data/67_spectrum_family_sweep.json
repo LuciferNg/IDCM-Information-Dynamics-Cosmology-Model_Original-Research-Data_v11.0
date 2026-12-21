@@ -1,0 +1,494 @@
+{
+ "kind": "spectrum_family_sweep",
+ "question": "γ 族之半角／錯因子錯在 M1 全部腳本中有無第二例",
+ "canon": "γ_n = 4sin²(nπ/88)",
+ "canon_sum_gamma": "90.0",
+ "n_files": 66,
+ "n_exprs": 51,
+ "by_class": {
+  "OK-DOUBLE": 14,
+  "OK-SIN-GEN": 4,
+  "OK-SIN": 29,
+  "OTHER-DEV": 1,
+  "CONST-GATE": 3
+ },
+ "rows": [
+  {
+   "file": "scripts/00_layer_perturbation.py",
+   "line": 47,
+   "class": "OK-DOUBLE",
+   "expr": "2 - 2 * cos(2 * mpf(n) * pi / N)",
+   "intentional_wrong_signature": false,
+   "max_dev_vs_canon": "2.296e-41",
+   "sum_gamma": "90.0"
+  },
+  {
+   "file": "scripts/00_layer_perturbation.py",
+   "line": 76,
+   "class": "OK-DOUBLE",
+   "expr": "2 - 2 * cos(mpf(n) * pi / 44)",
+   "intentional_wrong_signature": false,
+   "max_dev_vs_canon": "2.296e-41",
+   "sum_gamma": "90.0"
+  },
+  {
+   "file": "scripts/01_multiplicity_engine.py",
+   "line": 42,
+   "class": "OK-DOUBLE",
+   "expr": "2 - 2 * cos(mpf(n) * pi / 44)",
+   "intentional_wrong_signature": false,
+   "max_dev_vs_canon": "2.296e-41",
+   "sum_gamma": "90.0"
+  },
+  {
+   "file": "scripts/02_mc_null.py",
+   "line": 32,
+   "class": "OK-DOUBLE",
+   "expr": "2 - 2 * cos(mpf(n) * pi / 44)",
+   "intentional_wrong_signature": false,
+   "max_dev_vs_canon": "2.296e-41",
+   "sum_gamma": "90.0"
+  },
+  {
+   "file": "scripts/03_canonical_form.py",
+   "line": 33,
+   "class": "OK-DOUBLE",
+   "expr": "2 - 2 * cos(mpf(n) * pi / 44)",
+   "intentional_wrong_signature": false,
+   "max_dev_vs_canon": "2.296e-41",
+   "sum_gamma": "90.0"
+  },
+  {
+   "file": "scripts/04_three_chain_presets.py",
+   "line": 33,
+   "class": "OK-DOUBLE",
+   "expr": "2 - 2 * cos(mpf(n) * pi / 44)",
+   "intentional_wrong_signature": false,
+   "max_dev_vs_canon": "2.296e-41",
+   "sum_gamma": "90.0"
+  },
+  {
+   "file": "scripts/06_multiquantum.py",
+   "line": 29,
+   "class": "OK-DOUBLE",
+   "expr": "2 - 2 * cos(mpf(n) * pi / 44)",
+   "intentional_wrong_signature": false,
+   "max_dev_vs_canon": "2.296e-41",
+   "sum_gamma": "90.0"
+  },
+  {
+   "file": "scripts/07_downstream_propagation.py",
+   "line": 31,
+   "class": "OK-DOUBLE",
+   "expr": "2 - 2 * cos(mpf(n) * pi / 44)",
+   "intentional_wrong_signature": false,
+   "max_dev_vs_canon": "2.296e-41",
+   "sum_gamma": "90.0"
+  },
+  {
+   "file": "scripts/08_handoff_adjudication.py",
+   "line": 23,
+   "class": "OK-DOUBLE",
+   "expr": "2 - 2 * cos(mpf(n) * pi / 44)",
+   "intentional_wrong_signature": false,
+   "max_dev_vs_canon": "2.296e-41",
+   "sum_gamma": "90.0"
+  },
+  {
+   "file": "scripts/12_reference_values.py",
+   "line": 28,
+   "class": "OK-SIN-GEN",
+   "expr": "B * sin(pi * mpf(n) / (2 * ND))**2",
+   "intentional_wrong_signature": false,
+   "max_dev_vs_canon": "0.0",
+   "sum_gamma": "90.0"
+  },
+  {
+   "file": "scripts/13_residual_push2.py",
+   "line": 27,
+   "class": "OK-SIN-GEN",
+   "expr": "Bc * sin(pi * mpf(n) / (2 * ND))**2",
+   "intentional_wrong_signature": false,
+   "max_dev_vs_canon": "0.0",
+   "sum_gamma": "90.0"
+  },
+  {
+   "file": "scripts/14_coverage_tail.py",
+   "line": 22,
+   "class": "OK-SIN-GEN",
+   "expr": "Bc * sin(pi * mpf(n) / (2 * ND))**2",
+   "intentional_wrong_signature": false,
+   "max_dev_vs_canon": "0.0",
+   "sum_gamma": "90.0"
+  },
+  {
+   "file": "scripts/15_nq_capacity.py",
+   "line": 23,
+   "class": "OK-SIN-GEN",
+   "expr": "Bc * sin(pi * mpf(n) / (2 * ND))**2",
+   "intentional_wrong_signature": false,
+   "max_dev_vs_canon": "0.0",
+   "sum_gamma": "90.0"
+  },
+  {
+   "file": "scripts/oneoff/canonical_order_dissolve.py",
+   "line": 33,
+   "class": "OK-DOUBLE",
+   "expr": "2 - 2 * cos(mpf(n) * pi / 44)",
+   "intentional_wrong_signature": false,
+   "max_dev_vs_canon": "2.296e-41",
+   "sum_gamma": "90.0"
+  },
+  {
+   "file": "scripts/oneoff/canonical_witness_audit.py",
+   "line": 30,
+   "class": "OK-DOUBLE",
+   "expr": "2 - 2 * cos(mpf(n) * pi / 44)",
+   "intentional_wrong_signature": false,
+   "max_dev_vs_canon": "2.296e-41",
+   "sum_gamma": "90.0"
+  },
+  {
+   "file": "scripts/oneoff/density_heuristic.py",
+   "line": 25,
+   "class": "OK-SIN",
+   "expr": "4 * sin(pi * mpf(n) / 88)**2",
+   "intentional_wrong_signature": false,
+   "max_dev_vs_canon": "0.0",
+   "sum_gamma": "90.0"
+  },
+  {
+   "file": "scripts/oneoff/even_minimality_22.py",
+   "line": 29,
+   "class": "OK-SIN",
+   "expr": "4 * sin(pi * mpf(n) / 88)**2",
+   "intentional_wrong_signature": false,
+   "max_dev_vs_canon": "0.0",
+   "sum_gamma": "90.0"
+  },
+  {
+   "file": "scripts/oneoff/even_support_law.py",
+   "line": 25,
+   "class": "OK-SIN",
+   "expr": "4 * sin(pi * mpf(n) / 88)**2",
+   "intentional_wrong_signature": false,
+   "max_dev_vs_canon": "0.0",
+   "sum_gamma": "90.0"
+  },
+  {
+   "file": "scripts/oneoff/f0_f1_crosscheck.py",
+   "line": 29,
+   "class": "OK-SIN",
+   "expr": "4 * sin(pi * mpf(n) / 88)**2",
+   "intentional_wrong_signature": false,
+   "max_dev_vs_canon": "0.0",
+   "sum_gamma": "90.0"
+  },
+  {
+   "file": "scripts/oneoff/floor_k_structure.py",
+   "line": 30,
+   "class": "OK-SIN",
+   "expr": "4 * sin(pi * mpf(n) / 88)**2",
+   "intentional_wrong_signature": false,
+   "max_dev_vs_canon": "0.0",
+   "sum_gamma": "90.0"
+  },
+  {
+   "file": "scripts/oneoff/inbound_round5_verify.py",
+   "line": 20,
+   "class": "OK-SIN",
+   "expr": "4 * sin(pi * mpf(n) / 88)**2",
+   "intentional_wrong_signature": false,
+   "max_dev_vs_canon": "0.0",
+   "sum_gamma": "90.0"
+  },
+  {
+   "file": "scripts/oneoff/integer_collisions.py",
+   "line": 24,
+   "class": "OK-SIN",
+   "expr": "4 * sin(pi * mpf(n) / 88)**2",
+   "intentional_wrong_signature": false,
+   "max_dev_vs_canon": "0.0",
+   "sum_gamma": "90.0"
+  },
+  {
+   "file": "scripts/oneoff/integer_min_support.py",
+   "line": 32,
+   "class": "OK-SIN",
+   "expr": "4 * sin(pi * mpf(n) / 88)**2",
+   "intentional_wrong_signature": false,
+   "max_dev_vs_canon": "0.0",
+   "sum_gamma": "90.0"
+  },
+  {
+   "file": "scripts/oneoff/integer_support_le6.py",
+   "line": 28,
+   "class": "OK-SIN",
+   "expr": "4 * sin(pi * mpf(n) / 88)**2",
+   "intentional_wrong_signature": false,
+   "max_dev_vs_canon": "0.0",
+   "sum_gamma": "90.0"
+  },
+  {
+   "file": "scripts/oneoff/kstar_c_input_attribution.py",
+   "line": 26,
+   "class": "OK-SIN",
+   "expr": "4 * sin(pi * mpf(n) / 88)**2",
+   "intentional_wrong_signature": false,
+   "max_dev_vs_canon": "0.0",
+   "sum_gamma": "90.0"
+  },
+  {
+   "file": "scripts/oneoff/kstar_c_recheck.py",
+   "line": 24,
+   "class": "OK-SIN",
+   "expr": "4 * sin(pi * mpf(n) / 88)**2",
+   "intentional_wrong_signature": false,
+   "max_dev_vs_canon": "0.0",
+   "sum_gamma": "90.0"
+  },
+  {
+   "file": "scripts/oneoff/kstar_curve_total_support.py",
+   "line": 34,
+   "class": "OK-SIN",
+   "expr": "4 * sin(pi * mpf(n) / 88)**2",
+   "intentional_wrong_signature": false,
+   "max_dev_vs_canon": "0.0",
+   "sum_gamma": "90.0"
+  },
+  {
+   "file": "scripts/oneoff/kstar_existence.py",
+   "line": 31,
+   "class": "OK-SIN",
+   "expr": "4 * sin(pi * mpf(n) / 88)**2",
+   "intentional_wrong_signature": false,
+   "max_dev_vs_canon": "0.0",
+   "sum_gamma": "90.0"
+  },
+  {
+   "file": "scripts/oneoff/kstar_input_sensitivity.py",
+   "line": 27,
+   "class": "OK-SIN",
+   "expr": "4 * sin(pi * mpf(n) / 88)**2",
+   "intentional_wrong_signature": false,
+   "max_dev_vs_canon": "0.0",
+   "sum_gamma": "90.0"
+  },
+  {
+   "file": "scripts/oneoff/lambda_max_dual.py",
+   "line": 22,
+   "class": "OK-SIN",
+   "expr": "4 * sin(pi * mpf(n) / 88)**2",
+   "intentional_wrong_signature": false,
+   "max_dev_vs_canon": "0.0",
+   "sum_gamma": "90.0"
+  },
+  {
+   "file": "scripts/oneoff/light_multislot_exact.py",
+   "line": 24,
+   "class": "OK-SIN",
+   "expr": "4 * sin(pi * mpf(n) / 88)**2",
+   "intentional_wrong_signature": false,
+   "max_dev_vs_canon": "0.0",
+   "sum_gamma": "90.0"
+  },
+  {
+   "file": "scripts/oneoff/light_sector_nogo.py",
+   "line": 29,
+   "class": "OK-SIN",
+   "expr": "4 * sin(pi * mpf(n) / 88)**2",
+   "intentional_wrong_signature": false,
+   "max_dev_vs_canon": "0.0",
+   "sum_gamma": "90.0"
+  },
+  {
+   "file": "scripts/oneoff/m0_sensitivity.py",
+   "line": 29,
+   "class": "OK-SIN",
+   "expr": "4 * sin(pi * mpf(n) / N)**2",
+   "intentional_wrong_signature": false,
+   "max_dev_vs_canon": "0.0",
+   "sum_gamma": "90.0"
+  },
+  {
+   "file": "scripts/oneoff/min_slots_exact.py",
+   "line": 34,
+   "class": "OK-SIN",
+   "expr": "4 * sin(pi * mpf(n) / 88)**2",
+   "intentional_wrong_signature": false,
+   "max_dev_vs_canon": "0.0",
+   "sum_gamma": "90.0"
+  },
+  {
+   "file": "scripts/oneoff/multiplicity_audit.py",
+   "line": 32,
+   "class": "OK-DOUBLE",
+   "expr": "2 - 2 * cos(mpf(n) * pi / 44)",
+   "intentional_wrong_signature": false,
+   "max_dev_vs_canon": "2.296e-41",
+   "sum_gamma": "90.0"
+  },
+  {
+   "file": "scripts/oneoff/multiplicity_audit.py",
+   "line": 264,
+   "class": "OK-DOUBLE",
+   "expr": "2 - 2 * cos(mpf(n) * pi / 44)",
+   "intentional_wrong_signature": false,
+   "max_dev_vs_canon": "2.296e-41",
+   "sum_gamma": "90.0"
+  },
+  {
+   "file": "scripts/oneoff/multiplicity_audit.py",
+   "line": 280,
+   "class": "OK-DOUBLE",
+   "expr": "2 - 2 * cos(2 * mpf(n) * pi / mpf(NN))",
+   "intentional_wrong_signature": false,
+   "max_dev_vs_canon": "2.296e-41",
+   "sum_gamma": "90.0"
+  },
+  {
+   "file": "scripts/oneoff/multiplicity_audit.py",
+   "line": 324,
+   "class": "OTHER-DEV",
+   "expr": "2 - 2 * cos(mpf(n) * pi / 88)",
+   "intentional_wrong_signature": true,
+   "max_dev_vs_canon": "2.0",
+   "sum_gamma": "32.98341"
+  },
+  {
+   "file": "scripts/oneoff/nq_window.py",
+   "line": 40,
+   "class": "OK-SIN",
+   "expr": "4 * sin(pi * mpf(n) / N)**2",
+   "intentional_wrong_signature": false,
+   "max_dev_vs_canon": "0.0",
+   "sum_gamma": "90.0"
+  },
+  {
+   "file": "scripts/oneoff/nq_window.py",
+   "line": 54,
+   "class": "CONST-GATE",
+   "expr": "4 * sin(pi / N)**2",
+   "intentional_wrong_signature": false,
+   "max_dev_vs_canon": "3.995",
+   "sum_gamma": "0.22421391"
+  },
+  {
+   "file": "scripts/oneoff/nq_window_r7d.py",
+   "line": 41,
+   "class": "OK-SIN",
+   "expr": "4 * sin(pi * mpf(n) / N)**2",
+   "intentional_wrong_signature": false,
+   "max_dev_vs_canon": "0.0",
+   "sum_gamma": "90.0"
+  },
+  {
+   "file": "scripts/oneoff/odd_integer_lower_bound.py",
+   "line": 25,
+   "class": "OK-SIN",
+   "expr": "4 * sin(pi * mpf(n) / 88)**2",
+   "intentional_wrong_signature": false,
+   "max_dev_vs_canon": "0.0",
+   "sum_gamma": "90.0"
+  },
+  {
+   "file": "scripts/oneoff/rationality_criterion.py",
+   "line": 29,
+   "class": "CONST-GATE",
+   "expr": "4 * sin(pi * mpf(a) / 88)**2",
+   "intentional_wrong_signature": false,
+   "max_dev_vs_canon": null,
+   "sum_gamma": null
+  },
+  {
+   "file": "scripts/oneoff/realize_mass.py",
+   "line": 41,
+   "class": "OK-SIN",
+   "expr": "4 * sin(pi * mpf(n) / N)**2",
+   "intentional_wrong_signature": false,
+   "max_dev_vs_canon": "0.0",
+   "sum_gamma": "90.0"
+  },
+  {
+   "file": "scripts/oneoff/resolution_null_test.py",
+   "line": 29,
+   "class": "OK-SIN",
+   "expr": "4 * sin(pi * mpf(n) / 88)**2",
+   "intentional_wrong_signature": false,
+   "max_dev_vs_canon": "0.0",
+   "sum_gamma": "90.0"
+  },
+  {
+   "file": "scripts/oneoff/separation_bound.py",
+   "line": 31,
+   "class": "OK-SIN",
+   "expr": "4 * sin(pi * mpf(n) / 88)**2",
+   "intentional_wrong_signature": false,
+   "max_dev_vs_canon": "0.0",
+   "sum_gamma": "90.0"
+  },
+  {
+   "file": "scripts/oneoff/spectrum_family_sweep.py",
+   "line": 26,
+   "class": "OK-SIN",
+   "expr": "4 * sin(mpf(n) * pi / 88)**2",
+   "intentional_wrong_signature": false,
+   "max_dev_vs_canon": "0.0",
+   "sum_gamma": "90.0"
+  },
+  {
+   "file": "scripts/oneoff/spectrum_family_sweep.py",
+   "line": 66,
+   "class": "CONST-GATE",
+   "expr": "B*sin\") or e.startswith(\"Bc*sin\")",
+   "intentional_wrong_signature": false,
+   "max_dev_vs_canon": null,
+   "sum_gamma": null
+  },
+  {
+   "file": "scripts/oneoff/tau_min_slots_deficit.py",
+   "line": 27,
+   "class": "OK-SIN",
+   "expr": "4 * sin(pi * mpf(n) / 88)**2",
+   "intentional_wrong_signature": false,
+   "max_dev_vs_canon": "0.0",
+   "sum_gamma": "90.0"
+  },
+  {
+   "file": "scripts/oneoff/trace_selection_rule.py",
+   "line": 34,
+   "class": "OK-SIN",
+   "expr": "4 * sin(pi * mpf(n) / 88)**2",
+   "intentional_wrong_signature": false,
+   "max_dev_vs_canon": "0.0",
+   "sum_gamma": "90.0"
+  },
+  {
+   "file": "scripts/oneoff/value_formula_all_supports.py",
+   "line": 27,
+   "class": "OK-SIN",
+   "expr": "4 * sin(pi * mpf(n) / 88)**2",
+   "intentional_wrong_signature": false,
+   "max_dev_vs_canon": "0.0",
+   "sum_gamma": "90.0"
+  }
+ ],
+ "deviations": [],
+ "parametrized_without_canon_gate": [
+  "scripts/04_three_chain_presets.py",
+  "scripts/11_residual_push.py",
+  "scripts/12_reference_values.py",
+  "scripts/13_residual_push2.py",
+  "scripts/14_coverage_tail.py",
+  "scripts/15_nq_capacity.py",
+  "scripts/audit_chain.py",
+  "scripts/l1_reproducibility.py",
+  "scripts/l2_independent_verify.py",
+  "scripts/oneoff/m0_sensitivity.py",
+  "scripts/oneoff/nq_window.py",
+  "scripts/oneoff/nq_window_r7d.py",
+  "scripts/oneoff/realize_mass.py"
+ ],
+ "n_dev": 0,
+ "n_no_gate": 13
+}
