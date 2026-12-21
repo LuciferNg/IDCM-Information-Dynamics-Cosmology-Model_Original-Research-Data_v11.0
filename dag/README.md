@@ -20,6 +20,24 @@
 - `register.py check` 尾段印 `[dag]` 行（節點／邊／斷鏈／孤兒／建圖後改動）。
 - 只有 `REGISTER_DAG_STRICT=1` 才把 DAG 警告升級為 HARD DRIFT（實測 19 → 20）。
 
+## Hermes tool（`idcm_dag`）
+
+Plugin：`~/.hermes/plugins/idcm-dag`（`hermes plugins enable idcm-dag`；新 enable 要下一個 session 才入 toolset）。
+
+```
+idcm_dag op=slice       record=M14       記錄卡：標題/狀態/docs/scripts/派生/孤兒/斷鏈
+idcm_dag op=search      query=flavour    按標題或路徑找記錄
+idcm_dag op=downstream  record=M50       派生+交接 下游走訪（depth 預設 3）
+idcm_dag op=upstream    record=M26       上游走訪
+idcm_dag op=refs        path=…/docs/x.md 誰引用它／它引用誰
+idcm_dag op=orphans     record=M4        無入邊 docs
+idcm_dag op=broken                       斷鏈清單（警告，永不自動修）
+idcm_dag op=stats                        節點/邊/hash/過期檔數
+idcm_dag op=refresh                     重建 dag/（唯一寫入，只寫 dag/）
+```
+
+實測（2026-12-22）：`hermes plugins validate` 9 項全過；新 session 真呼叫回傳 nodes=7097／edges=17908。
+
 ## 建圖 / 渲染
 
 ```bash
