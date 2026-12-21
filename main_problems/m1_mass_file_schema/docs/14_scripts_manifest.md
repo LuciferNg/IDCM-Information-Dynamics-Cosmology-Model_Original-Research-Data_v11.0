@@ -95,3 +95,4 @@
 | `scripts/oneoff/scale_grid_zero_residual.py` | `data/41_scale_grid_zero_residual.json` | 標度×格式：零殘差 `M₀` 網格密度律 `M₀²/m`、`m* = 4981.652499 MeV`、b／t 窗內可達、多目標 no-go；5/5 PASS 兩跑 byte-identical |
 | `scripts/oneoff/m0_window_vs_external.py` | `data/42_m0_window_vs_external.json` | R7¹²-a：δ 傳導至 H₀、約束階層、單位恆等式 γ₄−γ₈+γ₁₂−γ₁₆+γ₂₀=1、p 值、t 之 1551 槽構造；6/6 PASS 兩跑 byte-identical |
 | `scripts/oneoff/integer_min_support.py` | `data/43_integer_min_support.json` | R7¹²-d：整數最小支撐（MITM）＋ γ₂₂=2／γ₄₄=4 單模整數；7/7 PASS 兩跑 byte-identical |
+| `scripts/oneoff/odd_integer_lower_bound.py` | `data/44_odd_integer_lower_bound.json` | R7¹³-a：支撐 ≤4 ⟹ 值 ∈ 2ℤ（窮盡 2.28M 組合）；4/4 PASS 兩跑 byte-identical |

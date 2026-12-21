@@ -1,0 +1,194 @@
+{
+ "kind": "odd_integer_lower_bound",
+ "claim": "s ≤ 4 個 ±γ 之和 ≠ 任何奇整數（窮盡；域有限因 |Σ| ≤ 16）",
+ "enumerated": {
+  "1": 88,
+  "2": 3784,
+  "3": 105952,
+  "4": 2172016
+ },
+ "integers_attained_with_s_le_4": {
+  "-10": {
+   "support": 4,
+   "modes": [
+    {
+     "gamma_index": 1,
+     "sigma": -1
+    },
+    {
+     "gamma_index": 22,
+     "sigma": -1
+    },
+    {
+     "gamma_index": 43,
+     "sigma": -1
+    },
+    {
+     "gamma_index": 44,
+     "sigma": -1
+    }
+   ]
+  },
+  "-8": {
+   "support": 3,
+   "modes": [
+    {
+     "gamma_index": 1,
+     "sigma": -1
+    },
+    {
+     "gamma_index": 43,
+     "sigma": -1
+    },
+    {
+     "gamma_index": 44,
+     "sigma": -1
+    }
+   ]
+  },
+  "-6": {
+   "support": 2,
+   "modes": [
+    {
+     "gamma_index": 22,
+     "sigma": -1
+    },
+    {
+     "gamma_index": 44,
+     "sigma": -1
+    }
+   ]
+  },
+  "-4": {
+   "support": 1,
+   "modes": [
+    {
+     "gamma_index": 44,
+     "sigma": -1
+    }
+   ]
+  },
+  "-2": {
+   "support": 1,
+   "modes": [
+    {
+     "gamma_index": 22,
+     "sigma": -1
+    }
+   ]
+  },
+  "0": {
+   "support": 3,
+   "modes": [
+    {
+     "gamma_index": 1,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 43,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 44,
+     "sigma": -1
+    }
+   ]
+  },
+  "2": {
+   "support": 1,
+   "modes": [
+    {
+     "gamma_index": 22,
+     "sigma": 1
+    }
+   ]
+  },
+  "4": {
+   "support": 1,
+   "modes": [
+    {
+     "gamma_index": 44,
+     "sigma": 1
+    }
+   ]
+  },
+  "6": {
+   "support": 2,
+   "modes": [
+    {
+     "gamma_index": 22,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 44,
+     "sigma": 1
+    }
+   ]
+  },
+  "8": {
+   "support": 3,
+   "modes": [
+    {
+     "gamma_index": 1,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 43,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 44,
+     "sigma": 1
+    }
+   ]
+  },
+  "10": {
+   "support": 4,
+   "modes": [
+    {
+     "gamma_index": 1,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 22,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 43,
+     "sigma": 1
+    },
+    {
+     "gamma_index": 44,
+     "sigma": 1
+    }
+   ]
+  }
+ },
+ "odd_attained": [],
+ "verdict": "奇整數需 ≥ 5 模（有限域窮盡，非取樣）；1 之支撐 = 5 ⟹ 下限 tight",
+ "checks": [
+  {
+   "name": "★ 窮盡：s ≤ 4 之任何 ±γ 組合皆不等於奇整數（含 ±1…±15 之全部奇數域）",
+   "ok": true,
+   "detail": "可達整數 = [-10, -8, -6, -4, -2, 0, 2, 4, 6, 8, 10]"
+  },
+  {
+   "name": "s ≤ 4 可達之正整數 = {2, 4, 6, 8, 10}（12 不在內）",
+   "ok": true,
+   "detail": "正 = [2, 4, 6, 8, 10]"
+  },
+  {
+   "name": "⟹ 奇整數之最小支撐 ≥ 5（1 不在 s ≤ 4 之可達集，結合 docs/38 之 1 → 5 得 = 5）",
+   "ok": true,
+   "detail": "1 ∈ 可達集？False"
+  },
+  {
+   "name": "⟹ 12 之最小支撐 ≥ 5（docs/38 報 5 ⟹ 合成 = 5，tight）",
+   "ok": true,
+   "detail": "12 → 支撐 未在 ≤4"
+  }
+ ],
+ "n_pass": 4,
+ "n_total": 4,
+ "n_fail": 0
+}
