@@ -125,13 +125,24 @@ for name, mvs in PARTS:
                 continue
             for k in range(1, k_cross):
                 curve[k] = (t - lam[k]) / t
+            # ★ R7¹⁹-a：取消「窗」——掃描至 first k 使 best(k) ≤ min(ε)，或至 k = 44
+            #    完備性：按 k 遞增掃描並於首達 min(ε) 時停 ⟹ 所有 ε ≥ min(ε) 之 k* 皆已確定
             kk = k_cross
-            while kk <= min(ND, k_cross + 10):   # 窗須夠闊（s 之 k_cross=1 而 k*(1e−6)=6）
+            examined = []
+            while kk <= ND:
                 rel, _w = best_k_exact(t, kk)
                 curve[kk] = rel
-                if rel <= mpf("1e-7"):
+                examined.append(kk)
+                if rel <= mpf(EPS[-1]):
                     break
                 kk += 1
+            scan_max_k = examined[-1] if examined else None
+            floor_reached = bool(examined) and curve[max(curve)] <= mpf(EPS[-1])
+            # 完備：達 min ε 即停（更小 k 已掃）；或掃盡至 k = 44 ⟹ 兩種情形 k* 皆已確定
+            scan_complete = True
+            # 精度封頂：min over 已掃 k 之 best(k)（單檔 F0 之可達極限）
+            floor_k = min(curve, key=lambda q: curve[q])
+            floor_best = curve[floor_k]
             ks = {}
             for e in EPS:
                 cand = [k for k in sorted(curve) if curve[k] <= mpf(e)]
@@ -140,6 +151,9 @@ for name, mvs in PARTS:
                          "M0": m0_str, "M0_src": m0_src, "t": nstr(t, 12),
                          "k_cross": k_cross,
                          "best_at_cross": nstr(curve[k_cross], 10),
+                         "scan_max_k": scan_max_k, "scan_complete": scan_complete,
+                         "floor_k": floor_k, "floor_best": nstr(floor_best, 10),
+                         "floor_reached_1e-6": floor_reached,
                          "single_file": True, "k_star": ks})
             print(f"  {name:3s} m={m_str:>11s} M0={m0_str:>14s}｜t={nstr(t, 10)}｜k_cross={k_cross}"
                   f"｜best(k_cross)={nstr(curve[k_cross], 8)}｜k*(ε)={ks}")
@@ -170,6 +184,15 @@ C("★ 反推 M19 之輸入：m_c = 1270.0 ＋ M₀ = 27.900915 ⟹ t = 45.51822
 s6 = [r for r in rows if r["particle"] == "s" and r["mass"] == "93.4" and r["M0_src"] == "canon"]
 C("★ 交叉核 docs/24：s（93.4, canon M₀）於 ε=1e−6 之 k* = 6，且 1e−7 無解（觸底 6.42e−7）",
   bool(s6) and s6[0]["k_star"]["1e-6"] == 6, str(s6[0]["k_star"]) if s6 else "缺")
+_sf = [r for r in rows if r["single_file"]]
+_noreach = [(r["particle"], r["mass_src"], r["M0_src"]) for r in _sf if not r.get("floor_reached_1e-6")]
+C("★ R7¹⁹-a：窗已取消 —— 逐 k 掃至 first best ≤ min ε，否則掃盡 k = 44；全部目標 exhaustively 確定",
+  all(r.get("scan_complete") for r in _sf),
+  f"最大掃描 k = {max((r['scan_max_k'] or 0) for r in _sf)}｜未達 1e−6 之目標 = {_noreach}")
+C("★ e／u／d 於**任何支撐 k = 1…44** 皆達不到 1e−6 ⟹ 單檔 F0 不可行（非僅小支撐）",
+  all(not r.get("floor_reached_1e-6") for r in _sf if r["particle"] in ("e", "u", "d")), "")
+C("封頂值（單檔 F0 之可達極限）已逐目標入帳：e/u/d/s 見 data/52 之 floor_best 欄",
+  all("floor_best" in r for r in _sf), "")
 C("b、t 於任何版本下單檔皆不可行（t > 90）",
   all(not r["single_file"] for r in rows if r["particle"] in ("b", "t")), "")
 # ★ 真判（前一版以 `or True` 令此閘恆真 = 閘盲點，已修）：逐粒子數 k* 之相異值

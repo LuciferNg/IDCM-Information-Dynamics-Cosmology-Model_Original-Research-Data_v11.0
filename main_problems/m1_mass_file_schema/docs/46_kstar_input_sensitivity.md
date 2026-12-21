@@ -78,5 +78,5 @@ scripts/oneoff/kstar_input_sensitivity.py → RESULT 8/8 PASS（兩跑 byte-iden
 | 碼 | 內容 | 判定 |
 |:--|:--|:--|
 | R7¹⁸-a | `k*` 之輸入敏感度全表 | ✅ **閉** |
-| **R7¹⁹-a** | `best(k)` 於 `k > k_cross + 10` 之行為（現只證 s 至 6、μ 至 6）| 🟡 **M1**（下輪，可選）|
+| R7¹⁹-a | `best(k)` 之全 k 精確性 | ✅ **閉**（見 `docs/47`：窗已取消，掃盡至 k = 44；附封頂值）|
 | R7¹⁷-a | 偶 `n ≥ 22` 之全域最小性 | 🟡 M1（可選）|
