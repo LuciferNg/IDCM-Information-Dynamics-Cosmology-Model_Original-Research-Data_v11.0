@@ -1,0 +1,372 @@
+{
+ "kind": "density_heuristic",
+ "delta1": "0.00509577077949",
+ "heuristic": "pred(k) = 2λ_max(k) / (C(44,k)·2^k)",
+ "k_pred_global": 29,
+ "pred_global_value": "1.361934e-18",
+ "argmin_hits": 0,
+ "n_targets": 30,
+ "ratio_median": 0.09083215935776545,
+ "ratio_range": [
+  6.855292338354494e-10,
+  9307.718443937974
+ ],
+ "rows": [
+  {
+   "particle": "e",
+   "mass": "0.51099895",
+   "M0_src": "canon",
+   "t": "0.018314774227",
+   "floor_k": 1,
+   "floor_best": "0.11151336",
+   "k_pred": 29,
+   "argmin_hit": false,
+   "pred_over_best": "0.81523"
+  },
+  {
+   "particle": "e",
+   "mass": "0.51099895",
+   "M0_src": "M5 反解",
+   "t": "0.0183288690257",
+   "floor_k": 1,
+   "floor_best": "0.1106586124",
+   "k_pred": 29,
+   "argmin_hit": false,
+   "pred_over_best": "0.821527"
+  },
+  {
+   "particle": "e",
+   "mass": "0.51099895",
+   "M0_src": "M30 取位",
+   "t": "0.0183147739062",
+   "floor_k": 1,
+   "floor_best": "0.1115133794",
+   "k_pred": 29,
+   "argmin_hit": false,
+   "pred_over_best": "0.81523"
+  },
+  {
+   "particle": "u",
+   "mass": "2.16",
+   "M0_src": "canon",
+   "t": "0.0774168172564",
+   "floor_k": 1,
+   "floor_best": "0.04646581508",
+   "k_pred": 29,
+   "argmin_hit": false,
+   "pred_over_best": "1.95647"
+  },
+  {
+   "particle": "u",
+   "mass": "2.16",
+   "M0_src": "M5 反解",
+   "t": "0.0774763961756",
+   "floor_k": 1,
+   "floor_best": "0.04566108867",
+   "k_pred": 29,
+   "argmin_hit": false,
+   "pred_over_best": "1.99095"
+  },
+  {
+   "particle": "u",
+   "mass": "2.16",
+   "M0_src": "M30 取位",
+   "t": "0.0774168159001",
+   "floor_k": 1,
+   "floor_best": "0.04646583341",
+   "k_pred": 29,
+   "argmin_hit": false,
+   "pred_over_best": "1.95647"
+  },
+  {
+   "particle": "d",
+   "mass": "4.67",
+   "M0_src": "canon",
+   "t": "0.167378026198",
+   "floor_k": 2,
+   "floor_best": "0.02645981651",
+   "k_pred": 29,
+   "argmin_hit": false,
+   "pred_over_best": "0.1597"
+  },
+  {
+   "particle": "d",
+   "mass": "4.67",
+   "M0_src": "M5 反解",
+   "t": "0.167506838028",
+   "floor_k": 2,
+   "floor_best": "0.0256704746",
+   "k_pred": 29,
+   "argmin_hit": false,
+   "pred_over_best": "0.164611"
+  },
+  {
+   "particle": "d",
+   "mass": "4.67",
+   "M0_src": "M30 取位",
+   "t": "0.167378023266",
+   "floor_k": 2,
+   "floor_best": "0.02645983449",
+   "k_pred": 29,
+   "argmin_hit": false,
+   "pred_over_best": "0.1597"
+  },
+  {
+   "particle": "s",
+   "mass": "93.4",
+   "M0_src": "canon",
+   "t": "3.34756052396",
+   "floor_k": 6,
+   "floor_best": "6.423703757e-7",
+   "k_pred": 29,
+   "argmin_hit": false,
+   "pred_over_best": "0.16348"
+  },
+  {
+   "particle": "s",
+   "mass": "93.4",
+   "M0_src": "M5 反解",
+   "t": "3.35013676056",
+   "floor_k": 6,
+   "floor_best": "2.813338601e-6",
+   "k_pred": 29,
+   "argmin_hit": false,
+   "pred_over_best": "0.0373274"
+  },
+  {
+   "particle": "s",
+   "mass": "93.4",
+   "M0_src": "M30 取位",
+   "t": "3.34756046531",
+   "floor_k": 6,
+   "floor_best": "6.24851248e-7",
+   "k_pred": 29,
+   "argmin_hit": false,
+   "pred_over_best": "0.168063"
+  },
+  {
+   "particle": "s",
+   "mass": "93.45",
+   "M0_src": "canon",
+   "t": "3.34935257991",
+   "floor_k": 7,
+   "floor_best": "4.175492869e-7",
+   "k_pred": 29,
+   "argmin_hit": false,
+   "pred_over_best": "0.0268943"
+  },
+  {
+   "particle": "s",
+   "mass": "93.45",
+   "M0_src": "M5 反解",
+   "t": "3.35193019565",
+   "floor_k": 6,
+   "floor_best": "4.347795132e-6",
+   "k_pred": 29,
+   "argmin_hit": false,
+   "pred_over_best": "0.0241535"
+  },
+  {
+   "particle": "s",
+   "mass": "93.45",
+   "M0_src": "M30 取位",
+   "t": "3.34935252123",
+   "floor_k": 7,
+   "floor_best": "4.000301552e-7",
+   "k_pred": 29,
+   "argmin_hit": false,
+   "pred_over_best": "0.0280721"
+  },
+  {
+   "particle": "s",
+   "mass": "93.5",
+   "M0_src": "canon",
+   "t": "3.35114463587",
+   "floor_k": 7,
+   "floor_best": "1.236311761e-7",
+   "k_pred": 29,
+   "argmin_hit": false,
+   "pred_over_best": "0.0908322"
+  },
+  {
+   "particle": "s",
+   "mass": "93.5",
+   "M0_src": "M5 反解",
+   "t": "3.35372363075",
+   "floor_k": 6,
+   "floor_best": "3.670144457e-6",
+   "k_pred": 29,
+   "argmin_hit": false,
+   "pred_over_best": "0.0286132"
+  },
+  {
+   "particle": "s",
+   "mass": "93.5",
+   "M0_src": "M30 取位",
+   "t": "3.35114457716",
+   "floor_k": 7,
+   "floor_best": "1.411503173e-7",
+   "k_pred": 29,
+   "argmin_hit": false,
+   "pred_over_best": "0.0795584"
+  },
+  {
+   "particle": "mu",
+   "mass": "105.6583755",
+   "M0_src": "canon",
+   "t": "3.78691442023",
+   "floor_k": 3,
+   "floor_best": "4.180405938e-8",
+   "k_pred": 29,
+   "argmin_hit": false,
+   "pred_over_best": "5407.06"
+  },
+  {
+   "particle": "mu",
+   "mass": "105.6583755",
+   "M0_src": "M5 反解",
+   "t": "3.78982877755",
+   "floor_k": 6,
+   "floor_best": "2.309007478e-7",
+   "k_pred": 29,
+   "argmin_hit": false,
+   "pred_over_best": "0.454804"
+  },
+  {
+   "particle": "mu",
+   "mass": "105.6583755",
+   "M0_src": "M30 取位",
+   "t": "3.78691435388",
+   "floor_k": 3,
+   "floor_best": "2.428492106e-8",
+   "k_pred": 29,
+   "argmin_hit": false,
+   "pred_over_best": "9307.72"
+  },
+  {
+   "particle": "c",
+   "mass": "1273.0",
+   "M0_src": "canon",
+   "t": "45.6257446145",
+   "floor_k": 13,
+   "floor_best": "4.437525406e-9",
+   "k_pred": 29,
+   "argmin_hit": false,
+   "pred_over_best": "5.17319e-5"
+  },
+  {
+   "particle": "c",
+   "mass": "1273.0",
+   "M0_src": "M5 反解",
+   "t": "45.6608575609",
+   "floor_k": 13,
+   "floor_best": "3.37430301e-7",
+   "k_pred": 29,
+   "argmin_hit": false,
+   "pred_over_best": "6.80323e-7"
+  },
+  {
+   "particle": "c",
+   "mass": "1273.0",
+   "M0_src": "M30 取位",
+   "t": "45.6257438152",
+   "floor_k": 13,
+   "floor_best": "1.308161341e-8",
+   "k_pred": 29,
+   "argmin_hit": false,
+   "pred_over_best": "1.75484e-5"
+  },
+  {
+   "particle": "c",
+   "mass": "1270.0",
+   "M0_src": "canon",
+   "t": "45.5182212572",
+   "floor_k": 13,
+   "floor_best": "5.148089266e-8",
+   "k_pred": 29,
+   "argmin_hit": false,
+   "pred_over_best": "4.45916e-6"
+  },
+  {
+   "particle": "c",
+   "mass": "1270.0",
+   "M0_src": "M5 反解",
+   "t": "45.5532514551",
+   "floor_k": 13,
+   "floor_best": "7.501070453e-8",
+   "k_pred": 29,
+   "argmin_hit": false,
+   "pred_over_best": "3.06039e-6"
+  },
+  {
+   "particle": "c",
+   "mass": "1270.0",
+   "M0_src": "M30 取位",
+   "t": "45.5182204598",
+   "floor_k": 13,
+   "floor_best": "3.396175442e-8",
+   "k_pred": 29,
+   "argmin_hit": false,
+   "pred_over_best": "6.75942e-6"
+  },
+  {
+   "particle": "tau",
+   "mass": "1776.86",
+   "M0_src": "canon",
+   "t": "63.6846508844",
+   "floor_k": 20,
+   "floor_best": "3.005088228e-8",
+   "k_pred": 29,
+   "argmin_hit": false,
+   "pred_over_best": "2.47145e-9"
+  },
+  {
+   "particle": "tau",
+   "mass": "1776.86",
+   "M0_src": "M5 反解",
+   "t": "63.7336617169",
+   "floor_k": 19,
+   "floor_best": "2.612671129e-7",
+   "k_pred": 29,
+   "argmin_hit": false,
+   "pred_over_best": "6.85529e-10"
+  },
+  {
+   "particle": "tau",
+   "mass": "1776.86",
+   "M0_src": "M30 取位",
+   "t": "63.6846497687",
+   "floor_k": 20,
+   "floor_best": "1.253174374e-8",
+   "k_pred": 29,
+   "argmin_hit": false,
+   "pred_over_best": "5.92648e-9"
+  }
+ ],
+ "verdict": "密度啟發式**判否**：argmin 命中 0/30、pred/best 比值跨 13 個數量級 ⟹ 和集高度非均勻（鏡像恆等式使大量和落於整數，形成 delta 尖峰 ＋ 稀疏無理雲）⟹ floor_best 由格結構決定，嚴格下界只能走 Galois 高度／格理論（R7²²-a）。",
+ "checks": [
+  {
+   "name": "① 基底尺度 Δ1 = min|γ_a − γ_b| 可精確算出（記錄於 data）",
+   "ok": true,
+   "detail": "0.00509577077949"
+  },
+  {
+   "name": "★ ② 密度啟發式**判否**：argmin 命中 0/30 ⟹ 不可作先驗",
+   "ok": true,
+   "detail": "0/30（全域 argmin 落 k = 29，與實測 floor_k 無關）"
+  },
+  {
+   "name": "★ ③ 比值跨 >10 個數量級 ⟹ 和集高度非均勻（受鏡像恆等式 γ_a+γ_{44−a}=4 之整數碰撞支配）",
+   "ok": true,
+   "detail": "比值範圍 [6.86e-10, 9.31e+03]（中位 0.0908）"
+  },
+  {
+   "name": "★ 判：floor_best 必由**格結構**（rank 25 之 M）決定，非均勻密度 —— 嚴格路線只能走 Galois 高度",
+   "ok": true,
+   "detail": "見 R7²²-a"
+  }
+ ],
+ "n_pass": 4,
+ "n_total": 4,
+ "n_fail": 0
+}

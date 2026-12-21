@@ -10,7 +10,7 @@
     },
     "② 每個 data/*.json 有 producer": {
       "pass": true,
-      "detail": "53 個 json；孤兒 = []"
+      "detail": "55 個 json；孤兒 = []"
     },
     "②b 每份 docs/NN 綁 data 產物（canon 表除外）": {
       "pass": true,
@@ -152,6 +152,8 @@
       "51_kstar_c_recheck.json",
       "52_kstar_input_sensitivity.json",
       "53_floor_k_structure.json",
+      "54_density_heuristic.json",
+      "55_integer_collisions.json",
       "audit_chain.json",
       "inputs.json",
       "l1_reproducibility.json",
@@ -278,6 +280,10 @@
     ],
     "48_floor_k_structure.md": [
       "53_floor_k_structure.json"
+    ],
+    "49_density_heuristic_refuted.md": [
+      "54_density_heuristic.json",
+      "55_integer_collisions.json"
     ]
   },
   "producers": {
@@ -444,11 +450,18 @@
       "oneoff/kstar_c_recheck.py"
     ],
     "52_kstar_input_sensitivity.json": [
+      "oneoff/density_heuristic.py",
       "oneoff/floor_k_structure.py",
       "oneoff/kstar_input_sensitivity.py"
     ],
     "53_floor_k_structure.json": [
       "oneoff/floor_k_structure.py"
+    ],
+    "54_density_heuristic.json": [
+      "oneoff/density_heuristic.py"
+    ],
+    "55_integer_collisions.json": [
+      "oneoff/integer_collisions.py"
     ],
     "audit_chain.json": [
       "10_doc_index.py",

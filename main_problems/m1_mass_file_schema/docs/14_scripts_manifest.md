@@ -105,3 +105,5 @@
 | `scripts/oneoff/kstar_c_input_attribution.py` | `data/51_kstar_c_recheck.json` | 回執核（M19）：k*(c) 差一歸因於 m_c 版本（1270 vs 1273）；4/4 PASS 兩跑 byte-identical |
 | `scripts/oneoff/kstar_input_sensitivity.py` | `data/52_kstar_input_sensitivity.json` | R7¹⁸-a／R7¹⁹-a：k* 輸入敏感度全表 ＋ 全 k 精確性與封頂值（39 行）；11/11 PASS 兩跑 byte-identical |
 | `scripts/oneoff/floor_k_structure.py` | `data/53_floor_k_structure.json` | R7²⁰-a：floor_k 無閉式（三候選 13/30）＋ 界 Δ ≤ 6；4/4 PASS 兩跑 byte-identical |
+| `scripts/oneoff/density_heuristic.py` | `data/54_density_heuristic.json` | R7²¹-a：均勻密度啟發式判否（argmin 0/30、比值跨 13 量級）；4/4 PASS |
+| `scripts/oneoff/integer_collisions.py` | `data/55_integer_collisions.json` | R7²¹-a 機制：整數碰撞 4／46／168／1008（累計 1226 ＝ docs/44）；5/5 PASS |
