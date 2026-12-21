@@ -1,5 +1,5 @@
 {
- "pool_size": 860,
+ "pool_size": 890,
  "per_file": {
   "README.md": {
    "n_tokens": 8,
@@ -73,7 +73,7 @@
    ]
   },
   "01_problem_record.md": {
-   "n_tokens": 49,
+   "n_tokens": 51,
    "near_miss": [
     {
      "tok": "0.0503",
@@ -89,10 +89,11 @@
     }
    ],
    "n_near": 2,
-   "n_orphan": 12,
+   "n_orphan": 13,
    "orphans": [
     "0.0849",
     "0.0999",
+    "0.165",
     "0.545",
     "1.60e60",
     "19.901",
@@ -483,9 +484,8 @@
    "n_tokens": 6,
    "near_miss": [],
    "n_near": 0,
-   "n_orphan": 2,
+   "n_orphan": 1,
    "orphans": [
-    "27.901",
     "9.79"
    ]
   },
@@ -495,6 +495,15 @@
    "n_near": 0,
    "n_orphan": 0,
    "orphans": []
+  },
+  "24_inbound_2026_12_21.md": {
+   "n_tokens": 2,
+   "near_miss": [],
+   "n_near": 0,
+   "n_orphan": 1,
+   "orphans": [
+    "0.165"
+   ]
   }
  },
  "n_untagged_near_miss": 0,

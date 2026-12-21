@@ -9,17 +9,17 @@ PASS  G.3 判別正確：γ_n = 4sin²(πn/88)  無 M₀；無自由無量綱數
 PASS  G.4 判別正確：N_O38 = M₀/(ħω_ring)  含 M₀（defect anchor）；無自由無量綱數
     m_n = M₀·γ_n·C_f                   ⟹ a=-1 f=1 非零參數  ✓
 PASS  G.5 判別正確：m_n = M₀·γ_n·C_f  含 M₀（defect anchor）；自由無量綱數 1
-  ── A 段：語料掃描 91 行 ⟹ 判別器判【非零參數】91｜其中未標籤 27
+  ── A 段：語料掃描 97 行 ⟹ 判別器判【非零參數】97｜其中未標籤 28
             m31_record_layer_audit：未標 11
     m25_m0_hadamard_zero_reconstruction：未標 5
      m11_em_channel_operator_layer：未標 3
+           m2_sync_desync_exchange：未標 2
         m28_wfield_selfcoupling_g4：未標 2
             m8_m0_fan_rederivation：未標 2
     m33_mass_channel_reestablishment：未標 1
           m4_mass_spectral_readout：未標 1
-           m2_sync_desync_exchange：未標 1
-PASS  A.1 判別器對全語料可執行且分類齊  n=91
-PASS  A.2 未標籤之漂白句已點名（可交 register）  未標=27 記錄數=9
+PASS  A.1 判別器對全語料可執行且分類齊  n=97
+PASS  A.2 未標籤之漂白句已點名（可交 register）  未標=28 記錄數=9
   ── R 段：γ₂₀=1.715370323｜λ_max=35.4170355｜Λ/M₀=1.623060367
      Λ = 45.284869 MeV（對照記憶值 45.28487 MeV）
      (ħc/a₀)/t = 663.1522697

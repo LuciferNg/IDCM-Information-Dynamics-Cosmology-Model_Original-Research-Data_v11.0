@@ -1,6 +1,6 @@
 {
- "checks": 47,
- "pass": 47,
+ "checks": 48,
+ "pass": 48,
  "fail": 0,
  "A4_rows": [
   {
@@ -422,6 +422,21 @@
     7,
     0
    ]
+  },
+  {
+   "n": "30",
+   "log": [
+    "7",
+    "0"
+   ],
+   "json": [
+    7,
+    0
+   ],
+   "lines": [
+    7,
+    0
+   ]
   }
  ],
  "docs": [
@@ -448,7 +463,8 @@
   "20_short_number_gate.md",
   "21_a3_null_robustness.md",
   "22_handoff_adjudication_1215.md",
-  "23_receipts_2026_12_20.md"
+  "23_receipts_2026_12_20.md",
+  "24_inbound_2026_12_21.md"
  ],
  "L1": [
   "00_reproduction_gate.py",
@@ -480,8 +496,9 @@
   "26_short_number_gate.py",
   "27_a3_null_robustness.py",
   "28_inbound_handoff_adjudication.py",
-  "29_m62_r4_verification.py"
+  "29_m62_r4_verification.py",
+  "30_m1_anchor_proportion.py"
  ],
  "failed": [],
- "result_line": "結果：47/47 PASS ｜ 0 FAIL"
+ "result_line": "結果：48/48 PASS ｜ 0 FAIL"
 }

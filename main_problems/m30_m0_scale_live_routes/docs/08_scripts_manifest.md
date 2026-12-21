@@ -221,3 +221,15 @@
 生效：L1/L2/L3 共 **30** 支（00–29）；data **30**；logs **30**；docs **24**
       檢查 **325**；audit **47**；合計 **372**；mutation **26/26**（27 PASS）
 ```
+
+## §24 更新節二十（append-only，2026-12-21）
+
+```
+新增 `30_m1_anchor_proportion.py`（7 checks）：M1 錨比例請核 ——
+      γ 恆等式精確化簡（γ₄ − γ₈ + γ₁₂ − γ₁₆ + γ₂₀ = 1；Σ(−1)^(k+1)cos(kπ/11) = 1/2）
+      ＋ M1 兩 δ 重算與反推參考 M₀（1891 型分數）＋ 錨鏈判定（H₀ ∈ SCALE0 ⟹ n = 0）
+      產物 `data/30_m1_anchor_proportion.json`
+配套：docs/24（M1 請核／M2 回執）｜audit A8ae｜mutation M27
+生效：L1/L2/L3 共 **31** 支（00–30）；data **31**；logs **31**；docs **25**
+      檢查 **333**；audit **48**；合計 **381**；mutation **27/27**（28 PASS）
+```

@@ -25,6 +25,7 @@ PASS  C0 control：未注入之沙盒必全綠（0 FAIL；水位不寫死，依 
          M24 docs/21 «4.5–6.9%» → «4.5–6.8%» ⟹ rc=1 FAIL=['A8ab'] ✓
        M25 docs/22 容量差 17.7462 → 17.7472（全改） ⟹ rc=1 FAIL=['A8w', 'A8ac'] ✓
     M26 docs/23 缺口 14.249298 → 14.250298（全改） ⟹ rc=1 FAIL=['A8w', 'A8ad'] ✓
+  M27 docs/24 γ₂₀ 1.715370323453 → 1.715370323454 ⟹ rc=1 FAIL=['A8ae'] ✓
 PASS  mutation 被抓：M1 data/00 N_O38 ×(1+1e−3)  got=['A8a']
 PASS  mutation 被抓：M2 docs/07 «3,509×» → «4,509×»  got=['A8g']
 PASS  mutation 被抓：M3 logs/06 總結行 9 → 8 PASS（json 唔動）  got=['A4']
@@ -51,5 +52,6 @@ PASS  mutation 被抓：M23 docs/10 «4.90%» → «6.36%»（全改，撤回後
 PASS  mutation 被抓：M24 docs/21 «4.5–6.9%» → «4.5–6.8%»  got=['A8ab']
 PASS  mutation 被抓：M25 docs/22 容量差 17.7462 → 17.7472（全改）  got=['A8w', 'A8ac']
 PASS  mutation 被抓：M26 docs/23 缺口 14.249298 → 14.250298（全改）  got=['A8w', 'A8ad']
+PASS  mutation 被抓：M27 docs/24 γ₂₀ 1.715370323453 → 1.715370323454  got=['A8ae']
 
-=== M30/17 審計器 mutation：26/26 注入缺陷被抓｜27 PASS / 0 FAIL ===
+=== M30/17 審計器 mutation：27/27 注入缺陷被抓｜28 PASS / 0 FAIL ===

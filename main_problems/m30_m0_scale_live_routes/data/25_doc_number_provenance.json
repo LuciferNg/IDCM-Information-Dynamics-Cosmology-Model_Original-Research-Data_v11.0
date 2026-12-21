@@ -1,5 +1,5 @@
 {
- "pool_size": 1081,
+ "pool_size": 1113,
  "per_file": {
   "README.md": {
    "n_tokens": 4,
@@ -17,7 +17,7 @@
    ]
   },
   "01_problem_record.md": {
-   "n_tokens": 41,
+   "n_tokens": 43,
    "n_unattributed": 0,
    "unattributed": [],
    "external_cited": [
@@ -183,6 +183,12 @@
   },
   "23_receipts_2026_12_20.md": {
    "n_tokens": 34,
+   "n_unattributed": 0,
+   "unattributed": [],
+   "external_cited": []
+  },
+  "24_inbound_2026_12_21.md": {
+   "n_tokens": 19,
    "n_unattributed": 0,
    "unattributed": [],
    "external_cited": []

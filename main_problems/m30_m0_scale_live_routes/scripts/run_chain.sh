@@ -35,6 +35,7 @@ SCRIPTS=(
   27_a3_null_robustness.py
   28_inbound_handoff_adjudication.py
   29_m62_r4_verification.py
+  30_m1_anchor_proportion.py
   13_audit_verify.py
 )
 

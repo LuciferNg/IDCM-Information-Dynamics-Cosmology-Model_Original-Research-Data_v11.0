@@ -267,11 +267,21 @@
     "A8ad"
    ],
    "ok": true
+  },
+  {
+   "mutation": "M27 docs/24 γ₂₀ 1.715370323453 → 1.715370323454",
+   "expect": [
+    "A8ae"
+   ],
+   "got": [
+    "A8ae"
+   ],
+   "ok": true
   }
  ],
- "caught": 26,
- "total": 26,
- "pass": 27,
+ "caught": 27,
+ "total": 27,
+ "pass": 28,
  "fail": 0,
  "failed": []
 }

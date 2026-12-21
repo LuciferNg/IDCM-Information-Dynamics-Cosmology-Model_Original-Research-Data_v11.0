@@ -93,7 +93,7 @@ def is_receipt(r):
     t = (r.get("note") or "").lstrip()
     if t.startswith("回執請求"):
         return False          # H6d：請求回執 ≠ 回執（其屬內容型請求，非 ack）
-    return t.startswith("回執") or t.startswith("終端回執")
+    return t.startswith(("回執", "終端回執", "收訖", "RP1 回執"))   # H6e：收訖＝回執型（不需再回）
 
 CLOSE_MARK = ("closed", "已關閉", "結案", "零行動", "終端")
 
@@ -124,7 +124,9 @@ RULE_TS = "2026-12-04T01:12:00+08:00"     # 終端回執規則生效時點（app
 pingpong, hist = [], []
 for r in inn:
     rep = [o for o in out if o["target_pid"] == r["pid"] and o["ts"] > r["ts"]]
-    if is_receipt(r) and rep and not any((o.get("note") or "").startswith("終端") for o in rep):
+    if is_receipt(r) and rep and not any(
+            # H6f：終端標記容忍前置案號詞（如「RP1 收訖（終端零動作）」）—— 判語義，不判字首
+            any(m in (o.get("note") or "") for m in ("終端", "零動作", "不需再回")) for o in rep):
         (pingpong if r["ts"] > RULE_TS else hist).append((r["pid"], r["ts"][:16]))
 chk(f"H6b 規則生效後（>{RULE_TS[:16]}）之回執型入向必以終端回執收口",
     not pingpong, f"未終端={pingpong}｜規則前歷史 {len(hist)} 條不改={hist}")

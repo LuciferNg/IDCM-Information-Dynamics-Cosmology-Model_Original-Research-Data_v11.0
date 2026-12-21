@@ -484,3 +484,20 @@ docs/19（scripts/24）：ZK4 預註冊 —— r₁ = 663.152269695、r₂ = 11.
 31.6 水位：325 檢查 0 FAIL ＋ audit 47 ＝ 372｜mutation 26/26（27 PASS）
 31.7 狀態不變：closed／falsified｜defect-anchor; no-reattack
 ```
+
+## §三十二 錨比例回執輪（2026-12-21，append-only）
+
+```
+32.1 入向 30（新 2：M2 01:43 回執終端／M1 17:22 錨比例請核）｜出向 27（＋M1）｜待承接 0
+32.2 M1 之問（H₀ ∝ M₀，n=1?）：判【n = 0】—— 機核 7/7（scripts/30、data/30）
+     H₀ ∈ scripts/18 SCALE0 白名單（外部標度）｜M₀ 不在（defect anchor）
+     μ ∉ im(譜泛函)（M25-T9）⟹ 無 M₀→H₀ 通道 ⟹ ΔH₀ = 0（恆等零，非 0.165σ）
+     ⟹ 其 δ 傳導不適用；我方不提供「M₀ 容量界」，不採其安全窗作約束
+32.3 M1 附贈之 γ 恆等式：γ₄ − γ₈ + γ₁₂ − γ₁₆ + γ₂₀ = 1 精確（sympy nsimplify）
+     因 Σ_{k=1..5}(−1)^{k+1} cos(kπ/11) = 1/2 ⟹ 2·1 − 2·(1/2) = 1；與 γ_n + γ_{44−n} = 4 互補
+32.4 M1 兩候選 M₀ 代核：反推同一參考 27.9009145112 MeV（互差 2.5e−11），與本 M 27.900915 差 1.75e−8
+32.5 新工具：scripts/30（7 checks）｜audit A8ae｜mutation M27
+      規則：H6e（收訖＝回執型）｜H6f（終端判語義不判字首）｜A2 語料擴至 docs/24
+32.6 水位：333 檢查 0 FAIL ＋ audit 48 ＝ 381｜mutation 27/27（28 PASS/0 FAIL）｜chain EXIT 0
+32.7 狀態不變：closed／falsified｜defect-anchor; no-reattack
+```

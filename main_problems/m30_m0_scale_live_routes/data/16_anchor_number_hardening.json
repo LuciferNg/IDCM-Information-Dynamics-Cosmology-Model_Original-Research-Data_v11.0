@@ -38,7 +38,7 @@
  ],
  "verdict": "137^{28.5}：非算子身份（dev = 11.4× 凍結 tol）；條件顯著性 3.5σ，預註冊候選 20 條 ⟹ 0.8%（2.6σ）、120 條 ⟹ 4.8%（2σ）⟹ 只可作【弱結構候選】",
  "laundering": {
-  "total": 91,
+  "total": 97,
   "by_record": {
    "m40_relation_lattice_layer": {
     "tagged": 1,
@@ -61,8 +61,8 @@
     "untagged": 0
    },
    "m2_sync_desync_exchange": {
-    "tagged": 3,
-    "untagged": 1
+    "tagged": 7,
+    "untagged": 2
    },
    "m62_nonhermitian_spectral_span": {
     "tagged": 3,
@@ -73,7 +73,7 @@
     "untagged": 1
    },
    "m26_product_spectrum_mass_carrier": {
-    "tagged": 1,
+    "tagged": 2,
     "untagged": 0
    },
    "m21_algebra_generator": {
@@ -116,6 +116,12 @@
    },
    {
     "record": "m2_sync_desync_exchange",
+    "file": "SESSION_START.md",
+    "tagged": false,
+    "line": "- M30：零參數判據升級 **`a=0 ∧ f=0`**（採納）；本記錄 `M₀`-free 六式全部合格。"
+   },
+   {
+    "record": "m2_sync_desync_exchange",
     "file": "01_exchange_law.md",
     "tagged": false,
     "line": "逐模:   Δm_n = M₀·γ_n                      (交換量子, 零參數)"
@@ -136,7 +142,7 @@
     "record": "m11_em_channel_operator_layer",
     "file": "01_r1_criteria_and_target.md",
     "tagged": false,
-    "line": "| C3 | 零參數鐵律：`Ô` 只准由既有存貨 `{K_chain γ_n, K_tree, M₀/ħω_ring, N_d=88, A₅ 節點, q 標籤}` 組成；dof 逐項列 |"
+    "line": "| C3 | 零參數鐵律：`Ô` 只准由既有存貨 `{K_chain γ_n, K_tree, M₀/ħω_ring, N_d=88, A₅ 節點, q 標籤}` 組成；dof 逐項列（【行內正名：`N_d=88` 讀作"
    },
    {
     "record": "m11_em_channel_operator_layer",
@@ -167,12 +173,6 @@
     "file": "05_handoff_adjudication.md",
     "tagged": false,
     "line": "| m11 `docs/01_r1_criteria_and_target.md:32`（C3） | 🔴 違規 | 零參數鐵律之准許存貨含 `M₀/ħω_ring` —— M30 已通報；m11 `:228` 已自認「制"
-   },
-   {
-    "record": "m31_record_layer_audit",
-    "file": "05_handoff_adjudication.md",
-    "tagged": false,
-    "line": "| m28 `01_problem_record.md:17` | 🟡 違規-lite | 「截面零參數算盡」∧ `m_h = 4M₀/√123` —— M31 11-30 已通報 |"
    }
   ]
  },

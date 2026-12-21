@@ -44,7 +44,8 @@ def run_audit():
     for _dep in ("20_handoff_ledger_audit.py", "25_doc_number_provenance.py",
                  "26_short_number_gate.py", "27_a3_null_robustness.py",
                  "28_inbound_handoff_adjudication.py",
-                 "29_m62_r4_verification.py"):
+                 "29_m62_r4_verification.py",
+                 "30_m1_anchor_proportion.py"):
         _p = os.path.join(SBOX, "scripts", _dep)
         if os.path.exists(_p):
             # 導向沙盒 log（非 capture_output）：否則活賬漂移時 A4 會拿【舊 log】對【新 data】⟹ 假 FAIL
@@ -143,6 +144,9 @@ mut("M25 docs/22 容量差 17.7462 → 17.7472（全改）", {"A8ac"}, lambda: s
 
 mut("M26 docs/23 缺口 14.249298 → 14.250298（全改）", {"A8ad"}, lambda: sub(
     "docs/23_receipts_2026_12_20.md", "14.249298", "14.250298", -1))
+
+mut("M27 docs/24 γ₂₀ 1.715370323453 → 1.715370323454", {"A8ae"}, lambda: sub(
+    "docs/24_inbound_2026_12_21.md", "1.715370323453", "1.715370323454"))
 
 # ── control（置於 MUTS 之後，令 data/17 之 synthetic 用真總數）──
 fresh()

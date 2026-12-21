@@ -327,6 +327,15 @@ chk("A8ad docs/23 之 R4 重算值與 data/29 一致（span／閉式／dex／缺
     and "非獨立" in d23 and d29["amp_rel"] in d23,
     f"span={d29['span'][:12]} dex_max={d29['dex_max'][:6]} shortfall={d29['shortfall_new'][:9]}")
 
+# ── A8ae docs/24 ↔ data/30（M1 錨比例請核輪）───────────────────
+d24 = docs["24_inbound_2026_12_21.md"]
+d30 = json.load(open(os.path.join(DATA, "30_m1_anchor_proportion.json")))
+chk("A8ae docs/24 之 γ 恆等式／δ 反推／n=0 判與 data/30 一致",
+    d30["gamma_4_8_12_16_20"][4] in d24 and d30["gamma_4_8_12_16_20"][0][:12] in d24
+    and d30["ref_M0_implied_b"][:14] in d24 and d30["ref_vs_canonical_rel"] in d24
+    and "n = 0" in d24 and d30["alt_sum_numeric"] in d24,
+    f"γ20={d30['gamma_4_8_12_16_20'][4][:14]} ref_b={d30['ref_M0_implied_b'][:14]} n=0")
+
 # ── A9 宣稱 vs 機核 ───────────────────────────────────────────
 m25 = rd(V11 + "/main_problems/m25_m0_hadamard_zero_reconstruction/final_result.md")
 chk("A9a 缺陷表述出處可核（M25 載 Σ_n m_n / 90 與 m_22/2）",

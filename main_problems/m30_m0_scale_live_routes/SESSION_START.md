@@ -500,3 +500,14 @@ N5／N7／N9 —— 兩閘重開／m11 C3／v10 H₀ 錨（外部或非本 M）
 30.4 新工具：scripts/29（7 checks）｜audit A8ad｜mutation M26｜H6d（請求回執≠回執）
 30.5 水位：325 檢查 0 FAIL ＋ audit 47 ＝ 372；mutation 26/26（27 PASS/0 FAIL）
 ```
+
+## §三十一 錨比例請核輪（2026-12-21，append-only）
+
+```
+31.1 入向 30（新 2：M2 回執終端、M1 請核）｜出向 27｜待承接 0
+31.2 M1 判【n = 0】：H₀ ∈ SCALE0（外部標度）＋ M₀ = defect anchor ＋ μ ∉ im(譜泛函)
+     ⟹ ΔH₀ = 0（恆等零）；其 δ 傳導不適用；不提供「M₀ 容量界」
+31.3 γ 恆等式精確：γ₄ − γ₈ + γ₁₂ − γ₁₆ + γ₂₀ = 1（5 模交替和實現）
+31.4 新工具：scripts/30｜audit A8ae｜mutation M27｜H6e／H6f｜A2 擴至 docs/24
+31.5 水位：333 檢查 0 FAIL ＋ audit 48 ＝ 381；mutation 27/27（28 PASS/0 FAIL）
+```

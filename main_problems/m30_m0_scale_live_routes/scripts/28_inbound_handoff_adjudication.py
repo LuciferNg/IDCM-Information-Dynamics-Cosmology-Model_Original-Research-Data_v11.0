@@ -65,11 +65,12 @@ chk("A1 register 可解析（壞行 0）∧ 入向 ≥ 20", bad == 0 and len(inn
 # ── A2 新入向已逐條載入 docs/22（12-15 前）或 docs/23（12-16 起）──
 doc22 = open(os.path.join(ROOT, "docs", "22_handoff_adjudication_1215.md"), encoding="utf-8").read()
 doc23 = open(os.path.join(ROOT, "docs", "23_receipts_2026_12_20.md"), encoding="utf-8").read()
+doc24 = open(os.path.join(ROOT, "docs", "24_inbound_2026_12_21.md"), encoding="utf-8").read()
+DOC_CORPUS = (doc22, doc23, doc24)
 new = [r for r in inn if r["ts"] >= "2026-12-15"]
 miss = [(r["pid"], r["ts"][:19]) for r in new
-        if r["ts"][:16].replace("T", " ") not in doc22
-        and r["ts"][:16].replace("T", " ") not in doc23]
-chk("A2 2026-12-15 後之入向全部有檔（docs/22 或 docs/23，逐條 ts 對位）", not miss,
+        if not any(r["ts"][:16].replace("T", " ") in _c for _c in DOC_CORPUS)]
+chk("A2 2026-12-15 後之入向全部有檔（docs/22／23／24，逐條 ts 對位）", not miss,
     f"新入向={len(new)} 缺={miss}")
 
 # ── A3 μ ≡ M₀/M_Pl（零參數，非第三輸入）────────────────────

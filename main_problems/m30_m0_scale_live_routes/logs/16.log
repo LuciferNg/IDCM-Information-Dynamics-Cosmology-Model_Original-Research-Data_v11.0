@@ -10,20 +10,20 @@ PASS  P1b 條件於底 137：單網格命中概率 ≈ 4e−4（≈3.5σ 級） 
   N_c= 400 ⟹ p=  0.1859  σ=1.32
 PASS  P1c 罰則階梯已量化（N_c = 1..400）  
   判： 137^{28.5}：非算子身份（dev = 11.4× 凍結 tol）；條件顯著性 3.5σ，預註冊候選 20 條 ⟹ 0.8%（2.6σ）、120 條 ⟹ 4.8%（2σ）⟹ 只可作【弱結構候選】
-  漂白掃描：命中 91 行｜已標籤 64｜未標籤 27
+  漂白掃描：命中 97 行｜已標籤 69｜未標籤 28
           m31_record_layer_audit：已標 10｜未標 11
           m8_m0_fan_rederivation：已標 16｜未標 2
     m25_m0_hadamard_zero_reconstruction：已標 7｜未標 5
+         m2_sync_desync_exchange：已標 7｜未標 2
     m11_em_channel_operator_layer：已標 5｜未標 3
     m33_mass_channel_reestablishment：已標 5｜未標 1
       m28_wfield_selfcoupling_g4：已標 4｜未標 2
            m7_hadron_model_basis：已標 4｜未標 0
-         m2_sync_desync_exchange：已標 3｜未標 1
       · m33_mass_channel_reestablishment/README.md: - **第二輪八步（2026-12-04）**：`A14` 活句措辭守衛（「43 軌」／「零參數」只准更正語境）；修 9 處舊措辭 ＋ `M₀` anchor 措辭；回 M26 P8（差值讀法無通道）／M30（限定已套用
       · m4_mass_spectral_readout/SESSION_START.md: **重開條件（任一成立即恢復推導）**：T1 FLAG 獨立 `m_u` <0.5%；T2 M8 結構錨定 `M₀`；T3 M5 交付 `⟨1/r_ij⟩` 零參數期望；T4 M11 完成 `em` 算子層；T5 M19
+      · m2_sync_desync_exchange/SESSION_START.md: - M30：零參數判據升級 **`a=0 ∧ f=0`**（採納）；本記錄 `M₀`-free 六式全部合格。
       · m2_sync_desync_exchange/01_exchange_law.md: 逐模:   Δm_n = M₀·γ_n                      (交換量子, 零參數)
       · m59_discrete_rg_mera_scale_flow/01_problem_record.md: 成功判準：d_eff 是否【零參數】給出 M_Pl/M₀ 之數量級；若否，明示 MERA 路線死
-      · m11_em_channel_operator_layer/02_m4_handoff_adjudication.md: 1. `B4` 之對象係絕對質量譜之身份（`A = M₀p(γ₁)` 類），與 M11 之 `⟨O⟩_ch`（通道讀數、無量綱）**無共用結構**；承接會令 M11 之 inventory 由 6 類存貨擴至質量譜全譜，
-PASS  P2 掃描完成且分類欄位齊（未標籤行已列例）  total=91 untagged=27
+PASS  P2 掃描完成且分類欄位齊（未標籤行已列例）  total=97 untagged=28
 
 === M30/16 錨數硬化：4 PASS / 0 FAIL ===

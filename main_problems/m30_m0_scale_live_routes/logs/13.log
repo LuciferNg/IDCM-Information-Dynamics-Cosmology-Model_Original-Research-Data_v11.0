@@ -1,8 +1,8 @@
-PASS  A1 每支 L1 腳本都被文檔引用（或列清冊）  L1=30 未引用=[]
+PASS  A1 每支 L1 腳本都被文檔引用（或列清冊）  L1=31 未引用=[]
 PASS  A2 文檔引用之 scripts/NN 全部存在  dangling=[]
-PASS  A3 每份 data/ 都被文檔引用（meta 除外）  n=30 未引用=[]
+PASS  A3 每份 data/ 都被文檔引用（meta 除外）  n=31 未引用=[]
 PASS  A3b data/ 與 logs/ 之 canonical 集合完整（00–16 全在）  缺 data=[] 缺 log=[]
-PASS  A4 每份 log 之 PASS/FAIL == 對應 data JSON  checked=28 bad=[]
+PASS  A4 每份 log 之 PASS/FAIL == 對應 data JSON  checked=29 bad=[]
 PASS  A4b log 內「合計 N PASS / F FAIL」== data totals（防只改合計行）  mismatch=[]
 PASS  A5 跨記錄引用全部可解析（v11×8、v10×2）  n=10 missing=[]
 PASS  A6a 01／SESSION_START registry block 三欄同步（closed／falsified／defect-anchor）  
@@ -20,11 +20,11 @@ PASS  A8g docs/07 FAM3 更正值 3,509 與 data/12 一致（min_ratio 3509）  3
 PASS  A8h 清冊 docs/08 覆蓋 00–12 全部檔名  缺=[]
 PASS  A8i docs/09 之 R1 λ 表／R2 帳本／R3 秩 與 data/14 同位  rank=1 ratios=3
 PASS  A8j docs/10 之 dev 0.057%／E 0.0503／p 4.90% 與 data/15 一致  E05=0.050248 p05=0.049007
-PASS  A8k docs/11 之 11.436×／4.65e−4 與 data/16 一致（掃描行數屬語料快照，只断言 ≥​10）  ratio=11.436 scans=[10, 11] live_total=91
-PASS  A8l docs/12 之機器標記 COVERAGE=N/N ∧ data/17 全抓（caught == total）  caught=26/26
+PASS  A8k docs/11 之 11.436×／4.65e−4 與 data/16 一致（掃描行數屬語料快照，只断言 ≥​10）  ratio=11.436 scans=[10, 11] live_total=97
+PASS  A8l docs/12 之機器標記 COVERAGE=N/N ∧ data/17 全抓（caught == total）  caught=27/27
 PASS  A8m docs/13 之三條比值與 Λ 值與 data/18 一致  pairs=['663.1522697', '11.54532535', '57.43902831']
 PASS  A8n docs/14 之 μ／dex／K 重算值與 data/19 一致  mu=2.2852928658 K=84.915108
-PASS  A8o docs/15 之賬目快照 vs data/20：文檔斷鏈宣告 ∧ 不變量（斷鏈 0／待承接 0）＋ 快照 ≥ 記錄值  doc_out=[11, 26] live_out=26 live_in=28
+PASS  A8o docs/15 之賬目快照 vs data/20：文檔斷鏈宣告 ∧ 不變量（斷鏈 0／待承接 0）＋ 快照 ≥ 記錄值  doc_out=[11, 26, 27] live_out=27 live_in=30
 PASS  A8p docs/16 兩目標值 ∧ 【0/5,600】宣告（≥2 處、無相反值）∧ data/21 命中數  N=1.80188233 mu=2.285292 n=5600
 PASS  A8q docs/17 之三比值／α／m 三元組與 data/22 一致  r45=2.98374 α=0.642956
 PASS  A8r docs/09 之 X/M₀ 值（12 字精確）與 ≤10 上界與 data/14 一致  X/M₀=0.0917532632
@@ -39,6 +39,7 @@ PASS  A8aa docs/10 之解析 null（0.0503／4.90%）與 data/15（E05/p05）一
 PASS  A8ab docs/21 之 p 區間與三 null 之 E 與 data/27 一致  E_union=0.046235 E_local=0.071463
 PASS  A8ac docs/22 之裁定與 data/28 一致（(a)(b) 兩判 ＋ 容量差 ＋ 新入向 2 條）  shortfall=17.746208 新入向=2
 PASS  A8ad docs/23 之 R4 重算值與 data/29 一致（span／閉式／dex／缺口／非獨立）  span=784.96466444 dex_max=6.3917 shortfall=14.249298
+PASS  A8ae docs/24 之 γ 恆等式／δ 反推／n=0 判與 data/30 一致  γ20=1.715370323453 ref_b=27.9009145119 n=0
 PASS  A9a 缺陷表述出處可核（M25 載 Σ_n m_n / 90 與 m_22/2）  
 PASS  A9b 標籤規則：無「M₀ ＋ 零參數」並存而未標禁之句  n=0
 PASS  H1 scripts 內無 /tmp 字串  []
@@ -46,4 +47,4 @@ PASS  H2 無「字面 True」檢查  []
 PASS  H3 文檔 U+FFFD = 0  []
 PASS  H4 每份 md 圍欄偶數  []
 
-結果：47/47 PASS ｜ 0 FAIL
+結果：48/48 PASS ｜ 0 FAIL

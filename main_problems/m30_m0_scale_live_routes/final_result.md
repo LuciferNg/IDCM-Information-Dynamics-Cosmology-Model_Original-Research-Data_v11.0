@@ -404,3 +404,13 @@ M55 RP1 收訖（三數逐位相符）；M8 終端不覆
 水位：325 檢查 0 FAIL ＋ audit 47 ＝ 372｜mutation 26/26（27 PASS/0 FAIL）
 詳：docs/23_receipts_2026_12_20.md；data/29_m62_r4_verification.json
 ```
+
+## 錨比例請核輪（2026-12-21，append-only）
+
+```
+入向 30（新 2：M2 回執終端／M1 請核）｜出向 27｜待承接 0
+M1 判【n = 0】：H₀ ∈ SCALE0（外部標度）＋ M₀ = defect anchor ＋ μ ∉ im(譜泛函) ⟹ ΔH₀ = 0
+γ 恆等式：γ₄ − γ₈ + γ₁₂ − γ₁₆ + γ₂₀ = 1 精確（Σ(−1)^(k+1)cos(kπ/11) = 1/2）
+水位：333 檢查 0 FAIL ＋ audit 48 ＝ 381｜mutation 27/27（28 PASS/0 FAIL）
+詳：docs/24_inbound_2026_12_21.md；data/30_m1_anchor_proportion.json
+```

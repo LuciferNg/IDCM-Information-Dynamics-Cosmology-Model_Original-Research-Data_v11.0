@@ -135,7 +135,7 @@ data/NN.json 會更新而 logs/NN.log 仍係舊版 ⟹ 下一輪 A4 報假 FAIL�
 修：改用【機器標記】而非自然語言片語；敘述段不得複製標記本身。
 ```
 
-<!-- COVERAGE=26/26 -->
+<!-- COVERAGE=27/27 -->
 
 ## §13 第九輪：活賬快照令 control 假 FAIL（append-only，2026-12-04）
 
