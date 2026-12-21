@@ -10,7 +10,7 @@
     },
     "② 每個 data/*.json 有 producer": {
       "pass": true,
-      "detail": "56 個 json；孤兒 = []"
+      "detail": "57 個 json；孤兒 = []"
     },
     "②b 每份 docs/NN 綁 data 產物（canon 表除外）": {
       "pass": true,
@@ -155,6 +155,7 @@
       "54_density_heuristic.json",
       "55_integer_collisions.json",
       "56_separation_bound.json",
+      "57_trace_selection_rule.json",
       "audit_chain.json",
       "inputs.json",
       "l1_reproducibility.json",
@@ -288,6 +289,9 @@
     ],
     "50_separation_bound.md": [
       "56_separation_bound.json"
+    ],
+    "51_trace_selection_rule.md": [
+      "57_trace_selection_rule.json"
     ]
   },
   "producers": {
@@ -469,6 +473,9 @@
     ],
     "56_separation_bound.json": [
       "oneoff/separation_bound.py"
+    ],
+    "57_trace_selection_rule.json": [
+      "oneoff/trace_selection_rule.py"
     ],
     "audit_chain.json": [
       "10_doc_index.py",
