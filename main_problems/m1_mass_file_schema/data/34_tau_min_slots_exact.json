@@ -1,0 +1,73 @@
+{
+ "kind": "tau_min_slots_deficit",
+ "identity": "4 − γ_n = γ_{44−n} ⟹ m 槽之和 = 4m − 虧量（虧量為 ≤ m 個 Γ 元素之和）",
+ "method": "虧量法完全枚舉（剪枝 sum ≤ D + tol）；mnax = 10 足覆蓋 D 之範圍",
+ "rows": [
+  {
+   "particle": "tau",
+   "eps": "1e-6",
+   "m": 16,
+   "D": "0.315349115645",
+   "tol": "6.3684651e-5",
+   "best_deficit_err": "8.300910e-06",
+   "feasible": true,
+   "nmax_used": 7,
+   "counts_n1_to_nmax": [
+    0,
+    11,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   "slots_used": 13
+  },
+  {
+   "particle": "tau",
+   "eps": "1e-3",
+   "m": 16,
+   "D": "0.315349115645",
+   "tol": "0.063684651",
+   "best_deficit_err": "8.300910e-06",
+   "feasible": true,
+   "nmax_used": 8,
+   "counts_n1_to_nmax": [
+    0,
+    11,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "slots_used": 13
+  }
+ ],
+ "checks": [
+  {
+   "name": "恆等式 4 − γ_n = γ_{44−n} 成立（n = 1…43），且 n = 44 之虧量 = 4 − γ44 = 0",
+   "ok": true,
+   "detail": "max |diff| = 1.378e-40｜γ44 = 4.0"
+  },
+  {
+   "name": "τ 於 ε=1e−6：m = 16（下界）**可行** ⟹ 17 非最小、16 為 tight",
+   "ok": true,
+   "detail": "{\"particle\": \"tau\", \"eps\": \"1e-6\", \"m\": 16, \"D\": \"0.315349115645\", \"tol\": \"6.3684651e-5\", \"best_deficit_err\": \"8.300910e-06\", \"feasible\": true, \"nmax_used\": 7, \"counts_n1_to_nmax\": [0, 11, 2, 0, 0, 0, 0], \"slots_used\": 13}"
+  },
+  {
+   "name": "τ 於 ε=1e−3：m = 16 可行（與 docs/25 一致）",
+   "ok": true,
+   "detail": "{\"particle\": \"tau\", \"eps\": \"1e-3\", \"m\": 16, \"D\": \"0.315349115645\", \"tol\": \"0.063684651\", \"best_deficit_err\": \"8.300910e-06\", \"feasible\": true, \"nmax_used\": 8, \"counts_n1_to_nmax\": [0, 11, 2, 0, 0, 0, 0, 0], \"slots_used\": 13}"
+  },
+  {
+   "name": "c／b／t 之 ε=1e−6 tight 已由 data/30 之構造達成（本支不重複）",
+   "ok": true,
+   "detail": "見 data/30"
+  }
+ ],
+ "n_pass": 4,
+ "n_total": 4,
+ "n_fail": 0
+}
