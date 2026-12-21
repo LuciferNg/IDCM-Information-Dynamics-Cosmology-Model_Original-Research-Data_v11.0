@@ -25,7 +25,11 @@ from pathlib import Path
 
 import numpy as np
 
-ROOT = Path.cwd() if (Path.cwd() / "README.md").exists() else Path(__file__).resolve().parent.parent
+_here = Path(__file__).resolve().parent             # 本記錄 scripts/ 或審計複本 work/
+ROOT = next((p for p in (_here, _here.parent) if (p / "README.md").exists()), _here.parent)
+if "--root-only" in __import__("sys").argv:        # 供跨記錄寫入隔離測試（scripts/67）
+    print(ROOT)
+    raise SystemExit(0)
 HBARC = 0.1973269804
 ALPHA = 1 / 137.035999084
 B, L = 4, 40

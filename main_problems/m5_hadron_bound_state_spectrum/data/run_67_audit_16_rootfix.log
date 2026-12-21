@@ -1,0 +1,8 @@
+[X1] ROOT 定義 1 行；含 cwd 者 無 ⟹ 無 cwd 依賴 = True
+[X2] 由含 README 之外部目錄執行 ⟹ ROOT 屬本記錄 = True、非臨時目錄 = True（rc=0）
+[X3] 模擬寫入目標屬主為本記錄 = True（不印路徑名，保持佈局無關）
+[X4] 本記錄目錄執行 ⟹ 與外部 cwd 同值 = True、屬本記錄 = True
+[X5] 實寫 16_verification.json = 1 處（提述 2 處）⟹ 全經 ROOT = True
+[X6] 審計複本佈局（work/16.py）⟹ ROOT 落於複本根 = True（rc=0）
+
+-> data/67_audit_16_rootfix.json
