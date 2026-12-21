@@ -1,0 +1,238 @@
+{
+ "kind": "kernel_basis_closed_form",
+ "identity": "Σc = 2^{k−1} + v_k/2（k ≥ 1），由 T(2) = 2^k·Φ(2) = 2^k 與 S_n(2) = 2 得",
+ "value_law": "v_k = 0（k 奇）｜2^{k/2}（k 偶且 k + degΦ < 44）｜2^{k/2} − 2（k = 24，邊界）",
+ "phi_at_2": "1",
+ "rows": [
+  {
+   "k": 0,
+   "value": "1",
+   "sum_c": 1,
+   "identity_rhs": "n/a",
+   "identity_ok": true,
+   "boundary": false
+  },
+  {
+   "k": 1,
+   "value": "0",
+   "sum_c": 1,
+   "identity_rhs": "1",
+   "identity_ok": true,
+   "boundary": false
+  },
+  {
+   "k": 2,
+   "value": "2",
+   "sum_c": 3,
+   "identity_rhs": "3",
+   "identity_ok": true,
+   "boundary": false
+  },
+  {
+   "k": 3,
+   "value": "0",
+   "sum_c": 4,
+   "identity_rhs": "4",
+   "identity_ok": true,
+   "boundary": false
+  },
+  {
+   "k": 4,
+   "value": "4",
+   "sum_c": 10,
+   "identity_rhs": "10",
+   "identity_ok": true,
+   "boundary": false
+  },
+  {
+   "k": 5,
+   "value": "0",
+   "sum_c": 16,
+   "identity_rhs": "16",
+   "identity_ok": true,
+   "boundary": false
+  },
+  {
+   "k": 6,
+   "value": "8",
+   "sum_c": 36,
+   "identity_rhs": "36",
+   "identity_ok": true,
+   "boundary": false
+  },
+  {
+   "k": 7,
+   "value": "0",
+   "sum_c": 64,
+   "identity_rhs": "64",
+   "identity_ok": true,
+   "boundary": false
+  },
+  {
+   "k": 8,
+   "value": "16",
+   "sum_c": 136,
+   "identity_rhs": "136",
+   "identity_ok": true,
+   "boundary": false
+  },
+  {
+   "k": 9,
+   "value": "0",
+   "sum_c": 256,
+   "identity_rhs": "256",
+   "identity_ok": true,
+   "boundary": false
+  },
+  {
+   "k": 10,
+   "value": "32",
+   "sum_c": 528,
+   "identity_rhs": "528",
+   "identity_ok": true,
+   "boundary": false
+  },
+  {
+   "k": 11,
+   "value": "0",
+   "sum_c": 1024,
+   "identity_rhs": "1024",
+   "identity_ok": true,
+   "boundary": false
+  },
+  {
+   "k": 12,
+   "value": "64",
+   "sum_c": 2080,
+   "identity_rhs": "2080",
+   "identity_ok": true,
+   "boundary": false
+  },
+  {
+   "k": 13,
+   "value": "0",
+   "sum_c": 4096,
+   "identity_rhs": "4096",
+   "identity_ok": true,
+   "boundary": false
+  },
+  {
+   "k": 14,
+   "value": "128",
+   "sum_c": 8256,
+   "identity_rhs": "8256",
+   "identity_ok": true,
+   "boundary": false
+  },
+  {
+   "k": 15,
+   "value": "0",
+   "sum_c": 16384,
+   "identity_rhs": "16384",
+   "identity_ok": true,
+   "boundary": false
+  },
+  {
+   "k": 16,
+   "value": "256",
+   "sum_c": 32896,
+   "identity_rhs": "32896",
+   "identity_ok": true,
+   "boundary": false
+  },
+  {
+   "k": 17,
+   "value": "0",
+   "sum_c": 65536,
+   "identity_rhs": "65536",
+   "identity_ok": true,
+   "boundary": false
+  },
+  {
+   "k": 18,
+   "value": "512",
+   "sum_c": 131328,
+   "identity_rhs": "131328",
+   "identity_ok": true,
+   "boundary": false
+  },
+  {
+   "k": 19,
+   "value": "0",
+   "sum_c": 262144,
+   "identity_rhs": "262144",
+   "identity_ok": true,
+   "boundary": false
+  },
+  {
+   "k": 20,
+   "value": "1024",
+   "sum_c": 524800,
+   "identity_rhs": "524800",
+   "identity_ok": true,
+   "boundary": false
+  },
+  {
+   "k": 21,
+   "value": "0",
+   "sum_c": 1048576,
+   "identity_rhs": "1048576",
+   "identity_ok": true,
+   "boundary": false
+  },
+  {
+   "k": 22,
+   "value": "2048",
+   "sum_c": 2098176,
+   "identity_rhs": "2098176",
+   "identity_ok": true,
+   "boundary": false
+  },
+  {
+   "k": 23,
+   "value": "0",
+   "sum_c": 4194304,
+   "identity_rhs": "4194304",
+   "identity_ok": true,
+   "boundary": false
+  },
+  {
+   "k": 24,
+   "value": "4094",
+   "sum_c": 8390655,
+   "identity_rhs": "8390655",
+   "identity_ok": true,
+   "boundary": true
+  }
+ ],
+ "checks": [
+  {
+   "name": "Φ(2) = 1（y = 2 ⟺ x = 1 之取值）",
+   "ok": true,
+   "detail": "Φ(2) = 1"
+  },
+  {
+   "name": "S_n(2) = 2 ∀n（核）",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "★ 恆等式 Σc = 2^{k−1} + v/2 對 k = 1…24 全部成立",
+   "ok": true,
+   "detail": "24/24 成立"
+  },
+  {
+   "name": "值之規律：奇 k ⟹ 0；偶 k ⟹ 2^{k/2}（k + degΦ < 44）；邊界 k = 24 ⟹ 2¹² − 2",
+   "ok": true,
+   "detail": "k=24 例外：2¹² − 2 = 4094"
+  },
+  {
+   "name": "邊界判據 k + deg Φ = 44 ⟺ k = 24（唯一）",
+   "ok": true,
+   "detail": "deg Φ = 20"
+  }
+ ],
+ "n_pass": 5,
+ "n_total": 5,
+ "n_fail": 0
+}
