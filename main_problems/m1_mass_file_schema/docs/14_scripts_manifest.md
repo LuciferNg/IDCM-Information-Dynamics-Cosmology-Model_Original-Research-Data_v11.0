@@ -107,3 +107,4 @@
 | `scripts/oneoff/floor_k_structure.py` | `data/53_floor_k_structure.json` | R7²⁰-a：floor_k 無閉式（三候選 13/30）＋ 界 Δ ≤ 6；4/4 PASS 兩跑 byte-identical |
 | `scripts/oneoff/density_heuristic.py` | `data/54_density_heuristic.json` | R7²¹-a：均勻密度啟發式判否（argmin 0/30、比值跨 13 量級）；4/4 PASS |
 | `scripts/oneoff/integer_collisions.py` | `data/55_integer_collisions.json` | R7²¹-a 機制：整數碰撞 4／46／168／1008（累計 1226 ＝ docs/44）；5/5 PASS |
+| `scripts/oneoff/separation_bound.py` | `data/56_separation_bound.json` | R7²²-a：和集間隔界 (8k)^{−19}（ill-posed 判否）；3/3 PASS 兩跑 byte-identical |

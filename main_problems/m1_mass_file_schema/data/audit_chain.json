@@ -10,7 +10,7 @@
     },
     "② 每個 data/*.json 有 producer": {
       "pass": true,
-      "detail": "55 個 json；孤兒 = []"
+      "detail": "56 個 json；孤兒 = []"
     },
     "②b 每份 docs/NN 綁 data 產物（canon 表除外）": {
       "pass": true,
@@ -154,6 +154,7 @@
       "53_floor_k_structure.json",
       "54_density_heuristic.json",
       "55_integer_collisions.json",
+      "56_separation_bound.json",
       "audit_chain.json",
       "inputs.json",
       "l1_reproducibility.json",
@@ -284,6 +285,9 @@
     "49_density_heuristic_refuted.md": [
       "54_density_heuristic.json",
       "55_integer_collisions.json"
+    ],
+    "50_separation_bound.md": [
+      "56_separation_bound.json"
     ]
   },
   "producers": {
@@ -462,6 +466,9 @@
     ],
     "55_integer_collisions.json": [
       "oneoff/integer_collisions.py"
+    ],
+    "56_separation_bound.json": [
+      "oneoff/separation_bound.py"
     ],
     "audit_chain.json": [
       "10_doc_index.py",
