@@ -1,0 +1,73 @@
+{
+ "kind": "inbound_round5_quotes",
+ "doc": "docs/54_inbound_round5_n0_consensus.md",
+ "purpose": "對方回執所報數值之獨立重算（非照抄）；不可重算者標 peer_only",
+ "inputs": {
+  "M0": "27.9009145112",
+  "lambda_max_12": "45.5056504705895",
+  "sum_gamma": "90.0"
+ },
+ "recomputed": {
+  "cap_k12": "1269.64926355646",
+  "gap_mc1270": "0.00027617042798081",
+  "gap_mc1273": "0.002632157458",
+  "m0_seven_digit_rel_diff": "1.751913902e-8",
+  "m0_seven_digit_abs_diff": "4.888e-7"
+ },
+ "peer_reported": {
+  "M5_cap_k12": "1269.64926356",
+  "M5_gap_mc1270": "0.00027617043",
+  "M19_gap_mc1273": "2.6322e-3",
+  "M19_m0_rel_diff": "1.7519e-8",
+  "M19_m0_abs_diff": "4.888e-7"
+ },
+ "peer_only": {
+  "M30_kappa": {
+   "value": "0.9286003515201713",
+   "note": "κ ≡ H₀/ω_ring 之鏈式值；本 M 側同值記錄於 data/51.quoted_from_peers"
+  },
+  "M8_sigma_residual_dps60": {
+   "value": "2.64e-59",
+   "note": "其 C12 之復核精度；本 M 用 45 dps 得 3.503e-46（docs/41）"
+  },
+  "M5_EX1_bounds": {
+   "value": "69/198/389/390",
+   "note": "容量側硬界，屬 M5 側，本 M 不引"
+  }
+ },
+ "checks": [
+  {
+   "name": "M5 之 k=12 容量 1269.64926356（本 M 重算 λ_max(12)·M₀）",
+   "ok": true,
+   "detail": "重算 1269.64926355646"
+  },
+  {
+   "name": "M5 之相對缺口 0.00027617043（m_c = 1270）",
+   "ok": true,
+   "detail": "重算 0.00027617042798081"
+  },
+  {
+   "name": "M19 之 2.6322e−3（m_c = 1273）",
+   "ok": true,
+   "detail": "重算 0.002632157458"
+  },
+  {
+   "name": "M19 之 M₀ 七位差 1.7519e−8（及絕對差 4.888e−7）",
+   "ok": true,
+   "detail": "重算 rel 1.751913902e-8｜abs 4.888e-7"
+  },
+  {
+   "name": "本 M 正典 k* 輸入（m_c = 1273）⟹ 缺口 > 1e−3 ⟹ k*(c,1e−3) = 13",
+   "ok": true,
+   "detail": "缺口 0.0026321575 > 1e−3"
+  },
+  {
+   "name": "m_c = 1270 ⟹ 缺口 < 1e−3 ⟹ k*(c,1e−3) = 12（與本 M 之 13 並存，差源 m_c）",
+   "ok": true,
+   "detail": "缺口 0.00027617043 < 1e−3"
+  }
+ ],
+ "n_pass": 6,
+ "n_total": 6,
+ "n_fail": 0
+}

@@ -112,3 +112,5 @@
 | `scripts/oneoff/value_formula_all_supports.py` | `data/58_value_formula_all_supports.json` | R7²⁴-a：值閉式與支撐無關（2,646 零插入例）；3/3 PASS |
 | `scripts/oneoff/even_minimality_22.py` | `data/59_even_minimality_22.json` | R7¹⁷-a：n = 22 最小支撐 = 10（MITM ≤10）；2/2 PASS |
 | `scripts/oneoff/even_minimality_proof.py` | `data/60_even_minimality_proof.json` | R7¹⁷-a：偶 n 最小支撐 n/2−1 之極值論證（k ≥ n/2−1）；3/3 PASS 兩跑 byte-identical |
+| （裁決，無新支） | — | docs/54：入向第五批 —— n=0 三方定論、ΔH₀ 傳導撤回、R7¹²-a 判結 |
+| `scripts/oneoff/inbound_round5_verify.py` | `data/61_inbound_round5_quotes.json` | 入向第五批：對方所報數值之獨立重算（容量 1269.64926356、缺口 0.00027617043／2.6322e−3、M₀ 七位差 1.7519e−8）；6/6 PASS |

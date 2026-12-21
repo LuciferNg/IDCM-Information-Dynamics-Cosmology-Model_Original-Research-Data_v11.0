@@ -92,5 +92,15 @@ R6 重開條件：① ~~M11 通道算子~~ **已封閉（M11 裁決「無」）*
 | `docs/42_even_index_lemma.md` | 42 — R7¹⁶-a 閉：偶索引支撐 ≤4 ⟹ `U ∈ {−2,0,2}`（精確有理算術） |
 | `docs/43_even_support_law.md` | 43 — R7¹³-b 閉：偶 `n` 之支撐律 `= n/2 − 1`（構造性上界 ＋ `n ≤ 20` 最小性） |
 | `docs/44_rationality_criterion.md` | 44 — R7¹⁴-b 判：二分法**不可**升為定理，改立精確判準 `N ∧ S` |
+| `docs/45_inbound_round4_m19_m5_m8_m30.md` | 45 — 回執處理（2026-12-21 第四批）：M19／M5／M8／M30 |
+| `docs/46_kstar_input_sensitivity.md` | 46 — R7¹⁸-a 閉：`k*` 之輸入敏感度全表（m 版本 × M₀ 版本 × ε） |
+| `docs/47_full_k_exactness_and_floors.md` | 47 — R7¹⁹-a 閉：取消搜尋窗 ⟹ `best(k)` 對 **k = 1…44 全部**精確（附精度封頂值） |
+| `docs/48_floor_k_structure.md` | 48 — R7²⁰-a 判：`floor_k` **無閉式**，但得可用界 `Δ ≤ 6` |
+| `docs/49_density_heuristic_refuted.md` | 49 — R7²¹-a 判否：均勻密度啟發式失效（0/30），實為「整數尖峰 ＋ 無理雲」混合分佈 |
+| `docs/50_separation_bound.md` | 50 — R7²²-a：原命題 ill-posed（判否）＋ 立可證之**間隔界** `(8k)^{−19}` |
+| `docs/51_trace_selection_rule.md` | 51 — R7²³-a 閉：**跡同餘選擇律** ＋ **值之閉式** `q = 2A + (9a + 11b)/5 + 4c₄₄` |
+| `docs/52_residuals_closed.md` | 52 — 殘留收尾：R7²⁴-a 閉（閉式與支撐無關）＋ R7¹⁷-a 部分收（`n = 22` 已證） |
+| `docs/53_even_minimality_proof.md` | 53 — R7¹⁷-a **全閉**：偶 `n` 之最小支撐 `= n/2 − 1`（極值論證，非更大 MITM） |
+| `docs/54_inbound_round5_n0_consensus.md` | 54 — 入向第五批（2026-12-21 夜）：`n(M₀)` 三方定論 ＝ 0 ⟹ `ΔH₀` 傳導恆等零 |
 <!-- DOCS:END -->
 - ★**階段收口（2026-12-21）**：格式層代數六件互證已完備（鏡像／對偶 λ_max／`M∩ℚ = ℤ`／核＝維度必然／7 軌道／槽數閉式）；R3–R7 系列殘留全閉，餘者可選。詳 `docs/34`。
