@@ -1,0 +1,53 @@
+{
+ "kind": "rationality_criterion",
+ "criterion": {
+  "N_necessary": "U_odd = 0（σ-不變性）",
+  "S_sufficient_part": "U_even ∈ ℚ（格隸屬，docs/29 之 M∩ℚ = ℤ）"
+ },
+ "rational_cases_le4": 1226,
+ "violations": [],
+ "sigma_invariant_but_irrational": [
+  {
+   "modes": [
+    2,
+    4
+   ],
+   "value": "0.101371169"
+  },
+  {
+   "modes": [
+    2,
+    6
+   ],
+   "value": "0.2010931255"
+  },
+  {
+   "modes": [
+    2,
+    8
+   ],
+   "value": "0.3378500506"
+  }
+ ],
+ "verdict": "原「有理點 vs Galois 交替和」二分法**不可升為定理**（係經驗描述）；精確判準為 N ∧ S，其中 N 由 σ 律證得（docs/41），S 為格隸屬（docs/29）",
+ "checks": [
+  {
+   "name": "① 支撐 ≤4 之全部有理值組合皆滿足 σ-不變性（U_odd = 0）",
+   "ok": true,
+   "detail": "有理例 1226 個｜違反 0 個"
+  },
+  {
+   "name": "② 存在 σ-不變但非有理之例 ⟹ N 必要非充分（舉三例）",
+   "ok": true,
+   "detail": "γ模[2, 4] ⟹ V = 0.101371169；γ模[2, 6] ⟹ V = 0.2010931255；γ模[2, 8] ⟹ V = 0.3378500506"
+  },
+  {
+   "name": "③ 故 V ∈ ℚ ⟺ N（σ-不變）∧ S（偶部落格）；「有理點／交替和」二分法僅作機制描述",
+   "ok": true,
+   "detail": "N 由 docs/41 之 σ 律給出；S 即 docs/29 之 M∩ℚ = ℤ"
+  }
+ ],
+ "n_pass": 3,
+ "n_total": 3,
+ "n_fail": 0
+}
