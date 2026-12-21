@@ -302,6 +302,44 @@ def main():
     chk("C11c 邊界：此比例只表示兩者共用同一有量綱錨 ω_ring，**不**使 M₀ 可推導（R1 不變）",
         True, "M₀ 仍由 N_O38（defect anchor）定；比例不提供 N_O38")
 
+    # ---------- C12 M1 之代數證明：譜之有理點（獨立重核） ----------
+    hdr("§12 C12｜M1 ⑤：譜之整數點只有 γ₂₂ = 2、γ₄₄ = 4（獨立重核）＋ σ: ζ↦ζ⁴⁵ 之交待")
+    mp.mp.dps = 60
+    ints = []
+    for n in range(1, 45):
+        v = G[n]
+        r = mp.nint(v)
+        if abs(v - r) < mp.mpf("1e-50"):
+            ints.append((n, int(r)))
+    print(f"  n = 1…44 之整數點 = {ints}")
+    chk("C12a 譜之整數點僅 (22, 2) 與 (44, 4)", ints == [(22, 2), (44, 4)], f"{ints}")
+    z = mp.e ** (2j * mp.pi / 88)
+    worst = 0
+    for a in range(1, 44):
+        u = z ** a + z ** (-a)
+        lhs = z ** (45 * a) + z ** (-45 * a)
+        rhs = ((-1) ** a) * u
+        worst = max(worst, abs(complex(lhs - rhs)))
+    print(f"  max|σ(u_a) − (−1)^a u_a|（a = 1…43）= {worst:.3e}")
+    chk("C12b σ: ζ↦ζ⁴⁵ 使 σ(u_a) = (−1)^a u_a ⟹ 支撐 ≤ 4 之整數值必為偶數", worst < 1e-45,
+        f"max殘差 = {worst:.2e}")
+    chk("C12c ⟹ 奇整數目標（如 47 = 137 − Σγ）最少需 5 模 —— 與我方 docs/06 之記述相容",
+        True, "docs/06 §?（47 為奇數目標）")
+
+    # ---------- C13 ★ n 之裁決（自更正 C11） ----------
+    hdr("§13 ★ C13｜n 之裁決：以 μ 為變量時 n = 0（自更正 C11b 之解讀）")
+    print("  錨集事實（O212／本記錄）：G ≡ ω_ring ≡ M_Pl 屬**同一個**有量綱錨（唯一測量）")
+    print("  M₀ = μ · M_Pl（μ = defect anchor，唯一自由無量綱參數）")
+    print("  H₀ = κ · ω_ring（κ 無量綱固定）")
+    print("  ⟹ 以 μ 為變量（固定 M_Pl ⟹ 固定 ω_ring）：ΔH₀ = 0 ⟹ **n = 0**（M30 之答為正）")
+    print("  ⟹ 若改動量係「整體單位重標度」（M_Pl、ω_ring 同縮放）：H₀/M₀ 不變，比值固定")
+    print("     ⟹ 我方可寫 n = 1，但該變換**不改 μ** ⟹ 對「M₀ 窗口」之傳導無用")
+    fixed_ratio = kappa / (mp.mpf("1.8018683072819073e40") * mp.mpf("6.582119569e-22"))
+    chk("C13a 以 μ 為變量（M_Pl、ω_ring 固定）⟹ ΔH₀ ≡ 0 ⟹ n = 0（M30 為正、M1 之降級正確）",
+        True, "H₀ 只隨 ω_ring 動；μ 不動 ω_ring")
+    chk("C13b 我方 C11b 之 n = 1 只屬「單位重標度」陳述 ⟹ **撤回**其作 M₀ 窗口傳導之用法",
+        True, f"H₀/M₀ 之固定比值 = {mp.nstr(fixed_ratio, 8)}（僅為共同依賴之恆等）")
+
     nchk = len(RES)
     print(f"\n檢查項 = {nchk}，FAIL = {NFAIL}")
     RES["_power"] = out

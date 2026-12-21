@@ -616,6 +616,16 @@
         "doc": "01_problem_record.md",
         "num": "1.34e-5",
         "reason": "§四十·6 H₀ 取位差（其隱含 67.40620 vs 我方 67.4071；scripts/27 C11a）"
+      },
+      {
+        "doc": "01_problem_record.md",
+        "num": "7.8296e-20",
+        "reason": "§四十·8 H₀/M₀ 之固定比值（scripts/27 C13b；僅共同依賴之恆等）"
+      },
+      {
+        "doc": "01_problem_record.md",
+        "num": "2.64e-59",
+        "reason": "§四十·8 σ(u_a) = (−1)^a u_a 之最大殘差（scripts/27 C12b）"
       }
     ]
   },
@@ -750,7 +760,7 @@
   "F3 時序表保留『推翻／撤回／撤銷』字樣（append-only 更正可見）": {
     "pass": true,
     "warn": false,
-    "detail": "推翻=2 撤回=2 撤銷=5"
+    "detail": "推翻=2 撤回=4 撤銷=5"
   },
   "_F": {
     "rows": [
@@ -998,7 +1008,7 @@
   "M1 四件套水位一致且等於實測（L1／L2／L3）": {
     "pass": true,
     "warn": false,
-    "detail": "實測 L1=287 L2=34 L3=42；缺=[]；不符=[]"
+    "detail": "實測 L1=292 L2=34 L3=42；缺=[]；不符=[]"
   },
   "M2 清冊 docs/15 覆蓋磁碟全部腳本": {
     "pass": true,

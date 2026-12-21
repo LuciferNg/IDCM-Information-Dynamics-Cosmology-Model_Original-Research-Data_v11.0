@@ -1,10 +1,10 @@
 ==============================================================================
 §1 分類統計
 ==============================================================================
-  TRACE         443
-  DOCONLY        49
-  TRUNC          46
-  RECORD-KEEP    33
+  TRACE         455
+  TRUNC          47
+  DOCONLY        41
+  RECORD-KEEP    30
   CROSS           4
   EXTERNAL        4
   HIST            2
@@ -12,7 +12,7 @@
   未分類 = 0
 [PASS] V1 未分類數字 = 0  |  未分類 = 0
 
-§2 TRUNC（可升精度）＝ 46：
+§2 TRUNC（可升精度）＝ 47：
     01_problem_record.md                      9.0004206  ← 14_step_ratio.json：9.0004205585016810032
     01_problem_record.md                         0.0654  ← 16_moment_ladder.json：0.0653601
     01_problem_record.md                         1.6435  ← .console_04.log：1.643452676

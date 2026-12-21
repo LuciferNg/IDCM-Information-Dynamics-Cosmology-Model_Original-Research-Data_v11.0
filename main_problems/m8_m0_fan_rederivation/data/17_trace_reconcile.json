@@ -1,12 +1,12 @@
 {
   "_counts": {
-    "TRACE": 443,
-    "RECORD-KEEP": 33,
-    "TRUNC": 46,
+    "TRACE": 455,
+    "RECORD-KEEP": 30,
+    "TRUNC": 47,
     "CROSS": 4,
     "EXTERNAL": 4,
     "HIST": 2,
-    "DOCONLY": 49
+    "DOCONLY": 41
   },
   "_trunc": [
     {
@@ -284,10 +284,16 @@
       "token": "196.539977",
       "class": "TRUNC",
       "why": "23_dome_gate.json：196.5399765526914"
+    },
+    {
+      "file": "28_inbound_2026_12_20.md",
+      "token": "0.00111081",
+      "class": "TRUNC",
+      "why": ".console_27.log：0.001110807061"
     }
   ],
   "_unclassified": [],
-  "_total": 581,
+  "_total": 583,
   "_summary": {
     "unclassified": 0,
     "fail": 0
