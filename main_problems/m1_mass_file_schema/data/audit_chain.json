@@ -10,7 +10,7 @@
     },
     "② 每個 data/*.json 有 producer": {
       "pass": true,
-      "detail": "32 個 json；孤兒 = []"
+      "detail": "33 個 json；孤兒 = []"
     },
     "②b 每份 docs/NN 綁 data 產物（canon 表除外）": {
       "pass": true,
@@ -131,6 +131,7 @@
       "30_min_slots_exact.json",
       "31_resolution_null_test.json",
       "32_light_sector_nogo.json",
+      "33_light_multislot_exact.json",
       "audit_chain.json",
       "inputs.json",
       "l1_reproducibility.json",
@@ -182,6 +183,9 @@
     ],
     "26_light_sector_nogo_and_r75.md": [
       "32_light_sector_nogo.json"
+    ],
+    "27_light_multislot_and_quadratic_spectrum.md": [
+      "33_light_multislot_exact.json"
     ]
   },
   "producers": {
@@ -286,6 +290,9 @@
     ],
     "32_light_sector_nogo.json": [
       "oneoff/light_sector_nogo.py"
+    ],
+    "33_light_multislot_exact.json": [
+      "oneoff/light_multislot_exact.py"
     ],
     "audit_chain.json": [
       "10_doc_index.py",
