@@ -1,0 +1,78 @@
+{
+ "kind": "parity_theorem",
+ "step1_sigma_law": {
+  "map": "ζ ↦ ζ^45",
+  "law": "σ(u_a) = (−1)^a u_a",
+  "max_diff": "3.50325e-46"
+ },
+ "lemma_even_integer_U": {
+  "values": [
+   -2,
+   0,
+   2
+  ],
+  "all_even": true
+ },
+ "odd_three_term_zero": 0,
+ "step2_odd_zero_min_support": {
+  "value": 2,
+  "modes": [
+   [
+    1,
+    1
+   ],
+   [
+    43,
+    1
+   ]
+  ],
+  "coverage": "MITM 每半 ≤3 ⟹ 覆蓋支撐 ≤6"
+ },
+ "step3_even_structure": {
+  "u_22": "2.3375e-47",
+  "u_44": "-2.0",
+  "mirror": "u_a + u_{44−a} = 0",
+  "consequence": "僅偶索引之和，其有理部分由 {0, −2} 生成 ⟹ 值 ∈ 2ℤ"
+ },
+ "theorem_sketch": "V = Σσ_aγ_a ∈ ℚ ⟹ U_odd = 0（σ 律）⟹ 奇索引項必成鏡像對（最小零關係 = 2，無 3 項）；每對 γ 貢獻 2(σ₁+σ₂) = 0 ⟹ V = 2m' − U_even；而偶索引支撐 ≤4 之整數 U 全為偶（引理） ⟹ V ∈ 2ℤ（四種情形：奇項 = 0／2／4，全成立）",
+ "checks": [
+  {
+   "name": "★ σ：ζ ↦ ζ^{45} ⟹ σ(u_a) = (−1)^a u_a（a = 1…44，max 差 < 1e−40）",
+   "ok": true,
+   "detail": "max |σ(u_a) − (−1)^a u_a| = 3.503e-46"
+  },
+  {
+   "name": "u_a ∈ ℚ 僅 a = 22（u = 0）與 a = 44（u = −2）⟹ γ₂₂ = 2、γ₄₄ = 4",
+   "ok": true,
+   "detail": "a = [22, 44]｜u_22 = 2.3375e-47｜u_44 = -2.0"
+  },
+  {
+   "name": "奇索引零關係之最小支撐 = 2（鏡像對 a + b = 44；原預期 ≥5，錯）",
+   "ok": true,
+   "detail": "最小 = 2｜[(1, 1), (43, 1)]"
+  },
+  {
+   "name": "奇索引無 3 項零關係",
+   "ok": true,
+   "detail": "找到 0 條：[]"
+  },
+  {
+   "name": "★ 引理：偶索引支撐 ≤4 之整數 U 全為偶數（含 0）",
+   "ok": true,
+   "detail": "可達 U = [-2, 0, 2]"
+  },
+  {
+   "name": "奇索引抵消對 = 鏡像對（a + 44 − a = 44）；a + b = 88 之對不存在 ⟹ 抵消恰為鏡像",
+   "ok": true,
+   "detail": "a+b=88 解數 = 0｜鏡像對數 = 11"
+  },
+  {
+   "name": "鏡像 u_a + u_{44−a} = 0（a = 1…43，max 差 < 1e−40）",
+   "ok": true,
+   "detail": "max = 3.503e-46"
+  }
+ ],
+ "n_pass": 7,
+ "n_total": 7,
+ "n_fail": 0
+}

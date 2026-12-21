@@ -98,3 +98,4 @@
 | `scripts/oneoff/odd_integer_lower_bound.py` | `data/44_odd_integer_lower_bound.json` | R7¹³-a：支撐 ≤4 ⟹ 值 ∈ 2ℤ（窮盡 2.28M 組合）；4/4 PASS 兩跑 byte-identical |
 | `scripts/oneoff/integer_support_le6.py` | `data/45_integer_support_le6.json` | R7¹⁴-a：支撐 ≤6 之整數集（奇數恰自 5 起）；4/4 PASS 兩跑 byte-identical |
 | `scripts/oneoff/mstar_structural_adjudication.py` | `data/46_mstar_structural_adjudication.json` | R7¹²-b：`m*` 非結構常數（`t* = 1/窗寬`，候選皆差 >0.1 %；`CAP/4.4` 剔除）；4/4 PASS 兩跑 byte-identical |
+| `scripts/oneoff/parity_theorem.py` | `data/47_parity_theorem.json` | R7¹⁵-a：σ 律 σ(u_a)=(−1)^a u_a ＋ 奇索引鏡像抵消 ＋ 偶索引引理 ⟹ 支撐 ≤4 值 ∈ 2ℤ；7/7 PASS 兩跑 byte-identical |
