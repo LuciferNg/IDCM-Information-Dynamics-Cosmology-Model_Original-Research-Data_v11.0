@@ -1,0 +1,177 @@
+{
+ "kind": "kernel_galois_structure",
+ "R7_8a": {
+  "rank_L": 25,
+  "n_orbits": 7,
+  "orbit_table": [
+   {
+    "size": 20,
+    "members": [
+     1,
+     3,
+     5,
+     7,
+     9,
+     13,
+     15,
+     17,
+     19,
+     21,
+     23,
+     25,
+     27,
+     29,
+     31,
+     35,
+     37,
+     39,
+     41,
+     43
+    ],
+    "gamma_trace": 40
+   },
+   {
+    "size": 10,
+    "members": [
+     2,
+     6,
+     10,
+     14,
+     18,
+     26,
+     30,
+     34,
+     38,
+     42
+    ],
+    "gamma_trace": 20
+   },
+   {
+    "size": 5,
+    "members": [
+     4,
+     12,
+     20,
+     28,
+     36
+    ],
+    "gamma_trace": 9
+   },
+   {
+    "size": 5,
+    "members": [
+     8,
+     16,
+     24,
+     32,
+     40
+    ],
+    "gamma_trace": 11
+   },
+   {
+    "size": 2,
+    "members": [
+     11,
+     33
+    ],
+    "gamma_trace": 4
+   },
+   {
+    "size": 1,
+    "members": [
+     22
+    ],
+    "gamma_trace": 2
+   },
+   {
+    "size": 1,
+    "members": [
+     44
+    ],
+    "gamma_trace": 4
+   }
+  ],
+  "orbit_values": [
+   40,
+   20,
+   9,
+   11,
+   4,
+   2,
+   4
+  ],
+  "rank_orbits": 7,
+  "verdict": "否：Galois 軌道只生成 7 維；L（25 = 純核 24 + 有理方向 1）主要由『44 個 u_n 落於 20 維空間』之維度必然性造成，非對稱必然"
+ },
+ "R7_8b": {
+  "value_over_slot_max": 4,
+  "attained_by": "n = 44 單槽（γ₄₄ = 4）",
+  "complement_pair": "值 4 / 2 槽 ⟹ 2",
+  "verdict": "值／槽 = 4 之族唯一（k 個 γ₄₄）；互補對族值／槽 = 2"
+ },
+ "checks": [
+  {
+   "name": "rank L = 44 − 19 = 25",
+   "ok": true,
+   "detail": "rank = 25"
+  },
+  {
+   "name": "|(ℤ/88)^×| = 40（G/{±1} = 20）",
+   "ok": true,
+   "detail": "|units| = 40"
+  },
+  {
+   "name": "軌道分解覆蓋 1…44（7 軌道）",
+   "ok": true,
+   "detail": "軌道數 = 7｜大小 [20, 10, 5, 5, 2, 1, 1]"
+  },
+  {
+   "name": "每個軌道之和 γ 值皆為有理整數（Galois 不變 ⟹ 跡）",
+   "ok": true,
+   "detail": "值 = 40, 20, 9, 11, 4, 2, 4"
+  },
+  {
+   "name": "軌道跡之和 = Σγ = 90（分割校驗）",
+   "ok": true,
+   "detail": "Σ = 90"
+  },
+  {
+   "name": "純核 rank = 44 − dim span{u_n} = 24",
+   "ok": true,
+   "detail": "dim span = 20｜純核 rank = 24"
+  },
+  {
+   "name": "L 之 rank 25 = 純核 24 + 有理方向 1",
+   "ok": true,
+   "detail": "25 = 24 + 1"
+  },
+  {
+   "name": "★ Galois 軌道只給 7 維 ⟹ L **不**由 Galois 軌道生成（R7⁸-a 之答案為否）",
+   "ok": true,
+   "detail": "軌道 rank = 7 < 核 rank = 25"
+  },
+  {
+   "name": "全部軌道向量皆 ∈ L（Σ c_n u_n 之非常數座標全 0）",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "軌道向量 ⊂ L 但 L ⊋ span(軌道) ⟹ 核為**維度必然**（44 元素落 20 維空間），非對稱必然",
+   "ok": true,
+   "detail": "7 < 25"
+  },
+  {
+   "name": "值／槽 = 4 僅 γ₄₄ 可達（γ_n ≤ 4，等號僅 n = 44）",
+   "ok": true,
+   "detail": "γ₄₄ = 4 為譜之最大元"
+  },
+  {
+   "name": "互補對（n, 44−n）給值 4 用 2 槽 ⟹ 值／槽 = 2",
+   "ok": true,
+   "detail": "γ_n + γ_{44−n} = 4（docs/28 §一）"
+  }
+ ],
+ "n_pass": 12,
+ "n_total": 12,
+ "n_fail": 0
+}

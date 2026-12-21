@@ -87,3 +87,4 @@
 | `scripts/oneoff/light_multislot_exact.py` | `data/33_light_multislot_exact.json` | R7⁵-b：輕區多槽精度 ＋ 近底譜二次結構；5/5 PASS 兩跑 byte-identical |
 | `scripts/oneoff/tau_min_slots_deficit.py` | `data/34_tau_min_slots_exact.json` | R7⁗-a 收口：虧量法證 τ@1e−6 = 16 槽 tight ＋ 鏡像恆等式；4/4 PASS 兩跑 byte-identical |
 | `scripts/oneoff/zero_residual_nogo.py` | `data/35_zero_residual_nogo.json` | R7⁷-a：零殘差 no-go（`M∩ℚ = ℤ`，9 粒子 t 全非整數）；6/6 PASS 兩跑 byte-identical |
+| `scripts/oneoff/kernel_galois_structure.py` | `data/36_kernel_galois_structure.json` | R7⁸-a／b：核非 Galois 生成（7 < 25）＋ 44 模之 7 軌道分層（Σ跡 = 90）；12/12 PASS 兩跑 byte-identical |
