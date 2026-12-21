@@ -1,0 +1,927 @@
+{
+ "version": "v11.0",
+ "content_hash": "f0310d922832c737f200e6277c428896e5a871b5d26822251428e8cb46d4d4d9",
+ "counts": {
+  "nodes": 7096,
+  "edges": 17906,
+  "nodes_by_type": {
+   "record": 59,
+   "doc": 2095,
+   "data": 2923,
+   "script": 2019
+  },
+  "edges_by_type": {
+   "contains": 7037,
+   "derives": 63,
+   "handoff": 383,
+   "refs_doc": 7252,
+   "refs_script": 3171
+  },
+  "docs_without_inbound_ref": 418,
+  "scripts_without_inbound_ref": 633,
+  "broken_ref_targets": 172
+ },
+ "records": {
+  "M10": {
+   "docs": 34,
+   "scripts": 30,
+   "files": 97,
+   "status": "🟡 partial/partial",
+   "events": 74
+  },
+  "M11": {
+   "docs": 26,
+   "scripts": 25,
+   "files": 82,
+   "status": "🟡 partial/partial",
+   "events": 74
+  },
+  "M12": {
+   "docs": 65,
+   "scripts": 89,
+   "files": 196,
+   "status": "🟡 partial/partial",
+   "events": 171
+  },
+  "M13": {
+   "docs": 30,
+   "scripts": 38,
+   "files": 87,
+   "status": "🟡 partial/partial",
+   "events": 66
+  },
+  "M14": {
+   "docs": 61,
+   "scripts": 129,
+   "files": 260,
+   "status": "🟢 closed/closed",
+   "events": 155
+  },
+  "M15": {
+   "docs": 43,
+   "scripts": 46,
+   "files": 130,
+   "status": "🟡 partial/partial",
+   "events": 148
+  },
+  "M16": {
+   "docs": 37,
+   "scripts": 28,
+   "files": 178,
+   "status": "🟡 partial/partial",
+   "events": 42
+  },
+  "M17": {
+   "docs": 18,
+   "scripts": 48,
+   "files": 97,
+   "status": "🔴 closed/falsified",
+   "events": 55
+  },
+  "M18": {
+   "docs": 30,
+   "scripts": 26,
+   "files": 83,
+   "status": "🟡 partial/partial",
+   "events": 66
+  },
+  "M19": {
+   "docs": 32,
+   "scripts": 38,
+   "files": 101,
+   "status": "🟢 closed/closed",
+   "events": 82
+  },
+  "M1": {
+   "docs": 58,
+   "scripts": 61,
+   "files": 180,
+   "status": "🟡 partial/partial",
+   "events": 119
+  },
+  "M20": {
+   "docs": 16,
+   "scripts": 15,
+   "files": 38,
+   "status": "🟡 partial/partial",
+   "events": 38
+  },
+  "M21": {
+   "docs": 43,
+   "scripts": 32,
+   "files": 108,
+   "status": "🟡 partial/partial",
+   "events": 75
+  },
+  "M22": {
+   "docs": 37,
+   "scripts": 35,
+   "files": 108,
+   "status": "🟡 partial/partial",
+   "events": 50
+  },
+  "M23": {
+   "docs": 21,
+   "scripts": 16,
+   "files": 53,
+   "status": "🟡 partial/partial",
+   "events": 23
+  },
+  "M24": {
+   "docs": 60,
+   "scripts": 81,
+   "files": 272,
+   "status": "🟡 partial/partial",
+   "events": 103
+  },
+  "M25": {
+   "docs": 20,
+   "scripts": 18,
+   "files": 70,
+   "status": "🔴 closed/falsified",
+   "events": 29
+  },
+  "M26": {
+   "docs": 17,
+   "scripts": 18,
+   "files": 53,
+   "status": "🔴 closed/falsified",
+   "events": 54
+  },
+  "M27": {
+   "docs": 19,
+   "scripts": 14,
+   "files": 47,
+   "status": "🔴 closed/falsified",
+   "events": 33
+  },
+  "M28": {
+   "docs": 18,
+   "scripts": 19,
+   "files": 56,
+   "status": "🟡 partial/partial",
+   "events": 56
+  },
+  "M29": {
+   "docs": 13,
+   "scripts": 18,
+   "files": 44,
+   "status": "🟢 closed/closed",
+   "events": 21
+  },
+  "M2": {
+   "docs": 9,
+   "scripts": 27,
+   "files": 90,
+   "status": "🟡 partial/partial",
+   "events": 73
+  },
+  "M30": {
+   "docs": 29,
+   "scripts": 35,
+   "files": 250,
+   "status": "🔴 closed/falsified",
+   "events": 46
+  },
+  "M31": {
+   "docs": 24,
+   "scripts": 39,
+   "files": 112,
+   "status": "🟢 closed/closed",
+   "events": 227
+  },
+  "M32": {
+   "docs": 136,
+   "scripts": 98,
+   "files": 333,
+   "status": "🟢 closed/closed",
+   "events": 52
+  },
+  "M33": {
+   "docs": 12,
+   "scripts": 9,
+   "files": 30,
+   "status": "🔴 closed/falsified",
+   "events": 14
+  },
+  "M34": {
+   "docs": 17,
+   "scripts": 14,
+   "files": 59,
+   "status": "🔴 closed/negative",
+   "events": 38
+  },
+  "M35": {
+   "docs": 33,
+   "scripts": 42,
+   "files": 117,
+   "status": "🟢 closed/closed",
+   "events": 54
+  },
+  "M36": {
+   "docs": 14,
+   "scripts": 15,
+   "files": 58,
+   "status": "🔴 closed/falsified",
+   "events": 17
+  },
+  "M37": {
+   "docs": 33,
+   "scripts": 26,
+   "files": 111,
+   "status": "🔴 closed/falsified",
+   "events": 31
+  },
+  "M38": {
+   "docs": 13,
+   "scripts": 18,
+   "files": 65,
+   "status": "🔴 closed/negative",
+   "events": 24
+  },
+  "M39": {
+   "docs": 22,
+   "scripts": 16,
+   "files": 69,
+   "status": "🟡 partial/partial",
+   "events": 20
+  },
+  "M3": {
+   "docs": 35,
+   "scripts": 33,
+   "files": 71,
+   "status": "🟡 partial/partial",
+   "events": 63
+  },
+  "M40": {
+   "docs": 28,
+   "scripts": 14,
+   "files": 73,
+   "status": "🔴 closed/negative",
+   "events": 50
+  },
+  "M41": {
+   "docs": 40,
+   "scripts": 40,
+   "files": 156,
+   "status": "🔴 closed/falsified",
+   "events": 51
+  },
+  "M42": {
+   "docs": 14,
+   "scripts": 6,
+   "files": 26,
+   "status": "🔴 closed/negative",
+   "events": 4
+  },
+  "M43": {
+   "docs": 24,
+   "scripts": 28,
+   "files": 106,
+   "status": "🔴 closed/falsified",
+   "events": 10
+  },
+  "M44": {
+   "docs": 3,
+   "scripts": 0,
+   "files": 3,
+   "status": "🔗 merged",
+   "events": 2
+  },
+  "M45": {
+   "docs": 20,
+   "scripts": 12,
+   "files": 68,
+   "status": "🔴 closed/falsified",
+   "events": 18
+  },
+  "M4": {
+   "docs": 59,
+   "scripts": 57,
+   "files": 166,
+   "status": "🟡 partial/partial",
+   "events": 171
+  },
+  "M50": {
+   "docs": 134,
+   "scripts": 74,
+   "files": 395,
+   "status": "🟡 partial/partial",
+   "events": 133
+  },
+  "M51": {
+   "docs": 84,
+   "scripts": 74,
+   "files": 276,
+   "status": "🔴 closed/negative",
+   "events": 65
+  },
+  "M52": {
+   "docs": 74,
+   "scripts": 64,
+   "files": 357,
+   "status": "🟡 partial/partial",
+   "events": 83
+  },
+  "M53": {
+   "docs": 29,
+   "scripts": 26,
+   "files": 113,
+   "status": "📄 registered",
+   "events": 36
+  },
+  "M54": {
+   "docs": 13,
+   "scripts": 7,
+   "files": 32,
+   "status": "📄 registered",
+   "events": 5
+  },
+  "M55": {
+   "docs": 13,
+   "scripts": 17,
+   "files": 57,
+   "status": "📄 registered",
+   "events": 24
+  },
+  "M56": {
+   "docs": 16,
+   "scripts": 17,
+   "files": 60,
+   "status": "📄 registered",
+   "events": 7
+  },
+  "M57": {
+   "docs": 40,
+   "scripts": 22,
+   "files": 104,
+   "status": "📄 registered",
+   "events": 32
+  },
+  "M58": {
+   "docs": 13,
+   "scripts": 7,
+   "files": 32,
+   "status": "📄 registered",
+   "events": 13
+  },
+  "M59": {
+   "docs": 26,
+   "scripts": 36,
+   "files": 121,
+   "status": "📄 registered",
+   "events": 29
+  },
+  "M5": {
+   "docs": 70,
+   "scripts": 70,
+   "files": 215,
+   "status": "🟡 partial/partial",
+   "events": 131
+  },
+  "M60": {
+   "docs": 13,
+   "scripts": 8,
+   "files": 36,
+   "status": "📄 registered",
+   "events": 13
+  },
+  "M61": {
+   "docs": 26,
+   "scripts": 20,
+   "files": 87,
+   "status": "closed",
+   "events": 38
+  },
+  "M62": {
+   "docs": 16,
+   "scripts": 31,
+   "files": 185,
+   "status": "closed",
+   "events": 24
+  },
+  "M63": {
+   "docs": 110,
+   "scripts": 80,
+   "files": 289,
+   "status": "closed",
+   "events": 30
+  },
+  "M6": {
+   "docs": 40,
+   "scripts": 38,
+   "files": 115,
+   "status": "🟡 partial/partial",
+   "events": 114
+  },
+  "M7": {
+   "docs": 64,
+   "scripts": 28,
+   "files": 121,
+   "status": "🟡 partial/partial",
+   "events": 76
+  },
+  "M8": {
+   "docs": 32,
+   "scripts": 27,
+   "files": 86,
+   "status": "🟡 partial/partial",
+   "events": 63
+  },
+  "M9": {
+   "docs": 19,
+   "scripts": 20,
+   "files": 53,
+   "status": "🔴 closed/negative",
+   "events": 35
+  }
+ },
+ "broken_refs": {
+  "main_problems/m7_hadron_model_basis/scripts/01_repro_gate.py": 11,
+  "main_problems/m31_record_layer_audit/scripts/l2_independent_verify.py": 8,
+  "main_problems/m63_scale_anchor_structuring/data/00_reproduction_gate.json": 6,
+  "main_problems/m7_hadron_model_basis/scripts/02_definition_freeze.py": 6,
+  "main_problems/m7_hadron_model_basis/data/02_definition_freeze.json": 6,
+  "main_problems/m7_hadron_model_basis/data/01_repro_gate.json": 6,
+  "main_problems/m31_record_layer_audit/data/16_s14_history.json": 5,
+  "main_problems/m31_record_layer_audit/data/24_watchlist_history.json": 4,
+  "main_problems/m51_yukawa_anomalous_dimension_irfp/data/07_r8_ward.json": 4,
+  "main_problems/m51_yukawa_anomalous_dimension_irfp/data/09_r10_routeA.json": 4,
+  "main_problems/m24_structural_language_layer/docs/11_common_measure_no_go.md": 3,
+  "main_problems/m31_record_layer_audit/data/28_dashboard_history.json": 3,
+  "main_problems/m31_record_layer_audit/scripts/l3_doc_crosscheck.py": 3,
+  "main_problems/m36_alternate_carrier_flavour_source/scripts/15_source_dichotomy.py": 3,
+  "main_problems/m62_nonhermitian_spectral_span/scripts/17_audit_r3.py": 3,
+  "main_problems/m62_nonhermitian_spectral_span/data/17.json": 3,
+  "main_problems/m15_cross_carrier_flavour/docs/28_flavour_blind_theorem.md": 2,
+  "main_problems/p4_cmb_cold_spot/data/frustration_edges.txt": 2,
+  "main_problems/p11_little_red_dots/scripts/06_a5_routing_analysis.py": 2,
+  "main_problems/m17_cmb_large_scale_anomalies/docs/NN_slug.md": 2,
+  "main_problems/m19_mode_index_registry/scripts/47_mode_set_structure.py": 2,
+  "main_problems/m26_product_spectrum_mass_carrier/scripts/02_ktree_33levels.py": 2,
+  "main_problems/m31_record_layer_audit/data/l2_independent_verify.json": 2,
+  "main_problems/m31_record_layer_audit/data/l3_doc_crosscheck.json": 2,
+  "main_problems/m28_wfield_selfcoupling_g4/data/run_l3.log": 2,
+  "main_problems/m28_wfield_selfcoupling_g4/data/run_00_repro_gate.log": 2,
+  "main_problems/m28_wfield_selfcoupling_g4/data/run_05_final_audit.log": 2,
+  "main_problems/m28_wfield_selfcoupling_g4/data/run_01_mdelta_provenance.log": 2,
+  "main_problems/m31_record_layer_audit/data/19_s17_history.json": 2,
+  "main_problems/m14_uds_assignment/data/run_l3_doc_crosscheck.log": 2,
+  "main_problems/m31_record_layer_audit/scripts/00_repro_gate.py": 2,
+  "main_problems/m32_r14_dim40_provenance/data/57_points_partial.json": 2,
+  "main_problems/m34_a5_breaking_label_source/docs/00_33level_structure.md": 2,
+  "main_problems/m36_alternate_carrier_flavour_source/scripts/07_achievability_exhaustive.py": 2,
+  "main_problems/m37_bigrading_layer/data/05_audit.json": 2,
+  "main_problems/m3_omega_ratio_lock/docs/17_omegab_tension_root.md": 2,
+  "main_problems/m3_omega_ratio_lock/docs/04_split_hypothesis.md": 2,
+  "main_problems/m3_omega_ratio_lock/docs/13_chain_from_icosahedral.md": 2,
+  "main_problems/m43_rank1_embedding_layer/scripts/05_final_verification.py": 2,
+  "main_problems/m4_mass_spectral_readout/docs/04_handoff_response_spectator_label_operator.md": 2,
+  "main_problems/m4_mass_spectral_readout/docs/16_handoff_intake_20261024.md": 2,
+  "main_problems/m4_mass_spectral_readout/docs/19_m4_handoff_processing.md": 2,
+  "main_problems/m4_mass_spectral_readout/docs/11_o_m4_em_operator_nogo.md": 2,
+  "main_problems/m4_mass_spectral_readout/docs/22_channel_split_identifiability.md": 2,
+  "main_problems/m52_a5_yukawa_operator_ring_identity/data/45_r40_reextract.json": 2,
+  "main_problems/m53_ir_cross_scale_layer/data/02_r2_ledger.json": 2,
+  "main_problems/m54_resistance_forcer/docs/02_evaluation_semantics.md": 2,
+  "main_problems/m5_hadron_bound_state_spectrum/docs/27_m5_operator_slot.md": 2,
+  "main_problems/m5_hadron_bound_state_spectrum/docs/28_flavour_blind_theorem.md": 2,
+  "main_problems/m5_hadron_bound_state_spectrum/docs/00_33level_structure.md": 2
+ },
+ "broken_classified": {
+  "renamed": {
+   "main_problems/m15_cross_carrier_flavour/docs/01_problem_record.md": {
+    "count": 1,
+    "candidates": [
+     "main_problems/m15_cross_carrier_flavour/01_problem_record.md"
+    ]
+   },
+   "main_problems/m36_alternate_carrier_flavour_source/scripts/15_source_dichotomy.py": {
+    "count": 3,
+    "candidates": [
+     "main_problems/m36_alternate_carrier_flavour_source/vendor_m26/15_source_dichotomy.py"
+    ]
+   },
+   "main_problems/m36_alternate_carrier_flavour_source/scripts/07_achievability_exhaustive.py": {
+    "count": 2,
+    "candidates": [
+     "main_problems/m36_alternate_carrier_flavour_source/vendor_m26/07_achievability_exhaustive.py"
+    ]
+   }
+  },
+  "moved": {
+   "main_problems/m15_cross_carrier_flavour/docs/28_flavour_blind_theorem.md": {
+    "count": 2,
+    "candidates": [
+     "main_problems/m7_hadron_model_basis/docs/28_flavour_blind_theorem.md",
+     "main_problems/m7_hadron_model_basis/data/snapshots/28_flavour_blind_theorem.md"
+    ]
+   },
+   "main_problems/m21_algebra_generator/docs/08_scripts_manifest.md": {
+    "count": 1,
+    "candidates": [
+     "main_problems/m30_m0_scale_live_routes/docs/08_scripts_manifest.md",
+     "main_problems/m34_a5_breaking_label_source/docs/08_scripts_manifest.md"
+    ]
+   },
+   "main_problems/m31_record_layer_audit/data/l2_independent_verify.json": {
+    "count": 2,
+    "candidates": [
+     "main_problems/m28_wfield_selfcoupling_g4/data/l2_independent_verify.json",
+     "main_problems/m38_algebraic_identity_carrier/data/l2_independent_verify.json",
+     "main_problems/m12_cy3_flavour_operator/data/l2_independent_verify.json"
+    ]
+   },
+   "main_problems/m31_record_layer_audit/scripts/l2_independent_verify.py": {
+    "count": 8,
+    "candidates": [
+     "main_problems/m28_wfield_selfcoupling_g4/scripts/l2_independent_verify.py",
+     "main_problems/m38_algebraic_identity_carrier/scripts/l2_independent_verify.py",
+     "main_problems/m12_cy3_flavour_operator/scripts/l2_independent_verify.py"
+    ]
+   },
+   "main_problems/m31_record_layer_audit/data/l3_doc_crosscheck.json": {
+    "count": 2,
+    "candidates": [
+     "main_problems/m28_wfield_selfcoupling_g4/data/l3_doc_crosscheck.json",
+     "main_problems/m38_algebraic_identity_carrier/data/l3_doc_crosscheck.json",
+     "main_problems/m12_cy3_flavour_operator/data/l3_doc_crosscheck.json"
+    ]
+   },
+   "main_problems/m31_record_layer_audit/scripts/l3_doc_crosscheck.py": {
+    "count": 3,
+    "candidates": [
+     "main_problems/m28_wfield_selfcoupling_g4/scripts/l3_doc_crosscheck.py",
+     "main_problems/m38_algebraic_identity_carrier/scripts/l3_doc_crosscheck.py",
+     "main_problems/m12_cy3_flavour_operator/scripts/l3_doc_crosscheck.py"
+    ]
+   },
+   "main_problems/m31_record_layer_audit/scripts/04_rigidity.py": {
+    "count": 1,
+    "candidates": [
+     "main_problems/m26_product_spectrum_mass_carrier/scripts/04_rigidity.py",
+     "main_problems/m34_a5_breaking_label_source/scripts/04_rigidity.py"
+    ]
+   },
+   "main_problems/m31_record_layer_audit/scripts/00_repro_gate.py": {
+    "count": 2,
+    "candidates": [
+     "main_problems/m28_wfield_selfcoupling_g4/scripts/00_repro_gate.py",
+     "main_problems/m27_delta_generation_trisection/scripts/00_repro_gate.py"
+    ]
+   },
+   "main_problems/m31_record_layer_audit/scripts/00_reproduction_gate.py": {
+    "count": 1,
+    "candidates": [
+     "main_problems/m23_readout_source_structure/scripts/00_reproduction_gate.py",
+     "main_problems/m25_m0_hadamard_zero_reconstruction/scripts/00_reproduction_gate.py",
+     "main_problems/m25_m0_hadamard_zero_reconstruction/_backup/pre_patch_20261130_114111_ownchecks/00_reproduction_gate.py"
+    ]
+   },
+   "main_problems/m44_tree_side_index_layer/docs/01_prereg.md": {
+    "count": 1,
+    "candidates": [
+     "main_problems/m43_rank1_embedding_layer/docs/01_prereg.md",
+     "main_problems/m62_nonhermitian_spectral_span/docs/01_prereg.md",
+     "main_problems/m45_selfconsistent_readout/docs/01_prereg.md"
+    ]
+   },
+   "main_problems/m51_yukawa_anomalous_dimension_irfp/docs/02_r1_result.md": {
+    "count": 1,
+    "candidates": [
+     "main_problems/m53_ir_cross_scale_layer/docs/02_r1_result.md",
+     "main_problems/m60_seesaw_heavy_sector/docs/02_r1_result.md",
+     "main_problems/m57_flavon_condensate_dynamics/docs/02_r1_result.md"
+    ]
+   },
+   "main_problems/m51_yukawa_anomalous_dimension_irfp/docs/04_r2_result.md": {
+    "count": 1,
+    "candidates": [
+     "main_problems/m57_flavon_condensate_dynamics/docs/04_r2_result.md",
+     "main_problems/m52_a5_yukawa_operator_ring_identity/docs/04_r2_result.md",
+     "main_problems/m58_multicondensate_phase_cosmology/docs/04_r2_result.md"
+    ]
+   },
+   "main_problems/m53_ir_cross_scale_layer/data/02_r2_ledger.json": {
+    "count": 2,
+    "candidates": [
+     "main_problems/m63_scale_anchor_structuring/data/02_r2_ledger.json",
+     "main_problems/m63_scale_anchor_structuring/data/snapshots/20261219T171629Z/data/02_r2_ledger.json",
+     "main_problems/m63_scale_anchor_structuring/data/snapshots/20261220T183936Z/data/02_r2_ledger.json"
+    ]
+   },
+   "main_problems/m54_resistance_forcer/docs/05_r3_prereg.md": {
+    "count": 1,
+    "candidates": [
+     "main_problems/m57_flavon_condensate_dynamics/docs/05_r3_prereg.md",
+     "main_problems/m52_a5_yukawa_operator_ring_identity/docs/05_r3_prereg.md",
+     "main_problems/m58_multicondensate_phase_cosmology/docs/05_r3_prereg.md"
+    ]
+   },
+   "main_problems/m54_resistance_forcer/docs/03_r2_prereg.md": {
+    "count": 1,
+    "candidates": [
+     "main_problems/m57_flavon_condensate_dynamics/docs/03_r2_prereg.md",
+     "main_problems/m52_a5_yukawa_operator_ring_identity/docs/03_r2_prereg.md",
+     "main_problems/m58_multicondensate_phase_cosmology/docs/03_r2_prereg.md"
+    ]
+   },
+   "main_problems/m5_hadron_bound_state_spectrum/docs/27_m5_operator_slot.md": {
+    "count": 2,
+    "candidates": [
+     "main_problems/m7_hadron_model_basis/docs/27_m5_operator_slot.md",
+     "main_problems/m7_hadron_model_basis/data/snapshots/27_m5_operator_slot.md"
+    ]
+   },
+   "main_problems/m5_hadron_bound_state_spectrum/docs/28_flavour_blind_theorem.md": {
+    "count": 2,
+    "candidates": [
+     "main_problems/m7_hadron_model_basis/docs/28_flavour_blind_theorem.md",
+     "main_problems/m7_hadron_model_basis/data/snapshots/28_flavour_blind_theorem.md"
+    ]
+   },
+   "main_problems/m5_hadron_bound_state_spectrum/docs/33_label_bridge_nogo.md": {
+    "count": 1,
+    "candidates": [
+     "main_problems/m7_hadron_model_basis/docs/33_label_bridge_nogo.md",
+     "main_problems/m7_hadron_model_basis/data/snapshots/33_label_bridge_nogo.md"
+    ]
+   },
+   "main_problems/m60_seesaw_heavy_sector/docs/04_r2_result.md": {
+    "count": 1,
+    "candidates": [
+     "main_problems/m57_flavon_condensate_dynamics/docs/04_r2_result.md",
+     "main_problems/m52_a5_yukawa_operator_ring_identity/docs/04_r2_result.md",
+     "main_problems/m58_multicondensate_phase_cosmology/docs/04_r2_result.md"
+    ]
+   },
+   "main_problems/m62_nonhermitian_spectral_span/docs/02_r1_results.md": {
+    "count": 1,
+    "candidates": [
+     "main_problems/m8_m0_fan_rederivation/docs/02_r1_results.md",
+     "main_problems/m59_discrete_rg_mera_scale_flow/docs/02_r1_results.md"
+    ]
+   },
+   "main_problems/m63_scale_anchor_structuring/data/00_reproduction_gate.json": {
+    "count": 6,
+    "candidates": [
+     "main_problems/m23_readout_source_structure/data/00_reproduction_gate.json",
+     "main_problems/m25_m0_hadamard_zero_reconstruction/data/00_reproduction_gate.json",
+     "main_problems/m21_algebra_generator/data/00_reproduction_gate.json"
+    ]
+   },
+   "main_problems/m8_m0_fan_rederivation/scripts/00_reproduction_gate.py": {
+    "count": 1,
+    "candidates": [
+     "main_problems/m23_readout_source_structure/scripts/00_reproduction_gate.py",
+     "main_problems/m25_m0_hadamard_zero_reconstruction/scripts/00_reproduction_gate.py",
+     "main_problems/m25_m0_hadamard_zero_reconstruction/_backup/pre_patch_20261130_114111_ownchecks/00_reproduction_gate.py"
+    ]
+   },
+   "main_problems/m8_m0_fan_rederivation/scripts/14_audit_verify.py": {
+    "count": 1,
+    "candidates": [
+     "main_problems/m24_structural_language_layer/scripts/14_audit_verify.py",
+     "main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/14_audit_verify.py"
+    ]
+   },
+   "main_problems/m9_lepton_sector_audit/scripts/12_l0_stress_test.py": {
+    "count": 1,
+    "candidates": [
+     "main_problems/m24_structural_language_layer/scripts/12_l0_stress_test.py",
+     "main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/12_l0_stress_test.py"
+    ]
+   }
+  },
+  "missing": {
+   "main_problems/m11_em_channel_operator_layer/data/12_full_file_audit.json": 1,
+   "main_problems/m15_cross_carrier_flavour/docs/35_mass_scale_no_go_and_mode_adjudication.md": 1,
+   "main_problems/m15_cross_carrier_flavour/docs/00_33level_structure.md": 1,
+   "main_problems/m15_cross_carrier_flavour/data/34_a5_orbital_family.json": 1,
+   "main_problems/m15_cross_carrier_flavour/docs/18_verification_audit.md": 1,
+   "main_problems/m15_cross_carrier_flavour/docs/05_split_derivation.md": 1,
+   "main_problems/m15_cross_carrier_flavour/docs/13_kappa_first_principles.md": 1,
+   "main_problems/m15_cross_carrier_flavour/docs/01_discussion_leads.md": 1,
+   "main_problems/p4_cmb_cold_spot/data/frustration_edges.txt": 2,
+   "main_problems/p11_little_red_dots/scripts/06_a5_routing_analysis.py": 2,
+   "main_problems/m15_cross_carrier_flavour/data/29_measure_eta.json": 1,
+   "main_problems/m15_cross_carrier_flavour/data/19_handoff_m14.json": 1,
+   "main_problems/p10_ktree_structure/scripts/06_structural_proof_force_33.py": 1,
+   "main_problems/p10_ktree_structure/scripts/07_structural_proof_force_cy3.py": 1,
+   "main_problems/m15_cross_carrier_flavour/data/l2_derived.json": 1,
+   "main_problems/m16_group_selection_principle/docs/some_missing.md": 1,
+   "main_problems/m16_group_selection_principle/docs/25_problem1_a5_synthesis.md": 1,
+   "main_problems/m16_group_selection_principle/docs/14_lo4_irreducibility.md": 1,
+   "main_problems/m16_group_selection_principle/scripts/27_a5_isomorphism_probe.py": 1,
+   "main_problems/m16_group_selection_principle/docs/04_r1_sector_selection_law.md": 1,
+   "main_problems/m17_cmb_large_scale_anomalies/docs/NN_slug.md": 2,
+   "main_problems/m17_cmb_large_scale_anomalies/data/15_domain_scale.json": 1,
+   "main_problems/m17_cmb_large_scale_anomalies/data/14_odd_ladder_u.json": 1,
+   "main_problems/m18_hadron_bound_state_layer/data/26_ledger_snapshot.json": 1,
+   "main_problems/m19_mode_index_registry/scripts/47_mode_set_structure.py": 2,
+   "main_problems/m1_mass_file_schema/data/62_canonical_witness_audit.json": 1,
+   "main_problems/m20_third_factor_carrier/scripts/NN.py": 1,
+   "main_problems/m21_algebra_generator/docs/38_chain_spectrum_derivation.md": 1,
+   "main_problems/m22_observational_field_layer/data/34_t4_nogo.json": 1,
+   "main_problems/m22_observational_field_layer/scripts/01_f_low_band.py": 1,
+   "main_problems/m22_observational_field_layer/data/01_f_low_band.json": 1,
+   "main_problems/m24_structural_language_layer/docs/11_common_measure_no_go.md": 3,
+   "main_problems/m25_m0_hadamard_zero_reconstruction/data/NN.json": 1,
+   "main_problems/m26_product_spectrum_mass_carrier/scripts/02_ktree_33levels.py": 2,
+   "main_problems/m2_sync_desync_exchange/data/log_NN.txt": 1,
+   "main_problems/m2_sync_desync_exchange/docs/12_alpha_structure.md": 1,
+   "main_problems/m2_sync_desync_exchange/scripts/01_tpipe_dag_spectrum.py": 1,
+   "main_problems/m30_m0_scale_live_routes/data/_v11_root.txt": 1,
+   "main_problems/m30_m0_scale_live_routes/data/NN.json": 1,
+   "main_problems/m30_m0_scale_live_routes/data/22_...json": 1,
+   "main_problems/m30_m0_scale_live_routes/data/16_...json": 1,
+   "main_problems/m30_m0_scale_live_routes/data/21_...json": 1,
+   "main_problems/m30_m0_scale_live_routes/data/15_...json": 1,
+   "main_problems/m30_m0_scale_live_routes/data/26_...json": 1,
+   "main_problems/m30_m0_scale_live_routes/data/18_...json": 1,
+   "main_problems/m30_m0_scale_live_routes/data/25_...json": 1,
+   "main_problems/m30_m0_scale_live_routes/data/19_...json": 1,
+   "main_problems/m30_m0_scale_live_routes/data/20_...json": 1,
+   "main_problems/m30_m0_scale_live_routes/data/23_...json": 1,
+   "main_problems/m31_record_layer_audit/data/28_dashboard_history.json": 3,
+   "main_problems/m31_record_layer_audit/data/24_watchlist_history.json": 4,
+   "main_problems/m31_record_layer_audit/data/16_s14_history.json": 5,
+   "main_problems/m28_wfield_selfcoupling_g4/data/run_l3.log": 2,
+   "main_problems/m28_wfield_selfcoupling_g4/data/run_00_repro_gate.log": 2,
+   "main_problems/m28_wfield_selfcoupling_g4/data/run_05_final_audit.log": 2,
+   "main_problems/m28_wfield_selfcoupling_g4/data/run_01_mdelta_provenance.log": 2,
+   "main_problems/m31_record_layer_audit/data/19_s17_history.json": 2,
+   "main_problems/m31_record_layer_audit/docs/57_...md": 1,
+   "main_problems/m28_wfield_selfcoupling_g4/data/run_11_string_tension.log": 1,
+   "main_problems/m28_wfield_selfcoupling_g4/data/run_13_residual_adjudication.log": 1,
+   "main_problems/m7_hadron_model_basis/data/run_25_m2_structure_verify.log": 1,
+   "main_problems/m14_uds_assignment/data/run_l3_doc_crosscheck.log": 2,
+   "main_problems/m31_record_layer_audit/data/20_s18_history.json": 1,
+   "main_problems/m31_record_layer_audit/data/26_mh_history.json": 1,
+   "main_problems/m31_record_layer_audit/data/17_s15_history.json": 1,
+   "main_problems/m31_record_layer_audit/data/22_s20_history.json": 1,
+   "main_problems/m31_record_layer_audit/data/25_e6_history.json": 1,
+   "main_problems/m31_record_layer_audit/data/25_e6_watch.json": 1,
+   "main_problems/m32_r14_dim40_provenance/data/57_points_partial.json": 2,
+   "main_problems/m32_r14_dim40_provenance/data/58_points.json": 1,
+   "main_problems/m3_omega_ratio_lock/data/09_round9.out": 1,
+   "main_problems/m33_mass_channel_reestablishment/scripts/xx.py": 1,
+   "main_problems/m34_a5_breaking_label_source/docs/00_33level_structure.md": 2,
+   "main_problems/m34_a5_breaking_label_source/data/NN.json": 1,
+   "main_problems/m26_product_spectrum_mass_carrier/scripts/07_achievability.py": 1,
+   "main_problems/m36_alternate_carrier_flavour_source/scripts/12_carrier_invariance.py": 1,
+   "main_problems/m37_bigrading_layer/data/15_r12_assumed_sigma.json": 1,
+   "main_problems/m37_bigrading_layer/docs/11_common_measure_no_go.md": 1,
+   "main_problems/m37_bigrading_layer/data/05_audit.json": 2,
+   "main_problems/m37_bigrading_layer/scripts/NN_x.py": 1,
+   "main_problems/m3_omega_ratio_lock/scripts/11_chain_from_icosahedral.py": 1,
+   "main_problems/m3_omega_ratio_lock/docs/31_energy_budget.md": 1,
+   "main_problems/m3_omega_ratio_lock/docs/17_omegab_tension_root.md": 2,
+   "main_problems/m3_omega_ratio_lock/docs/04_split_hypothesis.md": 2,
+   "main_problems/m3_omega_ratio_lock/docs/13_chain_from_icosahedral.md": 2,
+   "main_problems/m3_omega_ratio_lock/docs/01_energy_budget.md": 1,
+   "main_problems/m43_rank1_embedding_layer/scripts/05_final_verification.py": 2,
+   "main_problems/m43_rank1_embedding_layer/scripts/07_u3_three_chain.py": 1,
+   "main_problems/m43_rank1_embedding_layer/docs/04_open_problem_closure.md": 1,
+   "main_problems/m4_mass_spectral_readout/docs/01_gamma_cascade_closure.md": 1,
+   "main_problems/m4_mass_spectral_readout/docs/04_handoff_response_spectator_label_operator.md": 2,
+   "main_problems/m4_mass_spectral_readout/docs/16_handoff_intake_20261024.md": 2,
+   "main_problems/m4_mass_spectral_readout/docs/10_role_chirality_gap.md": 1,
+   "main_problems/m4_mass_spectral_readout/docs/04_closeout_record.md": 1,
+   "main_problems/m4_mass_spectral_readout/docs/37_m4_closeout_readiness.md": 1,
+   "main_problems/m4_mass_spectral_readout/docs/19_m4_handoff_processing.md": 2,
+   "main_problems/m4_mass_spectral_readout/data/13_mdmu.json": 1,
+   "main_problems/m4_mass_spectral_readout/docs/11_o_m4_em_operator_nogo.md": 2,
+   "main_problems/m4_mass_spectral_readout/docs/22_channel_split_identifiability.md": 2,
+   "main_problems/m4_mass_spectral_readout/data/10_bridge.json": 1,
+   "main_problems/m50_field_theory_restart/data/58_drift_audit.json": 1,
+   "main_problems/m51_yukawa_anomalous_dimension_irfp/data/07_r8_ward.json": 4,
+   "main_problems/m51_yukawa_anomalous_dimension_irfp/data/09_r10_routeA.json": 4,
+   "main_problems/m51_yukawa_anomalous_dimension_irfp/docs/NN_rNN_prereg.md": 1,
+   "main_problems/m51_yukawa_anomalous_dimension_irfp/data/NN_slug.json": 1,
+   "main_problems/m51_yukawa_anomalous_dimension_irfp/data/21_r22_ray_group_identity.json": 1,
+   "main_problems/m51_yukawa_anomalous_dimension_irfp/docs/28_r14_prereg.md": 1,
+   "main_problems/m52_a5_yukawa_operator_ring_identity/docs/NN_rNN_prereg.md": 1,
+   "main_problems/m52_a5_yukawa_operator_ring_identity/data/NN_slug.json": 1,
+   "main_problems/m52_a5_yukawa_operator_ring_identity/data/45_r40_reextract.json": 2,
+   "main_problems/m53_ir_cross_scale_layer/docs/29_count_ontology_audit.md": 1,
+   "main_problems/m54_resistance_forcer/docs/02_evaluation_semantics.md": 2,
+   "main_problems/m57_flavon_condensate_dynamics/docs/0x_prereg.md": 1,
+   "main_problems/m57_flavon_condensate_dynamics/docs/01_..._prereg.md": 1,
+   "main_problems/m57_flavon_condensate_dynamics/scripts/02_SSB_potential.py": 1,
+   "main_problems/m57_flavon_condensate_dynamics/docs/24_r12_result.md": 1,
+   "main_problems/m58_multicondensate_phase_cosmology/docs/0x_prereg.md": 1,
+   "main_problems/m59_discrete_rg_mera_scale_flow/docs/0x_prereg.md": 1,
+   "main_problems/m59_discrete_rg_mera_scale_flow/data/NN.json": 1,
+   "main_problems/m5_hadron_bound_state_spectrum/docs/00_33level_structure.md": 2,
+   "main_problems/p10_ktree_structure/docs/00_33level_structure.md": 1,
+   "main_problems/m60_seesaw_heavy_sector/docs/0x_prereg.md": 1,
+   "main_problems/p11_little_red_dots/data/a5_routing_weighted.json": 1,
+   "main_problems/m62_nonhermitian_spectral_span/scripts/NN_register.py": 1,
+   "main_problems/m62_nonhermitian_spectral_span/scripts/17_audit_r3.py": 3,
+   "main_problems/m62_nonhermitian_spectral_span/docs/10_r3_capacity_theorem.md": 2,
+   "main_problems/m62_nonhermitian_spectral_span/data/17.json": 3,
+   "main_problems/m62_nonhermitian_spectral_span/data/12.json": 1,
+   "main_problems/m62_nonhermitian_spectral_span/data/10.json": 1,
+   "main_problems/m62_nonhermitian_spectral_span/data/11.json": 1,
+   "main_problems/m62_nonhermitian_spectral_span/data/15.json": 1,
+   "main_problems/m62_nonhermitian_spectral_span/data/16.json": 1,
+   "main_problems/m62_nonhermitian_spectral_span/data/02.json": 1,
+   "main_problems/m62_nonhermitian_spectral_span/data/04.json": 1,
+   "main_problems/m62_nonhermitian_spectral_span/data/03.json": 1,
+   "main_problems/m62_nonhermitian_spectral_span/data/06.json": 1,
+   "main_problems/m62_nonhermitian_spectral_span/data/05.json": 1,
+   "main_problems/m7_hadron_model_basis/scripts/01_repro_gate.py": 11,
+   "main_problems/m7_hadron_model_basis/scripts/02_definition_freeze.py": 6,
+   "main_problems/m7_hadron_model_basis/data/02_definition_freeze.json": 6,
+   "main_problems/m7_hadron_model_basis/data/01_repro_gate.json": 6,
+   "main_problems/m7_hadron_model_basis/data/63_odd_v_factor_theorem.json": 1,
+   "main_problems/m8_m0_fan_rederivation/scripts/00_x.py": 1,
+   "main_problems/m9_lepton_sector_audit/docs/02_transfer_matrix_closure.md": 1,
+   "main_problems/m9_lepton_sector_audit/scripts/21_generation_lucas.py": 1
+  }
+ },
+ "orphan_docs": [
+  "main_problems/m10_existence_legality/01_problem_record.md",
+  "main_problems/m10_existence_legality/README.md",
+  "main_problems/m10_existence_legality/SESSION_START.md",
+  "main_problems/m10_existence_legality/final_result.md",
+  "main_problems/m11_em_channel_operator_layer/01_problem_record.md",
+  "main_problems/m11_em_channel_operator_layer/README.md",
+  "main_problems/m11_em_channel_operator_layer/SESSION_START.md",
+  "main_problems/m11_em_channel_operator_layer/docs/17_q5b_threshold_structure.md",
+  "main_problems/m11_em_channel_operator_layer/docs/18_q5d_shared_hadron.md",
+  "main_problems/m11_em_channel_operator_layer/docs/19_q5e_escape_inventory.md",
+  "main_problems/m11_em_channel_operator_layer/docs/20_r4d_em_admissibility.md",
+  "main_problems/m11_em_channel_operator_layer/final_result.md",
+  "main_problems/m12_cy3_flavour_operator/01_problem_record.md",
+  "main_problems/m12_cy3_flavour_operator/README.md",
+  "main_problems/m12_cy3_flavour_operator/SESSION_START.md",
+  "main_problems/m12_cy3_flavour_operator/final_result.md",
+  "main_problems/m13_flavour_orthogonality/01_problem_record.md",
+  "main_problems/m13_flavour_orthogonality/SESSION_START.md",
+  "main_problems/m13_flavour_orthogonality/final_result.md",
+  "main_problems/m14_uds_assignment/01_problem_record.md",
+  "main_problems/m14_uds_assignment/README.md",
+  "main_problems/m14_uds_assignment/SESSION_START.md",
+  "main_problems/m14_uds_assignment/data/CANONICAL_REFRESH_LOG.md",
+  "main_problems/m14_uds_assignment/final_result.md",
+  "main_problems/m15_cross_carrier_flavour/01_problem_record.md",
+  "main_problems/m15_cross_carrier_flavour/README.md",
+  "main_problems/m15_cross_carrier_flavour/SESSION_START.md",
+  "main_problems/m15_cross_carrier_flavour/data/backup_prep_chain_label/20_r2_composite_mods_push.md",
+  "main_problems/m15_cross_carrier_flavour/docs/34_a5_orbital_family_and_25_identity.md",
+  "main_problems/m15_cross_carrier_flavour/docs/35_kfree_residuals_in_house.md",
+  "main_problems/m15_cross_carrier_flavour/docs/36_r4_alias_closure.md",
+  "main_problems/m15_cross_carrier_flavour/docs/37_m61_r7_equivalence.md",
+  "main_problems/m15_cross_carrier_flavour/docs/38_three_term_convention.md",
+  "main_problems/m15_cross_carrier_flavour/final_result.md",
+  "main_problems/m15_cross_carrier_flavour/out_of_scope/README.md",
+  "main_problems/m16_group_selection_principle/01_problem_record.md",
+  "main_problems/m16_group_selection_principle/README.md",
+  "main_problems/m16_group_selection_principle/SESSION_START.md",
+  "main_problems/m16_group_selection_principle/data/gap/root/usr/share/doc/gap-gapdoc/README.md",
+  "main_problems/m16_group_selection_principle/data/gap/root/usr/share/doc/gap-primgrp/README.md",
+  "main_problems/m16_group_selection_principle/data/gap/root/usr/share/doc/gap-smallgrp/README.md",
+  "main_problems/m16_group_selection_principle/data/gap/root/usr/share/doc/gap-transgrp/README.md",
+  "main_problems/m16_group_selection_principle/final_result.md",
+  "main_problems/m17_cmb_large_scale_anomalies/01_problem_record.md",
+  "main_problems/m17_cmb_large_scale_anomalies/README.md",
+  "main_problems/m17_cmb_large_scale_anomalies/SESSION_START.md",
+  "main_problems/m17_cmb_large_scale_anomalies/final_result.md",
+  "main_problems/m18_hadron_bound_state_layer/01_problem_record.md",
+  "main_problems/m18_hadron_bound_state_layer/README.md",
+  "main_problems/m18_hadron_bound_state_layer/SESSION_START.md",
+  "main_problems/m18_hadron_bound_state_layer/docs/01_reproduction_gate.md",
+  "main_problems/m18_hadron_bound_state_layer/docs/02_support_theorem.md",
+  "main_problems/m18_hadron_bound_state_layer/docs/03_composition_law.md",
+  "main_problems/m18_hadron_bound_state_layer/docs/04_jpc_classification.md",
+  "main_problems/m18_hadron_bound_state_layer/docs/06_shape_parameter_identity.md",
+  "main_problems/m18_hadron_bound_state_layer/docs/07_feedback_gate.md",
+  "main_problems/m18_hadron_bound_state_layer/docs/08_full_audit.md",
+  "main_problems/m18_hadron_bound_state_layer/docs/09_jpc_geometric_carrier.md",
+  "main_problems/m18_hadron_bound_state_layer/docs/11_coupling_mechanism.md",
+  "main_problems/m18_hadron_bound_state_layer/docs/12_ma1_faithfulness.md",
+  "main_problems/m18_hadron_bound_state_layer/docs/13_ma1_tower.md",
+  "main_problems/m18_hadron_bound_state_layer/docs/14_ma1_carrier.md",
+  "main_problems/m18_hadron_bound_state_layer/docs/15_ma1_induction.md",
+  "main_problems/m18_hadron_bound_state_layer/docs/16_md12_correction.md",
+  "main_problems/m18_hadron_bound_state_layer/docs/17_connection_law.md",
+  "main_problems/m18_hadron_bound_state_layer/docs/18_ma234_resolution.md",
+  "main_problems/m18_hadron_bound_state_layer/docs/22_coupling_dof.md",
+  "main_problems/m18_hadron_bound_state_layer/docs/23_root_weight_and_canonical.md",
+  "main_problems/m18_hadron_bound_state_layer/docs/24_handoff_absorption.md",
+  "main_problems/m18_hadron_bound_state_layer/docs/25_m5_receipt_round2.md",
+  "main_problems/m18_hadron_bound_state_layer/docs/26_handoff_ledger_round3.md",
+  "main_problems/m18_hadron_bound_state_layer/final_result.md",
+  "main_problems/m19_mode_index_registry/01_problem_record.md",
+  "main_problems/m19_mode_index_registry/README.md",
+  "main_problems/m19_mode_index_registry/SESSION_START.md",
+  "main_problems/m19_mode_index_registry/docs/01_reproduction_gate_and_spectrum.md",
+  "main_problems/m19_mode_index_registry/docs/04_readings_and_cbt.md",
+  "main_problems/m19_mode_index_registry/docs/07_audit.md",
+  "main_problems/m19_mode_index_registry/docs/09_oa_closure.md",
+  "main_problems/m19_mode_index_registry/docs/10_single_mode_and_provenance.md"
+ ],
+ "generated_at": "2026-12-21T18:48:55+00:00"
+}
