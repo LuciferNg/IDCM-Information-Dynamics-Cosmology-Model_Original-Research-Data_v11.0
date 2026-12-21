@@ -1,0 +1,504 @@
+{
+ "kind": "scale_grid_zero_residual",
+ "question": "M₀ 安全窗內是否存在令某粒子零殘差之 M₀",
+ "safe_window_rel": [
+  "-0.400935 %",
+  "0.159138 %"
+ ],
+ "safe_window_frac": "0.0056007348",
+ "M0_nominal": "27.9009145112",
+ "rows": [
+  {
+   "particle": "e",
+   "m": "0.51099895",
+   "k_nominal": 0,
+   "nearest_grid_M0": "0.51099895",
+   "nearest_delta_rel": "-0.98168523",
+   "nearest_in_window": false,
+   "candidates": [
+    {
+     "k": 1,
+     "M0_grid": "0.51099895",
+     "delta_rel": "-0.98168523",
+     "in_window": false
+    },
+    {
+     "k": 2,
+     "M0_grid": "0.255499475",
+     "delta_rel": "-0.99084261",
+     "in_window": false
+    },
+    {
+     "k": 3,
+     "M0_grid": "0.170332983333",
+     "delta_rel": "-0.99389508",
+     "in_window": false
+    }
+   ]
+  },
+  {
+   "particle": "u",
+   "m": "2.16",
+   "k_nominal": 0,
+   "nearest_grid_M0": "2.16",
+   "nearest_delta_rel": "-0.92258318",
+   "nearest_in_window": false,
+   "candidates": [
+    {
+     "k": 1,
+     "M0_grid": "2.16",
+     "delta_rel": "-0.92258318",
+     "in_window": false
+    },
+    {
+     "k": 2,
+     "M0_grid": "1.08",
+     "delta_rel": "-0.96129159",
+     "in_window": false
+    },
+    {
+     "k": 3,
+     "M0_grid": "0.72",
+     "delta_rel": "-0.97419439",
+     "in_window": false
+    }
+   ]
+  },
+  {
+   "particle": "d",
+   "m": "4.67",
+   "k_nominal": 0,
+   "nearest_grid_M0": "4.67",
+   "nearest_delta_rel": "-0.83262197",
+   "nearest_in_window": false,
+   "candidates": [
+    {
+     "k": 1,
+     "M0_grid": "4.67",
+     "delta_rel": "-0.83262197",
+     "in_window": false
+    },
+    {
+     "k": 2,
+     "M0_grid": "2.335",
+     "delta_rel": "-0.91631099",
+     "in_window": false
+    },
+    {
+     "k": 3,
+     "M0_grid": "1.55666666667",
+     "delta_rel": "-0.94420732",
+     "in_window": false
+    }
+   ]
+  },
+  {
+   "particle": "s",
+   "m": "93.4",
+   "k_nominal": 3,
+   "nearest_grid_M0": "31.1333333333",
+   "nearest_delta_rel": "0.11585351",
+   "nearest_in_window": false,
+   "candidates": [
+    {
+     "k": 1,
+     "M0_grid": "93.4",
+     "delta_rel": "2.3475605",
+     "in_window": false
+    },
+    {
+     "k": 2,
+     "M0_grid": "46.7",
+     "delta_rel": "0.67378026",
+     "in_window": false
+    },
+    {
+     "k": 3,
+     "M0_grid": "31.1333333333",
+     "delta_rel": "0.11585351",
+     "in_window": false
+    },
+    {
+     "k": 4,
+     "M0_grid": "23.35",
+     "delta_rel": "-0.16310987",
+     "in_window": false
+    },
+    {
+     "k": 5,
+     "M0_grid": "18.68",
+     "delta_rel": "-0.3304879",
+     "in_window": false
+    },
+    {
+     "k": 6,
+     "M0_grid": "15.5666666667",
+     "delta_rel": "-0.44207325",
+     "in_window": false
+    }
+   ]
+  },
+  {
+   "particle": "mu",
+   "m": "105.6583755",
+   "k_nominal": 4,
+   "nearest_grid_M0": "26.414593875",
+   "nearest_delta_rel": "-0.053271395",
+   "nearest_in_window": false,
+   "candidates": [
+    {
+     "k": 1,
+     "M0_grid": "105.6583755",
+     "delta_rel": "2.7869144",
+     "in_window": false
+    },
+    {
+     "k": 2,
+     "M0_grid": "52.82918775",
+     "delta_rel": "0.89345721",
+     "in_window": false
+    },
+    {
+     "k": 3,
+     "M0_grid": "35.2194585",
+     "delta_rel": "0.26230481",
+     "in_window": false
+    },
+    {
+     "k": 4,
+     "M0_grid": "26.414593875",
+     "delta_rel": "-0.053271395",
+     "in_window": false
+    },
+    {
+     "k": 5,
+     "M0_grid": "21.1316751",
+     "delta_rel": "-0.24261712",
+     "in_window": false
+    },
+    {
+     "k": 6,
+     "M0_grid": "17.60972925",
+     "delta_rel": "-0.3688476",
+     "in_window": false
+    },
+    {
+     "k": 7,
+     "M0_grid": "15.0940536429",
+     "delta_rel": "-0.45901223",
+     "in_window": false
+    }
+   ]
+  },
+  {
+   "particle": "c",
+   "m": "1273.0",
+   "k_nominal": 46,
+   "nearest_grid_M0": "27.6739130435",
+   "nearest_delta_rel": "-0.0081359866",
+   "nearest_in_window": false,
+   "candidates": [
+    {
+     "k": 43,
+     "M0_grid": "29.6046511628",
+     "delta_rel": "0.061063828",
+     "in_window": false
+    },
+    {
+     "k": 44,
+     "M0_grid": "28.9318181818",
+     "delta_rel": "0.036948741",
+     "in_window": false
+    },
+    {
+     "k": 45,
+     "M0_grid": "28.2888888889",
+     "delta_rel": "0.013905436",
+     "in_window": false
+    },
+    {
+     "k": 46,
+     "M0_grid": "27.6739130435",
+     "delta_rel": "-0.0081359866",
+     "in_window": false
+    },
+    {
+     "k": 47,
+     "M0_grid": "27.085106383",
+     "delta_rel": "-0.029239476",
+     "in_window": false
+    },
+    {
+     "k": 48,
+     "M0_grid": "26.5208333333",
+     "delta_rel": "-0.049463654",
+     "in_window": false
+    },
+    {
+     "k": 49,
+     "M0_grid": "25.9795918367",
+     "delta_rel": "-0.068862355",
+     "in_window": false
+    }
+   ]
+  },
+  {
+   "particle": "tau",
+   "m": "1776.86",
+   "k_nominal": 64,
+   "nearest_grid_M0": "27.7634375",
+   "nearest_delta_rel": "-0.0049273299",
+   "nearest_in_window": false,
+   "candidates": [
+    {
+     "k": 61,
+     "M0_grid": "29.128852459",
+     "delta_rel": "0.04401067",
+     "in_window": false
+    },
+    {
+     "k": 62,
+     "M0_grid": "28.6590322581",
+     "delta_rel": "0.027171788",
+     "in_window": false
+    },
+    {
+     "k": 63,
+     "M0_grid": "28.2041269841",
+     "delta_rel": "0.010867474",
+     "in_window": false
+    },
+    {
+     "k": 64,
+     "M0_grid": "27.7634375",
+     "delta_rel": "-0.0049273299",
+     "in_window": false
+    },
+    {
+     "k": 65,
+     "M0_grid": "27.3363076923",
+     "delta_rel": "-0.02023614",
+     "in_window": false
+    },
+    {
+     "k": 66,
+     "M0_grid": "26.9221212121",
+     "delta_rel": "-0.035081047",
+     "in_window": false
+    },
+    {
+     "k": 67,
+     "M0_grid": "26.5202985075",
+     "delta_rel": "-0.049482823",
+     "in_window": false
+    }
+   ]
+  },
+  {
+   "particle": "b",
+   "m": "4180.0",
+   "k_nominal": 150,
+   "nearest_grid_M0": "27.8666666667",
+   "nearest_delta_rel": "-0.0012274811",
+   "nearest_in_window": true,
+   "candidates": [
+    {
+     "k": 147,
+     "M0_grid": "28.4353741497",
+     "delta_rel": "0.019155632",
+     "in_window": false
+    },
+    {
+     "k": 148,
+     "M0_grid": "28.2432432432",
+     "delta_rel": "0.012269445",
+     "in_window": false
+    },
+    {
+     "k": 149,
+     "M0_grid": "28.0536912752",
+     "delta_rel": "0.0054756902",
+     "in_window": false
+    },
+    {
+     "k": 150,
+     "M0_grid": "27.8666666667",
+     "delta_rel": "-0.0012274811",
+     "in_window": true
+    },
+    {
+     "k": 151,
+     "M0_grid": "27.6821192053",
+     "delta_rel": "-0.0078418686",
+     "in_window": false
+    },
+    {
+     "k": 152,
+     "M0_grid": "27.5",
+     "delta_rel": "-0.014369225",
+     "in_window": false
+    },
+    {
+     "k": 153,
+     "M0_grid": "27.3202614379",
+     "delta_rel": "-0.020811256",
+     "in_window": false
+    }
+   ]
+  },
+  {
+   "particle": "t",
+   "m": "172570.0",
+   "k_nominal": 6185,
+   "nearest_grid_M0": "27.9013742926",
+   "nearest_delta_rel": "1.6479081e-5",
+   "nearest_in_window": true,
+   "candidates": [
+    {
+     "k": 6182,
+     "M0_grid": "27.9149142672",
+     "delta_rel": "0.00050176692",
+     "in_window": true
+    },
+    {
+     "k": 6183,
+     "M0_grid": "27.9103994825",
+     "delta_rel": "0.00033995198",
+     "in_window": true
+    },
+    {
+     "k": 6184,
+     "M0_grid": "27.9058861578",
+     "delta_rel": "0.00017818938",
+     "in_window": true
+    },
+    {
+     "k": 6185,
+     "M0_grid": "27.9013742926",
+     "delta_rel": "1.6479081e-5",
+     "in_window": true
+    },
+    {
+     "k": 6186,
+     "M0_grid": "27.8968638862",
+     "delta_rel": "-0.00014517893",
+     "in_window": true
+    },
+    {
+     "k": 6187,
+     "M0_grid": "27.8923549378",
+     "delta_rel": "-0.00030678469",
+     "in_window": true
+    },
+    {
+     "k": 6188,
+     "M0_grid": "27.8878474467",
+     "delta_rel": "-0.00046833822",
+     "in_window": true
+    }
+   ]
+  }
+ ],
+ "gcd_rational_of_masses": "1/20000000",
+ "grid_density_law": {
+  "grid_spacing_rel": "M₀²/m",
+  "window_abs_MeV": "0.15626562",
+  "mass_threshold_MeV": "4981.652499",
+  "rows": [
+   {
+    "particle": "e",
+    "m": "0.51099895",
+    "grid_spacing_rel": "54.600728",
+    "expected_grid_points_in_window": "0.000102576",
+    "guaranteed": false
+   },
+   {
+    "particle": "u",
+    "m": "2.16",
+    "grid_spacing_rel": "12.91709",
+    "expected_grid_points_in_window": "0.000433591",
+    "guaranteed": false
+   },
+   {
+    "particle": "d",
+    "m": "4.67",
+    "grid_spacing_rel": "5.9744999",
+    "expected_grid_points_in_window": "0.00093744",
+    "guaranteed": false
+   },
+   {
+    "particle": "s",
+    "m": "93.4",
+    "grid_spacing_rel": "0.29872499",
+    "expected_grid_points_in_window": "0.0187488",
+    "guaranteed": false
+   },
+   {
+    "particle": "mu",
+    "m": "105.6583755",
+    "grid_spacing_rel": "0.26406723",
+    "expected_grid_points_in_window": "0.0212095",
+    "guaranteed": false
+   },
+   {
+    "particle": "c",
+    "m": "1273.0",
+    "grid_spacing_rel": "0.021917451",
+    "expected_grid_points_in_window": "0.255538",
+    "guaranteed": false
+   },
+   {
+    "particle": "tau",
+    "m": "1776.86",
+    "grid_spacing_rel": "0.015702371",
+    "expected_grid_points_in_window": "0.356681",
+    "guaranteed": false
+   },
+   {
+    "particle": "b",
+    "m": "4180.0",
+    "grid_spacing_rel": "0.0066748599",
+    "expected_grid_points_in_window": "0.839079",
+    "guaranteed": false
+   },
+   {
+    "particle": "t",
+    "m": "172570.0",
+    "grid_spacing_rel": "0.00016167882",
+    "expected_grid_points_in_window": "34.6411",
+    "guaranteed": true
+   }
+  ]
+ },
+ "verdict": "原假設（窗內無網格點）**被推翻**：b（Δ=−0.1227 %，M₀=27.8666666667）與 t（Δ=+1.6479e−5，M₀=27.9013742926）之最近網格點皆在安全窗內 ⟹ 單目標零殘差在窗內**可達**；但需 M₀ 偏離名義，與『M₀ 為唯一測量錨不可調』（M8/O212）衝突 ⟹ 屬循環讀法，不可作結構預言。多目標（全 9 粒子同時零殘差）則結構不可能：需 M₀ = gcd_ℚ ≈ 5.0e−08 MeV。",
+ "checks": [
+  {
+   "name": "7 粒子（e／u／d／s／μ／c／τ）之最近零殘差 M₀ 網格點在安全窗之外",
+   "ok": true,
+   "detail": "{\"e\": \"-0.98168523\", \"u\": \"-0.92258318\", \"d\": \"-0.83262197\", \"s\": \"0.11585351\", \"mu\": \"-0.053271395\", \"c\": \"-0.0081359866\", \"tau\": \"-0.0049273299\"}"
+  },
+  {
+   "name": "★ 2 粒子（b、t）之最近網格點**在安全窗之內** ⟹ 窗內存在令其零殘差之 M₀（推翻本支原假設）",
+   "ok": true,
+   "detail": "{\"b\": [\"-0.0012274811\", \"27.8666666667\"], \"t\": [\"1.6479081e-5\", \"27.9013742926\"]}"
+  },
+  {
+   "name": "使全部 9 粒子 t ∈ ℤ 之最大 M₀ = gcd_ℚ(質量) ≈ 5.000000e−08 MeV ≪ 27.9 MeV ⟹ 多目標零殘差結構不可能",
+   "ok": true,
+   "detail": "gcd_ℚ = 1/20000000｜比名義 M₀ 細 5.580e+08 倍"
+  },
+  {
+   "name": "★ 結構律：網格間距 = M₀²/m ⟹ 窗內期望點數 ∝ m；保證窗內有網格點之質量下界 m* = M₀/窗寬",
+   "ok": true,
+   "detail": "m* = 4981.652499 MeV（≈5 GeV）"
+  },
+  {
+   "name": "只有 t（m = 172570）之 m ≥ m*；b（4180）低於 m* 但隨機落點仍在窗內（期望點數 0.84）",
+   "ok": true,
+   "detail": "{\"e\": [\"0.000102576\", false], \"u\": [\"0.000433591\", false], \"d\": [\"0.00093744\", false], \"s\": [\"0.0187488\", false], \"mu\": [\"0.0212095\", false], \"c\": [\"0.255538\", false], \"tau\": [\"0.356681\", false], \"b\": [\"0.839079\", false], \"t\": [\"34.6411\", true]}"
+  }
+ ],
+ "n_pass": 5,
+ "n_total": 5,
+ "n_fail": 0
+}

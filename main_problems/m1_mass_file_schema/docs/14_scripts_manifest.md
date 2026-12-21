@@ -92,3 +92,4 @@
 | `scripts/oneoff/kernel_basis_closed_form.py` | `data/38_kernel_basis_closed_form.json` | R7¹⁰-a／b：`Σc = 2^{k−1} + v_k/2` 閉式 ＋ k=24 邊界機制；5/5 PASS 兩跑 byte-identical |
 | `scripts/oneoff/f0_f1_crosscheck.py` | `data/39_f0_f1_crosscheck.json` | F0／F1 交叉核：no-go 限整數重數、F1 退化 ⟹ 三節相容；4/4 PASS 兩跑 byte-identical |
 | `scripts/oneoff/lambda_max_dual.py` | `data/40_lambda_max_dual.json` | 對偶形 `λ_max(k) = γ₄₄ + Σ_{j<k}γ_{44−j}`（k=1…44 全等，`λ_max(44)=90=Σγ`）；3/3 PASS 兩跑 byte-identical |
+| `scripts/oneoff/scale_grid_zero_residual.py` | `data/41_scale_grid_zero_residual.json` | 標度×格式：零殘差 `M₀` 網格密度律 `M₀²/m`、`m* = 4981.652499 MeV`、b／t 窗內可達、多目標 no-go；5/5 PASS 兩跑 byte-identical |

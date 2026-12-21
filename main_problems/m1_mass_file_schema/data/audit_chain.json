@@ -10,7 +10,7 @@
     },
     "② 每個 data/*.json 有 producer": {
       "pass": true,
-      "detail": "40 個 json；孤兒 = []"
+      "detail": "41 個 json；孤兒 = []"
     },
     "②b 每份 docs/NN 綁 data 產物（canon 表除外）": {
       "pass": true,
@@ -139,6 +139,7 @@
       "38_kernel_basis_closed_form.json",
       "39_f0_f1_crosscheck.json",
       "40_lambda_max_dual.json",
+      "41_scale_grid_zero_residual.json",
       "audit_chain.json",
       "inputs.json",
       "l1_reproducibility.json",
@@ -224,6 +225,9 @@
       "34_tau_min_slots_exact.json",
       "39_f0_f1_crosscheck.json",
       "40_lambda_max_dual.json"
+    ],
+    "36_scale_grid_zero_residual.md": [
+      "41_scale_grid_zero_residual.json"
     ]
   },
   "producers": {
@@ -352,6 +356,9 @@
     ],
     "40_lambda_max_dual.json": [
       "oneoff/lambda_max_dual.py"
+    ],
+    "41_scale_grid_zero_residual.json": [
+      "oneoff/scale_grid_zero_residual.py"
     ],
     "audit_chain.json": [
       "10_doc_index.py",
