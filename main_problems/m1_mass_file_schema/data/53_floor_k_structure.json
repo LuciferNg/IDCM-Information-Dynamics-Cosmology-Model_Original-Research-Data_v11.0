@@ -1,0 +1,345 @@
+{
+ "kind": "floor_k_structure",
+ "question": "floor_k（精度封頂之支撐）有無閉式？",
+ "verdict": "無閉式。λ_max 族三類候選全部落空；改報可用界 max Δ = 6（即 k* 之搜尋窗上界為 k_cross + 5），機制為『有號 k-子和在 t 附近之密度』，屬數論性質非譜常數。",
+ "delta_rows": [
+  {
+   "particle": "e",
+   "mass": "0.51099895",
+   "M0_src": "canon",
+   "t": "0.018314774227",
+   "k_cross": 1,
+   "floor_k": 1,
+   "delta": 0,
+   "floor_best": "0.11151336"
+  },
+  {
+   "particle": "e",
+   "mass": "0.51099895",
+   "M0_src": "M5 反解",
+   "t": "0.0183288690257",
+   "k_cross": 1,
+   "floor_k": 1,
+   "delta": 0,
+   "floor_best": "0.1106586124"
+  },
+  {
+   "particle": "e",
+   "mass": "0.51099895",
+   "M0_src": "M30 取位",
+   "t": "0.0183147739062",
+   "k_cross": 1,
+   "floor_k": 1,
+   "delta": 0,
+   "floor_best": "0.1115133794"
+  },
+  {
+   "particle": "u",
+   "mass": "2.16",
+   "M0_src": "canon",
+   "t": "0.0774168172564",
+   "k_cross": 1,
+   "floor_k": 1,
+   "delta": 0,
+   "floor_best": "0.04646581508"
+  },
+  {
+   "particle": "u",
+   "mass": "2.16",
+   "M0_src": "M5 反解",
+   "t": "0.0774763961756",
+   "k_cross": 1,
+   "floor_k": 1,
+   "delta": 0,
+   "floor_best": "0.04566108867"
+  },
+  {
+   "particle": "u",
+   "mass": "2.16",
+   "M0_src": "M30 取位",
+   "t": "0.0774168159001",
+   "k_cross": 1,
+   "floor_k": 1,
+   "delta": 0,
+   "floor_best": "0.04646583341"
+  },
+  {
+   "particle": "d",
+   "mass": "4.67",
+   "M0_src": "canon",
+   "t": "0.167378026198",
+   "k_cross": 1,
+   "floor_k": 2,
+   "delta": 1,
+   "floor_best": "0.02645981651"
+  },
+  {
+   "particle": "d",
+   "mass": "4.67",
+   "M0_src": "M5 反解",
+   "t": "0.167506838028",
+   "k_cross": 1,
+   "floor_k": 2,
+   "delta": 1,
+   "floor_best": "0.0256704746"
+  },
+  {
+   "particle": "d",
+   "mass": "4.67",
+   "M0_src": "M30 取位",
+   "t": "0.167378023266",
+   "k_cross": 1,
+   "floor_k": 2,
+   "delta": 1,
+   "floor_best": "0.02645983449"
+  },
+  {
+   "particle": "s",
+   "mass": "93.4",
+   "M0_src": "canon",
+   "t": "3.34756052396",
+   "k_cross": 1,
+   "floor_k": 6,
+   "delta": 5,
+   "floor_best": "6.423703757e-7"
+  },
+  {
+   "particle": "s",
+   "mass": "93.4",
+   "M0_src": "M5 反解",
+   "t": "3.35013676056",
+   "k_cross": 1,
+   "floor_k": 6,
+   "delta": 5,
+   "floor_best": "2.813338601e-6"
+  },
+  {
+   "particle": "s",
+   "mass": "93.4",
+   "M0_src": "M30 取位",
+   "t": "3.34756046531",
+   "k_cross": 1,
+   "floor_k": 6,
+   "delta": 5,
+   "floor_best": "6.24851248e-7"
+  },
+  {
+   "particle": "s",
+   "mass": "93.45",
+   "M0_src": "canon",
+   "t": "3.34935257991",
+   "k_cross": 1,
+   "floor_k": 7,
+   "delta": 6,
+   "floor_best": "4.175492869e-7"
+  },
+  {
+   "particle": "s",
+   "mass": "93.45",
+   "M0_src": "M5 反解",
+   "t": "3.35193019565",
+   "k_cross": 1,
+   "floor_k": 6,
+   "delta": 5,
+   "floor_best": "4.347795132e-6"
+  },
+  {
+   "particle": "s",
+   "mass": "93.45",
+   "M0_src": "M30 取位",
+   "t": "3.34935252123",
+   "k_cross": 1,
+   "floor_k": 7,
+   "delta": 6,
+   "floor_best": "4.000301552e-7"
+  },
+  {
+   "particle": "s",
+   "mass": "93.5",
+   "M0_src": "canon",
+   "t": "3.35114463587",
+   "k_cross": 1,
+   "floor_k": 7,
+   "delta": 6,
+   "floor_best": "1.236311761e-7"
+  },
+  {
+   "particle": "s",
+   "mass": "93.5",
+   "M0_src": "M5 反解",
+   "t": "3.35372363075",
+   "k_cross": 1,
+   "floor_k": 6,
+   "delta": 5,
+   "floor_best": "3.670144457e-6"
+  },
+  {
+   "particle": "s",
+   "mass": "93.5",
+   "M0_src": "M30 取位",
+   "t": "3.35114457716",
+   "k_cross": 1,
+   "floor_k": 7,
+   "delta": 6,
+   "floor_best": "1.411503173e-7"
+  },
+  {
+   "particle": "mu",
+   "mass": "105.6583755",
+   "M0_src": "canon",
+   "t": "3.78691442023",
+   "k_cross": 1,
+   "floor_k": 3,
+   "delta": 2,
+   "floor_best": "4.180405938e-8"
+  },
+  {
+   "particle": "mu",
+   "mass": "105.6583755",
+   "M0_src": "M5 反解",
+   "t": "3.78982877755",
+   "k_cross": 1,
+   "floor_k": 6,
+   "delta": 5,
+   "floor_best": "2.309007478e-7"
+  },
+  {
+   "particle": "mu",
+   "mass": "105.6583755",
+   "M0_src": "M30 取位",
+   "t": "3.78691435388",
+   "k_cross": 1,
+   "floor_k": 3,
+   "delta": 2,
+   "floor_best": "2.428492106e-8"
+  },
+  {
+   "particle": "c",
+   "mass": "1273.0",
+   "M0_src": "canon",
+   "t": "45.6257446145",
+   "k_cross": 13,
+   "floor_k": 13,
+   "delta": 0,
+   "floor_best": "4.437525406e-9"
+  },
+  {
+   "particle": "c",
+   "mass": "1273.0",
+   "M0_src": "M5 反解",
+   "t": "45.6608575609",
+   "k_cross": 13,
+   "floor_k": 13,
+   "delta": 0,
+   "floor_best": "3.37430301e-7"
+  },
+  {
+   "particle": "c",
+   "mass": "1273.0",
+   "M0_src": "M30 取位",
+   "t": "45.6257438152",
+   "k_cross": 13,
+   "floor_k": 13,
+   "delta": 0,
+   "floor_best": "1.308161341e-8"
+  },
+  {
+   "particle": "c",
+   "mass": "1270.0",
+   "M0_src": "canon",
+   "t": "45.5182212572",
+   "k_cross": 13,
+   "floor_k": 13,
+   "delta": 0,
+   "floor_best": "5.148089266e-8"
+  },
+  {
+   "particle": "c",
+   "mass": "1270.0",
+   "M0_src": "M5 反解",
+   "t": "45.5532514551",
+   "k_cross": 13,
+   "floor_k": 13,
+   "delta": 0,
+   "floor_best": "7.501070453e-8"
+  },
+  {
+   "particle": "c",
+   "mass": "1270.0",
+   "M0_src": "M30 取位",
+   "t": "45.5182204598",
+   "k_cross": 13,
+   "floor_k": 13,
+   "delta": 0,
+   "floor_best": "3.396175442e-8"
+  },
+  {
+   "particle": "tau",
+   "mass": "1776.86",
+   "M0_src": "canon",
+   "t": "63.6846508844",
+   "k_cross": 19,
+   "floor_k": 20,
+   "delta": 1,
+   "floor_best": "3.005088228e-8"
+  },
+  {
+   "particle": "tau",
+   "mass": "1776.86",
+   "M0_src": "M5 反解",
+   "t": "63.7336617169",
+   "k_cross": 19,
+   "floor_k": 19,
+   "delta": 0,
+   "floor_best": "2.612671129e-7"
+  },
+  {
+   "particle": "tau",
+   "mass": "1776.86",
+   "M0_src": "M30 取位",
+   "t": "63.6846497687",
+   "k_cross": 19,
+   "floor_k": 20,
+   "delta": 1,
+   "floor_best": "1.253174374e-8"
+  }
+ ],
+ "delta_values": [
+  0,
+  1,
+  2,
+  5,
+  6
+ ],
+ "max_delta": 6,
+ "candidate_scores": {
+  "floor_k = k_cross": "13/30",
+  "floor_k = min{k : λ_max(k) ≥ t·(1+1e−3)}": "13/30",
+  "floor_k = min{k : λ_max(k) ≥ t·(1+1e−2)}": "13/30"
+ },
+ "checks": [
+  {
+   "name": "三類 λ_max 族候選閉式全數落空 ⟹ floor_k **無閉式**",
+   "ok": true,
+   "detail": "{\"floor_k = k_cross\": \"13/30\", \"floor_k = min{k : λ_max(k) ≥ t·(1+1e−3)}\": \"13/30\", \"floor_k = min{k : λ_max(k) ≥ t·(1+1e−2)}\": \"13/30\"}"
+  },
+  {
+   "name": "★ 可用界：Δ = floor_k − k_cross ≤ 6（30 個單檔目標全部滿足）⟹ 掃描窗上界 = k_cross + 6",
+   "ok": true,
+   "detail": "max Δ = 6｜Δ 之取值 = [0, 1, 2, 5, 6]"
+  },
+  {
+   "name": "★ Δ 非粒子常數：mu [2,5]、s [5,6]、tau [0,1] 皆隨 M₀／版本變；e／u／c 恆為 0",
+   "ok": true,
+   "detail": "{\"c\": [0], \"d\": [1], \"e\": [0], \"mu\": [2, 5], \"s\": [5, 6], \"tau\": [0, 1], \"u\": [0]}"
+  },
+  {
+   "name": "★ Δ 之粒子剖面（每粒子之 Δ 集合）",
+   "ok": true,
+   "detail": "{\"c\": [0], \"d\": [1], \"e\": [0], \"mu\": [2, 5], \"s\": [5, 6], \"tau\": [0, 1], \"u\": [0]}"
+  }
+ ],
+ "n_pass": 4,
+ "n_total": 4,
+ "n_fail": 0
+}

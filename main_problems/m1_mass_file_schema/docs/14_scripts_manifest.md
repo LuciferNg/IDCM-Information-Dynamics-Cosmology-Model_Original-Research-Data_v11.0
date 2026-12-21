@@ -104,3 +104,4 @@
 | `scripts/oneoff/rationality_criterion.py` | `data/50_rationality_criterion.json` | R7¹⁴-b：有理性判準 `N ∧ S`（σ-不變必要非充分）；3/3 PASS 兩跑 byte-identical |
 | `scripts/oneoff/kstar_c_input_attribution.py` | `data/51_kstar_c_recheck.json` | 回執核（M19）：k*(c) 差一歸因於 m_c 版本（1270 vs 1273）；4/4 PASS 兩跑 byte-identical |
 | `scripts/oneoff/kstar_input_sensitivity.py` | `data/52_kstar_input_sensitivity.json` | R7¹⁸-a／R7¹⁹-a：k* 輸入敏感度全表 ＋ 全 k 精確性與封頂值（39 行）；11/11 PASS 兩跑 byte-identical |
+| `scripts/oneoff/floor_k_structure.py` | `data/53_floor_k_structure.json` | R7²⁰-a：floor_k 無閉式（三候選 13/30）＋ 界 Δ ≤ 6；4/4 PASS 兩跑 byte-identical |
