@@ -24,7 +24,7 @@ PASS  A8k docs/11 之 11.436×／4.65e−4 與 data/16 一致（掃描行數屬�
 PASS  A8l docs/12 之機器標記 COVERAGE=N/N ∧ data/17 全抓（caught == total）  caught=27/27
 PASS  A8m docs/13 之三條比值與 Λ 值與 data/18 一致  pairs=['663.1522697', '11.54532535', '57.43902831']
 PASS  A8n docs/14 之 μ／dex／K 重算值與 data/19 一致  mu=2.2852928658 K=84.915108
-PASS  A8o docs/15 之賬目快照 vs data/20：文檔斷鏈宣告 ∧ 不變量（斷鏈 0／待承接 0）＋ 快照 ≥ 記錄值  doc_out=[11, 26, 27] live_out=27 live_in=30
+PASS  A8o docs/15 之賬目快照 vs data/20：文檔斷鏈宣告 ∧ 不變量（斷鏈 0／待承接 0）＋ 快照 ≥ 記錄值  doc_out=[11, 26, 27, 28] live_out=28 live_in=31
 PASS  A8p docs/16 兩目標值 ∧ 【0/5,600】宣告（≥2 處、無相反值）∧ data/21 命中數  N=1.80188233 mu=2.285292 n=5600
 PASS  A8q docs/17 之三比值／α／m 三元組與 data/22 一致  r45=2.98374 α=0.642956
 PASS  A8r docs/09 之 X/M₀ 值（12 字精確）與 ≤10 上界與 data/14 一致  X/M₀=0.0917532632

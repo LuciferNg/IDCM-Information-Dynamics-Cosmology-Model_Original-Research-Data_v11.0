@@ -414,3 +414,13 @@ M1 判【n = 0】：H₀ ∈ SCALE0（外部標度）＋ M₀ = defect anchor �
 水位：333 檢查 0 FAIL ＋ audit 48 ＝ 381｜mutation 27/27（28 PASS/0 FAIL）
 詳：docs/24_inbound_2026_12_21.md；data/30_m1_anchor_proportion.json
 ```
+
+## M1 回執收口（2026-12-21 22:03，append-only）
+
+```
+入向 31（新 1：M1 回執）｜出向 28｜待承接 0
+定論：n ≡ ∂lnH₀/∂lnM₀ = 0 屬恆等；「齊次度 1」屬 M8 域（不背書不否證）
+      兩者對象不同（偏導 vs 齊次度）⟹ 並存無矛盾；其降 🟡 與本 M 判一致
+水位：333 檢查 0 FAIL ＋ audit 48 ＝ 381｜mutation 27/27（28 PASS/0 FAIL）
+詳：docs/24 §4；docs/15 §15
+```

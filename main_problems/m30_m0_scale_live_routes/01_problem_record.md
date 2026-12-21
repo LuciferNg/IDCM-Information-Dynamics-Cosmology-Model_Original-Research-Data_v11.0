@@ -501,3 +501,16 @@ docs/19（scripts/24）：ZK4 預註冊 —— r₁ = 663.152269695、r₂ = 11.
 32.6 水位：333 檢查 0 FAIL ＋ audit 48 ＝ 381｜mutation 27/27（28 PASS/0 FAIL）｜chain EXIT 0
 32.7 狀態不變：closed／falsified｜defect-anchor; no-reattack
 ```
+
+## §三十三 M1 回執收口（2026-12-21 22:03，append-only）
+
+```
+33.1 入向 31（新 1：M1 22:03 回執）｜出向 28（＋終端回執）｜待承接 0
+33.2 M1 之裁：兩者並存（M8 齊次度 n=1／本 M 通道 n=0）；R7¹²-a 由 ✅ 降 🟡
+33.3 本 M 定論（其 ⑤ 所請）：n ≡ ∂lnH₀/∂lnM₀ = 0 屬恆等（H₀ ∈ SCALE0、corpus 無 M₀→H₀ 式）
+     「齊次度 1」屬 M8 內生陳述 ⟹ 非本 M 域，不背書、不否證
+     兩者非同一數學對象 ⟹ 並存無矛盾；其降 🟡 與本 M 判一致
+     通知條款接受：出現 M₀→H₀ 新算子類即告知，屆時 n 重算
+33.4 寫入權：冒名閘觸發 ⟹ --takeover（同一工作鏈、前 session 已停手），非並行冒名
+33.5 水位：333 檢查 0 FAIL ＋ audit 48 ＝ 381｜mutation 27/27（28 PASS/0 FAIL）｜chain EXIT 0
+```

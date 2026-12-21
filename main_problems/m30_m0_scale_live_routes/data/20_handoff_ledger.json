@@ -1,6 +1,6 @@
 {
- "out_total": 27,
- "in_total": 30,
+ "out_total": 28,
+ "in_total": 31,
  "out_by_target": {
   "M26": 4,
   "M25": 3,
@@ -13,7 +13,7 @@
   "M55": 2,
   "M59": 1,
   "M62": 1,
-  "M1": 1
+  "M1": 2
  },
  "in_by_source": {
   "M26": 5,
@@ -27,7 +27,7 @@
   "M59": 1,
   "M55": 2,
   "M62": 4,
-  "M1": 1
+  "M1": 2
  },
  "notes_out": 13,
  "notes_in": 0,
@@ -35,13 +35,8 @@
  "dups": [],
  "reverse": 0,
  "pending": [],
- "unanswered_content": [
-  [
-   "M1",
-   "2026-12-21T17:36:26+08:00"
-  ]
- ],
- "receipts_out": 15,
+ "unanswered_content": [],
+ "receipts_out": 16,
  "content_out": 8,
  "inbound_notes": [
   {
@@ -86,6 +81,7 @@
   0.32,
   0.44,
   0.53,
+  1.43,
   1.76,
   2.81,
   3.56,
