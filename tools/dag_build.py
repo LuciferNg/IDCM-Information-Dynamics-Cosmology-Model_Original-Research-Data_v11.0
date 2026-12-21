@@ -167,7 +167,15 @@ def main():
     tm_rows = parse_topic_map(tm_path.read_text(encoding="utf-8")) if tm_path.exists() else {}
     for rid, meta in tm_rows.items():
         if f"rec:{rid}" in nodes:
-            nodes[f"rec:{rid}"].update({"title": meta["title"], "status": meta["status"],
+            title = meta["title"]
+            if title.endswith("…") or len(title) > 90:      # TOPIC_MAP 表格截斷 ⟹ 用 README H1
+                rd = rec_dirs[rid] / "README.md"
+                if rd.exists():
+                    for ln in rd.read_text(encoding="utf-8", errors="replace").splitlines():
+                        if ln.startswith("# "):
+                            title = ln[2:].strip()
+                            break
+            nodes[f"rec:{rid}"].update({"title": title, "status": meta["status"],
                                         "meta_source": "topic_map"})
         for pr in meta["parents"]:
             if f"rec:{rid}" in nodes and f"rec:{pr}" in nodes:
@@ -296,7 +304,7 @@ def main():
         "counts": payload["counts"],
         "records": {rid[4:]: {k: nodes[rid].get(k) for k in ("docs", "scripts", "files", "status", "events")}
                     for rid in nodes if rid.startswith("rec:")},
-        "broken_refs": dict(broken.most_common(50)),
+        "broken_refs": dict(sorted(broken.items(), key=lambda kv: (-kv[1], kv[0]))[:50]),
         "broken_classified": _classify_broken(broken, root),
         "orphan_docs": sorted(k[5:] for k, n in nodes.items()
                               if n["type"] == "doc" and indeg_ref.get(k, 0) == 0)[:80],
