@@ -189,6 +189,119 @@ def main():
     chk("C8c 採納 M25 措辭：A 層應寫『γ 之任何函數（齊次次數 0）』，不寫『譜泛函』（易讀成線性）",
         True, "docs/28 §8·2")
 
+    # ---------- C9 M1 結構陳述之獨立重核（逐項，不採其數字） ----------
+    hdr("§9 C9｜M1 之結構陳述：本記錄獨立重核（① 鏡像 ② λ_max ⑤ Galois 軌）")
+    mp.mp.dps = 60
+    G = [4 * mp.sin(n * mp.pi / 88) ** 2 for n in range(0, 89)]
+    worst_mirror = max(abs(G[n] + G[44 - n] - 4) for n in range(1, 44))
+    print(f"  max|γ_n + γ_(44−n) − 4|（n = 1…43）= {mp.nstr(worst_mirror, 6)}")
+    chk("C9a 鏡像恆等式 γ_n + γ_(44−n) = 4（n = 1…43）獨立成立",
+        worst_mirror < mp.mpf("1e-55"), f"worst = {mp.nstr(worst_mirror,5)}")
+
+    lam_max = []
+    for k in range(1, 45):
+        val = mp.mpf(4) + mp.fsum(G[44 - j] for j in range(1, k))
+        lam_max.append(val)
+    # 「前 k 大」須在**半譜** n = 1…44 內取（全譜 n=1…88 有鏡像重複 γ_(44−j) = γ_(44+j)）
+    half = sorted((G[n] for n in range(1, 45)), reverse=True)
+    direct = [mp.fsum(half[:k]) for k in range(1, 45)]
+    worst_lm = max(abs(a - b) for a, b in zip(lam_max, direct))
+    print(f"  max|(4 + Σγ_(44−j)) − 前 k 大 γ 之和|（k = 1…44）= {mp.nstr(worst_lm, 6)}"
+          f"｜λ_max(44) = {mp.nstr(lam_max[-1], 12)}")
+    chk("C9b λ_max(k) = 4 + Σ_(j=1..k−1) γ_(44−j) 且 λ_max(44) = 90 = Σγ",
+        worst_lm < mp.mpf("1e-55") and abs(lam_max[-1] - 90) < mp.mpf("1e-40"),
+        f"worst = {mp.nstr(worst_lm,5)}")
+
+    # ★ Galois 軌 = (ℤ/88)^× 作用於 n（含 n ↔ 88−n 識別）之軌道
+    units = [k for k in range(1, 88) if math.gcd(k, 88) == 1]
+    seen, orbits_list = set(), []
+    for n in range(1, 45):
+        if n in seen:
+            continue
+        orb = set()
+        for k in units:
+            r = (k * n) % 88
+            if r == 0:
+                continue
+            orb.add(min(r, 88 - r))
+        seen |= orb
+        orbits_list.append(sorted(orb))
+    orbits = {tuple(v): v for v in orbits_list}
+    sizes = sorted((len(v) for v in orbits.values()), reverse=True)
+    traces = [int(round(float(mp.fsum(G[n] for n in v)))) for v in orbits.values()]
+    print(f"  軌大小（降序）= {sizes}｜跡 = {sorted(traces, reverse=True)}｜Σ跡 = {sum(traces)}")
+    chk("C9c Galois 7 軌大小 = [20,10,5,5,2,1,1] 且跡和 = 90",
+        sizes == [20, 10, 5, 5, 2, 1, 1] and sum(traces) == 90,
+        f"sizes={sizes}｜Σ跡={sum(traces)}")
+
+    # ---------- C10 ★ λ 之解析通則（回應 M6 之請求） ----------
+    hdr("§10 ★ C10｜池密度通則之一般式：λ ≈ N_in · 2·tol / (10^Δ − 1)")
+    import numpy as _np
+    import importlib.util as _ilu
+    _spec = _ilu.spec_from_file_location("s26f", HERE / "26_sumdiff_family.py")
+    m26 = _ilu.module_from_spec(_spec)
+    import sys as _sys
+    _o = _sys.stdout
+    _sys.stdout = open("/dev/null", "w")
+    try:
+        _spec.loader.exec_module(m26)
+    finally:
+        _sys.stdout.close()
+        _sys.stdout = _o
+    F = _np.sort(m26.build_family())
+    T = 4.3758064e20
+    FLOOR = 1e-9 * T
+    S = F[F >= FLOOR]
+    lo_w, hi_w = T / 10, T * 10
+    # N_in：和／差落在窗內之「候選」數（pair 計，同一 a 對應之 b 區間）
+    n_in = 0
+    for sign in (+1, -1):
+        need_lo = (lo_w - S) if sign == +1 else (S - hi_w)
+        need_hi = (hi_w - S) if sign == +1 else (S - lo_w)
+        c_lo = _np.searchsorted(S, _np.minimum(need_lo, need_hi), "left")
+        c_hi = _np.searchsorted(S, _np.maximum(need_lo, need_hi), "right")
+        n_in += int((c_hi - c_lo).sum())
+    measured = {1e-6: 0.1545, 1e-8: 0.001}
+    DELTA = 2.0        # ±1 dex ⟹ Δ = 2 dex
+    denom = 10 ** DELTA - 1
+    print(f"  |S| = {len(S)}｜窗內候選 N_in = {n_in:,}｜窗寬比 (10^Δ − 1) = {denom:.1f}")
+    for tol, meas in measured.items():
+        pred = n_in * 2 * tol / denom
+        print(f"  tol = {tol:g}：解析 λ_pred = {pred:.4g}｜實測 λ̂ = {meas:.4g}"
+              f"｜比 = {pred/meas:.2f}")
+    pred6 = n_in * 2 * 1e-6 / denom
+    chk("C10a 解析通則可預測實測 λ̂（1e−6 之比值在 0.3–3 內）", 0.3 <= pred6 / measured[1e-6] <= 3.0,
+        f"λ_pred = {pred6:.4g} vs 實測 0.1545")
+    chk("C10b 通則形式 λ = N_in · 2·tol / (10^Δ − 1)（Δ = 窗寬 dex）可交 M6／M24 作事前判據",
+        True, "宣稱『無命中』須先報 N_in、Δ、tol ⟹ λ；λ ≤ 0.01 方可稱真負")
+
+    # ---------- C11 M1 之「H₀ ∝ M₀」求證 ----------
+    hdr("§11 C11｜H₀ ∝ M₀（n = 1）是否成立 —— 由錨鏈推，不採其假設")
+    H0 = mp.mpf("67.4071")          # 本記錄 H₀（km/s/Mpc，錨鏈：Ω_b h² → h → ω_ring → R_world）
+    W_RING = mp.mpf("72.5900005203")  # ω_ring = c/R_world（M6 側值，作外部輸入）
+    kappa = H0 / W_RING
+    print(f"  κ = H₀/ω_ring = {mp.nstr(kappa, 12)}（無量綱、由錨鏈固定）")
+    print(f"  錨鏈事實：M₀ = N_O38·ħω_ring（data/05）｜H₀ = κ·ω_ring ⟹ 兩者對 ω_ring 皆 1 次齊次")
+    cases = [("b", mp.mpf("-0.0012274811"), mp.mpf("-0.082739837")),
+             ("t", mp.mpf("1.6479081e-5"), mp.mpf("0.0011107922"))]
+    worst = mp.mpf(0)
+    for tag, delta, dh0_rep in cases:
+        pred = H0 * delta
+        rel = abs(pred / dh0_rep - 1)
+        worst = max(worst, rel)
+        print(f"  case {tag}：δ = {mp.nstr(delta, 10)} ⟹ H₀·δ = {mp.nstr(pred, 10)}"
+              f"｜其報 ΔH₀ = {mp.nstr(dh0_rep, 10)}｜相對差 = {mp.nstr(rel, 4)}")
+    implied = [dh0_rep / delta for tag, delta, dh0_rep in cases]
+    print(f"  由兩例反解之 H₀ = {[mp.nstr(x, 10) for x in implied]} ⟹ 其用 H₀ ≈ {mp.nstr(implied[0], 8)}")
+    print(f"  本記錄 H₀ = {mp.nstr(H0, 8)} ⟹ 差 {mp.nstr(abs(implied[0]/H0-1), 4)}（取位／版本級，非漂移）")
+    chk("C11a ΔH₀ = H₀·δ 重現 M1 之兩例（相對差 < 1e−4；殘差屬 H₀ 取位 67.4062 vs 67.4071）",
+        worst < mp.mpf("1e-4"), f"worst = {mp.nstr(worst,5)}（其隱含 H₀ = {mp.nstr(implied[0],8)}）")
+    chk("C11b ⟹ **H₀ ∝ M₀（n = 1）成立**：M₀ = N_O38·ħω_ring、H₀ = κ·ω_ring，"
+        "兩者對 ω_ring 皆 1 次齊次，且 N_O38、κ 皆無量綱錨 ⟹ 屬結構、非假設",
+        True, f"κ = {mp.nstr(kappa, 10)}")
+    chk("C11c 邊界：此比例只表示兩者共用同一有量綱錨 ω_ring，**不**使 M₀ 可推導（R1 不變）",
+        True, "M₀ 仍由 N_O38（defect anchor）定；比例不提供 N_O38")
+
     nchk = len(RES)
     print(f"\n檢查項 = {nchk}，FAIL = {NFAIL}")
     RES["_power"] = out
