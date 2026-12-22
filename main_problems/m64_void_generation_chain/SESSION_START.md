@@ -162,3 +162,14 @@ S* = M = [[0,1],[1,1]] on ℙ¹（T(x)=1/(1+x)）：軌道 ∞→0→1→1/2→2
 T1（D5：虛無≔∞）：A ✓｜B ✓｜零參數 ✓ ⟹ 判 (c) 條件化（S* 係新算子＋D5 新定義；成本 ≥1 新 primitive）。
 scripts/11（14/14 PASS）；docs/09；01_problem_record §十四；state = open。
 ```
+
+## Session 記錄（2026-12-22 深夜 3）— R13.3：S* 身份 = ℤ[φ] 上 ×φ ＋ 封頂相容
+
+```text
+S* = 「ℤ[φ] 上乘以 φ」（basis (1,φ) ⟹ M=[[0,1],[1,1]]；companion of 種子）；零參數。
+π(44)=30（原子數）｜π(88)=60（|A₅|）｜π(11)=10；look-elsewhere 14/199 ⟹ 觀察不作證據。
+M mod 44 order 30 ≤ 44 ⟹ 與 44 封頂相容（生成層 vs 求值層）。
+語料核：×φ 未註冊為算子（ℚ(√5) 453、ℤ[φ] 26、Fibonacci 29、companion 8）。
+判：(c) 條件化不變，條件收窄為「註冊既存環 ℤ[φ] 之 ×φ」。
+scripts/12（12/12 PASS）；docs/10；01_problem_record §十五；state = partial。
+```
