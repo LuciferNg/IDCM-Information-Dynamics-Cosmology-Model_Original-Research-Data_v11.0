@@ -237,3 +237,13 @@ scripts/17（9/9 PASS）；docs/15；01_problem_record §二十；register close
 ★ 性質 = 會計鏈（γ_n=γ_{88−n} 能量退化 ⟹ 位在、內容 0），完全落於 M40 分級（T-依賴 1 bit）。
 scripts/18（13/13 PASS）；docs/16；01_problem_record §二十一；register reopen→close(negative)。
 ```
+
+## Session 記錄（2026-12-23 凌晨 2）— R15：整條鏈接駁檢定
+
+```text
+會計鏈 9 環全 EXACT：φ → 4/11/8 → N_d=44 → 88=2N_d=F₆L₅ → 譜（trace 176、γ_44=4、44 值）→
+  破缺（選支）→ 反射 ℤ₂（45=43+2）→ N_d=44=N/2 → Σγ=90=B(N_d+1)/2 → 60=N_d+B² → 3:16:41/60 → Ω_Λ=41/60=61.5/90
+三個接駁位：① 種子（輸入）；② 選支 1 bit（T-依賴）；③ 破缺→區分能量退化
+⟹ 會計鏈串得起；生成鏈串唔起（封頂 6 bit）⟹ (b) 不變。
+scripts/19（13/13 PASS）；docs/17；01_problem_record §二十二。
+```
