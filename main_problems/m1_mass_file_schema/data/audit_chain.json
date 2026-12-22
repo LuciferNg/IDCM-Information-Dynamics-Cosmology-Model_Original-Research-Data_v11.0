@@ -10,7 +10,7 @@
     },
     "② 每個 data/*.json 有 producer": {
       "pass": true,
-      "detail": "68 個 json；孤兒 = []"
+      "detail": "69 個 json；孤兒 = []"
     },
     "②b 每份 docs/NN 綁 data 產物（canon 表除外）": {
       "pass": true,
@@ -169,6 +169,7 @@
       "66_multiplicity_audit.json",
       "67_spectrum_family_sweep.json",
       "68_r7_index.json",
+      "69_f1_structural_content.json",
       "audit_chain.json",
       "inputs.json",
       "l1_reproducibility.json",
@@ -335,6 +336,9 @@
     ],
     "60_public_index_r7.md": [
       "68_r7_index.json"
+    ],
+    "61_f1_structural_content.md": [
+      "69_f1_structural_content.json"
     ]
   },
   "producers": {
@@ -553,6 +557,9 @@
     ],
     "68_r7_index.json": [
       "oneoff/r7_index_build.py"
+    ],
+    "69_f1_structural_content.json": [
+      "oneoff/f1_structural_content.py"
     ],
     "audit_chain.json": [
       "10_doc_index.py",
