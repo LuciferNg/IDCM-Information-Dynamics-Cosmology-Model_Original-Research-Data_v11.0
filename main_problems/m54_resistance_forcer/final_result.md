@@ -68,3 +68,14 @@ docs/08_loss_and_handoff.md  損失帳 ＋ 交接（H1–H4）
 docs/09_open_items.md        收口前清帳（① ∅、② ∅、③ 4 項、④ 1 項）
 scripts/01–06 ＋ m54lib.py   六支腳本（零 import 上游）
 ```
+
+## 更正（2026-12-22，append-only）
+
+```text
+· M64 誤引通告成立（我方覆核 V1–V5，含 v10 亦 0 命中）：
+  ① 「k = Σlog₂(1/ε)」之 M16 歸屬【撤回】；M16 之 k = |G:G'| 或 3（成員數）。
+  ② 該成本式在 v11／v10 皆無出處 ⟹ 【未註冊量】，不得作前提。
+  ③ 「1 bit = 3/3′ 手性」真出處 = M50 R29（Out(A₅) ≅ ℤ₂），須連 M50 R33（≥ 2 bit）一齊引。
+· 判詞 negative 及 FD1–FD5 【全部不變】（FD4 依 λ = 2/123、⟨W⟩² = 123/2 ⟹ μ² = 2、V 無 ∂_t）。
+· 詳 docs/10_correction_m16_miscitation.md。
+```
