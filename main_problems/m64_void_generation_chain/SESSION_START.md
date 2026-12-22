@@ -173,3 +173,14 @@ M mod 44 order 30 ≤ 44 ⟹ 與 44 封頂相容（生成層 vs 求值層）。
 判：(c) 條件化不變，條件收窄為「註冊既存環 ℤ[φ] 之 ×φ」。
 scripts/12（12/12 PASS）；docs/10；01_problem_record §十五；state = partial。
 ```
+
+## Session 記錄（2026-12-22 深夜 4）— R13.4：數域分離 ＋ canonical 導出
+
+```text
+① ℚ(√5) ∩ ℚ(ζ₈₈)⁺ = ℚ（exact：5∤88；7 個二次子域判別式無 5）⟹ S* 唔係 44 值譜上之算子
+   ⟹ 生成層 vs 求值層精確分離。
+② ×φ 由種子 canonical（F10 ⟹ ℤ[φ] ⟹ companion M）⟹ 0 新參數；相對 F10 成本 = 0。
+③ D5 強化：單位 1（(1,0)）之斜率 = ∞ ⟹ ∞→0→1→1/2…
+判：(c) → (a) 結構候選（條件化）；未達 Hard Test ④（缺可觀測後果）⟹ partial。
+scripts/13（8/8 PASS）；docs/11；01_problem_record §十六。
+```
