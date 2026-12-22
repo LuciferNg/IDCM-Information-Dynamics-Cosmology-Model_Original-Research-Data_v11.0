@@ -1,6 +1,7 @@
 {
  "version": "v11.0",
  "repo": "IDCM-v11.0--Reality-Architecture",
+ "mode": "records",
  "nodes": {
   "file:main_problems/m10_existence_legality/01_problem_record.md": {
    "id": "file:main_problems/m10_existence_legality/01_problem_record.md",
@@ -19666,312 +19667,6 @@
    "bytes": 11221,
    "sha": "3d2324b7a957f00a0a207e5cb213fa2b774e9b6ab5f6b8d1cad6942142b098fc",
    "mtime": "2026-12-03T11:23:58.768592+00:00"
-  },
-  "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/00.txt": {
-   "id": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/00.txt",
-   "type": "data",
-   "path": "main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/00.txt",
-   "record": "M24",
-   "bytes": 2639,
-   "sha": "6652a70cfaaf5b65c271879fdb5789f70116062b3ec5559a136833178b679907",
-   "mtime": "2026-12-03T12:04:26.909627+00:00"
-  },
-  "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/01.txt": {
-   "id": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/01.txt",
-   "type": "data",
-   "path": "main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/01.txt",
-   "record": "M24",
-   "bytes": 6251,
-   "sha": "d6c5fb1dbbbd64ac4bd961493f3285ff7b6417707655d67eef111832fc7fea4d",
-   "mtime": "2026-12-03T12:04:26.909627+00:00"
-  },
-  "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/02.txt": {
-   "id": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/02.txt",
-   "type": "data",
-   "path": "main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/02.txt",
-   "record": "M24",
-   "bytes": 5180,
-   "sha": "79986331603ee94a0e160f113a17f365d7d7e5f657f9c9946a9851e7ccfefd1e",
-   "mtime": "2026-12-03T12:04:26.909627+00:00"
-  },
-  "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/03.txt": {
-   "id": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/03.txt",
-   "type": "data",
-   "path": "main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/03.txt",
-   "record": "M24",
-   "bytes": 3728,
-   "sha": "2c8348ca34bb1aabe7bfb2cd24e71a2bc37f1737897db2eb4d93d0dc6ca0785d",
-   "mtime": "2026-12-03T12:04:26.909627+00:00"
-  },
-  "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/04.txt": {
-   "id": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/04.txt",
-   "type": "data",
-   "path": "main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/04.txt",
-   "record": "M24",
-   "bytes": 3545,
-   "sha": "7fd194884b0f1ca59350b38decf4bd9d3940e77805b4a693fbb0b904025040fd",
-   "mtime": "2026-12-03T12:04:26.909627+00:00"
-  },
-  "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/05.txt": {
-   "id": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/05.txt",
-   "type": "data",
-   "path": "main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/05.txt",
-   "record": "M24",
-   "bytes": 3771,
-   "sha": "e8cd1bc32fcce82fb39137008e4c4089913558eb1a37d9f8e4f5ca0df8407f0f",
-   "mtime": "2026-12-03T12:04:26.909627+00:00"
-  },
-  "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/06.txt": {
-   "id": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/06.txt",
-   "type": "data",
-   "path": "main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/06.txt",
-   "record": "M24",
-   "bytes": 3219,
-   "sha": "9e9bfe944c058c7f5e9993e5947533804bc6fb77655aa05fd559bcd64b6d1ed1",
-   "mtime": "2026-12-03T12:04:26.909627+00:00"
-  },
-  "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/07.txt": {
-   "id": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/07.txt",
-   "type": "data",
-   "path": "main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/07.txt",
-   "record": "M24",
-   "bytes": 2770,
-   "sha": "4ba0fd5e95e639ff7ac2ab17869cfaedd094b8ac1d7e10f99f47fb6ef1d1de84",
-   "mtime": "2026-12-03T12:04:26.909627+00:00"
-  },
-  "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/08.txt": {
-   "id": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/08.txt",
-   "type": "data",
-   "path": "main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/08.txt",
-   "record": "M24",
-   "bytes": 2535,
-   "sha": "3ac4ef5df07e3badf40b6755364ff1da9c66f715f1c73e87813f28b8dbf46d40",
-   "mtime": "2026-12-03T12:04:26.909627+00:00"
-  },
-  "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/09.txt": {
-   "id": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/09.txt",
-   "type": "data",
-   "path": "main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/09.txt",
-   "record": "M24",
-   "bytes": 2150,
-   "sha": "5b3e4d780a66f7ab45b3bf368063085c00d9181900898f31c68763567102ad4f",
-   "mtime": "2026-12-03T12:04:26.909627+00:00"
-  },
-  "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/10.txt": {
-   "id": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/10.txt",
-   "type": "data",
-   "path": "main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/10.txt",
-   "record": "M24",
-   "bytes": 3504,
-   "sha": "3042c7a7a8669264bcf3064192ef879be3d4830348728731b86b8816c1f3fc37",
-   "mtime": "2026-12-03T12:04:26.909627+00:00"
-  },
-  "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/11.txt": {
-   "id": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/11.txt",
-   "type": "data",
-   "path": "main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/11.txt",
-   "record": "M24",
-   "bytes": 2237,
-   "sha": "e4d7e07733c33a841ef117bf2dc4e1167f84f4ad10c3039a368f292123e18b51",
-   "mtime": "2026-12-03T12:04:26.909627+00:00"
-  },
-  "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/12.txt": {
-   "id": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/12.txt",
-   "type": "data",
-   "path": "main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/12.txt",
-   "record": "M24",
-   "bytes": 2982,
-   "sha": "f44f06ae867c6701ecfdf495f7e39f144396d740769662204360a3a3110ccd94",
-   "mtime": "2026-12-03T12:04:26.913628+00:00"
-  },
-  "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/13.txt": {
-   "id": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/13.txt",
-   "type": "data",
-   "path": "main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/13.txt",
-   "record": "M24",
-   "bytes": 3792,
-   "sha": "03bb04bd825f1bce7a623fdeec01b58f5b3f8597d74fd724f56ad8fe6cbea605",
-   "mtime": "2026-12-03T12:04:26.913628+00:00"
-  },
-  "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/14.txt": {
-   "id": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/14.txt",
-   "type": "data",
-   "path": "main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/14.txt",
-   "record": "M24",
-   "bytes": 1714,
-   "sha": "c7302bdb5aa2fd26e524d78e57876d501a376a00efa8072204ccf3120a4a1b64",
-   "mtime": "2026-12-03T12:04:26.913628+00:00"
-  },
-  "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/15.txt": {
-   "id": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/15.txt",
-   "type": "data",
-   "path": "main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/15.txt",
-   "record": "M24",
-   "bytes": 2264,
-   "sha": "5ba96510276df30ab401885bcb10fee1f75f6a3f18af1a36a97a3beae24cd939",
-   "mtime": "2026-12-03T12:04:26.913628+00:00"
-  },
-  "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/16.txt": {
-   "id": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/16.txt",
-   "type": "data",
-   "path": "main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/16.txt",
-   "record": "M24",
-   "bytes": 1902,
-   "sha": "25255787d12fa7e23b77a697bf3c629c575372a8df33ac119e0b46303d23bdb1",
-   "mtime": "2026-12-03T12:04:26.913628+00:00"
-  },
-  "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/17.txt": {
-   "id": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/17.txt",
-   "type": "data",
-   "path": "main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/17.txt",
-   "record": "M24",
-   "bytes": 3848,
-   "sha": "3fb331b9acdb5ea7aa8861948e9fa55bf4ee60c7f92af17bf96ac683e68d1781",
-   "mtime": "2026-12-03T12:04:26.913628+00:00"
-  },
-  "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/18.txt": {
-   "id": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/18.txt",
-   "type": "data",
-   "path": "main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/18.txt",
-   "record": "M24",
-   "bytes": 3712,
-   "sha": "80035668a13248e02e1d3d31cce2a1d21372cc98487a839d1796c0f815796bd5",
-   "mtime": "2026-12-03T12:04:26.913628+00:00"
-  },
-  "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/19.txt": {
-   "id": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/19.txt",
-   "type": "data",
-   "path": "main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/19.txt",
-   "record": "M24",
-   "bytes": 3286,
-   "sha": "c030fb9aca236dc9ac8160f0a5b8f29f693c274ba2bbe350865179b28d45bf23",
-   "mtime": "2026-12-03T12:04:26.913628+00:00"
-  },
-  "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/20.txt": {
-   "id": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/20.txt",
-   "type": "data",
-   "path": "main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/20.txt",
-   "record": "M24",
-   "bytes": 2379,
-   "sha": "aba229e7a4927963c516fdc2c2cebe5da4954761877983b89bb4b8c1c9d1d17a",
-   "mtime": "2026-12-03T12:04:26.913628+00:00"
-  },
-  "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/21.txt": {
-   "id": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/21.txt",
-   "type": "data",
-   "path": "main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/21.txt",
-   "record": "M24",
-   "bytes": 2991,
-   "sha": "7151dbbee1537e240a5caed41d9b28cf1bf3c9bb4aa9f0d785e71d5081459519",
-   "mtime": "2026-12-03T12:04:26.913628+00:00"
-  },
-  "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/22.txt": {
-   "id": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/22.txt",
-   "type": "data",
-   "path": "main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/22.txt",
-   "record": "M24",
-   "bytes": 2966,
-   "sha": "a72826c787560390f341a033dc90884eff4149d5dc387f0d4181a8d17c1e5c79",
-   "mtime": "2026-12-03T12:04:26.913628+00:00"
-  },
-  "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/23.txt": {
-   "id": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/23.txt",
-   "type": "data",
-   "path": "main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/23.txt",
-   "record": "M24",
-   "bytes": 2211,
-   "sha": "2a1475944cc384a95a49f0cbbac05ba54068627ba724a7866aed7dd7e5fabe00",
-   "mtime": "2026-12-03T12:04:26.913628+00:00"
-  },
-  "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/24.txt": {
-   "id": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/24.txt",
-   "type": "data",
-   "path": "main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/24.txt",
-   "record": "M24",
-   "bytes": 2736,
-   "sha": "7fe48a89cb2704540449b032a72e1b96a2bd47e1cf888163329ecb889550fa05",
-   "mtime": "2026-12-03T12:04:26.913628+00:00"
-  },
-  "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/25.txt": {
-   "id": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/25.txt",
-   "type": "data",
-   "path": "main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/25.txt",
-   "record": "M24",
-   "bytes": 4039,
-   "sha": "609162bdc53351f10399827b0292f43dee10a9ddca2999c1a822ccc37331daca",
-   "mtime": "2026-12-03T12:04:26.913628+00:00"
-  },
-  "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/26.txt": {
-   "id": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/26.txt",
-   "type": "data",
-   "path": "main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/26.txt",
-   "record": "M24",
-   "bytes": 6892,
-   "sha": "a5d3bdaf1c57a12dfee7ade1af18238cfd7c943bd79874f822db55af152d1152",
-   "mtime": "2026-12-03T12:04:26.913628+00:00"
-  },
-  "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/27.txt": {
-   "id": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/27.txt",
-   "type": "data",
-   "path": "main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/27.txt",
-   "record": "M24",
-   "bytes": 2397,
-   "sha": "2799b62d3fadb1b04fe2ce2060fd05a85fc7494c4710d68a2286ef30003cc00d",
-   "mtime": "2026-12-03T12:04:26.913628+00:00"
-  },
-  "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/28.txt": {
-   "id": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/28.txt",
-   "type": "data",
-   "path": "main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/28.txt",
-   "record": "M24",
-   "bytes": 2306,
-   "sha": "f0de49c1894ce78b7edb8d40fb69cd6bf10c6e40617b8b9892f09c7a0049c3fe",
-   "mtime": "2026-12-03T12:04:26.913628+00:00"
-  },
-  "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/29.txt": {
-   "id": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/29.txt",
-   "type": "data",
-   "path": "main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/29.txt",
-   "record": "M24",
-   "bytes": 2808,
-   "sha": "22345fcfe258c27c29368413fa34f188fe11d991efb6595bcb8c14a0e5de67f8",
-   "mtime": "2026-12-03T12:04:26.913628+00:00"
-  },
-  "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/30.txt": {
-   "id": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/30.txt",
-   "type": "data",
-   "path": "main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/30.txt",
-   "record": "M24",
-   "bytes": 2398,
-   "sha": "0ee40aeed66382bdb3653ae4a5d0ab85c6931929ef02a7dcac6e1126404ac905",
-   "mtime": "2026-12-03T12:04:26.913628+00:00"
-  },
-  "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/31.txt": {
-   "id": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/31.txt",
-   "type": "data",
-   "path": "main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/31.txt",
-   "record": "M24",
-   "bytes": 2199,
-   "sha": "108d909e0ecb8b2fb5ddd0500913026c9b9aea4338f649a3f4aaccb4ec21b645",
-   "mtime": "2026-12-03T12:04:26.913628+00:00"
-  },
-  "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/32.txt": {
-   "id": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/32.txt",
-   "type": "data",
-   "path": "main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/32.txt",
-   "record": "M24",
-   "bytes": 4755,
-   "sha": "fca9a9070bdadd643fe50ec40db6a728cffd05d170be5dd172e92f3447f122f2",
-   "mtime": "2026-12-03T12:04:26.913628+00:00"
-  },
-  "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/upstream_snapshot_meta.txt": {
-   "id": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/upstream_snapshot_meta.txt",
-   "type": "data",
-   "path": "main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/upstream_snapshot_meta.txt",
-   "record": "M24",
-   "bytes": 406,
-   "sha": "0246e6a44d173afb982cc7c8856a7acf6037b0c89ff1274ff36c5cea2976c426",
-   "mtime": "2026-12-03T12:04:26.913628+00:00"
   },
   "file:main_problems/m25_m0_hadamard_zero_reconstruction/01_problem_record.md": {
    "id": "file:main_problems/m25_m0_hadamard_zero_reconstruction/01_problem_record.md",
@@ -65019,7 +64714,7 @@
    "dir": "main_problems/m24_structural_language_layer",
    "docs": 60,
    "scripts": 81,
-   "files": 272,
+   "files": 238,
    "title": "結構語言層（structural language layer）",
    "status": "🟡 partial/partial",
    "meta_source": "topic_map",
@@ -65797,9 +65492,6 @@
    "docs": 26,
    "scripts": 20,
    "files": 87,
-   "title": "統一計算：三分帳分野算子",
-   "status": "closed",
-   "meta_source": "fs+register",
    "events": 38,
    "last_event": "2026-12-21T02:39:02+08:00",
    "last_kind": "handed_off",
@@ -65808,7 +65500,10 @@
    "rl_verdict": "negative",
    "rl_state_source": "調律者 2026-12-14 只開不推",
    "rl_owner": "M61",
-   "rl_flags": null
+   "rl_flags": null,
+   "title": "統一計算：三分帳分野算子",
+   "status": "closed",
+   "meta_source": "fs+register"
   },
   "rec:M62": {
    "id": "rec:M62",
@@ -65818,9 +65513,6 @@
    "docs": 16,
    "scripts": 31,
    "files": 185,
-   "title": "非厄米／開放譜 vs 標度缺口（對外導引）",
-   "status": "closed",
-   "meta_source": "fs+register",
    "events": 24,
    "last_event": "2026-12-20T03:01:10+08:00",
    "last_kind": "note",
@@ -65829,7 +65521,10 @@
    "rl_verdict": "falsified",
    "rl_state_source": "manual",
    "rl_owner": null,
-   "rl_flags": null
+   "rl_flags": null,
+   "title": "非厄米／開放譜 vs 標度缺口（對外導引）",
+   "status": "closed",
+   "meta_source": "fs+register"
   },
   "rec:M63": {
    "id": "rec:M63",
@@ -65839,9 +65534,6 @@
    "docs": 110,
    "scripts": 80,
    "files": 289,
-   "title": "標度錨結構化層",
-   "status": "closed",
-   "meta_source": "fs+register",
    "events": 30,
    "last_event": "2026-12-21T02:40:10+08:00",
    "last_kind": "handed_off",
@@ -65850,7 +65542,10 @@
    "rl_verdict": "negative",
    "rl_state_source": "manual",
    "rl_owner": "M53",
-   "rl_flags": null
+   "rl_flags": null,
+   "title": "標度錨結構化層",
+   "status": "closed",
+   "meta_source": "fs+register"
   },
   "rec:M7": {
    "id": "rec:M7",
@@ -77290,176 +76985,6 @@
   {
    "s": "rec:M24",
    "t": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/32_pair_selection_equivariance.py",
-   "type": "contains"
-  },
-  {
-   "s": "rec:M24",
-   "t": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/00.txt",
-   "type": "contains"
-  },
-  {
-   "s": "rec:M24",
-   "t": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/01.txt",
-   "type": "contains"
-  },
-  {
-   "s": "rec:M24",
-   "t": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/02.txt",
-   "type": "contains"
-  },
-  {
-   "s": "rec:M24",
-   "t": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/03.txt",
-   "type": "contains"
-  },
-  {
-   "s": "rec:M24",
-   "t": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/04.txt",
-   "type": "contains"
-  },
-  {
-   "s": "rec:M24",
-   "t": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/05.txt",
-   "type": "contains"
-  },
-  {
-   "s": "rec:M24",
-   "t": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/06.txt",
-   "type": "contains"
-  },
-  {
-   "s": "rec:M24",
-   "t": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/07.txt",
-   "type": "contains"
-  },
-  {
-   "s": "rec:M24",
-   "t": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/08.txt",
-   "type": "contains"
-  },
-  {
-   "s": "rec:M24",
-   "t": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/09.txt",
-   "type": "contains"
-  },
-  {
-   "s": "rec:M24",
-   "t": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/10.txt",
-   "type": "contains"
-  },
-  {
-   "s": "rec:M24",
-   "t": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/11.txt",
-   "type": "contains"
-  },
-  {
-   "s": "rec:M24",
-   "t": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/12.txt",
-   "type": "contains"
-  },
-  {
-   "s": "rec:M24",
-   "t": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/13.txt",
-   "type": "contains"
-  },
-  {
-   "s": "rec:M24",
-   "t": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/14.txt",
-   "type": "contains"
-  },
-  {
-   "s": "rec:M24",
-   "t": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/15.txt",
-   "type": "contains"
-  },
-  {
-   "s": "rec:M24",
-   "t": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/16.txt",
-   "type": "contains"
-  },
-  {
-   "s": "rec:M24",
-   "t": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/17.txt",
-   "type": "contains"
-  },
-  {
-   "s": "rec:M24",
-   "t": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/18.txt",
-   "type": "contains"
-  },
-  {
-   "s": "rec:M24",
-   "t": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/19.txt",
-   "type": "contains"
-  },
-  {
-   "s": "rec:M24",
-   "t": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/20.txt",
-   "type": "contains"
-  },
-  {
-   "s": "rec:M24",
-   "t": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/21.txt",
-   "type": "contains"
-  },
-  {
-   "s": "rec:M24",
-   "t": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/22.txt",
-   "type": "contains"
-  },
-  {
-   "s": "rec:M24",
-   "t": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/23.txt",
-   "type": "contains"
-  },
-  {
-   "s": "rec:M24",
-   "t": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/24.txt",
-   "type": "contains"
-  },
-  {
-   "s": "rec:M24",
-   "t": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/25.txt",
-   "type": "contains"
-  },
-  {
-   "s": "rec:M24",
-   "t": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/26.txt",
-   "type": "contains"
-  },
-  {
-   "s": "rec:M24",
-   "t": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/27.txt",
-   "type": "contains"
-  },
-  {
-   "s": "rec:M24",
-   "t": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/28.txt",
-   "type": "contains"
-  },
-  {
-   "s": "rec:M24",
-   "t": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/29.txt",
-   "type": "contains"
-  },
-  {
-   "s": "rec:M24",
-   "t": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/30.txt",
-   "type": "contains"
-  },
-  {
-   "s": "rec:M24",
-   "t": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/31.txt",
-   "type": "contains"
-  },
-  {
-   "s": "rec:M24",
-   "t": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/32.txt",
-   "type": "contains"
-  },
-  {
-   "s": "rec:M24",
-   "t": "file:main_problems/m24_structural_language_layer/scripts/_backup_vack_20261203/logs_old/upstream_snapshot_meta.txt",
    "type": "contains"
   },
   {
@@ -157330,23 +156855,22 @@
   }
  ],
  "counts": {
-  "nodes": 7245,
-  "edges": 18129,
+  "nodes": 7211,
+  "edges": 18095,
   "nodes_by_type": {
-   "record": 59,
+   "data": 3019,
    "doc": 2104,
-   "data": 3053,
+   "record": 59,
    "script": 2029
   },
   "edges_by_type": {
-   "contains": 7186,
+   "contains": 7152,
    "derives": 63,
    "handoff": 383,
    "refs_doc": 7324,
    "refs_script": 3173
   },
   "docs_without_inbound_ref": 418,
-  "scripts_without_inbound_ref": 643,
   "broken_ref_targets": 172,
   "records_by_state": {
    "closed": 30,
@@ -157362,5 +156886,5 @@
    "—": 1
   }
  },
- "content_hash": "d388777b1a65e10a8d191925bfa7c6dc1a418132cde0e95b47c3093439738cec"
+ "content_hash": "82a440a2a597375b88d24ac1d9dda8a6587aa2b37d0832c2e84101a497a9b6ba"
 }
