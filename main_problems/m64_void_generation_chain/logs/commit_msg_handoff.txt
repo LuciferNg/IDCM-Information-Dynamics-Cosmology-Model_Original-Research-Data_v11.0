@@ -1,0 +1,6 @@
+M64 誤引 handoff：M64 → M54 ×2、M52 ×2（先 handoff 解決誤引）
+
+- scripts/02_handoff_misquote.py（idempotent；每條 note ≤200 字；讀回核未截斷）
+- logs/02_handoff_misquote.txt（len 121/179/116/162；尾句完整）
+- docs/01_reproduce_gate.md §八 Handoff 記錄（append-only）
+- 唔發 M16（RP3 已退回 ZZ2）；register check 對基線不變（HARD 17／STATUS 1=O78／REF 16）

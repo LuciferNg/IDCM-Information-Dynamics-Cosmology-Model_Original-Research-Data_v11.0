@@ -118,3 +118,26 @@ data/01_reproduce_premises.json      機讀結果（gate_items / checks / m16_sc
 logs/01_reproduce_premises.txt       canonical stdout（兩跑 byte-identical）
 01_problem_record.md                 §十 更正（append-only；原文 F1 不動）
 ```
+
+---
+
+## §八 Handoff — 誤引回送（2026-12-22；先 handoff 解決，再談範圍重審）
+
+```text
+腳本 scripts/02_handoff_misquote.py ｜ log logs/02_handoff_misquote.txt ｜ 4 條（M64 → M54 ×2、M64 → M52 ×2）
+每條 ≤200 字（121 / 179 / 116 / 162；讀回 register.jsonl 核 len 與尾句，未截斷）；--ref = docs/01_reproduce_gate.md
+
+M54（收 2 條）：
+  ① 誤引通告：§三 F1／§一 引「M16：k=Σlog₂(1/ε)；k=0 唔係不動點 ⟹ k≥1；1 bit=3/3′ 手性」係誤引
+     （M16 樹 61 檔 0 命中；其 k=度集基數=3；M55 追加之三已撤回同款引用）
+  ② 真出處 3/3′ 1 bit=M50 R29（同輪成本上調 ≥2 bit）；「存在成本 k」v11 無原始出處；
+     請 append-only 更正；FD4 判詞是否受影響請 M54 自裁（M64 判：λ=2/123、⟨W⟩²=123/2、V 無 ∂_t 不依賴 k）
+
+M52（收 2 條）：
+  ① 誤引通告：§十七 概念附註「存在成本 = bit 容量 k = Σ log₂(1/ε)（M16 準則）」係誤引
+  ② 3/3′ 真出處=M50 R29（≥2 bit 非 1 bit）；「存在成本 k」無出處；請 append-only 更正
+
+唔發 M16：M16 已於 RP3（2026-12-19）退回 ZZ2（同名不同物）並收 M55 撤回；再發只加其待承接欄，無新資訊。
+```
+
+**核**：`register.py check` 對基線不變（HARD DRIFT 17／STATUS-DRIFT 1 = O78／REF-MISSING 16）；M64 未入任何 drift 列。

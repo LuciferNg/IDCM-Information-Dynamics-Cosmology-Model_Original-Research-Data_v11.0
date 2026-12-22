@@ -1,0 +1,19 @@
+note len M64→M54 #1 = 121 chars
+note len M64→M54 #2 = 179 chars
+note len M64→M52 #1 = 116 chars
+note len M64→M52 #2 = 162 chars
+
+→ target M54: already sent 0/2
+   send #1 rc=0: M64 handed off to M54
+   send #2 rc=0: M64 handed off to M54
+
+→ target M52: already sent 0/2
+   send #1 rc=0: M64 handed off to M52
+   send #2 rc=0: M64 handed off to M52
+
+讀回 register.jsonl 核：
+  2026-12-22T20:55:56 → M54  len=121  trunc=no  tail=…=度集基數=3；M55 追加之三已撤回同款引用。
+  2026-12-22T20:55:56 → M54  len=179  trunc=no  tail=…cs/01_reproduce_gate.md。
+  2026-12-22T20:55:56 → M52  len=116  trunc=no  tail=…=度集基數=3；M55 追加之三已撤回同款引用。
+  2026-12-22T20:55:57 → M52  len=162  trunc=no  tail=…cs/01_reproduce_gate.md。
+total M64 handoffs = 4
