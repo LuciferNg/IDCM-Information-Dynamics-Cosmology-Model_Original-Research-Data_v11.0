@@ -338,3 +338,16 @@ proc_8bcea70c2eb0｜EXIT=0｜A1–A12 = 12 PASS / 0 FAIL｜重跑分母 = 63 支
 ```text
 ⟹ 正典成立（獨佔 ＋ EXIT=0 ＋ 分母 63）；R45 已納入，可押 commit
 ```
+
+---
+
+## §十九 正典審計（2026-12-21，R46 後）
+
+```text
+proc_6d46c49eb995｜EXIT=0｜A1–A12 = 12 PASS / 0 FAIL｜重跑分母 = 64 支
+（新增 scripts/51_r46_stabilizer 及 R46 之 run1_FROZEN）
+```
+
+```text
+⟹ 正典成立（獨佔 ＋ EXIT=0 ＋ 分母 64）；R46 已納入，可押 commit
+```

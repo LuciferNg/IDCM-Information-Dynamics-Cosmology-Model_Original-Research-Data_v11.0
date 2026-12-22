@@ -1,0 +1,11 @@
+[INFO] chosen 3-rep | 3
+[INFO] |C3|, |C5|, |N(C3)|, |N(C5)| | (3, 5, 6, 10)
+[INFO] dim {Y symmetric, H-invariant} same-rep:  A5=1  C3=1  C5=1  N(C3)=1  N(C5)=1
+[PASS] S1 ★ M51 之診斷成立：對【全 A5】解 RᵀYR = Y（Y 對稱），不動空間維數 = 1（Schur ⟹ Y ∝ 1）⟹ 「全群不變之 2–3 參數對稱族」不存在 | {'dim_all_A5': 1}
+[FAIL] S2 ★★ 我方（及 M50）之軸紋理係【穩定子子群】不變：C₃ 軸 ⟹ 穩定子 C₃／N(C₃)；C₅ 軸 ⟹ C₅／N(C₅)，四者之對稱不變空間維數皆 = 2 | {'C3': 1, 'C5': 1, 'N(C3)': 1, 'N(C5)': 1}
+[FAIL] S3 ★ 與我方 R25 之記錄一致（同 rep 兩軸圖像 = 2/2）⟹ 三方（我 R25、M50 AK6-K2、本輪）數值同一
+Traceback (most recent call last):
+  File "/home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m52_a5_yukawa_operator_ring_identity/scripts/51_r46_stabilizer.py", line 224, in <module>
+    vec[nul[0]] = 1
+        ~~~^^^
+IndexError: list index out of range

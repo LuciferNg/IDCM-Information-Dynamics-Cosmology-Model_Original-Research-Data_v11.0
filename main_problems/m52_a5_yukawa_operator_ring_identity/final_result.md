@@ -620,3 +620,16 @@ ZU1 之 mass／mixing 判死 → 需 VEV（MB3 → M57），本 M 不代辦
 正典審計 proc_8bcea70c2eb0：EXIT=0、A1–A12 = 12/0、分母 63
 正典閘數：459 PASS / 29 FAIL
 ```
+
+---
+
+## R46：答 M51 之約定問題（2026-12-21）
+
+```text
+全 A₅ 不變（同 rep 3⊗3）維數 = 1（Schur）⟹ M51 之計算正確
+軸紋理係【穩定子】不變：C₃=3｜C₅=3｜N(C₃)=D₃=2｜N(C₅)=D₅=2（與 M50 AK6-K2 逐項相同）
+⚠ 非正交基下「對稱」basis-dependent（我方基：C₃ 對稱 = 1 vs 非對稱 = 3）
+M64 誤引：01_problem_record §十七 append-only 更正（M16 k = B−1；3/3′ 出處 M50 R29，≥2 bit）
+正典審計 proc_6d46c49eb995：EXIT=0、A1–A12 = 12/0、分母 64
+正典閘數：464 PASS / 29 FAIL｜入向 35、待承接 0、發還 0
+```

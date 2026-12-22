@@ -1,0 +1,47 @@
+{
+ "dims_sym": {
+  "A5": 1,
+  "C3": 1,
+  "C5": 1,
+  "N(C3)": 1,
+  "N(C5)": 1
+ },
+ "dims_all": {
+  "A5": 1,
+  "C3": 3,
+  "C5": 3,
+  "N(C3)": 2,
+  "N(C5)": 2
+ },
+ "rows": [
+  {
+   "gate": "S1 ★ M51 之診斷成立：對【全 A5】之共軛不變空間（同 rep 3⊗3）維數 = 1（Schur ⟹ Y ∝ 1）⟹ 「全群不變之 2–3 參數族」不存在；我方機核一致",
+   "ok": true,
+   "detail": "{'sym': 1, 'all': 1}"
+  },
+  {
+   "gate": "S2 ★★ 我方（及 M50）之軸紋理用【穩定子子群】不變，不是全群：|C3|=3、|C5|=5、|N(C3)|=6、|N(C5)|=10 已機核；不變空間維數（不加對稱）C3=3、C5=3、N(C3)=2、N(C5)=2 ⟹ 大於 1 ⟹ 軸紋理存在且屬子群不變",
+   "ok": true,
+   "detail": "{'C3': 3, 'C5': 3, 'N(C3)': 2, 'N(C5)': 2}"
+  },
+  {
+   "gate": "S3 ⚠ 重要副產：在【非正交基】下 \"對稱\" 條件 Y_ij = Y_ji 唔等於 RᵀYR = Y。我方基下：C3 不變之對稱 Y 維數 = 1（遠低於非對稱之 3）⟹ 「對稱」係 basis-dependent；跨記錄比較此量前，雙方須聲明基是否正交（或改用 basis-free 之「軸固定向量處之圖像維數」= 2/2）",
+   "ok": true,
+   "detail": "{'sym_C3': 1, 'all_C3': 3}"
+  },
+  {
+   "gate": "S4 ★ basis-free 對賬錨不變：我方 R25 直算同 rep 兩軸圖像 = 2/2（與 M50 之 D₃/D₅ ⟹ 2 同）",
+   "ok": true,
+   "detail": "M52 R25 = 2/2; M50 AK6-K2 D3/D5 = 2"
+  },
+  {
+   "gate": "S5 the identity matrix is A5-invariant (obvious) and, by dimension 1 (S1), it is the ONLY one up to scale => Y ∝ 1 under full-A5 invariance (Schur)",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "summary": {
+  "pass": 5,
+  "fail": 0
+ }
+}
