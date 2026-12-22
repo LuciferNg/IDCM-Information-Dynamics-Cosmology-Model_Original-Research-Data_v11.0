@@ -3,7 +3,7 @@
 <!-- registry
 pid:     M64
 title:  從虛無生成存在之漲落鏈：生成鏈機制存在性（一次性不穩定 vs 可迭代生成）
-state:   open
+state:   partial
 verdict: negative
 flags:   only-open; generation-chain; void-to-existence; no-forcer; one-shot; new-primitive
 owner:   M64
@@ -152,4 +152,13 @@ R13：T1 雙功能掃描（scripts/10，13/13 PASS）→ v11 已註冊 12 候選
 線索 L1（未判）：Möbius T(x)=1/(1+x)：固定點 ⟺ x²+x−1=0；0→1→1/2→2/3→3/5（F_n/F_{n+1}）；
      |T′|<1（吸引子方向）；det M=−1（每步翻手性）；0,1 仍係輸入、唔在已註冊清單。
 docs/08；state = open（R13 進行中）。
+```
+
+## Session 記錄（2026-12-22 深夜 2）— R13.2：L1 深化 → S* = Möbius 步進
+
+```text
+S* = M = [[0,1],[1,1]] on ℙ¹（T(x)=1/(1+x)）：軌道 ∞→0→1→1/2→2/3→3/5…（x_k=F_{k-1}/F_k）
+固定點 ⟺ x²+x−1=0；det=−1（每步翻手性）；|T′|<1（吸引子單向）；M²≠M；每步新 Fibonacci。
+T1（D5：虛無≔∞）：A ✓｜B ✓｜零參數 ✓ ⟹ 判 (c) 條件化（S* 係新算子＋D5 新定義；成本 ≥1 新 primitive）。
+scripts/11（14/14 PASS）；docs/09；01_problem_record §十四；state = open。
 ```

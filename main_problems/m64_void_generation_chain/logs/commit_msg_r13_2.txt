@@ -1,0 +1,7 @@
+M64 R13.2：候選種子 S* = Möbius 步進 M=[[0,1],[1,1]]（14/14 PASS）
+
+- S*: T(x)=1/(1+x) on ℙ¹；M^n=[[F_{n−1},F_n],[F_n,F_{n+1}]]；det=−1（每步翻手性）
+- 軌道 ∞→0→1→1/2→2/3→3/5…（x_k=F_{k−1}/F_k）；固定點 ⟺ x²+x−1=0
+- F_k·φ⁻¹−F_{k−1}=(−1)^{k−1}φ^{−k}（ℚ(√5) exact）；|T′|<1（吸引子單向）；M²≠M
+- T1（D5：虛無≔∞）：A✓ B✓ 零參數✓ ⟹ 判 (c) 條件化（新算子+D5；≥1 新 primitive）
+- scripts/11、docs/09、01_problem_record §十四、SESSION_START；state=partial

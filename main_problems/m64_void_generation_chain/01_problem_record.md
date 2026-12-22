@@ -3,7 +3,7 @@
 <!-- registry
 pid:     M64
 title:  從虛無生成存在之漲落鏈：生成鏈機制存在性（一次性不穩定 vs 可迭代生成）
-state:   open
+state:   partial
 verdict: negative
 flags:   only-open; generation-chain; void-to-existence; no-forcer; one-shot; new-primitive; no-phi
 owner:   M64
@@ -226,4 +226,19 @@ T1 雙功能判準：S 須同時 (A) 由虛無生 0/1 區分 與 (B) 非冪等�
   |T′|=1/(1+x)²<1（吸引子方向）；det M=−1（每步翻手性）；0,1 仍係輸入、唔在已註冊清單。
 判：已註冊清單內無單一雙功能種子；出路 = 新算子類（docs/06 成本表）／L1 ／(b)。
 state = open（R13 進行中）。
+```
+
+---
+
+## §十四 R13.2：候選 S* = Möbius 步進（2026-12-22 深夜；append-only）
+
+```text
+S* = M = [[0,1],[1,1]] on ℙ¹（T(x)=1/(1+x)）；docs/09；scripts/11（14/14 PASS）。
+M^n = [[F_{n-1},F_n],[F_n,F_{n+1}]]；det = −1（每步翻手性）；char poly λ²−λ−1（φ）。
+軌道：∞ → 0 → 1 → 1/2 → 2/3 → 3/5 → …（x_k = F_{k-1}/F_k）
+固定點 ⟺ x²+x−1=0（種子方程）；φ⁻¹(1+φ⁻¹)=1；F_k·φ⁻¹−F_{k−1} = (−1)^{k−1}φ^{−k}（ℚ(√5) exact）。
+|T′| = 1/(1+x)² < 1（吸引子單向）；M² ≠ M（非冪等）；每步新 Fibonacci（無界）。
+T1（D5：虛無 ≔ ∞）：A ✓（∞→0→1）｜B ✓｜零參數 ✓；但 S* 唔在已註冊清單、D5 係新定義。
+判：(c) 條件化 —— 條件 = 接受新算子 S*（≥1 新 primitive）＋ D5；未證可導出；與 44 封頂之層次關係待判。
+state = open。
 ```
