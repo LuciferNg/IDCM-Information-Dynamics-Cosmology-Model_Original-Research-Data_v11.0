@@ -195,3 +195,11 @@ scripts/13（8/8 PASS）；docs/11；01_problem_record §十六。
 ⟹ 判：生序、生解析度；唔生資訊、唔生區分。T1(A) 收緊 → A 唔過；S* (a) 降回 (c)。
 scripts/14（10/10 PASS）；docs/12；01_problem_record §十七。
 ```
+
+## Session 記錄（2026-12-22 深夜 6）— R13.6：「0 和 1 本質是否資訊？」
+
+```text
+調律者問。單一符號 0 bit｜{0,1} 容量 1 bit｜實際 H(p)（H(1/2)=1，對稱 H(p)=H(1−p)）
+⟹ 0,1 係【區分】之標籤，唔係資訊；資訊 = 區分 × 不確定。
+scripts/15（9/9 PASS）；docs/13；01_problem_record §十八。
+```
