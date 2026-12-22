@@ -225,3 +225,15 @@ scripts/16（14/14 PASS）；docs/14；01_problem_record §十九。
 ⟹ 二分：箭頭 ⟹ 封頂；無限 ⟹ 無箭頭 ⟹ 單一「虛無→0,1＋單向」種子【不可能】。
 scripts/17（9/9 PASS）；docs/15；01_problem_record §二十；register close(negative)；state=closed。
 ```
+
+## Session 記錄（2026-12-23 凌晨 1）— R14：破缺 → 區分 → N_d
+
+```text
+【0】D_88 於 88 站（|D_88|=176）；旋轉全破餘 ℤ₂ ⟹ coset 88；trace 176 ⟹ Σγ=176 EXACT。
+【1】破缺 = 選支（繞數 1 bit T-依賴；M40）：週期 γ_0=0、γ_44=4；反週期 γ_max=4cos²(π/176)≠4。
+【2】區分 = 反射 ℤ₂：週期 45 軌道（43 對+2 固定）；反週期 44 對。
+【3】N_d = {1..44} 代表集 = 43+1 = 44 = N/2；Σγ(週期半環) = (176+0+4)/2 = 90；反週期 = 88 = 2N_d；
+     N_d = L₃L₅ = B·L₅ = 44。
+★ 性質 = 會計鏈（γ_n=γ_{88−n} 能量退化 ⟹ 位在、內容 0），完全落於 M40 分級（T-依賴 1 bit）。
+scripts/18（13/13 PASS）；docs/16；01_problem_record §二十一；register reopen→close(negative)。
+```
