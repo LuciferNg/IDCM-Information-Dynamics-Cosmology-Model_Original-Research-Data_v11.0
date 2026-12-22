@@ -46,7 +46,7 @@ idcm_dag op=refresh                     重建 dag/（唯一寫入，只寫 dag/
 ```
 
 實測（2026-12-22）：`hermes plugins validate` 9 項全過；新 session 真呼叫回傳 nodes=7097／edges=17908。
-改完 plugin 邏輯：**改 `~/.hermes/plugins/idcm-dag/impl.py` 即時生效**（loader 按 mtime re-import）；只有改 `__init__.py`／SCHEMA 才要 `hermes plugins disable idcm-dag && hermes plugins enable idcm-dag`。
+改完 plugin 邏輯：**改 `~/.hermes/plugins/idcm-dag/idcm_dag.py` 即時生效**（loader 按 mtime re-import）；只有改 `__init__.py`／SCHEMA 才要 `hermes plugins disable idcm-dag && hermes plugins enable idcm-dag`。
 
 ## register 接合（2026-12-22）
 
