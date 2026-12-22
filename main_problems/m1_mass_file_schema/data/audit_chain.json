@@ -10,7 +10,7 @@
     },
     "② 每個 data/*.json 有 producer": {
       "pass": true,
-      "detail": "69 個 json；孤兒 = []"
+      "detail": "70 個 json；孤兒 = []"
     },
     "②b 每份 docs/NN 綁 data 產物（canon 表除外）": {
       "pass": true,
@@ -170,6 +170,7 @@
       "67_spectrum_family_sweep.json",
       "68_r7_index.json",
       "69_f1_structural_content.json",
+      "70_orbit_compression.json",
       "audit_chain.json",
       "inputs.json",
       "l1_reproducibility.json",
@@ -339,6 +340,9 @@
     ],
     "61_f1_structural_content.md": [
       "69_f1_structural_content.json"
+    ],
+    "62_residual_closeout_final.md": [
+      "70_orbit_compression.json"
     ]
   },
   "producers": {
@@ -560,6 +564,9 @@
     ],
     "69_f1_structural_content.json": [
       "oneoff/f1_structural_content.py"
+    ],
+    "70_orbit_compression.json": [
+      "oneoff/orbit_compression.py"
     ],
     "audit_chain.json": [
       "10_doc_index.py",

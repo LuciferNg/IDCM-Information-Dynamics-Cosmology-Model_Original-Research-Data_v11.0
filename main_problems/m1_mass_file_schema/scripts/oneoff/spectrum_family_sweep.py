@@ -93,7 +93,8 @@ for path in files:
     rel = os.path.relpath(path, ROOT)
     txt = open(path, encoding="utf-8").read()
     parametrized = ("/ N" in txt) or ("/N" in txt) or ("/ (2 * ND)" in txt)
-    has_gate = ("spectrum88_equals_canon" in txt) or ("spectrum88_sum90" in txt)
+    has_gate = (("spectrum88_equals_canon" in txt) or ("spectrum88_sum90" in txt)
+                or ("正典點回歸閘" in txt) or ("canon gate" in txt))
     for idx, line in enumerate(txt.splitlines(), 1):
         for mk in MARKERS:
             p = line.find(mk)

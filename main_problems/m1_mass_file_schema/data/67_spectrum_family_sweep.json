@@ -3,10 +3,10 @@
  "question": "γ 族之半角／錯因子錯在 M1 全部腳本中有無第二例",
  "canon": "γ_n = 4sin²(nπ/88)",
  "canon_sum_gamma": "90.0",
- "n_files": 66,
- "n_exprs": 51,
+ "n_files": 69,
+ "n_exprs": 53,
  "by_class": {
-  "OK-DOUBLE": 14,
+  "OK-DOUBLE": 16,
   "OK-SIN-GEN": 4,
   "OK-SIN": 29,
   "OTHER-DEV": 1,
@@ -182,6 +182,15 @@
    "expr": "4 * sin(pi * mpf(n) / 88)**2",
    "intentional_wrong_signature": false,
    "max_dev_vs_canon": "0.0",
+   "sum_gamma": "90.0"
+  },
+  {
+   "file": "scripts/oneoff/f1_structural_content.py",
+   "line": 33,
+   "class": "OK-DOUBLE",
+   "expr": "2 - 2 * cos(mpf(n) * pi / 44)",
+   "intentional_wrong_signature": false,
+   "max_dev_vs_canon": "2.296e-41",
    "sum_gamma": "90.0"
   },
   {
@@ -366,7 +375,7 @@
   },
   {
    "file": "scripts/oneoff/nq_window.py",
-   "line": 54,
+   "line": 59,
    "class": "CONST-GATE",
    "expr": "4 * sin(pi / N)**2",
    "intentional_wrong_signature": false,
@@ -389,6 +398,15 @@
    "expr": "4 * sin(pi * mpf(n) / 88)**2",
    "intentional_wrong_signature": false,
    "max_dev_vs_canon": "0.0",
+   "sum_gamma": "90.0"
+  },
+  {
+   "file": "scripts/oneoff/orbit_compression.py",
+   "line": 33,
+   "class": "OK-DOUBLE",
+   "expr": "2 - 2 * cos(mpf(n) * pi / 44)",
+   "intentional_wrong_signature": false,
+   "max_dev_vs_canon": "2.296e-41",
    "sum_gamma": "90.0"
   },
   {
@@ -483,12 +501,8 @@
   "scripts/15_nq_capacity.py",
   "scripts/audit_chain.py",
   "scripts/l1_reproducibility.py",
-  "scripts/l2_independent_verify.py",
-  "scripts/oneoff/m0_sensitivity.py",
-  "scripts/oneoff/nq_window.py",
-  "scripts/oneoff/nq_window_r7d.py",
-  "scripts/oneoff/realize_mass.py"
+  "scripts/l2_independent_verify.py"
  ],
  "n_dev": 0,
- "n_no_gate": 13
+ "n_no_gate": 9
 }

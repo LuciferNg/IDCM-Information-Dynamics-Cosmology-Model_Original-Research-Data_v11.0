@@ -122,3 +122,4 @@
 | `scripts/oneoff/spectrum_family_sweep.py` | `data/67_spectrum_family_sweep.json` | γ 族全掃：66 檔、51 個 γ 式、偏離 0（半角錯無第二例）；13 個族腳本缺正典點閘（資訊項）|
 | `scripts/oneoff/r7_index_build.py` | `data/68_r7_index.json` | R7 系機讀索引：docs/12 44 行／41 碼；偵測同碼狀態衝突 3 → 修正後 0 |
 | `scripts/oneoff/f1_structural_content.py` | `data/69_f1_structural_content.json` | R7¹¹-a：F1 結構含量 `log₂(90/γ_j)`（上限 14.1083 bits）；最小支撐恆 k=1、S=∅；6/6 PASS 兩跑 identical |
+| `scripts/oneoff/orbit_compression.py` | `data/70_orbit_compression.json` | R7⁹-b 判死：7 軌道壓縮 2.65× 但有損（96.8 % 向量多值）；4/4 PASS 兩跑 identical |

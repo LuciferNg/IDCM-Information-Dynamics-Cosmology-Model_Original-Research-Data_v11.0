@@ -38,6 +38,11 @@ MASSES = [                       # (名, MeV) —— 與 data/inputs.json 同值
 ]
 
 G = [4 * sin(pi * mpf(n) / N) ** 2 for n in range(1, ND + 1)]
+# ★ 正典點回歸閘（R1-e，見 docs/59／docs/62）：N = 88 時譜必等於 canon（Σγ = 90）
+if int(N) == 88:
+    assert abs(sum(mpf(str(float(g))) if not isinstance(g, mpf) else g for g in G) - 90) \
+        < mpf("1e-20"), "canon gate fail: Σγ(88) ≠ 90"
+
 S = [mpf(0)]
 for g in G:
     S.append(S[-1] + g)

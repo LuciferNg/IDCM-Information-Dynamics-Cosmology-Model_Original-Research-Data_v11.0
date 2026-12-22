@@ -27,6 +27,11 @@ MASSES = [("e", "0.51099895"), ("u", "2.16"), ("d", "4.67"), ("s", "93.4"),
           ("mu", "105.6583755"), ("c", "1273.0"), ("tau", "1776.86"),
           ("b", "4180.0"), ("t", "172570.0")]
 G = [4 * sin(pi * mpf(n) / N) ** 2 for n in range(1, N // 2 + 1)]
+# ★ 正典點回歸閘（R1-e，見 docs/59／docs/62）：N = 88 時譜必等於 canon（Σγ = 90）
+if int(N) == 88:
+    assert abs(sum(mpf(str(float(g))) if not isinstance(g, mpf) else g for g in G) - 90) \
+        < mpf("1e-20"), "canon gate fail: Σγ(88) ≠ 90"
+
 S = [mpf(0)]
 for g in G:
     S.append(S[-1] + g)
