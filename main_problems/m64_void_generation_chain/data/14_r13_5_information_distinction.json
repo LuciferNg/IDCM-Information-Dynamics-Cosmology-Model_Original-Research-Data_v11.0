@@ -1,0 +1,57 @@
+{
+  "script": "14_r13_5_information_distinction",
+  "n_pass": 10,
+  "n_total": 10,
+  "checks": [
+    {
+      "tag": "A1 T⁻¹(y) = (1−y)/y；T(T⁻¹(y)) = y（精確 Fraction，抽樣）",
+      "pass": true,
+      "detail": "bijective"
+    },
+    {
+      "tag": "A2 可逆 ⟹ 前像數恆 = 1 ⟹ 零分支：H(x_{k+1}|x_k) = 0（log₁1 = 0）",
+      "pass": true,
+      "detail": "no branching"
+    },
+    {
+      "tag": "A3 det M = −1 ≠ 0 ⟹ Möbius 自動同構 ℙ¹(ℝ)≅S¹；圓周同胚 ⟹ 拓撲熵 h_top = 0",
+      "pass": true,
+      "detail": "h_top=0"
+    },
+    {
+      "tag": "A4 無訊息損失亦無生成 ⟹ 資訊守恆（全程攜帶 = 初始 x₀ 之資訊）",
+      "pass": true,
+      "detail": "bijection"
+    },
+    {
+      "tag": "B1 x_k 之連分數 = [0; 1^(k−3), 2]（k=3..12 逐位）⟹ 位元序列固定 ⟹ digit entropy 0",
+      "pass": true,
+      "detail": "all digits predetermined"
+    },
+    {
+      "tag": "C1 s_k = (−1)^{k−1} 精確（k=1..10）⟹ 固定 parity 交替（非生成）",
+      "pass": true,
+      "detail": "period-2"
+    },
+    {
+      "tag": "C2 parity = 1 bit，由 k=0 起已定 ⟹ 非新資訊",
+      "pass": true,
+      "detail": "determined at start"
+    },
+    {
+      "tag": "D1 序：x_k 兩兩不同（k=1..12 逐對 Fraction 比）",
+      "pass": true,
+      "detail": "12 distinct"
+    },
+    {
+      "tag": "D2 解析度：每步分母 ~ φ^k（≈0.694 bit/step 精度）—— 但 φ⁻¹ 固定 ⟹ 精度≠資訊",
+      "pass": true,
+      "detail": "log2 F_20=12.724"
+    },
+    {
+      "tag": "E1 R13.5 判：Möbius 步進 0 資訊、無新區分（只有序＋解析度）；T1(A) 收緊 → S* 回 (c)",
+      "pass": true,
+      "detail": "R13.5：① 資訊 = 0：T 係 ℙ¹ 雙射（T⁻¹(y)=(1−y)/y）、每點前像 1 個、圓周同胚 h_top=0、CF digits = [0;1^(k−3),2] 全固定、符號位 s_k=(−1)^{k−1} 為固定 parity ⟹ 零 entropy、資訊守恆；② 區分：冇『選擇性區分』（無二擇、無分支）；有嘅只係『序』（逐步新值＝時鐘）＋『解析度增長』（≈0.694 bit/step 精度，非資訊）；⟹ Möbius 步進【生序、生解析度】，【唔生資訊、唔生區分】；⟹ T1(A)「由虛無生 0/1 區分」收緊（資訊讀法）→ A 唔過：0 與 1 係同一確定軌道之首兩值，非二擇；⟹ S* 判詞 (a) 候選 降回 (c) 條件化：S* 提供序，唔提供區分。要生資訊／區分需非可逆或正 entropy 源（IDCM VA2 封頂、M55 率層封 ⟹ 無）。"
+    }
+  ]
+}

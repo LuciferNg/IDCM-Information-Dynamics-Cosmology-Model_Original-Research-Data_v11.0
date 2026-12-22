@@ -184,3 +184,14 @@ scripts/12（12/12 PASS）；docs/10；01_problem_record §十五；state = part
 判：(c) → (a) 結構候選（條件化）；未達 Hard Test ④（缺可觀測後果）⟹ partial。
 scripts/13（8/8 PASS）；docs/11；01_problem_record §十六。
 ```
+
+## Session 記錄（2026-12-22 深夜 5）— R13.5：Möbius 步進之資訊／區分判
+
+```text
+調律者問：「Möbius 步進是否能生出資訊或區分」
+① 資訊 = 0：雙射（T⁻¹(y)=(1−y)/y）＋h_top=0＋CF=[0;1^(k−3),2] 全固定＋s_k=(−1)^{k−1} parity ⟹ 零 entropy。
+② 區分：無二擇、無分支 ⟹ 無新 bit。
+③ 有：序 ＋ 解析度（≈0.694 bit/step 精度，非資訊）。
+⟹ 判：生序、生解析度；唔生資訊、唔生區分。T1(A) 收緊 → A 唔過；S* (a) 降回 (c)。
+scripts/14（10/10 PASS）；docs/12；01_problem_record §十七。
+```
