@@ -3,7 +3,7 @@
 <!-- registry
 pid:     M64
 title:  從虛無生成存在之漲落鏈：生成鏈機制存在性（一次性不穩定 vs 可迭代生成）
-state:   closed
+state:   open
 verdict: negative
 flags:   only-open; generation-chain; void-to-existence; no-forcer; one-shot; new-primitive
 owner:   M64
@@ -140,4 +140,16 @@ O213／O243 係 v10 記錄：只可引用其判詞（已 closed），並註明�
 VA1–VA5：scripts 04/05/06/07/08 = 12／20／10／6／11 PASS；docs 02–07；final_result.md。
 判：(b) 生成鏈結構上不可能（verdict = negative）；殘留 VW1–VW4；可解而未解 = 0。
 audit scripts/09；register close(negative)；commit + push。
+```
+
+## Session 記錄（2026-12-22 深夜）— R13 重開：種子搜尋首輪
+
+```text
+調律者指令：找「虛無→0,1 且單向步進」之種子（M64 VW1／VW4 之承接）。
+M65 開檔：topic 綁定被拒（零檔案寫入；pending 已回滾、M64 綁定已恢復）⟹ M64 reopen 處置。
+R13：T1 雙功能掃描（scripts/10，13/13 PASS）→ v11 已註冊 12 候選 A∧B = 0
+     A-only：χ 手性、3/3′ 位元；B-only：decimation。
+線索 L1（未判）：Möbius T(x)=1/(1+x)：固定點 ⟺ x²+x−1=0；0→1→1/2→2/3→3/5（F_n/F_{n+1}）；
+     |T′|<1（吸引子方向）；det M=−1（每步翻手性）；0,1 仍係輸入、唔在已註冊清單。
+docs/08；state = open（R13 進行中）。
 ```

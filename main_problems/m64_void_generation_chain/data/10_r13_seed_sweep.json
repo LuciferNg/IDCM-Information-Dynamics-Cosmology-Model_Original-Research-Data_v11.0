@@ -1,0 +1,72 @@
+{
+  "script": "10_r13_seed_sweep",
+  "n_pass": 13,
+  "n_total": 13,
+  "checks": [
+    {
+      "tag": "A1 VA1–VA5 全 PASS（12/20/10/6/11）",
+      "pass": true,
+      "detail": "{'04': (12, 12), '05': (20, 20), '06': (10, 10), '07': (6, 6), '08': (11, 11)}"
+    },
+    {
+      "tag": "B1 |Aut(A₅)| = |S₅| = 120，|Inn| = 60 ⟹ |Out| = 2 = ℤ₂ ⟹ 1 bit（C08 A ✓）",
+      "pass": true,
+      "detail": "120/60=2"
+    },
+    {
+      "tag": "B2 χ 手性取值 = ±（2 個）⟹ 1 bit（C07 A ✓）",
+      "pass": true,
+      "detail": "±"
+    },
+    {
+      "tag": "B3 P² = P（946 位核）⟹ C05 B ✗",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "B4 F² = F（探針）⟹ C04 B ✗",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "B5 decimation many-to-one：4^44 前像 / 級比 4 ⟹ C06 B 部分 ✓",
+      "pass": true,
+      "detail": "4^44=309485009821345068724781056"
+    },
+    {
+      "tag": "B6 T1 雙功能：A∧B 同時成立之候選數 = 0（A-only 2；B-only 1）",
+      "pass": true,
+      "detail": "A=2 B=1 A∧B=0 []"
+    },
+    {
+      "tag": "C1 T 之固定點 = φ⁻¹：x = 1/(1+x) ⟺ x²+x−1=0（精確：x+x²=1）",
+      "pass": true,
+      "detail": "固定方程 = 種子方程"
+    },
+    {
+      "tag": "C2 x_n = F_n/F_{n+1}（n=1..8 逐位 Fraction）",
+      "pass": true,
+      "detail": "[Fraction(0, 1), Fraction(1, 1), Fraction(1, 2), Fraction(2, 3), Fraction(3, 5)]"
+    },
+    {
+      "tag": "C3 收縮性：|T′(x)| = 1/(1+x)² < 1 ∀x>0（嚴格）；T: (0,∞)→(0,1) ⟹ 收斂至 φ⁻¹",
+      "pass": true,
+      "detail": "strict"
+    },
+    {
+      "tag": "C4 det M = −1（M=[[0,1],[1,1]]）：每步翻手性 ⟹ 可與 χ=± 交替對接（線索）",
+      "pass": true,
+      "detail": "det=-1"
+    },
+    {
+      "tag": "C5 L1 唔在 v11 已註冊清單（新算子；方向來自吸引子非 many-to-one；0,1 仍係輸入）",
+      "pass": true,
+      "detail": "未判；留 L1"
+    },
+    {
+      "tag": "D1 R13 判：已註冊清單內無單一「虛無→0,1 ＋ 單向步進」種子（0/12）",
+      "pass": true,
+      "detail": "T1 掃描：v11 已註冊 12 候選中 A∧B = 0（A-only：χ、3/3′；B-only：decimation）⟹ 已註冊清單內【無】單一雙功能種子；唯一結構內嚴謹路 = 新算子類（M64 docs/06 成本表）"
+    }
+  ]
+}

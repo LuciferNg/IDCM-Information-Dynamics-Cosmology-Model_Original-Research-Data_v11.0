@@ -3,7 +3,7 @@
 <!-- registry
 pid:     M64
 title:  從虛無生成存在之漲落鏈：生成鏈機制存在性（一次性不穩定 vs 可迭代生成）
-state:   closed
+state:   open
 verdict: negative
 flags:   only-open; generation-chain; void-to-existence; no-forcer; one-shot; new-primitive; no-phi
 owner:   M64
@@ -208,4 +208,22 @@ VA1–VA5 全跑完：scripts 04–08 = 12／20／10／6／11 PASS（docs 02–0
   VG4 種子缺席（v11 0 導出；v10 H1 公設）｜VG5 成本表（≥1 新 primitive ＋ 選擇律 ≥6 bits 或 dof+1）。
 殘留 VW1–VW4；本 M 可解而未解 = 0。
 register：closed / negative；誤引 handoff → M54、M52 已回執（待承接 0）。
+```
+
+---
+
+## §十三 R13 重開輪：原初種子搜尋（2026-12-22 晚；append-only）
+
+```text
+調律者指令：「現在就是要找那個虛空到0,1和推着宇宙每一步單向前進那一個種子」
+⟹ register reopen（state = open）；M65 開檔 topic 綁定被拒（未寫任何 M65 檔）⟹ 同主題 M64 內處置。
+
+T1 雙功能判準：S 須同時 (A) 由虛無生 0/1 區分 與 (B) 非冪等單向步進。
+候選掃描（scripts/10，13/13 PASS）：v11 已註冊 12 對象 A∧B = 0/12
+  A-only：χ 手性（±）、3/3′ 位元（Out(A₅)≅ℤ₂，120/60=2）
+  B-only：decimation（many-to-one；封頂 44）
+線索 L1（未判）：Möbius 步進 T(x)=1/(1+x)：固定點 ⟺ x²+x−1=0；0→1→1/2→2/3→3/5（F_n/F_{n+1}）；
+  |T′|=1/(1+x)²<1（吸引子方向）；det M=−1（每步翻手性）；0,1 仍係輸入、唔在已註冊清單。
+判：已註冊清單內無單一雙功能種子；出路 = 新算子類（docs/06 成本表）／L1 ／(b)。
+state = open（R13 進行中）。
 ```

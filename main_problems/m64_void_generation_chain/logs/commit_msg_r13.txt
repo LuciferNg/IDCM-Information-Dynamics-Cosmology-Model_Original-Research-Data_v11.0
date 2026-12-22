@@ -1,0 +1,7 @@
+M64 R13 重開（種子搜尋首輪）：T1 雙功能掃描 0/12｜線索 L1 Möbius
+
+- 調律者指令：找「虛無→0,1 且單向步進」之種子（VW1/VW4）
+- M65 開檔被拒（topic 綁定）⟹ 零檔案寫入；回滾 pending、恢復 M64 綁定 ⟹ M64 reopen 處置
+- scripts/10（13/13 PASS）＋ docs/08：12 候選 A∧B=0（A-only χ／3/3′；B-only decimation）
+- 線索 L1：Möbius T(x)=1/(1+x)，固定點 ⟺ x²+x−1=0；F_n/F_{n+1}；|T′|<1；det=−1
+- state=open（R13 進行中）
