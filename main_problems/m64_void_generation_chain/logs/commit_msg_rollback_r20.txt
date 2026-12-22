@@ -1,0 +1,8 @@
+M64 回滾：撤回 R20／R20′，檔案樹回復至 2662f6f6（R19）
+
+- 調律者指令：「回滾到 R19 2662f6f6 重推 R20」
+- 工作樹已 checkout 2662f6f6（diff 為空）；刪除 R20／R20′ 全部新增檔：
+  scripts/24、scripts/25、docs/22、docs/23、data/24、data/25、logs/24、logs/25、commit_msg_r20*
+- 01_problem_record §二十七（R20）、§二十八（R20′）與 SESSION_START 兩段已隨 checkout 移除
+- 歷史保留：b600df89／0c9191b0 仍在 git 史中（未 rewrite）；本 commit 只把工作樹帶回 R19 狀態
+- 下一步：由 R19 狀態【重推 R20】（已納入 v10 O213 箭頭判詞，唔再走「時鐘」路線）
