@@ -3,8 +3,8 @@
 <!-- registry
 pid:     M64
 title:  從虛無生成存在之漲落鏈：生成鏈機制存在性（一次性不穩定 vs 可迭代生成）
-state:   registered
-verdict: -
+state:   closed
+verdict: negative
 flags:   only-open; generation-chain; void-to-existence; no-forcer; one-shot; new-primitive; no-phi
 owner:   M64
 created: 2026-12-22
