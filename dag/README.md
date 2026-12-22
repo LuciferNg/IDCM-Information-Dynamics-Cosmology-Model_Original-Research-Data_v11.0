@@ -4,6 +4,15 @@
 （Qdrant `idcm-v11-0`，15,903 points，payload: path/name/type/line/file_sha）。
 本目錄只存**關係與完整性**，兩者以 `(path, file_sha)` join。
 
+## 主程式與版本閘（2026-12-22）
+
+- 共用主程序：`~/Projects/IDCM-Original/dag_engine/dag_engine.py`（build / render / query）
+- 每版本一套 database：`<repo>/dag/dag.json`（v1.0–v11.0，全部已建）
+- 版本閘：`ord(target) > ord(caller)` → 拒（`from_version`）；v11 讀 v1–v11，v10 只讀 v1–v10（exit 9）
+- `tools/dag_build.py`、`tools/dag_render.py` 只係 shim（轉呼叫主程序）
+- cron `692077e67856`「IDCM DAG refresh (all versions)」every 6h、no_agent、script `dag_refresh.py`
+  （獨立 session；有 hash 變化才輸出）
+
 ## 檔案
 
 | 檔 | 內容 | 誰寫 |
