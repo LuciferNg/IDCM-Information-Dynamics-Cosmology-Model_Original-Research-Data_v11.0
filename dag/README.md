@@ -37,6 +37,30 @@ idcm_dag op=refresh                     重建 dag/（唯一寫入，只寫 dag/
 ```
 
 實測（2026-12-22）：`hermes plugins validate` 9 項全過；新 session 真呼叫回傳 nodes=7097／edges=17908。
+改完 plugin 代碼後，跑中之 gateway 仍用舊模組 ⟹ `hermes plugins disable idcm-dag && hermes plugins enable idcm-dag` 強制重載（實測：重載後即見新欄位）。
+
+## register 接合（2026-12-22）
+
+DAG 節點帶 register 權威狀態（sqlite 投影 `o_problem`，唯讀）：
+
+```
+rec:<PID>.rl_state / rl_verdict / rl_state_source / rl_owner / rl_flags
+                     last_kind / last_session（register.jsonl 最新事件）
+counts.records_by_state   {closed 30, partial 27, merged 1, open 1}
+counts.records_by_verdict {partial 27, falsified 12, negative 12, closed 7}
+```
+
+`idcm_dag op=slice` 回傳 `register{...}` 與 `status_conflict`（TOPIC_MAP 狀態欄 vs register state 不一致）；
+`op=stats` 列出全部 `status_conflicts`。**實測 9 個不一致**：
+
+```
+M41  topic_map closed    vs register open      （README block 寫 state: open｜verdict: falsified）
+M53  topic_map registered vs register partial
+M54  registered/closed · M55 registered/closed · M56 registered/partial
+M57  registered/partial  · M58 registered/closed · M59 registered/closed · M60 registered/closed
+```
+
+即 TOPIC_MAP 係 2026-12-14 生成，之後狀態已變 —— DAG 只報告，不改任何一方。
 
 ## 建圖 / 渲染
 

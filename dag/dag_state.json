@@ -1,25 +1,38 @@
 {
  "version": "v11.0",
- "content_hash": "ae7bfb486c348c3d9b8692b817fa32201a4b178c4372f347218a8fd7d415e319",
+ "content_hash": "d388777b1a65e10a8d191925bfa7c6dc1a418132cde0e95b47c3093439738cec",
  "counts": {
-  "nodes": 7097,
-  "edges": 17908,
+  "nodes": 7245,
+  "edges": 18129,
   "nodes_by_type": {
    "record": 59,
-   "doc": 2095,
-   "data": 2924,
-   "script": 2019
+   "doc": 2104,
+   "data": 3053,
+   "script": 2029
   },
   "edges_by_type": {
-   "contains": 7038,
+   "contains": 7186,
    "derives": 63,
    "handoff": 383,
-   "refs_doc": 7253,
-   "refs_script": 3171
+   "refs_doc": 7324,
+   "refs_script": 3173
   },
   "docs_without_inbound_ref": 418,
-  "scripts_without_inbound_ref": 633,
-  "broken_ref_targets": 171
+  "scripts_without_inbound_ref": 643,
+  "broken_ref_targets": 172,
+  "records_by_state": {
+   "closed": 30,
+   "merged": 1,
+   "open": 1,
+   "partial": 27
+  },
+  "records_by_verdict": {
+   "closed": 7,
+   "falsified": 12,
+   "negative": 12,
+   "partial": 27,
+   "—": 1
+  }
  },
  "records": {
   "M10": {
@@ -27,413 +40,708 @@
    "scripts": 30,
    "files": 97,
    "status": "🟡 partial/partial",
-   "events": 74
+   "events": 74,
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "調律者 2026-10-27「開M9 + M10，但本session不直接推」（面型/合法性命題）",
+   "rl_owner": "O85",
+   "last_kind": "handed_off"
   },
   "M11": {
    "docs": 26,
    "scripts": 25,
    "files": 82,
    "status": "🟡 partial/partial",
-   "events": 74
+   "events": 74,
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "manual",
+   "rl_owner": null,
+   "last_kind": "handed_off"
   },
   "M12": {
    "docs": 65,
    "scripts": 89,
    "files": 196,
    "status": "🟡 partial/partial",
-   "events": 171
+   "events": 171,
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "manual",
+   "rl_owner": "M14",
+   "last_kind": "handed_off"
   },
   "M13": {
    "docs": 30,
    "scripts": 38,
    "files": 87,
    "status": "🟡 partial/partial",
-   "events": 66
+   "events": 66,
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "調律者 2026-10-29 指令「3 開新v11 M13」；只開不推",
+   "rl_owner": null,
+   "last_kind": "handed_off"
   },
   "M14": {
    "docs": 61,
    "scripts": 129,
    "files": 260,
    "status": "🟢 closed/closed",
-   "events": 155
+   "events": 155,
+   "rl_state": "closed",
+   "rl_verdict": "closed",
+   "rl_state_source": "manual",
+   "rl_owner": null,
+   "last_kind": "handed_off"
   },
   "M15": {
    "docs": 43,
    "scripts": 46,
    "files": 130,
    "status": "🟡 partial/partial",
-   "events": 148
+   "events": 148,
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "manual",
+   "rl_owner": null,
+   "last_kind": "handed_off"
   },
   "M16": {
    "docs": 37,
    "scripts": 28,
    "files": 178,
    "status": "🟡 partial/partial",
-   "events": 42
+   "events": 42,
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "manual",
+   "rl_owner": null,
+   "last_kind": "handed_off"
   },
   "M17": {
    "docs": 18,
    "scripts": 48,
    "files": 97,
    "status": "🔴 closed/falsified",
-   "events": 55
+   "events": 55,
+   "rl_state": "closed",
+   "rl_verdict": "falsified",
+   "rl_state_source": "manual",
+   "rl_owner": "M17",
+   "last_kind": "note"
   },
   "M18": {
    "docs": 30,
    "scripts": 26,
    "files": 83,
    "status": "🟡 partial/partial",
-   "events": 66
+   "events": 66,
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "調律者 2026-11-14「先開這幾個 M，但不在本 session 推」；M4 §11.5 真缺口（無承擔者）",
+   "rl_owner": "M18",
+   "last_kind": "progress"
   },
   "M19": {
    "docs": 32,
    "scripts": 38,
    "files": 101,
    "status": "🟢 closed/closed",
-   "events": 82
+   "events": 82,
+   "rl_state": "closed",
+   "rl_verdict": "closed",
+   "rl_state_source": "調律者 2026-11-14 先開這幾個 M 但不在本 session 推；M12 L201 未註冊",
+   "rl_owner": "M19",
+   "last_kind": "note"
   },
   "M1": {
-   "docs": 58,
-   "scripts": 61,
-   "files": 181,
+   "docs": 67,
+   "scripts": 71,
+   "files": 329,
    "status": "🟡 partial/partial",
-   "events": 119
+   "events": 123,
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "manual",
+   "rl_owner": "M30",
+   "last_kind": "note"
   },
   "M20": {
    "docs": 16,
    "scripts": 15,
    "files": 38,
    "status": "🟡 partial/partial",
-   "events": 38
+   "events": 38,
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "調律者 2026-11-14 先開這幾個 M 但不在本 session 推；M12 L319 需質性新載體",
+   "rl_owner": "M20",
+   "last_kind": "progress"
   },
   "M21": {
    "docs": 43,
    "scripts": 32,
    "files": 108,
    "status": "🟡 partial/partial",
-   "events": 75
+   "events": 75,
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "調律者 2026-11-14 先開這幾個 M 但不在本 session 推；M15 §9.5 + M8 T1",
+   "rl_owner": "M21",
+   "last_kind": "note"
   },
   "M22": {
    "docs": 37,
    "scripts": 35,
    "files": 108,
    "status": "🟡 partial/partial",
-   "events": 50
+   "events": 50,
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "調律者 2026-11-14 先開這幾個 M 但不在本 session 推；M17 §3 輸入門全部落空",
+   "rl_owner": "M22",
+   "last_kind": "note"
   },
   "M23": {
    "docs": 21,
    "scripts": 16,
    "files": 53,
    "status": "🟡 partial/partial",
-   "events": 23
+   "events": 23,
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "manual",
+   "rl_owner": "M23",
+   "last_kind": "handed_off"
   },
   "M24": {
    "docs": 60,
    "scripts": 81,
    "files": 272,
    "status": "🟡 partial/partial",
-   "events": 103
+   "events": 103,
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "manual",
+   "rl_owner": "M24",
+   "last_kind": "progress"
   },
   "M25": {
    "docs": 20,
    "scripts": 18,
    "files": 70,
    "status": "🔴 closed/falsified",
-   "events": 29
+   "events": 29,
+   "rl_state": "closed",
+   "rl_verdict": "falsified",
+   "rl_state_source": "manual",
+   "rl_owner": "M25",
+   "last_kind": "handed_off"
   },
   "M26": {
    "docs": 17,
    "scripts": 18,
    "files": 53,
    "status": "🔴 closed/falsified",
-   "events": 54
+   "events": 54,
+   "rl_state": "closed",
+   "rl_verdict": "falsified",
+   "rl_state_source": "manual",
+   "rl_owner": null,
+   "last_kind": "note"
   },
   "M27": {
    "docs": 19,
    "scripts": 14,
    "files": 47,
    "status": "🔴 closed/falsified",
-   "events": 33
+   "events": 33,
+   "rl_state": "closed",
+   "rl_verdict": "falsified",
+   "rl_state_source": "manual",
+   "rl_owner": null,
+   "last_kind": "handed_off"
   },
   "M28": {
    "docs": 18,
    "scripts": 19,
    "files": 56,
    "status": "🟡 partial/partial",
-   "events": 56
+   "events": 56,
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "manual",
+   "rl_owner": null,
+   "last_kind": "handed_off"
   },
   "M29": {
    "docs": 13,
    "scripts": 18,
    "files": 44,
    "status": "🟢 closed/closed",
-   "events": 21
+   "events": 21,
+   "rl_state": "closed",
+   "rl_verdict": "closed",
+   "rl_state_source": "manual",
+   "rl_owner": null,
+   "last_kind": "progress"
   },
   "M2": {
    "docs": 9,
    "scripts": 27,
    "files": 90,
    "status": "🟡 partial/partial",
-   "events": 73
+   "events": 73,
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "manual",
+   "rl_owner": "O38",
+   "last_kind": "progress"
   },
   "M30": {
    "docs": 29,
    "scripts": 35,
    "files": 250,
    "status": "🔴 closed/falsified",
-   "events": 46
+   "events": 46,
+   "rl_state": "closed",
+   "rl_verdict": "falsified",
+   "rl_state_source": "manual",
+   "rl_owner": null,
+   "last_kind": "handed_off"
   },
   "M31": {
    "docs": 24,
    "scripts": 39,
    "files": 112,
    "status": "🟢 closed/closed",
-   "events": 227
+   "events": 227,
+   "rl_state": "closed",
+   "rl_verdict": "closed",
+   "rl_state_source": "manual",
+   "rl_owner": null,
+   "last_kind": "note"
   },
   "M32": {
    "docs": 136,
    "scripts": 98,
    "files": 333,
    "status": "🟢 closed/closed",
-   "events": 52
+   "events": 52,
+   "rl_state": "closed",
+   "rl_verdict": "closed",
+   "rl_state_source": "manual",
+   "rl_owner": null,
+   "last_kind": "note"
   },
   "M33": {
    "docs": 12,
    "scripts": 9,
    "files": 30,
    "status": "🔴 closed/falsified",
-   "events": 14
+   "events": 14,
+   "rl_state": "closed",
+   "rl_verdict": "falsified",
+   "rl_state_source": "manual",
+   "rl_owner": null,
+   "last_kind": "handed_off"
   },
   "M34": {
    "docs": 17,
    "scripts": 14,
    "files": 59,
    "status": "🔴 closed/negative",
-   "events": 38
+   "events": 38,
+   "rl_state": "closed",
+   "rl_verdict": "negative",
+   "rl_state_source": "調律者 2026-11-29「開新M待另一session推」",
+   "rl_owner": "M34",
+   "last_kind": "note"
   },
   "M35": {
    "docs": 33,
    "scripts": 42,
    "files": 117,
    "status": "🟢 closed/closed",
-   "events": 54
+   "events": 54,
+   "rl_state": "closed",
+   "rl_verdict": "closed",
+   "rl_state_source": "manual",
+   "rl_owner": null,
+   "last_kind": "note"
   },
   "M36": {
    "docs": 14,
    "scripts": 15,
    "files": 58,
    "status": "🔴 closed/falsified",
-   "events": 17
+   "events": 17,
+   "rl_state": "closed",
+   "rl_verdict": "falsified",
+   "rl_state_source": "manual",
+   "rl_owner": "M36",
+   "last_kind": "handed_off"
   },
   "M37": {
    "docs": 33,
    "scripts": 26,
    "files": 111,
    "status": "🔴 closed/falsified",
-   "events": 31
+   "events": 31,
+   "rl_state": "closed",
+   "rl_verdict": "closed",
+   "rl_state_source": "manual",
+   "rl_owner": "M37",
+   "last_kind": "note"
   },
   "M38": {
    "docs": 13,
    "scripts": 18,
    "files": 65,
    "status": "🔴 closed/negative",
-   "events": 24
+   "events": 24,
+   "rl_state": "closed",
+   "rl_verdict": "negative",
+   "rl_state_source": "manual",
+   "rl_owner": "M38",
+   "last_kind": "handed_off"
   },
   "M39": {
    "docs": 22,
    "scripts": 16,
    "files": 69,
    "status": "🟡 partial/partial",
-   "events": 20
+   "events": 20,
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "manual",
+   "rl_owner": null,
+   "last_kind": "handed_off"
   },
   "M3": {
    "docs": 35,
    "scripts": 33,
    "files": 71,
    "status": "🟡 partial/partial",
-   "events": 63
+   "events": 63,
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "manual",
+   "rl_owner": "M3",
+   "last_kind": "handed_off"
   },
   "M40": {
    "docs": 28,
    "scripts": 14,
    "files": 73,
    "status": "🔴 closed/negative",
-   "events": 50
+   "events": 50,
+   "rl_state": "closed",
+   "rl_verdict": "negative",
+   "rl_state_source": "manual",
+   "rl_owner": "M40",
+   "last_kind": "handed_off"
   },
   "M41": {
    "docs": 40,
    "scripts": 40,
    "files": 156,
    "status": "🔴 closed/falsified",
-   "events": 51
+   "events": 51,
+   "rl_state": "open",
+   "rl_verdict": "falsified",
+   "rl_state_source": "manual",
+   "rl_owner": "M41",
+   "last_kind": "handed_off"
   },
   "M42": {
    "docs": 14,
    "scripts": 6,
    "files": 26,
    "status": "🔴 closed/negative",
-   "events": 4
+   "events": 4,
+   "rl_state": "closed",
+   "rl_verdict": "negative",
+   "rl_state_source": "2026-12-08 調律者『v11 開 新M…此理論對 IDCM 不完備是否能解答』；同 session 已推主判詞（partial）",
+   "rl_owner": "M42",
+   "last_kind": "note"
   },
   "M43": {
    "docs": 24,
    "scripts": 28,
    "files": 106,
    "status": "🔴 closed/falsified",
-   "events": 10
+   "events": 10,
+   "rl_state": "closed",
+   "rl_verdict": "falsified",
+   "rl_state_source": "2026-12-08 調律者『開新Μ，在新session推，有關於IDCM現時明確缺失的環節』；只開不推",
+   "rl_owner": "M43",
+   "last_kind": "note"
   },
   "M44": {
    "docs": 3,
    "scripts": 0,
    "files": 3,
    "status": "🔗 merged",
-   "events": 2
+   "events": 2,
+   "rl_state": "merged",
+   "rl_verdict": null,
+   "rl_state_source": "manual",
+   "rl_owner": "M44",
+   "last_kind": "merged"
   },
   "M45": {
    "docs": 20,
    "scripts": 12,
    "files": 68,
    "status": "🔴 closed/falsified",
-   "events": 18
+   "events": 18,
+   "rl_state": "closed",
+   "rl_verdict": "falsified",
+   "rl_state_source": "manual",
+   "rl_owner": "M45",
+   "last_kind": "closed"
   },
   "M4": {
    "docs": 59,
    "scripts": 57,
    "files": 166,
    "status": "🟡 partial/partial",
-   "events": 171
+   "events": 171,
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "調律者 2026-10-21: 開v11 新M, 將/tmp全部py移入scripts, 新session重建推導鏈及報告文檔",
+   "rl_owner": "M11",
+   "last_kind": "note"
   },
   "M50": {
    "docs": 134,
    "scripts": 74,
    "files": 395,
    "status": "🟡 partial/partial",
-   "events": 133
+   "events": 133,
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "2026-12-10 調律者明示只開題目不推導；M46-M49 保留作扇區理論備用",
+   "rl_owner": "M51",
+   "last_kind": "handed_off"
   },
   "M51": {
    "docs": 84,
    "scripts": 74,
    "files": 276,
    "status": "🔴 closed/negative",
-   "events": 65
+   "events": 65,
+   "rl_state": "closed",
+   "rl_verdict": "negative",
+   "rl_state_source": "manual",
+   "rl_owner": "M51",
+   "last_kind": "note"
   },
   "M52": {
    "docs": 74,
    "scripts": 64,
    "files": 357,
    "status": "🟡 partial/partial",
-   "events": 83
+   "events": 83,
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "manual",
+   "rl_owner": "M52",
+   "last_kind": "handed_off"
   },
   "M53": {
    "docs": 29,
    "scripts": 26,
    "files": 113,
    "status": "📄 registered",
-   "events": 36
+   "events": 36,
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "manual",
+   "rl_owner": "M50",
+   "last_kind": "note"
   },
   "M54": {
    "docs": 13,
    "scripts": 7,
    "files": 32,
    "status": "📄 registered",
-   "events": 5
+   "events": 5,
+   "rl_state": "closed",
+   "rl_verdict": "negative",
+   "rl_state_source": "調律者 2026-12-14 只開不推",
+   "rl_owner": "M54",
+   "last_kind": "closed"
   },
   "M55": {
    "docs": 13,
    "scripts": 17,
    "files": 57,
    "status": "📄 registered",
-   "events": 24
+   "events": 24,
+   "rl_state": "closed",
+   "rl_verdict": "negative",
+   "rl_state_source": "調律者 2026-12-14 只開不推",
+   "rl_owner": "M55",
+   "last_kind": "handed_off"
   },
   "M56": {
    "docs": 16,
    "scripts": 17,
    "files": 60,
    "status": "📄 registered",
-   "events": 7
+   "events": 7,
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "調律者 2026-12-14 只開不推",
+   "rl_owner": "M56",
+   "last_kind": "handed_off"
   },
   "M57": {
    "docs": 40,
    "scripts": 22,
    "files": 104,
    "status": "📄 registered",
-   "events": 32
+   "events": 32,
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "manual",
+   "rl_owner": null,
+   "last_kind": "handed_off"
   },
   "M58": {
    "docs": 13,
    "scripts": 7,
    "files": 32,
    "status": "📄 registered",
-   "events": 13
+   "events": 13,
+   "rl_state": "closed",
+   "rl_verdict": "negative",
+   "rl_state_source": "manual",
+   "rl_owner": null,
+   "last_kind": "note"
   },
   "M59": {
    "docs": 26,
    "scripts": 36,
    "files": 121,
    "status": "📄 registered",
-   "events": 29
+   "events": 29,
+   "rl_state": "closed",
+   "rl_verdict": "falsified",
+   "rl_state_source": "manual",
+   "rl_owner": null,
+   "last_kind": "note"
   },
   "M5": {
    "docs": 70,
    "scripts": 70,
    "files": 215,
    "status": "🟡 partial/partial",
-   "events": 131
+   "events": 131,
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "manual",
+   "rl_owner": "M31",
+   "last_kind": "note"
   },
   "M60": {
    "docs": 13,
    "scripts": 8,
    "files": 36,
    "status": "📄 registered",
-   "events": 13
+   "events": 13,
+   "rl_state": "closed",
+   "rl_verdict": "negative",
+   "rl_state_source": "manual",
+   "rl_owner": null,
+   "last_kind": "handed_off"
   },
   "M61": {
    "docs": 26,
    "scripts": 20,
    "files": 87,
    "status": "closed",
-   "events": 38
+   "events": 38,
+   "rl_state": "closed",
+   "rl_verdict": "negative",
+   "rl_state_source": "調律者 2026-12-14 只開不推",
+   "rl_owner": "M61",
+   "last_kind": "handed_off"
   },
   "M62": {
    "docs": 16,
    "scripts": 31,
    "files": 185,
    "status": "closed",
-   "events": 24
+   "events": 24,
+   "rl_state": "closed",
+   "rl_verdict": "falsified",
+   "rl_state_source": "manual",
+   "rl_owner": null,
+   "last_kind": "note"
   },
   "M63": {
    "docs": 110,
    "scripts": 80,
    "files": 289,
    "status": "closed",
-   "events": 30
+   "events": 30,
+   "rl_state": "closed",
+   "rl_verdict": "negative",
+   "rl_state_source": "manual",
+   "rl_owner": "M53",
+   "last_kind": "handed_off"
   },
   "M6": {
    "docs": 40,
    "scripts": 38,
    "files": 115,
    "status": "🟡 partial/partial",
-   "events": 114
+   "events": 114,
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "manual",
+   "rl_owner": "O38",
+   "last_kind": "note"
   },
   "M7": {
    "docs": 64,
    "scripts": 28,
    "files": 121,
    "status": "🟡 partial/partial",
-   "events": 76
+   "events": 76,
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "調律者2026-10-26『開新m6，在其他session推』（M6已佔⟹M7）",
+   "rl_owner": "O209",
+   "last_kind": "handed_off"
   },
   "M8": {
    "docs": 32,
    "scripts": 27,
    "files": 86,
    "status": "🟡 partial/partial",
-   "events": 63
+   "events": 63,
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "manual",
+   "rl_owner": "M8",
+   "last_kind": "handed_off"
   },
   "M9": {
    "docs": 19,
    "scripts": 20,
    "files": 53,
    "status": "🔴 closed/negative",
-   "events": 35
+   "events": 35,
+   "rl_state": "closed",
+   "rl_verdict": "negative",
+   "rl_state_source": "調律者 2026-10-27「開M9 + M10，但本session不直接推」",
+   "rl_owner": "M9",
+   "last_kind": "handed_off"
   }
  },
  "broken_refs": {
@@ -532,14 +840,6 @@
      "main_problems/m12_cy3_flavour_operator/scripts/l2_independent_verify.py"
     ]
    },
-   "main_problems/m31_record_layer_audit/data/l3_doc_crosscheck.json": {
-    "count": 2,
-    "candidates": [
-     "main_problems/m28_wfield_selfcoupling_g4/data/l3_doc_crosscheck.json",
-     "main_problems/m38_algebraic_identity_carrier/data/l3_doc_crosscheck.json",
-     "main_problems/m12_cy3_flavour_operator/data/l3_doc_crosscheck.json"
-    ]
-   },
    "main_problems/m31_record_layer_audit/data/l2_independent_verify.json": {
     "count": 2,
     "candidates": [
@@ -554,6 +854,14 @@
      "main_problems/m28_wfield_selfcoupling_g4/scripts/l3_doc_crosscheck.py",
      "main_problems/m38_algebraic_identity_carrier/scripts/l3_doc_crosscheck.py",
      "main_problems/m12_cy3_flavour_operator/scripts/l3_doc_crosscheck.py"
+    ]
+   },
+   "main_problems/m31_record_layer_audit/data/l3_doc_crosscheck.json": {
+    "count": 2,
+    "candidates": [
+     "main_problems/m28_wfield_selfcoupling_g4/data/l3_doc_crosscheck.json",
+     "main_problems/m38_algebraic_identity_carrier/data/l3_doc_crosscheck.json",
+     "main_problems/m12_cy3_flavour_operator/data/l3_doc_crosscheck.json"
     ]
    },
    "main_problems/m31_record_layer_audit/scripts/04_rigidity.py": {
@@ -626,18 +934,18 @@
      "main_problems/m58_multicondensate_phase_cosmology/docs/03_r2_prereg.md"
     ]
    },
-   "main_problems/m5_hadron_bound_state_spectrum/docs/28_flavour_blind_theorem.md": {
-    "count": 2,
-    "candidates": [
-     "main_problems/m7_hadron_model_basis/docs/28_flavour_blind_theorem.md",
-     "main_problems/m7_hadron_model_basis/data/snapshots/28_flavour_blind_theorem.md"
-    ]
-   },
    "main_problems/m5_hadron_bound_state_spectrum/docs/27_m5_operator_slot.md": {
     "count": 2,
     "candidates": [
      "main_problems/m7_hadron_model_basis/docs/27_m5_operator_slot.md",
      "main_problems/m7_hadron_model_basis/data/snapshots/27_m5_operator_slot.md"
+    ]
+   },
+   "main_problems/m5_hadron_bound_state_spectrum/docs/28_flavour_blind_theorem.md": {
+    "count": 2,
+    "candidates": [
+     "main_problems/m7_hadron_model_basis/docs/28_flavour_blind_theorem.md",
+     "main_problems/m7_hadron_model_basis/data/snapshots/28_flavour_blind_theorem.md"
     ]
    },
    "main_problems/m5_hadron_bound_state_spectrum/docs/33_label_bridge_nogo.md": {
@@ -699,8 +1007,8 @@
    "main_problems/m15_cross_carrier_flavour/docs/00_33level_structure.md": 1,
    "main_problems/m15_cross_carrier_flavour/data/34_a5_orbital_family.json": 1,
    "main_problems/m15_cross_carrier_flavour/docs/18_verification_audit.md": 1,
-   "main_problems/m15_cross_carrier_flavour/docs/05_split_derivation.md": 1,
    "main_problems/m15_cross_carrier_flavour/docs/13_kappa_first_principles.md": 1,
+   "main_problems/m15_cross_carrier_flavour/docs/05_split_derivation.md": 1,
    "main_problems/m15_cross_carrier_flavour/docs/01_discussion_leads.md": 1,
    "main_problems/p4_cmb_cold_spot/data/frustration_edges.txt": 2,
    "main_problems/p11_little_red_dots/scripts/06_a5_routing_analysis.py": 2,
@@ -709,60 +1017,61 @@
    "main_problems/p10_ktree_structure/scripts/07_structural_proof_force_cy3.py": 1,
    "main_problems/p10_ktree_structure/scripts/06_structural_proof_force_33.py": 1,
    "main_problems/m15_cross_carrier_flavour/data/l2_derived.json": 1,
-   "main_problems/m16_group_selection_principle/docs/04_r1_sector_selection_law.md": 1,
    "main_problems/m16_group_selection_principle/docs/14_lo4_irreducibility.md": 1,
-   "main_problems/m16_group_selection_principle/scripts/27_a5_isomorphism_probe.py": 1,
+   "main_problems/m16_group_selection_principle/docs/04_r1_sector_selection_law.md": 1,
    "main_problems/m16_group_selection_principle/docs/some_missing.md": 1,
+   "main_problems/m16_group_selection_principle/scripts/27_a5_isomorphism_probe.py": 1,
    "main_problems/m16_group_selection_principle/docs/25_problem1_a5_synthesis.md": 1,
    "main_problems/m17_cmb_large_scale_anomalies/docs/NN_slug.md": 2,
    "main_problems/m17_cmb_large_scale_anomalies/data/15_domain_scale.json": 1,
    "main_problems/m17_cmb_large_scale_anomalies/data/14_odd_ladder_u.json": 1,
    "main_problems/m18_hadron_bound_state_layer/data/26_ledger_snapshot.json": 1,
    "main_problems/m19_mode_index_registry/scripts/47_mode_set_structure.py": 2,
+   "main_problems/m1_mass_file_schema/data/72_kstar_c_recheck_deficit_enum.json": 1,
    "main_problems/m20_third_factor_carrier/scripts/NN.py": 1,
    "main_problems/m21_algebra_generator/docs/38_chain_spectrum_derivation.md": 1,
    "main_problems/m22_observational_field_layer/data/34_t4_nogo.json": 1,
-   "main_problems/m22_observational_field_layer/data/01_f_low_band.json": 1,
    "main_problems/m22_observational_field_layer/scripts/01_f_low_band.py": 1,
+   "main_problems/m22_observational_field_layer/data/01_f_low_band.json": 1,
    "main_problems/m24_structural_language_layer/docs/11_common_measure_no_go.md": 3,
    "main_problems/m25_m0_hadamard_zero_reconstruction/data/NN.json": 1,
    "main_problems/m26_product_spectrum_mass_carrier/scripts/02_ktree_33levels.py": 2,
    "main_problems/m2_sync_desync_exchange/data/log_NN.txt": 1,
    "main_problems/m2_sync_desync_exchange/docs/12_alpha_structure.md": 1,
    "main_problems/m2_sync_desync_exchange/scripts/01_tpipe_dag_spectrum.py": 1,
-   "main_problems/m30_m0_scale_live_routes/data/_v11_root.txt": 1,
    "main_problems/m30_m0_scale_live_routes/data/NN.json": 1,
-   "main_problems/m30_m0_scale_live_routes/data/22_...json": 1,
+   "main_problems/m30_m0_scale_live_routes/data/_v11_root.txt": 1,
    "main_problems/m30_m0_scale_live_routes/data/26_...json": 1,
-   "main_problems/m30_m0_scale_live_routes/data/19_...json": 1,
+   "main_problems/m30_m0_scale_live_routes/data/21_...json": 1,
    "main_problems/m30_m0_scale_live_routes/data/20_...json": 1,
    "main_problems/m30_m0_scale_live_routes/data/15_...json": 1,
-   "main_problems/m30_m0_scale_live_routes/data/21_...json": 1,
-   "main_problems/m30_m0_scale_live_routes/data/23_...json": 1,
-   "main_problems/m30_m0_scale_live_routes/data/25_...json": 1,
+   "main_problems/m30_m0_scale_live_routes/data/19_...json": 1,
+   "main_problems/m30_m0_scale_live_routes/data/22_...json": 1,
    "main_problems/m30_m0_scale_live_routes/data/16_...json": 1,
+   "main_problems/m30_m0_scale_live_routes/data/23_...json": 1,
    "main_problems/m30_m0_scale_live_routes/data/18_...json": 1,
+   "main_problems/m30_m0_scale_live_routes/data/25_...json": 1,
    "main_problems/m31_record_layer_audit/data/24_watchlist_history.json": 4,
-   "main_problems/m31_record_layer_audit/data/16_s14_history.json": 5,
    "main_problems/m31_record_layer_audit/data/28_dashboard_history.json": 3,
-   "main_problems/m28_wfield_selfcoupling_g4/data/run_05_final_audit.log": 2,
-   "main_problems/m28_wfield_selfcoupling_g4/data/run_00_repro_gate.log": 2,
+   "main_problems/m31_record_layer_audit/data/16_s14_history.json": 5,
    "main_problems/m28_wfield_selfcoupling_g4/data/run_l3.log": 2,
+   "main_problems/m28_wfield_selfcoupling_g4/data/run_00_repro_gate.log": 2,
    "main_problems/m28_wfield_selfcoupling_g4/data/run_01_mdelta_provenance.log": 2,
+   "main_problems/m28_wfield_selfcoupling_g4/data/run_05_final_audit.log": 2,
    "main_problems/m31_record_layer_audit/data/19_s17_history.json": 2,
    "main_problems/m31_record_layer_audit/docs/57_...md": 1,
-   "main_problems/m28_wfield_selfcoupling_g4/data/run_13_residual_adjudication.log": 1,
-   "main_problems/m14_uds_assignment/data/run_l3_doc_crosscheck.log": 2,
    "main_problems/m7_hadron_model_basis/data/run_25_m2_structure_verify.log": 1,
+   "main_problems/m28_wfield_selfcoupling_g4/data/run_13_residual_adjudication.log": 1,
    "main_problems/m28_wfield_selfcoupling_g4/data/run_11_string_tension.log": 1,
+   "main_problems/m14_uds_assignment/data/run_l3_doc_crosscheck.log": 2,
    "main_problems/m31_record_layer_audit/data/20_s18_history.json": 1,
    "main_problems/m31_record_layer_audit/data/26_mh_history.json": 1,
    "main_problems/m31_record_layer_audit/data/17_s15_history.json": 1,
    "main_problems/m31_record_layer_audit/data/22_s20_history.json": 1,
-   "main_problems/m31_record_layer_audit/data/25_e6_watch.json": 1,
    "main_problems/m31_record_layer_audit/data/25_e6_history.json": 1,
-   "main_problems/m32_r14_dim40_provenance/data/57_points_partial.json": 2,
+   "main_problems/m31_record_layer_audit/data/25_e6_watch.json": 1,
    "main_problems/m32_r14_dim40_provenance/data/58_points.json": 1,
+   "main_problems/m32_r14_dim40_provenance/data/57_points_partial.json": 2,
    "main_problems/m3_omega_ratio_lock/data/09_round9.out": 1,
    "main_problems/m33_mass_channel_reestablishment/scripts/xx.py": 1,
    "main_problems/m34_a5_breaking_label_source/docs/00_33level_structure.md": 2,
@@ -770,15 +1079,15 @@
    "main_problems/m26_product_spectrum_mass_carrier/scripts/07_achievability.py": 1,
    "main_problems/m36_alternate_carrier_flavour_source/scripts/12_carrier_invariance.py": 1,
    "main_problems/m37_bigrading_layer/data/15_r12_assumed_sigma.json": 1,
-   "main_problems/m37_bigrading_layer/docs/11_common_measure_no_go.md": 1,
    "main_problems/m37_bigrading_layer/data/05_audit.json": 2,
+   "main_problems/m37_bigrading_layer/docs/11_common_measure_no_go.md": 1,
    "main_problems/m37_bigrading_layer/scripts/NN_x.py": 1,
-   "main_problems/m3_omega_ratio_lock/docs/17_omegab_tension_root.md": 2,
-   "main_problems/m3_omega_ratio_lock/docs/13_chain_from_icosahedral.md": 2,
-   "main_problems/m3_omega_ratio_lock/scripts/11_chain_from_icosahedral.py": 1,
-   "main_problems/m3_omega_ratio_lock/docs/01_energy_budget.md": 1,
-   "main_problems/m3_omega_ratio_lock/docs/04_split_hypothesis.md": 2,
    "main_problems/m3_omega_ratio_lock/docs/31_energy_budget.md": 1,
+   "main_problems/m3_omega_ratio_lock/scripts/11_chain_from_icosahedral.py": 1,
+   "main_problems/m3_omega_ratio_lock/docs/17_omegab_tension_root.md": 2,
+   "main_problems/m3_omega_ratio_lock/docs/01_energy_budget.md": 1,
+   "main_problems/m3_omega_ratio_lock/docs/13_chain_from_icosahedral.md": 2,
+   "main_problems/m3_omega_ratio_lock/docs/04_split_hypothesis.md": 2,
    "main_problems/m43_rank1_embedding_layer/scripts/05_final_verification.py": 2,
    "main_problems/m43_rank1_embedding_layer/scripts/07_u3_three_chain.py": 1,
    "main_problems/m43_rank1_embedding_layer/docs/04_open_problem_closure.md": 1,
@@ -790,8 +1099,8 @@
    "main_problems/m4_mass_spectral_readout/docs/37_m4_closeout_readiness.md": 1,
    "main_problems/m4_mass_spectral_readout/docs/19_m4_handoff_processing.md": 2,
    "main_problems/m4_mass_spectral_readout/data/13_mdmu.json": 1,
-   "main_problems/m4_mass_spectral_readout/docs/22_channel_split_identifiability.md": 2,
    "main_problems/m4_mass_spectral_readout/docs/11_o_m4_em_operator_nogo.md": 2,
+   "main_problems/m4_mass_spectral_readout/docs/22_channel_split_identifiability.md": 2,
    "main_problems/m4_mass_spectral_readout/data/10_bridge.json": 1,
    "main_problems/m50_field_theory_restart/data/58_drift_audit.json": 1,
    "main_problems/m51_yukawa_anomalous_dimension_irfp/data/09_r10_routeA.json": 4,
@@ -818,22 +1127,22 @@
    "main_problems/p11_little_red_dots/data/a5_routing_weighted.json": 1,
    "main_problems/m62_nonhermitian_spectral_span/scripts/NN_register.py": 1,
    "main_problems/m62_nonhermitian_spectral_span/docs/10_r3_capacity_theorem.md": 2,
-   "main_problems/m62_nonhermitian_spectral_span/scripts/17_audit_r3.py": 3,
    "main_problems/m62_nonhermitian_spectral_span/data/17.json": 3,
-   "main_problems/m62_nonhermitian_spectral_span/data/10.json": 1,
-   "main_problems/m62_nonhermitian_spectral_span/data/11.json": 1,
+   "main_problems/m62_nonhermitian_spectral_span/scripts/17_audit_r3.py": 3,
    "main_problems/m62_nonhermitian_spectral_span/data/12.json": 1,
-   "main_problems/m62_nonhermitian_spectral_span/data/16.json": 1,
+   "main_problems/m62_nonhermitian_spectral_span/data/11.json": 1,
+   "main_problems/m62_nonhermitian_spectral_span/data/10.json": 1,
    "main_problems/m62_nonhermitian_spectral_span/data/15.json": 1,
-   "main_problems/m62_nonhermitian_spectral_span/data/04.json": 1,
-   "main_problems/m62_nonhermitian_spectral_span/data/06.json": 1,
+   "main_problems/m62_nonhermitian_spectral_span/data/16.json": 1,
    "main_problems/m62_nonhermitian_spectral_span/data/02.json": 1,
-   "main_problems/m62_nonhermitian_spectral_span/data/05.json": 1,
    "main_problems/m62_nonhermitian_spectral_span/data/03.json": 1,
+   "main_problems/m62_nonhermitian_spectral_span/data/05.json": 1,
+   "main_problems/m62_nonhermitian_spectral_span/data/06.json": 1,
+   "main_problems/m62_nonhermitian_spectral_span/data/04.json": 1,
    "main_problems/m7_hadron_model_basis/scripts/01_repro_gate.py": 11,
+   "main_problems/m7_hadron_model_basis/data/02_definition_freeze.json": 6,
    "main_problems/m7_hadron_model_basis/scripts/02_definition_freeze.py": 6,
    "main_problems/m7_hadron_model_basis/data/01_repro_gate.json": 6,
-   "main_problems/m7_hadron_model_basis/data/02_definition_freeze.json": 6,
    "main_problems/m7_hadron_model_basis/data/63_odd_v_factor_theorem.json": 1,
    "main_problems/m8_m0_fan_rederivation/scripts/00_x.py": 1,
    "main_problems/m9_lepton_sector_audit/docs/02_transfer_matrix_closure.md": 1,
@@ -922,5 +1231,5 @@
   "main_problems/m19_mode_index_registry/docs/09_oa_closure.md",
   "main_problems/m19_mode_index_registry/docs/10_single_mode_and_provenance.md"
  ],
- "generated_at": "2026-12-21T19:00:48+00:00"
+ "generated_at": "2026-12-22T09:34:51+00:00"
 }

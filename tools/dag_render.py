@@ -85,6 +85,9 @@ def build(dag):
             "",
             f"狀態：{r.get('status','—')}｜docs {len(docs)}｜scripts {len(scripts)}｜"
             f"register 事件 {r.get('events',0)}｜最後事件 {r.get('last_event','—')}",
+            f"register：state={r.get('rl_state','—')} verdict={r.get('rl_verdict','—')} "
+            f"owner={r.get('rl_owner') or '—'} last_kind={r.get('last_kind','—')} "
+            f"state_source={r.get('rl_state_source','—')}",
             f"節點：`rec:{pid}`｜目錄：`{r['dir']}`",
             "",
             "## 文件",
@@ -112,7 +115,8 @@ def build(dag):
         body = "\n".join(head)
         files[f"dag/index/{pid}.md"] = body
         global_lines += [f"## {pid} — {r.get('title','')}", "",
-                         f"狀態 {r.get('status','—')}｜docs {len(docs)}｜scripts {len(scripts)}"
+                         f"狀態 {r.get('status','—')}｜register {r.get('rl_state','—')}/{r.get('rl_verdict','—')}"
+                         f"｜docs {len(docs)}｜scripts {len(scripts)}"
                          f"｜孤立 {len(orphan)}｜[切片](index/{pid}.md)", ""]
 
     global_lines += ["## 斷鏈（警告清單，前 20）", "", "| 目標 | 次數 |", "|:--|--:|"]

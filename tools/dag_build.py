@@ -23,6 +23,7 @@ import hashlib
 import json
 import os
 import re
+import sqlite3
 import sys
 from collections import Counter, defaultdict
 from datetime import datetime, timezone
@@ -105,6 +106,50 @@ def load_register():
     return handoffs, ev_count, last_ts
 
 
+def load_register_meta():
+    """pid → {count, last_ts, last_kind, last_session}（由 register.jsonl）。"""
+    meta = {}
+    if not REG.exists():
+        return meta
+    for line in REG.read_text(encoding="utf-8").splitlines():
+        if not line.strip():
+            continue
+        try:
+            r = json.loads(line)
+        except Exception:
+            continue
+        pid = str(r.get("pid") or "")
+        if not pid:
+            continue
+        ts = str(r.get("ts") or "")
+        m = meta.setdefault(pid, {"count": 0, "last_ts": "", "last_kind": "", "last_session": ""})
+        m["count"] += 1
+        if ts >= m["last_ts"]:
+            m["last_ts"] = ts
+            m["last_kind"] = str(r.get("kind") or "")
+            m["last_session"] = str(r.get("session") or "-")
+    return meta
+
+
+def load_register_state():
+    """pid → register 的權威狀態列（sqlite 投影；唯讀開檔）。"""
+    db = REG.parent / "register.sqlite"
+    if not db.exists():
+        return {}
+    out = {}
+    try:
+        con = sqlite3.connect(f"file:{db}?mode=ro", uri=True)
+        con.row_factory = sqlite3.Row
+        for r in con.execute("SELECT pid, state, verdict, state_source, owner, slug, flags FROM o_problem"):
+            out[r["pid"]] = {"state": r["state"], "verdict": r["verdict"],
+                             "state_source": r["state_source"], "owner": r["owner"],
+                             "slug": r["slug"], "flags": r["flags"]}
+        con.close()
+    except Exception:
+        return {}
+    return out
+
+
 def _classify_broken(broken, root: Path):
     """斷鏈目標分類：renamed（同記錄內同名檔已改名）／moved（同名檔在別記錄）／missing。"""
     name_index = {}
@@ -173,7 +218,7 @@ def main():
                 if rd.exists():
                     for ln in rd.read_text(encoding="utf-8", errors="replace").splitlines():
                         if ln.startswith("# "):
-                            title = ln[2:].strip()
+                            title = re.sub(r"^[MP]\d+\s*[—\-:：]+\s*", "", ln[2:].strip())
                             break
             nodes[f"rec:{rid}"].update({"title": title, "status": meta["status"],
                                         "meta_source": "topic_map"})
@@ -203,6 +248,7 @@ def main():
                 if ln.startswith("# "):
                     title = ln[2:].strip()
                     break
+        title = re.sub(r"^[MP]\d+\s*[—\-:：]+\s*", "", title)
         nd.update({"title": title or d.name, "status": _st.get(rid, ""), "meta_source": "fs+register"})
 
     # ── 內容引用：doc/script → doc/script ─────────────────
@@ -248,6 +294,8 @@ def main():
 
     # ── register handoff：記錄 → 記錄 ─────────────────────
     handoffs, ev_count, last_ts = load_register()
+    rmeta = load_register_meta()
+    rstate = load_register_state()
     for (src, dst), (ts, note) in handoffs.items():
         if f"rec:{src}" in nodes and f"rec:{dst}" in nodes:
             edges.append({"s": f"rec:{src}", "t": f"rec:{dst}", "type": "handoff", "ts": ts, "note": note[:120]})
@@ -256,6 +304,15 @@ def main():
             p = rid[4:]
             nodes[rid]["events"] = ev_count.get(p, 0)
             nodes[rid]["last_event"] = last_ts.get(p, "")
+            m_ = rmeta.get(p)
+            if m_:
+                nodes[rid]["last_kind"] = m_["last_kind"]
+                nodes[rid]["last_session"] = m_["last_session"]
+            st_ = rstate.get(p)
+            if st_:
+                nodes[rid].update({"rl_state": st_["state"], "rl_verdict": st_["verdict"],
+                                   "rl_state_source": st_["state_source"], "rl_owner": st_["owner"],
+                                   "rl_flags": st_["flags"]})
 
     # ── 去重 + 排序 ─────────────────────────────────────
     seen, dedup = set(), []
@@ -287,7 +344,11 @@ def main():
                    "nodes_by_type": dict(ntype), "edges_by_type": dict(etype),
                    "docs_without_inbound_ref": docs_no_in,
                    "scripts_without_inbound_ref": scripts_no_in,
-                   "broken_ref_targets": len(broken)},
+                   "broken_ref_targets": len(broken),
+                   "records_by_state": dict(sorted(Counter((n.get("rl_state") or "—") for n in nodes.values()
+                                                            if n["type"] == "record").items())),
+                   "records_by_verdict": dict(sorted(Counter((n.get("rl_verdict") or "—") for n in nodes.values()
+                                                              if n["type"] == "record").items()))},
     }
     # hash 只覆蓋內容（sha / 結構 / 邊），剔除 mtime 與 generated_at ⟹ 重跑必同
     proj = {"nodes": {k: {kk: vv for kk, vv in v.items() if kk != "mtime"} for k, v in payload["nodes"].items()},
@@ -302,7 +363,9 @@ def main():
         "version": "v11.0",
         "content_hash": payload["content_hash"],
         "counts": payload["counts"],
-        "records": {rid[4:]: {k: nodes[rid].get(k) for k in ("docs", "scripts", "files", "status", "events")}
+        "records": {rid[4:]: {k: nodes[rid].get(k) for k in ("docs", "scripts", "files", "status", "events",
+                                                              "rl_state", "rl_verdict", "rl_state_source",
+                                                              "rl_owner", "last_kind")}
                     for rid in nodes if rid.startswith("rec:")},
         "broken_refs": dict(sorted(broken.items(), key=lambda kv: (-kv[1], kv[0]))[:50]),
         "broken_classified": _classify_broken(broken, root),

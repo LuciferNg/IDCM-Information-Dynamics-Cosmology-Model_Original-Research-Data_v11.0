@@ -11806,36 +11806,675 @@
    "type": "doc",
    "path": "main_problems/m1_mass_file_schema/01_problem_record.md",
    "record": "M1",
-   "bytes": 48005,
-   "sha": "3715ce5973be9521aee04a5d8752f223e0363050285a943146f74746c83c2ce1",
-   "mtime": "2026-12-21T18:58:14.954275+00:00"
+   "bytes": 50718,
+   "sha": "0bd24664cf4c38407ea1954418c339fc0089f2aaedec945a0696967ecb43edbe",
+   "mtime": "2026-12-22T09:34:31.566385+00:00"
   },
   "file:main_problems/m1_mass_file_schema/README.md": {
    "id": "file:main_problems/m1_mass_file_schema/README.md",
    "type": "doc",
    "path": "main_problems/m1_mass_file_schema/README.md",
    "record": "M1",
-   "bytes": 10447,
-   "sha": "00f114de9ccf4c491cab50e84584a47a3c340d0601a7b55966bba04ff600279a",
-   "mtime": "2026-12-21T18:58:14.958276+00:00"
+   "bytes": 11611,
+   "sha": "99e3a64902015612b6eae565bebd0f8d66d5297134019fba7203a0b12980f946",
+   "mtime": "2026-12-22T09:28:08.474672+00:00"
   },
   "file:main_problems/m1_mass_file_schema/SESSION_START.md": {
    "id": "file:main_problems/m1_mass_file_schema/SESSION_START.md",
    "type": "doc",
    "path": "main_problems/m1_mass_file_schema/SESSION_START.md",
    "record": "M1",
-   "bytes": 20181,
-   "sha": "b8bb608997ba63ff33266e4359a9bf81f541057a289e299d6ff29dc0654d8b12",
-   "mtime": "2026-12-21T06:49:50.677769+00:00"
+   "bytes": 22668,
+   "sha": "1f15e4219f739be01b62fe2ff90bdd24c2d600bbf572cb07728a5ee3c6309add",
+   "mtime": "2026-12-22T08:35:41.071808+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/00_layer_perturbation.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/00_layer_perturbation.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/00_layer_perturbation.json",
+   "record": "M1",
+   "bytes": 6159,
+   "sha": "30b4905916d4495d2893b63a15aaf40e248fba1d312c3d7b2ee7c90e6a2e9462",
+   "mtime": "2026-12-22T07:49:27.737554+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/01_multiplicity.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/01_multiplicity.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/01_multiplicity.json",
+   "record": "M1",
+   "bytes": 7261,
+   "sha": "888393060adb14325354bddaff67a34b3c46d97f6bd6b79fe97fc0c0809d80c7",
+   "mtime": "2026-12-22T07:49:52.075328+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/02_mc_null.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/02_mc_null.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/02_mc_null.json",
+   "record": "M1",
+   "bytes": 2865,
+   "sha": "f189d91cfebb7a5e3b9f50413bd90e1d9b870386653490ccfdd09b6548e50743",
+   "mtime": "2026-12-22T07:49:57.423419+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/03_canonical.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/03_canonical.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/03_canonical.json",
+   "record": "M1",
+   "bytes": 3772,
+   "sha": "74d612262b42a7c4bde0d143daf2293959d4b4cce701fce54268346a74b055b9",
+   "mtime": "2026-12-22T07:50:23.245432+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/04_three_chain.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/04_three_chain.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/04_three_chain.json",
+   "record": "M1",
+   "bytes": 4644,
+   "sha": "c138c1905849d6fbd5f1812ee15b170835eea33748aa047dcaf1172a14382eb0",
+   "mtime": "2026-12-22T07:50:23.501437+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/06_multiquantum.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/06_multiquantum.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/06_multiquantum.json",
+   "record": "M1",
+   "bytes": 4968,
+   "sha": "973b04c1a457e6aef95330e687e8d866448efbd725388702ae3b3e3c5abcc849",
+   "mtime": "2026-12-22T07:50:36.434484+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/07_downstream.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/07_downstream.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/07_downstream.json",
+   "record": "M1",
+   "bytes": 4116,
+   "sha": "14c915a6548a21c36a5bcc88fbd758cabfee0a605577e839483fc1fef41b95de",
+   "mtime": "2026-12-22T07:50:38.818540+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/08_handoff_adjudication.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/08_handoff_adjudication.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/08_handoff_adjudication.json",
+   "record": "M1",
+   "bytes": 3762,
+   "sha": "7ef25b33527dc31fe0ab28da495b21901001e6415d3983c64ab3844509bb64d9",
+   "mtime": "2026-12-22T07:50:39.126549+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/11_residual_push.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/11_residual_push.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/11_residual_push.json",
+   "record": "M1",
+   "bytes": 6008,
+   "sha": "42d8427f16e405d379198cfe7fb55e136b00eabd168559bcf0becb6df2b7976f",
+   "mtime": "2026-12-22T07:51:05.849406+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/15_cross_record_quotes.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/15_cross_record_quotes.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/15_cross_record_quotes.json",
+   "record": "M1",
+   "bytes": 4384,
+   "sha": "7e64ba14417a9f9e9fcfe7e67a1ede01fca2ac8c47514c81a1261c2101877a4a",
+   "mtime": "2026-11-30T17:53:21.868874+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/16_reference_values.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/16_reference_values.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/16_reference_values.json",
+   "record": "M1",
+   "bytes": 3679,
+   "sha": "ac91ee3a97dde63183d7c4c32c75796e2b8a25b5b65cf42c60f57ce18bdc6693",
+   "mtime": "2026-12-22T07:51:06.081412+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/17_retired_values.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/17_retired_values.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/17_retired_values.json",
+   "record": "M1",
+   "bytes": 2685,
+   "sha": "fa022808e62fb4934e8ae44575aebb01722cf521cfe4bceb94bec3dd06efb3d1",
+   "mtime": "2026-12-01T10:27:44.643988+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/18_residual_push2.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/18_residual_push2.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/18_residual_push2.json",
+   "record": "M1",
+   "bytes": 5834,
+   "sha": "2eb98830a6f9adc3fbe14125ea637927f1761593ad85cf0ad75ee9d7ffc03288",
+   "mtime": "2026-12-22T07:51:55.154025+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/19_coverage_tail.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/19_coverage_tail.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/19_coverage_tail.json",
+   "record": "M1",
+   "bytes": 2778,
+   "sha": "e25e65401caa83e012a49766faad63ddf152c7a3a6c7c91d3b7d9ce458e4a6b8",
+   "mtime": "2026-12-22T07:53:21.501484+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/20_nq_capacity.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/20_nq_capacity.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/20_nq_capacity.json",
+   "record": "M1",
+   "bytes": 5663,
+   "sha": "b908250b11a7ed10a7559e2ac43b496c4f22c8878326cfe445531afd4784a654",
+   "mtime": "2026-12-22T07:53:23.517555+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/21_single_mode_window.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/21_single_mode_window.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/21_single_mode_window.json",
+   "record": "M1",
+   "bytes": 4575,
+   "sha": "eb2f51d17e67064e587d48792f012ec0440111d30e6bdd726798393e5b5a8c80",
+   "mtime": "2026-12-20T17:39:50.490165+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/22_nq_bound_support.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/22_nq_bound_support.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/22_nq_bound_support.json",
+   "record": "M1",
+   "bytes": 3113,
+   "sha": "b422c372405d907fc34cb5106e2bf73af26b54f9fd1e4b4bb8503ea9134c76ab",
+   "mtime": "2026-12-20T17:57:37.596991+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/23_external_quotes.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/23_external_quotes.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/23_external_quotes.json",
+   "record": "M1",
+   "bytes": 1127,
+   "sha": "a1dd1ac8a4fd5fc5e7fb3328ad814f1b14570660dc52ffa6a4b2eebe40a2bcee",
+   "mtime": "2026-12-20T17:57:37.600991+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/24_nq_window.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/24_nq_window.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/24_nq_window.json",
+   "record": "M1",
+   "bytes": 17504,
+   "sha": "4cbb6afe42f3653708798d3bfc3e7f3a1c24e9d7aa1641d7b6b065df5adf2b8d",
+   "mtime": "2026-12-22T05:31:39.183657+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/25_r7_correction.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/25_r7_correction.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/25_r7_correction.json",
+   "record": "M1",
+   "bytes": 4716,
+   "sha": "d9674ed1e4bb6c778c2fae41a76b6ad5b3e32d12c20dc10e11705f73d29ebc6a",
+   "mtime": "2026-12-22T05:31:39.263660+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/26_m0_sensitivity.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/26_m0_sensitivity.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/26_m0_sensitivity.json",
+   "record": "M1",
+   "bytes": 12290,
+   "sha": "2f538c74aa0c0776bd3d3d6e3d19761b9f056331aa5b94d286fe313c39b12d8c",
+   "mtime": "2026-12-22T05:31:39.339664+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/27_explicit_decomposition.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/27_explicit_decomposition.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/27_explicit_decomposition.json",
+   "record": "M1",
+   "bytes": 41536,
+   "sha": "585dcfca8260dbf995e9afd2fbb9fb89c2801ea51184e9e164594b4ce90a1cc2",
+   "mtime": "2026-12-22T05:31:55.556398+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/28_kstar_existence.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/28_kstar_existence.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/28_kstar_existence.json",
+   "record": "M1",
+   "bytes": 2434,
+   "sha": "d69b4055e98af9892027b235e379c88bd5319d22538ec2ac7d993d54ecea27a8",
+   "mtime": "2026-12-20T20:19:24.324807+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/29_kstar_curve_and_total_support.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/29_kstar_curve_and_total_support.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/29_kstar_curve_and_total_support.json",
+   "record": "M1",
+   "bytes": 15984,
+   "sha": "859a77a66127f35e5fcb91ebe3862ecb48d4ef1ff6e0eca7a55fb8043f5204e6",
+   "mtime": "2026-12-20T20:55:07.918231+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/30_min_slots_exact.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/30_min_slots_exact.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/30_min_slots_exact.json",
+   "record": "M1",
+   "bytes": 4346,
+   "sha": "fa2120e676c25c63362e7bdbeaf94d33470fcf6e9ed16bde075c07922478e676",
+   "mtime": "2026-12-20T21:19:00.257862+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/31_resolution_null_test.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/31_resolution_null_test.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/31_resolution_null_test.json",
+   "record": "M1",
+   "bytes": 8825,
+   "sha": "66856d4b38e5d1bc0d698a655623af456b45014471389eff7fe4dac1080acbba",
+   "mtime": "2026-12-20T21:08:22.362357+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/32_light_sector_nogo.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/32_light_sector_nogo.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/32_light_sector_nogo.json",
+   "record": "M1",
+   "bytes": 2227,
+   "sha": "dc07b013b1792e523613bbd31e4cd564d2f8035184cbca63487ab60e0c281386",
+   "mtime": "2026-12-20T21:19:39.437988+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/33_light_multislot_exact.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/33_light_multislot_exact.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/33_light_multislot_exact.json",
+   "record": "M1",
+   "bytes": 5533,
+   "sha": "38a04ccf8849973479a75d75f0e96069198fb7bfae91fcaca371d9b7a7e7b8cb",
+   "mtime": "2026-12-21T03:33:05.838789+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/34_tau_min_slots_exact.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/34_tau_min_slots_exact.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/34_tau_min_slots_exact.json",
+   "record": "M1",
+   "bytes": 1998,
+   "sha": "9e5427c3ce59b0ed988b52adfb306670c4540bd803610f0ef71f0a0f2df5f2a3",
+   "mtime": "2026-12-21T04:25:39.341772+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/35_zero_residual_nogo.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/35_zero_residual_nogo.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/35_zero_residual_nogo.json",
+   "record": "M1",
+   "bytes": 2688,
+   "sha": "8942c422c7107275ebdd16fa4672749901f8ed0af71a3a20a9619a95bd9f70b9",
+   "mtime": "2026-12-21T04:48:26.879494+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/36_kernel_galois_structure.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/36_kernel_galois_structure.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/36_kernel_galois_structure.json",
+   "record": "M1",
+   "bytes": 3165,
+   "sha": "c8b42d13ed5049ab30210e001b6bc0eca8b5c66cf0fed6be731b6804e0f64562",
+   "mtime": "2026-12-21T04:53:48.196843+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/37_kernel_explicit_basis.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/37_kernel_explicit_basis.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/37_kernel_explicit_basis.json",
+   "record": "M1",
+   "bytes": 10809,
+   "sha": "63d757f8157dc27795331ba9df5df3b3794ea57bd045320880754952d46bbb5d",
+   "mtime": "2026-12-21T05:07:37.382950+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/38_kernel_basis_closed_form.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/38_kernel_basis_closed_form.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/38_kernel_basis_closed_form.json",
+   "record": "M1",
+   "bytes": 4164,
+   "sha": "9a123a6e9b521a65c1e81748ccd96a1d142af80188b719169bbcb58bfe59a034",
+   "mtime": "2026-12-21T05:12:07.834043+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/39_f0_f1_crosscheck.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/39_f0_f1_crosscheck.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/39_f0_f1_crosscheck.json",
+   "record": "M1",
+   "bytes": 3940,
+   "sha": "eb8319ac49f227ea1176cb7507169965399a64b447f02ad1c876d3407acdff75",
+   "mtime": "2026-12-21T06:47:28.814882+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/40_lambda_max_dual.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/40_lambda_max_dual.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/40_lambda_max_dual.json",
+   "record": "M1",
+   "bytes": 5425,
+   "sha": "0af260c666602e5a0029fc0e1676bc0fa10b0d80e850f660d74fbe2a4d5f2266",
+   "mtime": "2026-12-21T06:50:17.178655+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/41_scale_grid_zero_residual.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/41_scale_grid_zero_residual.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/41_scale_grid_zero_residual.json",
+   "record": "M1",
+   "bytes": 11501,
+   "sha": "605923aa00b3a5833c291ccf5f1f4abda5e7bf7e24d28181345b579df094bbf2",
+   "mtime": "2026-12-21T09:03:30.936895+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/42_m0_window_vs_external.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/42_m0_window_vs_external.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/42_m0_window_vs_external.json",
+   "record": "M1",
+   "bytes": 3084,
+   "sha": "5f5b3c3cf3c733dd709d4e80e0ac783552cc54c59e0a87502ce1dc6f9dc930a2",
+   "mtime": "2026-12-21T09:22:28.545680+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/43_integer_min_support.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/43_integer_min_support.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/43_integer_min_support.json",
+   "record": "M1",
+   "bytes": 9313,
+   "sha": "165deadd580d3efe4712214f9956b3d16eac8a76e685091386267c73dbe2154c",
+   "mtime": "2026-12-21T09:33:31.345760+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/44_odd_integer_lower_bound.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/44_odd_integer_lower_bound.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/44_odd_integer_lower_bound.json",
+   "record": "M1",
+   "bytes": 2998,
+   "sha": "9f7566558ee4d705f09ef64b59525f908313e76e23a9ea821ee07ebc4e030085",
+   "mtime": "2026-12-21T09:59:06.167518+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/45_integer_support_le6.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/45_integer_support_le6.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/45_integer_support_le6.json",
+   "record": "M1",
+   "bytes": 9456,
+   "sha": "6c3ddf5d501673edd7359874aebb88dd33ab0c333481d84e29773ab735872c7b",
+   "mtime": "2026-12-21T11:41:09.418606+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/46_mstar_structural_adjudication.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/46_mstar_structural_adjudication.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/46_mstar_structural_adjudication.json",
+   "record": "M1",
+   "bytes": 2332,
+   "sha": "08b038e4e1d5e1ddd10169ea38b8a432378bd5f8c0787c8ad38ca45efe5fd154",
+   "mtime": "2026-12-21T11:41:36.023172+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/47_parity_theorem.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/47_parity_theorem.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/47_parity_theorem.json",
+   "record": "M1",
+   "bytes": 2133,
+   "sha": "7d3f7909720355edeea22041d127f3c9b9ecc0aaf06c81528bd016912f52207e",
+   "mtime": "2026-12-21T11:49:05.123794+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/48_even_index_lemma.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/48_even_index_lemma.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/48_even_index_lemma.json",
+   "record": "M1",
+   "bytes": 1425,
+   "sha": "f6a64c0845ccaee60f7f22068efd713c4d0bafa36b1eb576f294a3bb55793d39",
+   "mtime": "2026-12-21T11:56:56.201702+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/49_even_support_law.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/49_even_support_law.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/49_even_support_law.json",
+   "record": "M1",
+   "bytes": 5119,
+   "sha": "8dbc067d26844f06512c9e3130265efe41d5a1a193f5fe9ef958845d846251f0",
+   "mtime": "2026-12-21T12:02:22.740605+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/50_rationality_criterion.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/50_rationality_criterion.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/50_rationality_criterion.json",
+   "record": "M1",
+   "bytes": 1376,
+   "sha": "7f157ff2428a0f2380edb7beae5469b74c750713a2884d751d638084fc0e19f0",
+   "mtime": "2026-12-21T12:03:58.620547+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/51_kstar_c_recheck.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/51_kstar_c_recheck.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/51_kstar_c_recheck.json",
+   "record": "M1",
+   "bytes": 2267,
+   "sha": "72a9df9ef2d561ca4a7917d78717480089e03e580133f8ccefd5bde179f3fddd",
+   "mtime": "2026-12-21T14:02:48.708721+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/52_kstar_input_sensitivity.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/52_kstar_input_sensitivity.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/52_kstar_input_sensitivity.json",
+   "record": "M1",
+   "bytes": 22094,
+   "sha": "bd14c26c2ead77a1d4ba304ad24d17dad71d528b6ffd727a64cab518c9c0dedb",
+   "mtime": "2026-12-21T14:40:41.313066+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/53_floor_k_structure.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/53_floor_k_structure.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/53_floor_k_structure.json",
+   "record": "M1",
+   "bytes": 7109,
+   "sha": "c836f930ed11c84008221c5d89157808b955cbb3d7bb7f547f0b864d1842ec93",
+   "mtime": "2026-12-21T14:55:38.792305+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/54_density_heuristic.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/54_density_heuristic.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/54_density_heuristic.json",
+   "record": "M1",
+   "bytes": 8251,
+   "sha": "ffd081d7c491234cf9d694f8a88d97cb13ccc0297ef8fd60e4e385cb64553b12",
+   "mtime": "2026-12-21T15:27:23.565309+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/55_integer_collisions.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/55_integer_collisions.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/55_integer_collisions.json",
+   "record": "M1",
+   "bytes": 1853,
+   "sha": "515ac3d6b8544389c5989ec35247346ed723a7fd14734ef795ea8c4c76c0f007",
+   "mtime": "2026-12-21T15:28:06.730849+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/56_separation_bound.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/56_separation_bound.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/56_separation_bound.json",
+   "record": "M1",
+   "bytes": 2367,
+   "sha": "4178465da580a00c373230568833f0b254968bd9c9c8ad057646281592fd27f5",
+   "mtime": "2026-12-21T15:35:19.869948+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/57_trace_selection_rule.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/57_trace_selection_rule.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/57_trace_selection_rule.json",
+   "record": "M1",
+   "bytes": 2910,
+   "sha": "45b170cd02baa674e1bc9eca23df110f93537a8a2d0577a5c8db983542e24a6b",
+   "mtime": "2026-12-21T15:44:09.397023+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/58_value_formula_all_supports.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/58_value_formula_all_supports.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/58_value_formula_all_supports.json",
+   "record": "M1",
+   "bytes": 2026,
+   "sha": "3f814b58272388ce0349086021d9296a63c3183720e51041d3467fd305b24511",
+   "mtime": "2026-12-21T16:09:45.210894+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/59_even_minimality_22.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/59_even_minimality_22.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/59_even_minimality_22.json",
+   "record": "M1",
+   "bytes": 1097,
+   "sha": "23102108649d5331792def43f5b59bd58006d006ecd3a77855e7ca925d8cbc2d",
+   "mtime": "2026-12-21T16:11:35.128449+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/60_even_minimality_proof.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/60_even_minimality_proof.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/60_even_minimality_proof.json",
+   "record": "M1",
+   "bytes": 1242,
+   "sha": "f2943e50909189bc986b98d180bb8accb8490674989b7963c9fc2c56e51b21f3",
+   "mtime": "2026-12-21T16:20:32.365274+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/61_inbound_round5_quotes.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/61_inbound_round5_quotes.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/61_inbound_round5_quotes.json",
+   "record": "M1",
+   "bytes": 2067,
+   "sha": "b5d98bb2f232ae458e1e4459e367fa29110ac04ef45461ec9ca1ec7d62b25398",
+   "mtime": "2026-12-21T16:40:56.433655+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/62_canonical_witness_audit.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/62_canonical_witness_audit.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/62_canonical_witness_audit.json",
+   "record": "M1",
+   "bytes": 6805,
+   "sha": "f45e08ed956ee8ce0a362f19484de38312bfacee406b6ef720090c5441650141",
+   "mtime": "2026-12-21T18:52:02.769900+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/63_canonical_prefix_record.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/63_canonical_prefix_record.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/63_canonical_prefix_record.json",
+   "record": "M1",
+   "bytes": 1781,
+   "sha": "283983a7edf8fe091d0c508e57a6f6d6aad2aba38dd7def26af3de5efb1cc43b",
+   "mtime": "2026-12-21T19:01:04.281601+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/64_canonical_order_dissolve.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/64_canonical_order_dissolve.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/64_canonical_order_dissolve.json",
+   "record": "M1",
+   "bytes": 7010,
+   "sha": "161757c91234019ab23bae9d1335054947f80ef8b016ec58acc5ece66b9c2bf3",
+   "mtime": "2026-12-21T19:13:51.717460+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/65_supersession_ledger.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/65_supersession_ledger.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/65_supersession_ledger.json",
+   "record": "M1",
+   "bytes": 15564,
+   "sha": "a018e2aeb8ed4b9effa073d4b513a8b84ee9f611143b216ecbcfe60103fc00dd",
+   "mtime": "2026-12-21T19:27:51.265576+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/66_multiplicity_audit.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/66_multiplicity_audit.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/66_multiplicity_audit.json",
+   "record": "M1",
+   "bytes": 10787,
+   "sha": "9b0eb963e2ecf6edc820d7e2344bed61bedfdfbdf3e16272d6e1d6693479bcbd",
+   "mtime": "2026-12-21T20:20:48.121663+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/67_spectrum_family_sweep.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/67_spectrum_family_sweep.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/67_spectrum_family_sweep.json",
+   "record": "M1",
+   "bytes": 13302,
+   "sha": "f5aff7a90e5577cddfbd86c9a04ced6400f7c5d2b5fca044701e7c80945d12d9",
+   "mtime": "2026-12-22T05:32:12.424742+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/68_r7_index.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/68_r7_index.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/68_r7_index.json",
+   "record": "M1",
+   "bytes": 15148,
+   "sha": "136ff764417bd1bd907240f536679ab89f8fa0e8a3ff660a67c89ff083071411",
+   "mtime": "2026-12-22T05:37:13.283517+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/69_f1_structural_content.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/69_f1_structural_content.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/69_f1_structural_content.json",
+   "record": "M1",
+   "bytes": 3416,
+   "sha": "c959446cb606d388c02baf2aafb7b6bdb72295a690e8f396666869a85acbac47",
+   "mtime": "2026-12-22T04:38:57.223664+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/70_orbit_compression.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/70_orbit_compression.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/70_orbit_compression.json",
+   "record": "M1",
+   "bytes": 2687,
+   "sha": "1f480f39f894cf2dadb5db9e24f0607e7e78b22ed384139e2175343c04ddd060",
+   "mtime": "2026-12-22T05:31:14.002360+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/71_inventory_audit.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/71_inventory_audit.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/71_inventory_audit.json",
+   "record": "M1",
+   "bytes": 5937,
+   "sha": "90c30c5a933a1f228e3ce9510c867e6784e70f5d64f1429b2c696b84aa0c3aef",
+   "mtime": "2026-12-22T07:57:06.034670+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/audit_chain.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/audit_chain.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/audit_chain.json",
+   "record": "M1",
+   "bytes": 17032,
+   "sha": "b5db76ce972319d60bb9cc6de6cfd109e5cce39b1e5ce9c9c103fa86f657b3e2",
+   "mtime": "2026-12-22T07:54:31.076440+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/inputs.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/inputs.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/inputs.json",
+   "record": "M1",
+   "bytes": 967,
+   "sha": "7f537d917179b1ef111c9c30c050cf415de7f0556f273da35cd58838a76ab9eb",
+   "mtime": "2026-11-22T10:50:41.516669+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/l1_reproducibility.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/l1_reproducibility.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/l1_reproducibility.json",
+   "record": "M1",
+   "bytes": 3736,
+   "sha": "ba17e7345dc9eca0062b34966e03f29114df7eb8e9b8f92e4d62d7ce74bc636f",
+   "mtime": "2026-12-22T07:53:23.545556+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/l2_independent_verify.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/l2_independent_verify.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/l2_independent_verify.json",
+   "record": "M1",
+   "bytes": 24297,
+   "sha": "e5fa0b9d4f1e2d0fbea956ba30deee2326b87fcf4054dca4efdfa38cd248874b",
+   "mtime": "2026-12-22T07:54:29.720397+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/backups/repro_snap/l3_doc_crosscheck.json": {
+   "id": "file:main_problems/m1_mass_file_schema/backups/repro_snap/l3_doc_crosscheck.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/backups/repro_snap/l3_doc_crosscheck.json",
+   "record": "M1",
+   "bytes": 8176,
+   "sha": "559eebc5d17641565f3b8bd06cfdadd8528546367a4c63939152b26747a08e6c",
+   "mtime": "2026-12-22T07:54:30.796431+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/00_layer_perturbation.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/00_layer_perturbation.json",
    "type": "data",
    "path": "main_problems/m1_mass_file_schema/data/00_layer_perturbation.json",
    "record": "M1",
-   "bytes": 6031,
-   "sha": "5e51981906c2b1c503c12d104bcb72ad0e1344f5eafb5e83991de91bf6a1624a",
-   "mtime": "2026-12-21T18:57:06.333739+00:00"
+   "bytes": 6159,
+   "sha": "30b4905916d4495d2893b63a15aaf40e248fba1d312c3d7b2ee7c90e6a2e9462",
+   "mtime": "2026-12-22T09:26:51.605354+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/01_multiplicity.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/01_multiplicity.json",
@@ -11844,7 +12483,7 @@
    "record": "M1",
    "bytes": 7261,
    "sha": "888393060adb14325354bddaff67a34b3c46d97f6bd6b79fe97fc0c0809d80c7",
-   "mtime": "2026-12-21T18:57:29.842438+00:00"
+   "mtime": "2026-12-22T09:27:17.774035+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/02_mc_null.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/02_mc_null.json",
@@ -11853,7 +12492,7 @@
    "record": "M1",
    "bytes": 2865,
    "sha": "f189d91cfebb7a5e3b9f50413bd90e1d9b870386653490ccfdd09b6548e50743",
-   "mtime": "2026-12-21T18:57:34.762718+00:00"
+   "mtime": "2026-12-22T09:27:23.298300+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/03_canonical.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/03_canonical.json",
@@ -11862,7 +12501,7 @@
    "record": "M1",
    "bytes": 3772,
    "sha": "74d612262b42a7c4bde0d143daf2293959d4b4cce701fce54268346a74b055b9",
-   "mtime": "2026-12-21T18:57:59.885862+00:00"
+   "mtime": "2026-12-22T09:27:52.035219+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/04_three_chain.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/04_three_chain.json",
@@ -11871,7 +12510,7 @@
    "record": "M1",
    "bytes": 4644,
    "sha": "c138c1905849d6fbd5f1812ee15b170835eea33748aa047dcaf1172a14382eb0",
-   "mtime": "2026-12-21T18:58:00.157877+00:00"
+   "mtime": "2026-12-22T09:27:52.311232+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/06_multiquantum.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/06_multiquantum.json",
@@ -11880,7 +12519,7 @@
    "record": "M1",
    "bytes": 4968,
    "sha": "973b04c1a457e6aef95330e687e8d866448efbd725388702ae3b3e3c5abcc849",
-   "mtime": "2026-12-21T18:58:12.302561+00:00"
+   "mtime": "2026-12-22T09:28:05.538531+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/07_downstream.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/07_downstream.json",
@@ -11889,7 +12528,7 @@
    "record": "M1",
    "bytes": 4116,
    "sha": "14c915a6548a21c36a5bcc88fbd758cabfee0a605577e839483fc1fef41b95de",
-   "mtime": "2026-12-21T18:58:14.538253+00:00"
+   "mtime": "2026-12-22T09:28:08.022650+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/08_handoff_adjudication.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/08_handoff_adjudication.json",
@@ -11898,7 +12537,7 @@
    "record": "M1",
    "bytes": 3762,
    "sha": "7ef25b33527dc31fe0ab28da495b21901001e6415d3983c64ab3844509bb64d9",
-   "mtime": "2026-12-21T18:58:14.722263+00:00"
+   "mtime": "2026-12-22T09:28:08.218660+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/11_residual_push.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/11_residual_push.json",
@@ -11907,7 +12546,7 @@
    "record": "M1",
    "bytes": 6008,
    "sha": "42d8427f16e405d379198cfe7fb55e136b00eabd168559bcf0becb6df2b7976f",
-   "mtime": "2026-12-21T18:58:36.999506+00:00"
+   "mtime": "2026-12-22T09:28:30.841990+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/15_cross_record_quotes.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/15_cross_record_quotes.json",
@@ -11925,7 +12564,7 @@
    "record": "M1",
    "bytes": 3679,
    "sha": "ac91ee3a97dde63183d7c4c32c75796e2b8a25b5b65cf42c60f57ce18bdc6693",
-   "mtime": "2026-12-21T18:58:37.215518+00:00"
+   "mtime": "2026-12-22T09:28:31.054000+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/17_retired_values.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/17_retired_values.json",
@@ -11943,7 +12582,7 @@
    "record": "M1",
    "bytes": 5834,
    "sha": "2eb98830a6f9adc3fbe14125ea637927f1761593ad85cf0ad75ee9d7ffc03288",
-   "mtime": "2026-12-21T18:59:22.730938+00:00"
+   "mtime": "2026-12-22T09:29:18.721687+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/19_coverage_tail.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/19_coverage_tail.json",
@@ -11952,7 +12591,7 @@
    "record": "M1",
    "bytes": 2778,
    "sha": "e25e65401caa83e012a49766faad63ddf152c7a3a6c7c91d3b7d9ce458e4a6b8",
-   "mtime": "2026-12-21T19:00:40.525005+00:00"
+   "mtime": "2026-12-22T09:30:38.408153+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/20_nq_capacity.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/20_nq_capacity.json",
@@ -11961,7 +12600,7 @@
    "record": "M1",
    "bytes": 5663,
    "sha": "b908250b11a7ed10a7559e2ac43b496c4f22c8878326cfe445531afd4784a654",
-   "mtime": "2026-12-21T19:00:42.297114+00:00"
+   "mtime": "2026-12-22T09:30:40.308248+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/21_single_mode_window.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/21_single_mode_window.json",
@@ -11997,7 +12636,7 @@
    "record": "M1",
    "bytes": 17504,
    "sha": "4cbb6afe42f3653708798d3bfc3e7f3a1c24e9d7aa1641d7b6b065df5adf2b8d",
-   "mtime": "2026-12-20T20:04:51.302577+00:00"
+   "mtime": "2026-12-22T08:14:43.046120+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/25_r7_correction.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/25_r7_correction.json",
@@ -12006,7 +12645,7 @@
    "record": "M1",
    "bytes": 4716,
    "sha": "d9674ed1e4bb6c778c2fae41a76b6ad5b3e32d12c20dc10e11705f73d29ebc6a",
-   "mtime": "2026-12-20T20:09:57.867681+00:00"
+   "mtime": "2026-12-22T08:14:43.130122+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/26_m0_sensitivity.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/26_m0_sensitivity.json",
@@ -12015,7 +12654,7 @@
    "record": "M1",
    "bytes": 12290,
    "sha": "2f538c74aa0c0776bd3d3d6e3d19761b9f056331aa5b94d286fe313c39b12d8c",
-   "mtime": "2026-12-20T20:11:45.949527+00:00"
+   "mtime": "2026-12-22T08:14:29.049717+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/27_explicit_decomposition.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/27_explicit_decomposition.json",
@@ -12024,7 +12663,7 @@
    "record": "M1",
    "bytes": 41536,
    "sha": "585dcfca8260dbf995e9afd2fbb9fb89c2801ea51184e9e164594b4ce90a1cc2",
-   "mtime": "2026-12-20T20:16:27.702821+00:00"
+   "mtime": "2026-12-22T08:15:35.611331+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/28_kstar_existence.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/28_kstar_existence.json",
@@ -12033,7 +12672,7 @@
    "record": "M1",
    "bytes": 2434,
    "sha": "d69b4055e98af9892027b235e379c88bd5319d22538ec2ac7d993d54ecea27a8",
-   "mtime": "2026-12-20T20:19:24.324807+00:00"
+   "mtime": "2026-12-22T08:13:31.962770+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/29_kstar_curve_and_total_support.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/29_kstar_curve_and_total_support.json",
@@ -12042,7 +12681,7 @@
    "record": "M1",
    "bytes": 15984,
    "sha": "859a77a66127f35e5fcb91ebe3862ecb48d4ef1ff6e0eca7a55fb8043f5204e6",
-   "mtime": "2026-12-20T20:55:07.918231+00:00"
+   "mtime": "2026-12-22T08:13:30.178726+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/30_min_slots_exact.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/30_min_slots_exact.json",
@@ -12051,7 +12690,7 @@
    "record": "M1",
    "bytes": 4346,
    "sha": "fa2120e676c25c63362e7bdbeaf94d33470fcf6e9ed16bde075c07922478e676",
-   "mtime": "2026-12-20T21:19:00.257862+00:00"
+   "mtime": "2026-12-22T08:14:30.777766+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/31_resolution_null_test.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/31_resolution_null_test.json",
@@ -12060,7 +12699,7 @@
    "record": "M1",
    "bytes": 8825,
    "sha": "66856d4b38e5d1bc0d698a655623af456b45014471389eff7fe4dac1080acbba",
-   "mtime": "2026-12-20T21:08:22.362357+00:00"
+   "mtime": "2026-12-22T08:16:39.006586+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/32_light_sector_nogo.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/32_light_sector_nogo.json",
@@ -12069,7 +12708,7 @@
    "record": "M1",
    "bytes": 2227,
    "sha": "dc07b013b1792e523613bbd31e4cd564d2f8035184cbca63487ab60e0c281386",
-   "mtime": "2026-12-20T21:19:39.437988+00:00"
+   "mtime": "2026-12-22T08:14:28.961714+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/33_light_multislot_exact.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/33_light_multislot_exact.json",
@@ -12078,7 +12717,7 @@
    "record": "M1",
    "bytes": 5533,
    "sha": "38a04ccf8849973479a75d75f0e96069198fb7bfae91fcaca371d9b7a7e7b8cb",
-   "mtime": "2026-12-21T03:33:05.838789+00:00"
+   "mtime": "2026-12-22T08:14:28.789709+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/34_tau_min_slots_exact.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/34_tau_min_slots_exact.json",
@@ -12087,7 +12726,7 @@
    "record": "M1",
    "bytes": 1998,
    "sha": "9e5427c3ce59b0ed988b52adfb306670c4540bd803610f0ef71f0a0f2df5f2a3",
-   "mtime": "2026-12-21T04:25:39.341772+00:00"
+   "mtime": "2026-12-22T08:16:42.158690+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/35_zero_residual_nogo.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/35_zero_residual_nogo.json",
@@ -12096,7 +12735,7 @@
    "record": "M1",
    "bytes": 2688,
    "sha": "8942c422c7107275ebdd16fa4672749901f8ed0af71a3a20a9619a95bd9f70b9",
-   "mtime": "2026-12-21T04:48:26.879494+00:00"
+   "mtime": "2026-12-22T08:18:19.854065+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/36_kernel_galois_structure.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/36_kernel_galois_structure.json",
@@ -12105,7 +12744,7 @@
    "record": "M1",
    "bytes": 3165,
    "sha": "c8b42d13ed5049ab30210e001b6bc0eca8b5c66cf0fed6be731b6804e0f64562",
-   "mtime": "2026-12-21T04:53:48.196843+00:00"
+   "mtime": "2026-12-22T08:12:55.969376+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/37_kernel_explicit_basis.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/37_kernel_explicit_basis.json",
@@ -12114,7 +12753,7 @@
    "record": "M1",
    "bytes": 10809,
    "sha": "63d757f8157dc27795331ba9df5df3b3794ea57bd045320880754952d46bbb5d",
-   "mtime": "2026-12-21T05:07:37.382950+00:00"
+   "mtime": "2026-12-22T08:12:55.197345+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/38_kernel_basis_closed_form.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/38_kernel_basis_closed_form.json",
@@ -12123,7 +12762,7 @@
    "record": "M1",
    "bytes": 4164,
    "sha": "9a123a6e9b521a65c1e81748ccd96a1d142af80188b719169bbcb58bfe59a034",
-   "mtime": "2026-12-21T05:12:07.834043+00:00"
+   "mtime": "2026-12-22T08:12:50.849171+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/39_f0_f1_crosscheck.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/39_f0_f1_crosscheck.json",
@@ -12132,7 +12771,7 @@
    "record": "M1",
    "bytes": 3940,
    "sha": "eb8319ac49f227ea1176cb7507169965399a64b447f02ad1c876d3407acdff75",
-   "mtime": "2026-12-21T06:47:28.814882+00:00"
+   "mtime": "2026-12-22T08:11:26.338122+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/40_lambda_max_dual.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/40_lambda_max_dual.json",
@@ -12141,7 +12780,7 @@
    "record": "M1",
    "bytes": 5425,
    "sha": "0af260c666602e5a0029fc0e1676bc0fa10b0d80e850f660d74fbe2a4d5f2266",
-   "mtime": "2026-12-21T06:50:17.178655+00:00"
+   "mtime": "2026-12-22T08:14:28.693015+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/41_scale_grid_zero_residual.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/41_scale_grid_zero_residual.json",
@@ -12150,7 +12789,7 @@
    "record": "M1",
    "bytes": 11501,
    "sha": "605923aa00b3a5833c291ccf5f1f4abda5e7bf7e24d28181345b579df094bbf2",
-   "mtime": "2026-12-21T09:03:30.936895+00:00"
+   "mtime": "2026-12-22T08:16:39.110589+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/42_m0_window_vs_external.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/42_m0_window_vs_external.json",
@@ -12159,7 +12798,7 @@
    "record": "M1",
    "bytes": 3084,
    "sha": "5f5b3c3cf3c733dd709d4e80e0ac783552cc54c59e0a87502ce1dc6f9dc930a2",
-   "mtime": "2026-12-21T09:22:28.545680+00:00"
+   "mtime": "2026-12-22T08:14:29.137719+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/43_integer_min_support.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/43_integer_min_support.json",
@@ -12168,7 +12807,7 @@
    "record": "M1",
    "bytes": 9313,
    "sha": "165deadd580d3efe4712214f9956b3d16eac8a76e685091386267c73dbe2154c",
-   "mtime": "2026-12-21T09:33:31.345760+00:00"
+   "mtime": "2026-12-22T08:12:46.001000+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/44_odd_integer_lower_bound.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/44_odd_integer_lower_bound.json",
@@ -12177,7 +12816,7 @@
    "record": "M1",
    "bytes": 2998,
    "sha": "9f7566558ee4d705f09ef64b59525f908313e76e23a9ea821ee07ebc4e030085",
-   "mtime": "2026-12-21T09:59:06.167518+00:00"
+   "mtime": "2026-12-22T08:14:48.858288+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/45_integer_support_le6.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/45_integer_support_le6.json",
@@ -12186,7 +12825,7 @@
    "record": "M1",
    "bytes": 9456,
    "sha": "6c3ddf5d501673edd7359874aebb88dd33ab0c333481d84e29773ab735872c7b",
-   "mtime": "2026-12-21T11:41:09.418606+00:00"
+   "mtime": "2026-12-22T08:12:48.689085+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/46_mstar_structural_adjudication.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/46_mstar_structural_adjudication.json",
@@ -12195,7 +12834,7 @@
    "record": "M1",
    "bytes": 2332,
    "sha": "08b038e4e1d5e1ddd10169ea38b8a432378bd5f8c0787c8ad38ca45efe5fd154",
-   "mtime": "2026-12-21T11:41:36.023172+00:00"
+   "mtime": "2026-12-22T08:14:30.921771+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/47_parity_theorem.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/47_parity_theorem.json",
@@ -12204,7 +12843,7 @@
    "record": "M1",
    "bytes": 2133,
    "sha": "7d3f7909720355edeea22041d127f3c9b9ecc0aaf06c81528bd016912f52207e",
-   "mtime": "2026-12-21T11:49:05.123794+00:00"
+   "mtime": "2026-12-22T08:14:52.114382+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/48_even_index_lemma.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/48_even_index_lemma.json",
@@ -12213,7 +12852,7 @@
    "record": "M1",
    "bytes": 1425,
    "sha": "f6a64c0845ccaee60f7f22068efd713c4d0bafa36b1eb576f294a3bb55793d39",
-   "mtime": "2026-12-21T11:56:56.201702+00:00"
+   "mtime": "2026-12-22T08:10:20.159197+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/49_even_support_law.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/49_even_support_law.json",
@@ -12222,7 +12861,7 @@
    "record": "M1",
    "bytes": 5119,
    "sha": "8dbc067d26844f06512c9e3130265efe41d5a1a193f5fe9ef958845d846251f0",
-   "mtime": "2026-12-21T12:02:22.740605+00:00"
+   "mtime": "2026-12-22T08:11:20.089952+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/50_rationality_criterion.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/50_rationality_criterion.json",
@@ -12231,7 +12870,7 @@
    "record": "M1",
    "bytes": 1376,
    "sha": "7f157ff2428a0f2380edb7beae5469b74c750713a2884d751d638084fc0e19f0",
-   "mtime": "2026-12-21T12:03:58.620547+00:00"
+   "mtime": "2026-12-22T08:15:17.422695+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/51_kstar_c_recheck.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/51_kstar_c_recheck.json",
@@ -12240,7 +12879,7 @@
    "record": "M1",
    "bytes": 2267,
    "sha": "72a9df9ef2d561ca4a7917d78717480089e03e580133f8ccefd5bde179f3fddd",
-   "mtime": "2026-12-21T14:02:48.708721+00:00"
+   "mtime": "2026-12-22T08:12:56.153383+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/52_kstar_input_sensitivity.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/52_kstar_input_sensitivity.json",
@@ -12249,7 +12888,7 @@
    "record": "M1",
    "bytes": 22094,
    "sha": "bd14c26c2ead77a1d4ba304ad24d17dad71d528b6ffd727a64cab518c9c0dedb",
-   "mtime": "2026-12-21T14:40:41.313066+00:00"
+   "mtime": "2026-12-22T08:14:28.589011+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/53_floor_k_structure.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/53_floor_k_structure.json",
@@ -12258,7 +12897,7 @@
    "record": "M1",
    "bytes": 7109,
    "sha": "c836f930ed11c84008221c5d89157808b955cbb3d7bb7f547f0b864d1842ec93",
-   "mtime": "2026-12-21T14:55:38.792305+00:00"
+   "mtime": "2026-12-22T08:11:28.206173+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/54_density_heuristic.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/54_density_heuristic.json",
@@ -12267,7 +12906,7 @@
    "record": "M1",
    "bytes": 8251,
    "sha": "ffd081d7c491234cf9d694f8a88d97cb13ccc0297ef8fd60e4e385cb64553b12",
-   "mtime": "2026-12-21T15:27:23.565309+00:00"
+   "mtime": "2026-12-22T08:10:12.606990+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/55_integer_collisions.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/55_integer_collisions.json",
@@ -12276,7 +12915,7 @@
    "record": "M1",
    "bytes": 1853,
    "sha": "515ac3d6b8544389c5989ec35247346ed723a7fd14734ef795ea8c4c76c0f007",
-   "mtime": "2026-12-21T15:28:06.730849+00:00"
+   "mtime": "2026-12-22T08:11:30.094529+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/56_separation_bound.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/56_separation_bound.json",
@@ -12285,7 +12924,7 @@
    "record": "M1",
    "bytes": 2367,
    "sha": "4178465da580a00c373230568833f0b254968bd9c9c8ad057646281592fd27f5",
-   "mtime": "2026-12-21T15:35:19.869948+00:00"
+   "mtime": "2026-12-22T08:16:41.786677+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/57_trace_selection_rule.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/57_trace_selection_rule.json",
@@ -12294,7 +12933,7 @@
    "record": "M1",
    "bytes": 2910,
    "sha": "45b170cd02baa674e1bc9eca23df110f93537a8a2d0577a5c8db983542e24a6b",
-   "mtime": "2026-12-21T15:44:09.397023+00:00"
+   "mtime": "2026-12-22T08:17:46.499251+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/58_value_formula_all_supports.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/58_value_formula_all_supports.json",
@@ -12303,7 +12942,7 @@
    "record": "M1",
    "bytes": 2026,
    "sha": "3f814b58272388ce0349086021d9296a63c3183720e51041d3467fd305b24511",
-   "mtime": "2026-12-21T16:09:45.210894+00:00"
+   "mtime": "2026-12-22T08:18:19.306048+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/59_even_minimality_22.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/59_even_minimality_22.json",
@@ -12312,7 +12951,7 @@
    "record": "M1",
    "bytes": 1097,
    "sha": "23102108649d5331792def43f5b59bd58006d006ecd3a77855e7ca925d8cbc2d",
-   "mtime": "2026-12-21T16:11:35.128449+00:00"
+   "mtime": "2026-12-22T08:10:43.057103+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/60_even_minimality_proof.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/60_even_minimality_proof.json",
@@ -12321,7 +12960,7 @@
    "record": "M1",
    "bytes": 1242,
    "sha": "f2943e50909189bc986b98d180bb8accb8490674989b7963c9fc2c56e51b21f3",
-   "mtime": "2026-12-21T16:20:32.365274+00:00"
+   "mtime": "2026-12-22T08:10:43.421114+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/61_inbound_round5_quotes.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/61_inbound_round5_quotes.json",
@@ -12330,7 +12969,7 @@
    "record": "M1",
    "bytes": 2067,
    "sha": "b5d98bb2f232ae458e1e4459e367fa29110ac04ef45461ec9ca1ec7d62b25398",
-   "mtime": "2026-12-21T16:40:56.433655+00:00"
+   "mtime": "2026-12-22T08:11:28.290175+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/62_canonical_witness_audit.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/62_canonical_witness_audit.json",
@@ -12341,14 +12980,104 @@
    "sha": "f45e08ed956ee8ce0a362f19484de38312bfacee406b6ef720090c5441650141",
    "mtime": "2026-12-21T18:52:02.769900+00:00"
   },
+  "file:main_problems/m1_mass_file_schema/data/63_canonical_prefix_record.json": {
+   "id": "file:main_problems/m1_mass_file_schema/data/63_canonical_prefix_record.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/data/63_canonical_prefix_record.json",
+   "record": "M1",
+   "bytes": 1781,
+   "sha": "283983a7edf8fe091d0c508e57a6f6d6aad2aba38dd7def26af3de5efb1cc43b",
+   "mtime": "2026-12-22T08:10:12.506987+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/data/64_canonical_order_dissolve.json": {
+   "id": "file:main_problems/m1_mass_file_schema/data/64_canonical_order_dissolve.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/data/64_canonical_order_dissolve.json",
+   "record": "M1",
+   "bytes": 7010,
+   "sha": "161757c91234019ab23bae9d1335054947f80ef8b016ec58acc5ece66b9c2bf3",
+   "mtime": "2026-12-22T08:10:12.454986+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/data/65_supersession_ledger.json": {
+   "id": "file:main_problems/m1_mass_file_schema/data/65_supersession_ledger.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/data/65_supersession_ledger.json",
+   "record": "M1",
+   "bytes": 15698,
+   "sha": "c35e7a38827e4eef9bb1690aa5afe936281b447272aa0217bd780e278c336c24",
+   "mtime": "2026-12-22T09:25:12.063784+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/data/66_multiplicity_audit.json": {
+   "id": "file:main_problems/m1_mass_file_schema/data/66_multiplicity_audit.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/data/66_multiplicity_audit.json",
+   "record": "M1",
+   "bytes": 10787,
+   "sha": "9b0eb963e2ecf6edc820d7e2344bed61bedfdfbdf3e16272d6e1d6693479bcbd",
+   "mtime": "2026-12-22T08:14:42.926116+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/data/67_spectrum_family_sweep.json": {
+   "id": "file:main_problems/m1_mass_file_schema/data/67_spectrum_family_sweep.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/data/67_spectrum_family_sweep.json",
+   "record": "M1",
+   "bytes": 13302,
+   "sha": "f5aff7a90e5577cddfbd86c9a04ced6400f7c5d2b5fca044701e7c80945d12d9",
+   "mtime": "2026-12-22T08:24:24.306221+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/data/68_r7_index.json": {
+   "id": "file:main_problems/m1_mass_file_schema/data/68_r7_index.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/data/68_r7_index.json",
+   "record": "M1",
+   "bytes": 15148,
+   "sha": "136ff764417bd1bd907240f536679ab89f8fa0e8a3ff660a67c89ff083071411",
+   "mtime": "2026-12-22T08:14:52.182384+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/data/69_f1_structural_content.json": {
+   "id": "file:main_problems/m1_mass_file_schema/data/69_f1_structural_content.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/data/69_f1_structural_content.json",
+   "record": "M1",
+   "bytes": 3416,
+   "sha": "c959446cb606d388c02baf2aafb7b6bdb72295a690e8f396666869a85acbac47",
+   "mtime": "2026-12-22T08:11:28.098170+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/data/70_orbit_compression.json": {
+   "id": "file:main_problems/m1_mass_file_schema/data/70_orbit_compression.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/data/70_orbit_compression.json",
+   "record": "M1",
+   "bytes": 2687,
+   "sha": "1f480f39f894cf2dadb5db9e24f0607e7e78b22ed384139e2175343c04ddd060",
+   "mtime": "2026-12-22T08:14:49.826316+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/data/71_inventory_audit.json": {
+   "id": "file:main_problems/m1_mass_file_schema/data/71_inventory_audit.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/data/71_inventory_audit.json",
+   "record": "M1",
+   "bytes": 5961,
+   "sha": "88e0d6722648ea496b49ad67765ba16e882938731167b923ff359429db6f42f2",
+   "mtime": "2026-12-22T09:34:31.530383+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/data/73_repro_all.json": {
+   "id": "file:main_problems/m1_mass_file_schema/data/73_repro_all.json",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/data/73_repro_all.json",
+   "record": "M1",
+   "bytes": 12297,
+   "sha": "10139ccf88fc30df819bd4a7acf50f8687f386a5a45cf996600da023d3b2b221",
+   "mtime": "2026-12-22T08:18:19.930067+00:00"
+  },
   "file:main_problems/m1_mass_file_schema/data/audit_chain.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/audit_chain.json",
    "type": "data",
    "path": "main_problems/m1_mass_file_schema/data/audit_chain.json",
    "record": "M1",
-   "bytes": 15112,
-   "sha": "8a5d905bde623da1e3a79374c573c4a1e03a5130712d6ef08eeab9ced4ed0408",
-   "mtime": "2026-12-21T16:41:09.970321+00:00"
+   "bytes": 17400,
+   "sha": "bdc59f3453b385a0bb6fc75c21bc4c4afec5aa902cb7480d16936efa576dc9a5",
+   "mtime": "2026-12-22T09:34:31.278371+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/inputs.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/inputs.json",
@@ -12365,8 +13094,8 @@
    "path": "main_problems/m1_mass_file_schema/data/l1_reproducibility.json",
    "record": "M1",
    "bytes": 3736,
-   "sha": "cb2c80361023f93ebd72466657962f42b59bcc156d5a44156aec9356b09c24db",
-   "mtime": "2026-12-21T19:00:42.345117+00:00"
+   "sha": "4885b7a5eb29fbde6c67362fcea372bd74c0ede77a0fff94b38cd23669aee71a",
+   "mtime": "2026-12-22T09:30:40.332250+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/l2_independent_verify.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/l2_independent_verify.json",
@@ -12375,7 +13104,7 @@
    "record": "M1",
    "bytes": 24297,
    "sha": "e5fa0b9d4f1e2d0fbea956ba30deee2326b87fcf4054dca4efdfa38cd248874b",
-   "mtime": "2026-12-21T16:46:51.182981+00:00"
+   "mtime": "2026-12-22T09:31:50.491286+00:00"
   },
   "file:main_problems/m1_mass_file_schema/data/l3_doc_crosscheck.json": {
    "id": "file:main_problems/m1_mass_file_schema/data/l3_doc_crosscheck.json",
@@ -12384,16 +13113,16 @@
    "record": "M1",
    "bytes": 8176,
    "sha": "559eebc5d17641565f3b8bd06cfdadd8528546367a4c63939152b26747a08e6c",
-   "mtime": "2026-12-21T16:41:10.126328+00:00"
+   "mtime": "2026-12-22T09:34:31.474380+00:00"
   },
   "file:main_problems/m1_mass_file_schema/docs/01_layer_reduction.md": {
    "id": "file:main_problems/m1_mass_file_schema/docs/01_layer_reduction.md",
    "type": "doc",
    "path": "main_problems/m1_mass_file_schema/docs/01_layer_reduction.md",
    "record": "M1",
-   "bytes": 3534,
-   "sha": "a4fb9fac90c05f98a7bb2c0d0e655c8c2b03dc2f85123f926e4159344f725390",
-   "mtime": "2026-10-28T05:45:21.846156+00:00"
+   "bytes": 5257,
+   "sha": "5c6d31d48fe2298c15014ccd9de9b9e2b946748582503c4c91904172f673f704",
+   "mtime": "2026-12-21T20:15:28.869866+00:00"
   },
   "file:main_problems/m1_mass_file_schema/docs/02_multiplicity.md": {
    "id": "file:main_problems/m1_mass_file_schema/docs/02_multiplicity.md",
@@ -12409,9 +13138,9 @@
    "type": "doc",
    "path": "main_problems/m1_mass_file_schema/docs/03_canonical_form.md",
    "record": "M1",
-   "bytes": 4286,
-   "sha": "079f3d51e3680139b49535b87a01b54e43c04239cc723bc277b55b3cc0a6ded3",
-   "mtime": "2026-12-03T12:44:16.828437+00:00"
+   "bytes": 6042,
+   "sha": "25c231ccc3285193bce74838e7fdfe8953295eca15ff6970534653cd513a0a2d",
+   "mtime": "2026-12-21T19:01:41.665652+00:00"
   },
   "file:main_problems/m1_mass_file_schema/docs/04_three_chain_presets.md": {
    "id": "file:main_problems/m1_mass_file_schema/docs/04_three_chain_presets.md",
@@ -12474,7 +13203,7 @@
    "record": "M1",
    "bytes": 4008,
    "sha": "5e7ae7dce7540a89c1325ea460e4a00d1d9735a6d754436ccbb2c168c67489c5",
-   "mtime": "2026-12-21T18:58:14.882271+00:00"
+   "mtime": "2026-12-22T09:28:08.386668+00:00"
   },
   "file:main_problems/m1_mass_file_schema/docs/11_audit_verify_report.md": {
    "id": "file:main_problems/m1_mass_file_schema/docs/11_audit_verify_report.md",
@@ -12490,9 +13219,9 @@
    "type": "doc",
    "path": "main_problems/m1_mass_file_schema/docs/12_open_problems_inventory.md",
    "record": "M1",
-   "bytes": 25606,
-   "sha": "1ea694e48ed94b2d6b4c7985b5b39dd5854c1e48ac2012e8f5f65f33aa061514",
-   "mtime": "2026-12-21T16:40:03.725276+00:00"
+   "bytes": 28947,
+   "sha": "15985519ad1d025a144a7faa0b51bebd63ef69aa6dba5fa90163de71f111582c",
+   "mtime": "2026-12-22T09:26:28.869462+00:00"
   },
   "file:main_problems/m1_mass_file_schema/docs/13_residual_push.md": {
    "id": "file:main_problems/m1_mass_file_schema/docs/13_residual_push.md",
@@ -12508,9 +13237,9 @@
    "type": "doc",
    "path": "main_problems/m1_mass_file_schema/docs/14_scripts_manifest.md",
    "record": "M1",
-   "bytes": 13597,
-   "sha": "73cd18bf490db3ef806017439d506e36cf6f8ff1d3766b6738a5eacd356f5b61",
-   "mtime": "2026-12-21T16:40:56.361651+00:00"
+   "bytes": 16258,
+   "sha": "6df251ec29e8052556e04bb56b3896e567f614b04581fcaaf0ad503ff38017dd",
+   "mtime": "2026-12-22T09:32:54.428956+00:00"
   },
   "file:main_problems/m1_mass_file_schema/docs/15_inbound_r3_adjudication.md": {
    "id": "file:main_problems/m1_mass_file_schema/docs/15_inbound_r3_adjudication.md",
@@ -12850,9 +13579,9 @@
    "type": "doc",
    "path": "main_problems/m1_mass_file_schema/docs/52_residuals_closed.md",
    "record": "M1",
-   "bytes": 3188,
-   "sha": "a2bc422c69da7d948ce3a1df828a8cf23e87f9b528f7edeaa9a8c5d663bb64ed",
-   "mtime": "2026-12-21T16:20:32.401276+00:00"
+   "bytes": 3911,
+   "sha": "a65b5c6a00abec507ad67c7ab620cd1ba4b17adbaee005554d60b6ed1eee8ee9",
+   "mtime": "2026-12-21T19:22:46.935136+00:00"
   },
   "file:main_problems/m1_mass_file_schema/docs/53_even_minimality_proof.md": {
    "id": "file:main_problems/m1_mass_file_schema/docs/53_even_minimality_proof.md",
@@ -12872,23 +13601,536 @@
    "sha": "bdaba47910294445f4e8b65dfde7ebe00e869c1b781f93e129510141f41aa183",
    "mtime": "2026-12-21T16:41:09.790312+00:00"
   },
+  "file:main_problems/m1_mass_file_schema/docs/55_canonical_form_audit.md": {
+   "id": "file:main_problems/m1_mass_file_schema/docs/55_canonical_form_audit.md",
+   "type": "doc",
+   "path": "main_problems/m1_mass_file_schema/docs/55_canonical_form_audit.md",
+   "record": "M1",
+   "bytes": 4861,
+   "sha": "01f8752503897d71e9add2c52d55d8139815241d37145a2a5a2a5819d0f4f75a",
+   "mtime": "2026-12-21T19:01:29.284934+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/docs/56_canonical_order_adjudication.md": {
+   "id": "file:main_problems/m1_mass_file_schema/docs/56_canonical_order_adjudication.md",
+   "type": "doc",
+   "path": "main_problems/m1_mass_file_schema/docs/56_canonical_order_adjudication.md",
+   "record": "M1",
+   "bytes": 3640,
+   "sha": "3b6d31a20f83368071cb26bf09a7048520480ceeb3393d86a678302ed0fcb7cc",
+   "mtime": "2026-12-21T19:14:05.214174+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/docs/57_supersession_ledger.md": {
+   "id": "file:main_problems/m1_mass_file_schema/docs/57_supersession_ledger.md",
+   "type": "doc",
+   "path": "main_problems/m1_mass_file_schema/docs/57_supersession_ledger.md",
+   "record": "M1",
+   "bytes": 4158,
+   "sha": "ac7600547fc6c5c6ae27ada4494a53a461eb9db2ae9ad04c4dde0f7eed95de1c",
+   "mtime": "2026-12-22T08:28:34.073974+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/docs/58_multiplicity_and_layer_audit.md": {
+   "id": "file:main_problems/m1_mass_file_schema/docs/58_multiplicity_and_layer_audit.md",
+   "type": "doc",
+   "path": "main_problems/m1_mass_file_schema/docs/58_multiplicity_and_layer_audit.md",
+   "record": "M1",
+   "bytes": 4862,
+   "sha": "e589b9422d44f6b6a1e42b914e2544b5839950c6e6079da34379cc3a8ab2407e",
+   "mtime": "2026-12-21T20:15:43.234514+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/docs/59_spectrum_family_sweep.md": {
+   "id": "file:main_problems/m1_mass_file_schema/docs/59_spectrum_family_sweep.md",
+   "type": "doc",
+   "path": "main_problems/m1_mass_file_schema/docs/59_spectrum_family_sweep.md",
+   "record": "M1",
+   "bytes": 4158,
+   "sha": "02d8350c1baae3b9ecbda1c580abe432092f0a02753a58d461e9186aece41622",
+   "mtime": "2026-12-22T08:25:57.352989+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/docs/60_public_index_r7.md": {
+   "id": "file:main_problems/m1_mass_file_schema/docs/60_public_index_r7.md",
+   "type": "doc",
+   "path": "main_problems/m1_mass_file_schema/docs/60_public_index_r7.md",
+   "record": "M1",
+   "bytes": 7588,
+   "sha": "1d90d11bd99aa9a4aed80ff8777d1aee72f8821bcb36bb31b394058acf6f612e",
+   "mtime": "2026-12-21T21:36:42.035488+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/docs/61_f1_structural_content.md": {
+   "id": "file:main_problems/m1_mass_file_schema/docs/61_f1_structural_content.md",
+   "type": "doc",
+   "path": "main_problems/m1_mass_file_schema/docs/61_f1_structural_content.md",
+   "record": "M1",
+   "bytes": 3406,
+   "sha": "900dbe24e55ae34c5d5c6da5a530c24d1afff7cc01bfa89bdcdc92cb01c62bde",
+   "mtime": "2026-12-22T04:44:09.132877+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/docs/62_residual_closeout_final.md": {
+   "id": "file:main_problems/m1_mass_file_schema/docs/62_residual_closeout_final.md",
+   "type": "doc",
+   "path": "main_problems/m1_mass_file_schema/docs/62_residual_closeout_final.md",
+   "record": "M1",
+   "bytes": 3313,
+   "sha": "ab650e3cb13851b40b6a2a33e2f32114b9c7ce18a79c5ddf05871f28e06caea9",
+   "mtime": "2026-12-22T05:37:48.436149+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/docs/63_full_chain_audit_round.md": {
+   "id": "file:main_problems/m1_mass_file_schema/docs/63_full_chain_audit_round.md",
+   "type": "doc",
+   "path": "main_problems/m1_mass_file_schema/docs/63_full_chain_audit_round.md",
+   "record": "M1",
+   "bytes": 9025,
+   "sha": "89c107c1221a221ee4adcee6530ce22081e03776942759210c3bc2563be72978",
+   "mtime": "2026-12-22T09:34:31.038359+00:00"
+  },
   "file:main_problems/m1_mass_file_schema/final_result.md": {
    "id": "file:main_problems/m1_mass_file_schema/final_result.md",
    "type": "doc",
    "path": "main_problems/m1_mass_file_schema/final_result.md",
    "record": "M1",
-   "bytes": 29350,
-   "sha": "25d83157a3d8fd8f3665a25d0745746932eca5768bdd3e9a06bc58ab96840ffc",
-   "mtime": "2026-12-21T16:40:15.696655+00:00"
+   "bytes": 37664,
+   "sha": "331b2b357ecc31fa69771245df8935006ecd5c0ddf7fbddad8b30e547969cc5e",
+   "mtime": "2026-12-22T08:35:41.067808+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/logs/kstar_c_recheck_deferred.txt": {
+   "id": "file:main_problems/m1_mass_file_schema/logs/kstar_c_recheck_deferred.txt",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/logs/kstar_c_recheck_deferred.txt",
+   "record": "M1",
+   "bytes": 591,
+   "sha": "eb5b0aaf28a8ba11971a3a87db24f7784c507e221236bdde82db8b05d57e14ef",
+   "mtime": "2026-12-22T09:34:15.354255+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/logs/oneoff/canonical_order_dissolve.txt": {
+   "id": "file:main_problems/m1_mass_file_schema/logs/oneoff/canonical_order_dissolve.txt",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/logs/oneoff/canonical_order_dissolve.txt",
+   "record": "M1",
+   "bytes": 2149,
+   "sha": "c83276d91703a9da1e1f7654774e453903633823b919fca71688ace647e1b1b7",
+   "mtime": "2026-12-22T08:10:12.482986+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/logs/oneoff/canonical_prefix_record.txt": {
+   "id": "file:main_problems/m1_mass_file_schema/logs/oneoff/canonical_prefix_record.txt",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/logs/oneoff/canonical_prefix_record.txt",
+   "record": "M1",
+   "bytes": 507,
+   "sha": "4a2f0ea5ffd3d17737877c8225331b12a116d454380e1c1c9c21114bc6579c55",
+   "mtime": "2026-12-22T08:10:12.510987+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/logs/oneoff/density_heuristic.txt": {
+   "id": "file:main_problems/m1_mass_file_schema/logs/oneoff/density_heuristic.txt",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/logs/oneoff/density_heuristic.txt",
+   "record": "M1",
+   "bytes": 814,
+   "sha": "7d213ee3fb1e93a283984d6e92807f7b82956fbe82b86d71838316d135261cb0",
+   "mtime": "2026-12-22T08:10:12.618990+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/logs/oneoff/even_index_lemma.txt": {
+   "id": "file:main_problems/m1_mass_file_schema/logs/oneoff/even_index_lemma.txt",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/logs/oneoff/even_index_lemma.txt",
+   "record": "M1",
+   "bytes": 815,
+   "sha": "149e2c1b28e7058368773cfb5a85edebdba756d5759690d784c47d7adf158176",
+   "mtime": "2026-12-22T08:10:20.263200+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/logs/oneoff/even_minimality_22.txt": {
+   "id": "file:main_problems/m1_mass_file_schema/logs/oneoff/even_minimality_22.txt",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/logs/oneoff/even_minimality_22.txt",
+   "record": "M1",
+   "bytes": 560,
+   "sha": "545b7e90f1dd883eacb982d1ae43c45e0d74d16ac7def3431d539494124fc21d",
+   "mtime": "2026-12-22T08:10:43.337111+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/logs/oneoff/even_minimality_proof.txt": {
+   "id": "file:main_problems/m1_mass_file_schema/logs/oneoff/even_minimality_proof.txt",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/logs/oneoff/even_minimality_proof.txt",
+   "record": "M1",
+   "bytes": 480,
+   "sha": "1fa8096abecf6bbd4c0c5083cd57addaaeeaa1ed62cbbea71b261c68ebe05a98",
+   "mtime": "2026-12-22T08:10:43.433115+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/logs/oneoff/even_support_law.txt": {
+   "id": "file:main_problems/m1_mass_file_schema/logs/oneoff/even_support_law.txt",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/logs/oneoff/even_support_law.txt",
+   "record": "M1",
+   "bytes": 699,
+   "sha": "03d2b7d8b8d529a4909890de2d17ec6e43723592c282459e1c9c78941dc9633e",
+   "mtime": "2026-12-22T08:11:20.369960+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/logs/oneoff/f0_f1_crosscheck.txt": {
+   "id": "file:main_problems/m1_mass_file_schema/logs/oneoff/f0_f1_crosscheck.txt",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/logs/oneoff/f0_f1_crosscheck.txt",
+   "record": "M1",
+   "bytes": 1610,
+   "sha": "a25e60bbfd0fbe8caf37e2b04dbb9b269e1b1ebe9f606d5b9024206b28c93cc2",
+   "mtime": "2026-12-22T08:11:26.366123+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/logs/oneoff/f1_structural_content.txt": {
+   "id": "file:main_problems/m1_mass_file_schema/logs/oneoff/f1_structural_content.txt",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/logs/oneoff/f1_structural_content.txt",
+   "record": "M1",
+   "bytes": 1553,
+   "sha": "44a634ef817374b96e0d1f0181e467dba6aabd5e7a08b388f6ddb80d0ac8ff6b",
+   "mtime": "2026-12-22T08:11:28.126171+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/logs/oneoff/floor_k_structure.txt": {
+   "id": "file:main_problems/m1_mass_file_schema/logs/oneoff/floor_k_structure.txt",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/logs/oneoff/floor_k_structure.txt",
+   "record": "M1",
+   "bytes": 1594,
+   "sha": "fd44af78997155f51b72b8c83af28951ae196942fa3c618784a403fb933f54d8",
+   "mtime": "2026-12-22T08:11:28.222174+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/logs/oneoff/inbound_round5_verify.txt": {
+   "id": "file:main_problems/m1_mass_file_schema/logs/oneoff/inbound_round5_verify.txt",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/logs/oneoff/inbound_round5_verify.txt",
+   "record": "M1",
+   "bytes": 728,
+   "sha": "437b660c95711c5e0f568106a3793ee4a07b9fa60e99324ab685de2a304e4b8e",
+   "mtime": "2026-12-22T08:11:28.306176+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/logs/oneoff/integer_collisions.txt": {
+   "id": "file:main_problems/m1_mass_file_schema/logs/oneoff/integer_collisions.txt",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/logs/oneoff/integer_collisions.txt",
+   "record": "M1",
+   "bytes": 1168,
+   "sha": "bfe0a1deb0936b598e6c90eda2e09033978bc5a88a8878423b112ec6115ad1a7",
+   "mtime": "2026-12-22T08:11:30.114529+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/logs/oneoff/integer_min_support.txt": {
+   "id": "file:main_problems/m1_mass_file_schema/logs/oneoff/integer_min_support.txt",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/logs/oneoff/integer_min_support.txt",
+   "record": "M1",
+   "bytes": 2973,
+   "sha": "19f52da20438859467ebf0ca75cd7efd9100c0d4c07135c5ae6ada98f8ebaa61",
+   "mtime": "2026-12-22T08:12:46.333010+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/logs/oneoff/integer_support_le6.txt": {
+   "id": "file:main_problems/m1_mass_file_schema/logs/oneoff/integer_support_le6.txt",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/logs/oneoff/integer_support_le6.txt",
+   "record": "M1",
+   "bytes": 1965,
+   "sha": "b06e63a3251768a9efadb5fabde0b4e9e24e02222ed2f84e1b63517a7292f4d0",
+   "mtime": "2026-12-22T08:12:48.741087+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/logs/oneoff/kernel_basis_closed_form.txt": {
+   "id": "file:main_problems/m1_mass_file_schema/logs/oneoff/kernel_basis_closed_form.txt",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/logs/oneoff/kernel_basis_closed_form.txt",
+   "record": "M1",
+   "bytes": 2133,
+   "sha": "46e2b0382808283a7dcc97f8db1ee6d3c72348ea7aa42811b087b0ea6b899168",
+   "mtime": "2026-12-22T08:12:50.953176+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/logs/oneoff/kernel_explicit_basis.txt": {
+   "id": "file:main_problems/m1_mass_file_schema/logs/oneoff/kernel_explicit_basis.txt",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/logs/oneoff/kernel_explicit_basis.txt",
+   "record": "M1",
+   "bytes": 1710,
+   "sha": "1453de36fc1b857db62623f81d9596b7a913320853b892503bfba2cf30f0b846",
+   "mtime": "2026-12-22T08:12:55.373352+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/logs/oneoff/kernel_galois_structure.txt": {
+   "id": "file:main_problems/m1_mass_file_schema/logs/oneoff/kernel_galois_structure.txt",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/logs/oneoff/kernel_galois_structure.txt",
+   "record": "M1",
+   "bytes": 1350,
+   "sha": "bbfdf38203fc76f461bc2b005ab26523eca3593e8478569f21c58229792deeb9",
+   "mtime": "2026-12-22T08:12:56.061379+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/logs/oneoff/kstar_c_input_attribution.txt": {
+   "id": "file:main_problems/m1_mass_file_schema/logs/oneoff/kstar_c_input_attribution.txt",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/logs/oneoff/kstar_c_input_attribution.txt",
+   "record": "M1",
+   "bytes": 885,
+   "sha": "62383ca2cdcf960541597cbf29c4e7e8e1a82e06d60218cef4d0982c98b37632",
+   "mtime": "2026-12-22T08:12:56.169384+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/logs/oneoff/kstar_c_recheck_deferred.txt": {
+   "id": "file:main_problems/m1_mass_file_schema/logs/oneoff/kstar_c_recheck_deferred.txt",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/logs/oneoff/kstar_c_recheck_deferred.txt",
+   "record": "M1",
+   "bytes": 591,
+   "sha": "eb5b0aaf28a8ba11971a3a87db24f7784c507e221236bdde82db8b05d57e14ef",
+   "mtime": "2026-12-22T09:32:36.248091+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/logs/oneoff/kstar_curve_total_support.txt": {
+   "id": "file:main_problems/m1_mass_file_schema/logs/oneoff/kstar_curve_total_support.txt",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/logs/oneoff/kstar_curve_total_support.txt",
+   "record": "M1",
+   "bytes": 2043,
+   "sha": "da2e6847981c9843b48fb7bd6316455da3d129b3f2db6af16bb88d6a198ddbc1",
+   "mtime": "2026-12-22T08:13:30.202727+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/logs/oneoff/kstar_existence.txt": {
+   "id": "file:main_problems/m1_mass_file_schema/logs/oneoff/kstar_existence.txt",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/logs/oneoff/kstar_existence.txt",
+   "record": "M1",
+   "bytes": 1001,
+   "sha": "b326e81b9b0ec0d6e3fd7596a638fb29947fefe370f383e2e57c878a265a3f10",
+   "mtime": "2026-12-22T08:13:31.986771+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/logs/oneoff/kstar_input_sensitivity.txt": {
+   "id": "file:main_problems/m1_mass_file_schema/logs/oneoff/kstar_input_sensitivity.txt",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/logs/oneoff/kstar_input_sensitivity.txt",
+   "record": "M1",
+   "bytes": 8518,
+   "sha": "73a1da5ff4d13f06d897e0c881cebb8f41862da3a1ba9bfc0a22b8a2a6eb9296",
+   "mtime": "2026-12-22T08:14:28.617012+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/logs/oneoff/lambda_max_dual.txt": {
+   "id": "file:main_problems/m1_mass_file_schema/logs/oneoff/lambda_max_dual.txt",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/logs/oneoff/lambda_max_dual.txt",
+   "record": "M1",
+   "bytes": 1012,
+   "sha": "c1d33c57552755f858efe9a0e6ccf0a9474b30fde4b2f2c6292d2e34d2977259",
+   "mtime": "2026-12-22T08:14:28.709015+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/logs/oneoff/light_multislot_exact.txt": {
+   "id": "file:main_problems/m1_mass_file_schema/logs/oneoff/light_multislot_exact.txt",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/logs/oneoff/light_multislot_exact.txt",
+   "record": "M1",
+   "bytes": 2150,
+   "sha": "5be5a98d8adeeb77121b5f3fc2e057437e968248383e493db9c09f87be239b5b",
+   "mtime": "2026-12-22T08:14:28.805710+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/logs/oneoff/light_sector_nogo.txt": {
+   "id": "file:main_problems/m1_mass_file_schema/logs/oneoff/light_sector_nogo.txt",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/logs/oneoff/light_sector_nogo.txt",
+   "record": "M1",
+   "bytes": 1244,
+   "sha": "69a1ee67075833a1c485411a5f5864153619b14882ce3c3ecfceec86e5950e3e",
+   "mtime": "2026-12-22T08:14:28.977715+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/logs/oneoff/m0_sensitivity.txt": {
+   "id": "file:main_problems/m1_mass_file_schema/logs/oneoff/m0_sensitivity.txt",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/logs/oneoff/m0_sensitivity.txt",
+   "record": "M1",
+   "bytes": 2313,
+   "sha": "6104fe0414bb2c905fa63a167ae82e3b46bf65c1f86ca9e6280c4c49b12fa3dd",
+   "mtime": "2026-12-22T08:14:29.061717+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/logs/oneoff/m0_window_vs_external.txt": {
+   "id": "file:main_problems/m1_mass_file_schema/logs/oneoff/m0_window_vs_external.txt",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/logs/oneoff/m0_window_vs_external.txt",
+   "record": "M1",
+   "bytes": 1234,
+   "sha": "6d55a240e9a2dbde0ec61b53221e6f0779e099e634519498694942df1f145643",
+   "mtime": "2026-12-22T08:14:29.149720+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/logs/oneoff/min_slots_exact.txt": {
+   "id": "file:main_problems/m1_mass_file_schema/logs/oneoff/min_slots_exact.txt",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/logs/oneoff/min_slots_exact.txt",
+   "record": "M1",
+   "bytes": 1748,
+   "sha": "2ec90b8573eb3ce84d779dca25b97e66c0a70c6a3207f66e58db10e12dc1862a",
+   "mtime": "2026-12-22T08:14:30.845768+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/logs/oneoff/mstar_structural_adjudication.txt": {
+   "id": "file:main_problems/m1_mass_file_schema/logs/oneoff/mstar_structural_adjudication.txt",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/logs/oneoff/mstar_structural_adjudication.txt",
+   "record": "M1",
+   "bytes": 1231,
+   "sha": "94d4cfb584a15c4bfb269b975aafd4fd6587e842168d99066efce77b7344f30e",
+   "mtime": "2026-12-22T08:14:30.933771+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/logs/oneoff/multiplicity_audit.txt": {
+   "id": "file:main_problems/m1_mass_file_schema/logs/oneoff/multiplicity_audit.txt",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/logs/oneoff/multiplicity_audit.txt",
+   "record": "M1",
+   "bytes": 5234,
+   "sha": "1c1827fb1186ee2963f6de577417a2a7f98f3443d98600b9fa1ef7d06512fba2",
+   "mtime": "2026-12-22T08:14:42.970117+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/logs/oneoff/nq_window.txt": {
+   "id": "file:main_problems/m1_mass_file_schema/logs/oneoff/nq_window.txt",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/logs/oneoff/nq_window.txt",
+   "record": "M1",
+   "bytes": 2174,
+   "sha": "260bdea3a531cfaf05c584bcadd47d7bbe4a8297aafb903e90153e30f4054cbc",
+   "mtime": "2026-12-22T08:14:43.058120+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/logs/oneoff/nq_window_r7d.txt": {
+   "id": "file:main_problems/m1_mass_file_schema/logs/oneoff/nq_window_r7d.txt",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/logs/oneoff/nq_window_r7d.txt",
+   "record": "M1",
+   "bytes": 2014,
+   "sha": "e1c08034b2c4e1d22c8c15e56b62d00998932bf05e7e974b66fef088c0a4f5b1",
+   "mtime": "2026-12-22T08:14:43.142122+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/logs/oneoff/odd_integer_lower_bound.txt": {
+   "id": "file:main_problems/m1_mass_file_schema/logs/oneoff/odd_integer_lower_bound.txt",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/logs/oneoff/odd_integer_lower_bound.txt",
+   "record": "M1",
+   "bytes": 1252,
+   "sha": "5f8681cd9939a1a46c5187a76702453fcede1e09982ce4b53c190b8b65c4201b",
+   "mtime": "2026-12-22T08:14:48.882289+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/logs/oneoff/orbit_compression.txt": {
+   "id": "file:main_problems/m1_mass_file_schema/logs/oneoff/orbit_compression.txt",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/logs/oneoff/orbit_compression.txt",
+   "record": "M1",
+   "bytes": 1362,
+   "sha": "b6a5d11bbdc959659e16098730ec0fd176f451f794f834f915a5eed46ba935bd",
+   "mtime": "2026-12-22T08:14:49.978321+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/logs/oneoff/parity_theorem.txt": {
+   "id": "file:main_problems/m1_mass_file_schema/logs/oneoff/parity_theorem.txt",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/logs/oneoff/parity_theorem.txt",
+   "record": "M1",
+   "bytes": 1013,
+   "sha": "5608ff7c044a73749ea72865a8a6810c3c37282f3179c65b214466cdeff83d93",
+   "mtime": "2026-12-22T08:14:52.150383+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/logs/oneoff/r7_index_build.txt": {
+   "id": "file:main_problems/m1_mass_file_schema/logs/oneoff/r7_index_build.txt",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/logs/oneoff/r7_index_build.txt",
+   "record": "M1",
+   "bytes": 183,
+   "sha": "37063f655b84f5dac52b484d2de8c0b12794e99c07e3aca6a1f498c70ee77b9a",
+   "mtime": "2026-12-22T08:14:52.186384+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/logs/oneoff/rationality_criterion.txt": {
+   "id": "file:main_problems/m1_mass_file_schema/logs/oneoff/rationality_criterion.txt",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/logs/oneoff/rationality_criterion.txt",
+   "record": "M1",
+   "bytes": 730,
+   "sha": "45295a8d4c52c5bb213f7b7a484984fe2e0b1678dcbe9aac5c0415f366839bd7",
+   "mtime": "2026-12-22T08:15:17.438695+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/logs/oneoff/realize_mass.txt": {
+   "id": "file:main_problems/m1_mass_file_schema/logs/oneoff/realize_mass.txt",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/logs/oneoff/realize_mass.txt",
+   "record": "M1",
+   "bytes": 2302,
+   "sha": "2ab35c14d9116824d880ddcf1143d8a310750b74618c176e39274004852ac418",
+   "mtime": "2026-12-22T08:15:35.639332+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/logs/oneoff/resolution_null_test.txt": {
+   "id": "file:main_problems/m1_mass_file_schema/logs/oneoff/resolution_null_test.txt",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/logs/oneoff/resolution_null_test.txt",
+   "record": "M1",
+   "bytes": 2693,
+   "sha": "3250133200f0662ceb7b8bda2d1baa3405029f744556f4ba243245e0f7703ce3",
+   "mtime": "2026-12-22T08:16:39.030586+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/logs/oneoff/scale_grid_zero_residual.txt": {
+   "id": "file:main_problems/m1_mass_file_schema/logs/oneoff/scale_grid_zero_residual.txt",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/logs/oneoff/scale_grid_zero_residual.txt",
+   "record": "M1",
+   "bytes": 1901,
+   "sha": "531a55caa099fecdb038c6cacfca618e7445f99c31c77788d3c4b0370e1549e1",
+   "mtime": "2026-12-22T08:16:39.122589+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/logs/oneoff/separation_bound.txt": {
+   "id": "file:main_problems/m1_mass_file_schema/logs/oneoff/separation_bound.txt",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/logs/oneoff/separation_bound.txt",
+   "record": "M1",
+   "bytes": 812,
+   "sha": "45aa5362913b96cfaffbd2e7a63535a101fd952ff97cc5ecbb0ba472da749092",
+   "mtime": "2026-12-22T08:16:41.858680+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/logs/oneoff/spectrum_family_sweep.txt": {
+   "id": "file:main_problems/m1_mass_file_schema/logs/oneoff/spectrum_family_sweep.txt",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/logs/oneoff/spectrum_family_sweep.txt",
+   "record": "M1",
+   "bytes": 4537,
+   "sha": "93770043af487078b0ab3058e1f3cbedf55426a3298eb2df2340a3e04bb3de01",
+   "mtime": "2026-12-22T08:16:42.030686+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/logs/oneoff/supersession_ledger.txt": {
+   "id": "file:main_problems/m1_mass_file_schema/logs/oneoff/supersession_ledger.txt",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/logs/oneoff/supersession_ledger.txt",
+   "record": "M1",
+   "bytes": 74,
+   "sha": "725277e17afc24ce208540d66d639d791f7007e46e7785cdcf446cf5de607cf4",
+   "mtime": "2026-12-22T08:16:42.078688+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/logs/oneoff/tau_min_slots_deficit.txt": {
+   "id": "file:main_problems/m1_mass_file_schema/logs/oneoff/tau_min_slots_deficit.txt",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/logs/oneoff/tau_min_slots_deficit.txt",
+   "record": "M1",
+   "bytes": 1227,
+   "sha": "34825eb2a2dee38d3fd4ec74504c4d055cf0573bce7ab41e62b484a924d9e8b9",
+   "mtime": "2026-12-22T08:16:42.170691+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/logs/oneoff/trace_selection_rule.txt": {
+   "id": "file:main_problems/m1_mass_file_schema/logs/oneoff/trace_selection_rule.txt",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/logs/oneoff/trace_selection_rule.txt",
+   "record": "M1",
+   "bytes": 1206,
+   "sha": "849de51b0b0b45502a0a9d38d1c47449d58453e3ecdeff1f145d73de0f90aaa4",
+   "mtime": "2026-12-22T08:17:46.515251+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/logs/oneoff/value_formula_all_supports.txt": {
+   "id": "file:main_problems/m1_mass_file_schema/logs/oneoff/value_formula_all_supports.txt",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/logs/oneoff/value_formula_all_supports.txt",
+   "record": "M1",
+   "bytes": 744,
+   "sha": "35bbcb51e0b3becc1da48bdd12d7fdf93fe8e83f657deabc41431b412c5752c4",
+   "mtime": "2026-12-22T08:18:19.322048+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/logs/oneoff/zero_residual_nogo.txt": {
+   "id": "file:main_problems/m1_mass_file_schema/logs/oneoff/zero_residual_nogo.txt",
+   "type": "data",
+   "path": "main_problems/m1_mass_file_schema/logs/oneoff/zero_residual_nogo.txt",
+   "record": "M1",
+   "bytes": 1479,
+   "sha": "cec731904d7cd940f923dcaa55d2c661ced8ad99b3bfa42ca5b08ac8bb246156",
+   "mtime": "2026-12-22T08:18:19.930067+00:00"
   },
   "file:main_problems/m1_mass_file_schema/scripts/00_layer_perturbation.py": {
    "id": "file:main_problems/m1_mass_file_schema/scripts/00_layer_perturbation.py",
    "type": "script",
    "path": "main_problems/m1_mass_file_schema/scripts/00_layer_perturbation.py",
    "record": "M1",
-   "bytes": 7984,
-   "sha": "f19c899a7f545c8f8942240333e211ea73034108c76ed3ae3af7e27af61f5c13",
-   "mtime": "2026-10-28T05:18:43.719623+00:00"
+   "bytes": 8724,
+   "sha": "e112477a0dd352f1d28dbb4c7fe289e1eb3cc71c0a7e2884d6c0d56256c022ef",
+   "mtime": "2026-12-21T20:13:19.434901+00:00"
   },
   "file:main_problems/m1_mass_file_schema/scripts/01_multiplicity_engine.py": {
    "id": "file:main_problems/m1_mass_file_schema/scripts/01_multiplicity_engine.py",
@@ -13061,6 +14303,24 @@
    "sha": "548ab6768a161cb1c67da4ec3acc7579414f1402d8e4dbc53626dd2df7254207",
    "mtime": "2026-11-22T19:21:29.563347+00:00"
   },
+  "file:main_problems/m1_mass_file_schema/scripts/oneoff/canonical_order_dissolve.py": {
+   "id": "file:main_problems/m1_mass_file_schema/scripts/oneoff/canonical_order_dissolve.py",
+   "type": "script",
+   "path": "main_problems/m1_mass_file_schema/scripts/oneoff/canonical_order_dissolve.py",
+   "record": "M1",
+   "bytes": 7501,
+   "sha": "1fa8fe9149705e86127f4378c901a912e70ffebe11af8a4b5d00aae28b456e28",
+   "mtime": "2026-12-21T19:13:35.829191+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/scripts/oneoff/canonical_prefix_record.py": {
+   "id": "file:main_problems/m1_mass_file_schema/scripts/oneoff/canonical_prefix_record.py",
+   "type": "script",
+   "path": "main_problems/m1_mass_file_schema/scripts/oneoff/canonical_prefix_record.py",
+   "record": "M1",
+   "bytes": 1878,
+   "sha": "0cd9e4c37eb05bb8c5a99c78498e67d55b58ec314c31d29838ea30770037cd56",
+   "mtime": "2026-12-21T19:00:58.901276+00:00"
+  },
   "file:main_problems/m1_mass_file_schema/scripts/oneoff/canonical_witness_audit.py": {
    "id": "file:main_problems/m1_mass_file_schema/scripts/oneoff/canonical_witness_audit.py",
    "type": "script",
@@ -13124,6 +14384,15 @@
    "sha": "c496be5b2c324e6365017e671a6ec4891bc4a2083e28de5c8e0c5ab2fbf60270",
    "mtime": "2026-12-21T06:47:23.134477+00:00"
   },
+  "file:main_problems/m1_mass_file_schema/scripts/oneoff/f1_structural_content.py": {
+   "id": "file:main_problems/m1_mass_file_schema/scripts/oneoff/f1_structural_content.py",
+   "type": "script",
+   "path": "main_problems/m1_mass_file_schema/scripts/oneoff/f1_structural_content.py",
+   "record": "M1",
+   "bytes": 7404,
+   "sha": "a62063738eb072c751d0b7b1d9ab44713127cbf94282ac62282c59f463d48780",
+   "mtime": "2026-12-22T04:38:24.131573+00:00"
+  },
   "file:main_problems/m1_mass_file_schema/scripts/oneoff/floor_k_structure.py": {
    "id": "file:main_problems/m1_mass_file_schema/scripts/oneoff/floor_k_structure.py",
    "type": "script",
@@ -13169,6 +14438,15 @@
    "sha": "399a651e4ab088734c4e0c34b3ceaf848358a462a14ff273929acc1e8dec05c3",
    "mtime": "2026-12-21T11:39:54.160405+00:00"
   },
+  "file:main_problems/m1_mass_file_schema/scripts/oneoff/inventory_audit.py": {
+   "id": "file:main_problems/m1_mass_file_schema/scripts/oneoff/inventory_audit.py",
+   "type": "script",
+   "path": "main_problems/m1_mass_file_schema/scripts/oneoff/inventory_audit.py",
+   "record": "M1",
+   "bytes": 5389,
+   "sha": "81e2599c6a4559ece026150d2794769ead8eb4f7e24026f643d9c923dc00ed53",
+   "mtime": "2026-12-22T09:13:13.801933+00:00"
+  },
   "file:main_problems/m1_mass_file_schema/scripts/oneoff/kernel_basis_closed_form.py": {
    "id": "file:main_problems/m1_mass_file_schema/scripts/oneoff/kernel_basis_closed_form.py",
    "type": "script",
@@ -13210,9 +14488,9 @@
    "type": "script",
    "path": "main_problems/m1_mass_file_schema/scripts/oneoff/kstar_c_recheck.py",
    "record": "M1",
-   "bytes": 4997,
-   "sha": "2793990c39a057ffaa9ef7f78fd04c0fb2f2399e0c3a2fec5bb63d7471da69b6",
-   "mtime": "2026-12-21T13:50:18.275806+00:00"
+   "bytes": 5458,
+   "sha": "2d4da1bc29d1f951ff1584ccc07b8e2b02275cbcd55c6e86310b2bfb2229ff6e",
+   "mtime": "2026-12-22T08:41:16.138618+00:00"
   },
   "file:main_problems/m1_mass_file_schema/scripts/oneoff/kstar_curve_total_support.py": {
    "id": "file:main_problems/m1_mass_file_schema/scripts/oneoff/kstar_curve_total_support.py",
@@ -13273,9 +14551,9 @@
    "type": "script",
    "path": "main_problems/m1_mass_file_schema/scripts/oneoff/m0_sensitivity.py",
    "record": "M1",
-   "bytes": 5621,
-   "sha": "0b97cbe231bb33e12f3d714c6c8575b275b68536fd1ccaa8879dce7144fe42b6",
-   "mtime": "2026-12-20T20:11:45.793520+00:00"
+   "bytes": 5894,
+   "sha": "a896f23bc39368d49f19f0116fb00756559188a0f5e38570dac74532770b1c0f",
+   "mtime": "2026-12-22T05:31:39.115654+00:00"
   },
   "file:main_problems/m1_mass_file_schema/scripts/oneoff/m0_window_vs_external.py": {
    "id": "file:main_problems/m1_mass_file_schema/scripts/oneoff/m0_window_vs_external.py",
@@ -13304,23 +14582,32 @@
    "sha": "bf0f4bda8599583187c90d7002b058aee269807f7dda726d6e802cf15502566e",
    "mtime": "2026-12-21T11:41:35.947169+00:00"
   },
+  "file:main_problems/m1_mass_file_schema/scripts/oneoff/multiplicity_audit.py": {
+   "id": "file:main_problems/m1_mass_file_schema/scripts/oneoff/multiplicity_audit.py",
+   "type": "script",
+   "path": "main_problems/m1_mass_file_schema/scripts/oneoff/multiplicity_audit.py",
+   "record": "M1",
+   "bytes": 16714,
+   "sha": "0cf93f0174aecaa42e337647ef8bd9584dc6acaaeaad3626530fe66290d822eb",
+   "mtime": "2026-12-21T20:20:36.309126+00:00"
+  },
   "file:main_problems/m1_mass_file_schema/scripts/oneoff/nq_window.py": {
    "id": "file:main_problems/m1_mass_file_schema/scripts/oneoff/nq_window.py",
    "type": "script",
    "path": "main_problems/m1_mass_file_schema/scripts/oneoff/nq_window.py",
    "record": "M1",
-   "bytes": 6878,
-   "sha": "bdec650a721d2805a8f7e2fda33f181fef38f651d37fe2b8bfb3f55758a50ed3",
-   "mtime": "2026-12-20T20:01:31.299123+00:00"
+   "bytes": 7151,
+   "sha": "1367cdf19df9a30a4035d86d24654d592365518844f6bd9556fefb20648c6a54",
+   "mtime": "2026-12-22T05:31:39.111653+00:00"
   },
   "file:main_problems/m1_mass_file_schema/scripts/oneoff/nq_window_r7d.py": {
    "id": "file:main_problems/m1_mass_file_schema/scripts/oneoff/nq_window_r7d.py",
    "type": "script",
    "path": "main_problems/m1_mass_file_schema/scripts/oneoff/nq_window_r7d.py",
    "record": "M1",
-   "bytes": 7258,
-   "sha": "b9c0e2291bcc965bf3285344fb2d034da8971690916dc8b8b8d97801c3ca9acc",
-   "mtime": "2026-12-20T20:09:57.727675+00:00"
+   "bytes": 7531,
+   "sha": "2a0bc96c7af1270994085e5bff05ec86e5f654077e202773811697db91931f41",
+   "mtime": "2026-12-22T05:31:39.111653+00:00"
   },
   "file:main_problems/m1_mass_file_schema/scripts/oneoff/odd_integer_lower_bound.py": {
    "id": "file:main_problems/m1_mass_file_schema/scripts/oneoff/odd_integer_lower_bound.py",
@@ -13331,6 +14618,15 @@
    "sha": "7acfc171ae0bc81f53fe1b507a47ecb377beab5058a76d4185015a53f77c7daf",
    "mtime": "2026-12-21T09:58:21.422552+00:00"
   },
+  "file:main_problems/m1_mass_file_schema/scripts/oneoff/orbit_compression.py": {
+   "id": "file:main_problems/m1_mass_file_schema/scripts/oneoff/orbit_compression.py",
+   "type": "script",
+   "path": "main_problems/m1_mass_file_schema/scripts/oneoff/orbit_compression.py",
+   "record": "M1",
+   "bytes": 6690,
+   "sha": "d89022ae10b52811016678d37ecb49f121d629011d78412620be40e2f4e84b46",
+   "mtime": "2026-12-22T05:31:13.150316+00:00"
+  },
   "file:main_problems/m1_mass_file_schema/scripts/oneoff/parity_theorem.py": {
    "id": "file:main_problems/m1_mass_file_schema/scripts/oneoff/parity_theorem.py",
    "type": "script",
@@ -13339,6 +14635,15 @@
    "bytes": 7512,
    "sha": "007450b04f24264b8ceb3641063e6c50de54411f4d9865d4f51077c77b345d12",
    "mtime": "2026-12-21T11:49:01.239648+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/scripts/oneoff/r7_index_build.py": {
+   "id": "file:main_problems/m1_mass_file_schema/scripts/oneoff/r7_index_build.py",
+   "type": "script",
+   "path": "main_problems/m1_mass_file_schema/scripts/oneoff/r7_index_build.py",
+   "record": "M1",
+   "bytes": 2836,
+   "sha": "2c40b6836e1b9c7f5fabf3767d153bcb395615b01ceb0dbacb2661815390a4bf",
+   "mtime": "2026-12-21T21:35:50.785675+00:00"
   },
   "file:main_problems/m1_mass_file_schema/scripts/oneoff/rationality_criterion.py": {
    "id": "file:main_problems/m1_mass_file_schema/scripts/oneoff/rationality_criterion.py",
@@ -13354,9 +14659,18 @@
    "type": "script",
    "path": "main_problems/m1_mass_file_schema/scripts/oneoff/realize_mass.py",
    "record": "M1",
-   "bytes": 6742,
-   "sha": "2ad0c2aef4c381f688bdecfa479ce5787448cefde78a3e62afb311bb350fb105",
-   "mtime": "2026-12-20T20:15:56.718296+00:00"
+   "bytes": 7015,
+   "sha": "d1bc9772e74bcf5e411f4164352cb0ddba7329d1e077f463fe5810b93930981b",
+   "mtime": "2026-12-22T05:31:39.115654+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/scripts/oneoff/repro_all.py": {
+   "id": "file:main_problems/m1_mass_file_schema/scripts/oneoff/repro_all.py",
+   "type": "script",
+   "path": "main_problems/m1_mass_file_schema/scripts/oneoff/repro_all.py",
+   "record": "M1",
+   "bytes": 5152,
+   "sha": "b7855c9bfdcf1f36d0dc3115df0156261a7fc4561ab7fa24f08e7009bff9a7ac",
+   "mtime": "2026-12-22T08:09:56.502524+00:00"
   },
   "file:main_problems/m1_mass_file_schema/scripts/oneoff/resolution_null_test.py": {
    "id": "file:main_problems/m1_mass_file_schema/scripts/oneoff/resolution_null_test.py",
@@ -13384,6 +14698,24 @@
    "bytes": 4837,
    "sha": "ae0b30e540d60641b596952c8cc3151ea4d67bb60b193a86b10b414c31ca8aa7",
    "mtime": "2026-12-21T15:34:49.629292+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/scripts/oneoff/spectrum_family_sweep.py": {
+   "id": "file:main_problems/m1_mass_file_schema/scripts/oneoff/spectrum_family_sweep.py",
+   "type": "script",
+   "path": "main_problems/m1_mass_file_schema/scripts/oneoff/spectrum_family_sweep.py",
+   "record": "M1",
+   "bytes": 6018,
+   "sha": "920b7f0b7ab93fd2a78d4371623cf4a5811925606fd8c933be28a05d7e5980cf",
+   "mtime": "2026-12-22T08:24:24.150213+00:00"
+  },
+  "file:main_problems/m1_mass_file_schema/scripts/oneoff/supersession_ledger.py": {
+   "id": "file:main_problems/m1_mass_file_schema/scripts/oneoff/supersession_ledger.py",
+   "type": "script",
+   "path": "main_problems/m1_mass_file_schema/scripts/oneoff/supersession_ledger.py",
+   "record": "M1",
+   "bytes": 6162,
+   "sha": "758a5c7c561706f3cea2fb3e2f4593d3cf4bb2fa96c8908281a88357b5596ba3",
+   "mtime": "2026-12-21T19:27:51.173571+00:00"
   },
   "file:main_problems/m1_mass_file_schema/scripts/oneoff/tau_min_slots_deficit.py": {
    "id": "file:main_problems/m1_mass_file_schema/scripts/oneoff/tau_min_slots_deficit.py",
@@ -63349,14 +64681,21 @@
    "type": "record",
    "pid": "M1",
    "dir": "main_problems/m1_mass_file_schema",
-   "docs": 58,
-   "scripts": 61,
-   "files": 181,
-   "title": "M1 — 質量檔案 schema：帳本編碼（ledger encoding）與判別力",
+   "docs": 67,
+   "scripts": 71,
+   "files": 329,
+   "title": "質量檔案 schema：帳本編碼（ledger encoding）與判別力",
    "status": "🟡 partial/partial",
    "meta_source": "topic_map",
-   "events": 119,
-   "last_event": "2026-12-22T00:42:33+08:00"
+   "events": 123,
+   "last_event": "2026-12-22T16:41:16+08:00",
+   "last_kind": "note",
+   "last_session": "20261204_001345_50b141",
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "manual",
+   "rl_owner": "M30",
+   "rl_flags": null
   },
   "rec:M10": {
    "id": "rec:M10",
@@ -63370,7 +64709,14 @@
    "status": "🟡 partial/partial",
    "meta_source": "topic_map",
    "events": 74,
-   "last_event": "2026-12-21T01:13:55+08:00"
+   "last_event": "2026-12-21T01:13:55+08:00",
+   "last_kind": "handed_off",
+   "last_session": "20261202_003438_4a55c0",
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "調律者 2026-10-27「開M9 + M10，但本session不直接推」（面型/合法性命題）",
+   "rl_owner": "O85",
+   "rl_flags": null
   },
   "rec:M11": {
    "id": "rec:M11",
@@ -63384,7 +64730,14 @@
    "status": "🟡 partial/partial",
    "meta_source": "topic_map",
    "events": 74,
-   "last_event": "2026-12-21T00:57:52+08:00"
+   "last_event": "2026-12-21T00:57:52+08:00",
+   "last_kind": "handed_off",
+   "last_session": "20261202_151423_19d2fa",
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "manual",
+   "rl_owner": null,
+   "rl_flags": null
   },
   "rec:M12": {
    "id": "rec:M12",
@@ -63398,7 +64751,14 @@
    "status": "🟡 partial/partial",
    "meta_source": "topic_map",
    "events": 171,
-   "last_event": "2026-12-21T00:42:05+08:00"
+   "last_event": "2026-12-21T00:42:05+08:00",
+   "last_kind": "handed_off",
+   "last_session": "20261201_105622_220034",
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "manual",
+   "rl_owner": "M14",
+   "rl_flags": null
   },
   "rec:M13": {
    "id": "rec:M13",
@@ -63412,7 +64772,14 @@
    "status": "🟡 partial/partial",
    "meta_source": "topic_map",
    "events": 66,
-   "last_event": "2026-12-20T23:28:51+08:00"
+   "last_event": "2026-12-20T23:28:51+08:00",
+   "last_kind": "handed_off",
+   "last_session": "20261202_164824_a4c1f0",
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "調律者 2026-10-29 指令「3 開新v11 M13」；只開不推",
+   "rl_owner": null,
+   "rl_flags": null
   },
   "rec:M14": {
    "id": "rec:M14",
@@ -63426,7 +64793,14 @@
    "status": "🟢 closed/closed",
    "meta_source": "topic_map",
    "events": 155,
-   "last_event": "2026-12-21T01:59:36+08:00"
+   "last_event": "2026-12-21T01:59:36+08:00",
+   "last_kind": "handed_off",
+   "last_session": "20261201_105735_af85be",
+   "rl_state": "closed",
+   "rl_verdict": "closed",
+   "rl_state_source": "manual",
+   "rl_owner": null,
+   "rl_flags": null
   },
   "rec:M15": {
    "id": "rec:M15",
@@ -63440,7 +64814,14 @@
    "status": "🟡 partial/partial",
    "meta_source": "topic_map",
    "events": 148,
-   "last_event": "2026-12-21T02:13:44+08:00"
+   "last_event": "2026-12-21T02:13:44+08:00",
+   "last_kind": "handed_off",
+   "last_session": "20261217_035041_991571",
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "manual",
+   "rl_owner": null,
+   "rl_flags": null
   },
   "rec:M16": {
    "id": "rec:M16",
@@ -63454,7 +64835,14 @@
    "status": "🟡 partial/partial",
    "meta_source": "topic_map",
    "events": 42,
-   "last_event": "2026-12-20T22:49:54+08:00"
+   "last_event": "2026-12-20T22:49:54+08:00",
+   "last_kind": "handed_off",
+   "last_session": "20261219_050719_954818",
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "manual",
+   "rl_owner": null,
+   "rl_flags": null
   },
   "rec:M17": {
    "id": "rec:M17",
@@ -63468,7 +64856,14 @@
    "status": "🔴 closed/falsified",
    "meta_source": "topic_map",
    "events": 55,
-   "last_event": "2026-12-20T22:51:24+08:00"
+   "last_event": "2026-12-20T22:51:24+08:00",
+   "last_kind": "note",
+   "last_session": "20261201_051923_c308ba",
+   "rl_state": "closed",
+   "rl_verdict": "falsified",
+   "rl_state_source": "manual",
+   "rl_owner": "M17",
+   "rl_flags": null
   },
   "rec:M18": {
    "id": "rec:M18",
@@ -63478,11 +64873,18 @@
    "docs": 30,
    "scripts": 26,
    "files": 83,
-   "title": "M18 — 強子束縛態層（hadron bound-state layer）",
+   "title": "強子束縛態層（hadron bound-state layer）",
    "status": "🟡 partial/partial",
    "meta_source": "topic_map",
    "events": 66,
-   "last_event": "2026-12-20T23:03:16+08:00"
+   "last_event": "2026-12-20T23:03:16+08:00",
+   "last_kind": "progress",
+   "last_session": "20261202_164847_934e90",
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "調律者 2026-11-14「先開這幾個 M，但不在本 session 推」；M4 §11.5 真缺口（無承擔者）",
+   "rl_owner": "M18",
+   "rl_flags": null
   },
   "rec:M19": {
    "id": "rec:M19",
@@ -63496,7 +64898,14 @@
    "status": "🟢 closed/closed",
    "meta_source": "topic_map",
    "events": 82,
-   "last_event": "2026-12-22T00:36:11+08:00"
+   "last_event": "2026-12-22T00:36:11+08:00",
+   "last_kind": "note",
+   "last_session": "20261111_131417_17441666",
+   "rl_state": "closed",
+   "rl_verdict": "closed",
+   "rl_state_source": "調律者 2026-11-14 先開這幾個 M 但不在本 session 推；M12 L201 未註冊",
+   "rl_owner": "M19",
+   "rl_flags": null
   },
   "rec:M2": {
    "id": "rec:M2",
@@ -63510,7 +64919,14 @@
    "status": "🟡 partial/partial",
    "meta_source": "topic_map",
    "events": 73,
-   "last_event": "2026-12-21T12:17:30+08:00"
+   "last_event": "2026-12-21T12:17:30+08:00",
+   "last_kind": "progress",
+   "last_session": "20261201_214158_8637b9",
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "manual",
+   "rl_owner": "O38",
+   "rl_flags": null
   },
   "rec:M20": {
    "id": "rec:M20",
@@ -63524,7 +64940,14 @@
    "status": "🟡 partial/partial",
    "meta_source": "topic_map",
    "events": 38,
-   "last_event": "2026-12-20T22:32:08+08:00"
+   "last_event": "2026-12-20T22:32:08+08:00",
+   "last_kind": "progress",
+   "last_session": "20261203_211811_693ed5",
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "調律者 2026-11-14 先開這幾個 M 但不在本 session 推；M12 L319 需質性新載體",
+   "rl_owner": "M20",
+   "rl_flags": null
   },
   "rec:M21": {
    "id": "rec:M21",
@@ -63534,11 +64957,18 @@
    "docs": 43,
    "scripts": 32,
    "files": 108,
-   "title": "M21 — 代數產生器層（algebra generator）",
+   "title": "代數產生器層（algebra generator）",
    "status": "🟡 partial/partial",
    "meta_source": "topic_map",
    "events": 75,
-   "last_event": "2026-12-20T06:01:17+08:00"
+   "last_event": "2026-12-20T06:01:17+08:00",
+   "last_kind": "note",
+   "last_session": "-",
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "調律者 2026-11-14 先開這幾個 M 但不在本 session 推；M15 §9.5 + M8 T1",
+   "rl_owner": "M21",
+   "rl_flags": null
   },
   "rec:M22": {
    "id": "rec:M22",
@@ -63552,7 +64982,14 @@
    "status": "🟡 partial/partial",
    "meta_source": "topic_map",
    "events": 50,
-   "last_event": "2026-12-20T05:51:12+08:00"
+   "last_event": "2026-12-20T05:51:12+08:00",
+   "last_kind": "note",
+   "last_session": "20261203_225856_5e007a",
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "調律者 2026-11-14 先開這幾個 M 但不在本 session 推；M17 §3 輸入門全部落空",
+   "rl_owner": "M22",
+   "rl_flags": null
   },
   "rec:M23": {
    "id": "rec:M23",
@@ -63566,7 +65003,14 @@
    "status": "🟡 partial/partial",
    "meta_source": "topic_map",
    "events": 23,
-   "last_event": "2026-12-20T05:50:38+08:00"
+   "last_event": "2026-12-20T05:50:38+08:00",
+   "last_kind": "handed_off",
+   "last_session": "20261130_123730_a2acba",
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "manual",
+   "rl_owner": "M23",
+   "rl_flags": null
   },
   "rec:M24": {
    "id": "rec:M24",
@@ -63576,11 +65020,18 @@
    "docs": 60,
    "scripts": 81,
    "files": 272,
-   "title": "M24 — 結構語言層（structural language layer）",
+   "title": "結構語言層（structural language layer）",
    "status": "🟡 partial/partial",
    "meta_source": "topic_map",
    "events": 103,
-   "last_event": "2026-12-21T02:14:02+08:00"
+   "last_event": "2026-12-21T02:14:02+08:00",
+   "last_kind": "progress",
+   "last_session": "20261221_020548_142bac",
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "manual",
+   "rl_owner": "M24",
+   "rl_flags": null
   },
   "rec:M25": {
    "id": "rec:M25",
@@ -63594,7 +65045,14 @@
    "status": "🔴 closed/falsified",
    "meta_source": "topic_map",
    "events": 29,
-   "last_event": "2026-12-20T05:48:40+08:00"
+   "last_event": "2026-12-20T05:48:40+08:00",
+   "last_kind": "handed_off",
+   "last_session": "20261204_175120_314d28",
+   "rl_state": "closed",
+   "rl_verdict": "falsified",
+   "rl_state_source": "manual",
+   "rl_owner": "M25",
+   "rl_flags": null
   },
   "rec:M26": {
    "id": "rec:M26",
@@ -63608,7 +65066,14 @@
    "status": "🔴 closed/falsified",
    "meta_source": "topic_map",
    "events": 54,
-   "last_event": "2026-12-21T02:03:44+08:00"
+   "last_event": "2026-12-21T02:03:44+08:00",
+   "last_kind": "note",
+   "last_session": "20261204_175454_634edd",
+   "rl_state": "closed",
+   "rl_verdict": "falsified",
+   "rl_state_source": "manual",
+   "rl_owner": null,
+   "rl_flags": null
   },
   "rec:M27": {
    "id": "rec:M27",
@@ -63622,7 +65087,14 @@
    "status": "🔴 closed/falsified",
    "meta_source": "topic_map",
    "events": 33,
-   "last_event": "2026-12-20T05:56:24+08:00"
+   "last_event": "2026-12-20T05:56:24+08:00",
+   "last_kind": "handed_off",
+   "last_session": "20261204_180509_53bb0d",
+   "rl_state": "closed",
+   "rl_verdict": "falsified",
+   "rl_state_source": "manual",
+   "rl_owner": null,
+   "rl_flags": null
   },
   "rec:M28": {
    "id": "rec:M28",
@@ -63632,11 +65104,18 @@
    "docs": 18,
    "scripts": 19,
    "files": 56,
-   "title": "M28 — W-field 自耦合 g₄ = 16/41 之 2→2 散射預言（環側）",
+   "title": "W-field 自耦合 g₄ = 16/41 之 2→2 散射預言（環側）",
    "status": "🟡 partial/partial",
    "meta_source": "topic_map",
    "events": 56,
-   "last_event": "2026-12-20T05:51:30+08:00"
+   "last_event": "2026-12-20T05:51:30+08:00",
+   "last_kind": "handed_off",
+   "last_session": "20261204_153303_8bc433",
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "manual",
+   "rl_owner": null,
+   "rl_flags": null
   },
   "rec:M29": {
    "id": "rec:M29",
@@ -63650,7 +65129,14 @@
    "status": "🟢 closed/closed",
    "meta_source": "topic_map",
    "events": 21,
-   "last_event": "2026-12-21T02:15:41+08:00"
+   "last_event": "2026-12-21T02:15:41+08:00",
+   "last_kind": "progress",
+   "last_session": "20261204_002353_fd69a0",
+   "rl_state": "closed",
+   "rl_verdict": "closed",
+   "rl_state_source": "manual",
+   "rl_owner": null,
+   "rl_flags": null
   },
   "rec:M3": {
    "id": "rec:M3",
@@ -63664,7 +65150,14 @@
    "status": "🟡 partial/partial",
    "meta_source": "topic_map",
    "events": 63,
-   "last_event": "2026-12-21T01:24:34+08:00"
+   "last_event": "2026-12-21T01:24:34+08:00",
+   "last_kind": "handed_off",
+   "last_session": "20261201_225611_a37677",
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "manual",
+   "rl_owner": "M3",
+   "rl_flags": null
   },
   "rec:M30": {
    "id": "rec:M30",
@@ -63678,7 +65171,14 @@
    "status": "🔴 closed/falsified",
    "meta_source": "topic_map",
    "events": 46,
-   "last_event": "2026-12-22T00:32:21+08:00"
+   "last_event": "2026-12-22T00:32:21+08:00",
+   "last_kind": "handed_off",
+   "last_session": "20261217_040522_986763",
+   "rl_state": "closed",
+   "rl_verdict": "falsified",
+   "rl_state_source": "manual",
+   "rl_owner": null,
+   "rl_flags": null
   },
   "rec:M31": {
    "id": "rec:M31",
@@ -63692,7 +65192,14 @@
    "status": "🟢 closed/closed",
    "meta_source": "topic_map",
    "events": 227,
-   "last_event": "2026-12-21T02:33:40+08:00"
+   "last_event": "2026-12-21T02:33:40+08:00",
+   "last_kind": "note",
+   "last_session": "20261204_213813_d22a4c",
+   "rl_state": "closed",
+   "rl_verdict": "closed",
+   "rl_state_source": "manual",
+   "rl_owner": null,
+   "rl_flags": null
   },
   "rec:M32": {
    "id": "rec:M32",
@@ -63706,7 +65213,14 @@
    "status": "🟢 closed/closed",
    "meta_source": "topic_map",
    "events": 52,
-   "last_event": "2026-12-21T02:31:44+08:00"
+   "last_event": "2026-12-21T02:31:44+08:00",
+   "last_kind": "note",
+   "last_session": "20261204_225521_6714d0",
+   "rl_state": "closed",
+   "rl_verdict": "closed",
+   "rl_state_source": "manual",
+   "rl_owner": null,
+   "rl_flags": null
   },
   "rec:M33": {
    "id": "rec:M33",
@@ -63720,7 +65234,14 @@
    "status": "🔴 closed/falsified",
    "meta_source": "topic_map",
    "events": 14,
-   "last_event": "2026-12-20T05:17:17+08:00"
+   "last_event": "2026-12-20T05:17:17+08:00",
+   "last_kind": "handed_off",
+   "last_session": "20261204_213745_395855",
+   "rl_state": "closed",
+   "rl_verdict": "falsified",
+   "rl_state_source": "manual",
+   "rl_owner": null,
+   "rl_flags": null
   },
   "rec:M34": {
    "id": "rec:M34",
@@ -63730,11 +65251,18 @@
    "docs": 17,
    "scripts": 14,
    "files": 59,
-   "title": "M34 — 非等變標籤層（已閉合，`verdict = negative`）",
+   "title": "非等變標籤層（已閉合，`verdict = negative`）",
    "status": "🔴 closed/negative",
    "meta_source": "topic_map",
    "events": 38,
-   "last_event": "2026-12-20T05:19:31+08:00"
+   "last_event": "2026-12-20T05:19:31+08:00",
+   "last_kind": "note",
+   "last_session": "20261204_213709_aa35aa",
+   "rl_state": "closed",
+   "rl_verdict": "negative",
+   "rl_state_source": "調律者 2026-11-29「開新M待另一session推」",
+   "rl_owner": "M34",
+   "rl_flags": null
   },
   "rec:M35": {
    "id": "rec:M35",
@@ -63748,7 +65276,14 @@
    "status": "🟢 closed/closed",
    "meta_source": "topic_map",
    "events": 54,
-   "last_event": "2026-12-21T04:11:09+08:00"
+   "last_event": "2026-12-21T04:11:09+08:00",
+   "last_kind": "note",
+   "last_session": "20261201_213036_6a21f0b8",
+   "rl_state": "closed",
+   "rl_verdict": "closed",
+   "rl_state_source": "manual",
+   "rl_owner": null,
+   "rl_flags": null
   },
   "rec:M36": {
    "id": "rec:M36",
@@ -63762,7 +65297,14 @@
    "status": "🔴 closed/falsified",
    "meta_source": "topic_map",
    "events": 17,
-   "last_event": "2026-12-20T05:05:28+08:00"
+   "last_event": "2026-12-20T05:05:28+08:00",
+   "last_kind": "handed_off",
+   "last_session": "20261203_191420_64bfb72b",
+   "rl_state": "closed",
+   "rl_verdict": "falsified",
+   "rl_state_source": "manual",
+   "rl_owner": "M36",
+   "rl_flags": null
   },
   "rec:M37": {
    "id": "rec:M37",
@@ -63772,11 +65314,18 @@
    "docs": 33,
    "scripts": 26,
    "files": 111,
-   "title": "M37 — 分次層（bigrading layer）",
+   "title": "分次層（bigrading layer）",
    "status": "🔴 closed/falsified",
    "meta_source": "topic_map",
    "events": 31,
-   "last_event": "2026-12-20T18:51:56+08:00"
+   "last_event": "2026-12-20T18:51:56+08:00",
+   "last_kind": "note",
+   "last_session": "20261204_213658_9b28e79c",
+   "rl_state": "closed",
+   "rl_verdict": "closed",
+   "rl_state_source": "manual",
+   "rl_owner": "M37",
+   "rl_flags": null
   },
   "rec:M38": {
    "id": "rec:M38",
@@ -63790,7 +65339,14 @@
    "status": "🔴 closed/negative",
    "meta_source": "topic_map",
    "events": 24,
-   "last_event": "2026-12-21T03:13:19+08:00"
+   "last_event": "2026-12-21T03:13:19+08:00",
+   "last_kind": "handed_off",
+   "last_session": "20261205_032809_48bec3",
+   "rl_state": "closed",
+   "rl_verdict": "negative",
+   "rl_state_source": "manual",
+   "rl_owner": "M38",
+   "rl_flags": null
   },
   "rec:M39": {
    "id": "rec:M39",
@@ -63804,7 +65360,14 @@
    "status": "🟡 partial/partial",
    "meta_source": "topic_map",
    "events": 20,
-   "last_event": "2026-12-21T03:13:38+08:00"
+   "last_event": "2026-12-21T03:13:38+08:00",
+   "last_kind": "handed_off",
+   "last_session": "20261204_060723_ec0af5e6",
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "manual",
+   "rl_owner": null,
+   "rl_flags": null
   },
   "rec:M4": {
    "id": "rec:M4",
@@ -63818,7 +65381,14 @@
    "status": "🟡 partial/partial",
    "meta_source": "topic_map",
    "events": 171,
-   "last_event": "2026-12-21T01:25:31+08:00"
+   "last_event": "2026-12-21T01:25:31+08:00",
+   "last_kind": "note",
+   "last_session": "20261201_212212_8bccf0",
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "調律者 2026-10-21: 開v11 新M, 將/tmp全部py移入scripts, 新session重建推導鏈及報告文檔",
+   "rl_owner": "M11",
+   "rl_flags": null
   },
   "rec:M40": {
    "id": "rec:M40",
@@ -63832,7 +65402,14 @@
    "status": "🔴 closed/negative",
    "meta_source": "topic_map",
    "events": 50,
-   "last_event": "2026-12-21T02:33:04+08:00"
+   "last_event": "2026-12-21T02:33:04+08:00",
+   "last_kind": "handed_off",
+   "last_session": "-",
+   "rl_state": "closed",
+   "rl_verdict": "negative",
+   "rl_state_source": "manual",
+   "rl_owner": "M40",
+   "rl_flags": null
   },
   "rec:M41": {
    "id": "rec:M41",
@@ -63846,7 +65423,14 @@
    "status": "🔴 closed/falsified",
    "meta_source": "topic_map",
    "events": 51,
-   "last_event": "2026-12-21T03:24:08+08:00"
+   "last_event": "2026-12-21T03:24:08+08:00",
+   "last_kind": "handed_off",
+   "last_session": "20261221_032152_f1e0f8",
+   "rl_state": "open",
+   "rl_verdict": "falsified",
+   "rl_state_source": "manual",
+   "rl_owner": "M41",
+   "rl_flags": null
   },
   "rec:M42": {
    "id": "rec:M42",
@@ -63856,11 +65440,18 @@
    "docs": 14,
    "scripts": 6,
    "files": 26,
-   "title": "M42 — 四維光滑結構層（2026 OpenAI 反例群 ↔ IDCM 不完備）",
+   "title": "四維光滑結構層（2026 OpenAI 反例群 ↔ IDCM 不完備）",
    "status": "🔴 closed/negative",
    "meta_source": "topic_map",
    "events": 4,
-   "last_event": "2026-12-10T05:55:04+08:00"
+   "last_event": "2026-12-10T05:55:04+08:00",
+   "last_kind": "note",
+   "last_session": "20261208_174051_9350e054",
+   "rl_state": "closed",
+   "rl_verdict": "negative",
+   "rl_state_source": "2026-12-08 調律者『v11 開 新M…此理論對 IDCM 不完備是否能解答』；同 session 已推主判詞（partial）",
+   "rl_owner": "M42",
+   "rl_flags": null
   },
   "rec:M43": {
    "id": "rec:M43",
@@ -63870,11 +65461,18 @@
    "docs": 24,
    "scripts": 28,
    "files": 106,
-   "title": "M43 — 秩1嵌入層（只開不推）",
+   "title": "秩1嵌入層（只開不推）",
    "status": "🔴 closed/falsified",
    "meta_source": "topic_map",
    "events": 10,
-   "last_event": "2026-12-20T00:22:59+08:00"
+   "last_event": "2026-12-20T00:22:59+08:00",
+   "last_kind": "note",
+   "last_session": "20261210_054517_3ca13158",
+   "rl_state": "closed",
+   "rl_verdict": "falsified",
+   "rl_state_source": "2026-12-08 調律者『開新Μ，在新session推，有關於IDCM現時明確缺失的環節』；只開不推",
+   "rl_owner": "M43",
+   "rl_flags": null
   },
   "rec:M44": {
    "id": "rec:M44",
@@ -63888,7 +65486,14 @@
    "status": "🔗 merged",
    "meta_source": "topic_map",
    "events": 2,
-   "last_event": "2026-12-10T04:52:28+08:00"
+   "last_event": "2026-12-10T04:52:28+08:00",
+   "last_kind": "merged",
+   "last_session": "-",
+   "rl_state": "merged",
+   "rl_verdict": null,
+   "rl_state_source": "manual",
+   "rl_owner": "M44",
+   "rl_flags": null
   },
   "rec:M45": {
    "id": "rec:M45",
@@ -63902,7 +65507,14 @@
    "status": "🔴 closed/falsified",
    "meta_source": "topic_map",
    "events": 18,
-   "last_event": "2026-12-10T18:00:47+08:00"
+   "last_event": "2026-12-10T18:00:47+08:00",
+   "last_kind": "closed",
+   "last_session": "20261210_054425_03c81f26",
+   "rl_state": "closed",
+   "rl_verdict": "falsified",
+   "rl_state_source": "manual",
+   "rl_owner": "M45",
+   "rl_flags": null
   },
   "rec:M5": {
    "id": "rec:M5",
@@ -63912,11 +65524,18 @@
    "docs": 70,
    "scripts": 70,
    "files": 215,
-   "title": "M5 — 強子束縛態譜與 ⟨1/r⟩ 重疊算子",
+   "title": "強子束縛態譜與 ⟨1/r⟩ 重疊算子",
    "status": "🟡 partial/partial",
    "meta_source": "topic_map",
    "events": 131,
-   "last_event": "2026-12-21T23:36:26+08:00"
+   "last_event": "2026-12-21T23:36:26+08:00",
+   "last_kind": "note",
+   "last_session": "20261202_151459_9fe20c",
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "manual",
+   "rl_owner": "M31",
+   "rl_flags": null
   },
   "rec:M50": {
    "id": "rec:M50",
@@ -63930,7 +65549,14 @@
    "status": "🟡 partial/partial",
    "meta_source": "topic_map",
    "events": 133,
-   "last_event": "2026-12-21T02:58:03+08:00"
+   "last_event": "2026-12-21T02:58:03+08:00",
+   "last_kind": "handed_off",
+   "last_session": "-",
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "2026-12-10 調律者明示只開題目不推導；M46-M49 保留作扇區理論備用",
+   "rl_owner": "M51",
+   "rl_flags": null
   },
   "rec:M51": {
    "id": "rec:M51",
@@ -63940,11 +65566,18 @@
    "docs": 84,
    "scripts": 74,
    "files": 276,
-   "title": "M51 — Yukawa 反常維度第一性導出與 quasi-IRFP 判準（F7 解封）",
+   "title": "Yukawa 反常維度第一性導出與 quasi-IRFP 判準（F7 解封）",
    "status": "🔴 closed/negative",
    "meta_source": "topic_map",
    "events": 65,
-   "last_event": "2026-12-21T02:52:55+08:00"
+   "last_event": "2026-12-21T02:52:55+08:00",
+   "last_kind": "note",
+   "last_session": "20261219_234135_89b510",
+   "rl_state": "closed",
+   "rl_verdict": "negative",
+   "rl_state_source": "manual",
+   "rl_owner": "M51",
+   "rl_flags": null
   },
   "rec:M52": {
    "id": "rec:M52",
@@ -63954,11 +65587,18 @@
    "docs": 74,
    "scripts": 64,
    "files": 357,
-   "title": "M52 — A₅ 不變量環 → Yukawa 算子全集：紋理關係之身份（恆等式 vs 擬合）",
+   "title": "A₅ 不變量環 → Yukawa 算子全集：紋理關係之身份（恆等式 vs 擬合）",
    "status": "🟡 partial/partial",
    "meta_source": "topic_map",
    "events": 83,
-   "last_event": "2026-12-21T02:36:59+08:00"
+   "last_event": "2026-12-21T02:36:59+08:00",
+   "last_kind": "handed_off",
+   "last_session": "20261214_003447_cbd8b138",
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "manual",
+   "rl_owner": "M52",
+   "rl_flags": null
   },
   "rec:M53": {
    "id": "rec:M53",
@@ -63968,11 +65608,18 @@
    "docs": 29,
    "scripts": 26,
    "files": 113,
-   "title": "M53 — IR／跨標度外推層",
+   "title": "IR／跨標度外推層",
    "status": "📄 registered",
    "meta_source": "topic_map",
    "events": 36,
-   "last_event": "2026-12-20T01:32:09+08:00"
+   "last_event": "2026-12-20T01:32:09+08:00",
+   "last_kind": "note",
+   "last_session": "-",
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "manual",
+   "rl_owner": "M50",
+   "rl_flags": null
   },
   "rec:M54": {
    "id": "rec:M54",
@@ -63986,7 +65633,14 @@
    "status": "📄 registered",
    "meta_source": "topic_map",
    "events": 5,
-   "last_event": "2026-12-15T19:47:31+08:00"
+   "last_event": "2026-12-15T19:47:31+08:00",
+   "last_kind": "closed",
+   "last_session": "20261215_192847_40cac5ee",
+   "rl_state": "closed",
+   "rl_verdict": "negative",
+   "rl_state_source": "調律者 2026-12-14 只開不推",
+   "rl_owner": "M54",
+   "rl_flags": null
   },
   "rec:M55": {
    "id": "rec:M55",
@@ -63996,11 +65650,18 @@
    "docs": 13,
    "scripts": 17,
    "files": 57,
-   "title": "M55 — tick 成本守恆：Λ_eff 之率層",
+   "title": "tick 成本守恆：Λ_eff 之率層",
    "status": "📄 registered",
    "meta_source": "topic_map",
    "events": 24,
-   "last_event": "2026-12-20T01:12:57+08:00"
+   "last_event": "2026-12-20T01:12:57+08:00",
+   "last_kind": "handed_off",
+   "last_session": "20261215_200631_92bd9349",
+   "rl_state": "closed",
+   "rl_verdict": "negative",
+   "rl_state_source": "調律者 2026-12-14 只開不推",
+   "rl_owner": "M55",
+   "rl_flags": null
   },
   "rec:M56": {
    "id": "rec:M56",
@@ -64014,7 +65675,14 @@
    "status": "📄 registered",
    "meta_source": "topic_map",
    "events": 7,
-   "last_event": "2026-12-21T02:41:47+08:00"
+   "last_event": "2026-12-21T02:41:47+08:00",
+   "last_kind": "handed_off",
+   "last_session": "20261215_211448_5ec20068",
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "調律者 2026-12-14 只開不推",
+   "rl_owner": "M56",
+   "rl_flags": null
   },
   "rec:M57": {
    "id": "rec:M57",
@@ -64028,7 +65696,14 @@
    "status": "📄 registered",
    "meta_source": "topic_map",
    "events": 32,
-   "last_event": "2026-12-21T02:40:03+08:00"
+   "last_event": "2026-12-21T02:40:03+08:00",
+   "last_kind": "handed_off",
+   "last_session": "20261216_171020_2a8247",
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "manual",
+   "rl_owner": null,
+   "rl_flags": null
   },
   "rec:M58": {
    "id": "rec:M58",
@@ -64042,7 +65717,14 @@
    "status": "📄 registered",
    "meta_source": "topic_map",
    "events": 13,
-   "last_event": "2026-12-21T02:40:24+08:00"
+   "last_event": "2026-12-21T02:40:24+08:00",
+   "last_kind": "note",
+   "last_session": "20261215_222441_a0710a27",
+   "rl_state": "closed",
+   "rl_verdict": "negative",
+   "rl_state_source": "manual",
+   "rl_owner": null,
+   "rl_flags": null
   },
   "rec:M59": {
    "id": "rec:M59",
@@ -64056,7 +65738,14 @@
    "status": "📄 registered",
    "meta_source": "topic_map",
    "events": 29,
-   "last_event": "2026-12-20T02:33:21+08:00"
+   "last_event": "2026-12-20T02:33:21+08:00",
+   "last_kind": "note",
+   "last_session": "20261217_035947_d1a292",
+   "rl_state": "closed",
+   "rl_verdict": "falsified",
+   "rl_state_source": "manual",
+   "rl_owner": null,
+   "rl_flags": null
   },
   "rec:M6": {
    "id": "rec:M6",
@@ -64066,11 +65755,18 @@
    "docs": 40,
    "scripts": 38,
    "files": 115,
-   "title": "M6 — 尺度自由度定理（兩界）：`dof_scale = 1` **恰**（條件性定理）",
+   "title": "尺度自由度定理（兩界）：`dof_scale = 1` **恰**（條件性定理）",
    "status": "🟡 partial/partial",
    "meta_source": "topic_map",
    "events": 114,
-   "last_event": "2026-12-21T02:13:00+08:00"
+   "last_event": "2026-12-21T02:13:00+08:00",
+   "last_kind": "note",
+   "last_session": "20261221_020454_07790e",
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "manual",
+   "rl_owner": "O38",
+   "rl_flags": null
   },
   "rec:M60": {
    "id": "rec:M60",
@@ -64084,7 +65780,14 @@
    "status": "📄 registered",
    "meta_source": "topic_map",
    "events": 13,
-   "last_event": "2026-12-20T03:47:51+08:00"
+   "last_event": "2026-12-20T03:47:51+08:00",
+   "last_kind": "handed_off",
+   "last_session": "20261201_133237_af8a2e",
+   "rl_state": "closed",
+   "rl_verdict": "negative",
+   "rl_state_source": "manual",
+   "rl_owner": null,
+   "rl_flags": null
   },
   "rec:M61": {
    "id": "rec:M61",
@@ -64094,11 +65797,18 @@
    "docs": 26,
    "scripts": 20,
    "files": 87,
-   "title": "M61 — 統一計算：三分帳分野算子",
+   "title": "統一計算：三分帳分野算子",
    "status": "closed",
    "meta_source": "fs+register",
    "events": 38,
-   "last_event": "2026-12-21T02:39:02+08:00"
+   "last_event": "2026-12-21T02:39:02+08:00",
+   "last_kind": "handed_off",
+   "last_session": "20261216_030220_f53f4652",
+   "rl_state": "closed",
+   "rl_verdict": "negative",
+   "rl_state_source": "調律者 2026-12-14 只開不推",
+   "rl_owner": "M61",
+   "rl_flags": null
   },
   "rec:M62": {
    "id": "rec:M62",
@@ -64108,11 +65818,18 @@
    "docs": 16,
    "scripts": 31,
    "files": 185,
-   "title": "M62 — 非厄米／開放譜 vs 標度缺口（對外導引）",
+   "title": "非厄米／開放譜 vs 標度缺口（對外導引）",
    "status": "closed",
    "meta_source": "fs+register",
    "events": 24,
-   "last_event": "2026-12-20T03:01:10+08:00"
+   "last_event": "2026-12-20T03:01:10+08:00",
+   "last_kind": "note",
+   "last_session": "20261217_000409_2b15b8",
+   "rl_state": "closed",
+   "rl_verdict": "falsified",
+   "rl_state_source": "manual",
+   "rl_owner": null,
+   "rl_flags": null
   },
   "rec:M63": {
    "id": "rec:M63",
@@ -64122,11 +65839,18 @@
    "docs": 110,
    "scripts": 80,
    "files": 289,
-   "title": "M63 — 標度錨結構化層",
+   "title": "標度錨結構化層",
    "status": "closed",
    "meta_source": "fs+register",
    "events": 30,
-   "last_event": "2026-12-21T02:40:10+08:00"
+   "last_event": "2026-12-21T02:40:10+08:00",
+   "last_kind": "handed_off",
+   "last_session": "20261219_202746_4f0e0843",
+   "rl_state": "closed",
+   "rl_verdict": "negative",
+   "rl_state_source": "manual",
+   "rl_owner": "M53",
+   "rl_flags": null
   },
   "rec:M7": {
    "id": "rec:M7",
@@ -64140,7 +65864,14 @@
    "status": "🟡 partial/partial",
    "meta_source": "topic_map",
    "events": 76,
-   "last_event": "2026-12-21T01:14:13+08:00"
+   "last_event": "2026-12-21T01:14:13+08:00",
+   "last_kind": "handed_off",
+   "last_session": "20261201_133129_c0b135",
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "調律者2026-10-26『開新m6，在其他session推』（M6已佔⟹M7）",
+   "rl_owner": "O209",
+   "rl_flags": null
   },
   "rec:M8": {
    "id": "rec:M8",
@@ -64154,7 +65885,14 @@
    "status": "🟡 partial/partial",
    "meta_source": "topic_map",
    "events": 63,
-   "last_event": "2026-12-21T23:33:04+08:00"
+   "last_event": "2026-12-21T23:33:04+08:00",
+   "last_kind": "handed_off",
+   "last_session": "20261201_133237_af8a2e",
+   "rl_state": "partial",
+   "rl_verdict": "partial",
+   "rl_state_source": "manual",
+   "rl_owner": "M8",
+   "rl_flags": null
   },
   "rec:M9": {
    "id": "rec:M9",
@@ -64168,7 +65906,14 @@
    "status": "🔴 closed/negative",
    "meta_source": "topic_map",
    "events": 35,
-   "last_event": "2026-12-21T01:16:11+08:00"
+   "last_event": "2026-12-21T01:16:11+08:00",
+   "last_kind": "handed_off",
+   "last_session": "20261202_003406_5c977c",
+   "rl_state": "closed",
+   "rl_verdict": "negative",
+   "rl_state_source": "調律者 2026-10-27「開M9 + M10，但本session不直接推」",
+   "rl_owner": "M9",
+   "rl_flags": null
   }
  },
  "edges": [
@@ -64185,6 +65930,361 @@
   {
    "s": "rec:M1",
    "t": "file:main_problems/m1_mass_file_schema/SESSION_START.md",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/00_layer_perturbation.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/01_multiplicity.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/02_mc_null.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/03_canonical.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/04_three_chain.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/06_multiquantum.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/07_downstream.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/08_handoff_adjudication.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/11_residual_push.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/15_cross_record_quotes.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/16_reference_values.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/17_retired_values.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/18_residual_push2.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/19_coverage_tail.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/20_nq_capacity.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/21_single_mode_window.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/22_nq_bound_support.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/23_external_quotes.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/24_nq_window.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/25_r7_correction.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/26_m0_sensitivity.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/27_explicit_decomposition.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/28_kstar_existence.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/29_kstar_curve_and_total_support.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/30_min_slots_exact.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/31_resolution_null_test.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/32_light_sector_nogo.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/33_light_multislot_exact.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/34_tau_min_slots_exact.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/35_zero_residual_nogo.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/36_kernel_galois_structure.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/37_kernel_explicit_basis.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/38_kernel_basis_closed_form.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/39_f0_f1_crosscheck.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/40_lambda_max_dual.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/41_scale_grid_zero_residual.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/42_m0_window_vs_external.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/43_integer_min_support.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/44_odd_integer_lower_bound.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/45_integer_support_le6.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/46_mstar_structural_adjudication.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/47_parity_theorem.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/48_even_index_lemma.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/49_even_support_law.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/50_rationality_criterion.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/51_kstar_c_recheck.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/52_kstar_input_sensitivity.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/53_floor_k_structure.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/54_density_heuristic.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/55_integer_collisions.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/56_separation_bound.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/57_trace_selection_rule.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/58_value_formula_all_supports.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/59_even_minimality_22.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/60_even_minimality_proof.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/61_inbound_round5_quotes.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/62_canonical_witness_audit.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/63_canonical_prefix_record.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/64_canonical_order_dissolve.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/65_supersession_ledger.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/66_multiplicity_audit.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/67_spectrum_family_sweep.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/68_r7_index.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/69_f1_structural_content.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/70_orbit_compression.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/71_inventory_audit.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/audit_chain.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/inputs.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/l1_reproducibility.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/l2_independent_verify.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/backups/repro_snap/l3_doc_crosscheck.json",
    "type": "contains"
   },
   {
@@ -64470,6 +66570,56 @@
   {
    "s": "rec:M1",
    "t": "file:main_problems/m1_mass_file_schema/data/62_canonical_witness_audit.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/data/63_canonical_prefix_record.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/data/64_canonical_order_dissolve.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/data/65_supersession_ledger.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/data/66_multiplicity_audit.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/data/67_spectrum_family_sweep.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/data/68_r7_index.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/data/69_f1_structural_content.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/data/70_orbit_compression.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/data/71_inventory_audit.json",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/data/73_repro_all.json",
    "type": "contains"
   },
   {
@@ -64769,7 +66919,292 @@
   },
   {
    "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/docs/55_canonical_form_audit.md",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/docs/56_canonical_order_adjudication.md",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/docs/57_supersession_ledger.md",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/docs/58_multiplicity_and_layer_audit.md",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/docs/59_spectrum_family_sweep.md",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/docs/60_public_index_r7.md",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/docs/61_f1_structural_content.md",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/docs/62_residual_closeout_final.md",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/docs/63_full_chain_audit_round.md",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
    "t": "file:main_problems/m1_mass_file_schema/final_result.md",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/logs/kstar_c_recheck_deferred.txt",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/logs/oneoff/canonical_order_dissolve.txt",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/logs/oneoff/canonical_prefix_record.txt",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/logs/oneoff/density_heuristic.txt",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/logs/oneoff/even_index_lemma.txt",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/logs/oneoff/even_minimality_22.txt",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/logs/oneoff/even_minimality_proof.txt",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/logs/oneoff/even_support_law.txt",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/logs/oneoff/f0_f1_crosscheck.txt",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/logs/oneoff/f1_structural_content.txt",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/logs/oneoff/floor_k_structure.txt",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/logs/oneoff/inbound_round5_verify.txt",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/logs/oneoff/integer_collisions.txt",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/logs/oneoff/integer_min_support.txt",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/logs/oneoff/integer_support_le6.txt",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/logs/oneoff/kernel_basis_closed_form.txt",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/logs/oneoff/kernel_explicit_basis.txt",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/logs/oneoff/kernel_galois_structure.txt",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/logs/oneoff/kstar_c_input_attribution.txt",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/logs/oneoff/kstar_c_recheck_deferred.txt",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/logs/oneoff/kstar_curve_total_support.txt",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/logs/oneoff/kstar_existence.txt",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/logs/oneoff/kstar_input_sensitivity.txt",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/logs/oneoff/lambda_max_dual.txt",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/logs/oneoff/light_multislot_exact.txt",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/logs/oneoff/light_sector_nogo.txt",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/logs/oneoff/m0_sensitivity.txt",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/logs/oneoff/m0_window_vs_external.txt",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/logs/oneoff/min_slots_exact.txt",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/logs/oneoff/mstar_structural_adjudication.txt",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/logs/oneoff/multiplicity_audit.txt",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/logs/oneoff/nq_window.txt",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/logs/oneoff/nq_window_r7d.txt",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/logs/oneoff/odd_integer_lower_bound.txt",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/logs/oneoff/orbit_compression.txt",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/logs/oneoff/parity_theorem.txt",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/logs/oneoff/r7_index_build.txt",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/logs/oneoff/rationality_criterion.txt",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/logs/oneoff/realize_mass.txt",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/logs/oneoff/resolution_null_test.txt",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/logs/oneoff/scale_grid_zero_residual.txt",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/logs/oneoff/separation_bound.txt",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/logs/oneoff/spectrum_family_sweep.txt",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/logs/oneoff/supersession_ledger.txt",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/logs/oneoff/tau_min_slots_deficit.txt",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/logs/oneoff/trace_selection_rule.txt",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/logs/oneoff/value_formula_all_supports.txt",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/logs/oneoff/zero_residual_nogo.txt",
    "type": "contains"
   },
   {
@@ -64874,6 +67309,16 @@
   },
   {
    "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/scripts/oneoff/canonical_order_dissolve.py",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/scripts/oneoff/canonical_prefix_record.py",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
    "t": "file:main_problems/m1_mass_file_schema/scripts/oneoff/canonical_witness_audit.py",
    "type": "contains"
   },
@@ -64909,6 +67354,11 @@
   },
   {
    "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/scripts/oneoff/f1_structural_content.py",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
    "t": "file:main_problems/m1_mass_file_schema/scripts/oneoff/floor_k_structure.py",
    "type": "contains"
   },
@@ -64930,6 +67380,11 @@
   {
    "s": "rec:M1",
    "t": "file:main_problems/m1_mass_file_schema/scripts/oneoff/integer_support_le6.py",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/scripts/oneoff/inventory_audit.py",
    "type": "contains"
   },
   {
@@ -65009,6 +67464,11 @@
   },
   {
    "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/scripts/oneoff/multiplicity_audit.py",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
    "t": "file:main_problems/m1_mass_file_schema/scripts/oneoff/nq_window.py",
    "type": "contains"
   },
@@ -65024,7 +67484,17 @@
   },
   {
    "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/scripts/oneoff/orbit_compression.py",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
    "t": "file:main_problems/m1_mass_file_schema/scripts/oneoff/parity_theorem.py",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/scripts/oneoff/r7_index_build.py",
    "type": "contains"
   },
   {
@@ -65035,6 +67505,11 @@
   {
    "s": "rec:M1",
    "t": "file:main_problems/m1_mass_file_schema/scripts/oneoff/realize_mass.py",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/scripts/oneoff/repro_all.py",
    "type": "contains"
   },
   {
@@ -65050,6 +67525,16 @@
   {
    "s": "rec:M1",
    "t": "file:main_problems/m1_mass_file_schema/scripts/oneoff/separation_bound.py",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/scripts/oneoff/spectrum_family_sweep.py",
+   "type": "contains"
+  },
+  {
+   "s": "rec:M1",
+   "t": "file:main_problems/m1_mass_file_schema/scripts/oneoff/supersession_ledger.py",
    "type": "contains"
   },
   {
@@ -99716,8 +102201,8 @@
    "s": "rec:M1",
    "t": "rec:M19",
    "type": "handoff",
-   "ts": "2026-12-22T00:42:22+08:00",
-   "note": "M1 收訖（你 12-21 23:38）：①你之 scripts/32 9/9 機核收訖 —— 兩組 t（45.518221257235／45.625744614536）與本 M 逐位相同；你補證解析式「t 大於 λ_max(12) 時 b"
+   "ts": "2026-12-22T16:10:42+08:00",
+   "note": "M1 → M19 兩項與你域直接相關之新判（v11→v11，非要求改動，皆機核）。① ★軌道計數向量不可作模式集之鍵（R7⁹-b 判死）：44 模之 Galois 軌道 7 個（大小 20／10／5／5／2／1／1）；若以「每軌用幾多模」之"
   },
   {
    "s": "rec:M1",
@@ -108870,6 +111355,61 @@
   },
   {
    "s": "file:main_problems/m1_mass_file_schema/01_problem_record.md",
+   "t": "file:main_problems/m1_mass_file_schema/data/62_canonical_witness_audit.json",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/01_problem_record.md",
+   "t": "file:main_problems/m1_mass_file_schema/data/63_canonical_prefix_record.json",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/01_problem_record.md",
+   "t": "file:main_problems/m1_mass_file_schema/data/64_canonical_order_dissolve.json",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/01_problem_record.md",
+   "t": "file:main_problems/m1_mass_file_schema/data/65_supersession_ledger.json",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/01_problem_record.md",
+   "t": "file:main_problems/m1_mass_file_schema/data/66_multiplicity_audit.json",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/01_problem_record.md",
+   "t": "file:main_problems/m1_mass_file_schema/data/67_spectrum_family_sweep.json",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/01_problem_record.md",
+   "t": "file:main_problems/m1_mass_file_schema/data/68_r7_index.json",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/01_problem_record.md",
+   "t": "file:main_problems/m1_mass_file_schema/data/69_f1_structural_content.json",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/01_problem_record.md",
+   "t": "file:main_problems/m1_mass_file_schema/data/70_orbit_compression.json",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/01_problem_record.md",
+   "t": "file:main_problems/m1_mass_file_schema/data/71_inventory_audit.json",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/01_problem_record.md",
+   "t": "file:main_problems/m1_mass_file_schema/data/73_repro_all.json",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/01_problem_record.md",
    "t": "file:main_problems/m1_mass_file_schema/data/audit_chain.json",
    "type": "refs_doc"
   },
@@ -109164,6 +111704,51 @@
    "type": "refs_doc"
   },
   {
+   "s": "file:main_problems/m1_mass_file_schema/01_problem_record.md",
+   "t": "file:main_problems/m1_mass_file_schema/docs/55_canonical_form_audit.md",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/01_problem_record.md",
+   "t": "file:main_problems/m1_mass_file_schema/docs/56_canonical_order_adjudication.md",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/01_problem_record.md",
+   "t": "file:main_problems/m1_mass_file_schema/docs/57_supersession_ledger.md",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/01_problem_record.md",
+   "t": "file:main_problems/m1_mass_file_schema/docs/58_multiplicity_and_layer_audit.md",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/01_problem_record.md",
+   "t": "file:main_problems/m1_mass_file_schema/docs/59_spectrum_family_sweep.md",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/01_problem_record.md",
+   "t": "file:main_problems/m1_mass_file_schema/docs/60_public_index_r7.md",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/01_problem_record.md",
+   "t": "file:main_problems/m1_mass_file_schema/docs/61_f1_structural_content.md",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/01_problem_record.md",
+   "t": "file:main_problems/m1_mass_file_schema/docs/62_residual_closeout_final.md",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/01_problem_record.md",
+   "t": "file:main_problems/m1_mass_file_schema/docs/63_full_chain_audit_round.md",
+   "type": "refs_doc"
+  },
+  {
    "s": "file:main_problems/m1_mass_file_schema/README.md",
    "t": "file:main_problems/m1_mass_file_schema/data/inputs.json",
    "type": "refs_doc"
@@ -109439,6 +112024,56 @@
    "type": "refs_doc"
   },
   {
+   "s": "file:main_problems/m1_mass_file_schema/README.md",
+   "t": "file:main_problems/m1_mass_file_schema/docs/55_canonical_form_audit.md",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/README.md",
+   "t": "file:main_problems/m1_mass_file_schema/docs/56_canonical_order_adjudication.md",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/README.md",
+   "t": "file:main_problems/m1_mass_file_schema/docs/57_supersession_ledger.md",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/README.md",
+   "t": "file:main_problems/m1_mass_file_schema/docs/58_multiplicity_and_layer_audit.md",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/README.md",
+   "t": "file:main_problems/m1_mass_file_schema/docs/59_spectrum_family_sweep.md",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/README.md",
+   "t": "file:main_problems/m1_mass_file_schema/docs/60_public_index_r7.md",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/README.md",
+   "t": "file:main_problems/m1_mass_file_schema/docs/61_f1_structural_content.md",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/README.md",
+   "t": "file:main_problems/m1_mass_file_schema/docs/62_residual_closeout_final.md",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/README.md",
+   "t": "file:main_problems/m1_mass_file_schema/docs/63_full_chain_audit_round.md",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/SESSION_START.md",
+   "t": "file:main_problems/m1_mass_file_schema/data/51_kstar_c_recheck.json",
+   "type": "refs_doc"
+  },
+  {
    "s": "file:main_problems/m1_mass_file_schema/SESSION_START.md",
    "t": "file:main_problems/m1_mass_file_schema/data/inputs.json",
    "type": "refs_doc"
@@ -109484,8 +112119,18 @@
    "type": "refs_doc"
   },
   {
+   "s": "file:main_problems/m1_mass_file_schema/SESSION_START.md",
+   "t": "file:main_problems/m1_mass_file_schema/docs/63_full_chain_audit_round.md",
+   "type": "refs_doc"
+  },
+  {
    "s": "file:main_problems/m1_mass_file_schema/docs/01_layer_reduction.md",
    "t": "file:main_problems/m1_mass_file_schema/data/00_layer_perturbation.json",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/docs/01_layer_reduction.md",
+   "t": "file:main_problems/m1_mass_file_schema/data/66_multiplicity_audit.json",
    "type": "refs_doc"
   },
   {
@@ -109501,6 +112146,11 @@
   {
    "s": "file:main_problems/m1_mass_file_schema/docs/03_canonical_form.md",
    "t": "file:main_problems/m1_mass_file_schema/data/03_canonical.json",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/docs/03_canonical_form.md",
+   "t": "file:main_problems/m1_mass_file_schema/data/63_canonical_prefix_record.json",
    "type": "refs_doc"
   },
   {
@@ -109960,6 +112610,61 @@
   },
   {
    "s": "file:main_problems/m1_mass_file_schema/docs/14_scripts_manifest.md",
+   "t": "file:main_problems/m1_mass_file_schema/data/62_canonical_witness_audit.json",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/docs/14_scripts_manifest.md",
+   "t": "file:main_problems/m1_mass_file_schema/data/63_canonical_prefix_record.json",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/docs/14_scripts_manifest.md",
+   "t": "file:main_problems/m1_mass_file_schema/data/64_canonical_order_dissolve.json",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/docs/14_scripts_manifest.md",
+   "t": "file:main_problems/m1_mass_file_schema/data/65_supersession_ledger.json",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/docs/14_scripts_manifest.md",
+   "t": "file:main_problems/m1_mass_file_schema/data/66_multiplicity_audit.json",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/docs/14_scripts_manifest.md",
+   "t": "file:main_problems/m1_mass_file_schema/data/67_spectrum_family_sweep.json",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/docs/14_scripts_manifest.md",
+   "t": "file:main_problems/m1_mass_file_schema/data/68_r7_index.json",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/docs/14_scripts_manifest.md",
+   "t": "file:main_problems/m1_mass_file_schema/data/69_f1_structural_content.json",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/docs/14_scripts_manifest.md",
+   "t": "file:main_problems/m1_mass_file_schema/data/70_orbit_compression.json",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/docs/14_scripts_manifest.md",
+   "t": "file:main_problems/m1_mass_file_schema/data/71_inventory_audit.json",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/docs/14_scripts_manifest.md",
+   "t": "file:main_problems/m1_mass_file_schema/data/73_repro_all.json",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/docs/14_scripts_manifest.md",
    "t": "file:main_problems/m1_mass_file_schema/data/audit_chain.json",
    "type": "refs_doc"
   },
@@ -110379,6 +113084,11 @@
    "type": "refs_doc"
   },
   {
+   "s": "file:main_problems/m1_mass_file_schema/docs/52_residuals_closed.md",
+   "t": "file:main_problems/m1_mass_file_schema/docs/12_open_problems_inventory.md",
+   "type": "refs_doc"
+  },
+  {
    "s": "file:main_problems/m1_mass_file_schema/docs/53_even_minimality_proof.md",
    "t": "file:main_problems/m1_mass_file_schema/data/60_even_minimality_proof.json",
    "type": "refs_doc"
@@ -110386,6 +113096,76 @@
   {
    "s": "file:main_problems/m1_mass_file_schema/docs/54_inbound_round5_n0_consensus.md",
    "t": "file:main_problems/m1_mass_file_schema/data/61_inbound_round5_quotes.json",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/docs/55_canonical_form_audit.md",
+   "t": "file:main_problems/m1_mass_file_schema/data/03_canonical.json",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/docs/55_canonical_form_audit.md",
+   "t": "file:main_problems/m1_mass_file_schema/data/62_canonical_witness_audit.json",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/docs/55_canonical_form_audit.md",
+   "t": "file:main_problems/m1_mass_file_schema/data/63_canonical_prefix_record.json",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/docs/56_canonical_order_adjudication.md",
+   "t": "file:main_problems/m1_mass_file_schema/data/64_canonical_order_dissolve.json",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/docs/57_supersession_ledger.md",
+   "t": "file:main_problems/m1_mass_file_schema/data/65_supersession_ledger.json",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/docs/57_supersession_ledger.md",
+   "t": "file:main_problems/m1_mass_file_schema/docs/12_open_problems_inventory.md",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/docs/58_multiplicity_and_layer_audit.md",
+   "t": "file:main_problems/m1_mass_file_schema/data/66_multiplicity_audit.json",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/docs/59_spectrum_family_sweep.md",
+   "t": "file:main_problems/m1_mass_file_schema/data/67_spectrum_family_sweep.json",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/docs/60_public_index_r7.md",
+   "t": "file:main_problems/m1_mass_file_schema/data/68_r7_index.json",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/docs/61_f1_structural_content.md",
+   "t": "file:main_problems/m1_mass_file_schema/data/69_f1_structural_content.json",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/docs/62_residual_closeout_final.md",
+   "t": "file:main_problems/m1_mass_file_schema/data/70_orbit_compression.json",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/docs/63_full_chain_audit_round.md",
+   "t": "file:main_problems/m1_mass_file_schema/data/51_kstar_c_recheck.json",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/docs/63_full_chain_audit_round.md",
+   "t": "file:main_problems/m1_mass_file_schema/data/71_inventory_audit.json",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/docs/63_full_chain_audit_round.md",
+   "t": "file:main_problems/m1_mass_file_schema/data/73_repro_all.json",
    "type": "refs_doc"
   },
   {
@@ -110559,6 +113339,16 @@
    "type": "refs_doc"
   },
   {
+   "s": "file:main_problems/m1_mass_file_schema/scripts/oneoff/canonical_order_dissolve.py",
+   "t": "file:main_problems/m1_mass_file_schema/data/64_canonical_order_dissolve.json",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/scripts/oneoff/canonical_prefix_record.py",
+   "t": "file:main_problems/m1_mass_file_schema/data/63_canonical_prefix_record.json",
+   "type": "refs_doc"
+  },
+  {
    "s": "file:main_problems/m1_mass_file_schema/scripts/oneoff/canonical_witness_audit.py",
    "t": "file:main_problems/m1_mass_file_schema/data/62_canonical_witness_audit.json",
    "type": "refs_doc"
@@ -110594,6 +113384,11 @@
    "type": "refs_doc"
   },
   {
+   "s": "file:main_problems/m1_mass_file_schema/scripts/oneoff/f1_structural_content.py",
+   "t": "file:main_problems/m1_mass_file_schema/data/69_f1_structural_content.json",
+   "type": "refs_doc"
+  },
+  {
    "s": "file:main_problems/m1_mass_file_schema/scripts/oneoff/floor_k_structure.py",
    "t": "file:main_problems/m1_mass_file_schema/data/53_floor_k_structure.json",
    "type": "refs_doc"
@@ -110624,6 +113419,16 @@
    "type": "refs_doc"
   },
   {
+   "s": "file:main_problems/m1_mass_file_schema/scripts/oneoff/inventory_audit.py",
+   "t": "file:main_problems/m1_mass_file_schema/data/71_inventory_audit.json",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/scripts/oneoff/inventory_audit.py",
+   "t": "file:main_problems/m1_mass_file_schema/docs/14_scripts_manifest.md",
+   "type": "refs_doc"
+  },
+  {
    "s": "file:main_problems/m1_mass_file_schema/scripts/oneoff/kernel_basis_closed_form.py",
    "t": "file:main_problems/m1_mass_file_schema/data/38_kernel_basis_closed_form.json",
    "type": "refs_doc"
@@ -110640,11 +113445,6 @@
   },
   {
    "s": "file:main_problems/m1_mass_file_schema/scripts/oneoff/kstar_c_input_attribution.py",
-   "t": "file:main_problems/m1_mass_file_schema/data/51_kstar_c_recheck.json",
-   "type": "refs_doc"
-  },
-  {
-   "s": "file:main_problems/m1_mass_file_schema/scripts/oneoff/kstar_c_recheck.py",
    "t": "file:main_problems/m1_mass_file_schema/data/51_kstar_c_recheck.json",
    "type": "refs_doc"
   },
@@ -110699,6 +113499,16 @@
    "type": "refs_doc"
   },
   {
+   "s": "file:main_problems/m1_mass_file_schema/scripts/oneoff/multiplicity_audit.py",
+   "t": "file:main_problems/m1_mass_file_schema/data/66_multiplicity_audit.json",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/scripts/oneoff/multiplicity_audit.py",
+   "t": "file:main_problems/m1_mass_file_schema/docs/02_multiplicity.md",
+   "type": "refs_doc"
+  },
+  {
    "s": "file:main_problems/m1_mass_file_schema/scripts/oneoff/nq_window.py",
    "t": "file:main_problems/m1_mass_file_schema/data/24_nq_window.json",
    "type": "refs_doc"
@@ -110719,8 +113529,23 @@
    "type": "refs_doc"
   },
   {
+   "s": "file:main_problems/m1_mass_file_schema/scripts/oneoff/orbit_compression.py",
+   "t": "file:main_problems/m1_mass_file_schema/data/70_orbit_compression.json",
+   "type": "refs_doc"
+  },
+  {
    "s": "file:main_problems/m1_mass_file_schema/scripts/oneoff/parity_theorem.py",
    "t": "file:main_problems/m1_mass_file_schema/data/47_parity_theorem.json",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/scripts/oneoff/r7_index_build.py",
+   "t": "file:main_problems/m1_mass_file_schema/data/68_r7_index.json",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/scripts/oneoff/r7_index_build.py",
+   "t": "file:main_problems/m1_mass_file_schema/docs/12_open_problems_inventory.md",
    "type": "refs_doc"
   },
   {
@@ -110731,6 +113556,11 @@
   {
    "s": "file:main_problems/m1_mass_file_schema/scripts/oneoff/realize_mass.py",
    "t": "file:main_problems/m1_mass_file_schema/data/27_explicit_decomposition.json",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/scripts/oneoff/repro_all.py",
+   "t": "file:main_problems/m1_mass_file_schema/data/73_repro_all.json",
    "type": "refs_doc"
   },
   {
@@ -110746,6 +113576,16 @@
   {
    "s": "file:main_problems/m1_mass_file_schema/scripts/oneoff/separation_bound.py",
    "t": "file:main_problems/m1_mass_file_schema/data/56_separation_bound.json",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/scripts/oneoff/spectrum_family_sweep.py",
+   "t": "file:main_problems/m1_mass_file_schema/data/67_spectrum_family_sweep.json",
+   "type": "refs_doc"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/scripts/oneoff/supersession_ledger.py",
+   "t": "file:main_problems/m1_mass_file_schema/data/65_supersession_ledger.json",
    "type": "refs_doc"
   },
   {
@@ -142369,6 +145209,16 @@
    "type": "refs_script"
   },
   {
+   "s": "file:main_problems/m1_mass_file_schema/docs/55_canonical_form_audit.md",
+   "t": "file:main_problems/m1_mass_file_schema/scripts/03_canonical_form.py",
+   "type": "refs_script"
+  },
+  {
+   "s": "file:main_problems/m1_mass_file_schema/docs/58_multiplicity_and_layer_audit.md",
+   "t": "file:main_problems/m1_mass_file_schema/scripts/00_layer_perturbation.py",
+   "type": "refs_script"
+  },
+  {
    "s": "file:main_problems/m1_mass_file_schema/final_result.md",
    "t": "file:main_problems/m1_mass_file_schema/scripts/02_mc_null.py",
    "type": "refs_script"
@@ -154480,24 +157330,37 @@
   }
  ],
  "counts": {
-  "nodes": 7097,
-  "edges": 17908,
+  "nodes": 7245,
+  "edges": 18129,
   "nodes_by_type": {
    "record": 59,
-   "doc": 2095,
-   "data": 2924,
-   "script": 2019
+   "doc": 2104,
+   "data": 3053,
+   "script": 2029
   },
   "edges_by_type": {
-   "contains": 7038,
+   "contains": 7186,
    "derives": 63,
    "handoff": 383,
-   "refs_doc": 7253,
-   "refs_script": 3171
+   "refs_doc": 7324,
+   "refs_script": 3173
   },
   "docs_without_inbound_ref": 418,
-  "scripts_without_inbound_ref": 633,
-  "broken_ref_targets": 171
+  "scripts_without_inbound_ref": 643,
+  "broken_ref_targets": 172,
+  "records_by_state": {
+   "closed": 30,
+   "merged": 1,
+   "open": 1,
+   "partial": 27
+  },
+  "records_by_verdict": {
+   "closed": 7,
+   "falsified": 12,
+   "negative": 12,
+   "partial": 27,
+   "—": 1
+  }
  },
- "content_hash": "ae7bfb486c348c3d9b8692b817fa32201a4b178c4372f347218a8fd7d415e319"
+ "content_hash": "d388777b1a65e10a8d191925bfa7c6dc1a418132cde0e95b47c3093439738cec"
 }
