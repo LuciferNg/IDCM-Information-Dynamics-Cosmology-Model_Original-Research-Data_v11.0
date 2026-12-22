@@ -292,3 +292,16 @@ scripts/22（11/11 PASS）；docs/20；01_problem_record §二十五。
 ⟹ (b) 不變；天花板 6 → 11 bit
 scripts/23（12/12 PASS）；docs/21；01_problem_record §二十六。
 ```
+
+## Session 記錄（2026-12-23 凌晨 7）— 回滾至 R19 → R20 重推
+
+```text
+★ 調律者指令：「回滾到 R19 2662f6f6 重推 R20」
+回滾：工作樹 checkout 2662f6f6（diff 空）；刪 R20／R20′ 全部新增檔（scripts/24,25、docs/22,23、data、logs）；
+      git 史保留（未 rewrite）。commit 9aff87c4。
+重推 R20：箭頭 = v10 O213 R5（0 bit）⟹ 唔入預算；
+  需求 L* = log₄T = 34.2840554653（M59）× 2 bit = 68.5681109306 bit；
+  供給 44（5.4594）／1452（10.5038）⟹ 缺口 63.1087／58.0643 bit；覆蓋 7.96%／15.32%。
+⟹ 內容生成不可能（(b)），與箭頭無關。
+scripts/24（7/7 PASS）；docs/22；01_problem_record §二十七。
+```
