@@ -1,0 +1,20 @@
+M64 承接輪：重現閘 GATE=FAIL（R5 M16 誤引）｜22/25 PASS
+
+scope：只動 main_problems/m64_void_generation_chain/ ＋ register note（M64）
+- scripts/01_reproduce_premises.py：五項前提純讀核（純讀／Fraction／零 import 上游）
+- docs/01_reproduce_gate.md：判準、執行記錄、R5 機械證據、出處考證、重審選項
+- data/01_reproduce_premises.json ＋ logs/01_reproduce_premises.txt（兩跑 byte-identical）
+
+結果：
+- R1 M54 ✅（Der(A)=0／六類全否／FD4 一次性）
+- R2 M55 ✅（率層三腿／tick 係單位 0.96176 Gyr）
+- R3 O213 R5 ✅（decimation many-to-one／κ 閘極冪等 P²=P、F²=F）
+- R4 O243 ✅（一階／二階／拓撲三線 no-go）
+- R5 M16 🔴 FAIL：M16 記錄面 61 檔 0 命中 k = Σlog₂(1/ε)／k = 0 唔係不動點／3/3′、Out(A₅)
+  （M16 自身之 k = 度集基數／成員數 = 3）；M55 追加之三已撤回同款引用（旁證 PASS）
+  真出處：3/3′ 之 1 bit = Out(A₅) ≅ ℤ₂ → M50 R29（同輪成本上調 ≥ 2 bit）
+  「存在成本 k = Σ log₂(1/ε)」v11 無原始出處 = 未註冊量
+
+判：依 SESSION_START §二 停手（GATE FAIL）；範圍重審待定，本輪未開始 VA1–VA5，未改任何上游記錄。
+- 01_problem_record.md §十 更正（append-only；原文 F1 不動）
+- SESSION_START.md Session 記錄（append-only）

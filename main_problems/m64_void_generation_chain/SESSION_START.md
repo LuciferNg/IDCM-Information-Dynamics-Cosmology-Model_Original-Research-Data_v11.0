@@ -114,3 +114,20 @@ scripts/01_reproduce_premises.py —— 純讀／純 Fraction，期望：
 禁跨版本倒流（v10 不可引 v11 內容；v11 引 v10 判詞合法，但要註明版本）
 O213／O243 係 v10 記錄：只可引用其判詞（已 closed），並註明來源版本
 ```
+
+---
+
+## Session 記錄（2026-12-22）— 重現閘輪
+
+```text
+本 session = 承接 session（thr 153961；scope = m64 目錄 ＋ problem_register ＋ ~/backups；read = v11 ∪ v10）
+§二 重現閘執行：scripts/01_reproduce_premises.py → docs/01_reproduce_gate.md
+  RESULT 22/25 PASS, 3 FAIL｜GATE_VERDICT = FAIL（停手）
+  R1 M54 ✅｜R2 M55 ✅｜R3 O213 R5 ✅｜R4 O243 ✅｜R5 M16 🔴（3 子項 0 hits）
+★ R5 FAIL = F1 誤引：M16 記錄面無 k = Σlog₂(1/ε)／k = 0 唔係不動點／3/3′（0 hits）；
+  真出處 3/3′ 1 bit = M50 R29；「存在成本 k = Σlog₂(1/ε)」v11 無原始出處（未註冊量）。
+  M55 追加之三已撤回同款引用（旁證 R5e PASS）。
+範圍重審（待調律者定）：(A) 修 F1 → F1′ 後 VA1–VA5 照跑（建議）；(B) FD4 判詞不動；
+  (C) 「存在成本」列未註冊量，register 回送 M52／M54。
+本輪停手：未開始 VA1–VA5；未改任何上游記錄。
+```

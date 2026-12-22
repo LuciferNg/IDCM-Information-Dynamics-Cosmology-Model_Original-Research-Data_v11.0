@@ -1,0 +1,148 @@
+{
+  "script": "01_reproduce_premises.py",
+  "gate_items": {
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "R4": true,
+    "R5": false
+  },
+  "gate_ok": false,
+  "n_pass": 22,
+  "n_total": 25,
+  "checks": [
+    {
+      "tag": "R1a M54 final_result 存在",
+      "pass": true,
+      "detail": "2363 chars"
+    },
+    {
+      "tag": "R1b M54：Der(A) = 0 記錄存在",
+      "pass": true,
+      "detail": "final_result 與 docs/07 皆見"
+    },
+    {
+      "tag": "R1c M54：六類 forcer 全否（紀錄字面）",
+      "pass": true,
+      "detail": "六類全否 ＋ N6 不可導出"
+    },
+    {
+      "tag": "R1d M54：FD4 = 一次性（V 無 ∂_t）",
+      "pass": true,
+      "detail": "FD4 一次性 ＋ V 無 ∂_t"
+    },
+    {
+      "tag": "R2a M55 final_result 存在",
+      "pass": true,
+      "detail": "6918 chars"
+    },
+    {
+      "tag": "R2b M55：率層三腿封",
+      "pass": true,
+      "detail": "腿1 維度／腿2 守恆／腿3 語義"
+    },
+    {
+      "tag": "R2c M55：tick 係【單位】非生成元",
+      "pass": true,
+      "detail": "三處字面一致"
+    },
+    {
+      "tag": "R2d M55：tick 數值 0.96176 Gyr（2π/(88ω_ring)）",
+      "pass": true,
+      "detail": "0.96176 Gyr"
+    },
+    {
+      "tag": "R2e M55：150/150 PASS 記錄",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "R3a O213 01_problem_record 存在",
+      "pass": true,
+      "detail": "15481 chars"
+    },
+    {
+      "tag": "R3b O213 R5：decimation many-to-one",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "R3c O213 R5：κ 閘極冪等（記錄原文）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "R3d O213 docs/06：P² = P 與 F(F(x)) = F(x)",
+      "pass": true,
+      "detail": "投影 P 冪等 ＋ 硬閾值閘極冪等"
+    },
+    {
+      "tag": "R4a O243 final_result 存在",
+      "pass": true,
+      "detail": "1513 chars"
+    },
+    {
+      "tag": "R4b O243：一階／二階／拓撲三線 no-go",
+      "pass": true,
+      "detail": "三線齊"
+    },
+    {
+      "tag": "R4c O243：69/69 PASS",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "R5a M16 final_result 存在",
+      "pass": true,
+      "detail": "12836 chars"
+    },
+    {
+      "tag": "R5b M16 樹含『k = Σlog₂(1/ε)』",
+      "pass": false,
+      "detail": "hits=0（期望 > 0）"
+    },
+    {
+      "tag": "R5c M16 樹含『k = 0 唔係不動點 ⟹ k ≥ 1』",
+      "pass": false,
+      "detail": "hits=0（期望 > 0）"
+    },
+    {
+      "tag": "R5d M16 樹含『1 bit = 3/3′ 手性／Out(A₅)』",
+      "pass": false,
+      "detail": "hits=0（期望 > 0）"
+    },
+    {
+      "tag": "R5e 旁證：M55 追加之三 已記錄『同名不同物／誤引→撤回』",
+      "pass": true,
+      "detail": "M55 final_result 追加之三（2026-12-19）"
+    },
+    {
+      "tag": "S1 C(N_d,2) = 946 ∧ N_d+Σγ = 134（秩虧 812）",
+      "pass": true,
+      "detail": "946 / 134 / 812"
+    },
+    {
+      "tag": "S2 Σ_{n=1}^{44} γ_n = 90（= 2(N_d+1)，由 Σcos(2πn/N)=0 精確）",
+      "pass": true,
+      "detail": "90"
+    },
+    {
+      "tag": "S3 κ = 1/16 夾於 e^{-2} 與 e^{-3} 之間（Fraction 級數界）",
+      "pass": true,
+      "detail": "e^-2 > 0.135337 > 0.062500 > 0.049787 > e^-3"
+    },
+    {
+      "tag": "S4 細化族 N_ℓ = N_d·B^ℓ：N_0 = 44, N_1 = 176（比 4；many-to-one）",
+      "pass": true,
+      "detail": "preimage count = 4^44 = 309485009821345068724781056"
+    }
+  ],
+  "m16_scan": {
+    "n_files": 61,
+    "hits_keps": 0,
+    "hits_k0": 0,
+    "hits_chir": 0,
+    "m16_k_is_degree": true,
+    "m55_retract_recorded": true
+  }
+}
