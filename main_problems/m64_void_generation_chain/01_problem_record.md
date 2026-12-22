@@ -3,7 +3,7 @@
 <!-- registry
 pid:     M64
 title:  從虛無生成存在之漲落鏈：生成鏈機制存在性（一次性不穩定 vs 可迭代生成）
-state:   partial
+state:   closed
 verdict: negative
 flags:   only-open; generation-chain; void-to-existence; no-forcer; one-shot; new-primitive; no-phi
 owner:   M64
@@ -309,4 +309,19 @@ docs/11；scripts/13（8/8 PASS）。
 ② 0,1 要係【纖維標籤】：分支 n ⟹ 每步 log₂n bit；decimation n=4 ⟹ 2 bit/step。
 ③ 對稱 = 【位】之必要條件（未破缺 0 bit；破缺等權 1 bit；破缺已知 0 bit）⟹ 資訊 = 位（對稱）× 值（破缺分佈）。
 ④ 44 封頂 ⟹ 全域 ≤ log₂44 = 5.4594 bit；每步 2 bit ⟹ 最多 2 步（3 步 6 bit 超頂）。
+```
+
+---
+
+## §二十 R13.8（R13 總判）：箭頭 ⟹ 封頂；無限 ⟹ 無箭頭（2026-12-22 深夜；append-only）
+
+```text
+調律者「繼續推」；docs/15；scripts/17（9/9 PASS）。
+① 反射 ℤ₂（n↦88−n）：ℤ/88 軌道 = 45（43 個 2:1 + 固定 n=0,44）；γ_n=γ_{88−n} ⟹ 兩半能量全同
+   ⟹ 無效區分（位在、內容 0）；γ 相異值 44 = N_d；88 = 45 + 43。
+② decimation 4:1：2 bit/step；44 封頂 ⟹ ≤ log₂44 = 5.4594 bit ⟹ 最多 2 步。
+③ ×φ 無限：可逆 ⟹ 0 bit/step。
+⟹ 二分定理：箭頭 ⟹ 封頂（5.46 bit）；無限 ⟹ 無箭頭（0 bit）。
+⟹ 單一種子（虛無→0,1 ＋ 單向）在 v11 已註冊與可擴結構內【不可能】；(b) 量化收口。
+state = closed；verdict = negative。
 ```

@@ -3,7 +3,7 @@
 <!-- registry
 pid:     M64
 title:  從虛無生成存在之漲落鏈：生成鏈機制存在性（一次性不穩定 vs 可迭代生成）
-state:   partial
+state:   closed
 verdict: negative
 flags:   only-open; generation-chain; void-to-existence; no-forcer; one-shot; new-primitive
 owner:   M64
@@ -213,4 +213,15 @@ scripts/15（9/9 PASS）；docs/13；01_problem_record §十八。
 ③ 對稱 = 位（必要不充分）：未破缺 0、破缺等權 1、破缺已知 0 ⟹ 資訊=位×值。
 ④ 44 封頂 ⟹ ≤ log₂44 = 5.4594 bit；2 bit/步 ⟹ 最多 2 步。
 scripts/16（14/14 PASS）；docs/14；01_problem_record §十九。
+```
+
+## Session 記錄（2026-12-22 深夜 8）— R13.8 總判：二分定理（收口 closed/negative）
+
+```text
+① 反射 ℤ₂（n↦88−n）軌道 = 45（43 個 2:1 + 固定 n=0,44）；γ_n=γ_{88−n} ⟹ 兩半能量全同 = 無效區分；
+   γ 相異值 44 = N_d；88 = 45 + 43。
+② decimation 4:1 ⟹ 2 bit/step；44 封頂 ⟹ ≤ log₂44 = 5.4594 bit ⟹ 最多 2 步。
+③ ×φ 無限 ⟹ 可逆 ⟹ 0 bit/step。
+⟹ 二分：箭頭 ⟹ 封頂；無限 ⟹ 無箭頭 ⟹ 單一「虛無→0,1＋單向」種子【不可能】。
+scripts/17（9/9 PASS）；docs/15；01_problem_record §二十；register close(negative)；state=closed。
 ```

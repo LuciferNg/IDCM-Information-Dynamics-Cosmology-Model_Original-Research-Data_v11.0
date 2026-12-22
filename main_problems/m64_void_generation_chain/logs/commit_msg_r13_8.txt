@@ -1,0 +1,8 @@
+M64 R13.8 總判：箭頭⟹封頂 / 無限⟹無箭頭（9/9 PASS）—— 收口 closed/negative
+
+- 反射 ℤ₂（n↦88−n）：ℤ/88 軌道 45（43 個 2:1 + 固定 n=0,44）；γ_n=γ_{88−n} ⟹ 兩半能量全同=無效區分
+- γ 相異值 44 = N_d；維度分裂 88 = 45（對稱）+ 43（反對稱）
+- decimation 4:1 ⟹ 2 bit/step；44 封頂 ⟹ ≤ log₂44 = 5.4594 bit ⟹ 最多 2 步
+- ×φ 無限 ⟹ 可逆 ⟹ 0 bit/step
+- 二分定理：箭頭 ⟹ 封頂；無限 ⟹ 無箭頭 ⟹ 單一「虛無→0,1＋單向」種子不可能
+- scripts/17、docs/15、§二十、SESSION_START、register close(negative)、根 README M64 列加 R13 附註
