@@ -1,0 +1,77 @@
+{
+  "script": "16_r13_7_direction_branch_symmetry",
+  "n_pass": 14,
+  "n_total": 14,
+  "checks": [
+    {
+      "tag": "A1 雙向 = 可逆（前後皆是函數）⟹ 後向唯一 ⟹ H(過去|未來) = 0 且 H(未來|過去) = 0 ⟹ 0 bit",
+      "pass": true,
+      "detail": "bijection: 0 bit both ways"
+    },
+    {
+      "tag": "A2 所以『加多一條反向軌道』唔會增加資訊：反向由正向唯一決定（T⁻¹ 唯一）",
+      "pass": true,
+      "detail": "reverse adds nothing"
+    },
+    {
+      "tag": "A3 真正需要嘅係【非可逆】：前向函數（many-to-one）＋ 後向關係（branching）—— O213 R5 已立",
+      "pass": true,
+      "detail": "前=函數／後=關係"
+    },
+    {
+      "tag": "B1 分支 n=2 ⟹ 1 bit/步；n=4 ⟹ 2 bit/步（= log₂ 分支數；均勻測度）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "B2 IDCM decimation 之分支比 = N_ℓ/N_{ℓ−1} = 4 ⟹ 每步 2 bit（容量）",
+      "pass": true,
+      "detail": "N_ℓ = 44·4^ℓ"
+    },
+    {
+      "tag": "B3 0/1 要做【纖維標籤】（後向分支），唔可以只做『兩個值』——單值無分支 ⟹ 0 bit",
+      "pass": true,
+      "detail": "labels ≠ values"
+    },
+    {
+      "tag": "C1 對稱未破缺（Z₂ 不變態）：1 個態 ⟹ H = 0 bit（對稱 = 零資訊）",
+      "pass": true,
+      "detail": "unbroken: 0 bit"
+    },
+    {
+      "tag": "C2 破缺 + 等權：2 態均勻 ⟹ 1 bit（對稱提供【容量】）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "C3 破缺方向已知（有選擇但確定）：實際 H = 0 bit（值確定 ⟹ 無內容）",
+      "pass": true,
+      "detail": "broken + known ⟹ 0 bit"
+    },
+    {
+      "tag": "C4 ⟹ 對稱 = 必要（位）但不充分（值）：資訊 = 對稱結構（位）× 破缺分佈（值）",
+      "pass": true,
+      "detail": "symmetry = capacity only"
+    },
+    {
+      "tag": "D1 內容封頂 44 值 ⟹ 全域資訊容量 ≤ log₂44 = 5.4594 bit（=VA5 之 ⌈log₂44⌉ = 6 bit 成本）",
+      "pass": true,
+      "detail": "5.459432"
+    },
+    {
+      "tag": "D2 decimation 每步 2 bit ⟹ 封頂下最多 ⌊5.4594/2⌋ = 2 步有餘（3 步 = 6 bit > 封頂）",
+      "pass": true,
+      "detail": "≤2 steps"
+    },
+    {
+      "tag": "D3 Möbius 每步 0 bit（可逆） vs decimation 每步 2 bit（非可逆）—— 唯一分別 = 可逆性",
+      "pass": true,
+      "detail": "0 vs 2 bit/step"
+    },
+    {
+      "tag": "E1 R13.7 判：條件＝非可逆×分支×等權（位）；對稱只給位不給值",
+      "pass": true,
+      "detail": "R13.7：① 唔需要『正反兩條軌道』——雙向可逆 ⟹ 0 bit（反向唯一）；需要嘅係【非可逆】：前向函數／後向關係（O213 R5）。② 0,1 必須做【纖維標籤】（分支 n）而非『兩個值』：每步容量 = log₂n；IDCM decimation n=4 ⟹ 2 bit/step。③ 對稱 = 【位】（容量）之必要條件，唔係充分：未破缺 0 bit、破缺等權 1 bit、破缺方向已知 0 bit ⟹ 資訊 = 對稱結構（位）× 破缺分佈（值）。④ 44 封頂 ⟹ 全域容量 ≤ log₂44 = 5.4594 bit；每步 2 bit ⟹ 最多 2 步（3 步 6 bit 超頂）。"
+    }
+  ]
+}
