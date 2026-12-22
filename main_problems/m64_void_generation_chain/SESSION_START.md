@@ -131,3 +131,13 @@ O213／O243 係 v10 記錄：只可引用其判詞（已 closed），並註明�
   (C) 「存在成本」列未註冊量，register 回送 M52／M54。
 本輪停手：未開始 VA1–VA5；未改任何上游記錄。
 ```
+
+## Session 記錄（2026-12-22 晚）— VA 推導 ＋ 收口輪
+
+```text
+入向 2 條回執（M52 22:16、M54 22:18）覆核 ＋ ack（scripts/03）⟹ 待承接 0。
+範圍重審：選 (A)+(C) ⟹ F1→F1′（01_problem_record §十一）。
+VA1–VA5：scripts 04/05/06/07/08 = 12／20／10／6／11 PASS；docs 02–07；final_result.md。
+判：(b) 生成鏈結構上不可能（verdict = negative）；殘留 VW1–VW4；可解而未解 = 0。
+audit scripts/09；register close(negative)；commit + push。
+```

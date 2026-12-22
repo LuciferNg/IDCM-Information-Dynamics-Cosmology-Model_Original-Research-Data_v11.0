@@ -1,0 +1,62 @@
+{
+  "script": "08_va5_primitive_cost",
+  "n_pass": 11,
+  "n_total": 11,
+  "checks": [
+    {
+      "tag": "A1 五類算子皆『內容非生成』⟹ 零成本選項 = ∅（無現成算子可生成鏈）",
+      "pass": true,
+      "detail": "5 類, 0 可生成"
+    },
+    {
+      "tag": "B1 H 必須非冪等（H² ≠ H 於某非平凡域）⟹ 必須係新算子類（現行五類皆冪等或週期封頂）",
+      "pass": true,
+      "detail": "新算子類 ≥ 1"
+    },
+    {
+      "tag": "B2 H 若 G-等變 ⟹ 排程週期 ≤ 2（V/F/E 三 orbit 各 2）⟹ 2 步後零新內容 ⟹ 必須破等變",
+      "pass": true,
+      "detail": "2 < 44"
+    },
+    {
+      "tag": "B3 破等變 ⟹ 需外部『揀邊個 ctx』規則 ⟹ 外部輸入 = 新數據（不可由結構導出）",
+      "pass": true,
+      "detail": "對應 M54 N6／N1′ 之排除"
+    },
+    {
+      "tag": "C1 選項 (i) H ∝ ω_ring（唯一現有標度）：H 必為譜函數 ⟹ 需揀 n ∈ 1..44（ω_n/n 44 相異）",
+      "pass": true,
+      "detail": "44 選項"
+    },
+    {
+      "tag": "C2 選擇成本：2⁵ = 32 < 44 < 64 = 2⁶ ⟹ ⌈log₂44⌉ = 6 bits 選擇（且破等變）",
+      "pass": true,
+      "detail": "≥ 6 bits"
+    },
+    {
+      "tag": "C3 選項 (ii) H 引第二標度 ⟹ dof 2 ⟹ 破 dof = 1（M6 錨恰一）",
+      "pass": true,
+      "detail": "dof +1"
+    },
+    {
+      "tag": "C4 兩選項皆有成本（無零成本路徑）",
+      "pass": true,
+      "detail": "(i) ≥6 bits 選擇；(ii) dof +1"
+    },
+    {
+      "tag": "D1 全部六條相容性衝突皆須明寫（唔可以『由結構導出』姿態加入）",
+      "pass": true,
+      "detail": "6 條"
+    },
+    {
+      "tag": "E1 最低成本 = 1 新 primitive（公理）＋ 選擇律（≥6 bits 或 dof+1）",
+      "pass": true,
+      "detail": "5 行成本表"
+    },
+    {
+      "tag": "F1 VG5 判：最低成本已列；判詞 (b) 兼條件化（加 primitive 可假設，不可導出）",
+      "pass": true,
+      "detail": "(b) 生成鏈結構上不可能（VA1 起點缺席；VA2 冪等/週期/封頂 no-go；VA3 讀取=展開；VA4 種子缺席）；若硬要 (a) 只能以『外加公理 + 新算子類 + 選擇律』假設（成本見 §E）"
+    }
+  ]
+}

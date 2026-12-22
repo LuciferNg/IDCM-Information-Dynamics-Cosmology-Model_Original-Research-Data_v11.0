@@ -1,0 +1,46 @@
+==============================================================================
+M64 09 — 收口審計
+==============================================================================
+
+§A 數據一致（n_pass / n_total）
+[PASS] A 01_reproduce_premises: 22/25（期望 22/25）
+[PASS] A 04_va1_void_definition: 12/12（期望 12/12）
+[PASS] A 05_va2_idempotent_nogo: 20/20（期望 20/20）
+[PASS] A 06_va3_read_chain: 10/10（期望 10/10）
+[PASS] A 07_va4_seed_absence: 6/6（期望 6/6）
+[PASS] A 08_va5_primitive_cost: 11/11（期望 11/11）
+[PASS] A0 全部數據檔對數一致
+
+§B 重跑確定性（stdout byte-identical）
+[PASS] B 01_reproduce_premises 重跑 = 存檔 log（byte）  |  rc=0
+[PASS] B 04_va1_void_definition 重跑 = 存檔 log（byte）  |  rc=0
+[PASS] B 05_va2_idempotent_nogo 重跑 = 存檔 log（byte）  |  rc=0
+[PASS] B 06_va3_read_chain 重跑 = 存檔 log（byte）  |  rc=0
+[PASS] B 07_va4_seed_absence 重跑 = 存檔 log（byte）  |  rc=0
+[PASS] B 08_va5_primitive_cost 重跑 = 存檔 log（byte）  |  rc=0
+[PASS] B0 全部重跑確定性
+
+§C docs／四件套
+[PASS] C docs/01_reproduce_gate.md 存在且含判詞 token『GATE』  |  5827 chars
+[PASS] C docs/02_va1_void_definition.md 存在且含判詞 token『ILL-POSED』  |  1144 chars
+[PASS] C docs/03_va2_idempotent_nogo.md 存在且含判詞 token『NO-GO』  |  1692 chars
+[PASS] C docs/04_va3_read_chain.md 存在且含判詞 token『展開』  |  922 chars
+[PASS] C docs/05_va4_seed_absence.md 存在且含判詞 token『種子缺席』  |  919 chars
+[PASS] C docs/06_va5_primitive_cost.md 存在且含判詞 token『新 primitive』  |  1441 chars
+[PASS] C docs/07_synthesis_verdict.md 存在且含判詞 token『negative』  |  2211 chars
+[PASS] C 四件套 01_problem_record.md 存在
+[PASS] C 四件套 SESSION_START.md 存在
+[PASS] C 四件套 README.md 存在
+[PASS] C 四件套 final_result.md 存在
+[PASS] C final_result：verdict = negative ＋ (b) ＋ VG1–VG5 齊
+
+§D 禁區掃描（前提紀律）
+[PASS] D1 新 docs（02–07）零出現『Σlog₂(1/ε)』（未註冊量不得作前提）  |  []
+[PASS] D2 無『φ 冪擬合』『常數掃描』字樣出現於新 docs
+
+§E register 狀態（讀 register.jsonl）
+[PASS] E1 M64 register 記錄存在  |  9 events
+   last lifecycle event: 2026-12-22T22:33:49+08:00 closed closed negative
+[PASS] E2 register state/verdict = closed/negative（若未 close，本審計於 close 後重跑）  |  state=closed verdict=negative
+RESULT 30/30 PASS
+data: data/09_audit_closeout.json

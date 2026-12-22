@@ -1,0 +1,28 @@
+==============================================================================
+VA4 — 種子缺席審計（VG4）
+==============================================================================
+
+§A v11（排除本 M 自身）：種子字面命中 4 行 / 4 檔
+   main_problems/m17_cmb_large_scale_anomalies/docs/01_handoff_intake_and_gates.md:36  | **CQ2** | 原初譜 IR 端屬邊個常數 | ✅ **有** | **A₅ 不變性**（`x²+x−1=0` 群選擇之終點，M16 closed）⟹ 不變子空間維數決定低
+   main_problems/m40_relation_lattice_layer/docs/01_r2_prereg.md:25  | F1 φ 冪 | `x = φ^n`，`n ∈ {−12…12} \ {0}` | 24 | φ 係 IDCM 唯一無理單位（`x²+x−1=0`）|
+   main_problems/m53_ir_cross_scale_layer/docs/10_r9_jacobian_factor.md:85  不可當「φ 結構強逼」之證據。列 XC8：查 φ/4 是否由 x²+x−1=0 強逼抑或巧合。
+   main_problems/m53_ir_cross_scale_layer/docs/11_r10_shape_flow.md:67  ★ 判：XC8 之 φ 線索【否證】，不可作為 x²+x−1=0 結構強逼之證據。
+[PASS] A1 v11（排除本 M）seed 命中檔 ⊆ {M17, M40, M53}（他記錄 ≤ 4 檔）  |  files=4
+[PASS] A2 v11 沒有任何記錄『導出』種子（導出/推導 × 種子 同句 = 0）  |  derivation_hits=0
+
+§B v10：種子字面命中 272 行 / 175 檔
+   main_problems/p10_ktree_structure/docs/05_complexity_record.md:35  | IDCM | 0,1 + NOT → x²+x-1=0 | **1** (實際) |
+   main_problems/p10_ktree_structure/docs/09_foundational_article_NOEXPANSION.md:17  0, 1 → x² + x − 1 = 0 → φ → K_Chain 44 → K_Tree 33
+   main_problems/p1_bbn/scripts/04_li7_suppression.py:88  print(f"  0,1 → x²+x-1=0 → φ = {phi:.6f}")
+   main_problems/p7_reionization/scripts/16_tau_mechanism_closure.py:190  0,1 → x²+x-1=0 → φ
+   main_problems/p9_kchain_number_field/00_record.md:73  | **φ 係外部結構** | φ 由 0,1 → x²+x-1=0 獨立產生, 同 K_Chain 嘅 γ_n 數域 Q(ζ_88)⁺ 唔重疊 (ω_n/beat 數域係 Q(ζ₁₇₆)⁺, 202
+   main_problems/p9_kchain_number_field/05_structural_proof_force_44.py:7  0,1 → x²+x-1=0 → φ → φ-恆等式級聯 → Σγ=90
+[PASS] B1 v10 出現『0, 1 → x² + x − 1 = 0』鏈式宣告  |  n=35
+[PASS] B2 v10 該鏈之上游 = H1 公設（『一切由兩個原始元素 0 與 1 出發』第一性原理假設）  |  H1 = 第一性原理假設（p10 docs/09 §1）
+[PASS] B3 v10 p10 docs/09 明載 H1 = 第一性原理假設（『一切由兩個原始元素 0 與 1 出發』）  |  零導出、上游係公理
+
+§C 判詞
+[PASS] C1 VG4 判：種子來源缺席（生成鏈第一環唔存在）  |  種子缺席：v11 無任何記錄導出 x²+x−1=0（0 命中）；最上游（v10 p10 H1）係『0,1 為原始元素』第一性原理公設 ⟹ 生成鏈第一環缺席；種子 = 外加輸入
+VERDICT: 種子缺席：v11 無任何記錄導出 x²+x−1=0（0 命中）；最上游（v10 p10 H1）係『0,1 為原始元素』第一性原理公設 ⟹ 生成鏈第一環缺席；種子 = 外加輸入
+RESULT 6/6 PASS
+data: data/07_va4_seed_absence.json

@@ -1,0 +1,9 @@
+ack len M64→M52 = 128 chars
+ack len M64→M54 = 154 chars
+→ M52: rc=0: M64 handed off to M52
+→ M54: rc=0: M64 handed off to M54
+
+v11.0/M64          registered -          -        M64      2026-12-22 從虛無生成存在之漲落鏈：生成鏈機制存在性（一次性不穩定 vs 可迭代生成）
+incoming (2 addressed to M64, **待承接 0**):
+  << 2026-12-22T22:16:29+08:00 handed_off  from M52      M52 → M64 ★ 誤引通告已處置（附憑證）：我方 01_problem_record.md §十七 概念附註確有該句，已 append-only 更正（原文一字未動，新增『§十七【更正（202…   [已回應]
+  << 2026-12-22T22:18:58+08:00 handed_off  from M54      回執：誤引通告×2 收訖並已更正（append-only，7 檔附註＋docs/10）。我方獨立覆核成立並加強：成本式在 v10 亦 0 命中（orphan 跨版本）＝V5。★追加：M50 R33 …   [已回應]

@@ -1,0 +1,157 @@
+{
+  "script": "09_audit_closeout",
+  "n_pass": 30,
+  "n_total": 30,
+  "checks": [
+    {
+      "tag": "A 01_reproduce_premises: 22/25（期望 22/25）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "A 04_va1_void_definition: 12/12（期望 12/12）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "A 05_va2_idempotent_nogo: 20/20（期望 20/20）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "A 06_va3_read_chain: 10/10（期望 10/10）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "A 07_va4_seed_absence: 6/6（期望 6/6）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "A 08_va5_primitive_cost: 11/11（期望 11/11）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "A0 全部數據檔對數一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "B 01_reproduce_premises 重跑 = 存檔 log（byte）",
+      "pass": true,
+      "detail": "rc=0"
+    },
+    {
+      "tag": "B 04_va1_void_definition 重跑 = 存檔 log（byte）",
+      "pass": true,
+      "detail": "rc=0"
+    },
+    {
+      "tag": "B 05_va2_idempotent_nogo 重跑 = 存檔 log（byte）",
+      "pass": true,
+      "detail": "rc=0"
+    },
+    {
+      "tag": "B 06_va3_read_chain 重跑 = 存檔 log（byte）",
+      "pass": true,
+      "detail": "rc=0"
+    },
+    {
+      "tag": "B 07_va4_seed_absence 重跑 = 存檔 log（byte）",
+      "pass": true,
+      "detail": "rc=0"
+    },
+    {
+      "tag": "B 08_va5_primitive_cost 重跑 = 存檔 log（byte）",
+      "pass": true,
+      "detail": "rc=0"
+    },
+    {
+      "tag": "B0 全部重跑確定性",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "C docs/01_reproduce_gate.md 存在且含判詞 token『GATE』",
+      "pass": true,
+      "detail": "5827 chars"
+    },
+    {
+      "tag": "C docs/02_va1_void_definition.md 存在且含判詞 token『ILL-POSED』",
+      "pass": true,
+      "detail": "1144 chars"
+    },
+    {
+      "tag": "C docs/03_va2_idempotent_nogo.md 存在且含判詞 token『NO-GO』",
+      "pass": true,
+      "detail": "1692 chars"
+    },
+    {
+      "tag": "C docs/04_va3_read_chain.md 存在且含判詞 token『展開』",
+      "pass": true,
+      "detail": "922 chars"
+    },
+    {
+      "tag": "C docs/05_va4_seed_absence.md 存在且含判詞 token『種子缺席』",
+      "pass": true,
+      "detail": "919 chars"
+    },
+    {
+      "tag": "C docs/06_va5_primitive_cost.md 存在且含判詞 token『新 primitive』",
+      "pass": true,
+      "detail": "1441 chars"
+    },
+    {
+      "tag": "C docs/07_synthesis_verdict.md 存在且含判詞 token『negative』",
+      "pass": true,
+      "detail": "2211 chars"
+    },
+    {
+      "tag": "C 四件套 01_problem_record.md 存在",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "C 四件套 SESSION_START.md 存在",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "C 四件套 README.md 存在",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "C 四件套 final_result.md 存在",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "C final_result：verdict = negative ＋ (b) ＋ VG1–VG5 齊",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "D1 新 docs（02–07）零出現『Σlog₂(1/ε)』（未註冊量不得作前提）",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "tag": "D2 無『φ 冪擬合』『常數掃描』字樣出現於新 docs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tag": "E1 M64 register 記錄存在",
+      "pass": true,
+      "detail": "9 events"
+    },
+    {
+      "tag": "E2 register state/verdict = closed/negative（若未 close，本審計於 close 後重跑）",
+      "pass": true,
+      "detail": "state=closed verdict=negative"
+    }
+  ]
+}

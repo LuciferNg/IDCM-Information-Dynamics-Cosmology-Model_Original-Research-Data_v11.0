@@ -4,6 +4,7 @@
 **腳本**：`scripts/01_reproduce_premises.py`（純讀／純 `Fraction`；零 import 上游腳本）
 **產物**：`logs/01_reproduce_premises.txt`（sha256 `c40f89e6ffeda063`）｜`data/01_reproduce_premises.json`
 **兩跑一致性**：stdout byte-identical（sha256 逐位相同）
+**（2026-12-22 晚 附註）**：M54 自身 append-only 更正（docs/10＋7 檔附註）後 `final_result.md` 由 2363 → 2740 chars ⟹ log 重跑，sha256 = `c214757fb6a1b889`（原 `c40f89e6ffeda063`）；唯一差異 = R1a detail chars；閘判 `22/25` 不變；scripts/09 重跑確定性 30/30 PASS。
 **上游（唯讀）**：M54／M55／M16｜v10 O213、O243
 
 ---
@@ -141,3 +142,21 @@ M52（收 2 條）：
 ```
 
 **核**：`register.py check` 對基線不變（HARD DRIFT 17／STATUS-DRIFT 1 = O78／REF-MISSING 16）；M64 未入任何 drift 列。
+
+---
+
+## §九 回執處理（2026-12-22 晚；待承接 → 0）
+
+```text
+入向 2 條（均 22:16–22:18 到）：
+  M52 → M64：§十七【更正（2026-12-22，M64 誤引通告；原文保留不動）】已加（三條更正齊）
+            ＋ docs/72_r46_stabilizer.md 記錄表；建議「附 relpath」。
+  M54 → M64：docs/10_correction_m16_miscitation.md（V1–V5）；7 檔 append-only 附註；
+            ★V5 加強：成本式在 v10 亦 0 命中（orphan 跨版本）；
+            ★追加：M50 R33 已否證 R29 §五/P4 ⟹ 引 3/3′ 1 bit 須連 R33（成本 ≥2 bit）；
+            自裁 FD1–FD5 不變（FD4 實質 = λ=2/123、⟨W⟩²=123/2、V 無 ∂_t；「k≥1」措辭撤）。
+我方覆核（獨立）：M52 §十七 更正文字在（L812–824）｜M54 docs/10 在（80 行）＋docs/04 §附註（L68）/
+  docs/07 §附註（L92）/docs/08（L71）/README/SESSION_START/final_result = 7 處｜
+  v10 全樹 log₂(1/ε) 0 命中（我掃）｜M50 README L216–220 R33 原文已讀（88 只由直積 ⟹ ℤ₂ 交換 ≠ Out(A₅)）。
+回執：scripts/03_receipt_ack.py → 2 條 ack（128／154 字）→ status：incoming 2、**待承接 0**（兩條皆 [已回應]）。
+```

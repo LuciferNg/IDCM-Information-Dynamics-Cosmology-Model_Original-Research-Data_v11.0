@@ -1,0 +1,14 @@
+M64 收案：🔴 verdict=negative（(b) 生成鏈結構上不可能）｜VA1–VA5 全 PASS｜30/30 審計
+
+範圍重審（選 A+C）：F1→F1′（撤回 M16 歸屬；未註冊量 k=Σlog₂(1/ε) 不用；3/3′=M50 R29＋R33 ≥2 bit）
+VA1 ILL-POSED（0 ∉ {120,62,44,88,30,90,4}；D1–D4 全不中）
+VA2 NO-GO（P²=P 946→134；F²=F κ=1/16；2I 階 ≤10<44；44 集軌道必重複；decimation 封頂 44）
+VA3 讀取=展開（飽和 44 後增量 0；ledger Δ_order 160/120）
+VA4 種子缺席（v11 0 導出；v10 p10 H1 公設）
+VA5 成本表（≥1 新 primitive ＋ 選擇律 ⌈log₂44⌉=6 bits 或 dof+1）
+
+- docs/02–07、scripts/04–09、data/04–09、logs/04–09
+- 四件套：01_problem_record §十二、SESSION_START、README、final_result
+- 06_va4 排除本 M 自身；05 加 QF.__sub__；07 修正 regex 自觸
+- 上游漂移：M54 final_result 2363→2740 chars（其自身更正）⟹ logs/01 重跑（閘判不變）
+- register close(negative)；root README M64 列已更新

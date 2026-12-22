@@ -1,0 +1,57 @@
+{
+  "script": "06_va3_read_chain",
+  "n_pass": 10,
+  "n_total": 10,
+  "checks": [
+    {
+      "tag": "A1 M54 記錄：memo 飽和於 44、額外 10⁶ 次 force 新寫入 = 0",
+      "pass": true,
+      "detail": "H54-1"
+    },
+    {
+      "tag": "A2 M54 記錄：固定 ctx 週期 ≤ ord ≤ 10 < 44；等變排程 ≤ 2",
+      "pass": true,
+      "detail": "H54-2"
+    },
+    {
+      "tag": "A3 M54 記錄：ledger 層次序敏感 Δ_order = 160/120 > 0",
+      "pass": true,
+      "detail": "值層次序無關 vs ledger 層次序有關"
+    },
+    {
+      "tag": "B1 shift 流：10⁶ 步讀取後 memo = 44 值；新寫入總數 = 44（上限）",
+      "pass": true,
+      "detail": "|memo|=44 new=44"
+    },
+    {
+      "tag": "B2 再讀 10⁶ 次：memo 已飽和 ⟹ 新寫入 = 0",
+      "pass": true,
+      "detail": "飽和後增量 0（與 H54-1 同構）"
+    },
+    {
+      "tag": "C1 值層（集合）次序無關：兩次序之 memo 相同",
+      "pass": true,
+      "detail": "set 相等"
+    },
+    {
+      "tag": "C2 ledger 層次序有關：首現次序唔同（序列相異）",
+      "pass": true,
+      "detail": "seq1[:3]=[0, 1, 2] seq2[:3]=[43, 42, 41]"
+    },
+    {
+      "tag": "D1 內容資訊上限：2⁵ = 32 < 44 < 64 = 2⁶ ⟹ 5 < log₂44 < 6 bits",
+      "pass": true,
+      "detail": "log2(44) ∈ (5,6)"
+    },
+    {
+      "tag": "D2 讀取序列資訊增量：飽和後 = 0（不產生新值）",
+      "pass": true,
+      "detail": "資訊增量 = |memo| 增量"
+    },
+    {
+      "tag": "E1 VG3 判：讀取鏈唔算生成鏈（展開 ≠ 生成）",
+      "pass": true,
+      "detail": "NO：讀取 = 展開（固定 44 值內容之求值；次序只在 ledger 留痕），唔係生成（飽和後資訊增量 = 0）"
+    }
+  ]
+}

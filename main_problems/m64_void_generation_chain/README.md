@@ -73,3 +73,10 @@ IDCM 有冇一個「由虛無生成存在」嘅可迭代生成鏈？
 - `F1` 之 M16 歸屬係**誤引**：M16 記錄面（61 檔 `.md`／`.py`）0 命中 `k = Σlog₂(1/ε)`、`k = 0 唔係不動點`、`3/3′`／`Out(A₅)`；M16 自身之 `k` = 度集基數／成員數 = 3（`k = B−1 = 3`）。
 - 真出處：`3/3′` 之 1 bit = `Out(A₅) ≅ ℤ₂` → **M50 R29**（同輪成本上調 `≥ 2 bit`）；「存在成本 `k = Σ log₂(1/ε)`」→ v11 無原始出處（未註冊量）。
 - 重現閘（`SESSION_START §二`）：`22/25 PASS, 3 FAIL`，`GATE = FAIL`（R1–R4 ✅；R5 🔴）⟹ 依閘**停手**、範圍重審待定；本輪未開始 `VA1–VA5`。詳 `docs/01_reproduce_gate.md`。
+
+## 收口（2026-12-22 晚；append-only）
+
+- 判詞：🔴 **`verdict = negative`（(b) 生成鏈結構上不可能）**；條件化 = 外加公理（新 primitive）。
+- `VA1` ILL-POSED｜`VA2` NO-GO｜`VA3` 讀取=展開｜`VA4` 種子缺席｜`VA5` 成本表（≥1 新 primitive ＋ 選擇律）。
+- 產物：`docs/01–07`｜`scripts/01–09`｜`data/*.json`｜`logs/*.txt`｜`final_result.md`｜殘留 `VW1–VW4`。
+- 誤引 handoff → `M54`、`M52` 已更正並回執（待承接 0）。
