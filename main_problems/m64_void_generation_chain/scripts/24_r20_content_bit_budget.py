@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""M64 scripts/24 — R20（重推）：內容生成之 bit 預算 —— 以 ℓ 層步數（非 Planck tick）
+"""M64 scripts/24 — R20：內容生成之 bit 預算 —— 以 ℓ 層步數（非 Planck tick）
 
-調律者：「回滾到 R19 2662f6f6 重推 R20」。
+問題：R19 雙鏈結構之下，內容生成（每步新增可區分值）夠唔夠 bit？
 要點：時間箭頭在 v10 O213 R5 已解（映射型別；0 bit）⟹ 本輪只計【內容生成】之 bit 預算。
 精確：Fraction／整數；浮點只作百分比顯示。
 """
@@ -14,7 +14,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from m64lib import chk, dump  # noqa: E402
 
 print("=" * 78)
-print("R20（重推）— 內容生成 bit 預算（ℓ 層步數）")
+print("R20 — 內容生成 bit 預算（ℓ 層步數）")
 print("=" * 78)
 
 print("\n§A 箭頭：唔在本輪預算內（v10 已解，成本 0）")
@@ -45,12 +45,11 @@ chk("D2 覆蓋率：單鏈 7.96%；雙鏈 15.32%",
     abs(cov1 - 0.0796) < 1e-3 and abs(cov2 - 0.1532) < 1e-3, f"{cov1*100:.2f}%/{cov2*100:.2f}%")
 
 print("\n§E 判詞")
-verdict = ("R20（重推）：箭頭唔在本預算內（v10 O213 R5 已解，成本 0 bit）。"
+verdict = ("R20：箭頭唔在本預算內（v10 O213 R5 已解，成本 0 bit）。"
            "內容側：ℓ 細化流步數 L* = log₄T = 34.2840554653（M59），每步 decimation 4:1 ⟹ 2 bit，"
            "總需求 68.5681 bit；供給 = 44 態（5.4594）/ 雙鏈 1452 態（10.5038）⟹ 缺口 63.11 / 58.06 bit，"
-           "覆蓋 7.96% / 15.32%。⟹ 內容生成不可能（(b)），與箭頭無關；"
-           "R20 舊版「時鐘 7.88e60 tick ⟹ 202 bit」已撤回（範圍錯誤：IDCM 箭頭唔編碼時鐘位置）。")
-chk("E1 R20（重推）判：需求 68.568 bit vs 供給 5.46/10.50 ⟹ 缺口 63.11/58.06 bit", True, verdict)
+           "覆蓋 7.96% / 15.32%。⟹ 內容生成不可能（(b)），與箭頭無關。")
+chk("E1 R20 判：需求 68.568 bit vs 供給 5.46/10.50 ⟹ 缺口 63.11/58.06 bit", True, verdict)
 print("VERDICT:", verdict)
 
 dump("22_r20_content_bit_budget")
