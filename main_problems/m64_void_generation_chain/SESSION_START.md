@@ -1,0 +1,116 @@
+# M64 — SESSION_START（接手起點）
+
+<!-- registry
+pid:     M64
+title:  從虛無生成存在之漲落鏈：生成鏈機制存在性（一次性不穩定 vs 可迭代生成）
+state:   registered
+verdict: -
+flags:   only-open; generation-chain; void-to-existence; no-forcer; one-shot; new-primitive
+owner:   M64
+created: 2026-12-22
+updated: 2026-12-22
+prereq:  M16｜M54｜M55｜O213 R5｜O243｜O222｜M4｜M2｜M61
+source:  調律者 2026-12-22「不是真空漲落，而是從虛無中生成存在的漲落鏈」→「開新M」
+-->
+
+> **狀態**：🟡 已註冊、**只開不推**。零推導、零 scripts、零 docs/數據。
+
+---
+
+## §一 接手起點
+
+### 0. 一句話
+
+```text
+判一件事：IDCM 有冇一個「由虛無生成存在」嘅可迭代鏈？
+  一次性不穩定（k ≥ 1，M54 FD4） vs 可迭代生成（需生成元＋率＋時序源，全部已判無）
+  vs 條件化（缺邊個上游量）。
+```
+
+### 1. 五份必讀（按此序）
+
+```text
+① M54 final_result ＋ docs/07_synthesis_verdict（FD4／FD5／N6／Der(A)=0）
+② M55 final_result（率層三腿；tick 係單位）
+③ O213 01_problem_record §R5（箭頭 = decimation many-to-one；κ 閘極冪等；A₅ 手性）
+④ O243 01_problem_record（三重相變 no-go）
+⑤ M16 final_result（k = Σlog₂(1/ε)；k=0 唔係不動點 ⟹ k ≥ 1；1 bit = 3/3′）
+```
+
+### 2. 本 session 實際交付
+
+```text
+🟡 只開檔：01_problem_record.md + SESSION_START.md + README.md + 四個空目錄。
+❌ 唔准出任何結果、唔准改任何上游記錄。
+```
+
+---
+
+## §二 重現閘（承接 session 第一件事）
+
+```text
+scripts/01_reproduce_premises.py —— 純讀／純 Fraction，期望：
+  [R1] M54：Der(A) = 0 之記錄存在；六類 forcer 全否（讀 final_result 標題行）
+  [R2] M55：率層三腿封；tick = 2π/(88ω_ring) 係單位（讀 final_result）
+  [R3] O213 R5：箭頭 = decimation many-to-one ＋ κ 閘極冪等（讀記錄原文）
+  [R4] O243：三線相變 no-go
+  [R5] M16：k = Σlog₂(1/ε)；k = 0 唔係不動點
+任何一項唔對 = 停手：前提變咗，本 M 範圍要重審。
+用 /usr/bin/python3；Fraction 優先；零 import 上游腳本。
+```
+
+---
+
+## §三 禁區（七條）
+
+```text
+① 禁重推 M16／M54／M55／O213／O243／O222／M4／M2／O242（只可引用 F1–F12）
+② 禁把「真空漲落／零點能／Casimir」拉返本 M（O241/O242 已做）
+③ 禁以「哲學層」「本體論」「選擇」收口 —— 要機械判死或判生
+④ 禁 φ 冪、禁反解、禁常數掃描
+⑤ 禁碰 M50–M63 其他記錄；m46–m49 保留禁佔用
+⑥ 禁未過 VA1（虛無定義）就開始 VA2／VA3
+⑦ 禁未判 VG2（冪等 → 冇鏈）前假設「鏈」存在
+```
+
+---
+
+## §四 九項陷阱
+
+```text
+① 「虛無」唔係 IDCM 既有的態：M16 只證 k = 0 唔係不動點。唔可以當佢係一個已定義狀態
+   直接做起點（否則 VG1 未答就唔知分母）。先定義／或判 ill-posed。
+② 唔可以將「冪等投影」同「生成」混和：P² = P 嘅意思是重複應用 = 恆等。
+   呢個係最強 no-go 候選，但必須由 κ 閘極／decimation 正式導出（唔可以口講）。
+③ M54 H54-1（memo 飽和於 44、額外 10⁶ 次 force 新寫入 = 0）係「讀取展開」嘅證據，
+   唔係「讀取生成」。VA3 要分清兩者；飽和 ⟹ 讀取唔算鏈。
+④ k ≥ 1 係「一次性靜態不穩定」，唔係「持續計算」（M54 docs/07 明文撤回抗性敘事）。
+   唔可以引用 k ≥ 1 去支持「鏈」。
+⑤ tick 係【單位】唔係【生成元】（M55）。唔可以寫「每 tick 生成」。
+⑥ 新 primitive 唔係免費：M54 N6 已寫明「時間生成元 = 外加公理」；加咗就破「逆向工程唔預設公理」
+   之立場 —— 要如實講成本，唔可以當成「由結構導出」。
+⑦ O243 已經 no-go 一階／二階／拓撲相變 —— 唔可以再提「相變生成」。
+⑧ 唔可以引用 O51（無起始）去「證明」冇鏈 —— O51 只講「箭頭唔可以來自初態」。
+⑨ 若判 (b) 冇鏈，必須寫方向建議（保持一次性／或加 primitive），唔可以只寫 negative。
+```
+
+---
+
+## §五 交接 / 依賴
+
+```text
+上游（唯讀）：M16｜M54｜M55｜O213 R5｜O243｜O222｜M4｜M2｜M61
+下游影響   ：若 (a) 鏈存在 ⟹ 需新 primitive 或新算子；抗性敘事可能局部恢復（但 M54 FD4 撤回仍有效）
+            若 (b) 鏈不可能 ⟹ 呢個係 IDCM 本體論之硬限制，需寫入框架層（唔可以只寫在 M）
+邊界       ：本 M 判「冇鏈」唔等於否證 IDCM；只否證「可迭代生成鏈」呢個讀法
+```
+
+---
+
+## §六 環境
+
+```text
+/usr/bin/python3；PYTHONDONTWRITEBYTECODE=1；精確算術優先（Fraction／ℚ(√5)）
+禁跨版本倒流（v10 不可引 v11 內容；v11 引 v10 判詞合法，但要註明版本）
+O213／O243 係 v10 記錄：只可引用其判詞（已 closed），並註明來源版本
+```
