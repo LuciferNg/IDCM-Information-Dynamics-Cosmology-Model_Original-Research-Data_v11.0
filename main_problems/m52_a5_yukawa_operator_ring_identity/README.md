@@ -166,6 +166,7 @@ state = partial｜verdict = partial｜輪次 = R1–R18（＋R6b、R6-A/B）｜�
 | R43 | `48_r43_degree6.py` | 同名 | 同名 | **70**（3 PASS / 0 FAIL；★ degree 無關性至 m=6；秩律於 degree 6 成立） |
 | R45 | `50_r45_m50_textures.py` | 同名 | 同名 | **71**（5 PASS / 0 FAIL；★ 處理 M50 4 條＋basis-free 對賬） |
 | R46 | `51_r46_stabilizer.py` | 同名 | 同名 | **72**（5 PASS / 0 FAIL；★ 答 M51 約定：穩定子不變；H-不變 1/3/3/2/2） |
+| R47 | `52_r47_split_derivation.py` | 同名 | 同名 | **73**（5 PASS / 0 FAIL；★★★ MA7① 完結：分裂公式 ＋ m=10 新預言） |
 | R44 | `49_r44_leading_law.py` | 同名 | 同名 | **69**（5 PASS / 0 FAIL；★ 首項律 (1+3·5^(m−1))/4、(1+5^(m−1))/2） |
 | 探針 | `probe_p3_antisym.py` | 同名 | 無（NO_DATA） | 60 §八 |
 | 審計 | `20_audit_verify.py` | 同名 | 同名 | 44 |
@@ -213,6 +214,7 @@ docs/69_r44_leading_law.md          ★ R44（MA7②）：首項係數精確閉�
 docs/70_r43_degree6_axis.md          ★★ R43（MA4/MA7③）：等變形式更正；degree 無關性至 m=6
 docs/71_r45_m50_handoff.md           ★ R45：處理 M50 發還／回執（basis-free 對賬；成員性測試之限）
 docs/72_r46_stabilizer.md            ★ R46：答 M51 約定（穩定子）；7 條入向處理；M64 誤引更正
+docs/73_r47_split_proof.md           ★★★ R47（MA7①）：m=5 分裂之推導；C(n+m/5−1,m/5)
 ```
 
 ### §D 重跑指令（全鏈）

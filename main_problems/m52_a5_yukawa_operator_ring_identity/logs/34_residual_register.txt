@@ -8,6 +8,6 @@
 [PASS] P7 every MD item carries one of closed / dead / retracted / corrected | {'MD1': 'dead', 'MD2': 'closed', 'MD3': 'closed', 'MD4': 'corrected', 'MD5': 'corrected', 'MD6': 'closed', 'MD7': 'closed', 'MD8': 'retracted', 'MD9': 'closed', 'MD10': 'closed', 'MD11': 'closed', 'MD12': 'closed', 'MD16': 'closed', 'MD17': 'closed', 'MD13': 'closed', 'MD14': 'closed', 'MD15': 'closed'}
 [PASS] P8 every legacy residual code R-A..R-J of docs/42 is mapped to a register item | {'missing': [], 'covered': ['N-E', 'R-A', 'R-B', 'R-C', 'R-D', 'R-E', 'R-F', 'R-G', 'R-H', 'R-I', 'R-J']}
 [PASS] P9 the doc mirror carries one row per register item | 28/28
-[PASS] P10 register is deterministic (canonical JSON, md5 recorded) | a954e40f32d58e576cbdff885cd178e9
+[PASS] P10 register is deterministic (canonical JSON, md5 recorded) | b683a8b3178a25c2f5a69ec604b7cfa8
 
 SUMMARY: PASS=10 FAIL=0
