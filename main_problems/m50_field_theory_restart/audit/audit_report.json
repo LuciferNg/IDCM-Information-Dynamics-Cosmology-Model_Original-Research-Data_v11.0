@@ -1,13 +1,13 @@
 {
- "scripts": 72,
- "total_pass": 678,
+ "scripts": 73,
+ "total_pass": 686,
  "total_fail": 1,
- "total_checks": 679,
+ "total_checks": 687,
  "nonzero_or_fail": [
   "03_r2_operator_inventory.py"
  ],
  "mismatch_vs_backup": [],
- "compare_dir": "/home/wsl/backups/m50_base38_20261220T191809Z",
+ "compare_dir": "/home/wsl/backups/m50_base42_20261223T195533Z",
  "rows": [
   {
    "script": "01_r1_content_dof.py",
@@ -702,7 +702,7 @@
    "fail": 0,
    "checks": 6,
    "json": "data/50_r49_v10_operator_identity_triage.json",
-   "stdout_lines": 203,
+   "stdout_lines": 209,
    "external": true,
    "gate_match": null,
    "stdout_match": null,
@@ -757,7 +757,7 @@
    "fail": 0,
    "checks": 4,
    "json": "data/54_r53_question_refined.json",
-   "stdout_lines": 233,
+   "stdout_lines": 272,
    "base_pass": 4,
    "base_checks": 4,
    "gate_match": true,
@@ -869,7 +869,7 @@
    "fail": 0,
    "checks": 16,
    "json": "data/62_r58_r42_axis_correction.json",
-   "stdout_lines": 104,
+   "stdout_lines": 105,
    "base_pass": 16,
    "base_checks": 16,
    "gate_match": true,
@@ -1012,6 +1012,20 @@
    "stdout_lines": 9,
    "base_pass": 7,
    "base_checks": 7,
+   "gate_match": true,
+   "stdout_match": true,
+   "json_match": null
+  },
+  {
+   "script": "73_r66_basis_free_and_vw1.py",
+   "exit": 0,
+   "pass": 8,
+   "fail": 0,
+   "checks": 8,
+   "json": null,
+   "stdout_lines": 10,
+   "base_pass": 8,
+   "base_checks": 8,
    "gate_match": true,
    "stdout_match": true,
    "json_match": null

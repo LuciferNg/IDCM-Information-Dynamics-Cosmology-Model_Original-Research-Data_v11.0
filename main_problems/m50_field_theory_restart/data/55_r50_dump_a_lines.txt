@@ -1,11 +1,15 @@
 
+########## O124 ##########
+  O124 | open_problems_fresh/o124_qcd_gluon_scattering/docs/16_lambda_max_second_attack.md:38 | - 「λ_max = 36 − 1/γ₂₀」只係 **0.0021% 數值吻合**（初始張量 0.0096%）——**唔係 exact 算子身份**；
+  O124 | open_problems_fresh/o124_qcd_gluon_scattering/scripts/24_lambda_max_native12d_reconstruction.py:7 | 定量回答：「λ_max = 36 − 1/γ₂₀」係 exact 算子身份，抑或 WDVV 優化輸出嘅數值吻合？
+
 ########## O125 ##########
   O125 | open_problems_fresh/o125_scattering_amplitudes/docs/06_helicity_operatorization.md:7 | > **核心**: docs/05 §6 只做到「極化 = Z₂」嘅**結構對應**; 本檔補上**算子身份** — 推導出 ĥ 並證明 ĥ² = 1 **強迫** λ = ±1。
 
 ########## O142 ##########
   O142 | open_problems_fresh/o142_boson_mass_derivation/01_problem_record.md:47 | | 13 | v13 | `scripts/10_alpha_s_principle_first.py` + `data/10_alpha_s_principle_first.json` + `docs/11_alpha_s_principle_first.md` | **原理優先重推三開放問題** → **14/14 PASS**；**v13b/c 深化** (docs/11 §3.6-3.7): Λ_IDCM/M
   O142 | open_problems_fresh/o142_boson_mass_derivation/01_problem_record.md:63 | | 29 | R4 生成閉合＋R1 排除 v22 | `scripts/16_v22_r4_generation_closure.py` + `docs/28_v22_r4_generation_closure.md` | **只攻 O142 範圍**（2026-10-14）: **R4 生成機制 🟡→🟢 框架內閉合**——core=√λ_max·M₀ 展開為 v16（λ_max 算子身份）＋v19（M₀=κ²/ω_
-  O142 | open_problems_fresh/o142_boson_mass_derivation/01_problem_record.md:114 | 新算子身份: 10 = 2F₅ = 2(T̂⁵)₁₂ ; 28 = B·L₄ = Tr(T̂³)Tr(T̂⁴)
+  O142 | open_problems_fresh/o142_boson_mass_derivation/01_problem_record.md:116 | 新算子身份: 10 = 2F₅ = 2(T̂⁵)₁₂ ; 28 = B·L₄ = Tr(T̂³)Tr(T̂⁴)
   O142 | open_problems_fresh/o142_boson_mass_derivation/docs/11_alpha_s_principle_first.md:77 | | **B·L₄** | **28** | ★ **Tr(T̂³) × Tr(T̂⁴) = 4×7**（v13 新算子身份） |
   O142 | open_problems_fresh/o142_boson_mass_derivation/docs/11_alpha_s_principle_first.md:157 | = √(2L₆ − 1/γ₂₀) · M₀ · B·N_gen/N_d ← 36 = 2Tr(T̂⁶) = N_d−2B 算子身份
   O142 | open_problems_fresh/o142_boson_mass_derivation/docs/28_v22_r4_generation_closure.md:16 | = √(B·N_gen² − 1/γ₂₀) · κ²/ω_scale [v16 λ_max 算子身份；v19 M₀ 商身份]
@@ -125,9 +129,26 @@
   O251 | open_problems_fresh/o251_mass_file_schema/01_problem_record.md:58 | 3. Modifier 鏈統一（成本 medium）: O54 投影鏈 vs O239 |Δm|^{φ²} 兩鏈逐項對照, 尋同源算子身份（或 no-go: 唔同 export）
   O251 | open_problems_fresh/o251_mass_file_schema/SESSION_START.md:45 | 4. modifier 鏈統一: O54 投影鏈 vs O239 |Δm|^{φ²} 鏈——逐項對照輸入/輸出, 尋同源算子身份
 
+########## O266 ##########
+  O266 | open_problems_fresh/o266_breaking_dynamics_nc/docs/06_r4_multi_adjoint_label.md:73 | **判**：標籤無法由「算子身份」釘住；配合 R3-E（容量 10.38 bit），結構判定 = **嵌入層籤**（類比 O216 「色荷 = 嵌層籤」），非譜量。
+
+########## P19 ##########
+   P19 | main_problems/p19_field_eom_defect_dynamics/docs/03_p_adjudication_r2.md:38 | - 判：**嵌入層籤**（記錄層標籤），**唔係譜量**：D3 之「算子身份平凡」= 該算子不含選別信息，只係把已被指定之圖樣寫成投影。
+
+########## P20 ##########
+   P20 | main_problems/p20_nonlinear_structure_evolution/README.md:5 | 生成元層：`dβ/dℓ = 88/21` 之各輸入皆有算子身份；「step operator 之譜」族界內**不可能**；增長因子 `D(z)`
+   P20 | main_problems/p20_nonlinear_structure_evolution/docs/01_prereg_r1.md:60 | **判詞規則**：A1–A8 全 PASS ⟹ 「88/21 之每個輸入皆有算子身份」= 譜／算子層 🟢；
+   P20 | main_problems/p20_nonlinear_structure_evolution/docs/01_prereg_r1.md:135 | - 判詞分層：譜／算子身份層 vs 動力學層分開標，禁互相升級。
+   P20 | main_problems/p20_nonlinear_structure_evolution/docs/02_derivation_record_r1.md:23 | ## 二、A 組 — 算子身份（每條標出處：覆核／本輪）
+   P20 | main_problems/p20_nonlinear_structure_evolution/final_result.md:7 | 生成元層：`dβ/dℓ = 88/21` 之**每個輸入皆有算子身份**（Tr L、N_eff、21、μ²）；而「step operator 之**譜**」
+
 ########## — ##########
      — | README.md:60 | v10.0 期間發現部分結果以結構標籤命名而無算子推導（分支閉合、轉移矩陣不變量等）。此問題由 v11.0 接手：逐條追源至 `𝒯 = K_Chain ⊗ K_Tree` 譜結構，只保留能回答「算子身份」者。
      — | README.md:504 | | O230 | 核衰變通道算子身份 (Nuclear Decay Channel Operator Identity) | ️ O208 規則: 冇分位數 = 未閉合（docs/01densitybaselinespec.md）。 | 部分閉合 |
+     — | dag/index/O171.md:25 | | `docs/14_r8_operator_gaussian_norm.md` | O171 docs/14 — R8-算子：深層 sector 嘅算子身份 = **高斯整數範數算子** | 2 |
+     — | dag/index/O230.md:9 | | `01_problem_record.md` | 核衰變通道算子身份 (Nuclear Decay Channel Operator Identity) | 0 |
+     — | dag/index/O230.md:10 | | `SESSION_START.md` | O230 SESSION_START — 核衰變通道算子身份 (Nuclear Decay Channel Oper | 0 |
+     — | dag/index/O230.md:12 | | `final_result.md` | 核衰變通道算子身份 (Nuclear Decay Channel Operator Identity) | 0 |
      — | open_problems_fresh/README.md:106 | | **O152** | **數字即算子 (Numbers as Operators)** | 🟡 **部分閉合 — 算子字典 74/74 PASS 09-06** | **假定: 數字即算子 — 每個 IDCM 數字 = 生成算子 × 譜函數 嘅譜數據, 數字之間運算 = 算子複合。★分類法: 10 生成算子 (G1 T̂ / G2 K_chain / G3 Ω / G4 v_g / G5 Beat / G6 K_
      — | open_problems_fresh/README.md:114 | | **O160** | **全數字譜掃描 (Full-Spectrum Number Scan)** | 🟢 **閉合 + 中心模定理 (09-08)** | **工具註冊: 4 套譜幾何工具 (CSG K_Chain 版 / KTreeSpectralGeometry K_Tree 版 / CSG-v2 v2core / O140 FSR) → agent skill `idcm-spectral-scan-to
      — | open_problems_fresh/README.md:144 | | **O203** | **W 場同步速率: R_world 嘅缺失維度 (Sync Rate & the R_world Structure Gap)** | 🟢 **已閉合 (audit-verify 全鏈審計): 速率維度正式排除 + C_energy 地位更正為 ∀N 譜恆等 + c/45 動力學提升條件性閉合** | **調律者問題**: 「K_Chain 是否有頻率而無速率? O73 推 R_world

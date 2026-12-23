@@ -123,3 +123,4 @@ oneoff／probes          無 —— 本記錄全部探針為 `python3 -c`／here
 | 70 | `70_r63_ak7_correct_basis.py` | `70_r63_ak7_correct_basis.json` | 127_r63_ak7_correct_basis.md §二 |
 | 71 | `71_r63_zt1_branch_discriminator.py` | `71_r63_zt1_branch_discriminator.json` | 128_r63_zt1_branch_discriminator.md §一 |
 | 72 | `72_r65_m51_m52_definitions.py` | `72_r65_m51_m52_definitions.json` | 130_r65_inbound_definitions_and_corrections.md §一 |
+| 73 | `73_r66_basis_free_and_vw1.py` | `73_r66_basis_free_and_vw1.json` | 131_r66_basis_free_and_vw1.md §一 |

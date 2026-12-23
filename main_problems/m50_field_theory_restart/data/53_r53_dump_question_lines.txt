@@ -268,6 +268,25 @@
   O253 | open_problems_fresh/o253_hi_phase_conversion/docs/02_round1_diagnostic.md:164 | - 本 O 專屬：HI↔H₂↔star **相變層算子身份** + 該係數嘅**宇宙時間演化律**
   O253 | open_problems_fresh/o253_hi_phase_conversion/docs/02_round1_diagnostic.md:174 | R2 n_struct 算子身份：由 O210 / O138 / O159 零件推 n_struct（目標 3.10，帶 ±20%）
 
+########## O266 ##########
+  O266 | open_problems_fresh/o266_breaking_dynamics_nc/01_problem_record.md:153 | **C｜R2-R3 標籤本體：算子身份平凡**
+  O266 | open_problems_fresh/o266_breaking_dynamics_nc/docs/06_r4_multi_adjoint_label.md:64 | ## §3 C｜R2-R3 標籤本體：算子身份之**平凡性**
+  O266 | open_problems_fresh/o266_breaking_dynamics_nc/docs/06_r4_multi_adjoint_label.md:70 | ⟹ 「有算子身份」對 C(44,9) = 708,930,508 個子集**全部成立** ⟹ **零選擇力**
+  O266 | open_problems_fresh/o266_breaking_dynamics_nc/scripts/11_r4_multi_adjoint_and_label.py:14 | C R2-R3 標籤本體：算子身份之**平凡性**
+  O266 | open_problems_fresh/o266_breaking_dynamics_nc/scripts/11_r4_multi_adjoint_and_label.py:16 | ⟹ 「有算子身份」唔構成選擇律（708,930,508 個子集全部合格）
+  O266 | open_problems_fresh/o266_breaking_dynamics_nc/scripts/11_r4_multi_adjoint_and_label.py:200 | # C 標籤本體：算子身份之平凡性
+  O266 | open_problems_fresh/o266_breaking_dynamics_nc/scripts/11_r4_multi_adjoint_and_label.py:242 | chk("C5", "⟹ 算子身份存在對 C(44,9) = 708,930,508 個子集全部成立 ⟹ **零選擇力**",
+  O266 | open_problems_fresh/o266_breaking_dynamics_nc/scripts/11_r4_multi_adjoint_and_label.py:243 | True, "標籤不能由算子身份釘住")
+
+########## O267 ##########
+  O267 | open_problems_fresh/o267_lrd_reddening_micro/README.md:9 | 結構紅化定律 `dβ/dℓ = 88/21` 之全部輸入皆有 88-ring 算子身份（ℚ(ζ₁₇₆) 精確：`88 = Σ_odd = 2N_d`、
+  O267 | open_problems_fresh/o267_lrd_reddening_micro/final_result.md:6 | 結構紅化定律 `dβ/dℓ = 88/21` 之全部輸入皆有 88-ring 算子身份
+
+########## O38 ##########
+   O38 | open_problems_fresh/o38_kappa_prediction/docs/44_residual_attack_aa1_aa4.md:33 | ## §2 ⭐ 新閉式定理 2（奇偶分割，普遍）— μ² 之真正算子身份
+   O38 | open_problems_fresh/o38_kappa_prediction/scripts/65_sum_gamma_ladder_identity.py:18 | D. 半鏈 odd/even 分割差 D(N) 掃描 — μ² 嘅真正算子身份 (勿靠單點凑)
+   O38 | open_problems_fresh/o38_kappa_prediction/scripts/65_sum_gamma_ladder_identity.py:123 | print("D. 半鏈 odd/even 分割 — μ² = 2 之普遍算子身份")
+
 ########## O48 ##########
    O48 | open_problems_fresh/o48_prime_peak/01_problem_record.md:475 | - 谷深/σ 算子身份需新檢驗 (corr 唔夠敏感: χ² 或 lensing 前向模型)
    O48 | open_problems_fresh/o48_prime_peak/01_problem_record.md:520 | ×谷位(¾)——除峰寬外全有算子身份
@@ -304,8 +323,25 @@
 ########## P2 ##########
     P2 | main_problems/p2_ckm_reconstruction/docs/10_h_higgs_identity_20260909.md:16 | 本輪攻堅目標: 為呢個直和提供結構身份 — 唔係新代數，而係指出 T̂¹⁰ 同 Δ 各自嘅算子身份，
 
+########## P20 ##########
+   P20 | main_problems/p20_nonlinear_structure_evolution/README.md:29 | - R1（生成元／算子身份＋no-go）：`scripts/01–04` → 29/29 PASS
+   P20 | main_problems/p20_nonlinear_structure_evolution/docs/01_prereg_r1.md:47 | ## 二、判據（A 組：算子身份；逐條須 «恰等»）
+   P20 | main_problems/p20_nonlinear_structure_evolution/docs/01_prereg_r1.md:113 | - **路線 ②（模態計數反算）**：與 A1–A8 之算子身份重複，且風險 = 循環（P20 §五 原文），不做。
+   P20 | main_problems/p20_nonlinear_structure_evolution/scripts/01_step_operator_identities.py:3 | P20 R1 / A 組 — 層跨越算子之算子身份（exact）
+   P20 | main_problems/p20_nonlinear_structure_evolution/scripts/01_step_operator_identities.py:54 | print("P20 R1 A — 層跨越算子之算子身份（exact, ℚ(ζ₁₇₆)）")
+   P20 | main_problems/p20_nonlinear_structure_evolution/scripts/03_coverage_form.py:3 | P20 R1 / C 組 — 覆蓋律之形式判準（加性 vs 對數）＋「為何除 21」之三重算子身份
+
 ########## — ##########
      — | DYNAMICS_GAP_INVENTORY.md:77 | | O253 | 「HI↔H₂↔star 相變層嘅**轉換係數算子身份**，及該係數嘅**宇宙時間演化律**」 | 轉換係數之時間律 |
      — | DYNAMICS_GAP_INVENTORY.md:233 | | O253 | partial | 2 | ｜ **無主部分（本 O 專屬）** ｜ **HI↔H₂↔star 相變層嘅轉換係數算子身份**，及該係數嘅**宇宙時間演化律** ｜ 三條準則（開放項清單／層級歸屬表／量之擁有權）**全部唔中** ⟹ 唔係重複，本 O |
      — | README.md:527 | | O253 | HI→H2 相變瓶頸與宇宙恆星形成率衰減 — 轉換效率算子身份及宇宙時間演化 | — | 部分閉合 |
      — | TOPIC_MAP.md:430 | | O253 | HI→H2 相變瓶頸與宇宙恆星形成率衰減 — 轉換效率算子身份及宇宙時間演化 | 🟡 partial/partial | O121 | — |
+     — | dag/INDEX.md:1082 | ## O253 — HI→H2 相變瓶頸與宇宙恆星形成率衰減 — 轉換效率算子身份及宇宙時間演化
+     — | dag/index/O160.md:23 | | `docs/11_lambda12_branch.md` | O160 docs/11 — ★★★ 12 嘅算子身份: Λ²(12) 分支對應 | 0 |
+     — | dag/index/O176.md:20 | | `docs/09_rlrd_fbar_identity_attack.md` | O176 docs/09 — 攻堅: r_LRD 同 f_bar 嘅算子身份 (D8+D10) 🟡→候選有算子依據 | 0 |
+     — | dag/index/O177.md:9 | | `01_problem_record.md` | 問題記錄: 池/圈 = 364 算子身份 (Pool-Turnover Operator Identity) | 0 |
+     — | dag/index/O177.md:14 | | `final_result.md` | 池/圈 = 364 算子身份閉合 (Pool-Turnover Operator Identity) | 0 |
+     — | dag/index/O203.md:29 | | `docs/19_oa4_operator_g.md` | docs/19: OA4 g 嘅算子身份與剛性 | 0 |
+     — | dag/index/O230.md:11 | | `docs/01_concept_freeze.md` | O230 docs/01 — R1：概念凍結 + 前提審計 + 帶電流 β 衰變算子身份 | 2 |
+     — | dag/index/O253.md:2 | # O253 — HI→H2 相變瓶頸與宇宙恆星形成率衰減 — 轉換效率算子身份及宇宙時間演化
+     — | dag/index/O253.md:9 | | `01_problem_record.md` | HI→H₂ 相變瓶頸與宇宙恆星形成率衰減：轉換效率算子身份及宇宙時間演化 | 0 |

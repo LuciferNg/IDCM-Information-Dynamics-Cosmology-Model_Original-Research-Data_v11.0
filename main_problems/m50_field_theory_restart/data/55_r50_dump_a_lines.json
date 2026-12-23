@@ -1,7 +1,19 @@
 {
- "total": 428,
- "A": 86,
+ "total": 476,
+ "A": 99,
  "rows": [
+  {
+   "record": "O124",
+   "file": "open_problems_fresh/o124_qcd_gluon_scattering/docs/16_lambda_max_second_attack.md",
+   "line": 38,
+   "text": "- 「λ_max = 36 − 1/γ₂₀」只係 **0.0021% 數值吻合**（初始張量 0.0096%）——**唔係 exact 算子身份**；"
+  },
+  {
+   "record": "O124",
+   "file": "open_problems_fresh/o124_qcd_gluon_scattering/scripts/24_lambda_max_native12d_reconstruction.py",
+   "line": 7,
+   "text": "定量回答：「λ_max = 36 − 1/γ₂₀」係 exact 算子身份，抑或 WDVV 優化輸出嘅數值吻合？"
+  },
   {
    "record": "O125",
    "file": "open_problems_fresh/o125_scattering_amplitudes/docs/06_helicity_operatorization.md",
@@ -23,7 +35,7 @@
   {
    "record": "O142",
    "file": "open_problems_fresh/o142_boson_mass_derivation/01_problem_record.md",
-   "line": 114,
+   "line": 116,
    "text": "新算子身份: 10 = 2F₅ = 2(T̂⁵)₁₂ ; 28 = B·L₄ = Tr(T̂³)Tr(T̂⁴)"
   },
   {
@@ -471,6 +483,48 @@
    "text": "4. modifier 鏈統一: O54 投影鏈 vs O239 |Δm|^{φ²} 鏈——逐項對照輸入/輸出, 尋同源算子身份"
   },
   {
+   "record": "O266",
+   "file": "open_problems_fresh/o266_breaking_dynamics_nc/docs/06_r4_multi_adjoint_label.md",
+   "line": 73,
+   "text": "**判**：標籤無法由「算子身份」釘住；配合 R3-E（容量 10.38 bit），結構判定 = **嵌入層籤**（類比 O216 「色荷 = 嵌層籤」），非譜量。"
+  },
+  {
+   "record": "P19",
+   "file": "main_problems/p19_field_eom_defect_dynamics/docs/03_p_adjudication_r2.md",
+   "line": 38,
+   "text": "- 判：**嵌入層籤**（記錄層標籤），**唔係譜量**：D3 之「算子身份平凡」= 該算子不含選別信息，只係把已被指定之圖樣寫成投影。"
+  },
+  {
+   "record": "P20",
+   "file": "main_problems/p20_nonlinear_structure_evolution/README.md",
+   "line": 5,
+   "text": "生成元層：`dβ/dℓ = 88/21` 之各輸入皆有算子身份；「step operator 之譜」族界內**不可能**；增長因子 `D(z)`"
+  },
+  {
+   "record": "P20",
+   "file": "main_problems/p20_nonlinear_structure_evolution/docs/01_prereg_r1.md",
+   "line": 60,
+   "text": "**判詞規則**：A1–A8 全 PASS ⟹ 「88/21 之每個輸入皆有算子身份」= 譜／算子層 🟢；"
+  },
+  {
+   "record": "P20",
+   "file": "main_problems/p20_nonlinear_structure_evolution/docs/01_prereg_r1.md",
+   "line": 135,
+   "text": "- 判詞分層：譜／算子身份層 vs 動力學層分開標，禁互相升級。"
+  },
+  {
+   "record": "P20",
+   "file": "main_problems/p20_nonlinear_structure_evolution/docs/02_derivation_record_r1.md",
+   "line": 23,
+   "text": "## 二、A 組 — 算子身份（每條標出處：覆核／本輪）"
+  },
+  {
+   "record": "P20",
+   "file": "main_problems/p20_nonlinear_structure_evolution/final_result.md",
+   "line": 7,
+   "text": "生成元層：`dβ/dℓ = 88/21` 之**每個輸入皆有算子身份**（Tr L、N_eff、21、μ²）；而「step operator 之**譜**」"
+  },
+  {
    "record": "—",
    "file": "README.md",
    "line": 60,
@@ -481,6 +535,30 @@
    "file": "README.md",
    "line": 504,
    "text": "| O230 | 核衰變通道算子身份 (Nuclear Decay Channel Operator Identity) | ️ O208 規則: 冇分位數 = 未閉合（docs/01densitybaselinespec.md）。 | 部分閉合 |"
+  },
+  {
+   "record": "—",
+   "file": "dag/index/O171.md",
+   "line": 25,
+   "text": "| `docs/14_r8_operator_gaussian_norm.md` | O171 docs/14 — R8-算子：深層 sector 嘅算子身份 = **高斯整數範數算子** | 2 |"
+  },
+  {
+   "record": "—",
+   "file": "dag/index/O230.md",
+   "line": 9,
+   "text": "| `01_problem_record.md` | 核衰變通道算子身份 (Nuclear Decay Channel Operator Identity) | 0 |"
+  },
+  {
+   "record": "—",
+   "file": "dag/index/O230.md",
+   "line": 10,
+   "text": "| `SESSION_START.md` | O230 SESSION_START — 核衰變通道算子身份 (Nuclear Decay Channel Oper | 0 |"
+  },
+  {
+   "record": "—",
+   "file": "dag/index/O230.md",
+   "line": 12,
+   "text": "| `final_result.md` | 核衰變通道算子身份 (Nuclear Decay Channel Operator Identity) | 0 |"
   },
   {
    "record": "—",

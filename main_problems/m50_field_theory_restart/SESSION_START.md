@@ -16,8 +16,8 @@ source:  調律者 2026-12-10「開新M…從M50開始，保留M46-M49號碼作�
 ## §一 狀態：**已推至 R56（partial）—— 殘留 A／B 雙閉：檔名規則單一化 ＋ v10 資產量化 1 bit**
 
 ```
-腳本 74（canon 72＋lib 1＋audit 1）｜docs 130｜data 72 json（＋2 txt）｜logs 72（canon 72；審計輪另計）
-679 checks ＝ 678 PASS ＋ 1 FAIL
+腳本 75（canon 73＋lib 1＋audit 1）｜docs 131｜data 73 json（＋2 txt）｜logs 73（canon 73；審計輪另計）
+687 checks ＝ 686 PASS ＋ 1 FAIL
 ★ run10（base11）：mismatch vs backup = []
 register：M50 = partial / partial（六十一次收案）
 ★ v10 算子身份審計定稿：docs/109；資產內容 = 1 bit（R55／docs/113）

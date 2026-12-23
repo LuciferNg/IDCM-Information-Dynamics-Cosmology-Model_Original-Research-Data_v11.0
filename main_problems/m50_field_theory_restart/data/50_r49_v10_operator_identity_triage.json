@@ -1,22 +1,29 @@
 {
  "schema": "m50/50_r49_v10_operator_identity_triage",
  "v10_root": "/home/wsl/Projects/IDCM-Original/IDCM-v10.0--It-From-Beat",
- "files_scanned": 9179,
- "claim_lines": 428,
+ "files_scanned": 9847,
+ "claim_lines": 476,
  "class_counts": {
-  "A": 86,
-  "B": 54,
+  "A": 99,
+  "B": 61,
   "C": 5,
   "D": 64,
-  "?": 219
+  "?": 247
  },
  "by_record": {
   "—": {
-   "A": 8,
-   "B": 2,
+   "A": 12,
+   "B": 4,
    "C": 0,
    "D": 2,
-   "?": 4
+   "?": 13
+  },
+  "P19": {
+   "A": 1,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "?": 0
   },
   "P9": {
    "A": 0,
@@ -38,6 +45,13 @@
    "C": 0,
    "D": 1,
    "?": 0
+  },
+  "P20": {
+   "A": 5,
+   "B": 3,
+   "C": 0,
+   "D": 0,
+   "?": 6
   },
   "O246": {
    "A": 3,
@@ -144,6 +158,13 @@
    "D": 3,
    "?": 2
   },
+  "O267": {
+   "A": 0,
+   "B": 1,
+   "C": 0,
+   "D": 0,
+   "?": 2
+  },
   "O4": {
    "A": 0,
    "B": 0,
@@ -184,6 +205,13 @@
    "B": 0,
    "C": 0,
    "D": 3,
+   "?": 0
+  },
+  "O124": {
+   "A": 2,
+   "B": 0,
+   "C": 0,
+   "D": 0,
    "?": 0
   },
   "O156": {
@@ -305,6 +333,13 @@
    "D": 0,
    "?": 4
   },
+  "O38": {
+   "A": 0,
+   "B": 1,
+   "C": 0,
+   "D": 0,
+   "?": 3
+  },
   "O148": {
    "A": 1,
    "B": 0,
@@ -339,6 +374,13 @@
    "C": 0,
    "D": 0,
    "?": 2
+  },
+  "O266": {
+   "A": 1,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "?": 8
   },
   "O154": {
    "A": 0,
@@ -464,6 +506,36 @@
   },
   {
    "class": "B",
+   "file": "main_problems/p20_nonlinear_structure_evolution/SESSION_START.md",
+   "line": 44,
+   "text": "- **R1（路線 ①）：** 88/21 之每個輸入皆有算子身份（`Tr L = 176 = B·N_d`、`N_eff = 42`、`21 = dim ±eigenspace`、"
+  },
+  {
+   "class": "B",
+   "file": "main_problems/p20_nonlinear_structure_evolution/01_problem_record.md",
+   "line": 72,
+   "text": "| R1-3 | 2026-12-23 | A 組：算子身份 11/11 — `L + K L K = B·I`（K = site-space 交錯反射，`Kψ_k = ψ_{44−k}`）；`μ² = \\|ker(×2)\\|`；`21 = dim(± eigenspace of J_eff)`；`Tr L/N_eff = dim/pairs = 88/21` | `scripts/01_step"
+  },
+  {
+   "class": "B",
+   "file": "main_problems/p20_nonlinear_structure_evolution/docs/02_derivation_record_r1.md",
+   "line": 15,
+   "text": "| A | 算子身份（A1–A8） | 🟢 11/11 | 88/21 之每個輸入皆有算子身份：`88 = Σ_odd = 2N_d = dim(模式空間)`、`21 = dim(± eigenspace of J_eff)`、`176 = Tr L = B·N_d`、`42 = |S| = N_eff`、`μ² = |ker F|` |"
+  },
+  {
+   "class": "B",
+   "file": "dag/index/O177.md",
+   "line": 11,
+   "text": "| `docs/01_operator_identity_364.md` | O177 docs/01 — ★ 池/圈 = 364: 算子身份閉合 (B·L₄·F₇) | 2 |"
+  },
+  {
+   "class": "B",
+   "file": "dag/index/O160.md",
+   "line": 22,
+   "text": "| `docs/10_triangular_ladder.md` | O160 docs/10 — ★★★ 三角數階梯 (10 = L₅−1 算子身份) | 0 |"
+  },
+  {
+   "class": "B",
    "file": "open_problems_fresh/README.md",
    "line": 129,
    "text": "| **O177** | **池/圈 = 364 算子身份 (Pool-Turnover 364 Identity)** | 🟢 **已閉合 (1 script 23/23, 09-13)** | **池/圈 = 364 = B·L₄·F₇ = B(F₁₁+μ²) = 8(N_d+1)+B — 家族四 (o160 T21), 零新常數**: O175 🟡 候選 (觀測率衍生) → 結構側獨立推導閉"
@@ -509,6 +581,12 @@
    "file": "open_problems_fresh/o166_tcmb_absolute_value/docs/02_ontology_and_verdict.md",
    "line": 25,
    "text": "φ^53 (0.356%, O165 死)。**零個合法 <0.5% 候選** → M₀/k_BT = 1.19e11 冇算子身份 —"
+  },
+  {
+   "class": "B",
+   "file": "open_problems_fresh/o267_lrd_reddening_micro/README.md",
+   "line": 20,
+   "text": "| 算子身份 | `88/21 = 176/42 = 4N_d/(N_d−μ²) = Tr L(C₈₈)/(N_d−μ²) = Σ_odd/pairs` | `docs/02` §二；`scripts/02` |"
   },
   {
    "class": "B",
@@ -728,6 +806,12 @@
   },
   {
    "class": "B",
+   "file": "open_problems_fresh/o38_kappa_prediction/scripts/65_sum_gamma_ladder_identity.py",
+   "line": 179,
+   "text": "print(\"  5. ⭐⭐ **μ² = 2 獲得普遍算子身份**: μ² = |Σ_even − Σ_odd| = γ_max/2 = γ_44/2\")"
+  },
+  {
+   "class": "B",
    "file": "open_problems_fresh/o158_nd_pm_ngen_cluster/scripts/12_k_pairing_complement.py",
    "line": 51,
    "text": "ck(\"命中 k = {3, 19} 都有算子身份 (N_gen, f_proj)\","
@@ -806,6 +890,66 @@
    "file": "main_problems/p2_ckm_reconstruction/docs/10_h_higgs_identity_20260909.md",
    "line": 16,
    "text": "本輪攻堅目標: 為呢個直和提供結構身份 — 唔係新代數，而係指出 T̂¹⁰ 同 Δ 各自嘅算子身份，"
+  },
+  {
+   "file": "main_problems/p20_nonlinear_structure_evolution/README.md",
+   "line": 29,
+   "text": "- R1（生成元／算子身份＋no-go）：`scripts/01–04` → 29/29 PASS"
+  },
+  {
+   "file": "main_problems/p20_nonlinear_structure_evolution/docs/01_prereg_r1.md",
+   "line": 47,
+   "text": "## 二、判據（A 組：算子身份；逐條須 «恰等»）"
+  },
+  {
+   "file": "main_problems/p20_nonlinear_structure_evolution/docs/01_prereg_r1.md",
+   "line": 113,
+   "text": "- **路線 ②（模態計數反算）**：與 A1–A8 之算子身份重複，且風險 = 循環（P20 §五 原文），不做。"
+  },
+  {
+   "file": "dag/INDEX.md",
+   "line": 1082,
+   "text": "## O253 — HI→H2 相變瓶頸與宇宙恆星形成率衰減 — 轉換效率算子身份及宇宙時間演化"
+  },
+  {
+   "file": "dag/index/O253.md",
+   "line": 2,
+   "text": "# O253 — HI→H2 相變瓶頸與宇宙恆星形成率衰減 — 轉換效率算子身份及宇宙時間演化"
+  },
+  {
+   "file": "dag/index/O253.md",
+   "line": 9,
+   "text": "| `01_problem_record.md` | HI→H₂ 相變瓶頸與宇宙恆星形成率衰減：轉換效率算子身份及宇宙時間演化 | 0 |"
+  },
+  {
+   "file": "dag/index/O176.md",
+   "line": 20,
+   "text": "| `docs/09_rlrd_fbar_identity_attack.md` | O176 docs/09 — 攻堅: r_LRD 同 f_bar 嘅算子身份 (D8+D10) 🟡→候選有算子依據 | 0 |"
+  },
+  {
+   "file": "dag/index/O203.md",
+   "line": 29,
+   "text": "| `docs/19_oa4_operator_g.md` | docs/19: OA4 g 嘅算子身份與剛性 | 0 |"
+  },
+  {
+   "file": "dag/index/O177.md",
+   "line": 9,
+   "text": "| `01_problem_record.md` | 問題記錄: 池/圈 = 364 算子身份 (Pool-Turnover Operator Identity) | 0 |"
+  },
+  {
+   "file": "dag/index/O177.md",
+   "line": 14,
+   "text": "| `final_result.md` | 池/圈 = 364 算子身份閉合 (Pool-Turnover Operator Identity) | 0 |"
+  },
+  {
+   "file": "dag/index/O230.md",
+   "line": 11,
+   "text": "| `docs/01_concept_freeze.md` | O230 docs/01 — R1：概念凍結 + 前提審計 + 帶電流 β 衰變算子身份 | 2 |"
+  },
+  {
+   "file": "dag/index/O160.md",
+   "line": 23,
+   "text": "| `docs/11_lambda12_branch.md` | O160 docs/11 — ★★★ 12 嘅算子身份: Λ²(12) 分支對應 | 0 |"
   },
   {
    "file": "open_problems_fresh/o218_catalog_identity_criteria/docs/03_pool_closure_and_47.md",
@@ -1021,6 +1165,16 @@
    "file": "open_problems_fresh/o136_quark_mass_spectrum/docs/04_quark_mass_mechanism_attack.md",
    "line": 49,
    "text": "- T1: P_f 統一結構 — 全部 P_f 有冇單一算子身份? (E_proj = 28.5 = ?)"
+  },
+  {
+   "file": "open_problems_fresh/o267_lrd_reddening_micro/final_result.md",
+   "line": 6,
+   "text": "結構紅化定律 `dβ/dℓ = 88/21` 之全部輸入皆有 88-ring 算子身份"
+  },
+  {
+   "file": "open_problems_fresh/o267_lrd_reddening_micro/README.md",
+   "line": 9,
+   "text": "結構紅化定律 `dβ/dℓ = 88/21` 之全部輸入皆有 88-ring 算子身份（ℚ(ζ₁₇₆) 精確：`88 = Σ_odd = 2N_d`、"
   },
   {
    "file": "open_problems_fresh/o210_causal_tensor_algebra/SESSION_START.md",
@@ -1383,6 +1537,11 @@
    "text": "## 四. A1 §4 — `a_k` 嘅算子身份"
   },
   {
+   "file": "open_problems_fresh/o38_kappa_prediction/docs/44_residual_attack_aa1_aa4.md",
+   "line": 33,
+   "text": "## §2 ⭐ 新閉式定理 2（奇偶分割，普遍）— μ² 之真正算子身份"
+  },
+  {
    "file": "open_problems_fresh/o148_dual_scale_vacuum_budget/docs/08_molecular_uniqueness_planck_table.md",
    "line": 102,
    "text": "- 🟡 124 = 2⟨W⟩²+1 嘅「+1」身份 = +1 bit depth (log₂B/2)? 需 corpus 確認「½」嘅算子身份"
@@ -1416,6 +1575,21 @@
    "file": "open_problems_fresh/o142_boson_mass_derivation/docs/11_alpha_s_principle_first.md",
    "line": 168,
    "text": "- **φ+γ₁ 近命中（0.004%）被拒**：φ+γ₁=1.62313 vs 1.62306 好接近，但屬 φ-power fitting 禁區（memory 禁則）——**唔取用**，機制以算子身份為準"
+  },
+  {
+   "file": "open_problems_fresh/o266_breaking_dynamics_nc/01_problem_record.md",
+   "line": 153,
+   "text": "**C｜R2-R3 標籤本體：算子身份平凡**"
+  },
+  {
+   "file": "open_problems_fresh/o266_breaking_dynamics_nc/docs/06_r4_multi_adjoint_label.md",
+   "line": 64,
+   "text": "## §3 C｜R2-R3 標籤本體：算子身份之**平凡性**"
+  },
+  {
+   "file": "open_problems_fresh/o266_breaking_dynamics_nc/docs/06_r4_multi_adjoint_label.md",
+   "line": 70,
+   "text": "⟹ 「有算子身份」對 C(44,9) = 708,930,508 個子集**全部成立** ⟹ **零選擇力**"
   },
   {
    "file": "open_problems_fresh/o158_nd_pm_ngen_cluster/01_problem_record.md",
@@ -1603,6 +1777,21 @@
    "text": "> (s 無算子身份), 但觀測閉合測試正式建立"
   },
   {
+   "file": "main_problems/p20_nonlinear_structure_evolution/scripts/01_step_operator_identities.py",
+   "line": 3,
+   "text": "P20 R1 / A 組 — 層跨越算子之算子身份（exact）"
+  },
+  {
+   "file": "main_problems/p20_nonlinear_structure_evolution/scripts/01_step_operator_identities.py",
+   "line": 54,
+   "text": "print(\"P20 R1 A — 層跨越算子之算子身份（exact, ℚ(ζ₁₇₆)）\")"
+  },
+  {
+   "file": "main_problems/p20_nonlinear_structure_evolution/scripts/03_coverage_form.py",
+   "line": 3,
+   "text": "P20 R1 / C 組 — 覆蓋律之形式判準（加性 vs 對數）＋「為何除 21」之三重算子身份"
+  },
+  {
    "file": "open_problems_fresh/o233_c_f_identity/scripts/08_joint_power_parity.py",
    "line": 6,
    "text": "（兩個「升序相關」statistic 嘅關係）②even/odd 兩流算子身份 ③塊相位。"
@@ -1723,9 +1912,44 @@
    "text": "print(\"\\n─── [3] γ_n / ω_n 算子身份測試 ───\")"
   },
   {
+   "file": "open_problems_fresh/o38_kappa_prediction/scripts/65_sum_gamma_ladder_identity.py",
+   "line": 18,
+   "text": "D. 半鏈 odd/even 分割差 D(N) 掃描 — μ² 嘅真正算子身份 (勿靠單點凑)"
+  },
+  {
+   "file": "open_problems_fresh/o38_kappa_prediction/scripts/65_sum_gamma_ladder_identity.py",
+   "line": 123,
+   "text": "print(\"D. 半鏈 odd/even 分割 — μ² = 2 之普遍算子身份\")"
+  },
+  {
    "file": "open_problems_fresh/o169_da_spectral_first_principles/scripts/18_z2_sector_operator.py",
    "line": 59,
    "text": "print(\"\\nT3. 算子身份\")"
+  },
+  {
+   "file": "open_problems_fresh/o266_breaking_dynamics_nc/scripts/11_r4_multi_adjoint_and_label.py",
+   "line": 14,
+   "text": "C  R2-R3 標籤本體：算子身份之**平凡性**"
+  },
+  {
+   "file": "open_problems_fresh/o266_breaking_dynamics_nc/scripts/11_r4_multi_adjoint_and_label.py",
+   "line": 16,
+   "text": "⟹ 「有算子身份」唔構成選擇律（708,930,508 個子集全部合格）"
+  },
+  {
+   "file": "open_problems_fresh/o266_breaking_dynamics_nc/scripts/11_r4_multi_adjoint_and_label.py",
+   "line": 200,
+   "text": "# C  標籤本體：算子身份之平凡性"
+  },
+  {
+   "file": "open_problems_fresh/o266_breaking_dynamics_nc/scripts/11_r4_multi_adjoint_and_label.py",
+   "line": 242,
+   "text": "chk(\"C5\", \"⟹ 算子身份存在對 C(44,9) = 708,930,508 個子集全部成立 ⟹ **零選擇力**\","
+  },
+  {
+   "file": "open_problems_fresh/o266_breaking_dynamics_nc/scripts/11_r4_multi_adjoint_and_label.py",
+   "line": 243,
+   "text": "True, \"標籤不能由算子身份釘住\")"
   },
   {
    "file": "open_problems_fresh/o158_nd_pm_ngen_cluster/scripts/34_domain_debug_hits.py",
