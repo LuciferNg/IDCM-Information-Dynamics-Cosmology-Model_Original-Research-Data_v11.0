@@ -364,3 +364,17 @@ proc_6540ebfb5e26｜EXIT=0｜A1–A12 = 12 PASS / 0 FAIL｜重跑分母 = 65 支
 ```text
 ⟹ 正典成立（獨佔 ＋ EXIT=0 ＋ 分母 65）；R47 已納入，可押 commit
 ```
+
+---
+
+## §二十一 正典審計（2026-12-21，R48＋R49 後）
+
+```text
+proc_f79d69dc050e｜EXIT=0｜A1–A12 = 12 PASS / 0 FAIL｜重跑分母 = 67 支
+（新增 scripts/53_r48_m7_axis、54_r49_channel_rank；前一輪 proc_b65c14fef31a 之 A7 FAIL
+  已修：日誌移除 wall-clock 計時 ⟹ 現逐 byte 相同）
+```
+
+```text
+⟹ 正典成立（獨佔 ＋ EXIT=0 ＋ 分母 67）；R48／R49 已納入，可押 commit
+```

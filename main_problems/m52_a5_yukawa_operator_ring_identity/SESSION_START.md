@@ -581,3 +581,31 @@ proc_6d46c49eb995：EXIT=0、A1–A12 = 12/0、重跑分母 64 支
 proc_6540ebfb5e26：EXIT=0、A1–A12 = 12/0、重跑分母 65 支
 ⟹ R47 納入正典；正典閘數 469 PASS / 29 FAIL；可押 commit
 ```
+
+### §四十九 2026-12-21 R49：逐通道秩（MA7 餘項）＋ R48（m=7）跑緊
+
+```text
+R49 = 6 PASS / 0 FAIL：Sym³V₅ = 2·1+3+3′+3·4+3·5（投影幂等/正交/和1 ✓ rank=d·m ✓）
+cross 通道 4/5 各 dim3 rank3 ⟹ 合 6 ✓；same ch1 dim2 rank1、ch3 dim1 rank1、ch5 dim3 rank3 ⟹ 合 5 ✓
+★ 通道 1 虧秩：平凡通道輸出必為純量矩陣（End(3) 平凡分量 1 維）
+三處自錯已修：int64 溢出、χ₄ 誤取 perm5、lg 比較 Q5 與字串
+MA7 全結；docs/74；正典 475 PASS / 29 FAIL
+R48（scripts/53，m=7 軸圖像）背景跑緊（proc_f1ad339dbf6c）
+```
+
+### §五十 2026-12-21 R48（MA4 完結）
+
+```text
+scripts/53 跑完（約 11 min／扇區）：m=7 空間 52；axis image dim cross 1 / same 2；
+子空間與 m=2 canonical rref【逐字相同】⟹ 6 PASS / 0 FAIL
+⟹ MA4 完結（degree 無關性 m=2..7）；殘留 m ≥ 8
+正典 481 PASS / 29 FAIL
+```
+
+### §五十一 2026-12-21 第六次正典審計（R48＋R49 後）
+
+```text
+proc_b65c14fef31a → A7 FAIL（53_r48 日誌含計時）⟹ 移除計時、重跑（6/0）、再審
+proc_f79d69dc050e：EXIT=0、A1–A12 = 12/0、重跑分母 67 支
+⟹ R48／R49 納入正典；正典閘數 481 PASS / 29 FAIL；可押 commit
+```

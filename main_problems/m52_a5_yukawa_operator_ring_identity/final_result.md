@@ -646,3 +646,19 @@ M64 誤引：01_problem_record §十七 append-only 更正（M16 k = B−1；3/3
 正典審計 proc_6540ebfb5e26：EXIT=0、A1–A12 = 12/0、分母 65
 正典閘數：469 PASS / 29 FAIL｜MA7 收窄為 degree ≥ 3 逐通道秩分解
 ```
+
+---
+
+## R48（MA4 完結）＋ R49（MA7 餘項）：2026-12-21
+
+```text
+R48（6/0）：degree 無關性至 m=7（nm=330、未知數 2970、約束 5940×2970；~11 min／扇區）
+  cross/5：空間 52、圖像 1、子空間與 m=2 逐字相同
+  same/5 ：空間 52、圖像 2、子空間與 m=2 逐字相同
+R49（6/0）：m=3 逐通道秩（同型投影 P_r on Sym³V₅：幂等/正交/和1 ✓；rank = d_r·m_r）
+  cross：ch4 dim3 rank3｜ch5 dim3 rank3 ⟹ 6 = 3+3 ✓
+  same ：ch1 dim2 rank1｜ch3 dim1 rank1｜ch5 dim3 rank3 ⟹ 5 = 1+1+3 ✓
+  ★ 通道 1（平凡）輸出必為純量矩陣（End(3) 平凡分量 1 維）⟹ dim2 秩 1
+審計 proc_f79d69dc050e：EXIT=0、A1–A12 = 12/0、分母 67
+正典閘數 481 PASS / 29 FAIL｜登記冊 28 項 10/0
+```

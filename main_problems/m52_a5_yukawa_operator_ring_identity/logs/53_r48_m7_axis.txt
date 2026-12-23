@@ -1,0 +1,22 @@
+[INFO] ==================== | cross/5
+[INFO] m=2 : built 270x135 constraint
+[INFO] m=2 : space dim 3
+[INFO] m=2 : axis image dim 1
+[INFO] m=7 : built 5940x2970 constraint
+[INFO] m=7 : space dim 52
+[INFO] m=7 : axis image dim 1
+[PASS] Z1 cross/5 : space dimension at m = 7 is 52 (R41 closed form for n=1, m=7 gives 52) | 52
+[PASS] Z2 ★★ cross/5 : the axis image subspace at m = 7 is EXACTLY the m = 2 subspace (canonical rref identical), dim 1 | {'dim_m2': 1, 'dim_m7': 1}
+[PASS] Z3 cross/5 : image dimension is degree-independent (m=2 vs m=7): 1 vs 1 | 1
+[INFO] ==================== | same/5
+[INFO] m=2 : built 270x135 constraint
+[INFO] m=2 : space dim 3
+[INFO] m=2 : axis image dim 2
+[INFO] m=7 : built 5940x2970 constraint
+[INFO] m=7 : space dim 52
+[INFO] m=7 : axis image dim 2
+[PASS] Z1 same/5 : space dimension at m = 7 is 52 (R41 closed form for n=1, m=7 gives 52) | 52
+[PASS] Z2 ★★ same/5 : the axis image subspace at m = 7 is EXACTLY the m = 2 subspace (canonical rref identical), dim 2 | {'dim_m2': 2, 'dim_m7': 2}
+[PASS] Z3 same/5 : image dimension is degree-independent (m=2 vs m=7): 2 vs 2 | 2
+
+SUMMARY: PASS=6 FAIL=0

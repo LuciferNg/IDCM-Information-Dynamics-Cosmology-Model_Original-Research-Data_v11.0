@@ -676,6 +676,32 @@
    ],
    "exit_marker": false
   },
+  "53_r48_m7_axis": {
+   "archive": "53_r48_m7_axis",
+   "byte_identical": true,
+   "rerun_counts": [
+    6,
+    0
+   ],
+   "archive_counts": [
+    6,
+    0
+   ],
+   "exit_marker": false
+  },
+  "54_r49_channel_rank": {
+   "archive": "54_r49_channel_rank",
+   "byte_identical": true,
+   "rerun_counts": [
+    6,
+    0
+   ],
+   "archive_counts": [
+    6,
+    0
+   ],
+   "exit_marker": false
+  },
   "probe_1channel_image": {
    "archive": "probe_1channel_image",
    "byte_identical": true,
@@ -879,7 +905,7 @@
   {
    "gate": "A4 每個凍結檔（run1/run2_FROZEN）都在文檔中有記錄",
    "ok": true,
-   "detail": "['05_r5_m3_operators', '06_r6_param_audit', '11_r11_relation_max', '13_r12_lepton', '17_r16_pmns', '19_r18_rank_semantics', '20_audit_verify', '21_r19_matrix_rank_m34', '23_r20_m4_modular', '26_r22_rj_theorem', '29_r24_closed_forms', '31_r26_channel_mechanism', '32_r27_theorem', '33_r28_condensate_law', '35_r30_channels_complete', '36_r31_closed_forms_m45', '37_r32_cross3_exact', '38_r33_channels_m34', '39_r34_axis_harmonics', '40_r35_condensate_law_degree', '42_r37_rank_law_checks', '43_r38_basis_free_rank', '44_r39_equivariance_test', '45_r40_reextract_closed_forms', '46_r41_degree_law', '47_r42_channels_mult', '48_r43_degree6', '49_r44_leading_law', '50_r45_m50_textures', '51_r46_stabilizer', '52_r47_split_derivation']"
+   "detail": "['05_r5_m3_operators', '06_r6_param_audit', '11_r11_relation_max', '13_r12_lepton', '17_r16_pmns', '19_r18_rank_semantics', '20_audit_verify', '21_r19_matrix_rank_m34', '23_r20_m4_modular', '26_r22_rj_theorem', '29_r24_closed_forms', '31_r26_channel_mechanism', '32_r27_theorem', '33_r28_condensate_law', '35_r30_channels_complete', '36_r31_closed_forms_m45', '37_r32_cross3_exact', '38_r33_channels_m34', '39_r34_axis_harmonics', '40_r35_condensate_law_degree', '42_r37_rank_law_checks', '43_r38_basis_free_rank', '44_r39_equivariance_test', '45_r40_reextract_closed_forms', '46_r41_degree_law', '47_r42_channels_mult', '48_r43_degree6', '49_r44_leading_law', '50_r45_m50_textures', '51_r46_stabilizer', '52_r47_split_derivation', '54_r49_channel_rank']"
   },
   {
    "gate": "A5 R1–R18（含 R6b）每輪都有 docs 條目",
@@ -887,12 +913,12 @@
    "detail": "[]"
   },
   {
-   "gate": "A6 重跑閘數與存檔日誌一致（全 65 支）",
+   "gate": "A6 重跑閘數與存檔日誌一致（全 67 支）",
    "ok": true,
    "detail": "{}"
   },
   {
-   "gate": "A7 重跑輸出與存檔逐 byte 相同（決定性／已定種；全 65 支）",
+   "gate": "A7 重跑輸出與存檔逐 byte 相同（決定性／已定種；全 67 支）",
    "ok": true,
    "detail": "[]"
   },

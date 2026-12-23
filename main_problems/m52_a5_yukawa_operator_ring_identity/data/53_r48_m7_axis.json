@@ -1,0 +1,52 @@
+{
+ "results": {
+  "cross/5": {
+   "space_m7": 52,
+   "image_dim_m2": 1,
+   "image_dim_m7": 1,
+   "same_subspace": true
+  },
+  "same/5": {
+   "space_m7": 52,
+   "image_dim_m2": 2,
+   "image_dim_m7": 2,
+   "same_subspace": true
+  }
+ },
+ "rows": [
+  {
+   "gate": "Z1 cross/5 : space dimension at m = 7 is 52 (R41 closed form for n=1, m=7 gives 52)",
+   "ok": true,
+   "detail": "52"
+  },
+  {
+   "gate": "Z2 ★★ cross/5 : the axis image subspace at m = 7 is EXACTLY the m = 2 subspace (canonical rref identical), dim 1",
+   "ok": true,
+   "detail": "{'dim_m2': 1, 'dim_m7': 1}"
+  },
+  {
+   "gate": "Z3 cross/5 : image dimension is degree-independent (m=2 vs m=7): 1 vs 1",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "gate": "Z1 same/5 : space dimension at m = 7 is 52 (R41 closed form for n=1, m=7 gives 52)",
+   "ok": true,
+   "detail": "52"
+  },
+  {
+   "gate": "Z2 ★★ same/5 : the axis image subspace at m = 7 is EXACTLY the m = 2 subspace (canonical rref identical), dim 2",
+   "ok": true,
+   "detail": "{'dim_m2': 2, 'dim_m7': 2}"
+  },
+  {
+   "gate": "Z3 same/5 : image dimension is degree-independent (m=2 vs m=7): 2 vs 2",
+   "ok": true,
+   "detail": "2"
+  }
+ ],
+ "summary": {
+  "pass": 6,
+  "fail": 0
+ }
+}

@@ -1,0 +1,82 @@
+[INFO] scripts / logs(main) / data | (68, 67, 57)
+[PASS] A1 每支腳本都有對應日誌（本名或已記錄之歷史別名） | []
+[PASS] A2 每支非 probe 腳本都有 data json（或已聲明無 data） | []
+[PASS] A3 無孤兒日誌／數據（每支都溯源到腳本；凍結檔另計） | {'orphan_log': [], 'orphan_data': []}
+[PASS] A4 每個凍結檔（run1/run2_FROZEN）都在文檔中有記錄 | ['05_r5_m3_operators', '06_r6_param_audit', '11_r11_relation_max', '13_r12_lepton', '17_r16_pmns', '19_r18_rank_semantics', '20_audit_verify', '21_r19_matrix_rank_m34', '23_r20_m4_modular', '26_r22_rj_theorem', '29_r24_closed_forms', '31_r26_channel_mechanism', '32_r27_theorem', '33_r28_condensate_law', '35_r30_channels_complete', '36_r31_closed_forms_m45', '37_r32_cross3_exact', '38_r33_channels_m34', '39_r34_axis_harmonics', '40_r35_condensate_law_degree', '42_r37_rank_law_checks', '43_r38_basis_free_rank', '44_r39_equivariance_test', '45_r40_reextract_closed_forms', '46_r41_degree_law', '47_r42_channels_mult', '48_r43_degree6', '49_r44_leading_law', '50_r45_m50_textures', '51_r46_stabilizer', '52_r47_split_derivation', '54_r49_channel_rank']
+[PASS] A5 R1–R18（含 R6b）每輪都有 docs 條目 | []
+[INFO] rerun 01_r1_operator_set         counts=(58, 3) identical=True
+[INFO] rerun 02_r2_relation_identity    counts=(16, 0) identical=True
+[INFO] rerun 03_r3_dof_degeneracy       counts=(13, 0) identical=True
+[INFO] rerun 04_r4_crossrep             counts=(10, 1) identical=True
+[INFO] rerun 05_r5_m3_operators         counts=(12, 0) identical=True
+[INFO] rerun 06_r6_param_audit          counts=(14, 2) identical=True
+[INFO] rerun 07_r6b_normaliser          counts=(5, 0) identical=True
+[INFO] rerun 08_r7_equivalence_audit    counts=(10, 2) identical=True
+[INFO] rerun 09_r8_twoflavon            counts=(13, 2) identical=True
+[INFO] rerun 10_r9_genericity           counts=(9, 2) identical=True
+[INFO] rerun 11_r10_threecondensate     counts=(10, 0) identical=True
+[INFO] rerun 12_r11_relation_max        counts=(9, 0) identical=True
+[INFO] rerun 12_r12_degree3             counts=(6, 0) identical=True
+[INFO] rerun 13_r12_lepton              counts=(10, 0) identical=True
+[INFO] rerun 14_r13_lepton_close        counts=(9, 2) identical=True
+[INFO] rerun 15_r14_m4_rank             counts=(10, 0) identical=True
+[INFO] rerun 16_r15_crossrep_high       counts=(8, 0) identical=True
+[INFO] rerun 17_r16_pmns                counts=(7, 1) identical=True
+[INFO] rerun 18_r17_crossrep_m4         counts=(7, 0) identical=True
+[INFO] rerun 19_r18_rank_semantics      counts=(9, 0) identical=True
+[INFO] rerun 21_r19_matrix_rank_m34     counts=(10, 3) identical=True
+[INFO] rerun 22_r19b_m4_product         counts=(7, 0) identical=True
+[INFO] rerun 23_r20_m4_modular          counts=(11, 0) identical=True
+[INFO] rerun 24_r20b_m3_xcheck          counts=(4, 0) identical=True
+[INFO] rerun 25_r21_rd_twoflavon        counts=(4, 0) identical=True
+[INFO] rerun 26_r22_rj_theorem          counts=(5, 2) identical=True
+[INFO] rerun 27_r23_rj_mechanism        counts=(4, 2) identical=True
+[INFO] rerun 28_r23b_m0_identity        counts=(6, 0) identical=True
+[INFO] rerun 29_r24_closed_forms        counts=(5, 0) identical=True
+[INFO] rerun 30_r25_degree_independence counts=(5, 0) identical=True
+[INFO] rerun 31_r26_channel_mechanism   counts=(7, 0) identical=True
+[INFO] rerun 32_r27_theorem             counts=(8, 0) identical=True
+[INFO] rerun 33_r28_condensate_law      counts=(9, 0) identical=True
+[INFO] rerun 34_residual_register       counts=(10, 0) identical=True
+[INFO] rerun 35_r30_channels_complete   counts=(10, 0) identical=True
+[INFO] rerun 36_r31_closed_forms_m45    counts=(5, 0) identical=True
+[INFO] rerun 37_r32_cross3_exact        counts=(5, 0) identical=True
+[INFO] rerun 38_r33_channels_m34        counts=(7, 0) identical=True
+[INFO] rerun 39_r34_axis_harmonics      counts=(7, 1) identical=True
+[INFO] rerun 40_r35_condensate_law_degree counts=(8, 0) identical=True
+[INFO] rerun 41_r36_rank_law            counts=(6, 0) identical=True
+[INFO] rerun 42_r37_rank_law_checks     counts=(3, 0) identical=True
+[INFO] rerun 43_r38_basis_free_rank     counts=(5, 2) identical=True
+[INFO] rerun 44_r39_equivariance_test   counts=(2, 2) identical=True
+[INFO] rerun 45_r40_reextract_closed_forms counts=(7, 0) identical=True
+[INFO] rerun 46_r41_degree_law          counts=(5, 0) identical=True
+[INFO] rerun 47_r42_channels_mult       counts=(7, 0) identical=True
+[INFO] rerun 48_r43_degree6             counts=(3, 0) identical=True
+[INFO] rerun 49_r44_leading_law         counts=(5, 0) identical=True
+[INFO] rerun 50_r45_m50_textures        counts=(5, 0) identical=True
+[INFO] rerun 51_r46_stabilizer          counts=(5, 0) identical=True
+[INFO] rerun 52_r47_split_derivation    counts=(5, 0) identical=True
+[INFO] rerun 53_r48_m7_axis             counts=(6, 0) identical=False
+[INFO] rerun 54_r49_channel_rank        counts=(6, 0) identical=True
+[INFO] rerun probe_1channel_image       counts=(0, 0) identical=True
+[INFO] rerun probe_a1a2_rank            counts=(0, 0) identical=True
+[INFO] rerun probe_foundation_control   counts=(0, 0) identical=True
+[INFO] rerun probe_gen_pair             counts=(0, 0) identical=True
+[INFO] rerun probe_image_ratio          counts=(0, 0) identical=True
+[INFO] rerun probe_inv                  counts=(40, 2) identical=True
+[INFO] rerun probe_invariance_check     counts=(0, 0) identical=True
+[INFO] rerun probe_m50_conv             counts=(0, 0) identical=True
+[INFO] rerun probe_m50_conv2            counts=(0, 0) identical=True
+[INFO] rerun probe_m50_v3               counts=(0, 0) identical=True
+[INFO] rerun probe_p3_antisym           counts=(0, 0) identical=True
+[INFO] rerun probe_r8_channels          counts=(0, 0) identical=True
+[INFO] rerun probe_sym2_rep             counts=(0, 0) identical=True
+[PASS] A6 重跑閘數與存檔日誌一致（全 67 支） | {}
+[FAIL] A7 重跑輸出與存檔逐 byte 相同（決定性／已定種；全 67 支） | ['53_r48_m7_axis']
+[PASS] A8 每個 data json 之 summary 與重跑一致 | {}
+[PASS] A9 每支非 probe 腳本之重跑閘數（PASS/FAIL）在 docs 中有被引用 | {}
+[PASS] A10 append-only：更正節存在（docs/06 §附註三、docs/23 §附註二） | (True, True)
+[PASS] A11 append-only：被更正之原文仍在（未被刪改） | True
+[PASS] A12 四件套 registry block 內 state/verdict 三檔一致且 = partial/partial | {'01_problem_record.md': ('partial', 'partial'), 'SESSION_START.md': ('partial', 'partial'), 'README.md': ('partial', 'partial')}
+
+SUMMARY: PASS=11 FAIL=1
