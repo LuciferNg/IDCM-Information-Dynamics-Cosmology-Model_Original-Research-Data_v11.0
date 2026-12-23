@@ -219,6 +219,7 @@ docs/72_r46_stabilizer.md            ★ R46：答 M51 約定（穩定子）；7
 docs/73_r47_split_proof.md           ★★★ R47（MA7①）：m=5 分裂之推導；C(n+m/5−1,m/5)
 docs/74_r49_channel_rank.md          ★ R49（MA7 餘項）：m=3 逐通道秩；通道 1 虧秩 1
 docs/75_r48_m7_axis.md               ★ R48（MA4）：degree 無關性至 m=7（11 min／扇區）
+docs/76_r50_handoffs.md              ★ R50：handoff 處理（M58/M50/M54/M64）；第三軸型 V₄ 機核
 ```
 
 ### §D 重跑指令（全鏈）

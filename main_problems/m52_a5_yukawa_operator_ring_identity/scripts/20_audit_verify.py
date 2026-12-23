@@ -38,7 +38,7 @@ ALIAS = {
 }
 NO_DATA = {'07_r6b_normaliser', 'probe_inv', 'probe_m50_conv', 'probe_m50_conv2', 'probe_m50_v3',
            'probe_r8_channels', 'probe_sym2_rep', 'probe_1channel_image', 'probe_image_ratio',
-           'probe_a1a2_rank', 'probe_gen_pair', 'probe_invariance_check', 'probe_foundation_control', 'probe_p3_antisym'}
+           'probe_a1a2_rank', 'probe_gen_pair', 'probe_invariance_check', 'probe_foundation_control', 'probe_p3_antisym', 'probe_v4_axis'}
 
 scripts = sorted(os.path.basename(p)[:-3] for p in glob.glob(os.path.join(SCR, '*.py')))
 logs = sorted(os.path.basename(p)[:-4] for p in glob.glob(os.path.join(LOG, '*.txt')))

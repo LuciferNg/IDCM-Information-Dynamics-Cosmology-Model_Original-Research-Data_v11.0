@@ -378,3 +378,16 @@ proc_f79d69dc050e｜EXIT=0｜A1–A12 = 12 PASS / 0 FAIL｜重跑分母 = 67 支
 ```text
 ⟹ 正典成立（獨佔 ＋ EXIT=0 ＋ 分母 67）；R48／R49 已納入，可押 commit
 ```
+
+---
+
+## §二十二 正典審計（2026-12-24，R50 handoff 處理後）
+
+```text
+proc_8763a95b70a2｜EXIT=0｜A1–A12 = 12 PASS / 0 FAIL｜重跑分母 = 68 支
+（新增 probe_v4_axis，已入 NO_DATA；探針無閘 ⟹ 正典閘數不變 481 / 29）
+```
+
+```text
+⟹ 正典成立（獨佔 ＋ EXIT=0 ＋ 分母 68）；R50 已納入，可押 commit
+```
