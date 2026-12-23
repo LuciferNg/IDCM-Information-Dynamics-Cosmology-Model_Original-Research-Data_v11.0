@@ -122,6 +122,9 @@ CLAIMS = [
      "anchor": "0.6833333", "span": 25},
     {"doc": "docs/36_m63_n3_and_normalization.md", "key": "age_ring_ratio", "label": "r = t0·ω_ring = 1.0225843（= F/(1−π/44)）",
      "anchor": "1.0225842", "span": 30},
+    {"doc": "docs/37_m1_m8_consistency.md", "key": "t_ring_canonical", "label": "T_ring = 2π/ω_ring = 84.634931（M63 仲裁 84.634932）",
+     "anchor": "84.634931", "span": 26},
+    {"doc": "docs/37_m1_m8_consistency.md", "key": "x_over_M0", "label": "X/M₀ 精確身份值（docs/37 §7）", "anchor": "0.09175", "span": 6},
 ]
 
 TOK = re.compile(r"(\d+(?:\.\d+)?)(?:[eE]([+\u2212-]?\d+))?")

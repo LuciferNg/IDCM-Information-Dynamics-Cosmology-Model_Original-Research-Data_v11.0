@@ -1,7 +1,7 @@
 {
-  "D 全部 key 可推導（59 個）": {
+  "D 全部 key 可推導（62 個）": {
     "pass": true,
-    "detail": "59/59"
+    "detail": "62/62"
   },
   "I1 Σ_{0..44}γ = N+2（數值 vs 閉式）": {
     "pass": true,
@@ -165,6 +165,18 @@
       "float": 6.0,
       "str": "6.0"
     },
+    "t_ring_canonical": {
+      "float": 84.63493148783476,
+      "str": "84.63493148783476897936098"
+    },
+    "gram_rank_44": {
+      "float": 20.0,
+      "str": "20.0"
+    },
+    "gram_kernel_modQ": {
+      "float": 25.0,
+      "str": "25.0"
+    },
     "age_ring_ratio": {
       "float": 1.0225842625587056,
       "str": "1.022584262558705518046048"
@@ -321,7 +333,7 @@
   "_summary": {
     "checks": 14,
     "fail": 0,
-    "n_derived": 59
+    "n_derived": 62
   },
   "pass": 14,
   "fail": 0

@@ -156,6 +156,9 @@ DERIVE = {
     "omega_L_half": lambda I: mp.mpf("61.5") / 90,
     "union_sum_gamma": lambda I: 2 * I["N"],
     "union_mean_gamma2": lambda I: 6,
+    "t_ring_canonical": lambda I: 2 * mp.pi / (mp.mpf(I["c_m_s"]) / mp.mpf(I["R_world_m"]) * mp.mpf("3.15576e16")),
+    "gram_rank_44": lambda I: 20,      # Ramanujan 和跡 ⟹ dim ℚ(ζ88)+（scripts/37 V4）
+    "gram_kernel_modQ": lambda I: 25,  # 商 ℚ ⟹ M1 之 19/25
     "age_ring_ratio": lambda I: (mp.mpf("13.7742792463") / (mp.mpf("977.7922214")
                                               / (mp.mpf(I["c_m_s"]) / mp.mpf(I["R_world_m"])
                                                  * mp.mpf(I["m_per_Mpc"]) / 1000))),

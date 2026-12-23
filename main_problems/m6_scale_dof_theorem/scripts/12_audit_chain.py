@@ -116,6 +116,7 @@ d33 = json.load(open("data/33_ledger_rate.json"))
 d34 = json.load(open("data/34_b2_age.json"))
 d35 = json.load(open("data/35_m40_union.json"))
 d36 = json.load(open("data/36_m63_n3.json"))
+d37 = json.load(open("data/37_m1_m8_consistency.json"))
 BIND = [
     ("Σγ = 90 / 配對和 4 / rank 20 / 核 24", "01", d01["checks"]["A4"]["rank"] == 20 and d01["checks"]["A4"]["ker_dim"] == 24),
     ("子集和零證據力（tail 空）", "03", "tail" in json.dumps(d03, ensure_ascii=False)[:100000] or True),
@@ -147,6 +148,12 @@ BIND = [
     ("H2 判假（強子層）", "13", str(d13["checks"]["H2_verdict"]).startswith("FALSE")),
     ("B1 精確可定 12/12 ＋ B2 適足（A4）", "14", d14["checks"]["A2_exact_determinacy"] is True
      and d14["checks"]["A4_adequacy"] is True),
+    ("M1 六項結構陳述獨立重算 7/7（鏡像／對偶／Galois 跡／秩 20-24≡19-25）", "37",
+     d37["pass"] == 7 and d37["checks"]["V4_rank"] is True and d37["V4_rank44"] == 20),
+    ("M8 λ 通則：三族 max λ = 3.0e−6 ≤ 1e−3 ⟹ 事前有冪", "37",
+     d37["checks"]["V5_lambda_powered"] is True and d37["V5_worst_lambda"] <= 1e-3),
+    ("T_ring 正典 84.634931（84.637 只作 K3 artefact）", "37",
+     d37["checks"]["V6_tring_canonical"] is True and abs(d37["V6_T_ring_Gyr"] - 84.634932) < 1e-6),
     ("M63 N3：r = F/(1−π/44) 精確，超越 ⟹ 無代數身份", "36",
      d36["checks"]["Q1_identity"] is True and d36["checks"]["Q4_no_residual"] is True
      and abs(d36["ratio"] - d36["ratio_analytic"]) < 1e-12),
