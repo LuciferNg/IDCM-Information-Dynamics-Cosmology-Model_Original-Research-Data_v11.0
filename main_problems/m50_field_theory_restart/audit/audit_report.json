@@ -1,13 +1,13 @@
 {
- "scripts": 73,
- "total_pass": 686,
+ "scripts": 74,
+ "total_pass": 692,
  "total_fail": 1,
- "total_checks": 687,
+ "total_checks": 693,
  "nonzero_or_fail": [
   "03_r2_operator_inventory.py"
  ],
  "mismatch_vs_backup": [],
- "compare_dir": "/home/wsl/backups/m50_base42_20261223T195533Z",
+ "compare_dir": "/home/wsl/backups/m50_base44_20261223T203322Z",
  "rows": [
   {
    "script": "01_r1_content_dof.py",
@@ -757,7 +757,7 @@
    "fail": 0,
    "checks": 4,
    "json": "data/54_r53_question_refined.json",
-   "stdout_lines": 272,
+   "stdout_lines": 275,
    "base_pass": 4,
    "base_checks": 4,
    "gate_match": true,
@@ -869,7 +869,7 @@
    "fail": 0,
    "checks": 16,
    "json": "data/62_r58_r42_axis_correction.json",
-   "stdout_lines": 105,
+   "stdout_lines": 106,
    "base_pass": 16,
    "base_checks": 16,
    "gate_match": true,
@@ -1026,6 +1026,20 @@
    "stdout_lines": 10,
    "base_pass": 8,
    "base_checks": 8,
+   "gate_match": true,
+   "stdout_match": true,
+   "json_match": null
+  },
+  {
+   "script": "74_r67_axis_type_completeness.py",
+   "exit": 0,
+   "pass": 6,
+   "fail": 0,
+   "checks": 6,
+   "json": null,
+   "stdout_lines": 8,
+   "base_pass": 6,
+   "base_checks": 6,
    "gate_match": true,
    "stdout_match": true,
    "json_match": null

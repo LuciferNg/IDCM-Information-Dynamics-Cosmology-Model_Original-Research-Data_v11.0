@@ -1,16 +1,16 @@
 {
  "schema": "m50/54_r53_question_refined",
- "question_bucket": 247,
+ "question_bucket": 248,
  "refined_counts": {
   "N": 96,
   "R": 11,
   "M": 74,
-  "P": 66
+  "P": 67
  },
- "P_lines": 66,
- "P_distinct": 65,
+ "P_lines": 67,
+ "P_distinct": 66,
  "P_verdicts": {
-  "P?": 47,
+  "P?": 48,
   "A": 9,
   "R": 9
  },
@@ -60,6 +60,14 @@
    "file": "main_problems/p20_nonlinear_structure_evolution/docs/01_prereg_r1.md",
    "line": 113,
    "text": "- **路線 ②（模態計數反算）**：與 A1–A8 之算子身份重複，且風險 = 循環（P20 §五 原文），不做。",
+   "class": "P?",
+   "note": "未裁決"
+  },
+  {
+   "record": "P20",
+   "file": "main_problems/p20_nonlinear_structure_evolution/docs/09_r5_av_prior_adjudication.md",
+   "line": 86,
+   "text": "| 88/21 之結構推導（R1 A/B／R3 Q1-Q6） | 🟢 算子身份全立 | **不變**（代數層零依賴 Av；E1 掃描 11 行全屬判詞／對照語境） |",
    "class": "P?",
    "note": "未裁決"
   },
@@ -574,6 +582,12 @@
    "text": "- **路線 ②（模態計數反算）**：與 A1–A8 之算子身份重複，且風險 = 循環（P20 §五 原文），不做。"
   },
   {
+   "record": "P20",
+   "file": "main_problems/p20_nonlinear_structure_evolution/docs/09_r5_av_prior_adjudication.md",
+   "line": 86,
+   "text": "| 88/21 之結構推導（R1 A/B／R3 Q1-Q6） | 🟢 算子身份全立 | **不變**（代數層零依賴 Av；E1 掃描 11 行全屬判詞／對照語境） |"
+  },
+  {
    "record": "—",
    "file": "dag/index/O253.md",
    "line": 9,
@@ -820,6 +834,6 @@
    "text": "C  R2-R3 標籤本體：算子身份之**平凡性**"
   }
  ],
- "verdict": "The 216-line '?' bucket is not a bag of unknowns: it splits into N (self-declared unclosed, 96), R (pointers to other O's, 11), M (meta/terminology, 74) and P (genuine claims, 66). Of the 65 distinct P claims, 9 are genuine operator identities (SM charged-current vertex, degree-20 field element, F-symbol sign, T_pipe channel) and the majority are class-B constructions (constant+-constant, B^2 rewrite, 123+1, c/45, a=1 identity) which R51 already showed carry at most ~1.9 bits.",
+ "verdict": "The 216-line '?' bucket is not a bag of unknowns: it splits into N (self-declared unclosed, 96), R (pointers to other O's, 11), M (meta/terminology, 74) and P (genuine claims, 67). Of the 66 distinct P claims, 9 are genuine operator identities (SM charged-current vertex, degree-20 field element, F-symbol sign, T_pipe channel) and the majority are class-B constructions (constant+-constant, B^2 rewrite, 123+1, c/45, a=1 identity) which R51 already showed carry at most ~1.9 bits.",
  "total": "PASS"
 }

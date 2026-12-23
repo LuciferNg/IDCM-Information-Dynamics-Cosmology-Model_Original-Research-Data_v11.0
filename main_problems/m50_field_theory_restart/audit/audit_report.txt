@@ -1,4 +1,4 @@
-scripts=73 pass=686 fail=1 checks=687
+scripts=74 pass=692 fail=1 checks=693
 nonzero_or_fail=['03_r2_operator_inventory.py']
 mismatch_vs_backup=[]
 01_r1_content_dof.py exit=0 P=15 F=0 gate=True json=True out=True
@@ -74,3 +74,4 @@ mismatch_vs_backup=[]
 71_r63_zt1_branch_discriminator.py exit=0 P=7 F=0 gate=True json=None out=True
 72_r65_m51_m52_definitions.py exit=0 P=7 F=0 gate=True json=None out=True
 73_r66_basis_free_and_vw1.py exit=0 P=8 F=0 gate=True json=None out=True
+74_r67_axis_type_completeness.py exit=0 P=6 F=0 gate=True json=None out=True

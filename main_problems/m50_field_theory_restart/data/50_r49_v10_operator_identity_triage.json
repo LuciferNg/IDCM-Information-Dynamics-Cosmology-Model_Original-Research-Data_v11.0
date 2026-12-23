@@ -1,14 +1,14 @@
 {
  "schema": "m50/50_r49_v10_operator_identity_triage",
  "v10_root": "/home/wsl/Projects/IDCM-Original/IDCM-v10.0--It-From-Beat",
- "files_scanned": 9847,
- "claim_lines": 476,
+ "files_scanned": 9853,
+ "claim_lines": 477,
  "class_counts": {
   "A": 99,
   "B": 61,
   "C": 5,
   "D": 64,
-  "?": 247
+  "?": 248
  },
  "by_record": {
   "—": {
@@ -51,7 +51,7 @@
    "B": 3,
    "C": 0,
    "D": 0,
-   "?": 6
+   "?": 7
   },
   "O246": {
    "A": 3,
@@ -905,6 +905,11 @@
    "file": "main_problems/p20_nonlinear_structure_evolution/docs/01_prereg_r1.md",
    "line": 113,
    "text": "- **路線 ②（模態計數反算）**：與 A1–A8 之算子身份重複，且風險 = 循環（P20 §五 原文），不做。"
+  },
+  {
+   "file": "main_problems/p20_nonlinear_structure_evolution/docs/09_r5_av_prior_adjudication.md",
+   "line": 86,
+   "text": "| 88/21 之結構推導（R1 A/B／R3 Q1-Q6） | 🟢 算子身份全立 | **不變**（代數層零依賴 Av；E1 掃描 11 行全屬判詞／對照語境） |"
   },
   {
    "file": "dag/INDEX.md",

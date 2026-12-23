@@ -327,6 +327,7 @@
    P20 | main_problems/p20_nonlinear_structure_evolution/README.md:29 | - R1（生成元／算子身份＋no-go）：`scripts/01–04` → 29/29 PASS
    P20 | main_problems/p20_nonlinear_structure_evolution/docs/01_prereg_r1.md:47 | ## 二、判據（A 組：算子身份；逐條須 «恰等»）
    P20 | main_problems/p20_nonlinear_structure_evolution/docs/01_prereg_r1.md:113 | - **路線 ②（模態計數反算）**：與 A1–A8 之算子身份重複，且風險 = 循環（P20 §五 原文），不做。
+   P20 | main_problems/p20_nonlinear_structure_evolution/docs/09_r5_av_prior_adjudication.md:86 | | 88/21 之結構推導（R1 A/B／R3 Q1-Q6） | 🟢 算子身份全立 | **不變**（代數層零依賴 Av；E1 掃描 11 行全屬判詞／對照語境） |
    P20 | main_problems/p20_nonlinear_structure_evolution/scripts/01_step_operator_identities.py:3 | P20 R1 / A 組 — 層跨越算子之算子身份（exact）
    P20 | main_problems/p20_nonlinear_structure_evolution/scripts/01_step_operator_identities.py:54 | print("P20 R1 A — 層跨越算子之算子身份（exact, ℚ(ζ₁₇₆)）")
    P20 | main_problems/p20_nonlinear_structure_evolution/scripts/03_coverage_form.py:3 | P20 R1 / C 組 — 覆蓋律之形式判準（加性 vs 對數）＋「為何除 21」之三重算子身份
