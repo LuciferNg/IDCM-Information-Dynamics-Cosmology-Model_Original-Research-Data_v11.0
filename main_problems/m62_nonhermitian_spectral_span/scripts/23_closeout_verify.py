@@ -182,7 +182,13 @@ ck("B9 ⑦ README 已列 docs/12", "docs/12_m55_handoff_adjudication.md" in rd(o
 rec_txt = rd(os.path.join(ROOT, "01_problem_record.md"))
 ck("B10 ⑧ 殘留 R62-f／g／h 三條在案", all(k in rec_txt for k in ("R62-f", "R62-g", "R62-h")), "")
 out30 = [e for e in ev if e.get("pid") == "M62" and e.get("target_pid") == "M30" and e.get("kind") == "handed_off"]
-ck("B11 ⑧ M30 出向 4 條", len(out30) == 4, f"{len(out30)} 條")
+ck("B11 ⑧ M30 出向 5 條（R1／R2／R4／12-20 請求／12-24 收訖回執）", len(out30) == 5, f"{len(out30)} 條")
+
+in64 = [e for e in ev if e.get("pid") == "M64" and e.get("target_pid") == "M62"]
+out64 = [e for e in ev if e.get("pid") == "M62" and e.get("target_pid") == "M64"]
+ck("B12 ④ M64 域外發還已回執（判否 ＋ 界線聲明）",
+   bool(in64) and bool(out64) and max(o["ts"] for o in out64) >= in64[0]["ts"],
+   f"入站 {in64[0]['ts'][:16] if in64 else '—'}｜回執 {max((o['ts'] for o in out64), default='—')[:16]}")
 
 p = sum(1 for c in CH if c["pass"])
 out = {"script": "23_closeout_verify", "purge_backup": os.path.basename(BK),

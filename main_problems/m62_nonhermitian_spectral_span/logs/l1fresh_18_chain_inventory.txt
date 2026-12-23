@@ -3,7 +3,7 @@
 ========================================================================================
   [SKIP] 00_lib.py｜共用庫，非計算輪（零 log 正常）
   [SKIP] 08_git_status_check.py｜內含 git 命令；本 session 用戶明禁 git ⟹ 不執行、不入 L1 集
-  scripts=31｜log 檔=116｜缺 log=[]
+  scripts=32｜log 檔=120｜缺 log=[]
 [PASS] I1 全部計算 script 有 log  缺=0
 
 ========================================================================================
@@ -16,7 +16,7 @@
 ========================================================================================
 §3 I3 ── 無孤立 doc；I4 ── 無斷鏈引用
 ========================================================================================
-  docs=12｜未被引用=[]｜本記錄引用 21 份｜跨記錄 12 份｜斷鏈=[]
+  docs=13｜未被引用=[]｜本記錄引用 22 份｜跨記錄 12 份｜斷鏈=[]
 [PASS] I3 全部 doc 被引用（全名或 docs/NN）  孤立=0
 [PASS] I4 本記錄引用無斷鏈  斷=0
   [INFO] 跨記錄引用（指向 ../ 上游／兄弟記錄，非本記錄斷鏈）：['02_r1_results.md→m59_discrete_rg_mera_scale_flow', '06_cross_record_absorption.md→m30_m0_scale_live_routes', '07_full_chain_audit.md', '07_r3_prereg.md', '07_r3_prereg.md→m59_discrete_rg_mera_scale_flow', '12_r5_results.md→m59_discrete_rg_mera_scale_flow', '14_r6_results.md→m59_discrete_rg_mera_scale_flow', '16_r7_results.md→m59_discrete_rg_mera_scale_flow', '18_r8_results.md→m59_discrete_rg_mera_scale_flow', '20_r9_results.md', '20_r9_results.md→m59_discrete_rg_mera_scale_flow', '22_r10_results.md→m59_discrete_rg_mera_scale_flow']

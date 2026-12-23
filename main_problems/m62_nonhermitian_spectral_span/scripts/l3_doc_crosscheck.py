@@ -41,7 +41,7 @@ def get(key):
 DOCS = ["01_prereg.md", "02_theorems_and_bounds.md", "03_hn_results.md", "04_norm_layer_no_go.md",
         "05_family_scan_and_lambda.md", "06_prereg_r2.md", "07_r62a_metric_no_go.md",
         "08_r62c_state_count.md", "09_prereg_r3.md", "10_r3_capacity_withdrawal.md", "11_audit_r4.md",
-        "12_m55_handoff_adjudication.md"]
+        "12_m55_handoff_adjudication.md", "13_handoff_20261224_adjudication.md"]
 claims = [
     ("01_prereg.md", "log10T", 1e-11, 4, "log10(T) = 20.641058136129"),
     ("01_prereg.md", "span88_csc2", 1e-13, 4, "span(88) = 784.9646644424"),
@@ -68,6 +68,7 @@ claims = [
     ("11_audit_r4.md", "kappaS_41_60_87", 1e-5, 4, "κ(S) = 3.64920379718e+31"),
     ("11_audit_r4.md", "step_over_window", 1e-4, 4, "步距/窗 = 392482.33"),
     ("12_m55_handoff_adjudication.md", "gap_dex_r3", 1e-4, 4, "§1／§4 缺口 14.2493 dex"),
+    ("13_handoff_20261224_adjudication.md", "gap_dex_r3", 1e-4, 4, "§1 gap = 14.24929828"),
 ]
 fclaims = [
     ("final_result.md", "sup105_exact", 1e-6, 4, "R3 段 sup"),

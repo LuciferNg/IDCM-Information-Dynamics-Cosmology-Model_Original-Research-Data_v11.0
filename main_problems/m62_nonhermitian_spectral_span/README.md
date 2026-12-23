@@ -63,6 +63,7 @@ M59 十輪（385 檢查）之結果：五類厄米載體（Δ^m／Hodge／Dirac�
 - `docs/10_r3_capacity_withdrawal.md` —— 撤回 `sup ≤1e5`、改判量化步距牆 ＋ §7 閉式 `coth²(γ/2)`
 - `docs/11_audit_r4.md` —— R4 全鏈審計（清單／L1 決定性／L2 28／L3 32／數值追溯／缺陷修復）
 - `docs/12_m55_handoff_adjudication.md` —— 入站裁定：M55 `ZZ9`（`R62-b` 結案，13/13 逐位復現 ＋ 程序自查）
+- `docs/13_handoff_20261224_adjudication.md` —— 入站裁定（2026-12-24）：M30 收訖 7/7 ＋ 關係補正；M64 域外發還判【否】
 
 ## 邊界
 
