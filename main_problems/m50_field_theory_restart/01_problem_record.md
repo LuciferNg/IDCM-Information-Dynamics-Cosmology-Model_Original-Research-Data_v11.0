@@ -1943,8 +1943,8 @@ C1 → 🔴 M52 之 B⁻¹Y 判別式 no-go：未重算；惟其「R42 取錯方
 ## 十六 · 現行水位（live；本節為四件套之唯一水位來源，禁在歷史收案區塊改數）
 
 ```
-canon 78｜docs 138｜data 78 json（＋2 txt）｜logs 78（canon；審計輪另計）｜scripts 80（含 lib／audit）
-716 checks ＝ 715 PASS ＋ 1 FAIL（唯一 FAIL = 03 之 Z1 自掃）
+canon 79｜docs 139｜data 79 json（＋2 txt）｜logs 79（canon；審計輪另計）｜scripts 81（含 lib／audit）
+722 checks ＝ 721 PASS ＋ 1 FAIL（唯一 FAIL = 03 之 Z1 自掃）
 最新審計：run16（base15）mismatch vs backup = []
 ★ 規則：水位只改本節（定點），歷史區塊之數字凍結於其時代
 ```

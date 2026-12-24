@@ -129,3 +129,4 @@ oneoff／probes          無 —— 本記錄全部探針為 `python3 -c`／here
 | 76 | `76_r69_zy1_radial_modulus_and_axis_forced.py` | `76_r69_zy1_radial_modulus_and_axis_forced.json` | 134_r69_zy1_radial_modulus_and_axis_forced.md §一 |
 | 77 | `77_r70_zz1_sixth_order_robustness.py` | `77_r70_zz1_sixth_order_robustness.json` | 135_r70_zz1_sixth_order_robustness.md §一 |
 | 78 | `78_r71_za1_odd_term_origin_nogo.py` | `78_r71_za1_odd_term_origin_nogo.json` | 136_r71_za1_odd_term_no_go.md §一 |
+| 79 | `79_r74_bc_z2_vs_multiplicity_z2.py` | `79_r74_bc_z2_vs_multiplicity_z2.json` | 139_r74_bc_z2_vs_multiplicity_z2.md §一 |

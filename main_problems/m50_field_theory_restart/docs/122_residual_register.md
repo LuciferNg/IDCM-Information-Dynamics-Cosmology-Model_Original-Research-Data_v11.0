@@ -56,3 +56,4 @@ M50 → M57  AK1：同一請求（你側 N1/N2 已自標 basis 相對）；對�
 | ~~ZA1~~ | ✅ 結（no-go） | φ→−φ 在 A₅（無 −I₅；det≡1）＋ R33 直積 ℤ₂（作用於重數空間）內無來源 ⟹ 須外部 ℤ₂／U(1)；三路機核 | M50 | data/78 json｜docs/136 | 已結 |
 | **ZB1** | 🟡 跨 O | flavon sector 之 ℤ₂／U(1) 來源（flavour parity／複數 flavon／PQ）⟹ 屬 M57 或他 O；本 M 只登記條件式 | M57 | docs/136 §四 | 待外部 |
 | **RW1** | ✅ 結 | 審計時序：58 之 corpus 排除 audit run 檔 ⟹ 三跑驗證（run55→56→57）| M50 | docs/137 | 已結 |
+| **ZK2** | 🟡 跨 O（M64 自查） | 邊界 ℤ₂（PBC/APBC）與 3/3′（Out(A₅)）是否獨立：M64 已分計（方向與 R74 裁決一致）；若其能給 U 相連則回退為 2 bit | M64 | docs/139 §四 | 待其反證或確認 |

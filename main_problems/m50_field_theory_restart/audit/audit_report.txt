@@ -1,4 +1,4 @@
-scripts=78 pass=715 fail=1 checks=716
+scripts=79 pass=721 fail=1 checks=722
 nonzero_or_fail=['03_r2_operator_inventory.py']
 mismatch_vs_backup=[]
 01_r1_content_dof.py exit=0 P=15 F=0 gate=True json=True out=True
@@ -79,3 +79,4 @@ mismatch_vs_backup=[]
 76_r69_zy1_radial_modulus_and_axis_forced.py exit=0 P=7 F=0 gate=True json=None out=True
 77_r70_zz1_sixth_order_robustness.py exit=0 P=6 F=0 gate=True json=None out=False
 78_r71_za1_odd_term_origin_nogo.py exit=0 P=4 F=0 gate=True json=None out=True
+79_r74_bc_z2_vs_multiplicity_z2.py exit=0 P=6 F=0 gate=True json=None out=True
