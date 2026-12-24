@@ -1,0 +1,191 @@
+{
+ "script": "88_r82_zy6_stab2_region.py",
+ "n_total": 5,
+ "n_pass": 5,
+ "n_fail": 0,
+ "checks": [
+  {
+   "id": "W1",
+   "name": "重建 |Stab| = 2 例：Stab = {e, s}，s 為 2A 元素（階 2）",
+   "ok": true,
+   "detail": "λ 索引 = 4｜|Stab| = 2｜s 階 = 2｜類 = 2A｜fmin = 0.024856"
+  },
+  {
+   "id": "W2",
+   "name": "2A 不動子空間維數（複維）",
+   "ok": true,
+   "detail": "dim fixed_space(s) = 3"
+  },
+  {
+   "id": "W3",
+   "name": "擾動 ±5pct（20 組）：固定子空間分支仍為全域最小、且其 minimizer 之 Stab ≥ 2",
+   "ok": true,
+   "detail": "保持 Stab=2 者 1（20 組）｜分支仍最小者 20（20 組）｜分支 minimizer 之 Stab ≥ 2 者 20（20 組）｜樣本差 -0.000000"
+  },
+  {
+   "id": "W4",
+   "name": "該方向之紋理 p = rank(eval_v)",
+   "ok": true,
+   "detail": "p = 2"
+  },
+  {
+   "id": "W5",
+   "name": "判：ZY6 結 —— Stab=2 係真區域（開集）：固定子空間分支為全域最小",
+   "ok": true,
+   "detail": "分支仍最小 20（20 組）、其 Stab≥2 者 20（20 組）；p = 2"
+  }
+ ],
+ "lam_index": 4,
+ "fmin": 0.024856163812702316,
+ "stab": 2,
+ "s_order": 2,
+ "s_class": "2A",
+ "fixed_dim": 3,
+ "persist": 1,
+ "n_rest_stab2": 20,
+ "n_restricted_min": 20,
+ "rows": [
+  {
+   "stab_global": 1,
+   "f_global": 0.024973538130830548,
+   "f_restricted": 0.02497353813083038,
+   "stab_restricted": 10,
+   "restricted_is_min": true
+  },
+  {
+   "stab_global": 1,
+   "f_global": 0.02458255259989486,
+   "f_restricted": 0.024582552599894728,
+   "stab_restricted": 10,
+   "restricted_is_min": true
+  },
+  {
+   "stab_global": 1,
+   "f_global": 0.025144525052727566,
+   "f_restricted": 0.025144525052727514,
+   "stab_restricted": 10,
+   "restricted_is_min": true
+  },
+  {
+   "stab_global": 1,
+   "f_global": 0.024451514633577427,
+   "f_restricted": 0.02445151463357742,
+   "stab_restricted": 10,
+   "restricted_is_min": true
+  },
+  {
+   "stab_global": 1,
+   "f_global": 0.024887639717301457,
+   "f_restricted": 0.024887639717301516,
+   "stab_restricted": 10,
+   "restricted_is_min": true
+  },
+  {
+   "stab_global": 1,
+   "f_global": 0.024378468731173837,
+   "f_restricted": 0.024378468731173792,
+   "stab_restricted": 10,
+   "restricted_is_min": true
+  },
+  {
+   "stab_global": 1,
+   "f_global": 0.024851713046848616,
+   "f_restricted": 0.024851713046848616,
+   "stab_restricted": 10,
+   "restricted_is_min": true
+  },
+  {
+   "stab_global": 1,
+   "f_global": 0.024912893516344722,
+   "f_restricted": 0.024912893516344684,
+   "stab_restricted": 10,
+   "restricted_is_min": true
+  },
+  {
+   "stab_global": 1,
+   "f_global": 0.02448083869601897,
+   "f_restricted": 0.024480838696018803,
+   "stab_restricted": 10,
+   "restricted_is_min": true
+  },
+  {
+   "stab_global": 1,
+   "f_global": 0.025211004254282052,
+   "f_restricted": 0.025211004254281986,
+   "stab_restricted": 10,
+   "restricted_is_min": true
+  },
+  {
+   "stab_global": 1,
+   "f_global": 0.024168821254705136,
+   "f_restricted": 0.02416882125470509,
+   "stab_restricted": 10,
+   "restricted_is_min": true
+  },
+  {
+   "stab_global": 1,
+   "f_global": 0.024456728758040964,
+   "f_restricted": 0.02445672875804096,
+   "stab_restricted": 10,
+   "restricted_is_min": true
+  },
+  {
+   "stab_global": 1,
+   "f_global": 0.025239284609975373,
+   "f_restricted": 0.02523928460997533,
+   "stab_restricted": 10,
+   "restricted_is_min": true
+  },
+  {
+   "stab_global": 1,
+   "f_global": 0.024754133130642706,
+   "f_restricted": 0.024754133130642775,
+   "stab_restricted": 10,
+   "restricted_is_min": true
+  },
+  {
+   "stab_global": 1,
+   "f_global": 0.024816084410312148,
+   "f_restricted": 0.024816084410311873,
+   "stab_restricted": 10,
+   "restricted_is_min": true
+  },
+  {
+   "stab_global": 1,
+   "f_global": 0.025180282984004546,
+   "f_restricted": 0.025180282984004543,
+   "stab_restricted": 10,
+   "restricted_is_min": true
+  },
+  {
+   "stab_global": 1,
+   "f_global": 0.025517326763195257,
+   "f_restricted": 0.02551732676319503,
+   "stab_restricted": 10,
+   "restricted_is_min": true
+  },
+  {
+   "stab_global": 1,
+   "f_global": 0.02436782272458391,
+   "f_restricted": 0.024367822724583807,
+   "stab_restricted": 10,
+   "restricted_is_min": true
+  },
+  {
+   "stab_global": 2,
+   "f_global": 0.024417809252228764,
+   "f_restricted": 0.024417809252228712,
+   "stab_restricted": 10,
+   "restricted_is_min": true
+  },
+  {
+   "stab_global": 1,
+   "f_global": 0.02508323102552686,
+   "f_restricted": 0.025083231025526877,
+   "stab_restricted": 10,
+   "restricted_is_min": true
+  }
+ ],
+ "p": 2,
+ "verdict": "ZY6 結：Stab=2 之真空係真區域（開集）—— λ 擾動 ±5pct：固定子空間分支仍為全域最小 20（20 組）、其 minimizer 之 Stab ≥ 2 者 20（20 組）；Stab 元素階 2（2A）；不動子空間複維 3；該方向紋理 p = 2。"
+}

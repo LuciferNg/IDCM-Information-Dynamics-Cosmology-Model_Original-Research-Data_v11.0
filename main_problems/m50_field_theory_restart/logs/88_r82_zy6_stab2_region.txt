@@ -1,0 +1,7 @@
+[PASS] W1 重建 |Stab| = 2 例：Stab = {e, s}，s 為 2A 元素（階 2）  | λ 索引 = 4｜|Stab| = 2｜s 階 = 2｜類 = 2A｜fmin = 0.024856
+[PASS] W2 2A 不動子空間維數（複維）  | dim fixed_space(s) = 3
+[PASS] W3 擾動 ±5pct（20 組）：固定子空間分支仍為全域最小、且其 minimizer 之 Stab ≥ 2  | 保持 Stab=2 者 1（20 組）｜分支仍最小者 20（20 組）｜分支 minimizer 之 Stab ≥ 2 者 20（20 組）｜樣本差 -0.000000
+[PASS] W4 該方向之紋理 p = rank(eval_v)  | p = 2
+[PASS] W5 判：ZY6 結 —— Stab=2 係真區域（開集）：固定子空間分支為全域最小  | 分支仍最小 20（20 組）、其 Stab≥2 者 20（20 組）；p = 2
+TOTAL: PASS=5 FAIL=0 checks=5
+VERDICT: ZY6 結：Stab=2 之真空係真區域（開集）—— λ 擾動 ±5pct：固定子空間分支仍為全域最小 20（20 組）、其 minimizer 之 Stab ≥ 2 者 20（20 組）；Stab 元素階 2（2A）；不動子空間複維 3；該方向紋理 p = 2。
