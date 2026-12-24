@@ -7,7 +7,7 @@
   "03_r2_operator_inventory.py"
  ],
  "mismatch_vs_backup": [],
- "compare_dir": "/home/wsl/backups/m50_base59_20261224T121311Z",
+ "compare_dir": "/home/wsl/backups/m50_base61_20261224T124103Z",
  "rows": [
   {
    "script": "01_r1_content_dof.py",
@@ -869,7 +869,7 @@
    "fail": 0,
    "checks": 16,
    "json": "data/62_r58_r42_axis_correction.json",
-   "stdout_lines": 107,
+   "stdout_lines": 108,
    "base_pass": 16,
    "base_checks": 16,
    "gate_match": true,
