@@ -136,3 +136,5 @@ oneoff／probes          無 —— 本記錄全部探針為 `python3 -c`／here
 | 83 | `83_r78_zy4_dim_vs_rank_identity.py` | `83_r78_zy4_dim_vs_rank_identity.json` | 143_r78_zy4_identity.md §一 |
 | 84 | `84_r79_zy5_identity_closed_form.py` | `84_r79_zy5_identity_closed_form.json` | 144_r79_zy5_closed_form.md §一 |
 | 85 | `85_r80_complex_two_flavon_potential.py` | `85_r80_complex_two_flavon_potential.json` | 145_r80_complex_two_flavon_potential.md §一 |
+| 86 | `86_r81_single_flavon_complex_vacuum_class.py` | `86_r81_single_flavon_complex_vacuum_class.json` | 146_r81_vacuum_class_and_ck3.md §一 |
+| 87 | `87_r81_ck3_potential_texture_interface.py` | `87_r81_ck3_potential_texture_interface.json` | 146_r81_vacuum_class_and_ck3.md §二 |

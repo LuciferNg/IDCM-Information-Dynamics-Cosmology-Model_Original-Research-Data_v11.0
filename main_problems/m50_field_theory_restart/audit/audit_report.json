@@ -1,13 +1,13 @@
 {
- "scripts": 85,
- "total_pass": 749,
+ "scripts": 87,
+ "total_pass": 759,
  "total_fail": 1,
- "total_checks": 750,
+ "total_checks": 760,
  "nonzero_or_fail": [
   "03_r2_operator_inventory.py"
  ],
  "mismatch_vs_backup": [],
- "compare_dir": "/home/wsl/backups/m50_base82_20261224T203711Z",
+ "compare_dir": "/home/wsl/backups/m50_base85_20261224T214709Z",
  "rows": [
   {
    "script": "01_r1_content_dof.py",
@@ -869,7 +869,7 @@
    "fail": 0,
    "checks": 16,
    "json": "data/62_r58_r42_axis_correction.json",
-   "stdout_lines": 111,
+   "stdout_lines": 112,
    "base_pass": 16,
    "base_checks": 16,
    "gate_match": true,
@@ -1192,6 +1192,34 @@
    "checks": 5,
    "json": null,
    "stdout_lines": 8,
+   "base_pass": 5,
+   "base_checks": 5,
+   "gate_match": true,
+   "stdout_match": true,
+   "json_match": null
+  },
+  {
+   "script": "86_r81_single_flavon_complex_vacuum_class.py",
+   "exit": 0,
+   "pass": 5,
+   "fail": 0,
+   "checks": 5,
+   "json": null,
+   "stdout_lines": 7,
+   "base_pass": 5,
+   "base_checks": 5,
+   "gate_match": true,
+   "stdout_match": true,
+   "json_match": null
+  },
+  {
+   "script": "87_r81_ck3_potential_texture_interface.py",
+   "exit": 0,
+   "pass": 5,
+   "fail": 0,
+   "checks": 5,
+   "json": null,
+   "stdout_lines": 7,
    "base_pass": 5,
    "base_checks": 5,
    "gate_match": true,

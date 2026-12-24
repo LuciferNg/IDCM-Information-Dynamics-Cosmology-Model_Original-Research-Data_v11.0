@@ -1,0 +1,7 @@
+[PASS] K1 p = rank(eval_v : Hom_{A₅}(3⊗3, Sym²5) → ℂ^{3×3})：D₃=2、V₄=3、D₅=2、generic=3  | D3: |H|=6, p=2｜D5: |H|=10, p=2｜V4: |H|=4, p=3｜generic: |H|=1, p=3
+[PASS] K2 關係數 = 9 − p：D₃ ⟹ 7（覆核 docs/127）  | D₃: p = 2 ⟹ 9−p = 7
+[PASS] K3 位能 λ 不進關係：等變空間（Π 投影）dim = 3，純群論；λ 只選方向  | Π 基底 = 3；p = rank(eval_v) 只依方向（經 Stab 類）
+[PASS] K4 參數帳：實 = 位能 3（比值 1）＋紋理 3×2；複 = 位能 6（比值 4）＋紋理 3×3  | 實：{'位能': 3, '方向比值': 1, 'p': 2}｜複：{'位能': 6, '方向比值': 4, 'p': 3}
+[PASS] K5 判：接口 = 位能 λ → 方向 → H = Stab → p（表見 K1）；generic ⟹ p = 3 ⟹ 6 條關係  | 四類：D₃ 2／V₄ 3／D₅ 2／generic 3（關係 7／6／7／6）
+TOTAL: PASS=5 FAIL=0 checks=5
+VERDICT: CK3 結：p = rank(eval_v : Hom_{A₅}(3⊗3, Sym²5) → ℂ^{3×3})，只由方向（經 Stab 類）決定 —— D₃ 2／V₄ 3／D₅ 2／generic 3（關係 7／6／7／6，覆核 docs/127 之 D₃ 7 條）；位能 λ 只選方向、不入關係空間（等變條件不含 λ）；複數 flavon 真空 generic（R81a）⟹ p = 3 ⟹ 每扇區 6 條關係；參數帳：實 3＋3×2 vs 複 6＋3×3。
