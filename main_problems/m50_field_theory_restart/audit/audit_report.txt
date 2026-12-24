@@ -1,4 +1,4 @@
-scripts=84 pass=744 fail=1 checks=745
+scripts=85 pass=749 fail=1 checks=750
 nonzero_or_fail=['03_r2_operator_inventory.py']
 mismatch_vs_backup=[]
 01_r1_content_dof.py exit=0 P=15 F=0 gate=True json=True out=True
@@ -85,3 +85,4 @@ mismatch_vs_backup=[]
 82_r77_zy3_single_field_cannot_force.py exit=0 P=5 F=0 gate=True json=None out=True
 83_r78_zy4_dim_vs_rank_identity.py exit=0 P=4 F=0 gate=True json=None out=True
 84_r79_zy5_identity_closed_form.py exit=0 P=5 F=0 gate=True json=None out=True
+85_r80_complex_two_flavon_potential.py exit=0 P=5 F=0 gate=True json=None out=True

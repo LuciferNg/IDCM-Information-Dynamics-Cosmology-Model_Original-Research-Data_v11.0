@@ -1,13 +1,13 @@
 {
- "scripts": 84,
- "total_pass": 744,
+ "scripts": 85,
+ "total_pass": 749,
  "total_fail": 1,
- "total_checks": 745,
+ "total_checks": 750,
  "nonzero_or_fail": [
   "03_r2_operator_inventory.py"
  ],
  "mismatch_vs_backup": [],
- "compare_dir": "/home/wsl/backups/m50_base79_20261224T190436Z",
+ "compare_dir": "/home/wsl/backups/m50_base82_20261224T203711Z",
  "rows": [
   {
    "script": "01_r1_content_dof.py",
@@ -1178,6 +1178,20 @@
    "checks": 5,
    "json": null,
    "stdout_lines": 7,
+   "base_pass": 5,
+   "base_checks": 5,
+   "gate_match": true,
+   "stdout_match": true,
+   "json_match": null
+  },
+  {
+   "script": "85_r80_complex_two_flavon_potential.py",
+   "exit": 0,
+   "pass": 5,
+   "fail": 0,
+   "checks": 5,
+   "json": null,
+   "stdout_lines": 8,
    "base_pass": 5,
    "base_checks": 5,
    "gate_match": true,
