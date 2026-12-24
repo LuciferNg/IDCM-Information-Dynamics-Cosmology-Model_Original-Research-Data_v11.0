@@ -1,13 +1,13 @@
 {
- "scripts": 83,
- "total_pass": 739,
+ "scripts": 84,
+ "total_pass": 744,
  "total_fail": 1,
- "total_checks": 740,
+ "total_checks": 745,
  "nonzero_or_fail": [
   "03_r2_operator_inventory.py"
  ],
  "mismatch_vs_backup": [],
- "compare_dir": "/home/wsl/backups/m50_base76_20261224T173816Z",
+ "compare_dir": "/home/wsl/backups/m50_base79_20261224T190436Z",
  "rows": [
   {
    "script": "01_r1_content_dof.py",
@@ -1166,6 +1166,20 @@
    "stdout_lines": 6,
    "base_pass": 4,
    "base_checks": 4,
+   "gate_match": true,
+   "stdout_match": true,
+   "json_match": null
+  },
+  {
+   "script": "84_r79_zy5_identity_closed_form.py",
+   "exit": 0,
+   "pass": 5,
+   "fail": 0,
+   "checks": 5,
+   "json": null,
+   "stdout_lines": 7,
+   "base_pass": 5,
+   "base_checks": 5,
    "gate_match": true,
    "stdout_match": true,
    "json_match": null
