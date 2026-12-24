@@ -1,0 +1,48 @@
+{
+ "script": "80_r75_v4_family_dimension.py",
+ "n_total": 4,
+ "n_pass": 4,
+ "n_fail": 0,
+ "checks": [
+  {
+   "id": "U1",
+   "name": "dim Fix(V₄) = 2（tr = 5,1,1,1；平均 = 2）",
+   "ok": true,
+   "detail": "|V₄| = 4｜tr = [5, 1, 1, 1]｜dim = 2"
+  },
+  {
+   "id": "U2",
+   "name": "dim Fix(D₃) = 1、dim Fix(D₅) = 1 ⟹ D₃／D₅ 型 = 射線，V₄ 型 = 2 維族",
+   "ok": true,
+   "detail": "|N(⟨C₃⟩)| = 6 ⟹ dim 1｜|N(⟨C₅⟩)| = 10 ⟹ dim 1"
+  },
+  {
+   "id": "U3",
+   "name": "V₄ 族內兩基點之求值秩（p）皆 = 3 ⟹ p = 3 對族穩定",
+   "ok": true,
+   "detail": "dim 零空間 = 2｜p(點1) = 3｜p(點2) = 3"
+  },
+  {
+   "id": "U4",
+   "name": "判：M57 之定性（族、非射線）正確；維數 3 錯，正解 = 2",
+   "ok": true,
+   "detail": "dim Fix(V₄) = 2（機器：跡平均法 ＋ 零空間法，兩路皆 2）"
+  }
+ ],
+ "dim_fix": {
+  "V4": "2",
+  "D3": "1",
+  "D5": "1"
+ },
+ "trace_V4": [
+  "5",
+  "1",
+  "1",
+  "1"
+ ],
+ "p_at_V4_points": [
+  3,
+  3
+ ],
+ "verdict": "V₄ 型 locus 之維數 = 2（dim Fix(V₄) 由跡平均 (5+1+1+1)/4 = 2，並以零空間法獨立複核）⟹ M57 之『係族、非射線』定性正確，但維數 3 錯（正解 2）。D₃／D₅ 型之 dim Fix = 1（射線）。V₄ 族內兩基點之 p 皆 3 ⟹ p = 3 對族穩定。"
+}
