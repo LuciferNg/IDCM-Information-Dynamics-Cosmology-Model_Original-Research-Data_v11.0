@@ -55,3 +55,4 @@ M50 → M57  AK1：同一請求（你側 N1/N2 已自標 basis 相對）；對�
 | ~~ZZ1~~ | ✅ 結 | 6 次項不翻轉（210/210 monomial、t 掃、4000 隨機方向）；三次項則翻轉並使真空離開特殊 orbit ⟹ 真前提 = φ→−φ | M50 | data/77 json｜docs/135 | 已結 |
 | ~~ZA1~~ | ✅ 結（no-go） | φ→−φ 在 A₅（無 −I₅；det≡1）＋ R33 直積 ℤ₂（作用於重數空間）內無來源 ⟹ 須外部 ℤ₂／U(1)；三路機核 | M50 | data/78 json｜docs/136 | 已結 |
 | **ZB1** | 🟡 跨 O | flavon sector 之 ℤ₂／U(1) 來源（flavour parity／複數 flavon／PQ）⟹ 屬 M57 或他 O；本 M 只登記條件式 | M57 | docs/136 §四 | 待外部 |
+| **RW1** | ✅ 結 | 審計時序：58 之 corpus 排除 audit run 檔 ⟹ 三跑驗證（run55→56→57）| M50 | docs/137 | 已結 |

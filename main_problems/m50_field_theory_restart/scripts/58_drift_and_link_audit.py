@@ -69,7 +69,10 @@ print("=" * 88)
 print("§N  高精度數字漂移（docs/96..110）")
 print("=" * 88)
 corpus = []
-for f in glob.glob("data/*.json") + glob.glob("data/*.txt") + glob.glob("logs/*.txt"):
+# ★R72：排除審計自身之 run 檔（logs/audit_8step_run*.txt）—— 否則每輪新增審計輸出入 corpus，
+#        令 data/58 之計數隨輪變動 ⟹ audit --compare-dir 永遠差一輪（docs/137）
+for f in (glob.glob("data/*.json") + glob.glob("data/*.txt")
+          + [p for p in glob.glob("logs/*.txt") if "audit_8step_run" not in os.path.basename(p)]):
     try:
         corpus.append(io.open(f, encoding="utf-8", errors="ignore").read())
     except Exception:
