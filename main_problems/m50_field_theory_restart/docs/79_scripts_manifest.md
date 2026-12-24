@@ -132,3 +132,4 @@ oneoff／probes          無 —— 本記錄全部探針為 `python3 -c`／here
 | 79 | `79_r74_bc_z2_vs_multiplicity_z2.py` | `79_r74_bc_z2_vs_multiplicity_z2.json` | 139_r74_bc_z2_vs_multiplicity_z2.md §一 |
 | 80 | `80_r75_v4_family_dimension.py` | `80_r75_v4_family_dimension.json` | 140_r75_zb1_closed_v4_family_dim.md §一 |
 | 81 | `81_r76_zy2_complex_ring_axis_failure.py` | `81_r76_zy2_complex_ring_axis_failure.json` | 141_r76_zy2_complex_axis_failure.md §一 |
+| 82 | `82_r77_zy3_single_field_cannot_force.py` | `82_r77_zy3_single_field_cannot_force.json` | 142_r77_zy3_verdict.md §一 |
