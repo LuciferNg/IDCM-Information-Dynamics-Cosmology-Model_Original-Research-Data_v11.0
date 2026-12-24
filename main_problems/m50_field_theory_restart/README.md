@@ -5,8 +5,8 @@
 
 ## 狀態（現況，2026-12-12 R46 後）
 
-🟡 **partial** — scripts 76（canon 74 ＋ lib 1 ＋ audit 1）｜docs 132｜data 74 json（＋2 txt）｜logs 74（canon 74；審計輪另計）｜
-**693 checks ＝ 692 PASS ＋ 1 FAIL**｜register = partial / partial（六十一次收案／R56 後）
+🟡 **partial** — scripts 77（canon 75 ＋ lib 1 ＋ audit 1）｜docs 133｜data 75 json（＋2 txt）｜logs 75（canon 75；審計輪另計）｜
+**699 checks ＝ 698 PASS ＋ 1 FAIL**｜register = partial / partial（六十一次收案／R56 後）
 ★ 殘留 A／B／D 已閉：檔名單一化（58-L1.2）｜v10 資產 1 bit｜MT1 由 M51 R18/R19 閉（docs/116）
 ★ E → M53 已開（IR／跨標度層，另 session 推；handoff M50→M53）
 
