@@ -1,13 +1,13 @@
 {
- "scripts": 82,
- "total_pass": 735,
+ "scripts": 83,
+ "total_pass": 739,
  "total_fail": 1,
- "total_checks": 736,
+ "total_checks": 740,
  "nonzero_or_fail": [
   "03_r2_operator_inventory.py"
  ],
  "mismatch_vs_backup": [],
- "compare_dir": "/home/wsl/backups/m50_base73_20261224T163559Z",
+ "compare_dir": "/home/wsl/backups/m50_base76_20261224T173816Z",
  "rows": [
   {
    "script": "01_r1_content_dof.py",
@@ -1152,6 +1152,20 @@
    "stdout_lines": 7,
    "base_pass": 5,
    "base_checks": 5,
+   "gate_match": true,
+   "stdout_match": true,
+   "json_match": null
+  },
+  {
+   "script": "83_r78_zy4_dim_vs_rank_identity.py",
+   "exit": 0,
+   "pass": 4,
+   "fail": 0,
+   "checks": 4,
+   "json": null,
+   "stdout_lines": 6,
+   "base_pass": 4,
+   "base_checks": 4,
    "gate_match": true,
    "stdout_match": true,
    "json_match": null

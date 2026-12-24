@@ -133,3 +133,4 @@ oneoff／probes          無 —— 本記錄全部探針為 `python3 -c`／here
 | 80 | `80_r75_v4_family_dimension.py` | `80_r75_v4_family_dimension.json` | 140_r75_zb1_closed_v4_family_dim.md §一 |
 | 81 | `81_r76_zy2_complex_ring_axis_failure.py` | `81_r76_zy2_complex_ring_axis_failure.json` | 141_r76_zy2_complex_axis_failure.md §一 |
 | 82 | `82_r77_zy3_single_field_cannot_force.py` | `82_r77_zy3_single_field_cannot_force.json` | 142_r77_zy3_verdict.md §一 |
+| 83 | `83_r78_zy4_dim_vs_rank_identity.py` | `83_r78_zy4_dim_vs_rank_identity.json` | 143_r78_zy4_identity.md §一 |
