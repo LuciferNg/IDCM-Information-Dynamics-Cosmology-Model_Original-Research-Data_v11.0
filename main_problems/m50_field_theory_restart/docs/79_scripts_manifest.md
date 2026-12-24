@@ -127,3 +127,4 @@ oneoff／probes          無 —— 本記錄全部探針為 `python3 -c`／here
 | 74 | `74_r67_axis_type_completeness.py` | `74_r67_axis_type_completeness.json` | 132_r67_axis_type_completeness.md §一 |
 | 75 | `75_r68_zx1_potential_axis_selection.py` | `75_r68_zx1_potential_axis_selection.json` | 133_r68_zx1_potential_axis_selection.md §一 |
 | 76 | `76_r69_zy1_radial_modulus_and_axis_forced.py` | `76_r69_zy1_radial_modulus_and_axis_forced.json` | 134_r69_zy1_radial_modulus_and_axis_forced.md §一 |
+| 77 | `77_r70_zz1_sixth_order_robustness.py` | `77_r70_zz1_sixth_order_robustness.json` | 135_r70_zz1_sixth_order_robustness.md §一 |
