@@ -1,13 +1,13 @@
 {
- "scripts": 77,
- "total_pass": 711,
+ "scripts": 78,
+ "total_pass": 715,
  "total_fail": 1,
- "total_checks": 712,
+ "total_checks": 716,
  "nonzero_or_fail": [
   "03_r2_operator_inventory.py"
  ],
  "mismatch_vs_backup": [],
- "compare_dir": "/home/wsl/backups/m50_base51_20261224T094324Z",
+ "compare_dir": "/home/wsl/backups/m50_base54_20261224T104323Z",
  "rows": [
   {
    "script": "01_r1_content_dof.py",
@@ -1084,6 +1084,20 @@
    "base_checks": 6,
    "gate_match": true,
    "stdout_match": false,
+   "json_match": null
+  },
+  {
+   "script": "78_r71_za1_odd_term_origin_nogo.py",
+   "exit": 0,
+   "pass": 4,
+   "fail": 0,
+   "checks": 4,
+   "json": null,
+   "stdout_lines": 6,
+   "base_pass": 4,
+   "base_checks": 4,
+   "gate_match": true,
+   "stdout_match": true,
    "json_match": null
   }
  ]

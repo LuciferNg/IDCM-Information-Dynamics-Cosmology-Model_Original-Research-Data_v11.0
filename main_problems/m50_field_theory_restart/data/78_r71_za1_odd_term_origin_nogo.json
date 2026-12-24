@@ -1,0 +1,45 @@
+{
+ "script": "78_r71_za1_odd_term_origin_nogo.py",
+ "n_total": 4,
+ "n_pass": 4,
+ "n_fail": 0,
+ "checks": [
+  {
+   "id": "S1",
+   "name": "無 g ∈ A₅ 令 R5(g) = −I₅（det(−I₅) = −1 ⟹ 非 SO(5)）",
+   "ok": true,
+   "detail": "−I 命中 0｜60 元素 det 值集合 = [1.0]"
+  },
+  {
+   "id": "S2",
+   "name": "A₅-不變三次空間（維 2）於 D₃ 軸不為零 ⟹ 三次項不受群論禁制",
+   "ok": true,
+   "detail": "|H|=4: I₃*=0｜|H|=6: I₃*=-1/5｜|H|=10: I₃*=0"
+  },
+  {
+   "id": "S3",
+   "name": "R33 之 ℤ₂ 為直積（重數）因子：Σd(d−1) = 2×44 = 88 ⟹ 作用於重數空間、對 irrep 空間恆等",
+   "ok": true,
+   "detail": "Σ_{A₅}d(d−1) = 44｜直積加倍 = 88（⟹ 每 irrep 兩份 ⟹ ℤ₂ 不作用於 φ 之方向）"
+  },
+  {
+   "id": "S4",
+   "name": "ZA1 結：現有結構內無力令 φ→−φ ⟹ 軸選擇須外部 Z₂／U(1) 假設",
+   "ok": true,
+   "detail": "S1（無 −I）＋S2（三次存在且非零）＋S3（ℤ₂ 在重數空間）⟹ no-go"
+  }
+ ],
+ "neg_identity_hits": 0,
+ "det_set": [
+  1.0
+ ],
+ "cubic_basis_dim": 2,
+ "I3_star_unnormalised": {
+  "4": "0",
+  "6": "-1/5",
+  "10": "0"
+ },
+ "sum_d_dminus1_A5": 44,
+ "sum_direct_product": 88,
+ "verdict": "ZA1 結（no-go）：A₅ 內無元素作用為 −I₅（det = +1 之故），三次不變量於 D₃ 軸非零，R33 之 ℤ₂ 係直積（重數）因子、不作用於 φ 之方向 ⟹ 現有結構【不能】禁三次項。⟹ docs/134／135 之『軸被強制 = D₃』須明示外部假設：flavon sector 之 ℤ₂（φ→−φ）或 U(1)（複數 flavon）等；本 M 不假裝已有此來源。"
+}
