@@ -1,0 +1,49 @@
+{
+ "script": "93_r87_zw1_basis_annotation.py",
+ "n_total": 5,
+ "n_pass": 5,
+ "n_fail": 0,
+ "checks": [
+  {
+   "id": "T1",
+   "name": "m50lib 基下 v₃ 之 7 條關係對 M₁（a=1,b=0）與 M₂（a=0,b=1）精確成立",
+   "ok": true,
+   "detail": "7 條 × 2 基底向量 全零 = True"
+  },
+  {
+   "id": "T2",
+   "name": "置換基變：6 個置換中只有一部分保持全部 7 條 ⟹ 條目式係基提示式",
+   "ok": true,
+   "detail": "保持之置換 = [(0, 1, 2)]（1/6）"
+  },
+  {
+   "id": "T3",
+   "name": "正交基變（3-4-5 旋轉）⟹ 7 條關係不再成立（M₁, M₂ 皆破）",
+   "ok": true,
+   "detail": "Q 旋轉後關係殘值非零 = True"
+  },
+  {
+   "id": "T4",
+   "name": "基無關內容：dim span = 2（原位與變基後皆然）⟹ 關係數 9 − 2 = 7；對稱性不變",
+   "ok": true,
+   "detail": "dim(原位) = 2｜dim(變基) = 2｜對稱保持 = True"
+  },
+  {
+   "id": "T5",
+   "name": "判：ZW1 結 —— 條目級關係只在 m50lib 基有效；基無關內容 = dim 2 ／ 7 條 ／ 對稱",
+   "ok": true,
+   "detail": "「Y33 = Y11」等 7 條 = 座標表達；跨基須重算（維數與對稱性不變）"
+  }
+ ],
+ "perm_preserving": [
+  [
+   0,
+   1,
+   2
+  ]
+ ],
+ "dim_orig": 2,
+ "dim_rot": 2,
+ "symmetric_invariant": true,
+ "verdict": "ZW1 結：docs/127／128 之 7 條條目級關係係 m50lib 基下之座標表達；置換基變只有 1 / 6 保持、正交旋轉即破 ⟹ 非基無關；基無關內容 = dim span 2（⟹ 7 條）＋ 對稱性。跨基引用須重算。"
+}

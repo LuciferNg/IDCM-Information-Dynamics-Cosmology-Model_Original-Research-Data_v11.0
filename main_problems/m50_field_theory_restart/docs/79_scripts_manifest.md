@@ -143,3 +143,4 @@ oneoff／probes          無 —— 本記錄全部探針為 `python3 -c`／here
 | 90 | `90_r84_qr1_xi_fixed_or_cw.py` | `90_r84_qr1_xi_fixed_or_cw.json` | 149_r84_qr1_xi_fixed_or_cw.md §一 |
 | 91 | `91_r85_two_z2_comparison.py` | `91_r85_two_z2_comparison.json` | 150_r85_two_z2_comparison.md §一 |
 | 92 | `92_r86_summary_table.py` | `92_r86_summary_table.json` | 151_r86_summary_table.md §一 |
+| 93 | `93_r87_zw1_basis_annotation.py` | `93_r87_zw1_basis_annotation.json` | 152_r87_zw1_basis_annotation.md §一 |
