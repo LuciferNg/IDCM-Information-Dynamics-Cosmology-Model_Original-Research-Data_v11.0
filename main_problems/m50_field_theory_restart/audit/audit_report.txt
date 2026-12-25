@@ -1,4 +1,4 @@
-scripts=94 pass=800 fail=1 checks=801
+scripts=95 pass=807 fail=1 checks=808
 nonzero_or_fail=['03_r2_operator_inventory.py']
 mismatch_vs_backup=[]
 01_r1_content_dof.py exit=0 P=15 F=0 gate=True json=True out=True
@@ -95,3 +95,4 @@ mismatch_vs_backup=[]
 92_r86_summary_table.py exit=0 P=6 F=0 gate=True json=None out=True
 93_r87_zw1_basis_annotation.py exit=0 P=5 F=0 gate=True json=None out=True
 94_r88_dk4_discriminant_recompute.py exit=0 P=6 F=0 gate=True json=None out=True
+95_r89_dw1_p_stab_class.py exit=0 P=7 F=0 gate=True json=None out=True

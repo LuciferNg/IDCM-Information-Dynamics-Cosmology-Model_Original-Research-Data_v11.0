@@ -145,3 +145,4 @@ oneoff／probes          無 —— 本記錄全部探針為 `python3 -c`／here
 | 92 | `92_r86_summary_table.py` | `92_r86_summary_table.json` | 151_r86_summary_table.md §一 |
 | 93 | `93_r87_zw1_basis_annotation.py` | `93_r87_zw1_basis_annotation.json` | 152_r87_zw1_basis_annotation.md §一 |
 | 94 | `94_r88_dk4_discriminant_recompute.py` | `94_r88_dk4_discriminant_recompute.json` | 153_r88_dk4_discriminant_recompute.md §一 |
+| 95 | `95_r89_dw1_p_stab_class.py` | `95_r89_dw1_p_stab_class.json` | 154_r89_dw1_p_stab_class.md §一 |
