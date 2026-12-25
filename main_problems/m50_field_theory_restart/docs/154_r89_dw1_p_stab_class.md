@@ -59,3 +59,11 @@ X1–X4、X6 為 ℚ(√5) 精確；X5 為數值比對（data/86 之 fmin 與 f(
 DV1 之「λ4 H-球最小 0.11402」係探針數值（1500 起點 + BFGS），未入本輪 gates ⟹ 只作提示
 未改他 O；未改 m50lib；舊判詞未刪（append-only 附註）
 ```
+
+## §附註（2026-12-25／R90，見 docs/155）
+
+```
+原文保留。DV1 結：H-球重算 ⟹ 12 λ = generic 10 + D₃ 2（rows 6,7；fmin = f_H(D₃)，Hessian PSD）；
+Euclid 基準實為 generic 9 + D₅ 3（rows 4,7,10）；4/12 類型翻轉；30 組新 λ = 24 generic + 6 D₃。
+⟹ 「複數真空 = generic」只係多數、非必然；D₃ 最小時 p = 2（7 條關係）。
+```

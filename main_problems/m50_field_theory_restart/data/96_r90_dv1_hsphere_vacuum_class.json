@@ -1,0 +1,256 @@
+{
+ "script": "96_r90_dv1_hsphere_vacuum_class.py",
+ "n_total": 7,
+ "n_pass": 7,
+ "n_fail": 0,
+ "checks": [
+  {
+   "id": "Z1",
+   "name": "H = 2I − J/3 精確；正定 eig = 1/3, 2×4",
+   "ok": true,
+   "detail": "eig = [0.333333, 2.0, 2.0, 2.0, 2.0]"
+  },
+  {
+   "id": "Z2",
+   "name": "f_H(u) = V(u)/(u†Hu)² 係 projective（c u、i u）＋ A₅-不變（g·u）",
+   "ok": true,
+   "detail": "f=0.1913315101｜f(2.5u)=0.1913315101｜f(iu)=0.1913315101｜f(g·u)=0.1913315101"
+  },
+  {
+   "id": "Z3",
+   "name": "Euclid 基準（data/86 之 fmin）：12 λ ⟹ generic 9、D₅ 3（rows 4、7、10）",
+   "ok": true,
+   "detail": "Euclid 類型 = ['generic', 'generic', 'generic', 'generic', 'D5', 'generic', 'generic', 'D5', 'generic', 'generic', 'D5', 'generic']｜data/86 自報 stab = [1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1]（rows 7、10 自報 1 係 tolerance；fmin = f_E(D₅) 至 1e−14）"
+  },
+  {
+   "id": "Z4",
+   "name": "H-球 12 λ：generic 10、D₃ 2（λ6、λ7）；fmin = f_H(D₃) 至 1e−9；D₃ 處 Hessian PSD",
+   "ok": true,
+   "detail": "H 類型 = ['generic', 'generic', 'generic', 'generic', 'generic', 'generic', 'D3', 'D3', 'generic', 'generic', 'generic', 'generic']｜D₃ 之 Hess min eig = {6: 1.8e-05, 7: 1.6e-05}"
+  },
+  {
+   "id": "Z5",
+   "name": "類型翻轉 4/12（row4 D₅→generic｜row6 generic→D₃｜row7 D₅→D₃｜row10 D₅→generic）",
+   "ok": true,
+   "detail": "翻轉 = [4, 6, 7, 10]｜row4: D5 → generic｜row6: generic → D3｜row7: D5 → D3｜row10: D5 → generic"
+  },
+  {
+   "id": "Z6",
+   "name": "H-球 30 組新 λ（seed 20261226）：類型分佈",
+   "ok": true,
+   "detail": "generic 24｜D₃ 6｜D₅ 0｜V₄ 0（共 30）"
+  },
+  {
+   "id": "Z7",
+   "name": "判：DV1 結 —— 特殊 orbit 可為全域最小（H-球 2/12 D₃）；真空 = generic 只係多數",
+   "ok": true,
+   "detail": "DV1 結：R5 非正交 ⟹ Euclidean 球非 A₅-不變，分類隨 metric 翻轉：Euclid（data/86 之 fmin）12 λ = generic 9 + D₅ 3（rows 4、7、10；data/86 自報 stab 僅 row4=2，rows 7、10 自報 1 係 tolerance）；H-球 12 λ = generic 10 + D₃ 2（λ6、λ7）⟹ 4/12 類型翻轉（row4 D₅→generic；row6 generic→D₃；row7 D₅→D₃；row10 D₅→generic）⟹ R81a Q5「特殊 orbit 不可為全域最小」【不成立】（H-球下 D₃ 為全域最小，Hessian PSD；30 組新 λ 6/30 D₃）⟹ 「複數真空 = generic ⟹ p = 3」只係多數，非必然；D₃ 最小時 p = 2（7 條關係）。R81a／R82 之 Euclidean 判詞須以本輪 H-球結果取代。"
+  }
+ ],
+ "H_eigs": [
+  0.3333333333333335,
+  2.0,
+  2.0,
+  2.0,
+  2.0
+ ],
+ "euclid_type": [
+  "generic",
+  "generic",
+  "generic",
+  "generic",
+  "D5",
+  "generic",
+  "generic",
+  "D5",
+  "generic",
+  "generic",
+  "D5",
+  "generic"
+ ],
+ "h_type_12": [
+  "generic",
+  "generic",
+  "generic",
+  "generic",
+  "generic",
+  "generic",
+  "D3",
+  "D3",
+  "generic",
+  "generic",
+  "generic",
+  "generic"
+ ],
+ "h_rows_12": [
+  {
+   "i": 0,
+   "fH": 0.048856228683336535,
+   "type": "generic",
+   "fH_spec": {
+    "D3": 0.06702228262097834,
+    "D5": 0.2146237538098786,
+    "V4": 0.09008501249424407
+   }
+  },
+  {
+   "i": 1,
+   "fH": 0.1532934545434761,
+   "type": "generic",
+   "fH_spec": {
+    "D3": 0.25161669981617046,
+    "D5": 0.6590665495142604,
+    "V4": 0.31528073883149726
+   }
+  },
+  {
+   "i": 2,
+   "fH": 0.11061533820934245,
+   "type": "generic",
+   "fH_spec": {
+    "D3": 0.1361005485784218,
+    "D5": 0.24382796539457854,
+    "V4": 0.15293295745594637
+   }
+  },
+  {
+   "i": 3,
+   "fH": -0.07687229804437298,
+   "type": "generic",
+   "fH_spec": {
+    "D3": -0.007735144734229153,
+    "D5": -0.0643732381667799,
+    "V4": -0.016584846833065263
+   }
+  },
+  {
+   "i": 4,
+   "fH": 0.11402285933595556,
+   "type": "generic",
+   "fH_spec": {
+    "D3": 0.1610192893629658,
+    "D5": 0.22370547431432014,
+    "V4": 0.170814005761615
+   }
+  },
+  {
+   "i": 5,
+   "fH": 0.0835269513498545,
+   "type": "generic",
+   "fH_spec": {
+    "D3": 0.14311857059246716,
+    "D5": 0.34916617581046355,
+    "V4": 0.17531350890777922
+   }
+  },
+  {
+   "i": 6,
+   "fH": 0.027505651876965374,
+   "type": "D3",
+   "fH_spec": {
+    "D3": 0.027505651876965208,
+    "D5": 0.13061807272034523,
+    "V4": 0.043616967633743356
+   }
+  },
+  {
+   "i": 7,
+   "fH": 0.07950725220224762,
+   "type": "D3",
+   "fH_spec": {
+    "D3": 0.07950725220224762,
+    "D5": 0.2367032318417697,
+    "V4": 0.10406912402092305
+   }
+  },
+  {
+   "i": 8,
+   "fH": 0.10356240439593625,
+   "type": "generic",
+   "fH_spec": {
+    "D3": 0.1814315767570767,
+    "D5": 0.49880171543042123,
+    "V4": 0.23102066092478696
+   }
+  },
+  {
+   "i": 9,
+   "fH": 0.022689692693981578,
+   "type": "generic",
+   "fH_spec": {
+    "D3": 0.10036097474309487,
+    "D5": 0.1697248395518342,
+    "V4": 0.1111990786194604
+   }
+  },
+  {
+   "i": 10,
+   "fH": 0.12060319299700982,
+   "type": "generic",
+   "fH_spec": {
+    "D3": 0.1491136542038196,
+    "D5": 0.31629784719875065,
+    "V4": 0.17523618435927774
+   }
+  },
+  {
+   "i": 11,
+   "fH": 0.12460041315891957,
+   "type": "generic",
+   "fH_spec": {
+    "D3": 0.18030485752489808,
+    "D5": 0.4810032624637712,
+    "V4": 0.2272889832965972
+   }
+  }
+ ],
+ "flip": [
+  4,
+  6,
+  7,
+  10
+ ],
+ "h_30_counts": {
+  "generic": 24,
+  "D3": 6,
+  "D5": 0,
+  "V4": 0
+ },
+ "h_30_types": [
+  "D3",
+  "D3",
+  "D3",
+  "generic",
+  "generic",
+  "D3",
+  "D3",
+  "generic",
+  "generic",
+  "generic",
+  "generic",
+  "generic",
+  "generic",
+  "generic",
+  "generic",
+  "generic",
+  "generic",
+  "generic",
+  "generic",
+  "generic",
+  "generic",
+  "generic",
+  "D3",
+  "generic",
+  "generic",
+  "generic",
+  "generic",
+  "generic",
+  "generic",
+  "generic"
+ ],
+ "hess_min_eig_D3": {
+  "6": 1.7904596753404186e-05,
+  "7": 1.61833807110481e-05
+ },
+ "verdict": "DV1 結：R5 非正交 ⟹ Euclidean 球非 A₅-不變，分類隨 metric 翻轉：Euclid（data/86 之 fmin）12 λ = generic 9 + D₅ 3（rows 4、7、10；data/86 自報 stab 僅 row4=2，rows 7、10 自報 1 係 tolerance）；H-球 12 λ = generic 10 + D₃ 2（λ6、λ7）⟹ 4/12 類型翻轉（row4 D₅→generic；row6 generic→D₃；row7 D₅→D₃；row10 D₅→generic）⟹ R81a Q5「特殊 orbit 不可為全域最小」【不成立】（H-球下 D₃ 為全域最小，Hessian PSD；30 組新 λ 6/30 D₃）⟹ 「複數真空 = generic ⟹ p = 3」只係多數，非必然；D₃ 最小時 p = 2（7 條關係）。R81a／R82 之 Euclidean 判詞須以本輪 H-球結果取代。"
+}

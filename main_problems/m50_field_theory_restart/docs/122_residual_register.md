@@ -64,4 +64,4 @@ M50 → M57  AK1：同一請求（你側 N1/N2 已自標 basis 相對）；對�
 | ~~ZY6~~ | ❌ 撤（R89） | 原判「|Stab|=2 係真區域」係 tolerance 誤判：minimizer 距 D₅ 線 3.8e−8、fmin = f(D₅) 至 1e−17 ⟹ 實為 D₅ 方向（|H|=10）；W4 之 p=2 數值對（D₅ p=2）但標籤錯 | M50 | data/95 json｜docs/154 §一 X5 | 撤（復活為 ZY6-c） |
 | ~~QR1~~ | ✅ 結 | ξ 不可由固定點（ξ*=1/6 ⟹ M_P/v=0.408，差 2.4e16）；直接 ξ=9.78e31 要 1e−32 精調；但 CW 指數（單態 one-loop）λ=0.2339 即給 M_P/v=e^36.83 ⟹ 由「10³² 精調」降為「dof 1 + 一單態」；靈敏度放大 36.8× | M50 | data/90 json｜docs/149 | 已結 |
 | ~~DW1~~ | ✅ 結（R89） | (1,1,1,1,1) 係 D₅ 方向（|H|=10）非 2A；p=2 ⟺ |H| ∈ {6,10}（D₃ 10 ∪ D₅ 6 = 16 方向）；|H| ∈ {1,2,4} ⟹ p=3 ⟹ CK3 表補 |H|=2 一列，K5 成立 | M50 | data/95 json｜docs/154 | 已結 |
-| **DV1** | 🟡 新開 | R5 非正交（50/60）⟹ Euclidean 球非 A₅-不變；H = Σ_g R5ᵀR5/60 = 2I − J/3 ≠ I ⟹ R81a／R82 之「|φ|⁴ 歸一」最小問題係 metric-dependent（e0 vs ones/√5 同方向、值差 25×）；待以 H-球重算真空分類 | M50 | data/95 json X6｜docs/154 §二④ | 待重算 |
+| ~~DV1~~ | ✅ 結（R90） | H-球重算：12 λ = generic 10 + D₃ 2（rows 6,7；fmin=f_H(D₃)，Hessian PSD）；Euclid 實為 generic 9 + D₅ 3（rows 4,7,10）；4/12 翻轉；30 組新 λ = 24 generic + 6 D₃ ⟹ 特殊 orbit 可為全域最小；「真空=generic」只係多數 | M50 | data/96 json｜docs/155 | 已結 |

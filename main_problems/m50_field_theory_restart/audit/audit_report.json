@@ -1,13 +1,13 @@
 {
- "scripts": 95,
- "total_pass": 807,
+ "scripts": 96,
+ "total_pass": 814,
  "total_fail": 1,
- "total_checks": 808,
+ "total_checks": 815,
  "nonzero_or_fail": [
   "03_r2_operator_inventory.py"
  ],
  "mismatch_vs_backup": [],
- "compare_dir": "/home/wsl/backups/m50_base109_20261225T154715Z",
+ "compare_dir": "/home/wsl/backups/m50_base112_20261225T164832Z",
  "rows": [
   {
    "script": "01_r1_content_dof.py",
@@ -869,7 +869,7 @@
    "fail": 0,
    "checks": 16,
    "json": "data/62_r58_r42_axis_correction.json",
-   "stdout_lines": 117,
+   "stdout_lines": 118,
    "base_pass": 16,
    "base_checks": 16,
    "gate_match": true,
@@ -1326,6 +1326,20 @@
   },
   {
    "script": "95_r89_dw1_p_stab_class.py",
+   "exit": 0,
+   "pass": 7,
+   "fail": 0,
+   "checks": 7,
+   "json": null,
+   "stdout_lines": 9,
+   "base_pass": 7,
+   "base_checks": 7,
+   "gate_match": true,
+   "stdout_match": true,
+   "json_match": null
+  },
+  {
+   "script": "96_r90_dv1_hsphere_vacuum_class.py",
    "exit": 0,
    "pass": 7,
    "fail": 0,

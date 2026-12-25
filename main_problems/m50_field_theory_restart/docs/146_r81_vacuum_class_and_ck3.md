@@ -71,3 +71,12 @@ R81b 之 Π 基底係【重畫】（m50lib.XB 為舊 kron 基底，已於 docs/1
 ③ (1,1,1,1,1) 與 e0 同為 D₅ 方向（|H| = 10）；Q2 之「D₅ = [2.53107, …]」係在 e0（單位向量）評值，
    於 ones/√5 評值差 25 倍 ⟹ 同一方向不同代表值不同（即 DV1 之徵）。
 ```
+
+## §附註四（2026-12-25／R90，見 docs/155）
+
+```
+原文保留。① Q3 之「generic 11/12、|Stab|=2 1/12」更正：按 data/86 之 fmin 對 f_E 值，Euclid 12 λ
+   實為 generic 9、D₅ 3（rows 4、7、10；rows 7,10 之 stab 自報 1 係 tolerance）。
+② Q5「特殊 orbit 不可為全域最小」不成立：以不變 H-球重算（DV1），12 λ = generic 10 + D₃ 2（rows 6,7），
+   30 組新 λ = generic 24 + D₃ 6；D₃ 處 Hessian PSD。⟹ 分類隨 metric 翻轉（4/12）。
+```
