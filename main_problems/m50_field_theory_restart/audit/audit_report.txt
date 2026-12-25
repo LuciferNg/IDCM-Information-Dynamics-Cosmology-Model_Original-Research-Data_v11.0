@@ -1,4 +1,4 @@
-scripts=88 pass=764 fail=1 checks=765
+scripts=89 pass=770 fail=1 checks=771
 nonzero_or_fail=['03_r2_operator_inventory.py']
 mismatch_vs_backup=[]
 01_r1_content_dof.py exit=0 P=15 F=0 gate=True json=True out=True
@@ -89,3 +89,4 @@ mismatch_vs_backup=[]
 86_r81_single_flavon_complex_vacuum_class.py exit=0 P=5 F=0 gate=True json=None out=True
 87_r81_ck3_potential_texture_interface.py exit=0 P=5 F=0 gate=True json=None out=True
 88_r82_zy6_stab2_region.py exit=0 P=5 F=0 gate=True json=None out=True
+89_r83_q7_reopen_eh_loophole.py exit=0 P=6 F=0 gate=True json=None out=True
