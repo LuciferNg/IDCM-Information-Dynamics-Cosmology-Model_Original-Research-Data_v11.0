@@ -141,3 +141,4 @@ oneoff／probes          無 —— 本記錄全部探針為 `python3 -c`／here
 | 88 | `88_r82_zy6_stab2_region.py` | `88_r82_zy6_stab2_region.json` | 147_r82_zy6_stab2_region.md §一 |
 | 89 | `89_r83_q7_reopen_eh_loophole.py` | `89_r83_q7_reopen_eh_loophole.json` | 148_r83_q7_reopen_eh_loophole.md §一 |
 | 90 | `90_r84_qr1_xi_fixed_or_cw.py` | `90_r84_qr1_xi_fixed_or_cw.json` | 149_r84_qr1_xi_fixed_or_cw.md §一 |
+| 91 | `91_r85_two_z2_comparison.py` | `91_r85_two_z2_comparison.json` | 150_r85_two_z2_comparison.md §一 |

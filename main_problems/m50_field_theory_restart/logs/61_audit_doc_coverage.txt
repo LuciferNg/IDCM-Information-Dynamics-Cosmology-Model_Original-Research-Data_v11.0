@@ -1,9 +1,9 @@
-[PASS] C1 清冊覆蓋全部 canon 支  | canon 90｜清冊命中 90｜缺 []
+[PASS] C1 清冊覆蓋全部 canon 支  | canon 91｜清冊命中 91｜缺 []
 [PASS] C2 每支 canon 皆被 docs／四件套 引用  | 缺 []
-[PASS] C3 每個 data json 基名被引用  | json 90｜孤兒 []
-[PASS] C4 每個 log 有對應 canon 支或屬審計輪  | log 182｜無主 []
-[PASS] C5 docs 編號 1..max 無缺口  | docs 149｜max 149｜缺口 []
-[PASS] C6 四件套水位＝實算值  | checks 777（源：logs 求和＋自身 json｜audit_report 777（Δ 0））／docs 149／data 90／logs 90（canon；審計輪 92 不計）｜不符 []
+[PASS] C3 每個 data json 基名被引用  | json 91｜孤兒 []
+[PASS] C4 每個 log 有對應 canon 支或屬審計輪  | log 186｜無主 []
+[PASS] C5 docs 編號 1..max 無缺口  | docs 150｜max 150｜缺口 []
+[PASS] C6 四件套水位＝實算值  | checks 784（源：logs 求和＋自身 json｜audit_report 784（Δ 0））／docs 150／data 91／logs 91（canon；審計輪 95 不計）｜不符 []
 [PASS] C7 canon 支 stem ≡ data json ≡ logs  | 缺件 []
 
 TOTAL: PASS=7 FAIL=0 checks=7 → data/61_audit_doc_coverage.json written

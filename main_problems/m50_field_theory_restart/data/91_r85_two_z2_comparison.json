@@ -1,0 +1,56 @@
+{
+ "script": "91_r85_two_z2_comparison.py",
+ "n_total": 7,
+ "n_pass": 7,
+ "n_fail": 0,
+ "checks": [
+  {
+   "id": "N1",
+   "name": "2A 元素 s：階 2、tr = 1、dim Fix = 3、det = +1 ⟹ 特徵值 3×(+1) + 2×(−1)",
+   "ok": true,
+   "detail": "階 2｜tr = 1｜dim Fix = 3｜det = 1"
+  },
+  {
+   "id": "N2",
+   "name": "ZB1-ℤ₂ = −I₅：∉ A₅、tr = −5、det = −1、Fix = 0",
+   "ok": true,
+   "detail": "∈ A₅? False｜tr = -5｜det = -1｜Fix = 0"
+  },
+  {
+   "id": "N3",
+   "name": "A₅ 之 involution 數 = 15（全在一類 2A）⟹ 15 個 2A-ℤ₂ 子群",
+   "ok": true,
+   "detail": "involution 數 = 15｜所屬類 = ['2A']"
+  },
+  {
+   "id": "N4",
+   "name": "⟨A₅, −I₅⟩ 階 = 120 = A₅ × ℤ₂（直積）",
+   "ok": true,
+   "detail": "不同矩陣數 = 120（= 2 × 60）"
+  },
+  {
+   "id": "N5",
+   "name": "ZB1-ℤ₂ 非真空殘餘（−I₅ 送 v ↦ −v ≠ v）；2A 方向殘餘 = ⟨s⟩（階 2）",
+   "ok": true,
+   "detail": "fix v 之 (g, ε) 對數 = 2（= (I,+) 與 (s,+)，只有 ⟨s⟩）｜−I₅v = v? False"
+  },
+  {
+   "id": "N6",
+   "name": "選擇律容量：實 5-plet dim Inv(Sym^k) = [0,1,2,2]；複（U(1)）(1,1)=4、(2,2)=63",
+   "ok": true,
+   "detail": "Inv(Sym^k) k=1..4 = [0,1,2,2]｜複 (1,1) = 4｜(2,2) = 63"
+  },
+  {
+   "id": "N7",
+   "name": "判：ZB1-ℤ₂ = 位能對稱（已破缺）⟹ 只殺奇次；2A-ℤ₂ = 真空殘餘 ⟹ 只令 p=2",
+   "ok": true,
+   "detail": "det −1 vs +1 ⟹ 不相交；ZB1 殺 n₃=2（→0）；2A 不篩位能（複 (2,2) 仍 63）、只令該真空 p=2"
+  }
+ ],
+ "dim_inv_sym2": 1,
+ "dim_inv_sym4": 2,
+ "n_involutions": 15,
+ "group_order": 120,
+ "stab_order": 2,
+ "verdict": "兩類 ℤ₂ 對比：ZB1-ℤ₂ = −I₅（det −1、tr −5、Fix 0）= U(1) 之 2 階子群，係位能對稱（被真空破缺，非殘餘）；獨立作用 = 殺奇次（實 5-plet n₃ = 2 → 0）；2A-ℤ₂ = A₅ 內在 involution（det +1、tr 1、Fix 3 維）= 真空殘餘（stabilizer），不篩位能（複 (2,2) 仍 63 項）、只令紋理 p = 2。兩者不相交、合成 A₅ × ℤ₂（120）；2A 方向之殘餘 = ⟨s⟩ 階 2（非 V₄：−I₅ 不穩定任何非零向量）。"
+}
