@@ -1,4 +1,4 @@
-scripts=91 pass=783 fail=1 checks=784
+scripts=92 pass=789 fail=1 checks=790
 nonzero_or_fail=['03_r2_operator_inventory.py']
 mismatch_vs_backup=[]
 01_r1_content_dof.py exit=0 P=15 F=0 gate=True json=True out=True
@@ -92,3 +92,4 @@ mismatch_vs_backup=[]
 89_r83_q7_reopen_eh_loophole.py exit=0 P=6 F=0 gate=True json=None out=True
 90_r84_qr1_xi_fixed_or_cw.py exit=0 P=6 F=0 gate=True json=None out=True
 91_r85_two_z2_comparison.py exit=0 P=7 F=0 gate=True json=None out=True
+92_r86_summary_table.py exit=0 P=6 F=0 gate=True json=None out=True

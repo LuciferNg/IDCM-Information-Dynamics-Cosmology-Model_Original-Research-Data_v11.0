@@ -1,13 +1,13 @@
 {
  "schema": "m50/50_r49_v10_operator_identity_triage",
  "v10_root": "/home/wsl/Projects/IDCM-Original/IDCM-v10.0--It-From-Beat",
- "files_scanned": 9912,
- "claim_lines": 477,
+ "files_scanned": 9940,
+ "claim_lines": 479,
  "class_counts": {
   "A": 99,
   "B": 61,
   "C": 5,
-  "D": 64,
+  "D": 66,
   "?": 248
  },
  "by_record": {
@@ -169,7 +169,7 @@
    "A": 0,
    "B": 0,
    "C": 0,
-   "D": 3,
+   "D": 5,
    "?": 0
   },
   "O210": {

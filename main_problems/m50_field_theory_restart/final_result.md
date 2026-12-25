@@ -899,8 +899,8 @@ data    01–09｜logs 01–09
 ## ★ 水位（2026-12-13 R55 後）
 
 ```
-腳本 93（canon 91 ＋ m50lib ＋ audit_m50）｜docs 150｜data 91 json（＋2 txt）｜logs 91（canon 91；審計輪另計）
-checks 784 ＝ 783 PASS ＋ 1 FAIL     ← 唯一 FAIL = 03_r2_operator_inventory.py 之 Z1 自掃
+腳本 94（canon 92 ＋ m50lib ＋ audit_m50）｜docs 151｜data 92 json（＋2 txt）｜logs 92（canon 92；審計輪另計）
+checks 790 ＝ 789 PASS ＋ 1 FAIL     ← 唯一 FAIL = 03_r2_operator_inventory.py 之 Z1 自掃
 ★ run10（base11）：mismatch vs backup = [] ⟹ 60 支 canon 逐字一致
 ★ 檔名規則（R56）：data ≡ scripts/<stem>.py；60 檔全對齊（58-L1.2 強制；ALIAS 廢止）
 ★ 殘留：D ✅ 閉（M51 R18／R19；docs/116）｜E → M53（只開不推，handoff M50→M53）
@@ -992,7 +992,7 @@ register：v11.0/M50 = partial / partial；incoming [已回應]／待承接 0
 ## ★ 階段性收尾（2026-12-17；verdict = partial，凍結待新結構）
 
 ```
-【已達】R1–R85 全鏈；91 支 canon 腳本逐支 json＋文檔節；784 checks ＝ 783 PASS ＋ 1 FAIL（03 Z1 永久）；
+【已達】R1–R86 全鏈；92 支 canon 腳本逐支 json＋文檔節；790 checks ＝ 789 PASS ＋ 1 FAIL（03 Z1 永久）；
         register 六十六次收案 partial/partial；R59 裁決九條入向、R58 撤銷、R42 恢復
 【殘留】★權威清冊 = docs/122（AK1–EK5）；摘要如下
         🔴 03_r2_operator_inventory.py Z1 自掃（結構不可滿足，記錄不修）= EK5

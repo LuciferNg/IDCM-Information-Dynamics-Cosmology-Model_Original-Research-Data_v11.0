@@ -1,0 +1,59 @@
+{
+ "script": "92_r86_summary_table.py",
+ "n_total": 6,
+ "n_pass": 6,
+ "n_fail": 0,
+ "checks": [
+  {
+   "id": "S1",
+   "name": "實 5-plet：Inv(Sym²) = 1、Inv(Sym⁴) = 2 ⟹ 位能 3 項（1 二次 + 2 四次）",
+   "ok": true,
+   "detail": "Inv(Sym²) = 1｜Inv(Sym⁴) = 2｜唯一位能項 = 1 + 2 = 3"
+  },
+  {
+   "id": "S2",
+   "name": "複 5-plet：Inv(1,1) = 4、物理切片 (+1) = 5、(2,2) = 63 ⟹ 位能 6（方向比值 4）",
+   "ok": true,
+   "detail": "(1,1) = 4｜dim(+) = 5｜(2,2) = 63｜位能 = 1 + 5 = 6"
+  },
+  {
+   "id": "S3",
+   "name": "紋理 p 五類：D₃ 2｜D₅ 2｜V₄ 3｜generic 3｜2A 2 ⟹ 關係 7／7／6／6／7（每扇區）",
+   "ok": true,
+   "detail": "p = 2A:2｜D3:2｜D5:2｜V4:3｜generic:3｜關係 = 2A:7｜D3:7｜D5:7｜V4:6｜generic:6"
+  },
+  {
+   "id": "S4",
+   "name": "參數帳三列：實 3 + 6 = 9｜複 2A 6 + 6 = 12｜複 generic 6 + 9 = 15",
+   "ok": true,
+   "detail": "實(D₃) = 9｜複(2A) = 12｜複(generic) = 15"
+  },
+  {
+   "id": "S5",
+   "name": "ZB1-ℤ₂：−I₅ det −1、∉ A₅ ⟹ 位能對稱（殺奇次）；實 n₃ = 2 → 0",
+   "ok": true,
+   "detail": "A₅ involution = 15｜⟨A₅,−I₅⟩ 階 = 120｜n₃（實） = 2"
+  },
+  {
+   "id": "S6",
+   "name": "判：兩列並排 —— 實（D₃ 強制但無 ℤ₂ 來源）vs 複（ℤ₂ 有來源、p 由 λ 區選 2 或 3）",
+   "ok": true,
+   "detail": "實：位能 3＋紋理 6 = 9，D₃ 被選但 ZA1 no-go；複：位能 6，2A 區 p=2（12）／generic p=3（15）"
+  }
+ ],
+ "p_table": {
+  "D3": 2,
+  "D5": 2,
+  "V4": 3,
+  "generic": 3,
+  "2A": 2
+ },
+ "param_account": {
+  "real_D3": 9,
+  "cx_2A": 12,
+  "cx_generic": 15
+ },
+ "real_potential_terms": 3,
+ "complex_potential_terms": 6,
+ "verdict": "R86 並列表：實 5-plet 位能 3 項（1 二次 + 2 四次）⟹ D₃ 真空 ⟹ p = 2（7 條關係）⟹ 3 + 6 = 9 參數，但 ℤ₂ 無來源（ZA1）；複 5-plet 位能 6 項（1 + 5）⟹ 五類 vacuum（generic p=3／2A p=2／V₄ p=3／D₃ p=2／D₅ p=2）⟹ 6 + 6 = 12（2A）或 6 + 9 = 15（generic）；ZB1-ℤ₂ 係位能對稱（殺奇次），非真空殘餘；2A-ℤ₂ 係真空殘餘（只令 p = 2）。"
+}
