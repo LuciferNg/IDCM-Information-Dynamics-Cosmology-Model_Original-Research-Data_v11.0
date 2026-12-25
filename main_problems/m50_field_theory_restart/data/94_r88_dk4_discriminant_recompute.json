@@ -1,0 +1,52 @@
+{
+ "script": "94_r88_dk4_discriminant_recompute.py",
+ "n_total": 6,
+ "n_pass": 6,
+ "n_fail": 0,
+ "checks": [
+  {
+   "id": "V1",
+   "name": "B 之 A₅-不變性（60 元素）＋ 解空間 dim = 1（唯一至標度）",
+   "ok": true,
+   "detail": "R3ᵀBR3 = B ∀60: True｜對稱不變型空間 dim = 1（解 = [[(0+-1r5), (0+-1r5), (0+-1r5), 1, 1, 1]]）"
+  },
+  {
+   "id": "V2",
+   "name": "D₃ 族（v₃ 2 參數）：disc charpoly(B⁻¹Y) ≡ 0",
+   "ok": true,
+   "detail": "disc = 0"
+  },
+  {
+   "id": "V3",
+   "name": "D₅ 族（v₅ 2 參數）：disc charpoly(B⁻¹Y) ≡ 0",
+   "ok": true,
+   "detail": "disc = 0"
+  },
+  {
+   "id": "V4",
+   "name": "V₄／generic（p = 3 族）：disc charpoly(B⁻¹Y) ≢ 0",
+   "ok": true,
+   "detail": "V₄: rank 3｜disc ≠ 0 True｜generic: rank 3｜disc ≠ 0 True"
+  },
+  {
+   "id": "V5",
+   "name": "2A 特殊線 (1,1,1,1,1)：p = 2（R82 W4 復核）且 disc ≡ 0",
+   "ok": true,
+   "detail": "p = 2｜disc = 0"
+  },
+  {
+   "id": "V6",
+   "name": "判：DK4 結 —— no-go 成立（對 p = 2 之族：D₃／D₅／2A 線）；V₄／generic（p = 3）不受",
+   "ok": true,
+   "detail": "p = 2 ⟺ disc ≡ 0（三族全中）；p = 3 ⟹ disc ≢ 0（可判死觀測上之簡併）"
+  }
+ ],
+ "B_unique_dim": 1,
+ "disc_v3": "0",
+ "disc_v5": "0",
+ "rank_v4": 3,
+ "rank_generic": 3,
+ "p_2A_line": 2,
+ "disc_2A_line": "0",
+ "verdict": "DK4 結（我方獨立重算）：B 唯一（至標度）且 A₅-不變；p = 2 之三族（D₃、D₅、2A 特殊線 (1,1,1,1,1)）之 disc charpoly(B⁻¹Y) ≡ 0 ⟹ 一對質量精確簡併；p = 3 族（V₄、generic）disc ≢ 0 ⟹ 不受限。M52 之 no-go【成立】（其原先 ρᵀYρ 判據雖失效，但結論獨立復算為真）。"
+}

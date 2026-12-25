@@ -1,14 +1,14 @@
 {
  "schema": "m50/50_r49_v10_operator_identity_triage",
  "v10_root": "/home/wsl/Projects/IDCM-Original/IDCM-v10.0--It-From-Beat",
- "files_scanned": 9961,
- "claim_lines": 479,
+ "files_scanned": 9990,
+ "claim_lines": 482,
  "class_counts": {
   "A": 99,
   "B": 61,
   "C": 5,
-  "D": 66,
-  "?": 248
+  "D": 68,
+  "?": 249
  },
  "by_record": {
   "—": {
@@ -169,8 +169,8 @@
    "A": 0,
    "B": 0,
    "C": 0,
-   "D": 5,
-   "?": 0
+   "D": 7,
+   "?": 1
   },
   "O210": {
    "A": 0,
@@ -1180,6 +1180,11 @@
    "file": "open_problems_fresh/o267_lrd_reddening_micro/README.md",
    "line": 9,
    "text": "結構紅化定律 `dβ/dℓ = 88/21` 之全部輸入皆有 88-ring 算子身份（ℚ(ζ₁₇₆) 精確：`88 = Σ_odd = 2N_d`、"
+  },
+  {
+   "file": "open_problems_fresh/o4_fib_motivation/04_open_issues.md",
+   "line": 172,
+   "text": "| O4-9 | 真 λ₂=0.1577643 之算子身份 | ⚫ **作廢**（只屬 `a5_nodes_true` 圖，非正典）|"
   },
   {
    "file": "open_problems_fresh/o210_causal_tensor_algebra/SESSION_START.md",

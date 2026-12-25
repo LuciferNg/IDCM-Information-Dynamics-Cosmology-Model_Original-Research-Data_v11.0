@@ -1,0 +1,8 @@
+[PASS] V1 B 之 A₅-不變性（60 元素）＋ 解空間 dim = 1（唯一至標度）  | R3ᵀBR3 = B ∀60: True｜對稱不變型空間 dim = 1（解 = [[(0+-1r5), (0+-1r5), (0+-1r5), 1, 1, 1]]）
+[PASS] V2 D₃ 族（v₃ 2 參數）：disc charpoly(B⁻¹Y) ≡ 0  | disc = 0
+[PASS] V3 D₅ 族（v₅ 2 參數）：disc charpoly(B⁻¹Y) ≡ 0  | disc = 0
+[PASS] V4 V₄／generic（p = 3 族）：disc charpoly(B⁻¹Y) ≢ 0  | V₄: rank 3｜disc ≠ 0 True｜generic: rank 3｜disc ≠ 0 True
+[PASS] V5 2A 特殊線 (1,1,1,1,1)：p = 2（R82 W4 復核）且 disc ≡ 0  | p = 2｜disc = 0
+[PASS] V6 判：DK4 結 —— no-go 成立（對 p = 2 之族：D₃／D₅／2A 線）；V₄／generic（p = 3）不受  | p = 2 ⟺ disc ≡ 0（三族全中）；p = 3 ⟹ disc ≢ 0（可判死觀測上之簡併）
+TOTAL: PASS=6 FAIL=0 checks=6
+VERDICT: DK4 結（我方獨立重算）：B 唯一（至標度）且 A₅-不變；p = 2 之三族（D₃、D₅、2A 特殊線 (1,1,1,1,1)）之 disc charpoly(B⁻¹Y) ≡ 0 ⟹ 一對質量精確簡併；p = 3 族（V₄、generic）disc ≢ 0 ⟹ 不受限。M52 之 no-go【成立】（其原先 ρᵀYρ 判據雖失效，但結論獨立復算為真）。

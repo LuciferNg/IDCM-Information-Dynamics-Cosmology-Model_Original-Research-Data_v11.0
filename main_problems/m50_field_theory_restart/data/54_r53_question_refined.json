@@ -1,16 +1,16 @@
 {
  "schema": "m50/54_r53_question_refined",
- "question_bucket": 248,
+ "question_bucket": 249,
  "refined_counts": {
   "N": 96,
   "R": 11,
   "M": 74,
-  "P": 67
+  "P": 68
  },
- "P_lines": 67,
- "P_distinct": 66,
+ "P_lines": 68,
+ "P_distinct": 67,
  "P_verdicts": {
-  "P?": 48,
+  "P?": 49,
   "A": 9,
   "R": 9
  },
@@ -276,6 +276,14 @@
    "file": "open_problems_fresh/o267_lrd_reddening_micro/README.md",
    "line": 9,
    "text": "結構紅化定律 `dβ/dℓ = 88/21` 之全部輸入皆有 88-ring 算子身份（ℚ(ζ₁₇₆) 精確：`88 = Σ_odd = 2N_d`、",
+   "class": "P?",
+   "note": "未裁決"
+  },
+  {
+   "record": "O4",
+   "file": "open_problems_fresh/o4_fib_motivation/04_open_issues.md",
+   "line": 172,
+   "text": "| O4-9 | 真 λ₂=0.1577643 之算子身份 | ⚫ **作廢**（只屬 `a5_nodes_true` 圖，非正典）|",
    "class": "P?",
    "note": "未裁決"
   },
@@ -702,6 +710,12 @@
    "text": "結構紅化定律 `dβ/dℓ = 88/21` 之全部輸入皆有 88-ring 算子身份（ℚ(ζ₁₇₆) 精確：`88 = Σ_odd = 2N_d`、"
   },
   {
+   "record": "O4",
+   "file": "open_problems_fresh/o4_fib_motivation/04_open_issues.md",
+   "line": 172,
+   "text": "| O4-9 | 真 λ₂=0.1577643 之算子身份 | ⚫ **作廢**（只屬 `a5_nodes_true` 圖，非正典）|"
+  },
+  {
    "record": "O176",
    "file": "open_problems_fresh/o176_adjudication_followup/final_result.md",
    "line": 9,
@@ -834,6 +848,6 @@
    "text": "C  R2-R3 標籤本體：算子身份之**平凡性**"
   }
  ],
- "verdict": "The 216-line '?' bucket is not a bag of unknowns: it splits into N (self-declared unclosed, 96), R (pointers to other O's, 11), M (meta/terminology, 74) and P (genuine claims, 67). Of the 66 distinct P claims, 9 are genuine operator identities (SM charged-current vertex, degree-20 field element, F-symbol sign, T_pipe channel) and the majority are class-B constructions (constant+-constant, B^2 rewrite, 123+1, c/45, a=1 identity) which R51 already showed carry at most ~1.9 bits.",
+ "verdict": "The 216-line '?' bucket is not a bag of unknowns: it splits into N (self-declared unclosed, 96), R (pointers to other O's, 11), M (meta/terminology, 74) and P (genuine claims, 68). Of the 67 distinct P claims, 9 are genuine operator identities (SM charged-current vertex, degree-20 field element, F-symbol sign, T_pipe channel) and the majority are class-B constructions (constant+-constant, B^2 rewrite, 123+1, c/45, a=1 identity) which R51 already showed carry at most ~1.9 bits.",
  "total": "PASS"
 }
