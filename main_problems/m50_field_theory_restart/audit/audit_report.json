@@ -1,13 +1,13 @@
 {
- "scripts": 96,
- "total_pass": 814,
+ "scripts": 97,
+ "total_pass": 822,
  "total_fail": 1,
- "total_checks": 815,
+ "total_checks": 823,
  "nonzero_or_fail": [
   "03_r2_operator_inventory.py"
  ],
  "mismatch_vs_backup": [],
- "compare_dir": "/home/wsl/backups/m50_base112_20261225T164832Z",
+ "compare_dir": "/home/wsl/backups/m50_base115_20261225T175653Z",
  "rows": [
   {
    "script": "01_r1_content_dof.py",
@@ -1348,6 +1348,20 @@
    "stdout_lines": 9,
    "base_pass": 7,
    "base_checks": 7,
+   "gate_match": true,
+   "stdout_match": true,
+   "json_match": null
+  },
+  {
+   "script": "97_r91_bk2_no_z2_criteria.py",
+   "exit": 0,
+   "pass": 8,
+   "fail": 0,
+   "checks": 8,
+   "json": null,
+   "stdout_lines": 10,
+   "base_pass": 8,
+   "base_checks": 8,
    "gate_match": true,
    "stdout_match": true,
    "json_match": null
