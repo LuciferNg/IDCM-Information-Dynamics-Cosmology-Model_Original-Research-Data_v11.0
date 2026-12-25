@@ -1,13 +1,13 @@
 {
- "scripts": 89,
- "total_pass": 770,
+ "scripts": 90,
+ "total_pass": 776,
  "total_fail": 1,
- "total_checks": 771,
+ "total_checks": 777,
  "nonzero_or_fail": [
   "03_r2_operator_inventory.py"
  ],
  "mismatch_vs_backup": [],
- "compare_dir": "/home/wsl/backups/m50_base91_20261224T234731Z",
+ "compare_dir": "/home/wsl/backups/m50_base94_20261225T063519Z",
  "rows": [
   {
    "script": "01_r1_content_dof.py",
@@ -1242,6 +1242,20 @@
   },
   {
    "script": "89_r83_q7_reopen_eh_loophole.py",
+   "exit": 0,
+   "pass": 6,
+   "fail": 0,
+   "checks": 6,
+   "json": null,
+   "stdout_lines": 8,
+   "base_pass": 6,
+   "base_checks": 6,
+   "gate_match": true,
+   "stdout_match": true,
+   "json_match": null
+  },
+  {
+   "script": "90_r84_qr1_xi_fixed_or_cw.py",
    "exit": 0,
    "pass": 6,
    "fail": 0,

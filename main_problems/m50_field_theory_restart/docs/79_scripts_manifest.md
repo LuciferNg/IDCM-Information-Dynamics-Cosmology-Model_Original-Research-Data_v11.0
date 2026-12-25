@@ -140,3 +140,4 @@ oneoff／probes          無 —— 本記錄全部探針為 `python3 -c`／here
 | 87 | `87_r81_ck3_potential_texture_interface.py` | `87_r81_ck3_potential_texture_interface.json` | 146_r81_vacuum_class_and_ck3.md §二 |
 | 88 | `88_r82_zy6_stab2_region.py` | `88_r82_zy6_stab2_region.json` | 147_r82_zy6_stab2_region.md §一 |
 | 89 | `89_r83_q7_reopen_eh_loophole.py` | `89_r83_q7_reopen_eh_loophole.json` | 148_r83_q7_reopen_eh_loophole.md §一 |
+| 90 | `90_r84_qr1_xi_fixed_or_cw.py` | `90_r84_qr1_xi_fixed_or_cw.json` | 149_r84_qr1_xi_fixed_or_cw.md §一 |
