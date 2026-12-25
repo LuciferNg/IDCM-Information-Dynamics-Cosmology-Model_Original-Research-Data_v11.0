@@ -6,6 +6,9 @@
 ########## O125 ##########
   O125 | open_problems_fresh/o125_scattering_amplitudes/docs/06_helicity_operatorization.md:7 | > **核心**: docs/05 §6 只做到「極化 = Z₂」嘅**結構對應**; 本檔補上**算子身份** — 推導出 ĥ 並證明 ĥ² = 1 **強迫** λ = ±1。
 
+########## O13 ##########
+   O13 | open_problems_fresh/o13_np_ratio_mechanism/02_structural_derivation.md:230 | - §2.5 之「W-field 投影機制」仍保留為**候選機制**，但判詞由 🟢 → **🟡**（指派未達算子身份）。
+
 ########## O142 ##########
   O142 | open_problems_fresh/o142_boson_mass_derivation/01_problem_record.md:47 | | 13 | v13 | `scripts/10_alpha_s_principle_first.py` + `data/10_alpha_s_principle_first.json` + `docs/11_alpha_s_principle_first.md` | **原理優先重推三開放問題** → **14/14 PASS**；**v13b/c 深化** (docs/11 §3.6-3.7): Λ_IDCM/M
   O142 | open_problems_fresh/o142_boson_mass_derivation/01_problem_record.md:63 | | 29 | R4 生成閉合＋R1 排除 v22 | `scripts/16_v22_r4_generation_closure.py` + `docs/28_v22_r4_generation_closure.md` | **只攻 O142 範圍**（2026-10-14）: **R4 生成機制 🟡→🟢 框架內閉合**——core=√λ_max·M₀ 展開為 v16（λ_max 算子身份）＋v19（M₀=κ²/ω_

@@ -26,6 +26,12 @@
 ########## O125 ##########
   O125 | open_problems_fresh/o125_scattering_amplitudes/scripts/05_helicity_operator.py:8 | 「對應」Z₂ 分級, 但**冇算子**。本腳本補上算子身份 (operatorization):
 
+########## O13 ##########
+   O13 | open_problems_fresh/o13_np_ratio_mechanism/01_problem_record.md:163 | **去向**：Q1 耦合角色之算子身份（本 O 待推）；Q2 合法集適用性 → register note O209；
+   O13 | open_problems_fresh/o13_np_ratio_mechanism/04_residual_attack_20261226.md:100 | 「重子耦合 = 三夸克 γ 乘積」係 ansatz，未導出算子身份 ⟹ 機制未閉。
+   O13 | open_problems_fresh/o13_np_ratio_mechanism/05_coincidence_audit_20261226.md:6 | > **承接**：`04_residual_attack_20261226.md` 之殘留 Q1（耦合算子身份）／Q5（1/L₄ vs γ₇/γ₂₀ 判別）／Q6（η 相關性可測性）
+   O13 | open_problems_fresh/o13_np_ratio_mechanism/scripts/07_coincidence_audit.py:5 | 承接 06 殘留攻堅：Q1（耦合角色算子身份）、Q5（1/L₄ vs γ₇/γ₂₀ 判別）、Q6（η 相關性可測性）。
+
 ########## O136 ##########
   O136 | open_problems_fresh/o136_quark_mass_spectrum/SESSION_START.md:75 | - T1: P_f 統一結構 — 全部 P_f 有冇單一算子身份? (E_proj = 28.5 = ?)
   O136 | open_problems_fresh/o136_quark_mass_spectrum/docs/04_quark_mass_mechanism_attack.md:49 | - T1: P_f 統一結構 — 全部 P_f 有冇單一算子身份? (E_proj = 28.5 = ?)
@@ -289,6 +295,7 @@
 
 ########## O4 ##########
     O4 | open_problems_fresh/o4_fib_motivation/04_open_issues.md:172 | | O4-9 | 真 λ₂=0.1577643 之算子身份 | ⚫ **作廢**（只屬 `a5_nodes_true` 圖，非正典）|
+    O4 | open_problems_fresh/o4_fib_motivation/audit_backup_20261226c/04_open_issues.md:172 | | O4-9 | 真 λ₂=0.1577643 之算子身份 | ⚫ **作廢**（只屬 `a5_nodes_true` 圖，非正典）|
 
 ########## O48 ##########
    O48 | open_problems_fresh/o48_prime_peak/01_problem_record.md:475 | - 谷深/σ 算子身份需新檢驗 (corr 唔夠敏感: χ² 或 lensing 前向模型)

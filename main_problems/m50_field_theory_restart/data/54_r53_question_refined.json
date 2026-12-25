@@ -1,16 +1,16 @@
 {
  "schema": "m50/54_r53_question_refined",
- "question_bucket": 249,
+ "question_bucket": 254,
  "refined_counts": {
-  "N": 96,
+  "N": 97,
   "R": 11,
   "M": 74,
-  "P": 68
+  "P": 72
  },
- "P_lines": 68,
- "P_distinct": 67,
+ "P_lines": 72,
+ "P_distinct": 70,
  "P_verdicts": {
-  "P?": 49,
+  "P?": 52,
   "A": 9,
   "R": 9
  },
@@ -368,6 +368,22 @@
    "note": "未裁決"
   },
   {
+   "record": "O13",
+   "file": "open_problems_fresh/o13_np_ratio_mechanism/04_residual_attack_20261226.md",
+   "line": 100,
+   "text": "「重子耦合 = 三夸克 γ 乘積」係 ansatz，未導出算子身份 ⟹ 機制未閉。",
+   "class": "P?",
+   "note": "未裁決"
+  },
+  {
+   "record": "O13",
+   "file": "open_problems_fresh/o13_np_ratio_mechanism/05_coincidence_audit_20261226.md",
+   "line": 6,
+   "text": "> **承接**：`04_residual_attack_20261226.md` 之殘留 Q1（耦合算子身份）／Q5（1/L₄ vs γ₇/γ₂₀ 判別）／Q6（η 相關性可測性）",
+   "class": "P?",
+   "note": "未裁決"
+  },
+  {
    "record": "O209",
    "file": "open_problems_fresh/o209_selection_algebra/docs/19_inverse_cost.md",
    "line": 22,
@@ -508,6 +524,14 @@
    "file": "open_problems_fresh/o177_pool_turnover_364/scripts/01_verify_364.py",
    "line": 3,
    "text": "O177 script 01 — 364 池/圈算子身份驗證 (Operator Identity of the Pool Turnover)",
+   "class": "P?",
+   "note": "未裁決"
+  },
+  {
+   "record": "O13",
+   "file": "open_problems_fresh/o13_np_ratio_mechanism/scripts/07_coincidence_audit.py",
+   "line": 5,
+   "text": "承接 06 殘留攻堅：Q1（耦合角色算子身份）、Q5（1/L₄ vs γ₇/γ₂₀ 判別）、Q6（η 相關性可測性）。",
    "class": "P?",
    "note": "未裁決"
   },
@@ -740,6 +764,18 @@
    "text": "- MCMC 反推值 (41.91≈42) 同整數算子身份 (42 = 2·3·7) 要分開"
   },
   {
+   "record": "O13",
+   "file": "open_problems_fresh/o13_np_ratio_mechanism/04_residual_attack_20261226.md",
+   "line": 100,
+   "text": "「重子耦合 = 三夸克 γ 乘積」係 ansatz，未導出算子身份 ⟹ 機制未閉。"
+  },
+  {
+   "record": "O13",
+   "file": "open_problems_fresh/o13_np_ratio_mechanism/05_coincidence_audit_20261226.md",
+   "line": 6,
+   "text": "> **承接**：`04_residual_attack_20261226.md` 之殘留 Q1（耦合算子身份）／Q5（1/L₄ vs γ₇/γ₂₀ 判別）／Q6（η 相關性可測性）"
+  },
+  {
    "record": "O209",
    "file": "open_problems_fresh/o209_selection_algebra/docs/19_inverse_cost.md",
    "line": 22,
@@ -824,6 +860,12 @@
    "text": "O177 script 01 — 364 池/圈算子身份驗證 (Operator Identity of the Pool Turnover)"
   },
   {
+   "record": "O13",
+   "file": "open_problems_fresh/o13_np_ratio_mechanism/scripts/07_coincidence_audit.py",
+   "line": 5,
+   "text": "承接 06 殘留攻堅：Q1（耦合角色算子身份）、Q5（1/L₄ vs γ₇/γ₂₀ 判別）、Q6（η 相關性可測性）。"
+  },
+  {
    "record": "O209",
    "file": "open_problems_fresh/o209_selection_algebra/scripts/19_inverse_cost.py",
    "line": 8,
@@ -848,6 +890,6 @@
    "text": "C  R2-R3 標籤本體：算子身份之**平凡性**"
   }
  ],
- "verdict": "The 216-line '?' bucket is not a bag of unknowns: it splits into N (self-declared unclosed, 96), R (pointers to other O's, 11), M (meta/terminology, 74) and P (genuine claims, 68). Of the 67 distinct P claims, 9 are genuine operator identities (SM charged-current vertex, degree-20 field element, F-symbol sign, T_pipe channel) and the majority are class-B constructions (constant+-constant, B^2 rewrite, 123+1, c/45, a=1 identity) which R51 already showed carry at most ~1.9 bits.",
+ "verdict": "The 216-line '?' bucket is not a bag of unknowns: it splits into N (self-declared unclosed, 97), R (pointers to other O's, 11), M (meta/terminology, 74) and P (genuine claims, 72). Of the 70 distinct P claims, 9 are genuine operator identities (SM charged-current vertex, degree-20 field element, F-symbol sign, T_pipe channel) and the majority are class-B constructions (constant+-constant, B^2 rewrite, 123+1, c/45, a=1 identity) which R51 already showed carry at most ~1.9 bits.",
  "total": "PASS"
 }

@@ -1,6 +1,6 @@
 {
- "total_lines": 482,
- "question_lines": 249,
+ "total_lines": 493,
+ "question_lines": 254,
  "rows": [
   {
    "record": "O115",
@@ -103,6 +103,30 @@
    "file": "open_problems_fresh/o125_scattering_amplitudes/scripts/05_helicity_operator.py",
    "line": 8,
    "text": "「對應」Z₂ 分級, 但**冇算子**。本腳本補上算子身份 (operatorization):"
+  },
+  {
+   "record": "O13",
+   "file": "open_problems_fresh/o13_np_ratio_mechanism/01_problem_record.md",
+   "line": 163,
+   "text": "**去向**：Q1 耦合角色之算子身份（本 O 待推）；Q2 合法集適用性 → register note O209；"
+  },
+  {
+   "record": "O13",
+   "file": "open_problems_fresh/o13_np_ratio_mechanism/04_residual_attack_20261226.md",
+   "line": 100,
+   "text": "「重子耦合 = 三夸克 γ 乘積」係 ansatz，未導出算子身份 ⟹ 機制未閉。"
+  },
+  {
+   "record": "O13",
+   "file": "open_problems_fresh/o13_np_ratio_mechanism/05_coincidence_audit_20261226.md",
+   "line": 6,
+   "text": "> **承接**：`04_residual_attack_20261226.md` 之殘留 Q1（耦合算子身份）／Q5（1/L₄ vs γ₇/γ₂₀ 判別）／Q6（η 相關性可測性）"
+  },
+  {
+   "record": "O13",
+   "file": "open_problems_fresh/o13_np_ratio_mechanism/scripts/07_coincidence_audit.py",
+   "line": 5,
+   "text": "承接 06 殘留攻堅：Q1（耦合角色算子身份）、Q5（1/L₄ vs γ₇/γ₂₀ 判別）、Q6（η 相關性可測性）。"
   },
   {
    "record": "O136",
@@ -1205,6 +1229,12 @@
   {
    "record": "O4",
    "file": "open_problems_fresh/o4_fib_motivation/04_open_issues.md",
+   "line": 172,
+   "text": "| O4-9 | 真 λ₂=0.1577643 之算子身份 | ⚫ **作廢**（只屬 `a5_nodes_true` 圖，非正典）|"
+  },
+  {
+   "record": "O4",
+   "file": "open_problems_fresh/o4_fib_motivation/audit_backup_20261226c/04_open_issues.md",
    "line": 172,
    "text": "| O4-9 | 真 λ₂=0.1577643 之算子身份 | ⚫ **作廢**（只屬 `a5_nodes_true` 圖，非正典）|"
   },
