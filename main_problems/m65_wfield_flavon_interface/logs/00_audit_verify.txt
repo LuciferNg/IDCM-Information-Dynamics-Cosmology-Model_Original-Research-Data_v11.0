@@ -63,11 +63,16 @@
 [PASS] A3 13_r13_energy_boundedness.py no FAIL lines
 [PASS] A4 13_r13_energy_boundedness.json data n_pass == n_total (4/4)
 [PASS] A5 13_r13_energy_boundedness.py SUMMARY line matches data
+[PASS] A1 14_r14_bounded_pd_family.py EXIT 0 -- 0
+[PASS] A2 14_r14_bounded_pd_family.py stdout == logs/14_r14_bounded_pd_family.txt (byte-identical) -- len out=1071 log=1071
+[PASS] A3 14_r14_bounded_pd_family.py no FAIL lines
+[PASS] A4 14_r14_bounded_pd_family.json data n_pass == n_total (6/6)
+[PASS] A5 14_r14_bounded_pd_family.py SUMMARY line matches data
 [PASS] B1 T1 verdict q_phi = 1 (mod 2)
 [PASS] B2 T2 verdict lambda_mix = 0 (as recorded in R2)
 [PASS] B3 T3 log2 5 = 2.321928094887362
-[PASS] B4 gate totals (15,14,8,13,10,8,12,7,8,6,5,4,4)
-[PASS] B5 total gates 114
+[PASS] B4 gate totals (15,14,8,13,10,8,12,7,8,6,5,4,4,6)
+[PASS] B5 total gates 120
 [PASS] B6 R4 correction recorded: lambda_mix conditional
 [PASS] B7 R5: witness stable + dim-4 residual dof = 1
 [PASS] B8 R6: R4-G5 witness is a saddle
@@ -78,5 +83,6 @@
 [PASS] B13 R11: unsaturated stationary point exists (x != y) and general dim = 4
 [PASS] B14 R12: R11 example is a saddle; unsaturated PD minima exist (75/720)
 [PASS] B15 R13: quartic boundedness fails at the PD example; 0 PD+bounded in grid; V = -125/2 > -123
+[PASS] B16 R14: bounded PD unsaturated family exists (x/y = 2, B > 1/615); R13 0/720 is a grid artefact
 [PASS] C1 no __pycache__ residue -- []
 AUDIT: PASS (0 FAIL)

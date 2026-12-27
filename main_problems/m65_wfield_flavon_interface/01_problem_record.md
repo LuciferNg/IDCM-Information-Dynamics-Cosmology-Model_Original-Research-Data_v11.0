@@ -258,3 +258,19 @@ R13 docs/25 prereg｜docs/26 result｜scripts/13_r13_energy_boundedness.py 4/4
 殘留 R-p：是否存在 PD ∧ 有界之未飽和極小？（格內 0/720，解析未證）
 殘留：R-c、R-d、R-e、R-m
 ```
+
+## §十（續）R14 — 有界 ∧ 正定未飽和族（R-p 收）（2026-12-27；append-only）
+
+```text
+R14 docs/27 prereg｜docs/28 result｜scripts/14_r14_bounded_pd_family.py 6/6（sympy 精確）
+Ansatz：χ = φ = π/2、A = 2B、x = 2y；D = 2/(5r)、d = 2√2/(5r)
+   x = 615/11（10r/11）、y = 615/22（5r/11）⟹ E1 = E2 = E3 = 0 精確
+① c = 0 ⟹ c² = 0 < 4λλ₁ = 16/15129 ⟹ 四次型正定（有界）✓
+② Hessian：H_ρρ = 76/11、H_vv = 64/11、H_ρv = 12√2/11、H_ρχ = H_vχ = 0
+   minor2 = 416/11 > 0；H_χχ = xy(8B−2D) > 0 ⟺ B > 1/615；det > 0 ⟺ B > 1/615
+   ⟹ PD ⟺ B > 1/615（1-param 族）
+③ x/y = 2 ⟹ 未飽和 ✓
+④ V = −1845/22 = −83.864 > V_pure = −123（局部極小）
+★ 更正 R13 之範圍：0/720 只屬該格（t 有理、√x 有理）；此例 t = 1/√2、√x 無理 ⟹ 格以外
+殘留：R-c、R-d、R-e、R-m
+```

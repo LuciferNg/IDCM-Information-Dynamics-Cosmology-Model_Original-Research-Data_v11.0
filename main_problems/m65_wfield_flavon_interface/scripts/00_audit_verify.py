@@ -33,6 +33,8 @@ SCRIPTS = [
      "12_r12_unsaturated_stability.json"),
     ("13_r13_energy_boundedness.py", "13_r13_energy_boundedness.txt",
      "13_r13_energy_boundedness.json"),
+    ("14_r14_bounded_pd_family.py", "14_r14_bounded_pd_family.txt",
+     "14_r14_bounded_pd_family.json"),
 ]
 
 fails = []
@@ -75,15 +77,16 @@ d10 = json.load(open(os.path.join(DATA, "10_r10_dim6_phase.json"), encoding="utf
 d11 = json.load(open(os.path.join(DATA, "11_r11_general_stationary.json"), encoding="utf-8"))
 d12 = json.load(open(os.path.join(DATA, "12_r12_unsaturated_stability.json"), encoding="utf-8"))
 d13 = json.load(open(os.path.join(DATA, "13_r13_energy_boundedness.json"), encoding="utf-8"))
+d14 = json.load(open(os.path.join(DATA, "14_r14_bounded_pd_family.json"), encoding="utf-8"))
 check("B1 T1 verdict q_phi = 1 (mod 2)", d1["verdict"]["q_phi_min"] == 1 and d1["verdict"]["q_phi_mod2"] == 1)
 check("B2 T2 verdict lambda_mix = 0 (as recorded in R2)", d2["verdict"]["lambda_mix"].startswith("0"))
 check("B3 T3 log2 5 = 2.321928094887362", abs(d3["log2_5"] - 2.321928094887362) < 1e-12)
-check("B4 gate totals (15,14,8,13,10,8,12,7,8,6,5,4,4)",
+check("B4 gate totals (15,14,8,13,10,8,12,7,8,6,5,4,4,6)",
       (d1["n_total"], d2["n_total"], d3["n_total"], d4["n_total"], d5["n_total"], d6["n_total"],
        d7["n_total"], d8["n_total"], d9["n_total"], d10["n_total"], d11["n_total"], d12["n_total"],
-       d13["n_total"]) == (15, 14, 8, 13, 10, 8, 12, 7, 8, 6, 5, 4, 4))
-check("B5 total gates 114",
-      sum(d["n_total"] for d in (d1, d2, d3, d4, d5, d6, d7, d8, d9, d10, d11, d12, d13)) == 114)
+       d13["n_total"], d14["n_total"]) == (15, 14, 8, 13, 10, 8, 12, 7, 8, 6, 5, 4, 4, 6))
+check("B5 total gates 120",
+      sum(d["n_total"] for d in (d1, d2, d3, d4, d5, d6, d7, d8, d9, d10, d11, d12, d13, d14)) == 120)
 check("B6 R4 correction recorded: lambda_mix conditional", d4["verdict"]["lambda_mix"].startswith("conditional"))
 check("B7 R5: witness stable + dim-4 residual dof = 1",
       d5["verdict"]["R_f"].startswith("witness is a local minimum") and d5["dim4_dof"]["free"] == 1)
@@ -109,6 +112,9 @@ check("B15 R13: quartic boundedness fails at the PD example; 0 PD+bounded in gri
       d13["pd_example"]["bounded"] is False
       and d13["scan"]["quadrants"]["PD+bounded"] == 0
       and d13["pd_example"]["V"] == "-125/2")
+check("B16 R14: bounded PD unsaturated family exists (x/y = 2, B > 1/615); R13 0/720 is a grid artefact",
+      d14["family"]["ratio"] == "x/y = 2" and d14["family"]["B_threshold"] == "1/615"
+      and d14["verdict"]["R_p"].startswith("YES"))
 
 # no __pycache__ residue
 pyc = []

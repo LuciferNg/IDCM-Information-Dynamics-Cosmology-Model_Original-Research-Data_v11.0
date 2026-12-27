@@ -1,0 +1,63 @@
+{
+ "gates": [
+  [
+   "G1 sympy: stationarity at x = 615/11, y = 615/22, chi = phi = pi/2, A = 2B, d = 2 sqrt2/(5r): E1 = 0, E2 = 0, E3 = 0",
+   true,
+   "{'E1': '0', 'E2': '0', 'E3': '0'}"
+  ],
+  [
+   "G2 c = A + 2B cos2chi = 0 => c^2 = 0 < 4 lam lam1 = 16/15129 => quartic positive definite (bounded)",
+   true,
+   "{'c': '0', 'bound': '16/15129'}"
+  ],
+  [
+   "G3 Hessian: H_rr = 76/11 (= 76/11), H_vv = 64/11 (= 64/11), H_rv = 12*sqrt(2)/11, H_rc = 0, H_vc = 0, H_cc = 1512900*B/121 - 2460/121 (= xy(8B-2D)), minor2 = 416/11 (= 4576/121 > 0), det = 629366400*B/1331 - 1023360/1331",
+   true,
+   ""
+  ],
+  [
+   "G3b PD iff B > D/4 = 1/615 (= 1/615): H_cc = 1512900*B/121 - 2460/121 > 0; det = 629366400*B/1331 - 1023360/1331 > 0 there",
+   true,
+   "{'B_threshold': '1/615'}"
+  ],
+  [
+   "G4 unsaturated: x = 615/11 != y = 615/22 (x/y = 2); V = -1845/22 (= -165 r/121 = -20295/242) > V_pure = -123",
+   true,
+   "{'x': '615/11', 'y': '615/22', 'V': '-1845/22', 'V_pure': '-123'}"
+  ],
+  [
+   "G5 verdict: R-p = YES -- bounded (c = 0) + PD (B > 1/615) unsaturated stationary family exists; R13's 0/720 is a grid artefact (t = 1/sqrt2 irrational, sqrt(x) irrational)",
+   true,
+   ""
+  ]
+ ],
+ "n_pass": 6,
+ "n_total": 6,
+ "family": {
+  "x": "615/11",
+  "y": "615/22",
+  "ratio": "x/y = 2",
+  "chi": "pi/2",
+  "phi": "pi/2",
+  "A": "2B",
+  "d": "2*sqrt(2)/(5r)",
+  "D": "4/615",
+  "B_threshold": "1/615"
+ },
+ "hessian": {
+  "Hrr": "76/11",
+  "Hvv": "64/11",
+  "Hrv": "12*sqrt(2)/11",
+  "Hcc": "1512900*B/121 - 2460/121",
+  "minor2": "416/11",
+  "det": "629366400*B/1331 - 1023360/1331"
+ },
+ "energy": {
+  "V": "-1845/22",
+  "V_pure": "-123"
+ },
+ "verdict": {
+  "R_p": "YES: bounded PD unsaturated family exists (B > 1/615)",
+  "R13_scope": "0/720 was a grid artefact"
+ }
+}
