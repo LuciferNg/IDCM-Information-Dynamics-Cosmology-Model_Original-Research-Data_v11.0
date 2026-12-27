@@ -1,0 +1,6 @@
+[PASS] G1 neutral operator counts (deg2, deg3, deg4): q=0 -> (4, 8, 20) ; q=1 -> (2, 0, 14) ; q=2 -> (2, 0, 8) ; q=3 -> (2, 0, 8) -- {'0': [4, 8, 20], '1': [2, 0, 14], '2': [2, 0, 8], '3': [2, 0, 8]}
+[PASS] G2 deg3 neutral = 0 <=> q != 0 (for q in {0,1,2,3}): True
+[PASS] G3 q=0 deg-2 neutral = 4 (Phi^2, PhiPhiBar, PhiBar^2, |W|^2): [(0, 0, 1, 1, 1), (0, 2, 0, 0, 1), (1, 1, 0, 0, 1), (2, 0, 0, 0, 1)] -- [(0, 0, 1, 1, 1), (0, 2, 0, 0, 1), (1, 1, 0, 0, 1), (2, 0, 0, 0, 1)]
+[PASS] G4 verdict: R-c (existence of the Z2 charge) <=> K8's phi -> -phi condition (K8 is conditional, see Z8) => R-c cannot be closed inside this O; its position is now pinned to K8's 4th condition
+[PASS] G5 record (M57 R27, 2026-12-28T01:13): face reading is conditional on lambda(V5) = 2; 10 (S3) and 6 (D5) modules have no graph spectrum => the spectral condition does not cover their lambda; 44-point readings remain excluded (min m5 = 2)
+SUMMARY: 5/5 PASS
