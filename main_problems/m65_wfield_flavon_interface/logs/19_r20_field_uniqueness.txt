@@ -1,0 +1,10 @@
+[PASS] G1 6-point model (A5 on 6 Sylow-5 subgroups): chi5 = #fix - 1 distribution {-1: 20, 0: 24, 1: 15, 5: 1} ; <chi5,chi5> = 1 -- {'-1': 20, '0': 24, '1': 15, '5': 1}
+[PASS] G2 integral 5x5 model (f_i = e_i - e_6) over Q: integer entries = True ; trace = chi5 for all g: True
+[PASS] G3 dim End_A5(V5) over Q (integral model) = 1 (must be 1, same as the Q(sqrt5) model) -- {'dim': 1}
+[PASS] G4 character field: 1 + 2cos(2pi/5) = phi = (1+sqrt5)/2 (True), phi^2 - phi - 1 = 0 (True), phi not in Q (deg 2) => character field of A5 = Q(sqrt5)
+[PASS] G5 Q(sqrt n) = Q(sqrt5) <=> squarefree part(n) = 5; n <= 200 hits = [5, 20, 45, 80, 125, 180] == 5k^2 [5, 20, 45, 80, 125, 180]
+[PASS] G6 sqrt2 not in Q(sqrt5): a^2+5b^2=2 with 2ab=0 => b=0 needs 2 a rational square (False), a=0 needs 2/5 a rational square (False) => neither
+[PASS] G6b (Z/5)^x = {1,2,3,4} cyclic (2 is a generator: powers [1, 2, 4, 3]); subgroups = [[1], [1, 4], [1, 2, 3, 4]] ; index-2 subgroups = 1 (unique => unique quadratic subfield)
+[PASS] G7 Q(zeta5) has degree 4 and Gal = (Z/5)^x = Z/4 cyclic => unique quadratic subfield = Q(sqrt5) => Q(sqrt2) not a subfield of Q(zeta5)
+[PASS] G8 dodecahedron Laplacian spectrum in Q(sqrt5): trace = 60 (= 20*3 = 60: True), total multiplicity 20 (= 20: True); R14's sqrt2 = solution of t^2 = 1/2 (rational quadratic), not a field of the structure
+SUMMARY: 9/9 PASS

@@ -88,11 +88,16 @@
 [PASS] A3 18_r18_rc_reduction.py no FAIL lines
 [PASS] A4 18_r18_rc_reduction.json data n_pass == n_total (5/5)
 [PASS] A5 18_r18_rc_reduction.py SUMMARY line matches data
+[PASS] A1 19_r20_field_uniqueness.py EXIT 0 -- 0
+[PASS] A2 19_r20_field_uniqueness.py stdout == logs/19_r20_field_uniqueness.txt (byte-identical) -- len out=1375 log=1375
+[PASS] A3 19_r20_field_uniqueness.py no FAIL lines
+[PASS] A4 19_r20_field_uniqueness.json data n_pass == n_total (9/9)
+[PASS] A5 19_r20_field_uniqueness.py SUMMARY line matches data
 [PASS] B1 T1 verdict q_phi = 1 (mod 2)
 [PASS] B2 T2 verdict lambda_mix = 0 (as recorded in R2)
 [PASS] B3 T3 log2 5 = 2.321928094887362
-[PASS] B4 gate totals (15,14,8,13,10,8,12,7,8,6,5,4,4,6,8,6,6,5)
-[PASS] B5 total gates 145
+[PASS] B4 gate totals (15,14,8,13,10,8,12,7,8,6,5,4,4,6,8,6,6,5,9)
+[PASS] B5 total gates 154
 [PASS] B6 R4 correction recorded: lambda_mix conditional
 [PASS] B7 R5: witness stable + dim-4 residual dof = 1
 [PASS] B8 R6: R4-G5 witness is a saddle
@@ -108,5 +113,6 @@
 [PASS] B18 R16: subgroup count 59; m5=1 natural sets = 4 (20,12,10,6); 44-point min m5 = 2
 [PASS] B19 R17: commutant dim 1 (scalar); Aut(C88)=176; R-c rewritten as Schur direction no-go
 [PASS] B20 R18: q=0 gives (4,8,20); deg3 neutral = 0 <=> q != 0; R-c pinned to K8's phi->-phi
+[PASS] B21 R20: V5 defined over Q (integral 6-point model) and dim End over Q = 1; character field = Q(sqrt5)
 [PASS] C1 no __pycache__ residue -- []
 AUDIT: PASS (0 FAIL)
