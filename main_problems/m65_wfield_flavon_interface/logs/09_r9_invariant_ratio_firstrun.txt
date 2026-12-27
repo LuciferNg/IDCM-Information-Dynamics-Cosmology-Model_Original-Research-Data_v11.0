@@ -1,0 +1,10 @@
+[PASS] G1 dim Inv^4 = 2 (expected 2; reproduces n_4 = 2) -- 2
+Traceback (most recent call last):
+  File "/home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m65_wfield_flavon_interface/scripts/09_r9_invariant_ratio.py", line 112, in <module>
+    alpha = (eta2_vec[k1] * I2[k2] - eta2_vec[k2] * I2[k1]) / det
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~
+  File "/usr/lib/python3.13/fractions.py", line 665, in forward
+    return monomorphic_operator(a, b)
+  File "/usr/lib/python3.13/fractions.py", line 813, in _div
+    raise ZeroDivisionError('Fraction(%s, 0)' % db)
+ZeroDivisionError: Fraction(1, 0)

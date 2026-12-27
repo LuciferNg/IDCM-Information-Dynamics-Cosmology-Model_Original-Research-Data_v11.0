@@ -26,6 +26,7 @@ SCRIPTS = [
     ("07_r7_null_vev_escape.py", "07_r7_null_vev_escape.txt", "07_r7_null_vev_escape.json"),
     ("08_r8_stationary_completeness.py", "08_r8_stationary_completeness.txt",
      "08_r8_stationary_completeness.json"),
+    ("09_r9_invariant_ratio.py", "09_r9_invariant_ratio.txt", "09_r9_invariant_ratio.json"),
 ]
 
 fails = []
@@ -63,14 +64,15 @@ d5 = json.load(open(os.path.join(DATA, "05_r5_stability_dofs.json"), encoding="u
 d6 = json.load(open(os.path.join(DATA, "06_r6_second_witness_saddle.json"), encoding="utf-8"))
 d7 = json.load(open(os.path.join(DATA, "07_r7_null_vev_escape.json"), encoding="utf-8"))
 d8 = json.load(open(os.path.join(DATA, "08_r8_stationary_completeness.json"), encoding="utf-8"))
+d9 = json.load(open(os.path.join(DATA, "09_r9_invariant_ratio.json"), encoding="utf-8"))
 check("B1 T1 verdict q_phi = 1 (mod 2)", d1["verdict"]["q_phi_min"] == 1 and d1["verdict"]["q_phi_mod2"] == 1)
 check("B2 T2 verdict lambda_mix = 0 (as recorded in R2)", d2["verdict"]["lambda_mix"].startswith("0"))
 check("B3 T3 log2 5 = 2.321928094887362", abs(d3["log2_5"] - 2.321928094887362) < 1e-12)
-check("B4 gate totals (15,14,8,13,10,8,12,7)",
+check("B4 gate totals (15,14,8,13,10,8,12,7,8)",
       (d1["n_total"], d2["n_total"], d3["n_total"], d4["n_total"], d5["n_total"], d6["n_total"],
-       d7["n_total"], d8["n_total"]) == (15, 14, 8, 13, 10, 8, 12, 7))
-check("B5 total gates 87",
-      sum(d["n_total"] for d in (d1, d2, d3, d4, d5, d6, d7, d8)) == 87)
+       d7["n_total"], d8["n_total"], d9["n_total"]) == (15, 14, 8, 13, 10, 8, 12, 7, 8))
+check("B5 total gates 95",
+      sum(d["n_total"] for d in (d1, d2, d3, d4, d5, d6, d7, d8, d9)) == 95)
 check("B6 R4 correction recorded: lambda_mix conditional", d4["verdict"]["lambda_mix"].startswith("conditional"))
 check("B7 R5: witness stable + dim-4 residual dof = 1",
       d5["verdict"]["R_f"].startswith("witness is a local minimum") and d5["dim4_dof"]["free"] == 1)
@@ -82,6 +84,8 @@ check("B9 R7: null-VEV escape open + B = 2I - J/3 label corrected",
 check("B10 R8: stationary branches complete (3) and residual dof corrected to 2",
       d8["verdict"]["dof"] == "2" and d8["dof"]["dim"] == 2
       and d8["verdict"]["completeness"].startswith("3 branches"))
+check("B11 R9: dim Inv^(2,2) = 6 reproduced; R-b input-gated",
+      d9["dim_inv22"] == "6" and d9["verdict"]["R_b"].startswith("input-gated"))
 
 # no __pycache__ residue
 pyc = []

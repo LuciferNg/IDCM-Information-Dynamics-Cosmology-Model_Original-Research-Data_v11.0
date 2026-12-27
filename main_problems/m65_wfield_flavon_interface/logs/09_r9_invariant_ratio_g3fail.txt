@@ -1,0 +1,8 @@
+[PASS] G1 dim Inv^4 = 2 (expected 2; reproduces n_4 = 2) -- 2
+[PASS] G2 eta^2 = alpha I1 + beta I2 (unique rational alpha, beta) -- {'alpha': '6', 'beta': '25/9'}
+[FAIL] G3 ratio alpha:beta = 54/25  (compare M57: 647700 : 996007 = 647700/996007 or reciprocal 996007/647700) -- {'ratio': '54/25'}
+[PASS] G4 dim Inv^{(2,2)} = (1/60) sum |chi_{Sym^2}|^2 = 6 (expected 6) -- 6
+[PASS] G5 at the null vector v: alpha*I1(v) + beta*I2(v) = 0 (holomorphic extension of the identity) -- ((0+0√6) + i·(0+0√6))
+[PASS] G6 I2(v)/I1(v) = -alpha/beta = ((-54/25+0√6) + i·(0+0√6)) (complex exact) -- ((-54/25+0√6) + i·(0+0√6))
+[PASS] G7 verdict: R-b requires inputs -- M57 R26 confirmed lambda_2 sign has no structural source; complex branch carries 6 quartic invariants (4 extra) => escape input-gated
+SUMMARY: 6/7 PASS
