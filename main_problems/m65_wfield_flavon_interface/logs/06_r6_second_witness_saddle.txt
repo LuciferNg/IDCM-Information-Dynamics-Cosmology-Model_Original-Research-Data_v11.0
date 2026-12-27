@@ -1,0 +1,11 @@
+[PASS] G1 R4-G5 witness (A=0, d=2B, chi=pi/4): Hessian det = -256 B^2 r^3 < 0 => SADDLE (not a minimum) -- (-59547744 + 0*sqrt(r))
+[PASS] G2 F2 family det = -512 B r^2 cos2chi - 256 B^2 r^3 sin^2(2chi) (exact in Q(sqrt r)) -- (208568394/15625 + 0*sqrt(r))
+[PASS] G3 F2 example (cos2chi=-4/5, sin2chi=3/5, sin(chi-phi)=-1, B=1/100, A=8B/5, d=6B/5): residuals = 0 and det > 0 => local minimum with d != 0 -- {'res': ['0', '0', '0'], 'det': '(208568394/15625 + 0*sqrt(r))'}
+[PASS] G4 witness global minimum: V - V_pure = 2B v^2 rho^2 (1+cos2chi) >= 0 with equality iff cos2chi = -1 -- ['0', '15129/10', '15129/2', '10086', '15129']
+[PASS] G5 dim-6 mixed: 12 types = 2 modulus-type (c=e) + 10 chi-type (c!=e) -- {'mod': [(1, 1, 2, 2), (2, 2, 1, 1)], 'n_chi': 10}
+   modulus types: [(1, 1, 2, 2), (2, 2, 1, 1)]
+   chi types: [(0, 2, 3, 1), (0, 3, 3, 0), (1, 2, 2, 1), (1, 3, 2, 0), (2, 0, 1, 3), (2, 1, 1, 2), (2, 3, 1, 0), (3, 0, 0, 3), (3, 1, 0, 2), (3, 2, 0, 1)]
+[PASS] G6 boundedness with d: identity (d^2/lambda)t^2 - 2dt + lambda = lambda((d/lambda)t - 1)^2 >= 0 => 2B >= d^2/lambda (B >= d^2/(2 lambda) = 123 d^2/4) is sufficient for both branches -- {'Bmin_coeff': '123/4'}
+[PASS] G6b interior branch at B = d^4? check: B = d^2/(2 lambda) => lambda - d^2/(4B) = lambda/2 > 0 -- 1/41
+[PASS] G7 verdict: R4-G5 witness is a saddle; F2 has stable minima with d != 0; boundedness B >= d^2/(2 lambda); witness is global minimum; dim-6 12 types (2 modulus + 10 chi)
+SUMMARY: 8/8 PASS

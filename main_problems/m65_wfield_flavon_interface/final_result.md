@@ -1,9 +1,9 @@
 # M65 — W-field（環側）↔ A₅ flavon（形狀側）之接口：荷、耦合係數、共同起源
 
-## 狀態: 🟡 partial（五輪｜**60/60 gates PASS**｜審計 33/33 PASS）｜T2 🟡 條件性（λ_mix = 0 僅在純模數界面；R4 自更正）、T1 🟡 條件性（q_φ = 1）、T3 🟡 內容（log₂5 bit）
+## 狀態: 🟡 partial（六輪｜**68/68 gates PASS**｜審計 39/39 PASS）｜T2 🟡 條件性（λ_mix = 0 僅在純模數界面；R4 自更正）、T1 🟡 條件性（q_φ = 1）、T3 🟡 內容（log₂5 bit）
 
-> 版本：v11.0｜判詞日：2026-12-27｜R1(T1 荷)｜R2(T2 λ_mix)｜R3(T3 扇區數)｜R4(自更正＋dim-5/6＋相位)｜R5(穩定性＋dof)
-> 機核：`01_r1_charge.py` 15/15｜`02_r2_lambda_mix.py` 14/14｜`03_r3_sector_count.py` 8/8｜`04_r4_generic_interface.py` 13/13｜`05_r5_stability_dofs.py` 10/10｜`00_audit_verify.py` 33/33
+> 版本：v11.0｜判詞日：2026-12-27｜R1(T1 荷)｜R2(T2 λ_mix)｜R3(T3 扇區數)｜R4(自更正＋dim-5/6＋相位)｜R5(穩定性＋dof)｜R6(鞍點＋F2 族＋有界界)
+> 機核：`01` 15/15｜`02` 14/14｜`03` 8/8｜`04` 13/13｜`05` 10/10｜`06` 8/8｜`00_audit_verify.py` 39/39
 > 審計：三支逐字節重現（L1 復現）；`scripts/00_audit_verify.py` 0 FAIL；無 `__pycache__` 殘留
 > 首跑 FAIL 記錄：`logs/01_r1_charge_firstrun.txt`（G6 判準寫錯：平均當 dim；已改，原樣保留）
 
@@ -114,4 +114,17 @@ Q2 有界於下（d = 0）：|A − 2|B|| ≤ 2λ = 4/123；見證 A = 2B ⟹ c 
 Q3 dim-6（R-g）：45 混合收縮 → 12 型 → 有效 ≥ 12 ⟹ 真空方程 3 ⟹ dof ≥ 9（型數計，未逐項解）
 Q4 dof 會計：dim-4 混合 7 算子 → 4 個真空有效實參（A、B、|d|、φ）→ 3 條駐點方程 → ★ 殘餘 1 個自由 dof
    （M57 G4 之「1 dof」同值不同身份：彼計一項係數 λ_mix；本 O 計 4 − 3）
+```
+
+## R6 結果（2026-12-27；append-only）
+
+```text
+機核 scripts/06_r6_second_witness_saddle.py 8/8｜docs/11、12｜殘留 R-h、R-i
+Q1 ★ R4 G5 之第二見證（A=0, d=2B, χ=π/4）Hessian det = −256 B² r³ < 0 ⟹ 鞍點（唔係極小）
+   ⟹ 該見證只證駐點存在；「d ≠ 0 可穩定」改由 F2 例支撐（docs/08 §六 已更正）
+Q2 F2 族（cos(χ−φ)=0、A=−2Bcos2χ、d=−2B sin2χ/sin(χ−φ)）det = −512Br²cos2χ − 256B²r³sin²2χ
+   正定 ⟺ cos2χ < 0 且 2|cos2χ| > B r sin²2χ；例：cos2χ=−4/5、sin2χ=3/5、sin(χ−φ)=−1、B=1/100
+   ⟹ A=8B/5、d=6B/5、殘差 0、det=208568394/15625 > 0 ⟹ d ≠ 0 之穩定局部極小存在
+Q3 有界界（R-h）：充分條件 B ≥ d²/(2λ) = 123 d²/4（AM-GM 恆等式）
+Q4 全局極小（R-i）：見證 V − V_pure = 2Bv²ρ²(1+cos2χ) ≥ 0 ⟹ 全局極小（與純真空等能量）
 ```

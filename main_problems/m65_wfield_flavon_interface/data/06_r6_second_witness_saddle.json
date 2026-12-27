@@ -1,0 +1,70 @@
+{
+ "gates": [
+  [
+   "G1 R4-G5 witness (A=0, d=2B, chi=pi/4): Hessian det = -256 B^2 r^3 < 0 => SADDLE (not a minimum)",
+   true,
+   "(-59547744 + 0*sqrt(r))"
+  ],
+  [
+   "G2 F2 family det = -512 B r^2 cos2chi - 256 B^2 r^3 sin^2(2chi) (exact in Q(sqrt r))",
+   true,
+   "(208568394/15625 + 0*sqrt(r))"
+  ],
+  [
+   "G3 F2 example (cos2chi=-4/5, sin2chi=3/5, sin(chi-phi)=-1, B=1/100, A=8B/5, d=6B/5): residuals = 0 and det > 0 => local minimum with d != 0",
+   true,
+   "{'res': ['0', '0', '0'], 'det': '(208568394/15625 + 0*sqrt(r))'}"
+  ],
+  [
+   "G4 witness global minimum: V - V_pure = 2B v^2 rho^2 (1+cos2chi) >= 0 with equality iff cos2chi = -1",
+   true,
+   "['0', '15129/10', '15129/2', '10086', '15129']"
+  ],
+  [
+   "G5 dim-6 mixed: 12 types = 2 modulus-type (c=e) + 10 chi-type (c!=e)",
+   true,
+   "{'mod': [(1, 1, 2, 2), (2, 2, 1, 1)], 'n_chi': 10}"
+  ],
+  [
+   "G6 boundedness with d: identity (d^2/lambda)t^2 - 2dt + lambda = lambda((d/lambda)t - 1)^2 >= 0 => 2B >= d^2/lambda (B >= d^2/(2 lambda) = 123 d^2/4) is sufficient for both branches",
+   true,
+   "{'Bmin_coeff': '123/4'}"
+  ],
+  [
+   "G6b interior branch at B = d^4? check: B = d^2/(2 lambda) => lambda - d^2/(4B) = lambda/2 > 0",
+   true,
+   "1/41"
+  ],
+  [
+   "G7 verdict: R4-G5 witness is a saddle; F2 has stable minima with d != 0; boundedness B >= d^2/(2 lambda); witness is global minimum; dim-6 12 types (2 modulus + 10 chi)",
+   true,
+   ""
+  ]
+ ],
+ "n_pass": 8,
+ "n_total": 8,
+ "saddle_witness_det": "(-59547744 + 0*sqrt(r))",
+ "F2_det": "(208568394/15625 + 0*sqrt(r))",
+ "F2_example": {
+  "A": "2/125",
+  "B": "1/100",
+  "d": "3/250",
+  "cos2": "-4/5",
+  "sin2": "3/5"
+ },
+ "boundedness": {
+  "rule": "B >= d^2/(2 lambda)",
+  "coeff": "123/4"
+ },
+ "dim6_types": {
+  "total": 12,
+  "modulus": 2,
+  "chi": 10
+ },
+ "verdict": {
+  "R4_G5": "SADDLE (det < 0)",
+  "d_ne_0": "stable minima exist (F2)",
+  "R_h": "sufficient B >= d^2/(2 lambda) = 123 d^2 / 4",
+  "R_i": "witness is the global minimum (V - V_pure >= 0)"
+ }
+}

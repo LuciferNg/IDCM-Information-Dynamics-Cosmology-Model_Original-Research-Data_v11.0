@@ -164,3 +164,13 @@ Q2 有界於下（d=0）：|A − 2|B|| ≤ 4/123；見證 A = 2B ⟹ 恆滿足
 Q3（R-g）dim-6：45 收縮 → 12 型 ⟹ 有效 ≥ 12 ⟹ dof ≥ 9（型數計，未逐項解）
 Q4 dim-4 dof 會計：7 算子 → 4 有效實參 → 3 方程 → 殘餘 1 自由 dof（與 M57 G4 之 1 dof 同值不同身份）
 ```
+
+## §十（續）R6 — 鞍點、F2 族、有界界（2026-12-27；append-only）
+
+```text
+R6 docs/11 prereg｜docs/12 result｜scripts/06_r6_second_witness_saddle.py 8/8
+★ R4 G5 第二見證（A=0、d=2B、χ=π/4）Hessian det = −256 B² r³ < 0 ⟹ 鞍點（docs/08 §六 已更正）
+F2 族 det = −512 B r² cos2χ − 256 B² r³ sin²2χ ⟹ 正定 ⟺ cos2χ < 0 且 2|cos2χ| > B r sin²2χ
+  例：cos2χ=−4/5、B=1/100 ⟹ A=8B/5、d=6B/5、det=208568394/15625 > 0 ⟹ d≠0 可穩定（局部）
+R-h 有界界（充分）：B ≥ d²/(2λ) = 123 d²/4；R-i 全局極小：V − V_pure = 2Bv²ρ²(1+cos2χ) ≥ 0
+```

@@ -23,12 +23,18 @@
 [PASS] A3 05_r5_stability_dofs.py no FAIL lines
 [PASS] A4 05_r5_stability_dofs.json data n_pass == n_total (10/10)
 [PASS] A5 05_r5_stability_dofs.py SUMMARY line matches data
+[PASS] A1 06_r6_second_witness_saddle.py EXIT 0 -- 0
+[PASS] A2 06_r6_second_witness_saddle.py stdout == logs/06_r6_second_witness_saddle.txt (byte-identical) -- len out=1480 log=1480
+[PASS] A3 06_r6_second_witness_saddle.py no FAIL lines
+[PASS] A4 06_r6_second_witness_saddle.json data n_pass == n_total (8/8)
+[PASS] A5 06_r6_second_witness_saddle.py SUMMARY line matches data
 [PASS] B1 T1 verdict q_phi = 1 (mod 2)
 [PASS] B2 T2 verdict lambda_mix = 0 (as recorded in R2)
 [PASS] B3 T3 log2 5 = 2.321928094887362
-[PASS] B4 gate totals (15,14,8,13,10) -- (15, 14, 8, 13, 10)
-[PASS] B5 total gates 60
+[PASS] B4 gate totals (15,14,8,13,10,8) -- (15, 14, 8, 13, 10, 8)
+[PASS] B5 total gates 68
 [PASS] B6 R4 correction recorded: lambda_mix conditional
 [PASS] B7 R5: witness stable + dim-4 residual dof = 1
+[PASS] B8 R6: R4-G5 witness is a saddle
 [PASS] C1 no __pycache__ residue -- []
 AUDIT: PASS (0 FAIL)
