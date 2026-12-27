@@ -1,0 +1,57 @@
+{
+ "gates": [
+  [
+   "G1 sympy: R_v - R_rho = 4 d r cos(chi - phi) identically",
+   true,
+   "0"
+  ],
+  [
+   "G2 d = 0: R_chi = -4 B r^2 sin(2 chi) => sin(2chi) = 0 ; chi=0 => A = -2*B ; chi=pi/2 => A = 2*B",
+   true,
+   "['-4*B*r**2*sin(2*chi)', '-2*B', '2*B']"
+  ],
+  [
+   "G3 cos(chi-phi) = 0: A = -2*B*cos(2*chi) ; d = -2*B*sin(2*chi)/sigma  (F2 family)",
+   true,
+   "['-2*B*cos(2*chi)', '-2*B*sin(2*chi)/sigma']"
+  ],
+  [
+   "G4 completeness: product 4 d r cos(chi-phi) = 0 splits into {d=0} u {cos(chi-phi)=0}; B=0 sub-cases collapse to trivial (A=d=0) => 3 branches exhaustive",
+   true,
+   "['[{A: 0}]', '[{A: 0, d: 0}]']"
+  ],
+  [
+   "G5 stability: chi=0 branch (A=-2B): Hessian diag = (8, 8, -8 B r^2) => PD iff B < 0 ; chi=pi/2 branch (A=2B): diag = (8, 8, +8 B r^2) => PD iff B > 0 (exact)",
+   true,
+   "['-30258', '30258']"
+  ],
+  [
+   "G6 dof recount: 5 unknowns (A,B,d,phi,chi) - 3 equations = 2-dim ; F2 explicit 2-parameter family (B, chi): same B = 1/100 with chi=pi/4 gives (A,d) = (0,-1/50) and cos2chi=-4/5 gives (2/125,3/250) ; both residuals 0",
+   true,
+   "{'a': ['0', '-1/50'], 'b': ['2/125', '3/250']}"
+  ],
+  [
+   "G7 verdict: stationary set = {chi=0, A=-2B} u {chi=pi/2, A=2B} u {F2}; stability by sign of B; residual dimension = 2 (R5 Q4 '1 dof' corrected)",
+   true,
+   ""
+  ]
+ ],
+ "n_pass": 7,
+ "n_total": 7,
+ "branches": {
+  "b1": "chi=0, A=-2B, d=0 (stable iff B<0)",
+  "b2": "chi=pi/2, A=2B, d=0 (stable iff B>0)",
+  "b3": "F2: cos(chi-phi)=0, A=-2Bcos2chi, d=-2B sin2chi/sigma (stable iff det>0)"
+ },
+ "dof": {
+  "unknowns": 5,
+  "equations": 3,
+  "dim": 2,
+  "note": "R5 Q4 said 1 dof: missing chi"
+ },
+ "verdict": {
+  "completeness": "3 branches exhaustive (product 4 d r cos(chi-phi)=0)",
+  "dof": "2",
+  "correction": "R5 Q4 dof 1 -> 2"
+ }
+}

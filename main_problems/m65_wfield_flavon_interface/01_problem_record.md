@@ -186,3 +186,12 @@ R7 docs/13 prereg｜docs/14 result｜scripts/07_r7_null_vev_escape.py 12/12（�
 有界 ⟺ t > 1/√2（4(1−t²)³ − t² = −(t²−½)(4t⁴−10t²+8)，判別式 −28 < 0）
 殘留：零向分支之 flavon 方向穩定性需 M57 λ₂（已發 M57）
 ```
+
+## §十（續）R8 — 駐點完備＋dof 重算（2026-12-27；append-only）
+
+```text
+R8 docs/15 prereg｜docs/16 result｜scripts/08_r8_stationary_completeness.py 7/7（首跑 5/7：sympy 型別誤判，已修保留）
+完備：R_v − R_rho = 4 d r cos(χ−φ) ⟹ d cos(χ−φ) = 0 ⟹ 三分支
+   {χ=0, A=−2B}（穩定 ⟺ B<0）｜{χ=π/2, A=2B}（穩定 ⟺ B>0）｜F2（det > 0）
+★ dof 重算：未知 (A,B,d,φ,χ) = 5 − 方程 3 = 2 維（F2 之 (B,χ) 双參數為證）⟹ R5 Q4「1 dof」更正
+```
