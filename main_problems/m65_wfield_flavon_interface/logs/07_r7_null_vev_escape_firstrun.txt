@@ -1,0 +1,11 @@
+[FAIL] G0 B = (5/3)I - (1/3)J from the 60 average
+[FAIL] G1 explicit null vector v = (e1-e2) + i(e3+e4+phi e5): Bxx = Byy = 10/3, Bxy = 0 => Delta = 0 (exact Q(sqrt5)) -- {'Bxx': '(4 + 0*sqrt5)', 'Byy': '(9/2 + 1/6*sqrt5)', 'Bxy': '(0 + 0*sqrt5)'}
+[PASS] G2 |v|^2 = |x|^2 + |y|^2 = (11+sqrt5)/2 != 0 -- (11/2 + 1/2*sqrt5)
+[PASS] G3 B invariant under all 60 elements => Delta = Phi^T B Phi is A5-invariant, null set A5-invariant
+[PASS] G4 stabilizer of the null vector v in A5: |Stab| = 1 (trivial => v is generic) -- {'size': 1}
+[PASS] G5 at Delta = 0: V_kappa = 0 and dV_kappa/drho = 2 kappa (Delta Wbar + c.c.) = 0 => one vacuum constraint removed -- symbolic: both proportional to Delta = 0
+[PASS] G6 null-branch family (lambda1 = lambda, rho^2 = 123/2, sigma = +1): A(t) = -2(1-t^2)/123, d(t) = 2(1-t^2)/(123 t) satisfies both stationarity residuals at t = 1/2, 5/3, 2, 3 -- {'1/2': {'A': '-1/82', 'd': '1/41', 'R_rho': '0', 'R_v': '0'}, '5/3': {'A': '32/1107', 'd': '-32/1845', 'R_rho': '0', 'R_v': '0'}, '2': {'A': '2/41', 'd': '-1/41', 'R_rho': '0', 'R_v': '0'}, '3': {'A': '16/123', 'd': '-16/369', 'R_rho': '0', 'R_v': '0'}}
+[PASS] G7 t = 1 => A = 0 and d = 0 (unique degenerate point; matches the both-saturated result)
+[FAIL] G8 quartic boundedness on the null branch: p(x) = 1 + x^4 + (1-t^2)(-x^2 + (2/t)x^3) > 0 for all real x (Sturm: 0 real roots; p(0)=1>0) at t = 1/2, 2, 3 -- {'1/2': False, '2': True, '3': True}
+[FAIL] G9 verdict: null (Delta = 0) complex VEV exists; kappa constraint drops; null-branch stationarity admits A(t) != 0 => R-b escape OPEN at the algebraic level
+SUMMARY: 6/10 PASS

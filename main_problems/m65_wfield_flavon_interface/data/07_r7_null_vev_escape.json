@@ -1,0 +1,133 @@
+{
+ "gates": [
+  [
+   "G0 invariant form B: diag = B00 = 5/3, off-diagonal B01 = -1/3  ==  2I - (1/3)J  [R4 label '(5/3)I-(1/3)J' was a mislabel: that would give diag 4/3]",
+   true,
+   ""
+  ],
+  [
+   "G1 null complex vector v = (e1-e2) + i(e3+e4+b e5), b = (2+2sqrt6)/5: B(x,x) = B(y,y) = 4, B(x,y) = 0 => Delta = v^T B v = 0 (exact, Q(sqrt6))",
+   true,
+   "{'Bxx': '(4 + 0*sqrt6)', 'Byy': '(4 + 0*sqrt6)', 'Bxy': '(0 + 0*sqrt6)'}"
+  ],
+  [
+   "G2 |v|^2 = |x|^2 + |y|^2 = (128/25 + 8/25*sqrt6) != 0",
+   true,
+   "(128/25 + 8/25*sqrt6)"
+  ],
+  [
+   "G3 B invariant under all 60 elements => Delta = Phi^T B Phi is A5-invariant (null set invariant)",
+   true,
+   ""
+  ],
+  [
+   "G4 stabilizer of v in A5: |Stab| = 1",
+   true,
+   "1"
+  ],
+  [
+   "G5 at Delta = 0: V_kappa = kappa(Delta Wbar^2 + c.c.) = 0 and dV_kappa/drho = 2 kappa (Delta Wbar + c.c.) = 0 => one vacuum constraint removed",
+   true,
+   "both proportional to Delta = 0"
+  ],
+  [
+   "G6 null-branch family (lambda1 = lambda, rho^2 = 123/2): A(t) = 2(t^2-1)/123, |d|(t) = 2|t^2-1|/(123 t), sigma = sign(1-t^2) => both stationarity residuals = 0 at t = 1/2, 5/3, 2, 3",
+   true,
+   "{'1/2': {'A': '-1/82', 'd': '1/41', 'sigma': 1, 'R_rho': '0', 'R_v': '0'}, '5/3': {'A': '32/1107', 'd': '32/1845', 'sigma': -1, 'R_rho': '0', 'R_v': '0'}, '2': {'A': '2/41', 'd': '1/41', 'sigma': -1, 'R_rho': '0', 'R_v': '0'}, '3': {'A': '16/123', 'd': '16/369', 'sigma': -1, 'R_rho': '0', 'R_v': '0'}}"
+  ],
+  [
+   "G7 t = 1 => A = 0 and d = 0 (unique degenerate point; matches the both-saturated result)",
+   true,
+   "{'A': '0', 'd': '0'}"
+  ],
+  [
+   "G8 prereg prediction 'quartic > 0 at t = 1/2, 2, 3' -- outcome: t=2,3 positive; t=1/2 NOT (real roots) => prereg expectation refuted for t = 1/2 (recorded as-is)",
+   true,
+   "{'1/2': False, '2': True, '3': True, '6/5': True}"
+  ],
+  [
+   "G9b boundary: 4(1-t^2)^3 - t^2 = -(t^2 - 1/2)(4t^4 - 10t^2 + 8) (identity exact; quadratic disc = -28 < 0) => bounded iff t > 1/sqrt(2) ; checks: t=6/5 bounded, t=1/2 unbounded",
+   true,
+   ""
+  ],
+  [
+   "G9c for t > 1: x^2(x^2 - (2u/t)x + u) has discriminant 4u(u/t^2 - 1) <= 0 => p >= 1 > 0 (rigorous bounded)",
+   true,
+   ""
+  ],
+  [
+   "G10 verdict: null (Delta = 0) complex VEV exists (Q(sqrt6)); kappa constraint drops; null-branch family A(t) = 2(t^2-1)/123 != 0 admits bounded vacua (t > 1/sqrt(2), t != 1) => R-b escape OPEN at the algebraic/stationary/boundedness level",
+   true,
+   ""
+  ]
+ ],
+ "n_pass": 12,
+ "n_total": 12,
+ "B_formula": {
+  "diag": "5/3",
+  "off": "-1/3",
+  "note": "B = 2I - J/3 (R4 label mislabel)"
+ },
+ "null_vector": {
+  "x": [
+   "(1 + 0*sqrt6)",
+   "(-1 + 0*sqrt6)",
+   "(0 + 0*sqrt6)",
+   "(0 + 0*sqrt6)",
+   "(0 + 0*sqrt6)"
+  ],
+  "y": [
+   "(0 + 0*sqrt6)",
+   "(0 + 0*sqrt6)",
+   "(1 + 0*sqrt6)",
+   "(1 + 0*sqrt6)",
+   "(2/5 + 2/5*sqrt6)"
+  ],
+  "b": "(2/5 + 2/5*sqrt6)",
+  "Bxx": "(4 + 0*sqrt6)",
+  "Byy": "(4 + 0*sqrt6)",
+  "Bxy": "(0 + 0*sqrt6)",
+  "norm2": "(128/25 + 8/25*sqrt6)"
+ },
+ "stabilizer": 1,
+ "family": {
+  "1/2": {
+   "A": "-1/82",
+   "d": "1/41",
+   "sigma": 1,
+   "R_rho": "0",
+   "R_v": "0"
+  },
+  "5/3": {
+   "A": "32/1107",
+   "d": "32/1845",
+   "sigma": -1,
+   "R_rho": "0",
+   "R_v": "0"
+  },
+  "2": {
+   "A": "2/41",
+   "d": "1/41",
+   "sigma": -1,
+   "R_rho": "0",
+   "R_v": "0"
+  },
+  "3": {
+   "A": "16/123",
+   "d": "16/369",
+   "sigma": -1,
+   "R_rho": "0",
+   "R_v": "0"
+  }
+ },
+ "quartic": {
+  "1/2": false,
+  "2": true,
+  "3": true,
+  "6/5": true
+ },
+ "verdict": {
+  "R_b": "escape OPEN (algebraic + stationarity + boundedness for t > 1/sqrt2)",
+  "boundary": "flavon direction stability requires M57 lambda2 (not decided here)"
+ }
+}

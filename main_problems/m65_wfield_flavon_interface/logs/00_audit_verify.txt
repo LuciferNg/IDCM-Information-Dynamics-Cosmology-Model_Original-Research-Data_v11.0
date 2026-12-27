@@ -28,13 +28,19 @@
 [PASS] A3 06_r6_second_witness_saddle.py no FAIL lines
 [PASS] A4 06_r6_second_witness_saddle.json data n_pass == n_total (8/8)
 [PASS] A5 06_r6_second_witness_saddle.py SUMMARY line matches data
+[PASS] A1 07_r7_null_vev_escape.py EXIT 0 -- 0
+[PASS] A2 07_r7_null_vev_escape.py stdout == logs/07_r7_null_vev_escape.txt (byte-identical) -- len out=2424 log=2424
+[PASS] A3 07_r7_null_vev_escape.py no FAIL lines
+[PASS] A4 07_r7_null_vev_escape.json data n_pass == n_total (12/12)
+[PASS] A5 07_r7_null_vev_escape.py SUMMARY line matches data
 [PASS] B1 T1 verdict q_phi = 1 (mod 2)
 [PASS] B2 T2 verdict lambda_mix = 0 (as recorded in R2)
 [PASS] B3 T3 log2 5 = 2.321928094887362
-[PASS] B4 gate totals (15,14,8,13,10,8) -- (15, 14, 8, 13, 10, 8)
-[PASS] B5 total gates 68
+[PASS] B4 gate totals (15,14,8,13,10,8,12) -- (15, 14, 8, 13, 10, 8, 12)
+[PASS] B5 total gates 80
 [PASS] B6 R4 correction recorded: lambda_mix conditional
 [PASS] B7 R5: witness stable + dim-4 residual dof = 1
 [PASS] B8 R6: R4-G5 witness is a saddle
+[PASS] B9 R7: null-VEV escape open + B = 2I - J/3 label corrected
 [PASS] C1 no __pycache__ residue -- []
 AUDIT: PASS (0 FAIL)
