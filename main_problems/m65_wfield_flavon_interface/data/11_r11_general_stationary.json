@@ -1,0 +1,53 @@
+{
+ "gates": [
+  [
+   "G1 sympy: dV/drho/(2rho) = E1, dV/dv/(2v) = E2, dV/dchi = -2xy E3 (with y = t^2 x)",
+   true,
+   "['0', '0', '0']"
+  ],
+  [
+   "G2 E1 - E2 = (x-y)(2lam - c) + D(y - 3x) (lam = lam1); hence x = y (x>0) => D = 0",
+   true,
+   "0"
+  ],
+  [
+   "G3 exact unsaturated stationary point: x = 1/4, y = 1 (t = 2), A = -478/123, B = -1205/656, d = 1205/656, cos2chi = -4/5, sin2chi = 3/5, cos(chi-phi) = 4/5, sin(chi-phi) = 3/5 => E1 = E2 = E3 = 0 with rho^2 != v^2",
+   true,
+   "{'E1': '0', 'E2': '0', 'E3': '0', 'c': '-233/246', 'D': '241/82'}"
+  ],
+  [
+   "G4 dimension: 7 unknowns (A,B,d,phi,chi,x,y) - 3 equations = 4 dim (general); R8's 2-dim = slice x = y = r (2 extra conditions)",
+   true,
+   "{'general': 4, 'saturated': 2}"
+  ],
+  [
+   "G5 verdict: R-k closed -- the saturated assumption rho^2 = v^2 = r used in R4-R8 is a slice (D = 0 or c = 2lam), not the general solution; unsaturated stationary points exist (exact example)",
+   true,
+   ""
+  ]
+ ],
+ "n_pass": 5,
+ "n_total": 5,
+ "example": {
+  "x": "1/4",
+  "y": "1",
+  "t": "2",
+  "A": "-478/123",
+  "B": "-1205/656",
+  "d": "1205/656",
+  "cos2chi": "-4/5",
+  "sin2chi": "3/5",
+  "cos_off": "4/5",
+  "sin_off": "3/5",
+  "c": "-233/246",
+  "D": "241/82"
+ },
+ "dimension": {
+  "general": 4,
+  "saturated": 2
+ },
+ "verdict": {
+  "R_k": "closed: saturated rho^2=v^2=r is a slice; unsaturated solutions exist",
+  "boundary": "stability (Hessian) of the unsaturated branch not computed"
+ }
+}

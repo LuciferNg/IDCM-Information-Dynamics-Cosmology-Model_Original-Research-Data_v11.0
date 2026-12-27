@@ -28,6 +28,7 @@ SCRIPTS = [
      "08_r8_stationary_completeness.json"),
     ("09_r9_invariant_ratio.py", "09_r9_invariant_ratio.txt", "09_r9_invariant_ratio.json"),
     ("10_r10_dim6_phase.py", "10_r10_dim6_phase.txt", "10_r10_dim6_phase.json"),
+    ("11_r11_general_stationary.py", "11_r11_general_stationary.txt", "11_r11_general_stationary.json"),
 ]
 
 fails = []
@@ -67,14 +68,16 @@ d7 = json.load(open(os.path.join(DATA, "07_r7_null_vev_escape.json"), encoding="
 d8 = json.load(open(os.path.join(DATA, "08_r8_stationary_completeness.json"), encoding="utf-8"))
 d9 = json.load(open(os.path.join(DATA, "09_r9_invariant_ratio.json"), encoding="utf-8"))
 d10 = json.load(open(os.path.join(DATA, "10_r10_dim6_phase.json"), encoding="utf-8"))
+d11 = json.load(open(os.path.join(DATA, "11_r11_general_stationary.json"), encoding="utf-8"))
 check("B1 T1 verdict q_phi = 1 (mod 2)", d1["verdict"]["q_phi_min"] == 1 and d1["verdict"]["q_phi_mod2"] == 1)
 check("B2 T2 verdict lambda_mix = 0 (as recorded in R2)", d2["verdict"]["lambda_mix"].startswith("0"))
 check("B3 T3 log2 5 = 2.321928094887362", abs(d3["log2_5"] - 2.321928094887362) < 1e-12)
-check("B4 gate totals (15,14,8,13,10,8,12,7,8,6)",
+check("B4 gate totals (15,14,8,13,10,8,12,7,8,6,5)",
       (d1["n_total"], d2["n_total"], d3["n_total"], d4["n_total"], d5["n_total"], d6["n_total"],
-       d7["n_total"], d8["n_total"], d9["n_total"], d10["n_total"]) == (15, 14, 8, 13, 10, 8, 12, 7, 8, 6))
-check("B5 total gates 101",
-      sum(d["n_total"] for d in (d1, d2, d3, d4, d5, d6, d7, d8, d9, d10)) == 101)
+       d7["n_total"], d8["n_total"], d9["n_total"], d10["n_total"], d11["n_total"])
+      == (15, 14, 8, 13, 10, 8, 12, 7, 8, 6, 5))
+check("B5 total gates 106",
+      sum(d["n_total"] for d in (d1, d2, d3, d4, d5, d6, d7, d8, d9, d10, d11)) == 106)
 check("B6 R4 correction recorded: lambda_mix conditional", d4["verdict"]["lambda_mix"].startswith("conditional"))
 check("B7 R5: witness stable + dim-4 residual dof = 1",
       d5["verdict"]["R_f"].startswith("witness is a local minimum") and d5["dim4_dof"]["free"] == 1)
@@ -90,6 +93,9 @@ check("B11 R9: dim Inv^(2,2) = 6 reproduced; R-b input-gated",
       d9["dim_inv22"] == "6" and d9["verdict"]["R_b"].startswith("input-gated"))
 check("B12 R10: dim-6 phase split (odd 30 / even 15) and R-j classified",
       d10["odd"] == 30 and d10["even"] == 15 and d10["verdict"]["R_j"].startswith("classified"))
+check("B13 R11: unsaturated stationary point exists (x != y) and general dim = 4",
+      d11["example"]["x"] != d11["example"]["y"] and d11["dimension"]["general"] == 4
+      and d11["verdict"]["R_k"].startswith("closed"))
 
 # no __pycache__ residue
 pyc = []
