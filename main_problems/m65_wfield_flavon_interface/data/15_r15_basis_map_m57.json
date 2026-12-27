@@ -1,0 +1,98 @@
+{
+ "gates": [
+  [
+   "G1a dim of M57 quartic_basis = 2 (expected 2)",
+   true,
+   "2"
+  ],
+  [
+   "G1b M57 eta^2 = alpha I1 + beta I2 exactly (True); alpha/beta = 996007/647700 ; expected 996007/647700 = 996007/647700",
+   true,
+   "{'alpha': '1', 'beta': '647700/996007', 'ratio': '996007/647700'}"
+  ],
+  [
+   "G2 intertwiner space dimension = 1 (Schur: 1 for equivalent irreps)",
+   true,
+   "{'dim': 1}"
+  ],
+  [
+   "G2b det P = -1504732590927/644204 != 0 (P invertible)",
+   true,
+   "-1504732590927/644204"
+  ],
+  [
+   "G3 R57[k] P = P rho65[k] holds for all 60 group elements (exact)",
+   true,
+   ""
+  ],
+  [
+   "G4 mapped eta form P^{-T} B P^{-1} = c * ETA57 with c = 77803/51710481 (exact)",
+   true,
+   "77803/51710481"
+  ],
+  [
+   "G5 my eta^2 pushed to M57 basis: alpha/beta = 996007/647700 = 996007/647700 ? True (exact identity on all 70 coords: True)",
+   true,
+   "{'alpha': '6053306809/2673973845251361', 'beta': '119559870100/81215401692046239', 'ratio': '996007/647700'}"
+  ],
+  [
+   "G6 verdict: R-m closed: basis map built (intertwiner P, det != 0); my eta^2 ratio in M57's basis = 996007/647700 = M57's 996007/647700",
+   true,
+   "R-m closed: basis map built (intertwiner P, det != 0); my eta^2 ratio in M57's basis = 996007/647700 = M57's 996007/647700"
+  ]
+ ],
+ "n_pass": 8,
+ "n_total": 8,
+ "m57": {
+  "alpha": "1",
+  "beta": "647700/996007",
+  "ratio": "996007/647700"
+ },
+ "P": [
+  [
+   "0",
+   "423/22",
+   "0",
+   "423/22",
+   "-423/22"
+  ],
+  [
+   "-141/11",
+   "-3807/374",
+   "0",
+   "5781/374",
+   "3807/374"
+  ],
+  [
+   "-112377/17039",
+   "-44274/17039",
+   "141/11",
+   "-37929/17039",
+   "-174135/17039"
+  ],
+  [
+   "147063/115478",
+   "-357153/115478",
+   "-1667607/115478",
+   "508164/57739",
+   "-195567/115478"
+  ],
+  [
+   "-151/11",
+   "125/11",
+   "2/11",
+   "2/11",
+   "1"
+  ]
+ ],
+ "detP": "-1504732590927/644204",
+ "c_scalar": "77803/51710481",
+ "mine_in_m57": {
+  "alpha": "6053306809/2673973845251361",
+  "beta": "119559870100/81215401692046239",
+  "ratio": "996007/647700"
+ },
+ "verdict": {
+  "R_m": "R-m closed: basis map built (intertwiner P, det != 0); my eta^2 ratio in M57's basis = 996007/647700 = M57's 996007/647700"
+ }
+}

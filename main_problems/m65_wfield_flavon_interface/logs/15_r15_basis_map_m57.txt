@@ -1,0 +1,9 @@
+[PASS] G1a dim of M57 quartic_basis = 2 (expected 2) -- 2
+[PASS] G1b M57 eta^2 = alpha I1 + beta I2 exactly (True); alpha/beta = 996007/647700 ; expected 996007/647700 = 996007/647700 -- {'alpha': '1', 'beta': '647700/996007', 'ratio': '996007/647700'}
+[PASS] G2 intertwiner space dimension = 1 (Schur: 1 for equivalent irreps) -- {'dim': 1}
+[PASS] G2b det P = -1504732590927/644204 != 0 (P invertible) -- -1504732590927/644204
+[PASS] G3 R57[k] P = P rho65[k] holds for all 60 group elements (exact)
+[PASS] G4 mapped eta form P^{-T} B P^{-1} = c * ETA57 with c = 77803/51710481 (exact) -- 77803/51710481
+[PASS] G5 my eta^2 pushed to M57 basis: alpha/beta = 996007/647700 = 996007/647700 ? True (exact identity on all 70 coords: True) -- {'alpha': '6053306809/2673973845251361', 'beta': '119559870100/81215401692046239', 'ratio': '996007/647700'}
+[PASS] G6 verdict: R-m closed: basis map built (intertwiner P, det != 0); my eta^2 ratio in M57's basis = 996007/647700 = M57's 996007/647700 -- R-m closed: basis map built (intertwiner P, det != 0); my eta^2 ratio in M57's basis = 996007/647700 = M57's 996007/647700
+SUMMARY: 8/8 PASS
