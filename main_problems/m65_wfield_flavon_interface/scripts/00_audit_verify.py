@@ -37,6 +37,8 @@ SCRIPTS = [
      "14_r14_bounded_pd_family.json"),
     ("15_r15_basis_map_m57.py", "15_r15_basis_map_m57.txt",
      "15_r15_basis_map_m57.json"),
+    ("16_r16_renumeration.py", "16_r16_renumeration.txt",
+     "16_r16_renumeration.json"),
 ]
 
 fails = []
@@ -81,16 +83,18 @@ d12 = json.load(open(os.path.join(DATA, "12_r12_unsaturated_stability.json"), en
 d13 = json.load(open(os.path.join(DATA, "13_r13_energy_boundedness.json"), encoding="utf-8"))
 d14 = json.load(open(os.path.join(DATA, "14_r14_bounded_pd_family.json"), encoding="utf-8"))
 d15 = json.load(open(os.path.join(DATA, "15_r15_basis_map_m57.json"), encoding="utf-8"))
+d16 = json.load(open(os.path.join(DATA, "16_r16_renumeration.json"), encoding="utf-8"))
 check("B1 T1 verdict q_phi = 1 (mod 2)", d1["verdict"]["q_phi_min"] == 1 and d1["verdict"]["q_phi_mod2"] == 1)
 check("B2 T2 verdict lambda_mix = 0 (as recorded in R2)", d2["verdict"]["lambda_mix"].startswith("0"))
 check("B3 T3 log2 5 = 2.321928094887362", abs(d3["log2_5"] - 2.321928094887362) < 1e-12)
-check("B4 gate totals (15,14,8,13,10,8,12,7,8,6,5,4,4,6,8)",
+check("B4 gate totals (15,14,8,13,10,8,12,7,8,6,5,4,4,6,8,6)",
       (d1["n_total"], d2["n_total"], d3["n_total"], d4["n_total"], d5["n_total"], d6["n_total"],
        d7["n_total"], d8["n_total"], d9["n_total"], d10["n_total"], d11["n_total"], d12["n_total"],
-       d13["n_total"], d14["n_total"], d15["n_total"])
-      == (15, 14, 8, 13, 10, 8, 12, 7, 8, 6, 5, 4, 4, 6, 8))
-check("B5 total gates 128",
-      sum(d["n_total"] for d in (d1, d2, d3, d4, d5, d6, d7, d8, d9, d10, d11, d12, d13, d14, d15)) == 128)
+       d13["n_total"], d14["n_total"], d15["n_total"], d16["n_total"])
+      == (15, 14, 8, 13, 10, 8, 12, 7, 8, 6, 5, 4, 4, 6, 8, 6))
+check("B5 total gates 134",
+      sum(d["n_total"] for d in (d1, d2, d3, d4, d5, d6, d7, d8, d9, d10, d11, d12, d13, d14, d15, d16))
+      == 134)
 check("B6 R4 correction recorded: lambda_mix conditional", d4["verdict"]["lambda_mix"].startswith("conditional"))
 check("B7 R5: witness stable + dim-4 residual dof = 1",
       d5["verdict"]["R_f"].startswith("witness is a local minimum") and d5["dim4_dof"]["free"] == 1)
@@ -122,6 +126,9 @@ check("B16 R14: bounded PD unsaturated family exists (x/y = 2, B > 1/615); R13 0
 check("B17 R15: basis map built; my eta^2 ratio in M57 basis = 996007/647700 (matches M57)",
       d15["mine_in_m57"]["ratio"] == "996007/647700" and d15["m57"]["ratio"] == "996007/647700"
       and d15["verdict"]["R_m"].startswith("R-m closed"))
+check("B18 R16: subgroup count 59; m5=1 natural sets = 4 (20,12,10,6); 44-point min m5 = 2",
+      d16["subgroup_total"] == 59 and d16["m5_one_indices"] == [20, 12, 10, 6]
+      and min(d16["m5_sums"]) == 2 and len(d16["multisets"]) == 15)
 
 # no __pycache__ residue
 pyc = []
