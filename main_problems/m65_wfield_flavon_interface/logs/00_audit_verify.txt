@@ -13,10 +13,16 @@
 [PASS] A3 03_r3_sector_count.py no FAIL lines
 [PASS] A4 03_r3_sector_count.json data n_pass == n_total (8/8)
 [PASS] A5 03_r3_sector_count.py SUMMARY line matches data
+[PASS] A1 04_r4_generic_interface.py EXIT 0 -- 0
+[PASS] A2 04_r4_generic_interface.py stdout == logs/04_r4_generic_interface.txt (byte-identical) -- len out=1947 log=1947
+[PASS] A3 04_r4_generic_interface.py no FAIL lines
+[PASS] A4 04_r4_generic_interface.json data n_pass == n_total (13/13)
+[PASS] A5 04_r4_generic_interface.py SUMMARY line matches data
 [PASS] B1 T1 verdict q_phi = 1 (mod 2)
-[PASS] B2 T2 verdict lambda_mix = 0
+[PASS] B2 T2 verdict lambda_mix = 0 (as recorded in R2)
 [PASS] B3 T3 log2 5 = 2.321928094887362
-[PASS] B4 gate totals (15,14,8) -- (15, 14, 8)
-[PASS] B5 total gates 37
+[PASS] B4 gate totals (15,14,8,13) -- (15, 14, 8, 13)
+[PASS] B5 total gates 50
+[PASS] B6 R4 correction recorded: lambda_mix conditional
 [PASS] C1 no __pycache__ residue -- []
 AUDIT: PASS (0 FAIL)

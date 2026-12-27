@@ -1,0 +1,15 @@
+[PASS] G1 general dim-4 mixed potential: 3 stationarity residuals at rho^2 = v^2 = 123/2 (A,B,d generic -> not stationary) -- (Fraction(-90774, 5), Fraction(1722, 5), Fraction(492, 1))
+[PASS] G2 COMPENSATION witness: chi = pi/2, d = 0, A = 2B => all 3 residuals = 0 with A != 0 -- (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1))
+[PASS] G3 3 stationarity equations on 4 real parameters (A,B,d,phi) => solution family dim >= 1 -- 1
+[PASS] G4 conditional retention: B = d = 0 => residual dV/drho = 2*A*r2 => A = 0 (R2 holds only here)
+[PASS] G5 second witness: chi = pi/4, phi = -pi/4, A = 0, d = 2B => residuals = 0 (interface non-empty) -- (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1))
+[PASS] G6 dim-5 neutral counts: q=1 -> 0 ; q=2 -> 4 ; q=3 -> 0 -- {1: 0, 2: 4, 3: 0}
+   dim-5 q=2 list: [(1, 2, 2, 0, 2), (2, 1, 0, 2, 2)]
+[PASS] G7 dim-6 neutral (q=1): total 70 ; pure 25 (|W|^6 = 1 + A5 sextic = 24) ; mixed 45 -- {'total': 70, 'pure': 25, 'mixed': 45}
+[PASS] G8 dim-6 mixed (q=1) split: c=e (modulus type) 7 = (1,1,2,2)*1 + (2,2,1,1)*6 ; c!=e (chi-dependent) 38 -- {'mod': [(1, 1, 2, 2, 1), (2, 2, 1, 1, 6)], 'mod_total': 7, 'chi_total': 38}
+[PASS] G9 every neutral monomial (dim 4,6 ; q=1,2,3): phase = (a-b)q*(theta_Phi - theta_W) exactly (orthogonal to the U(1) orbit (alpha, q*alpha)) => Goldstone stays flat -- 0
+[PASS] G10 Goldstone decay constant f^2(q) = <W>^2 + q^2 <eta>: q=0 -> 123/2 ; q=1 -> 123 = 2<W>^2 = L_10 ; q=2 -> 615/2 -- {'0': '123/2', '1': '123', '2': '615/2'}
+[PASS] G11 B = (5/3)I - (1/3)J invariant under all 60; leading minors (5/3, 8/3, 4, 16/3, 16/3) > 0 => positive definite -- ['5/3', '8/3', '4', '16/3', '16/3']
+[PASS] G11b B(v,v) != 0 on the axes: v5 = 5/3, v3 = 3, D3 = 1/3 => <Phi^T B Phi> != 0 for any real VEV -- {'v5': '5/3', 'v3': '3', 'D3': '1/3'}
+[PASS] G12 verdict: R2 downgraded to conditional; dim-5 empty (q=1); dim-6 opens (45 mixed); phase accounting + B positive definite
+SUMMARY: 13/13 PASS

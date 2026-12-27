@@ -1,9 +1,9 @@
 # M65 — W-field（環側）↔ A₅ flavon（形狀側）之接口：荷、耦合係數、共同起源
 
-## 狀態: 🟡 partial（三輪｜**37/37 gates PASS**｜審計 21/21 PASS）｜T2 ✅ derived（λ_mix = 0）、T1 🟡 條件性（q_φ = 1）、T3 🟡 內容（log₂5 bit）
+## 狀態: 🟡 partial（四輪｜**50/50 gates PASS**｜審計 27/27 PASS）｜T2 🟡 條件性（λ_mix = 0 僅在純模數界面；R4 自更正）、T1 🟡 條件性（q_φ = 1）、T3 🟡 內容（log₂5 bit）
 
-> 版本：v11.0｜判詞日：2026-12-27｜R1(T1 荷)｜R2(T2 λ_mix)｜R3(T3 扇區數)
-> 機核：`01_r1_charge.py` 15/15｜`02_r2_lambda_mix.py` 14/14｜`03_r3_sector_count.py` 8/8｜`00_audit_verify.py` 21/21
+> 版本：v11.0｜判詞日：2026-12-27｜R1(T1 荷)｜R2(T2 λ_mix)｜R3(T3 扇區數)｜R4(自更正＋dim-5/6＋相位)
+> 機核：`01_r1_charge.py` 15/15｜`02_r2_lambda_mix.py` 14/14｜`03_r3_sector_count.py` 8/8｜`04_r4_generic_interface.py` 13/13｜`00_audit_verify.py` 27/27
 > 審計：三支逐字節重現（L1 復現）；`scripts/00_audit_verify.py` 0 FAIL；無 `__pycache__` 殘留
 > 首跑 FAIL 記錄：`logs/01_r1_charge_firstrun.txt`（G6 判準寫錯：平均當 dim；已改，原樣保留）
 
@@ -86,4 +86,20 @@ data/01_r1_charge.json｜02_r2_lambda_mix.json｜03_r3_sector_count.json
 logs/00_audit_verify.txt｜01_r1_charge.txt（＋firstrun）｜02_r2_lambda_mix.txt｜03_r3_sector_count.txt
 四件套：01_problem_record.md（§十 輪次）｜SESSION_START.md｜README.md｜final_result.md（本檔）
 register：v11.0/M65 verdict = partial；handoff → M57（回執）、M50（回執）
+```
+
+## 更正（R4 自更正，2026-12-27；append-only）
+
+```text
+★ T2 判詞降級：R2 之「λ_mix = 0（EXACT）／dim-4 界面 = ∅」係【條件性】——其推導隱含
+   「其餘 6 個 dim-4 混合項 = 0」。一般情形（docs/07、08；scripts/04，13/13 PASS）：
+     V_mix = A v²ρ² + 2B v²ρ²cos2χ + 2d v³ρ cos(χ−φ)（χ = θ_Φ − θ_W）
+     駐點 3 方程 / 4 參數 ⟹ 解族 ≥ 1 維；顯式見證 A = 2B（χ = π/2、d = 0，G2）
+   ⟹ 正確判詞：真空駐點 ＋ 精確飽和 2λ⟨W⟩² = μ² 只給【3 條精確約束】（7 → 4 維族）；
+      λ_mix = 0 與「兩候選判死」只在【純模數界面 B = d = 0】下成立（G4）
+★ 另更正：κ（Φ²W̄²）依賴 χ（相對相位），非 Goldstone θ_G；Goldstone 由定理恆無質量（G9）
+★ R4 新增：dim-5（q=1）中性算子 = 0；dim-6 首開（70＝純 25 ＋ 混合 45；模數型 7 / χ-型 38）；
+   f²(q) = ⟨W⟩² + q²⟨η⟩：q=1 → 123 = 2⟨W⟩² = L₁₀；B = (5/3)I − (1/3)J 正定（⟨ΦᵀBΦ⟩ ≠ 0 實 VEV）
+★ 不變：精確飽和本身；單項情形 λ_mix = 0；Ω_Λ 41/60 ⟺ ⟨W⟩² = 123/2
+★ scripts/01–03 原文不動（已跑、已凍結）
 ```
