@@ -45,6 +45,8 @@ SCRIPTS = [
      "18_r18_rc_reduction.json"),
     ("19_r20_field_uniqueness.py", "19_r20_field_uniqueness.txt",
      "19_r20_field_uniqueness.json"),
+    ("20_r21_spectra_recheck.py", "20_r21_spectra_recheck.txt",
+     "20_r21_spectra_recheck.json"),
 ]
 
 fails = []
@@ -93,18 +95,19 @@ d16 = json.load(open(os.path.join(DATA, "16_r16_renumeration.json"), encoding="u
 d17 = json.load(open(os.path.join(DATA, "17_r17_charge_direction.json"), encoding="utf-8"))
 d18 = json.load(open(os.path.join(DATA, "18_r18_rc_reduction.json"), encoding="utf-8"))
 d19 = json.load(open(os.path.join(DATA, "19_r20_field_uniqueness.json"), encoding="utf-8"))
+d20 = json.load(open(os.path.join(DATA, "20_r21_spectra_recheck.json"), encoding="utf-8"))
 check("B1 T1 verdict q_phi = 1 (mod 2)", d1["verdict"]["q_phi_min"] == 1 and d1["verdict"]["q_phi_mod2"] == 1)
 check("B2 T2 verdict lambda_mix = 0 (as recorded in R2)", d2["verdict"]["lambda_mix"].startswith("0"))
 check("B3 T3 log2 5 = 2.321928094887362", abs(d3["log2_5"] - 2.321928094887362) < 1e-12)
-check("B4 gate totals (15,14,8,13,10,8,12,7,8,6,5,4,4,6,8,6,6,5,9)",
+check("B4 gate totals (15,14,8,13,10,8,12,7,8,6,5,4,4,6,8,6,6,5,9,8)",
       (d1["n_total"], d2["n_total"], d3["n_total"], d4["n_total"], d5["n_total"], d6["n_total"],
        d7["n_total"], d8["n_total"], d9["n_total"], d10["n_total"], d11["n_total"], d12["n_total"],
        d13["n_total"], d14["n_total"], d15["n_total"], d16["n_total"], d17["n_total"], d18["n_total"],
-       d19["n_total"])
-      == (15, 14, 8, 13, 10, 8, 12, 7, 8, 6, 5, 4, 4, 6, 8, 6, 6, 5, 9))
-check("B5 total gates 154",
+       d19["n_total"], d20["n_total"])
+      == (15, 14, 8, 13, 10, 8, 12, 7, 8, 6, 5, 4, 4, 6, 8, 6, 6, 5, 9, 8))
+check("B5 total gates 162",
       sum(d["n_total"] for d in (d1, d2, d3, d4, d5, d6, d7, d8, d9, d10, d11, d12, d13, d14, d15,
-                                 d16, d17, d18, d19)) == 154)
+                                 d16, d17, d18, d19, d20)) == 162)
 check("B6 R4 correction recorded: lambda_mix conditional", d4["verdict"]["lambda_mix"].startswith("conditional"))
 check("B7 R5: witness stable + dim-4 residual dof = 1",
       d5["verdict"]["R_f"].startswith("witness is a local minimum") and d5["dim4_dof"]["free"] == 1)
@@ -150,6 +153,11 @@ check("B21 R20: V5 defined over Q (integral 6-point model) and dim End over Q = 
       d19["commutant_dim_Q"] == 1 and d19["chi5_distribution"] == {"-1": 20, "0": 24, "1": 15, "5": 1}
       and d19["same_field_n_le_200"] == [5, 20, 45, 80, 125, 180]
       and d19["verdict"]["field"].startswith("Q(sqrt5) is NOT the field of definition"))
+
+check("B22 R21: M57 R28 rechecked (Petersen lambda 2, K6 6, icosahedron 6, dodecahedron 2); V5 mult 1 in all carriers",
+      d20["hits"] == {"S3": 1, "D5": 1, "C5": 2, "C3": 2}
+      and all(v == "1" for v in d20["v5_multiplicity"].values())
+      and d20["verdict"]["recheck"].startswith("M57 R28 rechecked"))
 
 # no __pycache__ residue
 pyc = []
