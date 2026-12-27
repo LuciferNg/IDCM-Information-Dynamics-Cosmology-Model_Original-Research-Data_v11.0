@@ -58,11 +58,16 @@
 [PASS] A3 12_r12_unsaturated_stability.py no FAIL lines
 [PASS] A4 12_r12_unsaturated_stability.json data n_pass == n_total (4/4)
 [PASS] A5 12_r12_unsaturated_stability.py SUMMARY line matches data
+[PASS] A1 13_r13_energy_boundedness.py EXIT 0 -- 0
+[PASS] A2 13_r13_energy_boundedness.py stdout == logs/13_r13_energy_boundedness.txt (byte-identical) -- len out=1533 log=1533
+[PASS] A3 13_r13_energy_boundedness.py no FAIL lines
+[PASS] A4 13_r13_energy_boundedness.json data n_pass == n_total (4/4)
+[PASS] A5 13_r13_energy_boundedness.py SUMMARY line matches data
 [PASS] B1 T1 verdict q_phi = 1 (mod 2)
 [PASS] B2 T2 verdict lambda_mix = 0 (as recorded in R2)
 [PASS] B3 T3 log2 5 = 2.321928094887362
-[PASS] B4 gate totals (15,14,8,13,10,8,12,7,8,6,5,4)
-[PASS] B5 total gates 110
+[PASS] B4 gate totals (15,14,8,13,10,8,12,7,8,6,5,4,4)
+[PASS] B5 total gates 114
 [PASS] B6 R4 correction recorded: lambda_mix conditional
 [PASS] B7 R5: witness stable + dim-4 residual dof = 1
 [PASS] B8 R6: R4-G5 witness is a saddle
@@ -72,5 +77,6 @@
 [PASS] B12 R10: dim-6 phase split (odd 30 / even 15) and R-j classified
 [PASS] B13 R11: unsaturated stationary point exists (x != y) and general dim = 4
 [PASS] B14 R12: R11 example is a saddle; unsaturated PD minima exist (75/720)
+[PASS] B15 R13: quartic boundedness fails at the PD example; 0 PD+bounded in grid; V = -125/2 > -123
 [PASS] C1 no __pycache__ residue -- []
 AUDIT: PASS (0 FAIL)

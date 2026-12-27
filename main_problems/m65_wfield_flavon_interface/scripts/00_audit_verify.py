@@ -31,6 +31,8 @@ SCRIPTS = [
     ("11_r11_general_stationary.py", "11_r11_general_stationary.txt", "11_r11_general_stationary.json"),
     ("12_r12_unsaturated_stability.py", "12_r12_unsaturated_stability.txt",
      "12_r12_unsaturated_stability.json"),
+    ("13_r13_energy_boundedness.py", "13_r13_energy_boundedness.txt",
+     "13_r13_energy_boundedness.json"),
 ]
 
 fails = []
@@ -72,15 +74,16 @@ d9 = json.load(open(os.path.join(DATA, "09_r9_invariant_ratio.json"), encoding="
 d10 = json.load(open(os.path.join(DATA, "10_r10_dim6_phase.json"), encoding="utf-8"))
 d11 = json.load(open(os.path.join(DATA, "11_r11_general_stationary.json"), encoding="utf-8"))
 d12 = json.load(open(os.path.join(DATA, "12_r12_unsaturated_stability.json"), encoding="utf-8"))
+d13 = json.load(open(os.path.join(DATA, "13_r13_energy_boundedness.json"), encoding="utf-8"))
 check("B1 T1 verdict q_phi = 1 (mod 2)", d1["verdict"]["q_phi_min"] == 1 and d1["verdict"]["q_phi_mod2"] == 1)
 check("B2 T2 verdict lambda_mix = 0 (as recorded in R2)", d2["verdict"]["lambda_mix"].startswith("0"))
 check("B3 T3 log2 5 = 2.321928094887362", abs(d3["log2_5"] - 2.321928094887362) < 1e-12)
-check("B4 gate totals (15,14,8,13,10,8,12,7,8,6,5,4)",
+check("B4 gate totals (15,14,8,13,10,8,12,7,8,6,5,4,4)",
       (d1["n_total"], d2["n_total"], d3["n_total"], d4["n_total"], d5["n_total"], d6["n_total"],
-       d7["n_total"], d8["n_total"], d9["n_total"], d10["n_total"], d11["n_total"], d12["n_total"])
-      == (15, 14, 8, 13, 10, 8, 12, 7, 8, 6, 5, 4))
-check("B5 total gates 110",
-      sum(d["n_total"] for d in (d1, d2, d3, d4, d5, d6, d7, d8, d9, d10, d11, d12)) == 110)
+       d7["n_total"], d8["n_total"], d9["n_total"], d10["n_total"], d11["n_total"], d12["n_total"],
+       d13["n_total"]) == (15, 14, 8, 13, 10, 8, 12, 7, 8, 6, 5, 4, 4))
+check("B5 total gates 114",
+      sum(d["n_total"] for d in (d1, d2, d3, d4, d5, d6, d7, d8, d9, d10, d11, d12, d13)) == 114)
 check("B6 R4 correction recorded: lambda_mix conditional", d4["verdict"]["lambda_mix"].startswith("conditional"))
 check("B7 R5: witness stable + dim-4 residual dof = 1",
       d5["verdict"]["R_f"].startswith("witness is a local minimum") and d5["dim4_dof"]["free"] == 1)
@@ -102,6 +105,10 @@ check("B13 R11: unsaturated stationary point exists (x != y) and general dim = 4
 check("B14 R12: R11 example is a saddle; unsaturated PD minima exist (75/720)",
       d12["scan"]["counts"]["PD(min)"] == 75 and d12["scan"]["total"] == 720
       and "saddle" in d12["verdict"]["R_n"])
+check("B15 R13: quartic boundedness fails at the PD example; 0 PD+bounded in grid; V = -125/2 > -123",
+      d13["pd_example"]["bounded"] is False
+      and d13["scan"]["quadrants"]["PD+bounded"] == 0
+      and d13["pd_example"]["V"] == "-125/2")
 
 # no __pycache__ residue
 pyc = []

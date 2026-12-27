@@ -245,3 +245,16 @@ R12 docs/23 prereg｜docs/24 result｜scripts/12_r12_unsaturated_stability.py 4/
    ⟹ 未飽和極小存在（全在 x ≥ 25/4 大場區）
 殘留：R-c、R-d、R-e、R-m；R-o（未飽和極小之全域性／有界未算）
 ```
+
+## §十（續）R13 — 未飽和能量／有界（R-o 收）（2026-12-27；append-only）
+
+```text
+R13 docs/25 prereg｜docs/26 result｜scripts/13_r13_energy_boundedness.py 4/4
+四次型正定 ⟺ c² < 4λλ₁ = 16/15129；R12 之 PD 例：c = 316/9225、c² = 99856/85100625 > 16/15129
+   ⟹ ★ 四次型非正定 ⟹ 勢能無界（runaway 方向）
+能量：V(PD 例) = −125/2 = −62.5 ≫ V_pure = −123 ⟹ 局部極小，非全局真空
+掃描 720 格：PD∧有界 0｜PD∧無界 75｜非PD∧有界 120｜非PD∧無界 525（PD 中 V 最低 −1000，亦無界）
+★ R-o 判：未飽和極小全在四次型無界區 ⟹ metastable，不能作真空候選（除非 dim-6 穩定化，見 R10）
+殘留 R-p：是否存在 PD ∧ 有界之未飽和極小？（格內 0/720，解析未證）
+殘留：R-c、R-d、R-e、R-m
+```

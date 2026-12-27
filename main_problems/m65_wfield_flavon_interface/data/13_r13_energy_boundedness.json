@@ -1,0 +1,67 @@
+{
+ "gates": [
+  [
+   "G1 quartic boundedness criterion c^2 < 4 lam lam1 = 16/15129; R12 PD example c^2 = 99856/85100625 (c = 316/9225) => NOT bounded",
+   true,
+   "{'c': '316/9225', 'c2': '99856/85100625', 'bound': '16/15129', 'bounded': False}"
+  ],
+  [
+   "G2 energy comparison: V(PD example) = -125/2 vs V_pure = -123 => PD example is higher (local only)",
+   true,
+   "{'V': '-125/2', 'V_pure': '-123'}"
+  ],
+  [
+   "G3 scan 720 points: quadrants = {'PD+bounded': 0, 'PD+unbounded': 75, 'nonPD+bounded': 120, 'nonPD+unbounded': 525} ; min V overall = -1000 ({'rho': '10', 'x': '100', 't': '3', 'u2': '1/3', 'uo': '1/3', 'V': '-1000', 'c': '2477/18450', 'bounded': False, 'PD': False}) ; min V among PD = -1000 ({'rho': '10', 'x': '100', 't': '3', 'u2': '1/3', 'uo': '2', 'V': '-1000', 'c': '2477/18450', 'bounded': False})",
+   true,
+   "{'quadrants': {'PD+bounded': 0, 'PD+unbounded': 75, 'nonPD+bounded': 120, 'nonPD+unbounded': 525}, 'best': {'rho': '10', 'x': '100', 't': '3', 'u2': '1/3', 'uo': '1/3', 'V': '-1000', 'c': '2477/18450', 'bounded': False, 'PD': False}, 'best_pd': {'rho': '10', 'x': '100', 't': '3', 'u2': '1/3', 'uo': '2', 'V': '-1000', 'c': '2477/18450', 'bounded': False}}"
+  ],
+  [
+   "G4 verdict: unsaturated PD minima: local only (V = -125/2 > V_pure = -123); quartic boundedness FAILS (c^2 = 99856/85100625 vs 4 lam lam1 = 16/15129); grid: PD+bounded = 0, PD+unbounded = 75",
+   true,
+   "unsaturated PD minima: local only (V = -125/2 > V_pure = -123); quartic boundedness FAILS (c^2 = 99856/85100625 vs 4 lam lam1 = 16/15129); grid: PD+bounded = 0, PD+unbounded = 75"
+  ]
+ ],
+ "n_pass": 4,
+ "n_total": 4,
+ "pd_example": {
+  "c": "316/9225",
+  "c2": "99856/85100625",
+  "bound": "16/15129",
+  "bounded": false,
+  "V": "-125/2",
+  "V_pure": "-123"
+ },
+ "scan": {
+  "total": 720,
+  "quadrants": {
+   "PD+bounded": 0,
+   "PD+unbounded": 75,
+   "nonPD+bounded": 120,
+   "nonPD+unbounded": 525
+  },
+  "best": {
+   "rho": "10",
+   "x": "100",
+   "t": "3",
+   "u2": "1/3",
+   "uo": "1/3",
+   "V": "-1000",
+   "c": "2477/18450",
+   "bounded": false,
+   "PD": false
+  },
+  "best_pd": {
+   "rho": "10",
+   "x": "100",
+   "t": "3",
+   "u2": "1/3",
+   "uo": "2",
+   "V": "-1000",
+   "c": "2477/18450",
+   "bounded": false
+  }
+ },
+ "verdict": {
+  "R_o": "unsaturated PD minima: local only (V = -125/2 > V_pure = -123); quartic boundedness FAILS (c^2 = 99856/85100625 vs 4 lam lam1 = 16/15129); grid: PD+bounded = 0, PD+unbounded = 75"
+ }
+}
