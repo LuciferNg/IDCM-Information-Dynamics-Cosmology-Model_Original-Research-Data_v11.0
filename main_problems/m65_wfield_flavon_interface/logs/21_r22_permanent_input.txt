@@ -1,0 +1,6 @@
+[PASS] G1 det rho5(g) = 1 for all 60 g (True); det(-I5) = -1 != 1 => -I5 not in rho5(A5) (det image = {1}: A5 has no central -I)
+[PASS] G2 chi5 values = [-1, 0, 1, 5] ; -5 (trace of -I5) not attained: True
+[PASS] G3 A5 is perfect: derived subgroup has order 60 = |A5| = 60 => Hom(A5, Z2) = 1 (no Z2 charge inside A5)
+[PASS] G4 |Aut(C_88)| = 176; 60 divides 176? False => Hom(A5, Aut(C_88)) = 1 (recheck of R17 G4 / M50 route (3))
+[PASS] G5 verdict: R-c closed as PERMANENT INPUT (M50 2026-12-28T02:32 terminal ruling, docs/160): phi -> -phi cannot be derived from M50's structure; the Z2 charge is necessarily EXTERNAL: no -I5 in rho5(A5) (det = 1), chi5 never -5, A5 perfect => Hom(A5, Z2) = 1, and Hom(A5, Aut(C88)) = 1. Source = the order-2 subgroup of U(1)_W (ring side, our R17). Hence T1: q_phi = 1 (mod 2), existence = permanent input; T2 conditional; T3 conditional (M57 reading).
+SUMMARY: 5/5 PASS

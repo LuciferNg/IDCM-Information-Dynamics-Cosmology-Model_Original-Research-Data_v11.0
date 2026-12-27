@@ -98,11 +98,16 @@
 [PASS] A3 20_r21_spectra_recheck.py no FAIL lines
 [PASS] A4 20_r21_spectra_recheck.json data n_pass == n_total (8/8)
 [PASS] A5 20_r21_spectra_recheck.py SUMMARY line matches data
+[PASS] A1 21_r22_permanent_input.py EXIT 0 -- 0
+[PASS] A2 21_r22_permanent_input.py stdout == logs/21_r22_permanent_input.txt (byte-identical) -- len out=907 log=907
+[PASS] A3 21_r22_permanent_input.py no FAIL lines
+[PASS] A4 21_r22_permanent_input.json data n_pass == n_total (5/5)
+[PASS] A5 21_r22_permanent_input.py SUMMARY line matches data
 [PASS] B1 T1 verdict q_phi = 1 (mod 2)
 [PASS] B2 T2 verdict lambda_mix = 0 (as recorded in R2)
 [PASS] B3 T3 log2 5 = 2.321928094887362
-[PASS] B4 gate totals (15,14,8,13,10,8,12,7,8,6,5,4,4,6,8,6,6,5,9,8)
-[PASS] B5 total gates 162
+[PASS] B4 gate totals (15,14,8,13,10,8,12,7,8,6,5,4,4,6,8,6,6,5,9,8,5)
+[PASS] B5 total gates 167
 [PASS] B6 R4 correction recorded: lambda_mix conditional
 [PASS] B7 R5: witness stable + dim-4 residual dof = 1
 [PASS] B8 R6: R4-G5 witness is a saddle
@@ -120,5 +125,6 @@
 [PASS] B20 R18: q=0 gives (4,8,20); deg3 neutral = 0 <=> q != 0; R-c pinned to K8's phi->-phi
 [PASS] B21 R20: V5 defined over Q (integral 6-point model) and dim End over Q = 1; character field = Q(sqrt5)
 [PASS] B22 R21: M57 R28 rechecked (Petersen lambda 2, K6 6, icosahedron 6, dodecahedron 2); V5 mult 1 in all carriers
+[PASS] B23 R22: R-c closed as permanent input: det rho5 = {1}, derived subgroup of A5 has order 60, Aut(C88)=176
 [PASS] C1 no __pycache__ residue -- []
 AUDIT: PASS (0 FAIL)
