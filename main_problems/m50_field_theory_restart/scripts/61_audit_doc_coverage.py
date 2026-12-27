@@ -23,7 +23,7 @@ os.chdir(REC)
 FOUR = ["README.md", "SESSION_START.md", "01_problem_record.md", "final_result.md"]
 SELF_JSON = "61_audit_doc_coverage.json"
 
-canon = sorted(os.path.basename(p) for p in glob.glob("scripts/[0-9][0-9]_*.py"))
+canon = sorted(os.path.basename(p) for p in glob.glob("scripts/[0-9]*_*.py") if re.fullmatch(r"\d{2,3}_.*\.py", os.path.basename(p)))
 stems = [c[:-3] for c in canon]
 docs = sorted(glob.glob("docs/*.md"))
 texts = {}
@@ -48,7 +48,7 @@ def gate(name, ok, detail=""):
 
 # C1 清冊覆蓋
 man = texts.get("docs/79_scripts_manifest.md", "")
-listed = set(re.findall(r"`([0-9][0-9]_[A-Za-z0-9_]+)\.py`", man))
+listed = set(re.findall(r"`([0-9]{2,3}_[A-Za-z0-9_]+)\.py`", man))
 c1_missing = [s for s in stems if s not in listed]
 gate("C1 清冊覆蓋全部 canon 支", not c1_missing,
      f"canon {len(stems)}｜清冊命中 {len(listed)}｜缺 {c1_missing}")

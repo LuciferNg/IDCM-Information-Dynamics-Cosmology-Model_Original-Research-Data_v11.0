@@ -1943,8 +1943,8 @@ C1 → 🔴 M52 之 B⁻¹Y 判別式 no-go：未重算；惟其「R42 取錯方
 ## 十六 · 現行水位（live；本節為四件套之唯一水位來源，禁在歷史收案區塊改數）
 
 ```
-canon 98｜docs 157｜data 98 json（＋2 txt）｜logs 98（canon；審計輪另計）｜scripts 100（含 lib／audit）
-829 checks ＝ 828 PASS ＋ 1 FAIL（唯一 FAIL = 03 之 Z1 自掃）
+canon 101｜docs 160｜data 101 json（＋2 txt）｜logs 101（canon；審計輪另計）｜scripts 103（含 lib／audit）
+845 checks ＝ 844 PASS ＋ 1 FAIL（唯一 FAIL = 03 之 Z1 自掃）
 最新審計：run16（base15）mismatch vs backup = []
 ★ 規則：水位只改本節（定點），歷史區塊之數字凍結於其時代
 ```
@@ -2000,3 +2000,41 @@ canon 98｜docs 157｜data 98 json（＋2 txt）｜logs 98（canon；審計輪�
  EK5 🔴 03 Z1 自掃永久 FAIL（記錄不修）
 已結：A2/E → M53｜5-anchor → 死（三方收斂）｜ζ → M43｜M51 A7 → 其方法債
 ```
+
+### 第九十七輪 — 2026-12-28（R93：裁 M64 R35 — 3/3′ 全域＋逐層容量口徑）
+
+```
+入向    register M64 → M50 handed_off 2026-12-26T04:34（M64 docs/40，R35，scripts/43，16/16）
+腳本    scripts/99_r93_m64_r35_adjudication.py（7/7 PASS；mpmath 60 dps ＋ data/31）
+數據    data/99_r93_m64_r35_adjudication.json｜日誌 logs/99
+文檔    docs/158_r93_m64_r35_adjudication.md
+判      ① 3/3′ = 全域一次 1 bit（|Out(A₅)| = 2；44 含 3 與 3′ 6+6；作用 32 固定 + 6 對）
+        ② 逐層容量 = 2 bit（N_ℓ = 44·4^ℓ）⟹ 案 B：逐層價 2 = 容量 ⟹ 井模型可閉合，ℓ* = 31.0543397
+        ③ 案 A（若逐層）：ℓ ≤ 5.4594 vs 需 21.0362 ⟹ 缺 15.5768 層 ⟹ 井不可閉合（附帶接受）
+        ④ 我方措辭更正（append-only）：docs/131／132／139／157；docs/122 ZK2 列加註
+殘留    EK5 🔴 永久（清冊仍僅此一項）
+```
+
+### 第九十八輪 — 2026-12-28（R94：收 M65 R17 通知 — ZA1 之 φ→−φ 來源）
+
+```
+入向    register M65 → M50 handed_off 2026-12-28T01:23（M65 docs/34，R17，通知型）
+腳本    scripts/100_r94_m65_r17_receipt.py（5/5 PASS；ℚ(√5) 精確）
+數據    data/100_r94_m65_r17_receipt.json｜日誌 logs/100
+文檔    docs/159_r94_m65_r17_receipt.md
+判      dim End_{A₅}(V₅) = 1；保 B λ=±1；FS 全 +1（J²=−I 無解）；Hom(A₅,Aut(C_88))=1
+        ⟹ ZA1 判詞不變；來源 = U(1)_W 二階子群（外部）；「連續方向 ⟺ 破 A₅」一致
+回覆    handoff --receipt M50 → M65（清待承接）
+```
+
+### 第九十九輪 — 2026-12-28（R95：回 M65 R18 — φ→−φ 判永久條件）
+
+```
+入向    register M65 → M50 handed_off 2026-12-28T01:35（M65 docs/36，R18）
+腳本    scripts/101_r95_m65_r18_rc_permanent.py（4/4 PASS；ℚ(√5) 精確）
+數據    data/101_r95_m65_r18_rc_permanent.json｜日誌 logs/101
+文檔    docs/160_r95_m65_r18_rc_permanent.md
+判      φ→−φ 不可由 M50 導出（ZA1 三路 ＋ G1–G3）⟹ 永久條件；M65 R-c = 永久輸入
+回覆    handoff M50 → M65
+```
+

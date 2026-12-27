@@ -2,6 +2,9 @@
 ########## O115 ##########
   O115 | open_problems_fresh/o115_framework_completeness/docs/02_architecture_gap_analysis.md:106 | | 算子身份 | 散落各 O，冇單一運算封閉集 |
 
+########## O12 ##########
+   O12 | open_problems_fresh/o12_he3_primordial/04_derivation_he3_from_phi.md:89 | - 🟡 D/H 指數 −φ 之算子身份屬 O13 域，本 O 只引用
+
 ########## O120 ##########
   O120 | open_problems_fresh/o120_light_quark_masses/01_problem_record.md:164 | 1. **模式指派規則** —— 現為質量排序，非算子身份（O209 `Sel` = 可用集，唔等於指派）。
   O120 | open_problems_fresh/o120_light_quark_masses/SESSION_START.md:59 | - 缺：① 指派律（現為質量排序，非算子身份）② C_f 生成器（2149×；O233 5 線全負 = 無算子身份；O120→O206 vs O233→O209，擁有者待統一）③ 比值算子（C_u/C_d = 1.038476 係反解，禁再犯）。
@@ -27,7 +30,7 @@
   O125 | open_problems_fresh/o125_scattering_amplitudes/scripts/05_helicity_operator.py:8 | 「對應」Z₂ 分級, 但**冇算子**。本腳本補上算子身份 (operatorization):
 
 ########## O13 ##########
-   O13 | open_problems_fresh/o13_np_ratio_mechanism/01_problem_record.md:163 | **去向**：Q1 耦合角色之算子身份（本 O 待推）；Q2 合法集適用性 → register note O209；
+   O13 | open_problems_fresh/o13_np_ratio_mechanism/01_problem_record.md:165 | **去向**：Q1 耦合角色之算子身份（本 O 待推）；Q2 合法集適用性 → register note O209；
    O13 | open_problems_fresh/o13_np_ratio_mechanism/04_residual_attack_20261226.md:100 | 「重子耦合 = 三夸克 γ 乘積」係 ansatz，未導出算子身份 ⟹ 機制未閉。
    O13 | open_problems_fresh/o13_np_ratio_mechanism/05_coincidence_audit_20261226.md:6 | > **承接**：`04_residual_attack_20261226.md` 之殘留 Q1（耦合算子身份）／Q5（1/L₄ vs γ₇/γ₂₀ 判別）／Q6（η 相關性可測性）
    O13 | open_problems_fresh/o13_np_ratio_mechanism/scripts/07_coincidence_audit.py:5 | 承接 06 殘留攻堅：Q1（耦合角色算子身份）、Q5（1/L₄ vs γ₇/γ₂₀ 判別）、Q6（η 相關性可測性）。
@@ -323,6 +326,9 @@
    O64 | open_problems_fresh/o64_sector_fermions/scripts/07_cf_next_step.py:6 | O233: C_f 生成器 5 線負閉合 (冇算子身份)
    O64 | open_problems_fresh/o64_sector_fermions/scripts/07_cf_next_step.py:145 | C1. C_f 冇算子身份已負閉合 — 唔好再打
    O64 | open_problems_fresh/o64_sector_fermions/scripts/08_cf_directionB.py:126 | — C_f 比就係「質量比除以 γ 比」嘅殘餘, 冇獨立算子身份係必然
+
+########## O8 ##########
+    O8 | open_problems_fresh/o8_scale_radius/04_derivation_geometry_scale.md:32 | | 360/86.3 | 4.1715° | 0.04% | ❌ 無結構意義（分母 86.3 無算子身份，方法學教訓 3） |
 
 ########## O83 ##########
    O83 | open_problems_fresh/o83_correlator_cmb/docs/05_w_n_and_thermal_derivation.md:84 | ## 四. A1 §4 — `a_k` 嘅算子身份

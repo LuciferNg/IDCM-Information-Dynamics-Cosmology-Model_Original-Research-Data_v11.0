@@ -1,4 +1,4 @@
-scripts=98 pass=828 fail=1 checks=829
+scripts=101 pass=844 fail=1 checks=845
 nonzero_or_fail=['03_r2_operator_inventory.py']
 mismatch_vs_backup=[]
 01_r1_content_dof.py exit=0 P=15 F=0 gate=True json=True out=True
@@ -10,6 +10,8 @@ mismatch_vs_backup=[]
 07_r5_omega.py exit=0 P=7 F=0 gate=True json=True out=True
 08_r7_questions.py exit=0 P=12 F=0 gate=True json=True out=True
 09_r8_h6_test.py exit=0 P=10 F=0 gate=True json=True out=True
+100_r94_m65_r17_receipt.py exit=0 P=5 F=0 gate=True json=None out=True
+101_r95_m65_r18_rc_permanent.py exit=0 P=4 F=0 gate=True json=None out=True
 10_r9_content_canonical.py exit=0 P=8 F=0 gate=True json=True out=True
 11_r10_pin_integers.py exit=0 P=14 F=0 gate=True json=True out=True
 12_r11_flavour_nogo.py exit=0 P=14 F=0 gate=True json=True out=True
@@ -99,3 +101,4 @@ mismatch_vs_backup=[]
 96_r90_dv1_hsphere_vacuum_class.py exit=0 P=7 F=0 gate=True json=None out=True
 97_r91_bk2_no_z2_criteria.py exit=0 P=8 F=0 gate=True json=None out=True
 98_r92_zk2_m64_receipt.py exit=0 P=6 F=0 gate=True json=None out=True
+99_r93_m64_r35_adjudication.py exit=0 P=7 F=0 gate=True json=None out=True

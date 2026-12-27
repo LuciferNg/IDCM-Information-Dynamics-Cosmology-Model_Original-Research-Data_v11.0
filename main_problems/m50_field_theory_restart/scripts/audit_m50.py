@@ -23,7 +23,7 @@ ap = argparse.ArgumentParser()
 ap.add_argument("--compare-dir", default=None)
 args = ap.parse_args()
 
-scripts = sorted(f for f in os.listdir("scripts") if re.fullmatch(r"\d\d_.*\.py", f))
+scripts = sorted(f for f in os.listdir("scripts") if re.fullmatch(r"\d{2,3}_.*\.py", f))
 print(f"canon scripts = {len(scripts)}")
 
 rows = []

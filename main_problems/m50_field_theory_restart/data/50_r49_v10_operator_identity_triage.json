@@ -1,14 +1,14 @@
 {
  "schema": "m50/50_r49_v10_operator_identity_triage",
  "v10_root": "/home/wsl/Projects/IDCM-Original/IDCM-v10.0--It-From-Beat",
- "files_scanned": 10133,
- "claim_lines": 493,
+ "files_scanned": 10357,
+ "claim_lines": 495,
  "class_counts": {
   "A": 100,
   "B": 61,
   "C": 5,
   "D": 73,
-  "?": 254
+  "?": 256
  },
  "by_record": {
   "—": {
@@ -136,6 +136,13 @@
    "C": 4,
    "D": 1,
    "?": 3
+  },
+  "O12": {
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "?": 1
   },
   "O202": {
    "A": 0,
@@ -374,6 +381,13 @@
    "C": 1,
    "D": 0,
    "?": 2
+  },
+  "O8": {
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "?": 1
   },
   "O142": {
    "A": 8,
@@ -1154,6 +1168,11 @@
    "text": "> 見 O168 docs/05)。本 O「冇算子身份」裁決維持 — 重開係候選恢復, 唔係閉合。"
   },
   {
+   "file": "open_problems_fresh/o12_he3_primordial/04_derivation_he3_from_phi.md",
+   "line": 89,
+   "text": "- 🟡 D/H 指數 −φ 之算子身份屬 O13 域，本 O 只引用"
+  },
+  {
    "file": "open_problems_fresh/o202_spectral_representation/SESSION_START.md",
    "line": 185,
    "text": "❌ 唔好重做 O171 sector 計數 (家族 / rung law / 算子身份) — 已閉合"
@@ -1470,7 +1489,7 @@
   },
   {
    "file": "open_problems_fresh/o13_np_ratio_mechanism/01_problem_record.md",
-   "line": 163,
+   "line": 165,
    "text": "**去向**：Q1 耦合角色之算子身份（本 O 待推）；Q2 合法集適用性 → register note O209；"
   },
   {
@@ -1602,6 +1621,11 @@
    "file": "open_problems_fresh/o192_lucas_dual_family/docs/03_session_push_closure.md",
    "line": 122,
    "text": "**問題**: 9350 = 2F₅²L₅F_proj 係純組合定有算子身份?"
+  },
+  {
+   "file": "open_problems_fresh/o8_scale_radius/04_derivation_geometry_scale.md",
+   "line": 32,
+   "text": "| 360/86.3 | 4.1715° | 0.04% | ❌ 無結構意義（分母 86.3 無算子身份，方法學教訓 3） |"
   },
   {
    "file": "open_problems_fresh/o142_boson_mass_derivation/docs/11_alpha_s_principle_first.md",

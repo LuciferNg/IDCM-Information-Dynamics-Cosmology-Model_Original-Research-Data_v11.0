@@ -1,13 +1,13 @@
 {
- "scripts": 98,
- "total_pass": 828,
+ "scripts": 101,
+ "total_pass": 844,
  "total_fail": 1,
- "total_checks": 829,
+ "total_checks": 845,
  "nonzero_or_fail": [
   "03_r2_operator_inventory.py"
  ],
  "mismatch_vs_backup": [],
- "compare_dir": "/home/wsl/backups/m50_base118_20261225T215145Z",
+ "compare_dir": "/home/wsl/backups/m50_base127_20261227T191158Z",
  "rows": [
   {
    "script": "01_r1_content_dof.py",
@@ -134,6 +134,34 @@
    "gate_match": true,
    "stdout_match": true,
    "json_match": true
+  },
+  {
+   "script": "100_r94_m65_r17_receipt.py",
+   "exit": 0,
+   "pass": 5,
+   "fail": 0,
+   "checks": 5,
+   "json": null,
+   "stdout_lines": 7,
+   "base_pass": 5,
+   "base_checks": 5,
+   "gate_match": true,
+   "stdout_match": true,
+   "json_match": null
+  },
+  {
+   "script": "101_r95_m65_r18_rc_permanent.py",
+   "exit": 0,
+   "pass": 4,
+   "fail": 0,
+   "checks": 4,
+   "json": null,
+   "stdout_lines": 6,
+   "base_pass": 4,
+   "base_checks": 4,
+   "gate_match": true,
+   "stdout_match": true,
+   "json_match": null
   },
   {
    "script": "10_r9_content_canonical.py",
@@ -702,7 +730,7 @@
    "fail": 0,
    "checks": 6,
    "json": "data/50_r49_v10_operator_identity_triage.json",
-   "stdout_lines": 210,
+   "stdout_lines": 212,
    "external": true,
    "gate_match": null,
    "stdout_match": null,
@@ -757,7 +785,7 @@
    "fail": 0,
    "checks": 4,
    "json": "data/54_r53_question_refined.json",
-   "stdout_lines": 287,
+   "stdout_lines": 290,
    "base_pass": 4,
    "base_checks": 4,
    "gate_match": true,
@@ -1376,6 +1404,20 @@
    "stdout_lines": 8,
    "base_pass": 6,
    "base_checks": 6,
+   "gate_match": true,
+   "stdout_match": true,
+   "json_match": null
+  },
+  {
+   "script": "99_r93_m64_r35_adjudication.py",
+   "exit": 0,
+   "pass": 7,
+   "fail": 0,
+   "checks": 7,
+   "json": null,
+   "stdout_lines": 9,
+   "base_pass": 7,
+   "base_checks": 7,
    "gate_match": true,
    "stdout_match": true,
    "json_match": null

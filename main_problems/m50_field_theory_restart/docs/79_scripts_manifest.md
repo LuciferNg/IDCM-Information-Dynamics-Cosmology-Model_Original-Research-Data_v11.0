@@ -149,3 +149,6 @@ oneoff／probes          無 —— 本記錄全部探針為 `python3 -c`／here
 | 96 | `96_r90_dv1_hsphere_vacuum_class.py` | `96_r90_dv1_hsphere_vacuum_class.json` | 155_r90_dv1_hsphere_vacuum_class.md §一 |
 | 97 | `97_r91_bk2_no_z2_criteria.py` | `97_r91_bk2_no_z2_criteria.json` | 156_r91_bk2_no_z2_criteria.md §一 |
 | 98 | `98_r92_zk2_m64_receipt.py` | `98_r92_zk2_m64_receipt.json` | 157_r92_zk2_m64_receipt.md §一 |
+| 99 | `99_r93_m64_r35_adjudication.py` | `99_r93_m64_r35_adjudication.json` | 158_r93_m64_r35_adjudication.md §二 |
+| 100 | `100_r94_m65_r17_receipt.py` | `100_r94_m65_r17_receipt.json` | 159_r94_m65_r17_receipt.md §二 |
+| 101 | `101_r95_m65_r18_rc_permanent.py` | `101_r95_m65_r18_rc_permanent.json` | 160_r95_m65_r18_rc_permanent.md §一 |

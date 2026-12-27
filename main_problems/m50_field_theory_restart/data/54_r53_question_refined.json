@@ -1,16 +1,16 @@
 {
  "schema": "m50/54_r53_question_refined",
- "question_bucket": 254,
+ "question_bucket": 256,
  "refined_counts": {
-  "N": 97,
+  "N": 98,
   "R": 11,
   "M": 74,
-  "P": 72
+  "P": 73
  },
- "P_lines": 72,
- "P_distinct": 70,
+ "P_lines": 73,
+ "P_distinct": 71,
  "P_verdicts": {
-  "P?": 52,
+  "P?": 53,
   "A": 9,
   "R": 9
  },
@@ -252,6 +252,14 @@
    "file": "open_problems_fresh/o166_tcmb_absolute_value/01_problem_record.md",
    "line": 5,
    "text": "> **09-11 更新**: Q3 算子身份閉合 🟢 (φ 形, docs/08) + α 標度審計 ✅ (docs/05) + 濾波器/雙驗證 ✅",
+   "class": "P?",
+   "note": "未裁決"
+  },
+  {
+   "record": "O12",
+   "file": "open_problems_fresh/o12_he3_primordial/04_derivation_he3_from_phi.md",
+   "line": 89,
+   "text": "- 🟡 D/H 指數 −φ 之算子身份屬 O13 域，本 O 只引用",
    "class": "P?",
    "note": "未裁決"
   },
@@ -716,6 +724,12 @@
    "text": "> **09-11 更新**: Q3 算子身份閉合 🟢 (φ 形, docs/08) + α 標度審計 ✅ (docs/05) + 濾波器/雙驗證 ✅"
   },
   {
+   "record": "O12",
+   "file": "open_problems_fresh/o12_he3_primordial/04_derivation_he3_from_phi.md",
+   "line": 89,
+   "text": "- 🟡 D/H 指數 −φ 之算子身份屬 O13 域，本 O 只引用"
+  },
+  {
    "record": "O202",
    "file": "open_problems_fresh/o202_spectral_representation/docs/01_problem_record.md",
    "line": 45,
@@ -890,6 +904,6 @@
    "text": "C  R2-R3 標籤本體：算子身份之**平凡性**"
   }
  ],
- "verdict": "The 216-line '?' bucket is not a bag of unknowns: it splits into N (self-declared unclosed, 97), R (pointers to other O's, 11), M (meta/terminology, 74) and P (genuine claims, 72). Of the 70 distinct P claims, 9 are genuine operator identities (SM charged-current vertex, degree-20 field element, F-symbol sign, T_pipe channel) and the majority are class-B constructions (constant+-constant, B^2 rewrite, 123+1, c/45, a=1 identity) which R51 already showed carry at most ~1.9 bits.",
+ "verdict": "The 216-line '?' bucket is not a bag of unknowns: it splits into N (self-declared unclosed, 98), R (pointers to other O's, 11), M (meta/terminology, 74) and P (genuine claims, 73). Of the 71 distinct P claims, 9 are genuine operator identities (SM charged-current vertex, degree-20 field element, F-symbol sign, T_pipe channel) and the majority are class-B constructions (constant+-constant, B^2 rewrite, 123+1, c/45, a=1 identity) which R51 already showed carry at most ~1.9 bits.",
  "total": "PASS"
 }

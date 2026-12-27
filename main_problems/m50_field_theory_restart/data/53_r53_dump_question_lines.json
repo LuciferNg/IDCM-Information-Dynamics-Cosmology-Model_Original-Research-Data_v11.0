@@ -1,12 +1,18 @@
 {
- "total_lines": 493,
- "question_lines": 254,
+ "total_lines": 495,
+ "question_lines": 256,
  "rows": [
   {
    "record": "O115",
    "file": "open_problems_fresh/o115_framework_completeness/docs/02_architecture_gap_analysis.md",
    "line": 106,
    "text": "| 算子身份 | 散落各 O，冇單一運算封閉集 |"
+  },
+  {
+   "record": "O12",
+   "file": "open_problems_fresh/o12_he3_primordial/04_derivation_he3_from_phi.md",
+   "line": 89,
+   "text": "- 🟡 D/H 指數 −φ 之算子身份屬 O13 域，本 O 只引用"
   },
   {
    "record": "O120",
@@ -107,7 +113,7 @@
   {
    "record": "O13",
    "file": "open_problems_fresh/o13_np_ratio_mechanism/01_problem_record.md",
-   "line": 163,
+   "line": 165,
    "text": "**去向**：Q1 耦合角色之算子身份（本 O 待推）；Q2 合法集適用性 → register note O209；"
   },
   {
@@ -1375,6 +1381,12 @@
    "file": "open_problems_fresh/o64_sector_fermions/scripts/08_cf_directionB.py",
    "line": 126,
    "text": "— C_f 比就係「質量比除以 γ 比」嘅殘餘, 冇獨立算子身份係必然"
+  },
+  {
+   "record": "O8",
+   "file": "open_problems_fresh/o8_scale_radius/04_derivation_geometry_scale.md",
+   "line": 32,
+   "text": "| 360/86.3 | 4.1715° | 0.04% | ❌ 無結構意義（分母 86.3 無算子身份，方法學教訓 3） |"
   },
   {
    "record": "O83",
