@@ -18,11 +18,17 @@
 [PASS] A3 04_r4_generic_interface.py no FAIL lines
 [PASS] A4 04_r4_generic_interface.json data n_pass == n_total (13/13)
 [PASS] A5 04_r4_generic_interface.py SUMMARY line matches data
+[PASS] A1 05_r5_stability_dofs.py EXIT 0 -- 0
+[PASS] A2 05_r5_stability_dofs.py stdout == logs/05_r5_stability_dofs.txt (byte-identical) -- len out=1547 log=1547
+[PASS] A3 05_r5_stability_dofs.py no FAIL lines
+[PASS] A4 05_r5_stability_dofs.json data n_pass == n_total (10/10)
+[PASS] A5 05_r5_stability_dofs.py SUMMARY line matches data
 [PASS] B1 T1 verdict q_phi = 1 (mod 2)
 [PASS] B2 T2 verdict lambda_mix = 0 (as recorded in R2)
 [PASS] B3 T3 log2 5 = 2.321928094887362
-[PASS] B4 gate totals (15,14,8,13) -- (15, 14, 8, 13)
-[PASS] B5 total gates 50
+[PASS] B4 gate totals (15,14,8,13,10) -- (15, 14, 8, 13, 10)
+[PASS] B5 total gates 60
 [PASS] B6 R4 correction recorded: lambda_mix conditional
+[PASS] B7 R5: witness stable + dim-4 residual dof = 1
 [PASS] C1 no __pycache__ residue -- []
 AUDIT: PASS (0 FAIL)

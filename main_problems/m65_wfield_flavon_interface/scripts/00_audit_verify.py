@@ -21,6 +21,7 @@ SCRIPTS = [
     ("02_r2_lambda_mix.py", "02_r2_lambda_mix.txt", "02_r2_lambda_mix.json"),
     ("03_r3_sector_count.py", "03_r3_sector_count.txt", "03_r3_sector_count.json"),
     ("04_r4_generic_interface.py", "04_r4_generic_interface.txt", "04_r4_generic_interface.json"),
+    ("05_r5_stability_dofs.py", "05_r5_stability_dofs.txt", "05_r5_stability_dofs.json"),
 ]
 
 fails = []
@@ -54,13 +55,18 @@ d1 = json.load(open(os.path.join(DATA, "01_r1_charge.json"), encoding="utf-8"))
 d2 = json.load(open(os.path.join(DATA, "02_r2_lambda_mix.json"), encoding="utf-8"))
 d3 = json.load(open(os.path.join(DATA, "03_r3_sector_count.json"), encoding="utf-8"))
 d4 = json.load(open(os.path.join(DATA, "04_r4_generic_interface.json"), encoding="utf-8"))
+d5 = json.load(open(os.path.join(DATA, "05_r5_stability_dofs.json"), encoding="utf-8"))
 check("B1 T1 verdict q_phi = 1 (mod 2)", d1["verdict"]["q_phi_min"] == 1 and d1["verdict"]["q_phi_mod2"] == 1)
 check("B2 T2 verdict lambda_mix = 0 (as recorded in R2)", d2["verdict"]["lambda_mix"].startswith("0"))
 check("B3 T3 log2 5 = 2.321928094887362", abs(d3["log2_5"] - 2.321928094887362) < 1e-12)
-check("B4 gate totals (15,14,8,13)", (d1["n_total"], d2["n_total"], d3["n_total"], d4["n_total"]) == (15, 14, 8, 13),
-      (d1["n_total"], d2["n_total"], d3["n_total"], d4["n_total"]))
-check("B5 total gates 50", d1["n_total"] + d2["n_total"] + d3["n_total"] + d4["n_total"] == 50)
+check("B4 gate totals (15,14,8,13,10)",
+      (d1["n_total"], d2["n_total"], d3["n_total"], d4["n_total"], d5["n_total"]) == (15, 14, 8, 13, 10),
+      (d1["n_total"], d2["n_total"], d3["n_total"], d4["n_total"], d5["n_total"]))
+check("B5 total gates 60",
+      d1["n_total"] + d2["n_total"] + d3["n_total"] + d4["n_total"] + d5["n_total"] == 60)
 check("B6 R4 correction recorded: lambda_mix conditional", d4["verdict"]["lambda_mix"].startswith("conditional"))
+check("B7 R5: witness stable + dim-4 residual dof = 1",
+      d5["verdict"]["R_f"].startswith("witness is a local minimum") and d5["dim4_dof"]["free"] == 1)
 
 # no __pycache__ residue
 pyc = []

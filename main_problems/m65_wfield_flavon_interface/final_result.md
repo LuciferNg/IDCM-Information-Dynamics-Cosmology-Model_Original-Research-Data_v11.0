@@ -1,9 +1,9 @@
 # M65 — W-field（環側）↔ A₅ flavon（形狀側）之接口：荷、耦合係數、共同起源
 
-## 狀態: 🟡 partial（四輪｜**50/50 gates PASS**｜審計 27/27 PASS）｜T2 🟡 條件性（λ_mix = 0 僅在純模數界面；R4 自更正）、T1 🟡 條件性（q_φ = 1）、T3 🟡 內容（log₂5 bit）
+## 狀態: 🟡 partial（五輪｜**60/60 gates PASS**｜審計 33/33 PASS）｜T2 🟡 條件性（λ_mix = 0 僅在純模數界面；R4 自更正）、T1 🟡 條件性（q_φ = 1）、T3 🟡 內容（log₂5 bit）
 
-> 版本：v11.0｜判詞日：2026-12-27｜R1(T1 荷)｜R2(T2 λ_mix)｜R3(T3 扇區數)｜R4(自更正＋dim-5/6＋相位)
-> 機核：`01_r1_charge.py` 15/15｜`02_r2_lambda_mix.py` 14/14｜`03_r3_sector_count.py` 8/8｜`04_r4_generic_interface.py` 13/13｜`00_audit_verify.py` 27/27
+> 版本：v11.0｜判詞日：2026-12-27｜R1(T1 荷)｜R2(T2 λ_mix)｜R3(T3 扇區數)｜R4(自更正＋dim-5/6＋相位)｜R5(穩定性＋dof)
+> 機核：`01_r1_charge.py` 15/15｜`02_r2_lambda_mix.py` 14/14｜`03_r3_sector_count.py` 8/8｜`04_r4_generic_interface.py` 13/13｜`05_r5_stability_dofs.py` 10/10｜`00_audit_verify.py` 33/33
 > 審計：三支逐字節重現（L1 復現）；`scripts/00_audit_verify.py` 0 FAIL；無 `__pycache__` 殘留
 > 首跑 FAIL 記錄：`logs/01_r1_charge_firstrun.txt`（G6 判準寫錯：平均當 dim；已改，原樣保留）
 
@@ -102,4 +102,16 @@ register：v11.0/M65 verdict = partial；handoff → M57（回執）、M50（回
    f²(q) = ⟨W⟩² + q²⟨η⟩：q=1 → 123 = 2⟨W⟩² = L₁₀；B = (5/3)I − (1/3)J 正定（⟨ΦᵀBΦ⟩ ≠ 0 實 VEV）
 ★ 不變：精確飽和本身；單項情形 λ_mix = 0；Ω_Λ 41/60 ⟺ ⟨W⟩² = 123/2
 ★ scripts/01–03 原文不動（已跑、已凍結）
+```
+
+## R5 結果（2026-12-27；append-only）
+
+```text
+機核 scripts/05_r5_stability_dofs.py 10/10｜docs/09、10｜殘留 R-f（穩定性）、R-g（dim-6）
+Q1 見證穩定性：Hessian = diag(8, 8, 8B·(123/2)²)（非對角 0）⟹ 正定 ⟺ B > 0 ⟹ 見證係真局部極小
+   ⟹ R4 之降級（λ_mix = 0 只條件性）成立，唔被穩定性推翻
+Q2 有界於下（d = 0）：|A − 2|B|| ≤ 2λ = 4/123；見證 A = 2B ⟹ c = 0 ⟹ 恆滿足（反例 A=0,B=1 無界）
+Q3 dim-6（R-g）：45 混合收縮 → 12 型 → 有效 ≥ 12 ⟹ 真空方程 3 ⟹ dof ≥ 9（型數計，未逐項解）
+Q4 dof 會計：dim-4 混合 7 算子 → 4 個真空有效實參（A、B、|d|、φ）→ 3 條駐點方程 → ★ 殘餘 1 個自由 dof
+   （M57 G4 之「1 dof」同值不同身份：彼計一項係數 λ_mix；本 O 計 4 − 3）
 ```

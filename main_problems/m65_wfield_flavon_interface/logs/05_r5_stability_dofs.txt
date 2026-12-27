@@ -1,0 +1,12 @@
+[PASS] G1 Hessian at witness (chi=pi/2, d=0, A=2B): diag = (4mu^2, 4mu2^2, 8 B r^2) = (8, 8, 8 B (123/2)^2); off-diag = 0 -- ['8', '8', '30258', '0', '0', '0']
+[PASS] G2 Hessian PD iff B > 0 (B = 1): minors ['8', '64', '1936512'] all>0 ? True -- [Fraction(8, 1), Fraction(64, 1), Fraction(1936512, 1)]
+[PASS] G2 Hessian PD iff B < 0 (B = -1): minors ['8', '64', '-1936512'] all>0 ? False -- [Fraction(8, 1), Fraction(64, 1), Fraction(-1936512, 1)]
+[PASS] G3 witness is a genuine local minimum for B>0 => R2 conditional downgrade stands -- ['8', '64', '1936512']
+[PASS] G4 quartic boundedness (d=0): |A - 2|B|| <= 2 lambda = 4/123 ; witness A=2B => c = 0 => always satisfied -- {'c': '0', 'bound': '4/123'}
+[PASS] G4b counter-check: A=0, B=1 gives c = -2, violates |c| <= 4/123 => quartic unbounded below -- -2
+[PASS] G5 two witnesses B=1 and B=2 (A=2B) both have PD Hessian => minima form a continuous family
+[PASS] G6 dim-4 dof: 7 mixed operators -> 4 effective real parameters (A, B, |d|, phi) -> 3 stationarity equations -> 1 free dof -- 1
+[PASS] G7 dim-6 mixed (q=1): 45 contractions in 12 types => effective >= 12 complex amplitudes ; 3 vacuum equations => dof >= 9 (type count, not solved term by term) -- {'total': 45, 'types': 12}
+   dim-6 mixed types: [(0, 2, 3, 1), (0, 3, 3, 0), (1, 1, 2, 2), (1, 2, 2, 1), (1, 3, 2, 0), (2, 0, 1, 3), (2, 1, 1, 2), (2, 2, 1, 1), (2, 3, 1, 0), (3, 0, 0, 3), (3, 1, 0, 2), (3, 2, 0, 1)]
+[PASS] G8 verdict: witness stable; boundedness condition; dim-4 residual = 1 dof; dim-6 many dof
+SUMMARY: 10/10 PASS

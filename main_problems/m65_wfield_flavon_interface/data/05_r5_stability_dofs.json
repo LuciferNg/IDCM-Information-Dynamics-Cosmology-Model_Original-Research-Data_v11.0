@@ -1,0 +1,166 @@
+{
+ "gates": [
+  [
+   "G1 Hessian at witness (chi=pi/2, d=0, A=2B): diag = (4mu^2, 4mu2^2, 8 B r^2) = (8, 8, 8 B (123/2)^2); off-diag = 0",
+   true,
+   "['8', '8', '30258', '0', '0', '0']"
+  ],
+  [
+   "G2 Hessian PD iff B > 0 (B = 1): minors ['8', '64', '1936512'] all>0 ? True",
+   true,
+   "[Fraction(8, 1), Fraction(64, 1), Fraction(1936512, 1)]"
+  ],
+  [
+   "G2 Hessian PD iff B < 0 (B = -1): minors ['8', '64', '-1936512'] all>0 ? False",
+   true,
+   "[Fraction(8, 1), Fraction(64, 1), Fraction(-1936512, 1)]"
+  ],
+  [
+   "G3 witness is a genuine local minimum for B>0 => R2 conditional downgrade stands",
+   true,
+   "['8', '64', '1936512']"
+  ],
+  [
+   "G4 quartic boundedness (d=0): |A - 2|B|| <= 2 lambda = 4/123 ; witness A=2B => c = 0 => always satisfied",
+   true,
+   "{'c': '0', 'bound': '4/123'}"
+  ],
+  [
+   "G4b counter-check: A=0, B=1 gives c = -2, violates |c| <= 4/123 => quartic unbounded below",
+   true,
+   "-2"
+  ],
+  [
+   "G5 two witnesses B=1 and B=2 (A=2B) both have PD Hessian => minima form a continuous family",
+   true,
+   ""
+  ],
+  [
+   "G6 dim-4 dof: 7 mixed operators -> 4 effective real parameters (A, B, |d|, phi) -> 3 stationarity equations -> 1 free dof",
+   true,
+   "1"
+  ],
+  [
+   "G7 dim-6 mixed (q=1): 45 contractions in 12 types => effective >= 12 complex amplitudes ; 3 vacuum equations => dof >= 9 (type count, not solved term by term)",
+   true,
+   "{'total': 45, 'types': 12}"
+  ],
+  [
+   "G8 verdict: witness stable; boundedness condition; dim-4 residual = 1 dof; dim-6 many dof",
+   true,
+   ""
+  ]
+ ],
+ "n_pass": 10,
+ "n_total": 10,
+ "hessian_witness": [
+  [
+   "8",
+   "0",
+   "0"
+  ],
+  [
+   "0",
+   "8",
+   "0"
+  ],
+  [
+   "0",
+   "0",
+   "30258"
+  ]
+ ],
+ "boundedness": {
+  "bound": "4/123",
+  "witness_c": "0",
+  "bad_c": "-2"
+ },
+ "dim4_dof": {
+  "operators": 7,
+  "effective_params": 4,
+  "equations": 3,
+  "free": 1
+ },
+ "dim6": {
+  "contractions": 45,
+  "types": 12,
+  "type_list": [
+   [
+    0,
+    2,
+    3,
+    1
+   ],
+   [
+    0,
+    3,
+    3,
+    0
+   ],
+   [
+    1,
+    1,
+    2,
+    2
+   ],
+   [
+    1,
+    2,
+    2,
+    1
+   ],
+   [
+    1,
+    3,
+    2,
+    0
+   ],
+   [
+    2,
+    0,
+    1,
+    3
+   ],
+   [
+    2,
+    1,
+    1,
+    2
+   ],
+   [
+    2,
+    2,
+    1,
+    1
+   ],
+   [
+    2,
+    3,
+    1,
+    0
+   ],
+   [
+    3,
+    0,
+    0,
+    3
+   ],
+   [
+    3,
+    1,
+    0,
+    2
+   ],
+   [
+    3,
+    2,
+    0,
+    1
+   ]
+  ]
+ },
+ "verdict": {
+  "R_f": "witness is a local minimum for B>0; boundedness |A-2|B|| <= 4/123",
+  "dof": "dim-4 residual 1 dof; dim-6 >= 9 dof (type level)"
+ }
+}

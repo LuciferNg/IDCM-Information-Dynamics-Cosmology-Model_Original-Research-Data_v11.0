@@ -154,3 +154,13 @@ R4（自更正 ＋ 補完）docs/07 prereg｜docs/08 result｜scripts/04_r4_gene
 ★ 新增：f²(q) = ⟨W⟩² + q²⟨η⟩：q=1 → 123 = 2⟨W⟩² = L₁₀；B = (5/3)I − (1/3)J 正定
 ★ 不變：精確飽和 2λ⟨W⟩² = μ²；單項情形 λ_mix = 0；Ω_Λ 41/60 ⟺ ⟨W⟩² = 123/2
 ```
+
+## §十（續）R5 — 穩定性＋dof（2026-12-27；append-only）
+
+```text
+R5 docs/09 prereg｜docs/10 result｜scripts/05_r5_stability_dofs.py 10/10
+Q1（R-f）見證 Hessian = diag(8, 8, 8B·(123/2)²) ⟹ 正定 ⟺ B > 0 ⟹ 真局部極小（R4 降級不被推翻）
+Q2 有界於下（d=0）：|A − 2|B|| ≤ 4/123；見證 A = 2B ⟹ 恆滿足
+Q3（R-g）dim-6：45 收縮 → 12 型 ⟹ 有效 ≥ 12 ⟹ dof ≥ 9（型數計，未逐項解）
+Q4 dim-4 dof 會計：7 算子 → 4 有效實參 → 3 方程 → 殘餘 1 自由 dof（與 M57 G4 之 1 dof 同值不同身份）
+```
