@@ -1,0 +1,99 @@
+{
+ "gates": [
+  [
+   "G1 R11 example (x=1/4, y=1): Hessian leading minor = -719/123 < 0 => not PD; det = 15042979/53792 > 0 => 2 negative 1 positive (saddle)",
+   true,
+   "{'H': [['-719/123', '1703/246', '723/328'], ['1703/246', '2233/492', '-723/656'], ['723/328', '-723/656', '-723/164']], 'det': '15042979/53792'}"
+  ],
+  [
+   "G2 parameterisation (x, t, u2, uo) -> couplings; stationarity residuals E1 = E2 = E3 = 0 for 5 tuples",
+   true,
+   ""
+  ],
+  [
+   "G3 scan over rational unsaturated stationary points: total = 720 ; counts = {'PD(min)': 75, 'indefinite/saddle': 465, 'degenerate': 180} ; PD examples = 3",
+   true,
+   "{'counts': {'PD(min)': 75, 'indefinite/saddle': 465, 'degenerate': 180}, 'examples': [{'rho': '5/2', 'x': '25/4', 't': '3', 'u2': '1/3', 'uo': '2', 'A': '9556/249075', 'B': '-128/49815', 'd': '64/49815', 'cos2': '4/5', 'sin2': '3/5', 'cos_off': '-3/5', 'sin_off': '4/5'}, {'rho': '5/2', 'x': '25/4', 't': '3', 'u2': '1/3', 'uo': '3', 'A': '1012/27675', 'B': '-8/5535', 'd': '16/16605', 'cos2': '4/5', 'sin2': '3/5', 'cos_off': '-4/5', 'sin_off': '3/5'}, {'rho': '5/2', 'x': '25/4', 't': '3', 'u2': '1/2', 'uo': '2', 'A': '1012/27675', 'B': '-32/16605', 'd': '64/49815', 'cos2': '3/5', 'sin2': '4/5', 'cos_off': '-3/5', 'sin_off': '4/5'}], 'pd_by': {'x=25/4,t=3': 13, 'x=25,t=2': 14, 'x=25,t=3': 13, 'x=100,t=1/2': 8, 'x=100,t=2': 14, 'x=100,t=3': 13}}"
+  ],
+  [
+   "G4 verdict: saturated-violating branch: R11 example is a saddle; scan finds 75 PD minima out of 720",
+   true,
+   "saturated-violating branch: R11 example is a saddle; scan finds 75 PD minima out of 720"
+  ]
+ ],
+ "n_pass": 4,
+ "n_total": 4,
+ "r11_example_hessian": [
+  [
+   "-719/123",
+   "1703/246",
+   "723/328"
+  ],
+  [
+   "1703/246",
+   "2233/492",
+   "-723/656"
+  ],
+  [
+   "723/328",
+   "-723/656",
+   "-723/164"
+  ]
+ ],
+ "r11_example_det": "15042979/53792",
+ "scan": {
+  "total": 720,
+  "counts": {
+   "PD(min)": 75,
+   "indefinite/saddle": 465,
+   "degenerate": 180
+  },
+  "pd_examples": [
+   {
+    "rho": "5/2",
+    "x": "25/4",
+    "t": "3",
+    "u2": "1/3",
+    "uo": "2",
+    "A": "9556/249075",
+    "B": "-128/49815",
+    "d": "64/49815",
+    "cos2": "4/5",
+    "sin2": "3/5",
+    "cos_off": "-3/5",
+    "sin_off": "4/5"
+   },
+   {
+    "rho": "5/2",
+    "x": "25/4",
+    "t": "3",
+    "u2": "1/3",
+    "uo": "3",
+    "A": "1012/27675",
+    "B": "-8/5535",
+    "d": "16/16605",
+    "cos2": "4/5",
+    "sin2": "3/5",
+    "cos_off": "-4/5",
+    "sin_off": "3/5"
+   },
+   {
+    "rho": "5/2",
+    "x": "25/4",
+    "t": "3",
+    "u2": "1/2",
+    "uo": "2",
+    "A": "1012/27675",
+    "B": "-32/16605",
+    "d": "64/49815",
+    "cos2": "3/5",
+    "sin2": "4/5",
+    "cos_off": "-3/5",
+    "sin_off": "4/5"
+   }
+  ]
+ },
+ "verdict": {
+  "R_n": "saturated-violating branch: R11 example is a saddle; scan finds 75 PD minima out of 720"
+ }
+}

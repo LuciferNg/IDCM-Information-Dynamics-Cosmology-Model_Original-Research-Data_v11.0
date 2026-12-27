@@ -53,11 +53,16 @@
 [PASS] A3 11_r11_general_stationary.py no FAIL lines
 [PASS] A4 11_r11_general_stationary.json data n_pass == n_total (5/5)
 [PASS] A5 11_r11_general_stationary.py SUMMARY line matches data
+[PASS] A1 12_r12_unsaturated_stability.py EXIT 0 -- 0
+[PASS] A2 12_r12_unsaturated_stability.py stdout == logs/12_r12_unsaturated_stability.txt (byte-identical) -- len out=1653 log=1653
+[PASS] A3 12_r12_unsaturated_stability.py no FAIL lines
+[PASS] A4 12_r12_unsaturated_stability.json data n_pass == n_total (4/4)
+[PASS] A5 12_r12_unsaturated_stability.py SUMMARY line matches data
 [PASS] B1 T1 verdict q_phi = 1 (mod 2)
 [PASS] B2 T2 verdict lambda_mix = 0 (as recorded in R2)
 [PASS] B3 T3 log2 5 = 2.321928094887362
-[PASS] B4 gate totals (15,14,8,13,10,8,12,7,8,6,5)
-[PASS] B5 total gates 106
+[PASS] B4 gate totals (15,14,8,13,10,8,12,7,8,6,5,4)
+[PASS] B5 total gates 110
 [PASS] B6 R4 correction recorded: lambda_mix conditional
 [PASS] B7 R5: witness stable + dim-4 residual dof = 1
 [PASS] B8 R6: R4-G5 witness is a saddle
@@ -66,5 +71,6 @@
 [PASS] B11 R9: dim Inv^(2,2) = 6 reproduced; R-b input-gated
 [PASS] B12 R10: dim-6 phase split (odd 30 / even 15) and R-j classified
 [PASS] B13 R11: unsaturated stationary point exists (x != y) and general dim = 4
+[PASS] B14 R12: R11 example is a saddle; unsaturated PD minima exist (75/720)
 [PASS] C1 no __pycache__ residue -- []
 AUDIT: PASS (0 FAIL)
