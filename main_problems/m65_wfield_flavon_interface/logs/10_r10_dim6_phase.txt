@@ -1,0 +1,8 @@
+[PASS] G1 dim-6 mixed: 45 contractions in 12 types; |k| split = {0: 7, 1: 26, 2: 8, 3: 4} -- {'total': 45, 'types': 12, 'by_abs_k': {2: 8, 3: 4, 0: 7, 1: 26}}
+   k-list: [(0, 2, 3, 1, 1, -2), (0, 3, 3, 0, 2, -3), (1, 1, 2, 2, 1, 0), (1, 2, 2, 1, 2, -1), (1, 3, 2, 0, 3, -2), (2, 0, 1, 3, 1, 2), (2, 1, 1, 2, 2, 1), (2, 2, 1, 1, 6, 0), (2, 3, 1, 0, 11, -1), (3, 0, 0, 3, 2, 3), (3, 1, 0, 2, 3, 2), (3, 2, 0, 1, 11, 1)]
+[PASS] G2 at chi = pi/2: even-k terms have sin(k pi/2) = 0 (stationarity preserved); odd-k terms have sin(k pi/2) = +-1 (stationarity broken); odd-k = 30 contractions, even-k = 15 -- {'odd': 30, 'even': 15}
+[PASS] G3 k=1 toy: dV/dchi = sin(chi)(-8 B r^2 cos chi - eps r^3); cos(chi) = -eps r/(8B) solves it exactly (residual = 0); delta chi = eps r/(8B) -- {'cos_sol': '-123/16000', 'delta_chi': '123/16000'}
+[PASS] G4 linearized shift formula delta chi = (r/(8B)) * sum_t c_t k_t sin(k_t pi/2) reproduces the k=1 exact value -- 123/16000
+[PASS] G5 asymptotic: dim-6 (degree 6) exceeds the quartic (degree 4) at large fields (R=10: quartic ~ 40000/123 vs dim-6 ~ 1000000) => boundedness needs the dim-6 form >= 0 (new condition, not automatic)
+[PASS] G6 verdict: 30 odd-k contractions break chi = pi/2 at O(1/Lambda^2); 15 even-k preserve it; dim-6 needs its own positivity for boundedness
+SUMMARY: 6/6 PASS

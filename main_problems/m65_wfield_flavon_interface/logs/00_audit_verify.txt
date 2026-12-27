@@ -43,16 +43,22 @@
 [PASS] A3 09_r9_invariant_ratio.py no FAIL lines
 [PASS] A4 09_r9_invariant_ratio.json data n_pass == n_total (8/8)
 [PASS] A5 09_r9_invariant_ratio.py SUMMARY line matches data
+[PASS] A1 10_r10_dim6_phase.py EXIT 0 -- 0
+[PASS] A2 10_r10_dim6_phase.py stdout == logs/10_r10_dim6_phase.txt (byte-identical) -- len out=1326 log=1326
+[PASS] A3 10_r10_dim6_phase.py no FAIL lines
+[PASS] A4 10_r10_dim6_phase.json data n_pass == n_total (6/6)
+[PASS] A5 10_r10_dim6_phase.py SUMMARY line matches data
 [PASS] B1 T1 verdict q_phi = 1 (mod 2)
 [PASS] B2 T2 verdict lambda_mix = 0 (as recorded in R2)
 [PASS] B3 T3 log2 5 = 2.321928094887362
-[PASS] B4 gate totals (15,14,8,13,10,8,12,7,8)
-[PASS] B5 total gates 95
+[PASS] B4 gate totals (15,14,8,13,10,8,12,7,8,6)
+[PASS] B5 total gates 101
 [PASS] B6 R4 correction recorded: lambda_mix conditional
 [PASS] B7 R5: witness stable + dim-4 residual dof = 1
 [PASS] B8 R6: R4-G5 witness is a saddle
 [PASS] B9 R7: null-VEV escape open + B = 2I - J/3 label corrected
 [PASS] B10 R8: stationary branches complete (3) and residual dof corrected to 2
 [PASS] B11 R9: dim Inv^(2,2) = 6 reproduced; R-b input-gated
+[PASS] B12 R10: dim-6 phase split (odd 30 / even 15) and R-j classified
 [PASS] C1 no __pycache__ residue -- []
 AUDIT: PASS (0 FAIL)
