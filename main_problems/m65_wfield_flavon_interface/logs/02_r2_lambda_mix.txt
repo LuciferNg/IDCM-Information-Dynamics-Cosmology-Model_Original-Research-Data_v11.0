@@ -1,0 +1,22 @@
+[PASS] G1 dim(Sym^1 x Sym^1)^G = 1 (eta|W|^2 unique; reproduces M57 G4) -- 1
+[PASS] G2 dim-4 neutral inventory: q=1 total 14 (mixed 7); q=2 total 8 (mixed 1) -- {'q1': 14, 'q1_mixed': 7, 'q2': 8, 'q2_mixed': 1}
+   q=1 dim-4: (0, 0, 2, 2) dim 1 pure
+   q=1 dim-4: (0, 2, 2, 0) dim 1 mixed
+   q=1 dim-4: (1, 1, 1, 1) dim 1 mixed
+   q=1 dim-4: (1, 2, 1, 0) dim 2 mixed
+   q=1 dim-4: (2, 0, 0, 2) dim 1 mixed
+   q=1 dim-4: (2, 1, 0, 1) dim 2 mixed
+   q=1 dim-4: (2, 2, 0, 0) dim 6 pure
+[PASS] G3 exact saturation: 2*lambda*<W>^2 = mu^2 (2*(2/123)*(123/2) = 2) EXACT -- 2
+[PASS] G4 stationarity => lambda_mix * <eta> = mu^2 - 2 lambda <W>^2 = 0 EXACT -- 0
+[PASS] G5 <eta> != 0: M57 Q1 (mu5^2 = 2 > 0, all mode differences > 0) and R4 <eta> = 123/2 -- 123/2
+[PASS] G6 general solution W^2 = eta = mu^2/(2 lambda + lambda_mix) satisfies both stationarity eqs -- 123/2
+[PASS] G7 both candidates shift <W>^2 off 123/2 (2/123 -> 41 ; 1/45 -> 3690/101) -- {'1/<W>^2 = lambda_O39 = 2/123': {'lambda_mix': '2/123', 'W2': '41', 'rel_shift': '-1/3', 'Omega_Lambda': '41/90'}, 'gamma_22/Sigma_gamma = 1/45': {'lambda_mix': '1/45', 'W2': '3690/101', 'rel_shift': '-41/101', 'Omega_Lambda': '41/101'}}
+[PASS] G8 Hessian det = 4 lambda^2 - lambda_mix^2 > 0 <=> |lambda_mix| < 2 lambda = 4/123; at lambda_mix = 2 lambda the minimum is flat (degenerate) -- 4/123
+[PASS] G9 Omega_Lambda = <W>^2/Sigma_gamma = 41/60 EXACT iff lambda_mix = 0 (O39/O148/O240) -- {'in_place': '41/60', 'shifted': '41/90'}
+[PASS] G10 kappa term gives theta curvature 8*kappa*eta*<W>^2 != 0 => m_theta != 0 => kappa = 0 (O204 T4 m_theta = 0 EXACT) -- 30258/7
+[PASS] G11a dim invariant cubics = 2 (n_3 = 2; M57 R5 Y1) -- 2
+[PASS] G11b C_k nonzero on the axes: v5=(0,1), v3=(1,-3/5), D3=(-1/27,1/45) -- {'vals': {'v5': ['0', '1'], 'v3': ['1', '-3/5'], 'D3axis': ['-1/27', '1/45']}, 'D3_subgroups': 10}
+[PASS] G11c hence the 4 tadpole-type dim-4 coefficients vanish on any vhat with (C1,C2) != (0,0)
+[PASS] G12 verdict: lambda_mix = 0 EXACT (forced); both candidates dead; dim-4 interface empty
+SUMMARY: 14/14 PASS

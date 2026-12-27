@@ -1,0 +1,70 @@
+#!/usr/bin/env python3
+"""M65 scripts/00_audit_verify.py — 四件套審計器：重跑 01–03、逐字節比對 logs、核 data 自洽。
+
+用法：/usr/bin/python3 scripts/00_audit_verify.py
+預期：三支皆 EXIT 0、stdout 與 logs 逐字相同、data n_pass == n_total、0 FAIL
+"""
+import os
+import sys
+
+sys.dont_write_bytecode = True
+import json
+import subprocess
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+LOGS = os.path.join(ROOT, "logs")
+DATA = os.path.join(ROOT, "data")
+
+SCRIPTS = [
+    ("01_r1_charge.py", "01_r1_charge.txt", "01_r1_charge.json"),
+    ("02_r2_lambda_mix.py", "02_r2_lambda_mix.txt", "02_r2_lambda_mix.json"),
+    ("03_r3_sector_count.py", "03_r3_sector_count.txt", "03_r3_sector_count.json"),
+]
+
+fails = []
+
+
+def check(name, cond, detail=""):
+    print(("[PASS] " if cond else "[FAIL] ") + name + (" -- " + str(detail) if str(detail) != "" else ""))
+    if not cond:
+        fails.append(name)
+
+
+for script, logname, dataname in SCRIPTS:
+    p = subprocess.run([sys.executable, os.path.join(HERE, script)], cwd=ROOT,
+                       capture_output=True, text=True)
+    check("A1 %s EXIT 0" % script, p.returncode == 0, p.returncode)
+    out = p.stdout
+    logpath = os.path.join(LOGS, logname)
+    log = open(logpath, encoding="utf-8").read()
+    check("A2 %s stdout == logs/%s (byte-identical)" % (script, logname), out == log,
+          "len out=%d log=%d" % (len(out), len(log)))
+    check("A3 %s no FAIL lines" % script, "[FAIL]" not in out)
+    datapath = os.path.join(DATA, dataname)
+    d = json.load(open(datapath, encoding="utf-8"))
+    check("A4 %s data n_pass == n_total (%d/%d)" % (dataname, d["n_pass"], d["n_total"]),
+          d["n_pass"] == d["n_total"] and d["n_total"] > 0)
+    check("A5 %s SUMMARY line matches data" % script,
+          ("SUMMARY: %d/%d PASS" % (d["n_pass"], d["n_total"])) in out)
+
+# key verdict numbers (cross-file consistency)
+d1 = json.load(open(os.path.join(DATA, "01_r1_charge.json"), encoding="utf-8"))
+d2 = json.load(open(os.path.join(DATA, "02_r2_lambda_mix.json"), encoding="utf-8"))
+d3 = json.load(open(os.path.join(DATA, "03_r3_sector_count.json"), encoding="utf-8"))
+check("B1 T1 verdict q_phi = 1 (mod 2)", d1["verdict"]["q_phi_min"] == 1 and d1["verdict"]["q_phi_mod2"] == 1)
+check("B2 T2 verdict lambda_mix = 0", d2["verdict"]["lambda_mix"].startswith("0"))
+check("B3 T3 log2 5 = 2.321928094887362", abs(d3["log2_5"] - 2.321928094887362) < 1e-12)
+check("B4 gate totals (15,14,8)", (d1["n_total"], d2["n_total"], d3["n_total"]) == (15, 14, 8),
+      (d1["n_total"], d2["n_total"], d3["n_total"]))
+check("B5 total gates 37", d1["n_total"] + d2["n_total"] + d3["n_total"] == 37)
+
+# no __pycache__ residue
+pyc = []
+for dirpath, dirnames, filenames in os.walk(os.path.join(ROOT)):
+    if "__pycache__" in dirpath.split(os.sep):
+        pyc.append(dirpath)
+check("C1 no __pycache__ residue", len(pyc) == 0, pyc)
+
+print("AUDIT: %s (%d FAIL)" % ("PASS" if not fails else "FAIL", len(fails)))
+sys.exit(0 if not fails else 1)

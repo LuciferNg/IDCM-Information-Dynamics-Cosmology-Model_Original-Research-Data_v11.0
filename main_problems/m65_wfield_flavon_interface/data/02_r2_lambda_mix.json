@@ -1,0 +1,201 @@
+{
+ "gates": [
+  [
+   "G1 dim(Sym^1 x Sym^1)^G = 1 (eta|W|^2 unique; reproduces M57 G4)",
+   true,
+   "1"
+  ],
+  [
+   "G2 dim-4 neutral inventory: q=1 total 14 (mixed 7); q=2 total 8 (mixed 1)",
+   true,
+   "{'q1': 14, 'q1_mixed': 7, 'q2': 8, 'q2_mixed': 1}"
+  ],
+  [
+   "G3 exact saturation: 2*lambda*<W>^2 = mu^2 (2*(2/123)*(123/2) = 2) EXACT",
+   true,
+   "2"
+  ],
+  [
+   "G4 stationarity => lambda_mix * <eta> = mu^2 - 2 lambda <W>^2 = 0 EXACT",
+   true,
+   "0"
+  ],
+  [
+   "G5 <eta> != 0: M57 Q1 (mu5^2 = 2 > 0, all mode differences > 0) and R4 <eta> = 123/2",
+   true,
+   "123/2"
+  ],
+  [
+   "G6 general solution W^2 = eta = mu^2/(2 lambda + lambda_mix) satisfies both stationarity eqs",
+   true,
+   "123/2"
+  ],
+  [
+   "G7 both candidates shift <W>^2 off 123/2 (2/123 -> 41 ; 1/45 -> 3690/101)",
+   true,
+   "{'1/<W>^2 = lambda_O39 = 2/123': {'lambda_mix': '2/123', 'W2': '41', 'rel_shift': '-1/3', 'Omega_Lambda': '41/90'}, 'gamma_22/Sigma_gamma = 1/45': {'lambda_mix': '1/45', 'W2': '3690/101', 'rel_shift': '-41/101', 'Omega_Lambda': '41/101'}}"
+  ],
+  [
+   "G8 Hessian det = 4 lambda^2 - lambda_mix^2 > 0 <=> |lambda_mix| < 2 lambda = 4/123; at lambda_mix = 2 lambda the minimum is flat (degenerate)",
+   true,
+   "4/123"
+  ],
+  [
+   "G9 Omega_Lambda = <W>^2/Sigma_gamma = 41/60 EXACT iff lambda_mix = 0 (O39/O148/O240)",
+   true,
+   "{'in_place': '41/60', 'shifted': '41/90'}"
+  ],
+  [
+   "G10 kappa term gives theta curvature 8*kappa*eta*<W>^2 != 0 => m_theta != 0 => kappa = 0 (O204 T4 m_theta = 0 EXACT)",
+   true,
+   "30258/7"
+  ],
+  [
+   "G11a dim invariant cubics = 2 (n_3 = 2; M57 R5 Y1)",
+   true,
+   "2"
+  ],
+  [
+   "G11b C_k nonzero on the axes: v5=(0,1), v3=(1,-3/5), D3=(-1/27,1/45)",
+   true,
+   "{'vals': {'v5': ['0', '1'], 'v3': ['1', '-3/5'], 'D3axis': ['-1/27', '1/45']}, 'D3_subgroups': 10}"
+  ],
+  [
+   "G11c hence the 4 tadpole-type dim-4 coefficients vanish on any vhat with (C1,C2) != (0,0)",
+   true,
+   ""
+  ],
+  [
+   "G12 verdict: lambda_mix = 0 EXACT (forced); both candidates dead; dim-4 interface empty",
+   true,
+   ""
+  ]
+ ],
+ "n_pass": 14,
+ "n_total": 14,
+ "inputs_run": {
+  "mu2": "2",
+  "lambda_O39": "2/123",
+  "W2": "123/2",
+  "eta": "123/2",
+  "Sigma_gamma": "90"
+ },
+ "inv4_q1": [
+  [
+   0,
+   0,
+   2,
+   2,
+   1,
+   false
+  ],
+  [
+   0,
+   2,
+   2,
+   0,
+   1,
+   true
+  ],
+  [
+   1,
+   1,
+   1,
+   1,
+   1,
+   true
+  ],
+  [
+   1,
+   2,
+   1,
+   0,
+   2,
+   true
+  ],
+  [
+   2,
+   0,
+   0,
+   2,
+   1,
+   true
+  ],
+  [
+   2,
+   1,
+   0,
+   1,
+   2,
+   true
+  ],
+  [
+   2,
+   2,
+   0,
+   0,
+   6,
+   false
+  ]
+ ],
+ "inv4_q2": [
+  [
+   0,
+   0,
+   2,
+   2,
+   1,
+   false
+  ],
+  [
+   1,
+   1,
+   1,
+   1,
+   1,
+   true
+  ],
+  [
+   2,
+   2,
+   0,
+   0,
+   6,
+   false
+  ]
+ ],
+ "candidates_killed": {
+  "1/<W>^2 = lambda_O39 = 2/123": {
+   "lambda_mix": "2/123",
+   "W2": "41",
+   "rel_shift": "-1/3",
+   "Omega_Lambda": "41/90"
+  },
+  "gamma_22/Sigma_gamma = 1/45": {
+   "lambda_mix": "1/45",
+   "W2": "3690/101",
+   "rel_shift": "-41/101",
+   "Omega_Lambda": "41/101"
+  }
+ },
+ "stability_bound": "4/123",
+ "cubic_values": {
+  "v5": [
+   "0",
+   "1"
+  ],
+  "v3": [
+   "1",
+   "-3/5"
+  ],
+  "D3axis": [
+   "-1/27",
+   "1/45"
+  ]
+ },
+ "verdict": {
+  "lambda_mix": "0 (EXACT)",
+  "basis": "2 lambda <W>^2 = mu^2 exact saturation + <eta> != 0",
+  "dim4_interface": "empty (lambda_mix=0, kappa=0, 4 tadpole coefficients=0)"
+ }
+}

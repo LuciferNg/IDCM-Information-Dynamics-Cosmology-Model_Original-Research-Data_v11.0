@@ -1,0 +1,200 @@
+{
+ "gates": [
+  [
+   "G1 |A5|=60; class sizes by order (1,2,3,5) = (1,15,20,24)",
+   true,
+   "{1: 1, 3: 20, 2: 15, 5: 24}"
+  ],
+  [
+   "G2 rho5: A5 -> GL(5,Q) homomorphism (60x60 pairs), dim = 5",
+   true,
+   "dim=5"
+  ],
+  [
+   "G3 tr rho5(g) = chi5(g) for all 60; order->char = (1:5,2:1,3:-1,5:0)",
+   true,
+   "[(1, Fraction(5, 1)), (2, Fraction(1, 1)), (3, Fraction(-1, 1)), (5, Fraction(0, 1))]"
+  ],
+  [
+   "G4 <chi5,chi5> = 1  =>  dim End_A5(V5) = 1 (Schur)",
+   true,
+   "1"
+  ],
+  [
+   "G5 FS indicator nu5 = +1 (real type => no complex structure)",
+   true,
+   "1"
+  ],
+  [
+   "G6 dim Sym^k V5 = C(k+4,4): 1,5,15,35,70 (by sym_char at identity)",
+   true,
+   "[1, 5, 15, 35, 70]"
+  ],
+  [
+   "G7 n_k(V5) = dim(Sym^k V5)^G, k=0..4 = [1,0,1,2,2] (M50 R38 / M57 C1)",
+   true,
+   "[1, 0, 1, 2, 2]"
+  ],
+  [
+   "G8 dim(Sym^1 x Sym^1)^G = 1 (eta|W|^2 unique; M57 G4)",
+   true,
+   "1"
+  ],
+  [
+   "G9 no charge-neutral cubic for q in {1,2,3} (A5-invariant scan over all (a,b,c,e))",
+   true,
+   "0"
+  ],
+  [
+   "G10 lowest mixed (flavon x W) invariant degree = 4 for q=1,2,3",
+   true,
+   "{1: [4], 2: [4], 3: [4]}"
+  ],
+  [
+   "G11 neutral operator counts (deg2,deg3,deg4): q=1 -> (2,0,14); q=2 -> (2,0,8)",
+   true,
+   "{1: (2, 0, 14), 2: (2, 0, 8)}"
+  ],
+  [
+   "G12 real reading: pure-flavon cubic allowed iff q even (q=2 alive, q=1 forbidden)",
+   true,
+   "{1: False, 2: True, 3: False}"
+  ],
+  [
+   "G13 in dim<=4 the holomorphic pair Phi^2 Wbar^2 is neutral iff 2q-2=0 => q=1 only",
+   true,
+   "[(1, 2)]"
+  ],
+  [
+   "G13b for q=2 the neutral holomorphic partner needs 4 Wbar (dim 6 > 4)",
+   true,
+   "2q-c=0 => c=4, deg=6"
+  ],
+  [
+   "G14 verdict: q_phi = 1 (odd); q=2 fails criterion (cubic alive / trivial parity)",
+   true,
+   ""
+  ]
+ ],
+ "n_pass": 15,
+ "n_total": 15,
+ "class_sizes": {
+  "1": 1,
+  "3": 20,
+  "2": 15,
+  "5": 24
+ },
+ "n_k": [
+  1,
+  0,
+  1,
+  2,
+  2
+ ],
+ "dim_sym": [
+  1,
+  5,
+  15,
+  35,
+  70
+ ],
+ "counts_deg234": {
+  "1": [
+   2,
+   0,
+   14
+  ],
+  "2": [
+   2,
+   0,
+   8
+  ]
+ },
+ "inv4": {
+  "1": [
+   [
+    0,
+    0,
+    2,
+    2,
+    1
+   ],
+   [
+    0,
+    2,
+    2,
+    0,
+    1
+   ],
+   [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   [
+    1,
+    2,
+    1,
+    0,
+    2
+   ],
+   [
+    2,
+    0,
+    0,
+    2,
+    1
+   ],
+   [
+    2,
+    1,
+    0,
+    1,
+    2
+   ],
+   [
+    2,
+    2,
+    0,
+    0,
+    6
+   ]
+  ],
+  "2": [
+   [
+    0,
+    0,
+    2,
+    2,
+    1
+   ],
+   [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   [
+    2,
+    2,
+    0,
+    0,
+    6
+   ]
+  ]
+ },
+ "real_cubic_allowed": {
+  "1": false,
+  "2": true,
+  "3": false
+ },
+ "verdict": {
+  "q_phi_mod2": 1,
+  "q_phi_min": 1,
+  "q_phi_2": "killed (real reading: trivial parity => 2 A5 cubics alive)",
+  "schur": "End_A5(V5) = R (dim 1) => U(1)_W charge only defined mod 2 on real V5; any integer q on V5_C"
+ }
+}

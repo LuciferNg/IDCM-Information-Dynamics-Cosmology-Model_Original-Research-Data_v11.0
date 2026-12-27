@@ -1,0 +1,70 @@
+{
+ "gates": [
+  [
+   "G1 A5 irreps [1,3,3,4,5]: sum d^2 = 60 (|G|), sum d = 16, sum(d-1) = 11, sum d(d-1) = 44",
+   true,
+   "(60, 16, 11, 44)"
+  ],
+  [
+   "G2 dodecahedron L spectrum (M57 R8): trace = 60 = 20*3 (cubic graph), dim sum = 20",
+   true,
+   "{'trace': 60, 'dimsum': 20}"
+  ],
+  [
+   "G2b icosahedron (vertex) L: 0^1 | 6^5 | (5+-sqrt5)^3 -> trace = 60 = 12*5",
+   true,
+   "60"
+  ],
+  [
+   "G3 lambda = 2 multiplicity 5; a 5-dim eigenspace of an A5-invariant operator is a single copy of a 5-dim irrep (unique: V5)",
+   true,
+   "5"
+  ],
+  [
+   "G4 no other irrep has mu^2 = 2 (eigenvalue list has 2 only with mult 5)",
+   true,
+   "{'1': '0', '5': '2', '4': ['3', '5'], '3': '3+sqrt5', \"3'\": '3-sqrt5'}"
+  ],
+  [
+   "G5 |Aut(C_88)| = 2*88 = 176; 3 nmid 176, 5 nmid 176, 60 nmid 176 => Hom(A5, Aut) = 1",
+   true,
+   "{'aut': 176, 'd3': 2, 'd5': 1, 'd60': 56}"
+  ],
+  [
+   "G6 third-sector cost: 5 module classes => log2(5) = 2.321928094887362 bit (conservative; with a second ring copy log2(6) = 2.584962500721156)",
+   true,
+   "{'log2_5': 2.321928094887362, 'log2_6': 2.584962500721156}"
+  ],
+  [
+   "G7 verdict: shape-side identity = 0 bit (mu^2=2 unique -> V5); k>=2 = 0 bit (two roles + no-go); third sector = log2(5) = 2.32 bit => T3 = content, min input = log2 5",
+   true,
+   ""
+  ]
+ ],
+ "n_pass": 8,
+ "n_total": 8,
+ "irreps": [
+  1,
+  3,
+  3,
+  4,
+  5
+ ],
+ "sums": {
+  "S2": 60,
+  "S1": 16,
+  "S_dm1": 11,
+  "S_ddm1": 44
+ },
+ "dodeca_trace": 60,
+ "icosa_trace": 60,
+ "log2_5": 2.321928094887362,
+ "log2_6": 2.584962500721156,
+ "verdict": {
+  "identity_bits": 0,
+  "k_ge_2_bits": 0,
+  "third_sector_bits": 2.321928094887362,
+  "status": "content (M64 no-go: one-shot)",
+  "note": "identity uniqueness conditional on M57 R8 face reading"
+ }
+}

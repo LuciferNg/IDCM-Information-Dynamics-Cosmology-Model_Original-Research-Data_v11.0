@@ -1,0 +1,22 @@
+[PASS] A1 01_r1_charge.py EXIT 0 -- 0
+[PASS] A2 01_r1_charge.py stdout == logs/01_r1_charge.txt (byte-identical) -- len out=1703 log=1703
+[PASS] A3 01_r1_charge.py no FAIL lines
+[PASS] A4 01_r1_charge.json data n_pass == n_total (15/15)
+[PASS] A5 01_r1_charge.py SUMMARY line matches data
+[PASS] A1 02_r2_lambda_mix.py EXIT 0 -- 0
+[PASS] A2 02_r2_lambda_mix.py stdout == logs/02_r2_lambda_mix.txt (byte-identical) -- len out=2067 log=2067
+[PASS] A3 02_r2_lambda_mix.py no FAIL lines
+[PASS] A4 02_r2_lambda_mix.json data n_pass == n_total (14/14)
+[PASS] A5 02_r2_lambda_mix.py SUMMARY line matches data
+[PASS] A1 03_r3_sector_count.py EXIT 0 -- 0
+[PASS] A2 03_r3_sector_count.py stdout == logs/03_r3_sector_count.txt (byte-identical) -- len out=1153 log=1153
+[PASS] A3 03_r3_sector_count.py no FAIL lines
+[PASS] A4 03_r3_sector_count.json data n_pass == n_total (8/8)
+[PASS] A5 03_r3_sector_count.py SUMMARY line matches data
+[PASS] B1 T1 verdict q_phi = 1 (mod 2)
+[PASS] B2 T2 verdict lambda_mix = 0
+[PASS] B3 T3 log2 5 = 2.321928094887362
+[PASS] B4 gate totals (15,14,8) -- (15, 14, 8)
+[PASS] B5 total gates 37
+[PASS] C1 no __pycache__ residue -- []
+AUDIT: PASS (0 FAIL)
