@@ -1,6 +1,6 @@
 # M66 — 膨脹理論：非膨脹紅移之時間膨脹閘、加速之翻譯層身份、大爆炸／暴脹之結構地位
 
-> **狀態**：🟡 已開檔（registered）＋ **R1 已跑（T1 時間膨脹閘）**
+> **狀態**：🟡 partial — **R1（T1）／R2（T2）／R3（T3）已判，16/16 PASS**；T4 未推
 > 立題日：2026-12-29｜立題來源：調律者指令「開 IDCM v11 M66 繼續研究 IDCM 的膨脹理論」（thread 161643）
 > 出處（原句級）：v11 M52 `docs/35_v11_dynamics_gap_inventory.md:29`（G9「已判 no-go，演化未做」／G10「部分閉合」→ 分配「待編排（M56 帳）」）；
 > v11 M35 `scripts/09_inflation_check.py:53`（暴脹可行性判詞）
@@ -151,6 +151,16 @@ T4：ℓ 上界與奇點存在性屬結構判詞 ⟹ 無新數據；BBN 部分�
 ```text
 R1（T1 時間膨脹閘）docs/01_r1_prereg.md｜docs/02_r1_result.md｜scripts/01_r1_time_dilation.py
    判詞：見 docs/02（G1–G7 全 PASS）⟹ b ≡ 1 由 (P1)+(P2) 零參數導出；tired-light 零假設 91.2σ 排除
+
+R2（T2 D_A 慣例裁決）docs/03_r2_prereg.md｜docs/04_r2_result.md｜scripts/02_r2_convention.py 4/4
+   （首跑 3/4：漏 v10 O171 之 421/420 因子，已修，log 保留）
+   判詞：D_A ≡ comoving D_M（6 DESI tracer χ²=2.45283 重現）；H2（D_A=d_A）χ²=70086.7 被排除
+        ⟹ D_L=(1+z)D_M 與 ΛCDM 同式；「Etherington (1+z)² 失效」撤回作物理預言（口徑 artifact）
+
+R3（T3 加速翻譯層）docs/05_r3_prereg.md｜docs/06_r3_result.md｜scripts/03_r3_accel_translation.py 5/5
+   （首跑 4/5：差分自變量用 ℓ 而非 z，已修，log 保留）
+   判詞：加速 = 翻譯層重建（非動力學）；q_eff(0) = −0.289140（ΛCDM −0.525，Δ 0.236；
+        H_eff(0)=c/D_M'(0)=64.8638 vs c/R_world=72.59 兩口徑）；附加診斷 z_trans 0.566085 vs 0.628121
 ```
 
 ---

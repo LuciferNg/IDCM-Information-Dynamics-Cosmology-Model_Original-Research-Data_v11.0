@@ -59,4 +59,9 @@ session 20261229_144239_bcc209a8（thread 161643）｜topic request M66 → Herm
 R1：scripts/01_r1_time_dilation.py → RESULT 7/7 PASS（data/logs 同名對齊）
 判詞：T1 🟢 b=1 導出（條件 P1＋P2，皆 v10 closed）；殘留 AA1 D_A 慣例｜AA2 加速翻譯層｜
       AA3 大爆炸／ℓ 上界｜AA4 v11 自立性（ℓ 流在 v11 無記錄：2343 md「時間膨脹」0 命中）
+
+R2：scripts/02_r2_convention.py → RESULT 4/4 PASS（首跑 3/4；漏 O171 421/420 因子，已修）
+判詞：T2 🟡 D_A ≡ comoving D_M（DESI χ²=2.45283 重現）；「Etherington 失效」= 口徑 artifact
+R3：scripts/03_r3_accel_translation.py → RESULT 5/5 PASS（首跑 4/5；差分自變量錯，已修）
+判詞：T3 🟡 加速 = 翻譯層；q_eff(0) = −0.289140（ΛCDM −0.525，Δ 0.236）；z_trans 0.566 vs 0.628
 ```

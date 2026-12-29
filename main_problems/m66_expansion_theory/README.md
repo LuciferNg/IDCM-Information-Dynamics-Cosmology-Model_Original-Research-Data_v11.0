@@ -1,12 +1,12 @@
 # M66 — 膨脹理論（時間膨脹閘｜加速之翻譯層｜大爆炸／暴脹之結構地位）
 
-**狀態**：🟡 partial（R1 7/7 PASS）｜立題 2026-12-29｜首次推送同日
+**狀態**：🟡 partial（R1–R3＝16/16 PASS）｜立題 2026-12-29｜推送同日
 
 ```text
 T1 🟢 b ≡ dlnΔt/dln(1+z) = 1 導出（條件 P1 4:1 自相似 ＋ P2 c_ℓ=c；皆 v10 closed）
    → 與 DES b=1.003±0.011 一致 0.27σ；疲勞光 b=0 排除 91.18σ
-T2 🟡 D_A 慣例未判（D_M 抑或 D_M/(1+z)）
-T3 🟡 加速之翻譯層身份未判
+T2 🟡 D_A ≡ comoving D_M ⟹ D_L=(1+z)D_M 與 ΛCDM 同式；「Etherington 失效」= 口徑 artifact
+T3 🟡 加速 = 翻譯層：q_eff(0) = −0.289（ΛCDM −0.525，Δ 0.236）｜z_trans 0.566 vs 0.628
 T4 🟡 大爆炸奇點／ℓ 上界未判（暴脹：M35 已判 W-field 不能作 inflaton）
 ```
 
@@ -33,7 +33,12 @@ v10 p10 docs/09:35（H3 宇宙不膨脹）；v10 O76 final_result.md:21（時間
 SESSION_START.md       開跑第一步（R1 已完成）＋硬界線
 docs/01_r1_prereg.md   R1 預註冊（跑前凍結）
 docs/02_r1_result.md   R1 結果（7/7 PASS）＋殘留 AA1–AA4
-scripts/01_r1_time_dilation.py → data/01_r1_time_dilation.json ＋ logs/01_r1_time_dilation.txt
+docs/03_r2_prereg.md   R2 預註冊｜docs/04_r2_result.md  D_A 慣例裁決（4/4；首跑 3/4 保留）
+docs/05_r3_prereg.md   R3 預註冊｜docs/06_r3_result.md  加速翻譯層（5/5；首跑 4/5 保留）
+scripts/01_r1_time_dilation.py → data/ ＋ logs/（同名對齊）
+scripts/02_r2_convention.py    → data/ ＋ logs/（首跑 firstrun 另存）
+scripts/03_r3_accel_translation.py → data/ ＋ logs/（首跑 firstrun 另存）
+final_result.md        判詞表／公式／殘留 AA3–AA7／條件邊界
 ```
 
 ## 依賴（只讀）

@@ -1,0 +1,22 @@
+=== M66 scripts/02 — R2：T2 D_A 慣例裁決 ===
+
+b = 22/Σcos(πn/88) = 1.11911398203（v10 O169）
+R_world/r_d = (88/π)(421/420) = 28.0779634841（v10 O171）
+  LRG1      z=0.51   obs=13.59   pred=13.43   pull=-0.934σ   (H2: pred=20.282, pull=40.086σ)
+  LRG2      z=0.706  obs=17.35   pred=17.48   pull= 0.733σ   (H2: pred=29.822, pull=70.459σ)
+  LRG3+ELG  z=0.934  obs=21.58   pred=21.63   pull= 0.334σ   (H2: pred=41.826, pull=133.22σ)
+  ELG2      z=1.321  obs=27.6    pred=27.59   pull=-0.0336σ   (H2: pred=64.037, pull=114.58σ)
+  QSO       z=1.484  obs=30.51   pred=29.78   pull= -0.96σ   (H2: pred=73.979, pull=57.193σ)
+  Lya       z=2.33   obs=38.99   pred=39.03   pull=0.0874σ   (H2: pred=129.98, pull=171.37σ)
+χ²(H1, D_A=D_M) = 2.45283 / 6    χ²(H2, D_A=d_A) = 70086.7 / 6
+
+[PASS] G1 χ²(H1) = 2.45283（O76 註冊 2.4528）
+[PASS] G2 χ²(H2) = 70086.7 > 100 ⟹ H2 被排除
+[PASS] G3 D_L=(1+z)D_M、d_A=D_M/(1+z) ⟹ D_L/d_A=(1+z)² 精確（Etherington 成立）
+[PASS] G4 O76 之 D_L=(1+z)D_A 與 ΛCDM 之 D_L=(1+z)D_M 為同一式（D_A≡D_M）
+
+RESULT 4/4 PASS
+
+[判詞] T2 🟡：D_A = comoving D_M（DESI 直接比較可重現 χ²=2.4528）⟹ 「Etherington (1+z)² 失效」
+       屬口徑 artifact（d_A = D_M/(1+z) 之下 Etherington 精確成立），撤回作物理預言；
+       IDCM vs ΛCDM 之真判別 = D_M(z) 形狀（z–ℓ 映射），非距離對偶。
