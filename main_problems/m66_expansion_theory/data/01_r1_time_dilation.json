@@ -1,0 +1,124 @@
+{
+  "stem": "01_r1_time_dilation",
+  "round": "R1",
+  "task": "T1",
+  "B": 4,
+  "rows_G2": [
+    {
+      "ell": 0,
+      "1_plus_z": "1",
+      "z": "0",
+      "omega_ratio": "1",
+      "lambda_ratio": "1",
+      "period_ratio": "1"
+    },
+    {
+      "ell": 1,
+      "1_plus_z": "4",
+      "z": "3",
+      "omega_ratio": "1/4",
+      "lambda_ratio": "4",
+      "period_ratio": "4"
+    },
+    {
+      "ell": 2,
+      "1_plus_z": "16",
+      "z": "15",
+      "omega_ratio": "1/16",
+      "lambda_ratio": "16",
+      "period_ratio": "16"
+    },
+    {
+      "ell": 3,
+      "1_plus_z": "64",
+      "z": "63",
+      "omega_ratio": "1/64",
+      "lambda_ratio": "64",
+      "period_ratio": "64"
+    },
+    {
+      "ell": 4,
+      "1_plus_z": "256",
+      "z": "255",
+      "omega_ratio": "1/256",
+      "lambda_ratio": "256",
+      "period_ratio": "256"
+    },
+    {
+      "ell": 5,
+      "1_plus_z": "1024",
+      "z": "1023",
+      "omega_ratio": "1/1024",
+      "lambda_ratio": "1024",
+      "period_ratio": "1024"
+    },
+    {
+      "ell": 6,
+      "1_plus_z": "4096",
+      "z": "4095",
+      "omega_ratio": "1/4096",
+      "lambda_ratio": "4096",
+      "period_ratio": "4096"
+    }
+  ],
+  "G4": {
+    "b_obs": "1.003",
+    "sigma": "0.011",
+    "z_vs_b1": "0.272727",
+    "z_vs_b0": "91.1818"
+  },
+  "G6_tests": [
+    [
+      "5/3",
+      "1225/36"
+    ],
+    [
+      "8",
+      "784"
+    ],
+    [
+      "17/2",
+      "14161/16"
+    ]
+  ],
+  "G7_hits": true,
+  "n_pass": 7,
+  "n_total": 7,
+  "checks": [
+    {
+      "tag": "G1",
+      "ok": true,
+      "detail": "φ³=(Fraction(1, 1), Fraction(2, 1)) φ⁻³=(Fraction(-3, 1), Fraction(2, 1)) ⟹ φ³−φ⁻³=(Fraction(4, 1), Fraction(0, 1)) = 4"
+    },
+    {
+      "tag": "G2",
+      "ok": true,
+      "detail": "ℓ=0..6：1+z = λ-比 = 週期-比 = B^ℓ；ω-比 = B^−ℓ；積 = 1（7 行）"
+    },
+    {
+      "tag": "G3",
+      "ok": true,
+      "detail": "max|b−1| = 0.0 ⟹ b = 1 精確（50 dps）"
+    },
+    {
+      "tag": "G4",
+      "ok": true,
+      "detail": "b_obs=1.003±0.011 ⟹ vs b=1: 0.2727σ；vs b=0: 91.18σ（>10σ 排除疲勞光）"
+    },
+    {
+      "tag": "G5",
+      "ok": true,
+      "detail": "max|p−1| = 0.0 ⟹ β = 0 精確（T(z)=T₀(1+z)）"
+    },
+    {
+      "tag": "G6",
+      "ok": true,
+      "detail": "F = L/(4π D_M²(1+z)²) ⟹ D_L² = (1+z)² D_M²（Fraction 精確；D_A 慣例屬 T2 未判）"
+    },
+    {
+      "tag": "G7",
+      "ok": true,
+      "detail": "掃 2343 份 v11 md（排除 m66）：「時間膨脹」命中 = 0"
+    }
+  ]
+}

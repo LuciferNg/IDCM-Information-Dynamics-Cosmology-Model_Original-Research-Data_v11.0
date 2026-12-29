@@ -1,0 +1,11 @@
+=== M66 scripts/01 — R1：T1 時間膨脹閘 ===
+
+[PASS] G1 φ³=(Fraction(1, 1), Fraction(2, 1)) φ⁻³=(Fraction(-3, 1), Fraction(2, 1)) ⟹ φ³−φ⁻³=(Fraction(4, 1), Fraction(0, 1)) = 4
+[PASS] G2 ℓ=0..6：1+z = λ-比 = 週期-比 = B^ℓ；ω-比 = B^−ℓ；積 = 1（7 行）
+[PASS] G3 max|b−1| = 0.0 ⟹ b = 1 精確（50 dps）
+[PASS] G4 b_obs=1.003±0.011 ⟹ vs b=1: 0.2727σ；vs b=0: 91.18σ（>10σ 排除疲勞光）
+[PASS] G5 max|p−1| = 0.0 ⟹ β = 0 精確（T(z)=T₀(1+z)）
+[PASS] G6 F = L/(4π D_M²(1+z)²) ⟹ D_L² = (1+z)² D_M²（Fraction 精確；D_A 慣例屬 T2 未判）
+[PASS] G7 掃 2343 份 v11 md（排除 m66）：「時間膨脹」命中 = 0
+
+RESULT 7/7 PASS

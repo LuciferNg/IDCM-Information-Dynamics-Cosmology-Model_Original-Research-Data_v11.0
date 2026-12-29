@@ -1,0 +1,62 @@
+# M66 SESSION_START — 膨脹理論：非膨脹紅移之時間膨脹閘、加速之翻譯層、大爆炸／暴脹之結構地位
+
+<!-- registry
+pid:     M66
+title:   膨脹理論：時間膨脹閘、加速之翻譯層身份、大爆炸與暴脹之結構地位
+state:   partial
+verdict: partial
+flags:   expansion; time-dilation; tired-light; acceleration-translation; inflation-no-go; T1-derived; T2-T4-open
+owner:   M66
+created: 2026-12-29
+updated: 2026-12-29
+prereq:  O76 O213 O132 O140 O117 O91 O121 O243 O168 p10 (v10)｜M3 M6 M35 M43 M52 M57 M58 (v11)
+source:  調律者 2026-12-29「開 IDCM v11 M66 繼續研究 IDCM 的膨脹理論」（thread 161643）
+-->
+
+> **狀態**：🟡 partial — **T1 已判（R1 7/7 PASS）**；T2／T3／T4 未推
+> 源頭：`01_problem_record.md`｜判詞：`docs/02_r1_result.md`
+
+## 一、一句話
+
+```text
+IDCM 無膨脹（1+z = 4^ℓ）。三件事從無結構判詞：
+  T1 (1+z) 時間膨脹係導出抑或沿用？（疲勞光否證之生死閘）
+  T2 D_A 慣例：D_L/D_A = (1+z) 係真預言抑或口徑差？
+  T3 「加速膨脹」在 IDCM 有無實體（Λ = 41/60 只係份額）
+  T4 大爆炸（奇點？）與暴脹（M35 已判 W-field 不能作 inflaton）
+```
+
+## 二、第一步（已完成）
+
+```text
+R1  T1：B=φ³−φ⁻³=4（精確）＋ c_ℓ=c 不動點 ⟹ 波長標度 = 時間標度 = B^ℓ = 1+z
+     ⟹ b ≡ dlnΔt/dln(1+z) = 1 零參數；DES b=1.003±0.011（0.27σ）；疲勞光 b=0 排 91.18σ
+     7/7 PASS（docs/02_r1_result.md）
+```
+
+## 三、下一步（T2 → T4）
+
+```text
+R2  T2：以同一慣例寫 flux=L/(4πD_L²) 與 θ=size/D_A；裁決 O76 之 D_A 讀法（D_M vs D_M/(1+z)）
+R3  T3：由已閉合 D_A(z) 零參數反解 q(z)／w(z)（翻譯層）；w 之實體化若需新部門 ⟹ no-go
+R4  T4：ℓ 上界（ℓ_Nyq=2.08496 ↔ z=17）＋ 有限年齡（T_ring）⟹ 有無 t=0 奇點；v10 p1 BBN 只讀
+```
+
+## 四、硬界線
+
+```text
+✗ 重做 O76 Pantheon+ 擬合｜✗ 把 41/60 當 Λ 實體｜✗ 跨版本推送（只讀 v10）
+✗ 以「同值 = 同一身份」作證｜✗ 貼物理標籤（暗能量／inflaton）｜✗ 改他記錄（只可 register handoff）
+✗ 把「疲勞光被否證」推成「暴脹已確認」｜✗ 用 ΛCDM 擬合曲線作 kill criterion
+✓ 翻譯層量須明標；引用標版本；O76「勝 ΛCDM」只限固定參數（O91）
+```
+
+## 五、開工記錄（2026-12-29，append-only）
+
+```text
+session 20261229_144239_bcc209a8（thread 161643）｜topic request M66 → Hermes approval 放行首次寫入
+（topics.json 當時 state=pending ⇒ 本檔唔宣稱 topic 已綁定；寫入落地 verified:true 為實據）
+R1：scripts/01_r1_time_dilation.py → RESULT 7/7 PASS（data/logs 同名對齊）
+判詞：T1 🟢 b=1 導出（條件 P1＋P2，皆 v10 closed）；殘留 AA1 D_A 慣例｜AA2 加速翻譯層｜
+      AA3 大爆炸／ℓ 上界｜AA4 v11 自立性（ℓ 流在 v11 無記錄：2343 md「時間膨脹」0 命中）
+```
