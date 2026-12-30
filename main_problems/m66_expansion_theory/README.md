@@ -41,6 +41,7 @@ docs/05_r3_prereg.md   R3 預註冊｜docs/06_r3_result.md  加速翻譯層（5/
 docs/07_upstream_material_audit.md  上游 v10／v11 欠缺清單（VA1–VA10／VB1–VB8／VC1–VC3；2026-12-29 唯讀審計）
 docs/08_ownership_map.md  各項歸屬＋缺口＋處置（21 項：上游有主 14／無所屬 7）
 docs/09_unowned_gaps.md   無所屬補全 U1–U5（時間膨脹推導／v11 ℓ 流／翻譯層定義／zHD 引文／數據備用）
+docs/10_v10_asks.md       v10 有主缺口「要調律者補乜」逐項清單＋v11 發還記錄（M3／M35／M52／M56／M57／M61）
 scripts/04_external_data_prep.py → 外部數據解析（5 檔下載源 → 5 CSV；MANIFEST sha256）
 scripts/05_unowned_gaps.py       → U2＋U3（6/6 PASS；ℓ 流機核＋q_eff 定義自檢）
 data/external/                   備用數據（Pantheon+ dat/cov、DESI DR2 源、Goldhaber 源、quasar 源；67 MB）

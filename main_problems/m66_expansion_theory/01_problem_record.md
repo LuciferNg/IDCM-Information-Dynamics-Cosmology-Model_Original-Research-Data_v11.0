@@ -207,3 +207,22 @@ R3（T3 加速翻譯層）docs/05_r3_prereg.md｜docs/06_r3_result.md｜scripts/
 ```
 
 *版本：v11.0｜狀態：只開不推（R1–R3 撤回）＋ 無所屬補全 U1–U5（§十二）*
+
+---
+
+## §十三 2026-12-30：v11 有主缺口已發還（register handoff）＋ v10 清單成文
+
+```text
+調律者：「v10 的在這裏說清楚，同是 v11 的缺口可以直接用 register 發還」
+⟹ ① v10 七項（VA2–VA7、VA9、VA10）→ docs/10_v10_asks.md「要你補乜」逐項可執行清單
+   ② v11 六項 → register handoff（--request，v11↔v11 同版本）：
+        M61（VB3 三分標籤 UX1/UZ4）
+        M3 （VB4 Ω_b R2 新 likelihood）
+        M35（VB5 暴脹新部門成本表）
+        M57（VB6 凝聚存在性／T_c）
+        M52（VB8 缺口清單未窮盡）
+        M56（VB7 G9／G10 編排）
+   ③ 未發還者 = 本 M 已補 U1–U5（無所屬）
+```
+
+*版本：v11.0｜狀態：只開不推（R1–R3 撤回）＋ 無所屬補全 U1–U5 ＋ v11 六項已發還（§十三）*
