@@ -416,6 +416,60 @@ GN7 帳務 62 項執行權在 v10｜GN8 真空扇區改判 I（依 ZZ11 之 27/2
 GN9 ZA1 已判負（M62／M63／M59 三重封）—— 唔掛牌、唔重推
 ```
 
+---
+
+# §十四 第五輪：G9／G10 發還處理 ＋ 基準漂移（2026-12-31；append-only）
+
+## 十四.0 賬目（`register.py status --pid M56`；本輪改用 CLI-only，唔直讀 jsonl）
+
+```text
+入向（→M56）12｜本輪新到 2｜待承接 1（M66 發還）→ 0（回執後）
+· M54 2026-12-22 22:18 回執（H2 入帳收訖；M64 誤引通告）⟹ 終端，零動作
+· M66 2026-12-30 23:23 發還 VB7／VA9-VA10：G9（w(z) 演化）、G10（BBN／熱歷史）
+  「在 M56 帳上待編排但無 worker ⟹ 請編排成新 M，或宣告不開並記理由」
+```
+
+## 十四.1 G9 判：**宣告不開**（docs/14 §2）
+
+```text
+① O243 closed/closed（三線真空相變 no-go；w₀=√61.5）
+② M55 ZZ11：V_Λ ≡ 2lnN+2ln(8π/√base) 係恆等式（本帳類 I，無 dof）⟹ Λ_eff 常數 ⟹ w(z)≡−1
+③ M54 forcer ∅（無時間生成元）；M58（θ 動力學）closed/negative
+⟹ 唔係「未推」，而係對象在現行框架內唔存在。
+觸發器（任一出現才重評）：T1 時變 Λ_eff 機制（M55 TZ4）｜T2 新算子類（M6 T1）｜T3 O243 重開
+附：M66 VA10「w_eff 未定義」屬翻譯層（需 FLRW 閉合），歸 M66 T3，非新 M
+```
+
+## 十四.2 G10 判：**不另開；掛牌 v10 O260@P16**（docs/14 §3）
+
+```text
+證據（scripts/19 D8 機核）：O260 registered/negative owner=P16「BBN 核反應網絡與 t–T 映射」
+  P1 partial｜O168 partial（H₀ 鎖 67.4062；η_B=6.2116e−10；Ω_b=1/20）｜v11 grep BBN = 0
+判：已有 v10 worker ⟹ v11 另開 = 重複記帳（陷阱③）＋ v11 無 BBN 層（結構層）⟹ v11 無記錄係正常
+```
+
+## 十四.3 基準漂移（docs/15，生成表）
+
+```text
+v10 rows 533 → 539（+6）｜v11 pid 56 → 62
+本帳 226 現況：open 71／partial 144／closed 11
+新增 open/partial 唔在 226 = 18：O74 O79 O82 O89 O91 O172 O261 O263 O264 O265 O267
+  P16 P17 P18 P19 P20 O121/recurrence O144/P4
+registered-with-verdict 唔在 226 = 24（主 pid：O260；其餘為 O222/O237/O260 子項）
+⟹ v1 收項規則 = state∈{open,partial} ⟹ registered 而已有 verdict 者漏收（規則盲點）
+⟹ 兩者共 +42 未分類（置信 低）⟹ GN12：v2 重取基準係下一輪工作，本輪唔靜靜收入 v1
+```
+
+## 十四.4 殘留（更新）
+
+```text
+GN10 G9 宣告不開（三理由；T1–T3 觸發器）                        ✅ 已判
+GN11 G10 掛牌 v10 O260@P16（v11 不另開）                        ✅ 已判
+GN12 基準 v2 未重取：18 新活項 ＋ 24 regv（置信 低）             🔴 下一輪
+GN13 本輪 2 條已處置（M66 已回執；M54 終端）                      ✅
+```
+
+
 
 
 

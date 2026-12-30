@@ -1,0 +1,11 @@
+M56 第五輪 — G9/G10 發還 ＋ 基準漂移
+D1 v10 rows = 539（基準 533）｜total=539  closed=228  merged=1  open=74  partial=159  registered=70  retracted=7
+D2 v11 pid  = 62（基準 56）｜total=62  closed=31  merged=1  open=2  partial=28
+D3 本帳 226 現況：{'open': 71, 'partial': 144, 'closed': 11}
+D4 新增 open/partial 唔在 226 = 18：O121/recurrence O144/P4 O172 O261 O263 O264 O265 O267 O74 O79 O82 O89 O91 P16 P17 P18 P19 P20
+D5 registered-with-verdict 唔在 226 = 24（其中主 pid：O260）
+D6 v11 grep BBN = 0｜v11 grep 'w(z)' = 0
+D7 O243 = {'state': 'closed', 'verdict': 'closed', 'flags': '-', 'owner': 'O243'}
+D8 O260 = {'state': 'registered', 'verdict': 'negative', 'flags': '-', 'owner': 'P16'}｜P1 = {'state': 'partial', 'verdict': 'partial', 'flags': '-', 'owner': 'P1'}｜O168 = {'state': 'partial', 'verdict': 'partial', 'flags': '-', 'owner': '-'}
+docs → /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m56_cross_version_gap_ledger/docs/15_baseline_drift.md
+判：✅ 全部斷言一致｜data → /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m56_cross_version_gap_ledger/data/19_drift.json

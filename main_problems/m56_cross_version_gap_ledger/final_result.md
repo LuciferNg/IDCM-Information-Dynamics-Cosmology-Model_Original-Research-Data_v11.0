@@ -93,6 +93,12 @@ GN8  真空扇區已改判 I 恆等式型（M55 ZZ11，機核 27/27）；       
      惟若 ZZ11 之 27/27 被推翻，須重跑 scripts/16 並改回
 GN9  ZA1（M₀ defect-anchor 新算子類）已判負：M62 falsified／         ⚫ 唔掛牌、唔重推
      M63 negative／M59 falsified（三重封）；register 狀態已核 ✓
+GN10 G9（w(z) 演化）宣告不開：O243 closed 三線 no-go ＋ V_Λ 恆等式   ✅ 已判（T1–T3 觸發器）
+     無 dof（w(z)≡−1）＋ M54 forcer ∅
+GN11 G10（BBN／熱歷史）掛牌 v10 O260@P16（v11 不另開；已有 worker）；✅ 已判
+     v11 grep BBN = 0 屬正常（結構層無此層）
+GN12 基準漂移：v10 533→539、v11 56→62；18 新活項 ＋ 24 regv 唔在 v1   🔴 待 v2 重取
+     226（≡ 42 未分類）⟹ 引用「真缺口 145」必帶 12-15 時點
 本 M 範圍內可算而未算者 = 0
 ```
 

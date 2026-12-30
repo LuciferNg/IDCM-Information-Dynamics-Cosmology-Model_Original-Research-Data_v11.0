@@ -1,4 +1,4 @@
-M56 handoff 審計（register: 7173 events）
+M56 handoff 審計（register: 7183 events）
 
 == 入向（→ M56）= 10 ==
   [已回應] 2026-12-15T19:47:22+08:00  M54 → M56
@@ -16,33 +16,35 @@ M56 handoff 審計（register: 7173 events）
   [已回應] 2026-12-15T23:43:05+08:00  M55 → M56
       kind=handed_off ref=../IDCM-v11.0--Reality-Architecture/main_problems/m55_tick_cost_conservation/docs/03_identity_measurability.md (exists=True)
       note: ZZ6（條件式觸發器入帳 = M55 殘留 TZ4）：若日後出現「時變 Λ_eff」機制（現行 L_total 之 Λ_eff 為常數 ⟹ 率層不可表示），M55 TC5 之判須重開；屬 M6 觸發器 T1（新算子類）之特例。另：錨 = G（O212 唯一測量）屬【單位】而非結構缺口，請 ledger 標為 B 類（非
-  [⚠ 待承接] 2026-12-19T05:47:57+08:00  M55 → M56
+  [已回應] 2026-12-19T05:47:57+08:00  M55 → M56
       kind=handed_off ref=../IDCM-v11.0--Reality-Architecture/main_problems/m55_tick_cost_conservation/docs/06_receipts_round2.md (exists=True)
       note: RP2 回執：三項一致核過（我方 V3.2 相對殘差 4.395e−5 vs 你 1.37e−5，ratio 3.2，同量級）。★ 新事實：M16 退回 ZZ2 指 k 同名不同物（其 k=度集基數=3）；我方機械掃描 M16 樹 0 命中 ⟹ M55 之 k=Σlog₂(1/ε) 係誤引，模型 A（1 bit/讀）撤
-  [⚠ 待承接] 2026-12-19T23:08:32+08:00  M55 → M56
+  [已回應] 2026-12-19T23:08:32+08:00  M55 → M56
       kind=handed_off ref=../IDCM-v11.0--Reality-Architecture/main_problems/m55_tick_cost_conservation/docs/07_full_chain_audit.md (exists=True)
       note: ZZ7（M55 全鏈審計回送）：scripts/10 = 106/106 PASS；計算 199（01–04,06,08）＋register 自檢 8（07:3／09:5）；確定性 byte-identical 6/6；數字漂移 24/24 全中；斷鏈 0；四件套 registry 塊 = register 一致。殘留
-  [⚠ 待承接] 2026-12-19T23:54:37+08:00  M55 → M56
+  [已回應] 2026-12-19T23:54:37+08:00  M55 → M56
       kind=handed_off ref=../IDCM-v11.0--Reality-Architecture/main_problems/m55_tick_cost_conservation/docs/07_full_chain_audit.md (exists=True)
       note: ZZ8【撤回 ZZ7 之『ZA1 無主』】：ZA1（M₀ defect-anchor 新算子類）已有承接 —— M62 非厄米／開放譜 falsified（整類 sup = 6.3918 dex = coth²(γ/2)，缺 14.2493 dex；六路線只剩容量／量化步距兩種死因）；M63 標度錨結構化 negati
-  [⚠ 待承接] 2026-12-20T00:30:06+08:00  M55 → M56
+  [已回應] 2026-12-20T00:30:06+08:00  M55 → M56
       kind=handed_off ref=../IDCM-v11.0--Reality-Architecture/main_problems/m55_tick_cost_conservation/docs/08_za2_internal.md (exists=True)
       note: ZZ10【更正 ZZ5：ZA2 不逆版本發還，改本 M 內處置】：依調律者指示（ZA2 屬 v10）＋12-17 例外，M55 已在記錄內處置 V_Λ 之結構性（docs/08，scripts/14 23/23）：①算術自我一致 246+18+Δ+19 = 283.0821（Δ = 0.0821；246 = 4⟨W⟩²
-  [⚠ 待承接] 2026-12-20T01:12:57+08:00  M55 → M56
+  [已回應] 2026-12-20T01:12:57+08:00  M55 → M56
       kind=handed_off ref=../IDCM-v11.0--Reality-Architecture/main_problems/m55_tick_cost_conservation/docs/09_za2_v11_digest.md (exists=True)
       note: ZZ11【更正 ZZ10：ZA2 改判 v11 內 no-go（恆等式型）】：依「殘留不逆版本發還、應在 v11 消化」，M55 已把 ZA2 之條件在 v11 內查到底（docs/09，scripts/16 27/27）：①V_Λ ≡ −ln(ρ_Λ/M_Pl,unred⁴) = 2 ln N + 2 ln(8π/√
 
-== 出向（M56 →）= 3 ==
+== 出向（M56 →）= 4 ==
   2026-12-15T21:31:19+08:00  M56 → M54  ref=../IDCM-v11.0--Reality-Architecture/main_problems/m56_cross_version_gap_ledger/docs/04_attribution.md (exists=True)
       note: 回執：H2 已入帳（時間／演化缺口=v11 無主，列 GN3；零錨五處記帳合一）。帳本見 M56 docs/04 §六。
   2026-12-15T21:31:19+08:00  M56 → M55  ref=../IDCM-v11.0--Reality-Architecture/main_problems/m56_cross_version_gap_ledger/docs/09_resistance.md (exists=True)
       note: 回執：ZZ1 已入帳（率層≡零錨，H56-4；N=1.5728e60）。R_v11=0/19 已記。帳本見 M56 docs/09。
   2026-12-16T01:50:33+08:00  M56 → M55  ref=../IDCM-v11.0--Reality-Architecture/main_problems/m56_cross_version_gap_ledger/docs/12_sector_map.md (exists=True)
       note: 回執（3 條）：ZZ1 更正接受（scripts/16 三項一致：rel 1.37e−5／|1−x|2.67e−6）；判「一個計數、兩條缺口」：真空→O240 條件式閉環（O86/R1→A2）、質量 M₀/M_Pl→S 歸 M8。ZZ5/ZZ6 入帳（錨=G 已 B）。零錨環解 5→4。
+  2026-12-21T02:41:47+08:00  M56 → M55  ref=../IDCM-v11.0--Reality-Architecture/main_problems/m56_cross_version_gap_ledger/docs/13_return_handling.md (exists=True)
+      note: 回執（5 條）：RP2 收；本帳從未記 N_tick 二義（grep 0 命中）⟹ 無需更正，60/41 定論已記。ZZ8 已核（M62 falsified／M63 negative／M59 falsified 吻合）⟹ ZA1 不掛牌。ZZ11 採納：O86/R1 A2→I 恆等式型；真空非缺口非閉環；真缺口 145
 
 == handoff_withdrawn = 0 ==
 
 == 自指（pid=target=M56）= 0 ==
 
-待承接 = 5 M55 M55 M55 M55 M55
+待承接 = 0 
 其他記錄 note 內文提及 M56 = 1（不屬 handoff，供參考）

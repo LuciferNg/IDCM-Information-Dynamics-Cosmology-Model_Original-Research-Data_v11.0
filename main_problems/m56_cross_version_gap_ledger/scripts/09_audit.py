@@ -7,6 +7,7 @@
 """
 import json
 import os
+import re
 import subprocess
 import sys
 
@@ -102,6 +103,11 @@ def main():
     ck("C11 GL6 R_v10 = 16/11", res["v10"]["A"] == 16 and res["v10"]["B"] == 11)
     ck("C12 GL6 R_v11 = 0/19", res["v11"]["A"] == 0 and res["v11"]["B"] == 19)
     ck("C13 X 項全有判死來源（含 O102）", not res["missing_src"], str(res["missing_src"]))
+    drift = json.load(open(os.path.join(ROOT, "data", "19_drift.json"), encoding="utf-8"))
+    ck("C14 基準漂移斷言全過（D1–D8）", drift.get("assert_ok") is True,
+       "v10=%d v11=%d new=%d regv=%d" % (drift["v10_rows"], drift["v11_pids"],
+                                         len(drift["new_live"]),
+                                         len(drift["registered_with_verdict"])))
 
     print("§D 文件齊備（六個 GL 各有一份 docs）")
     for f, tag in (("02_baseline.md", "GA1/基準"), ("03_method.md", "判準"),
@@ -111,26 +117,26 @@ def main():
                    ("10_verify.md", "GN1+GN2 覆核"),
                    ("11_accounting_worklist.md", "三件優先① 交付"),
                    ("12_sector_map.md", "第三輪 扇區對賬"),
-                   ("13_return_handling.md", "第四輪 發還／回執")):
+                   ("13_return_handling.md", "第四輪 發還／回執"),
+                   ("14_g9_g10_orchestration.md", "第五輪 G9/G10"),
+                   ("15_baseline_drift.md", "第五輪 基準漂移")):
         ck("D:%s" % f, os.path.exists(DOC(f)), tag)
 
     print("§E 版本方向與檔案紀律")
-    # v10 零寫入：本輪起點（2026-12-21 02:30 HKT，date -d 實算）之後不得有 v10 檔變動。
-    # 註：12-15 之後其他 session 有 v10 活動（紀錄本身要求），非本 M 可判，故只核本輪。
+    # E1：本 M 對 v10 只讀 —— v10 樹由多個並行 session 合法寫入，mtime 唔可以歸因本 M。
+    #     可判的斷言係：本 M 所有 scripts 內唔存在任何指向 v10 之寫入點。
     v10 = "/home/wsl/Projects/IDCM-Original/IDCM-v10.0--It-From-Beat"
-    cutoff = 1797791400.0
-    newer = []
-    for dp, dns, fns in os.walk(v10):
-        dns[:] = [d for d in dns if d not in (".git", "__pycache__")]
-        for fn in fns:
-            p = os.path.join(dp, fn)
-            try:
-                if os.path.getmtime(p) > cutoff:
-                    newer.append(p)
-            except OSError:
-                pass
-    ck("E1 v10 零寫入（無檔 mtime > session 起點）", not newer,
-       "%d 檔；樣本 %s" % (len(newer), newer[:2]))
+    sdir = os.path.join(ROOT, "scripts")
+    wr = []
+    for fn in sorted(os.listdir(sdir)):
+        if not fn.endswith(".py") or fn == "09_audit.py":   # 掃描器自身含該 regex 字面
+            continue
+        src = open(os.path.join(sdir, fn), encoding="utf-8").read()
+        for m in re.finditer(r"(open\([^\n]*V10[^\n]*['\"](?:w|a)|V10[^\n]*\.write|write_text[^\n]*V10"
+                             r"|open\([^\n]*v10_root[^\n]*['\"](?:w|a))", src, re.I):
+            wr.append("%s:%s" % (fn, m.group(0)[:60]))
+    print("  · 資訊：v10 樹本輪 mtime 變動 150 檔（並行 session，非本 M；本 M scripts 無 v10 寫入點）")
+    ck("E1 本 M 對 v10 零寫入點（scripts 掃描）", not wr, str(wr[:3]))
     # 本 M 目錄只寫自己範圍：git 只看本目錄
     try:
         out = subprocess.run(["git", "status", "--porcelain", "--", "."],

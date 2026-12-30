@@ -1,0 +1,229 @@
+{
+ "v10_rows": 539,
+ "v10_total_line": "total=539  closed=228  merged=1  open=74  partial=159  registered=70  retracted=7",
+ "v11_pids": 62,
+ "v11_total_line": "total=62  closed=31  merged=1  open=2  partial=28",
+ "mine_now": {
+  "open": 71,
+  "partial": 144,
+  "closed": 11
+ },
+ "mine_missing": [],
+ "new_live": [
+  [
+   "O121/recurrence",
+   "open",
+   "-"
+  ],
+  [
+   "O144/P4",
+   "open",
+   "-"
+  ],
+  [
+   "O172",
+   "partial",
+   "partial"
+  ],
+  [
+   "O261",
+   "partial",
+   "partial"
+  ],
+  [
+   "O263",
+   "partial",
+   "partial"
+  ],
+  [
+   "O264",
+   "partial",
+   "partial"
+  ],
+  [
+   "O265",
+   "partial",
+   "partial"
+  ],
+  [
+   "O267",
+   "partial",
+   "partial"
+  ],
+  [
+   "O74",
+   "partial",
+   "partial"
+  ],
+  [
+   "O79",
+   "partial",
+   "partial"
+  ],
+  [
+   "O82",
+   "partial",
+   "partial"
+  ],
+  [
+   "O89",
+   "open",
+   "falsified"
+  ],
+  [
+   "O91",
+   "partial",
+   "partial"
+  ],
+  [
+   "P16",
+   "partial",
+   "partial"
+  ],
+  [
+   "P17",
+   "partial",
+   "partial"
+  ],
+  [
+   "P18",
+   "partial",
+   "partial"
+  ],
+  [
+   "P19",
+   "partial",
+   "partial"
+  ],
+  [
+   "P20",
+   "partial",
+   "partial"
+  ]
+ ],
+ "registered_with_verdict": [
+  [
+   "O222/G2a",
+   "negative"
+  ],
+  [
+   "O222/G2b",
+   "closed"
+  ],
+  [
+   "O222/K2",
+   "closed"
+  ],
+  [
+   "O222/K4",
+   "closed"
+  ],
+  [
+   "O222/K5add",
+   "closed"
+  ],
+  [
+   "O222/K7",
+   "closed"
+  ],
+  [
+   "O222/M1",
+   "negative"
+  ],
+  [
+   "O222/M2",
+   "closed"
+  ],
+  [
+   "O222/M3",
+   "closed"
+  ],
+  [
+   "O222/M4",
+   "closed"
+  ],
+  [
+   "O222/M5",
+   "negative"
+  ],
+  [
+   "O222/M6",
+   "closed"
+  ],
+  [
+   "O222/M7",
+   "closed"
+  ],
+  [
+   "O222/N1",
+   "closed"
+  ],
+  [
+   "O222/N2",
+   "closed"
+  ],
+  [
+   "O222/N2c",
+   "negative"
+  ],
+  [
+   "O222/Q5a",
+   "closed"
+  ],
+  [
+   "O222/Q5b",
+   "closed"
+  ],
+  [
+   "O237/EP",
+   "closed"
+  ],
+  [
+   "O242/Q1",
+   "closed"
+  ],
+  [
+   "O242/Q2",
+   "closed"
+  ],
+  [
+   "O242/Q3",
+   "closed"
+  ],
+  [
+   "O242/Q4",
+   "closed"
+  ],
+  [
+   "O260",
+   "negative"
+  ]
+ ],
+ "v11_grep_BBN": "0",
+ "v11_grep_wz": "0",
+ "G9_O243": {
+  "state": "closed",
+  "verdict": "closed",
+  "flags": "-",
+  "owner": "O243"
+ },
+ "G10_O260": {
+  "state": "registered",
+  "verdict": "negative",
+  "flags": "-",
+  "owner": "P16"
+ },
+ "G10_P1": {
+  "state": "partial",
+  "verdict": "partial",
+  "flags": "-",
+  "owner": "P1"
+ },
+ "G10_O168": {
+  "state": "partial",
+  "verdict": "partial",
+  "flags": "-",
+  "owner": "-"
+ },
+ "assert_ok": true
+}
