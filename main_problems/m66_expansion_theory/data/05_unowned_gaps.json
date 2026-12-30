@@ -1,0 +1,55 @@
+{
+  "stem": "05_unowned_gaps",
+  "B_pair": [
+    "4",
+    "0"
+  ],
+  "z_ladder": [
+    0,
+    3,
+    15,
+    63,
+    255
+  ],
+  "sum_gamma_1_44": "90.0",
+  "sum_gamma_1_87": "176.0",
+  "defs": {
+    "H_eff": "c / dD_M/dz",
+    "q_eff": "-1 - (1+z) D_M''/D_M'",
+    "w_eff": "NOT defined here（需 FLRW 閉合假設；留 T3）"
+  },
+  "n_pass": 6,
+  "n_total": 6,
+  "checks": [
+    {
+      "tag": "G1",
+      "ok": true,
+      "detail": "φ³−φ⁻³ = 4（φ 係數 0）"
+    },
+    {
+      "tag": "G2",
+      "ok": true,
+      "detail": "ℓ=0..4 ⟹ z = [0, 3, 15, 63, 255]（1+z = 4^ℓ）"
+    },
+    {
+      "tag": "G3",
+      "ok": true,
+      "detail": "∫₀^L ln4·4^{−ℓ} dℓ = 1 − 4^{−L}（L=1,2,3；|Δ| < 1e−30）"
+    },
+    {
+      "tag": "G4",
+      "ok": true,
+      "detail": "Σγ(1..44) = 90.0｜Σγ(1..87) = 176.0"
+    },
+    {
+      "tag": "G5",
+      "ok": true,
+      "detail": "c_ℓ = c（O213 細化流不動點，前提引用；本檔不重推）"
+    },
+    {
+      "tag": "G6",
+      "ok": true,
+      "detail": "D_M=Rz ⟹ q_eff=-1.0（=−1）；D_M=Rz²@z=1 ⟹ q_eff=-3.0（=−3）⟹ 定義自洽"
+    }
+  ]
+}

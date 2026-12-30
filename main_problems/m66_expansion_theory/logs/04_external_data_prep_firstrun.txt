@@ -1,0 +1,9 @@
+=== M66 scripts/04 — 外部數據備用（解析→CSV＋MANIFEST） ===
+
+[FAIL] G1 Goldhaber Table 1：0 行（comment 空白 = 可用 0）
+[FAIL] G2 DESI DR2：9 行（7 基準＋LRG3/ELG1 相關）｜有 D_M/r_d 者 0 行（＝O76 所用 6 tracer）
+[PASS] G3 CMB T(z)：8 點；T0(1+z) 與表列觀測值一致（含誤差內）
+[PASS] G4 JWST 最高已確認 z_spec = 14.44 < 17（無已確認 z>17）
+[PASS] G5 MANIFEST：5 檔、sha256 已記
+
+RESULT 3/5 PASS

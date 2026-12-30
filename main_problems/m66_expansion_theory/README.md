@@ -2,6 +2,7 @@
 
 > ⚠️⚠️ **2026-12-29 調律者裁示：本 M 保持只開不推；R1–R3 判詞全部撤回**（原文保留）。
 > 上游欠缺清單：`docs/07_upstream_material_audit.md`
+> 2026-12-30：歸屬表 `docs/08`；**只補無所屬**（U1–U5）→ `docs/09`；上游有主 14 項不動。
 
 **狀態**：🟡 只開不推（R1–R3 撤回）｜立題 2026-12-29
 
@@ -38,6 +39,11 @@ docs/02_r1_result.md   R1 結果（7/7 PASS）＋殘留 AA1–AA4
 docs/03_r2_prereg.md   R2 預註冊｜docs/04_r2_result.md  D_A 慣例裁決（4/4；首跑 3/4 保留）
 docs/05_r3_prereg.md   R3 預註冊｜docs/06_r3_result.md  加速翻譯層（5/5；首跑 4/5 保留）
 docs/07_upstream_material_audit.md  上游 v10／v11 欠缺清單（VA1–VA10／VB1–VB8／VC1–VC3；2026-12-29 唯讀審計）
+docs/08_ownership_map.md  各項歸屬＋缺口＋處置（21 項：上游有主 14／無所屬 7）
+docs/09_unowned_gaps.md   無所屬補全 U1–U5（時間膨脹推導／v11 ℓ 流／翻譯層定義／zHD 引文／數據備用）
+scripts/04_external_data_prep.py → 外部數據解析（5 檔下載源 → 5 CSV；MANIFEST sha256）
+scripts/05_unowned_gaps.py       → U2＋U3（6/6 PASS；ℓ 流機核＋q_eff 定義自檢）
+data/external/                   備用數據（Pantheon+ dat/cov、DESI DR2 源、Goldhaber 源、quasar 源；67 MB）
 scripts/01_r1_time_dilation.py → data/ ＋ logs/（同名對齊）
 scripts/02_r2_convention.py    → data/ ＋ logs/（首跑 firstrun 另存）
 scripts/03_r3_accel_translation.py → data/ ＋ logs/（首跑 firstrun 另存）

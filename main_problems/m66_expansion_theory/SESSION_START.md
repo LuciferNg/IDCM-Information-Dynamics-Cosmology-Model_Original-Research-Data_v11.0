@@ -73,3 +73,15 @@ R3：scripts/03_r3_accel_translation.py → RESULT 5/5 PASS（首跑 4/5；差�
 上游欠缺審計（唯讀）：docs/07_upstream_material_audit.md｜VA1–VA10（v10）｜VB1–VB8（v11）｜VC1–VC3
 register：reopen（state → open）；verdict 欄保留歷史 partial（append-only 不可改）
 下一步：等調律者補齊上游數據材料（先裁 VA2 絕對尺度 + 補 VA1 推導 + 開 v11 ℓ 流 M）
+```
+
+## 七、2026-12-30 裁示記錄（append-only）：歸屬表＋只補無所屬
+
+```text
+歸屬表 docs/08：21 項 → 上游有主 14（VA2–VA7、VA9、VA10、VB3–VB8）｜無所屬 7（VA1、VA8、VB1、VB2、VC1、VC2、VC3）
+數據備用 U5：scripts/04（5/5 PASS）→ data/external/（Pantheon+ dat/cov、DESI DR2 源、Goldhaber 源、
+             quasar 源；MANIFEST sha256；4 個 CSV；67 MB）
+無所屬補全：U1 時間膨脹推導（scripts/01 7/7）｜U2 v11 ℓ 流 ＋ U3 翻譯層定義（scripts/05 6/6）｜
+             U4 zHD 引文（docs/09）
+⟹ 有主 14 項：不補、不動、不發還；T1–T4 仍待上游補齊後重推
+```

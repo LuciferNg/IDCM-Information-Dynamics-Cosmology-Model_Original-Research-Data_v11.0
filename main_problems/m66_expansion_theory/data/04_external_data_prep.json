@@ -1,0 +1,37 @@
+{
+  "stem": "04_external_data_prep",
+  "n_goldhaber": 42,
+  "n_desi": 9,
+  "n_desi_DM": 8,
+  "n_cmb": 8,
+  "jwst_zmax_confirmed": 14.44,
+  "n_pass": 5,
+  "n_total": 5,
+  "checks": [
+    {
+      "tag": "G1",
+      "ok": true,
+      "detail": "Goldhaber Table 1：42 行（可用 35）；Table 2（Calán/Tololo）：18 行"
+    },
+    {
+      "tag": "G2",
+      "ok": true,
+      "detail": "DESI DR2：9 行｜有 D_M/r_d 者 8 行（其中 6 基準 tracer = O76 所用）"
+    },
+    {
+      "tag": "G3",
+      "ok": true,
+      "detail": "CMB T(z)：8 點；T0(1+z) 與表列觀測值一致（含誤差內）"
+    },
+    {
+      "tag": "G4",
+      "ok": true,
+      "detail": "JWST 最高已確認 z_spec = 14.44 < 17（無已確認 z>17）"
+    },
+    {
+      "tag": "G5",
+      "ok": true,
+      "detail": "MANIFEST：5 檔、sha256 已記"
+    }
+  ]
+}

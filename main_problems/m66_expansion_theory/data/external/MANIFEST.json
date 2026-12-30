@@ -1,0 +1,36 @@
+{
+  "retrieved": "2026-12-30",
+  "note": "M66 備用外部數據（唯讀；本 M 未用於任何推導）",
+  "files": [
+    {
+      "path": "pantheonplus/Pantheon+SH0ES.dat",
+      "url": "https://raw.githubusercontent.com/PantheonPlusSH0ES/DataRelease/main/Pantheon%2B_Data/4_DISTANCES_AND_COVAR/Pantheon%2BSH0ES.dat",
+      "bytes": 579283,
+      "sha256": "1cb0fc379ef066afdc2ffd1857681cc478024570d8a3eba284fb645775198cf8"
+    },
+    {
+      "path": "pantheonplus/Pantheon+SH0ES_STAT+SYS.cov",
+      "url": "https://raw.githubusercontent.com/PantheonPlusSH0ES/DataRelease/main/Pantheon%2B_Data/4_DISTANCES_AND_COVAR/Pantheon%2BSH0ES_STAT%2BSYS.cov",
+      "bytes": 33284960,
+      "sha256": "abf806d966485e64afdb359c87bffc0ecc00d05eff0a31ced66f247385df0fdc"
+    },
+    {
+      "path": "desi_dr2/src.tar.gz",
+      "url": "https://arxiv.org/e-print/2503.14738",
+      "bytes": 16023020,
+      "sha256": "154d53541d09cc85d84dfb4af6b4ee8738f4a1753e1818e83324dad6c7a92293"
+    },
+    {
+      "path": "sn_timedilation/goldhaber_src.gz",
+      "url": "https://arxiv.org/e-print/astro-ph/0104382",
+      "bytes": 273280,
+      "sha256": "1ac550ec4c3d86af9b1ac9b9555c825cab05083ce5cae6da159215b6f013cd61"
+    },
+    {
+      "path": "quasar_timedilation/src.gz",
+      "url": "https://arxiv.org/e-print/2306.04053",
+      "bytes": 824448,
+      "sha256": "318c4d08628e005fb83d200d7ad34f9937cd949d7d335ffa6ae00496e9b2200e"
+    }
+  ]
+}
