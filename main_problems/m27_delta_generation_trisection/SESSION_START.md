@@ -1,18 +1,5 @@
 # M27 SESSION_START — Δ 三-代分解
 
-<!-- registry
-pid:     M27
-title:   Δ 結構之三分解（43 軌含唯一單元軌 Δ=43；餘 42=3×14）
-state:   closed
-verdict: falsified
-flags:   closed; route-II-dead; no-derivation-of-N_gen
-owner:   M27
-created: 2026-11-27
-updated: 2026-11-28
-prereq:  M14 §四十三, M15
-source:  調律者 2026-11-27「各自分派到新M另開session執行」
--->
-
 > **狀態**: ⚪ 已註冊、未開推（只開不推）→ 🔴 **已否證（2026-11-28，見 §五；verdict falsified）**
 
 ## 一、唯一要先答嘅問題

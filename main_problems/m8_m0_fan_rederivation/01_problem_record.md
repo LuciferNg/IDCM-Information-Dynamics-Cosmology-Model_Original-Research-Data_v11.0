@@ -1,16 +1,3 @@
-<!-- registry
-pid:     M8
-title:   M₀ 重新推導（脫 O38 框架）：標度 = 江恩角度線反向交疊（fan／tan 譜）
-state:   partial
-verdict: -
-flags:   r1-object-mismatch; r3-retracted; r2p-r8p-pass; mu-underived-no-candidate; consistency-route-closed; determinant-route-closed
-owner:   M8
-created: 2026-10-26
-updated: 2026-10-26
-prereq:  M6, O38(G2), O246, O211, O81, O124
-source:  調律者 2026-10-26
--->
-
 > **狀態**: 🟡 部分閉合 — R1 ✅（對象錯置）｜R2′–R8′ ✅ 全通過（26/26、20/20、14/14、22/22、14/14、19/19、19/19）｜μ 未導出（無候選，最佳 dev 1.93%）｜一致性路線＋行列式路線皆封閉
 > **來源**: 調律者 2026-10-26 三項指示（不逆交接／M₀ 脫 O38／江恩角度線假說）
 

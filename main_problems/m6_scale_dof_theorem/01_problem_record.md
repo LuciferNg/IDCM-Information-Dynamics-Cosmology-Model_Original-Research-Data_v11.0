@@ -1,10 +1,5 @@
 # M6 — 尺度自由度定理：複合投影 ⟹ dof=1（絕對標度非獨立自由度）
 
-<!-- registry
-pid:     M6
-title:   尺度自由度定理：複合投影 ⟹ dof=1（絕對標度非獨立自由度）
-state:   partial
-verdict: partial   <!-- 階段性 closeout 2026-12-01：殘留只 R2（缺 17 個高精度質量）；觸發器見 docs/24 §4 -->
 flags:   -
 owner:   M6
 created: 2026-10-25

@@ -3,19 +3,6 @@
 > ⚠️ **本文已於 2026-10-26 執行完畢（verdict: partial）** ⟹ 結果見 `final_result.md`；
 > 執行紀錄 `docs/10`（R0 重現閘 19/19）、`docs/11`（R1 凍結）、`docs/12`（R5 判死）。以下為原始起手式，保留不動。
 
-<!-- registry
-pid:     M7
-title:   強子模基展開：多夸克態 w_k(h) ⟹ ⟨O⟩ = w_1 − w_4
-state:   partial
-verdict: partial
-flags:   r5-death-gate-fired; cross-M-conflict(M2); stage-closeout(2026-12-01); block-sync(2026-12-03)
-owner:   M7
-created: 2026-10-26
-updated: 2026-12-03
-prereq:  M4, M5, O210, O216
-source:  調律者2026-10-26「開新m6，在其他session推」（M6 已佔 ⟹ 開為 M7）；缺口源自 M4 docs/32 §五 發還
--->
-
 > **Session**: 2026-10-26（v11 Reality-Architecture 新開；**只開不推**）
 > **狀態**: 📄 **已註冊 — 未開始；推導用新 session**
 > **來源**: 調律者 2026-10-26「開新m6，在其他session推」（實際號 M7）

@@ -1,17 +1,5 @@
 # M26 SESSION_START — 乘積譜質量載體
 
-<!-- registry
-pid:     M26
-title:   乘積譜質量載體：λ_{n,m} = γ_n·μ_m 能否承載質量比
-state:   closed
-verdict: falsified
-flags:   t1-pass; t2-falsified; t3-falsified; lattice-density-killed; rigid-negative
-owner:   M26
-created: 2026-11-27
-prereq:  M14 §四十／§四十一, M6, M8
-source:  調律者 2026-11-27「各自分派到新M另開session執行」
--->
-
 > **狀態**: 🔴 已否證／已收尾審計 v2（2026-12-03；16/16 重跑 identical｜見 `docs/09`、`final_result.md`、`01 §十–§十八`）
 > **本 M 已封**：乘積譜格點身份、S1–S8 律、差值讀法救援、絕對標度讀法、等變律（Schur no-go）、
 >   `Δℓ∈D` 類級、μ/e 逐比排除（6 組合）、τ/μ 排除（限 88/90 環）、ZK1 分形遞歸、1% 判準、/90 主約定。

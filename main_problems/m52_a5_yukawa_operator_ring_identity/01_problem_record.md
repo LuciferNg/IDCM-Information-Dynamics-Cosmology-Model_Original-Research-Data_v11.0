@@ -1,18 +1,5 @@
 # M52 — A₅ 不變量環 → Yukawa 算子全集：紋理關係之身份（恆等式 vs 擬合）與 v₅ 盲測預言
 
-<!-- registry
-pid:     M52
-title:   A₅ 不變量環 → Yukawa 算子全集：紋理 6 條關係之身份（恆等式 vs 擬合）與 v₅ 盲測預言
-state:   partial
-verdict: partial
-flags:   route-a; invariant-ring; texture-identity; blind-window; first-of-kind
-owner:   M52
-created: 2026-12-13
-updated: 2026-12-19
-prereq:  M50（A₅ 不變量環 n_m = 1,1,3,6,12；兩軸紋理；CP 定理）＋ M51 R10（路線 A 之後果帳：最低階單一不變量 ⟹ V_CKM = 1 已排除；活分枝需 ≥2 不變量或 u/d 不同 rep；dof 帳 v₅ 4／v₃ 6）
-source:  調律者 2026-12-13「開M52 在新session繼續」
--->
-
 > **狀態**：📄 已註冊、**只開不推**（`state = registered`，`verdict = -`）。
 > 本檔零推導、零 scripts、零 docs/數據。推導由承接 session 執行。
 

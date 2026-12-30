@@ -1,18 +1,5 @@
 # M28 — W-field 自耦合 g₄ = 16/41 之散射預言
 
-<!-- registry
-pid:     M28
-title:   W-field 自耦合 g₄ = 24λ = 16/41（環側零參數）之 2→2 散射截面預言
-state:   partial
-verdict: partial
-flags:   B1-done; untestable; B2-partial
-owner:   M28
-created: 2026-11-27
-updated: 2026-11-28
-prereq:  M14 §四十八（λ = μ²/(2⟨W⟩²) = 2/123）＋ §四十九（雙鏈 no-go）+ O37/O39/O204
-source:  調律者 2026-11-27「各自分派到新M另開session執行」；缺口出自 M14 docs/57 §十三 路線 Ⅲ
--->
-
 > **狀態**: ⚪ 已註冊、未開推（只開不推）—— *本行為開檔時原文，保留不動*
 > **狀態（2026-11-28 closeout）**: 🟡 部分閉合（verdict = partial）：T1 ✅ 截面零參數算盡／T2 🔴 七通道判死（預言不可測）／T3 ✅ 只用環側；另出層級裁定 m_h = 4M₀/√123 ≠ M₀/2【已作廢（層 C 值）：現行 Layer D，見 docs/01 R2／final_result §十七】
 > **定位**: 本 M 用**環側**（C = 88，Σγ = 90）之零參數耦合，**唔碰 M14 之 mod-90 四腿頂點**（§四十九 已判不可譯）。

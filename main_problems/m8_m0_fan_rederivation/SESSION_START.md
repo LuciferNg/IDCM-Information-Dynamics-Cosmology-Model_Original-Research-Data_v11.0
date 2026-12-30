@@ -1,16 +1,3 @@
-<!-- registry
-pid:     M8
-title:   M₀ 重新推導（脫 O38 框架）：標度 = 江恩角度線反向交疊（fan／tan 譜）
-state:   partial
-verdict: -
-flags:   r1-object-mismatch; r3-retracted; r2p-r8p-pass; mu-underived-no-candidate; consistency-route-closed; determinant-route-closed
-owner:   M8
-created: 2026-10-26
-updated: 2026-10-26
-prereq:  M6, O38(G2), O246, O211, O81, O124
-source:  調律者 2026-10-26「v11.0 不逆交接回 v10.0，而且 M_0 可能並不符合 O38 的框架，開 M8 重新推 M_0，標度可能並非一個個點，而是江恩角度線反向交疊三角函數？」
--->
-
 > **Session**: v11.0 Reality-Architecture｜**2026-10-26 開檔**，**同日校正（v2）**
 > **狀態**: 🟡 部分閉合 — R1 ✅（對象錯置）｜R2′ 兩圖卡 ✅ 26/26｜R3 撤銷｜R3′–R8′ ✅（20/20、14/14、22/22、14/14、19/19、19/19）｜σ 橋（1e−6 級）🔴 未得｜μ 未導出
 > **本檔 v2 說明**：調律者指出原起手式誤讀其表達 ⟹ 本檔按原意重寫 §0–§五；

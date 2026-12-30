@@ -1,18 +1,5 @@
 # M22 — 觀測場層：結構常數 → 天空場之投影（供 M17 輸入門）
 
-<!-- registry
-pid:     M22
-title:   觀測場層：結構常數 → 天空場投影（原初譜 IR 端、宇稱／手性、低方差通道）
-state:   partial
-verdict: T1-pass; T2-form; T3-partial; T4-fail
-flags:   observational-field-layer; A5-isotypic-projector; support-theorem; amplitude-nogo; feeds-M17
-owner:   M22
-created: 2026-11-14
-updated: 2026-11-20
-prereq:  M17 (§3 輸入門 CQ2–CQ5) + M6 (dof=1 定理) + M15 (N_gen=3) + M3 (Ω 比例) + M12 (CY₃ 投影) + M16 (A₅ 唯一解)
-source:  調律者 2026-11-14「先開這幾個 M，但不在本 session 推」；缺口依據 M17 `§3` 五個子問題之輸入門全部落空
--->
-
 > **狀態**: ⚪ **已註冊、未開推**（2026-11-14；只開不推）
 > **定位**: **L8 觀測場層** —— v11 七層（L1 格式 … L7 公理）全部止於「結構常數」，冇一層講「呢個常數喺天空上點顯示」。M17 五個輸入門全部卡在此。
 > **唔係**「解釋冷斑」：M22 只建**投影機制**；預言檢驗仍屬 M17。

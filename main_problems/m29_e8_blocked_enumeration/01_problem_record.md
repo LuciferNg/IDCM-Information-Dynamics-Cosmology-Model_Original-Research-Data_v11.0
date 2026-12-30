@@ -1,18 +1,5 @@
 # M29 — E₈ 分塊全枚舉：3,679,075,400 態（R8 工程落地）
 
-<!-- registry
-pid:     M29
-title:   E₈（V^{9→7}）3,679,075,400 態之分塊全枚舉 —— 未剪枝 kernel
-state:   closed
-verdict: closed
-flags:   engineering; executed(Q1-Q4)
-owner:   M29
-created: 2026-11-27
-updated: 2026-12-03
-prereq:  M14 §四十四（S4 分塊 bit-identical 機制驗證）＋ R8（資源判死改判可行）
-source:  調律者 2026-11-27「各自分派到新M另開session執行」；缺口出自 M14 docs/57 §十三 路線 Ⅳ
--->
-
 > **狀態**: ⚪ 已註冊、未開推（只開不推）
 > **定位**: 純工程 ＋ 正確性；**唔改判準，唔剪枝**。
 

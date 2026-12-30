@@ -1,17 +1,5 @@
 # M28 SESSION_START — W-field 自耦合 g₄ = 16/41
 
-<!-- registry
-pid:     M28
-title:   W-field 自耦合 g₄ = 16/41 之 2→2 散射預言（環側）
-state:   partial
-verdict: partial
-flags:   B1-done; untestable; B2-partial
-owner:   M28
-created: 2026-11-27
-prereq:  M14 §四十八／§四十九, O37, O39, O204
-source:  調律者 2026-11-27「各自分派到新M另開session執行」
--->
-
 > **狀態**: 🟡 partial（十一輪，2026-12-03）｜T1 ✅／T2 🔴（結構性不可測）／T3 ✅
 > ★★ **2026-12-03 Layer D 更正（本檔以下舊段之 m_h／σ 數值一律作廢）**：
 > `m_h = √8M₀ = 78.9157048 MeV`（舊 10.0629631 作廢，因層 C 令 μ² = 2 失效）、

@@ -1,18 +1,5 @@
 # M32 SESSION_START — R14 溯源
 
-<!-- registry
-pid:     M32
-title:   R14 溯源：m=88 dim 40 vs φ(88)/2=20
-state:   closed
-verdict: closed
-flags:   closed-with-followups; append-only-rounds; phase-closeout-2026-12-04
-owner:   M32
-created: 2026-11-27
-updated: 2026-12-04
-prereq:  M14 §四十七／§二十
-source:  調律者 2026-11-27「各自分派到新M另開session執行」
--->
-
 > **狀態（2026-12-03 第三十一輪同步）**: 🟡 溯源完成（closed）＋ 三十一輪 append-only 延伸
 >
 > 主判：`m88 dim 40` = **別對象 ＋ 標籤錯**（`40 = φ(176)/2`；`m88` 真維數 `20`）

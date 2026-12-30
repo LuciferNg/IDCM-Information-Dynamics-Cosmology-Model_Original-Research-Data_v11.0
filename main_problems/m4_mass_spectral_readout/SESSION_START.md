@@ -1,18 +1,5 @@
 # M4 — SESSION_START（開題，2026-10-21）
 
-<!-- registry
-pid:     M4
-title:   質量 = 譜讀數差值：全費米子譜差閉合（差值閉合力學 v2, R7 定案承接；只開不推）
-state:   partial
-verdict: -
-flags:   running; r1-gate-pass; r2-bridge-exact; r3-lattice-rejudge; r4-negative; audit-full-20261201; handoff-47-inbox; docs56-m35-mass-law-verdict-selfcorrected; docs57-m26-diff-readout; docs58-xc14-zero-mass; w1-closed; u4-non-unique
-owner:   M4
-created: 2026-10-21
-updated: 2026-12-01
-prereq:  O257 + O66 + O89 + O57 + P6 + O73 + O212
-source:  調律者 2026-10-21: 開v11 新M, 將/tmp全部py移入scripts；新session重建推導鏈及報告文檔
--->
-
 > **狀態**: 🟡 **partial（2026-12-01）** —— 推導鏈已建（`scripts 55`／`docs 51`／`data 46`）；唯一活預言 `Q1`；`W1` 結案；`U4` 裁「非唯一」並交 M8；本 O 內可推項 **0**
 
 ---

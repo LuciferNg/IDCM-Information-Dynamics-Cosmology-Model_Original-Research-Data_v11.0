@@ -1,17 +1,5 @@
 # M36 — 替代載體之味源（Alternate Carrier × Flavour Source）
 
-<!-- registry
-pid:     M36
-title:   替代載體之味源：非乘積譜載體上，零參數味源可否令 ≥8/9 質量比落 3σ
-state:   closed
-verdict: falsified
-flags:   opened-only; no-derivation
-owner:   M36
-created: 2026-11-30
-prereq:  M26 docs/12（T-SI／T-DICH）, M34 docs/09§10（六候選全死＋陪集作用引理）, M21（N_d=44 來源）
-source:  調律者 2026-11-30「開新M 不在本session推」
--->
-
 ## §〇 圍欄（fence）
 
 **本 M 只做**：在**非乘積譜**載體上，判「零參數味源能否令 ≥8/9 個質量比落 3σ」之生死。

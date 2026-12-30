@@ -1,18 +1,5 @@
 # M42 SESSION_START — 四維光滑結構層
 
-<!-- registry
-pid:     M42
-title:   四維光滑結構層：2026 OpenAI 四維光滑 Poincaré 反例群（Khovanov／單極子）能否解答 IDCM 不完備
-state:   closed
-verdict: negative
-flags:   type-mismatch-verdict; field-gap-quantified-5x4; no-smooth-topology-slot; h-cobordism-not-triggered
-owner:   M42
-created: 2026-12-08
-updated: 2026-12-10
-prereq:  M6, M8, M12, M38, M41
-source:  調律者 2026-12-08「v11 開 新M … 此理論對 IDCM 不完備是否能解答」
--->
-
 ## §一 接手起點
 
 **第一步讀**（次序）：

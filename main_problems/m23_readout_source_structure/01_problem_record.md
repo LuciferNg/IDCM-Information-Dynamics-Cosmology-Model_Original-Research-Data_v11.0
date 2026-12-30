@@ -4,19 +4,6 @@
 > （`γ_n = 4sin²(πn/90)`，`n = 1..44`，`M = 45`）⟹ **Σγ = 88**；與 v11 正典 88 站鏈
 > （除數 88、`Σγ = 90`）**數值互換**，引用時必標除數。
 
-<!-- registry
-pid:     M23
-title:   讀數來源結構：單核 ansatz 之替代（同一 G 供三個 δ 之解除）
-state:   partial
-verdict: partial
-flags:   r1-r9-done; readout-layer-no-go; shape-lemma-SL1; axis-uniqueness-DA1; source-side-closed-SC1; residual-of-M20; may-change-readout-with-declaration
-owner:   M23
-created: 2026-11-19
-updated: 2026-11-20
-prereq:  M20 (docs/02 §十 診斷; T1 定理 𝒞=Comm(K); F1=85/41; L1c |ρ_d|≡42/41) + M12 (R24 §五 配對幾何; docs/16 §九) + M13 (近正交性; α∝(1,2,4)) + M14 (站指派 u→2/d→3/s→4; δ_u<0) + M19 (k_q 值屬輸入)
-source:  調律者 2026-11-19「開新M，但不在這裏推」；缺口依據 M20 `docs/02 §十`（失敗在單核 ansatz，非載體類；改讀出式超 M20 章程 §三）
--->
-
 > **狀態**: ⚪ 已註冊、未開推（2026-11-19；只開不推 —— 零 scripts、零 docs 內容、零數據）
 > **現狀補註（append-only，2026-11-20）**：🟡 **partial** —— R1–R6 已執行（scripts `00`–`04`、docs `01`–`04`）；
 > 判詞見 `docs/02`／`docs/03`＝**讀數來源結構唔係缺口**（NG1 no-go，scoped）。原文不動。

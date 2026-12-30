@@ -1,18 +1,5 @@
 # M3 SESSION_START — Ω 比例硬性鎖定：Ω_b=3/60、Ω_dm=16/60、Ω_Λ=41/60
 
-<!-- registry
-pid:     M3
-title:   Ω 比例硬性鎖定：Ω_b=3/60、Ω_dm=16/60、Ω_Λ=41/60（只開不推）
-state:   partial
-verdict: -
-flags:   register-only; rounds-1-16; g1-g4-closed; p4-bridge-closed; r1-r6-closed; a1-a3-grounded; omega_b-preregistered
-owner:   M3
-created: 2026-10-15
-updated: 2026-10-24
-prereq:  O215 (Ω 預算 3/16/41) + O39 (⟨W⟩²=61.5) + O121 (同步池) + O212 (dof=1) + O223 (|A₅|=60) + M2 (同步↔脫同步互換)
-source:  調律者2026-10-15: 喺 v11 開新 M——「脫同步態Ω_b為什麼必須限制在3/60（5%）和Ω_m 為什麼是16/60, 兩者之間又和Ω_Λ 41/60有什麼比例的硬性鎖定？」，只開不推
--->
-
 > **Session**: 2026-10-15（v11 Reality-Architecture 建立）
 > **狀態**: 🟡 **階段性收尾（stage closeout 2026-12-01；其後第 25–31 輪入向／殘留處理）** —— 31 輪全鏈審計 `L1 30/30｜L2 91 keys｜L3 52/52｜audit 22/22（A1–A19）`；殘留 3（R2／R7／R4）；**R2 正式統計 z=+2.40σ**；見 `docs/01`–`docs/24`、`01_problem_record §三十八`
 > **來源**: 調律者 2026-10-15「在v11.0 開2個新M，現在只開不推」
