@@ -1,5 +1,18 @@
 # M56 — 跨版本缺口整合與求解編排（v10 P/O ↔ v11 M 單一帳）
 
+<!-- registry
+pid:     M56
+title:   跨版本缺口整合與求解編排（v10 P/O ↔ v11 M 單一帳）
+state:   partial
+verdict: partial
+flags:   integration; ledger; four-state-gap; stale-bound; resistance-index; read-only-cross-version
+owner:   M56
+created: 2026-12-14
+updated: 2026-12-15
+prereq:  v10 register（520 rows：closed 220／open 87／partial 139／registered 69／retracted 4）｜v11 register（48 rows：closed 23／partial 24／merged 1）｜M54｜M55｜P1–P15／O-collection 全部唯讀
+         ⚠ 2026-12-15 重取基準：v10 533／v11 56（原數字係 12-14 基準，已失效；見 §十.0）
+source:  調律者 2026-12-14「另開一個新M用來整合求解」
+-->
 > **狀態**：📄 已註冊、**只開不推**（`state = registered`，`verdict = -`）。
 > 本檔零推導；§三 只收**可核事實**（附實查方式與日期）。對賬與編排由承接 session 執行。
 

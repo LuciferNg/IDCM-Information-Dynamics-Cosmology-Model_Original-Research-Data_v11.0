@@ -1,5 +1,18 @@
 # M50 — 場論重推層：棄全部扇區假設，以連續場論公設集從零重推（與舊 M 平行）
 
+<!-- registry
+pid:     M50
+title:   場論重推層：以「放棄所有原有扇區假設」為前提，由連續場論公設集從零重推全部可觀測量（與舊 M 平行發展，互不取代）
+state:   partial
+verdict: partial
+flags:   parallel-paradigm; sector-assumption-ban; field-first; reserve-46-49; active
+owner:   M50
+created: 2026-12-10
+updated: 2026-12-10
+prereq:  -
+source:  調律者 2026-12-10「開新M，但放棄深化，而是以放棄所有原有扇區假設為前題，重新以場論假設從零開始重推所有問題，新M和舊M屬於平衡發展，互相無取代關係，所以需要從M50開始，保留M46-M49號碼作為扇區理論備用」
+-->
+
 > **狀態**：📄 已註冊、**只開不推**（`state = registered`，`verdict = -`）。本檔零推導、零 scripts、零 docs、零 data。
 > 推導由承接 session 執行。
 >

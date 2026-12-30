@@ -1,5 +1,18 @@
 # M55 — tick 成本守恆：Λ_eff 之率層（每 tick 最小 bit 成本 × tick 數）
 
+<!-- registry
+pid:     M55
+title:   tick 成本守恆：Λ_eff 之率層（每 tick 最小 bit 成本 × tick 數）
+state:   closed
+verdict: negative
+flags:   first-of-kind; rate-layer; dimensional-gate; cc-problem; no-phi; no-back-solve
+owner:   M55
+created: 2026-12-14
+updated: 2026-12-15
+prereq:  M16（k = Σlog₂(1/ε)）｜M3／O39（Λ_eff = 41/60 = ⟨W⟩²/Σγ）｜O86（Λ_eff 形式；R_world 絕對值 = Friedmann 恆等非預言）｜O73 §10（c = R_world·ω_ring）｜M6（dof = 1）｜O201 §九（維度論證）
+source:  調律者 2026-12-14「適當地開v11新M，如有需要可開多個新M把v10/v11的缺口填補，另開一個新M用來整合求解」
+-->
+
 > **狀態**：📄 已註冊、**只開不推**（`state = registered`，`verdict = -`）。
 > 本檔零推導、零 scripts、零 docs/數據。
 

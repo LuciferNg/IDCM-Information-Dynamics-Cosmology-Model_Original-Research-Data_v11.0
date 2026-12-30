@@ -1,5 +1,18 @@
 # M50 SESSION_START — 場論重推層（已推至 R40）
 
+<!-- registry
+pid:     M50
+title:   場論重推層：以「放棄所有原有扇區假設」為前提，由連續場論公設集從零重推全部可觀測量（與舊 M 平行發展，互不取代）
+state:   partial
+verdict: partial
+flags:   parallel-paradigm; sector-assumption-ban; field-first; reserve-46-49; active
+owner:   M50
+created: 2026-12-10
+updated: 2026-12-10
+prereq:  -
+source:  調律者 2026-12-10「開新M…從M50開始，保留M46-M49號碼作為扇區理論備用」
+-->
+
 ## §一 狀態：**已推至 R56（partial）—— 殘留 A／B 雙閉：檔名規則單一化 ＋ v10 資產量化 1 bit**
 
 ```

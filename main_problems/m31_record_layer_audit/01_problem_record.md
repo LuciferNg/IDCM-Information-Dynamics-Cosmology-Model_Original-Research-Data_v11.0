@@ -1,5 +1,18 @@
 # M31 — 記錄層級審計：層級標註、措辭精確化、三層 λ 搬字掃描
 
+<!-- registry
+pid:     M31
+title:   記錄層級審計（路徑／簽名／聚合三層；§二十四 措辭；三層 λ 搬字全庫掃描）
+state:   closed
+verdict: closed
+flags:   opened-only; no-derivation; audit-only
+owner:   M31
+created: 2026-11-27
+updated: 2026-11-28
+prereq:  M14 §三十七（元素層對象不合法）＋ §四十八（三層 λ）＋ §三十五（措辭更正）
+source:  調律者 2026-11-27「各自分派到新M另開session執行」；缺口出自 M14 docs/57 §十三 重修 ①②⑤
+-->
+
 > **狀態**: ⚪ 已註冊、未開推（只開不推；本 M 為 **audit-only**，不禁新推導）
 > **定位**: 純記錄層；**唔改結論，只改標註與措辭**（append-only）。
 

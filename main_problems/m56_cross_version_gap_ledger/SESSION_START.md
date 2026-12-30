@@ -1,5 +1,18 @@
 # M56 — SESSION_START（接手起點）
 
+<!-- registry
+pid:     M56
+title:   跨版本缺口整合與求解編排（v10 P/O ↔ v11 M 單一帳）
+state:   partial
+verdict: partial
+flags:   integration; ledger; four-state-gap; stale-bound; resistance-index; read-only-cross-version
+owner:   M56
+created: 2026-12-14
+updated: 2026-12-15
+prereq:  v10 register（520）｜v11 register（48）｜M54｜M55｜P1–P15／O-collection 唯讀
+source:  調律者 2026-12-14「另開一個新M用來整合求解」
+-->
+
 > **狀態**：🟡 已註冊、**只開不推**。零對賬執行、零 scripts、零 docs/數據。
 
 ---

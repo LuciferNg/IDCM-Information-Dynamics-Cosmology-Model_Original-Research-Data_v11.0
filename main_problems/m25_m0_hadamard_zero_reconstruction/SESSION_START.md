@@ -1,5 +1,18 @@
 # M25 SESSION_START — M₀ 由零點重構（逆泰勒／Hadamard）推導
 
+<!-- registry
+pid:     M25
+title:   M₀ 由零點重構（逆泰勒／Hadamard 因子分解）推導 —— 非階梯路線
+state:   closed
+verdict: falsified
+flags:   -
+owner:   M25
+created: 2026-11-23
+updated: 2026-11-25
+prereq:  O31, O38, M8, O212, O211
+source:  調律者2026-11-23「開新M在其他session推」
+-->
+
 > **狀態**: ✅ **已執行完（2026-11-25，唯一輪）** — 本檔已由「起手式」轉為「收官記錄」
 > **原狀態（保留）**: 📄 已註冊 — 未開始（只開不推）；原起手內容見 git 歷史與 `SESSION_START.md.pre_patch_*`
 > **來源**: 調律者 2026-11-23「開新M在其他session推」

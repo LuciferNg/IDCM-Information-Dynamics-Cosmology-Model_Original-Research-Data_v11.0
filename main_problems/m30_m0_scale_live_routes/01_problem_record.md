@@ -1,5 +1,18 @@
 # M30 — M₀ 標度兩活路線（R9 承接）
 
+<!-- registry
+pid:     M30
+title:   M₀ 標度：兩條仍活之路線（R9）之判生判死
+state:   closed
+verdict: falsified
+flags:   defect-anchor; no-reattack
+owner:   M30
+created: 2026-11-27
+updated: 2026-11-30
+prereq:  M8（M₀ fan 三路）＋ M25（零點重構已否）＋ O38（缺口 = M_Pl/M₀）＋ M6（dof=1）
+source:  調律者 2026-11-27「各自分派到新M另開session執行」；缺口出自 M14 docs/57 §十三 路線 Ⅴ
+-->
+
 > **狀態**: ⚪ 已註冊、未開推（只開不推）
 
 ---

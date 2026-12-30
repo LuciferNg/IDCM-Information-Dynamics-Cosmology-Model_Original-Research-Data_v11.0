@@ -1,5 +1,18 @@
 # M4 — 質量 = 譜讀數差值：全費米子譜差閉合（只開不推）
 
+<!-- registry
+pid:     M4
+title:   質量 = 譜讀數差值：全費米子譜差閉合（差值閉合力學 v2, R7 定案承接；只開不推）
+state:   partial
+verdict: -
+flags:   running; r1-gate-pass; r2-bridge-exact; r3-lattice-rejudge; r4-negative
+owner:   M4
+created: 2026-10-21
+updated: 2026-10-28
+prereq:  O257 (R7 docs/07 定案) + O66 (M_comp 降級) + O89 (γ₁ 冪階梯, O85 污染通報後更新版) + O57 (m_ν 盲測) + P6 (§10 差值閉合) + O73 (c=Goldstone) + O212 (dof=1)
+source:  調律者 2026-10-21: 開v11 新M, 將/tmp全部py移入scripts；新session重建推導鏈及報告文檔
+-->
+
 > **狀態**: 🟡 **partial（live field，2026-10-28）** —— 已推多輪；三層審計全綠（見 §二十八）。下行保留首輪「已註冊—未開始」歷史（append-only）
 > **2026-10-24 追加**: 🟡 **partial — R1 閘通過、R2 橋精確、R3 lattice 重判、R4 A 攻堅（negative）；未 close（見 §八／docs/13_mdmu_second_instance.md）**
 > **建立**: 2026-10-21（v11 Reality-Architecture）

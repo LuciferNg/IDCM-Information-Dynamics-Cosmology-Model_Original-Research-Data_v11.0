@@ -1,5 +1,18 @@
 # M26 — 乘積譜質量載體：γ_n·μ_m（K_chain ⊗ K_tree）能否承載質量比
 
+<!-- registry
+pid:     M26
+title:   乘積譜質量載體：λ_{n,m} = γ_n·μ_m 能否承載粒子質量比（選模律為真缺口）
+state:   closed
+verdict: falsified
+flags:   t1-pass; t2-falsified; t3-falsified; lattice-density-killed; rigid-negative
+owner:   M26
+created: 2026-11-27
+updated: 2026-11-28
+prereq:  M14（§四十／§四十一 判死裸 γ 鏈承載質量比）+ M6（dof=1）+ M8（M₀ 標度）+ M12（CY₃ 投影）
+source:  調律者 2026-11-27「各自分派到新M另開session執行」；缺口出自 M14 docs/57 §十三 路線 Ⅰ
+-->
+
 > **狀態**: ⚪ 已註冊、未開推（只開不推）
 > **定位**: **攻嘅係「承載力」與「選模律」，唔係重算 γ^p**。
 > **禁**: 本 session 零推導、零 scripts、零 docs 內容。

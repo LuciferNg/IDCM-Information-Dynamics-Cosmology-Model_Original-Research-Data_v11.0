@@ -1,5 +1,18 @@
 # M27 — Δ 結構之三-代分解：43 軌 ∖ 單元軌 ⟹ 42 = 3×14
 
+<!-- registry
+pid:     M27
+title:   Δ 結構之三-代分解（43 軌含唯一單元軌；餘 42 = 3×14）能否承載 N_gen = 3
+state:   closed
+verdict: falsified
+flags:   closed; route-II-dead; no-derivation-of-N_gen
+owner:   M27
+created: 2026-11-27
+updated: 2026-11-28
+prereq:  M14（§四十三 43 軌；§三十五 遮罩代數）+ M15（N_gen=3 跨載體全滅）+ M13（味正交）
+source:  調律者 2026-11-27「各自分派到新M另開session執行」；缺口出自 M14 docs/57 §十三 路線 Ⅱ
+-->
+
 > **狀態**: 🔴 已否證（2026-11-28；NA1 觸發）— 路線 Ⅱ 死，見 §十
 > **定位**: 攻「Δ 之三分解是否承載信息」，**唔係**重推站指派。
 

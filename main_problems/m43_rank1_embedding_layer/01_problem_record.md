@@ -1,5 +1,18 @@
 # M43 — 秩1嵌入層：場層（L3）缺環之座標／嵌入來源
 
+<!-- registry
+pid:     M43
+title:   秩1嵌入層：由 𝒯 生座標／嵌入場 e（秩1），使拉回度量達 6 函數×4 變量並重現 L4 之 34/34
+state:   closed
+verdict: falsified
+flags:   open-only; rank1-minimal-input; l3-gap-owner-candidate; nashed-embedding-kill-route
+owner:   M43
+created: 2026-12-08
+updated: 2026-12-10
+prereq:  M42（已閉：H4 鏈／B1 秩／B3 維數「缺 5 函數×4 變量」）、M6／M8（dof=1 帳）
+source:  調律者 2026-12-08「開新Μ，在新session推，有關於IDCM現時明確缺失的環節」
+-->
+
 > **狀態**：📄 已註冊、**只開不推**（`state = registered`，`verdict = -`）。本檔零推導、零 scripts、零 data。
 > 推導由另一 session 執行。
 >

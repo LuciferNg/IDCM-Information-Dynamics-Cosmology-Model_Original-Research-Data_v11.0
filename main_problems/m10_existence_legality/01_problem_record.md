@@ -1,3 +1,16 @@
+<!-- registry
+pid:     M10
+title:   存在性 vs 合法性：threshold functional（合法 = 全通道 x<0 ∧ 面型守恆）
+state:   partial
+verdict: partial
+flags:   only-open-no-push; topology-gate; precision-wall-1e-3; topology-only-predictions
+owner:   M10
+created: 2026-10-27
+updated: 2026-10-27
+prereq:  M4, M5, M7, O137, O199, O168
+source:  調律者 2026-10-27「開M9 + M10，但本session不直接推」（M10 = 調律者面型/合法性命題形式化）
+-->
+
 > **狀態**: 🔴 已註冊，只開不推（零 scripts／零 docs／零 data）
 > **來源**: 調律者 2026-10-27 命題（原話節錄）：「只有 uud e 是唯二合法永久存在的面型和頂點…p − n − e = uud − udd − e = x（合法存在），其中 x 必須是一個 range 以內，超過閥值就會衰變…t c b s 及其他玻色子並不能構成面型和極速會變，代表其在數學上雖然滿足存在性，只未滿足合法性」
 > **定位**: 把「存在 vs 合法」形式化為**單一判準**，並問 IDCM 讀數能否復現該 sign pattern。

@@ -1,5 +1,18 @@
 # M34 — 非等變標籤層：「SM 標籤 → (n,ℓ)」之 A₅ 破缺源
 
+<!-- registry
+pid:     M34
+title:   非等變標籤層：「SM 標籤 → (n,ℓ)」canonical map 之 A₅ 破缺源（M26 P6 殘餘）
+state:   closed
+verdict: negative
+flags:   closed; no-go-theorem; c1-c6-all-dead
+owner:   M34
+created: 2026-11-29
+updated: 2026-11-29
+prereq:  M26（docs/06 §五 等變 no-go）＋ M24（L3 非等變 pushforward 語言）＋ M15（「3」之身份）＋ M12（CY₃ 投影）
+source:  調律者 2026-11-29「開新M待另一session推」
+-->
+
 > **狀態**: 🔴 已閉合（2026-11-29；`verdict = negative`）—— 開推前狀態：⚪ 已註冊、只開不推
 > **第一輪結果**: 六候選 C1–C6 全 DEAD；no-go 定理級（docs/05 §四）
 > **定位**: 攻嘅係「**破缺源**」，唔係重算乘積譜承載力，亦唔係重推等變律（已 no-go）。

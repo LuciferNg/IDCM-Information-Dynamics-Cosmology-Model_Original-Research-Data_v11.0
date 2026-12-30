@@ -1,5 +1,17 @@
 # M31 SESSION_START — 記錄層級審計（audit-only）
 
+<!-- registry
+pid:     M31
+title:   記錄層級審計：三層標註／§二十四 措辭／三層 λ 搬字
+state:   closed
+verdict: closed
+flags:   opened-only; no-derivation; audit-only
+owner:   M31
+created: 2026-11-27
+prereq:  M14 §三十七／§三十五／§四十八
+source:  調律者 2026-11-27「各自分派到新M另開session執行」
+-->
+
 > **狀態**: ⚪ 已註冊、未開推（audit-only）
 
 ## 一、只做三件事

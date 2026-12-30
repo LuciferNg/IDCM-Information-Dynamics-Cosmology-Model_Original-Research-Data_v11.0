@@ -1,5 +1,18 @@
 # M43 SESSION_START — 秩1嵌入層（只開不推）
 
+<!-- registry
+pid:     M43
+title:   秩1嵌入層：由 𝒯 生座標／嵌入場 e（秩1），使拉回度量達 6 函數×4 變量並重現 L4 之 34/34
+state:   closed
+verdict: falsified
+flags:   open-only; rank1-minimal-input; l3-gap-owner-candidate; nashed-embedding-kill-route
+owner:   M43
+created: 2026-12-08
+updated: 2026-12-10
+prereq:  M42（closed）、M6／M8（dof 帳）
+source:  調律者 2026-12-08「開新Μ，在新session推，有關於IDCM現時明確缺失的環節」
+-->
+
 ## §一 狀態：**只開不推**
 
 本 session **冇**執行任何推導：`scripts/`、`docs/`、`data/` 全空。三件套已寫定，問題、約束、kill conditions、預註冊測試全部凍結。

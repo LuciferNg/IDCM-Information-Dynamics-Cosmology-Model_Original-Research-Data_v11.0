@@ -1,5 +1,18 @@
 # M34 SESSION_START — 非等變標籤層（A₅ 破缺源）
 
+<!-- registry
+pid:     M34
+title:   非等變標籤層：「SM 標籤 → (n,ℓ)」canonical map 之 A₅ 破缺源
+state:   closed
+verdict: negative
+flags:   closed; no-go-theorem; c1-c6-all-dead
+owner:   M34
+created: 2026-11-29
+updated: 2026-11-29
+prereq:  M26 §五 no-go, M24 L3, M15, M12
+source:  調律者 2026-11-29「開新M待另一session推」
+-->
+
 > **狀態**: 🔴 已閉合（2026-11-29；`verdict = negative`）—— 開推前狀態：⚪ 已註冊、只開不推
 
 ## 一、打開即讀

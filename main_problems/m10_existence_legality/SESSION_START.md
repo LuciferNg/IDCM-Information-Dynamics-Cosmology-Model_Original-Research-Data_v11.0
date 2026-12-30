@@ -1,3 +1,16 @@
+<!-- registry
+pid:     M10
+title:   存在性 vs 合法性：threshold functional（合法 = 全通道 x<0 ∧ 面型守恆）
+state:   partial
+verdict: -
+flags:   only-open-no-push; topology-gate; precision-wall-1e-3; topology-only-predictions
+owner:   M10
+created: 2026-10-27
+updated: 2026-10-27
+prereq:  M4, M5, M7, O137, O199, O168
+source:  調律者 2026-10-27「開M9 + M10，但本session不直接推」（調律者面型/合法性命題）
+-->
+
 > **Session**: v11.0 Reality-Architecture｜**2026-10-27 開檔**
 > **狀態**: 🔴 registered（**只開不推**：零 scripts／零 docs／零 data）
 > **來源裁決**: 調律者原話「開M9 + M10，但本session不直接推」⟹ 開檔 session **禁止**任何推導

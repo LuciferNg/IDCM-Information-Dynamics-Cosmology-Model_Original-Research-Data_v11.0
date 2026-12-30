@@ -1,5 +1,17 @@
 # M65 SESSION_START — W-field（環側）↔ A₅ flavon（形狀側）之接口
 
+<!-- registry
+pid:     M65
+title:   W-field ↔ A₅ flavon 接口：荷、耦合係數、共同起源
+state:   partial
+verdict: partial
+flags:   T2 derived (lambda_mix=0); T1 conditional (q_phi=1); T3 content (log2 5 bit)
+owner:   M65
+created: 2026-12-24
+prereq:  O37, O39, O204 (v10); M4, M28, M50, M52, M57, M64 (v11)
+source:  調律者 2026-12-24「開新 M 系列，新 session 推」；缺口 = M57 docs/45 §四 Q1–Q3
+-->
+
 > **狀態**：🟡 registered（**零推導**；本檔立題，推導於新 session 執行）
 > 三問：T1 flavon 之 U(1)_W 荷｜T2 λ_mix（|φ|²|W|² 係數）｜T3 為何恰此二扇區
 

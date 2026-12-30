@@ -1,5 +1,18 @@
 # M33 — 質量通道重立：C_f 三通道已判非結構量 ⟹ 是否有單一 scheme 之結構通道
 
+<!-- registry
+pid:     M33
+title:   質量通道重立：C_f（pole/MS̄/m(m) 混三通道）已判非結構量 ⟹ 結構通道存在性
+state:   closed
+verdict: falsified
+flags:   derived; five-script-chain
+owner:   M33
+created: 2026-11-27
+updated: 2026-11-28
+prereq:  M5（C_f 判非結構）＋ M7（味盲）＋ M14（質量三判死）＋ O120（C_f 混三通道）
+source:  調律者 2026-11-27「各自分派到新M另開session執行」；缺口出自 M14 docs/57 §十三 重修 ④
+-->
+
 > **狀態**: 🔴 已閉（2026-11-28）｜verdict = falsified（詳 `final_result.md`）
 
 ---

@@ -1,5 +1,18 @@
 # M54 — 抗性判別層：真空「恆在計算」抑或「有 demand 才計算」（forcer 存在性）
 
+<!-- registry
+pid:     M54
+title:   抗性判別層：真空「恆在計算」抑或「有 demand 才計算」（forcer 存在性）
+state:   closed
+verdict: negative
+flags:   first-of-kind; ontology; lazy-vs-eager; forcer; no-phi; no-qbism-default
+owner:   M54
+created: 2026-12-14
+updated: 2026-12-15
+prereq:  O222（v10 求值語義 A1/A4/A6/A8、B2/B5/B3R2 全部唯讀）｜M16（存在成本 k ≥ 1）｜M2（互換律）｜M6（dof=1）｜O73 §10（c = R_world·ω_ring）｜M50-R13（連續場論樹零容量）
+source:  調律者 2026-12-14「適當地開v11新M，如有需要可開多個新M把v10/v11的缺口填補，另開一個新M用來整合求解」
+-->
+
 > **狀態**：📄 已註冊、**只開不推**（`state = registered`，`verdict = -`）。
 > 本檔零推導、零 scripts、零 docs/數據。推導由承接 session 執行。
 

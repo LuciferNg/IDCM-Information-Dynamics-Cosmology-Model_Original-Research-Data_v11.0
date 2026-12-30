@@ -1,5 +1,18 @@
 # M32 — R14 溯源：m = 88 之 dim 40 vs φ(88)/2 = 20
 
+<!-- registry
+pid:     M32
+title:   R14 溯源：corpus 記 m=88 之 dim 40，但 φ(88)/2 = 20 為上界
+state:   closed
+verdict: closed
+flags:   opened-only; no-derivation
+owner:   M32
+created: 2026-11-27
+updated: 2026-11-28
+prereq:  M14 §四十七（12 之必然／R14）＋ §二十（dim 12 下界）
+source:  調律者 2026-11-27「各自分派到新M另開session執行」；缺口出自 M14 docs/57 §十三 重修 ③
+-->
+
 > **狀態**: ⚪ 已註冊、未開推（只開不推）
 
 ---

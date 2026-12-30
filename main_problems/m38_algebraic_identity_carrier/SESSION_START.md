@@ -1,5 +1,16 @@
 # M38 SESSION_START — 代數恆等型載體層
 
+<!-- registry
+pid:     M38
+title:   代數恆等型載體層：質量比可否成為某算子之精確特徵值比（可達集脫離 γ×φ^k）
+state:   closed
+verdict: negative
+flags:   opened-only; no-derivation
+owner:   M38
+created: 2026-12-04
+source:  M36 docs/08 §四（換載體已死 ⟹ 唯一入口 = 改標度結構之新代數層；M36 明言不代推）
+-->
+
 > **狀態**：🔴 已閉合（`verdict = negative`，2026-12-04）。執行記錄見 §八；判詞見 `docs/05_verdict.md`。
 
 ## 一、一句話任務

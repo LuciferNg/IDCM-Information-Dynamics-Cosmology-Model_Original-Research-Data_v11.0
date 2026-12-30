@@ -1,5 +1,18 @@
 # M29 SESSION_START — E₈ 分塊全枚舉
 
+<!-- registry
+pid:     M29
+title:   E₈（V^{9→7}）3,679,075,400 態分塊全枚舉（未剪枝）
+state:   closed
+verdict: closed
+flags:   engineering; executed(Q1-Q4)
+owner:   M29
+created: 2026-11-27
+updated: 2026-12-03
+prereq:  M14 §四十四
+source:  調律者 2026-11-27「各自分派到新M另開session執行」
+-->
+
 > **狀態**: ✅ closed —— Q1 ✅ 全枚舉（runA 220/220，56.8 h）｜Q2 ✅ 機制 bit-identical／220 源區間塊 rel 8.05e−16｜Q3 ✅ No change（rel 1.46e−16）｜T3 ✅ 兩跑 digest byte-identical ＋ V97 bit-identical（runA2 220/220，58.5 h）；見 `docs/04_t3_two_runs.md`
 
 ## 一、機制唔需重證

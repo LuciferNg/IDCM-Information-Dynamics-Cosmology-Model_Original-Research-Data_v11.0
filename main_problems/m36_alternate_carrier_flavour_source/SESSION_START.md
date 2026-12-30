@@ -1,5 +1,15 @@
 # M36 SESSION_START — 替代載體之味源
 
+<!-- registry
+pid:     M36
+title:   替代載體之味源：非乘積譜載體上，零參數味源可否令 ≥8/9 質量比落 3σ
+state:   closed
+verdict: falsified
+flags:   opened-only; no-derivation
+owner:   M36
+created: 2026-11-30
+-->
+
 > **狀態**：🔴 已閉（`closed / falsified`，2026-12-03）。判詞：`docs/08`、`final_result.md`。
 
 ## 一、一句話任務

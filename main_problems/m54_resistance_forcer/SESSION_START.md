@@ -1,5 +1,18 @@
 # M54 — SESSION_START（接手起點）
 
+<!-- registry
+pid:     M54
+title:   抗性判別層：真空「恆在計算」抑或「有 demand 才計算」（forcer 存在性）
+state:   closed
+verdict: negative
+flags:   first-of-kind; ontology; lazy-vs-eager; forcer; no-phi; no-qbism-default
+owner:   M54
+created: 2026-12-14
+updated: 2026-12-15
+prereq:  O222（v10 求值語義，唯讀）｜M16｜M2｜M6｜O73 §10｜M50-R13
+source:  調律者 2026-12-14「適當地開v11新M，如有需要可開多個新M把v10/v11的缺口填補，另開一個新M用來整合求解」
+-->
+
 > **狀態**：🟡 已註冊、**只開不推**。零推導、零 scripts、零 docs/數據。由承接 session 執行。
 >
 > **附註（2026-12-15，承接 session）**：本檔所述之「只開不推」狀態已於 2026-12-15 由承接 session

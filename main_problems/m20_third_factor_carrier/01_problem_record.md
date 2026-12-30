@@ -1,5 +1,18 @@
 # M20 — 第三因子載體：非二部、帶 ±1 阻挫、帶味之新結構因子
 
+<!-- registry
+pid:     M20
+title:   第三因子載體：非二部、帶 ±1 阻挫、帶味之新結構因子（味讀數殘餘之範疇外物件）
+state:   partial
+verdict: partial
+flags:   opened-only→r1-r3-done; new-carrier; theorem-commutant; class-no-go; minimal-object-falsified; residue-of-M12
+owner:   M20
+created: 2026-11-14
+updated: 2026-11-19
+prereq:  M12 (final_result §殘餘 S1–S5; L162 均勻性兩難; L193 缺口精確化) + M13 (近正交性) + M14 (Q3) + M15 (Q5) + M19 (指數註冊，先決)
+source:  調律者 2026-11-14「先開這幾個 M，但不在本 session 推」；缺口依據 M12 `final_result.md` L319「需質性新載體（不在已枚舉支撐×權重類）」
+-->
+
 > **狀態**: ⚪ **已註冊、未開推**（2026-11-14；只開不推）
 > **定位**: **新物件層** —— 唔係「再掃多幾個算子」，而係承認已枚舉類別（支撐 × 權重）耗盡，需一個**範疇外**載體。
 > **先決**: M19（`c/b` 指數註冊）。冇指數，任何含 c/b 通道嘅評估都係後驗。

@@ -1,5 +1,18 @@
 # M55 — SESSION_START（接手起點）
 
+<!-- registry
+pid:     M55
+title:   tick 成本守恆：Λ_eff 之率層（每 tick 最小 bit 成本 × tick 數）
+state:   closed
+verdict: negative
+flags:   first-of-kind; rate-layer; dimensional-gate; cc-problem; no-phi; no-back-solve
+owner:   M55
+created: 2026-12-14
+updated: 2026-12-15
+prereq:  M16｜M3／O39｜O86｜O73 §10｜M6｜O201 §九
+source:  調律者 2026-12-14「適當地開v11新M，如有需要可開多個新M把v10/v11的缺口填補，另開一個新M用來整合求解」
+-->
+
 > **狀態**：🔴 **已收口（2026-12-15）** — `state = closed`，`verdict = negative`（判 (b) ＋ (c) 發還）。
 > 開檔時之「只開不推」狀態已由 §六 取代（append-only，原文未動）：
 > 4 支腳本 150/150 PASS（30＋44＋25＋51），判詞見 `final_result.md`、`docs/04_closeout.md`。

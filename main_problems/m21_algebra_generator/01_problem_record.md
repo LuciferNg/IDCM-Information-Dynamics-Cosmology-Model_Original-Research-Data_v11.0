@@ -1,5 +1,18 @@
 # M21 — 代數產生器層：`N_d = 44` 之生成機制（附 `10^38` 兩因子缺口）
 
+<!-- registry
+pid:     M21
+title:   代數產生器層：N_d = 44 之生成機制，及 10^38 = f_M0·f_R/N_d 之兩因子缺口
+state:   partial
+verdict: partial
+flags:   algebra-generator; producer-gap; census-identity; bridge-open; density-gate
+owner:   M21
+created: 2026-11-14
+updated: 2026-11-20
+prereq:  M16 (B=4 ↔ A₅ 已閉合, dof=0 —— 本 M 不重推) + M6 (Σγ=90 環核 12/12) + M8 (T1 = f_M0·f_R/N_d, 缺口 35.717977 dex) + M15 (Q3 歸約至 N_d=44)
+source:  調律者 2026-11-14「先開這幾個 M，但不在本 session 推」；缺口依據 M15 §9.5「本 O 不判定 N_d=44／88／Σγ=90」＋ M8 T1
+-->
+
 > **狀態**: ⚪ **已註冊、未開推**（2026-11-14；只開不推）
 > **定位**: **L0 代數層** —— 七層架構（L1 格式 … L7 公理）之下缺一層：`N_d`、`B`、`Σγ`、`h11/h21` 之**互導關係**。M16 已證部分可導（`B ↔ A₅`），證明呢類推導可行，但冇層去裝佢。
 > **範圍收窄**：`B = 4` 已由 M16 閉合（dof = 0），**本 M 不重推**。真缺口 = `N_d = 44` 之 producer。
