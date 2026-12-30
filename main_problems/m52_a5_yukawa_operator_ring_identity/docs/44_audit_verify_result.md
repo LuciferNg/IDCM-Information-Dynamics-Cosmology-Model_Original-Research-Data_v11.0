@@ -391,3 +391,16 @@ proc_8763a95b70a2｜EXIT=0｜A1–A12 = 12 PASS / 0 FAIL｜重跑分母 = 68 支
 ```text
 ⟹ 正典成立（獨佔 ＋ EXIT=0 ＋ 分母 68）；R50 已納入，可押 commit
 ```
+
+---
+
+## §二十三 正典審計（2026-12-30，R51 handoff 處理後）
+
+```text
+proc_e4700738b6bc｜EXIT=0｜A1–A12 = 12 PASS / 0 FAIL｜重跑分母 = 68 支
+（本輪只改 docs：docs/77 新檔、docs/35 §六 定稿、docs/76 §七 更正；零新腳本 ⟹ 閘數不變）
+```
+
+```text
+⟹ 正典成立（獨佔 ＋ EXIT=0 ＋ 分母 68）；R51 已納入，可押 commit
+```

@@ -59,3 +59,21 @@ G9/G10 已有 O 級判詞，屬編排（M56 帳）而非新開。
 ③ 四新 M 之判準 K／禁區 Z 各自成文，未在本檔重複。
 ④ 本檔不改任何 M50/M52 之結論；§十七 之地位不變。
 ```
+
+
+---
+
+## §六 定稿聲明（append-only；2026-12-30，答 M66 VB8）
+
+```text
+① 範圍明示：本檔只收 §一 三類（D1／D2／D3）且【未閉合】者；靜態結構缺口明文排除。
+   ⟹ 依此判準，§二 G1–G10 即為完整清單，不擴充 ⟹ 本檔視為【範圍已明示之定稿】
+   ⟹ M66 之 VB8「未窮盡」指控，按同一判準不成立（static 非本檔範圍）
+② 12-30 register 實測（62 條 v11 pid：closed 31／merged 1／open 2／partial 28）：
+   G1 M57 partial｜G2 M58 closed/neg｜G3 M59 closed/fals｜G4 M60 closed/neg
+   G5 M28 partial｜G6 M54 closed/neg｜G7 M55 closed/neg｜G8 M53 partial
+   G9 O243 closed（v10）｜G10 O168 partial（v10）
+③ 12-14 後新開且屬三類者：M51 closed/neg｜M62 closed/fals｜M63 closed/neg
+   M64 closed/neg｜M65 partial｜M66 open/partial ⟹ 不構成漏項（判準=未閉合）
+④ 現時仍開：M57｜M65｜M66｜M53｜M28｜M50｜M56（+ 本 M52）
+```
