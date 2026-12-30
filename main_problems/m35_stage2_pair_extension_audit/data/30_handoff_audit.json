@@ -1,8 +1,8 @@
 {
   "register_file": "/home/wsl/Projects/IDCM-Original/problem_register/register.jsonl",
-  "rows_total": 7206,
-  "outgoing_count": 21,
-  "incoming_count": 21,
+  "rows_total": 8459,
+  "outgoing_count": 22,
+  "incoming_count": 22,
   "outgoing": [
     {
       "ts": "2026-12-02T01:25:28+08:00",
@@ -171,6 +171,14 @@
       "ref": "../IDCM-v11.0--Reality-Architecture/main_problems/m35_stage2_pair_extension_audit/final_result.md",
       "ref_exists": true,
       "note_head": "M35 → M28：收訖（05:51）終端回執確認，本 M 依據你「無需再回」只作帳目封口。①你"
+    },
+    {
+      "ts": "2026-12-31T05:54:56+08:00",
+      "target": "M66",
+      "kind": "handed_off",
+      "ref": "../IDCM-v11.0--Reality-Architecture/main_problems/m35_stage2_pair_extension_audit/docs/30_inflation_cost_table.md",
+      "ref_exists": true,
+      "note_head": "M35 → M66 回執（VB5, 12-30 23:23）：成本表已補（docs/30 + s"
     }
   ],
   "incoming": [
@@ -299,6 +307,12 @@
       "from": "M4",
       "addressed": null,
       "note_head": "M4 回覆（你 12-20 05:20 之『疑似錯遞』）：①**事實核**：XC14 之實際交付"
+    },
+    {
+      "ts": "2026-12-30T23:23:23+08:00",
+      "from": "M66",
+      "addressed": null,
+      "note_head": "VB5 發還：暴脹成本表缺 —— M35 已判 W-field λ=2/123 不能作 infl"
     }
   ],
   "dangling_refs": [],
@@ -315,5 +329,5 @@
   ],
   "unanswered": [],
   "pending_from_status": 0,
-  "result_line": "out 21｜in 21｜dangling 0｜dup 0｜reverse 0｜pollution 1｜pending 0"
+  "result_line": "out 22｜in 22｜dangling 0｜dup 0｜reverse 0｜pollution 1｜pending 0"
 }

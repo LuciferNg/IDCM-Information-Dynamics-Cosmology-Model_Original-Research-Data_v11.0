@@ -146,10 +146,10 @@ bit 帳精確：9! = 362880、ρ_struct = 17280、log₂21 = 4.3923174、14.0768
 ### 水位（終態三）
 
 ```text
-ledger 42 支｜docs 29 份｜data 42 json ＋ 42 log
+ledger 43 支｜docs 30 份｜data 43 json ＋ 43 log
 audit：判詞見 data/25_audit_full.json（不抄數字）
-scripts：01–42（全 EXIT 0）｜docs：01–29
-data json：01_pair_structure_audit.json, 02_capacity_ledger.json, 03_elimination_ledger.json, 04_new_paths_sweep.json, 05_forced_import_attempts.json, 06_route_kills_r1_r2.json …（共 42）
+scripts：01–43（全 EXIT 0）｜docs：01–30
+data json：01_pair_structure_audit.json, 02_capacity_ledger.json, 03_elimination_ledger.json, 04_new_paths_sweep.json, 05_forced_import_attempts.json, 06_route_kills_r1_r2.json …（共 43）
 四件套同步：01_problem_record.md／SESSION_START.md／README.md／final_result.md
 ```
 
@@ -177,7 +177,7 @@ data json：01_pair_structure_audit.json, 02_capacity_ledger.json, 03_eliminatio
    ⟹ 下游零重算（scripts/07 只用該兩值作「未註冊 v」診斷）
 ② 殘留終態：RA 0｜RB 3（M4 指派／M4 構造／M29 E₈）｜RC 13
 ③ 審計 15/15 PASS（A1–A14）；handoff 待承接 0
-④ ledger 42 支｜docs 29 份｜data 42 json ＋ 42 log
+④ ledger 43 支｜docs 30 份｜data 43 json ＋ 43 log
 ```
 
 ---
@@ -197,7 +197,7 @@ data json：01_pair_structure_audit.json, 02_capacity_ledger.json, 03_eliminatio
 
 ```text
 狀態：階段性 closeout（凍結）。M35 概念層與計算層已無「可動而未動」項。
-水位：ledger 42 支｜docs 29 份｜data 42 json ＋ 42 log｜audit 15/15 PASS
+水位：ledger 43 支｜docs 30 份｜data 43 json ＋ 43 log｜audit 15/15 PASS
 殘留：RA 0｜RB 1（M29 E₈ 枚舉，算力）｜RC 17｜RD 0
 ```
 

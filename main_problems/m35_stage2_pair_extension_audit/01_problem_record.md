@@ -86,10 +86,10 @@ M34（A₅ 破缺 no-go、ℓ 分量天花板）｜M9（域分離、CAP、μ/e 4
 ### 水位（收尾輪）
 
 ```text
-ledger 42 支｜docs 29 份｜data 42 json ＋ 42 log
+ledger 43 支｜docs 30 份｜data 43 json ＋ 43 log
 audit：判詞見 data/25_audit_full.json（不抄數字）
-scripts：01–42（全 EXIT 0）｜docs：01–29
-data json：01_pair_structure_audit.json, 02_capacity_ledger.json, 03_elimination_ledger.json, 04_new_paths_sweep.json, 05_forced_import_attempts.json, 06_route_kills_r1_r2.json …（共 42）
+scripts：01–43（全 EXIT 0）｜docs：01–30
+data json：01_pair_structure_audit.json, 02_capacity_ledger.json, 03_elimination_ledger.json, 04_new_paths_sweep.json, 05_forced_import_attempts.json, 06_route_kills_r1_r2.json …（共 43）
 四件套同步：01_problem_record.md／SESSION_START.md／README.md／final_result.md
 ```
 
@@ -109,7 +109,7 @@ data json：01_pair_structure_audit.json, 02_capacity_ledger.json, 03_eliminatio
 | 39 | `scripts/39` | 四件套 | 本輪四件套追加（本節由它寫入） |
 
 ```text
-ledger 42 支｜docs 29 份｜data 42 json ＋ 42 log
+ledger 43 支｜docs 30 份｜data 43 json ＋ 43 log
 ```
 
 ## 收尾輪 3（2026-12-04 午后）
@@ -128,7 +128,7 @@ ledger 41 支｜docs 29 份
 
 ```text
 狀態：階段性 closeout（凍結）。M35 概念層與計算層已無「可動而未動」項。
-水位：ledger 42 支｜docs 29 份｜data 42 json ＋ 42 log｜audit 15/15 PASS
+水位：ledger 43 支｜docs 30 份｜data 43 json ＋ 43 log｜audit 15/15 PASS
 殘留：RA 0｜RB 1（M29 E₈ 枚舉，算力）｜RC 17｜RD 0
 ```
 

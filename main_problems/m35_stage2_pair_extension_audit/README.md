@@ -52,6 +52,7 @@
 | `docs/27_closeout_and_inbound.md` | **八步收尾：審計 12/12；兩封入向獨立核（M28 層 D 全成立／M4 6! 族 min 4.3822 dex）；發現兩套指派不相容** |
 | `docs/28_residual_register.md` | **殘留權威清單（雙字母碼）：RA 0／RB 3／RC 14／RD 0；RD1 三體算子已判 RC14** |
 | `docs/29_shell_176_test.md` | **殼層檢定：176 環譜層精確重合（dev 0.0）但算子層不重合（中位 1.373）；Spearman +1.000000 ⟹ 純單調重參數化、無新信息；logscore 0.587→0.690** |
+| `docs/30_inflation_cost_table.md` | **暴脹新部門成本表（M66 VB5）：1 場＋2 連續常數＋1 真空能實體＋1 邊界輸入；λ 調諧 34.7 bits、真空能 383.4 bits、φ 21.9 M_Pl ⟹ 不可在 IDCM 內關閉** |
 | `docs/26_dm_law_recheck.md` | `|dm|` 重建成功但 4.5σ 不可復現（`p=1/9!` 恆真；實指派 p=0.0126；模式集 p=0.0144） |
 | `docs/25_audit_and_bit_normalization.md` | 三向對賬 8/8 ＋ bit 帳歸一化 |
 | `scripts/09_inflation_check.py` · `scripts/10_input_ledger.py` | 暴脹可行性核／輸入帳 |
@@ -75,10 +76,10 @@ pid `M35`（v11.0，2026-12-01，state `partial`）。零上游寫入；發還�
 ### 水位與檔案（v6）
 
 ```text
-ledger 42 支｜docs 29 份｜data 42 json ＋ 42 log
+ledger 43 支｜docs 30 份｜data 43 json ＋ 43 log
 audit：判詞見 data/25_audit_full.json（不抄數字）
-scripts：01–42（全 EXIT 0）｜docs：01–29
-data json：01_pair_structure_audit.json, 02_capacity_ledger.json, 03_elimination_ledger.json, 04_new_paths_sweep.json, 05_forced_import_attempts.json, 06_route_kills_r1_r2.json …（共 42）
+scripts：01–43（全 EXIT 0）｜docs：01–30
+data json：01_pair_structure_audit.json, 02_capacity_ledger.json, 03_elimination_ledger.json, 04_new_paths_sweep.json, 05_forced_import_attempts.json, 06_route_kills_r1_r2.json …（共 43）
 四件套同步：01_problem_record.md／SESSION_START.md／README.md／final_result.md
 ```
 
@@ -100,7 +101,7 @@ data json：01_pair_structure_audit.json, 02_capacity_ledger.json, 03_eliminatio
 
 ```text
 狀態：階段性 closeout（凍結）。M35 概念層與計算層已無「可動而未動」項。
-水位：ledger 42 支｜docs 29 份｜data 42 json ＋ 42 log｜audit 15/15 PASS
+水位：ledger 43 支｜docs 30 份｜data 43 json ＋ 43 log｜audit 15/15 PASS
 殘留：RA 0｜RB 1（M29 E₈ 枚舉，算力）｜RC 17｜RD 0
 ```
 

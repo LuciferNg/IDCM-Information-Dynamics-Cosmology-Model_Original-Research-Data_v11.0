@@ -1,0 +1,87 @@
+{
+  "question": "M66 VB5：暴脹新部門成本表（vs Ω_Λ=41/60 重複）",
+  "inputs": {
+    "A_s": "2.1e-9",
+    "r_bound": "0.036",
+    "lambda_W": "2/123",
+    "v_MeV": "218.8043762",
+    "M_Pl_MeV": "1.22089e22"
+  },
+  "quartic_rows": [
+    {
+      "N": 50,
+      "lambda_required": "9.948561236e-13",
+      "lambda_required_str": "9.9485612e-13",
+      "phi_over_M_Pl": "20.0",
+      "r_pred": "0.32",
+      "r_over_bound": "8.88889",
+      "lambda_struct_over_required": "1.6344235e+10",
+      "tuning_bits": "33.928063"
+    },
+    {
+      "N": 60,
+      "lambda_required": "5.757269234e-13",
+      "lambda_required_str": "5.7572692e-13",
+      "phi_over_M_Pl": "21.908902",
+      "r_pred": "0.266667",
+      "r_over_bound": "7.40741",
+      "lambda_struct_over_required": "2.8242839e+10",
+      "tuning_bits": "34.717166"
+    }
+  ],
+  "cost_table": [
+    {
+      "item": "① 新場（inflaton）",
+      "minimal": "1 個實純量（SM 單態）",
+      "count": 1,
+      "unit": "field",
+      "note": "與 W-field 不同部門（W-field 已判不能作 inflaton）"
+    },
+    {
+      "item": "② 新連續常數 λ",
+      "minimal": "V=(λ/4)φ⁴",
+      "count": 1,
+      "unit": "constant",
+      "note": "須 λ ≃ 5.75727e-13（N=60）；結構值 2/123 ⟹ 調諧 34.7172 bits"
+    },
+    {
+      "item": "③ 場行程",
+      "minimal": "φ = 21.909 M_Pl（N=60）",
+      "count": 1,
+      "unit": "trans-Planckian",
+      "note": "超普朗克行程 ⟹ 有效場論失效，須 UV 完備"
+    },
+    {
+      "item": "④ 初始條件 N",
+      "minimal": "N ∈ [50,60] ⟹ 邊界輸入",
+      "count": 1,
+      "unit": "boundary datum",
+      "note": "窗內 log₂11 = 3.45943 bits（與「味＝邊界條件」同類）"
+    },
+    {
+      "item": "⑤ 裡德門（reheating）",
+      "minimal": "需 portal 耦合 ＋ T_reh",
+      "count": 1,
+      "unit": "constant",
+      "note": "v11 corpus 無暴脹／裡德門記錄（scripts/08 查）；T_dom 窗 6.78e-9–1.23e-8 MeV ⟹ log₂ 窗寬 0.8593 bits"
+    },
+    {
+      "item": "⑥ 真空能實體（與 Ω_Λ=41/60 重複）",
+      "minimal": "第二個 Λ 型實體",
+      "count": 1,
+      "unit": "entity",
+      "note": "ρ_inf^(1/4) = 1.6475e+20 MeV ∈ 7.1632e+28 × Λ_obs^(1/4) ⟹ 4 次根 95.8546 bits、能量密度 383.418 bits 之微調（graceful exit）"
+    }
+  ],
+  "totals": {
+    "new_fields": 1,
+    "new_continuous_constants": 2,
+    "new_entities": 1,
+    "new_boundary_datums": 1,
+    "tuning_bits_lambda": "34.717166",
+    "tuning_bits_vacuum_4th_root": "95.854595",
+    "tuning_bits_vacuum_density": "383.41838",
+    "discrete_bits_window": "3.4594316"
+  },
+  "verdict": "成本可量化，非『不可量化』：最小實現＝1 新純量場 ＋ 2 新連續常數（λ、portal）＋ 1 新真空能實體 ＋ 1 邊界輸入（N）；其中 λ 須調諧 34.717 bits（λ=2/123 → 5.7573e-13），真空能與 Ω_Λ=41/60 重複且須微調 383.42 bits（密度）／95.855 bits（4 次根），場行程 21.9 M_Pl 超普朗克。⟹ 違零參數（3 新常數中 2 個為連續），且重複唯一真空能實體 ⟹ 判【不可在 IDCM 內關閉】。"
+}
