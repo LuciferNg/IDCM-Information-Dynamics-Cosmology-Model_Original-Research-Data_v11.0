@@ -1,6 +1,11 @@
 # M66 — 膨脹理論：非膨脹紅移之時間膨脹閘、加速之翻譯層身份、大爆炸／暴脹之結構地位
 
-> **狀態**：🟡 partial — **R1（T1）／R2（T2）／R3（T3）已判，16/16 PASS**；T4 未推
+> ⚠️⚠️ **2026-12-29 調律者裁示（後於 R1–R3）**：**本 M 保持「只開不推」**；
+> **R1（T1）／R2（T2）／R3（T3）判詞全部撤回**，原文逐字保留（append-only，見 §十一）。
+> 理由：上游 v10／v11 數據材料未齊 —— 欠缺清單見 `docs/07_upstream_material_audit.md`。
+> 上游補齊後再回來重推。register 用 `reopen`（state → open）。
+
+> **狀態**：🟡 **只開不推**（R1–R3 已撤回；待上游補齊）
 > 立題日：2026-12-29｜立題來源：調律者指令「開 IDCM v11 M66 繼續研究 IDCM 的膨脹理論」（thread 161643）
 > 出處（原句級）：v11 M52 `docs/35_v11_dynamics_gap_inventory.md:29`（G9「已判 no-go，演化未做」／G10「部分閉合」→ 分配「待編排（M56 帳）」）；
 > v11 M35 `scripts/09_inflation_check.py:53`（暴脹可行性判詞）
@@ -165,4 +170,21 @@ R3（T3 加速翻譯層）docs/05_r3_prereg.md｜docs/06_r3_result.md｜scripts/
 
 ---
 
-*版本：v11.0｜狀態：partial（T1 已判；T2–T4 未推）*
+## §十一 撤回附註（2026-12-29，append-only；原文不動）
+
+```text
+調律者裁示：「本重新檢查所有上游 v10 及 v11 材料，列出上游欠缺內容，我先搞掂上游的數據材料再回來推，
+本 M 保持只開不推」
+⟹ ① R1（T1）／R2（T2）／R3（T3）判詞【全部撤回】—— 原文（docs/01–06、scripts/01–03、data、logs）逐字保留
+   ② 撤回理由：
+      · R1 所需之前提（Δt=(1+z) 之結構推導）上游只有斷言（O76 final_result:44；O213 命中 0）⟹ 屬上游缺口 VA1
+      · R2 之判詞（D_A ≡ D_M）已同日出現於 v10 O76 docs/09（第 13 輪）⟹ 屬重推（VC1）
+      · R3 之 H_eff(0)=64.86 已被 O169 docs/16 取代（E(0)=1 後兩口徑同一 c/R=72.5900）⟹ 屬重推
+   ③ 上游欠缺清單 → docs/07_upstream_material_audit.md（VA1–VA10／VB1–VB8／VC1–VC3）
+   ④ register：reopen（state → open）；verdict 欄保留歷史 partial（append-only 不可改）
+⟹ 本 M 現時 = 只開不推：四問 T1–T4 保留，等上游補齊後重推
+```
+
+---
+
+*版本：v11.0｜狀態：只開不推（R1–R3 撤回，見 §十一）*

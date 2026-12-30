@@ -1,6 +1,9 @@
 # M66 — 膨脹理論（final_result）
 
-## 狀態: 🟡 partial — T1／T2／T3 已判；T4 未推
+> ⚠️⚠️ **2026-12-29 調律者裁示：本 M 保持只開不推；R1–R3 判詞全部撤回**（下列原文保留作歷史）。
+> 撤回理由與上游欠缺清單 → `docs/07_upstream_material_audit.md`、`01_problem_record.md §十一`。
+
+## 狀態: 🟡 只開不推（R1–R3 撤回；T4 未推）
 
 > 版本：v11.0｜立題 2026-12-29｜輪次 R1–R3｜機核：01 7/7、02 4/4、03 5/5 ＝ **16/16 PASS**
 > 首跑保留：`logs/02_r2_convention_firstrun.txt`（3/4）、`logs/03_r3_accel_translation_firstrun.txt`（4/5）

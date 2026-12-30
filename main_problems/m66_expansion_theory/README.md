@@ -1,13 +1,15 @@
 # M66 — 膨脹理論（時間膨脹閘｜加速之翻譯層｜大爆炸／暴脹之結構地位）
 
-**狀態**：🟡 partial（R1–R3＝16/16 PASS）｜立題 2026-12-29｜推送同日
+> ⚠️⚠️ **2026-12-29 調律者裁示：本 M 保持只開不推；R1–R3 判詞全部撤回**（原文保留）。
+> 上游欠缺清單：`docs/07_upstream_material_audit.md`
+
+**狀態**：🟡 只開不推（R1–R3 撤回）｜立題 2026-12-29
 
 ```text
-T1 🟢 b ≡ dlnΔt/dln(1+z) = 1 導出（條件 P1 4:1 自相似 ＋ P2 c_ℓ=c；皆 v10 closed）
-   → 與 DES b=1.003±0.011 一致 0.27σ；疲勞光 b=0 排除 91.18σ
-T2 🟡 D_A ≡ comoving D_M ⟹ D_L=(1+z)D_M 與 ΛCDM 同式；「Etherington 失效」= 口徑 artifact
-T3 🟡 加速 = 翻譯層：q_eff(0) = −0.289（ΛCDM −0.525，Δ 0.236）｜z_trans 0.566 vs 0.628
-T4 🟡 大爆炸奇點／ℓ 上界未判（暴脹：M35 已判 W-field 不能作 inflaton）
+T1 ⚪ 撤回（原 🟢 b ≡ dlnΔt/dln(1+z) = 1「導出」）—— 前提推導上游缺失（VA1）
+T2 ⚪ 撤回（原 🟡 D_A ≡ D_M）—— 已見 v10 O76 docs/09 第 13 輪（重推）；上游絕對尺度未裁（VA2）
+T3 ⚪ 撤回（原 🟡 加速 = 翻譯層 q_eff(0)=−0.289）—— H_eff(0)=64.86 已被 O169 docs/16 取代（重推）
+T4 🟡 未推：大爆炸奇點／ℓ 上界（暴脹：M35 已判 W-field 不能作 inflaton）
 ```
 
 ## 一句話
@@ -35,6 +37,7 @@ docs/01_r1_prereg.md   R1 預註冊（跑前凍結）
 docs/02_r1_result.md   R1 結果（7/7 PASS）＋殘留 AA1–AA4
 docs/03_r2_prereg.md   R2 預註冊｜docs/04_r2_result.md  D_A 慣例裁決（4/4；首跑 3/4 保留）
 docs/05_r3_prereg.md   R3 預註冊｜docs/06_r3_result.md  加速翻譯層（5/5；首跑 4/5 保留）
+docs/07_upstream_material_audit.md  上游 v10／v11 欠缺清單（VA1–VA10／VB1–VB8／VC1–VC3；2026-12-29 唯讀審計）
 scripts/01_r1_time_dilation.py → data/ ＋ logs/（同名對齊）
 scripts/02_r2_convention.py    → data/ ＋ logs/（首跑 firstrun 另存）
 scripts/03_r3_accel_translation.py → data/ ＋ logs/（首跑 firstrun 另存）

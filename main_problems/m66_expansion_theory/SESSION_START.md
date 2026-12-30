@@ -3,9 +3,9 @@
 <!-- registry
 pid:     M66
 title:   膨脹理論：時間膨脹閘、加速之翻譯層身份、大爆炸與暴脹之結構地位
-state:   partial
+state:   open
 verdict: partial
-flags:   expansion; time-dilation; tired-light; acceleration-translation; inflation-no-go; T1-derived; T2-T4-open
+flags:   expansion; time-dilation; tired-light; acceleration-translation; inflation-no-go; withdrawn-R1R3; only-open
 owner:   M66
 created: 2026-12-29
 updated: 2026-12-29
@@ -13,7 +13,7 @@ prereq:  O76 O213 O132 O140 O117 O91 O121 O243 O168 p10 (v10)｜M3 M6 M35 M43 M5
 source:  調律者 2026-12-29「開 IDCM v11 M66 繼續研究 IDCM 的膨脹理論」（thread 161643）
 -->
 
-> **狀態**：🟡 partial — **T1 已判（R1 7/7 PASS）**；T2／T3／T4 未推
+> **狀態**：🟡 **只開不推**（2026-12-29 裁示）— R1–R3 判詞已撤回；上游欠缺清單見 `docs/07`
 > 源頭：`01_problem_record.md`｜判詞：`docs/02_r1_result.md`
 
 ## 一、一句話
@@ -65,3 +65,11 @@ R2：scripts/02_r2_convention.py → RESULT 4/4 PASS（首跑 3/4；漏 O171 421
 R3：scripts/03_r3_accel_translation.py → RESULT 5/5 PASS（首跑 4/5；差分自變量錯，已修）
 判詞：T3 🟡 加速 = 翻譯層；q_eff(0) = −0.289140（ΛCDM −0.525，Δ 0.236）；z_trans 0.566 vs 0.628
 ```
+
+## 六、撤回記錄（2026-12-29，append-only）
+
+```text
+調律者裁示：本 M 保持【只開不推】；R1–R3 判詞全部撤回（原文保留，見 01_problem_record §十一）
+上游欠缺審計（唯讀）：docs/07_upstream_material_audit.md｜VA1–VA10（v10）｜VB1–VB8（v11）｜VC1–VC3
+register：reopen（state → open）；verdict 欄保留歷史 partial（append-only 不可改）
+下一步：等調律者補齊上游數據材料（先裁 VA2 絕對尺度 + 補 VA1 推導 + 開 v11 ℓ 流 M）
