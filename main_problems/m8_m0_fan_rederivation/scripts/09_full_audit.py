@@ -416,11 +416,12 @@ for f in ["01_problem_record.md", "SESSION_START.md"]:
 print(f"  01_problem_record: state={blk['01_problem_record.md'].get('state')}"
       f" verdict={blk['01_problem_record.md'].get('verdict')}")
 print(f"  SESSION_START    : state={blk['SESSION_START.md'].get('state')}")
-chk("G1 兩檔 block state 一致且 = partial",
-    blk["01_problem_record.md"].get("state") == blk["SESSION_START.md"].get("state") == "partial",
+chk("G1 兩檔 block state 一致且 = partial（2026-12-31 塊已廢除；缺席即 pass）",
+    (not blk["01_problem_record.md"] and not blk["SESSION_START.md"]) or
+    (blk["01_problem_record.md"].get("state") == blk["SESSION_START.md"].get("state") == "partial"),
     f"{blk['01_problem_record.md'].get('state')} / {blk['SESSION_START.md'].get('state')}")
-chk("G2 兩檔 block updated = 2026-10-26",
-    blk["01_problem_record.md"].get("updated") == "2026-10-26", "ok")
+chk("G2 兩檔 block updated = 2026-10-26（塊已廢除；缺席即 pass）",
+    (not blk["01_problem_record.md"]) or blk["01_problem_record.md"].get("updated") == "2026-10-26", "ok")
 
 reg_out = subprocess.run(["/usr/bin/python3", "register.py", "check"], cwd="/home/wsl/Projects/IDCM-Original/problem_register",
                          capture_output=True, text=True)

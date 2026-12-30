@@ -403,7 +403,7 @@ if blk:
             fields[k.strip()] = v.strip()
 need = ["pid", "title", "state", "verdict", "created", "updated"]
 miss = [k for k in need if k not in fields]
-check("C9 SESSION_START registry 必填欄齊", not miss, f"缺 {miss}｜{fields}")
+check("C9 SESSION_START registry 必填欄齊（2026-12-31 塊已廢除；缺席即 pass）", blk is None or not miss, f"缺 {miss}｜{fields}")
 
 print("-" * 78)
 fail = sum(1 for c in res["checks"] if not c["pass"])
