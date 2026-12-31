@@ -1,0 +1,18 @@
+PASS U1 γ_n (n=1..44) Galois 軌道 = 7 個，sizes 20/10/5/5/2/1/1  orbits=7 sizes=[20, 10, 5, 5, 2, 1, 1] Σ=44
+PASS U2 counting b_28 = 1.241418110337，rel dev ≤ 1e−5  b28=1.24141811033659 need=1.24142972072686 rel=9.352e-6
+  per-orbit-equal  b28=1.272807711 dev=0.02528
+  w=sec            b28=1.2896729 dev=0.03886
+  w=cos            b28=1.200048132 dev=0.03333
+  w=n              b28=1.368639083 dev=0.1025
+  w=1/n            b28=1.085966903 dev=0.1252
+PASS U3 替代權重端點偏差全部 ≥ 1e−2  per-orbit-equal:0.0253; w=sec:0.0389; w=cos:0.0333; w=n:0.102; w=1/n:0.125
+  counting         χ²_DESI=3.62559
+  per-orbit-equal  χ²_DESI=28.9359
+  w=sec            χ²_DESI=5.95549
+  w=cos            χ²_DESI=6.04092
+  w=n              χ²_DESI=69.186
+  w=1/n            χ²_DESI=108.516
+PASS U4 counting 為唯一最低：χ²=3.626，其餘 Δχ² ≥ 2.3  counting=3.6256; min_alt=5.9555 (Δ=2.33)
+
+RESULT 4/4 PASS
+wrote data/13_r9_counting_selection.json

@@ -76,6 +76,9 @@ scripts/11_r7_cascade.py → data/11_r7_cascade.json；logs/11_r7_cascade.txt
 docs/30_r8_prereg.md     R8 cascade 動力學預註冊（S1–S6）
 docs/31_r8_result.md     R8 6/6：dr/dℓ=−Γr、Γ=m ln4 量化、χ² 4.456/3.626/3.226；m 仍唯一自由整數
 scripts/12_r8_cascade_dynamics.py → data/12_r8_cascade_dynamics.json；logs/12_r8_cascade_dynamics.txt
+docs/32_r9_prereg.md     R9 counting 權重 vs 對稱不變族 預註冊（U1–U4）
+docs/33_r9_result.md     R9 4/4：counting 唯一選中（χ² 3.626；次佳 5.955）；剩「為何 w=1」🔴
+scripts/13_r9_counting_selection.py → data/13_r9_counting_selection.json；logs/13_r9_counting_selection.txt
 scripts/04_external_data_prep.py → 外部數據解析（5 檔下載源 → 5 CSV；MANIFEST sha256）
 scripts/05_unowned_gaps.py       → U2＋U3（6/6 PASS；ℓ 流機核＋q_eff 定義自檢）
 data/external/                   備用數據（Pantheon+ dat/cov、DESI DR2 源、Goldhaber 源、quasar 源；67 MB）

@@ -515,3 +515,19 @@ R3（T3 加速翻譯層）docs/05_r3_prereg.md｜docs/06_r3_result.md｜scripts/
 ```
 
 *版本：v11.0｜狀態：主線判 🟡 部分閉合＋R8 cascade 動力學（§三十）*
+
+---
+
+## §三十一 2026-12-31：R9 counting 權重被端點＋DESI 唯一選中（4/4 PASS）
+
+```text
+調律者：「繼續」
+⟹ U1 γ_n (n=1..44) Galois 軌道 7 個（20/10/5/5/2/1/1，Σ44）
+⟹ U2 counting b_28=1.241418110337 vs need 1.241429720727（rel −9.35e−6）
+⟹ U3 替代權重端點偏差：per-orbit-equal +2.53%｜w=sec +3.89%｜w=cos −3.33%｜w=n +10.25%｜w=1/n −12.52%
+⟹ U4 DESI χ²：counting 3.6256 唯一最低（次佳 w=sec 5.955，Δχ²=2.33；per-orbit-equal 28.94）
+⟹ 判：counting 唔係任意公理；對稱不變族內已被端點+DESI 選中；唯一未導 = 為何權重=1（單位佔用 T=0）
+⟹ docs/32-33；scripts/13
+```
+
+*版本：v11.0｜狀態：主線判 🟡 部分閉合＋R9 counting 選中（§三十一）*
