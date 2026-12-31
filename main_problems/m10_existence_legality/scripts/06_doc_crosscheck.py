@@ -51,7 +51,7 @@ for f in ("01_criteria_freeze", "02_sign_pattern", "03_precision_wall",
           "14_barrier_gate", "15_mechanism_classification",
           "16_definition_d6", "17_em_sign", "18_w1_convention",
           "19_p9_t2c", "20_w1_suppression", "21_ternary",
-          "22_w1_operators", "23_pair_class", "24_axes", "25_m1_curve", "25_w1_capacity", "26_nd_rename", "27_r32_receipts"):
+          "22_w1_operators", "23_pair_class", "24_axes", "25_m1_curve", "25_w1_capacity", "26_nd_rename", "27_r32_receipts", "28_r33_weights"):
     with open(os.path.join(DATA, f + ".json"), encoding="utf-8") as fh:
         J[f] = json.load(fh)
 
@@ -65,7 +65,7 @@ for f in ("01_criteria_freeze", "02_three_layer_classification",
           "14_m10_consolidation", "15_mechanism_axis",
           "16_definition_d6", "17_surviving_results", "18_incoming_triage",
           "19_em_sign_downstream", "20_status_audit", "21_r21_own_residuals",
-          "22_handoff_ledger", "23_audit_r24", "24_r25_priority", "25_r26_incoming_m1", "26_r27_incoming_audit", "27_r28_w1_class_axes", "28_r29_m4_refutation", "29_stage_closeout", "30_r30_m31_nd_rename", "31_r32_receipts"):
+          "22_handoff_ledger", "23_audit_r24", "24_r25_priority", "25_r26_incoming_m1", "26_r27_incoming_audit", "27_r28_w1_class_axes", "28_r29_m4_refutation", "29_stage_closeout", "30_r30_m31_nd_rename", "31_r32_receipts", "32_r33_weights_correction"):
     with open(os.path.join(DOCS, f + ".md"), encoding="utf-8") as fh:
         DOC[f] = norm(fh.read())
 
@@ -586,6 +586,16 @@ cl("31_r32_receipts", f"{jr['kappa_v2']:.7f}", "κ_model v2 = 13.7413016")
 cl("31_r32_receipts", f"{jr['kappa_v1']:.7f}", "κ_model v1 = 13.9874884")
 cl("31_r32_receipts", f"{jr['checks_passed']}/{jr['checks_total']}", "scripts/27 check 數")
 
+
+# ---------------- docs/32（R33 權重更正 ＋ 容量）
+jw = J["28_r33_weights"]
+cl("32_r33_weights_correction", f"{jw['cap_v2']:.6f}", "容量 v2 = 1.874056")
+cl("32_r33_weights_correction", f"{jw['cap_v1']:.6f}", "容量 v1 = 1.907631")
+cl("32_r33_weights_correction", f"{jw['need_u2v_v2']:.6f}", "需求 u+2v v2")
+cl("32_r33_weights_correction", f"{jw['sat_sigma_v2']:.2f}", "飽和 σ")
+cl("32_r33_weights_correction", f"{jw['farey']['in_band']}", "Farey 命中 9")
+cl("32_r33_weights_correction", f"{jw['checks_passed']}/{jw['checks_total']}", "scripts/28 check 數")
+
 print(f"\n[C1] 逐條核 {len(CLAIMS)} 條 claim：")
 bad = [(doc, s, why) for doc, s, why in CLAIMS if s not in DOC[doc]]
 for doc, s, why in bad:
@@ -620,7 +630,7 @@ for doc, s, why in CLAIMS:
     per[doc] = per.get(doc, 0) + 1
 for doc in sorted(per):
     print(f"    {doc:<34} {per[doc]:>3} 條")
-ck("C4 每份 doc 至少 5 條", all(v >= 5 for v in per.values()) and len(per) == 31,
+ck("C4 每份 doc 至少 5 條", all(v >= 5 for v in per.values()) and len(per) == 32,
    f"{len(per)} 份 doc，最少 {min(per.values())} 條")
 
 print("\n" + "=" * 78)

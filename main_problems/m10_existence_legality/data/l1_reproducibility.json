@@ -1,5 +1,5 @@
 {
-  "n_scripts": 27,
+  "n_scripts": 28,
   "n_fail": 0,
   "rows": [
     {
@@ -56,10 +56,10 @@
       "script": "06_doc_crosscheck.py",
       "rc1": 0,
       "rc2": 0,
-      "md5_1": "ac8b7e0561e3eec7",
-      "md5_2": "ac8b7e0561e3eec7",
+      "md5_1": "602457edac4fe791",
+      "md5_2": "602457edac4fe791",
       "identical": true,
-      "stdout_lines": 54,
+      "stdout_lines": 55,
       "stderr_tail": ""
     },
     {
@@ -270,6 +270,16 @@
       "md5_2": "353339d553172368",
       "identical": true,
       "stdout_lines": 42,
+      "stderr_tail": ""
+    },
+    {
+      "script": "28_r33_w1_weights.py",
+      "rc1": 0,
+      "rc2": 0,
+      "md5_1": "01bc3ab7651c2c6e",
+      "md5_2": "01bc3ab7651c2c6e",
+      "identical": true,
+      "stdout_lines": 50,
       "stderr_tail": ""
     }
   ]
