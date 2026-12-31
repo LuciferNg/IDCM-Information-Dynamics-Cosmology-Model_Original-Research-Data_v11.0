@@ -62,6 +62,7 @@ docs/20_alt_data_pathways.md ⑥ m 之替代數據通道：∂E/∂m=0.507%/m；
                          CMB-S4 已取消（2025-07-09）⟹ ASO/SPT-3G+/ACT/CLASS；低 z 替代＝DESI DR3→II/Spec-S5
 scripts/09_alt_pathways.py → data/09_alt_pathways.json；logs/09_alt_pathways.txt
 docs/21_o168_p6_nogo.md  O168 P6 定理級 no-go 判負（ℚ(√5)/ℚ(ζ88)⁺ 封閉＋Hermite）→ 外部只剩 VB4
+docs/22_m3_r2_threshold.md M3 R2 之意思（等新 likelihood＝σ_ω 門檻）＋ 現時🟡存活；docs/11/12 舊門檻已更正
 scripts/04_external_data_prep.py → 外部數據解析（5 檔下載源 → 5 CSV；MANIFEST sha256）
 scripts/05_unowned_gaps.py       → U2＋U3（6/6 PASS；ℓ 流機核＋q_eff 定義自檢）
 data/external/                   備用數據（Pantheon+ dat/cov、DESI DR2 源、Goldhaber 源、quasar 源；67 MB）
