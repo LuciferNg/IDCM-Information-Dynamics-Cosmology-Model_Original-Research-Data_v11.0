@@ -1,0 +1,116 @@
+{
+ "pass": 16,
+ "fail": 0,
+ "claims": 1,
+ "checks": [
+  {
+   "tag": "[E1i]",
+   "name": "trace(F) = 176 = Σ_{n=0}^{87} γ_n（0 + 4 + 2(90−4) 精確）",
+   "ok": true,
+   "detail": "trace = 176 ; Σ = 176"
+  },
+  {
+   "tag": "[E1i]",
+   "name": "45 個 cos 模 v_n(j) = cos(2πnj/88) 皆為 F 之特徵向量（max residual < 1e−50）",
+   "ok": true,
+   "detail": "max |Fv − γv| = 5.0251e-59"
+  },
+  {
+   "tag": "[E1i]",
+   "name": "F 之相異譜值 = 45（γ_0 = 0 加 γ_1..γ_44 共 44）；即 O222 值集 = 44（不含 0）",
+   "ok": true,
+   "detail": "distinct = 45（∋0: True）"
+  },
+  {
+   "tag": "[E1ii]",
+   "name": "F mod 2 == Rule 90（M = S + S⁻¹）逐位相等（88×88）",
+   "ok": true,
+   "detail": "equal = True"
+  },
+  {
+   "tag": "[E1ii]",
+   "name": "rank(M) = 86、nullity = 2（𝔽₂，精確高斯消元）",
+   "ok": true,
+   "detail": "rank = 86 ; nullity = 2"
+  },
+  {
+   "tag": "[E1ii]",
+   "name": "kernel ∋ 1⃗ 與 (−1)^j（alt）⟹ span{every, alt} ⊆ ker(M)；維數 = 2 ⟹ 相等",
+   "ok": true,
+   "detail": "M·1 = 0 ; M·alt = 0"
+  },
+  {
+   "tag": "[E1iii]",
+   "name": "M 係最終週期：M^{a+248} = M^a（最小 a = 4）；最小週期 p = 248（p | 248）",
+   "ok": true,
+   "detail": "a = 4 ; p = 248（M 奇異 ⟹ 冇階，只可講最終週期）"
+  },
+  {
+   "tag": "[E1iii]",
+   "name": "248 = 2³·(2⁵−1) = 8·31（O189 docs/07 之閉式一致）",
+   "ok": true,
+   "detail": "248 = 8 × 31"
+  },
+  {
+   "tag": "[E1iii]",
+   "name": "300 個隨機狀態：軌道週期 lcm = 248、preperiod ≤ 8（獨立於矩陣冪之覆核）",
+   "ok": true,
+   "detail": "lcm = 248 ; max preperiod = 4"
+  },
+  {
+   "tag": "[E1iv]",
+   "name": "alt 為 F 之特徵向量、特徵值 4（逐位精確：2a − (−a) − (−a) = 4a）",
+   "ok": true,
+   "detail": "dev = 0"
+  },
+  {
+   "tag": "[E1iv]",
+   "name": "F^k alt = 4^k·alt ⟹ 幅度無界（k = 0..8 精確整數核）",
+   "ok": true,
+   "detail": "4^8 = 65536"
+  },
+  {
+   "tag": "[E2]",
+   "name": "內容閘：F 之值內容 = 44 值（= O222 值集）；F^k 只乘係數 ⟹ 新內容 = 0",
+   "ok": true,
+   "detail": "|spec| − 1 = 44"
+  },
+  {
+   "tag": "[E3]",
+   "name": "型閘前提：F 作用於 ℤ^88；凍結狀態空間 = memo(44 keys) × ledger(2I, 120 態)",
+   "ok": true,
+   "detail": "carrier dim = 88"
+  },
+  {
+   "tag": "[E3]",
+   "name": "型閘：F 之載體 ℤ^88 ≠ 凍結狀態空間 ⟹ 非同型映射（非計算失敗）",
+   "ok": null,
+   "detail": "claim：F 係譜載體，非狀態轉移"
+  },
+  {
+   "tag": "[E4]",
+   "name": "轉移表無零輸入邊：step(s, None) == s 對全部測試狀態（⟹ 無自發轉移）",
+   "ok": true,
+   "detail": "autonomous transitions = 0 / 12"
+  },
+  {
+   "tag": "[E5]",
+   "name": "冪等性：P² = P ⟹ P^k = P（k ≤ 9 逐位精確）⟹ 一步飽和、零持續新內容",
+   "ok": true,
+   "detail": "P² == P = True"
+  },
+  {
+   "tag": "[E6]",
+   "name": "O189 docs/06 之 2-adic no-go 前提：γ_n ∈ ℚ(ζ₈₈) 為實代數數（∀n）⟹ t 代數不可能",
+   "ok": true,
+   "detail": "γ_n real algebraic ∀n（其餘步驟屬 transcendence 論證，唯讀引用）"
+  }
+ ],
+ "F_trace": 176,
+ "F_distinct_spectrum": 45,
+ "M_rank_f2": 86,
+ "M_eventual_period": 248,
+ "M_preperiod": 4,
+ "kernel": "span{1, alt}",
+ "gates": "0/4"
+}

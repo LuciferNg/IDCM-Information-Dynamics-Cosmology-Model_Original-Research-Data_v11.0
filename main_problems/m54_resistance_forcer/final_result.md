@@ -79,3 +79,16 @@ scripts/01–06 ＋ m54lib.py   六支腳本（零 import 上游）
 · 判詞 negative 及 FD1–FD5 【全部不變】（FD4 依 λ = 2/123、⟨W⟩² = 123/2 ⟹ μ² = 2、V 無 ∂_t）。
 · 詳 docs/10_correction_m16_miscitation.md。
 ```
+
+## R6（2026-12-31，append-only）：殘項 N6 候選窮舉
+
+```text
+· 8 個候選（C1 O222 ledger／C2 O189 F／C3 O189 U(t)／C4 O213 L7／C5 O121 箭／
+  C6 tick／C7 A6 塌縮／C8 M43 動能）全部不過。
+· 主算 C2：F = 2I − S − S⁻¹；trace 176 = Σγ；譜 45 值 ⟹ 值集 44；
+  F mod 2 = Rule 90（rank 86、nullity 2、ker = span{1,alt}）；最終週期 a=4、p=248；
+  F^k alt = 4^k alt ⟹ 幅度無界；四閘（型別／內容／簽名／確定性）0/4。
+· T-M54′：內容 ≤ 44（任何載體）；幅度無界 ≠ 內容增長。
+· N6 升級：必須係【無限載體】類公理（ℕ），撞 M6 帳本 ≤ 10；即使引入簽名仍 = 0。
+· 判詞 negative 不變；scripts/07 16/16 PASS。
+```
