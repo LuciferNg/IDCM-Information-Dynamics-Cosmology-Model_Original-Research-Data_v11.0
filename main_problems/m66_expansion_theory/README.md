@@ -51,6 +51,10 @@ docs/13_r6_attribution.md R-6（熱平衡／熱歷史）歸屬查核：無 live 
 docs/14_r4_prereg.md     R4 預註冊：本 M 接管 O169 四殘 ①②③⑥（判據 C1–C4 跑前凍結）
 docs/15_r4_result.md     R4 結果 12/12 PASS：① 等權=投影冪等 🟢(條件)｜② 對面=πR 🟢(幾何)｜③ 均分 🟡｜⑥ 🔴
 scripts/06_r4_residuals.py → data/06_r4_residuals.json；logs/06_r4_residuals(.txt/_firstrun.txt)
+docs/16_r5_prereg.md     R5 預註冊：T3 q_eff(0) 閉式（m 依賴）＋ ⑥ 判 ＋ 新浴成本表（含附註更正因子 2）
+docs/17_r5_result.md     R5 結果 15/15 PASS：q0(m)=1−2/ln4−2m(b21−1)（−1.6263/−1.8630/−2.0997）；
+                         m*=6.30±2.00 ⟹ ⑥ 🟡 不可判；ρ_rad/ρ_Λ=2.25e41（5 項成本）🔴
+scripts/07_r5_t3_bath.py → data/07_r5_t3_bath.json；logs/07_r5_t3_bath(.txt/_firstrun.txt)
 scripts/04_external_data_prep.py → 外部數據解析（5 檔下載源 → 5 CSV；MANIFEST sha256）
 scripts/05_unowned_gaps.py       → U2＋U3（6/6 PASS；ℓ 流機核＋q_eff 定義自檢）
 data/external/                   備用數據（Pantheon+ dat/cov、DESI DR2 源、Goldhaber 源、quasar 源；67 MB）
