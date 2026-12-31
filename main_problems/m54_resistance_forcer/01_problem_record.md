@@ -276,3 +276,19 @@ V 無 ∂_t，與 k 無關；FD4 之措辭由「k ≥ 1 一次性」改為「SSB
 
 判詞 negative 不變；殘項仍 1 項（N6，候選分類已完備）。
 ```
+
+---
+
+## §十七 R10（2026-12-31）：N6 量化（append-only）
+
+```text
+腳本 scripts/11_n6_truncation_cost.py（6/6 PASS + 1 claim）→ docs/15。
+
+① 值集 44 相異 γ_n（γ_n = γ_m ⟺ n ≡ ±m mod 88）⟹ 冇第 45 格。
+② m-bit 截斷（m=1..10）：內容 44（與 m 無關）、週期 2^m、狀態 120·2^m。
+③ 加讀出 o = n：同一 key 兩次序返唔同值 ⟹ 撞 A4（次序無關）；須改寫已寫入 key ⟹ 撞 append-only；
+   擴展 orbit 數 = 2^m ⟹ 對稱性唔係殺手。
+④ T-M54⁵：成本 m bits ⟹ 週期 2^m；m = ∞ 唯一但帳本不可結（S7 claim：M6 帳本 ≤ 10）。
+
+判詞 negative 不變；殘項仍 1 項（N6）。分支 ② 之代價升級：要拆 A4 ＋ append-only，唔止「新物理」。
+```

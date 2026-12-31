@@ -124,3 +124,13 @@ scripts/01–06 ＋ m54lib.py   六支腳本（零 import 上游）
 · 三批候選完備（8 有限對象／計數器三難／索引族）⟹ N6 維持＝外加公理（無限載體＋自帶讀出）。
 · 判詞 negative 不變；scripts/10 6/6 PASS。
 ```
+
+## R10（2026-12-31，append-only）：N6 量化 — 截斷成本曲線 ＋ 分支 ② 撞 A4
+
+```text
+· T-M54⁵：m-bit 截斷（m=1..10）內容 44（與 m 無關）、週期 2^m、狀態 120·2^m；
+  m = ∞ 唯一但帳本不可結（M6 帳本 ≤ 10 claim）。
+· 讀出 o = n 撞 A4（次序無關）＋ append-only memo；值集 44 冇第 45 格；
+  擴展 orbit = 2^m ⟹ 對稱性唔係殺手。
+· 判詞 negative 不變；scripts/11 6/6 PASS。
+```
