@@ -46,6 +46,8 @@ docs/11_upstream_status_20261231.md  handoff 六回覆處理＋v10 最新推導�
                          ＋T1–T4 上游完備性（T1🟢 T2🟢 T3🟡 T4🔴）＋仍待上游清單 U-1…U-6
 docs/12_upstream_recheck_20261231.md 08:35 復檢（O76 第 67–68 輪 O6/O7/O9 閉合 → O76 清零；O169 第 23–33 輪
                          ② z_max=17 唯一；仍待 R-1…R-8）
+docs/13_r6_attribution.md R-6（熱平衡／熱歷史）歸屬查核：無 live 歸屬；no-go 持有者 O264（主）／
+                         O243 N2／O260／O207；v11 T_c 持有者 M57；M54/M55 negative
 scripts/04_external_data_prep.py → 外部數據解析（5 檔下載源 → 5 CSV；MANIFEST sha256）
 scripts/05_unowned_gaps.py       → U2＋U3（6/6 PASS；ℓ 流機核＋q_eff 定義自檢）
 data/external/                   備用數據（Pantheon+ dat/cov、DESI DR2 源、Goldhaber 源、quasar 源；67 MB）
