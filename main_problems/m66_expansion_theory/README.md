@@ -44,6 +44,8 @@ docs/09_unowned_gaps.md   無所屬補全 U1–U5（時間膨脹推導／v11 ℓ
 docs/10_v10_asks.md       v10 有主缺口「要調律者補乜」逐項清單＋v11 發還記錄（M3／M35／M52／M56／M57／M61）
 docs/11_upstream_status_20261231.md  handoff 六回覆處理＋v10 最新推導（O76 第 30–66 輪／O169 第 9–21 輪）
                          ＋T1–T4 上游完備性（T1🟢 T2🟢 T3🟡 T4🔴）＋仍待上游清單 U-1…U-6
+docs/12_upstream_recheck_20261231.md 08:35 復檢（O76 第 67–68 輪 O6/O7/O9 閉合 → O76 清零；O169 第 23–33 輪
+                         ② z_max=17 唯一；仍待 R-1…R-8）
 scripts/04_external_data_prep.py → 外部數據解析（5 檔下載源 → 5 CSV；MANIFEST sha256）
 scripts/05_unowned_gaps.py       → U2＋U3（6/6 PASS；ℓ 流機核＋q_eff 定義自檢）
 data/external/                   備用數據（Pantheon+ dat/cov、DESI DR2 源、Goldhaber 源、quasar 源；67 MB）
