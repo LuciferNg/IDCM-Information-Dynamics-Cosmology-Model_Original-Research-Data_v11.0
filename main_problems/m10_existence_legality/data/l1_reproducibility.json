@@ -1,5 +1,5 @@
 {
-  "n_scripts": 33,
+  "n_scripts": 34,
   "n_fail": 0,
   "rows": [
     {
@@ -56,10 +56,10 @@
       "script": "06_doc_crosscheck.py",
       "rc1": 0,
       "rc2": 0,
-      "md5_1": "b07db1b174ecbfad",
-      "md5_2": "b07db1b174ecbfad",
+      "md5_1": "92bec03a901743d9",
+      "md5_2": "92bec03a901743d9",
       "identical": true,
-      "stdout_lines": 60,
+      "stdout_lines": 61,
       "stderr_tail": ""
     },
     {
@@ -330,6 +330,16 @@
       "md5_2": "863bb722912ff39d",
       "identical": true,
       "stdout_lines": 21,
+      "stderr_tail": ""
+    },
+    {
+      "script": "34_r39_deep_frag.py",
+      "rc1": 0,
+      "rc2": 0,
+      "md5_1": "cd7b8ce371777e63",
+      "md5_2": "cd7b8ce371777e63",
+      "identical": true,
+      "stdout_lines": 36,
       "stderr_tail": ""
     }
   ]

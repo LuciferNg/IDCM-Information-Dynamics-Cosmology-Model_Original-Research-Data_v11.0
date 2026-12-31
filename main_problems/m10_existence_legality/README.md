@@ -144,6 +144,7 @@
 | `docs/26_r27_incoming_audit.md` | R27：**入站帳本審計**（11 入向全清）＋ M7 回執獨立核證＋幽靈交接更正 | ✅ |
 | `docs/27_r28_w1_class_axes.md` | R28：兩軸資訊量化 ＋（**§一 已由 R29 作廢**）W1 類別判死 | 🟡 §一作廢 |
 | `docs/28_r29_m4_refutation.md` | R29：接受 M4 否證（對和類 ≠ 0）＋ **W1 重判 dof 阻塞**（兩項容量 2.4987） | ✅ |
+| `docs/38_r39_deep_frag.md` | R39：DP 至 k=67（`𝒞_max`）⟹ band **0**、Tier III 182/182、max_rel **9.3618e−5**；P 不變；E1 落空 | ✅ |
 | `docs/37_r38_mechanism_cplus.md` | R38：三機制分類於 `𝒞⁺` —— C2 51→49、C3 126→128、explained 仍 182（2 條移位：¹⁰²Ru、¹³⁰Te） | ✅ |
 | `docs/36_r37_gate_recompute.md` | R37：G1／G2 於 `𝒞⁺` 重算 —— band⁺ 9、G1 違反 5/9（全域 49%／55%）、G2 gap 24.65 不變 | ✅ |
 | `docs/35_r36_multifrag.md` | R36：多碎片 k=2..5 精確 DP ⟹ P 90 不變、**屏障帶 36→9**（Tier III 146→173）、半徑不變 ⟹ 屏障帶係通道集依賴 | ✅ |
@@ -155,7 +156,7 @@
 | `docs/29_stage_closeout.md` | **階段性 closeout**：判詞集／數字權威表／唯一殘留 `W1`／重開條件 R1–R7 | 🟡 partial |
 | `docs/17_surviving_results.md` | **生存清單**：S1 結構定理 7／S2 經驗事實 9／S3 條件接口 6／S4 撤回 11，附證偽條件與引用規則 | ✅ |
 | `final_result.md` | 結論摘要（RESULT_TEMPLATE 格式） | ✅ |
-| `scripts/01`–`33`（＋`l1/l2/l3/audit` 審計層） | **R26 後重算**（`docs/23`／`24`／`25`）；全 exit 0；`06` = 交叉核 **436 claim／31 份 doc**；四閘 **22/22・15/15・40/40・15/15** | ✅ |
+| `scripts/01`–`34`（＋`l1/l2/l3/audit` 審計層） | **R26 後重算**（`docs/23`／`24`／`25`）；全 exit 0；`06` = 交叉核 **436 claim／31 份 doc**；四閘 **22/22・15/15・40/40・15/15** | ✅ |
 | `data/*.log`／`*.json` | 執行記錄 ＋ 數值 | ✅ |
 
 ## 依賴
