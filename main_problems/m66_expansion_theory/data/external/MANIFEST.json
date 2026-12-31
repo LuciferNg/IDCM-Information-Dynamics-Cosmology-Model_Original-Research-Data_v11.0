@@ -1,6 +1,6 @@
 {
   "retrieved": "2026-12-30",
-  "note": "M66 備用外部數據（唯讀；本 M 未用於任何推導）",
+  "note": "M66 備用外部數據（唯讀；本 M 未用於任何推導）；eboss/cosmic_chronometers 為 2026-12-31 轉錄（唯讀）",
   "files": [
     {
       "path": "pantheonplus/Pantheon+SH0ES.dat",
@@ -31,6 +31,18 @@
       "url": "https://arxiv.org/e-print/2306.04053",
       "bytes": 824448,
       "sha256": "318c4d08628e005fb83d200d7ad34f9937cd949d7d335ffa6ae00496e9b2200e"
+    },
+    {
+      "path": "eboss_dr16_bao.csv",
+      "source": "arXiv:2007.08991 e-print (Table 2, BAO-only rows transcribed 2026-12-31)",
+      "bytes": 482,
+      "sha256": "80a5f8613a595d1975b2b0349c1fe36351f8e2293169a198d47b0aaeb5532842"
+    },
+    {
+      "path": "cosmic_chronometers_cc1.csv",
+      "source": "arXiv:2201.07241 e-print (Table CC1 transcribed 2026-12-31)",
+      "bytes": 866,
+      "sha256": "0a180f4a6629abcbd004656afc944fc86f2ea1bc40710e3724a0e558684f02a7"
     }
   ]
 }

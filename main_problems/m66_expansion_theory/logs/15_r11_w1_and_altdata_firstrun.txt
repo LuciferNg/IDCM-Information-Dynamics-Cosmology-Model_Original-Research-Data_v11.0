@@ -1,0 +1,13 @@
+PASS A1 w=1：F₁(UOU†) = Tr(O)/K（任何酉基底同值）  F1=0.219459864929 Tr/K=0.219459864929 diff=1.11e-16
+PASS A2 非均勻 w ⟹ 不基底無關（max dev ≥1e−2）  max|ΔF|=5.0529；F_w(O)=2.7474 F_w(UOU†)=0.9846
+PASS A3 不變權重空間維數 = 1（置換約束秩 K−1）  rank=5, K−1=5, dim=1
+  m=5: eBOSS=8.73717  CC=15.0029  DESI=4.45574  joint=28.1958
+  m=6: eBOSS=8.20579  CC=15.1903  DESI=3.62559  joint=27.0217
+  m=7: eBOSS=8.17721  CC=15.4011  DESI=3.22638  joint=26.8047
+PASS B3 eBOSS (10 pts, dof 10)：χ² 全 <16 ⟹ 可接受  8.7372/8.2058/8.1772
+PASS B3 CC (32 pts)：χ² < 40 ⟹ 可接受  15.003/15.19/15.401
+FAIL B4 affine 極限（m=30）對照  eBOSS 10.138（vs m=5 8.7372）；CC 15.651（vs 15.003）
+PASS B5 聯合 48 點：m 不可判（Δχ² ≤ 2）  joint(5,6,7)=28.196/27.022/26.805；best m=7
+
+RESULT 6/7 PASS
+wrote data/15_r11_w1_and_altdata.json

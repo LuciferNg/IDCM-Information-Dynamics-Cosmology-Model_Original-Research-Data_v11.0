@@ -546,3 +546,20 @@ R3（T3 加速翻譯層）docs/05_r3_prereg.md｜docs/06_r3_result.md｜scripts/
 ```
 
 *版本：v11.0｜狀態：主線判 🟡 部分閉合＋R10 單位佔用檢（§三十二）*
+
+---
+
+## §三十三 2026-12-31：R11 — w=1 基底無關性 ＋ 非 DESI 數據 7/7 PASS
+
+```text
+調律者：1)「繼續推 w=1」 2)「除 DESI 外有沒有其他準確數據點…DESI 只可作其中一個參考權重」
+⟹ A：w=1 ⟺ F_w 基底無關（酉不變）：A1 w=1 時 F₁(UOU†)=Tr(O)/K（1.1e−16）；A2 非均勻 max|ΔF|=5.05；
+   A3 不變權重空間 dim=1 ⟹ 剩餘前提 = 【subspace-only（投影子函數）】；仍 🔴 非動力學
+⟹ B：eBOSS DR16 BAO-only（10 量）χ² 8.737/8.206/8.177；CC 32 點 χ² 15.003/15.190/15.401；
+   m=30 affine 更差（10.138／15.651）⟹ 非 DESI 偏好細 m；DESI 偏大 m
+   聯合 48 點 28.196/27.022/26.805（Δχ²≤1.39）⟹ m 不可判
+⟹ 數據源：eBOSS DR16、CC（Moresco 2022 表 CC1）、Pantheon+（已存）；DESI 僅一權重
+⟹ docs/36-37；scripts/15；data/external/eboss_dr16_bao.csv、cosmic_chronometers_cc1.csv
+```
+
+*版本：v11.0｜狀態：主線判 🟡 部分閉合＋R11 w=1 與非 DESI 數據（§三十三）*
