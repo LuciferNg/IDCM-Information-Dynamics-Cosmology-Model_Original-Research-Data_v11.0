@@ -280,3 +280,25 @@ T-M54″ 三難：無讀出 = gauge（觀測恆真）｜有讀出 = 新 primitiv
 判詞：negative 不變。
 ```
 
+---
+
+## §十一 R8（2026-12-31）：N4（H5）次數界限完備化
+
+```text
+題：H5「G-不變 ctx 零判別力」係咪只係 1 次之結論？
+答：T-M54‴ — 狀態層左乘傳遞（1 orbit）⟹ 任何 G-不變讀數（任意次數）皆常數 ⟹ 全部次數。
+
+scripts/09_n4_degree_completion.py（11/11 PASS + 1 claim）：
+  N1/N2a 左乘傳遞：orbit = [120]（120 個 h 全查）
+  N2b    rank(P(h)−I) mod 1e9+7 = 119 ⟹ dim 固定 = 1
+  N3     隨機 f × 20：G-平均恆常數
+  N4     (Sym² M₃)^G dim = 6（ℚ(√5) 精確）
+  N5     6 個 ⟨c_i,c_j⟩ 喺 120 態上 = δ_ij（常數）
+  N6     Σ_{q∈2I} R(q) = 0（H5 重核）
+  N8a/b  定向軸 62；左乘 orbit = 1（大小 62）
+  N8c    共軛 orbit = 3（12/20/30 = V/F/E）
+  N9     claim：ledger 層 Δ_order > 0（docs/07 §4）
+
+判詞：negative 不變；殘項仍 1 項（N6）。
+```
+

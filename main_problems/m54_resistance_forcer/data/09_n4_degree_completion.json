@@ -1,0 +1,85 @@
+{
+ "pass": 11,
+ "fail": 0,
+ "claims": 1,
+ "checks": [
+  {
+   "tag": "[N0]",
+   "name": "|2I| = 120（重建）",
+   "ok": true,
+   "detail": "|G| = 120"
+  },
+  {
+   "tag": "[N1]",
+   "name": "左乘在 120 態上傳遞：∀h∈G，h·G = G（120 個 h 全查）⟹ #orbits = 1",
+   "ok": true,
+   "detail": "transitive = True"
+  },
+  {
+   "tag": "[N2a]",
+   "name": "左乘 orbit 數 = 1（BFS 全查；orbit 大小 = 120）",
+   "ok": true,
+   "detail": "orbits = [120]"
+  },
+  {
+   "tag": "[N2b]",
+   "name": "rank(P(h) − I) mod 1e9+7 = 119 ⟹ rank_ℚ ≥ 119；常數∈核 ⟹ rank_ℚ = 119 ⟹ dim fixed = 1",
+   "ok": true,
+   "detail": "rank mod p = 119 ; dim fixed = 1"
+  },
+  {
+   "tag": "[N3]",
+   "name": "隨機 f（20 個）之 G-平均 f̄(g) = (1/120)Σ_h f(hg) 喺 120 態上恆為同一值",
+   "ok": true,
+   "detail": "all 20 constant = True"
+  },
+  {
+   "tag": "[N4]",
+   "name": "(Sym² M₃)^G 之維數 = (1/120)Σ_g (χ(g)² + χ(g²))/2 = 6（精確 ℚ(√5)）",
+   "ok": true,
+   "detail": "dim = 6+0√5"
+  },
+  {
+   "tag": "[N5]",
+   "name": "6 個二次不變式 ⟨c_i,c_j⟩ 喺 120 態上逐個取同一值（= δ_ij）⟹ 全部常數",
+   "ok": true,
+   "detail": "constant = True ; = δ_ij = True"
+  },
+  {
+   "tag": "[N6]",
+   "name": "H5 重核：Σ_{q∈2I} R(q) = 0（3×3，精確）⟹ 唯一 G-不變線性 ctx = 標量",
+   "ok": true,
+   "detail": "ΣR = 0 = True"
+  },
+  {
+   "tag": "[N8a]",
+   "name": "定向軸集 = 62（12+20+30；O222 L-SET 重建）",
+   "ok": true,
+   "detail": "oriented axes = 62"
+  },
+  {
+   "tag": "[N8b]",
+   "name": "左乘喺 62 定向軸上 orbit = 1（大小 62）⟹ 軸層不變函數亦恆等（原擬 12/20/30 係共軛 orbit）",
+   "ok": true,
+   "detail": "orbits = [62]"
+  },
+  {
+   "tag": "[N8c]",
+   "name": "共軛 orbit = 3（12 / 20 / 30 = V/F/E）⟹ 三分係【共軛】不變量（非左乘）",
+   "ok": true,
+   "detail": "conj orbits = [12, 20, 30]"
+  },
+  {
+   "tag": "[N9]",
+   "name": "ledger 層次序敏感：Δ_order = 160/120 > 0（docs/07 §4；唯讀引用）",
+   "ok": null,
+   "detail": "claim：唯一次序源 = 讀取序列"
+  }
+ ],
+ "dim_fixed_perm": 1,
+ "dim_sym2_invariants": "6+0√5",
+ "axis_orbits": [
+  62
+ ],
+ "oriented_axes": 62
+}

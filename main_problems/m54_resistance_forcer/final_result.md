@@ -104,3 +104,13 @@ scripts/01–06 ＋ m54lib.py   六支腳本（零 import 上游）
 · 補掃：v11 零時鐘註冊項（M64 R20 internal clock 已回滾）。
 · 判詞 negative 不變；scripts/08 7/7 PASS。
 ```
+
+## R8（2026-12-31，append-only）：N4（H5）次數界限完備化
+
+```text
+· T-M54‴：狀態層左乘傳遞（1 orbit，大小 120）⟹ 所有 G-不變讀數（任意次數）皆常數。
+· 2 次不變式 dim (Sym² M₃)^G = 6（ℚ(√5) 精確），逐個喺 120 態上 = δ_ij（常數）。
+· 62 定向軸：左乘 orbit = 1（大小 62）；12/20/30 係共軛 orbit（V/F/E）非左乘。
+· 判別力唯一位於 ledger 層（Δ_order > 0），唯一次序源 = 讀取序列 ⟹ 判別力 ≠ 生成元。
+· 判詞 negative 不變；scripts/09 11/11 PASS。
+```
