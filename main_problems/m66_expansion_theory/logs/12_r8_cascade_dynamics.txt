@@ -1,0 +1,12 @@
+PASS S1 dr/dℓ = −Γr（Γ=m ln4；m=5,6,7）  max|res|=6.223e-61
+PASS S2 du/dℓ = Γ(1−u)；u(0)=0，u(∞)=1  max|res|=6.223e-61；u(0)=0.0
+PASS S3 級聯 x^m = Π_{j=1}^{m} x，x = 4^{−ℓ} = ω_obs/ω_emit  z=0.3,1,5；m=5,6,7
+  m=5: χ²_DESI=4.45574
+  m=6: χ²_DESI=3.62559
+  m=7: χ²_DESI=3.22638
+PASS S4 χ²_DESI 重現 O169 docs/16（4.456/3.626/3.226）  4.4557/3.6256/3.2264
+PASS S5 Γ = m ln4 量化：Γ/ln4 ∈ ℤ（6.9315/8.3178/9.7041）  6.9315/8.3178/9.7041
+PASS S6 DESI-only χ² 單調下降 → affine 極限 2.631（m=30 給 2.65 級）  χ²(m=30)=2.631 vs affine 2.63092
+
+RESULT 6/6 PASS
+wrote data/12_r8_cascade_dynamics.json

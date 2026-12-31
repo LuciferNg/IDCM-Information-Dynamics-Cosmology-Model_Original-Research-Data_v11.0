@@ -73,6 +73,9 @@ docs/28_r7_prereg.md     R7 transport／cascade 預註冊（P1–P5）
 docs/29_r7_result.md     R7 5/5：transport 無 m；cascade f=(1−x)Σ_{j<m}x^j ⟹ m=depth（未定）；
                           Tier-A 5/6/7 各 10/11/10 式 ⟹ ⑥ 數據門檻
 scripts/11_r7_cascade.py → data/11_r7_cascade.json；logs/11_r7_cascade.txt
+docs/30_r8_prereg.md     R8 cascade 動力學預註冊（S1–S6）
+docs/31_r8_result.md     R8 6/6：dr/dℓ=−Γr、Γ=m ln4 量化、χ² 4.456/3.626/3.226；m 仍唯一自由整數
+scripts/12_r8_cascade_dynamics.py → data/12_r8_cascade_dynamics.json；logs/12_r8_cascade_dynamics.txt
 scripts/04_external_data_prep.py → 外部數據解析（5 檔下載源 → 5 CSV；MANIFEST sha256）
 scripts/05_unowned_gaps.py       → U2＋U3（6/6 PASS；ℓ 流機核＋q_eff 定義自檢）
 data/external/                   備用數據（Pantheon+ dat/cov、DESI DR2 源、Goldhaber 源、quasar 源；67 MB）
