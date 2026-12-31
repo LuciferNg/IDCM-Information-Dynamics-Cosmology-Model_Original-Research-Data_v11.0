@@ -87,7 +87,6 @@ register：reopen（state → open）；verdict 欄保留歷史 partial（append
 ```
 
 ## 八、2026-12-31 補記（append-only）：handoff 全閉 ＋ v10 復檢 ＋ R4
-
 ```text
 12-30 v11 發還六條（M61/M3/M35/M57/M52/M56）→ 12-31 05:54–06:04 全部回覆（待承接 0）
      已回 receipt ×6；內容入 docs/11 §一（M57 凝聚=立／M35 成本表／M61 UZ4 判死／M3 維持／M52 定稿／M56 G9·G10 不開）
@@ -97,4 +96,15 @@ v10 最新（12-30/31）：O76 第 30–68 輪清零（O12 閉合／O13 閉合 b
      R4 判：① 🟢(條件)｜② 🟢(幾何)｜③ 🟡｜⑥ 🔴
 R-6（熱平衡）：無 live 歸屬；no-go 持有者 O264/O243/O260/O207（docs/13）
 外部未動：VB4（M3 R2）；O168 P6 e 底
+```
+
+## 九、2026-12-31 後續（append-only）：R5/R6／main line／⑥ 通道／P6 判負
+
+```text
+R5（docs/16-17，15/15 PASS）：q_eff(0)=1−2/ln4−2m(b21−1)｜m*=6.300±2.004 ⟹ ⑥ 🟡｜新浴成本 5 項 🔴
+R6（docs/18-19，5/5 PASS）：③ 均分→counting 化歸（z=N−1=4^ℓ−1）⟹ 🟢(條件 counting)
+final_result（docs §二十）：T1🟢 T2🟢 T3🟡 T4🔴；32/32 PASS
+⑥ 數據通道（docs/20）：∂E/∂m=0.507%/m ⟹ 需 σ_E 0.25% @z≈0.2；CMB-S4 取消（2025-07-09）；
+     低 z 替代＝DESI DR3→DESI-II/Spec-S5；步階＝Euclid BAO／Roman SN（N≈384）
+O168 P6（docs/21）：定理級 no-go（ℚ(√5)、ℚ(ζ88)⁺ 封閉＋Hermite）⟹ 判負；外部清單只剩 VB4
 ```

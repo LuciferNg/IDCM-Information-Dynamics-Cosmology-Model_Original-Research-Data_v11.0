@@ -61,6 +61,7 @@ scripts/08_r6_counting.py → data/08_r6_counting.json；logs/08_r6_counting.txt
 docs/20_alt_data_pathways.md ⑥ m 之替代數據通道：∂E/∂m=0.507%/m；需 σ_E 0.25–0.33%@z≈0.2；
                          CMB-S4 已取消（2025-07-09）⟹ ASO/SPT-3G+/ACT/CLASS；低 z 替代＝DESI DR3→II/Spec-S5
 scripts/09_alt_pathways.py → data/09_alt_pathways.json；logs/09_alt_pathways.txt
+docs/21_o168_p6_nogo.md  O168 P6 定理級 no-go 判負（ℚ(√5)/ℚ(ζ88)⁺ 封閉＋Hermite）→ 外部只剩 VB4
 scripts/04_external_data_prep.py → 外部數據解析（5 檔下載源 → 5 CSV；MANIFEST sha256）
 scripts/05_unowned_gaps.py       → U2＋U3（6/6 PASS；ℓ 流機核＋q_eff 定義自檢）
 data/external/                   備用數據（Pantheon+ dat/cov、DESI DR2 源、Goldhaber 源、quasar 源；67 MB）
