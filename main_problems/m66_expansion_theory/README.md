@@ -79,6 +79,9 @@ scripts/12_r8_cascade_dynamics.py → data/12_r8_cascade_dynamics.json；logs/12
 docs/32_r9_prereg.md     R9 counting 權重 vs 對稱不變族 預註冊（U1–U4）
 docs/33_r9_result.md     R9 4/4：counting 唯一選中（χ² 3.626；次佳 5.955）；剩「為何 w=1」🔴
 scripts/13_r9_counting_selection.py → data/13_r9_counting_selection.json；logs/13_r9_counting_selection.txt
+docs/34_r10_prereg.md     R10 單位佔用（w=1）來源檢 預註冊（X1–X4）
+docs/35_r10_result.md     R10 4/4：窗=subgap（γ₂₂=μ² 恰）；w=1 ⇔ 投影；閾值規則失敗 ⟹ 🔴 未導
+scripts/14_r10_unit_occupation.py → data/14_r10_unit_occupation.json；logs/14_r10_unit_occupation.txt
 scripts/04_external_data_prep.py → 外部數據解析（5 檔下載源 → 5 CSV；MANIFEST sha256）
 scripts/05_unowned_gaps.py       → U2＋U3（6/6 PASS；ℓ 流機核＋q_eff 定義自檢）
 data/external/                   備用數據（Pantheon+ dat/cov、DESI DR2 源、Goldhaber 源、quasar 源；67 MB）
