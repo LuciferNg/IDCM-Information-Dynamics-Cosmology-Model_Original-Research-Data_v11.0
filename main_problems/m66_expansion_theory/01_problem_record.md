@@ -348,3 +348,22 @@ R3（T3 加速翻譯層）docs/05_r3_prereg.md｜docs/06_r3_result.md｜scripts/
 ```
 
 *版本：v11.0｜狀態：主線判 🟡 部分閉合（T1/T2 🟢、T3 🟡、T4 🔴）*
+
+---
+
+## §二十一 2026-12-31：⑥ 之替代數據通道（Roman／Euclid／CMB-S4 之外）
+
+```text
+調律者：「Roman／Euclid／CMB-S4 外是否有替代品」
+⟹ 事實核：CMB-S4 2025-07-09 DOE+NSF 取消（cmb-s4.org）；CMB 替代 = ASO/SPT-3G+/BICEP/CLASS/LiteBIRD
+   （但 CMB 域幫唔到 ⑥：⑥ 要低 z 距離）
+⟹ 本 M 自算需求：∂E/∂m=0.507%/m @ z=0.295 ⟹ σ_m 0.5 需 σ_E 0.25%；
+   現 DESI DR2 BGS 0.944%（σ_m 聯合 2.004）⟹ 需收窄 3–4×
+⟹ 低 z 直接替代：DESI DR3/final（2027，估 0.5–0.6%）→ DESI-II／Spec-S5（0.2%）；
+   4MOST/4HS、TAIPAN、SKA 21cm（遠期）
+   步階（z>1.2）：Euclid BAO、Roman 高 z SN（每 SN 0.16σ ⟹ 3σ 需 N≈384）、DESI Lyα 需 2–6×
+   排除：CC H(z)、TDCOSMO、SNIa、GW 警笛
+⟹ docs/20_alt_data_pathways.md；scripts/09（5 數值）；data/09_alt_pathways.json
+```
+
+*版本：v11.0｜狀態：主線判 🟡 部分閉合＋⑥ 數據通道表（§二十一）*
