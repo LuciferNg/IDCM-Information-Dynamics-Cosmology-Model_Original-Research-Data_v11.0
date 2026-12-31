@@ -5,16 +5,16 @@ pid:     M66
 title:   膨脹理論：時間膨脹閘、加速之翻譯層身份、大爆炸與暴脹之結構地位
 state:   open
 verdict: partial
-flags:   expansion; time-dilation; tired-light; acceleration-translation; inflation-no-go; withdrawn-R1R3; only-open
+flags:   expansion; time-dilation; tired-light; acceleration-translation; inflation-no-go; withdrawn-R1R3; only-open; handoff6-closed; r4-done
 owner:   M66
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2026-12-31
 prereq:  O76 O213 O132 O140 O117 O91 O121 O243 O168 p10 (v10)｜M3 M6 M35 M43 M52 M57 M58 (v11)
 source:  調律者 2026-12-29「開 IDCM v11 M66 繼續研究 IDCM 的膨脹理論」（thread 161643）
 -->
 
-> **狀態**：🟡 **只開不推**（2026-12-29 裁示）— R1–R3 判詞已撤回；上游欠缺清單見 `docs/07`
-> 源頭：`01_problem_record.md`｜判詞：`docs/02_r1_result.md`
+> **狀態**：🟡 只開不推（R1–R3 撤回）＋無所屬補全 U1–U5 ＋六 handoff 已回（待承接 0）＋ R4 四殘已判（docs/15）
+> 源頭：`01_problem_record.md`｜最新：`docs/15_r4_result.md`
 
 ## 一、一句話
 
@@ -84,4 +84,17 @@ register：reopen（state → open）；verdict 欄保留歷史 partial（append
 無所屬補全：U1 時間膨脹推導（scripts/01 7/7）｜U2 v11 ℓ 流 ＋ U3 翻譯層定義（scripts/05 6/6）｜
              U4 zHD 引文（docs/09）
 ⟹ 有主 14 項：不補、不動、不發還；T1–T4 仍待上游補齊後重推
+```
+
+## 八、2026-12-31 補記（append-only）：handoff 全閉 ＋ v10 復檢 ＋ R4
+
+```text
+12-30 v11 發還六條（M61/M3/M35/M57/M52/M56）→ 12-31 05:54–06:04 全部回覆（待承接 0）
+     已回 receipt ×6；內容入 docs/11 §一（M57 凝聚=立／M35 成本表／M61 UZ4 判死／M3 維持／M52 定稿／M56 G9·G10 不開）
+v10 最新（12-30/31）：O76 第 30–68 輪清零（O12 閉合／O13 閉合 b=1／O1·O2／O5·O8·O14／O6 DR16Q／O7·O9）
+     O169 第 9–36 輪：⟨sec⟩ 權威；② z_max=17 唯一；⑦ 改判 🟢（M2d+CAL Δχ² 3.79）
+     殘 ①③⑥（v10，非 v11）⟹ 依 12-28 裁示歸本 M，R4 12/12 PASS（docs/14-15）
+     R4 判：① 🟢(條件)｜② 🟢(幾何)｜③ 🟡｜⑥ 🔴
+R-6（熱平衡）：無 live 歸屬；no-go 持有者 O264/O243/O260/O207（docs/13）
+外部未動：VB4（M3 R2）；O168 P6 e 底
 ```
