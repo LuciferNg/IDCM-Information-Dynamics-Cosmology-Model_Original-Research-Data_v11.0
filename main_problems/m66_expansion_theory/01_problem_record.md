@@ -332,3 +332,19 @@ R3（T3 加速翻譯層）docs/05_r3_prereg.md｜docs/06_r3_result.md｜scripts/
 ```
 
 *版本：v11.0｜狀態：只開不推（R1–R3 撤回）＋ 無所屬補全 U1–U5 ＋ R4–R6（§十七–十九）*
+
+---
+
+## §二十 2026-12-31：主線判（final_result 重寫至 RESULT_TEMPLATE 當前態）
+
+```text
+調律者：「主線是否可推」
+⟹ 主線（T1–T4）可推，且已推到結構可推之盡頭：
+   T1 🟢（b=1）｜T2 🟢（D_A≡D_M, D_L=D_A(1+z)）｜T3 🟡（q_eff(0) 閉式 m 依賴；卡 ⑥ 數據）
+   T4 🔴（無 t–T 律／無浴／無 T dial／無 inflaton；新浴成本 5 項、2.25e41）
+   唯一未導公理 = counting measure（①③ 同族）；唯一未判 = ⑥ m（需 σ_E 0.33%）
+⟹ final_result.md 依 v10 RESULT_TEMPLATE 重寫（只留當前結果；歷史留本檔 §十一–十九）
+⟹ 完整結果表 32/32 PASS（R4 12 + R5 15 + R6 5）
+```
+
+*版本：v11.0｜狀態：主線判 🟡 部分閉合（T1/T2 🟢、T3 🟡、T4 🔴）*
