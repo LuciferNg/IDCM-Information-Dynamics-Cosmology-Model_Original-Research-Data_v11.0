@@ -430,3 +430,21 @@ R3（T3 加速翻譯層）docs/05_r3_prereg.md｜docs/06_r3_result.md｜scripts/
 ```
 
 *版本：v11.0｜狀態：主線判 🟡 部分閉合＋GUT 尺度不存在判（§二十五）*
+
+---
+
+## §二十六 2026-12-31：高 z 光譜單調化？／>135 億光年大量第一星族？（文獻核，docs/25）
+
+```text
+調律者問：最新數據是否支持「越遠越單調（第三星族時期）」或「>135 億光年大量第一星族」
+⟹ 文獻核：z>14 光譜確認只有 **3** 個（JADES-GS-z14-0 z=14.18；JADES-GS-z14-1；MoM-z14 z=14.44）
+   JADES DR5：z_phot>14 候選 19；VENUS 透鏡 z_phot 14.9 候選 1
+⟹ 而 z≈14 星系已含金屬：GS-z14-0 Z≈0.05–0.2 Z⊙（ALMA [OIII]88 + MIRI；
+   arXiv:2512.19695 strong-line 6% Z⊙、photoion 可到 60% Z⊙、C/O=−0.4±0.2）；
+   MoM-z14 五條 UV 線（N IV]/C IV/He II+O III]/N III]/C III]）N/O 超太陽
+⟹ Pop III 證據只係局部：GN-z11 旁 HeII λ1640「Hebe」z=10.6 無金屬線
+   （MNRAS 2026-12-03；A&A 2026-12 pristine gas 12+log(O/H)<7.0）
+⟹ 判：①「單調簡化／Pop III 時代」不成立；②「大量第一星族」不成立（3 個，且低金屬已增豐）
+```
+
+*版本：v11.0｜狀態：主線判 🟡 部分閉合＋高 z 文獻核（§二十六）*
