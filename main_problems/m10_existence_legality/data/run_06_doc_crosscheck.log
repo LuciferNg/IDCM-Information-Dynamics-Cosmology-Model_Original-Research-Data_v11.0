@@ -2,8 +2,8 @@
 M10 — 文檔數字交叉核（docs ← data，單向）
 ==============================================================================
 
-[C1] 逐條核 447 條 claim：
-  [PASS] C1 全部 claim 字串在 doc 出現  447/447
+[C1] 逐條核 453 條 claim：
+  [PASS] C1 全部 claim 字串在 doc 出現  453/453
 
 [C2] 由 JSON 重算之合成量：
   [PASS] C2.1 x_n 可由 X − em − m_e 重算  0.78230 vs JSON 0.78230
@@ -48,7 +48,8 @@ M10 — 文檔數字交叉核（docs ← data，單向）
     31_r32_receipts                      6 條
     32_r33_weights_correction            6 條
     33_r34_scale_branch                  5 條
-  [PASS] C4 每份 doc 至少 5 條  33 份 doc，最少 5 條
+    34_r35_channel_extension             6 條
+  [PASS] C4 每份 doc 至少 5 條  34 份 doc，最少 5 條
 
 ==============================================================================
 CHECK 合計: PASS 7 / FAIL 0  → 7/7

@@ -1,0 +1,59 @@
+{
+  "script": "30_r35_channel_extension.py",
+  "role": "R35 通道集完備性壓力測試（+5 輕碎片通道）",
+  "P_size": 90,
+  "P_ext_size": 90,
+  "new_kill": 0,
+  "ext_max": {
+    "d": {
+      "maxQ_keV": -1473.758325,
+      "Z": 3,
+      "A": 6,
+      "computable": 88,
+      "unknown": 2
+    },
+    "t": {
+      "maxQ_keV": -2467.62214,
+      "Z": 3,
+      "A": 7,
+      "computable": 87,
+      "unknown": 3
+    },
+    "³He": {
+      "maxQ_keV": -14905.18212,
+      "Z": 40,
+      "A": 91,
+      "computable": 87,
+      "unknown": 3
+    },
+    "2n": {
+      "maxQ_keV": -12188.45029,
+      "Z": 8,
+      "A": 18,
+      "computable": 86,
+      "unknown": 4
+    },
+    "2p": {
+      "maxQ_keV": -7718.041308,
+      "Z": 2,
+      "A": 3,
+      "computable": 87,
+      "unknown": 3
+    }
+  },
+  "SP_size": 182,
+  "tiers_11": {
+    "III": 146,
+    "II": 36
+  },
+  "tiers_11_5": {
+    "III": 146,
+    "II": 36
+  },
+  "max_rel_11": 0.00028355273136785887,
+  "max_rel_11_5": 0.00028355273136785887,
+  "verdict": "𝒞_v2 + d/t/³He/2n/2p ⟹ P 90 不變、S\\P Tier 146/36 不變、失效半徑 2.8355e−4 不變",
+  "checks_passed": 10,
+  "checks_total": 10,
+  "failures": []
+}
