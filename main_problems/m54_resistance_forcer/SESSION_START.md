@@ -255,3 +255,28 @@ register.py status --pid M54：incoming 6 addressed to M54，**待承接 0**；
 判詞：negative 不變；殘項維持 1 項（N6），但已寫死其類別 = 無限載體類公理。
 ```
 
+---
+
+## §十 R7（2026-12-31）：N6 最小實現 ＋ gauge 三難
+
+```text
+題：N6 之最小實現係乜？引入之後有冇可觀測差異？
+
+最小實現（寫死）：S = (memo ⊆ 44 keys, n ∈ ℕ)；step: (memo,n) ↦ (memo ∪ {σ(n)}, n+1)
+
+scripts/08_n6_minimal_realization.py（7/7 PASS + 1 claim）：
+  F1 cyclic σ：新內容 44 步飽和（其後 456 步零新）
+  F2 200 隨機 σ：first-occurrence ≤ 44
+  F3 odometer mod 2^m：週期 = 2^m、總進位 = 2^m − 1（m = 4..10）
+  F4 8-bit 讀出：preperiod 0、週期 256 ⟹ 有限 ⟹ 週期
+  F5.1 無讀出：飽和後 memo trace 相同（counter 差 50 不可分）；memo ↛ n ⟹ gauge
+  F5.2 加讀出（counter mod 2）：兩跑即分 ⟹ 可觀測差異 ⟹ 新 primitive
+  F5.3 非確定 ⟹ A1/A8 禁（R1 G5，claim）
+  F6 500 步：501 相異狀態 vs 45 相異內容（飽和後不變）
+
+T-M54″ 三難：無讀出 = gauge（觀測恆真）｜有讀出 = 新 primitive｜非確定 = 違 A1/A8
+補掃：v11 零時鐘註冊項（M64 R20 internal clock 已回滾）；v10 O189 之 2-adic 係工具非載體
+
+判詞：negative 不變。
+```
+

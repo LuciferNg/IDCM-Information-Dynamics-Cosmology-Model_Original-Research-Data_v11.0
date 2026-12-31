@@ -1,0 +1,66 @@
+{
+ "pass": 7,
+ "fail": 0,
+ "claims": 1,
+ "checks": [
+  {
+   "tag": "[F1]",
+   "name": "cyclic schedule：新內容步數 = 44；飽和步 = 44；其後 456 步零新內容",
+   "ok": true,
+   "detail": "new = 44 ; 飽和 @ 44 ; |memo| = 44"
+  },
+  {
+   "tag": "[F2]",
+   "name": "200 個隨機 schedule（長 300）：first-occurrence ≤ 44（值集封頂）",
+   "ok": true,
+   "detail": "max first-occurrence = 44"
+  },
+  {
+   "tag": "[F3]",
+   "name": "2-adic odometer mod 2^m（m = 4..10）：週期恰 = 2^m；總進位 = 2^m − 1",
+   "ok": true,
+   "detail": "m=4..10 全部 exact"
+  },
+  {
+   "tag": "[F4]",
+   "name": "odometer 之 m-bit 讀出（m=8）：preperiod = 0、週期 = 256 ⟹ 有限 ⟹ 週期",
+   "ok": true,
+   "detail": "pre = 0 ; period = 256"
+  },
+  {
+   "tag": "[F5.1]",
+   "name": "無讀出 ⟹ gauge：飽和後 memotrace 相同（counter 差 50 不可分）＋ memo 唔決定 n",
+   "ok": true,
+   "detail": "tail identical = True ; memo ↛ n (non-injective) = True"
+  },
+  {
+   "tag": "[F5.2]",
+   "name": "加讀出（counter mod 2）⟹ 兩跑即刻分開（出現可觀測差異 ⟹ 新 primitive）",
+   "ok": true,
+   "detail": "observably different = True"
+  },
+  {
+   "tag": "[F5.3]",
+   "name": "非確定逃路 ⟹ A1/A8 禁（R1 G5 已證多值後門被拒；唯讀引用）",
+   "ok": null,
+   "detail": "claim：非確定性已封"
+  },
+  {
+   "tag": "[F6]",
+   "name": "500 步：相異狀態 501（計數器逐值不同），相異 memo 內容 ≤ 45（飽和後不變）",
+   "ok": true,
+   "detail": "states = 501 ; contents = 45"
+  }
+ ],
+ "K": 44,
+ "cyclic_new_steps": 44,
+ "random_max_first_occurrence": 44,
+ "odometer_period_m8": 256,
+ "states_500": 501,
+ "contents_500": 45,
+ "trilemma": [
+  "gauge",
+  "new primitive",
+  "violates A1/A8"
+ ]
+}

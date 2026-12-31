@@ -83,3 +83,9 @@ A1/A8（force 單值）＋ 有限態（|2I| = 120、44 值、62 軸）＋ A ≅ 
 - 主算 O189 `F = 2I − S − S⁻¹`：譜 = 44 值（＝值集）；`F mod 2` = Rule 90（rank 86、nullity 2）；
   **最終週期** a = 4、p = 248（M 奇異 ⟹ 無階）；`F^k alt = 4^k alt`（幅度無界而內容零增長）。
   四閘 **0/4** ⟹ N6 = 外加公理，且必須係**無限載體**類公理。判詞 negative 不變。
+
+## R7（2026-12-31）：N6 最小實現 ＋ gauge 三難（docs/12）
+
+- 最小實現：`(memo ⊆ 44 keys, n ∈ ℕ)`，step 只把 schedule `σ(n)` 餵入 memo；新內容 44 步飽和。
+- **T-M54″ 三難**：無讀出 ⟹ gauge（觀測恆真）｜有讀出 ⟹ 新 primitive｜非確定 ⟹ 違 A1/A8。
+- 補掃：v11 零時鐘／無限載體註冊項（M64 R20 internal clock 已回滾）；`scripts/08` 7/7 PASS。

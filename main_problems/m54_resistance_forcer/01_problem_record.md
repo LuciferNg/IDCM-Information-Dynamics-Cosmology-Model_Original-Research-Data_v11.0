@@ -219,3 +219,22 @@ V 無 ∂_t，與 k 無關；FD4 之措辭由「k ≥ 1 一次性」改為「SSB
 
 ⑤ 判詞：negative 不變；候選集 = ∅。殘項 N6 維持＝外加公理（現已加一句：必須係無限載體類公理）。
 ```
+
+---
+
+## §十四 R7（2026-12-31）：N6 最小實現 ＋ 觀測等價（append-only）
+
+```text
+腳本 scripts/08_n6_minimal_realization.py（7/7 PASS + 1 claim）→ docs/12。
+
+① 最小實現：state = (memo ⊆ 44 keys, n ∈ ℕ)；step: (memo, n) ↦ (memo ∪ {σ(n)}, n+1)。
+② 計算：cyclic σ 新內容 44 步即飽和（其後 456 步零新）｜200 隨機 σ first-occurrence ≤ 44
+   ｜odometer mod 2^m 週期 = 2^m（m=4..10）、8-bit 讀出週期 256
+   ｜無讀出 ⟹ 飽和後 memo trace 相同、memo ↛ n（非單射）= gauge
+   ｜加讀出（counter mod 2）⟹ 兩跑可分辨（新 primitive）
+   ｜狀態 501 vs 內容 45（500 步）
+③ T-M54″ 三難：無讀出 = gauge（空）｜有讀出 = 新 primitive（新物理）｜非確定 = 違 A1/A8。
+④ 補掃：v11 零時鐘／無限載體註冊項（M64 R20 internal clock 已回滾）；
+   v10 O189 之 2-adic 係化簡工具非載體。候選集結論不變。
+⑤ 判詞 negative 不變；殘項 N6 維持（現有三條結構陳述：候選 ∅／最小實現已寫死／三難）。
+```

@@ -92,3 +92,15 @@ scripts/01–06 ＋ m54lib.py   六支腳本（零 import 上游）
 · N6 升級：必須係【無限載體】類公理（ℕ），撞 M6 帳本 ≤ 10；即使引入簽名仍 = 0。
 · 判詞 negative 不變；scripts/07 16/16 PASS。
 ```
+
+## R7（2026-12-31，append-only）：N6 最小實現 ＋ 觀測等價
+
+```text
+· 最小實現：state = (memo ⊆ 44 keys, n ∈ ℕ)；step: (memo,n) ↦ (memo ∪ {σ(n)}, n+1)。
+· cyclic σ：新內容 44 步飽和（其後零新）；隨機 σ first-occurrence ≤ 44；
+  odometer mod 2^m 週期 = 2^m；8-bit 讀出週期 256。
+· 無讀出 ⟹ gauge（memo trace 飽和後相同；memo ↛ n 非單射）；加讀出 ⟹ 可分辨（新 primitive）。
+· T-M54″ 三難：gauge（空）／新 primitive（新物理）／違 A1/A8（非確定）。
+· 補掃：v11 零時鐘註冊項（M64 R20 internal clock 已回滾）。
+· 判詞 negative 不變；scripts/08 7/7 PASS。
+```
