@@ -1,0 +1,9 @@
+PASS W1 DES 巡天組 = 7（IDSURVEY 5/10/63/64/65/66/150）  ids=[5, 10, 63, 64, 65, 66, 150] counts=[8, 1623, 16, 31, 22, 3, 117]
+PASS W2 DES ONE：Δχ²(A=1 − A*) ≥ 30  A*=0.09 χ²*=1634.7 χ²(1)=1708.0 Δ=73.3
+PASS W3 DES M0（巡天零點）：Δχ²(A=1 − A*) ≤ 2 ⟹ 張力消失  A*=0.61 χ²*=1630.7 χ²(1)=1632.1 Δ=1.4
+PASS W4 DES M0+1/z：A* = 1.00（Δχ² = 0）  A*=1.00 χ²(1)=1629.6 Δ=0.0
+PASS W5 Union3：ONE Δχ² 33.2 → +1/z 4.9 → +1/z+1/z² 2.1（≤5）  ONE 33.2 → 1/z 4.9 → 1/z² 2.1
+PASS W6 與 O169 docs/44 Pantheon+ 階梯方向一致（179→3.79；本輪 73→1.4）  Pantheon+ 179.41→3.79（O169 docs/44）；本輪 DES 73.3→1.4；U3 33.2→4.9
+
+RESULT 6/6 PASS
+wrote data/18_r14_design_matrix_amplitude.json

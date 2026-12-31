@@ -95,6 +95,9 @@ docs/41_r13_prereg.md    R13 新 SN 探針（DES-SN5YR＋Union3）預註冊（�
 docs/42_r13_result.md    R13 6/6：DES χ²/dof 0.937；U3 p=4.48e−5（拒 A=1）；A 掃 Δχ² 72.6／33.2；m 仍不可判
 scripts/17_r13_sn_probes.py → data/17_r13_sn_probes.json；logs/17_r13_sn_probes.txt
 data/external/des_sn5yr/（DES-Dovekie_HD.csv 1820 SNe＋STAT+SYS npz）｜data/external/union3/（mu_mat fits 22 bins）
+docs/43_r14_prereg.md    R14 振幅張力設計矩陣歸因 預註冊（W1–W6）
+docs/44_r14_result.md    R14 6/6：DES ONE 73.3→M0 1.4→M0+1/z 0.0（A*=1.00）；U3 33.2→4.9→2.1 ⟹ 設計產物
+scripts/18_r14_design_matrix_amplitude.py → data/18_r14_design_matrix_amplitude.json；logs/18_r14_design_matrix_amplitude.txt
 scripts/04_external_data_prep.py → 外部數據解析（5 檔下載源 → 5 CSV；MANIFEST sha256）
 scripts/05_unowned_gaps.py       → U2＋U3（6/6 PASS；ℓ 流機核＋q_eff 定義自檢）
 data/external/                   備用數據（Pantheon+ dat/cov、DESI DR2 源、Goldhaber 源、quasar 源；67 MB）
