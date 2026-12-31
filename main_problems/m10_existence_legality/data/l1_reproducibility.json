@@ -1,5 +1,5 @@
 {
-  "n_scripts": 32,
+  "n_scripts": 33,
   "n_fail": 0,
   "rows": [
     {
@@ -56,10 +56,10 @@
       "script": "06_doc_crosscheck.py",
       "rc1": 0,
       "rc2": 0,
-      "md5_1": "906b60d984b67b7e",
-      "md5_2": "906b60d984b67b7e",
+      "md5_1": "b07db1b174ecbfad",
+      "md5_2": "b07db1b174ecbfad",
       "identical": true,
-      "stdout_lines": 59,
+      "stdout_lines": 60,
       "stderr_tail": ""
     },
     {
@@ -320,6 +320,16 @@
       "md5_2": "9fb53923cebaa32f",
       "identical": true,
       "stdout_lines": 44,
+      "stderr_tail": ""
+    },
+    {
+      "script": "33_r38_mechanism_cplus.py",
+      "rc1": 0,
+      "rc2": 0,
+      "md5_1": "863bb722912ff39d",
+      "md5_2": "863bb722912ff39d",
+      "identical": true,
+      "stdout_lines": 21,
       "stderr_tail": ""
     }
   ]

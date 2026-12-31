@@ -1,0 +1,41 @@
+{
+  "script": "33_r38_mechanism_cplus.py",
+  "role": "R38 三機制分類於 𝒞⁺ 重算",
+  "labels_11": {
+    "C2 二階弱": 51,
+    "C1 選擇定則禁戒": 5,
+    "C3 位壘": 126
+  },
+  "labels_cplus": {
+    "C2 二階弱": 49,
+    "C1 選擇定則禁戒": 5,
+    "C3 位壘": 128
+  },
+  "explained_11": 182,
+  "explained_cplus": 182,
+  "n_label_changed": 2,
+  "changed_list": [
+    [
+      46,
+      102,
+      "C2 二階弱",
+      "C3 位壘",
+      "2β⁺/ECEC",
+      "sf4",
+      147.802
+    ],
+    [
+      52,
+      130,
+      "C2 二階弱",
+      "C3 位壘",
+      "2β⁻",
+      "sf4",
+      1612.506
+    ]
+  ],
+  "verdict": "𝒞⁺ 下 explained 仍 182；標籤分佈見 labels_cplus",
+  "checks_passed": 3,
+  "checks_total": 3,
+  "failures": []
+}
