@@ -86,6 +86,9 @@ docs/36_r11_prereg.md     R11 w=1 基底無關性＋非 DESI 數據 預註冊（
 docs/37_r11_result.md     R11 7/7：w=1 ⇔ subspace-only；eBOSS 8.74/8.21/8.18；CC 15.00/15.19/15.40；聯合 Δχ²≤1.39
 scripts/15_r11_w1_and_altdata.py → data/15_r11_w1_and_altdata.json；logs/15_r11_w1_and_altdata.txt
 data/external/eboss_dr16_bao.csv（arXiv:2007.08991 表 2）｜data/external/cosmic_chronometers_cc1.csv（arXiv:2201.07241 表 CC1）
+docs/38_r12_prereg.md     R12 多數據集一致＋m 輪廓 預註冊（P1–P5）
+docs/39_r12_result.md     R12 5/5：重疊 0.85/−1.36σ；聯合 min m=6.9（Δχ²≤1.39）；max pull 1.70；p=0.988
+scripts/16_r12_multiprobe.py → data/16_r12_multiprobe.json；logs/16_r12_multiprobe.txt
 scripts/04_external_data_prep.py → 外部數據解析（5 檔下載源 → 5 CSV；MANIFEST sha256）
 scripts/05_unowned_gaps.py       → U2＋U3（6/6 PASS；ℓ 流機核＋q_eff 定義自檢）
 data/external/                   備用數據（Pantheon+ dat/cov、DESI DR2 源、Goldhaber 源、quasar 源；67 MB）

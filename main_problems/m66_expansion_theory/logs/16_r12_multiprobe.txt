@@ -1,0 +1,8 @@
+PASS P1 重疊點 DESI DR2 vs eBOSS DR16：|pull| < 2σ  z=0.51: Δ=0.22799999999999976 pull=0.8498; z=0.7: Δ=-0.5090000000000003 pull=-1.359
+PASS P2 聯合輪廓 min 落 m≈7，Δχ²(m=5↔min) ≤ 2  min χ²=26.8034 at m=6.9；Δχ²(m=5)=1.392
+PASS P3 m=6：48 點 max|pull| < 2σ  max|pull|=1.7012794511224074（n=48）
+PASS P4 各集單獨最佳 m 之差 ≥ 2（無一可單獨定 m）  eBOSS m=6.6｜CC m=4.1｜DESI m=29.9
+PASS P5 聯合 χ²(48 點, m=6) 可接受：χ²/dof < 1 且 p > 0.1  χ²=27.022 dof=46 χ²/dof=0.587 p=0.9884
+
+RESULT 5/5 PASS
+wrote data/16_r12_multiprobe.json
