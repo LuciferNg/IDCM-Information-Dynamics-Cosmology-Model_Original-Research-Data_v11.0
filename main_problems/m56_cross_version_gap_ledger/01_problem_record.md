@@ -13,6 +13,7 @@ prereq:  v10 register（520 rows：closed 220／open 87／partial 139／register
          ⚠ 2026-12-15 重取基準：v10 533／v11 56（原數字係 12-14 基準，已失效；見 §十.0）
 source:  調律者 2026-12-14「另開一個新M用來整合求解」
 -->
+
 > **狀態**：📄 已註冊、**只開不推**（`state = registered`，`verdict = -`）。
 > 本檔零推導；§三 只收**可核事實**（附實查方式與日期）。對賬與編排由承接 session 執行。
 
@@ -481,6 +482,49 @@ GN11 G10 掛牌 v10 O260@P16（v11 不另開）                        ✅ 已�
 GN12 基準 v2 未重取：18 新活項 ＋ 24 regv（置信 低）             🔴 下一輪
 GN13 本輪 2 條已處置（M66 已回執；M54 終端）                      ✅
 ```
+
+---
+
+# §十五 第六輪：M66 收訖回執 ＋ 基準 v2 重取（2026-12-31 09:2x；append-only）
+
+## 十五.0 賬目（CLI-only：`register.py status/query`）
+
+```text
+入向（→M56）12 → 13｜本輪新到 1：M66 2026-12-31 06:24 handoff_receipt
+  「收訖（VB 回覆已吸納入 docs/11 §一）；M66 只開不推，有主項不補」⟹ 終端回執，零動作
+kinds（target=M56）：handed_off 12｜handoff_receipt 1｜withdrawn/retract/reopened 0
+待承接 0（本輪前已 0）
+```
+
+## 十五.1 基準 v2 重取（GN12 完成；docs/16）
+
+```text
+收項規則 v2：state∈{open, partial} ∪ {registered ∧ verdict≠空}（排除 closed/merged/retracted）
+v1 226 現況：仍 live 215｜已 closed 11（O11/rms-smoothing-angle O117 O14 O15 O21 O22 O225 O23 O24 O25 O78）
+新增 live 18（v1 未收）＋ registered-with-verdict 24（v1 規則盲點）
+⟹ v2 = 215 ＋ 18 ＋ 24 = 257
+v2 類別：S 145｜D 11｜B 4｜X 22｜A 36｜A2 37｜I 1｜U 1
+  A 36 = v1 剩 17 ＋ regv closed 19（機械判）
+  X 22 = v1 剩 17 ＋ regv negative 5（O222/G2a M1 M5 N2c O260）
+  18 項新活項分類 = 讀 final_result 首段（scripts/21_probe_v2.py）；置信 中／低 明標
+```
+
+## 十五.2 界線
+
+```text
+① 18 項分類屬「首段讀」，未做 docs/10 級逐句覆核 ⟹ 置信 中／低（docs/16 §3 全列判據）
+② v2 只重取收項與分類；未重算 DAG／R／GL4（仍引 v1）
+③ v1 全部數字保留不改（時點 12-15）；v2 = 12-31
+```
+
+## 十五.3 殘留（更新）
+
+```text
+GN12 ✅ 完成（v2 = 257；18 項首段讀置信 中/低）
+GN14 v2 18 項之逐句原文覆核（docs/10 級）                          🟡 可選（置信已明標）
+GN15 v2 之 DAG／R／GL4 未重算（v1 仍用）                           🟡 可選
+```
+
 
 
 

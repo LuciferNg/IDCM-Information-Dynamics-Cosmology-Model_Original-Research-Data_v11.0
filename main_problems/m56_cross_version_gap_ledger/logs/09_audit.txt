@@ -34,6 +34,7 @@ M56 收口審計
   PASS C12 GL6 R_v11 = 0/19                           
   PASS C13 X 項全有判死來源（含 O102）                          []
   PASS C14 基準漂移斷言全過（D1–D8）                            v10=539 v11=62 new=18 regv=24
+  PASS C15 基準 v2 = 257（S145/D11/B4/X22/A36/A2 37/I1/U1） {'X': 22, 'S': 145, 'A2': 37, 'B': 4, 'D': 11, 'A': 36, 'U': 1, 'I': 1}
 §D 文件齊備（六個 GL 各有一份 docs）
   PASS D:02_baseline.md                               GA1/基準
   PASS D:03_method.md                                 判準
@@ -49,11 +50,12 @@ M56 收口審計
   PASS D:13_return_handling.md                        第四輪 發還／回執
   PASS D:14_g9_g10_orchestration.md                   第五輪 G9/G10
   PASS D:15_baseline_drift.md                         第五輪 基準漂移
+  PASS D:16_baseline_v2.md                            第六輪 基準 v2
 §E 版本方向與檔案紀律
   · 資訊：v10 樹本輪 mtime 變動 150 檔（並行 session，非本 M；本 M scripts 無 v10 寫入點）
   PASS E1 本 M 對 v10 零寫入點（scripts 掃描）                  []
-  PASS E2 git 變更全在本 M 目錄內                             13 項
+  PASS E2 git 變更全在本 M 目錄內                             10 項
   PASS E3 無「本 M 推導」越界語句                               []
 
 ================================================================
-PASS 49｜FAIL 0
+PASS 51｜FAIL 0

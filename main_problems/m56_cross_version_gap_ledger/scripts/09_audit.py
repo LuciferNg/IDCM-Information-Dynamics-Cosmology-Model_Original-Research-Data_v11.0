@@ -108,6 +108,11 @@ def main():
        "v10=%d v11=%d new=%d regv=%d" % (drift["v10_rows"], drift["v11_pids"],
                                          len(drift["new_live"]),
                                          len(drift["registered_with_verdict"])))
+    b2 = json.load(open(os.path.join(ROOT, "data", "21_baseline_v2.json"), encoding="utf-8"))
+    ck("C15 基準 v2 = 257（S145/D11/B4/X22/A36/A2 37/I1/U1）",
+       b2["v2_total"] == 257 and b2["v2_classes"] == {"S": 145, "D": 11, "B": 4, "X": 22,
+                                                      "A": 36, "A2": 37, "I": 1, "U": 1},
+       str(b2["v2_classes"]))
 
     print("§D 文件齊備（六個 GL 各有一份 docs）")
     for f, tag in (("02_baseline.md", "GA1/基準"), ("03_method.md", "判準"),
@@ -119,7 +124,8 @@ def main():
                    ("12_sector_map.md", "第三輪 扇區對賬"),
                    ("13_return_handling.md", "第四輪 發還／回執"),
                    ("14_g9_g10_orchestration.md", "第五輪 G9/G10"),
-                   ("15_baseline_drift.md", "第五輪 基準漂移")):
+                   ("15_baseline_drift.md", "第五輪 基準漂移"),
+                   ("16_baseline_v2.md", "第六輪 基準 v2")):
         ck("D:%s" % f, os.path.exists(DOC(f)), tag)
 
     print("§E 版本方向與檔案紀律")
