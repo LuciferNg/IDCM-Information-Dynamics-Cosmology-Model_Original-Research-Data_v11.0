@@ -40,7 +40,7 @@ docs = sorted(os.path.basename(p) for p in glob.glob(os.path.join(BASE, "docs", 
 jsons = sorted(os.path.basename(p) for p in glob.glob(os.path.join(BASE, "data", "*.json")))
 refs = sorted(os.listdir(os.path.join(BASE, "data", "refs")))
 print(f"\n[A1] scripts {len(scripts)}｜docs {len(docs)}｜json {len(jsons)}｜refs {len(refs)}")
-ck("A1.1 腳本數 = 31", len(scripts) == 31, f"{len(scripts)}")
+ck("A1.1 腳本數 = 32", len(scripts) == 32, f"{len(scripts)}")
 def has_json(sc):
     pre = sc[:2]
     return any(j.startswith(pre) for j in jsons)
@@ -139,7 +139,7 @@ print("\n[A7] README 檔案表覆蓋")
 readme = open(os.path.join(BASE, "README.md"), encoding="utf-8").read()
 miss_doc = [d for d in docs if d not in readme]
 ck("A7.1 每份 doc 見於 README", not miss_doc, f"未列：{miss_doc[:5]}")
-ck("A7.2 腳本範圍已列（01–31）", "`scripts/01`–`31`" in readme or "scripts/01`–`31" in readme,
+ck("A7.2 腳本範圍已列（01–32）", "`scripts/01`–`32`" in readme or "scripts/01`–`32" in readme,
    "README 之腳本行")
 
 print("\n" + "=" * 78)

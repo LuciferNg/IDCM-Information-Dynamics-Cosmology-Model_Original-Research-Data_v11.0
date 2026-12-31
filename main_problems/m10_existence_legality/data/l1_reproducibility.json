@@ -1,5 +1,5 @@
 {
-  "n_scripts": 31,
+  "n_scripts": 32,
   "n_fail": 0,
   "rows": [
     {
@@ -56,10 +56,10 @@
       "script": "06_doc_crosscheck.py",
       "rc1": 0,
       "rc2": 0,
-      "md5_1": "4fbf2377016a3fbb",
-      "md5_2": "4fbf2377016a3fbb",
+      "md5_1": "906b60d984b67b7e",
+      "md5_2": "906b60d984b67b7e",
       "identical": true,
-      "stdout_lines": 58,
+      "stdout_lines": 59,
       "stderr_tail": ""
     },
     {
@@ -310,6 +310,16 @@
       "md5_2": "4feca6b51067a738",
       "identical": true,
       "stdout_lines": 43,
+      "stderr_tail": ""
+    },
+    {
+      "script": "32_r37_gate_recompute.py",
+      "rc1": 0,
+      "rc2": 0,
+      "md5_1": "9fb53923cebaa32f",
+      "md5_2": "9fb53923cebaa32f",
+      "identical": true,
+      "stdout_lines": 44,
       "stderr_tail": ""
     }
   ]
