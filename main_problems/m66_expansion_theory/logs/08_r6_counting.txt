@@ -1,0 +1,9 @@
+PASS C1 z = 4^ℓ−1 = N−1 (N=4^ℓ, N=1..18)  max dev ≤1e−40
+PASS C2 N_eff(0)=3, N_eff(17)=4, 單調  N_eff(0)=3, N_eff(17)=4
+PASS C3 K(z) = round(L4·N_eff(z)) 於 z=k/14 全 239 點精確  bad=None
+PASS C4 ℓ-線性階梯 vs z-線性階梯：全 7 點 |Δz| > 0.05（分屬兩種律）  j=1: z'=0.229 vs z=1.214; j=2: z'=0.858 vs z=3.643; j=3: z'=1.807 vs z=6.071; j=4: z'=3.243 vs z=8.500; j=5: z'=5.412 vs z=10.929; j=6: z'=8.689 vs z=13.357; j=7: z'=13.642 vs z=15.786
+PASS C5 ΔN_eff/階 = Δz/17 = 1/7；ΔK=1 ⟹ ΔN_eff = 1/L4 = 1/7  Δz=17/7, ΔN_eff=1/7
+N_eff(tracers): BGS:3.0174, LRG1:3.0300, LRG2:3.0415, LRG3:3.0547, ELG2:3.0775, QSO:3.0877, LyA:3.1371
+
+RESULT 5/5 PASS
+wrote data/08_r6_counting.json

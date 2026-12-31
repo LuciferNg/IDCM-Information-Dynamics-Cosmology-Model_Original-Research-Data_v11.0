@@ -55,6 +55,9 @@ docs/16_r5_prereg.md     R5 預註冊：T3 q_eff(0) 閉式（m 依賴）＋ ⑥ 
 docs/17_r5_result.md     R5 結果 15/15 PASS：q0(m)=1−2/ln4−2m(b21−1)（−1.6263/−1.8630/−2.0997）；
                          m*=6.30±2.00 ⟹ ⑥ 🟡 不可判；ρ_rad/ρ_Λ=2.25e41（5 項成本）🔴
 scripts/07_r5_t3_bath.py → data/07_r5_t3_bath.json；logs/07_r5_t3_bath(.txt/_firstrun.txt)
+docs/18_r6_prereg.md     R6 預註冊：③ 均分 → counting measure 化歸（C1–C5）
+docs/19_r6_result.md     R6 結果 5/5 PASS：z=N−1(4^ℓ)⟹ N_eff 線性 z ⟺ 線性節點數；③ 🟢(條件 counting)
+scripts/08_r6_counting.py → data/08_r6_counting.json；logs/08_r6_counting.txt
 scripts/04_external_data_prep.py → 外部數據解析（5 檔下載源 → 5 CSV；MANIFEST sha256）
 scripts/05_unowned_gaps.py       → U2＋U3（6/6 PASS；ℓ 流機核＋q_eff 定義自檢）
 data/external/                   備用數據（Pantheon+ dat/cov、DESI DR2 源、Goldhaber 源、quasar 源；67 MB）
