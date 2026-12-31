@@ -1,0 +1,13 @@
+M56/GN15 — 基準 v2 DAG（needs = 要閉 A 需先有 B）
+活缺口 165（S 150／D 11／B 4）｜節點 178｜邊 123（D2 交接新增 97）
+SCC 150｜非平凡環 7
+   環 13：O124 ↔ O136 ↔ O142 ↔ O144 ↔ O172 ↔ O206 ↔ O209 ↔ O233 ↔ O237 ↔ O238 ↔ O48 ↔ O64 ↔ O86
+   環 8：O110 ↔ O20 ↔ O253 ↔ O263 ↔ O83 ↔ P12 ↔ P17 ↔ P5
+   環 5：O222 ↔ O225 ↔ O226 ↔ O227 ↔ O228
+   環 3：O264 ↔ P18 ↔ P19
+   環 2：O168 ↔ O38/m0-scale
+   環 2：O261 ↔ P16
+   環 2：O267 ↔ P20
+關鍵路徑 27 節點：
+   O261 → P16 → O110 → O20 → O253 → O263 → O83 → P12 → P17 → P5 → O256 → O124 → O136 → O142 → O144 → O172 → O206 → O209 → O233 → O237 → O238 → O48 → O64 → O86 → O140 → O221 → M42
+data → /home/wsl/Projects/IDCM-Original/IDCM-v11.0--Reality-Architecture/main_problems/m56_cross_version_gap_ledger/data/25_dag_v2.json

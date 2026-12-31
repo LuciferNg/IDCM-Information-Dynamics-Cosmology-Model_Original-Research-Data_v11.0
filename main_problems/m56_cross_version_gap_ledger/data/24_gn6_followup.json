@@ -1,0 +1,60 @@
+{
+ "SL4_match_lines": 32,
+ "SL4_match_files": 23,
+ "SL4_examples": [
+  [
+   "memory_archive/MEMORY_full_export.md",
+   138,
+   "H_eff(0.03) = 73.13 vs SH0ES 73.04 (0.12%✅)"
+  ],
+  [
+   "main_problems/p8_h0_tension/01_problem_record.md",
+   120,
+   "| 02 局域 H₀ 投影推導 | ✅ | H_eff(0.03)=73.13 vs SH0ES 73.04 (0.12%) |"
+  ],
+  [
+   "main_problems/p8_h0_tension/03_first_results.md",
+   35,
+   "> ⇒ H_eff(0.03) = 66.27 vs SH0ES 73.04 → **−9.3%**, SH0ES 匹配失效 → **N4 開放**"
+  ],
+  [
+   "main_problems/p8_h0_tension/03_first_results.md",
+   52,
+   "**SH0ES 嘅 SNIa 樣本主要喺 z≈0.03-0.04（紅移加權平均 ~0.03）→ H_eff(0.03) = 73.13 vs SH0ES 73.04 ± 1.04 → 偏差 0.12% ✅**"
+  ],
+  [
+   "main_problems/p8_h0_tension/03_first_results.md",
+   104,
+   "| H_eff(0.03) | 73.13 | SH0ES 73.04 | 0.12% | 🟢 |"
+  ]
+ ],
+ "SL8_cap_lines": 6,
+ "SL8_cap_files": 6,
+ "SL8_examples": [
+  [
+   "open_problems_fresh/README.md",
+   154,
+   "| **O213** | **動力學層：世界演化方程 (World Dynamics)** | 🟢 **已閉合 (2026-10-05 closeout)** | **O115 docs/02 §二 L7 動力學層（架構缺層）**。IDCM 目前係**靜態/譜**框架 — 全部結論係本徵值/跡/比值/靜態投影，**冇世"
+  ],
+  [
+   "open_problems_fresh/o83_correlator_cmb/README.md",
+   100,
+   "| A3″ | 🟢 | O20 裁定 (a)：扇區 88 模、γ_(87−n)=γ_n ⟹ 44 相異本徵值 ⟹ **n 無上限**（n=50 合法，退化伴 n=37）；k=7 已由 ACT DR6 b20 確認 |"
+  ],
+  [
+   "open_problems_fresh/o83_correlator_cmb/SESSION_START.md",
+   333,
+   "回執: O20 (A3′ 確認; A3″ 🟢 閉合 = n 無上限; k=7 ACT DR6 已判) / O256 (更正我「同一扇區」猜想;"
+  ],
+  [
+   "open_problems_fresh/o83_correlator_cmb/final_result.md",
+   153,
+   "🟢 A3″  O20 裁定 (a) n 無上限（88 模, γ_(87−n)=γ_n ⟹ 44 相異值; k=7 已由 ACT DR6 b20 確認）"
+  ],
+  [
+   "open_problems_fresh/o20_eb_polarization/AUDIT_VERIFY_20261226.md",
+   629,
+   "**已遠過。** ACT DR6 2025 EE 至 ℓ = 8319；SPT-3G D1 2025 至 ℓ = 3974；SPTpol 至 7499（皆帶 σ）。原限制只係本地檔（Planck binned，ℓ_max = 1988）。"
+  ]
+ ]
+}

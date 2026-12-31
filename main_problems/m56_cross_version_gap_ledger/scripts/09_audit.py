@@ -109,10 +109,23 @@ def main():
                                          len(drift["new_live"]),
                                          len(drift["registered_with_verdict"])))
     b2 = json.load(open(os.path.join(ROOT, "data", "21_baseline_v2.json"), encoding="utf-8"))
-    ck("C15 基準 v2 = 257（S145/D11/B4/X22/A36/A2 37/I1/U1）",
-       b2["v2_total"] == 257 and b2["v2_classes"] == {"S": 145, "D": 11, "B": 4, "X": 22,
-                                                      "A": 36, "A2": 37, "I": 1, "U": 1},
+    ck("C15 基準 v2 = 257（GN1 改判後 S148/D11/B4/X22/A36/A2 34/I1/H1）",
+       b2["v2_total"] == 257 and b2["v2_classes"] == {"S": 148, "D": 11, "B": 4, "X": 22,
+                                                      "A": 36, "A2": 34, "I": 1, "H": 1},
        str(b2["v2_classes"]))
+    d25 = json.load(open(os.path.join(ROOT, "data", "25_dag_v2.json"), encoding="utf-8"))
+    ck("C16 v2 DAG = 165 活／178 節點／123 邊／7 環／路徑 27",
+       d25["live"] == 165 and d25["nodes"] == 178 and d25["edges"] == 123
+       and len(d25["cycles"]) == 7 and len(d25["critical_path"]) == 27,
+       "live=%d nodes=%d edges=%d cyc=%d path=%d" % (d25["live"], d25["nodes"], d25["edges"],
+                                                     len(d25["cycles"]),
+                                                     len(d25["critical_path"])))
+    d23 = json.load(open(os.path.join(ROOT, "data", "23_gn6_sl.json"), encoding="utf-8"))
+    d24 = json.load(open(os.path.join(ROOT, "data", "24_gn6_followup.json"), encoding="utf-8"))
+    ck("C17 GN6 SL 掃描齊備（4 條；SL4 匹配 32 行/23 檔）",
+       len(d23["rules"]) == 4 and d24["SL4_match_lines"] == 32 and d24["SL4_match_files"] == 23,
+       "rules=%d SL4=%d/%d" % (len(d23["rules"]), d24["SL4_match_lines"],
+                               d24["SL4_match_files"]))
 
     print("§D 文件齊備（六個 GL 各有一份 docs）")
     for f, tag in (("02_baseline.md", "GA1/基準"), ("03_method.md", "判準"),
@@ -125,7 +138,8 @@ def main():
                    ("13_return_handling.md", "第四輪 發還／回執"),
                    ("14_g9_g10_orchestration.md", "第五輪 G9/G10"),
                    ("15_baseline_drift.md", "第五輪 基準漂移"),
-                   ("16_baseline_v2.md", "第六輪 基準 v2")):
+                   ("16_baseline_v2.md", "第六輪 基準 v2"),
+                   ("17_residual_closeout.md", "第七輪 殘留攻堅")):
         ck("D:%s" % f, os.path.exists(DOC(f)), tag)
 
     print("§E 版本方向與檔案紀律")

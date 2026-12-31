@@ -1,0 +1,189 @@
+{
+ "files_scanned": 10465,
+ "rules": {
+  "SL4": {
+   "files": 260,
+   "lines": 480,
+   "weak": 90,
+   "weak_frac": 0.188,
+   "sample_assert": [
+    [
+     ".handoff_backup_2026-10-02/__home__wsl__Projects__IDCM-Original__IDCM-v10.0--It-From-Beat__open_problems_fresh__o170_phase_depth_distance__SESSION_START.md",
+     66,
+     "環向律 (O73): T_ring × ω_ring = 2π → H₀ = 72.59"
+    ],
+    [
+     ".handoff_backup_2026-10-02/__home__wsl__Projects__IDCM-Original__IDCM-v10.0--It-From-Beat__open_problems_fresh__o170_phase_depth_distance__SESSION_START.md",
+     103,
+     "2. **新律 H_eff(0.03) = 66.27** ≠ SH0ES 73.04（−9.3%）— 舊「SH0ES 匹配 0.12%」係舊律假象"
+    ],
+    [
+     ".handoff_backup_2026-10-02/__home__wsl__Projects__IDCM-Original__IDCM-v10.0--It-From-Beat__open_problems_fresh__o170_phase_depth_distance__SESSION_START.md",
+     108,
+     "- SH0ES 73.04 需要新解釋（H_eff 投影失效; 候選: 局部擾動/空洞, 或 O167「低 z 斜率比 = 1−π/44」線索）"
+    ],
+    [
+     ".handoff_backup_2026-10-02/__home__wsl__Projects__IDCM-Original__IDCM-v10.0--It-From-Beat__open_problems_fresh__o170_phase_depth_distance__SESSION_START.md",
+     121,
+     "但 O137 另有一個 **H₀ = 72.5912**（反解值）**未經裁決**。"
+    ],
+    [
+     "main_problems/p10_ktree_structure/docs/04_verification_record.md",
+     118,
+     "| H_eff(0.03) | 73.127 | SH0ES 73.04 | 0.120% |"
+    ]
+   ],
+   "sample_weak": [
+    [
+     "main_problems/p10_ktree_structure/docs/00_record.md",
+     179,
+     "D_app/H_eff 已更新, SH0ES 73.04 唔再係 target (local 5σ 張力), H_eff 錨 c 恆等 67.407 (−1.7% 🟡)。"
+    ],
+    [
+     "main_problems/p10_ktree_structure/docs/04_verification_record.md",
+     217,
+     "| H_eff(0.03) vs SH0ES 73.04 (0.120%) | **66.27 vs c-錨 67.407 (−1.7% 🟡)** — SH0ES 唔再係 target | O169/O71 |"
+    ],
+    [
+     "main_problems/p14_global_routing_table/docs/32_doc_by_doc_review.md",
+     691,
+     "- 3 發現: GRT-33 node45 代差 / H0=72.59 vs 67.4071 / 0.000011° 無源"
+    ]
+   ]
+  },
+  "SL6": {
+   "files": 86,
+   "lines": 289,
+   "weak": 103,
+   "weak_frac": 0.356,
+   "sample_assert": [
+    [
+     "TOPIC_MAP.md",
+     435,
+     "| O258 | m_ββ Majorana 相位理論: 由 dim-5 算符推導 (α,β) 相位結構,… | ✖ retracted | —(種子) | — |"
+    ],
+    [
+     "session_global_verification.py",
+     7,
+     "3. 實驗可證偽: Σm_ν + m_ββ + 正電子 40 MeV"
+    ],
+    [
+     "session_global_verification.py",
+     164,
+     "# 0νββ m_ββ"
+    ],
+    [
+     "session_global_verification.py",
+     167,
+     "print(f'  m_ββ ∈ [{m_bb_min*1000:.1f}, {m_bb_max*1000:.1f}] meV')"
+    ],
+    [
+     "session_global_verification.py",
+     170,
+     "all_checks.append(('m_ββ 在可探測範圍', m_bb_max > 5e-3, m_bb_max))"
+    ]
+   ],
+   "sample_weak": [
+    [
+     "README.md",
+     340,
+     "| O63 | 中微子 m_ββ 預言驗證追蹤 | — | 全部閉合 |"
+    ],
+    [
+     "README.md",
+     532,
+     "| O258 | m_ββ Majorana 相位理論: 由 dim-5 算符推導 (α,β) 相位結構, 帶 [6.108, 22.169] meV 內預言（⚠️ 2026-10-24 重算: v_SM+±3% 帶 = [5.94, 22.88] meV, 見 P6 docs/13） | — | 撤回 |"
+    ],
+    [
+     "TOPIC_MAP.md",
+     241,
+     "| O63 | O63 — 中微子 m_ββ 預言驗證追蹤 | 🟢 closed/closed | —(種子) | — |"
+    ]
+   ]
+  },
+  "SL8": {
+   "files": 315,
+   "lines": 976,
+   "weak": 149,
+   "weak_frac": 0.153,
+   "sample_assert": [
+    [
+     "dag/index/O20.md",
+     30,
+     "| `22_re13_high_ell_act_dr6.md` | 22 · RE13 收尾 —— 高 ℓ EE 數據已過 2300（ACT DR6 2025 / SPT-3G D1  | 0 |"
+    ],
+    [
+     "dag/index/O20.md",
+     37,
+     "| `29_re12_bb_lensing_anchor.md` | 29 · RE12 —— B lensing 之**觀測錨**：ACT DR6 BB 模板擬合（A_lens、σ_δ | 0 |"
+    ],
+    [
+     "dag/index/O48.md",
+     25,
+     "| `docs/15_q1_spt_chi2.md` | O48 / Q1.20 — SPT-3G covariance χ² 檢驗 | 1 |"
+    ],
+    [
+     "main_problems/p1_bbn/01_problem_record.md",
+     154,
+     "+lens+BAO +2.13／**ACT DR6 (2025) +1.19**／**BBN (D/H) +0.98**。"
+    ],
+    [
+     "main_problems/p1_bbn/06_complete_record.md",
+     309,
+     "| T1 Ω_b h² | 0.0227185937 | 🟡 2.32σ 邊緣張力（CMB-S4 判生死） | 🟡 **通道依賴**：Planck baseline +2.32，ACT DR6 +1.19，BBN +0.98，TE +0.91，EE −1.07 |"
+    ]
+   ],
+   "sample_weak": [
+    [
+     "dag/index/O148.md",
+     25,
+     "| `docs/14_act_dr6_crosscheck.md` | docs/14: ACT DR6 第三管道 + 16 嘅可證偽測試 (S13) | 1 |"
+    ],
+    [
+     "dag/index/O20.md",
+     31,
+     "| `23_re17_offset.md` | 23 · RE17 —— ACT DR6 精度下之共享偏移：仍未判別 77 vs 75.43，但發現 ±77 常數律 | 0 |"
+    ],
+    [
+     "main_problems/p3_cmb_cl/01_problem_record.md",
+     121,
+     "> - 05 高ℓ峰 m=5,6,7 🟡 → **O9 已閉合**: m=5 修正 = 44×(33−F₆)+F₈ = **1121**（Planck binned 0.00% / SPT-3G 0.27% / ACT DR6 2.1%🟡）, m=6 1340 vs 1337, m=7 1412 vs 1400, RMS=0.83%"
+    ]
+   ]
+  },
+  "SL10": {
+   "files": 8,
+   "lines": 10,
+   "weak": 0,
+   "weak_frac": 0.0,
+   "sample_assert": [
+    [
+     "open_problems_fresh/README.md",
+     183,
+     "| **O234** | **質量公式檢驗方法反推: RG-invariant 質量比驗證協議 (FLAG/PDG 凍結觀測層)** | 🟢 **已閉合 (2026-10-07 方法論閉合, verdict=closed)** | **調律者: C_f 冇檢驗能力（O120 商定義 by-construction + O233 生成器負閉合 p=0.9955）⟹ 以檢驗方法反推質量公式。凍結觀測層 = FLAG 2024 Nf=2+1+"
+    ],
+    [
+     "open_problems_fresh/o120_light_quark_masses/docs/06_u_d_rederivation.md",
+     105,
+     "### (u/d) 目標 `m_d/m_u = 2.150538 ± 0.110995`（σ/μ = 5.16%）"
+    ],
+    [
+     "open_problems_fresh/o120_light_quark_masses/docs/06_u_d_rederivation.md",
+     237,
+     "**§4 表「z」欄三值不能由本檔自述目標重現。** 以同一目標 `m_d/m_u = 2.150538 ± 0.110995`"
+    ],
+    [
+     "open_problems_fresh/o136_quark_mass_spectrum/docs/41_scheme_corrected_cs.md",
+     30,
+     "m_d/m_u         =  2.1505±0.111 最近 28/13=2.154   dev 0.156%   觀察級"
+    ],
+    [
+     "open_problems_fresh/o136_quark_mass_spectrum/scripts/72_scheme_corrected_cs.py",
+     20,
+     "m_d/m_u          = 2.1505 ± 0.111   (5.2%)"
+    ]
+   ],
+   "sample_weak": []
+  }
+ }
+}

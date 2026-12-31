@@ -20,6 +20,14 @@ PR = "/home/wsl/Projects/IDCM-Original/problem_register"
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 
+# 第七輪（GN1）原文核後：v1 之 3 個 A2 改判 S，P15 U→H（存檔型）
+V1_RECLASS = {
+    "O17": ("S", "🟡 部分閉合：M_B 🟢 0.10%；Maser 經驗錨 🔴 撤回；Phillips α 65.5σ 排除／β 3.87σ，無替補"),
+    "O129": ("S", "🟡 交回重驗完成：σ_sync=算子非 dip；dip 🔴 撤回；算子歸屬 O100/O133/O128（有主）"),
+    "O141": ("S", "🟡 分析完成：7/11 數據源偏好；殘留 LRG1 −3.05σ、Lyα DH/rd +11.4σ"),
+    "P15": ("H", "無 01_problem_record／final_result／結論句；13 docs 屬早期推導 atlas（存檔型）"),
+}
+
 NEW_LIVE_CLASS = {
     "O74": ("S", "中", "兩項目標一成一敗：ω_cmb 因子已推；θ*=θ_site×7/48 之分子 7=L₄ 仍屬 O73 輸入"),
     "O79": ("S", "中", "預言性分類已閉合；A1 待上游重算"),
@@ -87,6 +95,11 @@ def main():
             regv_cls[p] = {"態": "X", "置信": "高", "判據": "verdict=%s（已死）" % v}
 
     tot = Counter(c_v1_live)
+    # GN1 原文核後改判（v1 態 → 新態）
+    for p, (k, why) in V1_RECLASS.items():
+        tot[v1[p]["態"]] -= 1
+        tot[k] += 1
+        assert v1[p]["態"] != k
     for d in list(new_cls.values()) + list(regv_cls.values()):
         tot[d["態"]] += 1
 
@@ -97,7 +110,7 @@ def main():
         "new_live_classes": {p: new_cls[p]["態"] for p in new_cls},
         "regv_classes": {p: regv_cls[p]["態"] for p in regv_cls},
         "v2_total": len(v1_live) + len(new_live) + len(regv),
-        "v2_classes": dict(tot),
+        "v2_classes": {k: v for k, v in tot.items() if v},
     }
     json.dump(res, open(os.path.join(ROOT, "data", "21_baseline_v2.json"), "w",
                         encoding="utf-8"), ensure_ascii=False, indent=1)
@@ -122,6 +135,10 @@ def main():
         for p in new_live:
             d = new_cls[p]
             fh.write("| `%s` | %s | %s | %s |\n" % (p, d["態"], d["置信"], d["判據"]))
+        fh.write("\n## §3b GN1 原文核後改判（第七輪，docs/17 §1）\n\n")
+        fh.write("| pid | 原態 | 新態 | 判據 |\n|:--|:--|:--|:--|\n")
+        for p, (k, why) in V1_RECLASS.items():
+            fh.write("| `%s` | %s | **%s** | %s |\n" % (p, v1[p]["態"], k, why))
         fh.write("\n## §4 registered-with-verdict 24 項（機械判）\n\n")
         fh.write("| pid | 態 | 判據 |\n|:--|:--|:--|\n")
         for p in regv:
@@ -129,9 +146,9 @@ def main():
             fh.write("| `%s` | %s | %s |\n" % (p, d["態"], d["判據"]))
         fh.write("\n## §5 邊界\n\n```text\n")
         fh.write("① v2 之 18 項分類係【首段讀】—— 未做 docs/10 級原文逐句覆核（置信 中/低）\n")
-        fh.write("② v2 唔改 v1 任何數字；兩帳並存（v1 = 12-15 快照，v2 = 12-31）\n")
+        fh.write("② v2 只重取收項與分類；DAG 已於 GN15 重算（docs/17 §4）；R／GL4 未重算（仍引 v1）\n")
         fh.write("③ v2 之 regv 24 項係 v1 規則盲點所致（state=registered 而已有 verdict）\n")
-        fh.write("④ v2 未重算 DAG／R／GL4（只重取收項與分類）⟹ 真缺口數字以 v2 為準，路徑仍引 v1\n```\n")
+        fh.write("④ GN1 改判 4 項（docs/17 §1）：O17 O129 O141 A2→S；P15 U→H（存檔型）\n")
     print("v2 total=%d｜類別=%s" % (res["v2_total"], dict(tot)))
     print("v1 closed %d：%s" % (len(v1_closed), " ".join(v1_closed)))
     print("→ data/21_baseline_v2.json, docs/16_baseline_v2.md")
