@@ -67,6 +67,7 @@ docs/23_base8_rejection.md 為何 4^ℓ 唔係 8^ℓ：4^ℓ=鐘率階梯／8^�
 scripts/10_base4_vs_base8.py → data/10_base4_vs_base8.json；logs/10_base4_vs_base8.txt
 docs/24_gut_scale_absent.md GUT 尺度／三力統一尺度不存在（無 β、無階梯、SU(12) 非統一群、dof=1）
 docs/25_highz_spectra_literature.md 高 z 光譜單調化？／>135 億光年大量第一星族？（2026-12 文獻核）
+docs/26_exclusivity.md   排他性解讀判：可排（零金屬宇宙／大量太陽級）；唔可排（Pop III 身份／Z 值／統計／宇宙學）
 scripts/04_external_data_prep.py → 外部數據解析（5 檔下載源 → 5 CSV；MANIFEST sha256）
 scripts/05_unowned_gaps.py       → U2＋U3（6/6 PASS；ℓ 流機核＋q_eff 定義自檢）
 data/external/                   備用數據（Pantheon+ dat/cov、DESI DR2 源、Goldhaber 源、quasar 源；67 MB）
