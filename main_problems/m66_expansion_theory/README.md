@@ -91,6 +91,10 @@ docs/38_r12_prereg.md     R12 多數據集一致＋m 輪廓 預註冊（P1–P5�
 docs/39_r12_result.md     R12 5/5：重疊 0.85/−1.36σ；聯合 min m=6.9（Δχ²≤1.39）；max pull 1.70；p=0.988
 scripts/16_r12_multiprobe.py → data/16_r12_multiprobe.json；logs/16_r12_multiprobe.txt
 docs/40_residual_ledger.md 殘留總帳＋下一步閘（G1 ⑥數據／G2 w=1 前提／G3 新浴裁決）
+docs/41_r13_prereg.md    R13 新 SN 探針（DES-SN5YR＋Union3）預註冊（後驗標記；Y1–Y6）
+docs/42_r13_result.md    R13 6/6：DES χ²/dof 0.937；U3 p=4.48e−5（拒 A=1）；A 掃 Δχ² 72.6／33.2；m 仍不可判
+scripts/17_r13_sn_probes.py → data/17_r13_sn_probes.json；logs/17_r13_sn_probes.txt
+data/external/des_sn5yr/（DES-Dovekie_HD.csv 1820 SNe＋STAT+SYS npz）｜data/external/union3/（mu_mat fits 22 bins）
 scripts/04_external_data_prep.py → 外部數據解析（5 檔下載源 → 5 CSV；MANIFEST sha256）
 scripts/05_unowned_gaps.py       → U2＋U3（6/6 PASS；ℓ 流機核＋q_eff 定義自檢）
 data/external/                   備用數據（Pantheon+ dat/cov、DESI DR2 源、Goldhaber 源、quasar 源；67 MB）

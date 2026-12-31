@@ -43,6 +43,24 @@
       "source": "arXiv:2201.07241 e-print (Table CC1 transcribed 2026-12-31)",
       "bytes": 866,
       "sha256": "0a180f4a6629abcbd004656afc944fc86f2ea1bc40710e3724a0e558684f02a7"
+    },
+    {
+      "path": "des_sn5yr/DES-Dovekie_HD.csv",
+      "source": "des-science/DES-SN5YR 4_DISTANCES_COVMAT (1820 SNe; 2026-12-31)",
+      "bytes": 148002,
+      "sha256": "2f57019d783eaa976df80a41b0054171a2d994ee9808d715ce850c2df5720aaf"
+    },
+    {
+      "path": "des_sn5yr/DES_STATSYS_STATSYS.npz",
+      "source": "des-science/DES-SN5YR 4_DISTANCES_COVMAT STAT+SYS.npz (inverse cov, triu packed)",
+      "bytes": 6244951,
+      "sha256": "ffd3124b32148b1372bd95fda9299269f0352a9f8eee02d416c610e38495463b"
+    },
+    {
+      "path": "union3/mu_mat_union3_cosmo2_mu.fits",
+      "source": "rubind/union3_release mu_mat_union3_cosmo=2_mu.fits (22 bins, packed mu + inv cov)",
+      "bytes": 8640,
+      "sha256": "ef98b7dde1025ee7134f3242aaea3f1f0ed3f2b29a718458c550a8e4e24d0349"
     }
   ]
 }
