@@ -3,8 +3,9 @@
 > ⚠️⚠️ **2026-12-29 調律者裁示：本 M 保持只開不推；R1–R3 判詞全部撤回**（原文保留）。
 > 上游欠缺清單：`docs/07_upstream_material_audit.md`
 > 2026-12-30：歸屬表 `docs/08`；**只補無所屬**（U1–U5）→ `docs/09`；上游有主 14 項不動。
+> 2026-12-31：復推 R4–R12 **63/63 PASS**；`final_result.md` 已更新；殘留總帳 `docs/40_residual_ledger.md`
 
-**狀態**：🟡 只開不推（R1–R3 撤回）｜立題 2026-12-29
+**狀態**：🟡 部分閉合（主線 T1🟢 T2🟢 T3🟡 T4🔴；殘 ⑥ m 數據閘、w=1 前提閘）｜立題 2026-12-29
 
 ```text
 T1 ⚪ 撤回（原 🟢 b ≡ dlnΔt/dln(1+z) = 1「導出」）—— 前提推導上游缺失（VA1）
@@ -89,6 +90,7 @@ data/external/eboss_dr16_bao.csv（arXiv:2007.08991 表 2）｜data/external/cos
 docs/38_r12_prereg.md     R12 多數據集一致＋m 輪廓 預註冊（P1–P5）
 docs/39_r12_result.md     R12 5/5：重疊 0.85/−1.36σ；聯合 min m=6.9（Δχ²≤1.39）；max pull 1.70；p=0.988
 scripts/16_r12_multiprobe.py → data/16_r12_multiprobe.json；logs/16_r12_multiprobe.txt
+docs/40_residual_ledger.md 殘留總帳＋下一步閘（G1 ⑥數據／G2 w=1 前提／G3 新浴裁決）
 scripts/04_external_data_prep.py → 外部數據解析（5 檔下載源 → 5 CSV；MANIFEST sha256）
 scripts/05_unowned_gaps.py       → U2＋U3（6/6 PASS；ℓ 流機核＋q_eff 定義自檢）
 data/external/                   備用數據（Pantheon+ dat/cov、DESI DR2 源、Goldhaber 源、quasar 源；67 MB）
