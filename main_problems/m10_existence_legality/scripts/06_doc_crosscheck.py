@@ -51,7 +51,7 @@ for f in ("01_criteria_freeze", "02_sign_pattern", "03_precision_wall",
           "14_barrier_gate", "15_mechanism_classification",
           "16_definition_d6", "17_em_sign", "18_w1_convention",
           "19_p9_t2c", "20_w1_suppression", "21_ternary",
-          "22_w1_operators", "23_pair_class", "24_axes", "25_m1_curve", "25_w1_capacity", "26_nd_rename", "27_r32_receipts", "28_r33_weights", "29_r34_scale_branch", "30_r35_channel_extension", "31_r36_multifrag", "32_r37_gate_recompute", "33_r38_mechanism_cplus", "34_r39_deep_frag", "35_r40_mechanism_cmax"):
+          "22_w1_operators", "23_pair_class", "24_axes", "25_m1_curve", "25_w1_capacity", "26_nd_rename", "27_r32_receipts", "28_r33_weights", "29_r34_scale_branch", "30_r35_channel_extension", "31_r36_multifrag", "32_r37_gate_recompute", "33_r38_mechanism_cplus", "34_r39_deep_frag", "35_r40_mechanism_cmax", "36_r41_channel_ledger"):
     with open(os.path.join(DATA, f + ".json"), encoding="utf-8") as fh:
         J[f] = json.load(fh)
 
@@ -65,7 +65,7 @@ for f in ("01_criteria_freeze", "02_three_layer_classification",
           "14_m10_consolidation", "15_mechanism_axis",
           "16_definition_d6", "17_surviving_results", "18_incoming_triage",
           "19_em_sign_downstream", "20_status_audit", "21_r21_own_residuals",
-          "22_handoff_ledger", "23_audit_r24", "24_r25_priority", "25_r26_incoming_m1", "26_r27_incoming_audit", "27_r28_w1_class_axes", "28_r29_m4_refutation", "29_stage_closeout", "30_r30_m31_nd_rename", "31_r32_receipts", "32_r33_weights_correction", "33_r34_scale_branch", "34_r35_channel_extension", "35_r36_multifrag", "36_r37_gate_recompute", "37_r38_mechanism_cplus", "38_r39_deep_frag", "39_r40_mechanism_cmax"):
+          "22_handoff_ledger", "23_audit_r24", "24_r25_priority", "25_r26_incoming_m1", "26_r27_incoming_audit", "27_r28_w1_class_axes", "28_r29_m4_refutation", "29_stage_closeout", "30_r30_m31_nd_rename", "31_r32_receipts", "32_r33_weights_correction", "33_r34_scale_branch", "34_r35_channel_extension", "35_r36_multifrag", "36_r37_gate_recompute", "37_r38_mechanism_cplus", "38_r39_deep_frag", "39_r40_mechanism_cmax", "40_r41_channel_ledger"):
     with open(os.path.join(DOCS, f + ".md"), encoding="utf-8") as fh:
         DOC[f] = norm(fh.read())
 
@@ -667,6 +667,16 @@ cl("39_r40_mechanism_cmax", f"{jh['explained_cmax']}", "explained 182")
 cl("39_r40_mechanism_cmax", f"{jh['labels_cmax']['C1 選擇定則禁戒']}", "C1-禁戒 5")
 cl("39_r40_mechanism_cmax", f"{jh['checks_passed']}/{jh['checks_total']}", "scripts/35 check 數")
 
+
+# ---------------- docs/40（R41 通道歸屬會計）
+ji = J["36_r41_channel_ledger"]
+cl("40_r41_channel_ledger", f"{ji['ctrl_c_max']['sf-k']}", "sf-k 64")
+cl("40_r41_channel_ledger", f"{ji['ctrl_c_max']['cluster']}", "cluster 4")
+cl("40_r41_channel_ledger", f"{ji['ctrl_c_v2']['cluster']}", "v2 cluster 53")
+cl("40_r41_channel_ledger", f"{ji['transfers'].get('cluster → sf-k', 0)}", "cluster→sf-k 49")
+cl("40_r41_channel_ledger", f"{ji['transfers'].get('α → sf-k', 0)}", "α→sf-k 10")
+cl("40_r41_channel_ledger", f"{ji['checks_passed']}/{ji['checks_total']}", "scripts/36 check 數")
+
 print(f"\n[C1] 逐條核 {len(CLAIMS)} 條 claim：")
 bad = [(doc, s, why) for doc, s, why in CLAIMS if s not in DOC[doc]]
 for doc, s, why in bad:
@@ -701,7 +711,7 @@ for doc, s, why in CLAIMS:
     per[doc] = per.get(doc, 0) + 1
 for doc in sorted(per):
     print(f"    {doc:<34} {per[doc]:>3} 條")
-ck("C4 每份 doc 至少 5 條", all(v >= 5 for v in per.values()) and len(per) == 39,
+ck("C4 每份 doc 至少 5 條", all(v >= 5 for v in per.values()) and len(per) == 40,
    f"{len(per)} 份 doc，最少 {min(per.values())} 條")
 
 print("\n" + "=" * 78)
