@@ -1,0 +1,70 @@
+{
+ "pass": 6,
+ "fail": 0,
+ "claims": 2,
+ "checks": [
+  {
+   "tag": "[L1]",
+   "name": "1+z = 4^ℓ（z = 3,15,63,255,1023 ⟹ ℓ = 1..5 精確）",
+   "ok": true,
+   "detail": "exact"
+  },
+  {
+   "tag": "[L1b]",
+   "name": "D_A(ℓ)/R = (1−4^{−ℓ})(ℓ+a) 之 ℓ = 1..5 值（精確 Fraction）",
+   "ok": true,
+   "detail": "D(1)=317867097/200000000 …"
+  },
+  {
+   "tag": "[L2]",
+   "name": "D_A 序列滿足階 4 線性遞推（解出 4 係數，ℓ = 0..199 全中）",
+   "ok": true,
+   "detail": "coeffs = [Fraction(-1, 16), Fraction(5, 8), Fraction(-33, 16), Fraction(5, 2)]"
+  },
+  {
+   "tag": "[L3]",
+   "name": "階 1/2/3 遞推皆不成立 ⟹ 最小階 = 4（(x−1)²(x−1/4)²）",
+   "ok": true,
+   "detail": "orders 1..3 = {1: False, 2: False, 3: False}"
+  },
+  {
+   "tag": "[L4]",
+   "name": "4^{−ℓ} 幾何衰減：ℓ=10 → 9.5367e−07、ℓ=20 → 9.0949e−13 ⟹ 新資訊逐 ℓ 指數衰減",
+   "ok": true,
+   "detail": "4^-10 = 9.5367e-07 ; 4^-20 = 9.0949e-13"
+  },
+  {
+   "tag": "[L5]",
+   "name": "ledger 長度 = 讀取次數：0 輸入 ⟹ 0；每步輸入 ⟹ 500 ⟹ 唯一驅動 = demand",
+   "ok": true,
+   "detail": "len(0-input) = 0 ; len(500-input) = 500"
+  },
+  {
+   "tag": "[L6]",
+   "name": "O213 L7 ℓ 細化流有不動點 = c（唯讀引用）",
+   "ok": null,
+   "detail": "claim"
+  },
+  {
+   "tag": "[L7]",
+   "name": "O83 峰位 ℓ_m、O76 距離律皆閉式（唯讀引用）",
+   "ok": null,
+   "detail": "claim"
+  }
+ ],
+ "recurrence_order": 4,
+ "rec4": [
+  "-1/16",
+  "5/8",
+  "-33/16",
+  "5/2"
+ ],
+ "a": "55955699/50000000",
+ "min_orders": {
+  "1": false,
+  "2": false,
+  "3": false
+ },
+ "ledger_len_0input": 0,
+ "ledger_len_500input": 500
+}
