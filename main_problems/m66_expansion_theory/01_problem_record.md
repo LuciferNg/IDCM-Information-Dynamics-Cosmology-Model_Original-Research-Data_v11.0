@@ -483,3 +483,19 @@ R3（T3 加速翻譯層）docs/05_r3_prereg.md｜docs/06_r3_result.md｜scripts/
 ```
 
 *版本：v11.0｜狀態：主線判 🟡 部分閉合＋ω-route 範圍判（§二十八）*
+
+---
+
+## §二十九 2026-12-31：R7 — transport／cascade 層 5/5 PASS
+
+```text
+調律者：「轉推 transport／cascade 層」
+⟹ transport（O169 r6）：ω²=k²+m_n² 精確（6e−61）；v_g=cosθ；sec=1/cosθ；m_n²=γ_n；
+   a=⟨γ⟩_odd/μ²=1（Σγ_odd=44=N_d）⟹ 冇 m ∈ {5,6,7}（transport 只給 ⟨sec⟩ 與 a=1）
+⟹ cascade：f=1−4^{−mℓ}=1−x^m=(1−x)Σ_{j<m}x^j 精確（1.6e−61）；w_j=(1−x)x^j ≥0；
+   z=0.3, m=6 ⟨j⟩=1.765 ⟹ **m = cascade depth（項數）**，形式定、m 未定
+⟹ P5：Tier-A 候選 5/6/7 各 10/11/10 式 ⟹ 冇唯一強制（2N_gen=6 只是其中一條）
+⟹ 判：⑥ 🟡 不變（數據門檻 σ_E 0.25–0.33%）；docs/28-29；scripts/11
+```
+
+*版本：v11.0｜狀態：主線判 🟡 部分閉合＋R7 cascade（§二十九）*

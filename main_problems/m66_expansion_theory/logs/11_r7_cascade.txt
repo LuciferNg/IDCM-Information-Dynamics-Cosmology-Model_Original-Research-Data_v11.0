@@ -1,0 +1,14 @@
+PASS P1 1−4^{−mℓ} = (1−x)Σ_{j<m}x^j（m=5,6,7；7 個 z）  max dev=1.556e-61
+  m=5: Σw=0.73067093  f=0.73067093  ⟨j⟩=1.49
+  m=6: Σw=0.79282379  f=0.79282379  ⟨j⟩=1.765
+  m=7: Σw=0.84063368  f=0.84063368  ⟨j⟩=2.006
+PASS P2 w_j=(1−x)x^j：w≥0 且 Σw = f  z=0.3, m=6 ⟨j⟩=1.765
+PASS P3 ω²=k²+m_n²（n=1..44 精確）；v_g=cosθ；m_n²=γ_n  max dev=6.223e-61
+PASS P4 Σγ_odd=44=N_d ⟹ a=⟨γ⟩_odd/μ²=1  Σγ_odd=44.0, a=1.0, γ₄₄=4.0
+  m=5: 10 expressions e.g. ['B−Ngen2', 'F5', 'F6−F7', 'F7−L6', 'L4−BtimesNgen', 'L4−mu2']
+  m=6: 11 expressions e.g. ['12/2', '18/3', 'B+mu2', 'F6−mu2', 'L4−F7', 'L5−F5']
+  m=7: 10 expressions e.g. ['B2−Ngen2', 'B−L5', 'F5+mu2', 'F5−BtimesNgen', 'L4', 'L5−L6']
+PASS P5 m=5,6,7 各 ≥3 條 Tier-A 式 ⟹ 無唯一強制  counts=[10, 11, 10]
+
+RESULT 5/5 PASS
+wrote data/11_r7_cascade.json
