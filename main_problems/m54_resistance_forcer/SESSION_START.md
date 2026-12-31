@@ -343,3 +343,22 @@ T-M54⁵：成本 m bits ⟹ 週期 2^m；m = ∞ 唯一但帳本不可結。
 判詞：negative 不變；殘項仍 1 項（N6）。
 ```
 
+---
+
+## §十四 R11（2026-12-31）：一致性核對
+
+```text
+scripts/12_tick_convention_check.py（5/5 PASS + 1 claim）→ docs/16
+
+T1/T2/T3  tick 兩口徑：M55 84.6349/88 = 0.9617602；m6／M62 84.637/88 = 0.9617841
+          相對差 2.481e−5 < 1e−4 ⟹ 取整級
+T4        2π/ω_ring = 84.6349 Gyr ✓（支持 M55 值）
+T5        tick = T_ring/88 恆等
+T6 claim  兩值同屬「時長單位」類 ⟹ 唔影響 N6 判定
+
+跨記錄：M64 README L25–29／01_problem_record L69–73 引 M54 F2–F6（含 N6）對得上；
+        M56 L451、M62 docs/12 L20 一致；v11 「時間生成元」命中全屬引述 ⟹ 冇新承接。
+
+判詞：negative 不變；殘項 1 項（N6）。
+```
+

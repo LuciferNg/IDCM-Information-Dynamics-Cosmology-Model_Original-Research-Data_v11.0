@@ -134,3 +134,12 @@ scripts/01–06 ＋ m54lib.py   六支腳本（零 import 上游）
   擴展 orbit = 2^m ⟹ 對稱性唔係殺手。
 · 判詞 negative 不變；scripts/11 6/6 PASS。
 ```
+
+## R11（2026-12-31，append-only）：一致性核對 — tick 口徑 ＋ 跨記錄對讀
+
+```text
+· tick：M55 84.6349/88 = 0.9617602 vs m6／M62 84.637/88 = 0.9617841，相對差 2.481e−5（取整級）。
+· 2π/ω_ring = 84.6349 Gyr ✓ 支持 M55 口徑；M62 docs/12 §① 已裁決取整級。
+· 跨記錄：M64（F2–F6）、M56（forcer ∅）、M62（N6 三行）全對得上；v11 冇新承接時間生成元。
+· 判詞 negative 不變；scripts/12 5/5 PASS。
+```

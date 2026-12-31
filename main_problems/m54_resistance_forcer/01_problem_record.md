@@ -292,3 +292,20 @@ V 無 ∂_t，與 k 無關；FD4 之措辭由「k ≥ 1 一次性」改為「SSB
 
 判詞 negative 不變；殘項仍 1 項（N6）。分支 ② 之代價升級：要拆 A4 ＋ append-only，唔止「新物理」。
 ```
+
+---
+
+## §十八 R11（2026-12-31）：一致性核對（append-only）
+
+```text
+腳本 scripts/12_tick_convention_check.py（5/5 PASS + 1 claim）→ docs/16（核對輪，非新推導）。
+
+① tick 口徑：M55 正典 T_ring = 84.6349 Gyr ⟹ tick = 0.9617602；m6／M62 口徑 84.637/88 = 0.9617841
+   ⟹ 相對差 2.481e−5（< 1e−4 ⟹ 取整級）；2π/ω_ring = 84.6349 Gyr ✓ 支持 M55。
+   M62 docs/12 §① 已裁決（取整級，不標不可復現）⟹ 本 M docs/12 之 0.96178 與 m6 口徑一致，唔改。
+② 跨記錄：M64 README L25–29／01_problem_record L69–73 引 M54 F2–F6（含 N6）逐條對得上；
+   M56 L451、M62 docs/12 L20 引 M54 forcer ∅ 一致。
+③ 掃描「時間生成元」全 v11：命中只在 m54／m62／m64／m56 ＝ 引述，冇新承接 ⟹ N6 仍無主。
+
+判詞 negative 不變；殘項 1 項（N6）。
+```
