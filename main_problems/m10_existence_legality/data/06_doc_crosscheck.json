@@ -1,7 +1,7 @@
 {
   "script": "06_doc_crosscheck.py",
   "role": "docs ↔ data 交叉核",
-  "claims": 479,
+  "claims": 485,
   "per_doc": {
     "01_criteria_freeze": 8,
     "02_three_layer_classification": 31,
@@ -40,7 +40,8 @@
     "35_r36_multifrag": 8,
     "36_r37_gate_recompute": 6,
     "37_r38_mechanism_cplus": 6,
-    "38_r39_deep_frag": 6
+    "38_r39_deep_frag": 6,
+    "39_r40_mechanism_cmax": 6
   },
   "seals_data": [
     "6ca7a9d655bc04d076c1995be74a95abf4edf53d6337f713c6481ddcf0ef1115",
