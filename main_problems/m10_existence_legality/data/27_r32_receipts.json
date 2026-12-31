@@ -1,0 +1,22 @@
+{
+  "script": "27_r32_receipts_verify.py",
+  "role": "R32 回執核對（無發還）",
+  "delta_pair": "1/3",
+  "delta_sigma_q2": "1/3",
+  "A_max_v2": 1.2493705692182395,
+  "cap2_v2": 2.498741138436479,
+  "demand_over_capacity": 0.5069352645278831,
+  "kappa_v1": 13.987488426279082,
+  "kappa_v2": 13.74130158729663,
+  "occurrences_total": 22,
+  "uncovered": [],
+  "receipts": [
+    "M5 cfb82c55",
+    "M4 4b31bb5c",
+    "M7 13e44307",
+    "M31 848b0e2d"
+  ],
+  "checks_passed": 11,
+  "checks_total": 11,
+  "failures": []
+}

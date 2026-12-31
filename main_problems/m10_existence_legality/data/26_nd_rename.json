@@ -20,8 +20,8 @@
     "N": 1,
     "N_d": 2
   },
-  "occurrences_total": 21,
-  "occurrences_covered": 21,
+  "occurrences_total": 22,
+  "occurrences_covered": 22,
   "uncovered": [],
   "scan_scope": "docs/*.md + scripts/*.py + 四件套；判據 = 未覆蓋計數（引述者須帶正名／反證標記）",
   "fixed_line": "N = 88 = 8 × 11（鏈長；`N_d = 44` 為半維度），`N_gen = 3`，88 mod 3 = 1 ≠ 0",

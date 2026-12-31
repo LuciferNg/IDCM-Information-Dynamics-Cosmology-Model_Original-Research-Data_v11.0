@@ -1,5 +1,5 @@
 {
-  "n_scripts": 26,
+  "n_scripts": 27,
   "n_fail": 0,
   "rows": [
     {
@@ -56,10 +56,10 @@
       "script": "06_doc_crosscheck.py",
       "rc1": 0,
       "rc2": 0,
-      "md5_1": "a47ec26ea43b2b23",
-      "md5_2": "a47ec26ea43b2b23",
+      "md5_1": "ac8b7e0561e3eec7",
+      "md5_2": "ac8b7e0561e3eec7",
       "identical": true,
-      "stdout_lines": 53,
+      "stdout_lines": 54,
       "stderr_tail": ""
     },
     {
@@ -256,10 +256,20 @@
       "script": "26_nd_rename_verify.py",
       "rc1": 0,
       "rc2": 0,
-      "md5_1": "4238d927f8ef8cb0",
-      "md5_2": "4238d927f8ef8cb0",
+      "md5_1": "9d3dd47182c8dc40",
+      "md5_2": "9d3dd47182c8dc40",
       "identical": true,
       "stdout_lines": 40,
+      "stderr_tail": ""
+    },
+    {
+      "script": "27_r32_receipts_verify.py",
+      "rc1": 0,
+      "rc2": 0,
+      "md5_1": "353339d553172368",
+      "md5_2": "353339d553172368",
+      "identical": true,
+      "stdout_lines": 42,
       "stderr_tail": ""
     }
   ]

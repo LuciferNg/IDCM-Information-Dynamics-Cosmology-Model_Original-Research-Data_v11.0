@@ -51,7 +51,7 @@ for f in ("01_criteria_freeze", "02_sign_pattern", "03_precision_wall",
           "14_barrier_gate", "15_mechanism_classification",
           "16_definition_d6", "17_em_sign", "18_w1_convention",
           "19_p9_t2c", "20_w1_suppression", "21_ternary",
-          "22_w1_operators", "23_pair_class", "24_axes", "25_m1_curve", "25_w1_capacity", "26_nd_rename"):
+          "22_w1_operators", "23_pair_class", "24_axes", "25_m1_curve", "25_w1_capacity", "26_nd_rename", "27_r32_receipts"):
     with open(os.path.join(DATA, f + ".json"), encoding="utf-8") as fh:
         J[f] = json.load(fh)
 
@@ -65,7 +65,7 @@ for f in ("01_criteria_freeze", "02_three_layer_classification",
           "14_m10_consolidation", "15_mechanism_axis",
           "16_definition_d6", "17_surviving_results", "18_incoming_triage",
           "19_em_sign_downstream", "20_status_audit", "21_r21_own_residuals",
-          "22_handoff_ledger", "23_audit_r24", "24_r25_priority", "25_r26_incoming_m1", "26_r27_incoming_audit", "27_r28_w1_class_axes", "28_r29_m4_refutation", "29_stage_closeout", "30_r30_m31_nd_rename"):
+          "22_handoff_ledger", "23_audit_r24", "24_r25_priority", "25_r26_incoming_m1", "26_r27_incoming_audit", "27_r28_w1_class_axes", "28_r29_m4_refutation", "29_stage_closeout", "30_r30_m31_nd_rename", "31_r32_receipts"):
     with open(os.path.join(DOCS, f + ".md"), encoding="utf-8") as fh:
         DOC[f] = norm(fh.read())
 
@@ -576,6 +576,16 @@ cl("30_r30_m31_nd_rename", f"{jn['locked']['Sigma_gamma_88_wrong']}", "178 反�
 cl("30_r30_m31_nd_rename", f"{jn['C_Nd_2']}", "C(44,2) = 946")
 cl("30_r30_m31_nd_rename", f"{jn['checks_passed']}/{jn['checks_total']}", "scripts/26 check 數")
 
+
+# ---------------- docs/31（R32 回執核對）
+jr = J["27_r32_receipts"]
+cl("31_r32_receipts", jr["delta_pair"], "Δpair = 1/3")
+cl("31_r32_receipts", f"{jr['cap2_v2']:.6f}", "2A_max(v2) = 2.498741")
+cl("31_r32_receipts", f"{jr['demand_over_capacity']:.4f}", "需求／容量 = 0.5069")
+cl("31_r32_receipts", f"{jr['kappa_v2']:.7f}", "κ_model v2 = 13.7413016")
+cl("31_r32_receipts", f"{jr['kappa_v1']:.7f}", "κ_model v1 = 13.9874884")
+cl("31_r32_receipts", f"{jr['checks_passed']}/{jr['checks_total']}", "scripts/27 check 數")
+
 print(f"\n[C1] 逐條核 {len(CLAIMS)} 條 claim：")
 bad = [(doc, s, why) for doc, s, why in CLAIMS if s not in DOC[doc]]
 for doc, s, why in bad:
@@ -610,7 +620,7 @@ for doc, s, why in CLAIMS:
     per[doc] = per.get(doc, 0) + 1
 for doc in sorted(per):
     print(f"    {doc:<34} {per[doc]:>3} 條")
-ck("C4 每份 doc 至少 5 條", all(v >= 5 for v in per.values()) and len(per) == 30,
+ck("C4 每份 doc 至少 5 條", all(v >= 5 for v in per.values()) and len(per) == 31,
    f"{len(per)} 份 doc，最少 {min(per.values())} 條")
 
 print("\n" + "=" * 78)

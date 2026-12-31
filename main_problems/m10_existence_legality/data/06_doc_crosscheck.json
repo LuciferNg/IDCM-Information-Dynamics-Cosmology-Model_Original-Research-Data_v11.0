@@ -1,7 +1,7 @@
 {
   "script": "06_doc_crosscheck.py",
   "role": "docs ↔ data 交叉核",
-  "claims": 430,
+  "claims": 436,
   "per_doc": {
     "01_criteria_freeze": 8,
     "02_three_layer_classification": 31,
@@ -32,7 +32,8 @@
     "27_r28_w1_class_axes": 9,
     "28_r29_m4_refutation": 7,
     "29_stage_closeout": 10,
-    "30_r30_m31_nd_rename": 5
+    "30_r30_m31_nd_rename": 5,
+    "31_r32_receipts": 6
   },
   "seals_data": [
     "6ca7a9d655bc04d076c1995be74a95abf4edf53d6337f713c6481ddcf0ef1115",
