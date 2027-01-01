@@ -628,3 +628,16 @@ R3（T3 加速翻譯層）docs/05_r3_prereg.md｜docs/06_r3_result.md｜scripts/
 ```
 
 *版本：v11.0｜狀態：主線判 🟡 部分閉合＋R14 設計矩陣歸因（§三十七）*
+
+---
+
+## §三十八 2026-12-31：開 M68／M69（R4 味對象化 ／ 新語言）
+
+```text
+調律者：「R4和新語言各開新M做」
+⟹ M68 = m68_flavour_index_object（味之對象化；M14 已封清單＋Q1–Q4、E1–E4、Z1–Z6；只開不推）
+⟹ M69 = m69_operator_algebra_language（有限算子代數／譜三元組；trace-state 路線 ⟹ w=1；只開不推）
+⟹ register：M68/M69 已 registered（v11.0，owner M66）；commit 078ec428 已 push
+```
+
+*版本：v11.0｜狀態：主線判 🟡 部分閉合＋開 M68／M69（§三十八）*
