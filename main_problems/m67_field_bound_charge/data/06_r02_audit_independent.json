@@ -1,0 +1,43 @@
+{
+  "round": "R2",
+  "script": "06_r02_audit_independent.py",
+  "modp": 1000003,
+  "log_counts": {
+    "04_r02_2d_index.txt": [
+      3,
+      0,
+      2,
+      0
+    ],
+    "05_r02_corpus_flux_audit.txt": [
+      5,
+      0,
+      0,
+      0
+    ]
+  },
+  "checks": [
+    {
+      "name": "S1 模 p 秩與 04 之 ℚ(i) 精確秩逐背景一致（C1–C4、L6、flux）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "S4 seam gauge 之總 flux = −1（一 flux 量子）",
+      "ok": true,
+      "detail": "-1.000"
+    },
+    {
+      "name": "S2 logs 重數：04 3/0/2/0；05 5/0/0/0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "S3 data json 自報計數 = log 重數（04、05）",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "n_pass": 4,
+  "n_fail": 0
+}

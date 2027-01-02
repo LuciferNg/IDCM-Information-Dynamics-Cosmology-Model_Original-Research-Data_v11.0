@@ -114,3 +114,17 @@ Q2  Q_GW := Δθ ÷ 2π = wind：B3=1、B3b=2（週期環 winding k 整數）✅
 Q3/Q4  未做（R2）
 新輸入（Z9 申報）：① Yukawa mass ② kink／winding 背景（③ flux 未用）
 ```
+
+## §九 R2 結果 ＋ 收口（2027-01-02）
+
+> 預註冊 docs/03_r02_prereg.md｜結果 docs/04_r02_result.md｜final_result.md（verdict=negative）
+> 機核：scripts/04（3/3）｜05（5/5）｜06（4/4 獨立審計）｜合計 R2 12/12，總 28/28
+> 預測：R2 2 HIT / 0 MISS（P4、P4b）；總 10 HIT / 2 MISS
+
+```text
+Q3 無 flux 2D Weyl index = 0（C1–C4，L=4／6，ℚ(i) 精確）；語料無 flux／instanton
+   （「規範動能項」18 檔、「無規範動能項」14 行；flux 只 2 檔引用 v9 式；instanton 6 檔非構型）
+   naive 晶格 flux n=1：index 0（doubling 抵消 AC index）
+Q4 認領判準 P5：winding k、flux n 皆自由拓撲整數 ⟹ 不可認領 colour／charge／flavour
+收口：register close verdict=negative；保留開放 FB1–FB4（見 final_result.md）
+```

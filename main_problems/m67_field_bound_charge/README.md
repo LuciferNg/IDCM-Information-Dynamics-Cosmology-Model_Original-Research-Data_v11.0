@@ -1,6 +1,6 @@
 # M67 — 寄生在場（field-bound charge）
 
-**狀態：partial（R1 已推，2027-01-02；Q1／Q2 判，Q3／Q4 待 R2）｜開檔日 2026-12-31｜開檔 session：M57**
+**狀態：closed（verdict=negative，2027-01-02；R1＋R2 已推，Q1–Q4 全判）｜開檔日 2026-12-31｜開檔 session：M57**
 
 ## 一句話
 
@@ -51,4 +51,14 @@ docs/01_r01_prereg.md（含 §七 勘誤 前置）→ scripts/01–03 → docs/0
 Q1 index ≡ 0；精確零模只在對稱保護（B5 ker=(2,2)）；平滑壁近零模指數小
 Q2 Q_GW = wind = k（整數，週期環）；開放鏈 ½（對照）
 Q3／Q4 → R2
+```
+
+## R2 ＋ 收口（2027-01-02）— closed，verdict=negative
+
+```text
+docs/03_r02_prereg.md → scripts/04–06 → docs/04_r02_result.md → final_result.md
+機核 12/12（總 28/28）｜預測 2 HIT / 0 MISS（總 10 HIT / 2 MISS）
+Q3 無 flux index 0；語料無 flux／instanton；naive flux n=1 index 0（doubling）
+Q4 winding／flux 皆自由拓撲整數 ⟹ 不可認領 colour／charge／flavour
+保留開放 FB1–FB4（見 final_result.md）
 ```

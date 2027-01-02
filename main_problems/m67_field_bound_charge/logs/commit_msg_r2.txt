@@ -1,0 +1,9 @@
+M67: R2（2D index／flux 語料審計）＋ 收口 verdict=negative
+
+- docs/03_r02_prereg.md、docs/04_r02_result.md、final_result.md（新）
+- scripts/04_r02_2d_index.py（3/3）、05_r02_corpus_flux_audit.py（5/5）、06_r02_audit_independent.py（4/4）
+- 判：Q3 無 flux index=0、語料無 flux／instanton、naive flux doubling；
+      Q4 winding／flux 自由拓撲整數 ⟹ 不可認領 colour／charge／flavour
+- 機核 28/28（R1 16 ＋ R2 12）；預測 10 HIT / 2 MISS
+- 01_problem_record §九、README 狀態 closed、final_result（含 FB1–FB4）
+- register: M67 close verdict=negative

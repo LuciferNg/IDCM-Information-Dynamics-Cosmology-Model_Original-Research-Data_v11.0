@@ -1,0 +1,25 @@
+== S1 模 p 秩重算（2D，L=4）==
+  C1_uniform        ｜modp rank=(16,16)｜04=(16,16)｜一致
+  C2_step           ｜modp rank=(16,16)｜04=(16,16)｜一致
+  C3_phase_winding  ｜modp rank=(16,16)｜04=(16,16)｜一致
+  C4_massless       ｜modp rank=(12,12)｜04=(12,12)｜一致
+  C1_uniform         L6｜modp=(36,36)｜04=(36,36)｜一致
+  C4_massless        L6｜modp=(32,32)｜04=(32,32)｜一致
+  F_flux1           ｜modp=(16,16)｜04=(16,16)｜一致
+  F_flux1_massless  ｜modp=(16,16)｜04=(16,16)｜一致
+[PASS] S1 模 p 秩與 04 之 ℚ(i) 精確秩逐背景一致（C1–C4、L6、flux）
+
+== S4 seam gauge 之總 flux（plaquette 乘積）==
+  總 flux（單位 2π） = -1.000
+[PASS] S4 seam gauge 之總 flux = −1（一 flux 量子） — -1.000
+
+== S2 logs 重數 ==
+  04_r02_2d_index.txt｜PASS=3 FAIL=0 HIT=2 MISS=0
+  05_r02_corpus_flux_audit.txt｜PASS=5 FAIL=0 HIT=0 MISS=0
+[PASS] S2 logs 重數：04 3/0/2/0；05 5/0/0/0
+
+  04 json: pass=3 fail=0 hit=2 miss=0
+  05 json: pass=5 fail=0
+[PASS] S3 data json 自報計數 = log 重數（04、05）
+
+PASS=4 FAIL=0

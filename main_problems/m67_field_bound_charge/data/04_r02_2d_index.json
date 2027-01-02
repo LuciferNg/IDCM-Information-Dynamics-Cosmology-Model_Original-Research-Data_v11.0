@@ -1,0 +1,95 @@
+{
+  "round": "R2",
+  "script": "04_r02_2d_index.py",
+  "cases": {
+    "C1_uniform": {
+      "rank_Dp": 16,
+      "rank_Dm": 16,
+      "null_Dp": 0,
+      "null_Dm": 0,
+      "index": 0
+    },
+    "C2_step": {
+      "rank_Dp": 16,
+      "rank_Dm": 16,
+      "null_Dp": 0,
+      "null_Dm": 0,
+      "index": 0
+    },
+    "C3_phase_winding": {
+      "rank_Dp": 16,
+      "rank_Dm": 16,
+      "null_Dp": 0,
+      "null_Dm": 0,
+      "index": 0
+    },
+    "C4_massless": {
+      "rank_Dp": 12,
+      "rank_Dm": 12,
+      "null_Dp": 4,
+      "null_Dm": 4,
+      "index": 0
+    },
+    "C1_uniform_L6": {
+      "rank_Dp": 36,
+      "rank_Dm": 36,
+      "null_Dp": 0,
+      "null_Dm": 0,
+      "index": 0
+    },
+    "C4_massless_L6": {
+      "rank_Dp": 32,
+      "rank_Dm": 32,
+      "null_Dp": 4,
+      "null_Dm": 4,
+      "index": 0
+    },
+    "F_flux1": {
+      "rank_Dp": 16,
+      "rank_Dm": 16,
+      "null_Dp": 0,
+      "null_Dm": 0,
+      "index": 0
+    },
+    "F_flux1_massless": {
+      "rank_Dp": 16,
+      "rank_Dm": 16,
+      "null_Dp": 0,
+      "null_Dm": 0,
+      "index": 0
+    }
+  },
+  "checks": [
+    {
+      "name": "F1 無 flux C4 m=0：ker D₊ = ker D₋ = 4（L=4 自由 2D 之 4 doublers）",
+      "ok": true,
+      "detail": "(4,4)"
+    },
+    {
+      "name": "F2 無 flux 全部背景 index = 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F3 flux n=1 之 index = 0（同 naive doubling 相容）",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "predictions": [
+    {
+      "name": "P4 2D 無 flux ⟹ index = 0（C1–C4 ＋ L6）",
+      "hit": true,
+      "detail": ""
+    },
+    {
+      "name": "P4b naive 晶格 flux n=1 ⟹ index = 0（doubling 抵消 AC index）",
+      "hit": true,
+      "detail": "index(m=½)=0, index(m=0)=0"
+    }
+  ],
+  "n_pass": 3,
+  "n_fail": 0,
+  "n_hit": 2,
+  "n_miss": 0
+}

@@ -1,0 +1,25 @@
+== 無 flux（Lx=Ly=4）==
+  C1_uniform        ｜ker=(0,0)｜index=0
+  C2_step           ｜ker=(0,0)｜index=0
+  C3_phase_winding  ｜ker=(0,0)｜index=0
+  C4_massless       ｜ker=(4,4)｜index=0
+
+== 無 flux（Lx=Ly=6；只 C1、C4）==
+  C1_uniform_L6｜ker=(0,0)｜index=0
+  C4_massless_L6｜ker=(4,4)｜index=0
+
+== flux（n=1；Lx=Ly=4；seam Uₓ(3,y) = i^y）==
+  flux n=1（m=½）｜ker=(0,0)｜index=0
+  flux n=1（m=0）｜ker=(0,0)｜index=0
+
+== 預測（docs/03 §二）==
+[HIT] P4 2D 無 flux ⟹ index = 0（C1–C4 ＋ L6）
+[HIT] P4b naive 晶格 flux n=1 ⟹ index = 0（doubling 抵消 AC index） — index(m=½)=0, index(m=0)=0
+
+== 機核事實 ==
+[PASS] F1 無 flux C4 m=0：ker D₊ = ker D₋ = 4（L=4 自由 2D 之 4 doublers） — (4,4)
+[PASS] F2 無 flux 全部背景 index = 0
+[PASS] F3 flux n=1 之 index = 0（同 naive doubling 相容）
+
+PRED=2 HIT / 0 MISS
+PASS=3 FAIL=0

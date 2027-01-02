@@ -1,0 +1,258 @@
+{
+  "round": "R2",
+  "script": "05_r02_corpus_flux_audit.py",
+  "v11_hits": {
+    "K1_規範動能項": [
+      [
+        "m57_flavon_condensate_dynamics/01_problem_record.md",
+        "規範動能項",
+        "逃生：1+1 spectral flow 需規範動能項 —— 本 O 語料無（M10 docs/04 T2c gap-driven）⟹ 不成立"
+      ],
+      [
+        "m57_flavon_condensate_dynamics/docs/54_r29_result.md",
+        "規範動能項",
+        "1+1 之 spectral flow（時間依賴相位背景）= 反常 ⟹ 需【規範動能項】"
+      ],
+      [
+        "m57_flavon_condensate_dynamics/docs/53_r29_prereg.md",
+        "規範動能項",
+        "· 唯一逃生：1+1 之 spectral flow（時間變 W-phase）= 反常 → 需規範動能項；"
+      ],
+      [
+        "m57_flavon_condensate_dynamics/scripts/29_r29_chiral_index.py",
+        "規範動能項",
+        "\"唯一逃生 = 1+1 之 spectral flow（時間依賴相位背景）= 反常 — 需規範動能項；本 O 語料無（M10 docs/04 T2c gap-driven）⟹ 不成立。\")"
+      ],
+      [
+        "m54_resistance_forcer/final_result.md",
+        "規範動能項",
+        "N6 時間生成元 = 外加公理（新 primitive）：v11 無記錄認領（掃描 0 命中；M10 明載「無規範動能項」；"
+      ],
+      [
+        "m54_resistance_forcer/docs/04_r4_constraint_ssb.md",
+        "規範動能項",
+        "· M10 docs/04 §：**「已註冊結構無規範動能項」（O85 勢能 no-go ⟹ Φ ∝ f(L_ring)）** ⟹ 無動力學 YM"
+      ],
+      [
+        "m10_existence_legality/SESSION_START.md",
+        "規範動能項",
+        "3. 已 handoff：M5（A_max v2 公約令 n−p 翻出上限之副作用）；O85（規範動能項缺失對 T2c 之依賴）。"
+      ],
+      [
+        "m10_existence_legality/01_problem_record.md",
+        "規範動能項",
+        "| P9 | 規範動能項缺失 ⟹ T2c 之 exactness 係 gap-driven | O85 勢能 no-go | O85（handoff） |"
+      ],
+      [
+        "m10_existence_legality/README.md",
+        "規範動能項",
+        "6. **P1 之放寬量算盡**：即使補上規範動能項，零溫 B 破壞抑制 `e^{−2S} = 1.19e−173` ⟹ P1 不變；但 **P2 降級**（需 `B−L = 1.7526e−09` 之生成機制）。"
+      ],
+      [
+        "m10_existence_legality/docs/21_r21_own_residuals.md",
+        "規範動能項",
+        "`T2c` = 「面型（`B`）守恆之精確性」依賴「已註冊結構無規範動能項」。"
+      ],
+      [
+        "m10_existence_legality/docs/05_preregistration.md",
+        "規範動能項",
+        "- → register note（M10 進度）；handoff M5（A_max v2 副作用）、O85（規範動能項）"
+      ],
+      [
+        "m10_existence_legality/docs/14_m10_consolidation.md",
+        "規範動能項",
+        "| 🟡1 | 拓撲閘 T2c | gap-driven（無規範動能項時 B 精確守恆） | W5／O85 |"
+      ],
+      [
+        "m10_existence_legality/docs/08_sphaleron_relaxation.md",
+        "規範動能項",
+        "`docs/04` 判 T2c（面型守恆之精確性）= 🟡，理由係**已註冊結構無規範動能項** ⟹ 無 `π₃` 繞數 ⟹ B 精確。呢個「精確」係 **gap-driven**：唔係結構要求，係語料現狀。"
+      ],
+      [
+        "m10_existence_legality/docs/04_topology_gate.md",
+        "規範動能項",
+        "- 但已註冊結構**無規範動能項**（O85 勢能 no-go ⟹ `Φ ∝ f(L_ring)`）⟹ 無動力學 YM ⟹ 無 `π₃` 繞數 ⟹ B 精確。"
+      ],
+      [
+        "m10_existence_legality/docs/20_status_audit.md",
+        "規範動能項",
+        "| P9 | 規範動能項缺失 ⟹ T2c gap-driven | 原 O85 handoff **已按版本箭頭撤回** ⟹ v11.0 無承載 | 🟡 開放（本 M 記錄） |"
+      ],
+      [
+        "m10_existence_legality/scripts/19_p9_t2c_irrelevance.py",
+        "規範動能項",
+        "T2c = 「面型（B）守恆之精確性」依賴「已註冊結構無規範動能項」（gap-driven）。"
+      ],
+      [
+        "m10_existence_legality/scripts/09_sphaleron.py",
+        "規範動能項",
+        "M10 scripts/09 — R8 sphaleron 放寬量：若 T2c 翻（有規範動能項），P1/P2 剩幾多？"
+      ],
+      [
+        "m10_existence_legality/scripts/04_topology_gate.py",
+        "規範動能項",
+        "print(\"    ⟹ 但已註冊結構**無規範動能項**（O85 勢能 no-go ⟹ Φ ∝ f(L_ring)）\")"
+      ]
+    ],
+    "K2_instanton": [
+      [
+        "m57_flavon_condensate_dynamics/docs/56_r30_parasitic_handoffs.md",
+        "instanton",
+        "③ 高維指數（2D／4D 之 flux／instanton）"
+      ],
+      [
+        "m10_existence_legality/docs/08_sphaleron_relaxation.md",
+        "instanton",
+        "2. 零溫 instanton 亦可破 B ⟹ 質子不穩定（P1 之風險）"
+      ],
+      [
+        "m10_existence_legality/scripts/09_sphaleron.py",
+        "instanton",
+        "(4) 零溫 B 破壞（'t Hooft instanton）之抑制 ⟹ P1（ΔB≠0 速率=0）之裕度"
+      ],
+      [
+        "m56_cross_version_gap_ledger/docs/11_accounting_worklist.md",
+        "瞬子",
+        "| 5 | `O59` | open/closed | A | verdict=closed 而 state=open；12 維不變子空間 49/50（唯一 FAIL 瞬子容差 0.0403% vs 0.01%） | close（verdi"
+      ],
+      [
+        "m56_cross_version_gap_ledger/docs/05_ledger_mains.md",
+        "瞬子",
+        "| `O59` | A 帳務·state滯後 | 高 | verdict=closed 而 state=open；12 維不變子空間 49/50（唯一 FAIL 瞬子容差 0.0403% vs 0.01%） | — | — | state "
+      ],
+      [
+        "m56_cross_version_gap_ledger/scripts/05_classify.py",
+        "瞬子",
+        "\"O59\":  (\"A\", \"高\", \"verdict=closed 而 state=open；12 維不變子空間 49/50（唯一 FAIL 瞬子容差 0.0403% vs 0.01%）\", [], \"\", \"state 滯後\"),"
+      ]
+    ],
+    "K3_flux規範": [
+      [
+        "m5_hadron_bound_state_spectrum/docs/09_contact_term_derivation.md",
+        "A_μ",
+        "② K_chain Dirac 算子 D = γ^μ(∇_μ+A_μ) + m + ½Δ_chain（v9 `fermion/11_dirac_lattice_derivation.md`）"
+      ],
+      [
+        "m5_hadron_bound_state_spectrum/scripts/09_contact_term.py",
+        "A_μ",
+        "② K_chain Dirac 算子 D = γ^μ(∇_μ+A_μ) + m + ½Δ_chain（v9 `fermion/11_dirac_lattice_derivation.md`）"
+      ]
+    ]
+  },
+  "v10_hits": {
+    "K1_規範動能項": [
+      "o221_low_energy_continuum/docs/09_three_routes.md"
+    ],
+    "K2_instanton": [
+      "README.md",
+      "o111_vlambda_residuals/scripts/08_advanced_closure.py",
+      "o213_world_dynamics/SESSION_START.md",
+      "o213_world_dynamics/docs/14_r9_zero_anchor_track.md",
+      "o213_world_dynamics/scripts/17_zero_anchor_topology_exponent.py",
+      "o264_condensate_rate_ell/01_problem_record.md",
+      "o264_condensate_rate_ell/docs/01_theorem.md",
+      "o264_condensate_rate_ell/final_result.md",
+      "o50_cy3_intersection/01_problem_record.md",
+      "o50_cy3_intersection/docs/02_derivative_closure.md",
+      "o50_cy3_intersection/scripts/04_derivative_closure.py",
+      "o53_cy3_reality/docs/06_real_geometry_closure.md",
+      "o53_cy3_reality/docs/07_trY2_closure.md",
+      "o53_cy3_reality/docs/08_sm_mass_mapping.md",
+      "o53_cy3_reality/docs/09_jstar_origin.md",
+      "o53_cy3_reality/docs/10_session3_summary.md",
+      "o53_cy3_reality/docs/14_open_problems_inventory.md",
+      "o53_cy3_reality/docs/15_cf_mechanism_search.md",
+      "o53_cy3_reality/docs/16_breakthrough_paths.md",
+      "o53_cy3_reality/docs/25_100_instances_13_test.md",
+      "o53_cy3_reality/docs/30_a1_last_attempt.md",
+      "o53_cy3_reality/scripts/105_gw_invariants.py",
+      "o53_cy3_reality/scripts/26_phi_closure.py",
+      "o53_cy3_reality/scripts/29_vol_normalization.py",
+      "o53_cy3_reality/scripts/31_lambda1_gauge.py",
+      "o53_cy3_reality/scripts/56_instanton_corrections.py",
+      "o53_cy3_reality/scripts/57_q12_lattice.py",
+      "o53_cy3_reality/scripts/58_instanton_series.py",
+      "o53_cy3_reality/scripts/59_instanton_cv.py",
+      "o57_cy3_projection_gen/README.md",
+      "o57_cy3_projection_gen/docs/12_three_revisions.md",
+      "o57_cy3_projection_gen/scripts/72_instanton_yukawa.py",
+      "o59_z3_12_subspace/01_problem_record.md",
+      "o59_z3_12_subspace/docs/12_instanton_projection.md",
+      "o59_z3_12_subspace/docs/15_final_session_verification.md",
+      "o59_z3_12_subspace/docs/16_closeout_20261005.md",
+      "o59_z3_12_subspace/final_result.md",
+      "o59_z3_12_subspace/scripts/28_instanton_projection.py",
+      "o59_z3_12_subspace/scripts/30_push_forward.py",
+      "o59_z3_12_subspace/scripts/31_verify_all.py",
+      "o59_z3_12_subspace/scripts/36_associativity_probe4.py",
+      "o66_mcomp_first_principles/01_problem_record.md",
+      "o66_mcomp_first_principles/scripts/01_mcomp_structural_analysis.py",
+      "o66_mcomp_first_principles/scripts/02_mcomp_mechanism.py",
+      "o66_mcomp_first_principles/scripts/06_mechanism_derivation.py",
+      "o66_mcomp_first_principles/scripts/08_gamma6_unified.py",
+      "o81_eom_unification/docs/04_open_problem_attack_20260920.md",
+      "o81_eom_unification/scripts/13_projection_effective_action.py",
+      "o81_eom_unification/scripts/14_ej_mechanism_nonperturbative.py"
+    ],
+    "K3_flux規範": [
+      "o114_sm_phenomenology/scripts/04_kinetic_mixing_diag.py",
+      "o124_qcd_gluon_scattering/docs/03_derivation.md",
+      "o137_cy3_topological_resonance/docs/00_closure_report.md",
+      "o143_phase_selection_mechanism/scripts/03_step3_induced_phase.py",
+      "o143_phase_selection_mechanism/scripts/07_structural_phase_test.py",
+      "o144_boson_identity/01_problem_record.md",
+      "o144_boson_identity/docs/32_spin_dimension_checks.md",
+      "o144_boson_identity/final_result.md",
+      "o144_boson_identity/scripts/44_spin_dimension_checks.py",
+      "o146_beat_existence/scripts/03_nd_convergence.py",
+      "o200_dimensional_collapse/scripts/01_dimensional_collapse.py",
+      "o204_wfield_constitution/docs/08_cross_version_audit.md",
+      "o220_spin_origin/docs/10_external_proposal_audit.md",
+      "o220_spin_origin/scripts/08_chirality_time_space_audit.py",
+      "o226_rollback_decoherence_time/scripts/12_o226_w_closed_form.py",
+      "o247_natural_contamination_ladder/docs/01_direction_map.md",
+      "o247_natural_contamination_ladder/scripts/02_nucleon_p2_attack.py",
+      "o37_wfield_lagrangian/scripts/01_wfield_type.py",
+      "o37_wfield_lagrangian/scripts/01_wfield_type_potential.py",
+      "o4_renew/scripts/F01_derivation_chain_verify.py",
+      "o72_kchain_ktree_reality/scripts/23_o87_mu_adjudication.py",
+      "o80_wfield_lagrangian/docs/01_derivation_record.md",
+      "o80_wfield_lagrangian/docs/01_problem_record.md",
+      "o80_wfield_lagrangian/scripts/03_symmetry_noether.py",
+      "o80_wfield_lagrangian/scripts/06_gauge_boundary.py",
+      "o86_sm_gr_coupling/docs/02_derivation_record.md",
+      "o86_sm_gr_coupling/scripts/03_sm_coupling.py",
+      "o86_sm_gr_coupling/scripts/04_unified_lagrangian.py"
+    ]
+  },
+  "n_nogauge_lines": 14,
+  "checks": [
+    {
+      "name": "G1 語料有『規範動能項』討論（≥1 檔）且含『無規範動能項』判詞（≥1 行）",
+      "ok": true,
+      "detail": "K1 files=18, n_lines=14"
+    },
+    {
+      "name": "G2 K3 flux 關鍵詞命中只屬 m5（引用 v9 Dirac 式 γ^μ(∇_μ+A_μ) 之字樣），無任何 flux 構型主張",
+      "ok": true,
+      "detail": "K3 files=['m5_hadron_bound_state_spectrum/docs/09_contact_term_derivation.md', 'm5_hadron_bound_state_spectrum/scripts/09_contact_term.py']"
+    },
+    {
+      "name": "G3 instanton 命中只屬 m10（'t Hooft 抑制）／m56（O59 會計）／m57（立題提名）——無可構造 instanton 場構型",
+      "ok": true,
+      "detail": "files=['m10_existence_legality/docs/08_sphaleron_relaxation.md', 'm10_existence_legality/scripts/09_sphaleron.py', 'm56_cross_version_gap_ledger/docs/05_ledger_mains.md', 'm56_cross_version_gap_ledger/docs/11_accounting_worklist.md', 'm56_cross_version_gap_ledger/scripts/05_classify.py', 'm57_flavon_condensate_dynamics/docs/56_r30_parasitic_handoffs.md']"
+    },
+    {
+      "name": "Q1 k = 1 與 k = 2 皆合法實現（winding 無結構選別；k 自由）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Q2 2D 無 flux 全部 index = 0；naive flux n=1 亦 0（doubling）",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "n_pass": 5,
+  "n_fail": 0
+}
