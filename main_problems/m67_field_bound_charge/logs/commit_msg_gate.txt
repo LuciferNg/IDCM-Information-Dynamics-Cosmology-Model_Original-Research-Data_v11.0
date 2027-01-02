@@ -1,0 +1,8 @@
+M67: gate 登記（scope＋topic）＋ probe
+
+- scopes.yaml: 加 session 20270102_092034_f6308a6e（thread 164822）entry 於首位
+  roots = m67 目錄 + v11 README.md + problem_register + ~/backups
+  read_roots = v11 + v10 + problem_register + ~/backups｜version v11.0
+- topics.json: M67 active, approved_by=hermes-approval（19:36:59）
+- 實錄 BLOCK ×2：cross_topic(M66) ＋ out_of_write_scope(v10)
+- logs/gate_probe_m67.txt 為首次寫入（觸發 /approve 之 probe）
