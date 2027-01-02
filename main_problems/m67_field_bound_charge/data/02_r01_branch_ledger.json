@@ -1,0 +1,131 @@
+{
+  "round": "R1",
+  "script": "02_r01_branch_ledger.py",
+  "ledger": {
+    "B1_uniform": {
+      "null_Dp": 0,
+      "null_Dm": 0,
+      "index": 0,
+      "min_sv_Dp": 0.5,
+      "min_sv_Dm": 0.49999999999999994,
+      "n_nearzero_1e8_Dp": 0,
+      "n_nearzero_1e12_Dp": 0,
+      "n_nearzero_1e8_Dm": 0,
+      "n_nearzero_1e12_Dm": 0
+    },
+    "B2_kink_antikink": {
+      "null_Dp": 0,
+      "null_Dm": 0,
+      "index": 0,
+      "min_sv_Dp": 0.11803398874989486,
+      "min_sv_Dm": 0.11803398874989482,
+      "n_nearzero_1e8_Dp": 0,
+      "n_nearzero_1e12_Dp": 0,
+      "n_nearzero_1e8_Dm": 0,
+      "n_nearzero_1e12_Dm": 0
+    },
+    "B3_winding1": {
+      "null_Dp": 0,
+      "null_Dm": 0,
+      "index": 0,
+      "min_sv_Dp": 0.026064667405363395,
+      "min_sv_Dm": 0.026064667405363437,
+      "n_nearzero_1e8_Dp": 0,
+      "n_nearzero_1e12_Dp": 0,
+      "n_nearzero_1e8_Dm": 0,
+      "n_nearzero_1e12_Dm": 0
+    },
+    "B3b_winding2": {
+      "null_Dp": 0,
+      "null_Dm": 0,
+      "index": 0,
+      "min_sv_Dp": 0.0028527046358317425,
+      "min_sv_Dm": 0.002852704635831989,
+      "n_nearzero_1e8_Dp": 0,
+      "n_nearzero_1e12_Dp": 0,
+      "n_nearzero_1e8_Dm": 0,
+      "n_nearzero_1e12_Dm": 0
+    },
+    "B4_open_kink": {
+      "null_Dp": 0,
+      "null_Dm": 0,
+      "index": 0,
+      "min_sv_Dp": 0.11803398921126185,
+      "min_sv_Dm": 0.11803398921126206,
+      "n_nearzero_1e8_Dp": 0,
+      "n_nearzero_1e12_Dp": 0,
+      "n_nearzero_1e8_Dm": 0,
+      "n_nearzero_1e12_Dm": 0
+    },
+    "B5_reflect_odd": {
+      "null_Dp": 2,
+      "null_Dm": 2,
+      "index": 0,
+      "min_sv_Dp": 5.89211156970537e-17,
+      "min_sv_Dm": 5.89211156970537e-17,
+      "n_nearzero_1e8_Dp": 2,
+      "n_nearzero_1e12_Dp": 2,
+      "n_nearzero_1e8_Dm": 2,
+      "n_nearzero_1e12_Dm": 2
+    }
+  },
+  "smooth_family": {
+    "1.0": {
+      "min_sv": 3.0848928848466776e-05,
+      "n_lt_1e3": 1
+    },
+    "2.0": {
+      "min_sv": 3.631723842519254e-05,
+      "n_lt_1e3": 1
+    },
+    "3.0": {
+      "min_sv": 4.470843568635581e-05,
+      "n_lt_1e3": 1
+    },
+    "4.0": {
+      "min_sv": 5.654421938449334e-05,
+      "n_lt_1e3": 1
+    },
+    "6.0": {
+      "min_sv": 9.487098627123721e-05,
+      "n_lt_1e3": 1
+    }
+  },
+  "checks": [
+    {
+      "name": "L1 B5 反射反對稱成立（m_{−j} = −m_j ∀j）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "L2 B5 精確：ker D₊ = ker D₋ ≥ 2（對稱強制；維數差 45−43 = 2）",
+      "ok": true,
+      "detail": "ker=(2,2)"
+    },
+    {
+      "name": "L3 B5 數值近零個數 = 精確 nullity（< 1e−12 為準）",
+      "ok": true,
+      "detail": "num=(2,2)"
+    },
+    {
+      "name": "L4 B1–B4 之精確 nullity 與數值近零（<1e−8）一致（尖壁無精確零模亦無近零）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "L5 B6 平滑壁：所有 w 之 min sv < 1e−3（近零模存在，非精確零）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "L6 B6 平滑壁：min sv > 0（無精確零模）",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "predictions": [],
+  "n_pass": 6,
+  "n_fail": 0,
+  "n_hit": 0,
+  "n_miss": 0
+}

@@ -1,0 +1,28 @@
+== A1 模 p 秩重算（p = 1000003 ≡ 3 mod 4）==
+  B1_uniform        ｜mod p rank D₊=88、D₋=88｜data: 88、88｜一致
+  B2_kink_antikink  ｜mod p rank D₊=88、D₋=88｜data: 88、88｜一致
+  B3_winding1       ｜mod p rank D₊=88、D₋=88｜data: 88、88｜一致
+  B3b_winding2      ｜mod p rank D₊=88、D₋=88｜data: 88、88｜一致
+  B4_open_kink      ｜mod p rank D₊=88、D₋=88｜data: 88、88｜一致
+  B5_reflect_odd    ｜mod p rank D₊=86、D₋=86｜data: 86、86｜一致
+[PASS] A1 模 p 秩與 01 之 ℚ(i) 精確秩逐背景一致（B1/B2/B3/B3b/B4/B5）
+[PASS] A2 B5 之 R D₊ R = −D₊ 逐元素精確（R: j ↦ −j）
+
+== A3 wind 獨立重算（float atan2）==
+  B1_uniform        ｜float wind=0.000000｜期望 0.0｜OK
+  B3_winding1       ｜float wind=1.000000｜期望 1.0｜OK
+  B3b_winding2      ｜float wind=2.000000｜期望 2.0｜OK
+  B4_open_kink      ｜float wind=0.500000｜期望 0.5｜OK
+[PASS] A3 wind 獨立（atan2）與 Fraction 值一致（B1=0、B3=1、B3b=2、B4=1/2）
+
+== A4 logs 機械重數 ==
+  01_r01_fermion_zero_modes.txt｜PASS=5 FAIL=0 HIT=8 MISS=2
+  02_r01_branch_ledger.txt｜PASS=6 FAIL=0 HIT=0 MISS=0
+[PASS] A4 logs 重數：01 PASS=5 FAIL=0｜02 PASS=6 FAIL=0
+
+== A5 data 自報 vs log 重數 ==
+  01 json: pass=5 fail=0 hit=8 miss=2
+  02 json: pass=6 fail=0 hit=0 miss=0
+[PASS] A5 data json 自報計數 = log 機械重數
+
+PASS=5 FAIL=0

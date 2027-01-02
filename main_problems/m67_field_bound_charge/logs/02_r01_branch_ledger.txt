@@ -1,0 +1,27 @@
+== 精確 rank／nullity ＋ 數值近零譜 ==
+  B1_uniform        ｜ker=(0,0)｜idx=0｜min sv D₊=5.000e-01、D₋=5.000e-01｜near(<1e−8) D₊=0、D₋=0
+  B2_kink_antikink  ｜ker=(0,0)｜idx=0｜min sv D₊=1.180e-01、D₋=1.180e-01｜near(<1e−8) D₊=0、D₋=0
+  B3_winding1       ｜ker=(0,0)｜idx=0｜min sv D₊=2.606e-02、D₋=2.606e-02｜near(<1e−8) D₊=0、D₋=0
+  B3b_winding2      ｜ker=(0,0)｜idx=0｜min sv D₊=2.853e-03、D₋=2.853e-03｜near(<1e−8) D₊=0、D₋=0
+  B4_open_kink      ｜ker=(0,0)｜idx=0｜min sv D₊=1.180e-01、D₋=1.180e-01｜near(<1e−8) D₊=0、D₋=0
+  B5_reflect_odd    ｜ker=(2,2)｜idx=0｜min sv D₊=5.892e-17、D₋=5.892e-17｜near(<1e−8) D₊=2、D₋=2
+
+== B5 對稱保護 ==
+  B5 為反射反對稱：m_(−j) = −m_j ⟹ True
+  ⟹ R D₊ R = −D₊（R: j ↦ −j）；dim(even)=45、dim(odd)=43 ⟹ ker D₊ ≥ 2
+[PASS] L1 B5 反射反對稱成立（m_{−j} = −m_j ∀j）
+[PASS] L2 B5 精確：ker D₊ = ker D₋ ≥ 2（對稱強制；維數差 45−43 = 2） — ker=(2,2)
+[PASS] L3 B5 數值近零個數 = 精確 nullity（< 1e−12 為準） — num=(2,2)
+[PASS] L4 B1–B4 之精確 nullity 與數值近零（<1e−8）一致（尖壁無精確零模亦無近零）
+
+== B6 平滑壁族（float only；m_j = ½·tanh((j−22)/w)；邊界有隱形反壁）==
+  w=1.0｜min sv=3.085e-05｜<1e−3 個數=1
+  w=2.0｜min sv=3.632e-05｜<1e−3 個數=1
+  w=3.0｜min sv=4.471e-05｜<1e−3 個數=1
+  w=4.0｜min sv=5.654e-05｜<1e−3 個數=1
+  w=6.0｜min sv=9.487e-05｜<1e−3 個數=1
+[PASS] L5 B6 平滑壁：所有 w 之 min sv < 1e−3（近零模存在，非精確零）
+[PASS] L6 B6 平滑壁：min sv > 0（無精確零模）
+
+PRED=0 HIT / 0 MISS
+PASS=6 FAIL=0

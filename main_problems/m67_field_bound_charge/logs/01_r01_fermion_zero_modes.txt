@@ -1,0 +1,33 @@
+  B1_uniform        ｜rank D₊=88｜rank D₋=88｜ker=(0,0)｜index=0｜wind=0
+  B2_kink_antikink  ｜rank D₊=88｜rank D₋=88｜ker=(0,0)｜index=0｜wind=1（±π 病態）
+  B3_winding1       ｜rank D₊=88｜rank D₋=88｜ker=(0,0)｜index=0｜wind=1
+  B3b_winding2      ｜rank D₊=88｜rank D₋=88｜ker=(0,0)｜index=0｜wind=2
+  B4_open_kink      ｜rank D₊=88｜rank D₋=88｜ker=(0,0)｜index=0｜wind=1/2（±π 病態）
+
+== 預測（docs/01 §三 ＋ §七 勘誤 E1–E3）==
+[HIT] P1a B1 均勻 mass（週期）：index = 0 — index=0
+[HIT] P1a′ B1 無零模（ker D₊ = ker D₋ = 0） — ker=(0,0)
+[HIT] P1 B2 kink–antikink（週期）：net index = 0 — index=0
+[MISS] P1-零模句 B2：ker D₊ = ker D₋ = 1（一對相反 chirality） — ker=(0,0)
+[HIT] P2a B3 winding 1：wind = 1 — wind=1
+[HIT] P2b B3 winding 1：index = 0（S1） — index=0
+[HIT] P2a′ B3b winding 2：wind = 2 — wind=2
+[HIT] P2b′ B3b winding 2：index = 0 — index=0
+[HIT] P3a B4 開放鏈單 kink：Q_GW = wind = ½ — wind=1/2
+[MISS] P3b B4 開放鏈單 kink：index = −1 — index=0
+
+== 機核事實 ==
+[PASS] F1 五背景之精確 rank 全部算出（rank 0..88 之整數）
+[PASS] F2 週期背景（B1/B2/B3/B3b）全部 dim ker D₊ = dim ker D₋（index ≡ 0） — {'B1_uniform': 0, 'B2_kink_antikink': 0, 'B3_winding1': 0, 'B3b_winding2': 0}
+[PASS] F3 wind 帳：B1=0、B3=1、B3b=2、B4=1/2；B2 係實符號翻轉（±π 病態，約定 +π ⟹ 1）
+
+== m 掃描（|m| = ⅛, ¼, ½, 1）==
+  m=1/8 ｜B1: ker=(0,0) idx=0｜B2: ker=(0,0) idx=0｜B3: ker=(0,0) idx=0｜B4: ker=(0,0) idx=0
+  m=1/4 ｜B1: ker=(0,0) idx=0｜B2: ker=(0,0) idx=0｜B3: ker=(0,0) idx=0｜B4: ker=(0,0) idx=0
+  m=1/2 ｜B1: ker=(0,0) idx=0｜B2: ker=(0,0) idx=0｜B3: ker=(0,0) idx=0｜B4: ker=(0,0) idx=0
+  m=1   ｜B1: ker=(0,0) idx=0｜B2: ker=(0,0) idx=0｜B3: ker=(0,0) idx=0｜B4: ker=(0,0) idx=0
+[PASS] F4 m 掃描：B1/B2/B3 之 index 對 m 穩定 = 0
+[PASS] F5 m 掃描：B4 之 index 對 m 穩定 = 0
+
+PRED=8 HIT / 2 MISS
+PASS=5 FAIL=0

@@ -1,0 +1,9 @@
+M67: R1 場束縛第一輪（手徵 Dirac ＋ 空間依賴 Yukawa mass）
+
+- docs/01_r01_prereg.md（含 §七 勘誤 前置 E1–E4）
+- scripts/00_lib_qi.py（ℚ(i) 精確線代）、01_r01_fermion_zero_modes.py（5/5 PASS）
+- scripts/02_r01_branch_ledger.py（6/6 PASS）、03_r01_audit_independent.py（5/5 PASS）
+- docs/02_r01_result.md（預測 8 HIT / 2 MISS）
+- 判：Q1 index≡0、精確零模只由對稱保護（B5 ker=(2,2)）；Q2 Q_GW=wind=k
+- register: M67 progress verdict=partial；M57 handoff receipt 已發
+- 01_problem_record §八、README 已同步

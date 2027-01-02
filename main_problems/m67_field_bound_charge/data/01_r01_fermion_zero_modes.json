@@ -1,0 +1,232 @@
+{
+  "round": "R1",
+  "script": "01_r01_fermion_zero_modes.py",
+  "operator": "D_plus = (S - S^-1) + M  (central difference, Q(i) exact)",
+  "N": 88,
+  "m_main": "1/2",
+  "cases": {
+    "B1_uniform": {
+      "rank_Dp": 88,
+      "rank_Dm": 88,
+      "null_Dp": 0,
+      "null_Dm": 0,
+      "index": 0,
+      "wind": "0",
+      "wind_ambiguous": false,
+      "periodic": true
+    },
+    "B2_kink_antikink": {
+      "rank_Dp": 88,
+      "rank_Dm": 88,
+      "null_Dp": 0,
+      "null_Dm": 0,
+      "index": 0,
+      "wind": "1",
+      "wind_ambiguous": true,
+      "periodic": true
+    },
+    "B3_winding1": {
+      "rank_Dp": 88,
+      "rank_Dm": 88,
+      "null_Dp": 0,
+      "null_Dm": 0,
+      "index": 0,
+      "wind": "1",
+      "wind_ambiguous": false,
+      "periodic": true
+    },
+    "B3b_winding2": {
+      "rank_Dp": 88,
+      "rank_Dm": 88,
+      "null_Dp": 0,
+      "null_Dm": 0,
+      "index": 0,
+      "wind": "2",
+      "wind_ambiguous": false,
+      "periodic": true
+    },
+    "B4_open_kink": {
+      "rank_Dp": 88,
+      "rank_Dm": 88,
+      "null_Dp": 0,
+      "null_Dm": 0,
+      "index": 0,
+      "wind": "1/2",
+      "wind_ambiguous": true,
+      "periodic": false
+    }
+  },
+  "m_scan": {
+    "1/8": {
+      "B1": {
+        "null_Dp": 0,
+        "null_Dm": 0,
+        "index": 0
+      },
+      "B2": {
+        "null_Dp": 0,
+        "null_Dm": 0,
+        "index": 0
+      },
+      "B3": {
+        "null_Dp": 0,
+        "null_Dm": 0,
+        "index": 0
+      },
+      "B4": {
+        "null_Dp": 0,
+        "null_Dm": 0,
+        "index": 0
+      }
+    },
+    "1/4": {
+      "B1": {
+        "null_Dp": 0,
+        "null_Dm": 0,
+        "index": 0
+      },
+      "B2": {
+        "null_Dp": 0,
+        "null_Dm": 0,
+        "index": 0
+      },
+      "B3": {
+        "null_Dp": 0,
+        "null_Dm": 0,
+        "index": 0
+      },
+      "B4": {
+        "null_Dp": 0,
+        "null_Dm": 0,
+        "index": 0
+      }
+    },
+    "1/2": {
+      "B1": {
+        "null_Dp": 0,
+        "null_Dm": 0,
+        "index": 0
+      },
+      "B2": {
+        "null_Dp": 0,
+        "null_Dm": 0,
+        "index": 0
+      },
+      "B3": {
+        "null_Dp": 0,
+        "null_Dm": 0,
+        "index": 0
+      },
+      "B4": {
+        "null_Dp": 0,
+        "null_Dm": 0,
+        "index": 0
+      }
+    },
+    "1": {
+      "B1": {
+        "null_Dp": 0,
+        "null_Dm": 0,
+        "index": 0
+      },
+      "B2": {
+        "null_Dp": 0,
+        "null_Dm": 0,
+        "index": 0
+      },
+      "B3": {
+        "null_Dp": 0,
+        "null_Dm": 0,
+        "index": 0
+      },
+      "B4": {
+        "null_Dp": 0,
+        "null_Dm": 0,
+        "index": 0
+      }
+    }
+  },
+  "checks": [
+    {
+      "name": "F1 五背景之精確 rank 全部算出（rank 0..88 之整數）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F2 週期背景（B1/B2/B3/B3b）全部 dim ker D₊ = dim ker D₋（index ≡ 0）",
+      "ok": true,
+      "detail": "{'B1_uniform': 0, 'B2_kink_antikink': 0, 'B3_winding1': 0, 'B3b_winding2': 0}"
+    },
+    {
+      "name": "F3 wind 帳：B1=0、B3=1、B3b=2、B4=1/2；B2 係實符號翻轉（±π 病態，約定 +π ⟹ 1）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F4 m 掃描：B1/B2/B3 之 index 對 m 穩定 = 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F5 m 掃描：B4 之 index 對 m 穩定 = 0",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "predictions": [
+    {
+      "name": "P1a B1 均勻 mass（週期）：index = 0",
+      "hit": true,
+      "detail": "index=0"
+    },
+    {
+      "name": "P1a′ B1 無零模（ker D₊ = ker D₋ = 0）",
+      "hit": true,
+      "detail": "ker=(0,0)"
+    },
+    {
+      "name": "P1 B2 kink–antikink（週期）：net index = 0",
+      "hit": true,
+      "detail": "index=0"
+    },
+    {
+      "name": "P1-零模句 B2：ker D₊ = ker D₋ = 1（一對相反 chirality）",
+      "hit": false,
+      "detail": "ker=(0,0)"
+    },
+    {
+      "name": "P2a B3 winding 1：wind = 1",
+      "hit": true,
+      "detail": "wind=1"
+    },
+    {
+      "name": "P2b B3 winding 1：index = 0（S1）",
+      "hit": true,
+      "detail": "index=0"
+    },
+    {
+      "name": "P2a′ B3b winding 2：wind = 2",
+      "hit": true,
+      "detail": "wind=2"
+    },
+    {
+      "name": "P2b′ B3b winding 2：index = 0",
+      "hit": true,
+      "detail": "index=0"
+    },
+    {
+      "name": "P3a B4 開放鏈單 kink：Q_GW = wind = ½",
+      "hit": true,
+      "detail": "wind=1/2"
+    },
+    {
+      "name": "P3b B4 開放鏈單 kink：index = −1",
+      "hit": false,
+      "detail": "index=0"
+    }
+  ],
+  "n_pass": 5,
+  "n_fail": 0,
+  "n_hit": 8,
+  "n_miss": 2
+}
